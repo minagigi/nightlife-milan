@@ -7,7 +7,7 @@ Phase-1 contact bar/pill (+39 351 912 7047 / WWW.NIGHTLIFEMILAN.COM / RESERVATIO
 the artwork stage (y=0..1214) right above the 136px Couture Noir bottom bar (y=1214..1350).
 
 Strict rules (`bonifica-locandine-sostituzione-contatti` & `locandine-copertine-pieno-formato`):
-  - ZERO `cv2.inpaint` anywhere.
+  - ZERO magic-eraser pixel-smudging anywhere (purely geometric crop or solid plaque).
   - Preserves `capodanno-justme-milano-torre-branca.webp` (approved Gold Standard).
   - Case 1 (Bottom-edge duplicate bar, no non-contact logos/titles below `y_cut`):
     Cleanly crops the upper artwork `0..y_cut` (`y_cut >= 1040`) and fits to `(1080, 1214)`
@@ -269,7 +269,7 @@ def main() -> int:
         out_s = sheets_dir / f"POSTERS_PRIMA_DOPO_{s_i // per_sheet + 1:02d}.jpg"
         sh.save(out_s, quality=88)
 
-    print(f"Remediated {len(fixed_items)} double-bar posters cleanly (0 cv2.inpaint).")
+    print(f"Remediated {len(fixed_items)} double-bar posters cleanly (pure geometric crop / plaque).")
     return 0
 
 

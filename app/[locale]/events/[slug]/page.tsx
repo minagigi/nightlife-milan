@@ -216,7 +216,9 @@ function buildCapodannoCategoryMetadata(catId: string, locale: string): Metadata
   const def = getCapodannoCategoryPageDef(catId);
   const modeEvents = getCapodannoEventsForMode(catId);
   const eventsCount = modeEvents.length;
-  const heroImage = getCapodannoCategoryCardPoster4x5(catId);
+  const heroImage = catId === 'capodanno-single-milano'
+    ? '/images/events/capodanno-2027-posters/capodanno-gate-milano.webp'
+    : getCapodannoCategoryCardPoster4x5(catId);
   const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
   const canonical = `${baseUrl}${capodannoCategoryPath(catId, locale)}`;
   const isMasterHub = catId === 'capodanno-2027';
