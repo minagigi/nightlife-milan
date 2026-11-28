@@ -845,7 +845,13 @@ export const venuesData: Venue[] = [
       altTextImg: { en: "Tocqueville 13 Corso Como Milan VIP tables and dinner show", it: "Tocqueville 13 Corso Como Milano tavoli VIP e dinner show" },
       insiderTip: { en: "Book the Friday or Saturday Dinner Show to keep your table as the room converts into a full nightclub at midnight.", it: "Prenota il Dinner Show del venerdì o sabato per mantenere la tua base tavolo quando a mezzanotte la sala diventa discoteca." }
     },
-    image: "/images/pillars/venue-tocqueville.webp",
+    image: "/images/seo-events/master/tocqueville-13.webp",
+    gallery: [
+      "/images/seo-events/master/tocqueville-13.webp",
+      "/images/seo-events/master/tocqueville-13-02.webp",
+      "/images/seo-events/master/tocqueville-13-03.webp",
+      "/images/seo-events/master/tocqueville-13-04.webp",
+    ],
     isManaged: true,
     isPriority: false,
     isFeatured: false,
@@ -877,7 +883,13 @@ export const venuesData: Venue[] = [
       altTextImg: { en: "Alcatraz Milano mega club 3 dancefloors", it: "Alcatraz Milano mega club 3 piste da ballo" },
       insiderTip: { en: "Ideal for large university groups, graduation parties, Halloween, and New Year's Eve: book the elevated VIP balcony overlooking the main stage.", it: "Ideale per grandi gruppi universitari, feste di laurea, Halloween e Capodanno: prenota la balconata VIP rialzata sul palco centrale." }
     },
-    image: "/images/pillars/venue-alcatraz.webp",
+    image: "/images/seo-events/master/alcatraz-milano.webp",
+    gallery: [
+      "/images/seo-events/master/alcatraz-milano.webp",
+      "/images/seo-events/master/v-alcatraz-2.webp",
+      "/images/seo-events/master/alcatraz-milano-03.webp",
+      "/images/seo-events/master/alcatraz-milano-04.webp",
+    ],
     isManaged: true,
     isPriority: false,
     isFeatured: false,
@@ -909,7 +921,13 @@ export const venuesData: Venue[] = [
       altTextImg: { en: "Fabrique Milano warehouse electronic festival", it: "Fabrique Milano warehouse festival elettronico" },
       insiderTip: { en: "Reserve the elevated VIP ring to enjoy international headliners with dedicated bottle service and private bar access.", it: "Prenota il ring VIP rialzato per goderti gli headliner internazionali con bottle service dedicato e bar privato." }
     },
-    image: "/images/pillars/venue-fabrique.webp",
+    image: "/images/seo-events/master/fabrique-milano.webp",
+    gallery: [
+      "/images/seo-events/master/fabrique-milano.webp",
+      "/images/seo-events/master/v-fabrique-2.webp",
+      "/images/seo-events/master/fabrique-milano-03.webp",
+      "/images/seo-events/master/fabrique-milano-04.webp",
+    ],
     isManaged: true,
     isPriority: false,
     isFeatured: false,
@@ -941,7 +959,13 @@ export const venuesData: Venue[] = [
       altTextImg: { en: "Amnesia Milano techno and house club", it: "Amnesia Milano club techno e house" },
       insiderTip: { en: "The Backstage Console Privé puts you directly behind the world's top Techno and Tech-House selectors.", it: "Il Privé Console Backstage ti posiziona esattamente dietro i migliori DJ Techno e Tech-House del mondo." }
     },
-    image: "/images/pillars/venue-amnesia.webp",
+    image: "/images/seo-events/master/amnesia-milano.webp",
+    gallery: [
+      "/images/seo-events/master/amnesia-milano.webp",
+      "/images/seo-events/master/v-amnesia-2.webp",
+      "/images/seo-events/master/amnesia-milano-03.webp",
+      "/images/seo-events/master/amnesia-milano-04.webp",
+    ],
     isManaged: true,
     isPriority: false,
     isFeatured: false,
@@ -1173,10 +1197,10 @@ export const venuesData: Venue[] = [
     },
     image: "/images/events/cards-4x5/partner-clubs/pelledoca-milano.webp",
     gallery: [
-      "/images/events/cards-4x5/partner-clubs/pelledoca-milano.webp",
       "/images/seo-events/master/pelledoca-milano.webp",
-      "/images/events/cards-4x5/capodanno-2027-posters/capodanno-pelledoca-milano.webp",
-      "/images/events/capodanno-2027-menus/pelledoca-nye-2027-menu-cenone-120.webp"
+      "/images/seo-events/master/pelledoca-milano-02.webp",
+      "/images/seo-events/master/pelledoca-milano-03.webp",
+      "/images/seo-events/master/pelledoca-milano-04.webp"
     ],
     isManaged: true,
     isPriority: false,
@@ -1212,9 +1236,10 @@ export const venuesData: Venue[] = [
     },
     image: "/images/events/cards-4x5/partner-clubs/justme-garda-lake.webp",
     gallery: [
-      "/images/events/cards-4x5/partner-clubs/justme-garda-lake.webp",
-      "/images/events/cards-4x5/october-2026/250310-garda-nye-rouge.webp",
-      "/images/events/cards-4x5/october-2026/251849-garda-ritmo.webp"
+      "/images/seo-events/master/justme-garda-01.webp",
+      "/images/seo-events/master/justme-garda-02.webp",
+      "/images/seo-events/master/justme-garda-03.webp",
+      "/images/seo-events/master/justme-garda-04.webp"
     ],
     isManaged: true,
     isPriority: false,

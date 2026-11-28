@@ -569,16 +569,12 @@ export default async function OctoberEventPage({
                           quality={92}
                           src={image.src}
                           alt={image.alt}
-                          title={image.alt}
                           width={image.width}
                           height={image.height}
                           sizes="(max-width: 767px) 100vw, 640px"
                           className="block h-full w-full object-cover"
                         />
                       </div>
-                      <figcaption className="pt-3 text-sm leading-relaxed text-[#C2B9AA]">
-                        {image.caption}
-                      </figcaption>
                     </figure>
                   ))}
                 </section>

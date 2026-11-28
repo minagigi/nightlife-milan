@@ -148,7 +148,6 @@ export const bergamoBresciaVenueBatch: Venue[] = [
     },
     image: '/images/venues/bergamo-brescia/setai-club-bergamo.webp',
     gallery: [
-      '/images/events/cards-4x5/partner-clubs/setai-club-bergamo.webp',
       '/images/seo-events/master/setai-01.webp',
       '/images/seo-events/master/setai-02.webp',
       '/images/seo-events/master/setai-03.webp',
@@ -197,7 +196,6 @@ export const bergamoBresciaVenueBatch: Venue[] = [
     },
     image: '/images/venues/bergamo-brescia/capogiro-curno-bergamo.webp',
     gallery: [
-      '/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp',
       '/images/seo-events/master/capogiro-01.webp',
       '/images/seo-events/master/capogiro-02.webp',
       '/images/seo-events/master/capogiro-03.webp',
@@ -246,7 +244,6 @@ export const bergamoBresciaVenueBatch: Venue[] = [
     },
     image: '/images/venues/bergamo-brescia/tiky-klub-seriate-bergamo.webp',
     gallery: [
-      '/images/events/cards-4x5/partner-clubs/tiky-klub-seriate-bergamo.webp',
       '/images/seo-events/master/tiky-01.webp',
       '/images/seo-events/master/tiky-02.webp',
       '/images/seo-events/master/tiky-03.webp',
@@ -295,7 +292,6 @@ export const bergamoBresciaVenueBatch: Venue[] = [
     },
     image: '/images/venues/bergamo-brescia/zero-club-bergamo.webp',
     gallery: [
-      '/images/events/cards-4x5/partner-clubs/zero-club-bergamo.webp',
       '/images/seo-events/master/zeroclub-01.webp',
       '/images/seo-events/master/zeroclub-02.webp',
       '/images/seo-events/master/zeroclub-03.webp',
@@ -344,7 +340,6 @@ export const bergamoBresciaVenueBatch: Venue[] = [
     },
     image: '/images/venues/bergamo-brescia/qi-clubbing-erbusco-brescia.webp',
     gallery: [
-      '/images/events/cards-4x5/partner-clubs/qi-clubbing-erbusco-brescia.webp',
       '/images/seo-events/master/qiclubbing-01.webp',
       '/images/seo-events/master/qiclubbing-02.webp',
       '/images/seo-events/master/qiclubbing-03.webp',
@@ -393,7 +388,6 @@ export const bergamoBresciaVenueBatch: Venue[] = [
     },
     image: '/images/venues/bergamo-brescia/number-one-corte-franca-brescia.webp',
     gallery: [
-      '/images/events/cards-4x5/partner-clubs/number-one-corte-franca-brescia.webp',
       '/images/seo-events/master/numberone-01.webp',
       '/images/seo-events/master/numberone-02.webp',
       '/images/seo-events/master/numberone-03.webp',

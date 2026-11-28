@@ -521,15 +521,15 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'numberone': ['numberone-01', 'numberone-02', 'numberone-03', 'numberone-04'],
   'justme': ['just-me-milano-torre-branca-01', 'just-me-milano-cena-01', 'just-me-milano-prive-01', 'just-me-milano-party-01'],
   'justme-nye': ['capodanno-justme-gatsby-01', 'capodanno-justme-gatsby-02', 'capodanno-justme-gatsby-03', 'capodanno-justme-gatsby-04'],
-  'justme-garda': ['barchetta-como-real-01', 'terminus-como-real-02', 'palace-como-real-03', 'capodanno-villa-castello-flow-01'],
+  'justme-garda': ['justme-garda-01', 'justme-garda-02', 'justme-garda-03', 'justme-garda-04'],
   'armani': ['armani-prive-real-01', 'armani-prive-real-02', 'armani-prive-real-03', 'armani-prive-real-04'],
   'radio-rooftop': ['radio-rooftop-real-01', 'radio-rooftop-real-02', 'radio-rooftop-real-03', 'radio-rooftop-real-04'],
   'atmosfera': ['atmosfera-real-01', 'atmosfera-real-02', 'atmosfera-real-03', 'atmosfera-real-04'],
   'teatro-manzoni': ['teatro-manzoni-real-01', 'teatro-manzoni-real-02', 'teatro-manzoni-real-03', 'teatro-manzoni-real-04'],
   'palace-varese': ['palace-varese-real-01', 'palace-varese-real-02', 'palace-varese-real-03', 'palace-varese-real-04'],
   'backdoor43': ['backdoor43-real-01', 'backdoor43-real-02', 'backdoor43-real-03', 'backdoor43-real-04'],
-  'pineta': ['pineta-milano-ingresso-01', 'pineta-milano-cena-01', 'pineta-milano-lounge-01', 'pineta-milano-party-01'],
-  'aria': ['aria-club-milano-interior-01', 'aria-club-milano-buffet-01', 'aria-club-milano-bar-01', 'aria-club-milano-garden-01'],
+  'pineta': ['pineta-s02-architecture', 'pineta-s04-tickets-aperitivo', 'pineta-s05-vip-table-bottle', 'pineta-s03-sound-dancefloor'],
+  'aria': ['aria-s02-architecture', 'aria-s04-tickets-aperitivo', 'aria-s05-vip-table-bottle', 'aria-s03-sound-dancefloor'],
   'voya': ['voya-rooftop-milan-skyline-01', 'voya-rooftop-milan-cena-01', 'voya-rooftop-milan-lounge-01', 'voya-rooftop-milan-interior-07'],
   '55-milano': ['fiftyfive-milano-interior-01', 'fiftyfive-milano-cena-01', 'fiftyfive-milano-lounge-01', 'fiftyfive-milano-dj-01'],
   'hollywood': ['hollywood-interior-01', 'hollywood-interior-02', 'hollywood-interior-03', 'hollywood-interior-04'],
@@ -562,15 +562,30 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'the-beach-milano': ['the-beach-milano-01', 'the-beach-milano-02', 'the-beach-milano-03', 'the-beach-milano-04'],
   'zelig-cabaret': ['zelig-cabaret-01', 'zelig-cabaret-02', 'zelig-cabaret-03', 'zelig-cabaret-04'],
   'philipps': ['philipps-milano-01', 'philipps-milano-02', 'philipps-milano-03', 'philipps-milano-04'],
-  'aprica': ['capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-03', 'capodanno-aprica-www-flow-04'],
   'bobino': ['bobino-milano', 'bobino-milano-cena-01', 'bobino-milano-live-01', 'bobino-milano-party-01'],
-  'terme': ['capodanno-terme-milano-flow-01', 'ceresio-7-interior-03', 'voya-rooftop-milan-drink-01', 'capodanno-rooftop-skyline-flow-01'],
-  'baita': ['capodanno-baita-neve-flow-01', 'capodanno-villa-castello-flow-01', 'capodanno-cena-cantata-show-flow-01', 'fiftyfive-milano-cena-01'],
-  'tram': ['capodanno-tram-storico-flow-01', 'capodanno-piazza-duomo-flow-01', 'terrazza-21-interior-04', 'just-me-milano-cena-01'],
-  'castello-villa': ['capodanno-villa-castello-flow-01', 'capodanno-gran-gala-famiglie-flow-01', 'gattopardo-interior-01', 'just-me-milano-cena-01'],
-  'piazza': ['capodanno-piazza-duomo-flow-01', 'terrazza-21-interior-02', 'just-me-milano-torre-branca-01', 'capodanno-rooftop-skyline-flow-01'],
-  'rooftop-generic': ['capodanno-rooftop-skyline-flow-01', 'voya-rooftop-milan-skyline-01', 'terrazza-21-interior-04', 'ceresio-7-interior-03'],
-  'dinner-show-generic': ['capodanno-cena-cantata-show-flow-01', 'pineta-milano-cena-01', 'fiftyfive-milano-cena-01', 'gattopardo-interior-02'],
+  'fabrique': ['fabrique-milano', 'v-fabrique-2', 'fabrique-milano-03', 'fabrique-milano-04'],
+  'alcatraz': ['alcatraz-milano', 'v-alcatraz-2', 'alcatraz-milano-03', 'alcatraz-milano-04'],
+  'amnesia': ['amnesia-milano', 'v-amnesia-2', 'amnesia-milano-03', 'amnesia-milano-04'],
+  'tempio': ['tempio-del-futuro-perduto-1', 'tempio-del-futuro-perduto-2', 'tempio-del-futuro-perduto-3', 'tempio-del-futuro-perduto-4'],
+  'tunnel': ['tunnel-1', 'tunnel-2', 'tunnel-3', 'tunnel-4'],
+  'magnolia': ['circolo-magnolia', 'circolo-magnolia-2', 'circolo-magnolia-3', 'circolo-magnolia-4'],
+  'santeria': ['santeria-toscana-31', 'v-santeria-toscana-2', 'santeria-paladini-8', 'v-santeria-paladini-2'],
+  'fabbrica': ['fabbrica-del-vapore-1', 'fabbrica-del-vapore-2', 'fabbrica-del-vapore-3', 'fabbrica-del-vapore-4'],
+  'pelledoca': ['pelledoca-milano', 'pelledoca-milano-02', 'pelledoca-milano-03', 'pelledoca-milano-04'],
+  'base-milano': ['base-milano-1', 'base-milano-2', 'base-milano-3', 'base-milano-4'],
+  'arci-bellezza': ['arci-bellezza-milano', 'arci-bellezza-2', 'arci-bellezza-3', 'arci-bellezza-4'],
+  'masada': ['masada-1', 'masada-2', 'masada-3', 'masada-4'],
+  'tocqueville': ['tocqueville-13', 'tocqueville-13-02', 'tocqueville-13-03', 'tocqueville-13-04'],
+  'spirit-de-milan': ['spirit-de-milan', 'spirit-de-milan-02', 'spirit-de-milan-03', 'spirit-de-milan-04'],
+  'blue-note': ['blue-note-milano', 'blue-note-milano-02', 'blue-note-milano-03', 'blue-note-milano-04'],
+  'aprica': ['capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-03', 'capodanno-aprica-www-flow-04'],
+  'terme': ['capodanno-terme-milano-flow-01', 'terme-villa-gala-flow-01', 'terme-alpine-snow-flow-01', 'ceresio-7-interior-01'],
+  'baita': ['capodanno-baita-neve-flow-01', 'capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-04'],
+  'tram': ['atmosfera-real-01', 'atmosfera-real-02', 'terrazza-duomo-21-real-01', 'dazi-milano-interior-04'],
+  'castello-villa': ['terme-villa-gala-flow-01', 'palace-varese-real-01', 'gattopardo-interior-01', 'dazi-milano-interior-01'],
+  'piazza': ['terrazza-duomo-21-real-01', 'terrazza-duomo-21-real-02', 'dazi-milano-interior-01', 'dazi-milano-interior-04'],
+  'rooftop-generic': ['voya-rooftop-milan-skyline-01', 'terrazza-duomo-21-real-01', 'ceresio-7-interior-01', 'radio-rooftop-real-01'],
+  'dinner-show-generic': ['signorvino-gala-flow-01', 'bischeri-milano-01', 'fiftyfive-milano-cena-01', 'gattopardo-interior-02'],
 };
 
 export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug = ''): [string, string, string, string] {
@@ -638,24 +653,24 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('terrazza-gallia') || s.includes('gallia')) return VENUE_MASTER_KEYS['terrazza-gallia'];
   if (s.includes('the-beach') || s.includes('the beach')) return VENUE_MASTER_KEYS['the-beach-milano'];
   if (s.includes('zelig')) return VENUE_MASTER_KEYS['zelig-cabaret'];
-  if (s.includes('fabrique')) return ['fabrique-milano', 'v-fabrique-2', 'magazzini-generali-interior-02', 'capodanno-cena-cantata-show-flow-01'];
-  if (s.includes('alcatraz')) return ['alcatraz-milano', 'v-alcatraz-2', 'magazzini-generali-interior-03', 'capodanno-cena-cantata-show-flow-01'];
-  if (s.includes('amnesia')) return ['amnesia-milano', 'v-amnesia-2', 'volt-club-milano-interior-02', 'volt-club-milano-interior-03'];
+  if (s.includes('fabrique')) return VENUE_MASTER_KEYS['fabrique'];
+  if (s.includes('alcatraz')) return VENUE_MASTER_KEYS['alcatraz'];
+  if (s.includes('amnesia')) return VENUE_MASTER_KEYS['amnesia'];
   if (s.includes('gate')) return VENUE_MASTER_KEYS['gate'];
-  if (s.includes('tempio')) return ['tempio-del-futuro-perduto-1', 'tempio-del-futuro-perduto-2', 'tunnel-1', 'tunnel-2'];
-  if (s.includes('tunnel')) return ['tunnel-1', 'tunnel-2', 'volt-club-milano-interior-02', 'tempio-del-futuro-perduto-1'];
-  if (s.includes('magnolia')) return ['circolo-magnolia', 'circolo-magnolia-2', 'base-milano-1', 'base-milano-2'];
-  if (s.includes('santeria')) return ['santeria-toscana-31', 'v-santeria-toscana-2', 'santeria-paladini-8', 'v-santeria-paladini-2'];
+  if (s.includes('tempio')) return VENUE_MASTER_KEYS['tempio'];
+  if (s.includes('tunnel')) return VENUE_MASTER_KEYS['tunnel'];
+  if (s.includes('magnolia')) return VENUE_MASTER_KEYS['magnolia'];
+  if (s.includes('santeria')) return VENUE_MASTER_KEYS['santeria'];
   if (s.includes('incantami') || s.includes('signorvino') || s.includes('spaccanapoli') || s.includes('farinami')) return VENUE_MASTER_KEYS['dinner-show-generic'];
-  if (s.includes('fabbrica')) return ['fabbrica-del-vapore-1', 'fabbrica-del-vapore-2', 'base-milano-1', 'base-milano-2'];
-if (s.includes('pelledoca')) return ['pelledoca-milano', 'gattopardo-interior-01', 'capodanno-cena-cantata-show-flow-01', 'fiftyfive-milano-cena-01'];
-if (s.includes('base-milano')) return ['base-milano-1', 'base-milano-2', 'fabbrica-del-vapore-1', 'fabbrica-del-vapore-2'];
-  if (s.includes('arci-bellezza')) return ['arci-bellezza-milano', 'arci-bellezza-2', 'santeria-toscana-31', 'mosso-milano-1'];
-  if (s.includes('masada') || s.includes('amelia')) return ['masada-1', 'masada-2', 'amelia-1', 'amelia-2'];
-  if (s.includes('tocqueville')) return ['tocqueville-13', '11-clubroom-interior-01', '11-clubroom-interior-03', 'play-club-milano-interior-02'];
+  if (s.includes('fabbrica')) return VENUE_MASTER_KEYS['fabbrica'];
+  if (s.includes('pelledoca')) return VENUE_MASTER_KEYS['pelledoca'];
+  if (s.includes('base-milano')) return VENUE_MASTER_KEYS['base-milano'];
+  if (s.includes('arci-bellezza')) return VENUE_MASTER_KEYS['arci-bellezza'];
+  if (s.includes('masada') || s.includes('amelia')) return VENUE_MASTER_KEYS['masada'];
+  if (s.includes('tocqueville')) return VENUE_MASTER_KEYS['tocqueville'];
   if (s.includes('bobino')) return VENUE_MASTER_KEYS['bobino'];
-  if (s.includes('spirit-de-milan')) return ['spirit-de-milan', 'balera-dell-ortica', 'capodanno-cena-cantata-show-flow-01', 'fiftyfive-milano-cena-01'];
-  if (s.includes('blue-note')) return ['blue-note-milano', 'nidaba-theatre', 'capodanno-cena-cantata-show-flow-01', 'gattopardo-interior-02'];
+  if (s.includes('spirit-de-milan')) return VENUE_MASTER_KEYS['spirit-de-milan'];
+  if (s.includes('blue-note')) return VENUE_MASTER_KEYS['blue-note'];
   if (s.includes('terme') || s.includes('aquaria') || s.includes('spa')) return VENUE_MASTER_KEYS['terme'];
   if (s.includes('baita') || s.includes('motoslitta') || s.includes('livigno') || s.includes('fiaccolata')) return VENUE_MASTER_KEYS['baita'];
   if (s.includes('tram') || s.includes('atmosfera') || s.includes('battello')) return VENUE_MASTER_KEYS['tram'];

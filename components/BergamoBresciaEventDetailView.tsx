@@ -470,12 +470,12 @@ export default function BergamoBresciaEventDetailView({
                 key={item.src}
                 className="overflow-hidden border border-white/15 bg-[#050505]"
               >
-                <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#050505]">
+                <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505]">
                   <img
                     src={item.src}
                     alt={item.alt}
-                    width={1920}
-                    height={1080}
+                    width={1080}
+                    height={1350}
                     loading="lazy"
                     decoding="async"
                     className="block h-full w-full object-cover"
