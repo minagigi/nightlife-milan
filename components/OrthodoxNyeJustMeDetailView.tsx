@@ -10,6 +10,7 @@ import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
 import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
+import { imageRightsFields } from '@/lib/imageLicense';
 import { getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import {
@@ -103,6 +104,7 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
         caption: c.silverMenuAlt,
         width: 1080,
         height: 1350,
+        ...imageRightsFields(loc),
       },
       {
         '@type': 'ImageObject',
@@ -112,6 +114,7 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
         caption: c.goldMenuAlt,
         width: 1080,
         height: 1350,
+        ...imageRightsFields(loc),
       },
     ],
     location: {

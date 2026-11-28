@@ -23,6 +23,7 @@ import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { getLocalizedEventSlug35, getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
+import { imageRightsFields } from '@/lib/imageLicense';
 import {
   getJustSingingDinnerWhatsappUrl,
   getJustSingingEventbriteUrl,
@@ -105,6 +106,7 @@ export default function JustSingingJustMeDetailView({
       name: g.title,
       caption: g.alt,
       description: g.description,
+      ...imageRightsFields(locale),
     })),
   ];
 

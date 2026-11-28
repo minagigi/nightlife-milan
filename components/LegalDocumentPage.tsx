@@ -120,7 +120,11 @@ export default function LegalDocumentPage({
         {/* Legal Clauses */}
         <article className="space-y-6 border border-[#F6F1E7]/15 bg-[#0B0A09] p-6 sm:p-10">
           {doc.sections.map((section) => (
-            <section key={section.heading} className="border-b border-[#F6F1E7]/10 pb-6 last:border-b-0 last:pb-0">
+            <section
+              key={section.heading}
+              id={section.id}
+              className="scroll-mt-28 border-b border-[#F6F1E7]/10 pb-6 last:border-b-0 last:pb-0"
+            >
               <h2 className="font-serif text-xl font-bold text-[#F6F1E7] sm:text-2xl">
                 {section.heading}
               </h2>

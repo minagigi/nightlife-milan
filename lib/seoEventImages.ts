@@ -5,6 +5,7 @@ import { isEnabledLocale, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getLocalizedEventSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { COMPACT_LOCALE_OVERRIDES_22, getUxCopyForLocale35 } from '@/lib/seoEventImages35';
+import { imageRightsFields, type ImageRightsFields } from '@/lib/imageLicense';
 
 export type TargetArchetype =
   | 'couples_vip'
@@ -786,7 +787,7 @@ export interface SeoEventImagePack {
     name: string;
     caption: string;
     description: string;
-  }>;
+  } & ImageRightsFields>;
   ux: SeoEventUxPack;
 }
 
@@ -1194,6 +1195,7 @@ export function buildSeoEventImagePack(params: {
 
   const origin = 'https://nightlifemilan.com';
   const safePosterSrc = typeof params.posterSrc === 'string' && params.posterSrc ? params.posterSrc : '/images/milan-nightclub-luxury-vip-champagne.webp';
+  const imageRights = imageRightsFields(params.locale);
   const schemaImages = [
     {
       '@type': 'ImageObject' as const,
@@ -1202,8 +1204,7 @@ export function buildSeoEventImagePack(params: {
       name: posterTitle,
       caption: posterAlt,
       description: posterDesc,
-      creditText: 'Nightlife Milan',
-      creator: { '@type': 'Organization' as const, name: 'Nightlife Milan', url: origin },
+      ...imageRights,
     },
     ...gallery.map((g) => ({
       '@type': 'ImageObject' as const,
@@ -1212,8 +1213,7 @@ export function buildSeoEventImagePack(params: {
       name: g.title,
       caption: g.alt,
       description: g.description,
-      creditText: 'Nightlife Milan',
-      creator: { '@type': 'Organization' as const, name: 'Nightlife Milan', url: origin },
+      ...imageRights,
     })),
   ];
 

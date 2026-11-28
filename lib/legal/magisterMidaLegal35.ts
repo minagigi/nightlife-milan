@@ -20,6 +20,8 @@ export type LegalDocKind = 'terms' | 'privacy' | 'cookies' | 'refund';
 export type LegalSection = {
   heading: string;
   body: string;
+  /** Ancora HTML stabile, usata dai link esterni (es. licenza immagini nei JSON-LD). */
+  id?: string;
 };
 
 export type LegalDocumentPack = {
@@ -189,6 +191,11 @@ function buildSectionsEn(kind: LegalDocKind, brandNotice: string): LegalSection[
         heading: '6. Governing Law and Corporate Notices',
         body: `To the fullest extent permitted by mandatory consumer protection law in the customer’s country of residence, these Terms are governed by the laws of the State of New York and applicable federal laws of the United States. Official notices may be sent to ${c.corporateEmail} or ${c.conciergeEmail}.`,
       },
+      {
+        id: 'image-license',
+        heading: '7. Image Rights, Licensing and Press Requests',
+        body: `Event posters, venue galleries and every other photograph published on ${c.domain} belong to ${c.legalName} or are published under agreement with the venue that supplied them. They may not be copied, resold, redistributed, or used in advertising without prior written permission. To obtain a licence for editorial, press, or commercial use, write to ${c.conciergeEmail} (or ${c.corporateEmail}) with the exact image URL and the intended use: every request receives a written answer stating the conditions and any fee.`,
+      },
     ];
   }
   if (kind === 'privacy') {
@@ -286,6 +293,11 @@ function buildSectionsIt(kind: LegalDocKind, brandNotice: string): LegalSection[
       {
         heading: '6. Legge Applicabile e Comunicazioni Legali',
         body: `Fatti salvi i diritti inderogabili del consumatore previsti dalla normativa applicabile, i presenti Termini sono regolati dalle leggi dello Stato di New York e dalle norme federali applicabili degli Stati Uniti d’America. Comunicazioni ufficiali: ${c.corporateEmail} · Concierge: ${c.conciergeEmail}.`,
+      },
+      {
+        id: 'image-license',
+        heading: '7. Diritti sulle Immagini, Licenze d’Uso e Richieste Stampa',
+        body: `Le locandine degli eventi, le gallerie dei locali e ogni altra fotografia pubblicata su ${c.domain} appartengono a ${c.legalName} oppure sono pubblicate in accordo con il locale che le ha fornite. Non possono essere copiate, rivendute, ridistribuite o usate in pubblicità senza autorizzazione scritta. Per ottenere una licenza d’uso editoriale, giornalistico o commerciale scrivi a ${c.conciergeEmail} (oppure ${c.corporateEmail}) indicando l’URL esatto dell’immagine e l’uso previsto: ogni richiesta riceve una risposta scritta con le condizioni e l’eventuale compenso.`,
       },
     ];
   }
