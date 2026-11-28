@@ -1,7 +1,7 @@
 {
   "schema_version": "2026-11-28.v2",
   "network": "nightlifemilan.com",
-  "generated_at": "2026-11-28T20:12:24.508050+00:00",
+  "generated_at": "2026-11-28T21:21:37.618238+00:00",
   "total_entries": 367,
   "official_flyers": 153,
   "club_dna_editorial_flyers": 212,
@@ -3850,8 +3850,8 @@
       "verified_official_source": "official_club_or_xceed_flyer:250225-partner-xceed",
       "width": 1080,
       "height": 1350,
-      "bytes": 261830,
-      "sha256": "3100d87d6ecb228a89f3541dc35d4d020a992b2f8dc2e620dc5eb988fd00260f"
+      "bytes": 265836,
+      "sha256": "5de1a80da75f36b0ce32fb60c2e8bf9cc4e89843ebef96dc377182f1c8dd64cf"
     },
     "october-2026/250227-partner-xceed.webp": {
       "source_kind": "official_flyer",
@@ -3954,8 +3954,8 @@
       "verified_official_source": "official_club_or_xceed_flyer:251338-partner-xceed",
       "width": 1080,
       "height": 1350,
-      "bytes": 261920,
-      "sha256": "ae83b10e7290a60b2c2d5603b4126a6296f8a06d59a153b4d8687da85d95dd06"
+      "bytes": 265742,
+      "sha256": "7cead75118ae7facb72cad8ad0ac4b4fccd7543c6e93a854bc313cd4c030119f"
     },
     "october-2026/251339-partner-xceed.webp": {
       "source_kind": "official_flyer",
