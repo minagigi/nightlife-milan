@@ -3,6 +3,7 @@ import EventVenueMap from '@/components/EventVenueMap';
 import Link from '@/components/LocalizedLink';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import SinglePassStorefront from '@/components/single-pass/SinglePassStorefront';
+import SinglePassAtmosphereGallery from '@/components/single-pass/SinglePassAtmosphereGallery';
 import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
 import {
   DEFAULT_LOCALE,
@@ -214,6 +215,7 @@ export default async function SinglePassPage({
       </nav>
 
       <SinglePassStorefront locale={loc} />
+      <SinglePassAtmosphereGallery locale={loc} />
 
       {/* Milan Age Map & Venue Matrix (#F6F1E7 Paper Surface) */}
       <section className="border-b border-[#050505]/15 bg-[#F6F1E7] px-4 py-12 text-[#050505] sm:px-6 lg:px-8">
@@ -301,7 +303,6 @@ export default async function SinglePassPage({
                       <img
                         src={voyaMenu.imageSrc}
                         alt={voyaMenu.imageAlt}
-                        title={voyaMenu.title}
                         width={1080}
                         height={1350}
                         loading="lazy"

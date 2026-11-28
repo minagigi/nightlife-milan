@@ -30,6 +30,7 @@ import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import CapodannoInteractiveFilter from '@/components/CapodannoInteractiveFilter';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import SinglePassStorefront from '@/components/single-pass/SinglePassStorefront';
+import SinglePassAtmosphereGallery from '@/components/single-pass/SinglePassAtmosphereGallery';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import {
   CAPODANNO_CATEGORY_PAGES,
@@ -412,8 +413,9 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
 
         {/* Dedicated Single Pass E-Commerce Embed or Callout */}
         {mode === 'capodanno-single-milano' && (
-          <div className="mt-8">
+          <div className="mt-8 space-y-8">
             <SinglePassStorefront locale={locale} embedded />
+            <SinglePassAtmosphereGallery locale={locale as LocaleCode} />
           </div>
         )}
         {mode === 'capodanno-2027' && (

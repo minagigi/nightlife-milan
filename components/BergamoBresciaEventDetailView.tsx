@@ -271,18 +271,17 @@ export default function BergamoBresciaEventDetailView({
             </div>
           </div>
 
-          <div className="lg:col-span-5" data-no-lightbox="true">
+          <div className="lg:col-span-5">
             <div className="aspect-[4/5] w-full overflow-hidden border border-[#EAE3D5]/30 bg-[#050505]">
               <Image
                 src={seoImages.poster.src}
                 alt={seoImages.poster.alt}
-                title={seoImages.poster.title}
                 width={1080}
                 height={1350}
                 priority
                 fetchPriority="high"
-                quality={92}
-                sizes="(max-width: 1080px) 100vw, 540px"
+                quality={95}
+                sizes="(max-width: 1080px) 100vw, 1080px"
                 className="h-full w-full object-cover"
               />
             </div>
@@ -464,7 +463,7 @@ export default function BergamoBresciaEventDetailView({
             <p className="font-sans text-sm text-[#C2B9AA]">{seoImages.sectionSubtitle}</p>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2" data-no-lightbox="true">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {seoImages.gallery.map((item) => (
               <figure
                 key={item.src}

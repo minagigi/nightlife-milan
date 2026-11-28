@@ -28,14 +28,24 @@ export default function EventImageGallery({ gallery, locale }: { gallery: EventV
         {gallery.heading}
       </h2>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-x-5 gap-y-6 not-prose">
+      <div className="grid grid-cols-1 min-[520px]:grid-cols-2 gap-x-4 gap-y-7 not-prose">
         {gallery.images.map((image, index) => (
           <figure key={image.src} className={index === 0 ? 'min-[900px]:col-span-2' : ''}>
             <button
               type="button"
-              className="group relative block w-full aspect-[4/5] max-w-[540px] mx-auto overflow-hidden rounded-lg border border-white/10 bg-[#050505] focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne"
+              className={`group relative block w-full overflow-hidden rounded-lg border border-white/10 bg-white/[0.03] focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne ${
+                !(image.src.includes('/generated/') || image.src.includes('/october-2026/') || image.src.includes('/halloween'))
+                  ? 'aspect-[4/5] max-w-[540px] mx-auto'
+                  : image.aspect === 'portrait'
+                    ? 'aspect-[9/16] max-w-[520px] mx-auto'
+                    : image.aspect === 'landscape'
+                      ? 'aspect-[2/1]'
+                      : image.aspect === 'five-four'
+                        ? 'aspect-[5/4]'
+                        : 'aspect-square'
+              }`}
               onClick={() => setActiveIndex(index)}
-              aria-label={image.alt}
+              aria-label={image.title}
             >
               <Image
                 src={image.src}
@@ -43,8 +53,12 @@ export default function EventImageGallery({ gallery, locale }: { gallery: EventV
                 fill
                 unoptimized
                 priority={index === 0}
-                sizes="(max-width: 767px) 100vw, 50vw"
-                className="object-cover motion-reduce:transition-none"
+                sizes={index === 0 ? '(max-width: 899px) 100vw, 66vw' : '(max-width: 519px) 100vw, 33vw'}
+                className={`${
+                  !(image.src.includes('/generated/') || image.src.includes('/october-2026/') || image.src.includes('/halloween'))
+                    ? 'object-cover'
+                    : 'object-contain'
+                } motion-reduce:transition-none`}
               />
             </button>
           </figure>
@@ -70,7 +84,7 @@ export default function EventImageGallery({ gallery, locale }: { gallery: EventV
             <ChevronLeft size={24} aria-hidden="true" />
           </button>
           <div className="relative h-[min(78vh,820px)] w-[min(92vw,820px)]">
-            <Image src={activeImage.src} alt={activeImage.alt} title={activeImage.title} fill unoptimized sizes="92vw" className="object-contain" priority />
+            <Image src={activeImage.src} alt={activeImage.alt} fill unoptimized sizes="92vw" className="object-contain" priority />
           </div>
           <button
             type="button"

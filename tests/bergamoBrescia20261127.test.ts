@@ -119,8 +119,8 @@ test('All 58 Bergamo & Brescia Flow assets exist with exact 1080x1350 and 1920x1
       const abs = path.join(process.cwd(), 'public', rel.replace(/^\//, ''));
       await access(abs);
       const meta = await sharp(abs).metadata();
-      assert.equal(meta.width, 1920, `${rel} must be 1920px wide`);
-      assert.equal(meta.height, 1080, `${rel} must be 1080px tall`);
+      assert.equal(meta.width, 1080, `${rel} must be 1080px wide`);
+      assert.equal(meta.height, 1350, `${rel} must be 1350px tall`);
     }
   }
 });

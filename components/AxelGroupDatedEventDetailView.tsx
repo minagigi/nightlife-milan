@@ -246,12 +246,11 @@ export default function AxelGroupDatedEventDetailView({
             </div>
           </div>
 
-          <div className="lg:col-span-5" data-no-lightbox="true">
+          <div className="lg:col-span-5">
             <div className="aspect-[4/5] w-full overflow-hidden border border-champagne/30 bg-[#050505]">
               <Image
                 src={seoImages.poster.src}
                 alt={seoImages.poster.alt}
-                title={seoImages.poster.title}
                 width={1080}
                 height={1350}
                 priority
@@ -452,7 +451,6 @@ export default function AxelGroupDatedEventDetailView({
         <section
           aria-label={seoImages.sectionHeading}
           data-seo-flow-gallery={`axel-group-${seed.id}`}
-          data-no-lightbox="true"
           className="space-y-6 rounded-xl border border-white/15 bg-white/[0.02] p-6 sm:p-8"
         >
           <div className="space-y-2">
@@ -465,7 +463,7 @@ export default function AxelGroupDatedEventDetailView({
             <p className="font-sans text-sm text-[#C2B9AA]">{seoImages.sectionSubtitle}</p>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {seoImages.gallery.map((item) => (
               <figure
                 key={item.src}

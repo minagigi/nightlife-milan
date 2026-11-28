@@ -127,6 +127,7 @@ import { CONTACT } from '@/config/contact';
 import { getPublicImageDimensions } from '@/lib/imageDimensions';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { getCapodannoCategoryCardPoster4x5 } from '@/lib/siteCardAssets4x5';
+import { buildSeoEventImagePack } from '@/lib/seoEventImages';
 import { compareEventDiscoveryItems, getEventDiscoveryItems } from '@/lib/eventDiscovery';
 import {
   buildEventQuickAnswer,
@@ -798,6 +799,23 @@ export default async function EventPage({ params }: Props) {
 
     const weeklyUrl = canonicalPageUrl(baseUrl, locale, `/events/${weeklyEvent.clubSlug}-${weeklyEvent.day}-${weeklyEvent.eventSlug}`);
     const weeklyWaHref = getConciergeBookingUrl(locale, `${weeklyEvent.name} · ${weeklyEvent.clubName}`, weeklyUrl);
+    const weeklySeoImages = buildSeoEventImagePack({
+      locale,
+      eventSlug: `${weeklyEvent.clubSlug}-${weeklyEvent.day}-${weeklyEvent.eventSlug}`,
+      venueName: weeklyEvent.clubName,
+      h1: title,
+      h2List: [
+        tr(locale, 'Pricing & VIP Tables', 'Prezzi & Tavoli VIP'),
+        tr(locale, 'The Experience', "L'Esperienza"),
+      ],
+      h3List: [
+        tr(locale, 'Club Entry', 'Ingresso Club'),
+        tr(locale, 'VIP Tables', 'Tavoli VIP'),
+      ],
+      music: weeklyEvent.genres.join(' · '),
+      dressCode,
+      posterSrc: weeklyEvent.image,
+    });
 
     // Generate JSON-LD
     const jsonLd: any = {
@@ -810,7 +828,7 @@ export default async function EventPage({ params }: Props) {
       endDate: endDateISO,
       eventStatus: 'https://schema.org/EventScheduled',
       eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-      image: absoluteImage,
+      image: weeklySeoImages.schemaImages,
       location: {
         '@type': 'Place',
         name: weeklyEvent.clubName,
@@ -1005,6 +1023,48 @@ export default async function EventPage({ params }: Props) {
           </div>
         </section>
 
+        {/* CAPITOLO 02B — GALLERIA REALE 4:5 DEL LOCALE (#050505) */}
+        <section
+          id="galleria-seo"
+          aria-label={weeklySeoImages.sectionHeading}
+          data-seo-flow-gallery={`weekly-${weeklyEvent.id}`}
+          className="border-b border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]"
+        >
+          <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
+            <div className="space-y-2">
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#EAE3D5]">
+                {weeklySeoImages.eyebrow}
+              </p>
+              <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
+                {weeklySeoImages.sectionHeading}
+              </h2>
+              <p className="max-w-3xl text-sm text-[#C2B9AA]">
+                {weeklySeoImages.sectionSubtitle}
+              </p>
+            </div>
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+              {weeklySeoImages.gallery.map((item) => (
+                <figure
+                  key={item.src}
+                  className="overflow-hidden border border-[#F6F1E7]/16 bg-[#0B0A09]"
+                >
+                  <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505]">
+                    <img
+                      src={item.src}
+                      alt={item.alt}
+                      width={1080}
+                      height={1350}
+                      loading="lazy"
+                      decoding="async"
+                      className="block h-full w-full object-cover"
+                    />
+                  </div>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* CAPITOLO 03 — CHAMPAGNE #EAE3D5: Esperienza & Dress Code */}
         <section id="programma-dettagli" className="scroll-mt-24 border-b border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">
           <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
@@ -1157,8 +1217,19 @@ export default async function EventPage({ params }: Props) {
       }
     : event;
 
+  const standardSeoImages = buildSeoEventImagePack({
+    locale,
+    eventSlug: event.localizedContent.slug.en,
+    venueName,
+    h1: title,
+    h2List: [venueName],
+    h3List: performer ? [performer.name] : [],
+    posterSrc: eventHeroImage,
+  });
+
   // Generate JSON-LD Schemas
   const eventSchema = generateEventSchema(eventForSchema, venue, performer || null, locale);
+  eventSchema.image = standardSeoImages.schemaImages;
   if (localizedEventContent?.affiliateUrl && eventSchema.offers) {
     eventSchema.offers = {
       ...eventSchema.offers,
@@ -1514,7 +1585,6 @@ export default async function EventPage({ params }: Props) {
                         <Image
                           src={leadPoster.src}
                           alt={leadPoster.alt}
-                          title={leadPoster.title}
                           fill
                           quality={95}
                           sizes="(max-width: 1080px) 100vw, 1080px"
@@ -1524,7 +1594,6 @@ export default async function EventPage({ params }: Props) {
                         <Image
                           src={leadPoster.src}
                           alt={leadPoster.alt}
-                          title={leadPoster.title}
                           fill
                           quality={95}
                           sizes="(max-width: 1080px) 100vw, 1080px"
@@ -1559,13 +1628,41 @@ export default async function EventPage({ params }: Props) {
                 <p className="leading-relaxed text-[#DED8CC]">
                   {localizedEventContent?.venueDescription || buildVenueDescription(locale, venueName, venue.address.streetAddress)}
                 </p>
-                <div className="not-prose mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
-                  {buildVenueGalleryImages(venue, title, locale).map((img, i) => (
-                    <div key={i} className="relative aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/16 bg-[#050505]">
-                      <Image src={img.src} alt={img.alt} title={img.alt} fill quality={92} className="object-cover" sizes="(max-width: 768px) 100vw, 33vw" />
-                    </div>
-                  ))}
-                </div>
+                <section
+                  aria-label={standardSeoImages.sectionHeading}
+                  data-seo-flow-gallery={`event-${event.id}`}
+                  className="not-prose mt-8 space-y-5 border border-[#F6F1E7]/16 bg-[#0B0A09] p-6"
+                >
+                  <div className="space-y-1.5">
+                    <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#EAE3D5]">
+                      {standardSeoImages.eyebrow}
+                    </p>
+                    <h3 className="font-serif text-xl font-normal text-[#F6F1E7] sm:text-2xl">
+                      {standardSeoImages.sectionHeading}
+                    </h3>
+                    <p className="text-sm text-[#C2B9AA]">{standardSeoImages.sectionSubtitle}</p>
+                  </div>
+                  <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+                    {standardSeoImages.gallery.map((img) => (
+                      <figure
+                        key={img.src}
+                        className="overflow-hidden border border-[#F6F1E7]/16 bg-[#050505]"
+                      >
+                        <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505]">
+                          <img
+                            src={img.src}
+                            alt={img.alt}
+                            width={1080}
+                            height={1350}
+                            loading="lazy"
+                            decoding="async"
+                            className="block h-full w-full object-cover"
+                          />
+                        </div>
+                      </figure>
+                    ))}
+                  </div>
+                </section>
               </>
             )}
 

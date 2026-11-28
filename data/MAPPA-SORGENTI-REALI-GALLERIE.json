@@ -1,36 +1,4 @@
 {
-  "11-clubroom": {
-    "club": "11clubroom",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\11-clubroom\\burgundy-velvet-drapes-and-stone-arches-at-11-clubroom-milan.webp",
-    "raw_sha256": "015f46bd488b3364a812a7852d78d569af6faf89f53cc6a63951efa57dcf33d2",
-    "raw_size": [
-      1600,
-      1600
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\11-clubroom-interior-07.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.942
-  },
-  "11-clubroom.webp": {
-    "club": "11clubroom",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\11-clubroom\\burgundy-velvet-drapes-and-stone-arches-at-11-clubroom-milan.webp",
-    "raw_sha256": "015f46bd488b3364a812a7852d78d569af6faf89f53cc6a63951efa57dcf33d2",
-    "raw_size": [
-      1600,
-      1600
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\11-clubroom-interior-07.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.942
-  },
   "11-clubroom-interior-01": {
     "club": "11clubroom",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\11-clubroom-extra-01.jpg",
@@ -255,37 +223,37 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.942
   },
-  "55-milano": {
-    "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_13_cena_cantata_affollata_lampadario.jpg",
-    "raw_sha256": "b509f1243637743373bc247ce5ee84b7f4b5b4ad876bc045e1386a95f6659482",
+  "11-clubroom": {
+    "club": "11clubroom",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\11-clubroom\\burgundy-velvet-drapes-and-stone-arches-at-11-clubroom-milan.webp",
+    "raw_sha256": "015f46bd488b3364a812a7852d78d569af6faf89f53cc6a63951efa57dcf33d2",
     "raw_size": [
-      3968,
-      2976
+      1600,
+      1600
     ],
     "centering": [
       0.5,
       0.48
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-dj-01.jpg",
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\11-clubroom-interior-07.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.98
+    "arch_sim": 0.942
   },
-  "55-milano.webp": {
-    "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_13_cena_cantata_affollata_lampadario.jpg",
-    "raw_sha256": "b509f1243637743373bc247ce5ee84b7f4b5b4ad876bc045e1386a95f6659482",
+  "11-clubroom.webp": {
+    "club": "11clubroom",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\11-clubroom\\burgundy-velvet-drapes-and-stone-arches-at-11-clubroom-milan.webp",
+    "raw_sha256": "015f46bd488b3364a812a7852d78d569af6faf89f53cc6a63951efa57dcf33d2",
     "raw_size": [
-      3968,
-      2976
+      1600,
+      1600
     ],
     "centering": [
       0.5,
       0.48
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-dj-01.jpg",
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\11-clubroom-interior-07.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.98
+    "arch_sim": 0.942
   },
   "55-milano-friday-dinner-show-01": {
     "club": "55-milano",
@@ -379,6 +347,38 @@
     "arch_sim": 0.478,
     "mode": "wave0_verified_flow_4x5"
   },
+  "55-milano": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_13_cena_cantata_affollata_lampadario.jpg",
+    "raw_sha256": "b509f1243637743373bc247ce5ee84b7f4b5b4ad876bc045e1386a95f6659482",
+    "raw_size": [
+      3968,
+      2976
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-dj-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.98
+  },
+  "55-milano.webp": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_13_cena_cantata_affollata_lampadario.jpg",
+    "raw_sha256": "b509f1243637743373bc247ce5ee84b7f4b5b4ad876bc045e1386a95f6659482",
+    "raw_size": [
+      3968,
+      2976
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-dj-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.98
+  },
   "ahynama-club": {
     "club": "apollo",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-02.jpg",
@@ -410,38 +410,6 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\apollo-milano-interior-03.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.724
-  },
-  "alcatraz-milano": {
-    "club": "alcatraz",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_01.jpg",
-    "raw_sha256": "b7db64f5b0deb6b6f888f82bb89c31eba7cef6c92e75866a9af6961bfdfda305",
-    "raw_size": [
-      1536,
-      1024
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.985
-  },
-  "alcatraz-milano.webp": {
-    "club": "alcatraz",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_01.jpg",
-    "raw_sha256": "b7db64f5b0deb6b6f888f82bb89c31eba7cef6c92e75866a9af6961bfdfda305",
-    "raw_size": [
-      1536,
-      1024
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.985
   },
   "alcatraz-milano-03": {
     "club": "alcatraz",
@@ -507,6 +475,38 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.982
   },
+  "alcatraz-milano": {
+    "club": "alcatraz",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_01.jpg",
+    "raw_sha256": "b7db64f5b0deb6b6f888f82bb89c31eba7cef6c92e75866a9af6961bfdfda305",
+    "raw_size": [
+      1536,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.985
+  },
+  "alcatraz-milano.webp": {
+    "club": "alcatraz",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_01.jpg",
+    "raw_sha256": "b7db64f5b0deb6b6f888f82bb89c31eba7cef6c92e75866a9af6961bfdfda305",
+    "raw_size": [
+      1536,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.985
+  },
   "amelia-1": {
     "club": "masada",
     "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\masada\\masada_real_01.jpg",
@@ -571,38 +571,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.87
   },
-  "amnesia-milano": {
-    "club": "amnesia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_01.jpg",
-    "raw_sha256": "040b1df7f1953663c1ce8b9eb2b601e6d3982411576065658b4996f127c3f967",
-    "raw_size": [
-      1000,
-      1000
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.97
-  },
-  "amnesia-milano.webp": {
-    "club": "amnesia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_01.jpg",
-    "raw_sha256": "040b1df7f1953663c1ce8b9eb2b601e6d3982411576065658b4996f127c3f967",
-    "raw_size": [
-      1000,
-      1000
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.97
-  },
   "amnesia-milano-03": {
     "club": "amnesia",
     "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_f03.jpg",
@@ -666,6 +634,38 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano-04.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.9
+  },
+  "amnesia-milano": {
+    "club": "amnesia",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_01.jpg",
+    "raw_sha256": "040b1df7f1953663c1ce8b9eb2b601e6d3982411576065658b4996f127c3f967",
+    "raw_size": [
+      1000,
+      1000
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.97
+  },
+  "amnesia-milano.webp": {
+    "club": "amnesia",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_01.jpg",
+    "raw_sha256": "040b1df7f1953663c1ce8b9eb2b601e6d3982411576065658b4996f127c3f967",
+    "raw_size": [
+      1000,
+      1000
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.97
   },
   "apollo-2": {
     "club": "apollo",
@@ -1049,95 +1049,69 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.988
   },
-  "aria-club": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_05_cavallo_leonardo_ippodromo.jpg",
-    "raw_sha256": "a652d081803e273bd6800d8397549d8ea6470c475f4d156ac49fc33e058724d6",
-    "raw_size": [
-      2400,
-      1350
-    ],
-    "centering": [
-      0.7,
-      0.5
-    ],
-    "arch_sim": 0.508,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "aria-club.webp": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_05_cavallo_leonardo_ippodromo.jpg",
-    "raw_sha256": "a652d081803e273bd6800d8397549d8ea6470c475f4d156ac49fc33e058724d6",
-    "raw_size": [
-      2400,
-      1350
-    ],
-    "centering": [
-      0.7,
-      0.5
-    ],
-    "arch_sim": 0.508,
-    "mode": "wave0_verified_flow_4x5"
-  },
   "aria-club-milano-bar-01": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_11_pista_padiglione_aperto_luci.jpg",
-    "raw_sha256": "59b4d068e29ea82318cfafa2485b823ece657d6eff436abe64c1ec24da92746b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_07_gazebo_salotti_luci_viola.jpg",
+    "raw_sha256": "46645fbb433236611e69d6d3306b7ba89bf26f58fcf20f43c745de1e0e52bad4",
     "raw_size": [
-      2400,
-      1080
+      1536,
+      2048
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.537,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-bar-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.721
   },
   "aria-club-milano-bar-01.webp": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_11_pista_padiglione_aperto_luci.jpg",
-    "raw_sha256": "59b4d068e29ea82318cfafa2485b823ece657d6eff436abe64c1ec24da92746b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_07_gazebo_salotti_luci_viola.jpg",
+    "raw_sha256": "46645fbb433236611e69d6d3306b7ba89bf26f58fcf20f43c745de1e0e52bad4",
     "raw_size": [
-      2400,
-      1080
+      1536,
+      2048
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.537,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-bar-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.721
   },
   "aria-club-milano-buffet-01": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_10_tramonto_insegna_aria_gazebo.jpg",
-    "raw_sha256": "45e4fb62979af273efbed2442ac44f0929e64bdc5e71ee080dfcc69fca281f30",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_05_buffet_aperitivo_parco_aria.jpg",
+    "raw_sha256": "7a37a7124660d7d15053927141b692dd00f091948943746b004c26595dde5662",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.536,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-buffet-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.636
   },
   "aria-club-milano-buffet-01.webp": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_10_tramonto_insegna_aria_gazebo.jpg",
-    "raw_sha256": "45e4fb62979af273efbed2442ac44f0929e64bdc5e71ee080dfcc69fca281f30",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_05_buffet_aperitivo_parco_aria.jpg",
+    "raw_sha256": "7a37a7124660d7d15053927141b692dd00f091948943746b004c26595dde5662",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.536,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-buffet-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.636
   },
   "aria-club-milano-buffet-02": {
     "club": "aria",
@@ -1171,63 +1145,67 @@
   },
   "aria-club-milano-garden-01": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_11_pista_padiglione_aperto_luci.jpg",
-    "raw_sha256": "59b4d068e29ea82318cfafa2485b823ece657d6eff436abe64c1ec24da92746b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_02_pista_gazebo_bianco_notte.jpg",
+    "raw_sha256": "df7b0e9d43fb4b645a2b1377f0a5224c08f45b87e788cf770517937ce5fd6fb0",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.642,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-garden-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.649
   },
   "aria-club-milano-garden-01.webp": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_11_pista_padiglione_aperto_luci.jpg",
-    "raw_sha256": "59b4d068e29ea82318cfafa2485b823ece657d6eff436abe64c1ec24da92746b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_02_pista_gazebo_bianco_notte.jpg",
+    "raw_sha256": "df7b0e9d43fb4b645a2b1377f0a5224c08f45b87e788cf770517937ce5fd6fb0",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.642,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-garden-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.649
   },
   "aria-club-milano-interior-01": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_11_pista_padiglione_aperto_luci.jpg",
-    "raw_sha256": "59b4d068e29ea82318cfafa2485b823ece657d6eff436abe64c1ec24da92746b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_04_insegna_aria_notte_alberi.jpg",
+    "raw_sha256": "f134855113d2be6336b56a5a8c71dbe325d4e2ff44dd8c426ff57202adcb6b09",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.537,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-interior-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.757
   },
   "aria-club-milano-interior-01.webp": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_11_pista_padiglione_aperto_luci.jpg",
-    "raw_sha256": "59b4d068e29ea82318cfafa2485b823ece657d6eff436abe64c1ec24da92746b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_04_insegna_aria_notte_alberi.jpg",
+    "raw_sha256": "f134855113d2be6336b56a5a8c71dbe325d4e2ff44dd8c426ff57202adcb6b09",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.537,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-interior-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.757
   },
   "aria-club-milano-interior-02": {
     "club": "aria",
@@ -1259,125 +1237,163 @@
     "arch_sim": 0.536,
     "mode": "wave0_verified_flow_4x5"
   },
-  "aria-s02-architecture": {
+  "aria-club": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_11_pista_padiglione_aperto_luci.jpg",
-    "raw_sha256": "59b4d068e29ea82318cfafa2485b823ece657d6eff436abe64c1ec24da92746b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_05_cavallo_leonardo_ippodromo.jpg",
+    "raw_sha256": "a652d081803e273bd6800d8397549d8ea6470c475f4d156ac49fc33e058724d6",
     "raw_size": [
       2400,
-      1080
+      1350
     ],
     "centering": [
       0.7,
       0.5
     ],
-    "arch_sim": 0.642,
+    "arch_sim": 0.508,
     "mode": "wave0_verified_flow_4x5"
+  },
+  "aria-club.webp": {
+    "club": "aria",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_05_cavallo_leonardo_ippodromo.jpg",
+    "raw_sha256": "a652d081803e273bd6800d8397549d8ea6470c475f4d156ac49fc33e058724d6",
+    "raw_size": [
+      2400,
+      1350
+    ],
+    "centering": [
+      0.7,
+      0.5
+    ],
+    "arch_sim": 0.508,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "aria-s02-architecture": {
+    "club": "aria",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_04_insegna_aria_notte_alberi.jpg",
+    "raw_sha256": "f134855113d2be6336b56a5a8c71dbe325d4e2ff44dd8c426ff57202adcb6b09",
+    "raw_size": [
+      2048,
+      1536
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-interior-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.757
   },
   "aria-s02-architecture.webp": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_11_pista_padiglione_aperto_luci.jpg",
-    "raw_sha256": "59b4d068e29ea82318cfafa2485b823ece657d6eff436abe64c1ec24da92746b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_04_insegna_aria_notte_alberi.jpg",
+    "raw_sha256": "f134855113d2be6336b56a5a8c71dbe325d4e2ff44dd8c426ff57202adcb6b09",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.642,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-interior-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.757
   },
   "aria-s03-sound-dancefloor": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_11_pista_padiglione_aperto_luci.jpg",
-    "raw_sha256": "59b4d068e29ea82318cfafa2485b823ece657d6eff436abe64c1ec24da92746b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_02_pista_gazebo_bianco_notte.jpg",
+    "raw_sha256": "df7b0e9d43fb4b645a2b1377f0a5224c08f45b87e788cf770517937ce5fd6fb0",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.537,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-garden-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.649
   },
   "aria-s03-sound-dancefloor.webp": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_11_pista_padiglione_aperto_luci.jpg",
-    "raw_sha256": "59b4d068e29ea82318cfafa2485b823ece657d6eff436abe64c1ec24da92746b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_02_pista_gazebo_bianco_notte.jpg",
+    "raw_sha256": "df7b0e9d43fb4b645a2b1377f0a5224c08f45b87e788cf770517937ce5fd6fb0",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.537,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-garden-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.649
   },
   "aria-s04-tickets-aperitivo": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_10_tramonto_insegna_aria_gazebo.jpg",
-    "raw_sha256": "45e4fb62979af273efbed2442ac44f0929e64bdc5e71ee080dfcc69fca281f30",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_05_buffet_aperitivo_parco_aria.jpg",
+    "raw_sha256": "7a37a7124660d7d15053927141b692dd00f091948943746b004c26595dde5662",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.536,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-buffet-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.636
   },
   "aria-s04-tickets-aperitivo.webp": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_10_tramonto_insegna_aria_gazebo.jpg",
-    "raw_sha256": "45e4fb62979af273efbed2442ac44f0929e64bdc5e71ee080dfcc69fca281f30",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_05_buffet_aperitivo_parco_aria.jpg",
+    "raw_sha256": "7a37a7124660d7d15053927141b692dd00f091948943746b004c26595dde5662",
     "raw_size": [
-      2400,
-      1080
+      2048,
+      1536
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.536,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-buffet-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.636
   },
   "aria-s05-vip-table-bottle": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_05_cavallo_leonardo_ippodromo.jpg",
-    "raw_sha256": "a652d081803e273bd6800d8397549d8ea6470c475f4d156ac49fc33e058724d6",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_07_gazebo_salotti_luci_viola.jpg",
+    "raw_sha256": "46645fbb433236611e69d6d3306b7ba89bf26f58fcf20f43c745de1e0e52bad4",
     "raw_size": [
-      2400,
-      1350
+      1536,
+      2048
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.508,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-bar-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.721
   },
   "aria-s05-vip-table-bottle.webp": {
     "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_05_cavallo_leonardo_ippodromo.jpg",
-    "raw_sha256": "a652d081803e273bd6800d8397549d8ea6470c475f4d156ac49fc33e058724d6",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_07_gazebo_salotti_luci_viola.jpg",
+    "raw_sha256": "46645fbb433236611e69d6d3306b7ba89bf26f58fcf20f43c745de1e0e52bad4",
     "raw_size": [
-      2400,
-      1350
+      1536,
+      2048
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.508,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-bar-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.721
   },
   "aria-s06-door-policy-dress": {
     "club": "aria",
@@ -1563,38 +1579,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.957
   },
-  "armani-prive-milano-interior-04": {
-    "club": "armani",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\armani-prive-milano-extra-01.jpg",
-    "raw_sha256": "5f306172b788b06b26bc2b2786badf106f755593f7a21bce00b033c40fe7b36b",
-    "raw_size": [
-      1080,
-      1200
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\armani-prive-real-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.455
-  },
-  "armani-prive-milano-interior-04.webp": {
-    "club": "armani",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\armani-prive-milano-extra-01.jpg",
-    "raw_sha256": "5f306172b788b06b26bc2b2786badf106f755593f7a21bce00b033c40fe7b36b",
-    "raw_size": [
-      1080,
-      1200
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\armani-prive-real-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.455
-  },
   "armani-prive-real-01": {
     "club": "armani",
     "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\armani\\armani_raw_01.jpg",
@@ -1605,10 +1589,11 @@
     ],
     "centering": [
       0.5,
-      0.5
+      0.48
     ],
-    "arch_sim": 0.972,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\armani-prive-real-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.908
   },
   "armani-prive-real-01.webp": {
     "club": "armani",
@@ -1620,10 +1605,11 @@
     ],
     "centering": [
       0.5,
-      0.5
+      0.48
     ],
-    "arch_sim": 0.972,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\armani-prive-real-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.908
   },
   "armani-prive-real-02": {
     "club": "armani",
@@ -1635,11 +1621,11 @@
     ],
     "centering": [
       0.5,
-      0.48
+      0.46
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\armani-prive-real-02.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\armani-prive-real-02.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.957
+    "arch_sim": 0.79
   },
   "armani-prive-real-02.webp": {
     "club": "armani",
@@ -1651,43 +1637,43 @@
     ],
     "centering": [
       0.5,
-      0.48
+      0.46
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\armani-prive-real-02.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\armani-prive-real-02.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.957
+    "arch_sim": 0.79
   },
   "armani-prive-real-03": {
     "club": "armani",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\armani-prive-milano-extra-01.jpg",
-    "raw_sha256": "5f306172b788b06b26bc2b2786badf106f755593f7a21bce00b033c40fe7b36b",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\armani\\armani_raw_03.jpg",
+    "raw_sha256": "4a3413ac952370ea592c64add8feb00eb24073ef4817374744894f2f918656b0",
     "raw_size": [
       1080,
-      1200
+      1350
     ],
     "centering": [
-      0.5,
-      0.48
+      0.16,
+      0.44
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\armani-prive-real-03.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\armani-prive-real-03.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.455
+    "arch_sim": 0.689
   },
   "armani-prive-real-03.webp": {
     "club": "armani",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\armani-prive-milano-extra-01.jpg",
-    "raw_sha256": "5f306172b788b06b26bc2b2786badf106f755593f7a21bce00b033c40fe7b36b",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\armani\\armani_raw_03.jpg",
+    "raw_sha256": "4a3413ac952370ea592c64add8feb00eb24073ef4817374744894f2f918656b0",
     "raw_size": [
       1080,
-      1200
+      1350
     ],
     "centering": [
-      0.5,
-      0.48
+      0.16,
+      0.44
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\armani-prive-real-03.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\armani-prive-real-03.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.455
+    "arch_sim": 0.689
   },
   "armani-prive-real-04": {
     "club": "armani",
@@ -2123,38 +2109,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.986
   },
-  "base-milano": {
-    "club": "base-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\base-milano-extra-02.jpg",
-    "raw_sha256": "5f50b609e733eed3abebef983d83bfb3fbd3b5ad756e7a32868d5e6c5107035e",
-    "raw_size": [
-      1300,
-      650
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\base-milano-1.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.85
-  },
-  "base-milano.webp": {
-    "club": "base-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\base-milano-extra-02.jpg",
-    "raw_sha256": "5f50b609e733eed3abebef983d83bfb3fbd3b5ad756e7a32868d5e6c5107035e",
-    "raw_size": [
-      1300,
-      650
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\base-milano-1.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.85
-  },
   "base-milano-1": {
     "club": "base-milano",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\base-milano-extra-02.jpg",
@@ -2282,6 +2236,38 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\base-milano-4.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.987
+  },
+  "base-milano": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\base-milano-extra-02.jpg",
+    "raw_sha256": "5f50b609e733eed3abebef983d83bfb3fbd3b5ad756e7a32868d5e6c5107035e",
+    "raw_size": [
+      1300,
+      650
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\base-milano-1.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.85
+  },
+  "base-milano.webp": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\base-milano-extra-02.jpg",
+    "raw_sha256": "5f50b609e733eed3abebef983d83bfb3fbd3b5ad756e7a32868d5e6c5107035e",
+    "raw_size": [
+      1300,
+      650
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\base-milano-1.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.85
   },
   "beach-garden-01": {
     "club": "beach-garden",
@@ -2627,38 +2613,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.98
   },
-  "blue-note-milano": {
-    "club": "blue-note",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\blue-note-milano.jpg",
-    "raw_sha256": "4fdd51f72d7f2ab858580502c7c61ed2993194944ec24af5dbb4049c5af1da4f",
-    "raw_size": [
-      1620,
-      1080
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\blue-note-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.987
-  },
-  "blue-note-milano.webp": {
-    "club": "blue-note",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\blue-note-milano.jpg",
-    "raw_sha256": "4fdd51f72d7f2ab858580502c7c61ed2993194944ec24af5dbb4049c5af1da4f",
-    "raw_size": [
-      1620,
-      1080
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\blue-note-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.987
-  },
   "blue-note-milano-02": {
     "club": "blue-note",
     "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f01.jpg",
@@ -2755,37 +2709,37 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.941
   },
-  "bobino-milano": {
-    "club": "bobino",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\bobino-milano.jpg",
-    "raw_sha256": "ce4290319d910fcc5d4bb6d6c132482ff383932bca5d34d22331e0aaef68c5f3",
+  "blue-note-milano": {
+    "club": "blue-note",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f01.jpg",
+    "raw_sha256": "2632565a00ad441e3db4ea8a62cb5741b6e266ed7a15fc29828ec826ddf58402",
     "raw_size": [
-      2048,
-      1155
+      1620,
+      1080
     ],
     "centering": [
       0.5,
-      0.48
+      0.46
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\bobino-milano.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\blue-note-milano.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.982
+    "arch_sim": 0.82
   },
-  "bobino-milano.webp": {
-    "club": "bobino",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\bobino-milano.jpg",
-    "raw_sha256": "ce4290319d910fcc5d4bb6d6c132482ff383932bca5d34d22331e0aaef68c5f3",
+  "blue-note-milano.webp": {
+    "club": "blue-note",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f01.jpg",
+    "raw_sha256": "2632565a00ad441e3db4ea8a62cb5741b6e266ed7a15fc29828ec826ddf58402",
     "raw_size": [
-      2048,
-      1155
+      1620,
+      1080
     ],
     "centering": [
       0.5,
-      0.48
+      0.46
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\bobino-milano.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\blue-note-milano.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.982
+    "arch_sim": 0.82
   },
   "bobino-milano-cena-01": {
     "club": "bobino",
@@ -2882,6 +2836,38 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\bobino-milano-party-01.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.795
+  },
+  "bobino-milano": {
+    "club": "bobino",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\bobino-milano.jpg",
+    "raw_sha256": "ce4290319d910fcc5d4bb6d6c132482ff383932bca5d34d22331e0aaef68c5f3",
+    "raw_size": [
+      2048,
+      1155
+    ],
+    "centering": [
+      0.5,
+      0.44
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\bobino-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.697
+  },
+  "bobino-milano.webp": {
+    "club": "bobino",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\bobino-milano.jpg",
+    "raw_sha256": "ce4290319d910fcc5d4bb6d6c132482ff383932bca5d34d22331e0aaef68c5f3",
+    "raw_size": [
+      2048,
+      1155
+    ],
+    "centering": [
+      0.5,
+      0.44
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\bobino-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.697
   },
   "capodanno-aprica-www-flow-01": {
     "club": "aprica",
@@ -3133,38 +3119,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.992
   },
-  "capodanno-gran-gala-famiglie-flow-01": {
-    "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_13_cena_cantata_affollata_lampadario.jpg",
-    "raw_sha256": "b509f1243637743373bc247ce5ee84b7f4b5b4ad876bc045e1386a95f6659482",
-    "raw_size": [
-      3968,
-      2976
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-dj-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.98
-  },
-  "capodanno-gran-gala-famiglie-flow-01.webp": {
-    "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_13_cena_cantata_affollata_lampadario.jpg",
-    "raw_sha256": "b509f1243637743373bc247ce5ee84b7f4b5b4ad876bc045e1386a95f6659482",
-    "raw_size": [
-      3968,
-      2976
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-dj-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.98
-  },
   "capodanno-justme-gatsby-01": {
     "key": "capodanno-justme-gatsby-01",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\just-me\\sorgenti\\jm_05_ingresso_cubi_led_justme.jpg",
@@ -3238,22 +3192,22 @@
     "arch_sim": 0.757
   },
   "capodanno-justme-milano-torre-branca": {
-    "key": "capodanno-justme-gatsby-02",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\ai-influencer\\contenuti\\da-fare\\2026-10-27-connect-justme-milano\\location\\sorgenti\\06_real_veranda_sedie_zebrate_candela.jpg",
-    "preframed_3x4": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_3x4\\capodanno-justme-gatsby-02_real_3x4.jpg",
-    "preframed_4x5": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_4x5\\capodanno-justme-gatsby-02_real_4x5.jpg",
+    "key": "capodanno-justme-gatsby-01",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\just-me\\sorgenti\\jm_05_ingresso_cubi_led_justme.jpg",
+    "preframed_3x4": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_3x4\\capodanno-justme-gatsby-01_real_3x4.jpg",
+    "preframed_4x5": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_4x5\\capodanno-justme-gatsby-01_real_4x5.jpg",
     "mode": "fullw_extend_floor",
-    "crop_y_4x5": 0.48,
-    "arch_sim": 0.88
+    "crop_y_4x5": 0.45,
+    "arch_sim": 0.924
   },
   "capodanno-justme-milano-torre-branca.webp": {
-    "key": "capodanno-justme-gatsby-02",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\ai-influencer\\contenuti\\da-fare\\2026-10-27-connect-justme-milano\\location\\sorgenti\\06_real_veranda_sedie_zebrate_candela.jpg",
-    "preframed_3x4": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_3x4\\capodanno-justme-gatsby-02_real_3x4.jpg",
-    "preframed_4x5": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_4x5\\capodanno-justme-gatsby-02_real_4x5.jpg",
+    "key": "capodanno-justme-gatsby-01",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\just-me\\sorgenti\\jm_05_ingresso_cubi_led_justme.jpg",
+    "preframed_3x4": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_3x4\\capodanno-justme-gatsby-01_real_3x4.jpg",
+    "preframed_4x5": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_4x5\\capodanno-justme-gatsby-01_real_4x5.jpg",
     "mode": "fullw_extend_floor",
-    "crop_y_4x5": 0.48,
-    "arch_sim": 0.88
+    "crop_y_4x5": 0.45,
+    "arch_sim": 0.924
   },
   "capodanno-piazza-duomo-flow-01": {
     "club": "terrazza-duomo-21",
@@ -3264,12 +3218,12 @@
       1280
     ],
     "centering": [
-      0.18,
-      0.45
+      0.5,
+      0.48
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-03.jpg",
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-duomo-21-real-02.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.9
+    "arch_sim": 0.915
   },
   "capodanno-piazza-duomo-flow-01.webp": {
     "club": "terrazza-duomo-21",
@@ -3280,44 +3234,12 @@
       1280
     ],
     "centering": [
-      0.18,
-      0.45
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.9
-  },
-  "capodanno-rooftop-duomo-flow-01": {
-    "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
-    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
-    "raw_size": [
-      1920,
-      1280
-    ],
-    "centering": [
       0.5,
       0.48
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-duomo-21-real-02.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.877
-  },
-  "capodanno-rooftop-duomo-flow-01.webp": {
-    "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
-    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
-    "raw_size": [
-      1920,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.877
+    "arch_sim": 0.915
   },
   "capodanno-rooftop-skyline-flow-01": {
     "club": "gate",
@@ -3381,8 +3303,8 @@
   },
   "capodanno-tram-storico-flow-01": {
     "club": "atmosfera",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\atmosfera\\atmosfera_raw_03.jpg",
-    "raw_sha256": "09f3cae23ae26f12d2a5c93db3bdcc2e09b5a136a489a283b40b2d1666ab1dbb",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\atmosfera\\atmosfera_raw_01.jpg",
+    "raw_sha256": "a7466658fe277f6e74fc6eec2b5063956606132923af95bf1ccfc75068d2e156",
     "raw_size": [
       1080,
       1350
@@ -3391,14 +3313,14 @@
       0.5,
       0.48
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\atmosfera-real-03.jpg",
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\atmosfera-real-01.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.968
+    "arch_sim": 0.59
   },
   "capodanno-tram-storico-flow-01.webp": {
     "club": "atmosfera",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\atmosfera\\atmosfera_raw_03.jpg",
-    "raw_sha256": "09f3cae23ae26f12d2a5c93db3bdcc2e09b5a136a489a283b40b2d1666ab1dbb",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\atmosfera\\atmosfera_raw_01.jpg",
+    "raw_sha256": "a7466658fe277f6e74fc6eec2b5063956606132923af95bf1ccfc75068d2e156",
     "raw_size": [
       1080,
       1350
@@ -3407,14 +3329,14 @@
       0.5,
       0.48
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\atmosfera-real-03.jpg",
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\atmosfera-real-01.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.968
+    "arch_sim": 0.59
   },
   "capodanno-villa-castello-flow-01": {
     "club": "palace-varese",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\palace-varese\\varese_raw_04.jpg",
-    "raw_sha256": "1ad37c9cf64825af7e77d24880d953de8e1bd02d5a650516986bf4dc9abeeef5",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\palace-varese\\varese_raw_01.jpg",
+    "raw_sha256": "e36ac4664f604aa134c0728784e91f58068238730ace45ded3fe684ff824c83b",
     "raw_size": [
       1080,
       1350
@@ -3423,14 +3345,14 @@
       0.5,
       0.48
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\palace-varese-real-04.jpg",
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\palace-varese-real-01.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.992
+    "arch_sim": 0.981
   },
   "capodanno-villa-castello-flow-01.webp": {
     "club": "palace-varese",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\palace-varese\\varese_raw_04.jpg",
-    "raw_sha256": "1ad37c9cf64825af7e77d24880d953de8e1bd02d5a650516986bf4dc9abeeef5",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\palace-varese\\varese_raw_01.jpg",
+    "raw_sha256": "e36ac4664f604aa134c0728784e91f58068238730ace45ded3fe684ff824c83b",
     "raw_size": [
       1080,
       1350
@@ -3439,9 +3361,9 @@
       0.5,
       0.48
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\palace-varese-real-04.jpg",
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\palace-varese-real-01.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.992
+    "arch_sim": 0.981
   },
   "capogiro-01": {
     "club": "capogiro",
@@ -3979,38 +3901,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.985
   },
-  "circolo-magnolia": {
-    "club": "magnolia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\magnolia\\magnolia_real_01.jpg",
-    "raw_sha256": "52bf9f31a210154d6a4ba101d75f159b59072df47e8e78b2d7a7db967b09e522",
-    "raw_size": [
-      1024,
-      580
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\circolo-magnolia.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.947
-  },
-  "circolo-magnolia.webp": {
-    "club": "magnolia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\magnolia\\magnolia_real_01.jpg",
-    "raw_sha256": "52bf9f31a210154d6a4ba101d75f159b59072df47e8e78b2d7a7db967b09e522",
-    "raw_size": [
-      1024,
-      580
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\circolo-magnolia.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.947
-  },
   "circolo-magnolia-2": {
     "club": "magnolia",
     "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\magnolia\\magnolia_real_02.jpg",
@@ -4106,6 +3996,38 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\circolo-magnolia-4.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.991
+  },
+  "circolo-magnolia": {
+    "club": "magnolia",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\magnolia\\magnolia_real_01.jpg",
+    "raw_sha256": "52bf9f31a210154d6a4ba101d75f159b59072df47e8e78b2d7a7db967b09e522",
+    "raw_size": [
+      1024,
+      580
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\circolo-magnolia.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.947
+  },
+  "circolo-magnolia.webp": {
+    "club": "magnolia",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\magnolia\\magnolia_real_01.jpg",
+    "raw_sha256": "52bf9f31a210154d6a4ba101d75f159b59072df47e8e78b2d7a7db967b09e522",
+    "raw_size": [
+      1024,
+      580
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\circolo-magnolia.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.947
   },
   "cube-milano-1": {
     "club": "magazzini",
@@ -4291,36 +4213,6 @@
     "arch_sim": 0.527,
     "mode": "wave0_verified_flow_4x5"
   },
-  "department-184": {
-    "club": "mib",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\mib\\sorgenti\\mib_11_sala_lucernario_bar.jpg",
-    "raw_sha256": "b46b997165b133e84afbca932c2f5bdf98d9d11324637a2d6c3755dc388260ac",
-    "raw_size": [
-      1600,
-      1200
-    ],
-    "centering": [
-      0.7,
-      0.5
-    ],
-    "arch_sim": 0.512,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "department-184.webp": {
-    "club": "mib",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\mib\\sorgenti\\mib_11_sala_lucernario_bar.jpg",
-    "raw_sha256": "b46b997165b133e84afbca932c2f5bdf98d9d11324637a2d6c3755dc388260ac",
-    "raw_size": [
-      1600,
-      1200
-    ],
-    "centering": [
-      0.7,
-      0.5
-    ],
-    "arch_sim": 0.512,
-    "mode": "wave0_verified_flow_4x5"
-  },
   "department-184-2": {
     "club": "mib",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\mib\\sorgenti\\mib_17_sala_cena_tavoli_grigi.jpg",
@@ -4349,6 +4241,36 @@
       0.5
     ],
     "arch_sim": 0.524,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "department-184": {
+    "club": "mib",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\mib\\sorgenti\\mib_11_sala_lucernario_bar.jpg",
+    "raw_sha256": "b46b997165b133e84afbca932c2f5bdf98d9d11324637a2d6c3755dc388260ac",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.7,
+      0.5
+    ],
+    "arch_sim": 0.512,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "department-184.webp": {
+    "club": "mib",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\mib\\sorgenti\\mib_11_sala_lucernario_bar.jpg",
+    "raw_sha256": "b46b997165b133e84afbca932c2f5bdf98d9d11324637a2d6c3755dc388260ac",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.7,
+      0.5
+    ],
+    "arch_sim": 0.512,
     "mode": "wave0_verified_flow_4x5"
   },
   "dopo-space-1": {
@@ -4635,38 +4557,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.974
   },
-  "fabrique-milano": {
-    "club": "fabrique",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_01.jpg",
-    "raw_sha256": "49e258fade068b774bb36a29859e0a02e774652d954ce3f98f9c07628c083997",
-    "raw_size": [
-      1536,
-      1024
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fabrique-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.986
-  },
-  "fabrique-milano.webp": {
-    "club": "fabrique",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_01.jpg",
-    "raw_sha256": "49e258fade068b774bb36a29859e0a02e774652d954ce3f98f9c07628c083997",
-    "raw_size": [
-      1536,
-      1024
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fabrique-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.986
-  },
   "fabrique-milano-03": {
     "club": "fabrique",
     "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_03.jpg",
@@ -4731,6 +4621,38 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.974
   },
+  "fabrique-milano": {
+    "club": "fabrique",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_01.jpg",
+    "raw_sha256": "49e258fade068b774bb36a29859e0a02e774652d954ce3f98f9c07628c083997",
+    "raw_size": [
+      1536,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fabrique-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.986
+  },
+  "fabrique-milano.webp": {
+    "club": "fabrique",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_01.jpg",
+    "raw_sha256": "49e258fade068b774bb36a29859e0a02e774652d954ce3f98f9c07628c083997",
+    "raw_size": [
+      1536,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fabrique-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.986
+  },
   "feat-barona-1": {
     "club": "palace-como",
     "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\palace-como\\palace-como_real_01.jpg",
@@ -4794,38 +4716,6 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\palace-como-real-04.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.988
-  },
-  "fiftyfive-milano-bar-01": {
-    "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_13_cena_cantata_affollata_lampadario.jpg",
-    "raw_sha256": "b509f1243637743373bc247ce5ee84b7f4b5b4ad876bc045e1386a95f6659482",
-    "raw_size": [
-      3968,
-      2976
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-dj-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.98
-  },
-  "fiftyfive-milano-bar-01.webp": {
-    "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_13_cena_cantata_affollata_lampadario.jpg",
-    "raw_sha256": "b509f1243637743373bc247ce5ee84b7f4b5b4ad876bc045e1386a95f6659482",
-    "raw_size": [
-      3968,
-      2976
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-dj-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.98
   },
   "fiftyfive-milano-cena-01": {
     "club": "55-milano",
@@ -4893,33 +4783,35 @@
   },
   "fiftyfive-milano-interior-01": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-    "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_06_sala_aperitivo_volta.jpg",
+    "raw_sha256": "7775b214916e6e0b473291ecad4b38327a3f2a13e2a970f1bf0a6dd9d26a59ca",
     "raw_size": [
-      4096,
-      3072
+      4624,
+      3472
     ],
     "centering": [
       0.5,
-      0.5
+      0.45
     ],
-    "arch_sim": 0.416,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\fiftyfive-milano-interior-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.897
   },
   "fiftyfive-milano-interior-01.webp": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-    "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_06_sala_aperitivo_volta.jpg",
+    "raw_sha256": "7775b214916e6e0b473291ecad4b38327a3f2a13e2a970f1bf0a6dd9d26a59ca",
     "raw_size": [
-      4096,
-      3072
+      4624,
+      3472
     ],
     "centering": [
       0.5,
-      0.5
+      0.45
     ],
-    "arch_sim": 0.416,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\fiftyfive-milano-interior-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.897
   },
   "fiftyfive-milano-interior-07": {
     "club": "55-milano",
@@ -4962,11 +4854,12 @@
       2736
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.478,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\fiftyfive-milano-lounge-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.886
   },
   "fiftyfive-milano-lounge-01.webp": {
     "club": "55-milano",
@@ -4977,43 +4870,12 @@
       2736
     ],
     "centering": [
-      0.3,
-      0.5
-    ],
-    "arch_sim": 0.478,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "fiftyfive-milano-terrazza-01": {
-    "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-    "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
-    "raw_size": [
-      4096,
-      3072
-    ],
-    "centering": [
       0.5,
-      0.48
+      0.45
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-cena-01.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\fiftyfive-milano-lounge-01.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.95
-  },
-  "fiftyfive-milano-terrazza-01.webp": {
-    "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-    "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
-    "raw_size": [
-      4096,
-      3072
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-cena-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.95
+    "arch_sim": 0.886
   },
   "frezza-milano-01": {
     "club": "frezza-milano",
@@ -5327,35 +5189,35 @@
   },
   "gate-s07-getting-there-exterior": {
     "club": "gate",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\CAPODANNO 2027\\Capodanno-Milano-2027\\sorgenti\\assets\\gate.jpg",
-    "raw_sha256": "c34bb3d31703bdca6f0208e62b933e0243c14bdc9e1205944f527ffbff794a34",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_v-gate-2.jpg",
+    "raw_sha256": "e04ed6f30eed8140a24c58908ef601a6057474a0b89438f28ae460b9009cac1c",
     "raw_size": [
-      1080,
-      1080
+      1600,
+      1067
     ],
     "centering": [
       0.5,
-      0.48
+      0.46
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\gate-s07-getting-there-exterior.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\gate-s07-getting-there-exterior.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.984
+    "arch_sim": 0.801
   },
   "gate-s07-getting-there-exterior.webp": {
     "club": "gate",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\CAPODANNO 2027\\Capodanno-Milano-2027\\sorgenti\\assets\\gate.jpg",
-    "raw_sha256": "c34bb3d31703bdca6f0208e62b933e0243c14bdc9e1205944f527ffbff794a34",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_v-gate-2.jpg",
+    "raw_sha256": "e04ed6f30eed8140a24c58908ef601a6057474a0b89438f28ae460b9009cac1c",
     "raw_size": [
-      1080,
-      1080
+      1600,
+      1067
     ],
     "centering": [
       0.5,
-      0.48
+      0.46
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\gate-s07-getting-there-exterior.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\gate-s07-getting-there-exterior.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.984
+    "arch_sim": 0.801
   },
   "gate-s09-cta-climax-booking": {
     "club": "gate",
@@ -7585,38 +7447,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.992
   },
-  "pelledoca-milano": {
-    "club": "pelledoca",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\pelledoca-milano.jpg",
-    "raw_sha256": "2a17bf410212a790a742e169efe2abd67434555fea100babb380ef0dee77b666",
-    "raw_size": [
-      1600,
-      1067
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\pelledoca-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.988
-  },
-  "pelledoca-milano.webp": {
-    "club": "pelledoca",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\pelledoca-milano.jpg",
-    "raw_sha256": "2a17bf410212a790a742e169efe2abd67434555fea100babb380ef0dee77b666",
-    "raw_size": [
-      1600,
-      1067
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\pelledoca-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.988
-  },
   "pelledoca-milano-02": {
     "club": "pelledoca",
     "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\pelledoca\\brindisi-e-cena-spettacolo-nella-sala-del-pelledoca-milano.webp",
@@ -7712,6 +7542,38 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\pelledoca-milano-04.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.98
+  },
+  "pelledoca-milano": {
+    "club": "pelledoca",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\pelledoca-milano.jpg",
+    "raw_sha256": "2a17bf410212a790a742e169efe2abd67434555fea100babb380ef0dee77b666",
+    "raw_size": [
+      1600,
+      1067
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\pelledoca-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.988
+  },
+  "pelledoca-milano.webp": {
+    "club": "pelledoca",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\pelledoca-milano.jpg",
+    "raw_sha256": "2a17bf410212a790a742e169efe2abd67434555fea100babb380ef0dee77b666",
+    "raw_size": [
+      1600,
+      1067
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\pelledoca-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.988
   },
   "philipps-club-milano": {
     "club": "philipps",
@@ -7895,63 +7757,67 @@
   },
   "pineta-milano-cena-01": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_14_superprive_balconata_vista_pista.jpg",
-    "raw_sha256": "279363bdc1bc7184282b7a6845605688875c19c2639d397ca7ebe286d400c9b3",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_02_salotti_vip_marmo_legno.jpg",
+    "raw_sha256": "734159635260651bb759d95acf3b9dce6f58b8a443c723c8800124cb857de1ee",
     "raw_size": [
       2400,
       1800
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.523,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-cena-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.519
   },
   "pineta-milano-cena-01.webp": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_14_superprive_balconata_vista_pista.jpg",
-    "raw_sha256": "279363bdc1bc7184282b7a6845605688875c19c2639d397ca7ebe286d400c9b3",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_02_salotti_vip_marmo_legno.jpg",
+    "raw_sha256": "734159635260651bb759d95acf3b9dce6f58b8a443c723c8800124cb857de1ee",
     "raw_size": [
       2400,
       1800
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.523,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-cena-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.519
   },
   "pineta-milano-ingresso-01": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_06_console_dj_insegna_pineta.jpg",
-    "raw_sha256": "aafa94fc91dcbd5bba30395fe82a401b2400e50ebde6f84b2bc89d78c973ef11",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin18.jpg",
+    "raw_sha256": "56b36998a66e740451e8f1fc3bc48621a5302771099759f64318647a908dcfc7",
     "raw_size": [
-      1920,
-      1080
+      3213,
+      5712
     ],
     "centering": [
-      0.7,
+      0.5,
       0.5
     ],
-    "arch_sim": 0.381,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-ingresso-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.99
   },
   "pineta-milano-ingresso-01.webp": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_06_console_dj_insegna_pineta.jpg",
-    "raw_sha256": "aafa94fc91dcbd5bba30395fe82a401b2400e50ebde6f84b2bc89d78c973ef11",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin18.jpg",
+    "raw_sha256": "56b36998a66e740451e8f1fc3bc48621a5302771099759f64318647a908dcfc7",
     "raw_size": [
-      1920,
-      1080
+      3213,
+      5712
     ],
     "centering": [
-      0.7,
+      0.5,
       0.5
     ],
-    "arch_sim": 0.381,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-ingresso-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.99
   },
   "pineta-milano-interior-03": {
     "club": "pineta",
@@ -7985,213 +7851,195 @@
   },
   "pineta-milano-lounge-01": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_14_superprive_balconata_vista_pista.jpg",
-    "raw_sha256": "279363bdc1bc7184282b7a6845605688875c19c2639d397ca7ebe286d400c9b3",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_03_balconata_vista_pista.jpg",
+    "raw_sha256": "54ef5183e227892b8d2cddbb692c6a11fdca76fad3d5513d6272b5e1a4154511",
     "raw_size": [
-      2400,
-      1800
+      1440,
+      1080
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.58,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-lounge-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.816
   },
   "pineta-milano-lounge-01.webp": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_14_superprive_balconata_vista_pista.jpg",
-    "raw_sha256": "279363bdc1bc7184282b7a6845605688875c19c2639d397ca7ebe286d400c9b3",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_03_balconata_vista_pista.jpg",
+    "raw_sha256": "54ef5183e227892b8d2cddbb692c6a11fdca76fad3d5513d6272b5e1a4154511",
     "raw_size": [
-      2400,
-      1800
+      1440,
+      1080
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.58,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-lounge-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.816
   },
   "pineta-milano-party-01": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_14_superprive_balconata_vista_pista.jpg",
-    "raw_sha256": "279363bdc1bc7184282b7a6845605688875c19c2639d397ca7ebe286d400c9b3",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin17.jpg",
+    "raw_sha256": "1dc26fc37b3bc086c239beddf037d0b5ac4cd3e79ab5d527332c118e28206476",
     "raw_size": [
-      2400,
-      1800
+      2252,
+      4000
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.523,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-party-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.893
   },
   "pineta-milano-party-01.webp": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_14_superprive_balconata_vista_pista.jpg",
-    "raw_sha256": "279363bdc1bc7184282b7a6845605688875c19c2639d397ca7ebe286d400c9b3",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin17.jpg",
+    "raw_sha256": "1dc26fc37b3bc086c239beddf037d0b5ac4cd3e79ab5d527332c118e28206476",
     "raw_size": [
-      2400,
-      1800
+      2252,
+      4000
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.523,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-party-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.893
   },
   "pineta-s02-architecture": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_11_pista_festa_prive_stelline.jpg",
-    "raw_sha256": "bdfdbb2bd222972407caa2583999bad99edf221f953305c22e1fd711b3b5d070",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin18.jpg",
+    "raw_sha256": "56b36998a66e740451e8f1fc3bc48621a5302771099759f64318647a908dcfc7",
     "raw_size": [
-      2400,
-      1600
+      3213,
+      5712
     ],
     "centering": [
-      0.7,
+      0.5,
       0.5
     ],
-    "arch_sim": 0.521,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-ingresso-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.99
   },
   "pineta-s02-architecture.webp": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_11_pista_festa_prive_stelline.jpg",
-    "raw_sha256": "bdfdbb2bd222972407caa2583999bad99edf221f953305c22e1fd711b3b5d070",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin18.jpg",
+    "raw_sha256": "56b36998a66e740451e8f1fc3bc48621a5302771099759f64318647a908dcfc7",
     "raw_size": [
-      2400,
-      1600
+      3213,
+      5712
     ],
     "centering": [
-      0.7,
+      0.5,
       0.5
     ],
-    "arch_sim": 0.521,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-ingresso-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.99
   },
   "pineta-s03-sound-dancefloor": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_14_superprive_balconata_vista_pista.jpg",
-    "raw_sha256": "279363bdc1bc7184282b7a6845605688875c19c2639d397ca7ebe286d400c9b3",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin17.jpg",
+    "raw_sha256": "1dc26fc37b3bc086c239beddf037d0b5ac4cd3e79ab5d527332c118e28206476",
     "raw_size": [
-      2400,
-      1800
+      2252,
+      4000
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.58,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-party-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.893
   },
   "pineta-s03-sound-dancefloor.webp": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_14_superprive_balconata_vista_pista.jpg",
-    "raw_sha256": "279363bdc1bc7184282b7a6845605688875c19c2639d397ca7ebe286d400c9b3",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin17.jpg",
+    "raw_sha256": "1dc26fc37b3bc086c239beddf037d0b5ac4cd3e79ab5d527332c118e28206476",
     "raw_size": [
-      2400,
-      1800
+      2252,
+      4000
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.58,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-party-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.893
   },
   "pineta-s04-tickets-aperitivo": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_14_superprive_balconata_vista_pista.jpg",
-    "raw_sha256": "279363bdc1bc7184282b7a6845605688875c19c2639d397ca7ebe286d400c9b3",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_02_salotti_vip_marmo_legno.jpg",
+    "raw_sha256": "734159635260651bb759d95acf3b9dce6f58b8a443c723c8800124cb857de1ee",
     "raw_size": [
       2400,
       1800
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.523,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-cena-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.519
   },
   "pineta-s04-tickets-aperitivo.webp": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_14_superprive_balconata_vista_pista.jpg",
-    "raw_sha256": "279363bdc1bc7184282b7a6845605688875c19c2639d397ca7ebe286d400c9b3",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_02_salotti_vip_marmo_legno.jpg",
+    "raw_sha256": "734159635260651bb759d95acf3b9dce6f58b8a443c723c8800124cb857de1ee",
     "raw_size": [
       2400,
       1800
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.523,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-cena-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.519
   },
   "pineta-s05-vip-table-bottle": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_06_console_dj_insegna_pineta.jpg",
-    "raw_sha256": "aafa94fc91dcbd5bba30395fe82a401b2400e50ebde6f84b2bc89d78c973ef11",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_03_balconata_vista_pista.jpg",
+    "raw_sha256": "54ef5183e227892b8d2cddbb692c6a11fdca76fad3d5513d6272b5e1a4154511",
     "raw_size": [
-      1920,
+      1440,
       1080
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.381,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-lounge-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.816
   },
   "pineta-s05-vip-table-bottle.webp": {
     "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_06_console_dj_insegna_pineta.jpg",
-    "raw_sha256": "aafa94fc91dcbd5bba30395fe82a401b2400e50ebde6f84b2bc89d78c973ef11",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_03_balconata_vista_pista.jpg",
+    "raw_sha256": "54ef5183e227892b8d2cddbb692c6a11fdca76fad3d5513d6272b5e1a4154511",
     "raw_size": [
-      1920,
+      1440,
       1080
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.381,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "pineta-s06-door-policy-dress": {
-    "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_06_console_dj_insegna_pineta.jpg",
-    "raw_sha256": "aafa94fc91dcbd5bba30395fe82a401b2400e50ebde6f84b2bc89d78c973ef11",
-    "raw_size": [
-      1920,
-      1080
-    ],
-    "centering": [
-      0.7,
-      0.5
-    ],
-    "arch_sim": 0.381,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "pineta-s06-door-policy-dress.webp": {
-    "club": "pineta",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_06_console_dj_insegna_pineta.jpg",
-    "raw_sha256": "aafa94fc91dcbd5bba30395fe82a401b2400e50ebde6f84b2bc89d78c973ef11",
-    "raw_size": [
-      1920,
-      1080
-    ],
-    "centering": [
-      0.7,
-      0.5
-    ],
-    "arch_sim": 0.381,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-lounge-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.816
   },
   "pineta-s07-getting-there-exterior": {
     "club": "pineta",
@@ -8252,38 +8100,6 @@
     ],
     "arch_sim": 0.58,
     "mode": "wave0_verified_flow_4x5"
-  },
-  "play-club": {
-    "club": "play-club",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\play-club\\play-club_real_02.jpg",
-    "raw_sha256": "e16ff8a719e171365dda1fe7e0ce9d293ee532ef7519d6639dc3fc3692942d0b",
-    "raw_size": [
-      1200,
-      600
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\play-club-milano-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.989
-  },
-  "play-club.webp": {
-    "club": "play-club",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\play-club\\play-club_real_02.jpg",
-    "raw_sha256": "e16ff8a719e171365dda1fe7e0ce9d293ee532ef7519d6639dc3fc3692942d0b",
-    "raw_size": [
-      1200,
-      600
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\play-club-milano-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.989
   },
   "play-club-milano-interior-01": {
     "club": "play-club",
@@ -8509,6 +8325,38 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.988
   },
+  "play-club": {
+    "club": "play-club",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\play-club\\play-club_real_02.jpg",
+    "raw_sha256": "e16ff8a719e171365dda1fe7e0ce9d293ee532ef7519d6639dc3fc3692942d0b",
+    "raw_size": [
+      1200,
+      600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\play-club-milano-interior-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.989
+  },
+  "play-club.webp": {
+    "club": "play-club",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\play-club\\play-club_real_02.jpg",
+    "raw_sha256": "e16ff8a719e171365dda1fe7e0ce9d293ee532ef7519d6639dc3fc3692942d0b",
+    "raw_size": [
+      1200,
+      600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\play-club-milano-interior-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.989
+  },
   "qiclubbing-01": {
     "club": "qiclubbing",
     "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\qiclubbing\\qiclubbing_real_01.jpg",
@@ -8636,38 +8484,6 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\qiclubbing-04.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.989
-  },
-  "radio-rooftop": {
-    "club": "radio-rooftop",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\radio-rooftop\\radio-rooftop_real_02.jpg",
-    "raw_sha256": "963d6e0ff79d3a9c83487485f69ba742424f16fbfeaa7e102b6189a574f01afb",
-    "raw_size": [
-      1024,
-      676
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\radio-rooftop-real-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.86
-  },
-  "radio-rooftop.webp": {
-    "club": "radio-rooftop",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\radio-rooftop\\radio-rooftop_real_02.jpg",
-    "raw_sha256": "963d6e0ff79d3a9c83487485f69ba742424f16fbfeaa7e102b6189a574f01afb",
-    "raw_size": [
-      1024,
-      676
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\radio-rooftop-real-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.86
   },
   "radio-rooftop-bar-milano": {
     "club": "radio-rooftop",
@@ -8827,97 +8643,133 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.86
   },
-  "repvblic-cover-16x9-v1": {
-    "club": "repvblic",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_01_pista_soffitto_led_rosso.jpg",
-    "raw_sha256": "db2c32e66f9fbe47c1fb99dd675f28882797231eb7fba66ef22b14c6dac2f654",
+  "radio-rooftop": {
+    "club": "radio-rooftop",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\radio-rooftop\\radio-rooftop_real_02.jpg",
+    "raw_sha256": "963d6e0ff79d3a9c83487485f69ba742424f16fbfeaa7e102b6189a574f01afb",
     "raw_size": [
-      2400,
-      1602
+      1024,
+      676
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.48
     ],
-    "arch_sim": 0.365,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\radio-rooftop-real-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.86
+  },
+  "radio-rooftop.webp": {
+    "club": "radio-rooftop",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\radio-rooftop\\radio-rooftop_real_02.jpg",
+    "raw_sha256": "963d6e0ff79d3a9c83487485f69ba742424f16fbfeaa7e102b6189a574f01afb",
+    "raw_size": [
+      1024,
+      676
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\radio-rooftop-real-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.86
+  },
+  "repvblic-cover-16x9-v1": {
+    "club": "repvblic",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_04_sala_monogramma_palco_dj.jpg",
+    "raw_sha256": "0af6916f674b74fc7d9c9825312b15521242ba4e41b609f0c649274913396d63",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.44
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\repvblic-cover-16x9-v1.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.935
   },
   "repvblic-cover-16x9-v1.webp": {
     "club": "repvblic",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_01_pista_soffitto_led_rosso.jpg",
-    "raw_sha256": "db2c32e66f9fbe47c1fb99dd675f28882797231eb7fba66ef22b14c6dac2f654",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_04_sala_monogramma_palco_dj.jpg",
+    "raw_sha256": "0af6916f674b74fc7d9c9825312b15521242ba4e41b609f0c649274913396d63",
     "raw_size": [
-      2400,
-      1602
+      2048,
+      1365
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.44
     ],
-    "arch_sim": 0.365,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\repvblic-cover-16x9-v1.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.935
   },
   "repvblic-gallery-01-v1": {
     "club": "repvblic",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_01_pista_soffitto_led_rosso.jpg",
-    "raw_sha256": "db2c32e66f9fbe47c1fb99dd675f28882797231eb7fba66ef22b14c6dac2f654",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\_tutte\\013.jpg",
+    "raw_sha256": "1821ea06a7613078043040c5960e759e0ec1311997f4625de4a51b3b4ad3663b",
     "raw_size": [
-      2400,
-      1602
+      1844,
+      4096
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.365,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\repvblic-gallery-01-v1.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.388
   },
   "repvblic-gallery-01-v1.webp": {
     "club": "repvblic",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_01_pista_soffitto_led_rosso.jpg",
-    "raw_sha256": "db2c32e66f9fbe47c1fb99dd675f28882797231eb7fba66ef22b14c6dac2f654",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\_tutte\\013.jpg",
+    "raw_sha256": "1821ea06a7613078043040c5960e759e0ec1311997f4625de4a51b3b4ad3663b",
     "raw_size": [
-      2400,
-      1602
+      1844,
+      4096
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.365,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\repvblic-gallery-01-v1.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.388
   },
   "repvblic-gallery-02-v1": {
     "club": "repvblic",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_01_pista_soffitto_led_rosso.jpg",
-    "raw_sha256": "db2c32e66f9fbe47c1fb99dd675f28882797231eb7fba66ef22b14c6dac2f654",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_08_sala_centrale_linee_led.jpg",
+    "raw_sha256": "bc94dde640aa4575462b254601f3712081c582077ab13fb1ae28dcc239b2eb8d",
     "raw_size": [
       2400,
-      1602
+      2400
     ],
     "centering": [
       0.5,
-      0.48
+      0.46
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\repvblic-gallery-02-v1.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\repvblic-gallery-02-v1.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.535
+    "arch_sim": 0.693
   },
   "repvblic-gallery-02-v1.webp": {
     "club": "repvblic",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_01_pista_soffitto_led_rosso.jpg",
-    "raw_sha256": "db2c32e66f9fbe47c1fb99dd675f28882797231eb7fba66ef22b14c6dac2f654",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_08_sala_centrale_linee_led.jpg",
+    "raw_sha256": "bc94dde640aa4575462b254601f3712081c582077ab13fb1ae28dcc239b2eb8d",
     "raw_size": [
       2400,
-      1602
+      2400
     ],
     "centering": [
       0.5,
-      0.48
+      0.46
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\repvblic-gallery-02-v1.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\repvblic-gallery-02-v1.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.535
+    "arch_sim": 0.693
   },
   "repvblic-gallery-03-v1": {
     "club": "repvblic",
@@ -9299,38 +9151,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.97
   },
-  "spirit-de-milan": {
-    "club": "spirit-de-milan",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\spirit-de-milan.jpg",
-    "raw_sha256": "9f36100114ca8069c424711647a109014e22e838f51054fcbbbfe7cc1f3ee995",
-    "raw_size": [
-      1280,
-      720
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\spirit-de-milan.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.847
-  },
-  "spirit-de-milan.webp": {
-    "club": "spirit-de-milan",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\spirit-de-milan.jpg",
-    "raw_sha256": "9f36100114ca8069c424711647a109014e22e838f51054fcbbbfe7cc1f3ee995",
-    "raw_size": [
-      1280,
-      720
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\spirit-de-milan.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.847
-  },
   "spirit-de-milan-02": {
     "club": "spirit-de-milan",
     "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\spirit-de-milan\\spirit-de-milan_real_01.jpg",
@@ -9426,6 +9246,38 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\spirit-de-milan-04.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.96
+  },
+  "spirit-de-milan": {
+    "club": "spirit-de-milan",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\spirit-de-milan.jpg",
+    "raw_sha256": "9f36100114ca8069c424711647a109014e22e838f51054fcbbbfe7cc1f3ee995",
+    "raw_size": [
+      1280,
+      720
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\spirit-de-milan.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.847
+  },
+  "spirit-de-milan.webp": {
+    "club": "spirit-de-milan",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\spirit-de-milan.jpg",
+    "raw_sha256": "9f36100114ca8069c424711647a109014e22e838f51054fcbbbfe7cc1f3ee995",
+    "raw_size": [
+      1280,
+      720
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\spirit-de-milan.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.847
   },
   "stk-milan-real-01": {
     "club": "stk-milan",
@@ -9555,35 +9407,165 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.794
   },
-  "super-club-milano": {
-    "club": "aprica",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\capodanno-aprica-world-winter-week-20261125\\location\\sorgenti\\sorgente_04_piste_palabione_aprica.jpg",
-    "raw_sha256": "ea26d1c11a3f5d3f749031002002f86a1bbb565ffcf8dad2204d8d09b87a5040",
+  "super-club-milano-01": {
+    "club": "super-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_super-club-milano.jpg",
+    "raw_sha256": "badb208e095cff61590760742ff335b2461264161a557bdf0359e8fc9bb8a455",
     "raw_size": [
-      1600,
-      900
+      4501,
+      3001
     ],
     "centering": [
       0.5,
-      0.5
+      0.45
     ],
-    "arch_sim": 0.574,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\super-club-milano-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.35
+  },
+  "super-club-milano-01.webp": {
+    "club": "super-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_super-club-milano.jpg",
+    "raw_sha256": "badb208e095cff61590760742ff335b2461264161a557bdf0359e8fc9bb8a455",
+    "raw_size": [
+      4501,
+      3001
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\super-club-milano-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.35
+  },
+  "super-club-milano-02": {
+    "club": "super-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\super-club-milano.jpg",
+    "raw_sha256": "576b1f8222da56ff696f93bef0ac6e353c60afefaf40c03e15fe0e14ccb99039",
+    "raw_size": [
+      4501,
+      3001
+    ],
+    "centering": [
+      0.22,
+      0.48
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\super-club-milano-02.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.525
+  },
+  "super-club-milano-02.webp": {
+    "club": "super-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\super-club-milano.jpg",
+    "raw_sha256": "576b1f8222da56ff696f93bef0ac6e353c60afefaf40c03e15fe0e14ccb99039",
+    "raw_size": [
+      4501,
+      3001
+    ],
+    "centering": [
+      0.22,
+      0.48
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\super-club-milano-02.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.525
+  },
+  "super-club-milano-03": {
+    "club": "super-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_super-club-milano.jpg",
+    "raw_sha256": "badb208e095cff61590760742ff335b2461264161a557bdf0359e8fc9bb8a455",
+    "raw_size": [
+      4501,
+      3001
+    ],
+    "centering": [
+      0.78,
+      0.48
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\super-club-milano-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.459
+  },
+  "super-club-milano-03.webp": {
+    "club": "super-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_super-club-milano.jpg",
+    "raw_sha256": "badb208e095cff61590760742ff335b2461264161a557bdf0359e8fc9bb8a455",
+    "raw_size": [
+      4501,
+      3001
+    ],
+    "centering": [
+      0.78,
+      0.48
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\super-club-milano-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.459
+  },
+  "super-club-milano-04": {
+    "club": "super-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\super-club-milano.jpg",
+    "raw_sha256": "576b1f8222da56ff696f93bef0ac6e353c60afefaf40c03e15fe0e14ccb99039",
+    "raw_size": [
+      4501,
+      3001
+    ],
+    "centering": [
+      0.5,
+      0.35
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\super-club-milano-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.35
+  },
+  "super-club-milano-04.webp": {
+    "club": "super-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\super-club-milano.jpg",
+    "raw_sha256": "576b1f8222da56ff696f93bef0ac6e353c60afefaf40c03e15fe0e14ccb99039",
+    "raw_size": [
+      4501,
+      3001
+    ],
+    "centering": [
+      0.5,
+      0.35
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\super-club-milano-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.35
+  },
+  "super-club-milano": {
+    "club": "super-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_super-club-milano.jpg",
+    "raw_sha256": "badb208e095cff61590760742ff335b2461264161a557bdf0359e8fc9bb8a455",
+    "raw_size": [
+      4501,
+      3001
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\super-club-milano-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.35
   },
   "super-club-milano.webp": {
-    "club": "aprica",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\capodanno-aprica-world-winter-week-20261125\\location\\sorgenti\\sorgente_04_piste_palabione_aprica.jpg",
-    "raw_sha256": "ea26d1c11a3f5d3f749031002002f86a1bbb565ffcf8dad2204d8d09b87a5040",
+    "club": "super-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_super-club-milano.jpg",
+    "raw_sha256": "badb208e095cff61590760742ff335b2461264161a557bdf0359e8fc9bb8a455",
     "raw_size": [
-      1600,
-      900
+      4501,
+      3001
     ],
     "centering": [
       0.5,
-      0.5
+      0.45
     ],
-    "arch_sim": 0.574,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\super-club-milano-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.35
   },
   "tambourine-seregno": {
     "club": "aprica",
@@ -9937,33 +9919,35 @@
   },
   "terminus-como-real-01": {
     "club": "terminus-como",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terminus-como\\terminus_raw_01.jpg",
-    "raw_sha256": "1fe0df7a68684c36bd445509414d69c4aa4a9111f4267b114db24fac7961e1ac",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\terminus-como\\terminus-como_real_01.jpg",
+    "raw_sha256": "2cdcaf7dc745c50baab08f5c2f632e4a67e80b4b70ab8b497a901b3ef9260706",
     "raw_size": [
-      1080,
-      1350
+      1280,
+      780
     ],
     "centering": [
       0.5,
-      0.5
+      0.46
     ],
-    "arch_sim": 0.967,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\terminus-como-real-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.582
   },
   "terminus-como-real-01.webp": {
     "club": "terminus-como",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terminus-como\\terminus_raw_01.jpg",
-    "raw_sha256": "1fe0df7a68684c36bd445509414d69c4aa4a9111f4267b114db24fac7961e1ac",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\terminus-como\\terminus-como_real_01.jpg",
+    "raw_sha256": "2cdcaf7dc745c50baab08f5c2f632e4a67e80b4b70ab8b497a901b3ef9260706",
     "raw_size": [
-      1080,
-      1350
+      1280,
+      780
     ],
     "centering": [
       0.5,
-      0.5
+      0.46
     ],
-    "arch_sim": 0.967,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\terminus-como-real-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.582
   },
   "terminus-como-real-02": {
     "club": "terminus-como",
@@ -10061,69 +10045,37 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.968
   },
-  "terrazza-21": {
-    "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
-    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
-    "raw_size": [
-      1920,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.877
-  },
-  "terrazza-21.webp": {
-    "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
-    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
-    "raw_size": [
-      1920,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.877
-  },
   "terrazza-21-interior-01": {
     "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\terrazza-21.jpg",
     "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
     "raw_size": [
       1920,
       1280
     ],
     "centering": [
-      0.5,
-      0.48
+      0.18,
+      0.45
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-03.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.877
+    "arch_sim": 0.9
   },
   "terrazza-21-interior-01.webp": {
     "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\terrazza-21.jpg",
     "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
     "raw_size": [
       1920,
       1280
     ],
     "centering": [
-      0.5,
-      0.48
+      0.18,
+      0.45
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-03.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.877
+    "arch_sim": 0.9
   },
   "terrazza-21-interior-02": {
     "club": "terrazza-duomo-21",
@@ -10219,6 +10171,38 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.9
   },
+  "terrazza-21": {
+    "club": "terrazza-duomo-21",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
+    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.877
+  },
+  "terrazza-21.webp": {
+    "club": "terrazza-duomo-21",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
+    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.877
+  },
   "terrazza-aperol-milano": {
     "club": "ceresio-7",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\ceresio-7-extra-03.jpg",
@@ -10251,67 +10235,37 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.946
   },
-  "terrazza-duomo-21": {
-    "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
-    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
-    "raw_size": [
-      1920,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.877
-  },
-  "terrazza-duomo-21.webp": {
-    "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
-    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
-    "raw_size": [
-      1920,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.877
-  },
   "terrazza-duomo-21-real-01": {
     "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terrazza-duomo-21\\t21_raw_01.jpg",
-    "raw_sha256": "8c372a9f9c781f3341136e5dc25fde85f74f1460cd62711099987d15c532df47",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\terrazza-21\\sorgenti\\pretrattate\\t21_01_terrazza_coperta_duomo_albero_notte.jpg",
+    "raw_sha256": "2baea9af606b281a73bbb2b61dc78a4719aebeaa16ac21268101ef6b83cd4d55",
     "raw_size": [
-      1080,
-      1350
+      1920,
+      1080
     ],
     "centering": [
       0.5,
-      0.5
+      0.46
     ],
-    "arch_sim": 0.649,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\terrazza-duomo-21-real-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.813
   },
   "terrazza-duomo-21-real-01.webp": {
     "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terrazza-duomo-21\\t21_raw_01.jpg",
-    "raw_sha256": "8c372a9f9c781f3341136e5dc25fde85f74f1460cd62711099987d15c532df47",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\terrazza-21\\sorgenti\\pretrattate\\t21_01_terrazza_coperta_duomo_albero_notte.jpg",
+    "raw_sha256": "2baea9af606b281a73bbb2b61dc78a4719aebeaa16ac21268101ef6b83cd4d55",
     "raw_size": [
-      1080,
-      1350
+      1920,
+      1080
     ],
     "centering": [
       0.5,
-      0.5
+      0.46
     ],
-    "arch_sim": 0.649,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\terrazza-duomo-21-real-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.813
   },
   "terrazza-duomo-21-real-02": {
     "club": "terrazza-duomo-21",
@@ -10344,6 +10298,38 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-duomo-21-real-02.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.915
+  },
+  "terrazza-duomo-21": {
+    "club": "terrazza-duomo-21",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
+    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.877
+  },
+  "terrazza-duomo-21.webp": {
+    "club": "terrazza-duomo-21",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\terrazza-21-extra-02.jpg",
+    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-mare-5f-real-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.877
   },
   "terrazza-gallia-01": {
     "club": "terrazza-gallia",
@@ -10569,38 +10555,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.877
   },
-  "the-beach-milano": {
-    "club": "the-beach-milano",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\the-beach-milano\\thebeach_raw_03.jpg",
-    "raw_sha256": "4ba5079cf72be2793548be533dd98dfef3ed01a18d71ad2392f216af52251b11",
-    "raw_size": [
-      1080,
-      1350
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.953
-  },
-  "the-beach-milano.webp": {
-    "club": "the-beach-milano",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\the-beach-milano\\thebeach_raw_03.jpg",
-    "raw_sha256": "4ba5079cf72be2793548be533dd98dfef3ed01a18d71ad2392f216af52251b11",
-    "raw_size": [
-      1080,
-      1350
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.953
-  },
   "the-beach-milano-01": {
     "club": "the-beach-milano",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-beach-milano.jpg",
@@ -10729,65 +10683,69 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.953
   },
-  "the-club": {
-    "club": "the-club",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_06_sala_laser_blu.jpg",
-    "raw_sha256": "0c03fabb7a0caccde5084d25cd02175557b0968d157e8fa26d6757825db82097",
+  "the-beach-milano": {
+    "club": "the-beach-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-beach-milano.jpg",
+    "raw_sha256": "60d99d2b6ed12fbc0ef7113d216793c039ffe9d1fc942d821b291d15462d2133",
     "raw_size": [
-      2048,
-      1152
+      1024,
+      682
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.48
     ],
-    "arch_sim": 0.634,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.7
   },
-  "the-club.webp": {
-    "club": "the-club",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_06_sala_laser_blu.jpg",
-    "raw_sha256": "0c03fabb7a0caccde5084d25cd02175557b0968d157e8fa26d6757825db82097",
+  "the-beach-milano.webp": {
+    "club": "the-beach-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-beach-milano.jpg",
+    "raw_sha256": "60d99d2b6ed12fbc0ef7113d216793c039ffe9d1fc942d821b291d15462d2133",
     "raw_size": [
-      2048,
-      1152
+      1024,
+      682
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.48
     ],
-    "arch_sim": 0.634,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.7
   },
   "the-club-milano-interior-01": {
     "club": "the-club",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_04_pista_luci_folla.jpg",
-    "raw_sha256": "3a44567c073ebe6a25aa84a6e6483fc21886ae1c216e04673f1080ade0723536",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\_tutte\\theclub_017.jpg",
+    "raw_sha256": "1a0053d1facebef0861838ff842e4d9f6103702464c85412202340802f0190da",
     "raw_size": [
       2048,
-      1536
+      2048
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.39,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\the-club-milano-interior-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.62
   },
   "the-club-milano-interior-01.webp": {
     "club": "the-club",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_04_pista_luci_folla.jpg",
-    "raw_sha256": "3a44567c073ebe6a25aa84a6e6483fc21886ae1c216e04673f1080ade0723536",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\_tutte\\theclub_017.jpg",
+    "raw_sha256": "1a0053d1facebef0861838ff842e4d9f6103702464c85412202340802f0190da",
     "raw_size": [
       2048,
-      1536
+      2048
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.39,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\the-club-milano-interior-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.62
   },
   "the-club-milano-interior-02": {
     "club": "the-club",
@@ -10821,33 +10779,35 @@
   },
   "the-club-milano-interior-03": {
     "club": "the-club",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_06_sala_laser_blu.jpg",
-    "raw_sha256": "0c03fabb7a0caccde5084d25cd02175557b0968d157e8fa26d6757825db82097",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_01_prive_divano_curvo_stelle.jpg",
+    "raw_sha256": "0d12e9a87d714532098ee5ea54627d26a8b33990acf0fb89159c7bf0358aeec9",
     "raw_size": [
       2048,
-      1152
+      1083
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.376,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\the-club-milano-interior-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.794
   },
   "the-club-milano-interior-03.webp": {
     "club": "the-club",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_06_sala_laser_blu.jpg",
-    "raw_sha256": "0c03fabb7a0caccde5084d25cd02175557b0968d157e8fa26d6757825db82097",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_01_prive_divano_curvo_stelle.jpg",
+    "raw_sha256": "0d12e9a87d714532098ee5ea54627d26a8b33990acf0fb89159c7bf0358aeec9",
     "raw_size": [
       2048,
-      1152
+      1083
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.376,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\the-club-milano-interior-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.794
   },
   "the-club-milano-interior-04": {
     "club": "the-club",
@@ -10881,33 +10841,35 @@
   },
   "the-club-milano-interior-05": {
     "club": "the-club",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_04_pista_luci_folla.jpg",
-    "raw_sha256": "3a44567c073ebe6a25aa84a6e6483fc21886ae1c216e04673f1080ade0723536",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_02_tavoli_prive_colonna.jpg",
+    "raw_sha256": "3bd1fb3549537e7c95c6ce098b599a513a10bc9574a2eb24772f9682a01b4f64",
     "raw_size": [
       2048,
-      1536
+      1236
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.567,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\the-club-milano-interior-05.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.804
   },
   "the-club-milano-interior-05.webp": {
     "club": "the-club",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_04_pista_luci_folla.jpg",
-    "raw_sha256": "3a44567c073ebe6a25aa84a6e6483fc21886ae1c216e04673f1080ade0723536",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_02_tavoli_prive_colonna.jpg",
+    "raw_sha256": "3bd1fb3549537e7c95c6ce098b599a513a10bc9574a2eb24772f9682a01b4f64",
     "raw_size": [
       2048,
-      1536
+      1236
     ],
     "centering": [
-      0.3,
-      0.5
+      0.5,
+      0.46
     ],
-    "arch_sim": 0.567,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\the-club-milano-interior-05.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.804
   },
   "the-club-milano-interior-06": {
     "club": "the-club",
@@ -10941,6 +10903,38 @@
   },
   "the-club-milano-interior-07": {
     "club": "the-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\_tutte\\theclub_034.jpg",
+    "raw_sha256": "8cfd43f8f5e71ed714da8967bd10a661b72838c7b39cc218cdba876c6d264cfc",
+    "raw_size": [
+      1994,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.46
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\the-club-milano-interior-07.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.875
+  },
+  "the-club-milano-interior-07.webp": {
+    "club": "the-club",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\_tutte\\theclub_034.jpg",
+    "raw_sha256": "8cfd43f8f5e71ed714da8967bd10a661b72838c7b39cc218cdba876c6d264cfc",
+    "raw_size": [
+      1994,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.46
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\the-club-milano-interior-07.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.875
+  },
+  "the-club": {
+    "club": "the-club",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_06_sala_laser_blu.jpg",
     "raw_sha256": "0c03fabb7a0caccde5084d25cd02175557b0968d157e8fa26d6757825db82097",
     "raw_size": [
@@ -10954,7 +10948,7 @@
     "arch_sim": 0.634,
     "mode": "wave0_verified_flow_4x5"
   },
-  "the-club-milano-interior-07.webp": {
+  "the-club.webp": {
     "club": "the-club",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\the-club\\sorgenti\\club_06_sala_laser_blu.jpg",
     "raw_sha256": "0c03fabb7a0caccde5084d25cd02175557b0968d157e8fa26d6757825db82097",
@@ -11063,35 +11057,35 @@
   },
   "tiky-02": {
     "club": "tiky",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\tiky\\tiky_real_02.jpg",
-    "raw_sha256": "2dbeaf9815b89dcd30f2c7b816fcd06476c1ec9f6c775912abc7cc2797373465",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\tiky\\tiky_real_f03.jpg",
+    "raw_sha256": "21ff3ad0dc49f4d3409f427c011ca78d9abb5162f666dc0991e396efb10b1f50",
     "raw_size": [
-      1280,
-      720
+      1378,
+      1374
     ],
     "centering": [
       0.5,
-      0.48
+      0.46
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tiky-02.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\tiky-02.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.989
+    "arch_sim": 0.752
   },
   "tiky-02.webp": {
     "club": "tiky",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\tiky\\tiky_real_02.jpg",
-    "raw_sha256": "2dbeaf9815b89dcd30f2c7b816fcd06476c1ec9f6c775912abc7cc2797373465",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\tiky\\tiky_real_f03.jpg",
+    "raw_sha256": "21ff3ad0dc49f4d3409f427c011ca78d9abb5162f666dc0991e396efb10b1f50",
     "raw_size": [
-      1280,
-      720
+      1378,
+      1374
     ],
     "centering": [
       0.5,
-      0.48
+      0.46
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tiky-02.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\tiky-02.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.989
+    "arch_sim": 0.752
   },
   "tiky-03": {
     "club": "tiky",
@@ -11127,67 +11121,35 @@
   },
   "tiky-04": {
     "club": "tiky",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\tiky\\tiky_real_02.jpg",
-    "raw_sha256": "2dbeaf9815b89dcd30f2c7b816fcd06476c1ec9f6c775912abc7cc2797373465",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\tiky\\tiky_real_f03.jpg",
+    "raw_sha256": "21ff3ad0dc49f4d3409f427c011ca78d9abb5162f666dc0991e396efb10b1f50",
     "raw_size": [
-      1280,
-      720
+      1378,
+      1374
     ],
     "centering": [
-      0.5,
-      0.36
+      0.15,
+      0.35
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tiky-04.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\tiky-04.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.989
+    "arch_sim": 0.694
   },
   "tiky-04.webp": {
     "club": "tiky",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\tiky\\tiky_real_02.jpg",
-    "raw_sha256": "2dbeaf9815b89dcd30f2c7b816fcd06476c1ec9f6c775912abc7cc2797373465",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\tiky\\tiky_real_f03.jpg",
+    "raw_sha256": "21ff3ad0dc49f4d3409f427c011ca78d9abb5162f666dc0991e396efb10b1f50",
     "raw_size": [
-      1280,
-      720
+      1378,
+      1374
     ],
     "centering": [
-      0.5,
-      0.36
+      0.15,
+      0.35
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tiky-04.jpg",
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\tiky-04.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.989
-  },
-  "tocqueville-13": {
-    "club": "tocqueville",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\tocqueville-13.jpg",
-    "raw_sha256": "49760d2b1a8bf04d6bbdcdac2853fe7a767b15a2a994be6aa22d291cff0390ca",
-    "raw_size": [
-      1024,
-      683
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.846
-  },
-  "tocqueville-13.webp": {
-    "club": "tocqueville",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\tocqueville-13.jpg",
-    "raw_sha256": "49760d2b1a8bf04d6bbdcdac2853fe7a767b15a2a994be6aa22d291cff0390ca",
-    "raw_size": [
-      1024,
-      683
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.846
+    "arch_sim": 0.694
   },
   "tocqueville-13-02": {
     "club": "tocqueville",
@@ -11284,6 +11246,38 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13-04.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.763
+  },
+  "tocqueville-13": {
+    "club": "tocqueville",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\tocqueville-13.jpg",
+    "raw_sha256": "49760d2b1a8bf04d6bbdcdac2853fe7a767b15a2a994be6aa22d291cff0390ca",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.846
+  },
+  "tocqueville-13.webp": {
+    "club": "tocqueville",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\tocqueville-13.jpg",
+    "raw_sha256": "49760d2b1a8bf04d6bbdcdac2853fe7a767b15a2a994be6aa22d291cff0390ca",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.846
   },
   "tom-milano-01": {
     "club": "tom-the-ordinary-market",
@@ -11945,21 +11939,36 @@
   },
   "voya-rooftop-milan-cucina-01": {
     "club": "voya",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\dazi_colonnato_notte.jpg",
-    "raw_sha256": "aa0bc607f9261aeeffec7951fcd8af3d871d82f75ac9d8afa94ed68677eed69d",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
+    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
     "raw_size": [
-      1024,
-      1280
+      2400,
+      1800
     ],
     "centering": [
-      0.5,
+      0.7,
       0.5
     ],
-    "arch_sim": 0.521,
+    "arch_sim": 0.635,
     "mode": "wave0_verified_flow_4x5"
   },
   "voya-rooftop-milan-cucina-01.webp": {
     "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
+    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.7,
+      0.5
+    ],
+    "arch_sim": 0.635,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "voya-rooftop-milan-drink-01": {
+    "club": "voya",
     "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\dazi_colonnato_notte.jpg",
     "raw_sha256": "aa0bc607f9261aeeffec7951fcd8af3d871d82f75ac9d8afa94ed68677eed69d",
     "raw_size": [
@@ -11973,37 +11982,20 @@
     "arch_sim": 0.521,
     "mode": "wave0_verified_flow_4x5"
   },
-  "voya-rooftop-milan-drink-01": {
-    "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
-    "raw_size": [
-      2400,
-      1800
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\voya-rooftop-milan-skyline-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.614
-  },
   "voya-rooftop-milan-drink-01.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\dazi_colonnato_notte.jpg",
+    "raw_sha256": "aa0bc607f9261aeeffec7951fcd8af3d871d82f75ac9d8afa94ed68677eed69d",
     "raw_size": [
-      2400,
-      1800
+      1024,
+      1280
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\voya-rooftop-milan-skyline-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.614
+    "arch_sim": 0.521,
+    "mode": "wave0_verified_flow_4x5"
   },
   "voya-rooftop-milan-interior-01": {
     "club": "voya",
@@ -12037,33 +12029,35 @@
   },
   "voya-rooftop-milan-interior-07": {
     "club": "voya",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\dazi_colonnato_notte.jpg",
-    "raw_sha256": "aa0bc607f9261aeeffec7951fcd8af3d871d82f75ac9d8afa94ed68677eed69d",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
+    "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
     "raw_size": [
-      1024,
-      1280
+      2400,
+      1800
     ],
     "centering": [
       0.5,
-      0.5
+      0.45
     ],
-    "arch_sim": 0.521,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\voya-rooftop-milan-interior-07.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.99
   },
   "voya-rooftop-milan-interior-07.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\dazi_colonnato_notte.jpg",
-    "raw_sha256": "aa0bc607f9261aeeffec7951fcd8af3d871d82f75ac9d8afa94ed68677eed69d",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
+    "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
     "raw_size": [
-      1024,
-      1280
+      2400,
+      1800
     ],
     "centering": [
       0.5,
-      0.5
+      0.45
     ],
-    "arch_sim": 0.521,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\voya-rooftop-milan-interior-07.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.99
   },
   "voya-rooftop-milan-lounge-01": {
     "club": "voya",
@@ -12414,5 +12408,875 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\palace-varese-real-02.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.98
+  },
+  "armani-prive-milano-interior-04": {
+    "club": "armani",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\armani\\armani_raw_01.jpg",
+    "raw_sha256": "8f012e2bb0f686ba012a50f2caef1f67aaa28922b8ffab07835447ae22a7b4a2",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\armani-prive-real-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.908
+  },
+  "armani-prive-milano-interior-04.webp": {
+    "club": "armani",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\armani\\armani_raw_01.jpg",
+    "raw_sha256": "8f012e2bb0f686ba012a50f2caef1f67aaa28922b8ffab07835447ae22a7b4a2",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\armani-prive-real-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.908
+  },
+  "capodanno-gran-gala-famiglie-flow-01": {
+    "key": "capodanno-justme-gatsby-02",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\ai-influencer\\contenuti\\da-fare\\2026-10-27-connect-justme-milano\\location\\sorgenti\\06_real_veranda_sedie_zebrate_candela.jpg",
+    "preframed_3x4": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_3x4\\capodanno-justme-gatsby-02_real_3x4.jpg",
+    "preframed_4x5": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_4x5\\capodanno-justme-gatsby-02_real_4x5.jpg",
+    "mode": "fullw_extend_floor",
+    "crop_y_4x5": 0.48,
+    "arch_sim": 0.88
+  },
+  "capodanno-gran-gala-famiglie-flow-01.webp": {
+    "key": "capodanno-justme-gatsby-02",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\ai-influencer\\contenuti\\da-fare\\2026-10-27-connect-justme-milano\\location\\sorgenti\\06_real_veranda_sedie_zebrate_candela.jpg",
+    "preframed_3x4": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_3x4\\capodanno-justme-gatsby-02_real_3x4.jpg",
+    "preframed_4x5": "c:\\AUTOUPDATE\\CAPODANNO\\justme-da-foto-reali-club-20261127\\sorgenti_reali_4x5\\capodanno-justme-gatsby-02_real_4x5.jpg",
+    "mode": "fullw_extend_floor",
+    "crop_y_4x5": 0.48,
+    "arch_sim": 0.88
+  },
+  "capodanno-rooftop-duomo-flow-01": {
+    "club": "atmosfera",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\atmosfera\\atmosfera_raw_01.jpg",
+    "raw_sha256": "a7466658fe277f6e74fc6eec2b5063956606132923af95bf1ccfc75068d2e156",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\atmosfera-real-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.59
+  },
+  "capodanno-rooftop-duomo-flow-01.webp": {
+    "club": "atmosfera",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\atmosfera\\atmosfera_raw_01.jpg",
+    "raw_sha256": "a7466658fe277f6e74fc6eec2b5063956606132923af95bf1ccfc75068d2e156",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\atmosfera-real-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.59
+  },
+  "fiftyfive-milano-bar-01": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_13_cena_cantata_affollata_lampadario.jpg",
+    "raw_sha256": "b509f1243637743373bc247ce5ee84b7f4b5b4ad876bc045e1386a95f6659482",
+    "raw_size": [
+      3968,
+      2976
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-dj-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.98
+  },
+  "fiftyfive-milano-bar-01.webp": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_13_cena_cantata_affollata_lampadario.jpg",
+    "raw_sha256": "b509f1243637743373bc247ce5ee84b7f4b5b4ad876bc045e1386a95f6659482",
+    "raw_size": [
+      3968,
+      2976
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-dj-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.98
+  },
+  "fiftyfive-milano-terrazza-01": {
+    "club": "gate",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\gate\\consolle-dj-e-pista-piena-durante-il-party-reggaeton-al-gate-milano.webp",
+    "raw_sha256": "ae0647b80f9fbac4a0302b622822d1bf23336573ef6466cfc531a8b69f99108b",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "arch_sim": 0.608,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "fiftyfive-milano-terrazza-01.webp": {
+    "club": "gate",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\gate\\consolle-dj-e-pista-piena-durante-il-party-reggaeton-al-gate-milano.webp",
+    "raw_sha256": "ae0647b80f9fbac4a0302b622822d1bf23336573ef6466cfc531a8b69f99108b",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "arch_sim": 0.608,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "just-singing-rain-justme-01": {
+    "club": "terminus-como",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terminus-como\\terminus_raw_02.jpg",
+    "raw_sha256": "461741b559384f0ca02878b0cce50200f8324e7923fb665cca1d18a799a43335",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terminus-como-real-02.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.958
+  },
+  "just-singing-rain-justme-01.webp": {
+    "club": "terminus-como",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terminus-como\\terminus_raw_02.jpg",
+    "raw_sha256": "461741b559384f0ca02878b0cce50200f8324e7923fb665cca1d18a799a43335",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terminus-como-real-02.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.958
+  },
+  "just-singing-rain-justme-02": {
+    "club": "terminus-como",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terminus-como\\terminus_raw_03.jpg",
+    "raw_sha256": "9dd75d087f31fdecccf3e8f6d8763194f6e66991209ccd2ecbec6b236555fe1e",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terminus-como-real-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.949
+  },
+  "just-singing-rain-justme-02.webp": {
+    "club": "terminus-como",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terminus-como\\terminus_raw_03.jpg",
+    "raw_sha256": "9dd75d087f31fdecccf3e8f6d8763194f6e66991209ccd2ecbec6b236555fe1e",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terminus-como-real-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.949
+  },
+  "just-singing-rain-justme-03": {
+    "club": "terminus-como",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\terminus-como\\terminus-como_real_01.jpg",
+    "raw_sha256": "2cdcaf7dc745c50baab08f5c2f632e4a67e80b4b70ab8b497a901b3ef9260706",
+    "raw_size": [
+      1280,
+      780
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terminus-como-real-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.968
+  },
+  "just-singing-rain-justme-03.webp": {
+    "club": "terminus-como",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\terminus-como\\terminus-como_real_01.jpg",
+    "raw_sha256": "2cdcaf7dc745c50baab08f5c2f632e4a67e80b4b70ab8b497a901b3ef9260706",
+    "raw_size": [
+      1280,
+      780
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terminus-como-real-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.968
+  },
+  "just-singing-rain-justme-04": {
+    "club": "terrazza-duomo-21",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terrazza-duomo-21\\t21_raw_01.jpg",
+    "raw_sha256": "8c372a9f9c781f3341136e5dc25fde85f74f1460cd62711099987d15c532df47",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "arch_sim": 0.649,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "just-singing-rain-justme-04.webp": {
+    "club": "terrazza-duomo-21",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terrazza-duomo-21\\t21_raw_01.jpg",
+    "raw_sha256": "8c372a9f9c781f3341136e5dc25fde85f74f1460cd62711099987d15c532df47",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "arch_sim": 0.649,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "just-singing-rain-justme-05": {
+    "club": "terrazza-duomo-21",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\terrazza-21.jpg",
+    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-duomo-21-real-02.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.915
+  },
+  "just-singing-rain-justme-05.webp": {
+    "club": "terrazza-duomo-21",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\terrazza-21.jpg",
+    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-duomo-21-real-02.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.915
+  },
+  "just-singing-rain-justme-06": {
+    "club": "magazzini",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\magazzini-generali-extra-02.jpg",
+    "raw_sha256": "c6392c665a3d5cf0b37a1b05f310be34f69c1b7d2f10e09840cfc5b25831d5d9",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\magazzini-generali-interior-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.915
+  },
+  "just-singing-rain-justme-06.webp": {
+    "club": "magazzini",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\magazzini-generali-extra-02.jpg",
+    "raw_sha256": "c6392c665a3d5cf0b37a1b05f310be34f69c1b7d2f10e09840cfc5b25831d5d9",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\magazzini-generali-interior-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.915
+  },
+  "orthodox-nye-justme-01-torre-branca": {
+    "club": "pelledoca",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\pelledoca-milano.jpg",
+    "raw_sha256": "2a17bf410212a790a742e169efe2abd67434555fea100babb380ef0dee77b666",
+    "raw_size": [
+      1600,
+      1067
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\pelledoca-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.988
+  },
+  "orthodox-nye-justme-01-torre-branca.webp": {
+    "club": "pelledoca",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\pelledoca-milano.jpg",
+    "raw_sha256": "2a17bf410212a790a742e169efe2abd67434555fea100babb380ef0dee77b666",
+    "raw_size": [
+      1600,
+      1067
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\pelledoca-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.988
+  },
+  "orthodox-nye-justme-02-dinner-gala": {
+    "club": "philipps",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\philipps-club-milano.jpg",
+    "raw_sha256": "f636fbce2e66a6369bb672726fe997214543f054b15057da3b3d384304adfc21",
+    "raw_size": [
+      2048,
+      1152
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "arch_sim": 0.941,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "orthodox-nye-justme-02-dinner-gala.webp": {
+    "club": "philipps",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\philipps-club-milano.jpg",
+    "raw_sha256": "f636fbce2e66a6369bb672726fe997214543f054b15057da3b3d384304adfc21",
+    "raw_size": [
+      2048,
+      1152
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "arch_sim": 0.941,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "orthodox-nye-justme-03-vip-toast": {
+    "club": "philipps",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\philipps-club-milano.jpg",
+    "raw_sha256": "f636fbce2e66a6369bb672726fe997214543f054b15057da3b3d384304adfc21",
+    "raw_size": [
+      2048,
+      1152
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "arch_sim": 0.941,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "orthodox-nye-justme-03-vip-toast.webp": {
+    "club": "philipps",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\philipps-club-milano.jpg",
+    "raw_sha256": "f636fbce2e66a6369bb672726fe997214543f054b15057da3b3d384304adfc21",
+    "raw_size": [
+      2048,
+      1152
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "arch_sim": 0.941,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "orthodox-nye-justme-04-red-luminous-crowd": {
+    "club": "philipps",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-seo-top1-philipps-theclub-mib-20261125\\sorgenti\\philipps_dinnershow_performance.jpg",
+    "raw_sha256": "baf5f7d934d5ec25df58ed4096c0f770591ac8e4deb7b41d474143a4d4827b66",
+    "raw_size": [
+      1080,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.35
+    ],
+    "arch_sim": 0.976,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "orthodox-nye-justme-04-red-luminous-crowd.webp": {
+    "club": "philipps",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-seo-top1-philipps-theclub-mib-20261125\\sorgenti\\philipps_dinnershow_performance.jpg",
+    "raw_sha256": "baf5f7d934d5ec25df58ed4096c0f770591ac8e4deb7b41d474143a4d4827b66",
+    "raw_size": [
+      1080,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.35
+    ],
+    "arch_sim": 0.976,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "partenopea-justme-01-torre-branca": {
+    "club": "pineta",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin18.jpg",
+    "raw_sha256": "56b36998a66e740451e8f1fc3bc48621a5302771099759f64318647a908dcfc7",
+    "raw_size": [
+      3213,
+      5712
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-ingresso-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.99
+  },
+  "partenopea-justme-01-torre-branca.webp": {
+    "club": "pineta",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin18.jpg",
+    "raw_sha256": "56b36998a66e740451e8f1fc3bc48621a5302771099759f64318647a908dcfc7",
+    "raw_size": [
+      3213,
+      5712
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-ingresso-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.99
+  },
+  "partenopea-justme-02-cena-napoletana": {
+    "club": "pineta",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin17.jpg",
+    "raw_sha256": "1dc26fc37b3bc086c239beddf037d0b5ac4cd3e79ab5d527332c118e28206476",
+    "raw_size": [
+      2252,
+      4000
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-party-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.893
+  },
+  "partenopea-justme-02-cena-napoletana.webp": {
+    "club": "pineta",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\_tutte\\pin17.jpg",
+    "raw_sha256": "1dc26fc37b3bc086c239beddf037d0b5ac4cd3e79ab5d527332c118e28206476",
+    "raw_size": [
+      2252,
+      4000
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-party-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.893
+  },
+  "partenopea-justme-03-dinner-show-live": {
+    "club": "pineta",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_02_salotti_vip_marmo_legno.jpg",
+    "raw_sha256": "734159635260651bb759d95acf3b9dce6f58b8a443c723c8800124cb857de1ee",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-cena-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.519
+  },
+  "partenopea-justme-03-dinner-show-live.webp": {
+    "club": "pineta",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_02_salotti_vip_marmo_legno.jpg",
+    "raw_sha256": "734159635260651bb759d95acf3b9dce6f58b8a443c723c8800124cb857de1ee",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-cena-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.519
+  },
+  "partenopea-justme-04-party-vip-tables": {
+    "club": "pineta",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_03_balconata_vista_pista.jpg",
+    "raw_sha256": "54ef5183e227892b8d2cddbb692c6a11fdca76fad3d5513d6272b5e1a4154511",
+    "raw_size": [
+      1440,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.46
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-lounge-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.816
+  },
+  "partenopea-justme-04-party-vip-tables.webp": {
+    "club": "pineta",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\pineta\\sorgenti\\pineta_03_balconata_vista_pista.jpg",
+    "raw_sha256": "54ef5183e227892b8d2cddbb692c6a11fdca76fad3d5513d6272b5e1a4154511",
+    "raw_size": [
+      1440,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.46
+    ],
+    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\pineta-milano-lounge-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.816
+  },
+  "pineta-s06-door-policy-dress": {
+    "club": "radio-rooftop",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\radio-rooftop\\radio-rooftop_real_02.jpg",
+    "raw_sha256": "963d6e0ff79d3a9c83487485f69ba742424f16fbfeaa7e102b6189a574f01afb",
+    "raw_size": [
+      1024,
+      676
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\radio-rooftop-real-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.86
+  },
+  "pineta-s06-door-policy-dress.webp": {
+    "club": "radio-rooftop",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\radio-rooftop\\radio-rooftop_real_02.jpg",
+    "raw_sha256": "963d6e0ff79d3a9c83487485f69ba742424f16fbfeaa7e102b6189a574f01afb",
+    "raw_size": [
+      1024,
+      676
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\radio-rooftop-real-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.86
+  },
+  "thanksgiving-justme-01-torre-branca": {
+    "club": "tocqueville",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\tocqueville-13\\ambiance-nocturne-dans-les-carres-cuir-du-tocqueville-13-milan.webp",
+    "raw_sha256": "ad2a85d2558e1d42e19b937e0b808d23236c860953509c3f9e49605d185041b9",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.637
+  },
+  "thanksgiving-justme-01-torre-branca.webp": {
+    "club": "tocqueville",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\tocqueville-13\\ambiance-nocturne-dans-les-carres-cuir-du-tocqueville-13-milan.webp",
+    "raw_sha256": "ad2a85d2558e1d42e19b937e0b808d23236c860953509c3f9e49605d185041b9",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.637
+  },
+  "thanksgiving-justme-02-old-turkey-buffet": {
+    "club": "tocqueville",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\tocqueville-13\\atmosfera-serale-nell-area-prive-in-pelle-del-tocqueville-13-milano.webp",
+    "raw_sha256": "ad2a85d2558e1d42e19b937e0b808d23236c860953509c3f9e49605d185041b9",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.763
+  },
+  "thanksgiving-justme-02-old-turkey-buffet.webp": {
+    "club": "tocqueville",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\tocqueville-13\\atmosfera-serale-nell-area-prive-in-pelle-del-tocqueville-13-milano.webp",
+    "raw_sha256": "ad2a85d2558e1d42e19b937e0b808d23236c860953509c3f9e49605d185041b9",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.763
+  },
+  "thanksgiving-justme-03-vip-tables": {
+    "club": "tocqueville",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\tocqueville-13.jpg",
+    "raw_sha256": "49760d2b1a8bf04d6bbdcdac2853fe7a767b15a2a994be6aa22d291cff0390ca",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.846
+  },
+  "thanksgiving-justme-03-vip-tables.webp": {
+    "club": "tocqueville",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\tocqueville-13.jpg",
+    "raw_sha256": "49760d2b1a8bf04d6bbdcdac2853fe7a767b15a2a994be6aa22d291cff0390ca",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\tocqueville-13.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.846
+  },
+  "thanksgiving-justme-04-vida-loca-party": {
+    "club": "tom-the-ordinary-market",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\capodanno-bischeri-tom-gate-20261116\\flow_refs\\tom_clean_ref_1.jpg",
+    "raw_sha256": "2b85f3d5528df2120f5af14b515523256db4a523e78fdff4e7522e363b9855cd",
+    "raw_size": [
+      1280,
+      720
+    ],
+    "centering": [
+      0.7,
+      0.5
+    ],
+    "arch_sim": 0.598,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "thanksgiving-justme-04-vida-loca-party.webp": {
+    "club": "tom-the-ordinary-market",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\capodanno-bischeri-tom-gate-20261116\\flow_refs\\tom_clean_ref_1.jpg",
+    "raw_sha256": "2b85f3d5528df2120f5af14b515523256db4a523e78fdff4e7522e363b9855cd",
+    "raw_size": [
+      1280,
+      720
+    ],
+    "centering": [
+      0.7,
+      0.5
+    ],
+    "arch_sim": 0.598,
+    "mode": "wave0_verified_flow_4x5"
+  },
+  "zangola-campiglio-01": {
+    "club": "alcatraz",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_01.jpg",
+    "raw_sha256": "b7db64f5b0deb6b6f888f82bb89c31eba7cef6c92e75866a9af6961bfdfda305",
+    "raw_size": [
+      1536,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.985
+  },
+  "zangola-campiglio-01.webp": {
+    "club": "alcatraz",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_01.jpg",
+    "raw_sha256": "b7db64f5b0deb6b6f888f82bb89c31eba7cef6c92e75866a9af6961bfdfda305",
+    "raw_size": [
+      1536,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.985
+  },
+  "zangola-campiglio-02": {
+    "club": "masada",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\masada\\masada_real_01.jpg",
+    "raw_sha256": "1d93375d25c5550a2ad5b85d3555d084edeffcc7bd4238eba7b6cd25760dab84",
+    "raw_size": [
+      1200,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\masada-1.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.79
+  },
+  "zangola-campiglio-02.webp": {
+    "club": "masada",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\masada\\masada_real_01.jpg",
+    "raw_sha256": "1d93375d25c5550a2ad5b85d3555d084edeffcc7bd4238eba7b6cd25760dab84",
+    "raw_size": [
+      1200,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\masada-1.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.79
+  },
+  "zangola-campiglio-03": {
+    "club": "masada",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\masada\\masada_real_02.jpg",
+    "raw_sha256": "3d39ff508ef0fd4bedf8ae27b2e55079681c3b5c76654c2bf6d964e22dd885c3",
+    "raw_size": [
+      2200,
+      1540
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\masada-2.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.87
+  },
+  "zangola-campiglio-03.webp": {
+    "club": "masada",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\masada\\masada_real_02.jpg",
+    "raw_sha256": "3d39ff508ef0fd4bedf8ae27b2e55079681c3b5c76654c2bf6d964e22dd885c3",
+    "raw_size": [
+      2200,
+      1540
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\masada-2.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.87
+  },
+  "zangola-campiglio-04": {
+    "club": "amnesia",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_f03.jpg",
+    "raw_sha256": "206e4097fa7e55149de8759cb2f786d544f51d81e149077c802c82c61cafb961",
+    "raw_size": [
+      1080,
+      718
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.864
+  },
+  "zangola-campiglio-04.webp": {
+    "club": "amnesia",
+    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_f03.jpg",
+    "raw_sha256": "206e4097fa7e55149de8759cb2f786d544f51d81e149077c802c82c61cafb961",
+    "raw_size": [
+      1080,
+      718
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.864
   }
 }

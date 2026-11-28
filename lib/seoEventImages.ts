@@ -528,8 +528,8 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'teatro-manzoni': ['teatro-manzoni-real-01', 'teatro-manzoni-real-02', 'teatro-manzoni-real-03', 'teatro-manzoni-real-04'],
   'palace-varese': ['palace-varese-real-01', 'palace-varese-real-02', 'palace-varese-real-03', 'palace-varese-real-04'],
   'backdoor43': ['backdoor43-real-01', 'backdoor43-real-02', 'backdoor43-real-03', 'backdoor43-real-04'],
-  'pineta': ['pineta-s02-architecture', 'pineta-s04-tickets-aperitivo', 'pineta-s05-vip-table-bottle', 'pineta-s03-sound-dancefloor'],
-  'aria': ['aria-s02-architecture', 'aria-s04-tickets-aperitivo', 'aria-s05-vip-table-bottle', 'aria-s03-sound-dancefloor'],
+  'pineta': ['pineta-milano-ingresso-01', 'pineta-milano-cena-01', 'pineta-milano-lounge-01', 'pineta-milano-party-01'],
+  'aria': ['aria-club-milano-interior-01', 'aria-club-milano-buffet-01', 'aria-club-milano-bar-01', 'aria-club-milano-garden-01'],
   'voya': ['voya-rooftop-milan-skyline-01', 'voya-rooftop-milan-cena-01', 'voya-rooftop-milan-lounge-01', 'voya-rooftop-milan-interior-07'],
   '55-milano': ['fiftyfive-milano-interior-01', 'fiftyfive-milano-cena-01', 'fiftyfive-milano-lounge-01', 'fiftyfive-milano-dj-01'],
   'hollywood': ['hollywood-interior-01', 'hollywood-interior-02', 'hollywood-interior-03', 'hollywood-interior-04'],
@@ -578,6 +578,8 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'tocqueville': ['tocqueville-13', 'tocqueville-13-02', 'tocqueville-13-03', 'tocqueville-13-04'],
   'spirit-de-milan': ['spirit-de-milan', 'spirit-de-milan-02', 'spirit-de-milan-03', 'spirit-de-milan-04'],
   'blue-note': ['blue-note-milano', 'blue-note-milano-02', 'blue-note-milano-03', 'blue-note-milano-04'],
+  'super-club': ['super-club-milano-01', 'super-club-milano-02', 'super-club-milano-03', 'super-club-milano-04'],
+  'zangola-campiglio': ['zangola-campiglio-01', 'zangola-campiglio-02', 'zangola-campiglio-03', 'zangola-campiglio-04'],
   'aprica': ['capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-03', 'capodanno-aprica-www-flow-04'],
   'terme': ['capodanno-terme-milano-flow-01', 'terme-villa-gala-flow-01', 'terme-alpine-snow-flow-01', 'ceresio-7-interior-01'],
   'baita': ['capodanno-baita-neve-flow-01', 'capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-04'],
@@ -590,6 +592,8 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
 
 export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug = ''): [string, string, string, string] {
   const s = `${slug} ${venueName} ${categorySlug}`.toLowerCase();
+  if (s.includes('zangola') || s.includes('campiglio')) return VENUE_MASTER_KEYS['zangola-campiglio'];
+  if (s.includes('super-club') || s.includes('super club') || s.includes('superclub')) return VENUE_MASTER_KEYS['super-club'];
   if (s.includes('setai') && !s.includes('bobadilla')) return VENUE_MASTER_KEYS['setai'];
   if (s.includes('capogiro')) return VENUE_MASTER_KEYS['capogiro'];
   if (s.includes('tiky')) return VENUE_MASTER_KEYS['tiky'];
@@ -656,7 +660,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('fabrique')) return VENUE_MASTER_KEYS['fabrique'];
   if (s.includes('alcatraz')) return VENUE_MASTER_KEYS['alcatraz'];
   if (s.includes('amnesia')) return VENUE_MASTER_KEYS['amnesia'];
-  if (s.includes('gate')) return VENUE_MASTER_KEYS['gate'];
+  if (s.includes('gate-milano') || s.includes('gate milano') || s.includes('v-gate') || /\bgate\b/.test(s)) return VENUE_MASTER_KEYS['gate'];
   if (s.includes('tempio')) return VENUE_MASTER_KEYS['tempio'];
   if (s.includes('tunnel')) return VENUE_MASTER_KEYS['tunnel'];
   if (s.includes('magnolia')) return VENUE_MASTER_KEYS['magnolia'];
@@ -664,9 +668,9 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('incantami') || s.includes('signorvino') || s.includes('spaccanapoli') || s.includes('farinami')) return VENUE_MASTER_KEYS['dinner-show-generic'];
   if (s.includes('fabbrica')) return VENUE_MASTER_KEYS['fabbrica'];
   if (s.includes('pelledoca')) return VENUE_MASTER_KEYS['pelledoca'];
-  if (s.includes('base-milano')) return VENUE_MASTER_KEYS['base-milano'];
+  if (s.includes('base-milano') || s.includes('base milano') || s.includes('v-base')) return VENUE_MASTER_KEYS['base-milano'];
   if (s.includes('arci-bellezza')) return VENUE_MASTER_KEYS['arci-bellezza'];
-  if (s.includes('masada') || s.includes('amelia')) return VENUE_MASTER_KEYS['masada'];
+  if (s.includes('masada') || s.includes('amelia') || s.includes('duro') || s.includes('arca') || s.includes('dopo-space') || s.includes('department-184')) return VENUE_MASTER_KEYS['masada'];
   if (s.includes('tocqueville')) return VENUE_MASTER_KEYS['tocqueville'];
   if (s.includes('bobino')) return VENUE_MASTER_KEYS['bobino'];
   if (s.includes('spirit-de-milan')) return VENUE_MASTER_KEYS['spirit-de-milan'];
@@ -676,7 +680,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('tram') || s.includes('atmosfera') || s.includes('battello')) return VENUE_MASTER_KEYS['tram'];
   if (s.includes('castello') || s.includes('villa') || s.includes('principe') || s.includes('hotel')) return VENUE_MASTER_KEYS['castello-villa'];
   if (s.includes('piazza') || s.includes('duomo') || s.includes('darsena') || s.includes('arco-della-pace')) return VENUE_MASTER_KEYS['piazza'];
-  if (s.includes('rooftop') || s.includes('gallia') || s.includes('dome') || s.includes('radio-rooftop')) return VENUE_MASTER_KEYS['rooftop-generic'];
+  if (s.includes('rooftop') || s.includes('dome')) return VENUE_MASTER_KEYS['rooftop-generic'];
   return VENUE_MASTER_KEYS['dinner-show-generic'];
 }
 

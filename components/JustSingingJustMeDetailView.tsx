@@ -554,7 +554,7 @@ export default function JustSingingJustMeDetailView({
             <p className="font-sans text-sm text-[#C2B9AA]">{seoImages.sectionSubtitle}</p>
           </div>
 
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
             {fullGallery.map((item) => (
               <figure
                 key={item.src}

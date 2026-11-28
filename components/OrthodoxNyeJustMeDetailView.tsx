@@ -632,7 +632,11 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
         </section>
 
         {/* Bespoke Winter Flow Gallery (4 Real Contextualized Architectural Shots) */}
-        <section data-lead-shot="/images/seo-events/master/orthodox-nye-justme-01-torre-branca.webp" className="mt-10 space-y-6 border border-[#24242C] bg-[#0B0C10] p-6 sm:p-10">
+        <section
+          data-seo-flow-gallery="orthodox-nye-justme-2027"
+          data-lead-shot="/images/seo-events/master/orthodox-nye-justme-01-torre-branca.webp"
+          className="mt-10 space-y-6 border border-[#24242C] bg-[#0B0C10] p-6 sm:p-10"
+        >
           <div>
             <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#C9A84C]">{imagePack.eyebrow}</p>
             <h2 className="mt-1 font-serif text-2xl font-bold text-[#F6F1E7] sm:text-3xl">

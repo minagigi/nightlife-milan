@@ -354,12 +354,11 @@ export default function SinglePassStorefront({
                   id={`single-pass-${venue.id}`}
                   className="border border-[#050505]/20 bg-[#EFE9DC] p-5 sm:p-8"
                 >
-                  <div className="grid gap-6 border-b border-[#050505]/15 pb-6 lg:grid-cols-[240px_1fr]">
+                  <div className="grid gap-6 border-b border-[#050505]/15 pb-6 lg:grid-cols-[280px_1fr]">
                     <div className="aspect-[4/5] w-full overflow-hidden border border-[#050505]/20 bg-[#050505]">
                       <img
                         src={venue.posterSrc}
                         alt={`${venue.name} · ${ageBand}`}
-                        title={`${venue.name} · ${copy.navShopLabel} 2027`}
                         width={1080}
                         height={1350}
                         loading="eager"
