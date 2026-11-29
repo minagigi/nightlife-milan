@@ -70,19 +70,30 @@ export default function SinglePassThankYouView({
       return;
     }
 
-    fetch('/api/single-pass/verify', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ orderId, paymentIntentId, sessionId }),
-    })
-      .then(async (res) => {
+    let cancelled = false;
+
+    const runVerify = async (attempt = 0): Promise<void> => {
+      try {
+        const res = await fetch('/api/single-pass/verify', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ orderId, paymentIntentId, sessionId }),
+        });
         const data = (await res.json().catch(() => null)) as {
           ok?: boolean;
           order?: ThankYouOrderView;
           error?: string;
+          reason?: string;
         } | null;
+        if (cancelled) return;
         if (!res.ok || !data?.ok || !data.order) {
+          if (attempt < 3 && (data?.reason === 'processing' || /processing/i.test(data?.error || ''))) {
+            await new Promise((r) => setTimeout(r, 1800 * (attempt + 1)));
+            if (!cancelled) await runVerify(attempt + 1);
+            return;
+          }
           setErrorMsg(data?.error || 'Order confirmation pending');
+          setLoading(false);
           return;
         }
         setOrder(data.order);
@@ -102,13 +113,19 @@ export default function SinglePassThankYouView({
           });
           clearCart({ converted: true });
         }
-      })
-      .catch(() => {
-        setErrorMsg(uxCopy.errNetwork);
-      })
-      .finally(() => {
         setLoading(false);
-      });
+      } catch {
+        if (!cancelled) {
+          setErrorMsg(uxCopy.errNetwork);
+          setLoading(false);
+        }
+      }
+    };
+
+    void runVerify(0);
+    return () => {
+      cancelled = true;
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [orderId, paymentIntentId, sessionId]);
 

@@ -16,6 +16,7 @@ import BergamoBresciaExplorer, {
 import EditorialPageSections from '@/components/EditorialPageSections';
 import EventVenueMap from '@/components/EventVenueMap';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import Link from '@/components/LocalizedLink';
 import {
   getBergamoBresciaActiveNightCards,
@@ -615,6 +616,9 @@ export default async function BergamoBresciaHubPage({
               </article>
             ))}
           </HumanEventCarousel>
+          <div className="mt-6">
+            <BnplPaymentStrip locale={locale} placement="after-carousel" />
+          </div>
         </section>
 
         {/* 4. A4 Motorway Comparison Matrix */}

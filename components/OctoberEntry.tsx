@@ -14,6 +14,7 @@ import { isRepvblicNyeSlug } from '@/lib/capodanno/repvblic35';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 
 export function HomeHalloweenAndCapodannoSections({
   locale,
@@ -380,6 +381,10 @@ export function HomeHalloweenAndCapodannoSections({
               </Link>
             ))}
           </HumanEventCarousel>
+
+          <div className="mt-6">
+            <BnplPaymentStrip locale={locale} placement="after-carousel" />
+          </div>
 
           {/* 4 Hub Principali Capodanno + 12 Categorie */}
           <HumanEventCarousel locale={locale} cardSize="compact" className="mt-8">

@@ -20,6 +20,7 @@ import { getHumanCarouselCopy } from '@/lib/i18n/humanCarouselCopy35';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { getCapodannoCategoryCardPoster4x5 } from '@/lib/siteCardAssets4x5';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import type {
   CapodannoEventItem,
   CapodannoVenueType,
@@ -475,6 +476,7 @@ export default function CapodannoInteractiveFilter({
               </HumanEventCarousel>
             </section>
           ))}
+          <BnplPaymentStrip locale={locale} placement="after-carousel" />
         </div>
       )}
     </div>

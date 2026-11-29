@@ -55,14 +55,10 @@ export default function SinglePassVenueModule({
           </h2>
           <p className="mt-1.5 text-sm text-[#24201B]">
             {copy.trustOnlinePayment}
-            {!venue.partner ? (
-              <>
-                {' · '}
-                <span className="font-semibold text-[#5C4415]">{formatCheckoutFeeNote35(locale, venueFeeRate)}</span>
-              </>
-            ) : (
-              ` · ${copy.trustEqualPrice}`
-            )}
+            {' · '}
+            <span className="font-semibold text-[#5C4415]" data-checkout-fee-note>
+              {formatCheckoutFeeNote35(locale, venueFeeRate)}
+            </span>
           </p>
         </div>
         <Link

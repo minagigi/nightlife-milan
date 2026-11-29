@@ -17,6 +17,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import EventVenueMap from '@/components/EventVenueMap';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import Link from '@/components/LocalizedLink';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
@@ -320,6 +321,8 @@ export default function ThanksgivingJustMeDetailView({ locale: rawLocale }: { lo
           </ol>
         </nav>
       </header>
+
+      <BnplPaymentStrip locale={locale} placement="after-hero" />
 
       {/* Official Xceed #249216 & 24/7 WhatsApp Concierge Booking Strip — Alternativa 02 Carta Calda #F6F1E7 */}
       <section

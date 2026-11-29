@@ -1,4 +1,5 @@
 import CapodannoHubView from '@/components/CapodannoHubView';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import CapodannoDetailView from '@/components/CapodannoDetailView';
 import ChristmasVoyaDetailView from '@/components/ChristmasVoyaDetailView';
 import OrthodoxNyeJustMeDetailView from '@/components/OrthodoxNyeJustMeDetailView';
@@ -920,6 +921,8 @@ export default async function EventPage({ params }: Props) {
           </div>
         </section>
 
+        <BnplPaymentStrip locale={locale} placement="after-hero" />
+
         <PageContextualToc
           locale={locale}
           items={[
@@ -1372,6 +1375,8 @@ export default async function EventPage({ params }: Props) {
             </div>
           </div>
         </section>
+
+        <BnplPaymentStrip locale={locale} placement="after-hero" />
 
         <PageContextualToc
           locale={locale}

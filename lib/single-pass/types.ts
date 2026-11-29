@@ -47,6 +47,10 @@ export type SinglePassVenueId =
   | 'the-beach'
   | 'zelig-cabaret'
   | 'dazi-milano'
+  | '55-milano'
+  | 'tom-milano'
+  | 'carlsberg-ol'
+  | 'il-gattopardo'
   | 'aprica-world-winter-week'
   | 'club-event';
 

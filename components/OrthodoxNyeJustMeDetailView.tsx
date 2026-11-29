@@ -1,6 +1,8 @@
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
 import EventVenueMap from '@/components/EventVenueMap';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import { SITE_CONTACT } from '@/config/contact';
@@ -302,6 +304,10 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
           </div>
         </section>
 
+        <div className="mt-6">
+          <BnplPaymentStrip locale={locale} placement="after-hero" />
+        </div>
+
         {/* Table of Contents */}
         <section className="mt-6 border-b border-[#F6F1E7]/15 pb-5">
           <h2 className="font-mono text-xs font-bold uppercase tracking-widest text-[#C9A84C]">{c.tocTitle}</h2>
@@ -590,6 +596,8 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
 
           <p className="border border-[#050505]/25 bg-[#EAE3D5] p-4 text-sm font-medium text-[#050505]">{c.vipConciergeNote}</p>
         </section>
+
+        <SinglePassVenueModule locale={locale} venueId="justme-orthodox" />
 
         {/* 4. Theme, Dress Code & 4-Star Mountain Contest */}
         <section id="contest-dresscode" className="mt-10 space-y-6 border border-[#8B1E2B]/50 bg-[#0D0A0C] p-6 sm:p-10">

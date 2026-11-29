@@ -17,6 +17,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import EventVenueMap from '@/components/EventVenueMap';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import Link from '@/components/LocalizedLink';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
@@ -347,6 +348,8 @@ export default function JustSingingJustMeDetailView({
           </ol>
         </nav>
       </header>
+
+      <BnplPaymentStrip locale={locale} placement="after-hero" />
 
       {/* 2-Step Eventbrite + WhatsApp Strip — Alternativa 02 Capitolo Carta Calda #F6F1E7 */}
       <section

@@ -1,4 +1,5 @@
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 
 import EventVenueMap from '@/components/EventVenueMap';
 import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
@@ -533,6 +534,8 @@ export default function CapodannoDetailView({ locale, event }: Props) {
           </div>
         </div>
 
+        <BnplPaymentStrip locale={locale} placement="after-hero" />
+
         {/* CAPITOLO 02 — CARTA CALDA #F6F1E7: Prezzi Chiari, Biglietteria Diretta & Prenotazione */}
         <div className="border-y border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">
           <div className="mx-auto max-w-5xl space-y-8 px-4 sm:px-6 lg:px-8">
@@ -692,8 +695,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                   <p className="mt-3 text-xs font-medium leading-relaxed text-[#4A453E] sm:text-[13px]">
                     {sourceBasis}
                   </p>
-                  {!event.partner &&
-                    event.priceFromEur > 0 &&
+                  {event.priceFromEur > 0 &&
                     (isTerrazzaDuomo21 || Boolean(singlePassVenueId)) &&
                     (() => {
                       const spSkus = singlePassVenueId ? getSkusForVenue(singlePassVenueId) : [];

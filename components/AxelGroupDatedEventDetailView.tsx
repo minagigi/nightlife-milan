@@ -14,6 +14,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import EventVenueMap from '@/components/EventVenueMap';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import Link from '@/components/LocalizedLink';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
@@ -295,6 +296,8 @@ export default function AxelGroupDatedEventDetailView({
           </ol>
         </nav>
       </header>
+
+      <BnplPaymentStrip locale={locale} placement="after-hero" />
 
       {/* 2-Step WhatsApp Concierge Strip */}
       <section

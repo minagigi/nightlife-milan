@@ -99,14 +99,14 @@ test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolea
     }
   }
 
-  // Partner venues direct booking must have 0% fee across ALL formulas (while Single Pass channel stays 20%)
-  for (const vid of ['gate', 'pineta', 'repvblic', 'justme', 'bischeri', 'justme-garda'] as const) {
+  // Partner venues also apply +20% Concierge & Transaction Fees at internal checkout (29 Nov 2026 rule; 0% only via Xceed or bank transfer)
+  for (const vid of ['gate', 'pineta', 'repvblic', 'justme', 'bischeri', 'justme-garda', '55-milano', 'tom-milano', 'carlsberg-ol', 'il-gattopardo'] as const) {
     assert.equal(isPartnerVenueId(vid), true, `Expected partner=true for ${vid}`);
     const directSkus = SINGLE_PASS_SKUS.filter((s) => s.venueId === vid);
     assert.ok(directSkus.length >= 1, `Expected direct SKUs for partner ${vid}`);
     for (const sku of directSkus) {
-      assert.equal(getSkuFeeRate(sku, 'venue'), 0, `Expected 0% direct fee on partner ${sku.id}`);
-      assert.equal(getSkuFeeRate(sku, 'single-pass'), 0.2, `Expected 20% Single Pass fee on ${sku.id}`);
+      assert.equal(getSkuFeeRate(sku, 'venue'), 0.2, `Expected +20% direct checkout fee on partner ${sku.id}`);
+      assert.equal(getSkuFeeRate(sku, 'single-pass'), 0.2, `Expected +20% Single Pass fee on ${sku.id}`);
     }
   }
 });

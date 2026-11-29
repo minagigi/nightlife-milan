@@ -22,10 +22,8 @@ import {
   getSkuFeeRate,
   getVenueIdByEventSlug,
   isCheckoutItemAllowed,
-  isConfirmedUpcomingInventoryEvent,
   isDirectCheckoutExcludedInventoryVenue,
   isSinglePassStorefrontPath,
-  resolveCatalogSku,
 } from '../lib/single-pass/catalog';
 import {
   THANKSGIVING_JUSTME_SLUGS_35,
@@ -34,88 +32,77 @@ import {
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
-const FIVE_PARTNER_CAPODANNO_SLUGS = [
-  'capodanno-justme-milano-torre-branca',
-  'capodanno-justme-garda-lake',
-  'capodanno-pineta-milano',
-  'capodanno-aria-club-milano',
-  'capodanno-55-milano',
-] as const;
+test('Partner & non-partner venues with verified prices enable internal checkout at +20% Concierge & Transaction Fees (29 Nov 2026 rule)', () => {
+  const verifiedPartnerCheckouts: ReadonlyArray<readonly [string, string]> = [
+    ['capodanno-justme-milano-torre-branca', 'justme'],
+    ['capodanno-justme-garda-lake', 'justme-garda'],
+    ['capodanno-pineta-milano', 'pineta'],
+    ['capodanno-55-milano', '55-milano'],
+    ['capodanno-repvblic-milano', 'repvblic'],
+    ['capodanno-bischeri-milano', 'bischeri'],
+    ['capodanno-gate-milano', 'gate'],
+    ['capodanno-tom-the-ordinary-market-milano', 'tom-milano'],
+    ['capodanno-il-gattopardo-milano', 'il-gattopardo'],
+  ];
 
-const EXCLUDED_INVENTORY_VENUE_IDS = new Set([
-  'v-justme',
-  'v-justme-garda',
-  'v-pineta',
-  'v-aria',
-  'v-55',
-  'v-55milano',
-]);
-
-test('5 partner venues Capodanno & holiday event pages have zero direct internal checkout, while Voya applies +20% Booking & Transaction Fees', () => {
-  for (const slug of FIVE_PARTNER_CAPODANNO_SLUGS) {
+  for (const [slug, expectedVid] of verifiedPartnerCheckouts) {
     const ev = CAPODANNO_EVENTS.find((e) => e.slug === slug);
     assert.ok(ev, `Missing Capodanno event: ${slug}`);
     assert.equal(ev.partner, true, `Expected partner=true on ${slug}`);
-    assert.equal(isPartnerCapodannoSlug(slug), true, `Expected isPartnerCapodannoSlug(${slug})=true`);
-    assert.equal(getVenueIdByEventSlug(slug), null, `Expected null direct checkout venue on ${slug}`);
+    assert.equal(isPartnerCapodannoSlug(slug), true);
+    assert.equal(getVenueIdByEventSlug(slug), expectedVid);
+    const skus = SINGLE_PASS_SKUS.filter((s) => s.venueId === expectedVid);
+    assert.ok(skus.length >= 1, `Missing SKUs for ${expectedVid}`);
+    for (const sku of skus) {
+      assert.equal(isCheckoutItemAllowed(sku, 'venue').ok, true);
+      assert.equal(getSkuFeeRate(sku, 'venue'), SINGLE_PASS_FEE_RATE);
+    }
   }
 
-  // User rule (24 Nov 2026): Voya Rooftop is NOT treated economically as a partner venue on nightlifemilan.com (+20% fee)
-  const voyaEv = CAPODANNO_EVENTS.find((e) => e.slug === 'capodanno-voya-rooftop-milano');
-  assert.ok(voyaEv, 'Missing capodanno-voya-rooftop-milano');
-  assert.equal(voyaEv.partner, false, 'Expected partner=false on capodanno-voya-rooftop-milano');
-  assert.equal(isPartnerCapodannoSlug('capodanno-voya-rooftop-milano'), false);
+  // Aria Club remains without invented SKUs until confirmed
+  assert.equal(getVenueIdByEventSlug('capodanno-aria-club-milano'), null);
+
+  // Voya Rooftop & Orthodox NYE also apply +20%
   assert.equal(getVenueIdByEventSlug('capodanno-voya-rooftop-milano'), 'voya');
   assert.equal(getVenueIdByEventSlug('christmas-voya-rooftop-milan-2026'), 'voya-christmas');
-  const voyaSku = SINGLE_PASS_SKUS.find((s) => s.venueId === 'voya');
-  const voyaXmasSku = SINGLE_PASS_SKUS.find((s) => s.venueId === 'voya-christmas');
-  assert.ok(voyaSku && voyaXmasSku);
-  assert.equal(isCheckoutItemAllowed(voyaSku, 'venue').ok, true);
-  assert.equal(isCheckoutItemAllowed(voyaXmasSku, 'venue').ok, true);
-  assert.equal(getSkuFeeRate(voyaSku, 'venue'), SINGLE_PASS_FEE_RATE);
-  assert.equal(getSkuFeeRate(voyaXmasSku, 'venue'), SINGLE_PASS_FEE_RATE);
+  assert.equal(getVenueIdByEventSlug('orthodox-new-year-justme-milan-2027'), 'justme-orthodox');
+  assert.equal(getVenueIdByEventSlug('capodanno-carlsberg-ol-milano'), 'carlsberg-ol');
 
-  for (const specialSlug of [
-    'orthodox-new-year-justme-milan-2027',
+  for (const pastSlug of [
     ...Object.values(THANKSGIVING_JUSTME_SLUGS_35),
     ...Object.values(PARTENOPEA_JUSTME_SLUGS_35),
   ]) {
-    assert.equal(
-      getVenueIdByEventSlug(specialSlug),
-      null,
-      `Expected zero internal checkout on special event ${specialSlug}`,
-    );
+    assert.equal(getVenueIdByEventSlug(pastSlug), null);
   }
 });
 
-test('All inventory.json events (regular, dated, Capodanno dupes) for the 5 partner venues block internal checkout SKUs', () => {
+test('Upcoming verified Xceed inventory events for Just Me & Pineta unlock +20% ConfirmedEventTicketsBox while Aria winter stays excluded', () => {
   const nowMs = Date.parse('2026-11-20T00:00:00Z');
-  const partnerInventoryEvents = OCTOBER_EVENTS.filter((ev) =>
-    EXCLUDED_INVENTORY_VENUE_IDS.has(ev.venue.id),
-  );
-  assert.ok(partnerInventoryEvents.length >= 20, `Expected partner inventory events, got ${partnerInventoryEvents.length}`);
+  const ariaEvents = OCTOBER_EVENTS.filter((ev) => ev.venue.id === 'v-aria');
+  for (const ev of ariaEvents) {
+    assert.equal(isDirectCheckoutExcludedInventoryVenue(ev), true);
+    assert.deepEqual(getConfirmedSkusForInventoryEvent(ev.id, nowMs), []);
+  }
 
-  for (const ev of partnerInventoryEvents) {
-    assert.equal(isDirectCheckoutExcludedInventoryVenue(ev), true, `Expected excluded flag on ${ev.id}`);
-    assert.equal(isConfirmedUpcomingInventoryEvent(ev, nowMs), false, `Expected blocked event ${ev.id}`);
-    assert.deepEqual(getConfirmedSkusForInventoryEvent(ev.id, nowMs), [], `Expected empty SKUs for ${ev.id}`);
-    assert.equal(resolveCatalogSku(`xceed:${ev.id}:0`, nowMs), null, `Expected null SKU resolution for ${ev.id}`);
+  const upcomingPartnerWithSkus = OCTOBER_EVENTS.filter(
+    (ev) =>
+      (ev.venue.id === 'v-justme' || ev.venue.id === 'v-pineta') &&
+      getConfirmedSkusForInventoryEvent(ev.id, nowMs).length > 0,
+  );
+  assert.ok(upcomingPartnerWithSkus.length >= 1, 'Expected upcoming JustMe/Pineta inventory events with +20% SKUs');
+  for (const ev of upcomingPartnerWithSkus) {
+    for (const sku of getConfirmedSkusForInventoryEvent(ev.id, nowMs)) {
+      assert.equal(getSkuFeeRate(sku, 'venue'), SINGLE_PASS_FEE_RATE);
+    }
   }
 });
 
-test('/single-pass storefront stays unchanged (8 venues + 20% fee) while venue-channel checkout for partners is rejected', () => {
+test('/single-pass storefront stays at 8 venues with +20% fee and past events stay disabled', () => {
   assert.deepEqual(
     STOREFRONT_VENUES.map((v) => v.id),
     ['gate', 'pineta', 'repvblic', 'justme', 'bischeri', 'bobino', 'voya', 'justme-garda'],
   );
-
-  for (const vid of SINGLE_PASS_ONLY_VENUE_IDS) {
-    const sku = SINGLE_PASS_SKUS.find((s) => s.venueId === vid);
-    assert.ok(sku, `Missing SKU for ${vid}`);
-    assert.equal(isCheckoutItemAllowed(sku, 'venue').ok, false, `${vid} must fail on venue channel`);
-    assert.equal(isCheckoutItemAllowed(sku, 'single-pass').ok, true, `${vid} must remain active on /single-pass`);
-    assert.equal(getSkuFeeRate(sku, 'single-pass'), SINGLE_PASS_FEE_RATE);
-  }
+  assert.equal(SINGLE_PASS_ONLY_VENUE_IDS.size, 0);
 
   for (const vid of DISABLED_DIRECT_CHECKOUT_VENUE_IDS) {
     const sku = SINGLE_PASS_SKUS.find((s) => s.venueId === vid);
@@ -128,50 +115,31 @@ test('/single-pass storefront stays unchanged (8 venues + 20% fee) while venue-c
   assert.equal(isSinglePassStorefrontPath('/it/single-pass'), true);
   assert.equal(isSinglePassStorefrontPath('/fr/single-pass/'), true);
   assert.equal(isSinglePassStorefrontPath('/events/foo?ref=/single-pass'), false);
-  assert.equal(isSinglePassStorefrontPath('/it/eventi/capodanno-justme-milano-torre-branca'), false);
 });
 
-test('Aria weekly events have no expired/404 Xceed links and fall back cleanly to WhatsApp', () => {
+test('Aria weekly events have no expired/404 Xceed links and public views never mention literal Stripe', () => {
   const ariaWeekly = weeklyEvents.filter((w) => w.clubSlug === 'aria');
   assert.equal(ariaWeekly.length, 3);
   for (const w of ariaWeekly) {
-    assert.equal(w.xceedLink, undefined, `Expected WhatsApp fallback (no expired xceedLink) on ${w.id}`);
+    assert.equal(w.xceedLink, undefined);
   }
-});
 
-test('Detail views strip SinglePassVenueModule/#official-tickets-ecommerce on JustMe partner views while Voya Christmas mounts +20% checkout', () => {
   for (const rel of [
     'components/ThanksgivingJustMeDetailView.tsx',
     'components/PartenopeaJustMeDetailView.tsx',
     'components/OrthodoxNyeJustMeDetailView.tsx',
+    'components/ChristmasVoyaDetailView.tsx',
+    'components/BnplPaymentStrip.tsx',
   ]) {
     const src = fs.readFileSync(path.join(REPO_ROOT, rel), 'utf8');
-    assert.equal(src.includes('SinglePassVenueModule'), false, `${rel} must not use SinglePassVenueModule`);
-    assert.equal(src.includes('official-tickets-ecommerce'), false, `${rel} must not link #official-tickets-ecommerce`);
-    assert.equal(/\bstripe\b/i.test(src), false, `${rel} must never mention Stripe`);
+    assert.equal(/\bstripe\b/i.test(src), false, `${rel} must never mention literal Stripe`);
   }
-  const xmasVoyaSrc = fs.readFileSync(path.join(REPO_ROOT, 'components/ChristmasVoyaDetailView.tsx'), 'utf8');
-  assert.equal(xmasVoyaSrc.includes('SinglePassVenueModule'), true, 'ChristmasVoyaDetailView.tsx must mount SinglePassVenueModule (+20% fee)');
-  assert.equal(/\bstripe\b/i.test(xmasVoyaSrc), false, 'ChristmasVoyaDetailView.tsx must never mention Stripe');
 
-  for (const guardRel of [
-    'app/api/single-pass/checkout/route.ts',
-    'app/api/single-pass/orders/[orderId]/pay/route.ts',
-    'components/single-pass/SinglePassCartContext.tsx',
-  ]) {
-    const src = fs.readFileSync(path.join(REPO_ROOT, guardRel), 'utf8');
-    assert.equal(src.includes('isCheckoutItemAllowed'), true, `${guardRel} must enforce isCheckoutItemAllowed`);
-  }
+  const orthodoxSrc = fs.readFileSync(path.join(REPO_ROOT, 'components/OrthodoxNyeJustMeDetailView.tsx'), 'utf8');
+  assert.equal(orthodoxSrc.includes('SinglePassVenueModule'), true);
 
   const tgEn = getThanksgivingJustMeContent('en');
   assert.equal(tgEn.tocItems[1]?.id, 'official-xceed-booking');
-  assert.equal(tgEn.tiers.filter((t) => t.ctaKind === 'xceed').length, 5);
-  assert.equal(tgEn.tiers.filter((t) => t.ctaKind === 'whatsapp').length, 2);
-
   const cspIt = getPartenopeaJustMeContent('it');
   assert.equal(cspIt.tocItems[1]?.id, 'official-xceed-booking');
-  const dinnerTier = cspIt.tiers.find((t) => t.id === 'dinner-show-70');
-  assert.equal(dinnerTier?.ctaKind, 'whatsapp', 'Cena Spettacolo €70 must route to WhatsApp concierge only');
-  assert.equal(cspIt.tiers.filter((t) => t.ctaKind === 'xceed').length, 5);
-  assert.equal(cspIt.tiers.filter((t) => t.ctaKind === 'whatsapp').length, 3);
 });

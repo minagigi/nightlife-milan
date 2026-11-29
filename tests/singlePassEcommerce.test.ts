@@ -61,38 +61,31 @@ import type { SinglePassOrder } from '../lib/single-pass/types';
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
-test('Catalog excludes 55-milano & TOM, includes all 8 confirmed Capodanno + holidays + verified future events', () => {
-  assert.equal(getVenueIdByEventSlug('capodanno-55-milano'), null);
-  assert.equal(getVenueIdByEventSlug('capodanno-tom-the-ordinary-market-milano'), null);
-  assert.equal(SKU_BY_ID.get('55-gala-dinner'), undefined);
-  assert.equal(resolveCatalogSku('55-club-entry'), null);
+test('Catalog includes all confirmed Capodanno + partner venues + holidays + verified future events with +20% checkout fee', () => {
+  assert.equal(getVenueIdByEventSlug('capodanno-55-milano'), '55-milano');
+  assert.equal(getVenueIdByEventSlug('capodanno-tom-the-ordinary-market-milano'), 'tom-milano');
+  assert.equal(getVenueIdByEventSlug('capodanno-carlsberg-ol-milano'), 'carlsberg-ol');
+  assert.equal(getVenueIdByEventSlug('capodanno-il-gattopardo-milano'), 'il-gattopardo');
+  assert.ok(SKU_BY_ID.get('55-milano-gala-160'));
+  assert.ok(resolveCatalogSku('55-milano-club-30'));
 
-  assert.ok(CONFIRMED_CAPODANNO_SLUGS.size >= 30, `Expected >= 30 confirmed Capodanno slugs, got ${CONFIRMED_CAPODANNO_SLUGS.size}`);
+  assert.ok(CONFIRMED_CAPODANNO_SLUGS.size >= 36, `Expected >= 36 confirmed Capodanno slugs, got ${CONFIRMED_CAPODANNO_SLUGS.size}`);
   assert.ok(CONFIRMED_CAPODANNO_SLUGS.has('capodanno-bobino-milano'));
   assert.ok(CONFIRMED_CAPODANNO_SLUGS.has('capodanno-terrazza-duomo-21'));
   assert.ok(CONFIRMED_CAPODANNO_SLUGS.has('capodanno-stk-milan'));
   assert.ok(CONFIRMED_CAPODANNO_SLUGS.has('capodanno-hotel-barchetta-excelsior-como'));
   assert.ok(CONFIRMED_CAPODANNO_SLUGS.has('capodanno-albergo-terminus-como'));
   for (const slug of CONFIRMED_CAPODANNO_SLUGS) {
-    if (slug === 'capodanno-tom-the-ordinary-market-milano') {
-      assert.equal(getVenueIdByEventSlug(slug), null);
-    } else {
-      assert.ok(getVenueIdByEventSlug(slug), `Confirmed slug missing venue mapping: ${slug}`);
-    }
+    assert.ok(getVenueIdByEventSlug(slug), `Confirmed slug missing venue mapping: ${slug}`);
   }
   assert.equal(getVenueIdByEventSlug('christmas-voya-rooftop-milan-2026'), 'voya-christmas');
   assert.equal(getVenueIdByEventSlug('capodanno-voya-rooftop-milano'), 'voya');
-  assert.equal(getVenueIdByEventSlug('orthodox-new-year-justme-milan-2027'), null);
-  for (const partnerNyeSlug of [
-    'capodanno-justme-milano-torre-branca',
-    'capodanno-justme-garda-lake',
-    'capodanno-pineta-milano',
-    'capodanno-aria-club-milano',
-    'capodanno-55-milano',
-  ]) {
-    assert.equal(getVenueIdByEventSlug(partnerNyeSlug), null);
-  }
-  assert.ok(SINGLE_PASS_ONLY_VENUE_IDS.has('justme'));
+  assert.equal(getVenueIdByEventSlug('orthodox-new-year-justme-milan-2027'), 'justme-orthodox');
+  assert.equal(getVenueIdByEventSlug('capodanno-justme-milano-torre-branca'), 'justme');
+  assert.equal(getVenueIdByEventSlug('capodanno-justme-garda-lake'), 'justme-garda');
+  assert.equal(getVenueIdByEventSlug('capodanno-pineta-milano'), 'pineta');
+  assert.equal(getVenueIdByEventSlug('capodanno-aria-club-milano'), null);
+  assert.equal(SINGLE_PASS_ONLY_VENUE_IDS.size, 0);
   assert.equal(DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has('voya-christmas'), false);
 
   assert.equal(STOREFRONT_VENUES.length, 8);
@@ -108,12 +101,12 @@ test('Catalog excludes 55-milano & TOM, includes all 8 confirmed Capodanno + hol
     assert.ok(venue, `Missing venue spec for SKU ${sku.id}`);
     // Single Pass channel always applies 20% fee
     assert.equal(getSkuFeeRate(sku, 'single-pass'), SINGLE_PASS_FEE_RATE);
-    // Venue direct channel: custom sku/venue feeRate when specified (e.g. Aprica 15%), 0% for partner formulas, 20% for non-partner venues
+    // Venue direct channel (29 Nov 2026 user rule): ALWAYS +20% Concierge & Transaction Fees even for partner venues (except Aprica 15%)
     const expectedVenueRate = getSkuFeeRate(sku, 'venue');
     if (sku.id.startsWith('aprica-')) {
       assert.equal(expectedVenueRate, 0.15, `Wrong Aprica venue fee rate for ${sku.id}`);
     } else {
-      assert.equal(expectedVenueRate, venue.partner ? 0 : TERRAZZA_DUOMO_FEE_RATE, `Wrong venue fee rate for ${sku.id}`);
+      assert.equal(expectedVenueRate, TERRAZZA_DUOMO_FEE_RATE, `Wrong venue fee rate for ${sku.id}`);
     }
     const p1 = computeSinglePassPrice(sku.basePriceCents, 1, expectedVenueRate);
     assert.equal(p1.unitFeeCents, Math.round(sku.basePriceCents * expectedVenueRate));
@@ -443,7 +436,8 @@ test('Order persistence, multi-currency PaymentIntent params (no receipt_email),
     const piParams = buildPaymentIntentParams(loadedOrder);
     assert.equal(piParams.get('currency'), 'usd');
     assert.equal(piParams.get('amount'), '36960');
-    assert.equal(piParams.get('payment_method_types[0]'), 'card');
+    assert.equal(piParams.get('automatic_payment_methods[enabled]'), 'true');
+    assert.equal(piParams.get('payment_method_types[0]'), null);
     assert.equal(piParams.get('receipt_email'), null);
     assert.equal(piParams.get('metadata[order_id]'), sampleOrder.id);
 

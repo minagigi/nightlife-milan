@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import Image from 'next/image';
 import { MessageCircle, Ticket } from 'lucide-react';
 import EventCoverHero from '@/components/EventCoverHero';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import EventVenueSection from '@/components/EventVenueSection';
 import CuratedSpecialEvents from '@/components/CuratedSpecialEvents';
 import EventMoneyPillarsStrip from '@/components/EventMoneyPillarsStrip';
@@ -257,6 +258,8 @@ export default async function OctoberEventPage({
               </nav>
             </div>
           </div>
+
+          <BnplPaymentStrip locale={locale} placement="after-hero" />
 
           {/* CAPITOLO 02 — CARTA CALDA #F6F1E7: Offerte, Biglietti & Prenotazione Immediata */}
           <section

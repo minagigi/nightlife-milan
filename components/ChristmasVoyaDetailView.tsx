@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import EventVenueMap from '@/components/EventVenueMap';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
@@ -263,6 +264,8 @@ export default function ChristmasVoyaDetailView({ locale }: Props) {
             </div>
           </div>
         </div>
+
+        <BnplPaymentStrip locale={locale} placement="after-hero" />
 
         {/* CAPITOLO 02 — CARTA CALDA #F6F1E7: Tariffa Ufficiale, E-Commerce & Prenotazione */}
         <div className="border-y border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]">

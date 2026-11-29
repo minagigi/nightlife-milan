@@ -102,8 +102,8 @@ export function buildPaymentIntentParams(
 
   params.set('amount', String(Math.max(50, Math.round(amount))));
   params.set('currency', currency);
-  // Card + Apple Pay + Google Pay wallets without external link branding; never set receipt_email.
-  params.set('payment_method_types[0]', 'card');
+  // Automatic payment methods unlock Card, Apple Pay, Google Pay, Klarna, Scalapay, Affirm & Afterpay/Clearpay; never set receipt_email.
+  params.set('automatic_payment_methods[enabled]', 'true');
   params.set('description', `Nightlife Milan Order ${order.id} (${order.totalHeadcount || 1} guests)`);
 
   params.set('metadata[order_id]', order.id);
@@ -144,6 +144,7 @@ type RawPaymentIntentResponse = {
   amount?: number;
   currency?: string;
   created?: number;
+  automatic_payment_methods?: { enabled?: boolean } | null;
   metadata?: Record<string, string>;
   last_payment_error?: {
     code?: string;
@@ -187,6 +188,7 @@ export async function createEmbeddedPaymentIntentForOrder(
       existing?.client_secret &&
       existing.status &&
       ['requires_payment_method', 'requires_confirmation', 'requires_action'].includes(existing.status) &&
+      existing.automatic_payment_methods?.enabled === true &&
       matchesAmountAndCurrency
     ) {
       return {

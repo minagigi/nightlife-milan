@@ -24,12 +24,12 @@ import { cartRowKey } from '../components/single-pass/SinglePassCartContext';
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
-test('REPVBLIC & Gate partner venues apply 0% fee on ALL venue-channel formulas and +20% only on /single-pass', () => {
-  for (const vid of ['repvblic', 'gate', 'bischeri'] as const) {
+test('REPVBLIC, Gate, Bischeri & all partner venues apply +20% Concierge & Transaction Fees on both venue and /single-pass channels', () => {
+  for (const vid of ['repvblic', 'gate', 'bischeri', 'pineta', 'justme', 'justme-garda', '55-milano', 'tom-milano'] as const) {
     const venueSkus = SINGLE_PASS_SKUS.filter((s) => s.venueId === vid);
     assert.ok(venueSkus.length >= 2, `Expected multiple SKUs for ${vid}`);
     for (const sku of venueSkus) {
-      assert.equal(getSkuFeeRate(sku, 'venue'), 0, `Expected 0% venue fee on ${sku.id} (${sku.category})`);
+      assert.equal(getSkuFeeRate(sku, 'venue'), SINGLE_PASS_FEE_RATE, `Expected +20% venue fee on ${sku.id} (${sku.category})`);
       assert.equal(
         getSkuFeeRate(sku, 'single-pass'),
         SINGLE_PASS_FEE_RATE,
@@ -38,25 +38,18 @@ test('REPVBLIC & Gate partner venues apply 0% fee on ALL venue-channel formulas 
     }
   }
 
-  // Gate NYE duplicate inventory event 247797 is 0%, while regular weekly event 240987 stays +20%
+  // Gate NYE duplicate inventory event 247797 AND regular weekly event 240987 both apply +20% at internal checkout
   const gateNyeSkus = getConfirmedSkusForInventoryEvent('247797', Date.parse('2026-11-20T12:00:00Z'));
   assert.ok(gateNyeSkus.length >= 1, 'Expected Gate 247797 upcoming confirmed offers');
   const gateNyeSku = resolveCatalogSku(gateNyeSkus[0].id, Date.parse('2026-11-20T12:00:00Z'));
   assert.ok(gateNyeSku, `Missing resolved SKU ${gateNyeSkus[0].id}`);
-  assert.equal(getSkuFeeRate(gateNyeSku, 'venue'), 0);
+  assert.equal(getSkuFeeRate(gateNyeSku, 'venue'), 0.2);
 
   const regularGateSkus = getConfirmedSkusForInventoryEvent('240987', Date.parse('2026-11-16T22:00:00Z'));
   assert.ok(regularGateSkus.length >= 1, 'Expected Gate 240987 upcoming confirmed offers');
   const regularGateSku = resolveCatalogSku(regularGateSkus[0].id, Date.parse('2026-11-16T22:00:00Z'));
   assert.ok(regularGateSku, `Missing resolved SKU ${regularGateSkus[0].id}`);
   assert.equal(getSkuFeeRate(regularGateSku, 'venue'), 0.2);
-
-  // ConfirmedEventTicketsBox uses getSkuFeeRate(sku, 'venue') === 0
-  const confirmedBoxSrc = fs.readFileSync(
-    path.join(REPO_ROOT, 'components/single-pass/ConfirmedEventTicketsBox.tsx'),
-    'utf8',
-  );
-  assert.equal(confirmedBoxSrc.includes("getSkuFeeRate(sku, 'venue') === 0"), true);
 });
 
 test('Mini-group WhatsApp eligibility includes bobino on single-pass and excludes non-solo venue orders', () => {
@@ -190,15 +183,13 @@ test('Mini-group WhatsApp eligibility includes bobino on single-pass and exclude
   assert.equal(storefrontSrc.includes("s.category !== 'vip-table-full'"), true);
   assert.equal(singlePassPageSrc.includes("sku.category !== 'vip-table-full'"), true);
 
-  // Protected partner venues still reject direct venue-channel checkout (Voya Rooftop explicitly enabled with 20% fee)
-  for (const protectedVid of ['justme', 'justme-garda', 'pineta'] as const) {
+  // Partner venues & Voya Rooftop allow venue-channel checkout with +20% Concierge & Transaction Fees (29 Nov 2026 rule)
+  for (const vid of ['justme', 'justme-garda', 'pineta', 'voya', '55-milano', 'tom-milano', 'carlsberg-ol'] as const) {
     const sku = SKU_BY_ID.get(
-      SINGLE_PASS_SKUS.find((s) => s.venueId === protectedVid)?.id || '',
+      SINGLE_PASS_SKUS.find((s) => s.venueId === vid)?.id || '',
     );
     assert.ok(sku);
-    assert.equal(isCheckoutItemAllowed(sku, 'venue').ok, false);
+    assert.equal(isCheckoutItemAllowed(sku, 'venue').ok, true);
+    assert.equal(getSkuFeeRate(sku, 'venue'), SINGLE_PASS_FEE_RATE);
   }
-  const voyaSku = SKU_BY_ID.get(SINGLE_PASS_SKUS.find((s) => s.venueId === 'voya')?.id || '');
-  assert.ok(voyaSku);
-  assert.equal(isCheckoutItemAllowed(voyaSku, 'venue').ok, true);
 });
