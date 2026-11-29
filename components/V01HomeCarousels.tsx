@@ -11,6 +11,7 @@ import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { getDateSensitiveEvents, millisecondsUntilNextDateSensitiveChange } from '@/lib/dateSensitiveView';
 import type { TableConciergeEvent } from '@/lib/tableConcierge';
 import { getV01SiteCopy, type V01CarouselCopy } from '@/lib/i18n/v01SiteCopy35';
+import { getAlpineNavAndHomeCopy35 } from '@/lib/alpine-winter/navCopy35';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 
 export type V01CapodannoSlide = {
@@ -43,9 +44,11 @@ type Props = {
   localePrefix: string;
   initialNow: string;
   capodannoEvents: readonly V01CapodannoSlide[];
+  alpineEvents?: readonly V01CapodannoSlide[];
   dateSensitiveEvents: readonly TableConciergeEvent[];
   partnerClubs: readonly V01PartnerClubSlide[];
   capodannoHubHref: string;
+  alpineHubHref?: string;
   tonightHref: string;
   weekHref: string;
   clubsHref: string;
@@ -202,9 +205,11 @@ export default function V01HomeCarousels({
   localePrefix: lp,
   initialNow,
   capodannoEvents,
+  alpineEvents = [],
   dateSensitiveEvents,
   partnerClubs,
   capodannoHubHref,
+  alpineHubHref,
   tonightHref,
   weekHref,
   clubsHref,
@@ -212,6 +217,7 @@ export default function V01HomeCarousels({
   const pathname = usePathname() || lp || '/';
   const [now, setNow] = useState(() => new Date(initialNow));
   const v01 = getV01SiteCopy(locale);
+  const alpineCopy = getAlpineNavAndHomeCopy35(locale).homeCarousel;
 
   useEffect(() => {
     let timer: number | undefined;
@@ -447,6 +453,78 @@ export default function V01HomeCarousels({
       >
         {weekEvents.map((ev) => renderDateEventCard(ev, v01.settimana))}
       </CarouselBand>
+
+      {/* 3b. CAROSELLO ORIZZONTALE — INVERNO SULLE ALPI, APRÈS-SKI & CAPODANNO IN QUOTA */}
+      {alpineEvents.length > 0 && alpineHubHref && (
+        <CarouselBand
+          id="alpi-inverno"
+          locale={locale}
+          cialdini="scarcity"
+          surfaceClass="bg-[#0B0A09]"
+          copy={alpineCopy}
+          countValue={alpineCopy.countBadge}
+          viewAllHref={alpineHubHref}
+          prevAria={v01.prevAria}
+          nextAria={v01.nextAria}
+        >
+          {alpineEvents.map((ev) => (
+            <article key={ev.slug} className={cardShellClass}>
+              <div>
+                <Link
+                  href={ev.href}
+                  prefetch={false}
+                  className="relative block aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#0B0A09]"
+                >
+                  <Image
+                    src={toCardPoster4x5(ev.image)}
+                    alt={`${ev.venueName} · ${ev.title}`}
+                    fill
+                    quality={92}
+                    sizes="(max-width: 640px) 84vw, (max-width: 1024px) 46vw, 380px"
+                    className="object-cover"
+                  />
+                  <span className="absolute left-3 top-3 border border-[#EAE3D5]/40 bg-[#050505]/92 px-2.5 py-1 font-mono text-[11px] font-bold text-[#EAE3D5]">
+                    {ev.city} · 31 DEC
+                  </span>
+                  <span className="absolute right-3 top-3 bg-[#EAE3D5] px-2.5 py-1 font-mono text-[11px] font-bold text-[#050505]">
+                    {ev.priceBadge}
+                  </span>
+                </Link>
+                <div className="p-5">
+                  <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-[#EAE3D5]">
+                    {ev.venueName} · {ev.city}
+                  </p>
+                  <h3 className="mt-1.5 font-serif text-xl font-normal leading-snug text-[#F6F1E7]">
+                    <Link href={ev.href} prefetch={false} className="hover:underline">
+                      {ev.title}
+                    </Link>
+                  </h3>
+                  <p className="mt-2 line-clamp-2 font-sans text-[13px] leading-relaxed text-[#C2B9AA]">
+                    {ev.musicAndFormat}
+                  </p>
+                </div>
+              </div>
+              <div className="grid grid-cols-2 border-t border-[#F6F1E7]/14">
+                <Link
+                  href={ev.href}
+                  prefetch={false}
+                  className="flex min-h-[46px] items-center justify-center border-r border-[#F6F1E7]/14 bg-[#141311] px-3 py-2.5 text-[12px] font-bold uppercase tracking-[0.06em] text-[#F6F1E7] transition-colors hover:bg-[#1E1C19]"
+                >
+                  {alpineCopy.infoCta}
+                </Link>
+                <a
+                  href={ev.waHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-h-[46px] items-center justify-center bg-[#25D366] px-3 py-2.5 text-[12px] font-bold uppercase tracking-[0.06em] text-[#050505] transition-colors hover:bg-[#2EE472]"
+                >
+                  {alpineCopy.waCta} ↗
+                </a>
+              </div>
+            </article>
+          ))}
+        </CarouselBand>
+      )}
 
       {/* 4. CAROSELLO ORIZZONTALE — I NOSTRI LOCALI PARTNER (18 CLUB IN ORDINE UFFICIALE) */}
       <CarouselBand

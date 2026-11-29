@@ -1710,6 +1710,31 @@ export const STOREFRONT_VENUES: readonly SinglePassVenueSpec[] = SINGLE_PASS_VEN
     v.id === 'justme-garda',
 );
 
+const ALPINE_STOREFRONT_ORDER: readonly SinglePassVenueId[] = [
+  'the-box-courmayeur',
+  'super-g-campiglio',
+  'zangola-campiglio',
+  'super-g-cortina',
+  'super-g-cervinia',
+  'aprica-world-winter-week',
+  'bormio-orchidee',
+  'chiesa-baita-campanacci',
+];
+
+export const ALPINE_STOREFRONT_VENUES: readonly SinglePassVenueSpec[] = ALPINE_STOREFRONT_ORDER
+  .map((id) => VENUE_BY_ID[id])
+  .filter((v): v is SinglePassVenueSpec => Boolean(v));
+
+const SPECIAL_HOLIDAY_STOREFRONT_ORDER: readonly SinglePassVenueId[] = [
+  'voya-christmas',
+  'justme-orthodox',
+];
+
+export const SPECIAL_HOLIDAY_STOREFRONT_VENUES: readonly SinglePassVenueSpec[] =
+  SPECIAL_HOLIDAY_STOREFRONT_ORDER
+    .map((id) => VENUE_BY_ID[id])
+    .filter((v): v is SinglePassVenueSpec => Boolean(v));
+
 export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
   // WORLD WINTER WEEK APRICA (30/12/2026 - 03/01/2027 · 5 GIORNI / 4 NOTTI · FEE 15%)
   {
@@ -5953,6 +5978,30 @@ export function getConfirmedSkusForInventoryEvent(
   });
 
   return Array.from(deduped.values());
+}
+
+export interface CourmayeurDatedStorefrontGroup {
+  event: OctoberEventRecord;
+  skus: SinglePassSku[];
+}
+
+export function getCourmayeurDatedStorefrontEvents(
+  nowMs = Date.now(),
+): CourmayeurDatedStorefrontGroup[] {
+  const events = (OCTOBER_EVENTS_INVENTORY.events || [])
+    .filter(
+      (ev) =>
+        ev.venue?.id === 'v-the-box-courmayeur' &&
+        isConfirmedUpcomingInventoryEvent(ev, nowMs),
+    )
+    .sort((a, b) => Date.parse(a.startISO) - Date.parse(b.startISO));
+
+  return events
+    .map((event) => ({
+      event,
+      skus: getConfirmedSkusForInventoryEvent(event.id, nowMs),
+    }))
+    .filter((g) => g.skus.length > 0);
 }
 
 export function resolveCatalogSku(skuId: string, nowMs = Date.now()): SinglePassSku | null {

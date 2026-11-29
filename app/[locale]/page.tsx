@@ -412,6 +412,36 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       };
     });
 
+  const alpineCarouselSlugs = [
+    'capodanno-the-box-courmayeur',
+    'capodanno-super-g-madonna-di-campiglio',
+    'capodanno-zangola-club-madonna-di-campiglio',
+    'capodanno-super-g-cortina',
+    'capodanno-super-g-cervinia',
+    'capodanno-world-winter-week-aprica',
+    'capodanno-bormio-residence-le-orchidee',
+    'capodanno-chiesa-valmalenco-baita-campanacci',
+    'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
+  ];
+  const alpineSlides: V01CapodannoSlide[] = alpineCarouselSlugs
+    .map((slug) => getCapodannoEventBySlug(slug))
+    .filter((ev): ev is NonNullable<typeof ev> => Boolean(ev))
+    .map((ev) => {
+      const locEv = getCapodannoLocalizedEventContent(ev, locale);
+      return {
+        slug: ev.slug,
+        venueName: ev.venueName,
+        title: locEv.title,
+        subtitle: locEv.subtitle,
+        image: ev.image,
+        priceBadge: formatCapodannoPriceBadge35(ev, locale),
+        href: capodannoEventPath(ev.slug, locale),
+        musicAndFormat: locEv.musicAndFormat,
+        city: ev.city,
+        waHref: getConciergeBookingUrl(locale, `${ev.venueName} · Capodanno Alpi 2027`, lp || '/'),
+      };
+    });
+
   const waLink = getConciergeBookingUrl(locale, undefined, lp || '/');
   void waLink;
   const formerHeroCopy = getHeroCopy(locale);
@@ -524,9 +554,11 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             localePrefix={lp}
             initialNow={initialNow.toISOString()}
             capodannoEvents={capodannoSlides}
+            alpineEvents={alpineSlides}
             dateSensitiveEvents={dateSensitiveEvents}
             partnerClubs={partnerClubs}
             capodannoHubHref={capodannoPath(locale)}
+            alpineHubHref={`${lp}/alps-apres-ski`}
             tonightHref={`${lp}/events/tonight`}
             weekHref={`${lp}/events/this-week`}
             clubsHref={`${lp}/clubs`}

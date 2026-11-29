@@ -178,6 +178,7 @@ function buildCoreHubEntriesInternal(freshCatalogDate: Date): MetadataRoute.Site
     '/guest-lists',
     '/football-afterparties',
     '/bergamo-brescia',
+    '/alps-apres-ski',
   ]);
 
   const staticRoutes = [
@@ -186,6 +187,7 @@ function buildCoreHubEntriesInternal(freshCatalogDate: Date): MetadataRoute.Site
     { path: '/concierge', priority: 0.9, changeFrequency: 'monthly' as const },
     { path: '/clubs', priority: 0.95, changeFrequency: 'weekly' as const },
     { path: '/bergamo-brescia', priority: 0.95, changeFrequency: 'daily' as const },
+    { path: '/alps-apres-ski', priority: 0.95, changeFrequency: 'daily' as const },
     { path: '/events/tonight', priority: 0.95, changeFrequency: 'hourly' as const },
     { path: '/events/this-week', priority: 0.9, changeFrequency: 'daily' as const },
     { path: '/events/october-2026', priority: 0.85, changeFrequency: 'weekly' as const },

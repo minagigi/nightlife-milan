@@ -27,6 +27,7 @@ import PhilippsRestaurantMenuSection from '@/components/PhilippsRestaurantMenuSe
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
 import { getPhilippsMenuUi35 } from '@/lib/philippsMenu35';
+import ClubGestionaleRatesMatrix from '@/components/ClubGestionaleRatesMatrix';
 import { getTocHeading35, getTocLabel35 } from '@/lib/i18n/contextualSilo35';
 import TasteMotionLayer from '@/components/TasteMotionLayer';
 import VenueEventsAutoCarousel from '@/components/VenueEventsAutoCarousel';
@@ -2625,6 +2626,7 @@ export default async function ClubPage({ params }: Props) {
           celebrations={venueCelebrations}
           services={venueServices}
         />
+        <ClubGestionaleRatesMatrix venueId={venue.id} locale={locale} waHref={waLink} />
         <EntryFormulaMatrix locale={locale} />
         {['v-aria', 'v-justme', 'v-voya', 'v-55milano', 'v-pineta', 'v-repvblic'].includes(venue.id) && (
           <SanSiroMatchAfterpartyFinder locale={locale} />

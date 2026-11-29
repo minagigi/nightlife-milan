@@ -4,7 +4,8 @@ import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import Link from '@/components/LocalizedLink';
 import { usePathname } from 'next/navigation';
-import { ArrowRight, ChevronDown, MessageCircle, ShoppingBag, User, X } from 'lucide-react';
+import { ArrowRight, ChevronDown, MapPin, MessageCircle, Mountain, ShoppingBag, User, X } from 'lucide-react';
+import { getAlpineNavAndHomeCopy35 } from '@/lib/alpine-winter/navCopy35';
 import { useFavorites } from './FavoritesContext';
 import { useSinglePassCart } from './single-pass/SinglePassCartContext';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
@@ -304,6 +305,9 @@ export default function Header({
   const guidesHref = localizeInternalHref(`${localePrefix}/guides`, currentLocale as LocaleCode);
   const vipHref = localizeInternalHref(`${localePrefix}/vip-tables`, currentLocale as LocaleCode);
   const zonesHref = localizeInternalHref(`${localePrefix}/zones`, currentLocale as LocaleCode);
+  const alpsHubHref = localizeInternalHref(`${localePrefix}/alps-apres-ski`, currentLocale as LocaleCode);
+  const bgBsHubHref = localizeInternalHref(`${localePrefix}/bergamo-brescia`, currentLocale as LocaleCode);
+  const alpineNav = getAlpineNavAndHomeCopy35(currentLocale);
 
   const navLinks = (() => {
     const filtered = rawNavLinks.filter(
@@ -359,6 +363,22 @@ export default function Header({
   };
   const mobileExtraLinks = [
     weeklyMobileItem,
+    {
+      id: 'events' as const,
+      label: alpineNav.mobileAlpsLabel,
+      name: alpineNav.mobileAlpsLabel,
+      href: alpsHubHref,
+      match: alpsHubHref,
+      gold: true,
+    },
+    {
+      id: 'clubs' as const,
+      label: alpineNav.mobileBgBsLabel,
+      name: alpineNav.mobileBgBsLabel,
+      href: bgBsHubHref,
+      match: bgBsHubHref,
+      gold: false,
+    },
     ...resolveSeasonalHeaderLinks(menu.mobileExtra, currentLocale).filter(
       (item) => item.href !== halloweenHref && item.href !== capodannoHref && item.id !== 'mfw',
     ),
@@ -594,6 +614,42 @@ export default function Header({
                   </Link>
                 </div>
               </div>
+              <div className="mb-3 grid grid-cols-2 gap-3 border-b border-[#F6F1E7]/14 pb-3">
+                <Link
+                  href={alpsHubHref}
+                  prefetch={false}
+                  onClick={() => setOpenDropdown(null)}
+                  className="group flex items-center justify-between border border-[#EAE3D5]/35 bg-[#141311] px-4 py-3 transition-colors hover:border-[#25D366] hover:bg-[#1E1C19]"
+                >
+                  <div className="flex items-center gap-3">
+                    <Mountain className="h-5 w-5 shrink-0 text-[#25D366]" aria-hidden="true" />
+                    <div>
+                      <span className="block font-display text-lg font-bold text-[#F6F1E7] group-hover:text-[#EAE3D5]">
+                        {alpineNav.megaAlpsTitle}
+                      </span>
+                      <span className="block text-xs text-[#C2B9AA]">{alpineNav.megaAlpsSub}</span>
+                    </div>
+                  </div>
+                  <ArrowRight className="h-4 w-4 shrink-0 text-[#EAE3D5]" aria-hidden="true" />
+                </Link>
+                <Link
+                  href={bgBsHubHref}
+                  prefetch={false}
+                  onClick={() => setOpenDropdown(null)}
+                  className="group flex items-center justify-between border border-[#F6F1E7]/18 bg-[#141311] px-4 py-3 transition-colors hover:border-[#EAE3D5] hover:bg-[#1E1C19]"
+                >
+                  <div className="flex items-center gap-3">
+                    <MapPin className="h-5 w-5 shrink-0 text-[#EAE3D5]" aria-hidden="true" />
+                    <div>
+                      <span className="block font-display text-lg font-bold text-[#F6F1E7] group-hover:text-[#EAE3D5]">
+                        {alpineNav.megaBgBsTitle}
+                      </span>
+                      <span className="block text-xs text-[#C2B9AA]">{alpineNav.megaBgBsSub}</span>
+                    </div>
+                  </div>
+                  <ArrowRight className="h-4 w-4 shrink-0 text-[#EAE3D5]" aria-hidden="true" />
+                </Link>
+              </div>
               <div className="grid grid-cols-4 gap-2.5 2xl:grid-cols-5">
                 {MEGA_FEATURED_CLUBS.map((club) => (
                   <Link
@@ -621,10 +677,12 @@ export default function Header({
             data-no-lightbox="true"
             className="nlm-mega-panel hidden border-t border-[#F6F1E7]/14 border-b border-b-[#EAE3D5]/32 bg-[#0B0A09] text-[#F6F1E7] xl:block"
           >
-            <div className="mx-auto grid max-w-[1440px] grid-cols-4 gap-4 px-8 py-5">
+            <div className="mx-auto grid max-w-[1440px] grid-cols-3 gap-3 px-8 py-5 2xl:grid-cols-6">
               {[
                 { label: t.guides, href: guidesHref },
                 { label: t.sanSiro, href: sanSiroHref },
+                { label: alpineNav.megaAlpsTitle, href: alpsHubHref },
+                { label: alpineNav.megaBgBsTitle, href: bgBsHubHref },
                 { label: t.vipTables, href: vipHref },
                 { label: t.zones, href: zonesHref },
               ].map((item) => (

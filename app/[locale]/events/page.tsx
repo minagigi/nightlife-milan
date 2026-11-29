@@ -1,5 +1,7 @@
 import EditorialPageSections from '@/components/EditorialPageSections';
+import BrianzaWeekendCarouselSection from '@/components/BrianzaWeekendCarouselSection';
 import PageContextualToc from '@/components/PageContextualToc';
+import { getBrianzaWeekendCopy35 } from '@/lib/brianza/weekendCopy35';
 import { getTocLabel35 } from '@/lib/i18n/contextualSilo35';
 import type { LocaleCode } from '@/lib/i18n/locales';
 import type { Metadata } from 'next';
@@ -146,6 +148,7 @@ export default async function EventsHubPage({ params }: Props) {
           items={[
             { id: 'speciali-stagione', label: getTocLabel35(locale, 'special') },
             { id: 'calendario-eventi', label: getTocLabel35(locale, 'calendar') },
+            { id: 'weekend-monza-brianza', label: getBrianzaWeekendCopy35(locale).tocLabel },
             { id: 'categorie-eventi', label: getTocLabel35(locale, 'categories') },
             { id: 'silo-correlati', label: getTocLabel35(locale, 'related') },
           ]}
@@ -172,6 +175,7 @@ export default async function EventsHubPage({ params }: Props) {
             />
           </div>
         </section>
+        <BrianzaWeekendCarouselSection locale={locale} />
         <EditorialPageSections locale={locale as LocaleCode} path={`${localePrefix(locale)}/events`} />
       </main>
     </>

@@ -455,6 +455,12 @@ export function getGuideCardPhoto4x5(guideIdOrSlug: string | undefined | null, i
 
 export function getHubOrPillarCardPhoto4x5(hrefOrKey: string | undefined | null, fallbackIndex = 0): string {
   const clean = (hrefOrKey || '').trim().toLowerCase();
+  if (clean.includes('alps-apres-ski') || clean.includes('montagna-apres-ski') || clean.includes('apres-ski')) {
+    return '/images/seo-events/master/capodanno-baita-neve-flow-01.webp';
+  }
+  if (clean.includes('bergamo-brescia')) {
+    return '/images/events/weekly-posters/bergamo-brescia-hub-2026.webp';
+  }
   if (clean.includes('vip-tables') || clean.includes('tavoli-vip')) return '/images/pillars/vip-tables-01.webp';
   if (clean.includes('bottle-prices') || clean.includes('prezzi-bottiglie')) return '/images/pillars/bottle-prices-01.webp';
   if (clean.includes('aperitivo')) return '/images/pillars/aperitivo-01.webp';
@@ -513,6 +519,9 @@ export function resolveCardImageByHref(
   if (clean.includes('/guides/') || clean.includes('/guide/')) {
     const slug = clean.split('/').filter(Boolean).pop() || '';
     return getGuideCardPhoto4x5(slug, resolvedIndex);
+  }
+  if (clean.includes('alps-apres-ski') || clean.includes('montagna-apres-ski') || clean.includes('apres-ski')) {
+    return '/images/seo-events/master/capodanno-baita-neve-flow-01.webp';
   }
   if (clean.includes('capodanno-')) {
     const slug = clean.split('/').filter(Boolean).pop() || '';

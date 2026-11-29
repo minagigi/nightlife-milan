@@ -1,10 +1,13 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import {
+  ArrowRight,
+  Calendar,
   Check,
   CreditCard,
+  Mountain,
   ShieldCheck,
   ShoppingBag,
   Sparkles,
@@ -13,14 +16,23 @@ import {
 } from 'lucide-react';
 import Link from '@/components/LocalizedLink';
 import { SITE_CONTACT } from '@/config/contact';
-import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
-import { localePrefix } from '@/lib/i18n/locales';
 import { capodannoEventPath } from '@/lib/capodanno/routes';
+import { christmasVoyaPath } from '@/lib/christmas/voya35';
+import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
+import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
+import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
+import { getLocalizedEventSlug35 } from '@/lib/i18n/localizedSlugs35';
+import { getOctoberEventCopy, getOctoberEventSlug } from '@/lib/october-events/copy';
+import { formatOctoberEventDate, formatOctoberEventTime } from '@/lib/octoberEventSeo';
+import { orthodoxNyeJustMePath } from '@/lib/orthodox-nye/justme35';
 import {
+  ALPINE_STOREFRONT_VENUES,
   DINNER_DIETARY_OPTIONS,
   SINGLE_PASS_SKUS,
+  SPECIAL_HOLIDAY_STOREFRONT_VENUES,
   STOREFRONT_VENUES,
   formatEurFromCents,
+  getCourmayeurDatedStorefrontEvents,
 } from '@/lib/single-pass/catalog';
 import type { SupportedCurrency } from '@/lib/single-pass/currency';
 import { getSinglePassCopy, localizeSinglePassSku } from '@/lib/single-pass/i18n35';
@@ -32,8 +44,16 @@ import {
   localizeVenueMusic35,
   localizeVenueTagline35,
 } from '@/lib/single-pass/pageCopy35';
-import type { SinglePassPackageCategory, SinglePassVenueId } from '@/lib/single-pass/types';
+import { getStorefrontTabsCopy35 } from '@/lib/single-pass/storefrontTabs35';
+import type {
+  SinglePassPackageCategory,
+  SinglePassSku,
+  SinglePassVenueId,
+  SinglePassVenueSpec,
+} from '@/lib/single-pass/types';
 import { useSinglePassCart } from './SinglePassCartContext';
+
+export type StorefrontDestinationTab = 'all' | 'milan' | 'alpine' | 'winter-dates';
 
 const ALL_CATEGORIES: readonly SinglePassPackageCategory[] = [
   'all-night-combo',
@@ -41,6 +61,7 @@ const ALL_CATEGORIES: readonly SinglePassPackageCategory[] = [
   'gala-dinner',
   'royal-buffet',
   'club-entry',
+  'holiday-special',
 ];
 
 export default function SinglePassStorefront({
@@ -62,16 +83,38 @@ export default function SinglePassStorefront({
     supportedCurrencies,
     formatConvertedEurCents,
   } = useSinglePassCart();
+  const [destinationTab, setDestinationTab] = useState<StorefrontDestinationTab>('all');
   const [selectedVenue, setSelectedVenue] = useState<'all' | SinglePassVenueId>('all');
   const [selectedCategory, setSelectedCategory] = useState<'all' | SinglePassPackageCategory>('all');
   const [justAddedId, setJustAddedId] = useState<string | null>(null);
   const [menuChoices, setMenuChoices] = useState<Record<string, string>>({});
 
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const params = new URLSearchParams(window.location.search);
+    const rawTab = (params.get('tab') || '').toLowerCase();
+    if (rawTab === 'alpine' || rawTab === 'alpi' || rawTab === 'montagna') {
+      setDestinationTab('alpine');
+    } else if (rawTab === 'winter' || rawTab === 'winter-dates' || rawTab === 'courmayeur') {
+      setDestinationTab('winter-dates');
+    } else if (rawTab === 'milan' || rawTab === 'milano') {
+      setDestinationTab('milan');
+    }
+  }, []);
+
   const copy = getSinglePassCopy(locale);
   const extras = getSinglePassPageExtras35(locale);
+  const tabCopy = getStorefrontTabsCopy35(locale);
   const lp = localePrefix(locale);
+  const locCode = (locale || 'en') as LocaleCode;
 
-  const visibleVenues = useMemo(() => {
+  const courmayeurDatedGroups = useMemo(
+    () => getCourmayeurDatedStorefrontEvents(Date.parse('2026-11-29T00:00:00+01:00')),
+    [],
+  );
+
+  const visibleMilanVenues = useMemo(() => {
+    if (destinationTab !== 'all' && destinationTab !== 'milan') return [];
     return STOREFRONT_VENUES.filter((v) => {
       if (selectedVenue !== 'all' && v.id !== selectedVenue) return false;
       const skus = SINGLE_PASS_SKUS.filter(
@@ -82,7 +125,54 @@ export default function SinglePassStorefront({
       );
       return skus.length > 0;
     });
-  }, [selectedVenue, selectedCategory]);
+  }, [destinationTab, selectedVenue, selectedCategory]);
+
+  const visibleAlpineVenues = useMemo(() => {
+    if (destinationTab !== 'all' && destinationTab !== 'alpine') return [];
+    return ALPINE_STOREFRONT_VENUES.filter((v) => {
+      if (selectedVenue !== 'all' && v.id !== selectedVenue) return false;
+      const skus = SINGLE_PASS_SKUS.filter(
+        (s) =>
+          s.venueId === v.id &&
+          (selectedCategory === 'all' || s.category === selectedCategory),
+      );
+      return skus.length > 0;
+    });
+  }, [destinationTab, selectedVenue, selectedCategory]);
+
+  const visibleSpecialHolidayVenues = useMemo(() => {
+    if (destinationTab !== 'all' && destinationTab !== 'winter-dates') return [];
+    if (selectedVenue !== 'all' && !SPECIAL_HOLIDAY_STOREFRONT_VENUES.some((v) => v.id === selectedVenue)) {
+      return [];
+    }
+    return SPECIAL_HOLIDAY_STOREFRONT_VENUES.filter((v) => {
+      if (selectedVenue !== 'all' && v.id !== selectedVenue) return false;
+      const skus = SINGLE_PASS_SKUS.filter(
+        (s) =>
+          s.venueId === v.id &&
+          (selectedCategory === 'all' || s.category === selectedCategory),
+      );
+      return skus.length > 0;
+    });
+  }, [destinationTab, selectedVenue, selectedCategory]);
+
+  const visibleCourmayeurGroups = useMemo(() => {
+    if (destinationTab !== 'all' && destinationTab !== 'winter-dates') return [];
+    if (selectedVenue !== 'all' && selectedVenue !== 'the-box-courmayeur') return [];
+    return courmayeurDatedGroups
+      .map((group) => ({
+        ...group,
+        skus: group.skus.filter(
+          (s) => selectedCategory === 'all' || s.category === selectedCategory,
+        ),
+      }))
+      .filter((g) => g.skus.length > 0);
+  }, [courmayeurDatedGroups, destinationTab, selectedCategory, selectedVenue]);
+
+  const handleSelectDestinationTab = (tab: StorefrontDestinationTab) => {
+    setDestinationTab(tab);
+    setSelectedVenue('all');
+  };
 
   const handleAdd = (skuId: string, dietaryDefault?: string) => {
     const choice = menuChoices[skuId] || dietaryDefault;
@@ -99,8 +189,197 @@ export default function SinglePassStorefront({
     router.push(`${lp}/checkout`);
   };
 
+  const resolveVenueHref = (venue: SinglePassVenueSpec): string => {
+    if (venue.id === 'voya-christmas') return christmasVoyaPath(locCode);
+    if (venue.id === 'justme-orthodox') return orthodoxNyeJustMePath(locCode);
+    return capodannoEventPath(venue.eventSlug, locale);
+  };
+
+  const renderSkuCard = (sku: SinglePassSku, venueName: string) => {
+    const added = justAddedId === sku.id;
+    const { title: skuTitle, description: skuDesc } = localizeSinglePassSku(
+      sku,
+      locale,
+      copy,
+      venueName,
+    );
+    const selectedMenu = menuChoices[sku.id] || sku.dietaryPreset || '';
+
+    return (
+      <article
+        key={sku.id}
+        id={sku.id}
+        data-single-pass-sku={sku.id}
+        className="flex flex-col justify-between border border-[#050505]/20 bg-[#F6F1E7] p-5"
+      >
+        <div>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="border border-[#050505]/25 bg-[#EFE9DC] px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#050505]">
+              {copy.categoryLabels[sku.category]}
+            </span>
+            <span className="font-mono text-[11px] font-semibold text-[#3D3830]">
+              {sku.arrivalTime}
+            </span>
+          </div>
+
+          <h4 className="mt-3 font-serif text-lg font-bold leading-snug text-[#050505]">
+            {skuTitle}
+          </h4>
+          <p className="mt-2 text-xs leading-relaxed text-[#24201B]">{skuDesc}</p>
+
+          {sku.requiresDietary && !sku.dietaryPreset && (
+            <div className="mt-3">
+              <label className="block font-mono text-[10px] font-bold uppercase tracking-wider text-[#3D3830]">
+                {copy.formDietary}
+                <select
+                  value={selectedMenu}
+                  onChange={(e) =>
+                    setMenuChoices((prev) => ({
+                      ...prev,
+                      [sku.id]: e.target.value,
+                    }))
+                  }
+                  className="mt-1 h-9 w-full border border-[#050505]/30 bg-white px-2.5 text-xs text-[#050505]"
+                >
+                  <option value="">{extras.standardGalaMenuLabel}</option>
+                  {DINNER_DIETARY_OPTIONS.map((opt) => (
+                    <option key={opt.value} value={opt.value}>
+                      {localizeDietaryOptionLabel35(opt, locale)}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            </div>
+          )}
+        </div>
+
+        <div className="mt-5 border-t border-[#050505]/15 pt-4">
+          <div className="font-mono text-xs">
+            <div className="flex items-baseline justify-between pt-1 text-base font-extrabold text-[#050505]">
+              <span>{copy.basePriceLabel}</span>
+              <span>
+                {formatEurFromCents(sku.basePriceCents, locale)}
+                {mounted && currency !== 'EUR' && (
+                  <span className="ml-1.5 text-xs font-semibold text-[#5C4415]">
+                    (~{formatConvertedEurCents(sku.basePriceCents)})
+                  </span>
+                )}
+              </span>
+            </div>
+            <p className="mt-1 font-sans text-[11px] text-[#5C4415]">
+              {copy.feeCalculatedAtCheckoutNote}
+            </p>
+          </div>
+
+          <div className="mt-4 grid grid-cols-1 gap-2 md:grid-cols-2">
+            <button
+              type="button"
+              onClick={() => handleAdd(sku.id, sku.dietaryPreset)}
+              className="flex min-h-[44px] items-center justify-center gap-1.5 border border-[#050505] bg-white px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-[#050505] transition hover:bg-[#EFE9DC]"
+            >
+              {added ? (
+                <>
+                  <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                  {copy.addedFeedback}
+                </>
+              ) : (
+                copy.addToCartCta
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={() => handleBuyNow(sku.id, sku.dietaryPreset)}
+              className="flex min-h-[44px] items-center justify-center bg-[#050505] px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-[#F6F1E7] transition hover:bg-[#24201B]"
+            >
+              {copy.buyNowCta}
+            </button>
+          </div>
+        </div>
+      </article>
+    );
+  };
+
+  const renderVenueSection = (venue: SinglePassVenueSpec, allowFullVipTables: boolean) => {
+    const skus = SINGLE_PASS_SKUS.filter(
+      (s) =>
+        s.venueId === venue.id &&
+        (allowFullVipTables || s.category !== 'vip-table-full') &&
+        (selectedCategory === 'all' || s.category === selectedCategory),
+    );
+    if (skus.length === 0) return null;
+    const ageBand = localizeVenueAgeRange35(venue, locale);
+    return (
+      <div
+        key={venue.id}
+        id={`single-pass-${venue.id}`}
+        className="border border-[#050505]/20 bg-[#EFE9DC] p-5 sm:p-8"
+      >
+        <div className="grid gap-6 border-b border-[#050505]/15 pb-6 lg:grid-cols-[280px_1fr]">
+          <div className="aspect-[4/5] w-full overflow-hidden border border-[#050505]/20 bg-[#050505]">
+            <img
+              src={venue.posterSrc}
+              alt={`${venue.name} · ${ageBand}`}
+              width={1080}
+              height={1350}
+              loading="lazy"
+              decoding="async"
+              className="h-full w-full object-cover"
+            />
+          </div>
+          <div className="flex flex-col justify-between">
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="bg-[#050505] px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-[#F6F1E7]">
+                  {ageBand}
+                </span>
+                <span className="border border-[#050505]/30 bg-[#F6F1E7] px-3 py-1 text-xs font-bold text-[#050505]">
+                  {venue.district} · {venue.hours}
+                </span>
+                <span className="border border-[#050505]/20 bg-white/70 px-3 py-1 text-xs font-semibold text-[#24201B]">
+                  {skus.length} {copy.navShopLabel}
+                </span>
+              </div>
+              <h3 className="mt-3 font-serif text-2xl font-bold text-[#050505] sm:text-3xl">
+                {venue.name}
+              </h3>
+              <p className="mt-1.5 text-sm font-semibold text-[#24201B]">
+                {localizeVenueTagline35(venue, locale, copy)}
+              </p>
+              <p className="mt-2 text-xs leading-relaxed text-[#3D3830]">
+                <strong>{venue.address}</strong> · {localizeVenueMusic35(venue, locale)} · {extras.dressCodePrefix}: {localizeVenueDressCode35(venue, locale)}
+              </p>
+            </div>
+            <div className="mt-4 flex flex-wrap items-center gap-3">
+              <Link
+                href={resolveVenueHref(venue)}
+                locale={locale}
+                className="text-xs font-bold uppercase tracking-wider text-[#050505] underline underline-offset-4 hover:text-[#3D3830]"
+              >
+                {copy.viewVenueDetails} →
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {skus.map((sku) => renderSkuCard(sku, venue.name))}
+        </div>
+      </div>
+    );
+  };
+
   const shopUrl = `https://nightlifemilan.com${lp}/single-pass`;
   const waHref = getConciergeBookingUrl(locale, copy.seoTitle, shopUrl);
+  const winterDatesTotalCount =
+    SPECIAL_HOLIDAY_STOREFRONT_VENUES.length + courmayeurDatedGroups.length;
+  const filterVenuePool =
+    destinationTab === 'alpine'
+      ? ALPINE_STOREFRONT_VENUES
+      : destinationTab === 'milan'
+        ? STOREFRONT_VENUES
+        : destinationTab === 'winter-dates'
+          ? [...SPECIAL_HOLIDAY_STOREFRONT_VENUES, ...ALPINE_STOREFRONT_VENUES.filter((v) => v.id === 'the-box-courmayeur')]
+          : [...STOREFRONT_VENUES, ...ALPINE_STOREFRONT_VENUES];
 
   return (
     <div id="single-pass-storefront" data-single-pass-storefront="true" data-no-lightbox="true" className="w-full">
@@ -152,8 +431,16 @@ export default function SinglePassStorefront({
                 href="#catalogo-single-pass"
                 className="inline-flex min-h-[46px] items-center gap-2 bg-[#F6F1E7] px-5 py-3 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#EAE3D5]"
               >
-                {copy.filterAllVenues} · {STOREFRONT_VENUES.length}
+                {copy.filterAllVenues} · {STOREFRONT_VENUES.length + ALPINE_STOREFRONT_VENUES.length}
               </a>
+              <Link
+                href="/alps-apres-ski"
+                locale={locale}
+                className="inline-flex min-h-[46px] items-center gap-2 border border-[#EAE3D5]/45 bg-[#141311] px-5 py-3 text-xs font-bold uppercase tracking-wider text-[#EAE3D5] transition hover:border-[#F6F1E7] hover:text-[#F6F1E7]"
+              >
+                <Mountain className="h-4 w-4" aria-hidden="true" />
+                {tabCopy.exploreAlpineHubCta}
+              </Link>
               <button
                 type="button"
                 onClick={() => setCartOpen(true)}
@@ -278,8 +565,62 @@ export default function SinglePassStorefront({
             </div>
           </div>
 
-          {/* Age & Venue Filter Pills */}
-          <div className="mt-6 space-y-3">
+          {/* 4 Instant Destination Tabs (All · Milan & Garda · Alps & Ski Weeks · Dec & Jan Dates) */}
+          <div className="mt-6 border border-[#050505]/20 bg-[#EFE9DC] p-4 sm:p-5">
+            <p className="mb-2.5 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#3D3830]">
+              {tabCopy.destinationEyebrow}
+            </p>
+            <div className="flex flex-wrap gap-2" role="tablist" aria-label={tabCopy.destinationEyebrow}>
+              {(
+                [
+                  {
+                    key: 'all' as const,
+                    label: `${tabCopy.tabAll} (${STOREFRONT_VENUES.length + ALPINE_STOREFRONT_VENUES.length + winterDatesTotalCount})`,
+                  },
+                  {
+                    key: 'milan' as const,
+                    label: `${tabCopy.tabMilan} (${STOREFRONT_VENUES.length})`,
+                  },
+                  {
+                    key: 'alpine' as const,
+                    label: `${tabCopy.tabAlpine} (${ALPINE_STOREFRONT_VENUES.length})`,
+                  },
+                  {
+                    key: 'winter-dates' as const,
+                    label: `${tabCopy.tabWinterDates} (${winterDatesTotalCount})`,
+                  },
+                ]
+              ).map((tab) => {
+                const active = destinationTab === tab.key;
+                return (
+                  <button
+                    key={tab.key}
+                    type="button"
+                    role="tab"
+                    aria-selected={active}
+                    data-storefront-tab={tab.key}
+                    onClick={() => handleSelectDestinationTab(tab.key)}
+                    className={`min-h-[44px] border px-4 py-2.5 text-xs font-extrabold uppercase tracking-wider transition ${
+                      active
+                        ? 'border-[#050505] bg-[#050505] text-[#F6F1E7]'
+                        : 'border-[#050505]/30 bg-[#F6F1E7] text-[#050505] hover:border-[#050505]'
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                );
+              })}
+            </div>
+            <p
+              data-single-pass-payment-terms="true"
+              className="mt-3 border-t border-[#050505]/15 pt-2.5 font-sans text-xs leading-relaxed text-[#24201B]"
+            >
+              {tabCopy.feeTransparencyNote}
+            </p>
+          </div>
+
+          {/* Venue & Category Filter Pills */}
+          <div className="mt-5 space-y-3">
             <div className="flex flex-wrap gap-2">
               <button
                 type="button"
@@ -292,7 +633,7 @@ export default function SinglePassStorefront({
               >
                 {copy.filterAllVenues}
               </button>
-              {STOREFRONT_VENUES.map((v) => (
+              {filterVenuePool.map((v) => (
                 <button
                   key={v.id}
                   type="button"
@@ -308,7 +649,6 @@ export default function SinglePassStorefront({
               ))}
             </div>
 
-            {/* Category Filter Pills */}
             <div className="flex flex-wrap gap-2">
               <button
                 type="button"
@@ -338,180 +678,128 @@ export default function SinglePassStorefront({
             </div>
           </div>
 
-          {/* Confirmed Venues & Package Cards */}
-          <div className="mt-10 space-y-12">
-            {visibleVenues.map((venue) => {
-              const skus = SINGLE_PASS_SKUS.filter(
-                (s) =>
-                  s.venueId === venue.id &&
-                  s.category !== 'vip-table-full' &&
-                  (selectedCategory === 'all' || s.category === selectedCategory),
-              );
-              const ageBand = localizeVenueAgeRange35(venue, locale);
-              return (
-                <div
-                  key={venue.id}
-                  id={`single-pass-${venue.id}`}
-                  className="border border-[#050505]/20 bg-[#EFE9DC] p-5 sm:p-8"
-                >
-                  <div className="grid gap-6 border-b border-[#050505]/15 pb-6 lg:grid-cols-[280px_1fr]">
-                    <div className="aspect-[4/5] w-full overflow-hidden border border-[#050505]/20 bg-[#050505]">
-                      <img
-                        src={venue.posterSrc}
-                        alt={`${venue.name} · ${ageBand}`}
-                        width={1080}
-                        height={1350}
-                        loading="eager"
-                        decoding="async"
-                        className="h-full w-full object-cover"
-                      />
-                    </div>
-                    <div className="flex flex-col justify-between">
-                      <div>
-                        <div className="flex flex-wrap items-center gap-2">
-                          <span className="bg-[#050505] px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-[#F6F1E7]">
-                            {ageBand}
-                          </span>
-                          <span className="border border-[#050505]/30 bg-[#F6F1E7] px-3 py-1 text-xs font-bold text-[#050505]">
-                            {venue.district} · {venue.hours}
-                          </span>
-                          <span className="border border-[#050505]/20 bg-white/70 px-3 py-1 text-xs font-semibold text-[#24201B]">
-                            {skus.length} {copy.navShopLabel}
-                          </span>
-                        </div>
-                        <h3 className="mt-3 font-serif text-2xl font-bold text-[#050505] sm:text-3xl">
-                          {venue.name}
-                        </h3>
-                        <p className="mt-1.5 text-sm font-semibold text-[#24201B]">
-                          {localizeVenueTagline35(venue, locale, copy)}
-                        </p>
-                        <p className="mt-2 text-xs leading-relaxed text-[#3D3830]">
-                          <strong>{venue.address}</strong> · {localizeVenueMusic35(venue, locale)} · {extras.dressCodePrefix}: {localizeVenueDressCode35(venue, locale)}
-                        </p>
-                      </div>
-                      <div className="mt-4 flex flex-wrap items-center gap-3">
-                        <Link
-                          href={capodannoEventPath(venue.eventSlug, locale)}
-                          className="text-xs font-bold uppercase tracking-wider text-[#050505] underline underline-offset-4 hover:text-[#3D3830]"
-                        >
-                          {copy.viewVenueDetails} →
-                        </Link>
-                      </div>
-                    </div>
-                  </div>
+          {/* 1. Milan & Lake Garda Flagship Venues */}
+          {visibleMilanVenues.length > 0 && (
+            <div className="mt-10 space-y-12" data-storefront-section="milan">
+              {visibleMilanVenues.map((venue) => renderVenueSection(venue, false))}
+            </div>
+          )}
 
-                  {/* SKU Grid for Venue */}
-                  <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                    {skus.map((sku) => {
-                      const added = justAddedId === sku.id;
-                      const { title: skuTitle, description: skuDesc } = localizeSinglePassSku(
-                        sku,
-                        locale,
-                        copy,
-                        venue.name,
-                      );
-                      const selectedMenu = menuChoices[sku.id] || sku.dietaryPreset || '';
-
-                      return (
-                        <article
-                          key={sku.id}
-                          id={sku.id}
-                          data-single-pass-sku={sku.id}
-                          className="flex flex-col justify-between border border-[#050505]/20 bg-[#F6F1E7] p-5"
-                        >
-                          <div>
-                            <div className="flex flex-wrap items-center justify-between gap-2">
-                              <span className="border border-[#050505]/25 bg-[#EFE9DC] px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#050505]">
-                                {copy.categoryLabels[sku.category]}
-                              </span>
-                              <span className="font-mono text-[11px] font-semibold text-[#3D3830]">
-                                {sku.arrivalTime}
-                              </span>
-                            </div>
-
-                            <h4 className="mt-3 font-serif text-lg font-bold leading-snug text-[#050505]">
-                              {skuTitle}
-                            </h4>
-                            <p className="mt-2 text-xs leading-relaxed text-[#24201B]">
-                              {skuDesc}
-                            </p>
-
-                            {sku.requiresDietary && !sku.dietaryPreset && (
-                              <div className="mt-3">
-                                <label className="block font-mono text-[10px] font-bold uppercase tracking-wider text-[#3D3830]">
-                                  {copy.formDietary}
-                                  <select
-                                    value={selectedMenu}
-                                    onChange={(e) =>
-                                      setMenuChoices((prev) => ({
-                                        ...prev,
-                                        [sku.id]: e.target.value,
-                                      }))
-                                    }
-                                    className="mt-1 h-9 w-full border border-[#050505]/30 bg-white px-2.5 text-xs text-[#050505]"
-                                  >
-                                    <option value="">{extras.standardGalaMenuLabel}</option>
-                                    {DINNER_DIETARY_OPTIONS.map((opt) => (
-                                      <option key={opt.value} value={opt.value}>
-                                        {localizeDietaryOptionLabel35(opt, locale)}
-                                      </option>
-                                    ))}
-                                  </select>
-                                </label>
-                              </div>
-                            )}
-                          </div>
-
-                          <div className="mt-5 border-t border-[#050505]/15 pt-4">
-                            <div className="font-mono text-xs">
-                              <div className="flex items-baseline justify-between pt-1 text-base font-extrabold text-[#050505]">
-                                <span>{copy.basePriceLabel}</span>
-                                <span>
-                                  {formatEurFromCents(sku.basePriceCents, locale)}
-                                  {mounted && currency !== 'EUR' && (
-                                    <span className="ml-1.5 text-xs font-semibold text-[#5C4415]">
-                                      (~{formatConvertedEurCents(sku.basePriceCents)})
-                                    </span>
-                                  )}
-                                </span>
-                              </div>
-                              <p className="mt-1 font-sans text-[11px] text-[#5C4415]">
-                                {copy.feeCalculatedAtCheckoutNote}
-                              </p>
-                            </div>
-
-                            <div className="mt-4 grid grid-cols-1 gap-2 md:grid-cols-2">
-                              <button
-                                type="button"
-                                onClick={() => handleAdd(sku.id, sku.dietaryPreset)}
-                                className="flex min-h-[44px] items-center justify-center gap-1.5 border border-[#050505] bg-white px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-[#050505] transition hover:bg-[#EFE9DC]"
-                              >
-                                {added ? (
-                                  <>
-                                    <Check className="h-3.5 w-3.5" aria-hidden="true" />
-                                    {copy.addedFeedback}
-                                  </>
-                                ) : (
-                                  copy.addToCartCta
-                                )}
-                              </button>
-                              <button
-                                type="button"
-                                onClick={() => handleBuyNow(sku.id, sku.dietaryPreset)}
-                                className="flex min-h-[44px] items-center justify-center bg-[#050505] px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-[#F6F1E7] transition hover:bg-[#24201B]"
-                              >
-                                {copy.buyNowCta}
-                              </button>
-                            </div>
-                          </div>
-                        </article>
-                      );
-                    })}
-                  </div>
+          {/* 2. Alps, Mountain & Ski Week Venues (8 Confirmed Venues) */}
+          {visibleAlpineVenues.length > 0 && (
+            <div id="single-pass-alpi" className="mt-14 space-y-10" data-storefront-section="alpine">
+              <div className="flex flex-col justify-between gap-4 border-y border-[#050505]/20 bg-[#050505] p-6 text-[#F6F1E7] sm:flex-row sm:items-center">
+                <div className="space-y-1.5">
+                  <span className="inline-flex items-center gap-1.5 font-mono text-xs font-bold uppercase tracking-wider text-[#EAE3D5]">
+                    <Mountain className="h-3.5 w-3.5" />
+                    31.12.2026 · ALPS &amp; DOLOMITES
+                  </span>
+                  <h3 className="font-serif text-2xl font-bold text-[#F6F1E7] sm:text-3xl">
+                    {tabCopy.alpineSectionHeading}
+                  </h3>
+                  <p className="max-w-3xl text-xs leading-relaxed text-[#C2B9AA] sm:text-sm">
+                    {tabCopy.alpineSectionLead}
+                  </p>
                 </div>
-              );
-            })}
-          </div>
+                <Link
+                  href="/alps-apres-ski"
+                  locale={locale}
+                  className="inline-flex min-h-[44px] shrink-0 items-center gap-2 bg-[#25D366] px-4 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
+                >
+                  <span>{tabCopy.exploreAlpineHubCta}</span>
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+
+              <div className="space-y-12">
+                {visibleAlpineVenues.map((venue) => renderVenueSection(venue, true))}
+              </div>
+            </div>
+          )}
+
+          {/* 3. December & January Scheduled Nights (Holiday Specials + 10 Courmayeur Dates) */}
+          {(visibleSpecialHolidayVenues.length > 0 || visibleCourmayeurGroups.length > 0) && (
+            <div id="single-pass-date-invernali" className="mt-14 space-y-10" data-storefront-section="winter-dates">
+              <div className="border-y border-[#050505]/20 bg-[#050505] p-6 text-[#F6F1E7]">
+                <span className="inline-flex items-center gap-1.5 font-mono text-xs font-bold uppercase tracking-wider text-[#EAE3D5]">
+                  <Calendar className="h-3.5 w-3.5" />
+                  04.12.2026 - 13.01.2027
+                </span>
+                <h3 className="mt-1.5 font-serif text-2xl font-bold text-[#F6F1E7] sm:text-3xl">
+                  {tabCopy.winterDatesSectionHeading}
+                </h3>
+                <p className="mt-1 max-w-3xl text-xs leading-relaxed text-[#C2B9AA] sm:text-sm">
+                  {tabCopy.winterDatesSectionLead}
+                </p>
+              </div>
+
+              <div className="space-y-12">
+                {visibleSpecialHolidayVenues.map((venue) => renderVenueSection(venue, true))}
+
+                {visibleCourmayeurGroups.map(({ event, skus }) => {
+                  const evCopy = getOctoberEventCopy(event, locCode);
+                  const dateLabel = formatOctoberEventDate(locCode, event.startISO);
+                  const timeLabel = formatOctoberEventTime(locCode, event.startISO, event.endISO);
+                  const rawSlug = getOctoberEventSlug(event);
+                  const eventHref = `${lp}/${getLocalizedDir35('events', locCode)}/${getLocalizedEventSlug35(rawSlug, locCode)}`;
+                  return (
+                    <div
+                      key={event.id}
+                      id={`single-pass-${event.id}`}
+                      className="border border-[#050505]/20 bg-[#EFE9DC] p-5 sm:p-8"
+                    >
+                      <div className="grid gap-6 border-b border-[#050505]/15 pb-6 lg:grid-cols-[240px_1fr]">
+                        <div className="aspect-[4/5] w-full overflow-hidden border border-[#050505]/20 bg-[#050505]">
+                          <img
+                            src={event.image.src}
+                            alt={evCopy.title}
+                            width={1080}
+                            height={1350}
+                            loading="lazy"
+                            decoding="async"
+                            className="h-full w-full object-cover"
+                          />
+                        </div>
+                        <div className="flex flex-col justify-between">
+                          <div>
+                            <div className="flex flex-wrap items-center gap-2">
+                              <span className="bg-[#050505] px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-[#F6F1E7]">
+                                {dateLabel}
+                              </span>
+                              {timeLabel && (
+                                <span className="border border-[#050505]/30 bg-[#F6F1E7] px-3 py-1 text-xs font-bold text-[#050505]">
+                                  {timeLabel} · Courmayeur (AO)
+                                </span>
+                              )}
+                            </div>
+                            <h3 className="mt-3 font-serif text-2xl font-bold text-[#050505] sm:text-3xl">
+                              {event.venue.name} · {evCopy.title}
+                            </h3>
+                            <p className="mt-2 text-xs leading-relaxed text-[#3D3830]">
+                              {evCopy.summary}
+                            </p>
+                          </div>
+                          <div className="mt-4">
+                            <Link
+                              href={eventHref}
+                              locale={locale}
+                              className="text-xs font-bold uppercase tracking-wider text-[#050505] underline underline-offset-4 hover:text-[#3D3830]"
+                            >
+                              {copy.viewVenueDetails} →
+                            </Link>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                        {skus.map((sku) => renderSkuCard(sku, event.venue.name))}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
         </div>
       </section>
 

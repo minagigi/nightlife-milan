@@ -1,13 +1,22 @@
 /**
  * Canonical Capodanno 2027 display order across Nightlife Milan:
- *   1..13  -> CAPODANNO_HEAD_13_SLUGS (exact head 13 venues)
- *   14..20 -> CAPODANNO_REMAINING_PARTNER_SLUGS (remaining partner clubs)
- *   21..   -> CAPODANNO_NON_PARTNER_PRIORITY_SLUGS + remaining open events
- *   N-1    -> capodanno-ortodosso-justme-milano (rank 9998, penultimate)
- *   N      -> capodanno-justme-garda-lake (rank 9999, last; -1 override only on lombardia)
+ *   0..12     -> CAPODANNO_HEAD_13_SLUGS (exact head 13 flagship venues)
+ *   13..19    -> CAPODANNO_REMAINING_PARTNER_SLUGS (7 remaining partner clubs, opening Milan City band)
+ *   20..K1-1  -> Open Milan City clubs, rooftops, restaurants & gala venues (city === 'Milano')
+ *   K1..K2-1  -> CAPODANNO_ALPINE_MOUNTAIN_SLUGS (Alps, Dolomites, Valtellina & Mountain Thermal Spas)
+ *   K2..N-3   -> Monza & Brianza, Greater Milan Hinterland, Bergamo, Brescia, Lakes & Lombardy
+ *   N-2       -> capodanno-ortodosso-justme-milano (rank 9998, penultimate)
+ *   N-1       -> capodanno-justme-garda-lake (rank 9999, last; -1 override only on lombardia)
  *
  * Keep strictly distinct from PARTNER_CAPODANNO_SLUGS (which governs the 10 fee-exempt venues).
  */
+export type CapodannoHubCluster =
+  | 'head-13'
+  | 'milan-clubs'
+  | 'alpine-mountain'
+  | 'brianza-lombardia'
+  | 'special-tail';
+
 export const CAPODANNO_HEAD_13_SLUGS: readonly string[] = [
   'capodanno-justme-milano-torre-branca',
   'capodanno-pineta-milano',
@@ -37,6 +46,31 @@ export const CAPODANNO_REMAINING_PARTNER_SLUGS: readonly string[] = [
 export const CAPODANNO_TAIL_2_SLUGS: readonly string[] = [
   'capodanno-ortodosso-justme-milano',
   'capodanno-justme-garda-lake',
+];
+
+export const CAPODANNO_ALPINE_MOUNTAIN_SLUGS: readonly string[] = [
+  'capodanno-the-box-courmayeur',
+  'capodanno-super-g-madonna-di-campiglio',
+  'capodanno-zangola-club-madonna-di-campiglio',
+  'capodanno-super-g-cortina',
+  'capodanno-super-g-cervinia',
+  'capodanno-world-winter-week-aprica',
+  'capodanno-bormio-residence-le-orchidee',
+  'capodanno-chiesa-valmalenco-baita-campanacci',
+  'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
+  'capodanno-qc-terme-bormio-bagni-nuovi-vecchi',
+  'capodanno-qc-terme-san-pellegrino',
+  'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale',
+  'capodanno-fiaccolata-maestri-di-sci-livigno-bormio-ponte-di-legno',
+];
+
+export const CAPODANNO_BRIANZA_HEAD_SLUGS: readonly string[] = [
+  'capodanno-monza-brianza-noir-club-parco-di-monza',
+  'capodanno-movie-club-milano',
+  'capodanno-stopesce-agrate-brianza',
+  'capodanno-la-cantina-paderno',
+  'capodanno-farinami-garden-sesto-san-giovanni',
+  'capodanno-carroponte-sesto-san-giovanni',
 ];
 
 export const CAPODANNO_NON_PARTNER_PRIORITY_SLUGS: readonly string[] = [
@@ -101,16 +135,57 @@ export const CAPODANNO_PARTNER_PRIORITY_RANK: Record<string, number> = {
   'capodanno-justme-garda-lake': 9999,
 };
 
-export function getCapodannoPriorityRank(slug: string, mode?: string): number {
+export function getCapodannoHubCluster(
+  slug: string,
+  _province?: string,
+  city?: string,
+): CapodannoHubCluster {
+  if (CAPODANNO_HEAD_13_SLUGS.includes(slug)) return 'head-13';
+  if (CAPODANNO_REMAINING_PARTNER_SLUGS.includes(slug)) return 'milan-clubs';
+  if (CAPODANNO_TAIL_2_SLUGS.includes(slug)) return 'special-tail';
+  if (CAPODANNO_ALPINE_MOUNTAIN_SLUGS.includes(slug)) {
+    return 'alpine-mountain';
+  }
+  if ((city || '').trim().toLowerCase() === 'milano') {
+    return 'milan-clubs';
+  }
+  return 'brianza-lombardia';
+}
+
+export function getCapodannoPriorityRank(
+  slug: string,
+  mode?: string,
+  province?: string,
+  city?: string,
+): number {
   if (mode === 'capodanno-rooftop-milano' && slug === 'capodanno-voya-rooftop-milano') return -1;
   if ((mode === 'lombardia' || mode === 'capodanno-lombardia') && slug === 'capodanno-justme-garda-lake') return -1;
   if (slug === 'capodanno-ortodosso-justme-milano') return 9998;
   if (slug === 'capodanno-justme-garda-lake') return 9999;
+
   const headIdx = CAPODANNO_HEAD_13_SLUGS.indexOf(slug);
   if (headIdx !== -1) return headIdx;
+
   const remPartnerIdx = CAPODANNO_REMAINING_PARTNER_SLUGS.indexOf(slug);
   if (remPartnerIdx !== -1) return 100 + remPartnerIdx;
+
+  const cluster = getCapodannoHubCluster(slug, province, city);
   const nonPartnerIdx = CAPODANNO_NON_PARTNER_PRIORITY_SLUGS.indexOf(slug);
-  if (nonPartnerIdx !== -1) return 200 + nonPartnerIdx;
-  return 500;
+
+  if (cluster === 'milan-clubs') {
+    if (nonPartnerIdx !== -1) return 200 + nonPartnerIdx;
+    return 300;
+  }
+
+  if (cluster === 'alpine-mountain') {
+    const alpineIdx = CAPODANNO_ALPINE_MOUNTAIN_SLUGS.indexOf(slug);
+    if (alpineIdx !== -1) return 400 + alpineIdx;
+    return 440;
+  }
+
+  // cluster === 'brianza-lombardia'
+  const brianzaIdx = CAPODANNO_BRIANZA_HEAD_SLUGS.indexOf(slug);
+  if (brianzaIdx !== -1) return 500 + brianzaIdx;
+  if (nonPartnerIdx !== -1) return 520 + nonPartnerIdx;
+  return 700;
 }

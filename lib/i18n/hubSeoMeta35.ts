@@ -18,7 +18,8 @@ export type HubKey =
   | 'concierge'
   | 'faq'
   | 'new-years-eve'
-  | 'bergamo-brescia';
+  | 'bergamo-brescia'
+  | 'alps-apres-ski';
 
 export interface HubSeoEntry {
   title: string;
@@ -746,6 +747,43 @@ const TITLES: Record<HubKey, HubPhraseRow> = {
     bs: 'Klubovi Bergamo i Brescia 2026/2027 | 6 klubova i VIP',
     mk: 'Клубови Бергамо и Бреша 2026/2027 | 6 клубови и VIP',
   },
+  'alps-apres-ski': {
+    en: 'Alps Après-Ski & NYE 2027 | Courmayeur, Campiglio & Cortina',
+    it: 'Montagna, Après-Ski e Capodanno Alpi 2027 | 34 Serate VIP',
+    es: 'Après-Ski y Nochevieja Alpes 2027 | Courmayeur y Campiglio',
+    fr: 'Après-Ski & Nouvel An Alpes 2027 | Courmayeur & Campiglio',
+    de: 'Alpen Après-Ski & Silvester 2027 | Courmayeur & Campiglio',
+    pt: 'Après-Ski e Réveillon Alpes 2027 | Courmayeur e Campiglio',
+    nl: 'Alpen Après-Ski & Oud en Nieuw 2027 | 34 Winterfeesten',
+    ru: 'Апре-ски и Новый год в Альпах 2027 | Курмайор и Кампильо',
+    tr: 'Alpler Après-Ski ve Yılbaşı 2027 | Courmayeur ve Campiglio',
+    zh: '阿尔卑斯雪后派对与跨年 2027 | 库马耶、坎皮格里奥与科尔蒂纳',
+    ar: 'أبريه سكي ورأس السنة في الألب 2027 | كورمايور وكامبيليو',
+    bg: 'Апре-ски и Нова година в Алпите 2027 | 34 зимни партита',
+    hr: 'Après-Ski i Nova godina u Alpama 2027 | 34 zimska eventa',
+    cs: 'Après-Ski a Silvestr v Alpách 2027 | Courmayeur a Campiglio',
+    da: 'Alperne Après-Ski & Nytår 2027 | Courmayeur & Campiglio',
+    et: 'Alpide Après-Ski ja Aastavahetus 2027 | 34 talvepidu',
+    fi: 'Alppien Après-Ski ja Uusivuosi 2027 | 34 talvijuhlaa',
+    el: 'Après-Ski & Πρωτοχρονιά Άλπεις 2027 | Courmayeur & VIP',
+    hu: 'Alpesi Après-Ski és Szilveszter 2027 | 34 téli esemény',
+    ga: 'Après-Ski & Oíche Chinn Bhliana sna hAlpa 2027 | 34 Cóisir',
+    lv: 'Alpu Après-Ski un Vecgada vakars 2027 | 34 ziemas ballītes',
+    lt: 'Alpių Après-Ski ir Naujieji metai 2027 | 34 vakarėliai',
+    mt: 'Après-Ski u l-Ewwel tas-Sena fl-Alpi 2027 | 34 Serata',
+    pl: 'Après-Ski i Sylwester w Alpach 2027 | Courmayeur i VIP',
+    ro: 'Après-Ski și Revelion în Alpi 2027 | Courmayeur și VIP',
+    sk: 'Après-Ski a Silvester v Alpách 2027 | Courmayeur a VIP',
+    sl: 'Après-Ski in Silvestrovanje v Alpah 2027 | 34 dogodkov',
+    sv: 'Alperna Après-Ski & Nyår 2027 | Courmayeur & Campiglio',
+    no: 'Alpene Après-Ski & Nyttår 2027 | Courmayeur & Campiglio',
+    is: 'Après-Ski & Áramót í Ölpunum 2027 | 34 vetrarviðburðir',
+    uk: 'Апре-скі та Новий рік в Альпах 2027 | Курмайор і Кампійо',
+    sq: 'Après-Ski dhe Viti i Ri në Alpe 2027 | 34 Mbrëmje VIP',
+    sr: 'Après-Ski i Nova godina u Alpima 2027 | 34 zimske žurke',
+    bs: 'Après-Ski i Nova godina u Alpama 2027 | 34 zimske zabave',
+    mk: 'Апре-ски и Нова година на Алпите 2027 | 34 зимски забави',
+  },
 };
 
 const APERITIVO_H1: Record<LocaleCode, string> = {
@@ -907,6 +945,14 @@ const DESC_SUMMARY_LEAD: Record<HubKey, Record<'en' | 'it' | 'es' | 'fr' | 'de' 
     fr: 'Guide officiel des clubs de Bergame et Brescia (Setai, Capogiro, Tiky Klub, Zero Club, Qi Clubbing, Number One) : soirées actives, Nouvel An 2027 et tables VIP.',
     de: 'Offizieller Club-Guide für Bergamo & Brescia (Setai, Capogiro, Tiky Klub, Zero Club, Qi Clubbing, Number One): aktive Partys, Silvester 2027 & VIP-Tische.',
     pt: 'Guia oficial de baladas em Bérgamo e Brescia (Setai, Capogiro, Tiky Klub, Zero Club, Qi Clubbing, Number One): festas ativas, Réveillon 2027 e mesas VIP.',
+  },
+  'alps-apres-ski': {
+    en: 'Official Alpine winter nightlife hub: 9 New Year’s Eve 2027 galas and 25 Dec-Jan après-ski & club nights in Courmayeur, Madonna di Campiglio, Cortina & Valtellina.',
+    it: 'Guida ufficiale inverno sulle Alpi: 9 Capodanni 2027 e 25 serate après-ski e club tra Courmayeur, Madonna di Campiglio, Cortina, Cervinia e Valtellina.',
+    es: 'Guía oficial invierno en los Alpes: 9 fiestas de Nochevieja 2027 y 25 noches après-ski en Courmayeur, Madonna di Campiglio, Cortina, Cervinia y Valtellina.',
+    fr: 'Guide officiel hiver dans les Alpes : 9 réveillons 2027 et 25 soirées après-ski et clubs à Courmayeur, Madonna di Campiglio, Cortina, Cervinia et Valtellina.',
+    de: 'Offizieller Alpen-Winter-Guide: 9 Silvester-Events 2027 und 25 Après-Ski- & Clubnächte in Courmayeur, Madonna di Campiglio, Cortina, Cervinia & Veltlin.',
+    pt: 'Guia oficial de inverno nos Alpes: 9 festas de Réveillon 2027 e 25 noites de après-ski em Courmayeur, Madonna di Campiglio, Cortina, Cervinia e Valtellina.',
   },
 };
 

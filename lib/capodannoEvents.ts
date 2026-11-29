@@ -2,17 +2,25 @@ import {
   CAPODANNO_HEAD_13_SLUGS,
   CAPODANNO_REMAINING_PARTNER_SLUGS,
   CAPODANNO_TAIL_2_SLUGS,
+  CAPODANNO_ALPINE_MOUNTAIN_SLUGS,
+  CAPODANNO_BRIANZA_HEAD_SLUGS,
   CAPODANNO_NON_PARTNER_PRIORITY_SLUGS,
   CAPODANNO_PARTNER_PRIORITY_SLUGS,
+  getCapodannoHubCluster,
   getCapodannoPriorityRank as getBaseCapodannoPriorityRank,
 } from './capodanno/partnerPrioritySlugs';
+import type { CapodannoHubCluster } from './capodanno/partnerPrioritySlugs';
 
 export {
   CAPODANNO_HEAD_13_SLUGS,
   CAPODANNO_REMAINING_PARTNER_SLUGS,
   CAPODANNO_TAIL_2_SLUGS,
+  CAPODANNO_ALPINE_MOUNTAIN_SLUGS,
+  CAPODANNO_BRIANZA_HEAD_SLUGS,
   CAPODANNO_PARTNER_PRIORITY_SLUGS,
+  getCapodannoHubCluster,
 };
+export type { CapodannoHubCluster };
 
 export type CapodannoCategory =
   | 'milano-club'
@@ -1308,10 +1316,15 @@ const SEED_ORDER_INDEX: ReadonlyMap<string, number> = new Map(
   SEEDS.map((rawSeed: any[], idx: number) => [String(rawSeed[0]), idx]),
 );
 
-export function getCapodannoPriorityRank(slug: string, mode?: string): number {
-  const base = getBaseCapodannoPriorityRank(slug, mode);
-  if (base === 500) {
-    return 500 + (SEED_ORDER_INDEX.get(slug) ?? 0);
+export function getCapodannoPriorityRank(
+  slug: string,
+  mode?: string,
+  province?: string,
+  city?: string,
+): number {
+  const base = getBaseCapodannoPriorityRank(slug, mode, province, city);
+  if (base === 300 || base === 440 || base === 700) {
+    return base + (SEED_ORDER_INDEX.get(slug) ?? 0) * 0.001;
   }
   return base;
 }
@@ -1662,7 +1675,9 @@ const UNSORTED_CAPODANNO_EVENTS: CapodannoEventItem[] = SEEDS.map((rawSeed: any[
 });
 
 export const CAPODANNO_EVENTS: readonly CapodannoEventItem[] = [...UNSORTED_CAPODANNO_EVENTS].sort(
-  (a, b) => getCapodannoPriorityRank(a.slug) - getCapodannoPriorityRank(b.slug)
+  (a, b) =>
+    getCapodannoPriorityRank(a.slug, 'capodanno-2027', a.province, a.city) -
+    getCapodannoPriorityRank(b.slug, 'capodanno-2027', b.province, b.city)
 );
 
 export const OPEN_CAPODANNO_EVENTS_COUNT: number = CAPODANNO_EVENTS.filter(
@@ -1703,6 +1718,10 @@ export const CAPODANNO_HUB_ROUTES: Record<
   { path: string; slug: string; labelIt: string; labelEn: string; badgeIt: string; badgeEn: string }
 >;
 
+export function getCapodannoHubClusterForEvent(item: Pick<CapodannoEventItem, 'slug' | 'province' | 'city'>): CapodannoHubCluster {
+  return getCapodannoHubCluster(item.slug, item.province, item.city);
+}
+
 export function getCapodannoEventBySlug(slug: string): CapodannoEventItem | undefined {
   return CAPODANNO_EVENTS.find((item) => item.slug === slug);
 }
@@ -1723,7 +1742,11 @@ export function getCapodannoEventsForMode(mode: string): readonly CapodannoEvent
   } else {
     list = openEvents.filter((item) => item.subCategories.includes(mode as CapodannoSubCategorySlug));
   }
-  return [...list].sort((a, b) => getCapodannoPriorityRank(a.slug, mode) - getCapodannoPriorityRank(b.slug, mode));
+  return [...list].sort(
+    (a, b) =>
+      getCapodannoPriorityRank(a.slug, mode, a.province, a.city) -
+      getCapodannoPriorityRank(b.slug, mode, b.province, b.city)
+  );
 }
 
 export function getCapodannoCategoryPageDef(slugOrMode: string): CapodannoCategoryPageDef {

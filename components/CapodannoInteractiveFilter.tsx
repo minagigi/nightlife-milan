@@ -21,8 +21,10 @@ import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { getCapodannoCategoryCardPoster4x5 } from '@/lib/siteCardAssets4x5';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import { getCapodannoHubClusterForEvent } from '@/lib/capodannoEvents';
 import type {
   CapodannoEventItem,
+  CapodannoHubCluster,
   CapodannoVenueType,
   CapodannoAudience,
   CapodannoFormula,
@@ -112,22 +114,36 @@ export default function CapodannoInteractiveFilter({
 
   const catalogBands = useMemo(() => {
     if (activeSlug === 'capodanno-2027' && !hasActiveFilter && filtered.length > 20) {
-      const head13 = filtered.slice(0, 13);
-      const bands: Array<{ key: string; heading: string; items: CapodannoEventItem[]; startIndex: number }> = [
-        { key: 'nye-head-13', heading: carouselCopy.nyeTop13Title, items: head13, startIndex: 0 },
-      ];
-      const chunkStep = 22;
-      let bandNum = 1;
-      for (let pos = 13; pos < filtered.length; pos += chunkStep) {
-        const sliceItems = filtered.slice(pos, pos + chunkStep);
-        bands.push({
-          key: `nye-band-${bandNum}`,
-          heading: `${carouselCopy.nyeMoreBandPrefix} · ${bandNum}`,
-          items: sliceItems,
-          startIndex: pos,
-        });
-        bandNum += 1;
-      }
+      const clusterMeta: Record<CapodannoHubCluster, { key: string; heading: string }> = {
+        'head-13': { key: 'nye-head-13', heading: carouselCopy.nyeTop13Title },
+        'milan-clubs': { key: 'nye-milan-clubs', heading: carouselCopy.nyeMilanClubsTitle },
+        'alpine-mountain': { key: 'nye-alpine-mountain', heading: carouselCopy.nyeAlpineMountainTitle },
+        'brianza-lombardia': { key: 'nye-brianza-lombardia', heading: carouselCopy.nyeBrianzaLombardiaTitle },
+        'special-tail': { key: 'nye-special-tail', heading: carouselCopy.nyeSpecialTailTitle },
+      };
+      const bands: Array<{
+        key: string;
+        cluster?: CapodannoHubCluster;
+        heading: string;
+        items: CapodannoEventItem[];
+        startIndex: number;
+      }> = [];
+      filtered.forEach((ev, idx) => {
+        const cluster = getCapodannoHubClusterForEvent(ev);
+        const meta = clusterMeta[cluster];
+        const prev = bands[bands.length - 1];
+        if (prev && prev.cluster === cluster) {
+          prev.items.push(ev);
+        } else {
+          bands.push({
+            key: meta.key,
+            cluster,
+            heading: meta.heading,
+            items: [ev],
+            startIndex: idx,
+          });
+        }
+      });
       return bands;
     }
     return [
@@ -138,7 +154,16 @@ export default function CapodannoInteractiveFilter({
         startIndex: 0,
       },
     ];
-  }, [activeSlug, carouselCopy.nyeMoreBandPrefix, carouselCopy.nyeTop13Title, filtered, hasActiveFilter]);
+  }, [
+    activeSlug,
+    carouselCopy.nyeAlpineMountainTitle,
+    carouselCopy.nyeBrianzaLombardiaTitle,
+    carouselCopy.nyeMilanClubsTitle,
+    carouselCopy.nyeSpecialTailTitle,
+    carouselCopy.nyeTop13Title,
+    filtered,
+    hasActiveFilter,
+  ]);
 
   const renderCapodannoCard = (event: CapodannoEventItem, index: number) => {
     const localized = getCapodannoLocalizedEventContent(event, locale);
@@ -460,12 +485,46 @@ export default function CapodannoInteractiveFilter({
         </div>
       ) : (
         <div id="catalogo-eventi" data-no-lightbox="true" className="space-y-12">
+          {catalogBands.length > 1 && (
+            <nav
+              aria-label={carouselCopy.regionLabel}
+              className="flex flex-wrap items-center gap-2 border-b border-[#F6F1E7]/12 pb-4"
+            >
+              {catalogBands.map((band) => (
+                <a
+                  key={`jump-${band.key}`}
+                  href={`#${band.key}`}
+                  className="inline-flex min-h-[40px] items-center border border-[#F6F1E7]/18 bg-[#141311] px-3.5 py-2 text-xs font-bold text-[#F6F1E7] transition hover:border-champagne hover:text-champagne"
+                >
+                  {band.heading} ({band.items.length})
+                </a>
+              ))}
+              <Link
+                href="/alps-apres-ski"
+                locale={locale}
+                className="inline-flex min-h-[40px] items-center bg-[#EAE3D5] px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#25D366] hover:text-[#050505]"
+              >
+                {carouselCopy.nyeAlpineHubCta} →
+              </Link>
+            </nav>
+          )}
           {catalogBands.map((band) => (
-            <section key={band.key} className="space-y-3">
+            <section id={band.key} key={band.key} className="scroll-mt-24 space-y-3">
               {band.heading ? (
-                <h3 className="border-b border-[#F6F1E7]/14 pb-2.5 font-display text-xl font-bold uppercase text-[#F6F1E7] sm:text-2xl">
-                  {band.heading}
-                </h3>
+                <div className="flex flex-col justify-between gap-2 border-b border-[#F6F1E7]/14 pb-2.5 sm:flex-row sm:items-end">
+                  <h3 className="font-display text-xl font-bold uppercase text-[#F6F1E7] sm:text-2xl">
+                    {band.heading}
+                  </h3>
+                  {band.key === 'nye-alpine-mountain' && (
+                    <Link
+                      href="/alps-apres-ski"
+                      locale={locale}
+                      className="inline-flex min-h-[40px] shrink-0 items-center bg-[#EAE3D5] px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#25D366] hover:text-[#050505]"
+                    >
+                      {carouselCopy.nyeAlpineHubCta} →
+                    </Link>
+                  )}
+                </div>
               ) : null}
               <HumanEventCarousel
                 locale={locale}

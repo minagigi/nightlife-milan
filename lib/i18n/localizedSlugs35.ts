@@ -1601,6 +1601,12 @@ const SEO_HUB_SPECS: Array<{
     build: (tk) => `/bergamo-brescia-${tk.club}-${tk.vipTables}`,
     aliases: ['/bergamo', '/brescia', '/franciacorta', '/clubs-bergamo-brescia'],
   },
+  {
+    canonicalPath: '/alps-apres-ski',
+    itPath: '/montagna-apres-ski-capodanno-alpi',
+    build: (tk) => `/alps-apres-ski-${tk.newYearsEve}-${tk.vipTables}`,
+    aliases: ['/montagna-apres-ski', '/apres-ski-alpi', '/capodanno-montagna-alpi', '/courmayeur-campiglio-cortina'],
+  },
   { canonicalPath: '/guides', itPath: '/guide-vita-notturna-milano', build: (tk) => `/${tk.guide}-${tk.nightlife}-${tk.milan}` },
   { canonicalPath: '/zones', itPath: '/quartieri-vita-notturna-milano', build: (tk) => `/${tk.zone}-${tk.nightlife}-${tk.milan}` },
   { canonicalPath: '/genres', itPath: '/generi-musicali-discoteche-milano', build: (tk) => `/${tk.music}-${tk.milan}` },

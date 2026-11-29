@@ -10,9 +10,32 @@ export interface HumanCarouselCopy {
   upcomingDatesTitle: string;
   nyeTop13Title: string;
   nyeMoreBandPrefix: string;
+  nyeMilanClubsTitle: string;
+  nyeAlpineMountainTitle: string;
+  nyeBrianzaLombardiaTitle: string;
+  nyeSpecialTailTitle: string;
+  nyeAlpineHubCta: string;
 }
 
-const COPY_BY_LOCALE: Record<string, HumanCarouselCopy> = {
+type BaseHumanCarouselCopy = Omit<
+  HumanCarouselCopy,
+  | 'nyeMilanClubsTitle'
+  | 'nyeAlpineMountainTitle'
+  | 'nyeBrianzaLombardiaTitle'
+  | 'nyeSpecialTailTitle'
+  | 'nyeAlpineHubCta'
+>;
+
+type ThematicBandCopy = Pick<
+  HumanCarouselCopy,
+  | 'nyeMilanClubsTitle'
+  | 'nyeAlpineMountainTitle'
+  | 'nyeBrianzaLombardiaTitle'
+  | 'nyeSpecialTailTitle'
+  | 'nyeAlpineHubCta'
+>;
+
+const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
   en: {
     regionLabel: 'Events carousel',
     prev: 'Previous event card',
@@ -470,7 +493,260 @@ const COPY_BY_LOCALE: Record<string, HumanCarouselCopy> = {
   },
 };
 
+const THEMATIC_BANDS_BY_LOCALE: Record<string, ThematicBandCopy> = {
+  en: {
+    nyeMilanClubsTitle: 'Partner Clubs, Rooftops & Gala Dinners in Milan City',
+    nyeAlpineMountainTitle: 'Alps & Mountain NYE: Courmayeur, Campiglio, Cortina, Cervinia & Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza & Brianza, Bergamo, Brescia, Lakes & Lombardy',
+    nyeSpecialTailTitle: 'January Special Dates & Lake Garda Flagship Events',
+    nyeAlpineHubCta: 'Explore All 34 Alpine & Après-Ski Events',
+  },
+  it: {
+    nyeMilanClubsTitle: 'Club Partner, Rooftop e Gran Cenoni a Milano Città',
+    nyeAlpineMountainTitle: 'Capodanno sulle Alpi: Courmayeur, Campiglio, Cortina, Cervinia e Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza e Brianza, Bergamo, Brescia, Laghi e Lombardia',
+    nyeSpecialTailTitle: 'Date Speciali di Gennaio e Lago di Garda',
+    nyeAlpineHubCta: 'Esplora tutti i 34 Eventi Alpi e Après-Ski',
+  },
+  es: {
+    nyeMilanClubsTitle: 'Clubes Socios, Rooftops y Cenas de Gala en Milán Ciudad',
+    nyeAlpineMountainTitle: 'Nochevieja en los Alpes: Courmayeur, Campiglio, Cortina, Cervinia y Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza y Brianza, Bérgamo, Brescia, Lagos y Lombardía',
+    nyeSpecialTailTitle: 'Fechas Especiales de Enero y Lago de Garda',
+    nyeAlpineHubCta: 'Ver los 34 Eventos en los Alpes y Après-Ski',
+  },
+  fr: {
+    nyeMilanClubsTitle: 'Clubs Partenaires, Rooftops et Dîners de Gala à Milan Ville',
+    nyeAlpineMountainTitle: 'Nouvel An dans les Alpes: Courmayeur, Campiglio, Cortina, Cervinia et Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza et Brianza, Bergame, Brescia, Lacs et Lombardie',
+    nyeSpecialTailTitle: 'Dates Spéciales de Janvier et Lac de Garde',
+    nyeAlpineHubCta: 'Découvrir les 34 Soirées Alpes et Après-Ski',
+  },
+  de: {
+    nyeMilanClubsTitle: 'Partner-Clubs, Rooftops und Galadinner in Mailand Stadt',
+    nyeAlpineMountainTitle: 'Silvester in den Alpen: Courmayeur, Campiglio, Cortina, Cervinia und Veltlin',
+    nyeBrianzaLombardiaTitle: 'Monza und Brianza, Bergamo, Brescia, Seen und Lombardei',
+    nyeSpecialTailTitle: 'Sondertermine im Januar und Gardasee',
+    nyeAlpineHubCta: 'Alle 34 Alpen- und Après-Ski-Events entdecken',
+  },
+  pt: {
+    nyeMilanClubsTitle: 'Clubes Parceiros, Rooftops e Jantares de Gala em Milão Cidade',
+    nyeAlpineMountainTitle: 'Réveillon nos Alpes: Courmayeur, Campiglio, Cortina, Cervinia e Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza e Brianza, Bérgamo, Brescia, Lagos e Lombardia',
+    nyeSpecialTailTitle: 'Datas Especiais de Janeiro e Lago de Garda',
+    nyeAlpineHubCta: 'Explorar os 34 Eventos nos Alpes e Après-Ski',
+  },
+  nl: {
+    nyeMilanClubsTitle: 'Partnerclubs, Rooftops en Galadiners in Milaan Stad',
+    nyeAlpineMountainTitle: 'Oud & Nieuw in de Alpen: Courmayeur, Campiglio, Cortina, Cervinia en Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza en Brianza, Bergamo, Brescia, Meren en Lombardije',
+    nyeSpecialTailTitle: 'Speciale Januari-Avonden en Gardameer',
+    nyeAlpineHubCta: 'Bekijk alle 34 Alpen- en Après-Ski-Events',
+  },
+  ru: {
+    nyeMilanClubsTitle: 'Партнёрские Клубы, Руфтопы и Гала-Ужины в Городе Милан',
+    nyeAlpineMountainTitle: 'Новый Год в Альпах: Курмайор, Кампильо, Кортина, Червиния и Вальтеллина',
+    nyeBrianzaLombardiaTitle: 'Монца и Брианца, Бергамо, Брешиа, Озёра и Ломбардия',
+    nyeSpecialTailTitle: 'Особые Январские Даты и Озеро Гарда',
+    nyeAlpineHubCta: 'Все 34 События в Альпах и Апре-Ски',
+  },
+  tr: {
+    nyeMilanClubsTitle: 'Milano Şehir İçi Partner Kulüpler, Rooftop ve Gala Yemekleri',
+    nyeAlpineMountainTitle: 'Alplerde Yılbaşı: Courmayeur, Campiglio, Cortina, Cervinia ve Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza ve Brianza, Bergamo, Brescia, Göller ve Lombardiya',
+    nyeSpecialTailTitle: 'Ocak Özel Tarihleri ve Garda Gölü',
+    nyeAlpineHubCta: '34 Alp ve Après-Ski Etkinliğini Keşfet',
+  },
+  zh: {
+    nyeMilanClubsTitle: '米兰市区合作俱乐部、屋顶露台与跨年晚宴',
+    nyeAlpineMountainTitle: '阿尔卑斯山跨年：库马耶、坎皮格里奥、科尔蒂纳、切尔维尼亚与瓦尔泰利纳',
+    nyeBrianzaLombardiaTitle: '蒙扎与布里安扎、贝加莫、布雷西亚、湖区与伦巴第',
+    nyeSpecialTailTitle: '一月特别派对与加尔达湖精选',
+    nyeAlpineHubCta: '浏览全部34场阿尔卑斯与雪后派对',
+  },
+  ar: {
+    nyeMilanClubsTitle: 'نوادي الشركاء والأسطح البانورامية وعشاء الغالا في مدينة ميلانو',
+    nyeAlpineMountainTitle: 'رأس السنة في جبال الألب: كورمايور وكامبيليو وكورتينا وتشيرفينيا وفالتيلينا',
+    nyeBrianzaLombardiaTitle: 'مونزا وبريانزا وبيرغامو وبريشيا والبحيرات ولومبارديا',
+    nyeSpecialTailTitle: 'مواعيد يناير الخاصة وبحيرة غاردا',
+    nyeAlpineHubCta: 'استكشف جميع فعاليات الألب وأبريه سكي الـ 34',
+  },
+  bg: {
+    nyeMilanClubsTitle: 'Партньорски Клубове, Руфтопи и Гала Вечери в Град Милано',
+    nyeAlpineMountainTitle: 'Нова Година в Алпите: Курмайор, Кампильо, Кортина, Червиния и Валтелина',
+    nyeBrianzaLombardiaTitle: 'Монца и Брианца, Бергамо, Бреша, Езера и Ломбардия',
+    nyeSpecialTailTitle: 'Специални Януарски Дати и Езерото Гарда',
+    nyeAlpineHubCta: 'Разгледай Всички 34 Алпийски и Апре-Ски Събития',
+  },
+  hr: {
+    nyeMilanClubsTitle: 'Partnerski Klubovi, Rooftopovi i Svečane Večere u Gradu Milanu',
+    nyeAlpineMountainTitle: 'Nova Godina u Alpama: Courmayeur, Campiglio, Cortina, Cervinia i Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza i Brianza, Bergamo, Brescia, Jezera i Lombardija',
+    nyeSpecialTailTitle: 'Posebni Siječanjski Datumi i Jezero Garda',
+    nyeAlpineHubCta: 'Istraži Svih 34 Alpskih i Après-Ski Događanja',
+  },
+  cs: {
+    nyeMilanClubsTitle: 'Partnerské Kluby, Rooftopy a Galavečeře ve Městě Milán',
+    nyeAlpineMountainTitle: 'Silvestr v Alpách: Courmayeur, Campiglio, Cortina, Cervinia a Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza a Brianza, Bergamo, Brescia, Jezera a Lombardie',
+    nyeSpecialTailTitle: 'Speciální Lednové Termíny a Jezero Garda',
+    nyeAlpineHubCta: 'Prozkoumat Všech 34 Alpských a Après-Ski Akcí',
+  },
+  da: {
+    nyeMilanClubsTitle: 'Partnerklubber, Rooftops og Gallamiddage i Milano By',
+    nyeAlpineMountainTitle: 'Nytår i Alperne: Courmayeur, Campiglio, Cortina, Cervinia og Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza og Brianza, Bergamo, Brescia, Søer og Lombardiet',
+    nyeSpecialTailTitle: 'Særlige Januardatoer og Gardasøen',
+    nyeAlpineHubCta: 'Udforsk Alle 34 Alpe- og Après-Ski-Events',
+  },
+  et: {
+    nyeMilanClubsTitle: 'Partnerklubid, Katuseterrassid ja Galaõhtusöögid Milano Linnas',
+    nyeAlpineMountainTitle: 'Aastavahetus Alpides: Courmayeur, Campiglio, Cortina, Cervinia ja Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza ja Brianza, Bergamo, Brescia, Järved ja Lombardia',
+    nyeSpecialTailTitle: 'Jaanuari Erikuupäevad ja Garda Järv',
+    nyeAlpineHubCta: 'Vaata Kõiki 34 Alpi ja Après-Ski Üritust',
+  },
+  fi: {
+    nyeMilanClubsTitle: 'Kumppaniklubit, Kattoterassit ja Gaalaillalliset Milanon Kaupungissa',
+    nyeAlpineMountainTitle: 'Uusivuosi Alpeilla: Courmayeur, Campiglio, Cortina, Cervinia ja Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza ja Brianza, Bergamo, Brescia, Järvet ja Lombardia',
+    nyeSpecialTailTitle: 'Tammikuun Erikoisillat ja Gardajärvi',
+    nyeAlpineHubCta: 'Tutustu Kaikkiin 34 Alppi- ja Après-Ski-Tapahtumaan',
+  },
+  el: {
+    nyeMilanClubsTitle: 'Συνεργαζόμενα Κλαμπ, Rooftops και Gala Δείπνα στην Πόλη του Μιλάνου',
+    nyeAlpineMountainTitle: 'Πρωτοχρονιά στις Άλπεις: Courmayeur, Campiglio, Cortina, Cervinia και Valtellina',
+    nyeBrianzaLombardiaTitle: 'Μόντσα και Μπριάντσα, Μπέργκαμο, Μπρέσια, Λίμνες και Λομβαρδία',
+    nyeSpecialTailTitle: 'Ειδικές Ημερομηνίες Ιανουαρίου και Λίμνη Γκάρντα',
+    nyeAlpineHubCta: 'Δείτε και τις 34 Εκδηλώσεις Άλπεων και Après-Ski',
+  },
+  hu: {
+    nyeMilanClubsTitle: 'Partner Klubok, Rooftopok és Gálavacsorák Milánó Városában',
+    nyeAlpineMountainTitle: 'Szilveszter az Alpokban: Courmayeur, Campiglio, Cortina, Cervinia és Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza és Brianza, Bergamo, Brescia, Tavak és Lombardia',
+    nyeSpecialTailTitle: 'Különleges Januári Dátumok és Garda-tó',
+    nyeAlpineHubCta: 'Fedezze fel mind a 34 Alpesi és Après-Ski Eseményt',
+  },
+  ga: {
+    nyeMilanClubsTitle: 'Clubanna Comhpháirtíochta, Rooftops agus Dinnéir Mhóra i gCathair Milano',
+    nyeAlpineMountainTitle: 'Oíche Chinn Bhliana sna hAlpa: Courmayeur, Campiglio, Cortina, Cervinia agus Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza agus Brianza, Bergamo, Brescia, Lochanna agus an Lombaird',
+    nyeSpecialTailTitle: 'Dátaí Speisialta Eanáir agus Loch Garda',
+    nyeAlpineHubCta: 'Féach ar na 34 Imeacht sna hAlpa agus Après-Ski',
+  },
+  lv: {
+    nyeMilanClubsTitle: 'Partneru Klubi, Jumta Terases un Svētku Vakariņas Milānas Pilsētā',
+    nyeAlpineMountainTitle: 'Vecgada Vakars Alpos: Courmayeur, Campiglio, Cortina, Cervinia un Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monca un Brianca, Bergamo, Breša, Ezeri un Lombardija',
+    nyeSpecialTailTitle: 'Īpašie Janvāra Datumi un Gardas Ezers',
+    nyeAlpineHubCta: 'Apskatīt Visus 34 Alpu un Après-Ski Pasākumus',
+  },
+  lt: {
+    nyeMilanClubsTitle: 'Partnerių Klubai, Stogo Terasos ir Šventinės Vakarienės Milano Mieste',
+    nyeAlpineMountainTitle: 'Naujieji Metai Alpėse: Courmayeur, Campiglio, Cortina, Cervinia ir Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monca ir Brianca, Bergamas, Breša, Ežerai ir Lombardija',
+    nyeSpecialTailTitle: 'Specialios Sausio Datos ir Gardos Ežeras',
+    nyeAlpineHubCta: 'Peržiūrėti Visus 34 Alpių ir Après-Ski Renginius',
+  },
+  mt: {
+    nyeMilanClubsTitle: 'Klabbs Imsieħba, Rooftops u Ikliet ta’ Gala fil-Belt ta’ Milan',
+    nyeAlpineMountainTitle: 'L-Ewwel tas-Sena fl-Alpi: Courmayeur, Campiglio, Cortina, Cervinia u Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza u Brianza, Bergamo, Brescia, Lagi u Lombardija',
+    nyeSpecialTailTitle: 'Dati Speċjali ta’ Jannar u l-Lag ta’ Garda',
+    nyeAlpineHubCta: 'Esplora l-34 Avveniment kollha fl-Alpi u Après-Ski',
+  },
+  pl: {
+    nyeMilanClubsTitle: 'Kluby Partnerskie, Rooftopy i Kolacje Galowe w Mieście Mediolan',
+    nyeAlpineMountainTitle: 'Sylwester w Alpach: Courmayeur, Campiglio, Cortina, Cervinia i Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza i Brianza, Bergamo, Brescia, Jeziora i Lombardia',
+    nyeSpecialTailTitle: 'Specjalne Terminy Styczniowe i Jezioro Garda',
+    nyeAlpineHubCta: 'Zobacz Wszystkie 34 Wydarzenia w Alpach i Après-Ski',
+  },
+  ro: {
+    nyeMilanClubsTitle: 'Cluburi Partenere, Rooftopuri și Cine Festive în Orașul Milano',
+    nyeAlpineMountainTitle: 'Revelion în Alpi: Courmayeur, Campiglio, Cortina, Cervinia și Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza și Brianza, Bergamo, Brescia, Lacuri și Lombardia',
+    nyeSpecialTailTitle: 'Date Speciale în Ianuarie și Lacul Garda',
+    nyeAlpineHubCta: 'Explorează Toate cele 34 de Evenimente din Alpi și Après-Ski',
+  },
+  sk: {
+    nyeMilanClubsTitle: 'Partnerské Kluby, Rooftopy a Galavečere v Meste Miláno',
+    nyeAlpineMountainTitle: 'Silvester v Alpách: Courmayeur, Campiglio, Cortina, Cervinia a Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza a Brianza, Bergamo, Brescia, Jazerá a Lombardia',
+    nyeSpecialTailTitle: 'Špeciálne Januárové Termíny a Jazero Garda',
+    nyeAlpineHubCta: 'Preskúmať Všetkých 34 Alpských a Après-Ski Podujatí',
+  },
+  sl: {
+    nyeMilanClubsTitle: 'Partnerski Klubi, Strešne Terase in Slavnostne Večerje v Mestu Milano',
+    nyeAlpineMountainTitle: 'Silvestrovanje v Alpah: Courmayeur, Campiglio, Cortina, Cervinia in Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza in Brianza, Bergamo, Brescia, Jezera in Lombardija',
+    nyeSpecialTailTitle: 'Posebni Januarski Termini in Gardsko Jezero',
+    nyeAlpineHubCta: 'Razišči Vseh 34 Alpskih in Après-Ski Dogodkov',
+  },
+  sv: {
+    nyeMilanClubsTitle: 'Partnerklubbar, Takbarer och Galamiddagar i Milano Stad',
+    nyeAlpineMountainTitle: 'Nyår i Alperna: Courmayeur, Campiglio, Cortina, Cervinia och Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza och Brianza, Bergamo, Brescia, Sjöar och Lombardiet',
+    nyeSpecialTailTitle: 'Särskilda Januaridatum och Gardasjön',
+    nyeAlpineHubCta: 'Utforska Alla 34 Alp- och Après-Ski-Event',
+  },
+  no: {
+    nyeMilanClubsTitle: 'Partnerklubber, Takterrasser og Gallamiddager i Milano By',
+    nyeAlpineMountainTitle: 'Nyttår i Alpene: Courmayeur, Campiglio, Cortina, Cervinia og Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza og Brianza, Bergamo, Brescia, Innsjøer og Lombardia',
+    nyeSpecialTailTitle: 'Spesielle Januardatoer og Gardasjøen',
+    nyeAlpineHubCta: 'Utforsk Alle 34 Alpe- og Après-Ski-Arrangementer',
+  },
+  is: {
+    nyeMilanClubsTitle: 'Samstarfsklúbbar, Þakbarir og Hátíðarkvöldverðir í Mílanóborg',
+    nyeAlpineMountainTitle: 'Áramót í Ölpunum: Courmayeur, Campiglio, Cortina, Cervinia og Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza og Brianza, Bergamo, Brescia, Vötn og Langbarðaland',
+    nyeSpecialTailTitle: 'Sérstakir Janúarviðburðir og Gardavatn',
+    nyeAlpineHubCta: 'Skoða Alla 34 Alpa- og Après-Ski-Viðburði',
+  },
+  uk: {
+    nyeMilanClubsTitle: 'Партнерські Клуби, Руфтопи та Гала-Вечері у Місті Мілан',
+    nyeAlpineMountainTitle: 'Новий Рік в Альпах: Курмайор, Кампійо, Кортіна, Червінія та Вальтелліна',
+    nyeBrianzaLombardiaTitle: 'Монца і Бріанца, Бергамо, Брешія, Озера та Ломбардія',
+    nyeSpecialTailTitle: 'Особливі Січневі Дати та Озеро Гарда',
+    nyeAlpineHubCta: 'Переглянути Усі 34 Події в Альпах та Апре-Скі',
+  },
+  sq: {
+    nyeMilanClubsTitle: 'Klube Partnere, Rooftop dhe Darka Gala në Qytetin e Milanos',
+    nyeAlpineMountainTitle: 'Viti i Ri në Alpe: Courmayeur, Campiglio, Cortina, Cervinia dhe Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza dhe Brianza, Bergamo, Brescia, Liqenet dhe Lombardia',
+    nyeSpecialTailTitle: 'Data Speciale të Janarit dhe Liqeni i Gardës',
+    nyeAlpineHubCta: 'Shiko të 34 Eventet në Alpe dhe Après-Ski',
+  },
+  sr: {
+    nyeMilanClubsTitle: 'Партнерски Клубови, Руфтопови и Свечане Вечере у Граду Милану',
+    nyeAlpineMountainTitle: 'Нова Година у Алпима: Курмајор, Кампиљо, Кортина, Червинија и Валтелина',
+    nyeBrianzaLombardiaTitle: 'Монца и Бријанца, Бергамо, Бреша, Језера и Ломбардија',
+    nyeSpecialTailTitle: 'Посебни Јануарски Термини и Језеро Гарда',
+    nyeAlpineHubCta: 'Истражи Свих 34 Алпских и Après-Ski Догађаја',
+  },
+  bs: {
+    nyeMilanClubsTitle: 'Partnerski Klubovi, Rooftopovi i Svečane Večere u Gradu Milanu',
+    nyeAlpineMountainTitle: 'Nova Godina u Alpama: Courmayeur, Campiglio, Cortina, Cervinia i Valtellina',
+    nyeBrianzaLombardiaTitle: 'Monza i Brianza, Bergamo, Brescia, Jezera i Lombardija',
+    nyeSpecialTailTitle: 'Posebni Januarski Termini i Jezero Garda',
+    nyeAlpineHubCta: 'Istraži Svih 34 Alpskih i Après-Ski Događaja',
+  },
+  mk: {
+    nyeMilanClubsTitle: 'Партнерски Клубови, Руфтопови и Гала Вечери во Град Милано',
+    nyeAlpineMountainTitle: 'Нова Година на Алпите: Курмајор, Кампиљо, Кортина, Червинија и Валтелина',
+    nyeBrianzaLombardiaTitle: 'Монца и Бријанца, Бергамо, Бреша, Езера и Ломбардија',
+    nyeSpecialTailTitle: 'Специјални Јануарски Датуми и Езерото Гарда',
+    nyeAlpineHubCta: 'Истражи ги Сите 34 Алпски и Après-Ski Настани',
+  },
+};
+
 export function getHumanCarouselCopy(locale?: string | null): HumanCarouselCopy {
   const clean = (locale || 'en').toLowerCase().split('-')[0].trim();
-  return COPY_BY_LOCALE[clean] || COPY_BY_LOCALE.en;
+  const base = BASE_COPY_BY_LOCALE[clean] || BASE_COPY_BY_LOCALE.en;
+  const thematic = THEMATIC_BANDS_BY_LOCALE[clean] || THEMATIC_BANDS_BY_LOCALE.en;
+  return {
+    ...base,
+    ...thematic,
+  };
 }
