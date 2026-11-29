@@ -3426,7 +3426,7 @@ function buildNarrativeAndFaqs(
             'Antipasti al centro: Parmigiana, Bufala, Polipetti alla Luciana, Polpette al sugo',
             'Primo: Mezzi Paccheri al ragù napoletano + Sorbetto al limone di Amalfi',
             'Acqua, vino della casa e caffè inclusi al tavolo',
-            `Prenotazione diretta tavoli Cena Spettacolo esclusivamente via WhatsApp ${PHONE} (zero fee)`,
+            `Prenotazione diretta tavoli Cena Spettacolo via WhatsApp ${PHONE}`,
           ],
           ctaKind: 'whatsapp',
           ctaLabel: 'Prenota Menu 70€ su WhatsApp',
@@ -3671,7 +3671,7 @@ function buildNarrativeAndFaqs(
               'Antipasti to share: Parmigiana di melanzane, Mozzarella di bufala, Polipetti alla Luciana, Polpette al sugo',
               'Main course: Mezzi Paccheri al ragù napoletano + Amalfi lemon sorbet',
               'Water, house wine, espresso coffee, and club entry from 23:00 included',
-              `Direct seated dinner table confirmation exclusively via WhatsApp ${PHONE} with zero markup`,
+              `Direct seated dinner table confirmation via WhatsApp ${PHONE}`,
             ],
             ctaKind: 'whatsapp',
             ctaLabel: 'Book €70 Dinner on WhatsApp',
@@ -3786,7 +3786,7 @@ function buildNarrativeAndFaqs(
   const vipConciergeNote = isIt
     ? `Tavoli VIP Front (3.200€), DJ Table (5.000€) e abbinamenti personalizzati per gruppi della Cena Spettacolo Partenopea da 70€ vengono gestiti in tempo reale su WhatsApp ${PHONE} (24/7) con pagamento anticipato al 100% e zero commissioni d’agenzia.`
     : isZh
-      ? `VIP Front (3.200€)、DJ 台 (5.000€) 与 70€ 晚宴 团体 拼桌 均可 随时 联系 24/7 WhatsApp ${PHONE} 实时 确认，全程 100% 透明 预付 零 中介费。`
+      ? `VIP Front (3.200€)、DJ 台 (5.000€) 与 70€ 晚宴 团体 拼桌 均可 随时 联系 24/7 WhatsApp ${PHONE} 实时 确认，全程 100% 预付 实时 确认。`
       : `VIP Front (€3.200), DJ Table (€5.000), and custom large-group seating for the €70 Cena Spettacolo Partenopea are confirmed live 24/7 on WhatsApp ${PHONE} under 100% prepayment with zero agency fees.`;
 
   const dressCodeOkItems = isIt

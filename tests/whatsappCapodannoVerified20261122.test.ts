@@ -30,12 +30,12 @@ test('WhatsApp-verified NYE 2027 venues (TOM, Mood Live, Coco Beach, Carroponte,
     assert.ok(fs.statSync(abs).size <= 300 * 1024, `Oversized asset ${rel}`);
   }
 
-  // TOM is PARTNER -> WhatsApp only, ZERO Single Pass checkout
+  // TOM is PARTNER -> internal checkout enabled with +20% fee (29 Nov 2026 rule)
   const tom = getCapodannoEventBySlug('capodanno-tom-the-ordinary-market-milano');
   assert.ok(tom);
   assert.equal(tom.partner, true);
   assert.equal(tom.priceFromEur, 30);
-  assert.equal(getVenueIdByEventSlug(tom.slug), null);
+  assert.equal(getVenueIdByEventSlug(tom.slug), 'tom-milano');
 
   // Mood Live / Garden Club is non-partner -> €30 after-dinner entry + €65 Royal Buffet SKU
   const mood = getCapodannoEventBySlug('capodanno-mood-live-milano');

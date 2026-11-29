@@ -69,11 +69,11 @@ test('Terrazza Duomo 21 (1F), Terrazza MA.RE (5F) & Single Pass SKUs all compute
     );
   }
 
-  // Single Pass SKUs are 20% on single-pass channel, while partner venues direct are 0% (T-031)
+  // Regola 29 nov 2026: Single Pass SKUs and partner venues on internal checkout both apply +20% fee
   assert.equal(SINGLE_PASS_FEE_RATE, 0.2);
   const spSku = SKU_BY_ID.get('justme-club-entry')!;
   assert.equal(getSkuFeeRate(spSku, 'single-pass'), 0.2);
-  assert.equal(getSkuFeeRate(spSku, 'venue'), 0);
+  assert.equal(getSkuFeeRate(spSku, 'venue'), 0.2);
   const spPrice = computeSinglePassPrice(spSku.basePriceCents, 1, getSkuFeeRate(spSku, 'single-pass'));
   assert.equal(spPrice.unitFeeCents, Math.round(spSku.basePriceCents * 0.2));
   assert.equal(spPrice.unitTotalCents, spPrice.unitBaseCents + spPrice.unitFeeCents);
@@ -612,7 +612,7 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
     assert.equal(spOk.feeCents, 2800);
     assert.equal(spOk.totalEurCents, 16800);
 
-    // 6. T-031 Partner venue direct checkout (channel: 'venue'): Bischeri Dinner €140 + 0% fee = €140
+    // 6. Regola 29 nov 2026 Partner venue direct checkout (channel: 'venue'): Bischeri Dinner €140 + 20% fee = €168
     const partnerRes = await checkoutPost(
       mkPost({
         locale: 'it',
@@ -637,14 +637,14 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
     };
     assert.equal(partnerOk.ok, true);
     assert.equal(partnerOk.subtotalBaseCents, 14000);
-    assert.equal(partnerOk.feeRate, 0);
-    assert.equal(partnerOk.feeCents, 0);
-    assert.equal(partnerOk.totalEurCents, 14000);
+    assert.equal(partnerOk.feeRate, 0.2);
+    assert.equal(partnerOk.feeCents, 2800);
+    assert.equal(partnerOk.totalEurCents, 16800);
 
     const partnerSavedOrder = await getOrderById(partnerOk.orderId);
     assert.ok(partnerSavedOrder);
     const partnerMail = buildSinglePassOrderEmail(partnerSavedOrder);
-    assert.equal(partnerMail.html.includes('Transaction Fees'), false, 'Partner 0% email must not include Transaction Fees row');
+    assert.equal(partnerMail.html.includes('Transaction Fees'), true, 'Partner +20% email must include Concierge & Transaction Fees row');
 
     // 7. T-031 New non-partner location checkout (channel: 'venue'): Barchetta Como 175€ + 20% (35€) = 210€
     const barchettaRes = await checkoutPost(
@@ -712,9 +712,9 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
     assert.equal(capturedPaymentIntentBodies[3].get('amount'), '16800');
     assert.equal(capturedPaymentIntentBodies[3].get('metadata[fee_rate]'), '0.2');
     assert.equal(capturedPaymentIntentBodies[3].get('metadata[venue_net_eur_cents]'), '14000');
-    assert.equal(capturedPaymentIntentBodies[4].get('amount'), '14000');
-    assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_rate]'), '0');
-    assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_eur_cents]'), '0');
+    assert.equal(capturedPaymentIntentBodies[4].get('amount'), '16800');
+    assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_rate]'), '0.2');
+    assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_eur_cents]'), '2800');
     assert.equal(capturedPaymentIntentBodies[5].get('amount'), '21000');
     assert.equal(capturedPaymentIntentBodies[5].get('metadata[fee_rate]'), '0.2');
     assert.equal(capturedPaymentIntentBodies[6].get('amount'), '28800');

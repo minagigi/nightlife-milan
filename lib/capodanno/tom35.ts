@@ -129,7 +129,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
     title: 'Capodanno TOM. Milano 2027 · The Midnight Ball in Via Molino delle Armi',
     subtitle: `TOM. The Ordinary Market · ${TOM_ADDR} · 31 dic ${TOM_HOURS}`,
     description:
-      'TOM. (The Ordinary Market) in Via Molino delle Armi 16 apre il 31 dicembre 2026 con il programma ufficiale «The Midnight Ball»: Cena di Gala dalle 20:30 a 150€ Early Bird a scelta tra Menu di Carne e Menu di Pesce (flûte Bellavista Alma, 1 bottiglia di vino ogni 4, acqua e guardaroba inclusi), Ingresso Dopocena dalle 00:30 a 30€ Early Bird con 1 drink e Tavoli VIP dalle 00:30 da 600€ (8 ospiti), 900€ pedana (10) e 1.500€ consolle (15). Prenotazioni ufficiali partner senza commissioni su WhatsApp +39 351 912 7047.',
+      'TOM. (The Ordinary Market) in Via Molino delle Armi 16 apre il 31 dicembre 2026 con il programma ufficiale «The Midnight Ball»: Cena di Gala dalle 20:30 a 150€ Early Bird a scelta tra Menu di Carne e Menu di Pesce (flûte Bellavista Alma, 1 bottiglia di vino ogni 4, acqua e guardaroba inclusi), Ingresso Dopocena dalle 00:30 a 30€ Early Bird con 1 drink e Tavoli VIP dalle 00:30 da 600€ (8 ospiti), 900€ pedana (10) e 1.500€ consolle (15). Prenotazione online sul sito o con il Concierge WhatsApp +39 351 912 7047.',
     musicAndFormat: 'The Midnight Ball · Gala Dinner (20:30) & Club House, Nu-Disco, Hip-Hop (00:30–05:00)',
     dressCode: 'Fashion / Cocktail Attire elegante da sera',
     priceSummary: 'Ingresso 00:30 Early Bird 30€ (1 drink) · Gala Dinner 20:30 Early Bird 150€ (Carne o Pesce) · Tavoli 600€ / 900€ / 1.500€',
@@ -154,7 +154,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
       `Location: TOM. The Ordinary Market (${TOM_ADDR})`,
       'Cena dalle 20:30: 150€ Early Bird (Menu di Carne o Menu di Pesce con Bellavista Alma, vino 1/4 e guardaroba)',
       'Dopocena dalle 00:30: 30€ Early Bird (1 drink) · Tavoli 600€ x 8 / 900€ x 10 / 1.500€ x 15',
-      'Partner ufficiale Nightlife Milan · prenotazione diretta senza fee su WhatsApp +39 351 912 7047',
+      'Partner ufficiale Nightlife Milan · prenotazione online o su WhatsApp +39 351 912 7047',
     ],
     sourceBasis:
       'Listino, Menu Cena (Carne e Pesce) e Bottle List ufficiali 2027 confermati direttamente da TOM. The Ordinary Market (Via Molino delle Armi 16): Gala Dinner 150€ Early Bird (20:30), Ingresso Club 30€ Early Bird con 1 drink (00:30), Tavoli 600€ x 8 / 900€ x 10 / 1.500€ x 15. Prenotazioni partner WhatsApp +39 351 912 7047.',
@@ -175,7 +175,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
     title: 'TOM. The Ordinary Market Milan NYE 2027 · The Midnight Ball',
     subtitle: `TOM. The Ordinary Market · ${TOM_ADDR} · Dec 31, ${TOM_HOURS}`,
     description:
-      'TOM. (The Ordinary Market) on Via Molino delle Armi 16 presents its official NYE 2027 programme "The Midnight Ball": Seated Gala Dinner from 20:30 at €150 Early Bird with Meat or Fish menu (Bellavista Alma welcome flute, 1 wine bottle per 4 guests, water and coat check included), Club Entry from 00:30 at €30 Early Bird with 1 drink, and VIP Tables from 00:30 at €600 (8 guests), €900 deck (10), and €1,500 DJ console (15). Direct official partner booking with zero booking fees on WhatsApp +39 351 912 7047.',
+      'TOM. (The Ordinary Market) on Via Molino delle Armi 16 presents its official NYE 2027 programme "The Midnight Ball": Seated Gala Dinner from 20:30 at €150 Early Bird with Meat or Fish menu (Bellavista Alma welcome flute, 1 wine bottle per 4 guests, water and coat check included), Club Entry from 00:30 at €30 Early Bird with 1 drink, and VIP Tables from 00:30 at €600 (8 guests), €900 deck (10), and €1,500 DJ console (15). Official partner booking online or on WhatsApp +39 351 912 7047.',
     musicAndFormat: 'The Midnight Ball · Gala Dinner (20:30) & House, Nu-Disco, Hip-Hop Club (00:30–05:00)',
     dressCode: 'Fashion / Elevated Evening Cocktail Attire',
     priceSummary: '00:30 Club Entry Early Bird €30 (1 drink) · 20:30 Gala Dinner Early Bird €150 (Meat or Fish) · Tables €600 / €900 / €1,500',
@@ -200,7 +200,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
       `Venue: TOM. The Ordinary Market (${TOM_ADDR})`,
       'Dinner from 20:30: €150 Early Bird (Meat or Fish Menu with Bellavista Alma, wine 1/4 & coat check)',
       'After-Midnight from 00:30: €30 Early Bird (1 drink) · VIP Tables €600 (8) / €900 (10) / €1,500 (15)',
-      'Official Nightlife Milan Partner · direct booking with zero fees on WhatsApp +39 351 912 7047',
+      'Official Nightlife Milan Partner · book online or on WhatsApp +39 351 912 7047',
     ],
     sourceBasis:
       'Confirmed official NYE 2027 rate card, Meat & Fish Dinner Menus and Bottle List from TOM. The Ordinary Market (Via Molino delle Armi 16): €150 Early Bird Gala Dinner (20:30), €30 Early Bird Club Entry with 1 drink (00:30), VIP Tables €600 x 8 / €900 x 10 / €1,500 x 15. Direct partner bookings on WhatsApp +39 351 912 7047.',
@@ -221,7 +221,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
     title: 'Nochevieja TOM. The Ordinary Market Milán 2027 · The Midnight Ball',
     subtitle: `TOM. The Ordinary Market · ${TOM_ADDR} · 31 dic ${TOM_HOURS}`,
     description:
-      'TOM. The Ordinary Market en Via Molino delle Armi 16 confirma el programa oficial 2027 «The Midnight Ball»: Cena de Gala desde las 20:30 a 150€ Early Bird (Menú de Carne o Pescado con Bellavista Alma, 1 botella de vino cada 4, agua y guardarropa), Entrada Club desde las 00:30 a 30€ Early Bird con 1 copa y Mesas VIP de 600€ (8), 900€ (10) y 1.500€ (15). Reservas directas sin comisiones por WhatsApp +39 351 912 7047.',
+      'TOM. The Ordinary Market en Via Molino delle Armi 16 confirma el programa oficial 2027 «The Midnight Ball»: Cena de Gala desde las 20:30 a 150€ Early Bird (Menú de Carne o Pescado con Bellavista Alma, 1 botella de vino cada 4, agua y guardarropa), Entrada Club desde las 00:30 a 30€ Early Bird con 1 copa y Mesas VIP de 600€ (8), 900€ (10) y 1.500€ (15). Reservas directas por WhatsApp +39 351 912 7047.',
     musicAndFormat: 'The Midnight Ball · Cena de Gala (20:30) y Club House, Nu-Disco, Hip-Hop (00:30–05:00)',
     dressCode: 'Fashion / Etiqueta elegante de noche',
     priceSummary: 'Club 00:30 Early Bird 30€ (1 copa) · Cena de Gala 20:30 Early Bird 150€ · Mesas 600€ / 900€ / 1.500€',
@@ -234,7 +234,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
       `Sala: TOM. The Ordinary Market (${TOM_ADDR})`,
       'Cena 20:30: 150€ Early Bird (Carne o Pescado con Bellavista Alma y guardarropa)',
       'Club 00:30: 30€ Early Bird (1 copa) · Mesas 600€ / 900€ / 1.500€',
-      'Partner oficial sin comisiones · WhatsApp +39 351 912 7047',
+      'Partner oficial · reserva online o WhatsApp +39 351 912 7047',
     ],
     sourceBasis: 'Tarifas oficiales 2027, Menús Carne/Pescado y Carta de Botellas confirmados por TOM. Milano: Cena 150€, Club 30€, Mesas 600/900/1.500€.',
     scheduleHeading: 'Horario 31 de Diciembre 2026',
@@ -267,7 +267,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
       `Lieu : TOM. The Ordinary Market (${TOM_ADDR})`,
       'Dîner 20h30 : 150€ Early Bird (Viande ou Poisson, Bellavista Alma et vestiaire)',
       'Club 00h30 : 30€ Early Bird (1 verre) · Tables 600€ / 900€ / 1.500€',
-      'Partenaire officiel sans frais · WhatsApp +39 351 912 7047',
+      'Partenaire officiel · réservation en ligne ou WhatsApp +39 351 912 7047',
     ],
     sourceBasis: 'Tarifs officiels 2027, Menus Viande/Poisson et Carte des Bouteilles confirmés par TOM. Milan : Dîner 150€, Club 30€, Tables 600/900/1.500€.',
     scheduleHeading: 'Programme du 31 Décembre 2026',
@@ -333,7 +333,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
       `Local: TOM. The Ordinary Market (${TOM_ADDR})`,
       'Jantar 20:30: 150€ Early Bird (Carne ou Peixe com Bellavista Alma)',
       'Club 00:30: 30€ Early Bird (1 drink) · Mesas 600€ / 900€ / 1.500€',
-      'Parceiro oficial sem taxas · WhatsApp +39 351 912 7047',
+      'Parceiro oficial · reserva online ou WhatsApp +39 351 912 7047',
     ],
     sourceBasis: 'Tabela oficial 2027, Menus Carne/Peixe e Carta de Garrafas confirmados pelo TOM. Milão: Jantar 150€, Club 30€, Mesas 600/900/1.500€.',
     scheduleHeading: 'Programação 31 de Dezembro 2026',
@@ -353,7 +353,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
     title: 'Oud en Nieuw TOM. The Ordinary Market Milaan 2027 · The Midnight Ball',
     subtitle: `TOM. The Ordinary Market · ${TOM_ADDR} · 31 dec ${TOM_HOURS}`,
     description:
-      'TOM. The Ordinary Market aan de Via Molino delle Armi 16 presenteert het officiële 2027-programma «The Midnight Ball»: Galadiner vanaf 20:30 voor €150 Early Bird (Vlees- of Vismenu met Bellavista Alma, 1 fles wijn per 4 gasten, water en garderobe), Clubtoegang vanaf 00:30 voor €30 Early Bird (1 drankje) en VIP-tafels van €600 (8), €900 (10) en €1.500 (15). Directe partnerboeking zonder kosten via WhatsApp +39 351 912 7047.',
+      'TOM. The Ordinary Market aan de Via Molino delle Armi 16 presenteert het officiële 2027-programma «The Midnight Ball»: Galadiner vanaf 20:30 voor €150 Early Bird (Vlees- of Vismenu met Bellavista Alma, 1 fles wijn per 4 gasten, water en garderobe), Clubtoegang vanaf 00:30 voor €30 Early Bird (1 drankje) en VIP-tafels van €600 (8), €900 (10) en €1.500 (15). Directe partnerboeking via WhatsApp +39 351 912 7047.',
     musicAndFormat: 'The Midnight Ball · Galadiner (20:30) & House, Nu-Disco, Hip-Hop Club (00:30–05:00)',
     dressCode: 'Fashion / Stijlvolle cocktailkleding',
     priceSummary: 'Club 00:30 Early Bird €30 (1 drankje) · Galadiner 20:30 Early Bird €150 · Tafels €600 / €900 / €1.500',
@@ -386,7 +386,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
     title: 'Новый год в TOM. The Ordinary Market Милан 2027 · The Midnight Ball',
     subtitle: `TOM. The Ordinary Market · ${TOM_ADDR} · 31 дек ${TOM_HOURS}`,
     description:
-      'TOM. The Ordinary Market на Via Molino delle Armi 16 подтвердил официальную программу 2027 «The Midnight Ball»: Гала-ужин с 20:30 за 150€ Early Bird (Мясное или Рыбное меню, приветственный Bellavista Alma, 1 бутылка вина на 4 гостей, вода и гардероб), вход в клуб с 00:30 за 30€ Early Bird (1 напиток) и VIP-столы 600€ (8), 900€ (10) и 1.500€ (15). Прямое партнерское бронирование без комиссии в WhatsApp +39 351 912 7047.',
+      'TOM. The Ordinary Market на Via Molino delle Armi 16 подтвердил официальную программу 2027 «The Midnight Ball»: Гала-ужин с 20:30 за 150€ Early Bird (Мясное или Рыбное меню, приветственный Bellavista Alma, 1 бутылка вина на 4 гостей, вода и гардероб), вход в клуб с 00:30 за 30€ Early Bird (1 напиток) и VIP-столы 600€ (8), 900€ (10) и 1.500€ (15). Прямое партнерское бронирование в WhatsApp +39 351 912 7047.',
     musicAndFormat: 'The Midnight Ball · Гала-ужин (20:30) и клуб House, Nu-Disco, Hip-Hop (00:30–05:00)',
     dressCode: 'Fashion / Элегантный вечерний коктейльный стиль',
     priceSummary: 'Клуб 00:30 Early Bird 30€ (1 напиток) · Гала-ужин 20:30 Early Bird 150€ · Столы 600€ / 900€ / 1.500€',
@@ -399,7 +399,7 @@ const TOM_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', T
       `Площадка: TOM. The Ordinary Market (${TOM_ADDR})`,
       'Ужин 20:30: 150€ Early Bird (Мясо или Рыба с Bellavista Alma и гардеробом)',
       'Клуб 00:30: 30€ Early Bird (1 напиток) · Столы 600€ / 900€ / 1.500€',
-      'Официальный партнер без комиссии · WhatsApp +39 351 912 7047',
+      'Официальный партнер · бронь онлайн или WhatsApp +39 351 912 7047',
     ],
     sourceBasis: 'Официальный прайс 2027, меню ужина и карта бутылок подтверждены TOM. Milano: ужин 150€, вход 30€, столы 600/900/1.500€.',
     scheduleHeading: 'Расписание 31 Декабря 2026',
@@ -647,7 +647,7 @@ const ALL_TOM_PACKS: Record<LocaleCode, TomLocalePack> = {
     'النادي 00:30 30€ · العشاء 20:30 150€ · الطاولات 600€ / 900€ / 1.500€',
     ['دخول النادي 00:30 (Early Bird)', 'عشاء فاخر 20:30', 'طاولات VIP 00:30'],
     'The Midnight Ball · العشاء 150€ والنادي 30€',
-    'شريك رسمي بدون رسوم · WhatsApp +39 351 912 7047',
+    'شريك رسمي · حجز عبر الموقع أو WhatsApp +39 351 912 7047',
   ),
   tr: makeTomFallbackPack(
     'Yılbaşı TOM. The Ordinary Market Milano 2027 · The Midnight Ball',
@@ -754,8 +754,8 @@ export function getTomNyeContent(locale: string): CapodannoLocalizedEventContent
       subtitle: pack.menuBottleSub,
       courses: isIt ? TOM_BOTTLE_COURSES_IT : TOM_BOTTLE_COURSES_EN,
       beverages: isIt
-        ? 'Ingresso tavoli dalle 00:30 · prenotazione partner diretta senza commissioni su WhatsApp +39 351 912 7047'
-        : 'VIP table admission from 00:30 · direct partner booking with zero booking fees on WhatsApp +39 351 912 7047',
+        ? 'Ingresso tavoli dalle 00:30 · prenotazione partner online o su WhatsApp +39 351 912 7047'
+        : 'VIP table admission from 00:30 · partner booking online or on WhatsApp +39 351 912 7047',
       imageSrc: TOM_BOTTLE_IMG,
       imageAlt: pack.menuBottleTitle,
     },

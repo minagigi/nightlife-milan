@@ -160,7 +160,7 @@ test('capodanno-tom-the-ordinary-market-milano resolves cleanly with The Midnigh
   assert.equal(ev.venueName, 'TOM. The Ordinary Market');
   assert.equal(ev.priceFromEur, 30);
   assert.equal(ev.partner, true);
-  assert.equal(getVenueIdByEventSlug('capodanno-tom-the-ordinary-market-milano'), null);
+  assert.equal(getVenueIdByEventSlug('capodanno-tom-the-ordinary-market-milano'), 'tom-milano');
   assert.equal(ev.hours, '20:30 – 05:00');
   assert.equal(ev.xceedUrl, undefined);
   assert.match(ev.address, /Via Molino delle Armi 16/i);
@@ -225,7 +225,7 @@ test('capodanno-church-81-milano & capodanno-55-milano (La Dolce Vita 2027) pass
   assert.equal(ff.priceFromEur, 30);
   assert.equal(ff.hours, '20:30 – 05:00');
   assert.equal(ff.partner, true);
-  assert.equal(getVenueIdByEventSlug('capodanno-55-milano'), null);
+  assert.equal(getVenueIdByEventSlug('capodanno-55-milano'), '55-milano');
 
   for (const rel of [
     'public/images/events/capodanno-2027-posters/capodanno-church-81-milano.webp',
@@ -264,7 +264,7 @@ test('capodanno-carlsberg-ol-milano passes 35-locale hygiene, €75 all-in menu 
   assert.equal(cb.partner, false);
   assert.match(cb.address, /Bastioni di Porta Nuova 9/i);
   assert.equal(getCapodannoEventForClub('carlsberg-ol')?.slug, 'capodanno-carlsberg-ol-milano');
-  assert.equal(getVenueIdByEventSlug('capodanno-carlsberg-ol-milano'), null);
+  assert.equal(getVenueIdByEventSlug('capodanno-carlsberg-ol-milano'), 'carlsberg-ol');
 
   for (const rel of [
     'public/images/events/capodanno-2027-posters/capodanno-carlsberg-ol-milano.webp',
