@@ -65,10 +65,10 @@ export default function BnplPaymentStrip({
               <circle cx="24.2" cy="22.3" r="2.2" fill="#0A0A0C" />
             </svg>
             <span className="flex min-w-0 flex-col leading-[1.18]">
-              <strong className="whitespace-nowrap text-xs font-extrabold tracking-tight text-[#050505] sm:text-[13px]">
+              <strong className="text-xs font-extrabold leading-tight tracking-tight text-[#050505] sm:whitespace-nowrap sm:text-[13px]">
                 Klarna
               </strong>
-              <span className="font-mono text-[11px] text-[#3D3830] xl:whitespace-nowrap">
+              <span className="font-mono text-[11px] leading-tight text-[#3D3830] xl:whitespace-nowrap">
                 {copy.klarnaSub}
               </span>
             </span>
@@ -90,10 +90,10 @@ export default function BnplPaymentStrip({
               />
             </svg>
             <span className="flex min-w-0 flex-col leading-[1.18]">
-              <strong className="whitespace-nowrap text-xs font-extrabold tracking-tight text-[#050505] sm:text-[13px]">
+              <strong className="text-xs font-extrabold leading-tight tracking-tight text-[#050505] sm:whitespace-nowrap sm:text-[13px]">
                 Scalapay
               </strong>
-              <span className="font-mono text-[11px] text-[#3D3830] xl:whitespace-nowrap">
+              <span className="font-mono text-[11px] leading-tight text-[#3D3830] xl:whitespace-nowrap">
                 {copy.scalapaySub}
               </span>
             </span>
@@ -122,10 +122,10 @@ export default function BnplPaymentStrip({
               />
             </svg>
             <span className="flex min-w-0 flex-col leading-[1.18]">
-              <strong className="whitespace-nowrap text-xs font-extrabold tracking-tight text-[#050505] sm:text-[13px]">
+              <strong className="text-xs font-extrabold leading-tight tracking-tight text-[#050505] sm:whitespace-nowrap sm:text-[13px]">
                 Affirm
               </strong>
-              <span className="font-mono text-[11px] text-[#3D3830] xl:whitespace-nowrap">
+              <span className="font-mono text-[11px] leading-tight text-[#3D3830] xl:whitespace-nowrap">
                 {copy.affirmSub}
               </span>
             </span>
@@ -151,10 +151,10 @@ export default function BnplPaymentStrip({
               />
             </svg>
             <span className="flex min-w-0 flex-col leading-[1.18]">
-              <strong className="whitespace-nowrap text-xs font-extrabold tracking-tight text-[#050505] sm:text-[13px]">
+              <strong className="text-xs font-extrabold leading-tight tracking-tight text-[#050505] sm:whitespace-nowrap sm:text-[13px]">
                 Afterpay / Clearpay
               </strong>
-              <span className="font-mono text-[11px] text-[#3D3830] xl:whitespace-nowrap">
+              <span className="font-mono text-[11px] leading-tight text-[#3D3830] xl:whitespace-nowrap">
                 {copy.afterpaySub}
               </span>
             </span>
