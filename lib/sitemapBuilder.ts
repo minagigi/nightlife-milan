@@ -36,7 +36,7 @@ import {
   isConsolidatedNyeMasterGuideId,
 } from '@/lib/i18n/localizedSlugs35';
 
-const SITE_RELEASE_TIMESTAMP = '2026-11-29T00:15:00.000Z';
+const SITE_RELEASE_TIMESTAMP = '2026-11-29T15:30:00.000Z';
 const LEGAL_STATIC_TIMESTAMP = '2026-11-01T00:00:00.000Z';
 
 export function clampLastModified(
@@ -314,7 +314,7 @@ export function buildCapodannoSitemapEntries(): MetadataRoute.Sitemap {
         url: `${baseUrl}${capodannoCategoryPath(catId, locale)}`,
         lastModified: catalogLastMod,
         changeFrequency: 'daily',
-        priority: catId === 'capodanno-2027' ? 0.98 : 0.92,
+        priority: catId === 'capodanno-2027' ? 0.99 : 0.96,
       });
     });
   }
@@ -325,7 +325,7 @@ export function buildCapodannoSitemapEntries(): MetadataRoute.Sitemap {
         url: `${baseUrl}${capodannoEventPath(ev.slug, locale)}`,
         lastModified: catalogLastMod,
         changeFrequency: 'daily',
-        priority: 0.9,
+        priority: 0.97,
       });
     }
   }
@@ -420,43 +420,44 @@ function buildEventsEntriesInternal(ebEvents: readonly Event[]): MetadataRoute.S
         url: `${baseUrl}${localePrefix(siteLocale)}/${getLocalizedDir35('events', siteLocale)}/${getEventBatchSlug(profile, siteLocale)}`,
         lastModified: catalogLastMod,
         changeFrequency: isUpcoming ? 'daily' : 'monthly',
-        priority: isUpcoming ? 0.95 : 0.91,
+        priority: isUpcoming ? 0.95 : 0.55,
       });
     });
   });
 
+  const isNov2026SpecialsActive = nowMs <= Date.parse('2026-11-28T06:00:00+01:00');
   locales.forEach((locale) => {
     entries.push({
       url: `${baseUrl}${christmasVoyaPath(locale)}`,
       lastModified: catalogLastMod,
       changeFrequency: 'daily',
-      priority: 0.94,
+      priority: 0.96,
     });
     entries.push({
       url: `${baseUrl}${orthodoxNyeJustMePath(locale)}`,
       lastModified: catalogLastMod,
       changeFrequency: 'daily',
-      priority: 0.94,
+      priority: 0.96,
     });
     entries.push({
       url: `${baseUrl}${thanksgivingJustMePath(locale)}`,
       lastModified: catalogLastMod,
-      changeFrequency: 'daily',
-      priority: 0.94,
+      changeFrequency: isNov2026SpecialsActive ? 'daily' : 'monthly',
+      priority: isNov2026SpecialsActive ? 0.94 : 0.55,
     });
     if (isJustSingingRainActive() || archiveCoreLocales.includes(locale)) {
       entries.push({
         url: `${baseUrl}${justSingingRainPath(locale)}`,
         lastModified: getRollingMilanDayLastModified(),
-        changeFrequency: 'hourly',
-        priority: 0.98,
+        changeFrequency: isJustSingingRainActive() ? 'hourly' : 'monthly',
+        priority: isJustSingingRainActive() ? 0.98 : 0.55,
       });
     }
     entries.push({
       url: `${baseUrl}${partenopeaJustMePath(locale)}`,
       lastModified: catalogLastMod,
-      changeFrequency: 'daily',
-      priority: 0.94,
+      changeFrequency: isNov2026SpecialsActive ? 'daily' : 'monthly',
+      priority: isNov2026SpecialsActive ? 0.94 : 0.55,
     });
   });
 
@@ -468,7 +469,7 @@ function buildEventsEntriesInternal(ebEvents: readonly Event[]): MetadataRoute.S
         url: `${baseUrl}${axelGroupEventPath(axEv.id, locale)}`,
         lastModified: catalogLastMod,
         changeFrequency: isUpcoming ? 'daily' : 'monthly',
-        priority: isUpcoming ? 0.94 : 0.65,
+        priority: isUpcoming ? 0.94 : 0.55,
       });
     });
   });
@@ -496,7 +497,7 @@ function buildEventsEntriesInternal(ebEvents: readonly Event[]): MetadataRoute.S
         url: `${baseUrl}${langPrefix}/${getLocalizedDir35('events', locale)}/${locSlug}`,
         lastModified: catalogLastMod,
         changeFrequency: 'weekly',
-        priority: 0.85,
+        priority: 0.92,
       });
     });
   });

@@ -22,7 +22,9 @@ import {
   formatCapodannoPriceBadge35,
   getCapodannoLocalizedEventContent,
 } from '@/lib/capodanno/i18n';
-import { capodannoEventPath, capodannoPath } from '@/lib/capodanno/routes';
+import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from '@/lib/capodanno/routes';
+import { orthodoxNyeJustMePath } from '@/lib/orthodox-nye/justme35';
+import { getNyeInternationalHubCards35 } from '@/lib/i18n/nyeInternationalHubCards35';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
@@ -564,9 +566,71 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           </div>
         </div>
 
-        {/* ── 5. Esplora per Categoria e Quartiere (Alternativa 02 · Capitolo Carta Calda #F6F1E7 · 1 colonna mobile) ── */}
+        {/* ── 5. Esplora per Categoria, Hub Capodanno 2027 e Quartiere (Alternativa 02 · Capitolo Carta Calda #F6F1E7 · 1 colonna mobile) ── */}
         <section id="categorie-quartieri" className="scroll-mt-24 w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505]">
           <div className="mx-auto max-w-[1440px] border-x border-[#050505]/18 px-5 py-12 sm:px-14 sm:py-16">
+            {(() => {
+              const priorityHubCopy = getNyeInternationalHubCards35(locale);
+              const priorityHubCards = [
+                { label: priorityHubCopy.nyeMasterLabel, href: capodannoCategoryPath('capodanno-2027', locale), img: '/images/events/cards-4x5/partner-clubs/55-milano.webp' },
+                { label: priorityHubCopy.nyeDinnerFamilyLabel, href: capodannoCategoryPath('capodanno-locali-cenone-milano', locale), img: '/images/events/cards-4x5/partner-clubs/carlsberg-ol-milano.webp' },
+                { label: priorityHubCopy.nyeClubsLabel, href: capodannoCategoryPath('capodanno-discoteche-milano', locale), img: '/images/events/cards-4x5/partner-clubs/the-club-milano.webp' },
+                { label: priorityHubCopy.guestListsLabel, href: `${lp}/guest-lists`, img: '/images/events/cards-4x5/pillars/vip-prive-bottles-card.webp' },
+              ];
+              return (
+                <div className="mb-12 sm:mb-14">
+                  <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#4A453E]">
+                    {priorityHubCopy.eyebrow}
+                  </p>
+                  <h2 className="mb-6 font-serif text-3xl font-bold text-[#050505] sm:mb-8 sm:text-5xl">
+                    {priorityHubCopy.heading}
+                  </h2>
+                  <div className="grid grid-cols-1 border-l border-t border-[#050505]/20 bg-[#FFFFFF] md:grid-cols-2 lg:grid-cols-4">
+                    {priorityHubCards.map((card, idx) => (
+                      <Link
+                        key={card.href}
+                        href={card.href}
+                        prefetch={false}
+                        className="group flex flex-col justify-between border-b border-r border-[#050505]/20 bg-[#FFFFFF] text-[#050505] transition-colors hover:bg-[#EAE3D5] overflow-hidden"
+                      >
+                        <div data-no-lightbox="true" className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505] border-b border-[#050505]/16">
+                          <Image
+                            src={card.img}
+                            alt={card.label}
+                            width={1080}
+                            height={1350}
+                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 340px"
+                            quality={92}
+                            className="h-full w-full object-cover"
+                          />
+                          <span className="absolute top-3 left-3 bg-[#050505]/90 border border-[#F6F1E7]/25 px-2.5 py-1 font-serif text-sm font-bold italic tabular-nums text-[#F6F1E7]">
+                            {String(idx + 1).padStart(2, '0')}
+                          </span>
+                        </div>
+                        <div className="flex items-center justify-between gap-3 px-5 py-4">
+                          <span className="text-sm font-extrabold text-[#050505]">
+                            {card.label}
+                          </span>
+                          <span aria-hidden="true" className="font-mono text-sm font-bold text-[#050505]">↗</span>
+                        </div>
+                      </Link>
+                    ))}
+                  </div>
+                  <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border border-[#050505]/20 bg-[#FFFFFF] px-5 py-3.5 text-sm text-[#050505]">
+                    <span className="font-sans font-medium text-[#24201B]">
+                      {priorityHubCopy.orthodoxPrompt}
+                    </span>
+                    <Link
+                      href={orthodoxNyeJustMePath(locale)}
+                      prefetch={false}
+                      className="font-sans text-sm font-extrabold underline decoration-[#050505]/40 underline-offset-4 hover:decoration-[#050505]"
+                    >
+                      {priorityHubCopy.orthodoxCta}
+                    </Link>
+                  </div>
+                </div>
+              );
+            })()}
             <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#4A453E]">
               {homeCopy.discoverLabel}
             </p>
@@ -585,7 +649,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
                 { label: homeCopy.categoryLabels[7], href: `${lp}/clubs`, img: '/images/events/cards-4x5/partner-clubs/pineta-club-milano.webp' },
               ].map((tag, idx) => (
                 <Link
-                  key={tag.label}
+                  key={tag.href}
                   href={tag.href}
                   prefetch={false}
                   className="group flex flex-col justify-between border-b border-r border-[#050505]/20 bg-[#FFFFFF] text-[#050505] transition-colors hover:bg-[#EAE3D5] overflow-hidden"

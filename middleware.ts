@@ -321,6 +321,42 @@ export async function middleware(request: NextRequest) {
     });
   }
 
+  // 1-hop HTTP 308 strip of SEO-polluting query params (?q=, ?query=, ?search=) on public routes
+  if (
+    !analyticsRe.test(pathname) &&
+    !analyticsTypoRe.test(pathname) &&
+    !crmRe.test(pathname) &&
+    (request.nextUrl.searchParams.has('q') ||
+      request.nextUrl.searchParams.has('query') ||
+      request.nextUrl.searchParams.has('search'))
+  ) {
+    const cleanedSearch = new URLSearchParams(request.nextUrl.searchParams);
+    cleanedSearch.delete('q');
+    cleanedSearch.delete('query');
+    cleanedSearch.delete('search');
+    const qFirstSeg = pathname.split('/')[1] || '';
+    const qHasLocale = locales.includes(qFirstSeg);
+    const qTargetLoc: LocaleCode = qHasLocale ? (qFirstSeg === 'en' ? 'en' : (qFirstSeg as LocaleCode)) : 'en';
+    const qSubPath = qHasLocale ? (pathname.slice(qFirstSeg.length + 1) || '/') : pathname;
+    const qLegacy = resolveLegacySubpathForLocale(qSubPath, qTargetLoc, qHasLocale);
+    let qFinalPath: string;
+    if (qLegacy) {
+      qFinalPath = qLegacy;
+    } else if (qSubPath === '/') {
+      qFinalPath = qTargetLoc === 'en' ? '/' : `/${qTargetLoc}`;
+    } else {
+      const qCanonRest = resolveSeoHubPathToCanonical(qSubPath, qTargetLoc) || qSubPath;
+      qFinalPath = localizeInternalHref(
+        qTargetLoc === 'en' ? qCanonRest : `/${qTargetLoc}${qCanonRest}`,
+        qTargetLoc,
+      );
+    }
+    const cleanRedirectUrl = new URL(qFinalPath, request.url);
+    const qs = cleanedSearch.toString();
+    cleanRedirectUrl.search = qs ? `?${qs}` : '';
+    return NextResponse.redirect(cleanRedirectUrl, 308);
+  }
+
   // 1-hop HTTP 308 per prefissi lingua/regione deprecati o non attivi (es. /zh-tw/*, /pt-br/*, /es-mx/*, /ja/*, /he/*)
   const deprecatedLocaleMatch = pathname.match(deprecatedLocalePrefixRe);
   if (deprecatedLocaleMatch) {

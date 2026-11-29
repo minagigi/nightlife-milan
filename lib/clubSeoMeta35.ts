@@ -504,8 +504,8 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     it: 'Magazzini Generali Milano: Techno, Concerti e Balconata VIP',
   },
   'v-armani-prive': {
-    en: 'Armani Privé Milan: Luxury Fashion Club, Selection & Tables',
-    it: 'Armani Privé Milano: Club Quadrilatero, Selezione e Tavoli',
+    en: 'Armani Privé Milan: Dress Code, VIP Tables & Hours 2026/27',
+    it: 'Armani Privé Milano: Prezzi Tavoli VIP, Selezione e Orari',
   },
   'v-volt': {
     en: 'Volt Club Milan: Melodic Techno, Lineup & VIP Tables',
@@ -725,6 +725,21 @@ export function buildClubHighCtrDescription(
     if (venue.id === 'v-justme-garda') {
       return 'JustMe Garda Lake (Via Lavagnone 13, Lonato del Garda): Dinner Show, Tavoli VIP da 300€ e Capodanno 2027 Just Me in Rouge. WA +39 351 912 7047.';
     }
+    if (venue.id === 'v-armani-prive') {
+      return 'Armani Privé Milano (Via Pisoni 1, Quadrilatero): club di lusso Ven-Sab 23:30-05:00, dress code elegante e Tavoli VIP. WhatsApp +39 351 912 7047.';
+    }
+    if (venue.id === 'v-bobino') {
+      return 'Bobino Milano (Piazzale Stazione Genova 4, Navigli): aperitivo dalle 19:00, giardino, DJ set, Capodanno 2027 e Tavoli da 200€. WA +39 351 912 7047.';
+    }
+    if (venue.id === 'v-55milano') {
+      return '55 Milano (Via Piero della Francesca 55, Sempione): Royal Apericena XL, Cena Cantata, Tavoli VIP da 250€ e Capodanno 2027. WA +39 351 912 7047.';
+    }
+    if (venue.id === 'v-repvblic') {
+      return 'REPVBLIC Milano (Piazza della Repubblica 12): clubbing Lun/Mer/Gio/Ven/Sab, Tavoli VIP da 250€ e Capodanno 2027. Prenota WhatsApp +39 351 912 7047.';
+    }
+    if (venue.id === 'v-carlsbergol') {
+      return 'Carlsberg Øl Milano (Bastioni di Porta Nuova 9): Cena Cantata, Tavoli da 200€ e Capodanno per Famiglie 2027 (75€ DOCG). WhatsApp +39 351 912 7047.';
+    }
     if (minVip) {
       return withWhatsApp(`${brand} (${street}, ${cityLabel}): Tavoli VIP da ${minVip}€, prezzi bottiglie, dress code e lista.`, 'it', 158);
     }
@@ -762,6 +777,21 @@ export function buildClubHighCtrDescription(
     if (venue.id === 'v-justme-garda') {
       return 'JustMe Garda Lake (Via Lavagnone 13, Lonato del Garda): Dinner Show, VIP tables from €300 & Just Me in Rouge NYE 2027. Book WA +39 351 912 7047.';
     }
+    if (venue.id === 'v-armani-prive') {
+      return 'Armani Privé Milan (Via Pisoni 1, Fashion District): luxury club Fri-Sat 23:30-05:00, strict dress code & VIP tables. Book WA +39 351 912 7047.';
+    }
+    if (venue.id === 'v-bobino') {
+      return 'Bobino Milan (Piazzale Stazione Genova 4, Navigli): aperitivo from 19:00, garden, DJ sets, NYE 2027 & VIP tables from €200. Book WA +39 351 912 7047.';
+    }
+    if (venue.id === 'v-55milano') {
+      return '55 Milano (Via Piero della Francesca 55, Sempione): XXL Royal Aperitivo, Singing Dinner, VIP tables from €250 & NYE 2027. Book WA +39 351 912 7047.';
+    }
+    if (venue.id === 'v-repvblic') {
+      return 'REPVBLIC Milan (Piazza della Repubblica 12): Mon/Wed/Thu/Fri/Sat club nights, VIP tables from €250 & NYE 2027. Book via WhatsApp +39 351 912 7047.';
+    }
+    if (venue.id === 'v-carlsbergol') {
+      return 'Carlsberg Øl Milan (Bastioni di Porta Nuova 9): Singing Dinner, VIP tables from €200 & Family NYE 2027 (€75 DOCG menu). WhatsApp +39 351 912 7047.';
+    }
     if (minVip) {
       return withWhatsApp(`${brand} (${street}, ${cityLabel}): VIP tables from €${minVip}, bottle prices, dress code & guestlist.`, 'en', 158);
     }
@@ -784,7 +814,15 @@ export function buildClubHighCtrDescription(
   if (fullNative.length >= 78 && fullNative.length <= 158) {
     return fullNative;
   }
-  return withWhatsApp(fallbackRawDescription, loc, 158);
+  const compactNative = `${brand} (${cityLabel}): ${specialFeature}. ${pack.whatsappCta}`;
+  if (compactNative.length >= 78 && compactNative.length <= 158) {
+    return compactNative;
+  }
+  const minimalNative = `${brand}: ${pack.guestlistAndVip}. ${pack.whatsappCta}`;
+  if (minimalNative.length >= 78 && minimalNative.length <= 158) {
+    return minimalNative;
+  }
+  return withWhatsApp(fallbackRawDescription, loc, 157);
 }
 
 export type ClubNyeBannerCopy35 = {

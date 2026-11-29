@@ -45,7 +45,7 @@ function sanitizeText(raw: string, locale?: LocaleCode): string {
     .replace(/\bStripe\b/gi, 'Online Checkout')
     .replace(/Roberto Cavalli/gi, 'Just Cavalli')
     .replace(/Priv[eé] Cavalli/gi, 'VIP Lounge')
-    .replace(/diritti di prenotazione/gi, 'Servizio di Conciergerie e Transaction Fees')
+    .replace(/costi di conciergerie e transazione/gi, 'Servizio di Conciergerie e Transaction Fees')
     .replace(/diritti d['’]agenzia/gi, 'commissioni');
   if (locale === 'ro') {
     base = base
