@@ -474,7 +474,7 @@ function renderClubTechnoMilanoGuide(locale: LocaleCode): RenderedGuide {
       ['Tunnel Club Centrale (Railway Vaults)', '40 EUR Party · 70 Buffet · 140 Gala · VIP 350-1.200 EUR', tl.dressUrbanChic, linkTag(tunNye, tl.statusConfirmed, locale)],
       ['Super Club Tortona (Void Acoustics)', '40 EUR Party · 70 Buffet · 140 Gala · VIP 350-1.200 EUR', tl.dressUrbanChic, linkTag(supNye, tl.statusConfirmed, locale)],
       ['Gate Milano Isola (NYE Special)', '20 - 50 EUR Release Tiers · VIP 500 / 600 EUR (10 pax)', tl.dressUrbanChic, linkTag(gateNye, tl.statusConfirmed, locale)],
-      ['Volt Club Milano (Via Molino delle Armi)', 'Official Free Concierge Waitlist (Program TBA)', tl.dressSmartChic, linkTag(voltNye, tl.statusTba, locale)],
+      ['Volt Club Milano (Via Molino delle Armi)', '0 EUR (Closed Dec 31, 2026 / Sold Out)', tl.dressSmartChic, linkTag(voltNye, tl.statusClosed, locale)],
     ],
     locale,
     true,

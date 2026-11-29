@@ -67,11 +67,16 @@ test('WhatsApp-verified NYE 2027 venues (TOM, Mood Live, Coco Beach, Carroponte,
   assert.equal(getVenueIdByEventSlug(beach.slug), 'the-beach');
   assert.equal(getSkusForVenue('the-beach').length, 9);
 
-  // Circus Beatclub Closed (Sold Out) + 3 remaining TBAs have priceFromEur === 0
+  // Circus Beatclub & Volt Club Closed (Sold Out) + 2 remaining TBAs have priceFromEur === 0
   const circus = getCapodannoEventBySlug('capodanno-brescia-art-club-desenzano-circus-beatclub');
   assert.ok(circus);
   assert.equal(circus.soldOutForNye, true);
   assert.equal(circus.priceFromEur, 0);
+
+  const volt = getCapodannoEventBySlug('capodanno-volt-club-milano');
+  assert.ok(volt);
+  assert.equal(volt.soldOutForNye, true);
+  assert.equal(volt.priceFromEur, 0);
 
   for (const slug of [
     'capodanno-brescia-art-club-desenzano-circus-beatclub',

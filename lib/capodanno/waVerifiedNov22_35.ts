@@ -530,12 +530,6 @@ interface TbaVenueSpec {
 }
 
 const TBA_VENUES: Record<string, TbaVenueSpec> = {
-  'capodanno-volt-club-milano': {
-    venueName: 'Volt Club Milano',
-    address: 'Via Molino delle Armi 16, 20123 Milano',
-    noteIt: 'Conferma diretta dalla direzione: la programmazione e il listino Capodanno 2027 del Volt Club non sono ancora stati annunciati. Nessuna tariffa stimata esposta prima del rilascio ufficiale.',
-    noteEn: 'Direct confirmation from management: Volt Club Milan has not yet announced its NYE 2027 lineup or pricing. Zero estimated prices are shown before the official release.',
-  },
   'capodanno-oneway-club-milano': {
     venueName: 'Oneway Club Milano',
     address: 'Via Felice Cavallotti 204, 20099 Sesto San Giovanni (MI)',

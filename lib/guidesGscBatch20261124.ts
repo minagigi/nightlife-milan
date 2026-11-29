@@ -454,14 +454,14 @@ function renderVoltGuide(locale: LocaleCode): RenderedGuide {
       ['Volt Club · Elevated Ring Privé Booth', '8 - 10 pax (100% Bottle Credit + Dedicated Hostess)', '700 - 1.000 EUR', tl.dressEveningElegance],
       ['Volt Club · Backstage & DJ Console Booth', '10 - 15 pax (Behind International Resident/Guest DJ)', '1.200 - 2.500 EUR', tl.dressBlackTie],
       ['Volt Club · Fashion & Design Week Showcase', 'Capsule Label Nights (Pre-Authorization Required)', '1.000 - 3.500 EUR', tl.dressBlackTie],
-      [`Volt Club · ${lx.nye} Status`, 'Via Molino delle Armi 16 (WhatsApp Concierge)', 'WhatsApp +39 351 912 7047', tl.dressEveningElegance],
+      [`Volt Club · ${lx.nye} Status`, 'Via Molino delle Armi 16 (31/12/2026)', '0 EUR (Closed Dec 31 / Sold Out)', tl.statusClosed],
     ],
   );
 
   const electronicCircuit = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
     [
-      ['Volt Club Milano', 'Via Molino delle Armi 16 (M4 Vetra)', 'Melodic Techno, Afro-House & Indie Dance', 'VIP 350 - 2.500 EUR (WA)', linkTag(voltNye, tl.statusConfirmed)],
+      ['Volt Club Milano', 'Via Molino delle Armi 16 (M4 Vetra)', 'Melodic Techno, Afro-House & Indie Dance', '0 EUR (Closed Dec 31 / Sold Out)', linkTag(voltNye, tl.statusClosed)],
       ['Apollo Club Milano', 'Via Giosuè Borsi 9 (Navigli / Darsena)', 'House, Nu-Disco & Electronic', '20-25 EUR · VIP 250-900 EUR', linkTag(apolloClub, tl.statusConfirmed)],
       ['TOM. The Ordinary Market', 'Via della Chiusa 15 (300 m from Volt)', 'Soulful House, Nu-Disco & Cocktail', tl.tomRates, linkTag(tomNye, tl.statusTba)],
       ['Bobino Milano (Partner)', 'Piazzale Stazione Genova 4 (M2)', 'House Revival, Aperitivo & Club 30+', tl.bobinoRates, linkTag(bobinoNye, tl.statusConfirmed)],

@@ -58,7 +58,6 @@ export const CAPODANNO_NON_PARTNER_PRIORITY_SLUGS: readonly string[] = [
   'capodanno-tram-storico-milano-atmosfera',
   'capodanno-philipps-milano',
   'capodanno-armani-prive-milano',
-  'capodanno-volt-club-milano',
   'capodanno-alcatraz-milano',
   'capodanno-fabbrica-del-vapore-milano',
   'capodanno-setai-club-bergamo',

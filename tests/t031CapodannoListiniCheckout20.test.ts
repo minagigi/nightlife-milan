@@ -159,7 +159,7 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-albergo-terminus-como',
   ]);
 
-  // All 15 closed/sold-out venues mark soldOutForNye (never closedForNye), excluded from open hub & 0 SKUs
+  // All 16 closed/sold-out venues mark soldOutForNye (never closedForNye), excluded from open hub & 0 SKUs
   const expectedSoldOutFromClosed = [
     'capodanno-ceresio-7-milano',
     'capodanno-fabrique-milano',
@@ -176,9 +176,10 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-nidaba-theatre-navigli',
     'capodanno-brescia-art-club-desenzano-circus-beatclub',
     'capodanno-castello-di-malpaga',
+    'capodanno-volt-club-milano',
   ];
   const allExpectedSoldOut = ['capodanno-palace-hotel-como', ...expectedSoldOutFromClosed];
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 16);
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 17);
   const castlesCombo = getCapodannoEventBySlug('capodanno-in-castello-tolcinasco-malpaga-chignolo-po');
   assert.ok(castlesCombo);
   assert.equal(castlesCombo.priceFromEur, 0);
