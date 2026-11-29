@@ -212,14 +212,14 @@ export const weeklyEvents: WeeklyEvent[] = [
       en: 'The pinnacle of Milanese nightlife. Saturday Night at Just Me offers spectacular themed parties, premium bottle service, and an unforgettable atmosphere under the Torre Branca. The ultimate luxury clubbing experience.',
       it: 'L\'apice della vita notturna milanese. Il sabato sera al Just Me offre spettacolari feste a tema, servizio bottiglie premium e un\'atmosfera indimenticabile sotto la Torre Branca. L\'esperienza di clubbing di lusso per eccellenza.'
     },
-    pricing: { aperitif: 'From €15', club: 'From €20', tables: 'From €320 to €5,000' },
+    pricing: { aperitif: 'From €15', club: 'From €15', tables: 'From €320 to €5,000' },
     dressCode: {
       en: 'Strictly Elegant. Dress to impress.',
       it: 'Strettamente Elegante. Vestiti per impressionare.'
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant', 'Commercial and House'),
     image: '/images/events/october-2026/249197-carlo-piacente-28nov.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/saturday-night-785/249197/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/saturday-night-786/249247/channel/nightlifemilan-1',
     priority: 100
   },
   {
@@ -317,7 +317,7 @@ export const weeklyEvents: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Pineta Club', 'Via Messina 38, Milan', '25+', 'Strictly Elegant', 'Live Music and Commercial'),
     image: '/images/events/october-2026/243815-e33432d48dd4.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/saturday-night-777/243831/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/saturday-night-767/249139/channel/nightlifemilan-1',
     priority: 95
   },
 
