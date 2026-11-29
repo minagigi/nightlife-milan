@@ -5,6 +5,7 @@ import test from 'node:test';
 import { ALL_35_LOCALES } from '../lib/i18n/localizedSlugs35';
 import { getCapodannoEventBySlug } from '../lib/capodannoEvents';
 import { getCapodannoLocalizedEventContent } from '../lib/capodanno/i18n';
+import { getPaymentTerms35 } from '../lib/capodanno/paymentTerms35';
 import { getPhilippsSkuLocalized35 } from '../lib/capodanno/philipps35';
 import {
   PHILIPPS_MENU_SECTIONS_2026,
@@ -88,6 +89,9 @@ test("Philipp's Milano NYE 2027 & Restaurant Menu: 35 locales, 11 SKUs (+20%), 9
     const rawM = JSON.stringify(mUi);
     assert.equal(rawM.includes('\u2014'), false, `Em-dash in Menu UI (${loc})`);
     assert.equal(FORBIDDEN_RE.test(rawM), false, `Forbidden term in Menu UI (${loc})`);
+
+    const pt = getPaymentTerms35(loc, { excludeBankTransfer: true });
+    assert.equal(FORBIDDEN_RE.test(JSON.stringify(pt)), false, `Forbidden bank-transfer term in paymentTerms35 (${loc})`);
 
     for (const sku of skus) {
       const locSku = getPhilippsSkuLocalized35(sku.id, loc);

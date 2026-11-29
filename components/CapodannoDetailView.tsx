@@ -100,7 +100,9 @@ export default function CapodannoDetailView({ locale, event }: Props) {
     ? { ...baseScarcity, urgencyAlertTitle: partyCopy.alertTitle, urgencyAlertBody: partyCopy.alertBody }
     : baseScarcity;
   const venueMapCopy = getEventVenueCopy(locale as LocaleCode);
-  const paymentTerms = getPaymentTerms35(locale);
+  const paymentTerms = getPaymentTerms35(locale, {
+    excludeBankTransfer: event.slug === 'capodanno-philipps-milano',
+  });
 
   const localized = getCapodannoLocalizedEventContent(event, locale);
   const isClosedForNye = Boolean(event.closedForNye || localized.closedForNye);

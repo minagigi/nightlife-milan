@@ -575,6 +575,67 @@ export const PAYMENT_TERMS_35: Record<LocaleCode, PaymentTermsCopy> = {
   },
 };
 
-export function getPaymentTerms35(locale: string): PaymentTermsCopy {
-  return PAYMENT_TERMS_35[locale as LocaleCode] || PAYMENT_TERMS_35.en;
+const STEP3_NO_BANK_TRANSFER_35: Record<LocaleCode, string> = {
+  it: '3. Prepagamento al 100% tramite Carta / Online Card sul checkout del sito o link di pagamento dedicato.',
+  en: '3. 100% prepayment via Carta / Online Card at website checkout or dedicated payment link.',
+  es: '3. Prepago del 100% mediante Carta / Online Card en el checkout o enlace de pago.',
+  fr: '3. Prépaiement à 100% par Carta / Online Card au checkout ou lien de paiement sécurisé.',
+  de: '3. 100% Vorauszahlung per Carta / Online Card im Online-Checkout oder offiziellem Zahlungslink.',
+  pt: '3. Pré-pagamento de 100% via Carta / Online Card no checkout ou link de pagamento.',
+  nl: '3. 100% vooruitbetaling via Carta / Online Card in de checkout of directe betaallink.',
+  ru: '3. 100% предоплата через Carta / Online Card на сайте или платёжную ссылку.',
+  tr: '3. Carta / Online Card veya ödeme linki ile %100 ön ödeme.',
+  zh: '3. 通过网站在线银行卡支付或专属支付链接完成 100% 预付款。',
+  ar: '3. الدفع المسبق بنسبة 100% عبر البطاقة البنكية على الموقع أو رابط الدفع المخصص.',
+  bg: '3. 100% предплащане чрез Carta / Online Card или платежен линк.',
+  hr: '3. 100% plaćanje unaprijed putem online kartice ili linka za plaćanje.',
+  cs: '3. 100% platba předem přes Carta / Online Card nebo platební odkaz.',
+  da: '3. 100% forudbetaling via Carta / Online Card eller betalingslink.',
+  et: '3. 100% ettemaks veebimakse või makselingi kaudu.',
+  fi: '3. 100% ennakkomaksu kortilla, Apple Paylla, Google Paylla tai maksulinkillä.',
+  el: '3. Προπληρωμή 100% μέσω Carta / Online Card ή συνδέσμου πληρωμής.',
+  hu: '3. 100%-os előrefizetés online kártyás fizetéssel vagy fizetési linken keresztül.',
+  ga: '3. Réamhíocaíocht 100% trí Carta / Online Card nó nasc íocaíochta.',
+  lv: '3. 100% priekšapmaksa ar Carta / Online Card vai maksājuma saiti.',
+  lt: '3. 100% išankstinis apmokėjimas per Carta / Online Card arba mokėjimo nuorodą.',
+  mt: '3. Ħlas bil-quddiem ta’ 100% permezz ta’ Carta / Online Card jew link tal-ħlas.',
+  pl: '3. 100% przedpłaty przez Carta / Online Card lub dedykowany link płatniczy.',
+  ro: '3. Plată 100% în avans prin Carta / Online Card sau link de plată.',
+  sk: '3. 100% platba vopred cez Carta / Online Card alebo platobný odkaz.',
+  sl: '3. 100% predplačilo s kartico, Apple Pay, Google Pay ali plačilno povezavo.',
+  sv: '3. 100% förskottsbetalning via Carta / Online Card eller betallänk.',
+  no: '3. 100% forskuddsbetaling via Carta / Online Card eller betalingslenke.',
+  is: '3. 100% fyrirframgreiðsla í gegnum Carta / Online Card eða greiðsluhlekk.',
+  uk: '3. 100% передоплата через Carta / Online Card або платіжне посилання.',
+  sq: '3. Parapagim 100% me Carta / Online Card ose link pagese.',
+  sr: '3. 100% avansno plaćanje putem online kartice ili linka za plaćanje.',
+  bs: '3. 100% avansno plaćanje putem online kartice ili linka za plaćanje.',
+  mk: '3. 100% плаќање однапред преку Carta / Online Card или линк за плаќање.',
+};
+
+export function getPaymentTerms35(
+  locale: string,
+  options?: { excludeBankTransfer?: boolean },
+): PaymentTermsCopy {
+  const key = (locale in PAYMENT_TERMS_35 ? locale : 'en') as LocaleCode;
+  const base = PAYMENT_TERMS_35[key];
+  if (!options?.excludeBankTransfer) {
+    return base;
+  }
+  const badgeParts = base.methodsBadge.split(' · ');
+  const cleanBadge =
+    badgeParts.length === 3 ? `${badgeParts[0]} · ${badgeParts[2]}` : base.methodsBadge;
+  const cleanSteps: [string, string, string, string, string, string] = [
+    base.steps[0],
+    base.steps[1],
+    STEP3_NO_BANK_TRANSFER_35[key],
+    base.steps[3],
+    base.steps[4],
+    base.steps[5],
+  ];
+  return {
+    ...base,
+    methodsBadge: cleanBadge,
+    steps: cleanSteps,
+  };
 }
