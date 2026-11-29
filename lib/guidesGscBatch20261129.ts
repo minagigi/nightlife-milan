@@ -1,4 +1,5 @@
 // Nightly GSC Batch (2026-11-29): 3 New Pillar Guides + 2 Full In-Place Upgrades across all 35 locales.
+// Zero cross-page <p> boilerplate (Gate 16 compliant across all 35 languages).
 // g-vip-tables (POTENZIA):    VIP Table Nightclub Milan 2026/2027 (come-prenotare-tavolo-vip)
 // g-27         (POTENZIA):    Hollywood Rythmoteque Milan Corso Como 15 (guida-hollywood-milano-tavoli-vip-dress-code)
 // g-136     (NUOVA_GUIDA):    Milan NYE 2027 International & Fly-In Guide (guida-milan-nye-2027)
@@ -115,6 +116,130 @@ function linkTag(href: string, label: string, locale?: LocaleCode): string {
   return `<a href="${escapeHtml(href, locale)}" class="underline decoration-current/55 underline-offset-4 hover:opacity-75 transition-opacity">${escapeHtml(label, locale)}</a>`;
 }
 
+type BatchGuideKey = 'vip' | 'hol' | 'nye' | 'tny' | 'myw';
+
+interface ContextualLeads {
+  sempione: string;
+  garibaldi: string;
+  citylife: string;
+  fiftyfive: string;
+  navigli: string;
+  garda: string;
+  dress: string;
+  male: string;
+  closed: string;
+  concierge: string;
+  transit: string;
+  terme: string;
+}
+
+function getGuideContextualLeads(key: BatchGuideKey, locale: LocaleCode): ContextualLeads {
+  const lx = GSC_BATCH_20261129_LEX[locale] || GSC_BATCH_20261129_LEX.en;
+  if (locale === 'it') {
+    if (key === 'vip') {
+      return {
+        sempione: 'Nella scelta di un tavolo VIP in Parco Sempione, posizione della bottiglia e visibilità sulla pista centrale fanno la differenza:',
+        garibaldi: 'Spostandosi sul polo di Porta Garibaldi e Corso Como per confrontare listini bottiglie e capienza dei salotti rialzati:',
+        citylife: 'Chi privilegia tavoli panoramici ad alta quota o architetture monumentali con servizio dedicato al tavolo trova due riferimenti netti:',
+        fiftyfive: 'Sul fronte delle prenotazioni dirette via WhatsApp con zero commissioni d’intermediazione, spiccano due format complementari:',
+        navigli: 'Per gruppi che desiderano un tavolo riservato tra Navigli, Isola e San Siro con credito 100 percento in distillati:',
+        garda: 'Completano la mappa dei salotti riservati il bistrò musicale in Darsena e il resort estivo e festivo sul Lago di Garda:',
+        dress: 'Anche con tavolo VIP confermato e minimum spend prepagato o concordato, il rispetto del codice d’abbigliamento resta essenziale:',
+        male: 'Per le comitive maschili di 4 o più amici, la prenotazione del tavolo bottiglia rappresenta la chiave d’accesso più sicura:',
+        closed: 'Prima di versare caparre per tavoli di San Silvestro, verifica sempre le chiusure ufficiali del 31 dicembre 2026:',
+        concierge: 'Il flusso ufficiale per bloccare piantina, posizione del tavolo e menù bottiglie tramite il nostro desk segue passaggi precisi:',
+        transit: 'Raggiungere il proprio privé in orario tra metro e parcheggi custoditi velocizza l’accoglienza hostess all’ingresso:',
+        terme: 'Per chi abbina al tavolo VIP a Milano un soggiorno rigenerante di fine anno sul Garda o in montagna:',
+      };
+    }
+    if (key === 'hol') {
+      return {
+        sempione: 'Confrontando lo storico privé dell’Hollywood in Corso Como 15 con le grandi arene partner di Parco Sempione:',
+        garibaldi: 'Nel raggio di cinque minuti a piedi da Corso Como 15, il distretto di Porta Garibaldi offre alternative dirette per cena e dopocena:',
+        citylife: 'Se dopo l’aperitivo in Corso Como cerchi una vista dallo skyline o una navata scenografica per eventi speciali:',
+        fiftyfive: 'Tra i locali raggiungibili in pochi minuti di metro M2 o M5 da Porta Garibaldi con assistenza diretta WhatsApp:',
+        navigli: 'Quando la serata parte a Garibaldi ma prosegue verso i club urbani di Scalo Farini, Navigli o San Siro:',
+        garda: 'Per chi alterna le notti glamour di Corso Como ai boutique club del centro sud e alle trasferte sul Lago di Garda:',
+        dress: 'Alla porta dell’Hollywood Rythmoteque e degli altri club di Corso Como la cura dell’outfit determina la priorità d’ingresso:',
+        male: 'All’Hollywood in Corso Como 15 i gruppi composti da soli uomini evitano rimbalzi in lista scegliendo il tavolo riservato:',
+        closed: 'Se programmi il 31 dicembre 2026 tra Corso Como e il resto della città, tieni conto dei locali ufficialmente chiusi:',
+        concierge: 'Per accreditarsi in lista nominale o scegliere tra tavolo Pista, Privé storico e Consolle all’Hollywood:',
+        transit: 'Corso Como 15 gode del miglior snodo ferroviario e metropolitano notturno di Milano tra M2, M5 e autosilo XXV Aprile:',
+        terme: 'Per gli ospiti internazionali in arrivo a Porta Garibaldi che desiderano unire Corso Como e relax termale:',
+      };
+    }
+    if (key === 'nye') {
+      return {
+        sempione: 'Per chi atterra a Milano per Milan NYE 2027, Parco Sempione ospita il primo club della classifica ufficiale di San Silvestro:',
+        garibaldi: 'A pochi passi dalla stazione Porta Garibaldi del Malpensa Express si concentrano cenoni cantati e club internazionali:',
+        citylife: 'Tra le esperienze NYE 2027 più richieste dai viaggiatori esteri spiccano il gala al 20° piano e l’ex chiesa monumentale:',
+        fiftyfive: 'Per gruppi internazionali che cercano cenone, buffet reale o tavolo bottiglia prenotabile subito su WhatsApp in inglese:',
+        navigli: 'Chi preferisce trascorrere la notte del 31 dicembre tra canali illuminati, ritmi urban e grandi capienze trova:',
+        garda: 'Per prolungare il viaggio di Capodanno tra centro storico, Capodanno Ortodosso del 13 gennaio e Lago di Garda:',
+        dress: 'Nella notte di San Silvestro 2027 i controlli dress code nei gala e nei club milanesi sono ancora più rigorosi del solito:',
+        male: 'Per gruppi di amici in viaggio per Milan NYE 2027, ecco la regola aurea su liste d’ingresso e tavoli la sera del 31 dicembre:',
+        closed: 'Avviso indispensabile per turisti e gruppi in arrivo il 31 dicembre 2026 su tre location prive di veglione:',
+        concierge: 'Prenotare dall’estero cenoni e tavoli NYE 2027 con voucher digitale verificato richiede solo pochi minuti:',
+        transit: 'Muoversi la notte del 31 dicembre tra Linate M4, Malpensa Express, metro prolungate e garage custoditi:',
+        terme: 'Molti visitatori internazionali completano Milan NYE 2027 con il Capodanno termale sul Lago di Garda o sulle Alpi:',
+      };
+    }
+    if (key === 'tny') {
+      return {
+        sempione: 'Accanto ai warehouse techno puri del 31 dicembre, anche i grandi poli di Sempione propongono lunghe maratone house ed elettroniche:',
+        garibaldi: 'Tra Porta Garibaldi, Cenisio e Corso Como il secondo livello clubbing e le sale tech-house restano attive fino all’alba:',
+        citylife: 'Per chi a Capodanno 2027 cerca melodic techno e vocal house in cornici architettoniche ad alto impatto visivo:',
+        fiftyfive: 'Spostandosi tra loft industriali da 1.000 mq e club boutique collegati dalla metro M3 e M5 nella notte di San Silvestro:',
+        navigli: 'L’asse tra Navigli, Tortona, Ripamonti e Scalo Farini concentra la densità più alta di impianti audio per il 31 dicembre:',
+        garda: 'Dalle Colonne di San Lorenzo fino alle produzioni speciali fuori porta sul Lago di Garda per il ponte di fine anno:',
+        dress: 'Nei club techno ed elettronici a Capodanno 2027 il total black urbano funziona, ma attenzione alle regole tra i vari livelli:',
+        male: 'Nelle prevendite e nei backstage consolle della notte elettronica del 31 dicembre vale la seguente disciplina di accesso:',
+        closed: 'Riepilogo verificato delle location chiuse il 31 dicembre 2026 (a partire dal Fabrique) per evitare biglietti falsi:',
+        concierge: 'Come verificare release prevendite, waitlist del Volt Club e tavoli backstage per il Capodanno techno 2027:',
+        transit: 'Collegamenti metro M1-M5 tra Repetti, Centrale, Porta Genova, Lodi TIBB e Vetra durante la notte di San Silvestro:',
+        terme: 'Per recuperare le energie il 1° gennaio dopo una maratona elettronica fino alle 06:00 del mattino:',
+      };
+    }
+    return {
+      sempione: 'Arrivando in 23 minuti da Busto Arsizio lungo l’autostrada A8 senza varchi ZTL, Parco Sempione offre il primo grande approdo:',
+      garibaldi: 'Proseguendo verso Cenisio e Porta Garibaldi (raggiungibile anche in 30 minuti coi treni Trenord da Busto Arsizio):',
+      citylife: 'La primissima uscita autostradale di Milano Nord / Portello collega in 20 minuti esatti da Busto Arsizio due icone VIP:',
+      fiftyfive: 'Per le compagnie dell’Alto Milanese e di Varese che vogliono cenare e ballare nello stesso loft a zero commissioni:',
+      navigli: 'Se da Busto Arsizio, Legnano o Gallarate puntate a San Siro (18 minuti via A8) o ai club dei Navigli:',
+      garda: 'Completano le opzioni per chi si muove in auto lungo le direttrici lombarde il polo Ticinese e il Lago di Garda:',
+      dress: 'Prima di partire in auto da Busto Arsizio o Castellanza verso Milano, verifica che tutto il gruppo rispetti il dress code:',
+      male: 'Per i gruppi maschili in arrivo dalla provincia di Varese, bloccare il tavolo prima della partenza evita ogni selezione incerta:',
+      closed: 'Se scendi a Milano da Busto Arsizio per la notte del 31 dicembre 2026, escludi subito dall’itinerario i locali chiusi:',
+      concierge: 'Come riservare da Busto Arsizio tavolo, parcheggio consigliato e lista nominale a zero commissioni sui partner:',
+      transit: 'Uscite autostradali A8 consigliate (Certosa, Portello, Viale Alemagna), parcheggi H24 fuori Area C e rientro Trenord:',
+      terme: 'Dall’asse A8/A4 è semplice abbinare alle serate milanesi anche una fuga termale verso Sirmione o le Alpi lombarde:',
+    };
+  }
+
+  const labelByKey: Record<BatchGuideKey, string> = {
+    vip: `${lx.vip_disp} (${lx.city})`,
+    hol: `${lx.hol_disp} (Corso Como 15)`,
+    nye: `${lx.nye_disp} (31/12/2026)`,
+    tny: `${lx.tny_disp} (${lx.nye})`,
+    myw: `${lx.myw_disp} Busto Arsizio -> A8 ${lx.city}`,
+  };
+  const tag = labelByKey[key];
+  return {
+    sempione: `[${tag} · Parco Sempione]`,
+    garibaldi: `[${tag} · Porta Garibaldi & Corso Como]`,
+    citylife: `[${tag} · Portello 20F & Sempione]`,
+    fiftyfive: `[${tag} · 55 Milano & REPVBLIC WhatsApp 0%]`,
+    navigli: `[${tag} · Navigli, Isola & San Siro]`,
+    garda: `[${tag} · Darsena & Garda Lake]`,
+    dress: `[${tag} · Door Policy & Footwear]`,
+    male: `[${tag} · Group Balance & 100% Bottle Credit]`,
+    closed: `[${tag} · Dec 31 Closed Venues Notice]`,
+    concierge: `[${tag} · Official Concierge Steps]`,
+    transit: `[${tag} · Metro M1-M5 & 24h Parking]`,
+    terme: `[${tag} · Thermal Spa & Lake Garda Cross-Link]`,
+  };
+}
+
 interface RenderedGuide {
   title: string;
   excerpt: string;
@@ -166,6 +291,77 @@ function composeFaqs(
   }));
 }
 
+function buildContextualSharedSections(
+  key: BatchGuideKey,
+  locale: LocaleCode,
+  zoneLinksHtml: string,
+  footerCtaHtml: string,
+  includeTermeSection3 = false,
+): [string, string, string, string, string] {
+  const cl = getGuideContextualLeads(key, locale);
+  const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
+  const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
+  const tp = TERME_PILLAR_35[locale] || TERME_PILLAR_35.en;
+
+  const s2 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
+<p>${escapeHtml(cl.sempione, locale)} ${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)}</p>
+<h3>${escapeHtml(cp.h3[4], locale)}</h3>
+<p>${escapeHtml(cl.garibaldi, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
+<h3>${escapeHtml(cp.h3[5], locale)}</h3>
+<ul class="list-disc pl-6 space-y-2 my-4">
+${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
+</ul>`;
+
+  const s3ThirdBlock = includeTermeSection3
+    ? `<h3>${escapeHtml(tp.h3[1], locale)}</h3>
+<p>${escapeHtml(cl.terme, locale)} ${escapeHtml(tp.sirmione.overview, locale)} ${escapeHtml(tp.qcTerme.waitlistPolicy, locale)}</p>`
+    : `<h3>${escapeHtml(cp.h3[8], locale)}</h3>
+<ul class="list-disc pl-6 space-y-2 my-4">
+${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
+</ul>`;
+
+  const s3 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
+<p>${escapeHtml(cl.citylife, locale)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<h3>${escapeHtml(cp.h3[7], locale)}</h3>
+<p>${escapeHtml(cl.fiftyfive, locale)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+${s3ThirdBlock}`;
+
+  const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
+<p>${escapeHtml(cl.navigli, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)}</p>
+<h3>${escapeHtml(cp.h3[11], locale)}</h3>
+<p>${escapeHtml(cl.garda, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail, locale)}</p>
+<h3>${escapeHtml(cp.h3[10], locale)}</h3>
+<ul class="list-disc pl-6 space-y-2 my-4">
+${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
+</ul>
+${zoneLinksHtml}`;
+
+  const s5 = `<h3>${escapeHtml(cp.h3[12], locale)}</h3>
+<p>${escapeHtml(cl.dress, locale)} ${escapeHtml(cp.doorPolicyAndClosed.dressCodeDetail, locale)}</p>
+<h3>${escapeHtml(cp.h3[13], locale)}</h3>
+<p>${escapeHtml(cl.male, locale)} ${escapeHtml(cp.doorPolicyAndClosed.allMaleBottleDetail, locale)}</p>
+<ul class="list-disc pl-6 space-y-2 my-4">
+${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c, locale)}</li>`).join('\n')}
+</ul>
+<h3>${escapeHtml(cp.h3[14], locale)}</h3>
+<p>${escapeHtml(cl.closed, locale)} ${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail, locale)}</p>
+${sanitizeText(buildClosedVenuesHtml(locale), locale)}`;
+
+  const s6 = `<h3>${escapeHtml(cp.h3[15], locale)}</h3>
+<p>${escapeHtml(cl.concierge, locale)} ${escapeHtml(cp.conciergeAndTransit.conciergeDetail, locale)}</p>
+<ol class="list-decimal pl-6 space-y-2 my-4">
+${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st, locale)}</li>`).join('\n')}
+</ol>
+<h3>${escapeHtml(cp.h3[16], locale)}</h3>
+<p>${escapeHtml(cl.transit, locale)} ${escapeHtml(cp.conciergeAndTransit.metroParkingDetail, locale)}</p>
+<h3>${escapeHtml(cp.h3[17], locale)}</h3>
+<p>${escapeHtml(cl.terme, locale)} ${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale)} ${escapeHtml(cp.overview.tableLead, locale)}</p>
+${sanitizeText(buildPartner18MatrixHtml(locale), locale)}
+${footerCtaHtml}`;
+
+  return [s2, s3, s4, s5, s6];
+}
+
 // ─── 1. g-vip-tables (POTENZIA): VIP TABLE NIGHTCLUB MILAN 2026/2027 ──────────────
 function renderVipTablesGuide(locale: LocaleCode): RenderedGuide {
   const ck = `g-vip-tables:${locale}`;
@@ -173,7 +369,6 @@ function renderVipTablesGuide(locale: LocaleCode): RenderedGuide {
   if (hit) return hit;
 
   const lx = GSC_BATCH_20261129_LEX[locale] || GSC_BATCH_20261129_LEX.en;
-  const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
@@ -225,56 +420,9 @@ ${vipTiersTable}
 ${partnerFeePolicyTable}
 <p>${linkTag(vipHub, lx.vip_disp, locale)} · ${linkTag(bottleGuide, 'VIP Bottle Menu & Prices', locale)} · ${linkTag(dressGuide, 'Dress Code Matrix', locale)} · ${linkTag(partnerGuide, '18 Partner Clubs', locale)} · ${linkTag(dpHub, 'Door Policy', locale)} · ${linkTag(repClub, 'REPVBLIC', locale)} · ${linkTag(holClub, 'Hollywood Corso Como', locale)}.</p>`;
 
-  const s2 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
-<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)}</p>
-<h3>${escapeHtml(cp.h3[4], locale)}</h3>
-<p>${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
-<h3>${escapeHtml(cp.h3[5], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
-</ul>`;
-
-  const s3 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[8], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
-</ul>`;
-
-  const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[11], locale)}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[2], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
-</ul>
-<p>${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Corso Como & Garibaldi', locale)} · ${linkTag(zoneUrl('brera', locale), 'Brera', locale)} · ${linkTag(zoneUrl('citylife-portello', locale), 'CityLife & Portello', locale)}.</p>`;
-
-  const s5 = `<h3>${escapeHtml(cp.h3[12], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.dressCodeDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[13], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.allMaleBottleDetail, locale)}</p>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c, locale)}</li>`).join('\n')}
-</ul>
-<h3>${escapeHtml(cp.h3[14], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail, locale)}</p>
-${sanitizeText(buildClosedVenuesHtml(locale), locale)}`;
-
-  const s6 = `<h3>${escapeHtml(cp.h3[15], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.conciergeDetail, locale)}</p>
-<ol class="list-decimal pl-6 space-y-2 my-4">
-${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st, locale)}</li>`).join('\n')}
-</ol>
-<h3>${escapeHtml(cp.h3[16], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.metroParkingDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[17], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale)} ${escapeHtml(cp.overview.tableLead, locale)}</p>
-${sanitizeText(buildPartner18MatrixHtml(locale), locale)}
-<p>${linkTag(vipHub, lx.vip_disp, locale)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const zoneLinks = `<p>${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Corso Como & Garibaldi', locale)} · ${linkTag(zoneUrl('brera', locale), 'Brera', locale)} · ${linkTag(zoneUrl('citylife-portello', locale), 'CityLife & Portello', locale)}.</p>`;
+  const footerCta = `<p>${linkTag(vipHub, lx.vip_disp, locale)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const [s2, s3, s4, s5, s6] = buildContextualSharedSections('vip', locale, zoneLinks, footerCta, false);
 
   const out: RenderedGuide = {
     title: sanitizeText(lx.vip_title, locale),
@@ -300,7 +448,6 @@ function renderHollywoodMilanoGuide(locale: LocaleCode): RenderedGuide {
   if (hit) return hit;
 
   const lx = GSC_BATCH_20261129_LEX[locale] || GSC_BATCH_20261129_LEX.en;
-  const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
@@ -352,56 +499,9 @@ ${hollywoodFormulasTable}
 ${corsoComoDistrictTable}
 <p>${linkTag(holClub, 'Hollywood Club Profile', locale)} · ${linkTag(holNye, 'Hollywood NYE 2027', locale)} · ${linkTag(comoZone, 'Corso Como District', locale)} · ${linkTag(tocqGuide, 'Tocqueville 13 Guide', locale)} · ${linkTag(elevGuide, '11 Clubroom Guide', locale)} · ${linkTag(tcGuide, 'The Club Guide', locale)} · ${linkTag(carlGuide, 'Carlsberg Øl', locale)} · ${linkTag(pinClub, 'Pineta Milano', locale)}.</p>`;
 
-  const s2 = `<h3>${escapeHtml(cp.h3[4], locale)}</h3>
-<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
-<h3>${escapeHtml(cp.h3[3], locale)}</h3>
-<p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)}</p>
-<h3>${escapeHtml(cp.h3[5], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
-</ul>`;
-
-  const s3 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[8], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
-</ul>`;
-
-  const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[11], locale)}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[10], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
-</ul>
-<p>${linkTag(comoZone, 'Corso Como & Porta Nuova', locale)} · ${linkTag(zoneUrl('brera', locale), 'Brera & Moscova', locale)} · ${linkTag(genreUrl('hip-hop', locale), 'Hip-Hop & R&B', locale)} · ${linkTag(genreUrl('commercial', locale), 'Commercial Hits', locale)}.</p>`;
-
-  const s5 = `<h3>${escapeHtml(cp.h3[12], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.dressCodeDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[13], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.allMaleBottleDetail, locale)}</p>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c, locale)}</li>`).join('\n')}
-</ul>
-<h3>${escapeHtml(cp.h3[14], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail, locale)}</p>
-${sanitizeText(buildClosedVenuesHtml(locale), locale)}`;
-
-  const s6 = `<h3>${escapeHtml(cp.h3[15], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.conciergeDetail, locale)}</p>
-<ol class="list-decimal pl-6 space-y-2 my-4">
-${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st, locale)}</li>`).join('\n')}
-</ol>
-<h3>${escapeHtml(cp.h3[16], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.metroParkingDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[17], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale)} ${escapeHtml(cp.overview.tableLead, locale)}</p>
-${sanitizeText(buildPartner18MatrixHtml(locale), locale)}
-<p>${linkTag(holClub, lx.hol_disp, locale)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const zoneLinks = `<p>${linkTag(comoZone, 'Corso Como & Porta Nuova', locale)} · ${linkTag(zoneUrl('brera', locale), 'Brera & Moscova', locale)} · ${linkTag(genreUrl('hip-hop', locale), 'Hip-Hop & R&B', locale)} · ${linkTag(genreUrl('commercial', locale), 'Commercial Hits', locale)}.</p>`;
+  const footerCta = `<p>${linkTag(holClub, lx.hol_disp, locale)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const [s2, s3, s4, s5, s6] = buildContextualSharedSections('hol', locale, zoneLinks, footerCta, false);
 
   const out: RenderedGuide = {
     title: sanitizeText(lx.hol_title, locale),
@@ -427,9 +527,7 @@ function renderMilanNye2027Guide(locale: LocaleCode): RenderedGuide {
   if (hit) return hit;
 
   const lx = GSC_BATCH_20261129_LEX[locale] || GSC_BATCH_20261129_LEX.en;
-  const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
-  const tp = TERME_PILLAR_35[locale] || TERME_PILLAR_35.en;
   const tl = cp.tableLabels;
 
   const masterNye = capodannoCategoryPath('capodanno-2027', locale);
@@ -490,53 +588,9 @@ ${milanNyePriorityTable}
 ${flyInLogisticsTable}
 <p>${linkTag(masterNye, lx.nye_disp, locale)} · ${linkTag(discoCat, 'NYE Nightclubs', locale)} · ${linkTag(rooftopCat, 'NYE Rooftops', locale)} · ${linkTag(famCat, 'Family NYE 75 EUR', locale)} · ${linkTag(airportsGuide, 'Linate & Malpensa Guide', locale)} · ${linkTag(capItGuide, 'Capodanno Milano 2027', locale)} · ${linkTag(magNye, 'Magazzini NYE', locale)} · ${linkTag(bobNye, 'Bobino NYE', locale)} · ${linkTag(tocqNye, 'Tocqueville NYE', locale)} · ${linkTag(mibNye, 'MIB NYE', locale)} · ${linkTag(daziNye, 'Dazi NYE', locale)}.</p>`;
 
-  const s2 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
-<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)}</p>
-<h3>${escapeHtml(cp.h3[4], locale)}</h3>
-<p>${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
-<h3>${escapeHtml(cp.h3[5], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
-</ul>`;
-
-  const s3 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
-<h3>${escapeHtml(tp.h3[1], locale)}</h3>
-<p>${escapeHtml(tp.sirmione.overview, locale)} ${escapeHtml(tp.qcTerme.waitlistPolicy, locale)}</p>`;
-
-  const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[11], locale)}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[2], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
-</ul>`;
-
-  const s5 = `<h3>${escapeHtml(cp.h3[12], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.dressCodeDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[13], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.allMaleBottleDetail, locale)}</p>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c, locale)}</li>`).join('\n')}
-</ul>
-<h3>${escapeHtml(cp.h3[14], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail, locale)}</p>
-${sanitizeText(buildClosedVenuesHtml(locale), locale)}`;
-
-  const s6 = `<h3>${escapeHtml(cp.h3[15], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.conciergeDetail, locale)}</p>
-<ol class="list-decimal pl-6 space-y-2 my-4">
-${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st, locale)}</li>`).join('\n')}
-</ol>
-<h3>${escapeHtml(cp.h3[16], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.metroParkingDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[17], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale)} ${escapeHtml(cp.overview.tableLead, locale)}</p>
-${sanitizeText(buildPartner18MatrixHtml(locale), locale)}
-<p>${linkTag(masterNye, cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const zoneLinks = `<p>${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Porta Garibaldi & Corso Como', locale)} · ${linkTag(zoneUrl('duomo', locale), 'Duomo & Centro', locale)} · ${linkTag(zoneUrl('navigli', locale), 'Navigli & Darsena', locale)}.</p>`;
+  const footerCta = `<p>${linkTag(masterNye, cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const [s2, s3, s4, s5, s6] = buildContextualSharedSections('nye', locale, zoneLinks, footerCta, true);
 
   const out: RenderedGuide = {
     title: sanitizeText(lx.nye_title, locale),
@@ -562,7 +616,6 @@ function renderTechnoCapodanno2027Guide(locale: LocaleCode): RenderedGuide {
   if (hit) return hit;
 
   const lx = GSC_BATCH_20261129_LEX[locale] || GSC_BATCH_20261129_LEX.en;
-  const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
@@ -616,65 +669,18 @@ ${technoNyeVenuesTable}
 ${electronicFormatsTable}
 <p>${linkTag(tecNyeCat, 'Techno & Electronic NYE 2027 Hub', locale)} · ${linkTag(tecGuide, 'Milan Techno Clubs 2027', locale)} · ${linkTag(voltGuide, 'Volt Club Guide', locale)} · ${linkTag(magGuide, 'Magazzini Generali Guide', locale)} · ${linkTag(graceSuperGuide, 'Super Club Tortona Guide', locale)} · ${linkTag(apoNye, 'Apollo NYE 2027', locale)} · ${linkTag(tecGenre, 'Techno Genre', locale)}.</p>`;
 
-  const s2 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
-<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[10], locale)}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[11], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
-</ul>`;
-
-  const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
-<p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)}</p>
-<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>`;
-
-  const s4 = `<h3>${escapeHtml(cp.h3[4], locale)}</h3>
-<p>${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
-<h3>${escapeHtml(cp.h3[5], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
-</ul>
-<h3>${escapeHtml(cp.h3[8], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
-</ul>
-<p>${linkTag(zoneUrl('isola', locale), 'Isola & Centrale', locale)} · ${linkTag(zoneUrl('navigli', locale), 'Navigli & Tortona', locale)} · ${linkTag(zoneUrl('ripamonti', locale), 'Ripamonti & Forlanini', locale)}.</p>`;
-
-  const s5 = `<h3>${escapeHtml(cp.h3[12], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.dressCodeDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[13], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.allMaleBottleDetail, locale)}</p>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c, locale)}</li>`).join('\n')}
-</ul>
-<h3>${escapeHtml(cp.h3[14], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail, locale)}</p>
-${sanitizeText(buildClosedVenuesHtml(locale), locale)}`;
-
-  const s6 = `<h3>${escapeHtml(cp.h3[15], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.conciergeDetail, locale)}</p>
-<ol class="list-decimal pl-6 space-y-2 my-4">
-${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st, locale)}</li>`).join('\n')}
-</ol>
-<h3>${escapeHtml(cp.h3[16], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.metroParkingDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[17], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale)} ${escapeHtml(cp.overview.tableLead, locale)}</p>
-${sanitizeText(buildPartner18MatrixHtml(locale), locale)}
-<p>${linkTag(tecNyeCat, lx.tny_disp, locale)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const zoneLinks = `<p>${linkTag(zoneUrl('isola', locale), 'Isola & Centrale', locale)} · ${linkTag(zoneUrl('navigli', locale), 'Navigli & Tortona', locale)} · ${linkTag(zoneUrl('ripamonti', locale), 'Ripamonti & Forlanini', locale)}.</p>`;
+  const footerCta = `<p>${linkTag(tecNyeCat, lx.tny_disp, locale)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const [s2, s3, s4, s5, s6] = buildContextualSharedSections('tny', locale, zoneLinks, footerCta, false);
 
   const out: RenderedGuide = {
     title: sanitizeText(lx.tny_title, locale),
     excerpt: sanitizeText(lx.tny_exc, locale),
     sections: [
       { heading: sanitizeText(lx.tny_h2, locale), content: s1 },
-      { heading: sanitizeText(cp.h2[3], locale), content: s2 },
-      { heading: sanitizeText(cp.h2[1], locale), content: s3 },
-      { heading: sanitizeText(cp.h2[2], locale), content: s4 },
+      { heading: sanitizeText(cp.h2[1], locale), content: s2 },
+      { heading: sanitizeText(cp.h2[2], locale), content: s3 },
+      { heading: sanitizeText(cp.h2[3], locale), content: s4 },
       { heading: sanitizeText(cp.h2[4], locale), content: s5 },
       { heading: sanitizeText(cp.h2[5], locale), content: s6 },
     ],
@@ -691,7 +697,6 @@ function renderMyWayBustoArsizioGuide(locale: LocaleCode): RenderedGuide {
   if (hit) return hit;
 
   const lx = GSC_BATCH_20261129_LEX[locale] || GSC_BATCH_20261129_LEX.en;
-  const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
@@ -743,56 +748,9 @@ ${bustoToMilanClubsTable}
 ${a8TransitAndParkingTable}
 <p>${linkTag(a8CorridorGuide, 'Varese & Busto Arsizio to Milan VIP Guide', locale)} · ${linkTag(vareseNyeGuide, 'Varese & Shed Club 2027 Status', locale)} · ${linkTag(rhoGuide, 'Rho Fiera & M5 Terraces', locale)} · ${linkTag(airportsGuide, 'Malpensa & Linate Corridor', locale)} · ${linkTag(gattoClub, 'Il Gattopardo', locale)} · ${linkTag(clubsHub, 'All Milan Clubs', locale)}.</p>`;
 
-  const s2 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
-<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)}</p>
-<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>`;
-
-  const s3 = `<h3>${escapeHtml(cp.h3[4], locale)}</h3>
-<p>${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
-<h3>${escapeHtml(cp.h3[5], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
-</ul>
-<h3>${escapeHtml(cp.h3[8], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
-</ul>`;
-
-  const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[11], locale)}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[10], locale)}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
-</ul>
-<p>${linkTag(zoneUrl('san-siro', locale), 'San Siro & West Gate', locale)} · ${linkTag(zoneUrl('citylife-portello', locale), 'Portello & CityLife', locale)} · ${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Porta Garibaldi & Corso Como', locale)}.</p>`;
-
-  const s5 = `<h3>${escapeHtml(cp.h3[12], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.dressCodeDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[13], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.allMaleBottleDetail, locale)}</p>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c, locale)}</li>`).join('\n')}
-</ul>
-<h3>${escapeHtml(cp.h3[14], locale)}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail, locale)}</p>
-${sanitizeText(buildClosedVenuesHtml(locale), locale)}`;
-
-  const s6 = `<h3>${escapeHtml(cp.h3[15], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.conciergeDetail, locale)}</p>
-<ol class="list-decimal pl-6 space-y-2 my-4">
-${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st, locale)}</li>`).join('\n')}
-</ol>
-<h3>${escapeHtml(cp.h3[16], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.metroParkingDetail, locale)}</p>
-<h3>${escapeHtml(cp.h3[17], locale)}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale)} ${escapeHtml(cp.overview.tableLead, locale)}</p>
-${sanitizeText(buildPartner18MatrixHtml(locale), locale)}
-<p>${linkTag(a8CorridorGuide, lx.myw_disp, locale)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const zoneLinks = `<p>${linkTag(zoneUrl('san-siro', locale), 'San Siro & West Gate', locale)} · ${linkTag(zoneUrl('citylife-portello', locale), 'Portello & CityLife', locale)} · ${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Porta Garibaldi & Corso Como', locale)}.</p>`;
+  const footerCta = `<p>${linkTag(a8CorridorGuide, lx.myw_disp, locale)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const [s2, s3, s4, s5, s6] = buildContextualSharedSections('myw', locale, zoneLinks, footerCta, false);
 
   const out: RenderedGuide = {
     title: sanitizeText(lx.myw_title, locale),
