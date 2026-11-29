@@ -205,6 +205,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/october-2026/249169-gentlemen-show-25nov.webp": "/images/events/cards-4x5/october-2026/249169-gentlemen-show-25nov.webp",
   "/images/events/october-2026/249197-carlo-piacente-28nov.webp": "/images/events/cards-4x5/october-2026/249197-carlo-piacente-28nov.webp",
   "/images/events/october-2026/incantami-signorvino-25nov.webp": "/images/events/cards-4x5/october-2026/incantami-signorvino-25nov.webp",
+  "/images/events/october-2026/incantami-signorvino-02dic.webp": "/images/events/cards-4x5/october-2026/incantami-signorvino-02dic.webp",
   "/images/events/october-2026/weco-fabbrica-del-vapore-25nov.webp": "/images/events/cards-4x5/october-2026/weco-fabbrica-del-vapore-25nov.webp",
   "/images/events/october-2026/spaccanapoli-farinami-garden-27nov.webp": "/images/events/cards-4x5/october-2026/spaccanapoli-farinami-garden-27nov.webp",
   "/images/events/partenopea-2026/justme-friday-27-nov-luciani.webp": "/images/events/cards-4x5/partenopea-2026/justme-friday-27-nov-luciani.webp",

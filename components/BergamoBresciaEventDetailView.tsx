@@ -80,41 +80,20 @@ export default function BergamoBresciaEventDetailView({
 
   const eventJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'Event',
+    '@type': 'Service',
     name: detail.h1,
     description: detail.metaDescription,
     url: canonicalUrl,
-    startDate: win.startISO,
-    endDate: win.endISO,
-    eventStatus: 'https://schema.org/EventScheduled',
-    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     image: seoImages.schemaImages,
-    location: {
-      '@type': 'Place',
-      name: seed.venueName,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: seed.streetAddress,
-        addressLocality: seed.city,
-        addressRegion: seed.province,
-        postalCode: seed.postalCode,
-        addressCountry: 'IT',
-      },
-      geo: {
-        '@type': 'GeoCoordinates',
-        latitude: seed.latitude,
-        longitude: seed.longitude,
-      },
-    },
-    performer: {
-      '@type': 'PerformingGroup',
-      name: `${seed.venueName} Resident & Guest DJs`,
-    },
-    organizer: {
+    provider: {
       '@type': 'Organization',
       name: 'Nightlife Milan',
       url: BASE_URL,
       telephone: '+393519127047',
+    },
+    areaServed: {
+      '@type': 'City',
+      name: seed.city,
     },
   };
 

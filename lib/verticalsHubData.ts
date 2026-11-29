@@ -726,12 +726,12 @@ export function getHolidaysCatalog(locale: string): VerticalCardItem[] {
       recommendedVenues: ['Voya Rooftop Milano (20° Piano · Viale Achille Papa 30)'],
       highlights: isIt
         ? [
-            '5 portate ufficiali: Modeghili, Flan di zucca e porcini, Plin Voya, Filetto di manzo, Sinfonia cioccolato/pistacchio/lamponi',
+            '5 portate ufficiali: Mondeghili, Flan di zucca e porcini, Plin Voya, Filetto di manzo, Sinfonia cioccolato/pistacchio/lamponi',
             'Vini (1 bottiglia ogni 4 ospiti), acqua e caffè inclusi nella tariffa unica di 100€ a persona',
             'Prenotazione 24/7 su WhatsApp (+39 351 912 7047) con conferma disponibilità e prepagamento al 100%',
           ]
         : [
-            'Official 5-course menu: Modeghili, Pumpkin & porcini flan, Voya Plin ravioli, Beef fillet, Chocolate/pistachio/raspberry symphony',
+            'Official 5-course menu: Mondeghili, Pumpkin & porcini flan, Voya Plin ravioli, Beef fillet, Chocolate/pistachio/raspberry symphony',
             'Wine (1 bottle per 4 guests), water & coffee included in the confirmed €100 per-person rate',
             '24/7 WhatsApp reservation (+39 351 912 7047) with availability confirmation & 100% prepayment',
           ],

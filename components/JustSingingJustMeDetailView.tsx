@@ -154,6 +154,10 @@ export default function JustSingingJustMeDetailView({
       url: BASE_URL,
       telephone: JUST_SINGING_RAIN_VENUE.whatsapp,
     },
+    performer: {
+      '@type': 'PerformingGroup',
+      name: 'RAIN Singing Dinner & JustMe Milano Resident DJs',
+    },
     offers: {
       '@type': 'Offer',
       name: `${c.offerPhrase} (until 00:30 · Nightlife Milan)`,

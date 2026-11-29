@@ -1646,7 +1646,7 @@ export default function GlobalSearch({ currentLocale }: { currentLocale: string 
       ? 95
       : matchTokensScore(
           `${voyaChristmasTitle} Voya Rooftop Milano`,
-          'natale christmas pranzo cena menu cenone 25 dicembre voya rooftop 20 piano 100 euro modeghili plin',
+          'natale christmas pranzo cena menu cenone 25 dicembre voya rooftop 20 piano 100 euro mondeghili plin',
           qTokens,
           fullQuery,
         );

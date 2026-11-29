@@ -159,6 +159,14 @@ export const generateEventListSchema = (
     itemListElement: shown.map(({ event, venue }, index) => {
       const item = generateEventSchema(event, venue, null, lang) as Record<string, unknown>;
       delete item['@context'];
+      if (!item.offers) {
+        return {
+          '@type': 'ListItem',
+          position: index + 1,
+          name: String(item.name || ''),
+          url: String(item.url || ''),
+        };
+      }
       return { '@type': 'ListItem', position: index + 1, item };
     }),
   };

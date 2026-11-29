@@ -11,6 +11,7 @@ import { getLocalizedGuideSlug35 } from '@/lib/guides100Catalog';
 import { Metadata } from 'next';
 import { getGuideBySlug, getVenues, mockGuides, mockVenues } from '@/lib/data';
 import { getLocalizedText } from '@/lib/seo';
+import { imageRightsFields } from '@/lib/imageLicense';
 import { seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { OFFICIAL_SERP_NAME_BY_ID } from '@/lib/clubSeoMeta35';
 import { getCapodannoEventForClub } from '@/lib/capodannoEvents';
@@ -375,6 +376,8 @@ export default async function GuidePage({ params }: Props) {
       logo: {
         '@type': 'ImageObject',
         url: `${baseUrl}/images/milan-nightclub-luxury-vip-champagne.webp`,
+        contentUrl: `${baseUrl}/images/milan-nightclub-luxury-vip-champagne.webp`,
+        ...imageRightsFields(loc),
       },
       contactPoint: {
         '@type': 'ContactPoint',

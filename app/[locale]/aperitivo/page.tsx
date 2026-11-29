@@ -6,6 +6,7 @@ import { ArrowRight, Clock, MapPin, MessageCircle } from 'lucide-react';
 import { CONTACT } from '@/config/contact';
 import { tr } from '@/lib/i18n/t';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
+import { imageRightsFields } from '@/lib/imageLicense';
 import { getHubSeoMeta35, getAperitivoH1 } from '@/lib/i18n/hubSeoMeta35';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { VipQuoteCalculator, PrioritySixShowcase } from '@/components/NightlifeExpansionModules';
@@ -145,7 +146,12 @@ export default async function AperitivoPage({ params }: { params: Promise<{ loca
       "@type": "Organization",
       "name": "Nightlife Milan",
       "url": "https://nightlifemilan.com",
-      "logo": { "@type": "ImageObject", "url": "https://nightlifemilan.com/images/milan-nightclub-luxury-vip-champagne.webp" }
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://nightlifemilan.com/images/milan-nightclub-luxury-vip-champagne.webp",
+        "contentUrl": "https://nightlifemilan.com/images/milan-nightclub-luxury-vip-champagne.webp",
+        ...imageRightsFields(locale),
+      }
     },
     "datePublished": "2026-01-01",
     "dateModified": "2026-06-19",

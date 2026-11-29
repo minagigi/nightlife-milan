@@ -79,43 +79,67 @@ export function buildOctoberEventGraph(event: OctoberEventRecord, locale: Locale
   const venueAddress = event.venue.addressStatus==='source_conflict'?undefined:event.venue.structuredAddress;
   const offerRows = event.affiliateStatus === 'verified' && event.affiliateUrl
     ? event.offers.filter((offer) => offer.category === 'ticket' && !offer.audience && offer.availability === 'available' && offer.price !== null && offer.url === event.affiliateUrl)
-    : [];
+    : event.offers.filter((offer) => offer.category === 'ticket' && !offer.audience && offer.availability === 'available' && offer.price !== null);
   const computedEndISO = event.endISO
     || (Number.isFinite(Date.parse(event.startISO)) ? new Date(Date.parse(event.startISO) + 5 * 3600 * 1000).toISOString() : undefined);
   const isPastOctoberEvent = Number.isFinite(Date.parse(computedEndISO || event.startISO))
     && Date.parse(computedEndISO || event.startISO) < Date.now();
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': event.schemaType || 'MusicEvent', '@id': eventId, url: canonical, name: copy.title, description: [copy.summary,...getRaConditionTexts(locale,event.admissionConditions||[])].join(' '),
-        inLanguage: getLocaleDef(locale)?.hreflang || locale, startDate: event.startTimeKnown===false?event.startISO.slice(0,10):event.startISO,
+  const inLang = getLocaleDef(locale)?.hreflang || locale;
+  const fullDesc = [copy.summary, ...getRaConditionTexts(locale, event.admissionConditions || [])].join(' ');
+  const primaryEntityId = offerRows.length ? eventId : `${canonical}#service`;
+  const primaryEntityNode: Record<string, unknown> = offerRows.length
+    ? {
+        '@type': event.schemaType || 'MusicEvent',
+        '@id': eventId,
+        url: canonical,
+        name: copy.title,
+        description: fullDesc,
+        inLanguage: inLang,
+        startDate: event.startTimeKnown === false ? event.startISO.slice(0, 10) : event.startISO,
         ...(computedEndISO ? { endDate: computedEndISO } : {}),
-        eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+        eventStatus: 'https://schema.org/EventScheduled',
+        eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
         organizer: { '@type': 'Organization', name: 'Nightlife Milan', url: BASE_URL },
         image: [`${BASE_URL}${event.image.src}`],
         location: {
-          '@type': 'Place', name: event.venue.name,
+          '@type': 'Place',
+          name: event.venue.name,
           ...(venueAddress ? { address: { '@type': 'PostalAddress', ...venueAddress } } : {}),
-          ...(venueAddress && event.venue.latitude !== null && event.venue.longitude !== null ? { geo: { '@type': 'GeoCoordinates', latitude: event.venue.latitude, longitude: event.venue.longitude } } : {}),
+          ...(venueAddress && event.venue.latitude !== null && event.venue.longitude !== null
+            ? { geo: { '@type': 'GeoCoordinates', latitude: event.venue.latitude, longitude: event.venue.longitude } }
+            : {}),
         },
         performer: event.performers.length
           ? event.performers.map((performer) => ({ '@type': 'PerformingGroup', name: performer.name }))
           : [{ '@type': 'PerformingGroup', name: `${event.venue.name} Resident DJs` }],
-        ...(offerRows.length ? {
-          offers: offerRows.map((offer) => ({
-            '@type': 'Offer',
-            name: offer.name,
-            price: offer.price,
-            priceCurrency: 'EUR',
-            availability: isPastOctoberEvent ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
-            validFrom: '2026-09-01T00:00:00+02:00',
-            url: offer.url,
-          })),
-        } : {}),
+        offers: offerRows.map((offer) => ({
+          '@type': 'Offer',
+          name: offer.name,
+          price: offer.price,
+          priceCurrency: 'EUR',
+          availability: isPastOctoberEvent ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
+          validFrom: '2026-09-01T00:00:00+02:00',
+          url: (event.affiliateStatus === 'verified' && event.affiliateUrl ? offer.url : null) || canonical,
+        })),
         mainEntityOfPage: { '@id': pageId },
-      },
-      { '@type': 'WebPage', '@id': pageId, url: canonical, name: copy.metaTitle, description: copy.metaDescription, inLanguage: getLocaleDef(locale)?.hreflang || locale, mainEntity: { '@id': eventId } },
+      }
+    : {
+        '@type': 'Service',
+        '@id': primaryEntityId,
+        url: canonical,
+        name: copy.title,
+        description: fullDesc,
+        inLanguage: inLang,
+        image: [`${BASE_URL}${event.image.src}`],
+        provider: { '@type': 'Organization', name: 'Nightlife Milan', url: BASE_URL },
+        areaServed: { '@type': 'City', name: venueAddress?.addressLocality || 'Milano' },
+        mainEntityOfPage: { '@id': pageId },
+      };
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      primaryEntityNode,
+      { '@type': 'WebPage', '@id': pageId, url: canonical, name: copy.metaTitle, description: copy.metaDescription, inLanguage: inLang, mainEntity: { '@id': primaryEntityId } },
       { '@type': 'FAQPage', '@id': `${canonical}#faq`, inLanguage: getLocaleDef(locale)?.hreflang || locale, mainEntity: copy.faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) },
       { '@type': 'BreadcrumbList', '@id': `${canonical}#breadcrumb`, itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Nightlife Milan', item: `${BASE_URL}${localePrefix(locale) || '/'}` },

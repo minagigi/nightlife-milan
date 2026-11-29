@@ -821,62 +821,74 @@ export default async function EventPage({ params }: Props) {
     });
 
     // Generate JSON-LD
-    const jsonLd: any = {
-      '@context': 'https://schema.org',
-      '@type': 'Event',
-      name: title,
-      description: description,
-      url: weeklyUrl,
-      startDate: startDateISO,
-      endDate: endDateISO,
-      eventStatus: 'https://schema.org/EventScheduled',
-      eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-      image: weeklySeoImages.schemaImages,
-      location: {
-        '@type': 'Place',
-        name: weeklyEvent.clubName,
-        address: {
-          '@type': 'PostalAddress',
-          ...(weeklyVenue?.address?.streetAddress ? { streetAddress: weeklyVenue.address.streetAddress } : {}),
-          addressLocality: weeklyVenue?.address?.addressLocality || 'Milan',
-          ...(weeklyVenue?.address?.addressRegion ? { addressRegion: weeklyVenue.address.addressRegion } : {}),
-          ...(weeklyVenue?.address?.postalCode ? { postalCode: weeklyVenue.address.postalCode } : {}),
-          addressCountry: 'IT'
-        }
-      },
-      // Prezzo reale dalle stringhe pricing ("From €15" -> 15, "Free Entry..." ->
-      // 0): mai un fallback fabbricato - se non si riesce a leggere un numero
-      // reale né un "free" esplicito, niente offers piuttosto che un prezzo finto.
-      ...(() => {
-        const parsePriceEUR = (s?: string): number | null => {
-          if (!s) return null;
-          if (/free/i.test(s)) return 0;
-          const digits = s.replace(/[^0-9]/g, '');
-          return digits ? parseInt(digits, 10) : null;
-        };
-        const price = parsePriceEUR(weeklyEvent.pricing.club) ?? parsePriceEUR(weeklyEvent.pricing.aperitif);
-        if (price === null) return {};
-        return {
-          offers: {
-            '@type': 'Offer',
-            url: weeklyEvent.xceedLink || weeklyWaHref,
-            price,
-            priceCurrency: 'EUR',
-            availability: 'https://schema.org/InStock',
-            validFrom: '2026-09-01T00:00:00+02:00',
-          },
-        };
-      })(),
-      performer: {
-        '@type': 'PerformingGroup',
-        name: `${weeklyEvent.clubName} Resident DJs`,
-      },
-      organizer: {
-        '@type': 'Organization',
-        name: 'Nightlife Milan',
-        url: baseUrl
-      }
+    const parsePriceEUR = (s?: string): number | null => {
+      if (!s) return null;
+      if (/free/i.test(s)) return 0;
+      const m = s.match(/\d+/);
+      return m ? parseInt(m[0], 10) : null;
     };
+    const weeklyPrice =
+      parsePriceEUR(weeklyEvent.pricing.club) ?? parsePriceEUR(weeklyEvent.pricing.aperitif);
+    const jsonLd: any =
+      weeklyPrice !== null
+        ? {
+            '@context': 'https://schema.org',
+            '@type': 'Event',
+            name: title,
+            description: description,
+            url: weeklyUrl,
+            startDate: startDateISO,
+            endDate: endDateISO,
+            eventStatus: 'https://schema.org/EventScheduled',
+            eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+            image: weeklySeoImages.schemaImages,
+            location: {
+              '@type': 'Place',
+              name: weeklyEvent.clubName,
+              address: {
+                '@type': 'PostalAddress',
+                ...(weeklyVenue?.address?.streetAddress ? { streetAddress: weeklyVenue.address.streetAddress } : {}),
+                addressLocality: weeklyVenue?.address?.addressLocality || 'Milan',
+                ...(weeklyVenue?.address?.addressRegion ? { addressRegion: weeklyVenue.address.addressRegion } : {}),
+                ...(weeklyVenue?.address?.postalCode ? { postalCode: weeklyVenue.address.postalCode } : {}),
+                addressCountry: 'IT',
+              },
+            },
+            offers: {
+              '@type': 'Offer',
+              url: weeklyEvent.xceedLink || weeklyWaHref,
+              price: weeklyPrice,
+              priceCurrency: 'EUR',
+              availability: 'https://schema.org/InStock',
+              validFrom: '2026-09-01T00:00:00+02:00',
+            },
+            performer: {
+              '@type': 'PerformingGroup',
+              name: `${weeklyEvent.clubName} Resident DJs`,
+            },
+            organizer: {
+              '@type': 'Organization',
+              name: 'Nightlife Milan',
+              url: baseUrl,
+            },
+          }
+        : {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: title,
+            description: description,
+            url: weeklyUrl,
+            image: weeklySeoImages.schemaImages,
+            provider: {
+              '@type': 'Organization',
+              name: 'Nightlife Milan',
+              url: baseUrl,
+            },
+            areaServed: {
+              '@type': 'City',
+              name: weeklyVenue?.address?.addressLocality || 'Milan',
+            },
+          };
 
     return (
       <main data-layout-alt="alternativa-02-capitoli-colore-netto" className="min-h-screen bg-[#050505] text-[#F6F1E7]">
@@ -1233,14 +1245,33 @@ export default async function EventPage({ params }: Props) {
   });
 
   // Generate JSON-LD Schemas
-  const eventSchema = generateEventSchema(eventForSchema, venue, performer || null, locale);
-  eventSchema.image = standardSeoImages.schemaImages;
-  if (localizedEventContent?.affiliateUrl && eventSchema.offers) {
-    eventSchema.offers = {
-      ...eventSchema.offers,
+  const rawEventSchema = generateEventSchema(eventForSchema, venue, performer || null, locale);
+  rawEventSchema.image = standardSeoImages.schemaImages;
+  if (localizedEventContent?.affiliateUrl && rawEventSchema.offers) {
+    rawEventSchema.offers = {
+      ...rawEventSchema.offers,
       url: localizedEventContent.affiliateUrl,
     };
   }
+  const eventSchema = rawEventSchema.offers
+    ? rawEventSchema
+    : {
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        name: rawEventSchema.name,
+        description: rawEventSchema.description,
+        url: rawEventSchema.url,
+        image: standardSeoImages.schemaImages,
+        provider: {
+          '@type': 'Organization',
+          name: 'Nightlife Milan',
+          url: 'https://nightlifemilan.com',
+        },
+        areaServed: {
+          '@type': 'City',
+          name: venue.address.addressLocality || 'Milan',
+        },
+      };
   const breadcrumbSchema = generateBreadcrumbSchema(eventForSchema, venue, locale);
   const faqItems = localizedEventContent?.faqs ?? richContent?.rewritten.faqLong.map((faq) => ({
     question: (locale === 'it' && faq.questionIt) || faq.question,

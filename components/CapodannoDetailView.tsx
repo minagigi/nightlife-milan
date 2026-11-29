@@ -184,50 +184,10 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const faqs =
     localized.customFaqs && localized.customFaqs.length > 0 ? localized.customFaqs : defaultFaqs;
 
-  const eventSchemaNode: Record<string, unknown> = {
-    '@type': 'Event',
-    name: title,
-    description,
-    startDate: event.startISO,
-    endDate: event.endISO,
-    eventStatus: isClosedForNye
-      ? 'https://schema.org/EventCancelled'
-      : 'https://schema.org/EventScheduled',
-    eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-    organizer: {
-      '@type': 'Organization',
-      name: 'Nightlife Milan',
-      url: SITE_URL,
-    },
-    image: seoPack.schemaImages,
-    location: {
-      '@type': 'Place',
-      name: event.venueName,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: event.address,
-        addressLocality: event.city,
-        addressRegion: 'Lombardia',
-        addressCountry: 'IT',
-      },
-    },
-  };
-
-  eventSchemaNode.performer =
-    event.slug === 'capodanno-bischeri-milano'
-      ? {
-          '@type': 'Person',
-          name: 'DJ Gigi Zeus',
-        }
-      : isGate
-        ? {
-            '@type': 'PerformingGroup',
-            name: 'PERREO XL DJs',
-          }
-        : {
-            '@type': 'PerformingGroup',
-            name: `${event.venueName} Resident DJs`,
-          };
+  const hasNumericNyeOffer =
+    Boolean(multiOfferPrices && multiOfferPrices.length > 0) ||
+    event.priceFromEur > 0 ||
+    event.category === 'piazza';
 
   const offerAvailability = isUnavailableForNye
     ? 'https://schema.org/SoldOut'
@@ -235,27 +195,86 @@ export default function CapodannoDetailView({ locale, event }: Props) {
 
   const schemaOfferUrl = event.xceedUrl || `${SITE_URL}${canonicalPath}`;
 
-  if (multiOfferPrices && multiOfferPrices.length > 0) {
-    eventSchemaNode.offers = tiers.slice(0, multiOfferPrices.length).map((tier, idx) => ({
-      '@type': 'Offer',
-      name: tier.label,
-      description: tier.details,
-      url: schemaOfferUrl,
-      price: String(multiOfferPrices[idx]),
-      priceCurrency: 'EUR',
-      availability: offerAvailability,
-      validFrom: '2026-10-01T00:00:00+02:00',
-    }));
-  } else if (event.priceFromEur > 0 || event.category === 'piazza') {
-    eventSchemaNode.offers = {
-      '@type': 'Offer',
-      url: schemaOfferUrl,
-      price: String(event.priceFromEur),
-      priceCurrency: 'EUR',
-      availability: offerAvailability,
-      validFrom: '2026-10-01T00:00:00+02:00',
-    };
-  }
+  const eventSchemaNode: Record<string, unknown> = hasNumericNyeOffer
+    ? {
+        '@type': 'Event',
+        name: title,
+        description,
+        startDate: event.startISO,
+        endDate: event.endISO,
+        eventStatus: isClosedForNye
+          ? 'https://schema.org/EventCancelled'
+          : 'https://schema.org/EventScheduled',
+        eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+        organizer: {
+          '@type': 'Organization',
+          name: 'Nightlife Milan',
+          url: SITE_URL,
+        },
+        image: seoPack.schemaImages,
+        location: {
+          '@type': 'Place',
+          name: event.venueName,
+          address: {
+            '@type': 'PostalAddress',
+            streetAddress: event.address,
+            addressLocality: event.city,
+            addressRegion: 'Lombardia',
+            addressCountry: 'IT',
+          },
+        },
+        performer:
+          event.slug === 'capodanno-bischeri-milano'
+            ? {
+                '@type': 'Person',
+                name: 'DJ Gigi Zeus',
+              }
+            : isGate
+              ? {
+                  '@type': 'PerformingGroup',
+                  name: 'PERREO XL DJs',
+                }
+              : {
+                  '@type': 'PerformingGroup',
+                  name: `${event.venueName} Resident DJs`,
+                },
+        offers:
+          multiOfferPrices && multiOfferPrices.length > 0
+            ? tiers.slice(0, multiOfferPrices.length).map((tier, idx) => ({
+                '@type': 'Offer',
+                name: tier.label,
+                description: tier.details,
+                url: schemaOfferUrl,
+                price: String(multiOfferPrices[idx]),
+                priceCurrency: 'EUR',
+                availability: offerAvailability,
+                validFrom: '2026-10-01T00:00:00+02:00',
+              }))
+            : {
+                '@type': 'Offer',
+                url: schemaOfferUrl,
+                price: String(event.priceFromEur),
+                priceCurrency: 'EUR',
+                availability: offerAvailability,
+                validFrom: '2026-10-01T00:00:00+02:00',
+              },
+      }
+    : {
+        '@type': 'Service',
+        name: title,
+        description,
+        url: `${SITE_URL}${canonicalPath}`,
+        image: seoPack.schemaImages,
+        provider: {
+          '@type': 'Organization',
+          name: 'Nightlife Milan',
+          url: SITE_URL,
+        },
+        areaServed: {
+          '@type': 'City',
+          name: event.city,
+        },
+      };
 
   const jsonLd = {
     '@context': 'https://schema.org',

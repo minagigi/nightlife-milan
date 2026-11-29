@@ -4114,12 +4114,12 @@
     "weekly-posters/justme-wednesday-club-campanini.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "official_club_or_xceed_flyer:justme-wednesday-club-campanini",
-      "sha256": "2497f57b382d8e577ab13cd774b2d74e0a9157853c78b5018487c3c8a2f4b504"
+      "sha256": "4b5c5db0cf5c274eb9f8568da0b30e6510b12fd769e48fcffaa59eaeab7e5f60"
     },
     "weekly-posters/justme-wednesday-gentlemen-show.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "official_club_or_xceed_flyer:justme-wednesday-gentlemen-show",
-      "sha256": "3f032a31c2910d8595f86c79f6f54d1676cdaa1bf4f0a6bec736db3b2a64d2bc"
+      "sha256": "a06e23891a4ee73cbbefb86ab2f7c8bdb327b34ccc7bd024d9af5aaf04d03df2"
     },
     "weekly-posters/loolapaloosa-resident-weekly.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -5625,6 +5625,11 @@
       "critic_verified": true,
       "sha256": "fa1a8a1bdbc240e38925e061b829752219e95270f707d121853225030e2a7295",
       "evaluated_sha256": "fa1a8a1bdbc240e38925e061b829752219e95270f707d121853225030e2a7295"
+    },
+    "october-2026/incantami-signorvino-02dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "official_club_or_xceed_flyer:incantami-signorvino-02dic",
+      "sha256": "1bdbbd05493b7326daf5154d62635ccb2fad0a217457131a3470bb98e431a93b"
     }
   }
 }

@@ -166,45 +166,45 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
         name: title,
         description: subtitle,
         numberOfItems: events.length,
-        itemListElement: events.map((ev, idx) => ({
-          '@type': 'ListItem',
-          position: idx + 1,
-          item: {
-            '@type': 'Event',
-            name: getCapodannoLocalizedEventTitle(ev, locale),
-            description: getCapodannoLocalizedEventContent(ev, locale).description,
-            startDate: ev.startISO,
-            endDate: ev.endISO,
-            eventStatus: ev.closedForNye
-              ? 'https://schema.org/EventCancelled'
-              : 'https://schema.org/EventScheduled',
-            eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-            url: `${SITE_URL}${capodannoEventPath(ev.slug, locale)}`,
-            image: [`${SITE_URL}${ev.image}`],
-            organizer: {
-              '@type': 'Organization',
-              name: 'Nightlife Milan',
-              url: SITE_URL,
-            },
-            performer:
-              ev.slug === 'capodanno-bischeri-milano'
-                ? { '@type': 'Person', name: 'DJ Gigi Zeus' }
-                : ev.slug === 'capodanno-gate-milano'
-                  ? { '@type': 'PerformingGroup', name: 'PERREO XL DJs' }
-                  : { '@type': 'PerformingGroup', name: `${ev.venueName} Resident DJs` },
-            location: {
-              '@type': 'Place',
-              name: ev.venueName,
-              address: {
-                '@type': 'PostalAddress',
-                streetAddress: ev.address,
-                addressLocality: ev.city,
-                addressRegion: 'Lombardia',
-                addressCountry: 'IT',
-              },
-            },
-            ...(ev.priceFromEur > 0 || ev.category === 'piazza'
-              ? {
+        itemListElement: events.map((ev, idx) =>
+          ev.priceFromEur > 0 || ev.category === 'piazza'
+            ? {
+                '@type': 'ListItem',
+                position: idx + 1,
+                item: {
+                  '@type': 'Event',
+                  name: getCapodannoLocalizedEventTitle(ev, locale),
+                  description: getCapodannoLocalizedEventContent(ev, locale).description,
+                  startDate: ev.startISO,
+                  endDate: ev.endISO,
+                  eventStatus: ev.closedForNye
+                    ? 'https://schema.org/EventCancelled'
+                    : 'https://schema.org/EventScheduled',
+                  eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+                  url: `${SITE_URL}${capodannoEventPath(ev.slug, locale)}`,
+                  image: [`${SITE_URL}${ev.image}`],
+                  organizer: {
+                    '@type': 'Organization',
+                    name: 'Nightlife Milan',
+                    url: SITE_URL,
+                  },
+                  performer:
+                    ev.slug === 'capodanno-bischeri-milano'
+                      ? { '@type': 'Person', name: 'DJ Gigi Zeus' }
+                      : ev.slug === 'capodanno-gate-milano'
+                        ? { '@type': 'PerformingGroup', name: 'PERREO XL DJs' }
+                        : { '@type': 'PerformingGroup', name: `${ev.venueName} Resident DJs` },
+                  location: {
+                    '@type': 'Place',
+                    name: ev.venueName,
+                    address: {
+                      '@type': 'PostalAddress',
+                      streetAddress: ev.address,
+                      addressLocality: ev.city,
+                      addressRegion: 'Lombardia',
+                      addressCountry: 'IT',
+                    },
+                  },
                   offers: {
                     '@type': 'Offer',
                     url: `${SITE_URL}${capodannoEventPath(ev.slug, locale)}`,
@@ -216,10 +216,15 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                         : 'https://schema.org/InStock',
                     validFrom: '2026-10-01T00:00:00+02:00',
                   },
-                }
-              : {}),
-          },
-        })),
+                },
+              }
+            : {
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: getCapodannoLocalizedEventTitle(ev, locale),
+                url: `${SITE_URL}${capodannoEventPath(ev.slug, locale)}`,
+              },
+        ),
       },
       {
         '@type': 'FAQPage',

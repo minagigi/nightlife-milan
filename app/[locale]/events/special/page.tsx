@@ -195,9 +195,9 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
     venuesIt: 'Voya Rooftop Milano · Viale Achille Papa 30, 20° Piano (85m)',
     venuesEn: 'Voya Rooftop Milano · Viale Achille Papa 30, 20th Floor (85m)',
     descIt:
-      'Menù ufficiale di Natale in 5 portate a 100€ a persona con 1 bottiglia di vino ogni 4 ospiti, acqua e caffè inclusi (Modeghili, Flan di zucca e porcini, Ravioli Plin Voya, Filetto di manzo con crema di patate al tartufo, Sinfonia cioccolato/pistacchio/lamponi). Prenotazione online (Servizio di Conciergerie & Transaction Fees calcolato al checkout) o assistenza WhatsApp 24/7.',
+      'Menù ufficiale di Natale in 5 portate a 100€ a persona con 1 bottiglia di vino ogni 4 ospiti, acqua e caffè inclusi (Mondeghili, Flan di zucca e porcini, Ravioli Plin Voya, Filetto di manzo con crema di patate al tartufo, Sinfonia cioccolato/pistacchio/lamponi). Prenotazione online (Servizio di Conciergerie & Transaction Fees calcolato al checkout) o assistenza WhatsApp 24/7.',
     descEn:
-      'Official 5-course Christmas Day tasting menu at €100 per person including 1 bottle of wine per 4 guests, water & coffee (Modeghili, Pumpkin & porcini flan, Voya Plin ravioli, Beef fillet with truffle potato cream, Chocolate/pistachio/raspberry symphony). Direct online booking (Concierge Service & Transaction Fees calculated at checkout) or 24/7 WhatsApp support.',
+      'Official 5-course Christmas Day tasting menu at €100 per person including 1 bottle of wine per 4 guests, water & coffee (Mondeghili, Pumpkin & porcini flan, Voya Plin ravioli, Beef fillet with truffle potato cream, Chocolate/pistachio/raspberry symphony). Direct online booking (Concierge Service & Transaction Fees calculated at checkout) or 24/7 WhatsApp support.',
   },
   {
     badgeIt: '31 Ottobre · Peak Autunnale',

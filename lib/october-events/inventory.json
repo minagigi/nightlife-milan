@@ -24108,8 +24108,8 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unknown",
-      "officialName": "inCANTAmi · La Cena che si Canta con Benny Camaro",
-      "shortName": "inCANTAmi Dinner",
+      "officialName": "InCANTAmi × Check&Love · La Cena che si Canta @ Signorvino Navigli",
+      "shortName": "InCANTAmi × Check&Love",
       "startISO": "2026-12-02T19:00:00+01:00",
       "endISO": "2026-12-03T00:00:00+01:00",
       "startTimeKnown": true,
@@ -24129,11 +24129,11 @@
         "longitude": 9.1764
       },
       "image": {
-        "src": "/images/events/menus/incantami-signorvino-menu-40.webp",
+        "src": "/images/events/october-2026/incantami-signorvino-02dic.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 91282,
-        "sha256": "5d6f528fec7a0d763a220f71ac007ba8edf4c094fbe3d6e010f35e31410f2ffc"
+        "bytes": 154802,
+        "sha256": "1bdbbd05493b7326daf5154d62635ccb2fad0a217457131a3470bb98e431a93b"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -24143,12 +24143,12 @@
       ],
       "performers": [
         {
-          "name": "Benny Camaro"
+          "name": "InCANTAmi Live Sing-Along × Check&Love"
         }
       ],
       "offers": [
         {
-          "name": "Cena Cantata Menu Completo (6 antipasti condivisi, piatto principale, dolce, acqua e caffè)",
+          "name": "Cena Cantata Menu Guidato dalle 20:00 (antipasto, piatto principale, dolce, acqua e caffè · vino escluso)",
           "price": 40,
           "category": "ticket",
           "availability": "available",
@@ -24156,16 +24156,25 @@
           "admissionFrom": "20:00"
         },
         {
-          "name": "Aperitivo in Enoteca alla carta",
+          "name": "Aperitivo alla carta dalle 19:00 (possibilità tavolo fino alle 20:30)",
           "price": null,
           "category": "other",
           "availability": "available",
           "url": null,
           "admissionFrom": "19:00",
-          "admissionUntil": "20:00"
+          "admissionUntil": "20:30"
+        },
+        {
+          "name": "Aperitivo + Cena Cantata serata completa (19:00 – 00:00 · vino escluso)",
+          "price": 40,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "19:00",
+          "admissionUntil": "00:00"
         }
       ],
-      "provenance": "Official COMUNICATI & FLYER weekly format ('Ogni Mercoledì menù cena 40€') · checked 2026-11-26",
+      "provenance": "Official COMUNICATI & FLYER announcement 2026-11-28 (Mercoledì 2 Dicembre InCANTAmi × Check&Love @ Signorvino Navigli)",
       "halloween": false
     },
     {

@@ -140,6 +140,10 @@ export default function ThanksgivingJustMeDetailView({ locale: rawLocale }: { lo
       url: BASE_URL,
       telephone: THANKSGIVING_JUSTME_VENUE.whatsapp,
     },
+    performer: {
+      '@type': 'PerformingGroup',
+      name: 'Vida Loca & JustMe Milano Resident DJs',
+    },
     offers: JSON_LD_OFFERS.map((o) => ({
       '@type': 'Offer',
       name: o.name,

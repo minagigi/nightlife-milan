@@ -15,6 +15,7 @@ import { Providers } from '@/components/Providers';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import AnalyticsTracker from '@/components/AnalyticsTracker';
 import { jsonLdString } from '@/lib/seo';
+import { imageRightsFields } from '@/lib/imageLicense';
 import { SITE_CONTACT } from '@/config/contact';
 import { getFooterCopy } from '@/lib/footerLocaleCopy';
 import { editorialValue, type EditorialFields } from '@/lib/editorialPresentation';
@@ -96,8 +97,10 @@ export default async function SiteShell({ locale, editorialFields, copyrightYear
     logo: {
       '@type': 'ImageObject',
       url: `${baseUrl}/organization-logo.svg`,
+      contentUrl: `${baseUrl}/organization-logo.svg`,
       width: 512,
       height: 512,
+      ...imageRightsFields(locale),
     },
     contactPoint: {
       '@type': 'ContactPoint',
