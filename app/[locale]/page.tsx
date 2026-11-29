@@ -276,7 +276,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   // lingue su 35 alla root inglese · in contraddizione con gli hreflang
   // alternates della stessa pagina (rischio reale di deindicizzazione).
   const canonical = `${baseUrl}${localePrefix(locale)}` || baseUrl;
-  const ogImage = `${baseUrl}/images/table-concierge/justme-night.webp`;
+  const ogImage = `${baseUrl}/images/hero-home/hero-01-justme-torre-branca-arrivo-vip.webp`;
 
   const meta35 = getHubSeoMeta35('home', locale);
   const title = seoTitle(meta35.title);
@@ -298,7 +298,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       url: canonical,
       siteName: 'Nightlife Milan',
       locale: getLocaleDef(locale)?.ogLocale || 'en_US',
-      images: [{ url: ogImage, width: 1200, height: 900, alt: copy.ogImageAlt }],
+      images: [{ url: ogImage, width: 1920, height: 1080, alt: copy.ogImageAlt }],
     },
     twitter: {
       card: 'summary_large_image',

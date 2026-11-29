@@ -4,6 +4,7 @@ import { capodannoPath } from '@/lib/capodanno/routes';
 import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
 import { localePrefix } from '@/lib/i18n/locales';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
+import HomeHeroBackdropRotator from './HomeHeroBackdropRotator';
 import styles from './TableConcierge.module.css';
 
 export type TableConciergeCopy = {
@@ -44,16 +45,20 @@ export default function TableConcierge({ locale, copy, surface = 'home', homeInt
       <div className={styles.hero}>
         <div className={styles.heroLeft} data-cialdini="presuasion commitment">
           <div className={styles.heroImage} data-hero-backdrop="true" data-no-lightbox="true">
-            <Image
-              src="/images/table-concierge/justme-night.webp"
-              alt={copy.title}
-              fill
-              quality={92}
-              sizes="(max-width: 1440px) 100vw, 1440px"
-              priority
-              fetchPriority="high"
-              className={styles.heroPhoto}
-            />
+            {surface === 'home' ? (
+              <HomeHeroBackdropRotator imageAlt={copy.title} />
+            ) : (
+              <Image
+                src="/images/table-concierge/justme-night.webp"
+                alt={copy.title}
+                fill
+                quality={92}
+                sizes="(max-width: 1440px) 100vw, 1440px"
+                priority
+                fetchPriority="high"
+                className={styles.heroPhoto}
+              />
+            )}
           </div>
           <div className={styles.heroStatusBar}>
             <span className={styles.onlineBadge}>
