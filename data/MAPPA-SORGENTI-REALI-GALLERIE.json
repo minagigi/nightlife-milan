@@ -13278,5 +13278,1805 @@
     "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano-03.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.864
+  },
+  "noir-lissone-01": {
+    "club": "noir-lissone",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_noir-club-lissone.jpg",
+    "raw_sha256": "dbe0b704179a98a35aac654160ead127d457f3f15e3746beb266753b6199faf8",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.44
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7768
+  },
+  "noir-lissone-01.webp": {
+    "club": "noir-lissone",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_noir-club-lissone.jpg",
+    "raw_sha256": "dbe0b704179a98a35aac654160ead127d457f3f15e3746beb266753b6199faf8",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.44
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7768
+  },
+  "noir-lissone-02": {
+    "club": "noir-lissone",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\noir-lissone_real_local_01.jpg",
+    "raw_sha256": "e9eca4666c5f00b5af23614064e3c420b75c823beed2a780df0e04eb2dc6c893",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.22,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7847
+  },
+  "noir-lissone-02.webp": {
+    "club": "noir-lissone",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\noir-lissone_real_local_01.jpg",
+    "raw_sha256": "e9eca4666c5f00b5af23614064e3c420b75c823beed2a780df0e04eb2dc6c893",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.22,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7847
+  },
+  "noir-lissone-03": {
+    "club": "noir-lissone",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\noir-lissone_real_local_02.jpg",
+    "raw_sha256": "350a2ebce9874df96181840d53a01df8193a70da13fbf4f97dd4df1e03402fde",
+    "raw_size": [
+      1200,
+      1200
+    ],
+    "centering": [
+      0.78,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7962
+  },
+  "noir-lissone-03.webp": {
+    "club": "noir-lissone",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\noir-lissone_real_local_02.jpg",
+    "raw_sha256": "350a2ebce9874df96181840d53a01df8193a70da13fbf4f97dd4df1e03402fde",
+    "raw_size": [
+      1200,
+      1200
+    ],
+    "centering": [
+      0.78,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7962
+  },
+  "noir-lissone-04": {
+    "club": "noir-lissone",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_noir-club-lissone.jpg",
+    "raw_sha256": "dbe0b704179a98a35aac654160ead127d457f3f15e3746beb266753b6199faf8",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.2,
+      0.58
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7874
+  },
+  "noir-lissone-04.webp": {
+    "club": "noir-lissone",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_noir-club-lissone.jpg",
+    "raw_sha256": "dbe0b704179a98a35aac654160ead127d457f3f15e3746beb266753b6199faf8",
+    "raw_size": [
+      1600,
+      1600
+    ],
+    "centering": [
+      0.2,
+      0.58
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7874
+  },
+  "nepentha-milano-01": {
+    "club": "nepentha-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\nepentha-milano_media_02.jpg",
+    "raw_sha256": "a77efa829907de5d7339cd3ab2dfc87375bff79fed21f445c3d924fed7fd6911",
+    "raw_size": [
+      1024,
+      684
+    ],
+    "centering": [
+      0.5,
+      0.46
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7399
+  },
+  "nepentha-milano-01.webp": {
+    "club": "nepentha-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\nepentha-milano_media_02.jpg",
+    "raw_sha256": "a77efa829907de5d7339cd3ab2dfc87375bff79fed21f445c3d924fed7fd6911",
+    "raw_size": [
+      1024,
+      684
+    ],
+    "centering": [
+      0.5,
+      0.46
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7399
+  },
+  "nepentha-milano-02": {
+    "club": "nepentha-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\nepentha-milano_media_02.jpg",
+    "raw_sha256": "a77efa829907de5d7339cd3ab2dfc87375bff79fed21f445c3d924fed7fd6911",
+    "raw_size": [
+      1024,
+      684
+    ],
+    "centering": [
+      0.14,
+      0.42
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7351
+  },
+  "nepentha-milano-02.webp": {
+    "club": "nepentha-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\nepentha-milano_media_02.jpg",
+    "raw_sha256": "a77efa829907de5d7339cd3ab2dfc87375bff79fed21f445c3d924fed7fd6911",
+    "raw_size": [
+      1024,
+      684
+    ],
+    "centering": [
+      0.14,
+      0.42
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7351
+  },
+  "nepentha-milano-03": {
+    "club": "nepentha-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\nepentha-milano_media_02.jpg",
+    "raw_sha256": "a77efa829907de5d7339cd3ab2dfc87375bff79fed21f445c3d924fed7fd6911",
+    "raw_size": [
+      1024,
+      684
+    ],
+    "centering": [
+      0.86,
+      0.5
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7693
+  },
+  "nepentha-milano-03.webp": {
+    "club": "nepentha-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\nepentha-milano_media_02.jpg",
+    "raw_sha256": "a77efa829907de5d7339cd3ab2dfc87375bff79fed21f445c3d924fed7fd6911",
+    "raw_size": [
+      1024,
+      684
+    ],
+    "centering": [
+      0.86,
+      0.5
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7693
+  },
+  "nepentha-milano-04": {
+    "club": "nepentha-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\flyer_ufficiali_raw\\capodanno-nepentha-milano-duomo__v0.jpg",
+    "raw_sha256": "62dd9716a6b1607c799adfb3c735ac82a542909f01494421689b8ba22febf441",
+    "raw_size": [
+      1024,
+      684
+    ],
+    "centering": [
+      0.35,
+      0.36
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7324
+  },
+  "nepentha-milano-04.webp": {
+    "club": "nepentha-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\flyer_ufficiali_raw\\capodanno-nepentha-milano-duomo__v0.jpg",
+    "raw_sha256": "62dd9716a6b1607c799adfb3c735ac82a542909f01494421689b8ba22febf441",
+    "raw_size": [
+      1024,
+      684
+    ],
+    "centering": [
+      0.35,
+      0.36
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7324
+  },
+  "caciara-milano-01": {
+    "club": "caciara-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\caciara_cam_01.jpg",
+    "raw_sha256": "a97ed205ff01db3261ec1b09511afc55dc5d6a47b63b5f3677a2285d4b2645ca",
+    "raw_size": [
+      275,
+      183
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7474
+  },
+  "caciara-milano-01.webp": {
+    "club": "caciara-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\caciara_cam_01.jpg",
+    "raw_sha256": "a97ed205ff01db3261ec1b09511afc55dc5d6a47b63b5f3677a2285d4b2645ca",
+    "raw_size": [
+      275,
+      183
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7474
+  },
+  "caciara-milano-02": {
+    "club": "caciara-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\caciara_cam_02.jpg",
+    "raw_sha256": "80d6ab6c0c87760ff4feb1723367b1311aa1d8700a39cf3178667f145364aaa4",
+    "raw_size": [
+      259,
+      194
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7788
+  },
+  "caciara-milano-02.webp": {
+    "club": "caciara-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\caciara_cam_02.jpg",
+    "raw_sha256": "80d6ab6c0c87760ff4feb1723367b1311aa1d8700a39cf3178667f145364aaa4",
+    "raw_size": [
+      259,
+      194
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7788
+  },
+  "caciara-milano-03": {
+    "club": "caciara-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\caciara_cam_03.jpg",
+    "raw_sha256": "8dbffeb8f649a7baf219e71fc6ac2e60e2f5a668da3d630ca91ed55a3b5c8907",
+    "raw_size": [
+      308,
+      164
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7728
+  },
+  "caciara-milano-03.webp": {
+    "club": "caciara-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\caciara_cam_03.jpg",
+    "raw_sha256": "8dbffeb8f649a7baf219e71fc6ac2e60e2f5a668da3d630ca91ed55a3b5c8907",
+    "raw_size": [
+      308,
+      164
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7728
+  },
+  "caciara-milano-04": {
+    "club": "caciara-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\caciara_cam_04.jpg",
+    "raw_sha256": "3ce7f4fe680983a30ab67611337b589f95adefcce60b54ca65ba71de0f911cfc",
+    "raw_size": [
+      300,
+      168
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8365
+  },
+  "caciara-milano-04.webp": {
+    "club": "caciara-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\caciara_cam_04.jpg",
+    "raw_sha256": "3ce7f4fe680983a30ab67611337b589f95adefcce60b54ca65ba71de0f911cfc",
+    "raw_size": [
+      300,
+      168
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8365
+  },
+  "piperita-milano-01": {
+    "club": "piperita-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_04.jpg",
+    "raw_sha256": "e18191c9582d4b083f8f349359f17dbf75c39c9beb49df99973300eff8fe435b",
+    "raw_size": [
+      1000,
+      1499
+    ],
+    "centering": [
+      0.5,
+      0.46
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8318
+  },
+  "piperita-milano-01.webp": {
+    "club": "piperita-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_04.jpg",
+    "raw_sha256": "e18191c9582d4b083f8f349359f17dbf75c39c9beb49df99973300eff8fe435b",
+    "raw_size": [
+      1000,
+      1499
+    ],
+    "centering": [
+      0.5,
+      0.46
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8318
+  },
+  "piperita-milano-02": {
+    "club": "piperita-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_02.jpg",
+    "raw_sha256": "ec7e19aaa9aca11e35d1cd684c1a4fa749a9089c7518bbfe74abd8f4bb1a755a",
+    "raw_size": [
+      1000,
+      666
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8446
+  },
+  "piperita-milano-02.webp": {
+    "club": "piperita-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_02.jpg",
+    "raw_sha256": "ec7e19aaa9aca11e35d1cd684c1a4fa749a9089c7518bbfe74abd8f4bb1a755a",
+    "raw_size": [
+      1000,
+      666
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8446
+  },
+  "piperita-milano-03": {
+    "club": "piperita-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_03.jpg",
+    "raw_sha256": "6415ccdc5fc9eca309a310406af6c9fdd802a05b61b99dd0b89f2905c613054d",
+    "raw_size": [
+      1000,
+      1250
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7894
+  },
+  "piperita-milano-03.webp": {
+    "club": "piperita-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_03.jpg",
+    "raw_sha256": "6415ccdc5fc9eca309a310406af6c9fdd802a05b61b99dd0b89f2905c613054d",
+    "raw_size": [
+      1000,
+      1250
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7894
+  },
+  "piperita-milano-04": {
+    "club": "piperita-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_04.jpg",
+    "raw_sha256": "e18191c9582d4b083f8f349359f17dbf75c39c9beb49df99973300eff8fe435b",
+    "raw_size": [
+      1000,
+      1499
+    ],
+    "centering": [
+      0.18,
+      0.68
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8586
+  },
+  "piperita-milano-04.webp": {
+    "club": "piperita-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_04.jpg",
+    "raw_sha256": "e18191c9582d4b083f8f349359f17dbf75c39c9beb49df99973300eff8fe435b",
+    "raw_size": [
+      1000,
+      1499
+    ],
+    "centering": [
+      0.18,
+      0.68
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8586
+  },
+  "stopesce-agrate-01": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_real_03.jpg",
+    "raw_sha256": "936f7ff328dd99a4fc051444eb189440d9db74b675675d6efeaf8d34e4072c5f",
+    "raw_size": [
+      1365,
+      1706
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7348
+  },
+  "stopesce-agrate-01.webp": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_real_03.jpg",
+    "raw_sha256": "936f7ff328dd99a4fc051444eb189440d9db74b675675d6efeaf8d34e4072c5f",
+    "raw_size": [
+      1365,
+      1706
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7348
+  },
+  "stopesce-agrate-02": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_real_04.jpg",
+    "raw_sha256": "5dd342ca5bd20ca10c6154dc6310edbe851bed9eb40eceab387ebbc8be240b5d",
+    "raw_size": [
+      1365,
+      1706
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8136
+  },
+  "stopesce-agrate-02.webp": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_real_04.jpg",
+    "raw_sha256": "5dd342ca5bd20ca10c6154dc6310edbe851bed9eb40eceab387ebbc8be240b5d",
+    "raw_size": [
+      1365,
+      1706
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8136
+  },
+  "stopesce-agrate-03": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_clean_02.jpg",
+    "raw_sha256": "a0f8e568548e473bea6190a9baf9d44667d58e0b8252a918fafce570a6d8f775",
+    "raw_size": [
+      1080,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8563
+  },
+  "stopesce-agrate-03.webp": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_clean_02.jpg",
+    "raw_sha256": "a0f8e568548e473bea6190a9baf9d44667d58e0b8252a918fafce570a6d8f775",
+    "raw_size": [
+      1080,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8563
+  },
+  "stopesce-agrate-04": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_clean_03.jpg",
+    "raw_sha256": "9c42055c47346556167a98efb41fe2400f92bf2ae7855ae4893589ccc5c4bd03",
+    "raw_size": [
+      4288,
+      2848
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.6431
+  },
+  "stopesce-agrate-04.webp": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_clean_03.jpg",
+    "raw_sha256": "9c42055c47346556167a98efb41fe2400f92bf2ae7855ae4893589ccc5c4bd03",
+    "raw_size": [
+      4288,
+      2848
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.6431
+  },
+  "la-cantina-paderno-01": {
+    "club": "la-cantina-paderno",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\la-cantina-paderno_real_01.jpg",
+    "raw_sha256": "6113dc0b2898a99fbfa9d4aaff6be73566cd00143e351ecc9865fbd594b0c698",
+    "raw_size": [
+      1448,
+      1086
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7621
+  },
+  "la-cantina-paderno-01.webp": {
+    "club": "la-cantina-paderno",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\la-cantina-paderno_real_01.jpg",
+    "raw_sha256": "6113dc0b2898a99fbfa9d4aaff6be73566cd00143e351ecc9865fbd594b0c698",
+    "raw_size": [
+      1448,
+      1086
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7621
+  },
+  "la-cantina-paderno-02": {
+    "club": "la-cantina-paderno",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\la-cantina-paderno_real_02.jpg",
+    "raw_sha256": "b67b9964c56bfad9baca100453ce344c1d663d6174bb747c3dc2f80a19f2b307",
+    "raw_size": [
+      1254,
+      1254
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7647
+  },
+  "la-cantina-paderno-02.webp": {
+    "club": "la-cantina-paderno",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\la-cantina-paderno_real_02.jpg",
+    "raw_sha256": "b67b9964c56bfad9baca100453ce344c1d663d6174bb747c3dc2f80a19f2b307",
+    "raw_size": [
+      1254,
+      1254
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7647
+  },
+  "la-cantina-paderno-03": {
+    "club": "la-cantina-paderno",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\la-cantina-paderno_real_03.jpg",
+    "raw_sha256": "f5fc2896d25052c78c9022cb882a2ffaa9de3452439863cc8754b55b8bba464e",
+    "raw_size": [
+      1448,
+      1086
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7834
+  },
+  "la-cantina-paderno-03.webp": {
+    "club": "la-cantina-paderno",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\la-cantina-paderno_real_03.jpg",
+    "raw_sha256": "f5fc2896d25052c78c9022cb882a2ffaa9de3452439863cc8754b55b8bba464e",
+    "raw_size": [
+      1448,
+      1086
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7834
+  },
+  "la-cantina-paderno-04": {
+    "club": "la-cantina-paderno",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\la-cantina-paderno_real_04.jpg",
+    "raw_sha256": "37982eca331e3159bbd91b090d9b6a8243163d51c79b5ff8635055066486548f",
+    "raw_size": [
+      1620,
+      971
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.6744
+  },
+  "la-cantina-paderno-04.webp": {
+    "club": "la-cantina-paderno",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\la-cantina-paderno_real_04.jpg",
+    "raw_sha256": "37982eca331e3159bbd91b090d9b6a8243163d51c79b5ff8635055066486548f",
+    "raw_size": [
+      1620,
+      971
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.6744
+  },
+  "farinami-garden-01": {
+    "club": "farinami-garden",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\farinami-garden_real_01.jpg",
+    "raw_sha256": "5f7fc30062948743e720837399d94c890472a2386f9bd1c8d43bc992dc9765f9",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.873
+  },
+  "farinami-garden-01.webp": {
+    "club": "farinami-garden",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\farinami-garden_real_01.jpg",
+    "raw_sha256": "5f7fc30062948743e720837399d94c890472a2386f9bd1c8d43bc992dc9765f9",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.873
+  },
+  "farinami-garden-02": {
+    "club": "farinami-garden",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\farinami-garden_real_02.jpg",
+    "raw_sha256": "c90ae56b898617ec674d5db8bb4bd8fa90699186e77b293557ca85d19fca783f",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8591
+  },
+  "farinami-garden-02.webp": {
+    "club": "farinami-garden",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\farinami-garden_real_02.jpg",
+    "raw_sha256": "c90ae56b898617ec674d5db8bb4bd8fa90699186e77b293557ca85d19fca783f",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8591
+  },
+  "farinami-garden-03": {
+    "club": "farinami-garden",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\farinami-garden_real_03.jpg",
+    "raw_sha256": "70c12e0c12805270eee4bea355e75ebf65e8b48e631efa8e2421eb949634c2b4",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8711
+  },
+  "farinami-garden-03.webp": {
+    "club": "farinami-garden",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\farinami-garden_real_03.jpg",
+    "raw_sha256": "70c12e0c12805270eee4bea355e75ebf65e8b48e631efa8e2421eb949634c2b4",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8711
+  },
+  "farinami-garden-04": {
+    "club": "farinami-garden",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\farinami-garden_real_04.jpg",
+    "raw_sha256": "9fd09aa9aad208649ab04170f1c301e16ce4b0b6eee751a0ab38d782261ab9db",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.9178
+  },
+  "farinami-garden-04.webp": {
+    "club": "farinami-garden",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\farinami-garden_real_04.jpg",
+    "raw_sha256": "9fd09aa9aad208649ab04170f1c301e16ce4b0b6eee751a0ab38d782261ab9db",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.9178
+  },
+  "stessa-direzione-01": {
+    "club": "stessa-direzione",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stessa-direzione_real_00.jpg",
+    "raw_sha256": "9d82d98e08d600621cbf369a54197e08e30c764e10519df215ff5b717f8bae88",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.6884
+  },
+  "stessa-direzione-01.webp": {
+    "club": "stessa-direzione",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stessa-direzione_real_00.jpg",
+    "raw_sha256": "9d82d98e08d600621cbf369a54197e08e30c764e10519df215ff5b717f8bae88",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.6884
+  },
+  "stessa-direzione-02": {
+    "club": "stessa-direzione",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stessa-direzione_real_01.jpg",
+    "raw_sha256": "f3ae193b3514231bddcaa7a7e3e1d1351168fe688f38df59f9d277eea2c55f5d",
+    "raw_size": [
+      1600,
+      1066
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7968
+  },
+  "stessa-direzione-02.webp": {
+    "club": "stessa-direzione",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stessa-direzione_real_01.jpg",
+    "raw_sha256": "f3ae193b3514231bddcaa7a7e3e1d1351168fe688f38df59f9d277eea2c55f5d",
+    "raw_size": [
+      1600,
+      1066
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7968
+  },
+  "stessa-direzione-03": {
+    "club": "stessa-direzione",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stessa-direzione_real_02.jpg",
+    "raw_sha256": "b882af2ed2ead7ed2ed9ebaa6f781dcc30696e3870f9744437647c8e42f5ad9f",
+    "raw_size": [
+      1600,
+      1066
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.6985
+  },
+  "stessa-direzione-03.webp": {
+    "club": "stessa-direzione",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stessa-direzione_real_02.jpg",
+    "raw_sha256": "b882af2ed2ead7ed2ed9ebaa6f781dcc30696e3870f9744437647c8e42f5ad9f",
+    "raw_size": [
+      1600,
+      1066
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.6985
+  },
+  "stessa-direzione-04": {
+    "club": "stessa-direzione",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stessa-direzione_real_03.jpg",
+    "raw_sha256": "f8efd5df712434d6c3e8d7fce55595ea253db73405b23c524e9995f8551aa552",
+    "raw_size": [
+      1600,
+      1066
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7797
+  },
+  "stessa-direzione-04.webp": {
+    "club": "stessa-direzione",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stessa-direzione_real_03.jpg",
+    "raw_sha256": "f8efd5df712434d6c3e8d7fce55595ea253db73405b23c524e9995f8551aa552",
+    "raw_size": [
+      1600,
+      1066
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7797
+  },
+  "rotonda-besana-01": {
+    "club": "rotonda-besana",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\rotonda-besana_real_03.jpg",
+    "raw_sha256": "af370a736d42e530c31b9e9b0e6ed58b855df37cc5a6e95e354993e6d583f548",
+    "raw_size": [
+      1040,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8386
+  },
+  "rotonda-besana-01.webp": {
+    "club": "rotonda-besana",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\rotonda-besana_real_03.jpg",
+    "raw_sha256": "af370a736d42e530c31b9e9b0e6ed58b855df37cc5a6e95e354993e6d583f548",
+    "raw_size": [
+      1040,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8386
+  },
+  "rotonda-besana-02": {
+    "club": "rotonda-besana",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\rotonda_cms_03.jpg",
+    "raw_sha256": "42650b4f0886a8c9beb161a2040b2e04cc62225b87290a9054344661d7c4fbee",
+    "raw_size": [
+      1920,
+      851
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8314
+  },
+  "rotonda-besana-02.webp": {
+    "club": "rotonda-besana",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\rotonda_cms_03.jpg",
+    "raw_sha256": "42650b4f0886a8c9beb161a2040b2e04cc62225b87290a9054344661d7c4fbee",
+    "raw_size": [
+      1920,
+      851
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8314
+  },
+  "rotonda-besana-03": {
+    "club": "rotonda-besana",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\rotonda_cam_03.jpg",
+    "raw_sha256": "0ad260f7a51a2fecbeb93f30d45801ee2f4733bb36556ae647dc64cd13781f96",
+    "raw_size": [
+      720,
+      360
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7319
+  },
+  "rotonda-besana-03.webp": {
+    "club": "rotonda-besana",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\rotonda_cam_03.jpg",
+    "raw_sha256": "0ad260f7a51a2fecbeb93f30d45801ee2f4733bb36556ae647dc64cd13781f96",
+    "raw_size": [
+      720,
+      360
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7319
+  },
+  "rotonda-besana-04": {
+    "club": "rotonda-besana",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\rotonda_cms_01.jpg",
+    "raw_sha256": "d05bdadab5b3ab227def7f54dd9ce6d559663c2969ef4f2adb7d9212f77bc255",
+    "raw_size": [
+      1920,
+      850
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7978
+  },
+  "rotonda-besana-04.webp": {
+    "club": "rotonda-besana",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\rotonda_cms_01.jpg",
+    "raw_sha256": "d05bdadab5b3ab227def7f54dd9ce6d559663c2969ef4f2adb7d9212f77bc255",
+    "raw_size": [
+      1920,
+      850
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7978
+  },
+  "il-fortino-milano-01": {
+    "club": "il-fortino-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\il-fortino-milano_real_01.jpg",
+    "raw_sha256": "dcc5d0bfecf40e0e1d981c7b6f163134298c5ed398e8f982a5532c63b9d9bb0a",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.747
+  },
+  "il-fortino-milano-01.webp": {
+    "club": "il-fortino-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\il-fortino-milano_real_01.jpg",
+    "raw_sha256": "dcc5d0bfecf40e0e1d981c7b6f163134298c5ed398e8f982a5532c63b9d9bb0a",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.747
+  },
+  "il-fortino-milano-02": {
+    "club": "il-fortino-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\il-fortino-milano_real_02.jpg",
+    "raw_sha256": "e732666de4b04ea2418decdb258ff46d90f20955f5b8efb0abddc11c8dd2b5c2",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7627
+  },
+  "il-fortino-milano-02.webp": {
+    "club": "il-fortino-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\il-fortino-milano_real_02.jpg",
+    "raw_sha256": "e732666de4b04ea2418decdb258ff46d90f20955f5b8efb0abddc11c8dd2b5c2",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7627
+  },
+  "il-fortino-milano-03": {
+    "club": "il-fortino-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\il-fortino-milano_real_03.jpg",
+    "raw_sha256": "813d3ce8b6d2894fb2318f906cb663f6096de1fb33df1ed2817e115fccbac680",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7213
+  },
+  "il-fortino-milano-03.webp": {
+    "club": "il-fortino-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\il-fortino-milano_real_03.jpg",
+    "raw_sha256": "813d3ce8b6d2894fb2318f906cb663f6096de1fb33df1ed2817e115fccbac680",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7213
+  },
+  "il-fortino-milano-04": {
+    "club": "il-fortino-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\il-fortino-milano_real_04.jpg",
+    "raw_sha256": "78af09fb3cb217dd9d0e03d8d1179fb28e12a42515c11e61b16bdae47e769c3c",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7822
+  },
+  "il-fortino-milano-04.webp": {
+    "club": "il-fortino-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\il-fortino-milano_real_04.jpg",
+    "raw_sha256": "78af09fb3cb217dd9d0e03d8d1179fb28e12a42515c11e61b16bdae47e769c3c",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7822
+  },
+  "serendepico-milano-01": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_v2_22.jpg",
+    "raw_sha256": "0cee506c33a34336c2872b08104b77de040c2db848ca47fea1f166ce559a16f6",
+    "raw_size": [
+      1538,
+      1023
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7478
+  },
+  "serendepico-milano-01.webp": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_v2_22.jpg",
+    "raw_sha256": "0cee506c33a34336c2872b08104b77de040c2db848ca47fea1f166ce559a16f6",
+    "raw_size": [
+      1538,
+      1023
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7478
+  },
+  "serendepico-milano-02": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_v2_20.jpg",
+    "raw_sha256": "92421b9a40e1c3d0d7d56dee7c948e33cf5d6ee2064073b191719a55d6d25b1e",
+    "raw_size": [
+      1536,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8458
+  },
+  "serendepico-milano-02.webp": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_v2_20.jpg",
+    "raw_sha256": "92421b9a40e1c3d0d7d56dee7c948e33cf5d6ee2064073b191719a55d6d25b1e",
+    "raw_size": [
+      1536,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8458
+  },
+  "serendepico-milano-03": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_v2_25.jpg",
+    "raw_sha256": "e93b71ed79afaed8476c9717a84a90e65c15df810867a99b994e6aa304b97253",
+    "raw_size": [
+      1537,
+      1023
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8272
+  },
+  "serendepico-milano-03.webp": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_v2_25.jpg",
+    "raw_sha256": "e93b71ed79afaed8476c9717a84a90e65c15df810867a99b994e6aa304b97253",
+    "raw_size": [
+      1537,
+      1023
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8272
+  },
+  "serendepico-milano-04": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_real_01.jpg",
+    "raw_sha256": "e178f85007acc455f8bd5343a42d3bc07b2c587c1b98b9d3b6869b3daf2069ab",
+    "raw_size": [
+      2000,
+      1428
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7144
+  },
+  "serendepico-milano-04.webp": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_real_01.jpg",
+    "raw_sha256": "e178f85007acc455f8bd5343a42d3bc07b2c587c1b98b9d3b6869b3daf2069ab",
+    "raw_size": [
+      2000,
+      1428
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7144
+  },
+  "hierbas-milano-01": {
+    "club": "hierbas-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\hierbas_fast_04.jpg",
+    "raw_sha256": "8a7c176785cedeba5c3753b66447cf9a66867d2bc9cdac2914d5aa57258d7a0f",
+    "raw_size": [
+      2000,
+      1333
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7873
+  },
+  "hierbas-milano-01.webp": {
+    "club": "hierbas-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\hierbas_fast_04.jpg",
+    "raw_sha256": "8a7c176785cedeba5c3753b66447cf9a66867d2bc9cdac2914d5aa57258d7a0f",
+    "raw_size": [
+      2000,
+      1333
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7873
+  },
+  "hierbas-milano-02": {
+    "club": "hierbas-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\hierbas_fast_05.jpg",
+    "raw_sha256": "dc5dd39b1cabec9c8e7c39193cf44e848adc205f235f687ad4afd023ed9becb9",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7454
+  },
+  "hierbas-milano-02.webp": {
+    "club": "hierbas-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\hierbas_fast_05.jpg",
+    "raw_sha256": "dc5dd39b1cabec9c8e7c39193cf44e848adc205f235f687ad4afd023ed9becb9",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7454
+  },
+  "hierbas-milano-03": {
+    "club": "hierbas-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\hierbas_fast_06.jpg",
+    "raw_sha256": "9dc4f5b48b748036fcde001452cf0da581d70e21139e923c9b2e7b54d5ca1088",
+    "raw_size": [
+      2000,
+      1333
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7181
+  },
+  "hierbas-milano-03.webp": {
+    "club": "hierbas-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\hierbas_fast_06.jpg",
+    "raw_sha256": "9dc4f5b48b748036fcde001452cf0da581d70e21139e923c9b2e7b54d5ca1088",
+    "raw_size": [
+      2000,
+      1333
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7181
+  },
+  "hierbas-milano-04": {
+    "club": "hierbas-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\hierbas-milano_real_04.jpg",
+    "raw_sha256": "bdc1670484dd1682749b32cb18e167831fd762ad14749f03dc7f0d7aae4eb28e",
+    "raw_size": [
+      5464,
+      8192
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7985
+  },
+  "hierbas-milano-04.webp": {
+    "club": "hierbas-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\hierbas-milano_real_04.jpg",
+    "raw_sha256": "bdc1670484dd1682749b32cb18e167831fd762ad14749f03dc7f0d7aae4eb28e",
+    "raw_size": [
+      5464,
+      8192
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7985
+  },
+  "new-york-lounge-01": {
+    "club": "new-york-lounge",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\new-york-lounge_real_01.jpg",
+    "raw_sha256": "61d6c4909426eec13b6567185550b0bd5cb75b8e31569b42b5562ae476f3dfc3",
+    "raw_size": [
+      2048,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7517
+  },
+  "new-york-lounge-01.webp": {
+    "club": "new-york-lounge",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\new-york-lounge_real_01.jpg",
+    "raw_sha256": "61d6c4909426eec13b6567185550b0bd5cb75b8e31569b42b5562ae476f3dfc3",
+    "raw_size": [
+      2048,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7517
+  },
+  "new-york-lounge-02": {
+    "club": "new-york-lounge",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\new-york-lounge_real_02.jpg",
+    "raw_sha256": "3eb1a660a0ccd132aaff1815a04352e1f80333822a66c2502ce6787594c4ff8e",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7738
+  },
+  "new-york-lounge-02.webp": {
+    "club": "new-york-lounge",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\new-york-lounge_real_02.jpg",
+    "raw_sha256": "3eb1a660a0ccd132aaff1815a04352e1f80333822a66c2502ce6787594c4ff8e",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7738
+  },
+  "new-york-lounge-03": {
+    "club": "new-york-lounge",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\new-york-lounge_real_03.jpg",
+    "raw_sha256": "9ed1e46bdd6989000d9322617188b9b84d48206c56a01b76dd2b8ac262d6e05a",
+    "raw_size": [
+      2048,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7613
+  },
+  "new-york-lounge-03.webp": {
+    "club": "new-york-lounge",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\new-york-lounge_real_03.jpg",
+    "raw_sha256": "9ed1e46bdd6989000d9322617188b9b84d48206c56a01b76dd2b8ac262d6e05a",
+    "raw_size": [
+      2048,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7613
+  },
+  "new-york-lounge-04": {
+    "club": "new-york-lounge",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\new-york-lounge_real_04.jpg",
+    "raw_sha256": "539bcc4920dd9cb8793728a997a6bf022f2272eb8a19d06df777e24fc31527da",
+    "raw_size": [
+      1623,
+      2435
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8347
+  },
+  "new-york-lounge-04.webp": {
+    "club": "new-york-lounge",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\new-york-lounge_real_04.jpg",
+    "raw_sha256": "539bcc4920dd9cb8793728a997a6bf022f2272eb8a19d06df777e24fc31527da",
+    "raw_size": [
+      1623,
+      2435
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8347
+  },
+  "dolce-luna-milano-01": {
+    "club": "dolce-luna-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\dolce-luna-milano_real_04.jpg",
+    "raw_sha256": "c92a874eee07907598c81214b1b35301a46f490c71dfd4701d7a31ed3b2a4694",
+    "raw_size": [
+      1024,
+      767
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.6837
+  },
+  "dolce-luna-milano-01.webp": {
+    "club": "dolce-luna-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\dolce-luna-milano_real_04.jpg",
+    "raw_sha256": "c92a874eee07907598c81214b1b35301a46f490c71dfd4701d7a31ed3b2a4694",
+    "raw_size": [
+      1024,
+      767
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.6837
+  },
+  "dolce-luna-milano-02": {
+    "club": "dolce-luna-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\dolce-luna-milano_v2_01.jpg",
+    "raw_sha256": "c4d7bc5fd36b96194b778b25bab93d54481b0fbc1f283bb74eb7d07a72893c4f",
+    "raw_size": [
+      1024,
+      678
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7643
+  },
+  "dolce-luna-milano-02.webp": {
+    "club": "dolce-luna-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\dolce-luna-milano_v2_01.jpg",
+    "raw_sha256": "c4d7bc5fd36b96194b778b25bab93d54481b0fbc1f283bb74eb7d07a72893c4f",
+    "raw_size": [
+      1024,
+      678
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7643
+  },
+  "dolce-luna-milano-03": {
+    "club": "dolce-luna-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\dolce-luna-milano_real_02.jpg",
+    "raw_sha256": "576d9065b78b3a0a4116e7407672ad443e207f37edd570c8638b934a3a7aeefc",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7319
+  },
+  "dolce-luna-milano-03.webp": {
+    "club": "dolce-luna-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\dolce-luna-milano_real_02.jpg",
+    "raw_sha256": "576d9065b78b3a0a4116e7407672ad443e207f37edd570c8638b934a3a7aeefc",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7319
+  },
+  "dolce-luna-milano-04": {
+    "club": "dolce-luna-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\dolce-luna-milano_v2_07.jpg",
+    "raw_sha256": "d3cd727b44c8bfb5ccc0f52db3b983deb61e552f18fcfcd76f65006544f64c16",
+    "raw_size": [
+      2560,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8013
+  },
+  "dolce-luna-milano-04.webp": {
+    "club": "dolce-luna-milano",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\dolce-luna-milano_v2_07.jpg",
+    "raw_sha256": "d3cd727b44c8bfb5ccc0f52db3b983deb61e552f18fcfcd76f65006544f64c16",
+    "raw_size": [
+      2560,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8013
+  },
+  "cascina-corten-01": {
+    "club": "cascina-corten",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_01.jpg",
+    "raw_sha256": "bd1e580411f80aba21d197e7871af9edba4faf7c9afc6a9e6e82d45cd4312c5c",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7495
+  },
+  "cascina-corten-01.webp": {
+    "club": "cascina-corten",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_01.jpg",
+    "raw_sha256": "bd1e580411f80aba21d197e7871af9edba4faf7c9afc6a9e6e82d45cd4312c5c",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7495
+  },
+  "cascina-corten-02": {
+    "club": "cascina-corten",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_02.jpg",
+    "raw_sha256": "0a375415c5e0cccf1a2b82f0e2b72e649e63150dccb59914ec4724defa3ab383",
+    "raw_size": [
+      1168,
+      1752
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8591
+  },
+  "cascina-corten-02.webp": {
+    "club": "cascina-corten",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_02.jpg",
+    "raw_sha256": "0a375415c5e0cccf1a2b82f0e2b72e649e63150dccb59914ec4724defa3ab383",
+    "raw_size": [
+      1168,
+      1752
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8591
+  },
+  "cascina-corten-03": {
+    "club": "cascina-corten",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_03.jpg",
+    "raw_sha256": "0392dd40e3a01e3456e04ccc6566d3fadd67a0b979e8dda2cc6bc10a4865e595",
+    "raw_size": [
+      1130,
+      1695
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7323
+  },
+  "cascina-corten-03.webp": {
+    "club": "cascina-corten",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_03.jpg",
+    "raw_sha256": "0392dd40e3a01e3456e04ccc6566d3fadd67a0b979e8dda2cc6bc10a4865e595",
+    "raw_size": [
+      1130,
+      1695
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.7323
+  },
+  "cascina-corten-04": {
+    "club": "cascina-corten",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_04.jpg",
+    "raw_sha256": "27ba11eda9676b05d5daafb3f36fcc02c16e19d8b336961c827cb5702bba379f",
+    "raw_size": [
+      1365,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8166
+  },
+  "cascina-corten-04.webp": {
+    "club": "cascina-corten",
+    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_04.jpg",
+    "raw_sha256": "27ba11eda9676b05d5daafb3f36fcc02c16e19d8b336961c827cb5702bba379f",
+    "raw_size": [
+      1365,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "arch_sim": 0.8166
   }
 }

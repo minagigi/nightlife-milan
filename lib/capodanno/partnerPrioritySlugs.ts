@@ -66,6 +66,21 @@ export const CAPODANNO_NON_PARTNER_PRIORITY_SLUGS: readonly string[] = [
   'capodanno-zero-club-bergamo',
   'capodanno-qi-clubbing-brescia',
   'capodanno-number-one-brescia',
+  'capodanno-monza-brianza-noir-club-parco-di-monza',
+  'capodanno-nepentha-milano-duomo',
+  'capodanno-caciara-milano',
+  'capodanno-piperita-milano',
+  'capodanno-stopesce-agrate-brianza',
+  'capodanno-la-cantina-paderno',
+  'capodanno-farinami-garden-sesto-san-giovanni',
+  'capodanno-stessa-direzione-milano',
+  'capodanno-rotonda-della-besana-milano',
+  'capodanno-il-fortino-milano',
+  'capodanno-serendepico-milano',
+  'capodanno-hierbas-milano',
+  'capodanno-new-york-lounge-milano',
+  'capodanno-agriturismo-dolce-luna-milano',
+  'capodanno-cascina-corten-milano',
 ];
 
 export const CAPODANNO_PARTNER_PRIORITY_SLUGS: readonly string[] = [

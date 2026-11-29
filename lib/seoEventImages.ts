@@ -456,6 +456,14 @@ export function inferTargetAndOutfit(params: {
   isHalloween?: boolean;
 }): { target: TargetArchetype; outfit: OutfitArchetype } {
   const s = `${params.slug} ${params.venueName || ''} ${params.categorySlug || ''} ${params.music || ''} ${params.dressCode || ''}`.toLowerCase();
+  // CAPODANNOAMILANO_2027_TARGET_START
+  if (s.includes('dolce-luna') || s.includes('cascina-corten') || s.includes('stopesce')) return { target: 'families_kids', outfit: 'sequins_evening' };
+  if (s.includes('rotonda-della-besana') || s.includes('rotonda besana') || s.includes('rotonda bistro')) return { target: 'couples_vip', outfit: 'black_tie_gatsby' };
+  if (s.includes('serendepico') || s.includes('hierbas') || s.includes('il-fortino') || s.includes('il fortino')) return { target: 'couples_vip', outfit: 'haute_couture' };
+  if (s.includes('caciara') || s.includes('piperita') || s.includes('farinami') || s.includes('stessa-direzione') || s.includes('stessa direzione')) return { target: 'singles_friends', outfit: 'sequins_evening' };
+  if (s.includes('la-cantina-paderno') || s.includes('cantina paderno') || s.includes('new-york-lounge') || s.includes('new york lounge')) return { target: 'singles_friends', outfit: 'smart_chic_aperitivo' };
+  if (s.includes('noir-club') || s.includes('noir club') || s.includes('noir lissone') || s.includes('nepentha')) return { target: 'over30_adults', outfit: 'sequins_evening' };
+  // CAPODANNOAMILANO_2027_TARGET_END
   if (s.includes('capogiro')) {
     return { target: 'over30_adults', outfit: 'sequins_evening' };
   }
@@ -581,6 +589,23 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'blue-note': ['blue-note-milano', 'blue-note-milano-02', 'blue-note-milano-03', 'blue-note-milano-04'],
   'super-club': ['super-club-milano-01', 'super-club-milano-02', 'super-club-milano-03', 'super-club-milano-04'],
   'zangola-campiglio': ['zangola-campiglio-01', 'zangola-campiglio-02', 'zangola-campiglio-03', 'zangola-campiglio-04'],
+  // CAPODANNOAMILANO_2027_VMKEYS_START
+  'noir-lissone': ['noir-lissone-01', 'noir-lissone-02', 'noir-lissone-03', 'noir-lissone-04'],
+  'nepentha-milano': ['nepentha-milano-01', 'nepentha-milano-02', 'nepentha-milano-03', 'nepentha-milano-04'],
+  'caciara-milano': ['caciara-milano-01', 'caciara-milano-02', 'caciara-milano-03', 'caciara-milano-04'],
+  'piperita-milano': ['piperita-milano-01', 'piperita-milano-02', 'piperita-milano-03', 'piperita-milano-04'],
+  'stopesce-agrate': ['stopesce-agrate-01', 'stopesce-agrate-02', 'stopesce-agrate-03', 'stopesce-agrate-04'],
+  'la-cantina-paderno': ['la-cantina-paderno-01', 'la-cantina-paderno-02', 'la-cantina-paderno-03', 'la-cantina-paderno-04'],
+  'farinami-garden': ['farinami-garden-01', 'farinami-garden-02', 'farinami-garden-03', 'farinami-garden-04'],
+  'stessa-direzione': ['stessa-direzione-01', 'stessa-direzione-02', 'stessa-direzione-03', 'stessa-direzione-04'],
+  'rotonda-besana': ['rotonda-besana-01', 'rotonda-besana-02', 'rotonda-besana-03', 'rotonda-besana-04'],
+  'il-fortino-milano': ['il-fortino-milano-01', 'il-fortino-milano-02', 'il-fortino-milano-03', 'il-fortino-milano-04'],
+  'serendepico-milano': ['serendepico-milano-01', 'serendepico-milano-02', 'serendepico-milano-03', 'serendepico-milano-04'],
+  'hierbas-milano': ['hierbas-milano-01', 'hierbas-milano-02', 'hierbas-milano-03', 'hierbas-milano-04'],
+  'new-york-lounge': ['new-york-lounge-01', 'new-york-lounge-02', 'new-york-lounge-03', 'new-york-lounge-04'],
+  'dolce-luna-milano': ['dolce-luna-milano-01', 'dolce-luna-milano-02', 'dolce-luna-milano-03', 'dolce-luna-milano-04'],
+  'cascina-corten': ['cascina-corten-01', 'cascina-corten-02', 'cascina-corten-03', 'cascina-corten-04'],
+  // CAPODANNOAMILANO_2027_VMKEYS_END
   'aprica': ['capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-03', 'capodanno-aprica-www-flow-04'],
   'terme': ['capodanno-terme-milano-flow-01', 'terme-villa-gala-flow-01', 'terme-alpine-snow-flow-01', 'ceresio-7-interior-01'],
   'baita': ['capodanno-baita-neve-flow-01', 'capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-04'],
@@ -593,6 +618,23 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
 
 export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug = ''): [string, string, string, string] {
   const s = `${slug} ${venueName} ${categorySlug}`.toLowerCase();
+  // CAPODANNOAMILANO_2027_SELECT_START
+  if (s.includes('caciara')) return VENUE_MASTER_KEYS['caciara-milano'];
+  if (s.includes('piperita')) return VENUE_MASTER_KEYS['piperita-milano'];
+  if (s.includes('stopesce') || s.includes('agrate')) return VENUE_MASTER_KEYS['stopesce-agrate'];
+  if (s.includes('cantina-paderno') || s.includes('cantina paderno')) return VENUE_MASTER_KEYS['la-cantina-paderno'];
+  if (s.includes('farinami')) return VENUE_MASTER_KEYS['farinami-garden'];
+  if (s.includes('stessa-direzione') || s.includes('stessa direzione')) return VENUE_MASTER_KEYS['stessa-direzione'];
+  if (s.includes('rotonda-della-besana') || s.includes('rotonda besana') || s.includes('rotonda bistro')) return VENUE_MASTER_KEYS['rotonda-besana'];
+  if (s.includes('il-fortino') || s.includes('il fortino')) return VENUE_MASTER_KEYS['il-fortino-milano'];
+  if (s.includes('serendepico')) return VENUE_MASTER_KEYS['serendepico-milano'];
+  if (s.includes('hierbas')) return VENUE_MASTER_KEYS['hierbas-milano'];
+  if (s.includes('new-york-lounge') || s.includes('new york lounge')) return VENUE_MASTER_KEYS['new-york-lounge'];
+  if (s.includes('dolce-luna') || s.includes('dolce luna')) return VENUE_MASTER_KEYS['dolce-luna-milano'];
+  if (s.includes('cascina-corten') || s.includes('cascina corten')) return VENUE_MASTER_KEYS['cascina-corten'];
+  if (s.includes('noir-club') || s.includes('noir club') || s.includes('noir-lissone') || s.includes('noir lissone')) return VENUE_MASTER_KEYS['noir-lissone'];
+  if (s.includes('nepentha')) return VENUE_MASTER_KEYS['nepentha-milano'];
+  // CAPODANNOAMILANO_2027_SELECT_END
   if (s.includes('zangola') || s.includes('campiglio')) return VENUE_MASTER_KEYS['zangola-campiglio'];
   if (s.includes('super-club') || s.includes('super club') || s.includes('superclub')) return VENUE_MASTER_KEYS['super-club'];
   if (s.includes('setai') && !s.includes('bobadilla')) return VENUE_MASTER_KEYS['setai'];
@@ -666,7 +708,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('tunnel')) return VENUE_MASTER_KEYS['tunnel'];
   if (s.includes('magnolia')) return VENUE_MASTER_KEYS['magnolia'];
   if (s.includes('santeria')) return VENUE_MASTER_KEYS['santeria'];
-  if (s.includes('incantami') || s.includes('signorvino') || s.includes('spaccanapoli') || s.includes('farinami')) return VENUE_MASTER_KEYS['dinner-show-generic'];
+  if (s.includes('incantami') || s.includes('signorvino') || s.includes('spaccanapoli')) return VENUE_MASTER_KEYS['dinner-show-generic'];
   if (s.includes('fabbrica')) return VENUE_MASTER_KEYS['fabbrica'];
   if (s.includes('pelledoca')) return VENUE_MASTER_KEYS['pelledoca'];
   if (s.includes('base-milano') || s.includes('base milano') || s.includes('v-base')) return VENUE_MASTER_KEYS['base-milano'];

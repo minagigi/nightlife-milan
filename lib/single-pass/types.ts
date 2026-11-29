@@ -52,6 +52,21 @@ export type SinglePassVenueId =
   | 'carlsberg-ol'
   | 'il-gattopardo'
   | 'aprica-world-winter-week'
+  | 'noir-lissone'
+  | 'nepentha-milano'
+  | 'caciara-milano'
+  | 'piperita-milano'
+  | 'stopesce-agrate'
+  | 'la-cantina-paderno'
+  | 'farinami-garden'
+  | 'stessa-direzione'
+  | 'rotonda-besana'
+  | 'il-fortino-milano'
+  | 'serendepico-milano'
+  | 'hierbas-milano'
+  | 'new-york-lounge'
+  | 'dolce-luna-milano'
+  | 'cascina-corten'
   | 'club-event';
 
 export type SinglePassPackageCategory =

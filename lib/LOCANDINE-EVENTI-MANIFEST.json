@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-11-28.v2",
-  "updated_at": "2026-11-29T05:27:20.760330+01:00",
+  "updated_at": "2026-11-29T17:36:18.742360+01:00",
   "entries": {
     "capodanno-2027-posters/capodanno-11clubroom-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1470,27 +1470,9 @@
       "evaluated_sha256": "df04409840c658b204c81ddc2e1f6b1cc136094413f4d0d68f9c39da01edb065"
     },
     "capodanno-2027-posters/capodanno-monza-brianza-noir-club-parco-di-monza.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.5,
-      "critic_verified": true,
-      "sha256": "c094a9c06b58e7eb58af8b81025e68f6a7297bb97c6da3319002375fe919a81b",
-      "evaluated_sha256": "c094a9c06b58e7eb58af8b81025e68f6a7297bb97c6da3319002375fe919a81b"
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://www.capodannoamilano.com/wp-content/uploads/2025/11/NOIR-LOCANDINA.png",
+      "sha256": "bb65d1050976269f8a2014e4862f61ba070e0b12a3fadca16bcc51b92a1f13cd"
     },
     "capodanno-2027-posters/capodanno-mood-live-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1562,9 +1544,43 @@
       "evaluated_sha256": "24f9418442bf422329444d59f47d10170dbd0adf7216eb16ca1346c4f764896b"
     },
     "capodanno-2027-posters/capodanno-new-york-lounge-milano.webp": {
-      "source_kind": "official_flyer",
-      "verified_official_source": "official_club_or_xceed_flyer:capodanno-new-york-lounge-milano",
-      "sha256": "4886ee48a44e0c27d92ccc8493268cb778e6f04e253e2523800b891b2343a29d"
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#08080C",
+          "#E0AE58",
+          "#F6F2EA"
+        ],
+        "visual_subject": "Authentic New York Lounge Milano cosmopolitan lounge terrace and cocktail bar seating",
+        "typography_archetype": "cosmopolitan-lounge-grotesk",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-new-york-lounge-milano (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "new-york-lounge",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\new-york-lounge_real_01.jpg",
+      "raw_sha256": "61d6c4909426eec13b6567185550b0bd5cb75b8e31569b42b5562ae476f3dfc3",
+      "raw_size": [
+        2048,
+        2560
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.6756,
+      "sha256": "37d24788ea27905116ab4a3f98f4dca3cefe2346333013f38a56135aeec7f704",
+      "design_score": 9.4,
+      "critic_verified": true,
+      "evaluated_sha256": "37d24788ea27905116ab4a3f98f4dca3cefe2346333013f38a56135aeec7f704"
     },
     "capodanno-2027-posters/capodanno-nidaba-theatre-navigli.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -5630,6 +5646,406 @@
       "source_kind": "official_flyer",
       "verified_official_source": "official_club_or_xceed_flyer:incantami-signorvino-02dic",
       "sha256": "1bdbbd05493b7326daf5154d62635ccb2fad0a217457131a3470bb98e431a93b"
+    },
+    "capodanno-2027-posters/capodanno-caciara-milano.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://www.capodannoamilano.com/wp-content/uploads/2025/12/CACIARA-CAPODANNO.jpg",
+      "sha256": "3ab7e106e3562f9f536c40a3ce1a1b204f0f630aa1992227ddd5d245b3a167a5"
+    },
+    "capodanno-2027-posters/capodanno-farinami-garden-sesto-san-giovanni.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://www.capodannoamilano.com/wp-content/uploads/2025/12/FARINAMI-GARDEN-LOCANDINA.jpeg",
+      "sha256": "cb0696c59d83cceb388e0120043e3c340ff59835fe65a50af2ff27413d27640c"
+    },
+    "capodanno-2027-posters/capodanno-piperita-milano.webp": {
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#0B0709",
+          "#DF9B52",
+          "#F7F1E6"
+        ],
+        "visual_subject": "Authentic Piperita Milano warm retro dining room with glowing red velvet banquettes, checkerboard floor, and festive dinner-show atmosphere",
+        "typography_archetype": "retro-singing-dinner-grotesk",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-piperita-milano (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "piperita-milano",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_04.jpg",
+      "raw_sha256": "e18191c9582d4b083f8f349359f17dbf75c39c9beb49df99973300eff8fe435b",
+      "raw_size": [
+        1000,
+        1499
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.7747,
+      "sha256": "8390aeb219c221440852d815c07624767870ceb8a6dc58e1f840f630a7e08711",
+      "design_score": 9.7,
+      "critic_verified": true,
+      "evaluated_sha256": "8390aeb219c221440852d815c07624767870ceb8a6dc58e1f840f630a7e08711"
+    },
+    "capodanno-2027-posters/capodanno-stopesce-agrate-brianza.webp": {
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#070A0F",
+          "#D9AE62",
+          "#F5F2EA"
+        ],
+        "visual_subject": "Authentic StoPesce Agrate contemporary seafood restaurant beamed hall and gourmet table mise en place",
+        "typography_archetype": "seafood-gala-serif-editorial",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-stopesce-agrate-brianza (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "stopesce-agrate",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_real_03.jpg",
+      "raw_sha256": "936f7ff328dd99a4fc051444eb189440d9db74b675675d6efeaf8d34e4072c5f",
+      "raw_size": [
+        1365,
+        1706
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.5983,
+      "sha256": "554a0157d30ddcd50c97c355768446858a0b4937a0f766f39b35c5629ffe8619",
+      "design_score": 9.6,
+      "critic_verified": true,
+      "evaluated_sha256": "554a0157d30ddcd50c97c355768446858a0b4937a0f766f39b35c5629ffe8619"
+    },
+    "capodanno-2027-posters/capodanno-la-cantina-paderno.webp": {
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#0A0807",
+          "#E0AC54",
+          "#F7F1E6"
+        ],
+        "visual_subject": "Authentic La Cantina Paderno chandelier dining hall and warm celebratory party lighting",
+        "typography_archetype": "show-dinner-condensed-grotesk",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-la-cantina-paderno (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "la-cantina-paderno",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\la-cantina-paderno_real_01.jpg",
+      "raw_sha256": "6113dc0b2898a99fbfa9d4aaff6be73566cd00143e351ecc9865fbd594b0c698",
+      "raw_size": [
+        1448,
+        1086
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.7387,
+      "sha256": "aa2e017908a7ad3f302061ecc8cd82cc6c30b607f6d7e3fa365b801408ae597b",
+      "design_score": 9.6,
+      "critic_verified": true,
+      "evaluated_sha256": "aa2e017908a7ad3f302061ecc8cd82cc6c30b607f6d7e3fa365b801408ae597b"
+    },
+    "capodanno-2027-posters/capodanno-stessa-direzione-milano.webp": {
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#08090E",
+          "#D9A85B",
+          "#F6F1E8"
+        ],
+        "visual_subject": "Authentic Stessa Direzione Milano brick-arch dining room with velvet royal-blue armchairs and warm table lamps",
+        "typography_archetype": "bistrot-show-editorial-serif",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-stessa-direzione-milano (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "stessa-direzione",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stessa-direzione_real_01.jpg",
+      "raw_sha256": "f3ae193b3514231bddcaa7a7e3e1d1351168fe688f38df59f9d277eea2c55f5d",
+      "raw_size": [
+        1600,
+        1066
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.8308,
+      "sha256": "62c1481679dca86ec5d6f7191e3b455e6f40b63047e2c052f7ad560b9c754851",
+      "design_score": 9.6,
+      "critic_verified": true,
+      "evaluated_sha256": "62c1481679dca86ec5d6f7191e3b455e6f40b63047e2c052f7ad560b9c754851"
+    },
+    "capodanno-2027-posters/capodanno-rotonda-della-besana-milano.webp": {
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#0B0708",
+          "#D4AF6A",
+          "#F6F0E4"
+        ],
+        "visual_subject": "Authentic monumental 18th-century Baroque colonnade and vaulted dining hall of Rotonda della Besana with white-linen gala tables",
+        "typography_archetype": "monumental-velvet-didone",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-rotonda-della-besana-milano (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "rotonda-besana",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\rotonda-besana_real_03.jpg",
+      "raw_sha256": "af370a736d42e530c31b9e9b0e6ed58b855df37cc5a6e95e354993e6d583f548",
+      "raw_size": [
+        1040,
+        1024
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.7378,
+      "sha256": "6f691c119a0d523b37a26bee31ab6d6156fa72136b0f056e9cc7a1c5cad994aa",
+      "design_score": 9.8,
+      "critic_verified": true,
+      "evaluated_sha256": "6f691c119a0d523b37a26bee31ab6d6156fa72136b0f056e9cc7a1c5cad994aa"
+    },
+    "capodanno-2027-posters/capodanno-il-fortino-milano.webp": {
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#0A0807",
+          "#D8A95A",
+          "#F6F0E5"
+        ],
+        "visual_subject": "Authentic Il Fortino Milano brick-arch fine-dining room in Porta Romana with festive decor and candlelit tables",
+        "typography_archetype": "fine-dining-didone-serif",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-il-fortino-milano (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "il-fortino-milano",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\il-fortino-milano_real_01.jpg",
+      "raw_sha256": "dcc5d0bfecf40e0e1d981c7b6f163134298c5ed398e8f982a5532c63b9d9bb0a",
+      "raw_size": [
+        1200,
+        1600
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.7557,
+      "sha256": "2b4b1907546988c8606e5458daa9326e9bbd9b8b38fa794ef34eba2ae707dbe9",
+      "design_score": 9.5,
+      "critic_verified": true,
+      "evaluated_sha256": "2b4b1907546988c8606e5458daa9326e9bbd9b8b38fa794ef34eba2ae707dbe9"
+    },
+    "capodanno-2027-posters/capodanno-serendepico-milano.webp": {
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#09080A",
+          "#D6AF68",
+          "#F6F1E7"
+        ],
+        "visual_subject": "Authentic Serendepico Milano brick-vaulted wine dining hall facing Castello Sforzesco with warm candlelit tables",
+        "typography_archetype": "castello-couture-didone",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-serendepico-milano (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "serendepico-milano",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_v2_20.jpg",
+      "raw_sha256": "92421b9a40e1c3d0d7d56dee7c948e33cf5d6ee2064073b191719a55d6d25b1e",
+      "raw_size": [
+        1536,
+        1024
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.7673,
+      "sha256": "88a83d7403c7c30bda60da2d9fbd6fa2afa66ad28a13ae61720f9d73ad91378d",
+      "design_score": 9.7,
+      "critic_verified": true,
+      "evaluated_sha256": "88a83d7403c7c30bda60da2d9fbd6fa2afa66ad28a13ae61720f9d73ad91378d"
+    },
+    "capodanno-2027-posters/capodanno-hierbas-milano.webp": {
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#080A08",
+          "#D9AB5C",
+          "#F6F1E7"
+        ],
+        "visual_subject": "Authentic Hierbas Milano dinner-club hall and illuminated canopy filled with festive evening guests",
+        "typography_archetype": "botanical-couture-serif",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-hierbas-milano (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "hierbas-milano",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\hierbas_fast_06.jpg",
+      "raw_sha256": "9dc4f5b48b748036fcde001452cf0da581d70e21139e923c9b2e7b54d5ca1088",
+      "raw_size": [
+        2000,
+        1333
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.8154,
+      "sha256": "90be232622c28bfdb08f9fb7dd0f3b007566fb13988810467b1098ca7cbe3be4",
+      "design_score": 9.5,
+      "critic_verified": true,
+      "evaluated_sha256": "90be232622c28bfdb08f9fb7dd0f3b007566fb13988810467b1098ca7cbe3be4"
+    },
+    "capodanno-2027-posters/capodanno-agriturismo-dolce-luna-milano.webp": {
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#0A0807",
+          "#D6A85E",
+          "#F6F1E7"
+        ],
+        "visual_subject": "Authentic Agriturismo La Dolce Luna historic Lombard country farmhouse estate, lawn, and illuminated resort oasis",
+        "typography_archetype": "countryside-resort-serif",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-agriturismo-dolce-luna-milano (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "dolce-luna-milano",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\dolce-luna-milano_real_04.jpg",
+      "raw_sha256": "c92a874eee07907598c81214b1b35301a46f490c71dfd4701d7a31ed3b2a4694",
+      "raw_size": [
+        1024,
+        767
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.765,
+      "sha256": "8537f58adb8555d5c4899ff2516d5c9fab4e2431d220ccad7e33eb0b644acae8",
+      "design_score": 9.6,
+      "critic_verified": true,
+      "evaluated_sha256": "8537f58adb8555d5c4899ff2516d5c9fab4e2431d220ccad7e33eb0b644acae8"
+    },
+    "capodanno-2027-posters/capodanno-cascina-corten-milano.webp": {
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
+        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+      ],
+      "is_homologous_venue_fallback": true,
+      "club_visual_dna": {
+        "palette": [
+          "#0B0807",
+          "#DA9B52",
+          "#F7F1E6"
+        ],
+        "visual_subject": "Authentic Cascina Corten restored Lombard farmhouse banquet hall with warm architectural lighting and floral tables",
+        "typography_archetype": "cascina-gala-serif",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-cascina-corten-milano (top 54% architettura pura libera da scritte)"
+      },
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false,
+      "venue_or_hub_key": "cascina-corten",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_02.jpg",
+      "raw_sha256": "0a375415c5e0cccf1a2b82f0e2b72e649e63150dccb59914ec4724defa3ab383",
+      "raw_size": [
+        1168,
+        1752
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.7127,
+      "sha256": "6560a56b34e506cf5fac8d2ca305d48d0bb8127b6856ebb6cf51f802254a6305",
+      "design_score": 9.6,
+      "critic_verified": true,
+      "evaluated_sha256": "6560a56b34e506cf5fac8d2ca305d48d0bb8127b6856ebb6cf51f802254a6305"
     }
   }
 }

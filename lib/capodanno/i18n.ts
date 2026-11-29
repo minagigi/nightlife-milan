@@ -26,6 +26,7 @@ import {
 } from '@/lib/capodanno/marcheseFrezzaBeach35';
 import { getApricaWinterWeekNyeContent } from '@/lib/capodanno/apricaWinterWeek35';
 import { getBergamoBresciaNyeContent } from '@/lib/capodanno/bergamoBresciaNye35';
+import { getCapodannoAMilanoEventContent35 } from '@/lib/capodanno/capodannoAMilanoNye35';
 import {
   buildFallbackLocalizedEventContent35,
   formatCapodannoHours35,
@@ -673,6 +674,8 @@ function getOverrideEventContent(slug: string, locale: string): CapodannoLocaliz
   if (slug === 'capodanno-tom-the-ordinary-market-milano') return getTomNyeContent(locale);
   if (slug === 'capodanno-terrazza-duomo-21') return getTerrazzaDuomo21NyeContent(locale);
   if (slug === 'capodanno-ceresio-7-milano') return getCeresio7ClosedNyeContent(locale);
+  const cam35 = getCapodannoAMilanoEventContent35(slug, locale);
+  if (cam35) return cam35;
   const bgBs = getBergamoBresciaNyeContent(slug, locale);
   if (bgBs) return bgBs;
   const qc = getQcTermeAndSirmioneOverride35(slug, locale);
