@@ -22,7 +22,7 @@ export default function BnplPaymentStrip({
       aria-label={copy.ariaLabel}
       className={`w-full border-y border-[#050505] bg-[#EAE3D5] text-[#050505] ${className}`.trim()}
     >
-      <div className="mx-auto grid max-w-[1320px] grid-cols-1 items-center gap-3.5 px-4 py-3.5 sm:px-6 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.48fr)] lg:gap-5 lg:px-8">
+      <div className="mx-auto grid max-w-[1360px] grid-cols-1 items-center gap-3.5 px-4 py-3.5 sm:px-6 xl:grid-cols-[minmax(0,1fr)_auto] xl:gap-6 xl:px-8">
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-1.5">
             <span className="inline-block bg-[#050505] px-2 py-0.5 font-mono text-[11px] font-bold text-[#F6F1E7]">
@@ -46,11 +46,11 @@ export default function BnplPaymentStrip({
 
         <ul
           role="list"
-          className="grid list-none grid-cols-2 gap-1.5 sm:gap-2 lg:grid-cols-[0.88fr_0.88fr_0.84fr_1.28fr]"
+          className="grid list-none grid-cols-2 gap-1.5 sm:grid-cols-4 sm:gap-2 xl:flex xl:flex-nowrap xl:items-stretch xl:justify-end"
         >
-          <li className="flex min-w-0 items-center gap-2 border border-[#050505]/25 bg-[#F6F1E7] px-2.5 py-1.5">
+          <li className="flex min-w-0 items-center gap-1.5 border border-[#050505]/25 bg-[#F6F1E7] px-2 py-1.5 sm:gap-2 sm:px-2.5 xl:shrink-0">
             <svg
-              className="h-7 w-7 shrink-0"
+              className="h-6 w-6 shrink-0 sm:h-7 sm:w-7"
               viewBox="0 0 32 32"
               width="28"
               height="28"
@@ -65,18 +65,18 @@ export default function BnplPaymentStrip({
               <circle cx="24.2" cy="22.3" r="2.2" fill="#0A0A0C" />
             </svg>
             <span className="flex min-w-0 flex-col leading-[1.18]">
-              <strong className="whitespace-nowrap text-[13px] font-extrabold text-[#050505]">
+              <strong className="whitespace-nowrap text-xs font-extrabold tracking-tight text-[#050505] sm:text-[13px]">
                 Klarna
               </strong>
-              <span className="whitespace-nowrap font-mono text-[11px] text-[#3D3830]">
+              <span className="font-mono text-[11px] text-[#3D3830] xl:whitespace-nowrap">
                 {copy.klarnaSub}
               </span>
             </span>
           </li>
 
-          <li className="flex min-w-0 items-center gap-2 border border-[#050505]/25 bg-[#F6F1E7] px-2.5 py-1.5">
+          <li className="flex min-w-0 items-center gap-1.5 border border-[#050505]/25 bg-[#F6F1E7] px-2 py-1.5 sm:gap-2 sm:px-2.5 xl:shrink-0">
             <svg
-              className="h-7 w-7 shrink-0"
+              className="h-6 w-6 shrink-0 sm:h-7 sm:w-7"
               viewBox="0 0 32 32"
               width="28"
               height="28"
@@ -90,18 +90,18 @@ export default function BnplPaymentStrip({
               />
             </svg>
             <span className="flex min-w-0 flex-col leading-[1.18]">
-              <strong className="whitespace-nowrap text-[13px] font-extrabold text-[#050505]">
+              <strong className="whitespace-nowrap text-xs font-extrabold tracking-tight text-[#050505] sm:text-[13px]">
                 Scalapay
               </strong>
-              <span className="whitespace-nowrap font-mono text-[11px] text-[#3D3830]">
+              <span className="font-mono text-[11px] text-[#3D3830] xl:whitespace-nowrap">
                 {copy.scalapaySub}
               </span>
             </span>
           </li>
 
-          <li className="flex min-w-0 items-center gap-2 border border-[#050505]/25 bg-[#F6F1E7] px-2.5 py-1.5">
+          <li className="flex min-w-0 items-center gap-1.5 border border-[#050505]/25 bg-[#F6F1E7] px-2 py-1.5 sm:gap-2 sm:px-2.5 xl:shrink-0">
             <svg
-              className="h-7 w-7 shrink-0"
+              className="h-6 w-6 shrink-0 sm:h-7 sm:w-7"
               viewBox="0 0 32 32"
               width="28"
               height="28"
@@ -122,18 +122,18 @@ export default function BnplPaymentStrip({
               />
             </svg>
             <span className="flex min-w-0 flex-col leading-[1.18]">
-              <strong className="whitespace-nowrap text-[13px] font-extrabold text-[#050505]">
+              <strong className="whitespace-nowrap text-xs font-extrabold tracking-tight text-[#050505] sm:text-[13px]">
                 Affirm
               </strong>
-              <span className="whitespace-nowrap font-mono text-[11px] text-[#3D3830]">
+              <span className="font-mono text-[11px] text-[#3D3830] xl:whitespace-nowrap">
                 {copy.affirmSub}
               </span>
             </span>
           </li>
 
-          <li className="flex min-w-0 items-center gap-2 border border-[#050505]/25 bg-[#F6F1E7] px-2.5 py-1.5">
+          <li className="flex min-w-0 items-center gap-1.5 border border-[#050505]/25 bg-[#F6F1E7] px-2 py-1.5 sm:gap-2 sm:px-2.5 xl:shrink-0">
             <svg
-              className="h-7 w-7 shrink-0"
+              className="h-6 w-6 shrink-0 sm:h-7 sm:w-7"
               viewBox="0 0 32 32"
               width="28"
               height="28"
@@ -151,10 +151,10 @@ export default function BnplPaymentStrip({
               />
             </svg>
             <span className="flex min-w-0 flex-col leading-[1.18]">
-              <strong className="whitespace-nowrap text-[13px] font-extrabold text-[#050505]">
+              <strong className="whitespace-nowrap text-xs font-extrabold tracking-tight text-[#050505] sm:text-[13px]">
                 Afterpay / Clearpay
               </strong>
-              <span className="whitespace-nowrap font-mono text-[11px] text-[#3D3830]">
+              <span className="font-mono text-[11px] text-[#3D3830] xl:whitespace-nowrap">
                 {copy.afterpaySub}
               </span>
             </span>
