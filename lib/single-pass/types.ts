@@ -74,6 +74,7 @@ export type SinglePassVenueId =
   | 'super-g-cortina'
   | 'bormio-orchidee'
   | 'chiesa-baita-campanacci'
+  | 'philipps-milano'
   | 'club-event';
 
 export type SinglePassPackageCategory =

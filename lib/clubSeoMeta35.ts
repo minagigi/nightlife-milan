@@ -720,7 +720,7 @@ export function buildClubHighCtrDescription(
       return 'The Club Milano (Corso Garibaldi 97, Brera): One Two, Atlanta, First Class, Girls Republic, Superbe e Tavoli VIP da 400€. WhatsApp +39 351 912 7047.';
     }
     if (venue.id === 'v-philipps') {
-      return "Philipp's Milano (The Plein Hotel, Via Manin 21): The Philipp's Show Chef Roberto Conti 20:00, Club 00:00-04:30 e Tavoli VIP. WA +39 351 912 7047.";
+      return "Philipp's Milano (The Plein Hotel, Via Manin 21): Menù À la Carte, Show 35€, Club 00:00-04:30 e Capodanno da 70€. Prenota online o WA +39 351 912 7047.";
     }
     if (venue.id === 'v-justme-garda') {
       return 'JustMe Garda Lake (Via Lavagnone 13, Lonato del Garda): Dinner Show, Tavoli VIP da 300€ e Capodanno 2027 Just Me in Rouge. WA +39 351 912 7047.';
@@ -772,7 +772,7 @@ export function buildClubHighCtrDescription(
       return 'The Club Milan (Corso Garibaldi 97, Brera): One Two, Atlanta, First Class, Girls Republic, Superbe & VIP tables from €400. WA +39 351 912 7047.';
     }
     if (venue.id === 'v-philipps') {
-      return "Philipp's Milan (The Plein Hotel, Via Manin 21): The Philipp's Show by Chef Roberto Conti 20:00, Club 00:00-04:30 & VIP tables. WA +39 351 912 7047.";
+      return "Philipp's Milan (The Plein Hotel, Via Manin 21): À la Carte Menu, €35 Dinner Show, Club 00:00-04:30 & NYE from €70. Book online or WA +39 351 912 7047.";
     }
     if (venue.id === 'v-justme-garda') {
       return 'JustMe Garda Lake (Via Lavagnone 13, Lonato del Garda): Dinner Show, VIP tables from €300 & Just Me in Rouge NYE 2027. Book WA +39 351 912 7047.';

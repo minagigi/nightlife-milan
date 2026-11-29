@@ -1,6 +1,7 @@
 import { getWords35 } from '@/lib/capodanno/capodannoUi35';
 import { getVoyaNyeContent } from '@/lib/capodanno/voya35';
 import { getApricaSkuLocalized35 } from '@/lib/capodanno/apricaWinterWeek35';
+import { getPhilippsSkuLocalized35 } from '@/lib/capodanno/philipps35';
 import type { SinglePassCopyPack } from './i18n35';
 import type { SinglePassPackageCategory, SinglePassSku, SinglePassVenueId, SinglePassVenueSpec } from './types';
 
@@ -118,6 +119,7 @@ function makePackFromSeed(loc: string, cfg: LocaleSpSeed): SinglePassCopyPack {
     voya: 'Voya Rooftop (25–50)',
     'justme-garda': 'JustMe Garda (21+)',
     'terrazza-duomo-21': 'Terrazza Duomo 21 & MA.RE',
+    'philipps-milano': "Philipp's Milano · The Plein Hotel",
     'magazzini-generali': 'Magazzini Generali',
     pelledoca: 'Pelledoca Milano',
     'the-club': 'The Club Milano',
@@ -928,6 +930,10 @@ export function localizeSinglePassSku(
   if (sku.venueId === 'aprica-world-winter-week') {
     const ap = getApricaSkuLocalized35(sku.id, locale);
     if (ap) return ap;
+  }
+  if (sku.venueId === 'philipps-milano') {
+    const ph = getPhilippsSkuLocalized35(sku.id, locale);
+    if (ph) return ph;
   }
   if (sku.id === 'voya-nye-gala-dinner') {
     const vc = getVoyaNyeContent(locale);

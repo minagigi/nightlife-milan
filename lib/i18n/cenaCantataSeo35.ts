@@ -32,7 +32,7 @@ export const CENA_CANTATA_VENUES: ReadonlyArray<CenaCantataVenueLink> = [
   {
     name: "Philipp's Milano (The Plein Hotel) · The Philipp's Show",
     district: 'Via Daniele Manin 21 (Porta Nuova / Turati)',
-    nightTag: 'Mer–Dom 20:00 Chef Roberto Conti & Live Show 21:45',
+    nightTag: 'Mer–Dom Show 35€ + À la Carte · NYE da 70€ / Gala 2p 1.000€',
     clubSlug: 'philipps-milano',
     eventSlug: 'capodanno-philipps-milano',
   },

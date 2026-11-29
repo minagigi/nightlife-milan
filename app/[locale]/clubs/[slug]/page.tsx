@@ -23,6 +23,10 @@ import { getAllCalendarEvents, isUpcomingRome } from '@/lib/calendarEvents';
 import { getEventDiscoveryItems } from '@/lib/eventDiscovery';
 import { VipQuoteCalculator, EntryFormulaMatrix, SanSiroMatchAfterpartyFinder } from '@/components/NightlifeExpansionModules';
 import EditorialPageSections from '@/components/EditorialPageSections';
+import PhilippsRestaurantMenuSection from '@/components/PhilippsRestaurantMenuSection';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
+import { getPhilippsMenuUi35 } from '@/lib/philippsMenu35';
 import { getTocHeading35, getTocLabel35 } from '@/lib/i18n/contextualSilo35';
 import TasteMotionLayer from '@/components/TasteMotionLayer';
 import VenueEventsAutoCarousel from '@/components/VenueEventsAutoCarousel';
@@ -168,8 +172,8 @@ const venueTitles: Record<string, { en: string; it: string }> = {
     it: 'Amnesia Milano | Tempio Tech-House & Techno, Privé Console & Biglietti 2026/2027',
   },
   'v-philipps': {
-    en: "Philipp's Milan (Philipp Plein Hotel) | Dinner Show, Luxury Club & VIP Tables 2026/2027",
-    it: "Philipp's Milano (Philipp Plein) | Dinner Show, Luxury Club & Tavoli VIP 2026/2027",
+    en: "Philipp's Milan (The Plein Hotel) | A la Carte Menu, Dinner Show, NYE 2027 & VIP Tables",
+    it: "Philipp's Milano (The Plein Hotel) | Menù Ristorante, Dinner Show, Capodanno 2027 & Tavoli VIP",
   },
   'v-setai-bergamo': {
     en: 'Setai Club Bergamo (Orio al Serio) | Juice Tech-House, Friday Nights, NYE 2027 & VIP Tables',
@@ -1099,76 +1103,80 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
   },
   'v-philipps': {
     en: {
-      tagline: "Philipp Plein's Luxury Restaurant, Theatrical Dinner Show & Midnight Club Inside The Plein Hotel (Via Daniele Manin 21)",
+      tagline: "Philipp Plein's Restaurant, Dinner Show & Midnight Luxury Club Inside The Plein Hotel (Via Daniele Manin 21)",
       highlights: [
-        "Set inside historic Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21) facing Giardini Montanelli between Brera and Porta Venezia",
-        "The Philipp's Show (Wed-Sun from 20:00): Italian haute cuisine by Executive Chef Roberto Conti paired with live singers and choreographed performers at 21:45",
+        "Set inside historic Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21) facing Giardini Montanelli between Porta Nuova and Brera",
+        "Restaurant & The Philipp's Show (from 20:00, live show 21:45 Wed-Sun + Tue Brasilian Dinner Show): Restaurant cover €10, Dinner Show cover €35, À la Carte €20-€140 & Special Show dishes €210-€1,400",
         'Full 6-night club calendar (00:00-04:30): Tue From Brasil to Milan, Wed Tussy, Thu Saint, Fri ClubForLife, Sat Konekt, Sun Sweetie',
-        'Crystal chandeliers, hexagonal PP gold monograms, mirrored mezzanine privé, and luminous Dom Pérignon bottle parades',
+        'Confirmed NYE 2027 (Dec 31): New Year €70 (00:30), Brindisi €100 (23:15), Dinner Placée, 2-Guest Grand Gala €1,000 / €1,500 / €2,500 & VIP Club Tables €1,000-€10,000',
       ],
-      musicStyle: 'Theatrical Live Vocal Show during Dinner (20:00-00:00) · Luxury Vocal House, Afro-House, Hip-Hop & R&B (00:00-04:30)',
-      crowdProfile: '23-45 | Fashion Week designers, international hotel guests, models, athletes & luxury VIP table clientele',
-      bestNights: "Tue Brasilian Dinner & From Brasil to Milan · Wed Tussy · Thu Saint · Fri ClubForLife · Sat Konekt · Sun Sweetie",
+      musicStyle: "Theatrical Live Vocal Show during Dinner (20:00-00:00) · Luxury Vocal House, Afro-House, Hip-Hop & R&B (00:00-04:30)",
+      crowdProfile: '23-45 | Fashion Week designers, five-star hotel suite guests, models, athletes & international VIP table clientele',
+      bestNights: "Tue Brasilian Dinner & From Brasil to Milan · Wed Tussy · Thu Saint · Fri ClubForLife · Sat Konekt · Sun Sweetie + Dec 31 NYE Gala",
       nearestMetro: 'M3 Yellow Line Turati (180 m, 2 min walk) or M1 Red Line Palestro (450 m) to Via Daniele Manin 21',
       pricingTable: [
-        { zone: "The Philipp's Show · Fine Dining & Live Show (20:00)", price: 'Concierge Reservation', details: 'Executive Chef Roberto Conti menu with live theatrical show at 21:45 & direct midnight club transition' },
-        { zone: 'Brasilian Dinner Show (Every Tuesday 20:00)', price: 'Concierge Reservation', details: 'Signature Tuesday Brazilian dining & live show followed by From Brasil to Milan club night' },
-        { zone: 'Chandelier Floor VIP Table (00:00-04:30)', price: 'On Concierge Quote (100% bottle credit)', details: 'Central velvet booth under crystal chandeliers with skip-the-line hostess escort' },
-        { zone: 'Mirrored Mezzanine & DJ Console Super VIP', price: 'On Concierge Quote (Magnum / Dom Pérignon)', details: 'Elevated private mezzanine & console-side tables inside The Plein Hotel' },
+        { zone: "Restaurant Cover / The Philipp's Show Cover (from 20:00)", price: '€10 / €35 per person', details: 'Standard restaurant cover €10 · Live Dinner Show cover €35 (San Pellegrino/Panna 75 cl €10) + À la Carte menu by Chef Roberto Conti' },
+        { zone: 'À la Carte Autumn/Winter 2026 & Josper / Sushi', price: '€20 - €140 (Special Show €210 - €1,400)', details: 'Starters €20-€44, Pasta/Risotto 24K €28-€48, Sea & Land €40-€140, Josper €48-€360, Sushi €10-€40 & 24K Special Show dishes' },
+        { zone: 'NYE 2027 · New Year (00:30) / Brindisi (23:15)', price: '€70 / €100 per person', details: 'Official Dec 31 club entry from 00:30 (€70) or 23:15 midnight countdown toast + club (€100) via online checkout or Concierge' },
+        { zone: 'NYE 2027 · Grand Gala Formula (2 Guests · Dinner + Table)', price: '€1,000 Silver · €1,500 Gold · €2,500 Platinum', details: 'Complete 2-guest NYE 2027 package: 20:00 Gala Dinner + reserved post-midnight Club Table until 05:00' },
+        { zone: 'NYE 2027 · Club Table Formula (from 00:00)', price: '€1,000 - €3,000 (4-8p) · €5,000 - €10,000 VIP Stage', details: 'Basic 4p €1,000 · Premium 4p €1,500 · Classic 8p €2,000 · Deluxe 8p €3,000 · VIP Stage 4p €5,000 / 8p €10,000' },
+        { zone: 'Weekly Midnight Club VIP Tables (Tue-Sun 00:00-04:30)', price: 'Concierge Quote (100% bottle credit)', details: 'Crystal chandelier booths, mirrored mezzanine privé & DJ console tables via WhatsApp +39 351 912 7047' },
       ],
       insiderTips: [
-        "Booking the 20:00 Dinner Show table is the smartest insider move at Philipp's Milano: you enjoy Chef Roberto Conti's cuisine and the 21:45 live show while already inside before the midnight velvet-rope selection.",
-        'Door selection is strictly Haute Couture & Tailored Elegance: men must wear a collared shirt, blazer, and dress shoes (zero athletic sportswear or caps).',
+        "Booking the 20:00 Dinner Show table (€35 cover + À la Carte menu by Chef Roberto Conti) lets you enjoy the 21:45 live performance while already inside before the midnight velvet-rope selection.",
+        "For New Year's Eve 2027, arrive strictly on time at 20:00 for dinner formulas; bookings are confirmed via online checkout on nightlifemilan.com or secure card link on WhatsApp +39 351 912 7047.",
       ],
       faqs: [
         {
-          q: "Where is Philipp's Milano (Philipp Plein Club) located and how does the evening work?",
-          a: "Philipp's Milano is located inside The Plein Hotel at Via Daniele Manin 21 (Palazzo Melzi d'Eril, 180 m from M3 Turati). Doors open at 20:00 for restaurant service and The Philipp's Show (live performance at 21:45), transforming from midnight until 04:30 into a luxury nightclub.",
+          q: "How much does it cost to dine at Philipp's Milan and attend The Philipp's Show?",
+          a: "At Philipp's Restaurant (Via Daniele Manin 21, The Plein Hotel), standard cover is €10 and Dinner Show cover is €35 (75 cl water €10). À la carte starters range €20-€44, first courses €28-€48 (Risotto 24K €40), main courses €40-€140, Josper cuts €48-€360, Sushi & Rolls €10-€40, and Philipp's Special Show dishes €210-€1,400.",
         },
         {
-          q: "What are the weekly events at Philipp's Milano in 2026/2027?",
-          a: "Philipp's runs Tuesday (Brasilian Dinner Show + From Brasil to Milan), Wednesday (Tussy), Thursday (Saint), Friday (ClubForLife), Saturday (Konekt), and Sunday (Sweetie Urban Night), plus The Philipp's Show dinner performance Wednesday through Sunday.",
+          q: "What are the official New Year's Eve 2027 formulas and prices at Philipp's Milan?",
+          a: "On December 31, 2026, confirmed formulas are: New Year Formula €70 (from 00:30), Brindisi Formula €100 (from 23:15), Dinner Placée via Concierge, 2-Guest Grand Gala (Dinner + Club Table: Silver €1,000, Gold €1,500, Platinum €2,500), and Club Tables from 00:00 (Basic 4p €1,000, Premium 4p €1,500, Classic 8p €2,000, Deluxe 8p €3,000, VIP Stage 4p €5,000, VIP Stage 8p €10,000).",
         },
         {
-          q: "How do I book a Dinner Show table or VIP bottle table at Philipp's Milano?",
-          a: "Message the Nightlife Milan Concierge on WhatsApp at +39 351 912 7047 with your preferred date, guest count, and formula (20:00 Dinner Show or 00:00 VIP Club Table) to receive live availability and floorplan options.",
+          q: "How do I book and pay for Philipp's Milan?",
+          a: "You can purchase NYE 2027 packages directly through our encrypted website checkout (+20% Concierge Service & Transaction Fees, with Klarna, Scalapay, Affirm, and Clearpay) or message the Nightlife Milan Concierge on WhatsApp at +39 351 912 7047 for restaurant reservations, VIP floorplans, and official card payment links.",
         },
       ],
     },
     it: {
-      tagline: 'Ristorante, Dinner Show Teatrale e Luxury Club di Philipp Plein dentro The Plein Hotel (Via Daniele Manin 21)',
+      tagline: "Ristorante À la Carte, Dinner Show Teatrale e Luxury Club di Philipp Plein dentro The Plein Hotel (Via Daniele Manin 21)",
       highlights: [
-        "Ospitato nello storico Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21) di fronte ai Giardini Montanelli tra Brera e Porta Venezia",
-        "The Philipp's Show (Mer-Dom dalle 20:00): alta cucina dell'Executive Chef Roberto Conti con cantanti e corpo di ballo live dalle 21:45",
+        "Ospitato nello storico Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21) di fronte ai Giardini Montanelli tra Porta Nuova e Brera",
+        "Ristorante & The Philipp's Show (dalle 20:00, live show 21:45 Mer-Dom + Mar Brasilian Dinner Show): Coperto ristorante 10€, Coperto con Dinner Show 35€, À la Carte 20€-140€ e Special Show 210€-1.400€",
         '6 notti di programmazione club (00:00-04:30): Mar From Brasil to Milan, Mer Tussy, Gio Saint, Ven ClubForLife, Sab Konekt, Dom Sweetie',
-        'Lampadari di cristallo, monogrammi esagonali PP in oro, mezzanino specchiato privé e bottle parade Dom Pérignon',
+        'Capodanno 2027 confermato (31/12): New Year 70€ (00:30), Brindisi 100€ (23:15), Dinner Placée, Grand Gala 2 ospiti 1.000€ / 1.500€ / 2.500€ e Tavoli Club 1.000€-10.000€',
       ],
       musicStyle: 'Live Show Vocale durante la Cena (20:00-00:00) · Luxury Vocal House, Afro-House, Hip-Hop e R&B (00:00-04:30)',
-      crowdProfile: '23-45 anni | Stilisti e ospiti Fashion Week, clientela 5 stelle, modelle, calciatori e gruppi VIP internazionali',
-      bestNights: "Mar Brasilian Dinner & From Brasil to Milan · Mer Tussy · Gio Saint · Ven ClubForLife · Sab Konekt · Dom Sweetie",
+      crowdProfile: '23-45 anni | Stilisti e ospiti Fashion Week, clientela 5 stelle lusso, modelle, calciatori e gruppi VIP internazionali',
+      bestNights: "Mar Brasilian Dinner & From Brasil to Milan · Mer Tussy · Gio Saint · Ven ClubForLife · Sab Konekt · Dom Sweetie + Capodanno 31 Dicembre",
       nearestMetro: 'M3 Gialla Turati (180 m, 2 min a piedi) oppure M1 Rossa Palestro (450 m) fino a Via Daniele Manin 21',
       pricingTable: [
-        { zone: "The Philipp's Show · Cena & Spettacolo Live (ore 20:00)", price: 'Prenotazione Concierge', details: 'Cucina Executive Chef Roberto Conti, live show ore 21:45 e passaggio diretto al club di mezzanotte' },
-        { zone: 'Brasilian Dinner Show (Ogni Martedì ore 20:00)', price: 'Prenotazione Concierge', details: 'Cena spettacolo brasiliana seguita a mezzanotte dal party From Brasil to Milan' },
-        { zone: 'Tavolo VIP Pista Lampadari (00:00-04:30)', price: 'Su quotazione Concierge (100% credito bottiglie)', details: 'Divanetto riservato in velluto sotto i lampadari di cristallo con accoglienza hostess' },
-        { zone: 'Mezzanino Specchiato & Super VIP Console', price: 'Su quotazione Concierge (Magnum / Dom Pérignon)', details: 'Area privata sopraelevata e postazioni a contatto con la console DJ' },
+        { zone: "Coperto Ristorante / Coperto The Philipp's Show (ore 20:00)", price: '10€ / 35€ a persona', details: 'Coperto ristorante 10€ · Coperto con spettacolo live Dinner Show 35€ (acqua 75 cl 10€) + scelta libera dal Menù À la Carte dello Chef Roberto Conti' },
+        { zone: 'Menù À la Carte Autunno/Inverno 2026, Josper & Sushi', price: '20€ - 140€ (Special Show 210€ - 1.400€)', details: 'Antipasti 20€-44€, Primi e Risotto 24K 28€-48€, Mare e Terra 40€-140€, Josper 48€-360€, Sushi & Rolls 10€-40€ e portate scenografiche 24K' },
+        { zone: 'Capodanno 2027 · New Year (00:30) / Brindisi (23:15)', price: '70€ / 100€ a persona', details: 'Ingresso party dopocena dalle 00:30 (70€) oppure ingresso dalle 23:15 con brindisi di mezzanotte e club (100€)' },
+        { zone: 'Capodanno 2027 · Grand Gala Formula (2 Ospiti · Cena + Tavolo)', price: '1.000€ Silver · 1.500€ Gold · 2.500€ Platinum', details: 'Pacchetto completo per 2 persone: Cenone di Gala alle 20:00 + Tavolo Club riservato fino alle 05:00' },
+        { zone: 'Capodanno 2027 · Club Table Formula (dalle 00:00)', price: '1.000€ - 3.000€ (4-8p) · 5.000€ - 10.000€ VIP Stage', details: 'Basic 4p 1.000€ · Premium 4p 1.500€ · Classic 8p 2.000€ · Deluxe 8p 3.000€ · VIP Stage 4p 5.000€ / 8p 10.000€' },
+        { zone: 'Tavoli VIP Club Settimanali (Mar-Dom 00:00-04:30)', price: 'Su quotazione Concierge (100% credito bottiglie)', details: 'Divanetti sotto i lampadari di cristallo, mezzanino specchiato privé e console DJ via WhatsApp +39 351 912 7047' },
       ],
       insiderTips: [
-        "Prenotare il tavolo per The Philipp's Show alle 20:00 permette di godersi la cena firmata dallo Chef Roberto Conti e lo spettacolo delle 21:45 trovandosi già all'interno prima della selezione di mezzanotte.",
-        'Selezione rigorosamente Haute Couture & Sartoriale: camicia, blazer e scarpe eleganti obbligatori per gli uomini.',
+        "Prenotare il tavolo per The Philipp's Show alle 20:00 (coperto show 35€ + menù à la carte dello Chef Roberto Conti) permette di vivere lo spettacolo delle 21:45 trovandosi già all'interno prima della selezione di mezzanotte.",
+        "Per Capodanno 2027 la conferma avviene tramite checkout diretto sul sito o link sicuro di pagamento con carta via Concierge WhatsApp +39 351 912 7047; per la cena delle 20:00 è raccomandata la massima puntualità.",
       ],
       faqs: [
         {
-          q: "Dove si trova il Philipp's Milano di Philipp Plein e come si svolge la serata?",
-          a: "Il Philipp's Milano si trova dentro The Plein Hotel in Via Daniele Manin 21 (Palazzo Melzi d'Eril, a 180 m da M3 Turati). Apre alle 20:00 per ristorante e cena spettacolo The Philipp's Show (live show alle 21:45) e da mezzanotte alle 04:30 diventa luxury club.",
+          q: "Quanto costa cenare al Ristorante Philipp's Milano e assistere a The Philipp's Show?",
+          a: "Al Ristorante Philipp's (Via Daniele Manin 21, The Plein Hotel) il coperto ordinario è di 10€ e il coperto con Dinner Show è di 35€ (acqua San Pellegrino/Panna 75 cl 10€). Dal menù Autunno/Inverno 2026: antipasti 20€-44€, primi 28€-48€ (Risotto 24K 40€), secondi di mare e terra 40€-140€, griglia Josper 48€-360€, Sushi & Rolls 10€-40€ e piatti Philipp's Special Show da 210€ a 1.400€.",
         },
         {
-          q: "Quali sono tutte le serate settimanali del Philipp's Milano?",
-          a: "La programmazione ufficiale prevede Martedì (Brasilian Dinner Show + From Brasil to Milan), Mercoledì (Tussy), Giovedì (Saint), Venerdì (ClubForLife), Sabato (Konekt) e Domenica (Sweetie), oltre a The Philipp's Show dal mercoledì alla domenica.",
+          q: "Quali sono tutte le formule e i prezzi di Capodanno 2027 al Philipp's Milano?",
+          a: "Per il 31 dicembre 2026 il listino ufficiale prevede: New Year Formula 70€ (dalle 00:30), Brindisi Formula 100€ (dalle 23:15), Dinner Placée su prenotazione Concierge, Grand Gala Formula per 2 persone (Cena + Tavolo Club: Silver 1.000€, Gold 1.500€, Platinum 2.500€) e Club Table Formula dalle 00:00 (Basic 4p 1.000€, Premium 4p 1.500€, Classic 8p 2.000€, Deluxe 8p 3.000€, VIP Stage 4p 5.000€, VIP Stage 8p 10.000€).",
         },
         {
-          q: "Come si prenota la cena spettacolo o un Tavolo VIP al Philipp's Milano?",
-          a: "Scrivi al Concierge Nightlife Milan su WhatsApp al +39 351 912 7047 indicando data, numero di ospiti e formula scelta (Cena Spettacolo ore 20:00 o Tavolo VIP Club ore 00:00) per ricevere disponibilità in tempo reale.",
+          q: "Come si prenota e come avviene il pagamento per il Philipp's Milano?",
+          a: "Puoi acquistare direttamente sul nostro sito tramite checkout crittografato (+20% Servizio di Conciergerie & Transaction Fees, anche con Klarna, Scalapay, Affirm e Clearpay) oppure contattare il Concierge Nightlife Milan su WhatsApp al +39 351 912 7047 per prenotazioni ristorante, tavoli VIP e link ufficiale di pagamento con carta.",
         },
       ],
     },
@@ -1694,7 +1702,7 @@ export default async function ClubPage({ params }: Props) {
 
   const isWhatsAppOnlyVenue = [
     'v-voya', 'v-55milano', 'v-repvblic', 'v-11clubroom', 'v-church81', 'v-mibmilano', 'v-dazi',
-    'v-gattopardo', 'v-terrazza21', 'v-theclub', 'v-tocqueville', 'v-alcatraz', 'v-fabrique', 'v-amnesia', 'v-philipps',
+    'v-gattopardo', 'v-terrazza21', 'v-theclub', 'v-tocqueville', 'v-alcatraz', 'v-fabrique', 'v-amnesia',
     'v-bobino', 'v-magazzini', 'v-hollywood', 'v-carlsbergol', 'v-tom', 'v-bischeri', 'v-pelledoca',
   ].includes(venue.id);
 
@@ -1991,6 +1999,11 @@ export default async function ClubPage({ params }: Props) {
           <a href="#serate-settimana-locale" className="px-4 py-2 bg-[#25D366] text-[#050505] hover:bg-[#2EE472] transition-colors">
             {weeklyHeroUi.tocLabel}
           </a>
+          {venue.id === 'v-philipps' && (
+            <a href="#menu-ristorante-philipps" className="px-4 py-2 bg-[#050505] text-[#D4AF6A] hover:bg-[#1F1C18] transition-colors">
+              {getPhilippsMenuUi35(locale).tocLabel}
+            </a>
+          )}
           <a href="#prices-tables" className="px-4 py-2 bg-[#050505] text-[#F6F1E7] hover:bg-[#1F1C18] transition-colors">
             {getTocLabel35(locale, 'pricing')}
           </a>
@@ -2108,6 +2121,12 @@ export default async function ClubPage({ params }: Props) {
                     </div>
                   </div>
                 )}
+                {venue.id === 'v-philipps' && (
+                  <div className="mb-6 space-y-4">
+                    <BnplPaymentStrip locale={locCode} placement="after-carousel" />
+                    <SinglePassVenueModule locale={locCode} venueId="philipps-milano" />
+                  </div>
+                )}
                 <div className="flex flex-wrap gap-3">
                   <Link
                     href={capHref}
@@ -2135,6 +2154,14 @@ export default async function ClubPage({ params }: Props) {
               </section>
             );
           })()}
+
+          {venue.id === 'v-philipps' && (
+            <PhilippsRestaurantMenuSection
+              locale={locCode}
+              waLink={waLink}
+              nyeHref={openCapEvent ? capodannoEventPath(openCapEvent.slug, locCode) : undefined}
+            />
+          )}
 
           {editorial && (
             <section className="space-y-8 p-6 sm:p-8 bg-[#0B0A09]">

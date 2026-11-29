@@ -5,6 +5,7 @@ import {
 } from '@/lib/capodanno/repvblic35';
 import { getPinetaNyeContent } from '@/lib/capodanno/pineta35';
 import { getVoyaNyeContent } from '@/lib/capodanno/voya35';
+import { getPhilippsNyeContent } from '@/lib/capodanno/philipps35';
 import { getBischeriNyeContent } from '@/lib/capodanno/bischeri35';
 import { getBobinoNyeContent } from '@/lib/capodanno/bobino35';
 import { getMibNyeContent } from '@/lib/capodanno/mib35';
@@ -667,6 +668,7 @@ function getOverrideEventContent(slug: string, locale: string): CapodannoLocaliz
   if (slug === 'capodanno-repvblic-milano') return getRepvblicNyeContent(locale);
   if (slug === 'capodanno-pineta-milano') return getPinetaNyeContent(locale);
   if (slug === 'capodanno-voya-rooftop-milano') return getVoyaNyeContent(locale);
+  if (slug === 'capodanno-philipps-milano') return getPhilippsNyeContent(locale);
   if (slug === 'capodanno-bischeri-milano') return getBischeriNyeContent(locale);
   if (slug === 'capodanno-bobino-milano') return getBobinoNyeContent(locale);
   if (slug === 'capodanno-mib-milano-piazza-affari') return getMibNyeContent(locale);

@@ -990,8 +990,8 @@ export const venuesData: Venue[] = [
     localizedContent: {
       name: { en: "Philipp's Milano", it: "Philipp's Milano" },
       description: {
-        en: "Created by designer Philipp Plein inside historic Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21), Philipp's Milano unites fine dining by Executive Chef Roberto Conti, the theatrical live Dinner Show (The Philipp's Show from 20:00), and an ultra-glamorous midnight club with crystal chandeliers and VIP bottle service until 04:30.",
-        it: "Creato dallo stilista Philipp Plein nello storico Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21), il Philipp's Milano unisce l'alta cucina dell'Executive Chef Roberto Conti, il Dinner Show teatrale dal vivo (The Philipp's Show dalle 20:00) e il luxury club di mezzanotte sotto lampadari di cristallo fino alle 04:30."
+        en: "Created by designer Philipp Plein inside historic Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21), Philipp's Milano unites Executive Chef Roberto Conti's À la Carte restaurant (€10 cover, €35 Dinner Show cover with live performance at 21:45), an ultra-glamorous midnight club until 04:30, and confirmed NYE 2027 packages from €70 to €10,000.",
+        it: "Creato dallo stilista Philipp Plein nello storico Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21), il Philipp's Milano unisce il ristorante À la Carte dell'Executive Chef Roberto Conti (coperto 10€, coperto Dinner Show 35€ con spettacolo live alle 21:45), il luxury club di mezzanotte fino alle 04:30 e le formule ufficiali di Capodanno 2027 da 70€ a 10.000€."
       },
       dressCode: { en: "Haute Couture & Strictly Elegant: Collared shirt, blazer and dress shoes mandatory for men", it: "Haute Couture e Rigorosamente Elegante: Camicia, blazer e scarpe eleganti obbligatori per l'uomo" },
       altTextImg: { en: "Philipp's Milano The Plein Hotel restaurant dinner show and luxury VIP nightclub", it: "Philipp's Milano The Plein Hotel ristorante dinner show e luxury club tavoli VIP" },
