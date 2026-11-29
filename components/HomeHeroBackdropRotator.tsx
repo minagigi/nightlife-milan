@@ -24,7 +24,9 @@ type RotatorState = {
   prevIndex: number | null;
 };
 
-const HERO_IMAGE_SIZES = '(max-width: 1440px) 100vw, 1440px';
+// Full-bleed 16:9 backdrop inside an up-to-830px tall mobile/desktop Hero with object-fit: cover
+// requires >= 830 * 1.778 = 1476px horizontal resolution (sizes * crop_factor rule) to avoid mobile upscaling.
+const HERO_IMAGE_SIZES = '1920px';
 
 export default function HomeHeroBackdropRotator({
   imageAlt,
