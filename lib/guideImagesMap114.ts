@@ -154,6 +154,9 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-133': '/images/guides-editorial/voya-rooftop-20f.webp',
   'g-134': '/images/guides-editorial/gate-neon.webp',
   'g-135': '/images/guides-editorial/philipps-plein-chandeliers.webp',
+  'g-136': '/images/guides-editorial/terrazza-duomo-skyline.webp',
+  'g-137': '/images/seo-events/master/amnesia-milano.webp',
+  'g-138': '/images/guides-editorial/aria-garden.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -162,7 +165,7 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-vip': ['/images/pillars/guide-inline-01-a.webp', '/images/pillars/guide-inline-01-b.webp', '/images/pillars/guide-inline-01-c.webp', '/images/pillars/guide-inline-01-d.webp'],
   'g-secret-bars': ['/images/pillars/guide-inline-02-a.webp', '/images/pillars/aperitivo-01.webp', '/images/pillars/guide-inline-02-c.webp', '/images/pillars/guide-inline-02-d.webp'],
   'g-2': ['/images/pillars/guide-inline-02-a.webp', '/images/pillars/aperitivo-01.webp', '/images/pillars/guide-inline-02-c.webp', '/images/pillars/guide-inline-02-d.webp'],
-  'g-vip-tables': ['/images/pillars/guide-inline-03-a.webp', '/images/pillars/guide-inline-03-b.webp', '/images/pillars/guide-inline-03-c.webp', '/images/pillars/guide-inline-03-d.webp'],
+  'g-vip-tables': ['/images/guides-editorial/pineta-vip.webp', '/images/guides-editorial/the-club-vip-bottles.webp', '/images/guides-editorial/repvblic-vip-lounge.webp', '/images/guides-editorial/philipps-plein-bottle-parade.webp'],
   'g-3': ['/images/pillars/guide-inline-03-a.webp', '/images/pillars/guide-inline-03-b.webp', '/images/pillars/guide-inline-03-c.webp', '/images/pillars/guide-inline-03-d.webp'],
   'g-dj-interview': ['/images/pillars/guide-inline-04-a.webp', '/images/pillars/guide-inline-04-b.webp', '/images/pillars/guide-inline-04-c.webp', '/images/pillars/guide-inline-04-d.webp'],
   'g-4': ['/images/pillars/guide-inline-04-a.webp', '/images/pillars/guide-inline-04-b.webp', '/images/pillars/guide-inline-04-c.webp', '/images/pillars/guide-inline-04-d.webp'],
@@ -307,6 +310,9 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-133': ['/images/guides-editorial/just-me-pavilion.webp', '/images/guides-editorial/bischeri-gala.webp', '/images/guides-editorial/carlsberg-ol-stage-candles.webp', '/images/guides-editorial/gattopardo-nave.webp'],
   'g-134': ['/images/guides-editorial/aria-dancefloor.webp', '/images/guides-editorial/apollo-navigli.webp', '/images/seo-events/master/amnesia-milano.webp', '/images/seo-events/master/super-club-milano.webp'],
   'g-135': ['/images/venues/magazzini-generali/magazzini-generali-interior-02.webp', '/images/guides-editorial/armani-prive-lounge.webp', '/images/guides-editorial/just-me-dancefloor.webp', '/images/guides-editorial/pineta-dancefloor.webp'],
+  'g-136': ['/images/guides-editorial/just-me-exterior.webp', '/images/guides-editorial/bischeri-gala.webp', '/images/guides-editorial/carlsberg-ol-stage-candles.webp', '/images/guides-editorial/voya-rooftop-20f.webp'],
+  'g-137': ['/images/seo-events/master/super-club-milano.webp', '/images/guides-editorial/gate-neon.webp', '/images/guides-editorial/aria-dancefloor.webp', '/images/guides-editorial/apollo-navigli.webp'],
+  'g-138': ['/images/guides-editorial/voya-rooftop-20f.webp', '/images/guides-editorial/fiftyfive-loft.webp', '/images/guides-editorial/just-me-pavilion.webp', '/images/guides-editorial/gattopardo-nave.webp'],
 };
 
 export function getGuideHeroImage114(guideId: string, fallback?: string): string {

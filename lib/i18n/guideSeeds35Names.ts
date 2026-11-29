@@ -698,6 +698,30 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Magazine Milano Diskothek & Magazzini Generali Guide 2026/2027', shortName: 'Magazine Club', zone: 'Ripamonti, Porta Romana, Quadrilatero & Tortona' },
     pt: { name: 'Magazine Milano Discoteca e Magazzini Generali: Guia Club 2027', shortName: 'Magazine Milão', zone: 'Ripamonti, Porta Romana, Quadrilatero & Tortona' },
   },
+  'g-136': {
+    en: { name: 'Milan NYE 2027 Guide: Best New Year’s Eve Clubs, Galas & VIP Tables', shortName: 'Milan NYE', zone: 'Sempione, Garibaldi, CityLife, Brera & Linate M4' },
+    it: { name: 'Milan NYE 2027: Guida Internazionale Capodanno Milano Club e Gala', shortName: 'Milan NYE', zone: 'Sempione, Garibaldi, CityLife, Brera & Linate M4' },
+    es: { name: 'Milan NYE 2027: Guía de Nochevieja en Milán, Clubes y Cenas Gala', shortName: 'Milán NYE', zone: 'Sempione, Garibaldi, CityLife, Brera & Linate M4' },
+    fr: { name: 'Milan NYE 2027 : Guide International du Nouvel An, Clubs et Dîners', shortName: 'Milan NYE', zone: 'Sempione, Garibaldi, CityLife, Brera & Linate M4' },
+    de: { name: 'Milan NYE 2027 Guide: Beste Silvester-Clubs, Galas & VIP-Tische', shortName: 'Mailand NYE', zone: 'Sempione, Garibaldi, CityLife, Brera & Linate M4' },
+    pt: { name: 'Milan NYE 2027: Guia Internacional de Réveillon em Milão e Baladas', shortName: 'Milão NYE', zone: 'Sempione, Garibaldi, CityLife, Brera & Linate M4' },
+  },
+  'g-137': {
+    en: { name: 'Milan Techno NYE 2027 Events: Electronic Warehouses & Dec 31 Lineups', shortName: 'Techno NYE', zone: 'Forlanini, Centrale, Tortona, Ripamonti & Vetra M4' },
+    it: { name: 'Eventi Techno Capodanno 2027 Milano: Club Elettronici 31 Dicembre', shortName: 'Techno 2027', zone: 'Forlanini, Centrale, Tortona, Ripamonti & Vetra M4' },
+    es: { name: 'Eventos Techno Nochevieja 2027 Milán: Clubes Electrónicos 31 Dic', shortName: 'Techno NYE', zone: 'Forlanini, Centrale, Tortona, Ripamonti & Vetra M4' },
+    fr: { name: 'Soirées Techno Réveillon 2027 Milan : Clubs Électro du 31 Décembre', shortName: 'Techno 2027', zone: 'Forlanini, Centrale, Tortona, Ripamonti & Vetra M4' },
+    de: { name: 'Techno Events Silvester 2027 Mailand: Elektronische Clubs am 31.12.', shortName: 'Techno 2027', zone: 'Forlanini, Centrale, Tortona, Ripamonti & Vetra M4' },
+    pt: { name: 'Festas Techno Réveillon 2027 Milão: Clubes Eletrônicos em 31 Dez', shortName: 'Techno NYE', zone: 'Forlanini, Centrale, Tortona, Ripamonti & Vetra M4' },
+  },
+  'g-138': {
+    en: { name: 'My Way Busto Arsizio Nightclub & A8 Milan VIP Clubbing Guide 2027', shortName: 'My Way', zone: 'Busto Arsizio, Castellanza, A8 Laghi, San Siro & Sempione' },
+    it: { name: 'Discoteca My Way Busto Arsizio e Club VIP Milano A8: Guida 2027', shortName: 'My Way', zone: 'Busto Arsizio, Castellanza, A8 Laghi, San Siro & Sempione' },
+    es: { name: 'Discoteca My Way Busto Arsizio y Ruta A8 a Clubes VIP Milán 2027', shortName: 'My Way', zone: 'Busto Arsizio, Castellanza, A8 Laghi, San Siro & Sempione' },
+    fr: { name: 'Discothèque My Way Busto Arsizio et Accès A8 Clubs VIP Milan 2027', shortName: 'My Way', zone: 'Busto Arsizio, Castellanza, A8 Laghi, San Siro & Sempione' },
+    de: { name: 'Discoteca My Way Busto Arsizio & A8 VIP-Clubs Mailand Guide 2027', shortName: 'My Way', zone: 'Busto Arsizio, Castellanza, A8 Laghi, San Siro & Sempione' },
+    pt: { name: 'Discoteca My Way Busto Arsizio e Rota A8 Baladas VIP Milão 2027', shortName: 'My Way', zone: 'Busto Arsizio, Castellanza, A8 Laghi, San Siro & Sempione' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {

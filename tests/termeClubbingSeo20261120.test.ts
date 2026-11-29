@@ -97,8 +97,8 @@ test('Terme di Sirmione confirms 198 EUR, non-partner status, JustMe Garda Lake 
   }
 });
 
-test('GSC Pillar & Upgraded Guides in mockGuides (total 135): >= 2,000 words, 6 H2 sections, >= 18 H3, 0 inner H2, 6 FAQs, clean limits & images <= 300 KB across all 35 locales', () => {
-  assert.equal(mockGuides.length, 135, `Expected 135 total guides, got ${mockGuides.length}`);
+test('GSC Pillar & Upgraded Guides in mockGuides (total 138): >= 2,000 words, 6 H2 sections, >= 18 H3, 0 inner H2, 6 FAQs, clean limits & images <= 300 KB across all 35 locales', () => {
+  assert.equal(mockGuides.length, 138, `Expected 138 total guides, got ${mockGuides.length}`);
 
   for (const id of [
     'g-117',
@@ -145,6 +145,11 @@ test('GSC Pillar & Upgraded Guides in mockGuides (total 135): >= 2,000 words, 6 
     'g-75',
     'g-35',
     'g-103',
+    'g-vip-tables',
+    'g-27',
+    'g-136',
+    'g-137',
+    'g-138',
   ] as const) {
     const guide = mockGuides.find((g) => g.id === id);
     assert.ok(guide, `Missing guide ${id}`);
@@ -403,6 +408,11 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     'g-75',
     'g-35',
     'g-103',
+    'g-vip-tables',
+    'g-27',
+    'g-136',
+    'g-137',
+    'g-138',
   ] as const) {
     const hero = GUIDE_HERO_IMAGES_114[gid];
     const inlines = GUIDE_INLINE_IMAGES_114[gid] || [];

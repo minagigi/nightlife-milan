@@ -13,6 +13,7 @@ import { getTop1Seo20261125DisplayHeadline } from './guidesTop1SeoBatch20261125'
 import { getGsc20261126DisplayHeadline } from './guidesGscBatch20261126';
 import { getGsc20261127DisplayHeadline } from './guidesGscBatch20261127';
 import { getGsc20261128DisplayHeadline } from './guidesGscBatch20261128';
+import { getGsc20261129DisplayHeadline } from './guidesGscBatch20261129';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -306,6 +307,11 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const gsc20261129 = getGsc20261129DisplayHeadline(guideId, locale);
+  if (gsc20261129) {
+    return clampConciseHeadline(gsc20261129);
+  }
+
   const gsc20261128 = getGsc20261128DisplayHeadline(guideId, locale);
   if (gsc20261128) {
     return clampConciseHeadline(gsc20261128);
@@ -1538,10 +1544,10 @@ const ROOFTOP_IDS = new Set([
 ]);
 const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128']);
 const DINNER_IDS = new Set([
-  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133',
+  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136',
 ]);
 const ELECTRONIC_IDS = new Set([
-  'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135',
+  'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137',
 ]);
 
 interface SingleVenueGuideSpec {
