@@ -207,7 +207,7 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
         <div className="lg:col-span-7 space-y-6">
           {/* 1. Occasion */}
           <div>
-            <label className="block font-sans text-xs font-bold tracking-[0.18em] uppercase text-champagne mb-2.5">
+            <label className="block font-sans text-[13px] font-bold tracking-[0.14em] uppercase text-champagne mb-2.5">
               {isIt ? '1. Seleziona il Tipo di Serata o Evento' : '1. Select Your Night or Celebration'}
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -218,7 +218,7 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
                     key={k}
                     type="button"
                     onClick={() => setOccasion(k)}
-                    className={`text-left px-4 py-3 rounded-xl border text-xs sm:text-sm font-medium transition-all ${
+                    className={`text-left px-4 py-3 rounded-xl border text-[13px] sm:text-sm font-medium transition-all ${
                       active
                         ? 'bg-[#25D366] text-[#050505] border-champagne font-bold shadow-[0_0_20px_rgba(201,168,106,0.3)]'
                         : 'bg-white/[0.03] text-white/80 border-white/10 hover:border-champagne/40'
@@ -233,7 +233,7 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
 
           {/* 2. Venue Tier */}
           <div>
-            <label className="block font-sans text-xs font-bold tracking-[0.18em] uppercase text-champagne mb-2.5">
+            <label className="block font-sans text-[13px] font-bold tracking-[0.14em] uppercase text-champagne mb-2.5">
               {isIt ? '2. Scegli la Categoria di Locale' : '2. Choose Venue Category'}
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -250,10 +250,10 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
                         : 'bg-white/[0.02] border-white/10 text-white/70 hover:border-champagne/40'
                     }`}
                   >
-                    <div className="font-semibold text-xs sm:text-sm text-champagne mb-1">
+                    <div className="font-semibold text-[13px] sm:text-sm text-champagne mb-1">
                       {isIt ? TIERS[k].labelIt : TIERS[k].labelEn}
                     </div>
-                    <div className="text-[11px] text-white/60 leading-snug">
+                    <div className="text-[13px] text-white/65 leading-snug">
                       {isIt ? TIERS[k].venuesIt : TIERS[k].venuesEn}
                     </div>
                   </button>
@@ -264,7 +264,7 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
 
           {/* 3. Position */}
           <div>
-            <label className="block font-sans text-xs font-bold tracking-[0.18em] uppercase text-champagne mb-2.5">
+            <label className="block font-sans text-[13px] font-bold tracking-[0.14em] uppercase text-champagne mb-2.5">
               {isIt ? '3. Scegli la Formula / Posizione Tavolo' : '3. Choose Table Formula / Zone'}
             </label>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -275,7 +275,7 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
                     key={k}
                     type="button"
                     onClick={() => setPosition(k)}
-                    className={`text-left px-4 py-3 rounded-xl border text-xs sm:text-sm transition-all ${
+                    className={`text-left px-4 py-3 rounded-xl border text-[13px] sm:text-sm transition-all ${
                       active
                         ? 'bg-white text-black border-white font-bold'
                         : 'bg-white/[0.03] text-white/80 border-white/10 hover:border-champagne/40'
@@ -293,7 +293,7 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
             <div className="flex items-center justify-between mb-2">
               <label
                 htmlFor="vip-guests-range"
-                className="font-sans text-xs font-bold tracking-[0.18em] uppercase text-champagne"
+                className="font-sans text-[13px] font-bold tracking-[0.14em] uppercase text-champagne"
               >
                 {isIt ? '4. Numero di Persone nel Gruppo' : '4. Group Size (Guests)'}
               </label>
@@ -341,7 +341,7 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
                 : `Approx. €${perPerson} per person (split across ${guests} guests)`}
             </div>
 
-            <div className="space-y-3.5 text-xs sm:text-sm text-white/80 border-t border-white/10 pt-5 mb-6">
+            <div className="space-y-3.5 text-[13px] sm:text-sm text-white/80 border-t border-white/10 pt-5 mb-6">
               <div className="flex items-start gap-2.5">
                 <Crown className="w-4 h-4 text-[#25D366] shrink-0 mt-0.5" />
                 <div>
@@ -381,7 +381,7 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
             <MessageCircle className="w-4 h-4" />
             {isIt ? 'Ricevi Mappa Tavoli & Listino su WhatsApp' : 'Get Floorplan & Bottle Menu on WhatsApp'}
           </a>
-          <p className="text-[11px] text-center text-white/40 mt-3">
+          <p className="text-[13px] text-center text-[#C2B9AA] mt-3">
             {isIt
               ? 'Risposta garantita in < 10 minuti al +39 351 912 7047 · Tutti i giorni 14:00–04:00'
               : 'Guaranteed reply in < 10 minutes at +39 351 912 7047 · Daily 14:00–04:00'}

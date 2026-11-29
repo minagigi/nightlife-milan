@@ -275,7 +275,7 @@ export default function WhatsAppFloating({ locale = 'en' }: { locale?: string })
           <div className="flex items-center justify-between gap-2 border-b border-[#050505]/15 bg-[#EAE3D5] px-3.5 py-2">
             <div className="flex min-w-0 items-center gap-2">
               <span className="live-dot inline-block h-2 w-2 shrink-0 rounded-full bg-[#25D366]" aria-hidden="true" />
-              <span className="truncate font-mono text-[11px] font-bold uppercase tracking-[0.08em] text-[#050505]">
+              <span className="truncate font-mono text-[13px] font-bold uppercase tracking-[0.06em] text-[#050505]">
                 {copy.deskLabel}
               </span>
             </div>
@@ -305,7 +305,7 @@ export default function WhatsAppFloating({ locale = 'en' }: { locale?: string })
             <p className="font-sans text-[13px] leading-snug text-[#181512]">
               {messageBody}
             </p>
-            <span className="mt-2.5 inline-flex min-h-[36px] w-full items-center justify-center bg-[#25D366] px-3 py-1.5 font-sans text-xs font-extrabold text-[#050505] transition-colors hover:bg-[#2EE472]">
+            <span className="mt-2.5 inline-flex min-h-[36px] w-full items-center justify-center bg-[#25D366] px-3 py-1.5 font-sans text-[13px] font-extrabold text-[#050505] transition-colors hover:bg-[#2EE472]">
               {copy.ctaHint}
             </span>
           </a>

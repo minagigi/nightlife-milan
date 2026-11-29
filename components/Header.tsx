@@ -554,7 +554,7 @@ export default function Header({
                 <MessageCircle className="h-4 w-4 shrink-0 text-[#050505]" aria-hidden="true" />
                 <div className="flex flex-col leading-none">
                   <span className="text-[13px] font-bold">{bookingLabel}</span>
-                  <span className="font-mono text-[12px] font-semibold tabular-nums text-[#050505]">
+                  <span className="font-mono text-[13px] font-semibold tabular-nums text-[#050505]">
                     <bdi dir="ltr">{SITE_CONTACT.whatsapp.number}</bdi>
                   </span>
                 </div>

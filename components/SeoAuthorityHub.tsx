@@ -69,7 +69,7 @@ export default function SeoAuthorityHub({ lang, pageKey, pagePath }: SeoAuthorit
                   className="group flex flex-col justify-between border border-[#F6F1E7]/18 bg-[#0B0A09] p-5 transition-colors hover:border-[#25D366]/70 hover:bg-[#141311]"
                 >
                   <div>
-                    <p className="font-sans text-[12px] font-bold uppercase tracking-[0.06em] text-[#C2B9AA]">
+                    <p className="font-sans text-[13px] font-bold uppercase tracking-[0.06em] text-[#C2B9AA]">
                       {card.tag}
                     </p>
                     <h3 className="mt-2 font-display text-xl text-[#F6F1E7] group-hover:text-[#25D366] transition-colors">
@@ -103,7 +103,7 @@ export default function SeoAuthorityHub({ lang, pageKey, pagePath }: SeoAuthorit
                       sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 320px"
                       className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                     />
-                    <span className="absolute top-3 left-3 border border-[#F6F1E7]/25 bg-[#050505]/90 px-2.5 py-1 font-sans text-[12px] font-bold uppercase tracking-[0.04em] text-[#EAE3D5]">
+                    <span className="absolute top-3 left-3 border border-[#F6F1E7]/25 bg-[#050505]/90 px-2.5 py-1 font-sans text-[13px] font-bold uppercase tracking-[0.04em] text-[#EAE3D5]">
                       {card.tag}
                     </span>
                   </div>

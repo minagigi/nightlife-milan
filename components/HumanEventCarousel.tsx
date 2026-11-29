@@ -759,7 +759,7 @@ export function HumanCarouselControls({
         aria-label={userPaused ? copy.play : copy.pause}
         data-human-carousel-toggle="true"
         data-paused={userPaused ? 'true' : 'false'}
-        className={`${btnClass} gap-1.5 px-3 font-mono text-[11px] font-bold uppercase tracking-[0.08em]`}
+        className={`${btnClass} gap-1.5 px-3 font-mono text-[13px] font-bold uppercase tracking-[0.06em]`}
       >
         {userPaused ? (
           <>
