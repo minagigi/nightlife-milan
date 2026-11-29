@@ -479,8 +479,17 @@ export function inferTargetAndOutfit(params: {
   if ((s.includes('number-one') || s.includes('numberone') || s.includes('number one')) && !s.includes('fenaroli')) {
     return { target: 'young_clubbers', outfit: 'sequins_evening' };
   }
-  if (s.includes('aprica') || s.includes('world-winter-week')) {
+  if (s.includes('aprica') || s.includes('world-winter-week') || s.includes('valmalenco') || s.includes('campanacci') || s.includes('bormio') || s.includes('orchidee')) {
     return { target: 'young_clubbers', outfit: 'apres_ski_chalet' };
+  }
+  if (s.includes('super-g') || s.includes('super g') || s.includes('cortina') || s.includes('cervinia') || s.includes('campiglio')) {
+    return {
+      target: s.includes('zangola') ? 'fashion_international' : 'couples_vip',
+      outfit: s.includes('zangola') ? 'sequins_evening' : 'apres_ski_chalet',
+    };
+  }
+  if (s.includes('the-box') || s.includes('courmayeur')) {
+    return { target: 'fashion_international', outfit: 'sequins_evening' };
   }
   if (params.isHalloween || s.includes('halloween') || s.includes('muertos') || s.includes('vampir') || s.includes('streghe')) {
     return { target: 'fashion_international', outfit: 'halloween_dark_glam' };
@@ -588,7 +597,6 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'spirit-de-milan': ['spirit-de-milan', 'spirit-de-milan-02', 'spirit-de-milan-03', 'spirit-de-milan-04'],
   'blue-note': ['blue-note-milano', 'blue-note-milano-02', 'blue-note-milano-03', 'blue-note-milano-04'],
   'super-club': ['super-club-milano-01', 'super-club-milano-02', 'super-club-milano-03', 'super-club-milano-04'],
-  'zangola-campiglio': ['zangola-campiglio-01', 'zangola-campiglio-02', 'zangola-campiglio-03', 'zangola-campiglio-04'],
   // CAPODANNOAMILANO_2027_VMKEYS_START
   'noir-lissone': ['noir-lissone-01', 'noir-lissone-02', 'noir-lissone-03', 'noir-lissone-04'],
   'nepentha-milano': ['nepentha-milano-01', 'nepentha-milano-02', 'nepentha-milano-03', 'nepentha-milano-04'],
@@ -606,6 +614,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'dolce-luna-milano': ['dolce-luna-milano-01', 'dolce-luna-milano-02', 'dolce-luna-milano-03', 'dolce-luna-milano-04'],
   'cascina-corten': ['cascina-corten-01', 'cascina-corten-02', 'cascina-corten-03', 'cascina-corten-04'],
   // CAPODANNOAMILANO_2027_VMKEYS_END
+  'zangola-campiglio': ['zangola-campiglio-01', 'zangola-campiglio-02', 'zangola-campiglio-03', 'zangola-campiglio-04'],
   'aprica': ['capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-03', 'capodanno-aprica-www-flow-04'],
   'terme': ['capodanno-terme-milano-flow-01', 'terme-villa-gala-flow-01', 'terme-alpine-snow-flow-01', 'ceresio-7-interior-01'],
   'baita': ['capodanno-baita-neve-flow-01', 'capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-04'],
@@ -635,7 +644,22 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('noir-club') || s.includes('noir club') || s.includes('noir-lissone') || s.includes('noir lissone')) return VENUE_MASTER_KEYS['noir-lissone'];
   if (s.includes('nepentha')) return VENUE_MASTER_KEYS['nepentha-milano'];
   // CAPODANNOAMILANO_2027_SELECT_END
-  if (s.includes('zangola') || s.includes('campiglio')) return VENUE_MASTER_KEYS['zangola-campiglio'];
+  if (s.includes('zangola')) return VENUE_MASTER_KEYS['zangola-campiglio'];
+  if (
+    s.includes('the-box') ||
+    s.includes('courmayeur') ||
+    s.includes('super-g') ||
+    s.includes('super g') ||
+    s.includes('cortina') ||
+    s.includes('cervinia') ||
+    s.includes('campiglio') ||
+    s.includes('bormio') ||
+    s.includes('orchidee') ||
+    s.includes('valmalenco') ||
+    s.includes('campanacci')
+  ) {
+    return VENUE_MASTER_KEYS['baita'];
+  }
   if (s.includes('super-club') || s.includes('super club') || s.includes('superclub')) return VENUE_MASTER_KEYS['super-club'];
   if (s.includes('setai') && !s.includes('bobadilla')) return VENUE_MASTER_KEYS['setai'];
   if (s.includes('capogiro')) return VENUE_MASTER_KEYS['capogiro'];
@@ -1061,6 +1085,48 @@ function buildSeoEventUxPack(params: {
     },
     logistics: (() => {
       const hay = `${params.eventSlug} ${params.venueName}`.toLowerCase();
+      const isAlpine =
+        hay.includes('courmayeur') ||
+        hay.includes('the-box') ||
+        hay.includes('campiglio') ||
+        hay.includes('zangola') ||
+        hay.includes('super-g') ||
+        hay.includes('super g') ||
+        hay.includes('cervinia') ||
+        hay.includes('cortina') ||
+        hay.includes('faloria') ||
+        hay.includes('bormio') ||
+        hay.includes('orchidee') ||
+        hay.includes('valmalenco') ||
+        hay.includes('campanacci') ||
+        hay.includes('aprica') ||
+        hay.includes('livigno');
+      if (isAlpine) {
+        const isItLoc = locCode === 'it';
+        return {
+          heading: base.logHeadingTpl.replace('{venue}', params.venueName),
+          items: [
+            {
+              label: isItLoc ? 'Viabilità Alpina, Autostrade & Catene' : 'Alpine Highways & Winter Tires',
+              text: isItLoc
+                ? 'Accesso stradale alpino (A5 Monte Bianco per Courmayeur/Cervinia, SS36+SS38 Valtellina per Bormio/Valmalenco/Aprica, A22/SS239 per Campiglio, A27/SS51 per Cortina): pneumatici invernali o catene a bordo obbligatori.'
+                : 'Alpine road access (A5 Mont Blanc for Courmayeur/Cervinia, SS36+SS38 Valtellina for Bormio/Valmalenco/Aprica, A22/SS239 for Campiglio, A27/SS51 for Cortina): winter tires or snow chains mandatory.',
+            },
+            {
+              label: isItLoc ? 'Funivie, Gatto delle Nevi & Navette' : 'Cableways, Snowcat & Shuttle Transfers',
+              text: isItLoc
+                ? 'Verifica gli orari di risalita dedicati (Funivia Faloria a Cortina, Gatto delle Nevi da Cretaz a Cervinia, Funivia Snow Eagle a Chiesa in Valmalenco) o richiedi transfer NCC/navetta su WhatsApp +39 351 912 7047.'
+                : 'Check dedicated mountain transfers (Faloria cableway in Cortina, Cretaz snowcat in Cervinia, Snow Eagle cableway in Valmalenco) or arrange private shuttle/NCC via WhatsApp Concierge +39 351 912 7047.',
+            },
+            {
+              label: isItLoc ? 'Parcheggi in Quota & Documento' : 'Resort Parking & Physical ID',
+              text: isItLoc
+                ? 'Parcheggi dedicati presso le stazioni di partenza o i club alpini; porta sempre un documento d’identità fisico originale con foto (21+ allo Zangola Club).'
+                : 'Dedicated resort and club parking areas available; bring a valid physical photo ID at entry (strict 21+ at Zangola Club).',
+            },
+          ] as [{ label: string; text: string }, { label: string; text: string }, { label: string; text: string }],
+        };
+      }
       const isBgBs =
         (hay.includes('setai') && !hay.includes('bobadilla')) ||
         hay.includes('capogiro') ||
@@ -1069,6 +1135,9 @@ function buildSeoEventUxPack(params: {
         hay.includes('zero club') ||
         hay.includes('qi-clubbing') ||
         hay.includes('qi clubbing') ||
+        hay.includes('movie-club') ||
+        hay.includes('movie club') ||
+        hay.includes('noir') ||
         ((hay.includes('number-one') || hay.includes('number one')) && !hay.includes('fenaroli'));
       if (!isBgBs) {
         return {

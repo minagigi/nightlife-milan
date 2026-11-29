@@ -336,7 +336,7 @@ export const weeklyEvents: WeeklyEvent[] = [
       en: 'Summer Season (May–September): Aria Club Milano is closed during winter except for rare special events (such as NYE). In the warm season, Thursday Night opens with a 19:30 buffet aperitivo and open-air party at San Siro. For active winter nights this week, ask on WhatsApp for Just Me Milano (heated glass dome), Pineta, 55 Milano, Voya Rooftop, or REPVBLIC.',
       it: 'Stagione Estiva (Maggio–Settembre): in inverno Aria Club Milano è chiuso salvo eventi rari speciali (es. Capodanno). Nella stagione estiva il giovedì propone aperitivo a buffet dalle 19:30 e party open-air a San Siro. Per le serate invernali attive questa settimana scrivici su WhatsApp per Just Me Milano (cupola riscaldata), Pineta, 55 Milano, Voya Rooftop o REPVBLIC.'
     },
-    pricing: { aperitif: 'From €15 (Summer)', club: 'From €15 (Summer · Winter closed)', tables: 'From €200 to €1,500 (Summer)' },
+    pricing: { aperitif: 'From €15 (Summer)', club: 'From €15 (Summer · Winter closed)', tables: 'Pista €200 (x6) · Privé Aria €500 (x10) · Privé DJ €600 (x10) (Summer)' },
     dressCode: { en: 'Smart Casual. No sportswear.', it: 'Smart Casual. No abbigliamento sportivo.' },
     faqs: defaultFaqs('Aria Club Milano', 'Piazzale dello Sport 14, Milan', '21+', 'Smart Casual', 'Hits, EDM and Dance'),
     image: '/images/events/weekly-posters/aria-thursday.webp',
@@ -354,10 +354,10 @@ export const weeklyEvents: WeeklyEvent[] = [
     genres: ['Hits', 'EDM', 'Dance'],
     target: '21+, International, Summer Open-Air Crowd',
     description: {
-      en: 'Summer Season (May–September): Aria Club Milano is closed during winter except for rare special events. During summer months, Friday Night runs open-air at San Siro from 19:30 aperitivo to late-night Dance Floor and Privé tables. For winter Fridays in Milan, book Just Me Milano, Pineta, 55 Milano, Voya Rooftop, or REPVBLIC via WhatsApp.',
-      it: 'Stagione Estiva (Maggio–Settembre): in inverno Aria Club Milano è chiuso salvo eventi rari speciali. Nei mesi estivi il venerdì anima il parco di San Siro dalle 19:30 con aperitivo e tavoli Pista/Privé. Per i venerdì invernali a Milano prenota via WhatsApp Just Me Milano, Pineta, 55 Milano, Voya Rooftop o REPVBLIC.'
+      en: 'Summer Season (May–September): Aria Club Milano is closed during winter except for rare special events. During summer months, Friday Night runs open-air at San Siro from 19:30 aperitivo to late-night Dance Floor (€200 x6), Privé Aria (€500 x10), and Privé DJ (€600 x10) tables. For winter Fridays in Milan, book Just Me Milano, Pineta, 55 Milano, Voya Rooftop, or REPVBLIC via WhatsApp.',
+      it: 'Stagione Estiva (Maggio–Settembre): in inverno Aria Club Milano è chiuso salvo eventi rari speciali. Nei mesi estivi il venerdì anima il parco di San Siro dalle 19:30 con aperitivo e tavoli Pista (200 € x6), Privé Aria (500 € x10) e Privé DJ (600 € x10). Per i venerdì invernali a Milano prenota via WhatsApp Just Me Milano, Pineta, 55 Milano, Voya Rooftop o REPVBLIC.'
     },
-    pricing: { aperitif: 'From €15 (Summer)', club: 'From €15 (Summer · Winter closed)', tables: 'From €200 to €1,500 (Summer)' },
+    pricing: { aperitif: 'From €15 (Summer)', club: 'From €15 (Summer · Winter closed)', tables: 'Pista €200 (x6) · Privé Aria €500 (x10) · Privé DJ €600 (x10) (Summer)' },
     dressCode: { en: 'Smart Casual. No sportswear.', it: 'Smart Casual. No abbigliamento sportivo.' },
     faqs: defaultFaqs('Aria Club Milano', 'Piazzale dello Sport 14, Milan', '21+', 'Smart Casual', 'Hits, EDM and Dance'),
     image: '/images/events/october-2026/242611-d6dfa52deb0b.webp',
@@ -375,10 +375,10 @@ export const weeklyEvents: WeeklyEvent[] = [
     genres: ['Hits', 'EDM', 'Dance'],
     target: '21+, Mixed, Summer Open-Air Crowd',
     description: {
-      en: 'Summer Season (May–September): Aria Club Milano is closed in winter except for rare special events. In summer, Saturday Night runs open-air at San Siro from 19:30 aperitivo until late. For active winter Saturdays in Milan, write on WhatsApp for Just Me Milano, Pineta, 55 Milano, Voya Rooftop, or REPVBLIC.',
-      it: 'Stagione Estiva (Maggio–Settembre): in inverno Aria Club Milano è chiuso salvo eventi rari speciali. In estate il sabato si svolge all\'aperto a San Siro dalle 19:30 fino a tardi. Per i sabati invernali attivi a Milano scrivici su WhatsApp per Just Me Milano, Pineta, 55 Milano, Voya Rooftop o REPVBLIC.'
+      en: 'Summer Season (May–September): Aria Club Milano is closed in winter except for rare special events. In summer, Saturday Night runs open-air at San Siro from 19:30 aperitivo until late with Dance Floor (€200 x6), Privé Aria (€500 x10), and Privé DJ (€600 x10) tables. For active winter Saturdays in Milan, write on WhatsApp for Just Me Milano, Pineta, 55 Milano, Voya Rooftop, or REPVBLIC.',
+      it: 'Stagione Estiva (Maggio–Settembre): in inverno Aria Club Milano è chiuso salvo eventi rari speciali. In estate il sabato si svolge all\'aperto a San Siro dalle 19:30 fino a tardi con tavoli Pista (200 € x6), Privé Aria (500 € x10) e Privé DJ (600 € x10). Per i sabati invernali attivi a Milano scrivici su WhatsApp per Just Me Milano, Pineta, 55 Milano, Voya Rooftop o REPVBLIC.'
     },
-    pricing: { aperitif: 'From €15 (Summer)', club: 'From €20 (Summer · Winter closed)', tables: 'From €200 to €600 (Summer)' },
+    pricing: { aperitif: 'From €15 (Summer)', club: 'From €20 (Summer · Winter closed)', tables: 'Pista €200 (x6) · Privé Aria €500 (x10) · Privé DJ €600 (x10) (Summer)' },
     dressCode: { en: 'Smart Casual. No sportswear.', it: 'Smart Casual. No abbigliamento sportivo.' },
     faqs: defaultFaqs('Aria Club Milano', 'Piazzale dello Sport 14, Milan', '21+', 'Smart Casual', 'Hits, EDM and Dance'),
     image: '/images/events/october-2026/242617-59f08f112437.webp',
@@ -509,19 +509,19 @@ export const weeklyEvents: WeeklyEvent[] = [
     day: 'sunday',
     dayOfWeek: 0,
     eventSlug: 'skyline-brunch',
-    name: 'Skyline Brunch & Aperitivo',
-    genres: ['Lounge', 'Chillout'],
-    target: '25+, Professionals, Relaxed',
+    name: 'Skyline Sunset & Royal Aperitivo',
+    genres: ['Lounge', 'Deep House'],
+    target: '25+, Professionals, Couples & Skyline Crowd',
     description: {
-      en: 'End your week on a high note with the Voya Skyline Brunch and Aperitivo. Enjoy panoramic views of Milan while savoring gourmet food and signature cocktails in a relaxed, elegant atmosphere.',
-      it: 'Concludi la settimana in bellezza con il Voya Skyline Brunch e Aperitivo. Goditi viste panoramiche su Milano mentre assapori cibo gourmet e cocktail d\'autore in un\'atmosfera rilassata ed elegante.'
+      en: 'Close the weekend from 19:00 to 23:30 inside Voya Rooftop’s 20th-floor panoramic glass sky-lounge overlooking CityLife and Portello: Skyline Sunset & Royal Aperitivo, signature cocktails, and gourmet à la carte dining.',
+      it: 'Chiudi la settimana dalle 19:00 alle 23:30 nella sky-lounge panoramica interamente vetrata al 20° piano del Voya Rooftop di fronte a CityLife e Portello: Skyline Sunset & Royal Aperitivo, cocktail d’autore e cena panoramica.'
     },
-    pricing: { aperitif: 'From €25', club: 'Free Entry (Reservation Required)', tables: 'Brunch from €50' },
+    pricing: { aperitif: 'From €25', club: 'Free Entry (Reservation Required)', tables: 'Dinner from €60' },
     dressCode: {
-      en: 'Smart Casual.',
-      it: 'Smart Casual.'
+      en: 'Smart Casual & Elegant Evening Attire.',
+      it: 'Smart Casual ed Elegante Serale.'
     },
-    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', '25+', 'Smart Casual', 'Lounge and Chillout'),
+    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', '25+', 'Smart Casual', 'Lounge and Deep House'),
     image: '/images/events/weekly-posters/voya-sunday.webp',
     priority: 80
   },
@@ -640,19 +640,19 @@ export const weeklyEvents: WeeklyEvent[] = [
     day: 'sunday',
     dayOfWeek: 0,
     eventSlug: 'latin-night',
-    name: 'Latin Night Aperitivo',
-    genres: ['Reggaeton', 'Latin'],
-    target: '21+, International, Energetic',
+    name: 'Royal Apericena XL & Sunday Lounge',
+    genres: ['Lounge', 'Commercial', 'Deep House'],
+    target: '23+, Professionals, Graduations & Stylish Milanese Crowd',
     description: {
-      en: 'Spice up your Sunday with the hottest Latin Night in Milan. Start with a rich aperitivo and continue the night dancing to the best Reggaeton and Latin beats in a massive, energetic venue.',
-      it: 'Ravviva la tua domenica con la Latin Night più calda di Milano. Inizia con un ricco aperitivo e continua la serata ballando al ritmo dei migliori brani Reggaeton e Latini in un locale enorme ed energico.'
+      en: 'The iconic Milanese Sunday evening inside the historic 1927 Bullona railway depot loft at Via Piero della Francesca 55: Royal Apericena XL from 19:30 under the monumental golden chandelier, signature drinks, reserved sofa areas, and Sunday Lounge & Commercial DJ set.',
+      it: 'Il grande rituale della domenica sera milanese nello storico loft ex deposito Bullona del 1927 in Via Piero della Francesca 55: Royal Apericena XL dalle 19:30 sotto il lampadario monumentale dorato, isole gourmet, divanetti riservati e Sunday Lounge & Commercial DJ set.'
     },
-    pricing: { aperitif: 'From €20', club: 'From €15', tables: 'From €200' },
+    pricing: { aperitif: 'From €20', club: 'From €20', tables: 'From €200' },
     dressCode: {
-      en: 'Smart Casual. Comfortable for dancing.',
-      it: 'Smart Casual. Comodo per ballare.'
+      en: 'Smart Casual & Chic Eveningwear.',
+      it: 'Smart Casual & Abbigliamento Serale Curato.'
     },
-    faqs: defaultFaqs('55 Milano', 'Via Piero della Francesca 55, Milan', '21+', 'Smart Casual', 'Reggaeton and Latin'),
+    faqs: defaultFaqs('55 Milano', 'Via Piero della Francesca 55, Milan', '23+', 'Smart Casual', 'Lounge, Commercial and Deep House'),
     image: '/images/events/weekly-posters/55milano-sunday.webp',
     priority: 85
   },
@@ -1030,10 +1030,10 @@ export const weeklyEvents: WeeklyEvent[] = [
     genres: ['Hip-Hop', 'RnB', 'Urban'],
     target: '18+, International Students, Models & Hip-Hop Lovers',
     description: {
-      en: "Milan's historic Wednesday Hip-Hop institution at The Club Milano (Corso Garibaldi 97, Brera/Moscova) from 23:30 to 05:00: ONE TWO delivers pure US & Italian Hip-Hop, R&B, and urban clubbing energy. Guest inquiry and VIP tables (Pista from €400 with 2 bottles, Privé Lato Consolle €440, VIP €600) via WhatsApp +39 351 912 7047.",
-      it: "Lo storico appuntamento Hip-Hop del mercoledì al The Club Milano (Corso Garibaldi 97, Brera/Moscova) dalle 23:30 alle 05:00: ONE TWO porta in pista il meglio di Hip-Hop, R&B e urban. Info ingressi e tavoli VIP (Pista da 400 € con 2 bottiglie, Privé Lato Consolle 440 €, VIP 600 €) su WhatsApp al +39 351 912 7047."
+      en: "Milan's historic Wednesday Hip-Hop institution at The Club Milano (Corso Garibaldi 97, Brera/Moscova) from 23:30 to 05:00: ONE TWO delivers pure US & Italian Hip-Hop, R&B, and urban clubbing energy. Guest inquiry and VIP tables (Pista €200 x6, Console Gold €220 x6, Privé White €600 x12, Super Privé on request; bottles from €200–€250) via WhatsApp +39 351 912 7047.",
+      it: "Lo storico appuntamento Hip-Hop del mercoledì al The Club Milano (Corso Garibaldi 97, Brera/Moscova) dalle 23:30 alle 05:00: ONE TWO porta in pista il meglio di Hip-Hop, R&B e urban. Info ingressi e tavoli VIP (Pista 200 € x6, Console Gold 220 € x6, Privé White 600 € x12, Super Privé su richiesta; bottiglie da 200–250 €) su WhatsApp al +39 351 912 7047."
     },
-    pricing: { club: 'From €15–€25 w/ drink (Concierge)', tables: 'Pista €400 (2 bott.) · Privé Consolle €440 · VIP €600' },
+    pricing: { club: 'From €15–€25 w/ drink (Concierge)', tables: 'Pista €200 (x6) · Console Gold €220 (x6) · Privé White €600 (x12)' },
     dressCode: { en: 'Smart Urban Chic (18+). Clean shirt/dark jeans; no tracksuits.', it: 'Smart Urban Chic (18+). Camicia o t-shirt curata; vietate tute.' },
     faqs: defaultFaqs('The Club Milano', 'Corso Garibaldi 97 (Brera / Moscova), Milan', '18+', 'Smart Urban Chic', 'Hip-Hop and R&B'),
     image: '/images/events/weekly-posters/theclub-wednesday-onetwo.webp',
@@ -1050,10 +1050,10 @@ export const weeklyEvents: WeeklyEvent[] = [
     genres: ['Hip-Hop', 'Reggaeton', 'Commercial'],
     target: '18+, International University, Fashion & Erasmus Crowd',
     description: {
-      en: 'Running since 2005 at The Club Milano (Corso Garibaldi 97, M2 Moscova), ATLANTA is Thursday night’s #1 international gathering from 23:30 to 05:00 mixing Hip-Hop, Reggaeton, and global hits. Reserve Dancefloor or Console Privé tables via WhatsApp +39 351 912 7047.',
-      it: 'Attivo dal 2005 al The Club Milano (Corso Garibaldi 97, M2 Moscova), ATLANTA è il punto di riferimento internazionale del giovedì notte dalle 23:30 alle 05:00 tra Hip-Hop, Reggaeton e hit mondiali. Prenota tavoli Pista o Privé Consolle su WhatsApp al +39 351 912 7047.'
+      en: 'Running since 2005 at The Club Milano (Corso Garibaldi 97, M2 Moscova), ATLANTA is Thursday night’s #1 international gathering from 23:30 to 05:00 mixing Hip-Hop, Reggaeton, and global hits. Reserve Pista (€200 x6), Console Gold (€220 x6), or Privé White (€600 x12) tables via WhatsApp +39 351 912 7047.',
+      it: 'Attivo dal 2005 al The Club Milano (Corso Garibaldi 97, M2 Moscova), ATLANTA è il punto di riferimento internazionale del giovedì notte dalle 23:30 alle 05:00 tra Hip-Hop, Reggaeton e hit mondiali. Prenota tavoli Pista (200 € x6), Console Gold (220 € x6) o Privé White (600 € x12) su WhatsApp al +39 351 912 7047.'
     },
-    pricing: { club: 'From €15–€25 w/ drink (Concierge)', tables: 'Pista €400 (2 bott.) · Privé Consolle €440 · VIP €600' },
+    pricing: { club: 'From €15–€25 w/ drink (Concierge)', tables: 'Pista €200 (x6) · Console Gold €220 (x6) · Privé White €600 (x12)' },
     dressCode: { en: 'Smart Casual Chic (18+).', it: 'Smart Casual Chic (18+).' },
     faqs: defaultFaqs('The Club Milano', 'Corso Garibaldi 97 (Brera / Moscova), Milan', '18+', 'Smart Casual Chic', 'Hip-Hop, Reggaeton and Commercial Hits'),
     image: '/images/events/weekly-posters/theclub-thursday-atlanta.webp',
@@ -1070,10 +1070,10 @@ export const weeklyEvents: WeeklyEvent[] = [
     genres: ['House', 'Hip-Hop', 'Commercial'],
     target: '20+, Fashion Agencies, Brera Crowd & International Guests',
     description: {
-      en: 'Kick off the weekend in Brera with FIRST CLASS every Friday from 23:30 to 05:30 at The Club Milano (Corso Garibaldi 97), uniting Milanese fashion agencies, international travellers, and high-energy House and Hip-Hop sets. VIP bottle tables booked via WhatsApp +39 351 912 7047.',
-      it: 'Inaugura il weekend a Brera con FIRST CLASS ogni venerdì dalle 23:30 alle 05:30 al The Club Milano (Corso Garibaldi 97), tra agenzie moda, pubblico internazionale e selezioni House e Hip-Hop. Tavoli VIP prenotabili su WhatsApp al +39 351 912 7047.'
+      en: 'Kick off the weekend in Brera with FIRST CLASS every Friday from 23:30 to 05:00 at The Club Milano (Corso Garibaldi 97), uniting Milanese fashion agencies, international travellers, and high-energy House and Hip-Hop sets. VIP bottle tables (Pista €200 x6, Console Gold €220 x6, Privé White €600 x12, Super Privé on request) via WhatsApp +39 351 912 7047.',
+      it: 'Inaugura il weekend a Brera con FIRST CLASS ogni venerdì dalle 23:30 alle 05:00 al The Club Milano (Corso Garibaldi 97), tra agenzie moda, pubblico internazionale e selezioni House e Hip-Hop. Tavoli VIP (Pista 200 € x6, Console Gold 220 € x6, Privé White 600 € x12, Super Privé su richiesta) su WhatsApp al +39 351 912 7047.'
     },
-    pricing: { club: 'From €15–€25 w/ drink (Concierge)', tables: 'Pista €400 (2 bott.) · Privé Consolle €440 · VIP €600+' },
+    pricing: { club: 'From €15–€25 w/ drink (Concierge)', tables: 'Pista €200 (x6) · Console Gold €220 (x6) · Privé White €600 (x12) · Super Privé' },
     dressCode: { en: 'Trendy Glamour & Smart Chic.', it: 'Trendy Glamour e Smart Chic.' },
     faqs: defaultFaqs('The Club Milano', 'Corso Garibaldi 97 (Brera / Moscova), Milan', '20+', 'Trendy Glamour', 'House, Hip-Hop and Commercial'),
     image: '/images/events/weekly-posters/theclub-friday-firstclass.webp',
@@ -1090,10 +1090,10 @@ export const weeklyEvents: WeeklyEvent[] = [
     genres: ['Commercial', 'House', 'Reggaeton'],
     target: '20+, VIP Groups, Models & International Nightlife',
     description: {
-      en: 'Saturday night flagship GIRLS REPUBLIC at The Club Milano (Corso Garibaldi 97, Brera) packs the dancefloor and elevated VIP rings from 23:30 to 05:30 with Vocal House, Commercial anthems, and Reggaeton. Secure your Dancefloor or Privé Lato Consolle table on WhatsApp +39 351 912 7047.',
-      it: 'Il sabato sera di punta GIRLS REPUBLIC al The Club Milano (Corso Garibaldi 97, Brera) accende la pista e i privé rialzati dalle 23:30 alle 05:30 tra Vocal House, hit Commerciali e Reggaeton. Blocca il tuo tavolo Pista o Privé Lato Consolle su WhatsApp al +39 351 912 7047.'
+      en: 'Saturday night flagship GIRLS REPUBLIC at The Club Milano (Corso Garibaldi 97, Brera) packs the dancefloor and elevated VIP rings from 23:30 to 05:00 with Vocal House, Commercial anthems, and Reggaeton. Secure your Pista (€200 x6), Console Gold (€220 x6), or Privé White (€600 x12) table on WhatsApp +39 351 912 7047.',
+      it: 'Il sabato sera di punta GIRLS REPUBLIC al The Club Milano (Corso Garibaldi 97, Brera) accende la pista e i privé rialzati dalle 23:30 alle 05:00 tra Vocal House, hit Commerciali e Reggaeton. Blocca il tuo tavolo Pista (200 € x6), Console Gold (220 € x6) o Privé White (600 € x12) su WhatsApp al +39 351 912 7047.'
     },
-    pricing: { club: 'From €15–€25 w/ drink (Concierge)', tables: 'Pista €400 (2 bott.) · Privé Consolle €440 · VIP €600–€1,200' },
+    pricing: { club: 'From €15–€25 w/ drink (Concierge)', tables: 'Pista €200 (x6) · Console Gold €220 (x6) · Privé White €600 (x12) · Super Privé' },
     dressCode: { en: 'Elegant Clubwear. Collared shirt recommended for men.', it: 'Clubwear Elegante. Camicia consigliata per l’uomo.' },
     faqs: defaultFaqs('The Club Milano', 'Corso Garibaldi 97 (Brera / Moscova), Milan', '20+', 'Elegant Clubwear', 'Vocal House, Commercial and Reggaeton'),
     image: '/images/events/weekly-posters/theclub-saturday-girlsrepublic.webp',
@@ -1110,10 +1110,10 @@ export const weeklyEvents: WeeklyEvent[] = [
     genres: ['Hip-Hop', 'Trap', 'Reggaeton'],
     target: '18+, Athletes, Models & Urban Nightlife Insiders',
     description: {
-      en: 'Close the week in iconic style at SUPERBE every Sunday night (23:30–05:00) at The Club Milano (Corso Garibaldi 97), Milan’s legendary Sunday benchmark for Hip-Hop, Trap, and Reggaeton. VIP table reservations via WhatsApp +39 351 912 7047.',
-      it: 'Chiudi la settimana con SUPERBE ogni domenica notte (23:30–05:00) al The Club Milano (Corso Garibaldi 97), la storica serata domenicale punto di riferimento per Hip-Hop, Trap e Reggaeton. Tavoli VIP su WhatsApp al +39 351 912 7047.'
+      en: 'Close the week in iconic style at SUPERBE every Sunday night (23:30–05:00) at The Club Milano (Corso Garibaldi 97), Milan’s legendary Sunday benchmark for Hip-Hop, Trap, and Reggaeton. VIP table reservations (Pista €200 x6, Console Gold €220 x6, Privé White €600 x12) via WhatsApp +39 351 912 7047.',
+      it: 'Chiudi la settimana con SUPERBE ogni domenica notte (23:30–05:00) al The Club Milano (Corso Garibaldi 97), la storica serata domenicale punto di riferimento per Hip-Hop, Trap e Reggaeton. Tavoli VIP (Pista 200 € x6, Console Gold 220 € x6, Privé White 600 € x12) su WhatsApp al +39 351 912 7047.'
     },
-    pricing: { club: 'From €15–€25 w/ drink (Concierge)', tables: 'Pista €400 (2 bott.) · Privé Consolle €440 · VIP €600' },
+    pricing: { club: 'From €15–€25 w/ drink (Concierge)', tables: 'Pista €200 (x6) · Console Gold €220 (x6) · Privé White €600 (x12)' },
     dressCode: { en: 'Fashion Streetwear & Urban Chic.', it: 'Fashion Streetwear e Urban Chic.' },
     faqs: defaultFaqs('The Club Milano', 'Corso Garibaldi 97 (Brera / Moscova), Milan', '18+', 'Urban Chic', 'Hip-Hop, Trap and Reggaeton'),
     image: '/images/events/weekly-posters/theclub-sunday-superbe.webp',
@@ -1152,10 +1152,10 @@ export const weeklyEvents: WeeklyEvent[] = [
     genres: ['Hip-Hop', 'Reggaeton', 'Trap'],
     target: '18+, Urban Fashion & University Crowd',
     description: {
-      en: 'Thursday night at MIB Milano (Via Gaetano Negri 10, Piazza Affari) hosts JUSTICE in collaboration with Fastlife from 23:00 to 05:00: Hip-Hop, Reggaeton, Trap, and R&B right in Milan’s financial district. Pre-sale before 01:00 from €1, after 01:00 €15 Woman / €20 Man w/ 1 drink; VIP tables from €250 via WhatsApp +39 351 912 7047.',
-      it: 'Il giovedì notte del MIB Milano (Via Gaetano Negri 10, Piazza Affari) accende JUSTICE in collaborazione con Fastlife dalle 23:00 alle 05:00 tra Hip-Hop, Reggaeton, Trap e R&B. Ingresso entro le 01:00 da 1 €, dopo le 01:00 15 € Donna / 20 € Uomo con 1 drink; tavoli VIP da 250 € su WhatsApp al +39 351 912 7047.'
+      en: 'Thursday night at MIB Milano (Via Gaetano Negri 10, Piazza Affari) hosts JUSTICE in collaboration with Fastlife: Aperitivo from 20:00 (€15 w/ 1 drink + buffet · €20 Open Wine + buffet + table until 23:00), then Hip-Hop, Reggaeton, Trap, and R&B until 05:00. Guest list before 01:00 €1, after 01:00 €15 Woman / €20 Man w/ 1 drink; VIP tables Pista €180 (x6) / Privé €250 (x6) via WhatsApp +39 351 912 7047.',
+      it: 'Il giovedì notte del MIB Milano (Via Gaetano Negri 10, Piazza Affari) accende JUSTICE in collaborazione con Fastlife: Aperitivo dalle 20:00 (15 € con 1 drink + buffet · 20 € Open Wine + buffet + tavolo fino alle 23:00), poi Hip-Hop, Reggaeton, Trap e R&B fino alle 05:00. Lista entro le 01:00 a 1 €, dopo le 01:00 15 € Donna / 20 € Uomo con 1 drink; tavoli VIP Pista 180 € (x6) / Privé 250 € (x6) su WhatsApp al +39 351 912 7047.'
     },
-    pricing: { club: 'Before 01:00 €1 · After 01:00 €15W / €20M w/ 1 drink', tables: 'From €250 to €600' },
+    pricing: { aperitif: '€15 (1 drink + buffet) · €20 (Open Wine + table)', club: 'Before 01:00 €1 · After 01:00 €15W / €20M w/ 1 drink', tables: 'Pista €180 (x6) · Privé €250 (x6)' },
     dressCode: { en: 'Urban Chic (no tracksuits).', it: 'Urban Chic (vietate tute sportive).' },
     faqs: defaultFaqs('MIB Milano', 'Via Gaetano Negri 10 (Piazza Affari), Milan', '18+', 'Urban Chic', 'Hip-Hop, Reggaeton, Trap and R&B'),
     image: '/images/events/weekly-posters/mib-thursday-justice.webp',
@@ -1172,10 +1172,10 @@ export const weeklyEvents: WeeklyEvent[] = [
     genres: ['Live Music', 'Commercial', 'House'],
     target: '23+, Corporate Piazza Affari, Birthdays & Elegant Groups',
     description: {
-      en: 'Friday night at MIB Milano (Via Gaetano Negri 10, Piazza Affari) presents BILLIONS: Royal Aperitivo & Singing Dinner Show from 20:00 to 23:30 inside the illuminated winter garden, followed by Commercial and Vocal House clubbing until 05:00. Dinner and VIP bottle tables booked via WhatsApp +39 351 912 7047.',
-      it: 'Il venerdì sera al MIB Milano (Via Gaetano Negri 10, Piazza Affari) va in scena BILLIONS: Aperitivo Royal e Cena Cantata Spettacolo dalle 20:00 alle 23:30 nel giardino d’inverno, seguiti da discoteca Commerciale e Vocal House fino alle 05:00. Prenota cena o tavolo VIP su WhatsApp al +39 351 912 7047.'
+      en: 'Friday night at MIB Milano (Via Gaetano Negri 10, Piazza Affari) presents BILLIONS: Aperitivo (€15 w/ 1 drink + buffet · €25 w/ 2 drinks + table · €35 private buffet + table) & Served Singing Dinner Show (€50 3 courses · €60 4 courses Seafood/Meat/Veg w/ 1 wine per 3 guests) from 20:00 to 23:30, followed by Commercial and Vocal House clubbing until 05:00. Club tables Pista €200 (x6, 1 bottle) / Privé €300 (x5, 1 bottle) via WhatsApp +39 351 912 7047.',
+      it: 'Il venerdì sera al MIB Milano (Via Gaetano Negri 10, Piazza Affari) va in scena BILLIONS: Aperitivo (15 € con 1 drink + buffet · 25 € con 2 drink + tavolo · 35 € buffet privato + tavolo) e Cena Servita Cantata (50 € 3 portate · 60 € 4 portate Mare/Terra/Veg con 1 vino ogni 3 ospiti) dalle 20:00 alle 23:30, seguiti da discoteca Commerciale e Vocal House fino alle 05:00. Tavoli club Pista 200 € (x6, 1 bott.) / Privé 300 € (x5, 1 bott.) su WhatsApp al +39 351 912 7047.'
     },
-    pricing: { aperitif: 'Aperitivo & Dinner Show from 20:00', club: 'Club from 23:30 (from €20 w/ drink)', tables: 'From €250 to €800' },
+    pricing: { aperitif: 'Ape €15 / €25 / €35 · Singing Dinner €50 (3c) / €60 (4c)', club: 'Club from 23:30 (from €20 w/ drink)', tables: 'Pista €200 (x6) · Privé €300 (x5)' },
     dressCode: { en: 'Smart Elegant. Collared shirt required for men.', it: 'Smart Elegant. Camicia richiesta per gli uomini.' },
     faqs: defaultFaqs('MIB Milano', 'Via Gaetano Negri 10 (Piazza Affari), Milan', '23+', 'Smart Elegant', 'Singing Dinner Show, Commercial and House'),
     image: '/images/events/weekly-posters/mib-friday-billions.webp',
@@ -1192,10 +1192,10 @@ export const weeklyEvents: WeeklyEvent[] = [
     genres: ['Live Music', 'Commercial', 'House'],
     target: '25+, Celebrations, Bachelorettes & VIP Groups',
     description: {
-      en: 'LOVE AFFAIR is MIB Milano’s signature Saturday night at Piazza Affari (Via Gaetano Negri 10): dine and sing along during the 20:00 Cena Spettacolo with live vocalists and saxophonists, then dance until 05:00 without changing venue. Reserve dinner or after-dinner VIP tables on WhatsApp +39 351 912 7047.',
-      it: 'LOVE AFFAIR è il sabato simbolo del MIB Milano in Piazza Affari (Via Gaetano Negri 10): dalle 20:00 Cena Spettacolo Cantata con vocalist e sax dal vivo, poi pista club fino alle 05:00 senza cambiare locale. Tavoli cena e privé dopocena su WhatsApp al +39 351 912 7047.'
+      en: 'LOVE AFFAIR is MIB Milano’s signature Saturday night at Piazza Affari (Via Gaetano Negri 10): Royal Aperitivo (€15 / €25 / €35) or Served Cena Spettacolo (€50 3 courses · €60 4 courses Seafood/Meat/Veg w/ 1 wine per 3 guests) from 20:00 with live vocalists and saxophonists, then clubbing until 05:00. After-dinner VIP tables Pista €200 (x6, 1 bottle) / Privé €300 (x5, 1 bottle) on WhatsApp +39 351 912 7047.',
+      it: 'LOVE AFFAIR è il sabato simbolo del MIB Milano in Piazza Affari (Via Gaetano Negri 10): Aperitivo Royal (15 / 25 / 35 €) o Cena Spettacolo Servita (50 € 3 portate · 60 € 4 portate Mare/Terra/Veg con 1 vino ogni 3 ospiti) dalle 20:00 con vocalist e sax dal vivo, poi pista club fino alle 05:00. Tavoli dopocena Pista 200 € (x6, 1 bott.) / Privé 300 € (x5, 1 bott.) su WhatsApp al +39 351 912 7047.'
     },
-    pricing: { aperitif: 'Cena Spettacolo & Royal Buffet from 20:00', club: 'Club from 23:30 (from €20 w/ drink)', tables: 'From €300 to €800' },
+    pricing: { aperitif: 'Ape €15 / €25 / €35 · Cena Cantata €50 (3c) / €60 (4c)', club: 'Club from 23:30 (from €20 w/ drink)', tables: 'Pista €200 (x6) · Privé €300 (x5)' },
     dressCode: { en: 'Strictly Elegant.', it: 'Strettamente Elegante.' },
     faqs: defaultFaqs('MIB Milano', 'Via Gaetano Negri 10 (Piazza Affari), Milan', '25+', 'Strictly Elegant', 'Cena Cantata, Live Music and House'),
     image: '/images/events/weekly-posters/mib-saturday-loveaffair.webp',

@@ -67,6 +67,13 @@ export type SinglePassVenueId =
   | 'new-york-lounge'
   | 'dolce-luna-milano'
   | 'cascina-corten'
+  | 'the-box-courmayeur'
+  | 'super-g-campiglio'
+  | 'zangola-campiglio'
+  | 'super-g-cervinia'
+  | 'super-g-cortina'
+  | 'bormio-orchidee'
+  | 'chiesa-baita-campanacci'
   | 'club-event';
 
 export type SinglePassPackageCategory =

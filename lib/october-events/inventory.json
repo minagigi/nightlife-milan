@@ -1501,7 +1501,8 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-09-19T07:23:32.122Z",
-      "dressCodeDetail": "men-long-trousers"
+      "dressCodeDetail": "men-long-trousers",
+      "shortName": "Saturday Night (Summer / Seasonal Archive)"
     },
     {
       "id": "243582",
@@ -4603,7 +4604,8 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-09-19T07:24:59.834Z",
-      "dressCodeDetail": "men-long-trousers"
+      "dressCodeDetail": "men-long-trousers",
+      "shortName": "Saturday Night (Summer / Seasonal Archive)"
     },
     {
       "id": "243583",
@@ -7495,7 +7497,8 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-09-19T07:26:13.715Z",
-      "dressCodeDetail": "men-long-trousers"
+      "dressCodeDetail": "men-long-trousers",
+      "shortName": "Saturday Night (Summer / Seasonal Archive)"
     },
     {
       "id": "243585",
@@ -10621,7 +10624,8 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-09-19T07:26:14.192Z",
-      "dressCodeDetail": "men-long-trousers"
+      "dressCodeDetail": "men-long-trousers",
+      "shortName": "Saturday Night (Summer / Seasonal Archive)"
     },
     {
       "id": "243586",
@@ -14301,7 +14305,8 @@
       ],
       "provenance": "https://xceed.me/en/milano/event/halloween-party-65/243203 · owned affiliate HTML SHA-256 ea1cdfa8a41fc19598afddb741506f1064d7ff8020fdadab3fe82e62174be1c5 · checked 2026-10-18T05:20:00.000Z",
       "halloween": true,
-      "commercialCheckedAt": "2026-10-18T05:20:00.000Z"
+      "commercialCheckedAt": "2026-10-18T05:20:00.000Z",
+      "shortName": "Halloween Party (Summer / Seasonal Archive)"
     },
     {
       "id": "halloween-cineteca-milano-arlecchino-2026",
@@ -16163,7 +16168,8 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-11-07T05:00:03.000Z",
-      "dressCodeDetail": "men-long-trousers"
+      "dressCodeDetail": "men-long-trousers",
+      "shortName": "Saturday Night (Summer / Seasonal Archive)"
     },
     {
       "id": "243828",
@@ -29105,9 +29111,9 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unavailable",
-      "officialName": "Skyline Brunch & Aperitivo",
-      "shortName": "Voya Skyline Brunch",
-      "startISO": "2026-12-06T18:30:00+01:00",
+      "officialName": "Skyline Sunset & Royal Aperitivo",
+      "shortName": "Voya Skyline Sunset",
+      "startISO": "2026-12-06T19:00:00+01:00",
       "endISO": "2026-12-07T02:00:00+01:00",
       "startTimeKnown": true,
       "venue": {
@@ -29449,8 +29455,8 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unavailable",
-      "officialName": "Latin Night Aperitivo & Club",
-      "shortName": "55 Latin Night",
+      "officialName": "Royal Apericena XL & Sunday Lounge",
+      "shortName": "55 Royal Apericena Sunday",
       "startISO": "2026-12-06T19:30:00+01:00",
       "endISO": "2026-12-07T04:00:00+01:00",
       "startTimeKnown": true,
@@ -29477,8 +29483,9 @@
       "age": "23+",
       "dressCode": "Smart Casual",
       "genres": [
-        "Reggaeton",
-        "Latin"
+        "Lounge",
+        "Commercial",
+        "Deep House"
       ],
       "performers": [],
       "offers": [
@@ -36297,9 +36304,9 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unavailable",
-      "officialName": "Skyline Brunch & Aperitivo",
-      "shortName": "Voya Skyline Brunch",
-      "startISO": "2026-12-13T18:30:00+01:00",
+      "officialName": "Skyline Sunset & Royal Aperitivo",
+      "shortName": "Voya Skyline Sunset",
+      "startISO": "2026-12-13T19:00:00+01:00",
       "endISO": "2026-12-14T02:00:00+01:00",
       "startTimeKnown": true,
       "venue": {
@@ -36473,8 +36480,8 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unavailable",
-      "officialName": "Latin Night Aperitivo & Club",
-      "shortName": "55 Latin Night",
+      "officialName": "Royal Apericena XL & Sunday Lounge",
+      "shortName": "55 Royal Apericena Sunday",
       "startISO": "2026-12-13T19:30:00+01:00",
       "endISO": "2026-12-14T04:00:00+01:00",
       "startTimeKnown": true,
@@ -36501,8 +36508,9 @@
       "age": "23+",
       "dressCode": "Smart Casual",
       "genres": [
-        "Reggaeton",
-        "Latin"
+        "Lounge",
+        "Commercial",
+        "Deep House"
       ],
       "performers": [],
       "offers": [
@@ -41794,9 +41802,9 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unavailable",
-      "officialName": "Skyline Brunch & Aperitivo",
-      "shortName": "Voya Skyline Brunch",
-      "startISO": "2026-12-20T18:30:00+01:00",
+      "officialName": "Skyline Sunset & Royal Aperitivo",
+      "shortName": "Voya Skyline Sunset",
+      "startISO": "2026-12-20T19:00:00+01:00",
       "endISO": "2026-12-21T02:00:00+01:00",
       "startTimeKnown": true,
       "venue": {
@@ -42063,8 +42071,8 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unavailable",
-      "officialName": "Latin Night Aperitivo & Club",
-      "shortName": "55 Latin Night",
+      "officialName": "Royal Apericena XL & Sunday Lounge",
+      "shortName": "55 Royal Apericena Sunday",
       "startISO": "2026-12-20T19:30:00+01:00",
       "endISO": "2026-12-21T04:00:00+01:00",
       "startTimeKnown": true,
@@ -42091,8 +42099,9 @@
       "age": "23+",
       "dressCode": "Smart Casual",
       "genres": [
-        "Reggaeton",
-        "Latin"
+        "Lounge",
+        "Commercial",
+        "Deep House"
       ],
       "performers": [],
       "offers": [
@@ -47597,9 +47606,9 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unavailable",
-      "officialName": "Skyline Brunch & Aperitivo",
-      "shortName": "Voya Skyline Brunch",
-      "startISO": "2026-12-27T18:30:00+01:00",
+      "officialName": "Skyline Sunset & Royal Aperitivo",
+      "shortName": "Voya Skyline Sunset",
+      "startISO": "2026-12-27T19:00:00+01:00",
       "endISO": "2026-12-28T02:00:00+01:00",
       "startTimeKnown": true,
       "venue": {
@@ -47866,8 +47875,8 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unavailable",
-      "officialName": "Latin Night Aperitivo & Club",
-      "shortName": "55 Latin Night",
+      "officialName": "Royal Apericena XL & Sunday Lounge",
+      "shortName": "55 Royal Apericena Sunday",
       "startISO": "2026-12-27T19:30:00+01:00",
       "endISO": "2026-12-28T04:00:00+01:00",
       "startTimeKnown": true,
@@ -47894,8 +47903,9 @@
       "age": "23+",
       "dressCode": "Smart Casual",
       "genres": [
-        "Reggaeton",
-        "Latin"
+        "Lounge",
+        "Commercial",
+        "Deep House"
       ],
       "performers": [],
       "offers": [
@@ -50362,6 +50372,1738 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-11-16T10:01:24.000Z"
+    },
+    {
+      "id": "alessandro-thebox-20261204",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Opening Night · Winter Season 2026/2027",
+      "shortName": "Opening Night",
+      "startISO": "2026-12-04T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2026-12-05T05:00:00+01:00",
+      "venue": {
+        "id": "v-the-box-courmayeur",
+        "name": "The Box Courmayeur",
+        "address": "Via Des Forges, 5, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Des Forges, 5",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7969,
+        "longitude": 6.969
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/the-box-courmayeur-opening-night-04-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Opening Night · Winter Season 2026/2027 · The Box Courmayeur",
+        "bytes": 133016,
+        "sha256": "f6a6a8377afb3f228475d364d88b0032c673d412657d0db37a0a057ab7ac6dd9"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Ingresso Prevendita Ufficiale",
+          "price": 25,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Ingresso alla Porta",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Pista (max 10 pax)",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Privé (max 10 pax)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo Super Privé VIP (max 10 pax)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/opening-night-the-box-courmayeur-2026-12-04"
+    },
+    {
+      "id": "alessandro-thebox-20261205",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Social Club Courmayeur · Immacolata Weekend",
+      "shortName": "Social Club",
+      "startISO": "2026-12-05T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2026-12-06T05:00:00+01:00",
+      "venue": {
+        "id": "v-the-box-courmayeur",
+        "name": "The Box Courmayeur",
+        "address": "Via Des Forges, 5, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Des Forges, 5",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7969,
+        "longitude": 6.969
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/the-box-courmayeur-social-club-05-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Social Club Courmayeur · Immacolata Weekend · The Box Courmayeur",
+        "bytes": 180606,
+        "sha256": "d716702235910e26e4760dbe51dfb9d2d2aa1a126120a6dd05ce545aae126315"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Social Club"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Ingresso Prevendita Ufficiale",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Ingresso alla Porta",
+          "price": 35,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Pista (max 10 pax)",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Privé (max 10 pax)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo Super Privé VIP (max 10 pax)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/social-club-the-box-courmayeur-2026-12-05"
+    },
+    {
+      "id": "alessandro-thebox-20261206",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "XCLSV Party · DIIVAS",
+      "shortName": "XCLSV Party DIIVAS",
+      "startISO": "2026-12-06T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2026-12-07T05:00:00+01:00",
+      "venue": {
+        "id": "v-the-box-courmayeur",
+        "name": "The Box Courmayeur",
+        "address": "Via Des Forges, 5, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Des Forges, 5",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7969,
+        "longitude": 6.969
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/the-box-courmayeur-xclsv-diivas-06-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "XCLSV Party · DIIVAS · The Box Courmayeur",
+        "bytes": 196690,
+        "sha256": "7b1bf7bf04e6ad1a8a102f3fd61826187e630e7f18eaa2e9cb54760aa39ea81f"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Hip Hop",
+        "Reggaeton",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "DIIVAS"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Ingresso Prevendita Ufficiale",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Ingresso alla Porta",
+          "price": 35,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Pista (max 10 pax)",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Privé (max 10 pax)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo Super Privé VIP (max 10 pax)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/xclsv-party-diivas-the-box-courmayeur-2026-12-06"
+    },
+    {
+      "id": "alessandro-thebox-20261226",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Santo Stefano Night · SAD&KIID",
+      "shortName": "SAD&KIID",
+      "startISO": "2026-12-26T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2026-12-27T05:00:00+01:00",
+      "venue": {
+        "id": "v-the-box-courmayeur",
+        "name": "The Box Courmayeur",
+        "address": "Via Des Forges, 5, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Des Forges, 5",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7969,
+        "longitude": 6.969
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/the-box-courmayeur-sad-kiid-26-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Santo Stefano Night · SAD&KIID · The Box Courmayeur",
+        "bytes": 155762,
+        "sha256": "bda6dba87dca50f141bbd986c70a1afa5fdefbb8c4e61dae37addc1fcc2c4795"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Hip Hop",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "SAD&KIID"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Ingresso Prevendita Ufficiale",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Ingresso alla Porta",
+          "price": 35,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Pista (max 10 pax)",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Privé (max 10 pax)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo Super Privé VIP (max 10 pax)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/sad-kiid-the-box-courmayeur-2026-12-26"
+    },
+    {
+      "id": "alessandro-thebox-20261227",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Think Outside The Box",
+      "shortName": "Think Outside Box",
+      "startISO": "2026-12-27T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2026-12-28T05:00:00+01:00",
+      "venue": {
+        "id": "v-the-box-courmayeur",
+        "name": "The Box Courmayeur",
+        "address": "Via Des Forges, 5, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Des Forges, 5",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7969,
+        "longitude": 6.969
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/the-box-courmayeur-think-outside-the-box-27-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Think Outside The Box · The Box Courmayeur",
+        "bytes": 167400,
+        "sha256": "f95a8f2b2dd8f1b90cc4ef42bffb19c6a86c804283f174ea1471977e24012987"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Ingresso Prevendita Ufficiale",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Ingresso alla Porta",
+          "price": 35,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Pista (max 10 pax)",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Privé (max 10 pax)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo Super Privé VIP (max 10 pax)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/think-outside-box-the-box-courmayeur-2026-12-27"
+    },
+    {
+      "id": "alessandro-thebox-20261228",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "XCLSV Party · DIIVAS Holiday Edition",
+      "shortName": "XCLSV DIIVAS",
+      "startISO": "2026-12-28T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2026-12-29T05:00:00+01:00",
+      "venue": {
+        "id": "v-the-box-courmayeur",
+        "name": "The Box Courmayeur",
+        "address": "Via Des Forges, 5, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Des Forges, 5",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7969,
+        "longitude": 6.969
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/the-box-courmayeur-xclsv-diivas-28-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "XCLSV Party · DIIVAS Holiday Edition · The Box Courmayeur",
+        "bytes": 166742,
+        "sha256": "ded2b7fea30d6e6e198d1f0f651812aa1caa89cb0ca922111ce09c61a5565b63"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Hip Hop",
+        "Reggaeton",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "DIIVAS"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Ingresso Prevendita Ufficiale",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Ingresso alla Porta",
+          "price": 35,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Pista (max 10 pax)",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Privé (max 10 pax)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo Super Privé VIP (max 10 pax)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/xclsv-diivas-the-box-courmayeur-2026-12-28"
+    },
+    {
+      "id": "alessandro-thebox-20261229",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "My Name Is Atlanta · Special Guest Maloney",
+      "shortName": "Atlanta · Maloney",
+      "startISO": "2026-12-29T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2026-12-30T05:00:00+01:00",
+      "venue": {
+        "id": "v-the-box-courmayeur",
+        "name": "The Box Courmayeur",
+        "address": "Via Des Forges, 5, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Des Forges, 5",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7969,
+        "longitude": 6.969
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/the-box-courmayeur-my-name-is-atlanta-maloney-29-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "My Name Is Atlanta · Special Guest Maloney · The Box Courmayeur",
+        "bytes": 248500,
+        "sha256": "d403bda9c9f5599ebf79def6b43e7916e60473fccf7d93e2602e37d983169207"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Hip Hop",
+        "Reggaeton"
+      ],
+      "performers": [
+        {
+          "name": "Maloney"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Ingresso Prevendita Ufficiale",
+          "price": 40,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Ingresso alla Porta",
+          "price": 40,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Pista (max 10 pax)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Privé (max 10 pax)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo Super Privé VIP (max 10 pax)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/atlanta-maloney-the-box-courmayeur-2026-12-29"
+    },
+    {
+      "id": "alessandro-thebox-20261230",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Social Club Pre-NYE Gala Party",
+      "shortName": "Social Club Pre-NYE",
+      "startISO": "2026-12-30T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2026-12-31T05:00:00+01:00",
+      "venue": {
+        "id": "v-the-box-courmayeur",
+        "name": "The Box Courmayeur",
+        "address": "Via Des Forges, 5, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Des Forges, 5",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7969,
+        "longitude": 6.969
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/the-box-courmayeur-social-club-30-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Social Club Pre-NYE Gala Party · The Box Courmayeur",
+        "bytes": 122840,
+        "sha256": "00b1eb33745fb90e0be23869f57c080d6725fdf55c6e171efd82e797546bd986"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Social Club"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Ingresso Prevendita Ufficiale",
+          "price": 50,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Ingresso alla Porta",
+          "price": 60,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Pista (max 10 pax)",
+          "price": 900,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Privé (max 10 pax)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo Super Privé VIP (max 10 pax)",
+          "price": 2000,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/social-club-pre-nye-the-box-courmayeur-2026-12-30"
+    },
+    {
+      "id": "alessandro-thebox-20270101",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "New Year's Day White Party · Justice",
+      "shortName": "White Party Justice",
+      "startISO": "2027-01-01T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2027-01-02T05:00:00+01:00",
+      "venue": {
+        "id": "v-the-box-courmayeur",
+        "name": "The Box Courmayeur",
+        "address": "Via Des Forges, 5, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Des Forges, 5",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7969,
+        "longitude": 6.969
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/the-box-courmayeur-white-party-justice-01-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "New Year's Day White Party · Justice · The Box Courmayeur",
+        "bytes": 241364,
+        "sha256": "f2f229a47fb55b03a5bf445425b4a8ce2e4fb51230821242535e8931d48be48a"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Justice"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Ingresso Prevendita Ufficiale",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Ingresso alla Porta",
+          "price": 35,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Pista (max 10 pax)",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Privé (max 10 pax)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo Super Privé VIP (max 10 pax)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/white-party-justice-the-box-courmayeur-2027-01-01"
+    },
+    {
+      "id": "alessandro-thebox-20270102",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Mamacita Courmayeur · Winter Edition",
+      "shortName": "Mamacita",
+      "startISO": "2027-01-02T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2027-01-03T05:00:00+01:00",
+      "venue": {
+        "id": "v-the-box-courmayeur",
+        "name": "The Box Courmayeur",
+        "address": "Via Des Forges, 5, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Des Forges, 5",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7969,
+        "longitude": 6.969
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/the-box-courmayeur-mamacita-02-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Mamacita Courmayeur · Winter Edition · The Box Courmayeur",
+        "bytes": 260672,
+        "sha256": "13743658c9a4ca006329c3a78fe7fc8f8a7bb3d182eb4f259ab581d8ac5601c6"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Reggaeton",
+        "Hip Hop"
+      ],
+      "performers": [
+        {
+          "name": "Mamacita"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Ingresso Prevendita Ufficiale",
+          "price": 35,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Ingresso alla Porta",
+          "price": 40,
+          "category": "ticket",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Pista (max 10 pax)",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo VIP Privé (max 10 pax)",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        },
+        {
+          "name": "Tavolo Super Privé VIP (max 10 pax)",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": null,
+          "admissionFrom": "23:30"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/mamacita-the-box-courmayeur-2027-01-02"
+    },
+    {
+      "id": "alessandro-zangola-opening-20261205",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Opening Weekend Immacolata (05/12 Double Clash · 06/12 Sante Sansone · 07/12 Papeete Bollo)",
+      "shortName": "Opening Weekend",
+      "startISO": "2026-12-05T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2026-12-08T05:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-opening-weekend-05-07-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Opening Weekend Immacolata (05/12 Double Clash · 06/12 Sante Sansone · 07/12 Papeete Bollo) · Zangola Club Campiglio",
+        "bytes": 68518,
+        "sha256": "1a71deb8384feaa1c60d1d39d46ee1d97a2307b7f84fb1f1458207778b636a7f"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Double Clash"
+        },
+        {
+          "name": "Sante Sansone"
+        },
+        {
+          "name": "Bollo (Papeete)"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "programmeDateRange": {
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-07"
+      },
+      "imageKind": "programme-artwork",
+      "sourceUrl": "https://nightlifemilan.com/events/opening-weekend-zangola-club-campiglio-2026-12-05"
+    },
+    {
+      "id": "alessandro-superg-mdc-dec-20261212",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "December Après-Ski Line Up (Twish · Bresh · Mazay · Ilario Alicante · Il Pagante · Kybba · Matrix · Vidaloca)",
+      "shortName": "Après-Ski Dicembre",
+      "startISO": "2026-12-12T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-31T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-apres-ski-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "December Après-Ski Line Up (Twish · Bresh · Mazay · Ilario Alicante · Il Pagante · Kybba · Matrix · Vidaloca) · Super G Campiglio",
+        "bytes": 158294,
+        "sha256": "96f5480eb73f0ad5a372d08e2509970469d43d5b98daae5da96a0a79b402fe47"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Electronic"
+      ],
+      "performers": [
+        {
+          "name": "Twish (12/12)"
+        },
+        {
+          "name": "Bresh (19/12)"
+        },
+        {
+          "name": "Mazay (26/12)"
+        },
+        {
+          "name": "Ilario Alicante (27/12)"
+        },
+        {
+          "name": "Il Pagante (28/12)"
+        },
+        {
+          "name": "Kybba (29/12)"
+        },
+        {
+          "name": "Matrix (30/12)"
+        },
+        {
+          "name": "Vidaloca (31/12)"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "programmeDateRange": {
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-31"
+      },
+      "imageKind": "programme-artwork",
+      "sourceUrl": "https://nightlifemilan.com/events/apres-ski-dicembre-super-g-campiglio-2026-12-12"
+    },
+    {
+      "id": "alessandro-superg-mdc-bresh-20261219",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Bresh DJ Set · Après-Ski Madonna di Campiglio",
+      "shortName": "Bresh Après-Ski",
+      "startISO": "2026-12-19T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-19T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-bresh-19-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Bresh DJ Set · Après-Ski Madonna di Campiglio · Super G Campiglio",
+        "bytes": 133852,
+        "sha256": "eedf617a3e20533864f723142b3c8c787d34038656de1e34edd3ab53f4bb32d9"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Commercial",
+        "Hip Hop"
+      ],
+      "performers": [
+        {
+          "name": "Bresh"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/bresh-apres-ski-super-g-campiglio-2026-12-19"
+    },
+    {
+      "id": "alessandro-superg-mdc-alicante-20261227",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Ilario Alicante · Tonicx Après-Ski",
+      "shortName": "Ilario Alicante",
+      "startISO": "2026-12-27T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-27T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-ilario-alicante-27-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Ilario Alicante · Tonicx Après-Ski · Super G Campiglio",
+        "bytes": 171356,
+        "sha256": "a3fba549b8586bbb841f7266c4a7c99a5a6abda4303f9775269038cdd55b2855"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Techno",
+        "House"
+      ],
+      "performers": [
+        {
+          "name": "Ilario Alicante"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/ilario-alicante-super-g-campiglio-2026-12-27"
+    },
+    {
+      "id": "alessandro-superg-mdc-pagante-20261228",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Il Pagante · 24auras Après-Ski",
+      "shortName": "Il Pagante",
+      "startISO": "2026-12-28T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-28T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-il-pagante-28-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Il Pagante · 24auras Après-Ski · Super G Campiglio",
+        "bytes": 225004,
+        "sha256": "dd2c49d511963ca0159210543f91282aa691865772df18aa6b63278c0d447ea4"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Commercial",
+        "House"
+      ],
+      "performers": [
+        {
+          "name": "Il Pagante"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-campiglio-2026-12-28"
+    },
+    {
+      "id": "alessandro-superg-mdc-vidaloca-20261231",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Vidaloca · New Year's Eve Daytime Après-Ski",
+      "shortName": "Vidaloca Après-Ski",
+      "startISO": "2026-12-31T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-31T19:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-vidaloca-apres-ski-31-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Vidaloca · New Year's Eve Daytime Après-Ski · Super G Campiglio",
+        "bytes": 172152,
+        "sha256": "ec5b1f19f00597280a82c3674a10c7853a007c1c63af0d613abcfff71d386f5f"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Reggaeton",
+        "Hip Hop",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Vidaloca"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/vidaloca-apres-ski-super-g-campiglio-2026-12-31"
+    },
+    {
+      "id": "alessandro-superg-mdc-jan-20270101",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "January Après-Ski Line Up (White Circus · Seth Troxler · Ludwig · Gemelli Diversi · Tedua)",
+      "shortName": "Après-Ski Gennaio",
+      "startISO": "2027-01-01T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-05T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-apres-ski-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "January Après-Ski Line Up (White Circus · Seth Troxler · Ludwig · Gemelli Diversi · Tedua) · Super G Campiglio",
+        "bytes": 170066,
+        "sha256": "e84a39f18e1180214b85b358d67a28355eca1db190fb11c4e13ba36f602ca456"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hip Hop"
+      ],
+      "performers": [
+        {
+          "name": "White Circus (01/01)"
+        },
+        {
+          "name": "Seth Troxler & Qobra (02/01)"
+        },
+        {
+          "name": "Ludwig & Papeete (03/01)"
+        },
+        {
+          "name": "Gemelli Diversi & Voglio Tornare Negli Anni 90 (04/01)"
+        },
+        {
+          "name": "Tedua (05/01)"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "programmeDateRange": {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-05"
+      },
+      "imageKind": "programme-artwork",
+      "sourceUrl": "https://nightlifemilan.com/events/apres-ski-gennaio-super-g-campiglio-2027-01-01"
+    },
+    {
+      "id": "alessandro-superg-mdc-troxler-20270102",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Seth Troxler (Warmup Qobra) · 24auras Après-Ski",
+      "shortName": "Seth Troxler",
+      "startISO": "2027-01-02T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-02T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-seth-troxler-02-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Seth Troxler (Warmup Qobra) · 24auras Après-Ski · Super G Campiglio",
+        "bytes": 146712,
+        "sha256": "cd9b1ed5732a3019f6f2ee2c4d0e973e878bd4584485febc63d07d36c1c53139"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Electronic"
+      ],
+      "performers": [
+        {
+          "name": "Seth Troxler"
+        },
+        {
+          "name": "Qobra"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/seth-troxler-super-g-campiglio-2027-01-02"
+    },
+    {
+      "id": "alessandro-superg-mdc-tedua-20270105",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Tedua DJ Set · Epiphany Après-Ski",
+      "shortName": "Tedua DJ Set",
+      "startISO": "2027-01-05T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-05T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-tedua-05-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Tedua DJ Set · Epiphany Après-Ski · Super G Campiglio",
+        "bytes": 175810,
+        "sha256": "214662a8b5ba0b2a0440f32c85f30d07a63fc69921699df9fee98001c21acce7"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Hip Hop",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Tedua"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/tedua-dj-set-super-g-campiglio-2027-01-05"
+    },
+    {
+      "id": "alessandro-zangola-holiday-20261212",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Zangola Holiday Season Line Up (Mazay · Toy Tonics · Club Splendore · Twish · Double Clash · Bollo)",
+      "shortName": "Holiday Season",
+      "startISO": "2026-12-12T23:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:30",
+      "endISO": "2027-01-06T05:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-holiday-season-dicembre-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Zangola Holiday Season Line Up (Mazay · Toy Tonics · Club Splendore · Twish · Double Clash · Bollo) · Zangola Club Campiglio",
+        "bytes": 82266,
+        "sha256": "06e96b9ba55264f612f7916887ba3e8b50fb47567da33c789ab0f199bbfd22f9"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Alessio Sisani (12/12)"
+        },
+        {
+          "name": "Mazay (19/12, 26/12, 31/12, 04/01)"
+        },
+        {
+          "name": "Toy Tonics (27/12)"
+        },
+        {
+          "name": "Club Splendore (28/12)"
+        },
+        {
+          "name": "Twish (29/12)"
+        },
+        {
+          "name": "Double Clash (30/12)"
+        },
+        {
+          "name": "DJ A-Ninetyfour & Andrerrated (02/01)"
+        },
+        {
+          "name": "Ale Maestri (03/01)"
+        },
+        {
+          "name": "Bollo - Papeete (05/01)"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "programmeDateRange": {
+        "startDate": "2026-12-12",
+        "endDate": "2027-01-05"
+      },
+      "imageKind": "programme-artwork",
+      "sourceUrl": "https://nightlifemilan.com/events/holiday-season-zangola-club-campiglio-2026-12-12"
+    },
+    {
+      "id": "alessandro-superg-crt-dec-20261208",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Cortina December Après-Ski Line Up (Fonti · Call Me Aura · Magh · Mazay · Il Pagante · Toy Tonics · Ludwig)",
+      "shortName": "Après-Ski Dicembre",
+      "startISO": "2026-12-08T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-31T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-apres-ski-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Cortina December Après-Ski Line Up (Fonti · Call Me Aura · Magh · Mazay · Il Pagante · Toy Tonics · Ludwig) · Super G Cortina",
+        "bytes": 192126,
+        "sha256": "dcfb0e9a932121432c64ae94a1cd9269926385a37b447bda66f28f0f7822c90b"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Fonti (08/12)"
+        },
+        {
+          "name": "Call Me Aura (12/12, 31/12)"
+        },
+        {
+          "name": "Magh & Gino Lanzafame (18/12)"
+        },
+        {
+          "name": "Mazay (19/12, 30/12)"
+        },
+        {
+          "name": "Il Pagante (27/12)"
+        },
+        {
+          "name": "Toy Tonics (28/12)"
+        },
+        {
+          "name": "Ludwig (29/12)"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "programmeDateRange": {
+        "startDate": "2026-12-08",
+        "endDate": "2026-12-31"
+      },
+      "imageKind": "programme-artwork",
+      "sourceUrl": "https://nightlifemilan.com/events/apres-ski-dicembre-super-g-cortina-2026-12-08"
+    },
+    {
+      "id": "alessandro-superg-crt-pagante-20261227",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Il Pagante · Après-Ski Cortina d'Ampezzo",
+      "shortName": "Il Pagante",
+      "startISO": "2026-12-27T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-27T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-il-pagante-27-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Il Pagante · Après-Ski Cortina d'Ampezzo · Super G Cortina",
+        "bytes": 209454,
+        "sha256": "cffe397bb7343b1f2b749effb9aaa96601deeabae4ad35f6e583ffefc3aff6f1"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Commercial",
+        "House"
+      ],
+      "performers": [
+        {
+          "name": "Il Pagante"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-cortina-2026-12-27"
+    },
+    {
+      "id": "alessandro-superg-crt-aura-20261231",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Call Me Aura · 24auras NYE Daytime Après-Ski Cortina",
+      "shortName": "Call Me Aura",
+      "startISO": "2026-12-31T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-31T19:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-call-me-aura-apres-ski-31-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Call Me Aura · 24auras NYE Daytime Après-Ski Cortina · Super G Cortina",
+        "bytes": 253162,
+        "sha256": "673687164c423e53fbb4bc757f5c9a5aea479b02f00c6a96252abaeaab25531b"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Electronic"
+      ],
+      "performers": [
+        {
+          "name": "Call Me Aura"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/call-me-aura-super-g-cortina-2026-12-31"
+    },
+    {
+      "id": "alessandro-superg-crt-jan-20270101",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Cortina January Après-Ski Line Up (Vidaloca · Matrix · A-Clark & Vinny · Bresh)",
+      "shortName": "Après-Ski Gennaio",
+      "startISO": "2027-01-01T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-05T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-apres-ski-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Cortina January Après-Ski Line Up (Vidaloca · Matrix · A-Clark & Vinny · Bresh) · Super G Cortina",
+        "bytes": 160314,
+        "sha256": "8c3db8ea793a2f3e06139b2469703da2fd330cf27962d289639695c14c2434ae"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Reggaeton"
+      ],
+      "performers": [
+        {
+          "name": "Vidaloca (01/01)"
+        },
+        {
+          "name": "Matrix (02/01)"
+        },
+        {
+          "name": "A-Clark & Vinny (04/01)"
+        },
+        {
+          "name": "Bresh (05/01)"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "programmeDateRange": {
+        "startDate": "2027-01-01",
+        "endDate": "2027-01-05"
+      },
+      "imageKind": "programme-artwork",
+      "sourceUrl": "https://nightlifemilan.com/events/apres-ski-gennaio-super-g-cortina-2027-01-01"
+    },
+    {
+      "id": "alessandro-superg-crt-bresh-20270105",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Bresh DJ Set · Epiphany Après-Ski Cortina d'Ampezzo",
+      "shortName": "Bresh Après-Ski",
+      "startISO": "2027-01-05T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-05T20:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-bresh-05-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Bresh DJ Set · Epiphany Après-Ski Cortina d'Ampezzo · Super G Cortina",
+        "bytes": 151502,
+        "sha256": "0140bbc18299fbce1606ad887657569cef613ed3a1a500b32d6f7e7ae2457641"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Commercial",
+        "Hip Hop"
+      ],
+      "performers": [
+        {
+          "name": "Bresh"
+        }
+      ],
+      "offers": [],
+      "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
+      "sourceUrl": "https://nightlifemilan.com/events/bresh-apres-ski-super-g-cortina-2027-01-05"
     }
   ]
 }

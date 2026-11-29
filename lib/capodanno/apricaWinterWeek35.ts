@@ -13,32 +13,32 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       {
         "label": "Gold Apartment Package · 4 Nights (Dec 30 - Jan 3)",
         "price": "€399",
-        "details": "4 nights in an Aprica residence apartment (4-8 beds; groups or solo guests booking fewer than 4 spots are matched with peers), WWW Gold wristband, free daily slope après-ski, free nightly WWW parties, free Jan 1 entry at Charlie Disco Club, discounted skipass & equipment rental, 24h staff. Direct online checkout with Concierge Service & Transaction Fees calculated at final step.85 total)."
+        "details": "4 nights in an Aprica residence apartment (4-8 beds; groups or solo guests booking fewer than 4 spots are matched with peers), WWW Gold wristband, free daily slope après-ski, free nightly WWW parties, free Jan 1 entry at Charlie Disco Club, discounted skipass & equipment rental, 24h staff. Direct online checkout with Concierge Service & Transaction Fees calculated at final step."
       },
       {
         "label": "Platinum Apartment Package · 4 Nights + 2 Drinks/Day & Fast Check-In",
         "price": "€419",
-        "details": "Includes every Gold Apartment benefit plus Platinum wristband with 2 drinks per day included at official events (après-ski or night parties) and skip-the-line Fast Check-In on December 30. Direct online checkout with Concierge Service & Transaction Fees calculated at final step.85 total)."
+        "details": "Includes every Gold Apartment benefit plus Platinum wristband with 2 drinks per day included at official events (après-ski or night parties) and skip-the-line Fast Check-In on December 30. Direct online checkout with Concierge Service & Transaction Fees calculated at final step."
       },
       {
         "label": "Gold Hotel B&B Package · 4 Nights with Daily Breakfast",
         "price": "€399",
-        "details": "4 nights in a partner 3-star Aprica hotel with daily breakfast and bed/bath linen included (rooms for 2+ guests subject to availability), WWW Gold wristband, free daily slope après-ski, nightly WWW parties, free Jan 1 entry at Charlie Disco Club, discounted skipass/rental & 24h staff. Direct online checkout with Concierge Service & Transaction Fees calculated at final step.85 total)."
+        "details": "4 nights in a partner 3-star Aprica hotel with daily breakfast and bed/bath linen included (rooms for 2+ guests subject to availability), WWW Gold wristband, free daily slope après-ski, nightly WWW parties, free Jan 1 entry at Charlie Disco Club, discounted skipass/rental & 24h staff. Direct online checkout with Concierge Service & Transaction Fees calculated at final step."
       },
       {
         "label": "Platinum Hotel B&B Package · 4 Nights + 2 Drinks/Day & VIP Titanium Charlie",
         "price": "€419",
-        "details": "Top-tier 4-night 3-star Hotel B&B package with breakfast + 2 drinks per day at official events + Fast Check-In on Dec 30 + Priority VIP Titanium skip-the-line wristband at Charlie Disco Club. Direct online checkout with Concierge Service & Transaction Fees calculated at final step.85 total)."
+        "details": "Top-tier 4-night 3-star Hotel B&B package with breakfast + 2 drinks per day at official events + Fast Check-In on Dec 30 + Priority VIP Titanium skip-the-line wristband at Charlie Disco Club. Direct online checkout with Concierge Service & Transaction Fees calculated at final step."
       },
       {
         "label": "Optional Supplement: Hotel Half Board (4 Dinners)",
         "price": "+€60",
-        "details": "4 evening dinners served at your partner hotel restaurant (nights of Dec 30, Dec 31, Jan 1, and Jan 2). Available exclusively with Gold Hotel B&B or Platinum Hotel B&B packages (max 1 per Hotel guest). Direct online checkout with Concierge Service & Transaction Fees calculated at final step.00 total)."
+        "details": "4 evening dinners served at your partner hotel restaurant (nights of Dec 30, Dec 31, Jan 1, and Jan 2). Available exclusively with Gold Hotel B&B or Platinum Hotel B&B packages (max 1 per Hotel guest). Direct online checkout with Concierge Service & Transaction Fees calculated at final step."
       },
       {
         "label": "Optional Supplement: Round-Trip Coach Transfer (A/R)",
         "price": "+€50",
-        "details": "Organized GT coach transfer outbound on Dec 30, 2026 and returning on Jan 3, 2027. 100% refundable up to 7 days prior to departure if minimum group passenger numbers are not reached. Direct online checkout with Concierge Service & Transaction Fees calculated at final step.50 total)."
+        "details": "Organized GT coach transfer outbound on Dec 30, 2026 and returning on Jan 3, 2027. 100% refundable up to 7 days prior to departure if minimum group passenger numbers are not reached. Direct online checkout with Concierge Service & Transaction Fees calculated at final step."
       }
     ],
     "highlights": [
@@ -81,7 +81,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     ],
     "conditionsHeading": "Accommodation Rules, On-Site Check-In Costs, Exclusions, Minors & Documents",
     "conditions": [
-      "Accommodation occupancy & room matching: Residence apartments sleep 4 to 8 guests. Solo travelers, couples, or trios booking fewer than 4 apartment spots are matched with same-age peers (18-26) in a shared apartment, or may select 3-star Hotel B&B rooms for 2+ guests (subject to availability).",
+      "Under-18 policy (Official MINORENNI 2027 Form): guests under 18 are admitted upon submitting the signed parental liability waiver (Dec 30, 2026 - Jan 3, 2027) together with a front/back copy of a parent's ID document and Italian tax code via WhatsApp Concierge +39 351 912 7047.",
       "Mandatory on-site check-in fees (NOT charged at online checkout): €12 mandatory medical/baggage insurance + €6 municipal tourist tax (€1.50 per night x 4 nights) + €50 security deposit per person. In apartments, €10 is retained as a flat fee for utilities and final sanitization while €40 is refunded at check-out upon inspection (no damages and clean kitchenette); in hotels, the full €50 deposit is refunded barring damages.",
       "Exclusions from base package price: Skipass and ski/snowboard rental (available on site at discounted convention rates with your WWW wristband), bed linen and towels in apartments (bring your own or rent on site; already included in Hotel B&B), lunches, and optional paid tickets at external venues on December 31 night only (WWW nightly parties and Jan 1 at Charlie Disco Club are included free).",
       "Minors policy: Guests under 18 are admitted only with a parental waiver/delegation signed by parents plus copies of a parent's ID card and tax code (direct online checkout requires an adult 18+ buyer; contact WhatsApp Concierge +39 351 912 7047 beforehand for under-18 paperwork).",
@@ -128,7 +128,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
         "a": "Upon arrival in Aprica, each guest pays €12 mandatory insurance, €6 municipal tourist tax (€1.50 x 4 nights), and a €50 security deposit. In apartments, €10 of the deposit covers utilities and sanitization and €40 is returned at check-out; in hotels, all €50 is returned barring damages."
       },
       {
-        "q": "How much is the online Booking & Transaction Fee on Nightlife Milan?",
+        "q": "How much is the online Concierge Service & Transaction Fees on Nightlife Milan?",
         "a": "World Winter Week Aprica benefits from a reduced Concierge Service & Transaction Fees at final checkout at online checkout: €399 Gold packages total €458.85, €419 Platinum packages total €481.85, Hotel Half Board totals +€69.00, and Round-Trip Coach totals +€57.50."
       },
       {
@@ -178,7 +178,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
   "it": {
     "title": "World Winter Week · Capodanno ad Aprica 2027: 5 Giorni tra Neve, Après-Ski & Party",
     "subtitle": "30 Dicembre 2026 (14:00) - 3 Gennaio 2027 (10:00) · Corso Roma, Aprica (Valtellina SO) · Da 399€ (4 Notti)",
-    "description": "Cinque giorni e quattro notti ad Aprica, nel cuore della Valtellina (provincia di Sondrio), dal 30 dicembre 2026 al 3 gennaio 2027: World Winter Week è la settimana bianca di Capodanno pensata per giovani dai 18 ai 26 anni, gruppi di amici e viaggiatori singoli. Di giorno ti aspettano 50 km di piste collegate tra Baradello, Palabione e Magnolta, terrazze solarium ad alta quota e gli après-ski gratuiti ogni pomeriggio direttamente sulla neve; la sera il bracciale ufficiale apre le porte dei party gratuiti World Winter Week con DJ set e staff di animazione, oltre all'ingresso gratuito la notte dell'1 gennaio 2027 al celebre Charlie Disco Club di Aprica. Non occorre saper sciare: tantissimi partecipanti salgono in quota per gli après-ski panoramici, le passeggiate sulla neve e la vita notturna in paese. Puoi scegliere tra Residence/Appartamento (Gold 399€ o Platinum 419€ con 2 drink al giorno e Fast Check-In) e Hotel 3 stelle in formula B&B con colazione inclusa (Gold 399€ o Platinum 419€ con 2 drink al giorno, Fast Check-In e bracciale Priority VIP Titanium al Charlie Disco Club), aggiungendo se vuoi la Mezza Pensione Hotel (+60€ per 4 cene) e il Viaggio in Pullman A/R (+50€, rimborsabile al 100% fino a 7 giorni prima se non si raggiunge il minimo di adesioni). Prenoti direttamente online su nightlifemilan.com con Booking & Transaction Fee del checkout sull'intero pacchetto oppure con assistenza dedicata del Concierge WhatsApp +39 351 912 7047.",
+    "description": "Cinque giorni e quattro notti ad Aprica, nel cuore della Valtellina (provincia di Sondrio), dal 30 dicembre 2026 al 3 gennaio 2027: World Winter Week è la settimana bianca di Capodanno pensata per giovani dai 18 ai 26 anni, gruppi di amici e viaggiatori singoli. Di giorno ti aspettano 50 km di piste collegate tra Baradello, Palabione e Magnolta, terrazze solarium ad alta quota e gli après-ski gratuiti ogni pomeriggio direttamente sulla neve; la sera il bracciale ufficiale apre le porte dei party gratuiti World Winter Week con DJ set e staff di animazione, oltre all'ingresso gratuito la notte dell'1 gennaio 2027 al celebre Charlie Disco Club di Aprica. Non occorre saper sciare: tantissimi partecipanti salgono in quota per gli après-ski panoramici, le passeggiate sulla neve e la vita notturna in paese. Puoi scegliere tra Residence/Appartamento (Gold 399€ o Platinum 419€ con 2 drink al giorno e Fast Check-In) e Hotel 3 stelle in formula B&B con colazione inclusa (Gold 399€ o Platinum 419€ con 2 drink al giorno, Fast Check-In e bracciale Priority VIP Titanium al Charlie Disco Club), aggiungendo se vuoi la Mezza Pensione Hotel (+60€ per 4 cene) e il Viaggio in Pullman A/R (+50€, rimborsabile al 100% fino a 7 giorni prima se non si raggiunge il minimo di adesioni). Prenoti direttamente online su nightlifemilan.com con Servizio di Conciergerie & Transaction Fees calcolato al checkout sull'intero pacchetto oppure con assistenza dedicata del Concierge WhatsApp +39 351 912 7047.",
     "musicAndFormat": "5 Giorni / 4 Notti (30/12 - 03/01) · Après-Ski Gratuiti ogni Giorno sulle Piste · Party Serali WWW Gratuiti · Ingresso Omaggio Notte 01/01 al Charlie Disco Club (Commerciale, House, Reggaeton & Hits)",
     "dressCode": "Abbigliamento da neve e après-ski di giorno · Casual curato / Mountain Clubwear per i party serali e il Charlie Disco Club",
     "priceSummary": "Appartamento Gold 399€ · Appartamento Platinum 419€ · Hotel Gold B&B 399€ · Hotel Platinum B&B 419€ · Mezza Pensione Hotel +60€ · Pullman A/R +50€",
@@ -186,32 +186,32 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       {
         "label": "Pacchetto Appartamento Gold · 4 Notti (30/12 - 03/01)",
         "price": "399€",
-        "details": "4 notti in residence/appartamento ad Aprica (da 4 a 8 posti letto; chi prenota meno di 4 posti viene abbinato con coetanei), bracciale WWW Gold, après-ski gratuiti ogni pomeriggio, party serali gratuiti WWW, ingresso gratuito notte 01/01 al Charlie Disco Club, convenzioni skipass e noleggio sci/snowboard, assistenza staff 24h. Acquisto diretto online: +Concierge Service & Transaction Fees at final checkout (totale checkout 458,85€)."
+        "details": "4 notti in residence/appartamento ad Aprica (da 4 a 8 posti letto; chi prenota meno di 4 posti viene abbinato con coetanei), bracciale WWW Gold, après-ski gratuiti ogni pomeriggio, party serali gratuiti WWW, ingresso gratuito notte 01/01 al Charlie Disco Club, convenzioni skipass e noleggio sci/snowboard, assistenza staff 24h. Acquisto diretto online: Servizio di Conciergerie & Transaction Fees calcolato al checkout (totale checkout 458,85€)."
       },
       {
         "label": "Pacchetto Appartamento Platinum · 4 Notti + 2 Drink/Giorno & Fast Check-In",
         "price": "419€",
-        "details": "Include tutti i servizi del Pacchetto Appartamento Gold più bracciale Platinum con 2 drink al giorno inclusi agli eventi (après-ski o serate) e corsia Fast Check-In salta-fila all'arrivo del 30 dicembre. Acquisto diretto online: +Concierge Service & Transaction Fees at final checkout (totale checkout 481,85€)."
+        "details": "Include tutti i servizi del Pacchetto Appartamento Gold più bracciale Platinum con 2 drink al giorno inclusi agli eventi (après-ski o serate) e corsia Fast Check-In salta-fila all'arrivo del 30 dicembre. Acquisto diretto online: Servizio di Conciergerie & Transaction Fees calcolato al checkout (totale checkout 481,85€)."
       },
       {
         "label": "Pacchetto Hotel Gold B&B · 4 Notti con Colazione Inclusa",
         "price": "399€",
-        "details": "4 notti in hotel 3 stelle convenzionato ad Aprica con prima colazione ogni mattina e biancheria inclusa (camere da 2 o più posti su disponibilità), bracciale WWW Gold, après-ski gratuiti in pista, party serali WWW, ingresso gratuito notte 01/01 al Charlie Disco Club, convenzioni skipass/noleggio e staff 24h. Acquisto diretto online: +Concierge Service & Transaction Fees at final checkout (totale checkout 458,85€)."
+        "details": "4 notti in hotel 3 stelle convenzionato ad Aprica con prima colazione ogni mattina e biancheria inclusa (camere da 2 o più posti su disponibilità), bracciale WWW Gold, après-ski gratuiti in pista, party serali WWW, ingresso gratuito notte 01/01 al Charlie Disco Club, convenzioni skipass/noleggio e staff 24h. Acquisto diretto online: Servizio di Conciergerie & Transaction Fees calcolato al checkout (totale checkout 458,85€)."
       },
       {
         "label": "Pacchetto Hotel Platinum B&B · 4 Notti + 2 Drink/Giorno & VIP Titanium Charlie",
         "price": "419€",
-        "details": "Formula top in Hotel 3 stelle B&B con prima colazione inclusa + 2 drink al giorno inclusi agli eventi + Fast Check-In salta-fila il 30/12 + Bracciale Priority VIP Titanium con ingresso prioritario dedicato al Charlie Disco Club. Acquisto diretto online: +Concierge Service & Transaction Fees at final checkout (totale checkout 481,85€)."
+        "details": "Formula top in Hotel 3 stelle B&B con prima colazione inclusa + 2 drink al giorno inclusi agli eventi + Fast Check-In salta-fila il 30/12 + Bracciale Priority VIP Titanium con ingresso prioritario dedicato al Charlie Disco Club. Acquisto diretto online: Servizio di Conciergerie & Transaction Fees calcolato al checkout (totale checkout 481,85€)."
       },
       {
         "label": "Supplemento Facoltativo: Mezza Pensione Hotel (4 Cene)",
         "price": "+60€",
-        "details": "4 cene serali servite presso il ristorante dell'hotel convenzionato (sere del 30/12, 31/12, 01/01 e 02/01). Selezionabile solo in abbinamento a Pacchetto Hotel Gold B&B o Hotel Platinum B&B (max 1 per quota Hotel). Acquisto diretto online: +Concierge Service & Transaction Fees at final checkout (totale checkout +69,00€)."
+        "details": "4 cene serali servite presso il ristorante dell'hotel convenzionato (sere del 30/12, 31/12, 01/01 e 02/01). Selezionabile solo in abbinamento a Pacchetto Hotel Gold B&B o Hotel Platinum B&B (max 1 per quota Hotel). Acquisto diretto online: Servizio di Conciergerie & Transaction Fees calcolato al checkout (totale checkout +69,00€)."
       },
       {
         "label": "Supplemento Facoltativo: Viaggio in Pullman A/R",
         "price": "+50€",
-        "details": "Trasferimento organizzato in pullman Gran Turismo andata il 30/12/2026 e rientro il 03/01/2027. Rimborsabile integralmente al 100% fino a 7 giorni prima della partenza qualora non venga raggiunto il numero minimo di adesioni. Acquisto diretto online: +Concierge Service & Transaction Fees at final checkout (totale checkout +57,50€)."
+        "details": "Trasferimento organizzato in pullman Gran Turismo andata il 30/12/2026 e rientro il 03/01/2027. Rimborsabile integralmente al 100% fino a 7 giorni prima della partenza qualora non venga raggiunto il numero minimo di adesioni. Acquisto diretto online: Servizio di Conciergerie & Transaction Fees calcolato al checkout (totale checkout +57,50€)."
       }
     ],
     "highlights": [
@@ -257,7 +257,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Occupazione alloggi e abbinamenti: gli appartamenti/residence ospitano da 4 a 8 posti letto. Chi acquista meno di 4 quote in appartamento (singoli, coppie o terzetti) viene abbinato in appartamento condiviso con coetanei della stessa fascia d'età, oppure può scegliere i pacchetti Hotel B&B da 2 o più posti letto (soggetti a disponibilità).",
       "Costi obbligatori da versare in loco al check-in (NON addebitati nel checkout online): 12€ di assicurazione medico-bagaglio obbligatoria + 6€ di tassa comunale di soggiorno (1,50€ a notte per 4 notti) + 50€ di deposito cauzionale a persona. Negli appartamenti 10€ vengono trattenuti a forfait per consumi energetici e igienizzazione finale e 40€ vengono restituiti al check-out previa verifica assenza danni e angolo cottura pulito; in hotel i 50€ vengono restituiti interamente salvo danni.",
       "Cosa è escluso dalla quota base: skipass e noleggio attrezzatura sci/snowboard (acquistabili in loco a tariffa agevolata presentando il bracciale WWW), biancheria da letto e asciugamani negli appartamenti (puoi portarli da casa o noleggiarli in loco; in Hotel B&B sono già inclusi), pranzi ed eventuali ingressi a pagamento in locali esterni esclusivamente per la notte del 31/12 (i party WWW ogni sera e l'ingresso dell'01/01 al Charlie Disco Club sono gratuiti).",
-      "Regola minorenni: i minori di 18 anni sono ammessi all'evento solo presentando delega ed esonero di responsabilità firmato dai genitori allegando copia del documento d'identità e codice fiscale del genitore firmatario (l'acquisto online richiede un intestatario maggiorenne 18+; per pratiche con minori scrivi prima al Concierge WhatsApp +39 351 912 7047).",
+      "Partecipazione minorenni (Modulo Ufficiale MINORENNI 2027): i minori di 18 anni sono ammessi previa consegna della Dichiarazione di esonero di responsabilità per minori (30/12/2026 - 03/01/2027) firmata dal genitore/tutore, accompagnata da copia fronte/retro del documento d'identità e del codice fiscale del genitore tramite Concierge WhatsApp +39 351 912 7047.",
       "Documenti richiesti dopo l'acquisto e invio voucher: subito dopo la conferma d'ordine vengono raccolti nome, cognome, data e luogo di nascita, residenza, codice fiscale e carta d'identità di tutti i partecipanti. Il voucher ufficiale con assegnazione struttura e istruzioni check-in viene inviato tra il 15 e il 20 dicembre 2026.",
       "Supplemento Pullman A/R (+50€): garantito al raggiungimento del numero minimo di partecipanti sulla tratta; qualora il minimo non venga raggiunto, il supplemento pullman è rimborsabile al 100% fino a 7 giorni prima della partenza, restando valido il pacchetto soggiorno."
     ],
@@ -302,7 +302,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       },
       {
         "q": "A quanto ammonta la commissione di prenotazione online su Nightlife Milan?",
-        "a": "Per World Winter Week ad Aprica la Booking & Transaction Fee applicata al checkout online è ridotta al checkout sull'intero pacchetto: i pacchetti da 399€ diventano 458,85€ finiti, i pacchetti Platinum da 419€ diventano 481,85€ finiti, la Mezza Pensione +69,00€ e il Pullman A/R +57,50€."
+        "a": "Per World Winter Week ad Aprica la Concierge Service & Transaction Fees applicata al checkout online è ridotta al checkout sull'intero pacchetto: i pacchetti da 399€ diventano 458,85€ finiti, i pacchetti Platinum da 419€ diventano 481,85€ finiti, la Mezza Pensione +69,00€ e il Pullman A/R +57,50€."
       },
       {
         "q": "L'ingresso al Charlie Disco Club e agli après-ski è davvero gratuito?",
@@ -427,7 +427,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     ],
     "conditionsHeading": "Ocupación, Gastos en Destino al Check-In, Exclusiones, Menores y Documentación",
     "conditions": [
-      "Ocupación de alojamientos: apartamentos de 4 a 8 plazas; quienes compren menos de 4 plazas en apartamento comparten con jóvenes de 18-26 años o pueden elegir Hotel B&B desde 2+ plazas (según disponibilidad).",
+      "Menores de 18 años (Formulario Oficial MINORENNI 2027): admitidos entregando la exención de responsabilidad paterna firmada (30/12/2026 - 03/01/2027) junto con copia por ambas caras del documento de identidad y código fiscal del padre/madre vía WhatsApp +39 351 912 7047.",
       "Gastos obligatorios en destino al check-in (no cobrados online): seguro obligatorio 12€ + tasa turística 6€ (1,50€ x 4 noches) + fianza 50€ por persona (en apartamento 10€ retenidos por consumos/higienización y 40€ devueltos al salir sin daños y con cocina limpia; en hotel se devuelven los 50€).",
       "No incluido en el precio base: forfait y alquiler de esquí/snowboard (tarifa reducida con pulsera WWW), sábanas y toallas en apartamento (incluidas en Hotel B&B), y entradas a clubes externos únicamente en la noche del 31/12.",
       "Menores de edad: admitidos solo con autorización y exención firmada por los padres más copia de documento de identidad y NIF/código fiscal paterno (consultar antes en WhatsApp +39 351 912 7047).",
@@ -474,7 +474,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       },
       {
         "q": "¿Cuál es la comisión de compra online en Nightlife Milan?",
-        "a": "Para Aprica se aplica una Booking & Transaction Fee reducida del checkout: los paquetes de 399€ quedan en 458,85€, los Platinum de 419€ en 481,85€, Media Pensión en +69,00€ y Autobús I/V en +57,50€."
+        "a": "Para Aprica se aplica una Concierge Service & Transaction Fees reducida del checkout: los paquetes de 399€ quedan en 458,85€, los Platinum de 419€ en 481,85€, Media Pensión en +69,00€ y Autobús I/V en +57,50€."
       },
       {
         "q": "¿La entrada a Charlie Disco Club está incluida?",
@@ -599,7 +599,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     ],
     "conditionsHeading": "Hébergement, Frais sur Place au Check-In, Exclusions, Mineurs & Documents",
     "conditions": [
-      "Occupation des logements : appartements de 4 à 8 couchages ; en réservant moins de 4 places en appartement, vous êtes regroupés avec des jeunes du même âge (18-26 ans), ou choisissez l'Hôtel B&B dès 2+ places (selon disponibilité).",
+      "Mineurs de moins de 18 ans (Formulaire Officiel MINORENNI 2027) : admis avec décharge parentale signée (30/12/2026 - 03/01/2027) accompagnée de la copie recto/verso de la pièce d'identité et du code fiscal d'un parent via WhatsApp +39 351 912 7047.",
       "À régler sur place au check-in (non facturé en ligne) : assurance obligatoire 12€ + taxe de séjour 6€ (1,50€ x 4 nuits) + caution 50€ par personne (en appartement : 10€ conservés pour charges/désinfection et 40€ restitués au départ sans dégâts et kitchenette propre ; à l'hôtel : 50€ restitués).",
       "Non inclus dans le tarif de base : forfait remontées mécaniques et location ski/snowboard (tarifs réduits avec bracelet WWW), draps et serviettes en appartement (inclus en Hôtel B&B), et soirées dans des clubs externes la seule nuit du 31/12.",
       "Règle mineurs : admis uniquement avec décharge parentale signée + copie de pièce d'identité et code fiscal du parent (écrire au préalable sur WhatsApp +39 351 912 7047).",
@@ -771,7 +771,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
     ],
     "conditionsHeading": "Unterkunftsbelegung, Pflichtkosten vor Ort, Ausschlüsse, Minderjährige & Dokumente",
     "conditions": [
-      "Zimmerbelegung: Apartments haben 4 bis 8 Betten; Einzelpersonen, Paare oder Dreiergruppen im Apartment werden mit Gleichaltrigen (18-26) zusammengelegt oder wählen Hotel B&B ab 2+ Betten (nach Verfügbarkeit).",
+      "Minderjährige unter 18 Jahren (Offizielles Formular MINORENNI 2027): Teilnahme mit unterschriebener Haftungsfreistellung der Eltern (30.12.2026 - 03.01.2027) sowie Vorder-/Rückseitenkopie des Eltern-Ausweises und Steuernummer per WhatsApp +39 351 912 7047.",
       "Vor Ort beim Check-in zu zahlen (nicht im Online-Preis enthalten): 12€ Pflichtversicherung + 6€ Kurtaxe (1,50€ x 4 Nächte) + 50€ Kaution pro Person (im Apartment werden 10€ für Nebenkosten/Enddesinfektion einbehalten und 40€ bei schadensfreier Übergabe & sauberer Küchenzeile erstattet; im Hotel 50€ Rückerstattung).",
       "Nicht im Grundpreis enthalten: Skipass & Ski-/Snowboardverleih (Sondertarife mit WWW-Armband), Bettwäsche & Handtücher im Apartment (im Hotel B&B inklusive) sowie optionale Fremdclubs ausschließlich in der Silvesternacht 31.12.",
       "Minderjährige: Teilnahme unter 18 Jahren nur mit unterschriebener Elternvollmacht/Haftungsfreistellung sowie Ausweis- und Steuernummerkopie eines Elternteils (vorab WhatsApp +39 351 912 7047 kontaktieren).",
@@ -818,7 +818,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       },
       {
         "q": "Wie hoch ist die Online-Gebühr auf Nightlife Milan?",
-        "a": "Für Aprica gilt eine reduzierte Booking & Transaction Fee von checkout: 399€ ergeben 458,85€, 419€ ergeben 481,85€, Halbpension +69,00€ und Reisebus +57,50€."
+        "a": "Für Aprica gilt eine reduzierte Concierge Service & Transaction Fees von checkout: 399€ ergeben 458,85€, 419€ ergeben 481,85€, Halbpension +69,00€ und Reisebus +57,50€."
       },
       {
         "q": "Ist der Charlie Disco Club wirklich inklusive?",
@@ -946,7 +946,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Apartamento Gold / Apartamento Platinum); 2+ guests (Hotel Gold B&B / Hotel Platinum B&B).",
       "No local no check-in: seguro obrigatório 12€ + taxa turística 6€ (1,50€ x 4 noites) + caução 50€ (em apartamento 10€ retidos para consumos/higienização e 40€ devolvidos; em hotel 50€ devolvidos).",
       "Excluído da tarifa base: skipass e aluguer com desconto WWW, roupa de cama/toalhas em apartamento (incluídas no Hotel B&B) e clubes externos apenas na noite de 31/12.",
-      "Menores de 18 anos admitidos apenas com termo de responsabilidade assinado pelos pais e cópia de documento/NIF paterno. Dados completos dos participantes recolhidos após a compra; voucher enviado entre 15 e 20 de dezembro de 2026.",
+      "Menores de 18 anos (Formulário Oficial MINORENNI 2027): permitidos mediante termo de responsabilidade assinado pelos pais (30/12/2026 - 03/01/2027) com cópia frente e verso do documento de identidade e código fiscal do responsável via WhatsApp +39 351 912 7047.",
       "Suplemento Autocarro Ida e Volta (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -1118,7 +1118,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Appartement Gold / Appartement Platinum); 2+ guests (Hotel Gold B&B / Hotel Platinum B&B).",
       "Ter plaatse bij check-in te voldoen: verplichte verzekering 12€ + toeristenbelasting 6€ (1,50€ x 4 nachten) + borg 50€ (in appartement 10€ ingehouden voor verbruik/hygiëne en 40€ retour; in hotel 50€ retour).",
       "Niet inbegrepen: skipas en skiverhuur tegen kortingstarief met WWW-bandje, beddengoed/handdoeken in appartement (inbegrepen bij Hotel B&B) en externe clubs enkel op 31/12.",
-      "Minderjarigen enkel toegestaan met ondertekende ouderlijke toestemming/vrijwaring + kopie ID en fiscaal nummer ouder. Gegevens van alle deelnemers na aankoop; officiële voucher tussen 15 en 20 december 2026.",
+      "Minderjarigen onder 18 jaar (Formulier MINORENNI 2027): toegestaan met ondertekende ouderlijke vrijwaring (30/12/2026 - 03/01/2027) plus kopie voor-/achterzijde ID en belastingcode van de ouder via WhatsApp +39 351 912 7047.",
       "Toeslag Busreis Heen & Terug (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -1291,7 +1291,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Оплачивается на месте при заселении: обязательная страховка 12€ + турналог 6€ (1,50€ x 4 ночи) + залог 50€ (в апартаментах 10€ удерживаются за коммунальные услуги и санобработку, 40€ возвращаются; в отеле возвращаются 50€).",
       "Не входит в базовую цену: ски-пасс и прокат со скидкой по браслету WWW, постельное бельё и полотенца в апартаментах (в отеле B&B включены) и внешние клубы только в ночь 31/12.",
       "Несовершеннолетние допускаются только с подписанным родителями разрешением/освобождением от ответственности и копией паспорта и налогового кода родителя. Данные всех участников собираются после оплаты; ваучер высылается с 15 по 20 декабря 2026.",
-      "Доплата автобус туда-обратно (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Доплата автобус туда-обратно (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Несовершеннолетние до 18 лет (форма MINORENNI 2027): допускаются с подписанным родительским разрешением (30.12.2026 - 03.01.2027) и двусторонней копией документа и налогового кода родителя через WhatsApp +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -1330,7 +1331,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       },
       {
         "q": "Какова сервисная комиссия при онлайн-оплате?",
-        "a": "Сниженная комиссия Booking & Transaction Fee checkout: пакет 399€ = 458,85€, 419€ = 481,85€, полупансион +69,00€, автобус +57,50€."
+        "a": "Сниженная комиссия Concierge Service & Transaction Fees checkout: пакет 399€ = 458,85€, 419€ = 481,85€, полупансион +69,00€, автобус +57,50€."
       },
       {
         "q": "Вход в Charlie Disco Club действительно бесплатный?",
@@ -1462,7 +1463,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Gold Rezidans Daire / Platinum Rezidans Daire); 2+ guests (Gold Otel B&B / Platinum Otel B&B).",
       "Check-in sırasında tesiste ödenir: zorunlu sigorta 12€ + konaklama vergisi 6€ (1,50€ x 4 gece) + depozito 50€ (dairede enerji/hijyen için 10€ kesilir, 40€ iade edilir; otelde 50€ iade edilir).",
       "Taban fiyata dahil olmayanlar: WWW bilekliğiyle indirimli skipass ve ekipman kiralama, dairede çarşaf/havlu (Otel B&B'de dahil) ve yalnızca 31/12 gecesi dış kulüp biletleri.",
-      "18 yaş altı katılımcılar yalnızca ebeveyn imzalı muvafakatname ve ebeveyn kimlik/vergi kodu kopyasıyla kabul edilir. Katılımcı kimlik bilgileri satın alma sonrası toplanır; resmi voucher 15-20 Aralık 2026'da gönderilir.",
+      "18 yaş altı katılımcılar (MINORENNI 2027 Formu): ebeveyn imzalı sorumluluk feragatnamesi (30/12/2026 - 03/01/2027) ve ebeveynin kimlik belgesi (ön/arka) ile vergi kodu kopyası WhatsApp +39 351 912 7047 üzerinden iletilerek kabul edilir.",
       "Gidiş-Dönüş Otobüs Transferi (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -1502,7 +1503,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       },
       {
         "q": "Online hizmet bedeli yüzde kaçtır?",
-        "a": "%15 indirimli Booking & Transaction Fee: 399€ paket 458,85€, 419€ paket 481,85€, Yarım Pansiyon +69,00€, Otobüs +57,50€."
+        "a": "%15 indirimli Concierge Service & Transaction Fees: 399€ paket 458,85€, 419€ paket 481,85€, Yarım Pansiyon +69,00€, Otobüs +57,50€."
       },
       {
         "q": "Charlie Disco Club girişi gerçekten ücretsiz mi?",
@@ -1634,7 +1635,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Gold 公寓套餐 / Platinum 公寓套餐); 2+ guests (Gold 酒店含早套餐 (B&B) / Platinum 酒店含早套餐 (B&B)).",
       "办理入住时现场支付：强制保险 12€ + 城市住宿税 6€（1.50€ x 4晚）+ 押金 50€（公寓扣除 10€ 水电与消毒费后退还 40€；酒店无损坏全额退还 50€）。",
       "基础费用不含：凭 WWW 手环享折扣的雪票与雪具租赁、公寓床品毛巾（酒店套餐已含）以及仅限 12月31日当晚的外部付费夜店门票。",
-      "未满18岁须持父母签署的免责授权书及父母身份证件与税号复印件。下单后提交全体出行人身份信息；官方入住凭证于 2026年12月15日至20日发送。",
+      "未满18周岁参与者（官方 MINORENNI 2027 表格）：须通过 WhatsApp +39 351 912 7047 提交家长签署的免责声明（2026/12/30 - 2027/01/03）以及家长身份证件正反面复印件与税号。",
       "往返大巴接送附加项 (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -1806,7 +1807,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (باقة شقة Gold / باقة شقة Platinum); 2+ guests (باقة فندق Gold B&B / باقة فندق Platinum B&B).",
       "تُدفع في الموقع عند تسجيل الوصول: تأمين إلزامي 12€ + ضريبة إقامة 6€ (1.50€ × 4 ليالٍ) + تأمين مسترد 50€ (في الشقق يُخصم 10€ للاستهلاك والتعقيم ويُسترد 40€؛ وفي الفندق يُسترد 50€).",
       "غير مشمول في السعر الأساسي: تذكرة المصاعد ومعدات التزلج بسعر مخفض بسوار WWW، الملاءات والمناشف في الشقق (مشمولة في الفندق)، وتذاكر النوادي الخارجية ليلة 31/12 فقط.",
-      "يُسمح للقاصرين دون 18 عاماً فقط بتفويض وإقرار موقع من الوالدين مع صورة هوية الوالد ورقمه الضريبي. تُجمع بيانات جميع المشاركين بعد الحجز ويُرسل القسيمة الرسمية بين 15 و20 ديسمبر 2026.",
+      "القاصرون دون 18 عاماً (نموذج MINORENNI 2027 الرسمي): يُسمح بمشاركتهم بتقديم إقرار إعفاء المسؤولية الموقّع من ولي الأمر (30/12/2026 - 03/01/2027) مع صورة الوجهين لهوية ولي الأمر والرقم الضريبي عبر واتساب +39 351 912 7047.",
       "إضافة حافلة ذهاب وعودة (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -1979,7 +1980,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Заплаща се на място при настаняване: задължителна застраховка 12€ + туристическа такса 6€ (1,50€ x 4 нощувки) + депозит 50€ (в апартамент 10€ се удържат за консумативи/дезинфекция и 40€ се връщат; в хотел се връщат 50€).",
       "Не са включени: ски карта и екипировка с отстъпка с WWW гривна, спално бельо и кърпи в апартамент (в Хотел B&B са включени) и външни клубове само в нощта на 31.12.",
       "Непълнолетни се допускат само с подписана родителска декларация и копие от лична карта и данъчен номер на родител. Данните се събират след покупка; официалният ваучер се изпраща между 15 и 20 декември 2026.",
-      "Добавка Автобус Двупосочно (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Добавка Автобус Двупосочно (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Непълнолетни под 18 г. (формуляр MINORENNI 2027): допускат се с подписана родителска декларация (30.12.2026 - 03.01.2027) и двустранно копие на документ за самоличност и данъчен код на родител чрез WhatsApp +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -2151,7 +2153,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Plaćanje na licu mjesta pri prijavi: obvezno osiguranje 12€ + boravišna pristojba 6€ (1,50€ x 4 noćenja) + polog 50€ (u apartmanu se zadržava 10€ za režije/dezinfekciju i vraća 40€; u hotelu se vraća 50€).",
       "Nije uključeno u osnovnu cijenu: skipass i najam opreme uz popust s WWW narukvicom, posteljina i ručnici u apartmanu (u Hotelu B&B uključeni) te vanjski klubovi samo u noći 31.12.",
       "Maloljetnici uz potpisanu suglasnost roditelja te presliku osobne iskaznice i poreznog broja roditelja. Podaci sudionika prikupljaju se nakon kupnje; vaučer stiže od 15. do 20. prosinca 2026.",
-      "Doplata Povratni Autobus (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Doplata Povratni Autobus (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Maloljetnici mlađi od 18 godina (obrazac MINORENNI 2027): sudjelovanje uz potpisanu roditeljsku izjavu (30.12.2026. - 03.01.2027.) te obostranu presliku osobne iskaznice i poreznog broja roditelja putem WhatsAppa +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -2323,7 +2326,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Platba na místě při check-inu: povinné pojištění 12€ + pobytová taxa 6€ (1,50€ x 4 noci) + kauce 50€ (v apartmánu 10€ spotřeba/dezinfekce a 40€ vratných; v hotelu 50€ vratných).",
       "Cena nezahrnuje: skipas a půjčovnu se slevou na WWW náramek, povlečení a ručníky v apartmánu (v Hotelu B&B v ceně) a externí kluby pouze o silvestrovské noci 31. 12.",
       "Nezletilí pouze s podepsaným souhlasem rodičů a kopií dokladu a daňového kódu rodiče. Údaje účastníků se vyplňují po nákupu; voucher dorazí mezi 15. a 20. prosincem 2026.",
-      "Příplatek Autobus Tam a Zpět (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Příplatek Autobus Tam a Zpět (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Nezletilí pod 18 let (formulář MINORENNI 2027): účast s podepsaným souhlasem rodičů (30.12.2026 - 03.01.2027) a oboustrannou kopií dokladu totožnosti a daňového kódu rodiče přes WhatsApp +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -2494,7 +2498,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Gold Lejlighedspakke / Platinum Lejlighedspakke); 2+ guests (Gold Hotel B&B Pakke / Platinum Hotel B&B Pakke).",
       "Betales lokalt ved check-in: obligatorisk forsikring 12€ + turistskat 6€ (1,50€ x 4 nætter) + depositum 50€ (i lejlighed tilbageholdes 10€ til forbrug/rengøring og 40€ refunderes; på hotel refunderes 50€).",
       "Ikke inkluderet: liftkort og skileje med rabat via WWW-armbånd, sengelinned/håndklæder i lejlighed (inkluderet på Hotel B&B) samt eksterne klubber kun nytårsaften 31/12.",
-      "Unge under 18 år kun med underskrevet forældreerklæring samt kopi af forælders ID og skattenummer. Deltagerdata indsamles efter køb; voucher sendes 15.-20. december 2026.",
+      "Unge under 18 år (MINORENNI 2027-formular): adgang med underskrevet forældreerklæring (30/12/2026 - 03/01/2027) samt kopi af for- og bagside af forælders ID og skattekode via WhatsApp +39 351 912 7047.",
       "Tillæg Bustransport Tur/Retur (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -2667,7 +2671,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Tasutakse kohapeal sisseregistreerimisel: kohustuslik kindlustus 12€ + turismimaks 6€ (1,50€ x 4 ööd) + tagatisraha 50€ (korteris peetakse kinni 10€ kulude/desinfitseerimise eest ja tagastatakse 40€; hotellis tagastatakse 50€).",
       "Baashind ei sisalda: soodushinnaga mäepiletit ja varustuse renti WWW käepaelaga, voodipesu/rätikuid korteris (Hotell B&B hinnas) ning välisklubisid ainult 31.12 ööl.",
       "Alaealised lubatud vaid vanema allkirjastatud volikirja/vastutusest vabastamise ja vanema dokumendi ning maksukoodi koopiaga. Osalejate andmed kogutakse pärast ostu; voucher saadetakse 15.-20. detsembril 2026.",
-      "Lisateenus Edasi-tagasi Bussitransfeer (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Lisateenus Edasi-tagasi Bussitransfeer (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Alla 18-aastased osalejad (MINORENNI 2027 vorm): lubatud vanema allkirjastatud vastutusest vabastamise avaldusega (30.12.2026 - 03.01.2027) ning vanema dokumendi mõlema poole koopia ja maksukoodiga WhatsAppis +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -2838,7 +2843,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Gold Huoneistopaketti / Platinum Huoneistopaketti); 2+ guests (Gold Hotelli B&B -paketti / Platinum Hotelli B&B -paketti).",
       "Maksetaan paikan päällä sisäänkirjautuessa: pakollinen vakuutus 12€ + majoitusvero 6€ (1,50€ x 4 yötä) + vakuusmaksu 50€ (huoneistossa 10€ pidätetään kuluihin/desinfiointiin ja 40€ palautetaan; hotellissa 50€ palautetaan).",
       "Perushintaan ei sisälly: alennettu hissilippu ja välinevuokra WWW-rannekkeella, lakanat ja pyyhkeet huoneistossa (Hotelli B&B:ssä sisältyvät) sekä ulkopuoliset klubit vain 31.12. yönä.",
-      "Alle 18-vuotiaat vain huoltajan allekirjoittamalla vastuuvapautuksella sekä huoltajan henkilöllisyystodistuksen ja veronumeron kopiolla. Osallistujatiedot kerätään oston jälkeen; virallinen voucher 15.-20.12.2026.",
+      "Alle 18-vuotiaat (MINORENNI 2027 -lomake): osallistuminen huoltajan allekirjoittamalla vastuuvapautuksella (30.12.2026 - 3.1.2027) sekä huoltajan henkilöllisyystodistuksen molempien puolten kopiolla ja verotunnuksella WhatsAppissa +39 351 912 7047.",
       "Lisäpalvelu Meno-paluu Bussikuljetus (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -3010,7 +3015,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Πακέτο Διαμέρισμα Gold / Πακέτο Διαμέρισμα Platinum); 2+ guests (Πακέτο Ξενοδοχείο Gold B&B / Πακέτο Ξενοδοχείο Platinum B&B).",
       "Πληρωτέα επιτόπου στο check-in: υποχρεωτική ασφάλιση 12€ + δημοτικός φόρος 6€ (1,50€ x 4 νύχτες) + εγγύηση 50€ (στο διαμέρισμα παρακρατούνται 10€ για κατανάλωση/απολύμανση και επιστρέφονται 40€· στο ξενοδοχείο επιστρέφονται 50€).",
       "Δεν περιλαμβάνονται: κάρτα skipass και ενοικίαση εξοπλισμού με έκπτωση βραχιολιού WWW, σεντόνια/πετσέτες στο διαμέρισμα (περιλαμβάνονται στο Ξενοδοχείο B&B) και εξωτερικά κλαμπ μόνο τη νύχτα 31/12.",
-      "Ανήλικοι κάτω των 18 δεκτοί μόνο με υπογεγραμμένη γονική δήλωση και αντίγραφο ταυτότητας/ΑΦΜ γονέα. Τα στοιχεία συμμετεχόντων συλλέγονται μετά την αγορά· το voucher αποστέλλεται 15-20 Δεκεμβρίου 2026.",
+      "Ανήλικοι κάτω των 18 ετών (Έντυπο MINORENNI 2027): δεκτοί με υπογεγραμμένη υπεύθυνη δήλωση γονέα (30/12/2026 - 03/01/2027) και αντίγραφο δύο όψεων της ταυτότητας και του ΑΦΜ του γονέα μέσω WhatsApp +39 351 912 7047.",
       "Προσθήκη Λεωφορείου Μετ' Επιστροφής (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -3182,7 +3187,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Gold Apartman Csomag / Platinum Apartman Csomag); 2+ guests (Gold Hotel B&B Csomag / Platinum Hotel B&B Csomag).",
       "Helyszínen fizetendő bejelentkezéskor: kötelező biztosítás 12€ + idegenforgalmi adó 6€ (1,50€ x 4 éj) + kaució 50€ (apartmanban 10€ rezsi/fertőtlenítés levonása után 40€ visszajár; hotelben 50€ visszajár).",
       "Az alapár nem tartalmazza: kedvezményes síbérlet és felszerelés WWW karszalaggal, ágynemű/törölköző apartmanban (Hotel B&B-ben benne van), valamint külső klubbelépők kizárólag 12.31. éjjelén.",
-      "18 év alattiak kizárólag szülői meghatalmazással és szülői igazolvány/adószám másolattal vehetnek részt. Utasadatok bekérése vásárlás után; hivatalos voucher 2026. december 15-20. között.",
+      "18 év alatti résztvevők (MINORENNI 2027 nyomtatvány): szülő által aláírt felelősségvállalási nyilatkozattal (2026.12.30. - 2027.01.03.), valamint a szülő igazolványának kétoldalas másolatával és adóazonosítójával vehetnek részt WhatsAppon (+39 351 912 7047).",
       "Oda-vissza Autóbusz Transzfer (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -3354,7 +3359,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Pacáiste Árasáin Gold / Pacáiste Árasáin Platinum); 2+ guests (Pacáiste Óstáin Gold B&B / Pacáiste Óstáin Platinum B&B).",
       "Iníoctha ar an láthair ag seiceáil isteach: árachas éigeantach 12€ + cáin turasóireachta 6€ (1,50€ x 4 oíche) + éarlais 50€ (in árasán coinnítear 10€ ar fhóntais/díghalrú agus aisíoctar 40€; in óstán aisíoctar 50€).",
       "Níl san áireamh sa bhunphraghas: pas sciála agus cíos trealaimh ar lascaine le banda láimhe WWW, línéadach tí in árasán (san áireamh in Óstán B&B) agus clubanna seachtracha oíche 31/12 amháin.",
-      "Mionaoisigh faoi 18 ceadaithe le tarscaoileadh sínithe ag tuismitheoirí agus cóip d'aitheantas/cód cánach an tuismitheora amháin. Bailítear sonraí na rannpháirtithe tar éis ceannaigh; dearbhán idir 15-20 Nollaig 2026.",
+      "Daoine faoi 18 mbliana (Foirm MINORENNI 2027): ceadaithe le tarscaoileadh tuismitheora sínithe (30/12/2026 - 03/01/2027) mar aon le cóip tosaigh/cúil d'aitheantas agus cód cánach tuismitheora trí WhatsApp +39 351 912 7047.",
       "Forlíonadh Cóiste Turas Cruinn (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -3527,7 +3532,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Jāmaksā uz vietas reģistrējoties: obligātā apdrošināšana 12€ + tūrisma nodoklis 6€ (1,50€ x 4 naktis) + drošības nauda 50€ (apartamentos 10€ ietur par komunālajiem/dezinfekciju un 40€ atdod; viesnīcā atdod 50€).",
       "Pamatcenā nav iekļauts: pacēlāju karte un noma ar atlaidi ar WWW aproci, gultasveļa/dvieļi apartamentos (Viesnīcā B&B iekļauti) un ārējie klubi tikai 31.12. naktī.",
       "Nepilngadīgie tikai ar vecāku parakstītu pilnvaru un vecāka dokumenta/nodokļu koda kopiju. Dalībnieku dati tiek iesniegti pēc pirkuma; vaučeris 15.-20. decembrī.",
-      "Piemaksa Autobuss Turp un Atpakaļ (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Piemaksa Autobuss Turp un Atpakaļ (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Nepilngadīgie līdz 18 g. (veidlapa MINORENNI 2027): atļauts piedalīties ar vecāku parakstītu atbildības atrunu (30.12.2026. - 03.01.2027.) un vecāka dokumenta abpusēju kopiju un nodokļu kodu WhatsApp +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -3699,7 +3705,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Mokama vietoje atvykus: privalomas draudimas 12€ + kurorto mokestis 6€ (1,50€ x 4 naktys) + užstatas 50€ (apartamentuose 10€ išskaičiuojama už komunalines/dezinfekciją ir 40€ grąžinama; viešbutyje grąžinama 50€).",
       "Į bazinę kainą neįskaičiuota: slidinėjimo pasas ir nuoma su WWW apyrankės nuolaida, patalynė ir rankšluosčiai apartamentuose (Viešbutyje B&B įskaičiuota) bei išoriniai klubai tik 12-31 naktį.",
       "Nepilnamečiai įleidžiami tik su tėvų pasirašytu sutikimu bei tėvų dokumento ir mokesčių kodo kopija. Dalyvių duomenys surenkami po pirkimo; vaučeris siunčiamas gruodžio 15-20 d.",
-      "Priedas Autobusas Pirmyn ir Atgal (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Priedas Autobusas Pirmyn ir Atgal (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Nepilnamečiai iki 18 m. (MINORENNI 2027 forma): įleidžiami pateikus tėvų pasirašytą sutikimą (2026-12-30 - 2027-01-03) bei tėvų asmens dokumento abiejų pusių kopiją ir mokesčių kodą per WhatsApp +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -3870,7 +3877,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Pakkett Appartament Gold / Pakkett Appartament Platinum); 2+ guests (Pakkett Lukanda Gold B&B / Pakkett Lukanda Platinum B&B).",
       "Jitħallsu fuq il-post fiċ-check-in: assigurazzjoni obbligatorja 12€ + taxxa tat-turiżmu 6€ (1,50€ x 4 iljieli) + depożitu 50€ (fl-appartament jinżammu 10€ għall-konsum/sanitizzazzjoni u jingħataw lura 40€; fil-lukanda jingħataw lura 50€).",
       "Mhux inklużi fil-prezz bażi: skipass u kiri ta' tagħmir bi skont bil-brazzuletta WWW, lożor u xugamani fl-appartament (inklużi fil-Lukanda B&B) u klabbs esterni biss fil-lejl ta' 31/12.",
-      "Minuri taħt it-18-il sena ammessi biss b'dikjarazzjoni ffirmata mill-ġenituri u kopja tad-dokument u kodiċi fiskali tal-ġenitur. Id-dettalji tal-parteċipanti jinġabru wara x-xiri; il-vawċer jintbagħat bejn il-15 u l-20 ta' Diċembru 2026.",
+      "Minuri taħt it-18-il sena (Formola MINORENNI 2027): ammessi b'dikjarazzjoni ffirmata mill-ġenituri (30/12/2026 - 03/01/2027) flimkien ma' kopja ta' quddiem u ta' wara tad-dokument u l-kodiċi fiskali tal-ġenitur fuq WhatsApp +39 351 912 7047.",
       "Suppliment Kowċ Bir-Ritorn (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -4043,7 +4050,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Płatne na miejscu przy zameldowaniu: obowiązkowe ubezpieczenie 12€ + taksa klimatyczna 6€ (1,50€ x 4 noce) + kaucja 50€ (w apartamencie 10€ potrącane za media/dezynfekcję, 40€ zwracane; w hotelu 50€ zwracane).",
       "Cena bazowa nie obejmuje: skipassu i wypożyczalni ze zniżką na opaskę WWW, pościeli i ręczników w apartamencie (w Hotelu B&B w cenie) oraz klubów zewnętrznych wyłącznie w noc 31.12.",
       "Osoby niepełnoletnie wyłącznie z podpisaną zgodą rodziców oraz kopią dowodu i numeru podatkowego rodzica. Dane uczestników zbierane po zakupie; oficjalny voucher wysyłany między 15 a 20 grudnia 2026.",
-      "Dopłata Autokar w Obie Strony (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Dopłata Autokar w Obie Strony (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Osoby niepełnoletnie poniżej 18 lat (formularz MINORENNI 2027): udział za podpisaną zgodą rodzica (30.12.2026 - 03.01.2027) wraz z dwustronną kopią dokumentu tożsamości i kodu podatkowego rodzica przez WhatsApp +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -4214,7 +4222,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Pachet Apartament Gold / Pachet Apartament Platinum); 2+ guests (Pachet Hotel Gold B&B / Pachet Hotel Platinum B&B).",
       "De achitat la fața locului la check-in: asigurare obligatorie 12€ + taxă de stațiune 6€ (1,50€ x 4 nopți) + garanție 50€ (în apartament se rețin 10€ pentru utilități/igienizare și se restituie 40€; la hotel se restituie 50€).",
       "Exclus din tariful de bază: skipass și închiriere echipament cu reducere pe baza brățării WWW, lenjerie și prosoape în apartament (incluse la Hotel B&B) și cluburile externe doar în noaptea de 31.12.",
-      "Minorii sub 18 ani sunt acceptați doar cu acord și declarație semnată de părinți plus copie act identitate și cod fiscal părinte. Datele participanților se transmit după achiziție; voucherul oficial sosește între 15 și 20 decembrie 2026.",
+      "Minori sub 18 ani (Formularul Oficial MINORENNI 2027): admiși cu declarația parentală semnată (30.12.2026 - 03.01.2027) însoțită de copia față/verso a actului de identitate și codului fiscal al părintelui pe WhatsApp +39 351 912 7047.",
       "Supliment Autocar Dus-Întors (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -4386,7 +4394,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Apartmán Gold / Apartmán Platinum); 2+ guests (Hotel Gold B&B / Hotel Platinum B&B).",
       "Platba na mieste pri registrácii: povinné poistenie 12€ + miestna daň 6€ (1,50€ x 4 noci) + kaucia 50€ (v apartmáne sa zadrží 10€ za energie/dezinfekciu a vráti 40€; v hoteli sa vráti 50€).",
       "Základná cena nezahŕňa: skipas a požičovňu so zľavou na WWW náramok, posteľnú bielizeň a uteráky v apartmáne (v Hoteli B&B sú zahrnuté) a externé kluby iba počas noci 31. 12.",
-      "Mladiství do 18 rokov iba s podpísaným súhlasom rodičov a kópiou dokladu totožnosti a daňového kódu rodiča. Údaje účastníkov sa odovzdávajú po kúpe; oficiálny poukaz prichádza medzi 15. a 20. decembrom 2026.",
+      "Mladiství do 18 rokov (formulár MINORENNI 2027): účasť s podpísaným vyhlásením rodiča (30.12.2026 - 03.01.2027) a obojstrannou kópiou dokladu totožnosti a daňového čísla rodiča cez WhatsApp +39 351 912 7047.",
       "Príplatok Autobus Tam a Späť (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -4559,7 +4567,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Plačilo na kraju samem ob prijavi: obvezno zavarovanje 12€ + turistična taksa 6€ (1,50€ x 4 nočitve) + kavcija 50€ (v apartmaju se zadrži 10€ za stroške/razkuževanje in vrne 40€; v hotelu se vrne 50€).",
       "Ni vključeno v osnovno ceno: smučarska vozovnica in izposoja s popustom na WWW zapestnico, posteljnina/brisače v apartmaju (v Hotelu B&B vključeno) in zunanji klubi samo v noči 31. 12.",
       "Mladoletni le s podpisanim soglasjem staršev ter kopijo osebnega dokumenta in davčne številke starša. Podatki udeležencev se zberejo po nakupu; vavčer med 15. in 20. decembrom 2026.",
-      "Doplačilo Povratni Avtobus (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Doplačilo Povratni Avtobus (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Mladoletniki pod 18 let (obrazec MINORENNI 2027): udeležba s podpisano izjavo staršev (30.12.2026 - 03.01.2027) ter obojestransko kopijo osebnega dokumenta in davčne številke starša prek WhatsAppa +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -4730,7 +4739,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Lägenhetspaket Gold / Lägenhetspaket Platinum); 2+ guests (Hotellpaket Gold B&B / Hotellpaket Platinum B&B).",
       "Betalas på plats vid incheckning: obligatorisk försäkring 12€ + turistskatt 6€ (1,50€ x 4 nätter) + deposition 50€ (i lägenhet behålls 10€ för drift/sanering och 40€ återbetalas; på hotell återbetalas 50€).",
       "Ingår ej i baspriset: liftkort och skidhyra med rabatt via WWW-armband, lakan/handdukar i lägenhet (ingår på Hotell B&B) samt externa klubbar enbart nyårsnatten 31/12.",
-      "Minderåriga under 18 år endast med undertecknat föräldramedgivande samt kopia på förälders ID och skattenummer. Deltagaruppgifter samlas in efter köp; voucher skickas 15-20 december 2026.",
+      "Minderåriga under 18 år (formulär MINORENNI 2027): tillåtna med undertecknat föräldramedgivande (30/12/2026 - 03/01/2027) samt kopia av fram- och baksida på förälders ID och skattekod via WhatsApp +39 351 912 7047.",
       "Tillägg Bussresa Tur & Retur (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -4902,7 +4911,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Leilighetspakke Gold / Leilighetspakke Platinum); 2+ guests (Hotellpakke Gold B&B / Hotellpakke Platinum B&B).",
       "Betales lokalt ved innsjekk: obligatorisk forsikring 12€ + turistskatt 6€ (1,50€ x 4 netter) + depositum 50€ (i leilighet holdes 10€ igjen for strøm/rens og 40€ refunderes; på hotell refunderes 50€).",
       "Ikke inkludert: heiskort ogutleie med rabatt via WWW-armbånd, sengetøy/håndklær i leilighet (inkludert på Hotell B&B) samt eksterne klubber kun nyttårsaften 31/12.",
-      "Mindreårige under 18 år kun med signert foreldresamtykke og kopi av forelders ID og skattenummer. Deltakerinfo samles inn etter kjøp; voucher sendes 15.-20. desember 2026.",
+      "Mindreårige under 18 år (MINORENNI 2027-skjema): tillatt med signert foreldresamtykke (30/12/2026 - 03/01/2027) samt kopi av begge sider av forelders ID og skattekode via WhatsApp +39 351 912 7047.",
       "Tillegg Buss Tur/Retur (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -5074,7 +5083,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Gold Íbúðarpakki / Platinum Íbúðarpakki); 2+ guests (Gold Hótel B&B Pakki / Platinum Hótel B&B Pakki).",
       "Greiðist á staðnum við innritun: skyldutrygging 12€ + gistináttaskattur 6€ (1,50€ x 4 nætur) + tryggingargjald 50€ (í íbúð haldið eftir 10€ vegna reksturs/sótthreinsunar og 40€ endurgreitt; á hóteli 50€ endurgreitt).",
       "Ekki innifalið í grunnverði: skíðapassi og leiga með afslætti gegn WWW-armbandi, rúmföt/handklæði í íbúð (innifalið á Hótel B&B) og utanaðkomandi klúbbar eingöngu gamlárskvöld 31.12.",
-      "Ungmenni undir 18 ára aðeins með undirrituðu leyfi foreldra ásamt afriti af skilríkjum og kennitölu/skattnúmeri foreldris. Upplýsingar þátttakenda teknar saman eftir kaup; ferðaskírteini sent 15.-20. desember 2026.",
+      "Ungmenni yngri en 18 ára (MINORENNI 2027 eyðublað): heimil þátttaka með undirrituðu samþykki foreldris (30.12.2026 - 03.01.2027) ásamt afriti af báðum hliðum skilríkja og skattkóða foreldris á WhatsApp +39 351 912 7047.",
       "Viðbót Rútuferð Fram og Til Baka (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -5247,7 +5256,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Оплачується на місці під час заселення: обов'язкове страхування 12€ + туристичний збір 6€ (1,50€ x 4 ночі) + застава 50€ (в апартаментах 10€ утримується за комунальні послуги та дезінфекцію, 40€ повертається; у готелі повертається 50€).",
       "Не входить у базову ціну: скі-пас і прокат зі знижкою за браслетом WWW, постільна білизна та рушники в апартаментах (у Готелі B&B включені) та зовнішні клуби лише в ніч 31.12.",
       "Неповнолітні допускаються лише з підписаним дозволом батьків та копією паспорта й податкового коду одного з батьків. Дані учасників збираються після оплати; ваучер надсилається 15-20 грудня 2026.",
-      "Доплата Автобус Туди-Назад (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Доплата Автобус Туди-Назад (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Неповнолітні до 18 років (форма MINORENNI 2027): допускаються за підписаною заявою батьків (30.12.2026 - 03.01.2027) разом із двосторонньою копією документа та податкового коду одного з батьків у WhatsApp +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -5418,7 +5428,7 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "4-8 guests (Paketa Apartament Gold / Paketa Apartament Platinum); 2+ guests (Paketa Hotel Gold B&B / Paketa Hotel Platinum B&B).",
       "Paguhen në vend gjatë check-in: sigurim i detyrueshëm 12€ + taksë qëndrimi 6€ (1,50€ x 4 net) + garanci 50€ (në apartament mbahen 10€ për konsum/dezinfektim dhe kthehen 40€; në hotel kthehen 50€).",
       "Nuk përfshihen në çmimin bazë: skipass dhe qiraja e pajisjeve me zbritje me byzylykun WWW, çarçafët/peshqirët në apartament (të përfshira në Hotel B&B) dhe klubet e jashtme vetëm natën e 31.12.",
-      "Të miturit nën 18 vjeç lejohen vetëm me autorizim të firmosur nga prindërit dhe kopje të dokumentit e kodit fiskal të prindit. Të dhënat e pjesëmarrësve mblidhen pas blerjes; kuponi dërgohet më 15-20 dhjetor 2026.",
+      "Të miturit nën 18 vjeç (Formulari MINORENNI 2027): pranohen me deklaratë prindërore të firmosur (30/12/2026 - 03/01/2027) së bashku me kopjen para/mbrapa të dokumentit dhe kodit fiskal të prindit në WhatsApp +39 351 912 7047.",
       "Shtesë Autobus Vajtje-Ardhje (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
     ],
     "offerPricesEur": [
@@ -5591,7 +5601,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Plaćanje na licu mesta pri prijavi: obavezno osiguranje 12€ + boravišna taksa 6€ (1,50€ x 4 noćenja) + depozit 50€ (u apartmanu se zadržava 10€ za troškove/dezinfekciju i vraća 40€; u hotelu se vraća 50€).",
       "Nije uključeno u osnovnu cenu: skipas i renta opreme sa popustom uz WWW narukvicu, posteljina i peškiri u apartmanu (u Hotelu B&B uključeni) i eksterni klubovi samo u noći 31.12.",
       "Maloletnici samo uz potpisanu saglasnost roditelja i kopiju lične karte i poreskog broja roditelja. Podaci učesnika dostavljaju se nakon kupovine; vaučer stiže između 15. i 20. decembra 2026.",
-      "Doplata Povratni Autobus (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Doplata Povratni Autobus (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Maloletnici mlađi od 18 godina (obrazac MINORENNI 2027): učešće uz potpisanu roditeljsku saglasnost (30.12.2026. - 03.01.2027.) i obostranu kopiju ličnog dokumenta i poreskog broja roditelja putem WhatsApp-a +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -5763,7 +5774,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Plaćanje na licu mjesta pri prijavi: obavezno osiguranje 12€ + boravišna taksa 6€ (1,50€ x 4 noćenja) + depozit 50€ (u apartmanu se zadržava 10€ za troškove/dezinfekciju i vraća 40€; u hotelu se vraća 50€).",
       "Nije uključeno u osnovnu cijenu: skipas i najam opreme sa popustom uz WWW narukvicu, posteljina i peškiri u apartmanu (u Hotelu B&B uključeni) te eksterni klubovi samo u noći 31.12.",
       "Maloljetnici samo uz potpisanu saglasnost roditelja i kopiju ličnog dokumenta i poreznog broja roditelja. Podaci učesnika prikupljaju se nakon kupovine; vaučer stiže od 15. do 20. decembra 2026.",
-      "Doplata Povratni Autobus (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Doplata Povratni Autobus (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Maloljetnici mlađi od 18 godina (obrazac MINORENNI 2027): učešće uz potpisanu roditeljsku izjavu (30.12.2026. - 03.01.2027.) i obostranu kopiju dokumenta i poreskog broja roditelja putem WhatsAppa +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,
@@ -5935,7 +5947,8 @@ const APRICA_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLocalizedEventCont
       "Се плаќа на лице место при пријавување: задолжително осигурување 12€ + туристичка такса 6€ (1,50€ x 4 ноќевања) + депозит 50€ (во апартман се задржуваат 10€ за трошоци/дезинфекција и се враќаат 40€; во хотел се враќаат 50€).",
       "Не е вклучено во основната цена: ски-карта и изнајмување опрема со попуст со WWW алка, постелнина и пешкири во апартман (во Хотел B&B се вклучени) и надворешни клубови само во ноќта на 31.12.",
       "Малолетници само со потпишана согласност од родители и копија од личен документ и даночен број на родител. Податоците се собираат по купувањето; ваучерот се испраќа од 15 до 20 декември 2026.",
-      "Доплата Повратен Автобус (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047."
+      "Доплата Повратен Автобус (+50€): 100% (-7d). WhatsApp Concierge +39 351 912 7047.",
+      "Малолетници под 18 години (образец MINORENNI 2027): дозволено учество со потпишана родителска изјава (30.12.2026 - 03.01.2027) и двострана копија од личен документ и даночен број на родител преку WhatsApp +39 351 912 7047."
     ],
     "offerPricesEur": [
       399,

@@ -27,6 +27,7 @@ import {
 import { getApricaWinterWeekNyeContent } from '@/lib/capodanno/apricaWinterWeek35';
 import { getBergamoBresciaNyeContent } from '@/lib/capodanno/bergamoBresciaNye35';
 import { getCapodannoAMilanoEventContent35 } from '@/lib/capodanno/capodannoAMilanoNye35';
+import { getAlessandroMountainNyeContent } from '@/lib/capodanno/alessandroMountainNye35';
 import {
   buildFallbackLocalizedEventContent35,
   formatCapodannoHours35,
@@ -676,6 +677,8 @@ function getOverrideEventContent(slug: string, locale: string): CapodannoLocaliz
   if (slug === 'capodanno-ceresio-7-milano') return getCeresio7ClosedNyeContent(locale);
   const cam35 = getCapodannoAMilanoEventContent35(slug, locale);
   if (cam35) return cam35;
+  const alessandroMtn = getAlessandroMountainNyeContent(slug, locale);
+  if (alessandroMtn) return alessandroMtn;
   const bgBs = getBergamoBresciaNyeContent(slug, locale);
   if (bgBs) return bgBs;
   const qc = getQcTermeAndSirmioneOverride35(slug, locale);

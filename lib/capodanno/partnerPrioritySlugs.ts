@@ -81,6 +81,13 @@ export const CAPODANNO_NON_PARTNER_PRIORITY_SLUGS: readonly string[] = [
   'capodanno-new-york-lounge-milano',
   'capodanno-agriturismo-dolce-luna-milano',
   'capodanno-cascina-corten-milano',
+  'capodanno-the-box-courmayeur',
+  'capodanno-super-g-madonna-di-campiglio',
+  'capodanno-zangola-club-madonna-di-campiglio',
+  'capodanno-super-g-cervinia',
+  'capodanno-super-g-cortina',
+  'capodanno-bormio-residence-le-orchidee',
+  'capodanno-chiesa-valmalenco-baita-campanacci',
 ];
 
 export const CAPODANNO_PARTNER_PRIORITY_SLUGS: readonly string[] = [

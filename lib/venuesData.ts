@@ -349,12 +349,12 @@ export const venuesData: Venue[] = [
     localizedContent: {
       name: { en: "MIB Milano", it: "MIB Milano" },
       description: {
-        en: "Rooftop aperitivo with a clean view over the city. Brass, marble, the right cocktail as the lights come on.",
-        it: "Aperitivo in rooftop con vista pulita sulla città. Ottone, marmo, il cocktail giusto mentre si accendono le luci."
+        en: "Piazza Affari dinner-show and clubbing landmark (Via Gaetano Negri 10, 300 m from Duomo; ZTL Mon-Fri until 19:30, plus a double private lounge for 80-100 guests). Thursday: Aperitivo €15 (1 drink + buffet) or €20 (Open Wine + buffet + table until 23:00), list €1 before 01:00 then €15W/€20M, tables Pista €180 x6 / Privé €250 x6. Friday & Saturday: Aperitivo €15 / €25 (2 drinks + table) / €35 (private buffet + table; bottles Spumante €60, Bellavista €100, Spirits €120), Served Singing Dinner €50 (3 courses) or €60 (4 courses, Seafood/Meat/Veg, 1 wine per 3 guests), Club Tables Pista €200 x6 / Privé €300 x5 (Moët €250-€300, Belvedere/Grey Goose/Ciroc €300-€320, Dom Pérignon €600, Cristal/Armand €700, Don Julio 1942 €800, Clase Azul €1,000).",
+        it: "Punto di riferimento in Piazza Affari tra Cena Cantata e clubbing (Via Gaetano Negri 10, a 300 m dal Duomo; ZTL lun-ven fino alle 19:30, più doppia saletta privata da 80-100 ospiti). Giovedì: Aperitivo 15 € (1 drink + buffet) o 20 € (Open Wine + buffet + tavolo fino alle 23:00), lista 1 € entro le 01:00 poi 15 € Donna / 20 € Uomo, tavoli Pista 180 € x6 / Privé 250 € x6. Venerdì e Sabato: Aperitivo 15 € / 25 € (2 drink + tavolo) / 35 € (buffet privato + tavolo; bottiglie Spumante 60 €, Bellavista 100 €, Superalcolico 120 €), Cena Servita Cantata 50 € (3 portate) o 60 € (4 portate Mare/Terra/Veg, 1 vino ogni 3 ospiti), Tavoli Club Pista 200 € x6 / Privé 300 € x5 (Moët 250-300 €, Belvedere/Grey Goose/Ciroc 300-320 €, Dom Pérignon 600 €, Cristal/Armand 700 €, Don Julio 1942 800 €, Clase Azul 1.000 €)."
       },
       dressCode: { en: "Business Elegant", it: "Business Elegant" },
       altTextImg: { en: "MIB Milano Dinner Show", it: "Cena Spettacolo al MIB Milano" },
-      insiderTip: { en: "Golden hour is the window: get there by 18:30.", it: "L'ora d'oro è la finestra giusta: arriva entro le 18:30." }
+      insiderTip: { en: "Mind the Piazza Affari ZTL active Mon-Fri until 19:30; book the €50/€60 Singing Dinner or €200/€300 after-dinner bottle tables via WhatsApp (+39 351 912 7047).", it: "Attenzione alla ZTL di Piazza Affari attiva lun-ven fino alle 19:30; prenota la Cena Cantata da 50/60 € o i tavoli club da 200/300 € su WhatsApp (+39 351 912 7047)." }
     },
     image: "/images/mib-milano.webp",
     isManaged: true,
@@ -754,12 +754,12 @@ export const venuesData: Venue[] = [
     localizedContent: {
       name: { en: "The Club", it: "The Club" },
       description: {
-        en: "High-energy, commercial, made for groups. Big sound, big tables, a floor that doesn't sit down.",
-        it: "Alta energia, commerciale, fatto per i gruppi. Sound grosso, tavoli grossi, una pista che non si siede mai."
+        en: "Brera flagship club open Wednesday to Sunday (23:30-05:00, Corso Garibaldi 97): ONE TWO (Wed), ATLANTA (Thu), FIRST CLASS (Fri), GIRLS REPUBLIC (Sat), and SUPERBE (Sun). Official VIP tables: Pista €200 x6, Console Gold €220 x6, Privé White €600 x12, Super Privé on request. Bottle list: Smirnoff €200, Moët / Ciroc / Belvedere / Grey Goose / Hendrick's / Tanqueray 10 €250 (Gold/Privé +€50), Moët Ice / Gin Mare / Don Julio Blanco €300, Ruinart BdB / Don Julio Reposado €400, Dom Pérignon €600, Cristal / Armand de Brignac €700, Don Julio 1942 €800, Clase Azul Reposado €1,000.",
+        it: "Storico club di riferimento a Brera aperto da mercoledì a domenica (23:30-05:00, Corso Garibaldi 97): ONE TWO (mer), ATLANTA (gio), FIRST CLASS (ven), GIRLS REPUBLIC (sab) e SUPERBE (dom). Tavoli VIP ufficiali: Pista 200 € x6, Console Gold 220 € x6, Privé White 600 € x12, Super Privé su richiesta. Listino bottiglie: Smirnoff 200 €, Moët / Ciroc / Belvedere / Grey Goose / Hendrick's / Tanqueray 10 250 € (Gold/Privé +50 €), Moët Ice / Gin Mare / Don Julio Blanco 300 €, Ruinart BdB / Don Julio Reposado 400 €, Dom Pérignon 600 €, Cristal / Armand de Brignac 700 €, Don Julio 1942 800 €, Clase Azul Reposado 1.000 €."
       },
       dressCode: { en: "Trendy & Clubwear", it: "Trendy e Clubwear" },
       altTextImg: { en: "The Club Dancefloor", it: "Pista da ballo del The Club" },
-      insiderTip: { en: "Best with a table and six friends. Lone arrivals wait at the door.", it: "Dà il meglio con un tavolo e sei amici. Chi arriva da solo aspetta alla porta." }
+      insiderTip: { en: "Best booked as a group of 6 at Pista (€200) or Console Gold (€220), or 12 at Privé White (€600) via WhatsApp (+39 351 912 7047).", it: "Perfetto in gruppo da 6 con tavolo Pista (200 €) o Console Gold (220 €), oppure in 12 al Privé White (600 €) su WhatsApp (+39 351 912 7047)." }
     },
     image: "/images/the-club-milano.webp",
     isManaged: true,
@@ -795,8 +795,8 @@ export const venuesData: Venue[] = [
     localizedContent: {
       name: { en: "Aria Club Milano", it: "Aria Club Milano" },
       description: {
-        en: "Summer open-air club near San Siro (regular public season May–September; closed for regular winter clubbing except special events such as NYE, while its heated indoor Sala Privata remains bookable all winter for private corporate events, graduations, and birthdays). In summer: aperitivo buffet from 19:30, then open-air club with Dance Floor, Privé Aria and Privé DJ tables.",
-        it: "Club estivo open-air vicino a San Siro (stagione pubblica regolare maggio–settembre; chiuso per le serate regolari invernali salvo eventi speciali come Capodanno, mentre la Sala Privata interna riscaldata resta prenotabile tutto l'inverno per eventi privati aziendali, lauree e compleanni). In estate: aperitivo a buffet dalle 19:30, poi club all'aperto con tavoli Pista, Privé Aria e Privé DJ."
+        en: "Summer open-air club near San Siro (regular public season May–September; closed for regular winter clubbing except special events such as NYE, while its heated indoor Sala Privata remains bookable all winter for private corporate events, graduations, and birthdays). Summer tables & bottles: Dance Floor €200 x6, Privé Aria €500 x10, Privé DJ €600 x10 (Lamborghini Brut/Smirnoff/Tanqueray €200, Moët/Grey Goose/Belvedere/Hendrick's €250, Don Julio Blanco €300, Dom Pérignon €550, Cristal €650, Don Julio 1942 €750, Armand €850, Clase Azul €900; Privé +€50, Super Privé +€100).",
+        it: "Club estivo open-air vicino a San Siro (stagione pubblica regolare maggio–settembre; chiuso per le serate regolari invernali salvo eventi speciali come Capodanno, mentre la Sala Privata interna riscaldata resta prenotabile tutto l'inverno per eventi privati aziendali, lauree e compleanni). Tavoli e bottiglie estivi: Pista 200 € x6, Privé Aria 500 € x10, Privé DJ 600 € x10 (Lamborghini Brut/Smirnoff/Tanqueray 200 €, Moët/Grey Goose/Belvedere/Hendrick's 250 €, Don Julio Blanco 300 €, Dom Pérignon 550 €, Cristal 650 €, Don Julio 1942 750 €, Armand 850 €, Clase Azul 900 €; Privé +50 €, Super Privé +100 €)."
       },
       dressCode: { en: "Smart Elegant: No sportswear, no sneakers", it: "Smart Elegant: No abbigliamento sportivo, no sneakers" },
       altTextImg: { en: "Aria Club Milano interior dancefloor San Siro nightclub", it: "Aria Club Milano interno pista da ballo San Siro discoteca" },
