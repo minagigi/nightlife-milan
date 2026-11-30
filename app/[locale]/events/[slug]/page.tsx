@@ -95,7 +95,7 @@ import { notFound, permanentRedirect } from 'next/navigation';
 import { tr } from '@/lib/i18n/t';
 import { getLocaleDef, hreflangAlternates, indexedLocaleCodes, localePrefix, canonicalPageUrl, type LocaleCode } from '@/lib/i18n/locales';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
-import { getLocalizedEventSlug35 } from '@/lib/i18n/localizedSlugs35';
+import { getLocalizedEventSlug35, localizeInternalHref } from '@/lib/i18n/localizedSlugs35';
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
@@ -780,6 +780,17 @@ export default async function EventPage({ params }: Props) {
   
   const weeklyEvent = getWeeklyEventBySlug(slug);
   if (weeklyEvent) {
+    const lowerSlug = slug.toLowerCase();
+    if (
+      (weeklyEvent.id === '55milano-sunday' && lowerSlug.includes('latin-night')) ||
+      (weeklyEvent.id === 'voya-sunday' && lowerSlug.includes('skyline-brunch'))
+    ) {
+      const targetBase =
+        weeklyEvent.id === '55milano-sunday'
+          ? '/events/55milano-sunday-royal-apericena'
+          : '/events/voya-sunday-skyline-sunset';
+      permanentRedirect(localizeInternalHref(targetBase, locale as LocaleCode));
+    }
     const isIt = locale === 'it';
     const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
     const weeklyVenue = getVenueById(`v-${weeklyEvent.clubSlug}`);

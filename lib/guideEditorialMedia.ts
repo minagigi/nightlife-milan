@@ -851,7 +851,7 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/venues/55-milano/55-milano-interior-06.webp": "1e4f1d4d59dbcd95",
   "/images/venues/55-milano/55-milano-interior-07.webp": "31091dbeb7991ad3",
   "/images/venues/55-milano/55-milano-saturday-the-wall-01.webp": "1f1f3e5250313d8f",
-  "/images/venues/55-milano/55-milano-sunday-latino-americano-01.webp": "e0e7ae64d253234e",
+  "/images/venues/55-milano/55-milano-sunday-royal-apericena-01.webp": "e0e7ae64d253234e",
   "/images/venues/apollo-milano/apollo-milano-interior-01.webp": "920daeaf0dcc0c74",
   "/images/venues/apollo-milano/apollo-milano-interior-02.webp": "c7667cd2932b2ff6",
   "/images/venues/apollo-milano/apollo-milano-interior-03.webp": "0f0f1f2e3b151e0f",

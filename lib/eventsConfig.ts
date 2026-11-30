@@ -60,6 +60,10 @@ const LEGACY_WEEKLY_ALIASES: Record<string, string> = {
   'absolutely': 'justme-wednesday',
   'justme-thursday-viziatissima': 'justme-thursday',
   'viziatissima': 'justme-thursday',
+  '55milano-sunday-latin-night': '55milano-sunday',
+  'latin-night': '55milano-sunday',
+  'voya-sunday-skyline-brunch': 'voya-sunday',
+  'skyline-brunch': 'voya-sunday',
 };
 
 export const getWeeklyEventBySlug = (slug: string): WeeklyEvent | undefined => {
@@ -508,7 +512,7 @@ export const weeklyEvents: WeeklyEvent[] = [
     clubName: 'Voya Rooftop',
     day: 'sunday',
     dayOfWeek: 0,
-    eventSlug: 'skyline-brunch',
+    eventSlug: 'skyline-sunset',
     name: 'Skyline Sunset & Royal Aperitivo',
     genres: ['Lounge', 'Deep House'],
     target: '25+, Professionals, Couples & Skyline Crowd',
@@ -639,7 +643,7 @@ export const weeklyEvents: WeeklyEvent[] = [
     clubName: '55 Milano',
     day: 'sunday',
     dayOfWeek: 0,
-    eventSlug: 'latin-night',
+    eventSlug: 'royal-apericena',
     name: 'Royal Apericena XL & Sunday Lounge',
     genres: ['Lounge', 'Commercial', 'Deep House'],
     target: '23+, Professionals, Graduations & Stylish Milanese Crowd',

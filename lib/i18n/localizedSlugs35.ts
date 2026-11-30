@@ -1052,13 +1052,13 @@ const WEEKLY_EVENT_DEFS: Array<{ canonicalSlug: string; clubKey: string; day: st
   { canonicalSlug: 'voya-thursday-rooftop-experience', clubKey: 'voya-rooftop', day: 'thursday', partyName: 'rooftop-experience', shortAliases: ['voya-thursday', 'voya-thursday-desacato'] },
   { canonicalSlug: 'voya-friday-rooftop-experience', clubKey: 'voya-rooftop', day: 'friday', partyName: 'rooftop-experience', shortAliases: ['voya-friday', 'voya-friday-friday-night'] },
   { canonicalSlug: 'voya-saturday-rooftop-experience', clubKey: 'voya-rooftop', day: 'saturday', partyName: 'rooftop-experience', shortAliases: ['voya-saturday', 'voya-saturday-rehab'] },
-  { canonicalSlug: 'voya-sunday-skyline-brunch', clubKey: 'voya-rooftop', day: 'sunday', partyName: 'skyline-brunch', shortAliases: ['skyline-brunch', 'voya-sunday'] },
+  { canonicalSlug: 'voya-sunday-skyline-sunset', clubKey: 'voya-rooftop', day: 'sunday', partyName: 'skyline-sunset-aperitivo', shortAliases: ['skyline-sunset-aperitivo', 'skyline-sunset', 'voya-sunday'] },
   { canonicalSlug: '55milano-tuesday-royal-apericena-lounge', clubKey: '55', day: 'tuesday', partyName: 'royal-apericena-lounge', shortAliases: ['royal-apericena-lounge', '55milano-tuesday', '55milano-tuesday-martedi-universitario'] },
   { canonicalSlug: '55milano-wednesday-royal-apericena-lounge', clubKey: '55', day: 'wednesday', partyName: 'royal-apericena-wednesday', shortAliases: ['55milano-wednesday'] },
   { canonicalSlug: '55milano-thursday-dinner-show-thursday', clubKey: '55', day: 'thursday', partyName: 'dinner-show-thursday', shortAliases: ['dinner-show-thursday', '55milano-thursday', '55milano-thursday-aperitivo-cena-cantata'] },
   { canonicalSlug: '55milano-friday-aperitivo-cena-cantata', clubKey: '55', day: 'friday', partyName: 'aperitivo-dinner-show', shortAliases: ['55milano-friday'] },
   { canonicalSlug: '55milano-saturday-aperitivo-cena-cantata', clubKey: '55', day: 'saturday', partyName: 'aperitivo-dinner-show', shortAliases: ['aperitivo-cena-cantata', '55milano-saturday'] },
-  { canonicalSlug: '55milano-sunday-latin-night', clubKey: '55', day: 'sunday', partyName: 'latin-night', shortAliases: ['latin-night', '55milano-sunday', '55milano-sunday-aperitivo-domenicale'] },
+  { canonicalSlug: '55milano-sunday-royal-apericena', clubKey: '55', day: 'sunday', partyName: 'royal-apericena-sunday', shortAliases: ['royal-apericena-sunday', '55milano-sunday', '55milano-sunday-aperitivo-domenicale'] },
   { canonicalSlug: 'playclub-tuesday-esplicito', clubKey: 'play-club', day: 'tuesday', partyName: 'esplicito', shortAliases: ['esplicito', 'playclub-tuesday'] },
   { canonicalSlug: 'playclub-thursday-shakara', clubKey: 'play-club', day: 'thursday', partyName: 'shakara', shortAliases: ['shakara', 'playclub-thursday'] },
   { canonicalSlug: 'playclub-friday-flexx', clubKey: 'play-club', day: 'friday', partyName: 'flexx', shortAliases: ['flexx', 'playclub-friday'] },
@@ -2252,6 +2252,38 @@ export function resolveLegacyOrExpiredEventRedirect(rawSlug: string, targetLocal
     /^(?:new-years-eve-2027-skyline-fireworks-voya-rooftop-milan|capodanno-2027-vista-fuochi-skyline-voya-rooftop-milano)(?:-|$)/i.test(stripped)
   ) {
     return capodannoEventPath('capodanno-voya-rooftop-milano', targetLocale);
+  }
+
+  // 3c. Permanent 308 redirects for retired/corrected 55 Milano Sunday & Voya Rooftop Sunday formats across all 35 languages + dated recurring slugs
+  const dated55Match = stripped.match(/^55-latin-night-55-milano-(\d{4}-\d{2}-\d{2})$/i);
+  if (dated55Match) {
+    const newDated = `55-royal-apericena-sunday-55-milano-${dated55Match[1]}`;
+    const dest = OCTOBER_ROUTE_SLUGS_SET.has(newDated)
+      ? `/events/${newDated}`
+      : '/events/55milano-sunday-royal-apericena';
+    return localizeInternalHref(dest, targetLocale);
+  }
+  const datedVoyaMatch = stripped.match(/^voya-skyline-brunch-voya-rooftop-(\d{4}-\d{2}-\d{2})$/i);
+  if (datedVoyaMatch) {
+    const newDated = `voya-skyline-sunset-voya-rooftop-${datedVoyaMatch[1]}`;
+    const dest = OCTOBER_ROUTE_SLUGS_SET.has(newDated)
+      ? `/events/${newDated}`
+      : '/events/voya-sunday-skyline-sunset';
+    return localizeInternalHref(dest, targetLocale);
+  }
+  if (
+    stripped === 'latin-night' ||
+    stripped === '55milano-sunday-latin-night' ||
+    (/^(?:55|55milano)-/i.test(stripped) && stripped.includes('latin-night'))
+  ) {
+    return localizeInternalHref('/events/55milano-sunday-royal-apericena', targetLocale);
+  }
+  if (
+    stripped === 'skyline-brunch' ||
+    stripped === 'voya-sunday-skyline-brunch' ||
+    (/^voya(?:-rooftop)?-/i.test(stripped) && stripped.includes('skyline-brunch'))
+  ) {
+    return localizeInternalHref('/events/voya-sunday-skyline-sunset', targetLocale);
   }
 
   // 4. Protect all live/editorial event slugs (sub-hubs, Halloween, Capodanno, Weekly, MockEvents, October+ Xceed)

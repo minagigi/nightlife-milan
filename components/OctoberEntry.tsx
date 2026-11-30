@@ -78,8 +78,8 @@ export function HomeHalloweenAndCapodannoSections({
         ? 'Serate della Settimana 55 Milano: Apericena XL, Cena Cantata & Sabato The Wall'
         : '55 Milano Weekly Nights: XXL Apericena, Dinner Show & Saturday The Wall',
       desc: isIt
-        ? 'Da Martedì a Domenica nello storico loft di Via Piero della Francesca 55: Royal Apericena XL per lauree e compleanni, Venerdì Dinner Show, Sabato The Wall e Domenica Latin Night.'
-        : 'Tuesday through Sunday inside the historic loft at Via Piero della Francesca 55: Royal XXL Apericena for graduations and birthdays, Friday Dinner Show, Saturday The Wall & Sunday Latin Night.',
+        ? 'Da Martedì a Domenica nello storico loft ex deposito Bullona 1927 in Via Piero della Francesca 55: Royal Apericena XL per lauree e compleanni, Venerdì e Sabato Cena Cantata & Club e Domenica Royal Apericena XL & Sunday Lounge.'
+        : 'Tuesday through Sunday inside the historic 1927 Bullona railway depot loft at Via Piero della Francesca 55: Royal XXL Apericena for graduations and birthdays, Friday & Saturday Singing Dinner Show, and Sunday Royal Apericena XL & Lounge.',
       badge: isIt ? 'Royal Apericena da 20€ · Cena Cantata & Tavoli VIP da 200€' : 'Royal Apericena from €20 · Dinner Show & VIP Tables from €200',
       posterSrc: '/images/events/cards-4x5/flagship-weekly/55milano-weekly.webp',
       href: `${prefix}/events/55milano-saturday-aperitivo-cena-cantata`,
@@ -91,8 +91,8 @@ export function HomeHalloweenAndCapodannoSections({
         ? 'Serate della Settimana Voya Rooftop: Sunset Aperitivo, Cena Skyline & DJ Set'
         : 'Voya Rooftop Weekly Nights: Sunset Aperitivo, Skyline Dinner & DJ Set',
       desc: isIt
-        ? 'Da Martedì a Domenica al 20° piano riscaldato con vista a 360° sullo skyline di Milano: Sunset Aperitivo dalle 18:30, cena panoramica à la carte, mixology d’autore e Sky Clubbing fino a tardi.'
-        : 'Tuesday through Sunday on the heated 20th floor with 360° Milan skyline views: Sunset Aperitivo from 18:30, panoramic à la carte dinner, signature mixology & Sky Clubbing until late.',
+        ? 'Da Martedì a Domenica nella sky-lounge panoramica vetrata al 20° piano della Torre WJC (Portello) con vista a 360° sullo skyline: Sunset Aperitivo serale dalle 19:00, cena panoramica à la carte, mixology d’autore e DJ set.'
+        : 'Tuesday through Sunday inside the heated 20th-floor glass sky-lounge at Torre WJC (Portello) with 360° Milan skyline views: evening Sunset Aperitivo from 19:00, panoramic à la carte dinner, signature mixology & DJ sets.',
       badge: isIt ? 'Sunset Aperitivo da 20€ · Cena Vista Skyline & Tavoli VIP Rooftop' : 'Sunset Aperitivo from €20 · Skyline Dinner & Rooftop VIP Tables',
       posterSrc: '/images/events/cards-4x5/flagship-weekly/voya-weekly.webp',
       href: `${prefix}/events/voya-saturday-rooftop-experience`,
