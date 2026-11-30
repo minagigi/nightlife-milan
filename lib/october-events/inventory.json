@@ -52106,6 +52106,326 @@
       "offers": [],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/bresh-apres-ski-super-g-cortina-2027-01-05"
+    },
+    {
+      "id": "axel-meraviglioso-crt-lunch-20261205",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Italian Singing Lunch · Meraviglioso Italian Live Band",
+      "shortName": "Singing Lunch",
+      "startISO": "2026-12-05T12:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "12:30",
+      "endISO": "2026-12-05T16:30:00+01:00",
+      "venue": {
+        "id": "v-meraviglioso-cortina",
+        "name": "Meraviglioso Cortina",
+        "address": "Via Ria de Zeto, 1 (Funivia Faloria · 1° Piano Faloria Mountain Club), 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Ria de Zeto, 1",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/meraviglioso-cortina-pranzo-05-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Italian Singing Lunch · Meraviglioso Italian Live Band · Meraviglioso Cortina",
+        "bytes": 179634,
+        "sha256": "d55b772a1be2f2c188c62afba51e59d62f052a3e4d33f044f23ea428eb8f222a"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Pop",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Meraviglioso Italian Live Band"
+        }
+      ],
+      "offers": [],
+      "programmeNotes": [
+        {
+          "kind": "meraviglioso-cortina-menu"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Meraviglioso Cortina Flyer & Alta Quota Menu",
+      "sourceUrl": "https://nightlifemilan.com/events/singing-lunch-meraviglioso-cortina-2026-12-05"
+    },
+    {
+      "id": "axel-meraviglioso-crt-dinner-20261205",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Italian Singing Dinner · Live Music Rosario Rannisi (Sold Out)",
+      "shortName": "Rosario Rannisi",
+      "startISO": "2026-12-05T20:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "20:30",
+      "endISO": "2026-12-06T00:30:00+01:00",
+      "venue": {
+        "id": "v-meraviglioso-cortina",
+        "name": "Meraviglioso Cortina",
+        "address": "Via Ria de Zeto, 1 (Funivia Faloria · 1° Piano Faloria Mountain Club), 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Ria de Zeto, 1",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/meraviglioso-cortina-cena-rannisi-05-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Italian Singing Dinner · Live Music Rosario Rannisi (Sold Out) · Meraviglioso Cortina",
+        "bytes": 98292,
+        "sha256": "9ec8e11c495061d1635b5578660f31ee29e9fbe22fea1bdda0b27ed9294cdb1b"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Pop",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Rosario Rannisi"
+        }
+      ],
+      "offers": [],
+      "programmeNotes": [
+        {
+          "kind": "meraviglioso-cortina-menu"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Meraviglioso Cortina Flyer & Alta Quota Menu",
+      "sourceUrl": "https://nightlifemilan.com/events/rosario-rannisi-meraviglioso-cortina-2026-12-05",
+      "admissionStatus": "sold_out",
+      "commercialCheckedAt": "2026-11-30T10:00:00+01:00"
+    },
+    {
+      "id": "axel-meraviglioso-crt-lunch-20261206",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Italian Singing Lunch · Meraviglioso Italian Live Band",
+      "shortName": "Singing Lunch",
+      "startISO": "2026-12-06T12:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "12:30",
+      "endISO": "2026-12-06T16:30:00+01:00",
+      "venue": {
+        "id": "v-meraviglioso-cortina",
+        "name": "Meraviglioso Cortina",
+        "address": "Via Ria de Zeto, 1 (Funivia Faloria · 1° Piano Faloria Mountain Club), 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Ria de Zeto, 1",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/meraviglioso-cortina-pranzo-06-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Italian Singing Lunch · Meraviglioso Italian Live Band · Meraviglioso Cortina",
+        "bytes": 208380,
+        "sha256": "3a2aed8abdce39990567d1a72a3183f387090d817fcf655367d990b4e87b8fb1"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Pop",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Meraviglioso Italian Live Band"
+        }
+      ],
+      "offers": [],
+      "programmeNotes": [
+        {
+          "kind": "meraviglioso-cortina-menu"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Meraviglioso Cortina Flyer & Alta Quota Menu",
+      "sourceUrl": "https://nightlifemilan.com/events/singing-lunch-meraviglioso-cortina-2026-12-06"
+    },
+    {
+      "id": "axel-meraviglioso-crt-dinner-20261206",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Italian Singing Dinner with DJ Set",
+      "shortName": "Singing Dinner",
+      "startISO": "2026-12-06T20:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "20:30",
+      "endISO": "2026-12-07T00:30:00+01:00",
+      "venue": {
+        "id": "v-meraviglioso-cortina",
+        "name": "Meraviglioso Cortina",
+        "address": "Via Ria de Zeto, 1 (Funivia Faloria · 1° Piano Faloria Mountain Club), 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Ria de Zeto, 1",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/meraviglioso-cortina-cena-06-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Italian Singing Dinner with DJ Set · Meraviglioso Cortina",
+        "bytes": 124076,
+        "sha256": "f8e7a977b7927b92477563d25f2bfae3e6d42cc63a190a8fa44177d1961f7a4b"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Commercial",
+        "House"
+      ],
+      "performers": [
+        {
+          "name": "Meraviglioso Resident DJ Set"
+        }
+      ],
+      "offers": [],
+      "programmeNotes": [
+        {
+          "kind": "meraviglioso-cortina-menu"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Meraviglioso Cortina Flyer & Alta Quota Menu",
+      "sourceUrl": "https://nightlifemilan.com/events/singing-dinner-meraviglioso-cortina-2026-12-06"
+    },
+    {
+      "id": "axel-meraviglioso-crt-lunch-20261207",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Italian Singing Lunch · Meraviglioso Italian Live Band",
+      "shortName": "Singing Lunch",
+      "startISO": "2026-12-07T12:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "12:30",
+      "endISO": "2026-12-07T16:30:00+01:00",
+      "venue": {
+        "id": "v-meraviglioso-cortina",
+        "name": "Meraviglioso Cortina",
+        "address": "Via Ria de Zeto, 1 (Funivia Faloria · 1° Piano Faloria Mountain Club), 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Ria de Zeto, 1",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/meraviglioso-cortina-pranzo-07-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Italian Singing Lunch · Meraviglioso Italian Live Band · Meraviglioso Cortina",
+        "bytes": 158502,
+        "sha256": "19e5fc78fa6b94ce8aa2b7133db859471a344948b18fae8a59bbe1e9c57ee3f0"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Pop",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Meraviglioso Italian Live Band"
+        }
+      ],
+      "offers": [],
+      "programmeNotes": [
+        {
+          "kind": "meraviglioso-cortina-menu"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Meraviglioso Cortina Flyer & Alta Quota Menu",
+      "sourceUrl": "https://nightlifemilan.com/events/singing-lunch-meraviglioso-cortina-2026-12-07"
+    },
+    {
+      "id": "axel-meraviglioso-crt-dinner-20261207",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Italian Singing Dinner with DJ Set",
+      "shortName": "Singing Dinner",
+      "startISO": "2026-12-07T20:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "20:30",
+      "endISO": "2026-12-08T00:30:00+01:00",
+      "venue": {
+        "id": "v-meraviglioso-cortina",
+        "name": "Meraviglioso Cortina",
+        "address": "Via Ria de Zeto, 1 (Funivia Faloria · 1° Piano Faloria Mountain Club), 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Ria de Zeto, 1",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/meraviglioso-cortina-cena-07-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Italian Singing Dinner with DJ Set · Meraviglioso Cortina",
+        "bytes": 131414,
+        "sha256": "5e0adc24e3f1ae1b909d87a1400f04464268be2541d04d5122ad9cede41fd389"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Commercial",
+        "House"
+      ],
+      "performers": [
+        {
+          "name": "Meraviglioso Resident DJ Set"
+        }
+      ],
+      "offers": [],
+      "programmeNotes": [
+        {
+          "kind": "meraviglioso-cortina-menu"
+        }
+      ],
+      "provenance": "Official Winter 2026/2027 Meraviglioso Cortina Flyer & Alta Quota Menu",
+      "sourceUrl": "https://nightlifemilan.com/events/singing-dinner-meraviglioso-cortina-2026-12-07"
     }
   ]
 }

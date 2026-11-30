@@ -107,6 +107,13 @@ const DATED_ALPINE_VENUE_META: Readonly<
     altitudeBadge: '2.123 m',
     fallbackPriceBadge: 'VIP / Pass',
   },
+  'v-meraviglioso-cortina': {
+    cluster: 'cortina-cervinia',
+    city: 'Cortina d’Ampezzo',
+    province: 'BL',
+    altitudeBadge: '2.123 m',
+    fallbackPriceBadge: 'À la Carte',
+  },
   'v-super-g-cervinia': {
     cluster: 'cortina-cervinia',
     city: 'Breuil-Cervinia',
@@ -220,7 +227,12 @@ export default async function AlpsApresSkiHubPage({
       .map((o) => o.price)
       .filter((p): p is number => typeof p === 'number' && Number.isFinite(p) && p > 0);
     const minPrice = pricedOffers.length > 0 ? Math.min(...pricedOffers) : null;
-    const priceBadge = minPrice !== null ? `${minPrice} €` : meta.fallbackPriceBadge;
+    const priceBadge =
+      ev.admissionStatus === 'sold_out'
+        ? 'SOLD OUT'
+        : minPrice !== null
+          ? `${minPrice} €`
+          : meta.fallbackPriceBadge;
 
     return [
       {

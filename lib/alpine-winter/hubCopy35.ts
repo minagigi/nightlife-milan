@@ -166,7 +166,7 @@ const ROWS_IT: AlpineComparisonRow[] = [
     altitudeTransport: '2.123 m · Funivia Faloria A/R inclusa dal centro',
     targetDress: '21+ · Black Tie Alpino & Pelliccia Ecologica',
     nyeFormulaPrice: 'Cenone 550 € · After 150 € (funivia incl.) · Tavoli 2.000 - 10.000 €',
-    winterCalendarSummary: '5 date 06/12 - 05/01 in quota + Gran Galà 31/12',
+    winterCalendarSummary: 'Meraviglioso Pranzo/Cena Cantata 05-07/12 + 5 date Super G 06/12 - 05/01 + Galà 31/12',
   },
   {
     venueName: 'Super G Cervinia Plan Maison',
@@ -241,7 +241,7 @@ const ROWS_EN: AlpineComparisonRow[] = [
     altitudeTransport: '2,123 m · Round-trip Faloria cable car included',
     targetDress: '21+ · Alpine Black Tie',
     nyeFormulaPrice: 'Dinner €550 · After €150 (cable car incl.) · Tables €2,000 - €10,000',
-    winterCalendarSummary: '5 dates Dec 6 - Jan 5 at 2,123 m + Dec 31 NYE Gala',
+    winterCalendarSummary: 'Meraviglioso Singing Lunch/Dinner Dec 5-7 + 5 Super G dates Dec 6 - Jan 5 + NYE Gala',
   },
   {
     venueName: 'Super G Cervinia Plan Maison',

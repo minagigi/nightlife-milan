@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-11-29.v3",
-  "updated_at": "2026-11-30T10:11:11+01:00",
+  "updated_at": "2026-11-30T11:15:45+01:00",
   "entries": {
     "alessandro-winter-2026/super-g-campiglio-apres-ski-dicembre-2026.webp": {
       "source_kind": "official_flyer",
@@ -9611,6 +9611,36 @@
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false
+    },
+    "alessandro-winter-2026/meraviglioso-cortina-pranzo-05-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "whatsapp_axel_group:120363414952809896@g.us:3A35102C12164286F362",
+      "sha256": "d55b772a1be2f2c188c62afba51e59d62f052a3e4d33f044f23ea428eb8f222a"
+    },
+    "alessandro-winter-2026/meraviglioso-cortina-cena-rannisi-05-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "whatsapp_axel_group:120363414952809896@g.us:3AC418E7A3536A7EFA84",
+      "sha256": "9ec8e11c495061d1635b5578660f31ee29e9fbe22fea1bdda0b27ed9294cdb1b"
+    },
+    "alessandro-winter-2026/meraviglioso-cortina-pranzo-06-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "whatsapp_axel_group:120363414952809896@g.us:3A7890D0B0F21A455E67",
+      "sha256": "3a2aed8abdce39990567d1a72a3183f387090d817fcf655367d990b4e87b8fb1"
+    },
+    "alessandro-winter-2026/meraviglioso-cortina-cena-06-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "whatsapp_axel_group:120363414952809896@g.us:3A26ED73B4CB28894C5B",
+      "sha256": "f8e7a977b7927b92477563d25f2bfae3e6d42cc63a190a8fa44177d1961f7a4b"
+    },
+    "alessandro-winter-2026/meraviglioso-cortina-pranzo-07-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "whatsapp_axel_group:120363414952809896@g.us:3A4844144ECA8CBCD8C4",
+      "sha256": "19e5fc78fa6b94ce8aa2b7133db859471a344948b18fae8a59bbe1e9c57ee3f0"
+    },
+    "alessandro-winter-2026/meraviglioso-cortina-cena-07-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "whatsapp_axel_group:120363414952809896@g.us:3ABEC4C03B79FD51A4EF",
+      "sha256": "5e0adc24e3f1ae1b909d87a1400f04464268be2541d04d5122ad9cede41fd389"
     }
   }
 }
