@@ -3707,25 +3707,25 @@
         ],
         "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
         "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
+        "layout_anchor": "bottom-editorial-lower-third",
         "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
       },
-      "design_score": 9.6,
+      "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "c6c6bfd208718cfaa6eb06f3e501371dc5bebe6bb69d4d3d72b0103184fdee3b",
-      "evaluated_sha256": "c6c6bfd208718cfaa6eb06f3e501371dc5bebe6bb69d4d3d72b0103184fdee3b",
+      "sha256": "066d4f3ce8116209c6a088130c1c695d1d22345ae137a9c602fccc54bb299ee3",
+      "evaluated_sha256": "066d4f3ce8116209c6a088130c1c695d1d22345ae137a9c602fccc54bb299ee3",
       "venue_or_hub_key": "hub-terme-spa",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\justme-garda\\justme-garda_real_01.jpg",
-      "raw_sha256": "8db5d12a11172087291e644c6ec5dd8fa331d636f212e9ac121c07eace71ee8e",
+      "raw_real_photo": "D:\\nightlife milan\\optical-sources-verified\\qcterme-bormio\\qcterme-bormio-bagni-vecchi-real-01.jpg",
+      "raw_sha256": "cbbaea41594753fddc8473c3e59723b1b41bcfc857a6ea4f99faba6c9f756859",
       "raw_size": [
-        1024,
-        683
+        1920,
+        1080
       ],
       "centering": [
         0.5,
         0.44
       ],
-      "arch_sim": 0.5485,
+      "arch_sim": 0.7384,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
