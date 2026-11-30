@@ -37,8 +37,8 @@ test('generateClubSchema emits ReserveAction potentialAction and never aggregate
   assert.equal('aggregateRating' in schema, false);
 });
 
-test('mockGuides preserves all 138 guides (g-115, g-116, g-117 & g-118 included) across all 35 locales without em-dash', () => {
-  assert.equal(mockGuides.length, 138);
+test('mockGuides preserves all 142 guides (g-115, g-116, g-117 & g-118 included) across all 35 locales without em-dash', () => {
+  assert.equal(mockGuides.length, 142);
   const geoIds = new Set(mockGuides.map((g) => g.id));
   assert.ok(geoIds.has('g-115'));
   assert.ok(geoIds.has('g-116'));

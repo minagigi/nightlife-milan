@@ -14,6 +14,7 @@ import { getGsc20261126DisplayHeadline } from './guidesGscBatch20261126';
 import { getGsc20261127DisplayHeadline } from './guidesGscBatch20261127';
 import { getGsc20261128DisplayHeadline } from './guidesGscBatch20261128';
 import { getGsc20261129DisplayHeadline } from './guidesGscBatch20261129';
+import { getGsc20261130DisplayHeadline } from './guidesGscBatch20261130';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -307,6 +308,11 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const gsc20261130 = getGsc20261130DisplayHeadline(guideId, locale);
+  if (gsc20261130) {
+    return clampConciseHeadline(gsc20261130);
+  }
+
   const gsc20261129 = getGsc20261129DisplayHeadline(guideId, locale);
   if (gsc20261129) {
     return clampConciseHeadline(gsc20261129);
@@ -1536,6 +1542,12 @@ function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
   if (src.includes('ceresio-7')) return plate(src, 'Ceresio 7 · Interni & Terrazza', 'Via Ceresio 7');
   if (src.includes('terrazza-21')) return plate(src, 'Terrazza Duomo 21 · Lounge Vista Duomo', 'Piazza del Duomo 21');
   if (src.includes('magazzini-generali')) return plate(src, 'Magazzini Generali · Main Hall', 'Via Pietrasanta 16');
+  if (src.includes('pelledoca')) return plate(src, 'Pelledoca Milano · Dinner Show & Club', 'Viale Enrico Forlanini 121');
+  if (src.includes('setai')) return plate(src, 'Setai Club Bergamo · Multi-Room Arena', 'Orio al Serio · Bergamo');
+  if (src.includes('capogiro')) return plate(src, 'Capogiro Joyclub · Dinner Show & Club', 'Curno · Bergamo');
+  if (src.includes('tiky-klub')) return plate(src, 'Tiky Klub · House & Tech-House', 'Seriate · Bergamo');
+  if (src.includes('zero-club')) return plate(src, 'Zero Club Bergamo · Dual-Room Club', 'Bergamo Centro');
+  if (src.includes('amnesia')) return plate(src, 'Amnesia Milano · Sound System & Mainstage', 'Via Alfonso Gatto 14 · M4 Repetti');
   return plate(src, fallbackTitle, 'Nightlife Milan · Partner Network');
 }
 
@@ -1544,10 +1556,10 @@ const ROOFTOP_IDS = new Set([
 ]);
 const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128']);
 const DINNER_IDS = new Set([
-  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136',
+  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142',
 ]);
 const ELECTRONIC_IDS = new Set([
-  'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137',
+  'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139',
 ]);
 
 interface SingleVenueGuideSpec {
@@ -1717,6 +1729,20 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/guides-editorial/voya-rooftop-20f.webp',
       '/images/guides-editorial/terrazza-duomo-skyline.webp',
       '/images/guides-editorial/ceresio-pool-dusk.webp',
+      '/images/venues/editorial/03-milano-dress-code-door-policy.webp',
+    ],
+    allowFaqPlate: false,
+  },
+  'g-141': {
+    candidates: [
+      '/images/seo-events/master/pelledoca-milano-02.webp',
+      '/images/seo-events/master/pelledoca-milano-03.webp',
+      '/images/seo-events/master/pelledoca-milano-04.webp',
+      '/images/guides-editorial/bischeri-gala.webp',
+      '/images/guides-editorial/bischeri-dinner.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/pineta-lounge.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
       '/images/venues/editorial/03-milano-dress-code-door-policy.webp',
     ],
     allowFaqPlate: false,

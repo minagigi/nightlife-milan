@@ -722,6 +722,38 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Discoteca My Way Busto Arsizio & A8 VIP-Clubs Mailand Guide 2027', shortName: 'My Way', zone: 'Busto Arsizio, Castellanza, A8 Laghi, San Siro & Sempione' },
     pt: { name: 'Discoteca My Way Busto Arsizio e Rota A8 Baladas VIP Milão 2027', shortName: 'My Way', zone: 'Busto Arsizio, Castellanza, A8 Laghi, San Siro & Sempione' },
   },
+  'g-139': {
+    en: { name: 'Milan Techno Nightclubs 2026/2027: Sound, Tickets & VIP Guide', shortName: 'Techno Club', zone: 'Repetti M4, Centrale, Tortona, Farini & Ripamonti' },
+    it: { name: 'Discoteca Techno Milano 2026/2027: Impianti, Biglietti e Privé', shortName: 'Discoteca Techno', zone: 'Repetti M4, Centrale, Tortona, Farini & Ripamonti' },
+    es: { name: 'Discotecas Techno en Milán 2026/2027: Sonido, Entradas y VIP', shortName: 'Club Techno', zone: 'Repetti M4, Centrale, Tortona, Farini & Ripamonti' },
+    fr: { name: 'Discothèques Techno à Milan 2026/2027 : Son, Billets et Carrés', shortName: 'Club Techno', zone: 'Repetti M4, Centrale, Tortona, Farini & Ripamonti' },
+    de: { name: 'Techno-Diskotheken Mailand 2026/2027: Sound, Tickets & VIP-Guide', shortName: 'Techno-Clubs', zone: 'Repetti M4, Centrale, Tortona, Farini & Ripamonti' },
+    pt: { name: 'Baladas Techno em Milão 2026/2027: Som, Ingressos e Camarotes', shortName: 'Balada Techno', zone: 'Repetti M4, Centrale, Tortona, Farini & Ripamonti' },
+  },
+  'g-140': {
+    en: { name: 'Brera Nightlife Milan 2026/2027: Best Nightclubs & VIP Lounges', shortName: 'Brera Clubs', zone: 'Brera, Moscova, Via Pisoni, Via Manin & Porta Nuova' },
+    it: { name: 'Brera Locali Notturni Milano 2027: Discoteche, Lounge e Tavoli', shortName: 'Brera Notte', zone: 'Brera, Moscova, Via Pisoni, Via Manin & Porta Nuova' },
+    es: { name: 'Locales Nocturnos en Brera Milán 2027: Discotecas y Mesas VIP', shortName: 'Brera Noche', zone: 'Brera, Moscova, Via Pisoni, Via Manin & Porta Nuova' },
+    fr: { name: 'Sortir à Brera Milan 2027 : Meilleurs Clubs Nocturnes et Tables', shortName: 'Brera Nuit', zone: 'Brera, Moscova, Via Pisoni, Via Manin & Porta Nuova' },
+    de: { name: 'Brera Nachtleben Mailand 2027: Beste Clubs, Bars & VIP-Tische', shortName: 'Brera Nacht', zone: 'Brera, Moscova, Via Pisoni, Via Manin & Porta Nuova' },
+    pt: { name: 'Vida Noturna em Brera Milão 2027: Melhores Clubes e Mesas VIP', shortName: 'Brera Noite', zone: 'Brera, Moscova, Via Pisoni, Via Manin & Porta Nuova' },
+  },
+  'g-141': {
+    en: { name: 'Pelledoca Milan Guide 2027: Singing Dinner, Club & NYE 120 EUR', shortName: 'Pelledoca Milan', zone: 'Viale Enrico Forlanini 121, Parco Forlanini & Linate M4' },
+    it: { name: 'Pelledoca Milano Guida 2027: Cena Cantata, Tavoli e Capodanno', shortName: 'Pelledoca Milano', zone: 'Viale Enrico Forlanini 121, Parco Forlanini & Linate M4' },
+    es: { name: 'Pelledoca Milán Guía 2027: Cena Cantada, Mesas VIP y Nochevieja', shortName: 'Pelledoca Milán', zone: 'Viale Enrico Forlanini 121, Parco Forlanini & Linate M4' },
+    fr: { name: 'Pelledoca Milan Guide 2027 : Dîner Chantant, Club et Réveillon', shortName: 'Pelledoca Milan', zone: 'Viale Enrico Forlanini 121, Parco Forlanini & Linate M4' },
+    de: { name: 'Pelledoca Mailand Guide 2027: Dinner-Show, Club & Silvester 120€', shortName: 'Pelledoca Mailand', zone: 'Viale Enrico Forlanini 121, Parco Forlanini & Linate M4' },
+    pt: { name: 'Pelledoca Milão Guia 2027: Jantar Cantado, Balada e Réveillon', shortName: 'Pelledoca Milão', zone: 'Viale Enrico Forlanini 121, Parco Forlanini & Linate M4' },
+  },
+  'g-142': {
+    en: { name: 'Bergamo New Year’s Eve 2027: Best Clubs, Galas & A4 VIP Guide', shortName: 'Bergamo NYE', zone: 'Orio BGY, Dalmine, Curno, Seriate, Città Alta & A4' },
+    it: { name: 'Capodanno Bergamo 2027: Discoteche, Cenoni, Setai e Bobadilla', shortName: 'Capodanno Bergamo', zone: 'Orio BGY, Dalmine, Curno, Seriate, Città Alta & A4' },
+    es: { name: 'Nochevieja en Bérgamo 2027: Discotecas Setai, Bobadilla y Cenas', shortName: 'Bérgamo NYE', zone: 'Orio BGY, Dalmine, Curno, Seriate, Città Alta & A4' },
+    fr: { name: 'Réveillon Bergame 2027 : Clubs Setai, Bobadilla et Dîners Gala', shortName: 'Bergame NYE', zone: 'Orio BGY, Dalmine, Curno, Seriate, Città Alta & A4' },
+    de: { name: 'Silvester in Bergamo 2027: Setai, Bobadilla, Galas & A4-Guide', shortName: 'Bergamo NYE', zone: 'Orio BGY, Dalmine, Curno, Seriate, Città Alta & A4' },
+    pt: { name: 'Réveillon em Bérgamo 2027: Clubes Setai, Bobadilla e Ceias Gala', shortName: 'Bérgamo NYE', zone: 'Orio BGY, Dalmine, Curno, Seriate, Città Alta & A4' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {
