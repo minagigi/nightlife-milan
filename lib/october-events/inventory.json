@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCheckedAt": "2026-12-01T07:20:19.000Z",
+  "sourceCheckedAt": "2026-12-01T18:32:33+01:00",
   "events": [
     {
       "id": "fabrique-fred-de-palma",
@@ -51968,6 +51968,73 @@
       "sourceUrl": "https://nightlifemilan.com/events/apres-ski-gennaio-super-g-campiglio-2027-01-01"
     },
     {
+      "id": "252700",
+      "sourceUrl": "https://xceed.me/en/milano/event/friday-night-748/252700",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Friday Night",
+      "shortName": "Friday Night",
+      "startISO": "2027-01-01T19:30:00+01:00",
+      "endISO": "2027-01-02T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252700-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107476,
+        "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
       "id": "alessandro-thebox-20270101",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -52108,6 +52175,73 @@
       "sourceUrl": "https://nightlifemilan.com/events/seth-troxler-super-g-campiglio-2027-01-02"
     },
     {
+      "id": "252701",
+      "sourceUrl": "https://xceed.me/en/milano/event/saturday-night-806/252701",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Saturday Night",
+      "shortName": "Saturday Night",
+      "startISO": "2027-01-02T19:30:00+01:00",
+      "endISO": "2027-01-03T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252701-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
       "id": "alessandro-thebox-20270102",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -52195,6 +52329,140 @@
       ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/mamacita-the-box-courmayeur-2027-01-02"
+    },
+    {
+      "id": "252702",
+      "sourceUrl": "https://xceed.me/en/milano/event/sunday-night-247/252702",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Sunday Night",
+      "shortName": "Sunday Night",
+      "startISO": "2027-01-03T19:30:00+01:00",
+      "endISO": "2027-01-04T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252702-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107552,
+        "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252703",
+      "sourceUrl": "https://xceed.me/en/milano/event/monday-night-303/252703",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Monday Night",
+      "shortName": "Monday Night",
+      "startISO": "2027-01-04T19:30:00+01:00",
+      "endISO": "2027-01-05T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252703-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 267874,
+        "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
     },
     {
       "id": "alessandro-superg-crt-bresh-20270105",
@@ -52291,6 +52559,348 @@
       "offers": [],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/tedua-dj-set-super-g-campiglio-2027-01-05"
+    },
+    {
+      "id": "252737",
+      "sourceUrl": "https://xceed.me/en/milano/event/university-party-80/252737",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "University Party",
+      "shortName": "University Party",
+      "startISO": "2027-01-05T19:30:00+01:00",
+      "endISO": "2027-01-06T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252737-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "18+",
+      "dressCode": "Smart Casual",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252704",
+      "sourceUrl": "https://xceed.me/en/milano/event/wednesday-night-246/252704",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Wednesday Night",
+      "shortName": "Wednesday Night",
+      "startISO": "2027-01-06T19:30:00+01:00",
+      "endISO": "2027-01-07T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252704-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [
+        {
+          "name": "The Gentlemen Show"
+        },
+        {
+          "name": "DJ Francesco Campanini"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252708",
+      "sourceUrl": "https://xceed.me/en/milano/event/thursday-night-386/252708",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Thursday Night",
+      "shortName": "Thursday Night",
+      "startISO": "2027-01-07T19:30:00+01:00",
+      "endISO": "2027-01-08T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252708-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 279032,
+        "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252738",
+      "sourceUrl": "https://xceed.me/en/milano/event/friday-night-753/252738",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Friday Night",
+      "shortName": "Friday Night",
+      "startISO": "2027-01-08T19:30:00+01:00",
+      "endISO": "2027-01-09T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252738-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107476,
+        "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252706",
+      "sourceUrl": "https://xceed.me/en/milano/event/saturday-night-807/252706",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Saturday Night",
+      "shortName": "Saturday Night",
+      "startISO": "2027-01-09T19:30:00+01:00",
+      "endISO": "2027-01-10T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252706-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
     },
     {
       "id": "240993",
@@ -52561,6 +53171,207 @@
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
     },
     {
+      "id": "252711",
+      "sourceUrl": "https://xceed.me/en/milano/event/sunday-night-248/252711",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Sunday Night",
+      "shortName": "Sunday Night",
+      "startISO": "2027-01-10T19:30:00+01:00",
+      "endISO": "2027-01-11T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252711-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107552,
+        "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252710",
+      "sourceUrl": "https://xceed.me/en/milano/event/monday-night-304/252710",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Monday Night",
+      "shortName": "Monday Night",
+      "startISO": "2027-01-11T19:30:00+01:00",
+      "endISO": "2027-01-12T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252710-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 267874,
+        "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252709",
+      "sourceUrl": "https://xceed.me/en/milano/event/university-party-77/252709",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "University Party",
+      "shortName": "University Party",
+      "startISO": "2027-01-12T19:30:00+01:00",
+      "endISO": "2027-01-13T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252709-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "18+",
+      "dressCode": "Smart Casual",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
       "id": "251019",
       "sourceUrl": "https://xceed.me/en/milano/event/il-ritorno-di-cappuccetto-rosso/251019",
       "affiliateUrl": "https://xceed.me/en/milano/event/il-ritorno-di-cappuccetto-rosso/251019/channel/nightlifemilan-1",
@@ -52628,6 +53439,140 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+    },
+    {
+      "id": "252712",
+      "sourceUrl": "https://xceed.me/en/milano/event/thursday-night-387/252712",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Thursday Night",
+      "shortName": "Thursday Night",
+      "startISO": "2027-01-14T19:30:00+01:00",
+      "endISO": "2027-01-15T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252712-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 279032,
+        "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252714",
+      "sourceUrl": "https://xceed.me/en/milano/event/friday-night-750/252714",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Friday Night",
+      "shortName": "Friday Night",
+      "startISO": "2027-01-15T19:30:00+01:00",
+      "endISO": "2027-01-16T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252714-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107476,
+        "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
     },
     {
       "id": "252399",
@@ -52732,6 +53677,73 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+    },
+    {
+      "id": "252713",
+      "sourceUrl": "https://xceed.me/en/milano/event/saturday-night-808/252713",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Saturday Night",
+      "shortName": "Saturday Night",
+      "startISO": "2027-01-16T19:30:00+01:00",
+      "endISO": "2027-01-17T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252713-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
     },
     {
       "id": "240994",
@@ -53106,6 +54118,415 @@
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
     },
     {
+      "id": "252719",
+      "sourceUrl": "https://xceed.me/en/milano/event/sunday-night-249/252719",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Sunday Night",
+      "shortName": "Sunday Night",
+      "startISO": "2027-01-17T19:30:00+01:00",
+      "endISO": "2027-01-18T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252719-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107552,
+        "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252718",
+      "sourceUrl": "https://xceed.me/en/milano/event/monday-night-305/252718",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Monday Night",
+      "shortName": "Monday Night",
+      "startISO": "2027-01-18T19:30:00+01:00",
+      "endISO": "2027-01-19T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252718-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 267874,
+        "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252720",
+      "sourceUrl": "https://xceed.me/en/milano/event/university-party-78/252720",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "University Party",
+      "shortName": "University Party",
+      "startISO": "2027-01-19T19:30:00+01:00",
+      "endISO": "2027-01-20T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252720-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "18+",
+      "dressCode": "Smart Casual",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252721",
+      "sourceUrl": "https://xceed.me/en/milano/event/wednesday-night-247/252721",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Wednesday Night",
+      "shortName": "Wednesday Night",
+      "startISO": "2027-01-20T19:30:00+01:00",
+      "endISO": "2027-01-21T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252721-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [
+        {
+          "name": "The Gentlemen Show"
+        },
+        {
+          "name": "DJ Francesco Campanini"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252740",
+      "sourceUrl": "https://xceed.me/en/milano/event/thursday-night-390/252740",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Thursday Night",
+      "shortName": "Thursday Night",
+      "startISO": "2027-01-21T19:30:00+01:00",
+      "endISO": "2027-01-22T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252740-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 279032,
+        "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252723",
+      "sourceUrl": "https://xceed.me/en/milano/event/friday-night-751/252723",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Friday Night",
+      "shortName": "Friday Night",
+      "startISO": "2027-01-22T19:30:00+01:00",
+      "endISO": "2027-01-23T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252723-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107476,
+        "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
       "id": "253238",
       "sourceUrl": "https://xceed.me/en/milano/event/plasma-blk/253238",
       "affiliateUrl": null,
@@ -53210,6 +54631,73 @@
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
       "shortName": "PLASMA: BLK"
+    },
+    {
+      "id": "252725",
+      "sourceUrl": "https://xceed.me/en/milano/event/saturday-night-809/252725",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Saturday Night",
+      "shortName": "Saturday Night",
+      "startISO": "2027-01-23T19:30:00+01:00",
+      "endISO": "2027-01-24T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252725-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
     },
     {
       "id": "240995",
@@ -53478,6 +54966,1434 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+    },
+    {
+      "id": "252726",
+      "sourceUrl": "https://xceed.me/en/milano/event/sunday-night-250/252726",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Sunday Night",
+      "shortName": "Sunday Night",
+      "startISO": "2027-01-24T19:30:00+01:00",
+      "endISO": "2027-01-25T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252726-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107552,
+        "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252724",
+      "sourceUrl": "https://xceed.me/en/milano/event/monday-night-306/252724",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Monday Night",
+      "shortName": "Monday Night",
+      "startISO": "2027-01-25T19:30:00+01:00",
+      "endISO": "2027-01-26T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252724-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 267874,
+        "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252727",
+      "sourceUrl": "https://xceed.me/en/milano/event/university-party-79/252727",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "University Party",
+      "shortName": "University Party",
+      "startISO": "2027-01-26T19:30:00+01:00",
+      "endISO": "2027-01-27T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252727-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "18+",
+      "dressCode": "Smart Casual",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252728",
+      "sourceUrl": "https://xceed.me/en/milano/event/wednesday-night-248/252728",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Wednesday Night",
+      "shortName": "Wednesday Night",
+      "startISO": "2027-01-27T19:30:00+01:00",
+      "endISO": "2027-01-28T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252728-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [
+        {
+          "name": "The Gentlemen Show"
+        },
+        {
+          "name": "DJ Francesco Campanini"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252741",
+      "sourceUrl": "https://xceed.me/en/milano/event/thursday-night-391/252741",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Thursday Night",
+      "shortName": "Thursday Night",
+      "startISO": "2027-01-28T19:30:00+01:00",
+      "endISO": "2027-01-29T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252741-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 279032,
+        "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252733",
+      "sourceUrl": "https://xceed.me/en/milano/event/friday-night-752/252733",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Friday Night",
+      "shortName": "Friday Night",
+      "startISO": "2027-01-29T19:30:00+01:00",
+      "endISO": "2027-01-30T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252733-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107476,
+        "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252731",
+      "sourceUrl": "https://xceed.me/en/milano/event/saturday-night-810/252731",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Saturday Night",
+      "shortName": "Saturday Night",
+      "startISO": "2027-01-30T19:30:00+01:00",
+      "endISO": "2027-01-31T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252731-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252732",
+      "sourceUrl": "https://xceed.me/en/milano/event/sunday-night-251/252732",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Sunday Night",
+      "shortName": "Sunday Night",
+      "startISO": "2027-01-31T19:30:00+01:00",
+      "endISO": "2027-02-01T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252732-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107552,
+        "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252744",
+      "sourceUrl": "https://xceed.me/en/milano/event/monday-night-307/252744",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Monday Night",
+      "shortName": "Monday Night",
+      "startISO": "2027-02-01T19:30:00+01:00",
+      "endISO": "2027-02-02T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252744-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 267874,
+        "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252745",
+      "sourceUrl": "https://xceed.me/en/milano/event/university-party-81/252745",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "University Party",
+      "shortName": "University Party",
+      "startISO": "2027-02-02T19:30:00+01:00",
+      "endISO": "2027-02-03T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252745-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "18+",
+      "dressCode": "Smart Casual",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252746",
+      "sourceUrl": "https://xceed.me/en/milano/event/wednesday-night-249/252746",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Wednesday Night",
+      "shortName": "Wednesday Night",
+      "startISO": "2027-02-03T19:30:00+01:00",
+      "endISO": "2027-02-04T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252746-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [
+        {
+          "name": "The Gentlemen Show"
+        },
+        {
+          "name": "DJ Francesco Campanini"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252747",
+      "sourceUrl": "https://xceed.me/en/milano/event/thursday-night-392/252747",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Thursday Night",
+      "shortName": "Thursday Night",
+      "startISO": "2027-02-04T19:30:00+01:00",
+      "endISO": "2027-02-05T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252747-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 279032,
+        "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252748",
+      "sourceUrl": "https://xceed.me/en/milano/event/friday-night-754/252748",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/friday-night-754/252748/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Friday Night",
+      "shortName": "Friday Night",
+      "startISO": "2027-02-05T19:30:00+01:00",
+      "endISO": "2027-02-06T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252748-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107476,
+        "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-754/252748/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-754/252748/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-754/252748/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-754/252748/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252750",
+      "sourceUrl": "https://xceed.me/en/milano/event/saturday-night-811/252750",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/saturday-night-811/252750/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Saturday Night",
+      "shortName": "Saturday Night",
+      "startISO": "2027-02-06T19:30:00+01:00",
+      "endISO": "2027-02-07T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252750-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-811/252750/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-811/252750/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-811/252750/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-811/252750/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252752",
+      "sourceUrl": "https://xceed.me/en/milano/event/sunday-night-252/252752",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/sunday-night-252/252752/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Sunday Night",
+      "shortName": "Sunday Night",
+      "startISO": "2027-02-07T19:30:00+01:00",
+      "endISO": "2027-02-08T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252752-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107552,
+        "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-252/252752/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-252/252752/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-252/252752/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-252/252752/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252753",
+      "sourceUrl": "https://xceed.me/en/milano/event/monday-night-308/252753",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/monday-night-308/252753/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Monday Night",
+      "shortName": "Monday Night",
+      "startISO": "2027-02-08T19:30:00+01:00",
+      "endISO": "2027-02-09T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252753-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 267874,
+        "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-308/252753/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-308/252753/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-308/252753/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-308/252753/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252754",
+      "sourceUrl": "https://xceed.me/en/milano/event/university-party-82/252754",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/university-party-82/252754/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "University Party",
+      "shortName": "University Party",
+      "startISO": "2027-02-09T19:30:00+01:00",
+      "endISO": "2027-02-10T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252754-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "18+",
+      "dressCode": "Smart Casual",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-82/252754/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-82/252754/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-82/252754/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-82/252754/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252755",
+      "sourceUrl": "https://xceed.me/en/milano/event/wednesday-night-250/252755",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/wednesday-night-250/252755/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Wednesday Night",
+      "shortName": "Wednesday Night",
+      "startISO": "2027-02-10T19:30:00+01:00",
+      "endISO": "2027-02-11T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252755-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [
+        {
+          "name": "The Gentlemen Show"
+        },
+        {
+          "name": "DJ Francesco Campanini"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-250/252755/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-250/252755/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-250/252755/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/wednesday-night-250/252755/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252756",
+      "sourceUrl": "https://xceed.me/en/milano/event/thursday-night-393/252756",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/thursday-night-393/252756/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Thursday Night",
+      "shortName": "Thursday Night",
+      "startISO": "2027-02-11T19:30:00+01:00",
+      "endISO": "2027-02-12T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252756-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 279032,
+        "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-393/252756/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-393/252756/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-393/252756/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-393/252756/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252757",
+      "sourceUrl": "https://xceed.me/en/milano/event/friday-night-755/252757",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/friday-night-755/252757/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Friday Night",
+      "shortName": "Friday Night",
+      "startISO": "2027-02-12T19:30:00+01:00",
+      "endISO": "2027-02-13T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252757-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107476,
+        "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-755/252757/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-755/252757/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-755/252757/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-755/252757/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252758",
+      "sourceUrl": "https://xceed.me/en/milano/event/saturday-night-812/252758",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/saturday-night-812/252758/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Saturday Night",
+      "shortName": "Saturday Night",
+      "startISO": "2027-02-13T19:30:00+01:00",
+      "endISO": "2027-02-14T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252758-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-812/252758/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-812/252758/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-812/252758/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-812/252758/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
     }
   ]
 }
