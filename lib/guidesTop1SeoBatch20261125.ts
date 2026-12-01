@@ -180,7 +180,7 @@ function renderTheClubGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
       ['The Club Milano', 'Corso Garibaldi 97 (M2 Moscova 150 m)', '15-25 EUR · VIP 400 / 440 / 600 EUR', tl.theClubRates, linkTag(tcNye, tl.statusConfirmed, locale)],
-      ["Philipp's Milano (The Plein Hotel)", 'Via Daniele Manin 21 (Porta Nuova)', "Chef Roberto Conti + The Philipp's Show", 'Upon Request · Couture VIP', linkTag(phGuide, tl.statusConfirmed, locale)],
+      ["Philipp's Milano (The Plein Hotel)", 'Via Daniele Manin 21 (Porta Nuova)', "Chefs Eduardo Moles & Alberto Perelli + Show", 'Upon Request · Couture VIP', linkTag(phGuide, tl.statusConfirmed, locale)],
       ['Pineta Milano (Moulin Rouge)', 'Via Messina 38 (M5 Cenisio 180 m)', '20-25 EUR · VIP 320-800 EUR', '40 / 40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinNye, tl.statusConfirmed, locale)],
       ['MIB Milano (Piazza Affari)', 'Via Gaetano Negri 10 (Duomo / Cordusio)', 'Billions & Love Affair 50 EUR · VIP 250+', 'Atlanta 06/12 & OneTwo 07/12 (15 EUR)', linkTag(mibGuide, tl.statusConfirmed, locale)],
       ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13', '20-30 EUR · Dinner Show & Club', tl.tocquevilleRates, linkTag(tocNye, tl.statusBenchmark, locale)],
@@ -300,7 +300,7 @@ function renderPhilippsGuide(locale: LocaleCode): RenderedGuide {
       ['Friday · ClubForLife (Flagship Couture Clubbing)', 'Via Daniele Manin 21 · 00:00 - 04:30', 'VIP Salon & Bottle Service · On Request', tl.dressBlackTie],
       ['Saturday · KONEKT (Afro House & Melodic House)', 'Via Daniele Manin 21 · 00:00 - 04:30', 'VIP Salon & Bottle Service · On Request', tl.dressBlackTie],
       ['Sunday · SWEETIE (Couture Hip-Hop, R&B & House)', 'Via Daniele Manin 21 · 00:00 - 04:30', 'VIP Salon & Bottle Service · On Request', tl.dressEveningElegance],
-      [`31/12/2026 · Philipp's Milano (${lx.nye})`, 'Palazzo Melzi d’Eril · Gala & Couture Club', 'New Year 70 EUR · Brindisi 100 EUR · Gala 2p 1.000-2.500 EUR · VIP 1.000-10.000 EUR', tl.dressBlackTie],
+      [`31/12/2026 · Philipp's Milano (${lx.nye})`, 'Palazzo Melzi d’Eril · Gala & Couture Club', 'New Year 70 · Brindisi 100 (23:30) · Dinner Placee 350 · Gala 2p 1.000-2.500 · VIP 1.000-10.000 EUR', tl.dressBlackTie],
     ],
     locale,
   );
@@ -308,7 +308,7 @@ function renderPhilippsGuide(locale: LocaleCode): RenderedGuide {
   const coutureDiningComparisonTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
-      ["Philipp's Milano · The Plein Hotel", 'Via Daniele Manin 21 (Porta Nuova / Turati)', "Chef Roberto Conti + The Philipp's Show", '70-100 EUR Entry · Gala 2p 1.000-2.500 · VIP 1.000-10.000', linkTag(phNye, tl.statusConfirmed, locale)],
+      ["Philipp's Milano · The Plein Hotel", 'Via Daniele Manin 21 (Porta Nuova / Turati)', "Chefs Eduardo Moles & Alberto Perelli + Show", '70/100 EUR · Dinner 350 EUR · Gala 2p 1.000-2.500 · VIP 1.000-10.000', linkTag(phNye, tl.statusConfirmed, locale)],
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 (Torre Branca)', '7/7 Aperitivo & Dinner · VIP 320-1.000 EUR', 'Gala 300 EUR · Club 80 EUR · VIP 600-5.000', linkTag(jmNye, tl.statusConfirmed, locale)],
       ['Voya Rooftop Milano (20th Floor)', 'Viale Achille Papa 30 (CityLife / 85m)', 'Panoramic Dining & Skyline Lounge', '300 EUR 6-Course Menu (360 EUR Online)', linkTag(voyNye, tl.statusConfirmed, locale)],
       ['Terrazza Duomo 21 Milano', 'Piazza del Duomo 21 (Cathedral Spires)', 'Skyline Aperitivo, Dinner & DJ Set', 'Chef Valerio Braschi & 2-Star MA.RE', linkTag(terNye, tl.statusConfirmed, locale)],

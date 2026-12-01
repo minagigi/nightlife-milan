@@ -986,12 +986,12 @@ export const venuesData: Venue[] = [
     coordinates: { latitude: 45.4743, longitude: 9.1966 },
     category: VenueCategory.CLUB,
     zone: MilanZone.BRERA,
-    sameAs: ["https://www.instagram.com/philippsmilano/", "https://philippsclub.com"],
+    sameAs: [],
     localizedContent: {
       name: { en: "Philipp's Milano", it: "Philipp's Milano" },
       description: {
-        en: "Created by designer Philipp Plein inside historic Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21), Philipp's Milano unites Executive Chef Roberto Conti's À la Carte restaurant (€10 cover, €35 Dinner Show cover with live performance at 21:45), an ultra-glamorous midnight club until 04:30, and confirmed NYE 2027 packages from €70 to €10,000.",
-        it: "Creato dallo stilista Philipp Plein nello storico Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21), il Philipp's Milano unisce il ristorante À la Carte dell'Executive Chef Roberto Conti (coperto 10€, coperto Dinner Show 35€ con spettacolo live alle 21:45), il luxury club di mezzanotte fino alle 04:30 e le formule ufficiali di Capodanno 2027 da 70€ a 10.000€."
+        en: "Created by designer Philipp Plein inside historic Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21), Philipp's Milano unites the À la Carte restaurant by Executive Chefs Eduardo Moles and Alberto Perelli (€10 cover, €35 Dinner Show cover with live The Philipp's Show), an ultra-glamorous midnight club until 04:30, and confirmed NYE 2027 packages (€70 New Year, €100 Brindisi, €350 Dinner Placée, €1,000-€2,500 Gran Gala, €1,000-€10,000 VIP Club Tables).",
+        it: "Creato dallo stilista Philipp Plein nello storico Palazzo Melzi d'Eril (The Plein Hotel, Via Daniele Manin 21), il Philipp's Milano unisce il ristorante À la Carte degli Executive Chef Eduardo Moles e Alberto Perelli (coperto 10€, coperto Dinner Show 35€ con spettacolo live The Philipp's Show), il luxury club di mezzanotte fino alle 04:30 e le formule ufficiali di Capodanno 2027 (New Year 70€, Brindisi 100€, Dinner Placée 350€, Gran Gala 1.000€-2.500€, Tavoli Club 1.000€-10.000€)."
       },
       dressCode: { en: "Haute Couture & Strictly Elegant: Collared shirt, blazer and dress shoes mandatory for men", it: "Haute Couture e Rigorosamente Elegante: Camicia, blazer e scarpe eleganti obbligatori per l'uomo" },
       altTextImg: { en: "Philipp's Milano The Plein Hotel restaurant dinner show and luxury VIP nightclub", it: "Philipp's Milano The Plein Hotel ristorante dinner show e luxury club tavoli VIP" },
@@ -1010,7 +1010,7 @@ export const venuesData: Venue[] = [
     isPriority: false,
     isFeatured: true,
     priorityScore: 68,
-    ageRange: "23-45",
+    ageRange: "25-45",
     priceRange: "$$$$",
     tags: ["Dinner Show", "Luxury Fashion", "VIP Tables"]
   },

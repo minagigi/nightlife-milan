@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-11-29.v3",
-  "updated_at": "2026-11-30T11:15:45+01:00",
+  "updated_at": "2026-12-01T08:17:42.953554+01:00",
   "entries": {
     "alessandro-winter-2026/super-g-campiglio-apres-ski-dicembre-2026.webp": {
       "source_kind": "official_flyer",
@@ -3264,43 +3264,9 @@
       "sha256": "8fbebf52e8a7ad7497cf48bf92feaba471b7c57be1e21417c6de6a121f453bbb"
     },
     "capodanno-2027-posters/capodanno-philipps-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/weekly-posters/philipps-saturday-konekt.webp",
-        "public/images/events/weekly-posters/philipps-thursday-saint.webp"
-      ],
-      "is_homologous_venue_fallback": false,
-      "club_visual_dna": {
-        "palette": [
-          "#09080C",
-          "#D4AF6A",
-          "#F6F1E8"
-        ],
-        "visual_subject": "Philipp's Milan haute-couture dinner show & crystal chandelier clubbing",
-        "typography_archetype": "philipps-couture-didone",
-        "layout_anchor": "bottom-centered-editorial",
-        "notes": "Ispirato ai flyer ufficiali Philipp's Milano (Konekt, Saint, Sweetie)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "a340bc9cdafb85a3f904d8c83603cd70ba4ec341ad819ba39b7a2f8bcdd00703",
-      "evaluated_sha256": "a340bc9cdafb85a3f904d8c83603cd70ba4ec341ad819ba39b7a2f8bcdd00703",
-      "venue_or_hub_key": "philipps",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\philipps-club-milano.jpg",
-      "raw_sha256": "f636fbce2e66a6369bb672726fe997214543f054b15057da3b3d384304adfc21",
-      "raw_size": [
-        2048,
-        1152
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7447,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "source_kind": "official_flyer",
+      "verified_official_source": "official_club_flyer:philipps-milano-nye-2027-whatsapp-20261130",
+      "sha256": "78f3135aa10f39db1d80cb7a349c0ad2f7b05346173942a3f2eb0123787af871"
     },
     "capodanno-2027-posters/capodanno-piazza-cavour-como-fuochi-lago.webp": {
       "source_kind": "club_dna_editorial_flyer",
