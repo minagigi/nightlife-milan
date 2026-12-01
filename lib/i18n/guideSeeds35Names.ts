@@ -754,6 +754,30 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Silvester in Bergamo 2027: Setai, Bobadilla, Galas & A4-Guide', shortName: 'Bergamo NYE', zone: 'Orio BGY, Dalmine, Curno, Seriate, Città Alta & A4' },
     pt: { name: 'Réveillon em Bérgamo 2027: Clubes Setai, Bobadilla e Ceias Gala', shortName: 'Bérgamo NYE', zone: 'Orio BGY, Dalmine, Curno, Seriate, Città Alta & A4' },
   },
+  'g-143': {
+    en: { name: 'Milan New Year’s Eve 2027: Flights, Clubs & VIP Tables Guide', shortName: 'Milan NYE', zone: 'Malpensa MXP, Linate M4, Bergamo BGY, Duomo & Sempione' },
+    it: { name: 'Capodanno Milano 2027 per Viaggiatori: Voli, Club e Tavoli VIP', shortName: 'Capodanno Milano', zone: 'Malpensa MXP, Linate M4, Bergamo BGY, Duomo & Sempione' },
+    es: { name: 'Nochevieja en Milán 2027: Vuelos, Discotecas y Mesas VIP', shortName: 'Nochevieja Milán', zone: 'Malpensa MXP, Linate M4, Bergamo BGY, Duomo & Sempione' },
+    fr: { name: 'Nouvel An à Milan 2027 : Vols, Clubs et Tables VIP', shortName: 'Nouvel An Milan', zone: 'Malpensa MXP, Linate M4, Bergamo BGY, Duomo & Sempione' },
+    de: { name: 'Silvester in Mailand 2027: Flüge, Clubs und VIP-Tische', shortName: 'Silvester Mailand', zone: 'Malpensa MXP, Linate M4, Bergamo BGY, Duomo & Sempione' },
+    pt: { name: 'Réveillon em Milão 2027: Voos, Baladas e Mesas VIP', shortName: 'Réveillon Milão', zone: 'Malpensa MXP, Linate M4, Bergamo BGY, Duomo & Sempione' },
+  },
+  'g-144': {
+    en: { name: 'Milan Nightclub VIP Tables 2027: Real Prices & Bottle Credit', shortName: 'VIP Tables', zone: 'Sempione, Cenisio, Portello, San Siro & Corso Como' },
+    it: { name: 'Tavoli Discoteca Milano 2027: Prezzi Reali, Privé e Prenotazione', shortName: 'Tavoli Discoteca', zone: 'Sempione, Cenisio, Portello, San Siro & Corso Como' },
+    es: { name: 'Mesas VIP en Discotecas de Milán 2027: Precios Reales', shortName: 'Mesas VIP', zone: 'Sempione, Cenisio, Portello, San Siro & Corso Como' },
+    fr: { name: 'Tables VIP en Boîte à Milan 2027 : Prix Réels et Crédit', shortName: 'Tables VIP', zone: 'Sempione, Cenisio, Portello, San Siro & Corso Como' },
+    de: { name: 'VIP-Tische in Mailänder Clubs 2027: Echte Preise & Credit', shortName: 'VIP-Tische', zone: 'Sempione, Cenisio, Portello, San Siro & Corso Como' },
+    pt: { name: 'Mesas VIP em Baladas de Milão 2027: Preços Reais', shortName: 'Mesas VIP', zone: 'Sempione, Cenisio, Portello, San Siro & Corso Como' },
+  },
+  'g-145': {
+    en: { name: 'Best Aperitivo at Arco della Pace 2027: Dazi, Sempione & Tables', shortName: 'Arco Aperitivo', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    it: { name: 'Miglior Aperitivo Arco della Pace 2027: Dazi, Sempione e Tavoli', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    es: { name: 'Mejor Aperitivo en Arco della Pace 2027: Dazi y Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    fr: { name: 'Meilleur Aperitivo Arco della Pace 2027 : Dazi et Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    de: { name: 'Bester Aperitivo am Arco della Pace 2027: Dazi & Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    pt: { name: 'Melhor Aperitivo no Arco della Pace 2027: Dazi e Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {

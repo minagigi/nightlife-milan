@@ -84,7 +84,7 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-63': '/images/pillars/guide-11.webp',
   'g-64': '/images/pillars/concert-afterparties-01.webp',
   'g-65': '/images/pillars/concert-afterparties-03.webp',
-  'g-66': '/images/pillars/mfw-01.webp',
+  'g-66': '/images/guides-editorial/armani-prive-lounge.webp',
   'g-67': '/images/pillars/mfw-06.webp',
   'g-68': '/images/pillars/fw-01.webp',
   'g-69': '/images/pillars/guide-10.webp',
@@ -118,7 +118,7 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-97': '/images/pillars/events-best-06.webp',
   'g-98': '/images/seo-events/master/the-beach-milano.webp',
   'g-99': '/images/pillars/guest-lists-04.webp',
-  'g-100': '/images/pillars/zone-hero-03.webp',
+  'g-100': '/images/guides-editorial/hollywood-corso-como.webp',
   'g-101': '/images/pillars/zone-hero-01.webp',
   'g-102': '/images/guides-editorial/just-me-exterior.webp',
   'g-103': '/images/guides-editorial/apollo-navigli.webp',
@@ -161,6 +161,9 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-140': '/images/guides-editorial/the-club-brera.webp',
   'g-141': '/images/seo-events/master/pelledoca-milano.webp',
   'g-142': '/images/venues/bergamo-brescia/setai-club-bergamo.webp',
+  'g-143': '/images/guides-editorial/palace-como-fireworks.webp',
+  'g-144': '/images/guides-editorial/the-club-vip-bottles.webp',
+  'g-145': '/images/venues/dazi-milano/dazi-milano-interior-01.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -244,7 +247,7 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-63': ['/images/pillars/guide-inline-11-a.webp', '/images/pillars/guide-inline-11-b.webp', '/images/pillars/guide-inline-11-c.webp', '/images/pillars/guide-inline-11-d.webp'],
   'g-64': ['/images/pillars/concert-afterparties-02.webp', '/images/pillars/concert-afterparties-05.webp', '/images/venues/aria-club-milano/aria-club-milano-bar-01.webp', '/images/venues/just-me-milano/just-me-milano-interior-07.webp'],
   'g-65': ['/images/pillars/concert-afterparties-04.webp', '/images/pillars/concert-afterparties-06.webp', '/images/seo-events/master/alcatraz-milano.webp', '/images/seo-events/master/fabrique-milano.webp'],
-  'g-66': ['/images/pillars/mfw-02.webp', '/images/pillars/mfw-03.webp', '/images/pillars/mfw-04.webp', '/images/pillars/mfw-05.webp'],
+  'g-66': ['/images/guides-editorial/philipps-plein-monogram-bar.webp', '/images/guides-editorial/ceresio-pool-dusk.webp', '/images/guides-editorial/just-me-dancefloor.webp', '/images/guides-editorial/the-club-lights.webp'],
   'g-67': ['/images/pillars/mfw-cal-01.webp', '/images/pillars/mfw-cal-02.webp', '/images/pillars/mfw-cal-03.webp', '/images/pillars/mfw-cal-04.webp'],
   'g-68': ['/images/pillars/fw-02.webp', '/images/pillars/fw-03.webp', '/images/pillars/fw-04.webp', '/images/pillars/fw-05.webp'],
   'g-69': ['/images/pillars/guide-inline-10-a.webp', '/images/pillars/guide-inline-10-b.webp', '/images/pillars/zone-inline-01-a.webp', '/images/guides-editorial/apollo-navigli.webp'],
@@ -278,7 +281,7 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-97': ['/images/pillars/guest-lists-hero.webp', '/images/pillars/guest-lists-02.webp', '/images/pillars/guest-lists-03.webp', '/images/guides-editorial/apollo-navigli.webp'],
   'g-98': ['/images/venues/aria-club-milano/aria-club-milano-garden-01.webp', '/images/venues/just-me-milano/just-me-milano-torre-branca-01.webp', '/images/venues/ceresio-7/ceresio-7-interior-05.webp', '/images/seo-events/master/fiftyfive-milano-terrazza-01.webp'],
   'g-99': ['/images/venues/just-me-milano/just-me-milano-aperitivo-01.webp', '/images/venues/aria-club-milano/aria-club-milano-buffet-01.webp', '/images/venues/55-milano/55-milano-interior-05.webp', '/images/venues/just-me-milano/just-me-milano-prive-01.webp'],
-  'g-100': ['/images/pillars/zone-inline-03-a.webp', '/images/pillars/zone-inline-03-b.webp', '/images/pillars/zone-inline-03-c.webp', '/images/guides-editorial/apollo-navigli.webp'],
+  'g-100': ['/images/venues/11-clubroom/11-clubroom-interior-02.webp', '/images/guides-editorial/pineta-dancefloor.webp', '/images/guides-editorial/pineta-lounge.webp', '/images/guides-editorial/the-club-dancefloor.webp'],
   'g-101': ['/images/pillars/zone-inline-01-a.webp', '/images/pillars/zone-inline-01-b.webp', '/images/pillars/zone-inline-01-c.webp', '/images/guides-editorial/apollo-navigli.webp'],
   'g-102': ['/images/guides-editorial/just-me-pavilion.webp', '/images/guides-editorial/fiftyfive-loft.webp', '/images/guides-editorial/gattopardo-nave.webp', '/images/guides-editorial/just-me-vip-table.webp'],
   'g-103': ['/images/guides-editorial/tom-milano-dinner.webp', '/images/guides-editorial/bischeri-dinner.webp', '/images/seo-events/master/super-club-milano.webp', '/images/venues/magazzini-generali/magazzini-generali-interior-01.webp'],
@@ -321,6 +324,9 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-140': ['/images/guides-editorial/armani-prive-lounge.webp', '/images/guides-editorial/philipps-plein-chandeliers.webp', '/images/guides-editorial/carlsberg-ol-stage-candles.webp', '/images/guides-editorial/hollywood-corso-como.webp'],
   'g-141': ['/images/seo-events/master/pelledoca-milano-02.webp', '/images/seo-events/master/pelledoca-milano-03.webp', '/images/seo-events/master/pelledoca-milano-04.webp', '/images/guides-editorial/bischeri-gala.webp'],
   'g-142': ['/images/venues/bergamo-brescia/capogiro-curno-bergamo.webp', '/images/venues/bergamo-brescia/tiky-klub-seriate-bergamo.webp', '/images/venues/bergamo-brescia/zero-club-bergamo.webp', '/images/guides-editorial/terme-villa-gala.webp'],
+  'g-143': ['/images/guides-editorial/voya-rooftop-20f.webp', '/images/guides-editorial/terrazza-duomo-skyline.webp', '/images/guides-editorial/bischeri-gala.webp', '/images/guides-editorial/just-me-pavilion.webp'],
+  'g-144': ['/images/guides-editorial/just-me-vip-table.webp', '/images/guides-editorial/pineta-vip.webp', '/images/guides-editorial/repvblic-vip-lounge.webp', '/images/guides-editorial/the-club-prive-console.webp'],
+  'g-145': ['/images/venues/dazi-milano/dazi-milano-interior-03.webp', '/images/venues/dazi-milano/dazi-milano-interior-05.webp', '/images/guides-editorial/fiftyfive-loft.webp', '/images/guides-editorial/just-me-exterior.webp'],
 };
 
 export function getGuideHeroImage114(guideId: string, fallback?: string): string {

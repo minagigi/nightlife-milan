@@ -17,6 +17,7 @@ import { applyGscGuidesBatch20261127 } from '@/lib/guidesGscBatch20261127';
 import { applyGscGuidesBatch20261128 } from '@/lib/guidesGscBatch20261128';
 import { applyGscGuidesBatch20261129 } from '@/lib/guidesGscBatch20261129';
 import { applyGscGuidesBatch20261130 } from '@/lib/guidesGscBatch20261130';
+import { applyGscGuidesBatch20261201 } from '@/lib/guidesGscBatch20261201';
 import { renderVoyaNyeMenuEditorialHtml } from '@/lib/capodanno/voya35';
 
 // Mock Data for Zones
@@ -2860,6 +2861,7 @@ applyGscGuidesBatch20261127(mockGuides);
 applyGscGuidesBatch20261128(mockGuides);
 applyGscGuidesBatch20261129(mockGuides);
 applyGscGuidesBatch20261130(mockGuides);
+applyGscGuidesBatch20261201(mockGuides);
 populateGuideSlugs35(mockGuides);
 for (const g of mockGuides) {
   if (GUIDE_HERO_IMAGES_114[g.id]) {
