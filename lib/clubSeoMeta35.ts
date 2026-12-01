@@ -738,7 +738,7 @@ export function buildClubHighCtrDescription(
       return 'REPVBLIC Milano (Piazza della Repubblica 12): clubbing Lun/Mer/Gio/Ven/Sab, Tavoli VIP da 250€ e Capodanno 2027. Prenota WhatsApp +39 351 912 7047.';
     }
     if (venue.id === 'v-carlsbergol') {
-      return 'Carlsberg Øl Milano (Bastioni di Porta Nuova 9): Cena Cantata, Tavoli da 200€ e Capodanno per Famiglie 2027 (75€ DOCG). WhatsApp +39 351 912 7047.';
+      return 'Carlsberg Øl Milano (Bastioni Porta Nuova 9): Cena Cantata, Tavoli 200€ e Capodanno Famiglie 2027 (75€ adulti, 40€ bimbi U12). WA +39 351 912 7047.';
     }
     if (minVip) {
       return withWhatsApp(`${brand} (${street}, ${cityLabel}): Tavoli VIP da ${minVip}€, prezzi bottiglie, dress code e lista.`, 'it', 158);
@@ -790,7 +790,7 @@ export function buildClubHighCtrDescription(
       return 'REPVBLIC Milan (Piazza della Repubblica 12): Mon/Wed/Thu/Fri/Sat club nights, VIP tables from €250 & NYE 2027. Book via WhatsApp +39 351 912 7047.';
     }
     if (venue.id === 'v-carlsbergol') {
-      return 'Carlsberg Øl Milan (Bastioni di Porta Nuova 9): Singing Dinner, VIP tables from €200 & Family NYE 2027 (€75 DOCG menu). WhatsApp +39 351 912 7047.';
+      return 'Carlsberg Øl Milan (Bastioni Porta Nuova 9): Singing Dinner, VIP tables €200+ & Family NYE 2027 (€75 adults, €40 kids U12). WA +39 351 912 7047.';
     }
     if (minVip) {
       return withWhatsApp(`${brand} (${street}, ${cityLabel}): VIP tables from €${minVip}, bottle prices, dress code & guestlist.`, 'en', 158);

@@ -108,6 +108,21 @@ test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolea
       assert.equal(getSkuFeeRate(sku, 'venue'), 0.2, `Expected +20% direct checkout fee on partner ${sku.id}`);
       assert.equal(getSkuFeeRate(sku, 'single-pass'), 0.2, `Expected +20% Single Pass fee on ${sku.id}`);
     }
+    if (vid === 'carlsberg-ol') {
+      assert.deepEqual(
+        directSkus.map((s) => [s.id, s.basePriceCents]),
+        [
+          ['carlsberg-ol-family-gala-75', 7500],
+          ['carlsberg-ol-kids-u12-40', 4000],
+        ],
+      );
+      for (const loc of ALL_35_LOCALES) {
+        const pack = SINGLE_PASS_COPY_35[loc];
+        const skuTitles: string[] = directSkus.map((s) => localizeSinglePassSku(s, loc, pack, VENUE_BY_ID[vid].name).title);
+        assert.equal(new Set(skuTitles).size, 2, `Duplicate Carlsberg SKU title in ${loc}`);
+        assert.equal(skuTitles.some((t) => /\bJunior\b/.test(t)), false, `English fallback Junior in ${loc}: ${JSON.stringify(skuTitles)}`);
+      }
+    }
   }
 });
 

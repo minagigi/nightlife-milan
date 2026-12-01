@@ -1,4 +1,5 @@
 import { getWords35 } from '@/lib/capodanno/capodannoUi35';
+import { getCarlsbergOlNyeContent } from '@/lib/capodanno/carlsbergOl35';
 import { getVoyaNyeContent } from '@/lib/capodanno/voya35';
 import { getApricaSkuLocalized35 } from '@/lib/capodanno/apricaWinterWeek35';
 import { getPhilippsSkuLocalized35 } from '@/lib/capodanno/philipps35';
@@ -570,6 +571,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Възраст', targetAgeWord: 'Възрастова група', emailLbl: 'Email', waLbl: 'Телефон / WhatsApp',
     nameLbl: 'Име и фамилия', passLbl: 'Парола', termsLbl: 'Условия', privLbl: 'Поверителност', refLbl: 'Възстановяване',
     countryLbl: 'Държава', langsLbl: 'Езици', dietaryLbl: 'Хранителни предпочитания', voucherLbl: 'Ваучер и PIN', totalChargedLbl: 'Обща сума',
+    qual: { adult: 'Възрастен', child: 'Дете' },
   }],
   ['hr', {
     nye: 'Nova godina 2027 Milano', cart: 'Košarica', acc: 'Moj račun', add: 'Dodaj u košaricu', buy: 'Kupi sada',
@@ -583,6 +585,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Dob', targetAgeWord: 'Dobna skupina', emailLbl: 'Email', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Ime i prezime', passLbl: 'Lozinka', termsLbl: 'Uvjeti', privLbl: 'Privatnost', refLbl: 'Povrat',
     countryLbl: 'Država', langsLbl: 'Jezici', dietaryLbl: 'Prehrana i alergije', voucherLbl: 'Vaučer i PIN', totalChargedLbl: 'Ukupno',
+    qual: { adult: 'Odrasli', child: 'Dijete' },
   }],
   ['cs', {
     nye: 'Silvestr Milán 2027', cart: 'Košík', acc: 'Můj účet', add: 'Přidat do košíku', buy: 'Koupit nyní',
@@ -596,6 +599,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Věk', targetAgeWord: 'Věková kategorie', emailLbl: 'E-mail', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Jméno a příjmení', passLbl: 'Heslo', termsLbl: 'Podmínky', privLbl: 'Soukromí', refLbl: 'Refundace',
     countryLbl: 'Země', langsLbl: 'Jazyky', dietaryLbl: 'Alergie / menu', voucherLbl: 'Voucher a PIN', totalChargedLbl: 'Celkem',
+    qual: { adult: 'Dospělý', child: 'Dítě' },
   }],
   ['da', {
     nye: 'Nytår Milano 2027', cart: 'Kurv', acc: 'Min konto', add: 'Læg i kurv', buy: 'Køb nu',
@@ -609,6 +613,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Alder', targetAgeWord: 'Aldersgruppe', emailLbl: 'E-mail', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Fulde navn', passLbl: 'Adgangskode', termsLbl: 'Vilkår', privLbl: 'Privatliv', refLbl: 'Refusion',
     countryLbl: 'Land', langsLbl: 'Sprog', dietaryLbl: 'Allergier / menu', voucherLbl: 'Voucher & PIN', totalChargedLbl: 'Total pris',
+    qual: { adult: 'Voksen', child: 'Barn' },
   }],
   ['et', {
     nye: 'Aastavahetus Milano 2027', cart: 'Ostukorv', acc: 'Minu konto', add: 'Lisa korvi', buy: 'Osta kohe',
@@ -622,6 +627,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Vanus', targetAgeWord: 'Vanusegrupp', emailLbl: 'E-post', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Täisnimi', passLbl: 'Parool', termsLbl: 'Tingimused', privLbl: 'Privaatsus', refLbl: 'Tagasimakse',
     countryLbl: 'Riik', langsLbl: 'Keeled', dietaryLbl: 'Toitumiseelistused', voucherLbl: 'Voucher ja PIN', totalChargedLbl: 'Kokku',
+    qual: { adult: 'Täiskasvanu', child: 'Laps' },
   }],
   ['fi', {
     nye: 'Uusivuosi Milano 2027', cart: 'Ostoskori', acc: 'Oma tili', add: 'Lisää koriin', buy: 'Osta nyt',
@@ -635,6 +641,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Ikä', targetAgeWord: 'Ikäryhmä', emailLbl: 'Sähköposti', waLbl: 'Puhelin / WhatsApp',
     nameLbl: 'Koko nimi', passLbl: 'Salasana', termsLbl: 'Ehdot', privLbl: 'Tietosuoja', refLbl: 'Palautus',
     countryLbl: 'Maa', langsLbl: 'Kielet', dietaryLbl: 'Erityisruokavaliot', voucherLbl: 'Lippu ja PIN', totalChargedLbl: 'Yhteensä',
+    qual: { adult: 'Aikuinen', child: 'Lapsi' },
   }],
   ['el', {
     nye: 'Πρωτοχρονιά Μιλάνο 2027', cart: 'Καλάθι', acc: 'Ο λογαριασμός μου', add: 'Προσθήκη στο καλάθι', buy: 'Αγορά τώρα',
@@ -648,6 +655,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Ηλικία', targetAgeWord: 'Ηλικιακή ομάδα', emailLbl: 'Email', waLbl: 'Τηλέφωνο / WhatsApp',
     nameLbl: 'Ονοματεπώνυμο', passLbl: 'Κωδικός', termsLbl: 'Όροι Χρήσης', privLbl: 'Απόρρητο', refLbl: 'Επιστροφές',
     countryLbl: 'Χώρα', langsLbl: 'Γλώσσες', dietaryLbl: 'Διατροφικές προτιμήσεις', voucherLbl: 'Voucher & PIN', totalChargedLbl: 'Σύνολο',
+    qual: { adult: 'Ενήλικας', child: 'Παιδί' },
   }],
   ['hu', {
     nye: 'Szilveszter Milánó 2027', cart: 'Kosár', acc: 'Fiókom', add: 'Kosárba', buy: 'Vásárlás most',
@@ -661,6 +669,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Életkor', targetAgeWord: 'Korcsoport', emailLbl: 'E-mail', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Teljes név', passLbl: 'Jelszó', termsLbl: 'Feltételek', privLbl: 'Adatvédelem', refLbl: 'Visszatérítés',
     countryLbl: 'Ország', langsLbl: 'Beszélt nyelvek', dietaryLbl: 'Étrendi igények', voucherLbl: 'Voucher és PIN', totalChargedLbl: 'Végösszeg',
+    qual: { adult: 'Felnőtt', child: 'Gyermek' },
   }],
   ['ga', {
     nye: 'Oíche Chinn Bliana Milano 2027', cart: 'Cairt', acc: 'Mo Chuntas', add: 'Cuir sa chairt', buy: 'Ceannaigh Anois',
@@ -674,6 +683,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Aois', targetAgeWord: 'Aoisghrúpa', emailLbl: 'Ríomhphost', waLbl: 'Fón / WhatsApp',
     nameLbl: 'Ainm Iomlán', passLbl: 'Pasfhocal', termsLbl: 'Téarmaí', privLbl: 'Príobháideacht', refLbl: 'Aisíocaíocht',
     countryLbl: 'Tír', langsLbl: 'Teangacha', dietaryLbl: 'Ailléirgí bia', voucherLbl: 'Dearbhán & PIN', totalChargedLbl: 'Iomlán',
+    qual: { adult: 'Duine fásta', child: 'Páiste' },
   }],
   ['lv', {
     nye: 'Jaungads Milānā 2027', cart: 'Grozs', acc: 'Mans konts', add: 'Pievienot grozam', buy: 'Pirkt tūlīt',
@@ -687,6 +697,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Vecums', targetAgeWord: 'Vecuma grupa', emailLbl: 'E-pasts', waLbl: 'Tālrunis / WhatsApp',
     nameLbl: 'Vārds, Uzvārds', passLbl: 'Parole', termsLbl: 'Noteikumi', privLbl: 'Privātums', refLbl: 'Atmaksa',
     countryLbl: 'Valsts', langsLbl: 'Valodas', dietaryLbl: 'Ēdienkartes piezīmes', voucherLbl: 'Biļete un PIN', totalChargedLbl: 'Kopā',
+    qual: { adult: 'Pieaugušais', child: 'Bērns' },
   }],
   ['lt', {
     nye: 'Naujieji Milane 2027', cart: 'Krepšelis', acc: 'Mano paskyra', add: 'Į krepšelį', buy: 'Pirkti dabar',
@@ -700,6 +711,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Amžius', targetAgeWord: 'Amžiaus grupė', emailLbl: 'El. paštas', waLbl: 'Telefonas / WhatsApp',
     nameLbl: 'Vardas Pavardė', passLbl: 'Slaptažodis', termsLbl: 'Sąlygos', privLbl: 'Privatumas', refLbl: 'Grąžinimas',
     countryLbl: 'Šalis', langsLbl: 'Kalbos', dietaryLbl: 'Mitybos pastabos', voucherLbl: 'Bilietas ir PIN', totalChargedLbl: 'Iš viso',
+    qual: { adult: 'Suaugęs', child: 'Vaikas' },
   }],
   ['mt', {
     nye: 'Ewwel tas-Sena Milan 2027', cart: 'Karrettun', acc: 'Kont Tiegħi', add: 'Żid mal-karrettun', buy: 'Ixtri Issa',
@@ -713,6 +725,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Età', targetAgeWord: 'Grupp ta’ età', emailLbl: 'Email', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Isem Sħiħ', passLbl: 'Password', termsLbl: 'Termini', privLbl: 'Privatezza', refLbl: 'Rifużjoni',
     countryLbl: 'Pajjiż', langsLbl: 'Lingwi', dietaryLbl: 'Allerġiji', voucherLbl: 'Voucher u PIN', totalChargedLbl: 'Total',
+    qual: { adult: 'Adult', child: 'Tfal' },
   }],
   ['pl', {
     heroH1: 'Single Pass Sylwester Mediolan 2027: wybierz klub według wieku i kup online',
@@ -727,7 +740,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Wiek', targetAgeWord: 'Grupa wiekowa', emailLbl: 'E-mail', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Imię i nazwisko', passLbl: 'Hasło', termsLbl: 'Regulamin', privLbl: 'Prywatność', refLbl: 'Zwroty',
     countryLbl: 'Kraj zamieszkania', langsLbl: 'Języki', dietaryLbl: 'Preferencje / alergie', voucherLbl: 'Voucher i PIN', totalChargedLbl: 'Razem do zapłaty',
-    qual: { floor: 'Parkiet', balcony: 'Balkon', stage: 'VIP Scena', earlyBird: 'Przedsprzedaż' },
+    qual: { floor: 'Parkiet', balcony: 'Balkon', stage: 'VIP Scena', earlyBird: 'Przedsprzedaż', adult: 'Dorosły', child: 'Dziecko' },
   }],
   ['ro', {
     heroH1: 'Single Pass Revelion Milano 2027: alege clubul după vârstă și plătește direct pe site',
@@ -742,7 +755,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Vârstă', targetAgeWord: 'Categorie de vârstă', emailLbl: 'Email', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Nume complet', passLbl: 'Parolă', termsLbl: 'Termeni', privLbl: 'Confidențialitate', refLbl: 'Rambursare',
     countryLbl: 'Țara', langsLbl: 'Limbi vorbite', dietaryLbl: 'Preferințe meniu', voucherLbl: 'Voucher și PIN', totalChargedLbl: 'Total de plată',
-    qual: { floor: 'Ring', balcony: 'Balcon', stage: 'VIP Scenă', earlyBird: 'Early Bird' },
+    qual: { floor: 'Ring', balcony: 'Balcon', stage: 'VIP Scenă', earlyBird: 'Early Bird', adult: 'Adult', child: 'Copil' },
   }],
   ['sk', {
     nye: 'Silvester Miláno 2027', cart: 'Košík', acc: 'Môj účet', add: 'Pridať do košíka', buy: 'Kúpiť teraz',
@@ -756,6 +769,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Vek', targetAgeWord: 'Veková kategória', emailLbl: 'E-mail', waLbl: 'Telefón / WhatsApp',
     nameLbl: 'Meno a priezvisko', passLbl: 'Heslo', termsLbl: 'Podmienky', privLbl: 'Súkromie', refLbl: 'Vrátenie platby',
     countryLbl: 'Krajina', langsLbl: 'Jazyky', dietaryLbl: 'Alergie', voucherLbl: 'Voucher a PIN', totalChargedLbl: 'Celkom',
+    qual: { adult: 'Dospelý', child: 'Dieťa' },
   }],
   ['sl', {
     nye: 'Silvestrovo Milano 2027', cart: 'Košarica', acc: 'Moj račun', add: 'Dodaj v košarico', buy: 'Kupi zdaj',
@@ -769,6 +783,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Starost', targetAgeWord: 'Starostna skupina', emailLbl: 'E-pošta', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Ime in priimek', passLbl: 'Geslo', termsLbl: 'Pogoji', privLbl: 'Zasebnost', refLbl: 'Vračilo',
     countryLbl: 'Država', langsLbl: 'Jeziki', dietaryLbl: 'Alergije', voucherLbl: 'Kupon in PIN', totalChargedLbl: 'Skupaj',
+    qual: { adult: 'Odrasli', child: 'Otrok' },
   }],
   ['sv', {
     nye: 'Nyår Milano 2027', cart: 'Varukorg', acc: 'Mitt konto', add: 'Lägg i varukorg', buy: 'Köp nu',
@@ -782,6 +797,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Ålder', targetAgeWord: 'Åldersgrupp', emailLbl: 'E-post', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Fullständigt namn', passLbl: 'Lösenord', termsLbl: 'Villkor', privLbl: 'Integritet', refLbl: 'Återbetalning',
     countryLbl: 'Land', langsLbl: 'Språk', dietaryLbl: 'Allergier', voucherLbl: 'Biljett & PIN', totalChargedLbl: 'Totalt',
+    qual: { adult: 'Vuxen', child: 'Barn' },
   }],
   ['no', {
     nye: 'Nyttår Milano 2027', cart: 'Handlekurv', acc: 'Min konto', add: 'Legg i handlekurv', buy: 'Kjøp nå',
@@ -795,6 +811,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Alder', targetAgeWord: 'Aldersgruppe', emailLbl: 'E-post', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Fullt navn', passLbl: 'Passord', termsLbl: 'Vilkår', privLbl: 'Personvern', refLbl: 'Refusjon',
     countryLbl: 'Land', langsLbl: 'Språk', dietaryLbl: 'Allergier', voucherLbl: 'Billett & PIN', totalChargedLbl: 'Totalt',
+    qual: { adult: 'Voksen', child: 'Barn' },
   }],
   ['is', {
     nye: 'Gamlársnótt Mílanó 2027', cart: 'Karfa', acc: 'Minn reikningur', add: 'Setja í körfu', buy: 'Kaupa núna',
@@ -808,6 +825,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Aldur', targetAgeWord: 'Aldurshópur', emailLbl: 'Netfang', waLbl: 'Sími / WhatsApp',
     nameLbl: 'Fullt nafn', passLbl: 'Lykilorð', termsLbl: 'Skilmálar', privLbl: 'Persónuvernd', refLbl: 'Endurgreiðsla',
     countryLbl: 'Land', langsLbl: 'Tungumál', dietaryLbl: 'Ofnæmi', voucherLbl: 'Miði & PIN', totalChargedLbl: 'Samtals',
+    qual: { adult: 'Fullorðinn', child: 'Barn' },
   }],
   ['uk', {
     heroH1: 'Single Pass Новий рік у Мілані 2027: вибір клубу за віком та оплата на сайті',
@@ -822,6 +840,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Вік', targetAgeWord: 'Вікова група', emailLbl: 'Email', waLbl: 'Телефон / WhatsApp',
     nameLbl: 'Ім’я та прізвище', passLbl: 'Пароль', termsLbl: 'Умови', privLbl: 'Конфіденційність', refLbl: 'Повернення',
     countryLbl: 'Країна', langsLbl: 'Мови', dietaryLbl: 'Алергії', voucherLbl: 'Ваучер і PIN', totalChargedLbl: 'Разом',
+    qual: { adult: 'Дорослий', child: 'Дитина' },
   }],
   ['sq', {
     nye: 'Viti i Ri Milano 2027', cart: 'Shporta', acc: 'Llogaria ime', add: 'Shto në shportë', buy: 'Bli tani',
@@ -835,6 +854,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Mosha', targetAgeWord: 'Grupmosha', emailLbl: 'Email', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Emri i plotë', passLbl: 'Fjalëkalimi', termsLbl: 'Kushtet', privLbl: 'Privatësia', refLbl: 'Rimbursimi',
     countryLbl: 'Shteti', langsLbl: 'Gjuhët', dietaryLbl: 'Alergjitë', voucherLbl: 'Kuponi dhe PIN', totalChargedLbl: 'Totali',
+    qual: { adult: 'I rritur', child: 'Fëmijë' },
   }],
   ['sr', {
     nye: 'Nova godina Milano 2027', cart: 'Korpa', acc: 'Moj nalog', add: 'Dodaj u korpu', buy: 'Kupi odmah',
@@ -848,6 +868,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Godine', targetAgeWord: 'Starosna grupa', emailLbl: 'Email', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Ime i prezime', passLbl: 'Lozinka', termsLbl: 'Uslovi', privLbl: 'Privatnost', refLbl: 'Povraćaj',
     countryLbl: 'Država', langsLbl: 'Jezici', dietaryLbl: 'Alergije', voucherLbl: 'Vaučer i PIN', totalChargedLbl: 'Ukupno',
+    qual: { adult: 'Odrasli', child: 'Dete' },
   }],
   ['bs', {
     nye: 'Nova godina Milano 2027', cart: 'Korpa', acc: 'Moj račun', add: 'Dodaj u korpu', buy: 'Kupi odmah',
@@ -861,6 +882,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Dob', targetAgeWord: 'Dobna skupina', emailLbl: 'Email', waLbl: 'Telefon / WhatsApp',
     nameLbl: 'Ime i prezime', passLbl: 'Lozinka', termsLbl: 'Uslovi', privLbl: 'Privatnost', refLbl: 'Povrat',
     countryLbl: 'Država', langsLbl: 'Jezici', dietaryLbl: 'Alergije', voucherLbl: 'Vaučer i PIN', totalChargedLbl: 'Ukupno',
+    qual: { adult: 'Odrasli', child: 'Dijete' },
   }],
   ['mk', {
     nye: 'Нова година Милано 2027', cart: 'Кошничка', acc: 'Мој профил', add: 'Додај во кошничка', buy: 'Купи веднаш',
@@ -874,6 +896,7 @@ const EURO_24: Array<[string, Parameters<typeof makeEuroSp>[1]]> = [
     ageWord: 'Возраст', targetAgeWord: 'Возрасна група', emailLbl: 'Е-пошта', waLbl: 'Телефон / WhatsApp',
     nameLbl: 'Име и презиме', passLbl: 'Лозинка', termsLbl: 'Услови', privLbl: 'Приватност', refLbl: 'Рефундација',
     countryLbl: 'Држава', langsLbl: 'Јазици', dietaryLbl: 'Алергии', voucherLbl: 'Ваучер и PIN', totalChargedLbl: 'Вкупно',
+    qual: { adult: 'Возрасен', child: 'Дете' },
   }],
 ];
 
@@ -902,7 +925,7 @@ function detectSkuQualifier(sku: SinglePassSku, loc: string): string {
   else if (hay.includes('terrace')) tags.push(q?.terrace || 'Rooftop');
   if (hay.includes('early')) tags.push(q?.earlyBird || 'Early Bird');
   if (hay.includes('combo') || (hay.includes('gala') && (hay.includes('bronze') || hay.includes('silver')))) tags.push(q?.galaPrefix || 'Gala');
-  if (hay.includes('child') || hay.includes('kid')) tags.push(q?.child || 'Junior');
+  if (hay.includes('child') || hay.includes('kid') || hay.includes('u12')) tags.push(q?.child || 'Junior');
   else if (hay.includes('adult')) tags.push(q?.adult || 'Adult');
   if (tags.length === 0) {
     const cleanSuffix = sku.titleEn.includes('·')
@@ -940,6 +963,20 @@ export function localizeSinglePassSku(
     return {
       title: vc.tiers[0]?.label || sku.titleEn,
       description: vc.tiers[0]?.details || sku.descriptionEn,
+    };
+  }
+  if (sku.id === 'carlsberg-ol-family-gala-75') {
+    const cc = getCarlsbergOlNyeContent(locale);
+    return {
+      title: cc.tiers[0]?.label || sku.titleEn,
+      description: cc.tiers[0]?.details || sku.descriptionEn,
+    };
+  }
+  if (sku.id === 'carlsberg-ol-kids-u12-40') {
+    const cc = getCarlsbergOlNyeContent(locale);
+    return {
+      title: cc.tiers[1]?.label || sku.titleEn,
+      description: cc.tiers[1]?.details || sku.descriptionEn,
     };
   }
   const w = getWords35(locale);

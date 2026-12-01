@@ -1170,8 +1170,8 @@ export const SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
     eventSlug: 'capodanno-carlsberg-ol-milano',
     partner: true,
     name: 'Carlsberg Øl Milano · Capodanno per Famiglie',
-    taglineIt: 'Famiglie & Tavolate · Cenone Servito 75€ Tutto Incluso, Cena Cantata & DJ Set',
-    taglineEn: 'Families & Groups · €75 All-Inclusive Seated Gala, Singing Dinner & DJ Set',
+    taglineIt: 'Famiglie & Tavolate · Adulti 75€ · Bambini fino a 12 anni 40€ · Cena Cantata & DJ Set',
+    taglineEn: 'Families & Groups · Adults €75 · Kids up to 12 €40 · Singing Dinner & DJ Set',
     district: 'Porta Nuova / Corso Como',
     address: 'Bastioni di Porta Nuova 9, 20121 Milano',
     hours: '20:30 - 03:00',
@@ -4669,12 +4669,28 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     venueId: 'carlsberg-ol',
     category: 'gala-dinner',
     featured: true,
-    titleIt: 'Carlsberg Øl · Cenone Servito Tutto Incluso + Cena Cantata & DJ Set',
-    titleEn: 'Carlsberg Øl · All-Inclusive Seated Gala Dinner + Singing Show & DJ Set',
-    descriptionIt: 'Cenone completo a 4 portate dalle 20:30 nelle sale storiche in mattoni con tavolo riservato tutta la sera, 1 bottiglia di vino DOCG ogni 4 adulti, acqua, caffè, brindisi, cotechino con lenticchie, Cena Cantata per famiglie e DJ Set fino alle 03:00.',
-    descriptionEn: 'Full 4-course seated Gala Dinner from 20:30 with reserved table all night, 1 DOCG wine bottle per 4 adults, water, coffee, midnight toast & lentils, family-friendly Singing Dinner, and DJ Set until 03:00.',
+    titleIt: 'Carlsberg Øl · Adulti · Cenone Servito Tutto Incluso + Cena Cantata & DJ Set',
+    titleEn: 'Carlsberg Øl · Adults · All-Inclusive Seated Gala Dinner + Singing Show & DJ Set',
+    descriptionIt: 'Quota adulti: cenone completo a 4 portate dalle 20:30 nelle sale storiche in mattoni con tavolo riservato tutta la sera, 1 bottiglia di vino DOCG ogni 4 adulti, acqua, caffè, brindisi, cotechino con lenticchie, Cena Cantata per famiglie e DJ Set fino alle 03:00.',
+    descriptionEn: 'Adult rate: full 4-course seated Gala Dinner from 20:30 with reserved table all night, 1 DOCG wine bottle per 4 adults, water, coffee, midnight toast & lentils, family-friendly Singing Dinner, and DJ Set until 03:00.',
     arrivalTime: '20:30',
     basePriceCents: 7500,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    maxQuantityPerOrder: 20,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'carlsberg-ol-kids-u12-40',
+    venueId: 'carlsberg-ol',
+    category: 'gala-dinner',
+    titleIt: 'Carlsberg Øl · Bambini fino a 12 anni · Posto Tavolo Famiglia + Cena Bimbi & Festa',
+    titleEn: 'Carlsberg Øl · Kids up to 12 years · Family Table Seat + Kids Dinner & Show',
+    descriptionIt: 'Tariffa ufficiale dedicata ai bambini fino a 12 anni inclusi (20:30 – 03:00): posto riservato al tavolo famiglia tutta la sera, servizio cena dedicato ai bambini con variazioni semplici concordabili in cucina, acqua o bibita, Cena Cantata dal vivo e festa in famiglia.',
+    descriptionEn: 'Official reduced rate for children up to 12 years old inclusive (20:30 – 03:00): reserved seat at your family table all evening, dedicated kids dinner service with simple kitchen adjustments, water or soft drink, live Cena Cantata, and family party.',
+    arrivalTime: '20:30',
+    basePriceCents: 4000,
     guestsPerUnit: 1,
     genderPolicy: 'equal',
     maxQuantityPerOrder: 20,
@@ -6110,7 +6126,47 @@ export type TerrazzaCartValidationResult =
       maxCapacity: number;
     };
 
-export type CartValidationResult = TerrazzaCartValidationResult | ApricaCartValidationResult;
+export type CarlsbergKidsCartErrorCode = 'CARLSBERG_KIDS_REQUIRES_ADULT';
+
+export type CarlsbergKidsCartValidationResult =
+  | { ok: true }
+  | {
+      ok: false;
+      errorCode: CarlsbergKidsCartErrorCode;
+      kidsQty: number;
+      adultQty: number;
+    };
+
+export type CartValidationResult =
+  | TerrazzaCartValidationResult
+  | ApricaCartValidationResult
+  | CarlsbergKidsCartValidationResult;
+
+export function validateCarlsbergKidsCart(
+  entries: ReadonlyArray<{ sku: SinglePassSku; quantity: number }>,
+): CarlsbergKidsCartValidationResult {
+  let adultQty = 0;
+  let kidsQty = 0;
+  for (const { sku, quantity } of entries) {
+    if (sku.venueId !== 'carlsberg-ol') continue;
+    const qty = Math.max(0, Math.floor(quantity));
+    if (qty <= 0) continue;
+    if (sku.id === 'carlsberg-ol-family-gala-75') {
+      adultQty += qty;
+    } else if (sku.id === 'carlsberg-ol-kids-u12-40') {
+      kidsQty += qty;
+    }
+  }
+  if (kidsQty > 0 && adultQty < 1) {
+    return {
+      ok: false,
+      errorCode: 'CARLSBERG_KIDS_REQUIRES_ADULT',
+      kidsQty,
+      adultQty,
+    };
+  }
+  return { ok: true };
+}
 
 export function validateApricaCart(
   entries: ReadonlyArray<{ sku: SinglePassSku; quantity: number }>,

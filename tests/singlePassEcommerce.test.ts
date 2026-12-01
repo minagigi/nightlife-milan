@@ -27,7 +27,10 @@ import {
   isCheckoutItemAllowed,
   resolveCatalogSku,
   validateAgeForSkus,
+  validateCarlsbergKidsCart,
 } from '../lib/single-pass/catalog';
+import { formatCartValidationError35 } from '../lib/single-pass/i18n35';
+import { POST as checkoutRoutePost } from '../app/api/single-pass/checkout/route';
 import {
   convertEurBreakdown,
   formatMinorCurrency,
@@ -570,4 +573,61 @@ test('JustMe Partenopea (2026-11-27) keeps 6 legacy EUR SKU specs + strict 21+ a
 
   assert.equal(validateAgeForSkus(cspSkus, 21).ok, true);
 });
+
+test('Carlsberg Øl Milano exposes 2 SKUs (75€ -> 90€, 40€ U12 -> 48€) and enforces adult accompaniment guard', async () => {
+  const adultSku = SKU_BY_ID.get('carlsberg-ol-family-gala-75');
+  const kidsSku = SKU_BY_ID.get('carlsberg-ol-kids-u12-40');
+  assert.ok(adultSku, 'Missing carlsberg-ol-family-gala-75');
+  assert.ok(kidsSku, 'Missing carlsberg-ol-kids-u12-40');
+  assert.equal(adultSku.basePriceCents, 7500);
+  assert.equal(kidsSku.basePriceCents, 4000);
+
+  const adultPrice = computeSinglePassPrice(adultSku.basePriceCents, 1, getSkuFeeRate(adultSku, 'venue'));
+  const kidsPrice = computeSinglePassPrice(kidsSku.basePriceCents, 1, getSkuFeeRate(kidsSku, 'venue'));
+  assert.equal(adultPrice.unitTotalCents, 9000);
+  assert.equal(kidsPrice.unitTotalCents, 4800);
+
+  const kidsOnly = validateCarlsbergKidsCart([{ sku: kidsSku, quantity: 2 }]);
+  assert.equal(kidsOnly.ok, false);
+  if (!kidsOnly.ok) {
+    assert.equal(kidsOnly.errorCode, 'CARLSBERG_KIDS_REQUIRES_ADULT');
+  }
+  assert.equal(
+    validateCarlsbergKidsCart([
+      { sku: adultSku, quantity: 2 },
+      { sku: kidsSku, quantity: 2 },
+    ]).ok,
+    true,
+  );
+  for (const loc of ALL_35_LOCALES) {
+    const errMsg = formatCartValidationError35(loc, 'CARLSBERG_KIDS_REQUIRES_ADULT');
+    assert.match(errMsg, /75/);
+    assert.match(errMsg, /40/);
+  }
+
+  const req = new Request('https://nightlifemilan.com/api/single-pass/checkout', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+      Origin: 'https://nightlifemilan.com',
+    },
+    body: JSON.stringify({
+      locale: 'it',
+      items: [{ skuId: 'carlsberg-ol-kids-u12-40', quantity: 1, channel: 'venue' }],
+      fullName: 'Mario Rossi',
+      email: 'mario.rossi@example.com',
+      whatsapp: '+393401234567',
+      age: 38,
+      country: 'Italia',
+      acceptedTerms: true,
+    }),
+  });
+  const res = await checkoutRoutePost(req);
+  assert.equal(res.status, 400);
+  const body = (await res.json()) as { ok: boolean; code?: string; details?: { field?: string } };
+  assert.equal(body.ok, false);
+  assert.equal(body.code, 'CARLSBERG_KIDS_REQUIRES_ADULT');
+  assert.equal(body.details?.field, 'cart');
+});
+
 

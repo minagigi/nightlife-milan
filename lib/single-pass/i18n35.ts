@@ -673,7 +673,51 @@ const APRICA_VALIDATION_OVERRIDES: Partial<Record<LocaleCode, ApricaValidationCo
   },
 };
 
+const CARLSBERG_KIDS_VALIDATION_35: Record<LocaleCode, string> = {
+  en: 'The Kids up to 12 years rate (€40) at Carlsberg Øl Milano requires at least 1 Adult Seated Dinner ticket (€75) in your cart.',
+  it: 'La quota Bambini fino a 12 anni (40 €) da Carlsberg Øl Milano richiede almeno 1 quota Adulti Cenone Servito (75 €) nel carrello.',
+  es: 'La tarifa Niños hasta 12 años (40 €) en Carlsberg Øl Milán requiere al menos 1 entrada de Adulto Cena Servida (75 €) en el carrito.',
+  fr: 'Le tarif Enfants jusqu’à 12 ans (40 €) chez Carlsberg Øl Milan nécessite au moins 1 place Adulte Dîner Servi (75 €) dans le panier.',
+  de: 'Der Kindertarif bis 12 Jahre (40 €) im Carlsberg Øl Mailand erfordert mindestens 1 Erwachsenen-Ticket (75 €) im Warenkorb.',
+  pt: 'A tarifa Crianças até 12 anos (40 €) no Carlsberg Øl Milão requer pelo menos 1 lugar de Adulto Ceia Servida (75 €) no carrinho.',
+  nl: 'Het kindertarief t/m 12 jaar (40 €) bij Carlsberg Øl Milaan vereist minimaal 1 volwassenenticket (75 €) in je winkelwagen.',
+  ru: 'Детский тариф до 12 лет (40 €) в Carlsberg Øl Милан требует наличия в корзине минимум 1 взрослого билета на ужин (75 €).',
+  tr: 'Carlsberg Øl Milano 12 yaşa kadar çocuk tarifesi (40 €) için sepette en az 1 Yetişkin Yılbaşı Yemeği bileti (75 €) bulunmalıdır.',
+  zh: 'Carlsberg Øl 米兰 12岁及以下儿童票（40 €）需与至少 1 张成人跨年晚宴票（75 €）一同预订。',
+  ar: 'تذكرة الأطفال حتى 12 سنة (40 €) في Carlsberg Øl ميلانو تتطلب وجود تذكرة بالغ واحدة على الأقل (75 €) في السلة.',
+  bg: 'Детската тарифа до 12 г. (40 €) в Carlsberg Øl Милано изисква поне 1 куверт за възрастен (75 €) в количката.',
+  hr: 'Dječja ulaznica do 12 godina (40 €) u Carlsberg Øl Milano zahtijeva barem 1 ulaznicu za odrasle (75 €) u košarici.',
+  cs: 'Dětská sazba do 12 let (40 €) v Carlsberg Øl Milán vyžaduje v košíku alespoň 1 vstupenku pro dospělého (75 €).',
+  da: 'Børnetaksten op til 12 år (40 €) hos Carlsberg Øl Milano kræver mindst 1 voksenbillet (75 €) i kurven.',
+  et: 'Kuni 12-aastase lapse pilet (40 €) restoranis Carlsberg Øl Milano eeldab ostukorvis vähemalt 1 täiskasvanu piletit (75 €).',
+  fi: 'Enintään 12-vuotiaan lapsen lippu (40 €) Carlsberg Øl Milanossa edellyttää vähintään 1 aikuisen illallislippua (75 €) ostoskorissa.',
+  el: 'Το παιδικό εισιτήριο έως 12 ετών (40 €) στο Carlsberg Øl Μιλάνο απαιτεί τουλάχιστον 1 εισιτήριο ενήλικα (75 €) στο καλάθι.',
+  hu: 'A 12 éves korig érvényes gyermekjegy (40 €) a Carlsberg Øl Milánóba legalább 1 felnőtt vacsorajegyet (75 €) igényel a kosárban.',
+  ga: 'Teastaíonn ar a laghad 1 ticéad duine fásta (75 €) sa chairt le ticéad páiste suas go 12 bhliain (40 €) ag Carlsberg Øl Milano.',
+  lv: 'Bērnu biļetei līdz 12 gadiem (40 €) restorānā Carlsberg Øl Milāna grozā nepieciešama vismaz 1 pieaugušo biļete (75 €).',
+  lt: 'Vaiko iki 12 m. bilietui (40 €) restorane Carlsberg Øl Milanas krepšelyje būtinas bent 1 suaugusiojo bilietas (75 €).',
+  mt: "Il-biljett tat-tfal sa 12-il sena (40 €) f'Carlsberg Øl Milan jeħtieġ mill-inqas biljett wieħed tal-adulti (75 €) fil-karrettun.",
+  pl: 'Bilet dziecięcy do 12 lat (40 €) w Carlsberg Øl Mediolan wymaga dodania do koszyka co najmniej 1 biletu dla osoby dorosłej (75 €).',
+  ro: 'Biletul pentru copii până la 12 ani (40 €) la Carlsberg Øl Milano necesită cel puțin 1 bilet pentru adulți (75 €) în coș.',
+  sk: 'Detský lístok do 12 rokov (40 €) v Carlsberg Øl Miláno vyžaduje v košíku aspoň 1 lístok pre dospelú osobu (75 €).',
+  sl: 'Otroška vstopnica do 12 let (40 €) v Carlsberg Øl Milano zahteva vsaj 1 vstopnico za odrasle (75 €) v košarici.',
+  sv: 'Barnbiljetten upp till 12 år (40 €) på Carlsberg Øl Milano kräver minst 1 vuxenbiljett (75 €) i varukorgen.',
+  no: 'Barnebilletten opptil 12 år (40 €) hos Carlsberg Øl Milano krever minst 1 voksenbillett (75 €) i handlekurven.',
+  is: 'Barnamiði allt að 12 ára (40 €) á Carlsberg Øl Mílanó krefst að minnsta kosti 1 fullorðinsmiða (75 €) í körfunni.',
+  uk: 'Дитячий квиток до 12 років (40 €) у Carlsberg Øl Мілан потребує щонайменше 1 дорослого квитка (75 €) у кошику.',
+  sq: 'Bileta për fëmijë deri në 12 vjeç (40 €) te Carlsberg Øl Milano kërkon të paktën 1 biletë për të rritur (75 €) në shportë.',
+  sr: 'Dečja karta do 12 godina (40 €) u Carlsberg Øl Milano zahteva najmanje 1 kartu za odrasle (75 €) u korpi.',
+  bs: 'Dječija karta do 12 godina (40 €) u Carlsberg Øl Milano zahtijeva najmanje 1 kartu za odrasle (75 €) u korpi.',
+  mk: 'Детскиот билет до 12 години (40 €) во Carlsberg Øl Милано бара најмалку 1 билет за возрасен (75 €) во кошничката.',
+};
+
 export function formatCartValidationError35(locale: string, errorCode: string): string {
+  if (errorCode === 'CARLSBERG_KIDS_REQUIRES_ADULT') {
+    return (
+      (CARLSBERG_KIDS_VALIDATION_35 as Record<string, string | undefined>)[locale] ||
+      CARLSBERG_KIDS_VALIDATION_35.en
+    );
+  }
   const terrazzaUi = getTerrazzaCheckoutUi35(locale);
   if (errorCode === 'TABLE_REQUIRES_FORMULA') {
     return terrazzaUi.tableRequiresFormulaError;

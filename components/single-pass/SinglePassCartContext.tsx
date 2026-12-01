@@ -16,6 +16,7 @@ import {
   isSinglePassStorefrontPath,
   resolveCatalogSku,
   validateApricaCart,
+  validateCarlsbergKidsCart,
   validateTerrazzaDuomoCart,
   type CartValidationResult,
 } from '@/lib/single-pass/catalog';
@@ -458,9 +459,13 @@ export function SinglePassCartProvider({
           ? Math.round((totalFeeCents / subtotalBaseCents) * 10000) / 10000
           : SINGLE_PASS_FEE_RATE;
     const terrazzaValidation = validateTerrazzaDuomoCart(resolvedPairs);
-    const cartValidation: CartValidationResult = terrazzaValidation.ok
-      ? validateApricaCart(resolvedPairs)
-      : terrazzaValidation;
+    const apricaValidation = validateApricaCart(resolvedPairs);
+    const carlsbergValidation = validateCarlsbergKidsCart(resolvedPairs);
+    const cartValidation: CartValidationResult = !terrazzaValidation.ok
+      ? terrazzaValidation
+      : !apricaValidation.ok
+        ? apricaValidation
+        : carlsbergValidation;
 
     const rate = fxRates[currency] || 1;
     const converted = convertEurBreakdown(subtotalBaseCents, totalFeeCents, currency, rate);

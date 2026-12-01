@@ -331,7 +331,7 @@ function renderPinetaGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
       ['Pineta Milano (Moulin Rouge)', 'Via Messina 38 (M5 Cenisio 180 m)', '20-25 EUR · VIP 320-800 EUR', '40 / 40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinNye, tl.statusConfirmed, locale)],
-      ['Carlsberg Øl Milano', 'Bastioni di Porta Nuova 9 (Corso Como)', 'Craft Brasserie & Live Dinner', '75 EUR All-In Cena Cantata + DJ', linkTag(carlGuide, tl.statusConfirmed, locale)],
+      ['Carlsberg Øl Milano', 'Bastioni di Porta Nuova 9 (Corso Como)', 'Craft Brasserie & Live Dinner', '75 EUR Adults · 40 EUR Kids U12', linkTag(carlGuide, tl.statusConfirmed, locale)],
       ['The Club Milano (Brera)', 'Corso Garibaldi 97 (M2 Moscova)', '20-25 EUR · VIP 300-1.200 EUR', tl.theClubRates, linkTag(theClubNye, tl.statusConfirmed, locale)],
       ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13', '20-30 EUR · Dinner Show', tl.tocquevilleRates, linkTag(tocNye, tl.statusBenchmark, locale)],
       ['Hollywood Milano', 'Corso Como 15 (Porta Garibaldi)', '20-30 EUR · Fashion Club', tl.hollywoodRates, linkTag(holNye, tl.statusBenchmark, locale)],
@@ -575,12 +575,12 @@ function renderCarlsbergGuide(locale: LocaleCode): RenderedGuide {
   const repGuide = guideUrl('g-20', locale);
 
   const carlMenuImg = '/images/events/capodanno-2027-menus/carlsberg-ol-nye-2027-menu-cenone-75.webp';
-  const carlFigure = `<figure class="my-6 flex flex-col items-center"><img src="${carlMenuImg}" alt="${escapeHtml(`${ev.menus?.[0]?.title || 'Carlsberg Øl Milano'} · 75 EUR`, locale)}" title="${escapeHtml(`${lx.carl_title}`, locale)}" width="1080" height="1350" loading="lazy" decoding="async" class="aspect-[4/5] w-full max-w-[400px] object-cover border border-current/20" /><figcaption class="mt-2 text-xs opacity-80 text-center">${escapeHtml(ev.menus?.[0]?.beverages || ev.priceSummary, locale)}</figcaption></figure>`;
+  const carlFigure = `<figure class="my-6 flex flex-col items-center"><img src="${carlMenuImg}" alt="${escapeHtml(`${ev.menus?.[0]?.title || 'Carlsberg Øl Milano'} · 75 EUR / 40 EUR U12`, locale)}" title="${escapeHtml(`${lx.carl_title}`, locale)}" width="1080" height="1350" loading="lazy" decoding="async" class="aspect-[4/5] w-full max-w-[400px] object-cover border border-current/20" /><figcaption class="mt-2 text-xs opacity-80 text-center">${escapeHtml(ev.menus?.[0]?.beverages || ev.priceSummary, locale)}</figcaption></figure>`;
 
   const carlDinnerComparison = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
     [
-      ['Carlsberg Øl Milano', 'Bastioni di Porta Nuova 9 (Corso Como)', 'Cena Cantata Live + DJ Set (20:30 - 03:00)', '75 EUR All-In (Wine 1/4 Included)', linkTag(carlNye, tl.statusConfirmed, locale)],
+      ['Carlsberg Øl Milano', 'Bastioni di Porta Nuova 9 (Corso Como)', 'Cena Cantata Live + DJ Set (20:30 - 03:00)', '75 EUR Adults · 40 EUR Kids U12 (Wine 1/4)', linkTag(carlNye, tl.statusConfirmed, locale)],
       ['Pineta Milano (Moulin Rouge)', 'Via Messina 38 (Garibaldi)', '2x Burlesque + Main & Urban Room', '40 EUR Buffet · 160 EUR Gala', linkTag(pinNye, tl.statusConfirmed, locale)],
       ['Church 81 Milano', 'Via della Chiesa Rossa 81 (Navigli Sud)', 'Singing Dinner Show & Clubbing', '90 EUR Meat / Seafood Menu + Wine', linkTag(chuNye, tl.statusConfirmed, locale)],
       ['Pelledoca Milano', 'Viale Enrico Forlanini 121 (Linate)', 'Gran Cenone + Club from 00:30', '120 EUR Full Menu + DOCG Wines', linkTag(pelNye, tl.statusConfirmed, locale)],
@@ -590,7 +590,7 @@ function renderCarlsbergGuide(locale: LocaleCode): RenderedGuide {
     true,
   );
 
-  const s1 = `<h3>Carlsberg Øl ${escapeHtml(lx.city, locale)} · Bastioni di Porta Nuova 9 (${escapeHtml(lx.nye, locale)} · 75 EUR)</h3>
+  const s1 = `<h3>Carlsberg Øl ${escapeHtml(lx.city, locale)} · Bastioni di Porta Nuova 9 (${escapeHtml(lx.nye, locale)} · 75 EUR / 40 EUR U12)</h3>
 <p>${escapeHtml(lx.carl_lead, locale)}</p>
 <p>${escapeHtml(ev.description, locale)} ${escapeHtml(ev.sourceBasis, locale)}</p>
 <h3>${escapeHtml(ev.menusHeading || cp.h3[0], locale)}</h3>
@@ -600,7 +600,7 @@ ${renderEventMenuTable(ev, locale, tl.thFormula, tl.thNye2027)}
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${ev.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
 </ul>
-<p>${linkTag(carlNye, `Carlsberg Øl ${lx.nye} (75 EUR)`, locale)} · ${linkTag(cenoneCat, 'Gala & Singing Dinners 2027', locale)} · ${linkTag(lowCostCat, 'Best-Value NYE 2027', locale)} · ${linkTag(dinnerGuide, 'Cena Cantata Guide', locale)}.</p>`;
+<p>${linkTag(carlNye, `Carlsberg Øl ${lx.nye} (75 / 40 EUR)`, locale)} · ${linkTag(cenoneCat, 'Gala & Singing Dinners 2027', locale)} · ${linkTag(lowCostCat, 'Best-Value NYE 2027', locale)} · ${linkTag(dinnerGuide, 'Cena Cantata Guide', locale)}.</p>`;
 
   const s2 = `<h3>Porta Nuova, Piazza XXV Aprile &amp; Singing Dinner Comparison</h3>
 <p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)}</p>
@@ -656,7 +656,7 @@ ${sanitizeText(buildPartner18MatrixHtml(locale), locale)}
     title: sanitizeText(lx.carl_title, locale),
     excerpt: sanitizeText(lx.carl_exc, locale),
     sections: [
-      { heading: sanitizeText(`1. Carlsberg Øl ${lx.city} · Bastioni di Porta Nuova 9 (75 EUR)`, locale), content: s1 },
+      { heading: sanitizeText(`1. Carlsberg Øl ${lx.city} · Bastioni di Porta Nuova 9 (75 / 40 EUR)`, locale), content: s1 },
       { heading: sanitizeText(cp.h2[1], locale), content: s2 },
       { heading: sanitizeText(cp.h2[2], locale), content: s3 },
       { heading: sanitizeText(cp.h2[3], locale), content: s4 },
@@ -713,7 +713,7 @@ function renderRepvblicGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
       ['REPVBLIC Milano', 'Piazza della Repubblica 12 (M3 Repubblica 50 m)', 'Tables 300 EUR (5) / 600 EUR (10-12)', '45 EUR · VIP 600 / 1.200 EUR', linkTag(repNye, tl.statusConfirmed, locale)],
-      ['Carlsberg Øl Milano', 'Bastioni di Porta Nuova 9 (350 m Walk)', 'Historic Vaults Dinner & Bar', '75 EUR All-In Cena Cantata + DJ', linkTag(carlGuide, tl.statusConfirmed, locale)],
+      ['Carlsberg Øl Milano', 'Bastioni di Porta Nuova 9 (350 m Walk)', 'Historic Vaults Dinner & Bar', '75 EUR Adults · 40 EUR Kids U12', linkTag(carlGuide, tl.statusConfirmed, locale)],
       ['Gate Milano (PERREO XL)', 'Via Valtellina 21 (Isola / Scalo Farini)', '15-25 EUR · Urban Arena', tl.gateRates, linkTag(gateNye, tl.statusConfirmed, locale)],
       ['The Club Milano', 'Corso Garibaldi 97 (Brera / Moscova)', '20-25 EUR · VIP 300-1.200 EUR', tl.theClubRates, linkTag(theClubNye, tl.statusConfirmed, locale)],
     ],
@@ -739,7 +739,7 @@ ${ev.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
 ${repubblicaTable}
 <h3>${escapeHtml(cp.h3[8], locale)}</h3>
 <p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
-<p>${linkTag(carlGuide, 'Carlsberg Øl 75 EUR', locale)} · ${linkTag(regGuide, lx22.reg_short, locale)} · ${linkTag(clubGuide, lx22.cal_short, locale)}.</p>`;
+<p>${linkTag(carlGuide, 'Carlsberg Øl 75 / 40 EUR', locale)} · ${linkTag(regGuide, lx22.reg_short, locale)} · ${linkTag(clubGuide, lx22.cal_short, locale)}.</p>`;
 
   const s3Raw = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)}</p>

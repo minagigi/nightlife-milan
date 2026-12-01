@@ -256,12 +256,14 @@ test('capodanno-church-81-milano & capodanno-55-milano (La Dolce Vita 2027) pass
 });
 
 
-test('capodanno-carlsberg-ol-milano passes 35-locale hygiene, €75 all-in menu & WA-only bounds', () => {
+test('capodanno-carlsberg-ol-milano passes 35-locale hygiene, €75 adult + €40 kids U12 menu & bounds', () => {
   const cb = getCapodannoEventBySlug('capodanno-carlsberg-ol-milano');
   assert.ok(cb, 'Missing capodanno-carlsberg-ol-milano');
   assert.equal(cb.priceFromEur, 75);
   assert.equal(cb.hours, '20:30 – 03:00');
   assert.equal(cb.partner, false);
+  assert.equal(cb.tiersIt.length, 2);
+  assert.equal(cb.tiersEn.length, 2);
   assert.match(cb.address, /Bastioni di Porta Nuova 9/i);
   assert.equal(getCapodannoEventForClub('carlsberg-ol')?.slug, 'capodanno-carlsberg-ol-milano');
   assert.equal(getVenueIdByEventSlug('capodanno-carlsberg-ol-milano'), 'carlsberg-ol');
@@ -283,11 +285,14 @@ test('capodanno-carlsberg-ol-milano passes 35-locale hygiene, €75 all-in menu 
   for (const locale of ALL_35_LOCALES) {
     const cCb = getCarlsbergOlNyeContent(locale);
     assert.equal(getCapodannoLocalizedEventContent(cb, locale).title, cCb.title);
-    assert.equal(cCb.tiers.length, 1);
+    assert.equal(cCb.tiers.length, 2);
     assert.equal(cCb.menus?.length, 1);
     assert.equal(cCb.menus?.[0]?.courses.length, 5);
-    assert.deepEqual(cCb.offerPricesEur, [75]);
+    assert.deepEqual(cCb.offerPricesEur, [75, 40]);
     const blob = JSON.stringify(cCb);
+    assert.match(blob, /75/, `Missing 75 in carlsbergOl35 (${locale})`);
+    assert.match(blob, /40/, `Missing 40 in carlsbergOl35 (${locale})`);
+    assert.match(blob, /\+39 351 912 7047/, `Missing WA in carlsbergOl35 (${locale})`);
     assert.doesNotMatch(blob, /!/, `Unexpected exclamation mark in carlsbergOl35 (${locale})`);
     assert.doesNotMatch(blob, /\u2014|335\s*529\s*0025|capodannodimilano|\bstripe\b|commissione|commission/i, `Forbidden token in carlsbergOl35 (${locale})`);
   }

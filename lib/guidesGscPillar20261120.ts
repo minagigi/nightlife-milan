@@ -403,7 +403,7 @@ function renderClubbingGuide(locale: LocaleCode): ClubbingRendered {
       'Porta Nuova · Bastioni di Porta Nuova 9',
       'Family Gala Dinner, Live Show & DJ Set',
       tl.dressSmartChic,
-      '75 EUR',
+      '75 EUR · Kids U12 40 EUR',
       tl.statusConfirmed,
     ],
     [

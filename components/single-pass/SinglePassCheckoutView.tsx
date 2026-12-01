@@ -462,6 +462,7 @@ export default function SinglePassCheckoutView({
       case 'APRICA_HALF_BOARD_MAX_EXCEEDED':
       case 'APRICA_BUS_REQUIRES_PACKAGE':
       case 'APRICA_BUS_MAX_EXCEEDED':
+      case 'CARLSBERG_KIDS_REQUIRES_ADULT':
         return formatCartValidationError35(locale, code);
       case 'EMPTY_CART':
         return uxCopy.errEmptyCart;

@@ -479,7 +479,7 @@ function renderBreraLocaliNotturni2027Guide(locale: LocaleCode): RenderedGuide {
       ['The Club Milano (Wed - Sun 23:30-05:00)', 'Corso Garibaldi 97 · M2 Moscova (Brera)', 'International House, Hip-Hop & Commercial Arena', '20-30 EUR List · VIP 250-1.500 EUR (#9 NYE)', linkTag(tcClub, tl.statusConfirmed, locale)],
       ['Armani/Privé Milano (Boutique Luxury)', 'Via Gastone Pisoni 1 · M3 Montenapoleone', 'Vocal House, Couture Lounge & Fashion Week Sets', 'VIP Tables 500-2.500 EUR · NYE 2027 TBA', linkTag(armClub, tl.statusTba, locale)],
       ["Philipp's Milano · The Plein Hotel", 'Via Daniele Manin 21 · Brera / Giardini Montanelli', 'A la Carte Dinner Show & Crystal Hall Clubbing', 'NYE 70/100 EUR · Gala 1.000-2.500 · VIP 1.000-10.000', linkTag(phiNye, tl.statusConfirmed, locale)],
-      ['Carlsberg Øl Milano (Brick Vaults)', 'Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi', 'Singing Dinner & DJ Set until 03:00 (#6 Family NYE)', '25-45 EUR · NYE 75 EUR All-Inclusive DOCG', linkTag(carlClub, tl.statusConfirmed, locale)],
+      ['Carlsberg Øl Milano (Brick Vaults)', 'Bastioni di Porta Nuova 9 · M2 Moscova / Garibaldi', 'Singing Dinner & DJ Set until 03:00 (#6 Family NYE)', '25-45 EUR · NYE 75 EUR Adults / 40 EUR Kids U12', linkTag(carlClub, tl.statusConfirmed, locale)],
       ['Hollywood Rythmoteque & Corso Como 15', '400 m North of Brera via Corso Garibaldi (Open 7/7)', 'Celebrity Dancefloor, Hip-Hop, Reggaeton & House', '15-25 EUR List · VIP 250-1.600 EUR', linkTag(holClub, tl.statusConfirmed, locale)],
     ],
     locale,

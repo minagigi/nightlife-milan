@@ -9607,6 +9607,16 @@
       "source_kind": "official_flyer",
       "verified_official_source": "whatsapp_axel_group:120363414952809896@g.us:3ABEC4C03B79FD51A4EF",
       "sha256": "5e0adc24e3f1ae1b909d87a1400f04464268be2541d04d5122ad9cede41fd389"
+    },
+    "october-2026/240987-7df90f3be756.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "official_club_or_xceed_flyer:240987-7df90f3be756",
+      "sha256": "3754d1e01a6960217b599521a6c5590f49f6c4b70eca85f49e3cbb1bf5ff971c"
+    },
+    "october-2026/248553-7ee294113782.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "official_club_or_xceed_flyer:248553-7ee294113782",
+      "sha256": "04515f5129a8d2d8bbae6d24b693d683b1958b7fa41d82bd69cbdeee7acc1e7e"
     }
   }
 }

@@ -27,6 +27,7 @@ import {
   resolveCatalogSku,
   validateAgeForSkus,
   validateApricaCart,
+  validateCarlsbergKidsCart,
   validateTerrazzaDuomoCart,
 } from '@/lib/single-pass/catalog';
 import {
@@ -192,6 +193,22 @@ export async function POST(request: Request) {
       addonQty: apricaValidation.addonQty,
       allowedMax: apricaValidation.allowedMax,
     });
+  }
+  const carlsbergValidation = validateCarlsbergKidsCart(
+    resolvedPairs.map((p) => ({ sku: p.sku, quantity: p.qty })),
+  );
+  if (!carlsbergValidation.ok) {
+    return jsonError(
+      'Children up to 12 years tickets at Carlsberg Øl Milano require at least 1 Adult Seated Gala Dinner ticket in the same order.',
+      carlsbergValidation.errorCode,
+      400,
+      {
+        field: 'cart',
+        fieldErrors: { cart: carlsbergValidation.errorCode },
+        kidsQty: carlsbergValidation.kidsQty,
+        adultQty: carlsbergValidation.adultQty,
+      },
+    );
   }
   const fullName = String(body.fullName || '').trim().slice(0, 120);
   const email = normalizeEmail(String(body.email || ''));

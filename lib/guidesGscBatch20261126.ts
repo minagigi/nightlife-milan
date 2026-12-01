@@ -174,7 +174,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
   const proximityDinnerTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thNye2027, tl.thDressCode, tl.thStatus],
     [
-      ['Carlsberg Øl Milano (Cena Cantata)', 'Porta Nuova · Bastioni di Porta Nuova 9 (M2)', '75 EUR All-Inclusive + DJ', tl.dressSmartChic, linkTag(carlGuide, tl.statusConfirmed, locale)],
+      ['Carlsberg Øl Milano (Cena Cantata)', 'Porta Nuova · Bastioni di Porta Nuova 9 (M2)', '75 EUR Adults · 40 EUR Kids U12 + DJ', tl.dressSmartChic, linkTag(carlGuide, tl.statusConfirmed, locale)],
       ['Villa Fenaroli Palace Hotel', 'Rezzato · Brescia (A4 Est · 19:30 - 04:00)', '100 EUR Adult · 50 EUR 3-10y', tl.dressEveningElegance, linkTag(fenNye, tl.statusConfirmed, locale)],
       ['Bobino Milano (Bobino Legends)', 'Navigli · P.le Stazione Genova 4 (M2)', '120 EUR Gala · 30-50 EUR Party', tl.dressSmartChic, linkTag(bobNye, tl.statusConfirmed, locale)],
       ['JustMe Garda Lake (Official Partner)', 'Lonato / Desenzano (BS · Lago di Garda)', '130 EUR Gala · 70 Buffet · 20 Entry', tl.dressEveningElegance, linkTag(gardaNye, tl.statusConfirmed, locale)],
@@ -193,7 +193,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
     [tl.thDistrict, tl.thVenue, tl.thWeeklyRef, tl.thNye2027],
     [
       ['M5 Lilla · Sempione / Portello / Cenisio', 'Just Me · Voya 20F · Pineta · 55 Milano · Il Gattopardo · Dazi', '2-5 min walk from M5 stops', '40 - 300 EUR + VIP Booths'],
-      ['M2 / M3 · Porta Nuova / Brera / Scala', "Carlsberg Øl · Radio Rooftop · Philipp's · Il Marchese · The Club", 'M2 Moscova / Garibaldi & M3 Turati', '75 - 200 EUR + On Request'],
+      ['M2 / M3 · Porta Nuova / Brera / Scala', "Carlsberg Øl · Radio Rooftop · Philipp's · Il Marchese · The Club", 'M2 Moscova / Garibaldi & M3 Turati', '40 - 200 EUR + On Request'],
       ['M1 / M2 / M3 · Duomo / Navigli / Sud-Est', 'Terrazza Duomo 21 · Bobino · Bischeri · Pelledoca', 'Piazza Duomo / Porta Genova / Forlanini', '120 - 380 EUR All-Night'],
       ['A4 / A8 / A9 / SS36 · 12 Provinces', 'JustMe Garda · Villa Fenaroli · Barchetta Como · Mascara Mantova', 'Free Private Parking Outside ZTL', '50 - 240 EUR Confirmed'],
     ],
@@ -206,7 +206,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
 <h3>${escapeHtml(cp.h3[0], locale)}</h3>
 ${proximityDinnerTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
-<p>${linkTag(cenoneCat, lx.cen_disp, locale)} · ${linkTag(lombardiaCat, lx.lombardy, locale)} · ${linkTag(dinGuide, 'Cena Cantata Milano', locale)} · ${linkTag(carlGuide, 'Carlsberg Øl 75 EUR', locale)} · ${linkTag(duomoNye, 'Terrazza Duomo 21', locale)} · ${linkTag(daziNye, 'Dazi Arco della Pace', locale)} · ${linkTag(phGuide, "Philipp's Milano", locale)}.</p>`;
+<p>${linkTag(cenoneCat, lx.cen_disp, locale)} · ${linkTag(lombardiaCat, lx.lombardy, locale)} · ${linkTag(dinGuide, 'Cena Cantata Milano', locale)} · ${linkTag(carlGuide, 'Carlsberg Øl 75 / 40 EUR', locale)} · ${linkTag(duomoNye, 'Terrazza Duomo 21', locale)} · ${linkTag(daziNye, 'Dazi Arco della Pace', locale)} · ${linkTag(phGuide, "Philipp's Milano", locale)}.</p>`;
 
   const s2 = `<h3>${escapeHtml(cp.h3[16], locale)}</h3>
 <p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)}</p>
