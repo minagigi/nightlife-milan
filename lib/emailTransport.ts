@@ -77,6 +77,15 @@ async function sendViaSmtp(
       text: message.text,
       ...(messageId ? { messageId } : {}),
       ...(headers ? { headers } : {}),
+      ...(message.attachments?.length
+        ? {
+            attachments: message.attachments.map((a) => ({
+              filename: a.filename,
+              content: a.content,
+              contentType: a.contentType,
+            })),
+          }
+        : {}),
     });
     return {
       outcome: 'sent',
@@ -108,6 +117,15 @@ async function sendViaResend(
     html: message.html,
     text: message.text,
     ...(headers ? { headers } : {}),
+    ...(message.attachments?.length
+      ? {
+          attachments: message.attachments.map((a) => ({
+            filename: a.filename,
+            content: a.content.toString('base64'),
+            content_type: a.contentType,
+          })),
+        }
+      : {}),
   };
 
   const controller = new AbortController();
@@ -144,16 +162,26 @@ async function sendViaResend(
   }
 }
 
+/** Destinatari sintetici o malformati: mai consegnati (placeholder Concierge senza email, test). */
+export function isBlockedEmailRecipient(to: string): boolean {
+  const clean = to.trim().toLowerCase();
+  if (!clean || /[\r\n]/.test(to)) return true;
+  return /\.(local|invalid)$/.test(clean) || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(clean);
+}
+
 export async function sendAttendeeEmail(message: EmailMessage): Promise<EmailTransportResult> {
   const effectiveTo = resolveRecipient(message.to);
+  if (isBlockedEmailRecipient(effectiveTo)) {
+    return { outcome: 'dry_run', effectiveTo, error: 'Blocked synthetic/internal recipient' };
+  }
   const provider = emailTransportProvider();
 
   if (provider === 'dry_run') {
     return { outcome: 'dry_run', effectiveTo };
   }
 
-  const from = (process.env.EMAIL_FROM || '').trim() || DEFAULT_FROM;
-  const replyTo = (process.env.EMAIL_REPLY_TO || '').trim() || DEFAULT_REPLY_TO;
+  const from = message.from || (process.env.EMAIL_FROM || '').trim() || DEFAULT_FROM;
+  const replyTo = message.replyTo || (process.env.EMAIL_REPLY_TO || '').trim() || DEFAULT_REPLY_TO;
 
   if (provider === 'smtp') {
     return sendViaSmtp(message, effectiveTo, from, replyTo);
@@ -163,14 +191,17 @@ export async function sendAttendeeEmail(message: EmailMessage): Promise<EmailTra
 
 export async function sendDirectAdminEmail(message: EmailMessage): Promise<EmailTransportResult> {
   const effectiveTo = message.to.trim();
+  if (isBlockedEmailRecipient(effectiveTo)) {
+    return { outcome: 'dry_run', effectiveTo, error: 'Blocked synthetic/internal recipient' };
+  }
   const provider = emailTransportProvider();
 
   if (provider === 'dry_run') {
     return { outcome: 'dry_run', effectiveTo };
   }
 
-  const from = (process.env.EMAIL_FROM || '').trim() || DEFAULT_FROM;
-  const replyTo = (process.env.EMAIL_REPLY_TO || '').trim() || DEFAULT_REPLY_TO;
+  const from = message.from || (process.env.EMAIL_FROM || '').trim() || DEFAULT_FROM;
+  const replyTo = message.replyTo || (process.env.EMAIL_REPLY_TO || '').trim() || DEFAULT_REPLY_TO;
 
   if (provider === 'smtp') {
     return sendViaSmtp(message, effectiveTo, from, replyTo);

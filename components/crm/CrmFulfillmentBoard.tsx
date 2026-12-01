@@ -1,0 +1,262 @@
+import {
+  LEAD_STAGES,
+  type Customer360,
+} from '@/lib/crmCustomer360';
+import {
+  FULFILLMENT_LABELS,
+  effectiveFulfillmentStatus,
+  orderEventDate,
+  orderHeadline,
+} from '@/lib/crmFulfillment';
+import { daysUntilEvent } from '@/lib/eventDateParse';
+import type { SinglePassOrder } from '@/lib/single-pass/types';
+import {
+  createCustomerAction,
+  quickFulfillmentAction,
+  syncAllStripeSalesAction,
+} from '@/app/[locale]/crm/customer/actions';
+
+export type CrmCoda = 'tutti' | 'da_acquistare' | 'da_inviare' | 'completati' | 'pipeline';
+
+export function parseCoda(raw: string): CrmCoda {
+  return raw === 'da_acquistare' || raw === 'da_inviare' || raw === 'completati' || raw === 'pipeline' ? raw : 'tutti';
+}
+
+const eur = (cents: number) =>
+  new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(cents / 100);
+
+function dayLabel(date: string | null): { text: string; tone: 'urgent' | 'warn' | 'muted' } {
+  const days = daysUntilEvent(date);
+  if (days === null) return { text: 'Data da confermare', tone: 'warn' };
+  if (days === 0) return { text: 'URGENTE OGGI', tone: 'urgent' };
+  if (days === 1) return { text: 'URGENTE DOMANI', tone: 'urgent' };
+  const formatted = new Intl.DateTimeFormat('it-IT', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(
+    new Date(`${date}T12:00:00Z`),
+  );
+  return { text: days < 0 ? `Passato · ${formatted}` : `${formatted} · tra ${days} giorni`, tone: days <= 3 ? 'warn' : 'muted' };
+}
+
+function sortKey(order: SinglePassOrder): number {
+  const days = daysUntilEvent(orderEventDate(order));
+  return days === null ? 1.5 : days;
+}
+
+function channelLabel(order: SinglePassOrder): string {
+  if (order.salesSource === 'whatsapp_concierge_stripe') return 'Concierge WhatsApp';
+  if (order.salesSource === 'stripe_payment_link') return 'Payment Link';
+  if (order.salesSource === 'stripe_other') return 'Stripe';
+  return 'Sito';
+}
+
+export default function CrmFulfillmentBoard({
+  orders,
+  customers,
+  locale,
+  crmPath,
+  coda,
+  notice,
+}: {
+  orders: SinglePassOrder[];
+  customers: Customer360[];
+  locale: string;
+  crmPath: string;
+  coda: CrmCoda;
+  notice: string;
+}) {
+  const customerByOrder = new Map<string, Customer360>();
+  for (const c of customers) for (const o of c.orders) customerByOrder.set(o.id, c);
+
+  const withStatus = orders.map((o) => ({ order: o, status: effectiveFulfillmentStatus(o) }));
+  const toBuy = withStatus.filter((x) => x.status === 'da_acquistare').map((x) => x.order).sort((a, b) => sortKey(a) - sortKey(b));
+  const toSend = withStatus.filter((x) => x.status === 'acquistato_da_inviare').map((x) => x.order).sort((a, b) => sortKey(a) - sortKey(b));
+  const completed = withStatus
+    .filter((x) => x.status === 'inviato_cliente' || x.status === 'completato_storico' || x.status === 'non_richiesto')
+    .map((x) => x.order)
+    .slice(0, 120);
+  const urgentCount = toBuy.filter((o) => {
+    const d = daysUntilEvent(orderEventDate(o));
+    return d === 0 || d === 1;
+  }).length;
+
+  const tabs: Array<{ id: CrmCoda; label: string }> = [
+    { id: 'tutti', label: 'Tutti' },
+    { id: 'da_acquistare', label: `Biglietti da acquistare (${toBuy.length})` },
+    { id: 'da_inviare', label: `Acquistati da inviare (${toSend.length})` },
+    { id: 'completati', label: 'Inviati e completati' },
+    { id: 'pipeline', label: `Pipeline lead (${customers.length})` },
+  ];
+
+  const queue = coda === 'da_acquistare' ? toBuy : coda === 'da_inviare' ? toSend : coda === 'completati' ? completed : [];
+
+  return (
+    <section className="c360" style={{ display: 'grid', gap: 14 }} aria-label="Gestione biglietti e lead">
+      {notice && (
+        <p className="c360-notice" role="status" style={{ margin: 0 }}>
+          {notice}
+        </p>
+      )}
+
+      {toBuy.length > 0 && (
+        <a
+          href={`${crmPath}?coda=da_acquistare`}
+          className="c360-card"
+          style={{ display: 'block', background: '#D9381E', borderColor: '#D9381E', color: '#FFFFFF', textDecoration: 'none' }}
+        >
+          <strong className="c360-display" style={{ fontSize: 28 }}>
+            🔴 {toBuy.length} {toBuy.length === 1 ? 'biglietto da acquistare' : 'biglietti da acquistare'}
+          </strong>
+          <span style={{ display: 'block', fontSize: 16, marginTop: 4 }}>
+            {urgentCount > 0 ? `${urgentCount} per eventi di oggi o domani. ` : ''}
+            Prossimo: {toBuy[0].customer.fullName} · {orderHeadline(toBuy[0])} · {dayLabel(orderEventDate(toBuy[0])).text}
+          </span>
+        </a>
+      )}
+
+      <div className="c360-row" style={{ justifyContent: 'space-between' }}>
+        <nav className="c360-tabs" aria-label="Code di lavoro">
+          {tabs.map((t) => (
+            <a key={t.id} className="c360-tab" aria-current={coda === t.id ? 'page' : undefined} href={t.id === 'tutti' ? crmPath : `${crmPath}?coda=${t.id}`}>
+              {t.label}
+            </a>
+          ))}
+        </nav>
+        <div className="c360-row">
+          <form action={syncAllStripeSalesAction}>
+            <input type="hidden" name="locale" value={locale} />
+            <button type="submit" className="c360-btn c360-btn--accent">
+              Sincronizza ora tutte le vendite e i link Stripe
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <details className="c360-card">
+        <summary>+ Nuovo lead / cliente</summary>
+        <form action={createCustomerAction} className="c360-form-grid" style={{ marginTop: 10 }}>
+          <input type="hidden" name="locale" value={locale} />
+          <label>
+            Nome e cognome
+            <input type="text" name="fullName" required />
+          </label>
+          <label>
+            Punto di lavorazione
+            <select name="leadStage" defaultValue="nuovo_lead">
+              {LEAD_STAGES.map((s) => (
+                <option key={s.id} value={s.id}>
+                  {s.label}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label>
+            WhatsApp
+            <input type="tel" name="phone" placeholder="+39 ..." />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" />
+          </label>
+          <label className="c360-span">
+            Cosa chiede
+            <textarea name="request" placeholder="Locale, data, persone, budget" />
+          </label>
+          <div className="c360-span">
+            <button type="submit" className="c360-btn">Crea scheda cliente</button>
+          </div>
+        </form>
+      </details>
+
+      {coda === 'pipeline' && (
+        <div className="c360-pipeline" aria-label="Pipeline dei lead">
+          {LEAD_STAGES.map((stage) => {
+            const inStage = customers
+              .filter((c) => c.leadStage === stage.id)
+              .sort((a, b) => (b.lastContactAt || '').localeCompare(a.lastContactAt || ''));
+            return (
+              <div key={stage.id} className="c360-pipeline-col">
+                <h3 style={{ margin: 0 }}>
+                  {stage.label} ({inStage.length})
+                </h3>
+                {inStage.slice(0, 60).map((c) => (
+                  <a key={c.id} className="c360-pipeline-card" href={`${crmPath}/customer/${c.id}`}>
+                    <strong>{c.fullName}</strong>
+                    <span className="c360-muted" style={{ display: 'block' }}>
+                      {c.paidOrders.length ? `${c.paidOrders.length} acquisti · ${eur(c.totalSpentCents)}` : 'Nessun acquisto'}
+                    </span>
+                    {c.profile?.followUpAt && (
+                      <span className="c360-badge c360-badge--warn" style={{ marginTop: 4 }}>
+                        Ricontattare {c.profile.followUpAt}
+                      </span>
+                    )}
+                  </a>
+                ))}
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      {queue.length > 0 && (
+        <div className="c360-queue">
+          {queue.map((o) => {
+            const c = customerByOrder.get(o.id);
+            const date = orderEventDate(o);
+            const day = dayLabel(date);
+            const status = effectiveFulfillmentStatus(o);
+            const href = c ? `${crmPath}/customer/${c.id}#ordine-${o.id}` : crmPath;
+            return (
+              <article key={o.id} className={`c360-queue-item c360-queue-item--${day.tone === 'urgent' ? 'urgent' : day.tone === 'warn' ? 'warn' : 'muted'}`}>
+                <div>
+                  <div className="c360-row">
+                    <span className={`c360-badge c360-badge--${day.tone}`}>{day.text}</span>
+                    {status && <span className={`c360-badge c360-badge--${FULFILLMENT_LABELS[status].tone}`}>{FULFILLMENT_LABELS[status].label}</span>}
+                    <span className="c360-badge c360-badge--info">{channelLabel(o)}</span>
+                  </div>
+                  <p style={{ margin: '6px 0 0', fontSize: 18, fontWeight: 700 }}>
+                    <a href={href} style={{ color: '#0A0A0C' }}>
+                      {c?.fullName || o.customer.fullName}
+                    </a>
+                  </p>
+                  <p style={{ margin: 0 }}>
+                    {orderHeadline(o)} · {o.items.map((i) => `${i.quantity} × ${i.title}`).join(', ')} · {o.operational?.guestCount || o.totalHeadcount} persone
+                  </p>
+                </div>
+                <div>
+                  <p style={{ margin: 0, fontSize: 20, fontWeight: 800 }}>{eur(o.totalCents)}</p>
+                  <p className="c360-muted" style={{ margin: 0 }}>
+                    Quota {eur(o.subtotalBaseCents)} + servizio {o.feeCents ? eur(o.feeCents) : 'incluso'}
+                  </p>
+                  <p className="c360-tech" style={{ margin: 0 }}>{o.id}</p>
+                </div>
+                <div className="c360-row">
+                  <a className="c360-btn c360-btn--ghost" href={href}>
+                    Apri scheda
+                  </a>
+                  {c && status === 'da_acquistare' && (
+                    <form action={quickFulfillmentAction}>
+                      <input type="hidden" name="customerId" value={c.id} />
+                      <input type="hidden" name="locale" value={locale} />
+                      <input type="hidden" name="orderId" value={o.id} />
+                      <input type="hidden" name="coda" value={coda} />
+                      <input type="hidden" name="status" value="acquistato_da_inviare" />
+                      <button type="submit" className="c360-btn">Segna acquistato</button>
+                    </form>
+                  )}
+                  {c && status === 'acquistato_da_inviare' && (
+                    <a className="c360-btn c360-btn--accent" href={href}>
+                      Invia al cliente
+                    </a>
+                  )}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      )}
+
+      {coda !== 'tutti' && coda !== 'pipeline' && queue.length === 0 && (
+        <p className="c360-card c360-muted">Nessun ordine in questa coda.</p>
+      )}
+    </section>
+  );
+}

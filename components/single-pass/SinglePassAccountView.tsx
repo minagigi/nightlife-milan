@@ -52,6 +52,10 @@ function isWhatsappValid(raw: string): boolean {
   return digits.length >= 7 && digits.length <= 18;
 }
 
+type AccountOrderView = Omit<SinglePassOrder, 'documents'> & {
+  documents?: Array<{ id: string; filename: string; contentType: string; url: string }>;
+};
+
 export default function SinglePassAccountView({
   locale,
   initialCheckoutState,
@@ -74,7 +78,7 @@ export default function SinglePassAccountView({
 
   const [loading, setLoading] = useState(true);
   const [member, setMember] = useState<MemberView | null>(null);
-  const [orders, setOrders] = useState<SinglePassOrder[]>([]);
+  const [orders, setOrders] = useState<AccountOrderView[]>([]);
   const [paymentReady, setPaymentReady] = useState(false);
   const [statusBanner, setStatusBanner] = useState<string | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
@@ -119,7 +123,7 @@ export default function SinglePassAccountView({
       const data = (await res.json()) as {
         ok?: boolean;
         member?: MemberView;
-        orders?: SinglePassOrder[];
+        orders?: AccountOrderView[];
         paymentReady?: boolean;
       };
       if (data.ok && data.member) {
@@ -896,6 +900,37 @@ export default function SinglePassAccountView({
                         )}
                       </div>
                     </div>
+
+                    {order.documents && order.documents.length > 0 && (
+                      <div className="mt-4 border border-[#0A0A0C]/20 bg-[#EDEBE6] p-4">
+                        <p className="text-xs font-extrabold uppercase tracking-wider text-[#0A0A0C]">
+                          {isIt ? 'Biglietti e Documenti Ufficiali' : 'Official Tickets & Documents'}
+                        </p>
+                        <ul className="mt-2 space-y-2">
+                          {order.documents.map((doc) => (
+                            <li key={doc.id} className="flex flex-wrap items-center justify-between gap-2">
+                              <span className="text-sm font-semibold text-[#0A0A0C]">{doc.filename}</span>
+                              <div className="flex flex-wrap gap-2">
+                                <a
+                                  href={doc.url}
+                                  target="_blank"
+                                  rel="noreferrer"
+                                  className="inline-flex min-h-[38px] items-center bg-[#0A0A0C] px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#D9381E]"
+                                >
+                                  {isIt ? 'Apri' : 'Open'}
+                                </a>
+                                <a
+                                  href={`${doc.url}&download=1`}
+                                  className="inline-flex min-h-[38px] items-center border border-[#0A0A0C] bg-[#FFFFFF] px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-[#0A0A0C] hover:bg-[#FFFFFF]/80"
+                                >
+                                  {isIt ? 'Scarica' : 'Download'}
+                                </a>
+                              </div>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
 
                     <div className="mt-4 flex flex-wrap items-center gap-3">
                       {!isPaid && !isTerminalUnpaid && paymentReady && (

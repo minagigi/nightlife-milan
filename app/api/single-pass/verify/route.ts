@@ -1,3 +1,4 @@
+import { customerFacingDocuments } from '@/lib/crmDocuments';
 import { checkOriginOrReject, jsonError, jsonOk } from '@/lib/single-pass/apiHelpers';
 import { applySessionCookie, createSessionToken, readSessionFromRequest } from '@/lib/single-pass/auth';
 import { getOrderById, normalizeEmail } from '@/lib/single-pass/store';
@@ -46,6 +47,7 @@ function sanitizeOrderForClient(order: SinglePassOrder) {
     fxRate: order.fxRate ?? 1,
     whatsappGroupStatus: order.whatsappGroupStatus,
     whatsappGroupInviteUrl: order.whatsappGroupInviteUrl,
+    documents: customerFacingDocuments(order),
   };
 }
 

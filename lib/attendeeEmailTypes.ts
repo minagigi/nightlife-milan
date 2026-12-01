@@ -70,6 +70,12 @@ export interface AttendeeEmailCopy {
   registeredOnLabel: string;
 }
 
+export interface EmailAttachment {
+  filename: string;
+  content: Buffer;
+  contentType: string;
+}
+
 export interface EmailMessage {
   to: string;
   subject: string;
@@ -77,6 +83,10 @@ export interface EmailMessage {
   text: string;
   listUnsubscribeUrl?: string;
   idempotencyKey?: string;
+  attachments?: EmailAttachment[];
+  /** Sovrascrive il mittente predefinito (es. "Nightlife Milan <confirm@nightlifemilan.com>"). */
+  from?: string;
+  replyTo?: string;
 }
 
 export interface EmailTransportResult {

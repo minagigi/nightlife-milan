@@ -1,5 +1,5 @@
 import crypto from 'node:crypto';
-import { del, list, put } from '@vercel/blob';
+import { del, get, list, put } from '@vercel/blob';
 import { mapWithConcurrency, readPrivateBlobJson } from '@/lib/blobPrivateRead';
 import { resolveOrderChannels } from './catalog';
 import type {
@@ -41,6 +41,7 @@ type EncryptedPayload = {
 
 // In-memory store fallback when BLOB_READ_WRITE_TOKEN is absent (unit tests / local dev).
 const memoryBlobs = new Map<string, string>();
+const memoryBinaryBlobs = new Map<string, { data: Buffer; contentType: string }>();
 
 export function singlePassBlobConfigured(): boolean {
   return Boolean((process.env.BLOB_READ_WRITE_TOKEN || '').trim());
@@ -48,6 +49,7 @@ export function singlePassBlobConfigured(): boolean {
 
 export function clearMemoryStoreForTests(): void {
   memoryBlobs.clear();
+  memoryBinaryBlobs.clear();
 }
 
 export function normalizeEmail(email: string): string {
@@ -243,6 +245,11 @@ export function toOrderSummary(order: SinglePassOrder): SinglePassOrderSummary {
     ...(typeof order.paymentAttempts === 'number' ? { paymentAttempts: order.paymentAttempts } : {}),
     ...(order.lastPaymentError ? { lastPaymentError: order.lastPaymentError } : {}),
     ...(order.cartSessionId ? { cartSessionId: order.cartSessionId } : {}),
+    ...(order.salesSource ? { salesSource: order.salesSource } : {}),
+    ...(order.eventDate ? { eventDate: order.eventDate } : {}),
+    ...(order.stripeSessionId ? { stripeSessionId: order.stripeSessionId } : {}),
+    ...(order.stripePaymentIntentId ? { stripePaymentIntentId: order.stripePaymentIntentId } : {}),
+    ...(order.fulfillment?.status ? { fulfillmentStatus: order.fulfillment.status } : {}),
   };
 }
 
@@ -269,9 +276,12 @@ async function upsertOrderIndex(order: SinglePassOrder): Promise<void> {
   });
 }
 
-export async function saveOrder(order: SinglePassOrder): Promise<SinglePassOrder> {
-  // Never downgrade an already-paid order due to an out-of-order write
-  if (order.status !== 'paid') {
+export async function saveOrder(
+  order: SinglePassOrder,
+  opts: { allowLeavingPaid?: boolean } = {},
+): Promise<SinglePassOrder> {
+  // Never downgrade an already-paid order due to an out-of-order write (refunds pass allowLeavingPaid)
+  if (order.status !== 'paid' && !opts.allowLeavingPaid) {
     const latest = await getOrderById(order.id);
     if (latest?.status === 'paid') {
       return latest;
@@ -795,5 +805,92 @@ export async function readIndexedCartDraftsOnly(): Promise<AbandonedCartRecord[]
   return indexed.carts
     .filter((c) => !c.clearedAt && !c.convertedOrderId && Array.isArray(c.items) && c.items.length > 0)
     .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+}
+
+// --- Accesso generico al Blob privato per i moduli CRM (stesso store e stesso fallback in memoria) ---
+
+export async function readCrmBlobJson<T>(pathname: string): Promise<T | null> {
+  return readPrivateJson<T>(pathname);
+}
+
+export async function writeCrmBlobJson(pathname: string, value: unknown): Promise<void> {
+  await writePrivateJson(pathname, value);
+}
+
+/** Scrive solo se il percorso non esiste ancora: marker atomico anti doppio invio. */
+export async function createCrmBlobJsonIfAbsent(pathname: string, value: unknown): Promise<boolean> {
+  const serialized = JSON.stringify(value);
+  if (!singlePassBlobConfigured()) {
+    if (memoryBlobs.has(pathname)) return false;
+    memoryBlobs.set(pathname, serialized);
+    return true;
+  }
+  const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
+  try {
+    await put(pathname, serialized, {
+      access: 'private',
+      addRandomSuffix: false,
+      allowOverwrite: false,
+      contentType: 'application/json',
+      token,
+    });
+    return true;
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    if (/already exists|overwrite|conflict|409/i.test(message)) return false;
+    throw error;
+  }
+}
+
+export async function deleteCrmBlob(pathname: string): Promise<void> {
+  memoryBinaryBlobs.delete(pathname);
+  await deletePrivateBlob(pathname);
+}
+
+export async function listCrmBlobPaths(prefix: string, max = 1000): Promise<string[]> {
+  if (!singlePassBlobConfigured()) {
+    return [...memoryBlobs.keys(), ...memoryBinaryBlobs.keys()]
+      .filter((k) => k.startsWith(prefix))
+      .slice(0, max);
+  }
+  const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
+  const out: string[] = [];
+  let cursor: string | undefined;
+  for (let page = 0; page < 10 && out.length < max; page += 1) {
+    const listed = await list({ prefix, limit: 500, ...(cursor ? { cursor } : {}), token });
+    out.push(...listed.blobs.map((b) => b.pathname));
+    if (!listed.hasMore || !listed.cursor) break;
+    cursor = listed.cursor;
+  }
+  return out.slice(0, max);
+}
+
+export async function writeCrmBlobBinary(
+  pathname: string,
+  data: Buffer,
+  contentType: string,
+): Promise<void> {
+  if (!singlePassBlobConfigured()) {
+    memoryBinaryBlobs.set(pathname, { data, contentType });
+    return;
+  }
+  const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
+  await put(pathname, data, {
+    access: 'private',
+    addRandomSuffix: false,
+    allowOverwrite: true,
+    contentType,
+    token,
+  });
+}
+
+export async function readCrmBlobBinary(pathname: string): Promise<Buffer | null> {
+  if (!singlePassBlobConfigured()) {
+    return memoryBinaryBlobs.get(pathname)?.data ?? null;
+  }
+  const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
+  const result = await get(pathname, { access: 'private', useCache: false, token });
+  if (!result || result.statusCode !== 200 || !result.stream) return null;
+  return Buffer.from(await new Response(result.stream).arrayBuffer());
 }
 

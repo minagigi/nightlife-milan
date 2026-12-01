@@ -1,3 +1,4 @@
+import { toCustomerFacingOrder } from '@/lib/crmDocuments';
 import {
   checkOriginOrReject,
   isValidWhatsapp,
@@ -44,7 +45,7 @@ export async function GET(request: Request) {
       hasPassword: Boolean(member.passwordHash),
       createdAt: member.createdAt,
     },
-    orders,
+    orders: orders.map(toCustomerFacingOrder),
     paymentReady: gatewayStatus.configured,
   });
 }

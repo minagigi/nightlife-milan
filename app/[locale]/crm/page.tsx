@@ -20,6 +20,9 @@ import {
 } from 'lucide-react';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
+import { buildCustomer360List, listCustomerIndex } from '@/lib/crmCustomer360';
+import { customerIdForIdentity } from '@/lib/crmIdentity';
+import CrmFulfillmentBoard, { parseCoda } from '@/components/crm/CrmFulfillmentBoard';
 import { crmFilterOptions, filterCrmContacts, type CrmPermissionStatus } from '@/lib/crmModel';
 import { crmStorageConfigured, readCrmDatabase } from '@/lib/crmStore';
 import { localePrefix } from '@/lib/i18n/locales';
@@ -42,6 +45,7 @@ import {
 } from './actions';
 
 export const dynamic = 'force-dynamic';
+export const maxDuration = 300;
 
 export const metadata: Metadata = {
   title: 'CRM E-Commerce & Clienti | Nightlife Milan',
@@ -169,16 +173,38 @@ export default async function CrmPage({
   const [{ locale }, queryParams] = await Promise.all([params, searchParams]);
   await requireCrmServerSession(locale);
 
-  const [database, allOrders, allCartDrafts, gatewayStatus] = await Promise.all([
+  const [database, allOrders, allCartDrafts, gatewayStatus, customerIndex] = await Promise.all([
     readCrmDatabase({ allowCachedFallbackOn5xx: true }),
-    listAllOrders(250),
+    listAllOrders(1000),
     listAllCartDrafts(250),
     getStripeCredentialStatus(),
+    listCustomerIndex(),
   ]);
 
   const authCopy = getCrmAuthCopy(locale);
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
   const siteOrigin = (process.env.APP_URL || 'https://nightlifemilan.com').replace(/\/+$/, '');
+  const customers360 = buildCustomer360List(allOrders, allCartDrafts, customerIndex);
+  const customerIdByOrder = new Map<string, string>();
+  for (const c of customers360) for (const o of c.orders) customerIdByOrder.set(o.id, c.id);
+  const coda = parseCoda(param(queryParams, 'coda'));
+  const esito = param(queryParams, 'esito');
+
+  if (coda !== 'tutti') {
+    return (
+      <main className="crm-shell c360 c360-page">
+        <div className="c360-wrap">
+          <header className="c360-row" style={{ justifyContent: 'space-between' }}>
+            <h1 className="c360-display">CRM Nightlife Milan</h1>
+            <a className="c360-btn c360-btn--ghost" href={crmPath}>
+              Tutte le vendite e i contatti
+            </a>
+          </header>
+          <CrmFulfillmentBoard orders={allOrders} customers={customers360} locale={locale} crmPath={crmPath} coda={coda} notice={esito} />
+        </div>
+      </main>
+    );
+  }
 
   const rawVista = param(queryParams, 'vista', 'ecommerce');
   const vista: VistaTab =
@@ -511,6 +537,8 @@ export default async function CrmPage({
             </form>
           </div>
         </header>
+
+        <CrmFulfillmentBoard orders={allOrders} customers={customers360} locale={locale} crmPath={crmPath} coda={coda} notice={esito} />
 
         {!crmStorageConfigured() && (
           <div className="border border-[#F6F1E7]/30 bg-[#0B0A09] px-4 py-3 text-sm text-[#EAE3D5]">
@@ -908,8 +936,17 @@ export default async function CrmPage({
                             {/* Col 2: Customer */}
                             <td className="p-3 align-top">
                               <p className="font-semibold text-white">
-                                {o.customer.fullName} · {o.customer.age} anni
+                                {o.customer.fullName}
+                                {o.customer.age ? ` · ${o.customer.age} anni` : ''}
                               </p>
+                              {customerIdByOrder.get(o.id) && (
+                                <a
+                                  href={`${crmPath}/customer/${customerIdByOrder.get(o.id)}#ordine-${o.id}`}
+                                  className="mt-1 inline-flex min-h-[32px] items-center border border-[#E8C068]/70 px-2 text-[12px] font-bold text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]"
+                                >
+                                  Scheda cliente 360 →
+                                </a>
+                              )}
                               <p className="mt-0.5 font-mono text-emerald-300">
                                 {o.customer.whatsapp}
                               </p>
@@ -978,7 +1015,9 @@ export default async function CrmPage({
                               {row.bucket === 'paid' && (
                                 <div className="border border-emerald-400/30 bg-emerald-950/30 p-2 text-[11px]">
                                   <p className="font-semibold text-emerald-200">
-                                    {o.confirmationEmailSentAt
+                                    {o.confirmationEmailSentAt?.startsWith('skipped')
+                                      ? 'Vendita Stripe esterna: conferma gestita dal Concierge'
+                                      : o.confirmationEmailSentAt
                                       ? `Email conferma inviata (${formatDateTime(o.confirmationEmailSentAt)})`
                                       : o.emailDeliveryError
                                         ? `Errore email: ${o.emailDeliveryError}`
@@ -1499,9 +1538,16 @@ export default async function CrmPage({
                                   <Mail className="h-4 w-4" aria-hidden="true" />
                                 </a>
                               )}
+                              <a
+                                href={`${crmPath}/customer/${customerIdForIdentity(contact.email, contact.phone, contact.id)}`}
+                                title="Apri scheda cliente 360"
+                                className="inline-flex h-8 items-center border border-[#E8C068]/70 px-2 text-[11px] font-bold text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]"
+                              >
+                                360°
+                              </a>
                               <Link
                                 href={`${crmPath}/contact/${contact.id}`}
-                                title="Apri scheda cliente"
+                                title="Storico Eventbrite"
                                 className="grid h-8 w-8 place-items-center border border-white/15 text-white/65 hover:border-white/35 hover:text-white"
                               >
                                 <Eye className="h-4 w-4" aria-hidden="true" />

@@ -1,0 +1,168 @@
+// Modelli di messaggio al cliente (email e WhatsApp) in IT/EN/FR/DE/ES, modificabili prima dell'invio.
+// Segnaposto: {nome} {evento} {locale} {data} {orario} {persone} {lista} {ordine} {documenti}.
+
+export type CrmTemplateKind = 'biglietti' | 'tavolo' | 'segnalazione' | 'libero';
+export type CrmTemplateLang = 'it' | 'en' | 'fr' | 'de' | 'es';
+
+export const TEMPLATE_KINDS: Array<{ id: CrmTemplateKind; label: string }> = [
+  { id: 'biglietti', label: 'Invio biglietti e dettagli ingresso' },
+  { id: 'tavolo', label: 'Conferma tavolo VIP' },
+  { id: 'segnalazione', label: 'Segnalazione importante' },
+  { id: 'libero', label: 'Messaggio libero' },
+];
+
+export const TEMPLATE_LANGS: Array<{ id: CrmTemplateLang; label: string }> = [
+  { id: 'it', label: 'Italiano' },
+  { id: 'en', label: 'English' },
+  { id: 'fr', label: 'Français' },
+  { id: 'de', label: 'Deutsch' },
+  { id: 'es', label: 'Español' },
+];
+
+const WA = '+39 351 912 7047';
+
+type Template = { subject: string; body: string };
+
+const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
+  it: {
+    biglietti: {
+      subject: 'I tuoi biglietti per {evento} · {data}',
+      body: `Ciao {nome},\necco i documenti della tua prenotazione per {evento} da {locale}, {data}.\n\nIngresso: {orario}\nPersone: {persone}\nNome in lista o tavolo: {lista}\n\nTrovi i biglietti in allegato e a questo link: {documenti}\n\nMostrali all'ingresso dal telefono, non serve stamparli. Per qualsiasi cosa scrivici su WhatsApp al ${WA}.\n\nA presto,\nNightlife Milan Concierge`,
+    },
+    tavolo: {
+      subject: 'Tavolo confermato: {locale}, {data}',
+      body: `Ciao {nome},\nil tuo tavolo da {locale} per {evento} è confermato.\n\nData: {data}\nArrivo: {orario}\nPersone: {persone}\nNome al tavolo: {lista}\n\nAll'ingresso dai il nome indicato sopra e lo staff ti accompagna al tavolo. Se cambiano l'orario di arrivo o il numero di persone, scrivici su WhatsApp al ${WA}.\n\nA presto,\nNightlife Milan Concierge`,
+    },
+    segnalazione: {
+      subject: 'Aggiornamento importante sulla tua prenotazione {ordine}',
+      body: `Ciao {nome},\nti scriviamo per un aggiornamento importante sulla tua prenotazione per {evento} ({data}):\n\n[scrivi qui l'aggiornamento]\n\nSe hai domande rispondi a questo messaggio o scrivici su WhatsApp al ${WA}.\n\nNightlife Milan Concierge`,
+    },
+    libero: {
+      subject: 'Nightlife Milan · {evento}',
+      body: `Ciao {nome},\n\n[scrivi qui il messaggio]\n\nNightlife Milan Concierge`,
+    },
+  },
+  en: {
+    biglietti: {
+      subject: 'Your tickets for {evento} · {data}',
+      body: `Hi {nome},\nhere are the documents for your booking at {locale} for {evento}, {data}.\n\nEntry: {orario}\nGuests: {persone}\nName on the list or table: {lista}\n\nYour tickets are attached and also available here: {documenti}\n\nJust show them on your phone at the door, no need to print. If you need anything, message us on WhatsApp at ${WA}.\n\nSee you soon,\nNightlife Milan Concierge`,
+    },
+    tavolo: {
+      subject: 'Table confirmed: {locale}, {data}',
+      body: `Hi {nome},\nyour table at {locale} for {evento} is confirmed.\n\nDate: {data}\nArrival: {orario}\nGuests: {persone}\nTable name: {lista}\n\nGive the name above at the door and the staff will take you to your table. If your arrival time or group size changes, message us on WhatsApp at ${WA}.\n\nSee you soon,\nNightlife Milan Concierge`,
+    },
+    segnalazione: {
+      subject: 'Important update on your booking {ordine}',
+      body: `Hi {nome},\nwe have an important update on your booking for {evento} ({data}):\n\n[write the update here]\n\nIf you have any questions, reply to this message or contact us on WhatsApp at ${WA}.\n\nNightlife Milan Concierge`,
+    },
+    libero: {
+      subject: 'Nightlife Milan · {evento}',
+      body: `Hi {nome},\n\n[write your message here]\n\nNightlife Milan Concierge`,
+    },
+  },
+  fr: {
+    biglietti: {
+      subject: 'Vos billets pour {evento} · {data}',
+      body: `Bonjour {nome},\nvoici les documents de votre réservation chez {locale} pour {evento}, le {data}.\n\nEntrée : {orario}\nPersonnes : {persone}\nNom sur la liste ou la table : {lista}\n\nVos billets sont en pièce jointe et disponibles ici : {documenti}\n\nPrésentez-les à l'entrée sur votre téléphone, inutile de les imprimer. Pour toute question, écrivez-nous sur WhatsApp au ${WA}.\n\nÀ très vite,\nNightlife Milan Concierge`,
+    },
+    tavolo: {
+      subject: 'Table confirmée : {locale}, {data}',
+      body: `Bonjour {nome},\nvotre table chez {locale} pour {evento} est confirmée.\n\nDate : {data}\nArrivée : {orario}\nPersonnes : {persone}\nNom de la table : {lista}\n\nDonnez ce nom à l'entrée et l'équipe vous accompagnera à votre table. Si l'heure d'arrivée ou le nombre de personnes change, écrivez-nous sur WhatsApp au ${WA}.\n\nÀ très vite,\nNightlife Milan Concierge`,
+    },
+    segnalazione: {
+      subject: 'Information importante sur votre réservation {ordine}',
+      body: `Bonjour {nome},\nnous avons une information importante concernant votre réservation pour {evento} ({data}) :\n\n[écrivez ici l'information]\n\nPour toute question, répondez à ce message ou écrivez-nous sur WhatsApp au ${WA}.\n\nNightlife Milan Concierge`,
+    },
+    libero: {
+      subject: 'Nightlife Milan · {evento}',
+      body: `Bonjour {nome},\n\n[écrivez ici votre message]\n\nNightlife Milan Concierge`,
+    },
+  },
+  de: {
+    biglietti: {
+      subject: 'Deine Tickets für {evento} · {data}',
+      body: `Hallo {nome},\nhier sind die Unterlagen zu deiner Reservierung im {locale} für {evento} am {data}.\n\nEinlass: {orario}\nPersonen: {persone}\nName auf der Liste oder am Tisch: {lista}\n\nDie Tickets findest du im Anhang und unter diesem Link: {documenti}\n\nZeig sie einfach am Eingang auf dem Handy vor, ausdrucken ist nicht nötig. Bei Fragen schreib uns auf WhatsApp unter ${WA}.\n\nBis bald,\nNightlife Milan Concierge`,
+    },
+    tavolo: {
+      subject: 'Tisch bestätigt: {locale}, {data}',
+      body: `Hallo {nome},\ndein Tisch im {locale} für {evento} ist bestätigt.\n\nDatum: {data}\nAnkunft: {orario}\nPersonen: {persone}\nName am Tisch: {lista}\n\nNenn am Eingang den Namen oben, das Team bringt dich zu deinem Tisch. Wenn sich Ankunftszeit oder Personenzahl ändern, schreib uns auf WhatsApp unter ${WA}.\n\nBis bald,\nNightlife Milan Concierge`,
+    },
+    segnalazione: {
+      subject: 'Wichtige Info zu deiner Reservierung {ordine}',
+      body: `Hallo {nome},\nwir haben eine wichtige Information zu deiner Reservierung für {evento} ({data}):\n\n[hier die Information eintragen]\n\nBei Fragen antworte einfach auf diese Nachricht oder schreib uns auf WhatsApp unter ${WA}.\n\nNightlife Milan Concierge`,
+    },
+    libero: {
+      subject: 'Nightlife Milan · {evento}',
+      body: `Hallo {nome},\n\n[hier die Nachricht eintragen]\n\nNightlife Milan Concierge`,
+    },
+  },
+  es: {
+    biglietti: {
+      subject: 'Tus entradas para {evento} · {data}',
+      body: `Hola {nome}:\naquí tienes los documentos de tu reserva en {locale} para {evento}, el {data}.\n\nEntrada: {orario}\nPersonas: {persone}\nNombre en la lista o la mesa: {lista}\n\nTienes las entradas adjuntas y también en este enlace: {documenti}\n\nEnséñalas en la puerta desde el móvil, no hace falta imprimirlas. Si necesitas algo, escríbenos por WhatsApp al ${WA}.\n\nHasta pronto,\nNightlife Milan Concierge`,
+    },
+    tavolo: {
+      subject: 'Mesa confirmada: {locale}, {data}',
+      body: `Hola {nome}:\ntu mesa en {locale} para {evento} está confirmada.\n\nFecha: {data}\nLlegada: {orario}\nPersonas: {persone}\nNombre de la mesa: {lista}\n\nDa este nombre en la puerta y el equipo te acompañará a tu mesa. Si cambia la hora de llegada o el número de personas, escríbenos por WhatsApp al ${WA}.\n\nHasta pronto,\nNightlife Milan Concierge`,
+    },
+    segnalazione: {
+      subject: 'Aviso importante sobre tu reserva {ordine}',
+      body: `Hola {nome}:\nte escribimos con un aviso importante sobre tu reserva para {evento} ({data}):\n\n[escribe aquí el aviso]\n\nSi tienes alguna pregunta, responde a este mensaje o escríbenos por WhatsApp al ${WA}.\n\nNightlife Milan Concierge`,
+    },
+    libero: {
+      subject: 'Nightlife Milan · {evento}',
+      body: `Hola {nome}:\n\n[escribe aquí tu mensaje]\n\nNightlife Milan Concierge`,
+    },
+  },
+};
+
+export function isTemplateKind(v: string): v is CrmTemplateKind {
+  return TEMPLATE_KINDS.some((t) => t.id === v);
+}
+
+export function isTemplateLang(v: string): v is CrmTemplateLang {
+  return TEMPLATE_LANGS.some((l) => l.id === v);
+}
+
+const SPOKEN_LANG_TO_ISO: Record<string, string> = {
+  italiano: 'it', italian: 'it',
+  inglese: 'en', english: 'en',
+  francese: 'fr', french: 'fr', français: 'fr', francais: 'fr',
+  tedesco: 'de', german: 'de', deutsch: 'de',
+  spagnolo: 'es', spanish: 'es', español: 'es', espanol: 'es',
+  portoghese: 'pt', portuguese: 'pt', português: 'pt',
+  olandese: 'nl', dutch: 'nl',
+  russo: 'ru', russian: 'ru',
+  arabo: 'ar', arabic: 'ar',
+  cinese: 'zh', chinese: 'zh',
+  polacco: 'pl', polish: 'pl',
+  rumeno: 'ro', romanian: 'ro',
+};
+
+export function normalizeSpokenLanguageToIso(raw: string | null | undefined): string {
+  const clean = (raw || '').trim().toLowerCase();
+  if (!clean) return '';
+  if (SPOKEN_LANG_TO_ISO[clean]) return SPOKEN_LANG_TO_ISO[clean];
+  if (/^[a-z]{2}(?:-[a-z]{2})?$/.test(clean)) return clean.slice(0, 2);
+  return '';
+}
+
+export function templateLangForLocale(locale: string | null | undefined): CrmTemplateLang {
+  const code = normalizeSpokenLanguageToIso(locale) || (locale || '').slice(0, 2).toLowerCase();
+  return isTemplateLang(code) ? code : 'en';
+}
+
+export function fillTemplate(text: string, values: Record<string, string>): string {
+  return text.replace(/\{(nome|evento|locale|data|orario|persone|lista|ordine|documenti)\}/g, (_, key: string) =>
+    (values[key] || '').trim() || '-',
+  );
+}
+
+export function renderTemplate(
+  kind: CrmTemplateKind,
+  lang: CrmTemplateLang,
+  values: Record<string, string>,
+): Template {
+  const t = TEMPLATES[lang][kind];
+  return { subject: fillTemplate(t.subject, values), body: fillTemplate(t.body, values) };
+}

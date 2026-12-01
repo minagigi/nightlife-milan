@@ -1,0 +1,315 @@
+// Lettura da Stripe e registrazione nel CRM di tutte le vendite che non nascono dal checkout del
+// sito: link Concierge WhatsApp (Checkout Session), Payment Link, altri incassi. Idempotente:
+// lo stesso oggetto Stripe produce sempre lo stesso ordine NLM-CONC-/NLM-STRP-.
+import { mapWithConcurrency } from '@/lib/blobPrivateRead';
+import { onOrderPaid } from '@/lib/crmFulfillment';
+import { getOrderById, saveOrder } from './store';
+import {
+  buildExternalOrderFromStripe,
+  mergeExternalOrder,
+  type StripeChargeLike,
+  type StripeCheckoutSessionLike,
+  type StripeLineItemLike,
+  type StripePaymentIntentLike,
+  type StripePaymentLinkLike,
+} from './stripeExternalSales';
+import { markOrderPaidIdempotently, resolveStripeCredentials } from './stripe';
+import type { SinglePassOrder } from './types';
+
+const STRIPE_API_BASE = 'https://api.stripe.com/v1';
+
+async function stripeGet<T>(path: string): Promise<T | null> {
+  const creds = await resolveStripeCredentials();
+  if (!creds) throw new Error('Chiave gateway non configurata');
+  const res = await fetch(`${STRIPE_API_BASE}/${path}`, {
+    headers: { Authorization: `Bearer ${creds.secretKey}` },
+    cache: 'no-store',
+  });
+  if (res.status === 404) return null;
+  if (!res.ok) throw new Error(`Gateway HTTP ${res.status}: ${(await res.text()).slice(0, 160)}`);
+  return (await res.json()) as T;
+}
+
+const SESSION_EXPAND = [
+  'line_items.data.price.product',
+  'payment_intent.latest_charge',
+  'payment_link',
+]
+  .map((e) => `expand[]=${encodeURIComponent(e)}`)
+  .join('&');
+
+export async function fetchExpandedCheckoutSession(id: string): Promise<StripeCheckoutSessionLike | null> {
+  return stripeGet<StripeCheckoutSessionLike>(`checkout/sessions/${encodeURIComponent(id)}?${SESSION_EXPAND}`);
+}
+
+export type IngestOutcome = {
+  orderId: string | null;
+  action: 'created' | 'updated' | 'unchanged' | 'site_order' | 'skipped';
+  becamePaid: boolean;
+};
+
+/** Salva l'ordine ricostruito e lancia l'avviso "da acquistare" solo alla transizione a pagato. */
+async function persistExternalOrder(
+  fresh: SinglePassOrder,
+  opts: { silentBackfill?: boolean },
+): Promise<IngestOutcome> {
+  const existing = await getOrderById(fresh.id);
+  const merged = mergeExternalOrder(existing, fresh);
+  const becamePaid = merged.status === 'paid' && existing?.status !== 'paid';
+  const leavingPaid = existing?.status === 'paid' && merged.status !== 'paid';
+  if (merged.status === 'cancelled' && merged.paidAt && merged.fulfillment) {
+    merged.fulfillment = { ...merged.fulfillment, status: 'annullato', updatedAt: merged.updatedAt };
+  }
+  const unchanged =
+    existing &&
+    existing.status === merged.status &&
+    existing.totalCents === merged.totalCents &&
+    existing.stripe?.chargeId === merged.stripe?.chargeId &&
+    existing.stripe?.refundedCents === merged.stripe?.refundedCents &&
+    existing.customer.fullName === merged.customer.fullName;
+  if (unchanged && !(merged.status === 'paid' && !existing?.fulfillment)) {
+    return { orderId: merged.id, action: 'unchanged', becamePaid: false };
+  }
+  const saved = await saveOrder(merged, { allowLeavingPaid: leavingPaid });
+  if (saved.status === 'paid') await onOrderPaid(saved, { silentBackfill: opts.silentBackfill || !becamePaid });
+  return { orderId: saved.id, action: existing ? 'updated' : 'created', becamePaid };
+}
+
+/** Sessione del checkout del sito (ha già il suo ordine NLM-SP): la porta a pagato se serve. */
+async function handleSiteSession(
+  session: StripeCheckoutSessionLike,
+  opts: { silentBackfill?: boolean },
+): Promise<IngestOutcome | null> {
+  const siteOrderId = session.client_reference_id || session.metadata?.order_id || '';
+  if (!siteOrderId.startsWith('NLM-SP-')) return null;
+  const existing = await getOrderById(siteOrderId);
+  if (!existing) return { orderId: null, action: 'skipped', becamePaid: false };
+  if (session.payment_status === 'paid' && existing.status !== 'paid') {
+    const piId = typeof session.payment_intent === 'string' ? session.payment_intent : session.payment_intent?.id || null;
+    await markOrderPaidIdempotently(existing.id, {
+      stripeSessionId: session.id,
+      stripePaymentIntentId: piId,
+      silentBackfill: opts.silentBackfill,
+    });
+    return { orderId: existing.id, action: 'updated', becamePaid: true };
+  }
+  return { orderId: existing.id, action: 'site_order', becamePaid: false };
+}
+
+export async function ingestCheckoutSession(
+  sessionOrId: StripeCheckoutSessionLike | string,
+  opts: { silentBackfill?: boolean } = {},
+): Promise<IngestOutcome> {
+  const id = typeof sessionOrId === 'string' ? sessionOrId : sessionOrId.id;
+  const session = await fetchExpandedCheckoutSession(id);
+  if (!session) return { orderId: null, action: 'skipped', becamePaid: false };
+  const site = await handleSiteSession(session, opts);
+  if (site) return site;
+  const fresh = buildExternalOrderFromStripe({ session });
+  if (!fresh) return { orderId: null, action: 'skipped', becamePaid: false };
+  return persistExternalOrder(fresh, opts);
+}
+
+/** PaymentIntent senza order_id: risale alla sessione di Checkout, altrimenti registra il solo PI (es. Invoice). */
+export async function ingestPaymentIntent(
+  piId: string,
+  opts: { silentBackfill?: boolean } = {},
+): Promise<IngestOutcome> {
+  const pi = await stripeGet<StripePaymentIntentLike & { invoice?: string | null }>(
+    `payment_intents/${encodeURIComponent(piId)}?expand[]=latest_charge`,
+  );
+  if (!pi) return { orderId: null, action: 'skipped', becamePaid: false };
+  if (pi.metadata?.order_id?.startsWith('NLM-SP-')) {
+    return { orderId: pi.metadata.order_id, action: 'site_order', becamePaid: false };
+  }
+  const sessions = await stripeGet<{ data?: Array<{ id: string }> }>(
+    `checkout/sessions?payment_intent=${encodeURIComponent(piId)}&limit=1`,
+  );
+  const sessionId = sessions?.data?.[0]?.id;
+  if (sessionId) return ingestCheckoutSession(sessionId, opts);
+
+  let invoiceSession: StripeCheckoutSessionLike | null = null;
+  if (pi.invoice && typeof pi.invoice === 'string') {
+    try {
+      const inv = await stripeGet<{
+        id: string;
+        number?: string | null;
+        customer_name?: string | null;
+        customer_email?: string | null;
+        customer_phone?: string | null;
+        currency?: string | null;
+        amount_paid?: number;
+        lines?: { data?: Array<{ description?: string | null; amount?: number; quantity?: number | null }> };
+      }>(`invoices/${encodeURIComponent(pi.invoice)}`);
+      if (inv) {
+        invoiceSession = {
+          id: pi.id,
+          created: pi.created,
+          status: pi.status === 'succeeded' ? 'complete' : 'open',
+          payment_status: pi.status === 'succeeded' ? 'paid' : 'unpaid',
+          amount_total: inv.amount_paid || pi.amount_received || pi.amount || 0,
+          currency: inv.currency || pi.currency || 'eur',
+          customer_details: {
+            name: inv.customer_name || null,
+            email: inv.customer_email || null,
+            phone: inv.customer_phone || null,
+          },
+          metadata: pi.metadata || null,
+          payment_intent: pi,
+          livemode: pi.livemode,
+          line_items: {
+            data: (inv.lines?.data || []).map((l) => ({
+              description: l.description || (inv.number ? `Fattura ${inv.number}` : 'Fattura Stripe'),
+              amount_total: l.amount || 0,
+              quantity: l.quantity || 1,
+            })),
+          },
+        };
+      }
+    } catch {
+      // Chiave ristretta senza permesso Invoices: prosegue coi dati di PaymentIntent + latest_charge.
+    }
+  }
+
+  const fresh = buildExternalOrderFromStripe(invoiceSession ? { session: invoiceSession, paymentIntent: pi } : { paymentIntent: pi });
+  if (!fresh) return { orderId: null, action: 'skipped', becamePaid: false };
+  return persistExternalOrder(fresh, opts);
+}
+
+export async function ingestCharge(
+  charge: StripeChargeLike,
+  opts: { silentBackfill?: boolean } = {},
+): Promise<IngestOutcome> {
+  if (!charge.payment_intent) return { orderId: null, action: 'skipped', becamePaid: false };
+  return ingestPaymentIntent(charge.payment_intent, opts);
+}
+
+/** Payment Link senza nessuna sessione: link inviato e mai aperto, resta "in attesa". */
+async function ingestUnopenedPaymentLink(
+  link: StripePaymentLinkLike,
+  opts: { silentBackfill?: boolean },
+): Promise<IngestOutcome> {
+  const sessions = await stripeGet<{ data?: Array<{ id: string }> }>(
+    `checkout/sessions?payment_link=${encodeURIComponent(link.id)}&limit=1`,
+  );
+  if (sessions?.data?.length) return { orderId: null, action: 'skipped', becamePaid: false };
+  const withLines = await stripeGet<{ data?: StripeLineItemLike[] }>(
+    `payment_links/${encodeURIComponent(link.id)}/line_items?limit=20&expand[]=${encodeURIComponent('data.price.product')}`,
+  );
+  const fresh = buildExternalOrderFromStripe({
+    paymentLink: { ...link, line_items: { data: withLines?.data || [] } },
+  });
+  if (!fresh) return { orderId: null, action: 'skipped', becamePaid: false };
+  return persistExternalOrder(fresh, opts);
+}
+
+export type StripeSalesSyncSummary = {
+  ok: boolean;
+  sessionsScanned: number;
+  linksScanned: number;
+  created: number;
+  updated: number;
+  becamePaid: number;
+  bySource: Record<string, number>;
+  errors: number;
+  nextCursor: string | null;
+  error?: string;
+};
+
+/**
+ * Sincronizza tutte le sessioni di Checkout (pagate, aperte, scadute) e i Payment Link Concierge.
+ * `startingAfter` + `maxPages` permettono il backfill a lotti senza superare il tempo del server.
+ */
+export async function syncAllStripeSales(opts: {
+  silentBackfill?: boolean;
+  maxPages?: number;
+  startingAfter?: string | null;
+  includePaymentLinks?: boolean;
+} = {}): Promise<StripeSalesSyncSummary> {
+  const summary: StripeSalesSyncSummary = {
+    ok: true,
+    sessionsScanned: 0,
+    linksScanned: 0,
+    created: 0,
+    updated: 0,
+    becamePaid: 0,
+    bySource: {},
+    errors: 0,
+    nextCursor: null,
+  };
+  const count = async (outcome: IngestOutcome) => {
+    if (outcome.action === 'created') summary.created += 1;
+    if (outcome.action === 'updated') summary.updated += 1;
+    if (outcome.becamePaid) summary.becamePaid += 1;
+    if (outcome.orderId && (outcome.action === 'created' || outcome.action === 'updated' || outcome.action === 'unchanged')) {
+      const order = await getOrderById(outcome.orderId);
+      const key = order?.salesSource || 'website_checkout';
+      summary.bySource[key] = (summary.bySource[key] || 0) + 1;
+    }
+  };
+
+  try {
+    const seenPaymentIntents = new Set<string>();
+    let cursor = opts.startingAfter || null;
+    const maxPages = Math.max(1, Math.min(20, opts.maxPages ?? 3));
+    for (let page = 0; page < maxPages; page += 1) {
+      const list = await stripeGet<{ data?: StripeCheckoutSessionLike[]; has_more?: boolean }>(
+        `checkout/sessions?limit=100${cursor ? `&starting_after=${encodeURIComponent(cursor)}` : ''}`,
+      );
+      const items = list?.data || [];
+      summary.sessionsScanned += items.length;
+      for (const s of items) {
+        const piId = typeof s.payment_intent === 'string' ? s.payment_intent : s.payment_intent?.id;
+        if (piId) seenPaymentIntents.add(piId);
+      }
+      await mapWithConcurrency(items, 5, async (s) => {
+        try {
+          await count(await ingestCheckoutSession(s.id, opts));
+        } catch {
+          summary.errors += 1;
+        }
+      });
+      cursor = items.length ? items[items.length - 1].id : null;
+      summary.nextCursor = list?.has_more ? cursor : null;
+      if (!list?.has_more) break;
+    }
+
+    if (opts.includePaymentLinks !== false && !opts.startingAfter) {
+      const links = await stripeGet<{ data?: StripePaymentLinkLike[] }>('payment_links?limit=100');
+      for (const link of links?.data || []) {
+        if (!link.metadata?.whatsapp) continue;
+        summary.linksScanned += 1;
+        try {
+          await count(await ingestUnopenedPaymentLink(link, opts));
+        } catch {
+          summary.errors += 1;
+        }
+      }
+
+      // Cattura anche PaymentIntent diretti o da Invoice privi di CheckoutSession e privi di NLM-SP order_id
+      try {
+        const piList = await stripeGet<{ data?: StripePaymentIntentLike[] }>('payment_intents?limit=100');
+        const standalonePis = (piList?.data || []).filter(
+          (pi) =>
+            pi.id &&
+            !seenPaymentIntents.has(pi.id) &&
+            !pi.metadata?.order_id?.startsWith('NLM-SP-') &&
+            (pi.status === 'succeeded' || Boolean(pi.last_payment_error)),
+        );
+        await mapWithConcurrency(standalonePis, 4, async (pi) => {
+          try {
+            await count(await ingestPaymentIntent(pi.id, opts));
+          } catch {
+            summary.errors += 1;
+          }
+        });
+      } catch {
+        // se la chiave non ha accesso alla lista PI, le sessioni e i webhook coprono il resto
+      }
+    }
+  } catch (err) {
+    summary.ok = false;
+    summary.error = (err instanceof Error ? err.message : String(err)).slice(0, 160).replace(/stripe/gi, 'gateway');
+  }
+  return summary;
+}

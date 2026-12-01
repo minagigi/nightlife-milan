@@ -41,6 +41,7 @@ type ThankYouOrderView = {
   fxRate: number;
   whatsappGroupStatus: SinglePassOrder['whatsappGroupStatus'];
   whatsappGroupInviteUrl: string | null;
+  documents?: Array<{ id: string; filename: string; contentType: string; url: string }>;
 };
 
 export default function SinglePassThankYouView({
@@ -322,6 +323,42 @@ export default function SinglePassThankYouView({
           })}
         </div>
       </div>
+
+      {order.documents && order.documents.length > 0 && (
+        <div className="border-2 border-[#050505] bg-[#FFFFFF] p-6">
+          <h2 className="font-display text-2xl font-bold uppercase text-[#0A0A0C]">
+            {isIt ? 'Biglietti e Documenti Ufficiali' : 'Official Tickets & Documents'}
+          </h2>
+          <p className="mt-1 text-sm text-[#4F4D48]">
+            {isIt
+              ? 'Scarica o apri i documenti della tua prenotazione da mostrare direttamente dal telefono.'
+              : 'Open or download your booking documents to show directly on your phone.'}
+          </p>
+          <ul className="mt-4 divide-y divide-[#0A0A0C]/12">
+            {order.documents.map((doc) => (
+              <li key={doc.id} className="flex flex-wrap items-center justify-between gap-3 py-3">
+                <span className="text-sm font-bold text-[#0A0A0C]">{doc.filename}</span>
+                <div className="flex flex-wrap gap-2">
+                  <a
+                    href={doc.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex min-h-[42px] items-center bg-[#0A0A0C] px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#D9381E]"
+                  >
+                    {isIt ? 'Apri' : 'Open'}
+                  </a>
+                  <a
+                    href={`${doc.url}&download=1`}
+                    className="inline-flex min-h-[42px] items-center border border-[#0A0A0C] bg-[#FFFFFF] px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#0A0A0C] hover:bg-[#EDEBE6]"
+                  >
+                    {isIt ? 'Scarica' : 'Download'}
+                  </a>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {hasTerrazzaDuomo21 && (
         <div className="space-y-2 border border-[#0A0A0C]/20 bg-[#FFFFFF] p-5 text-sm text-[#0A0A0C]">

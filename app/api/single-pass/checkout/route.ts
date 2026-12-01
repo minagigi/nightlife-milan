@@ -1,4 +1,5 @@
 import crypto from 'node:crypto';
+import { parseEventDateToIso } from '@/lib/eventDateParse';
 import {
   checkOriginOrReject,
   isValidEmail,
@@ -335,6 +336,14 @@ export async function POST(request: Request) {
       lineBaseCents: breakdown.lineBaseCents,
       lineFeeCents: breakdown.lineFeeCents,
       lineTotalCents: breakdown.lineTotalCents,
+      ...(pair.sku.eventDateLabel ? { eventDateLabel: pair.sku.eventDateLabel } : {}),
+      ...(() => {
+        const inferred =
+          parseEventDateToIso(pair.sku.eventDateLabel) ||
+          parseEventDateToIso(pair.sku.eventSlugOverride || venue?.eventSlug) ||
+          parseEventDateToIso(pair.sku.titleIt);
+        return inferred ? { eventDate: inferred } : {};
+      })(),
     });
   }
 
@@ -438,6 +447,8 @@ export async function POST(request: Request) {
     createdAt: nowIso,
     updatedAt: nowIso,
     paidAt: null,
+    salesSource: 'website_checkout',
+    eventDate: orderItems.map((i) => i.eventDate).filter(Boolean).sort()[0] || null,
     locale,
     customer: {
       fullName,

@@ -1,4 +1,5 @@
 import crypto from 'node:crypto';
+import { onOrderPaid } from '@/lib/crmFulfillment';
 import { localePrefix } from '@/lib/i18n/locales';
 import { sendAttendeeEmail } from '@/lib/emailTransport';
 import { SINGLE_PASS_FEE_RATE } from './catalog';
@@ -303,19 +304,21 @@ export async function markOrderPaidIdempotently(
   opts: {
     stripeSessionId?: string | null;
     stripePaymentIntentId?: string | null;
+    /** Backfill storico: nessuna email al cliente, allo staff o avviso WhatsApp. */
+    silentBackfill?: boolean;
   } = {},
 ): Promise<SinglePassOrder | null> {
   const existing = await getOrderById(orderId);
   if (!existing) return null;
 
-  const needsStaffEmail = !existing.staffEmailSentAt;
+  const needsStaffEmail = !existing.staffEmailSentAt && !opts.silentBackfill;
 
-  if (existing.status === 'paid' && existing.confirmationEmailSentAt && !needsStaffEmail) {
+  if (existing.status === 'paid' && (existing.confirmationEmailSentAt || opts.silentBackfill) && !needsStaffEmail) {
     return existing;
   }
 
   const nowIso = new Date().toISOString();
-  const shouldSendEmail = !existing.confirmationEmailSentAt;
+  const shouldSendEmail = !existing.confirmationEmailSentAt && !opts.silentBackfill;
   const shouldSendStaffEmail = needsStaffEmail;
 
   const updated: SinglePassOrder = {
@@ -325,7 +328,8 @@ export async function markOrderPaidIdempotently(
     updatedAt: nowIso,
     stripeSessionId: opts.stripeSessionId || existing.stripeSessionId,
     stripePaymentIntentId: opts.stripePaymentIntentId || existing.stripePaymentIntentId,
-    confirmationEmailSentAt: existing.confirmationEmailSentAt || nowIso,
+    salesSource: existing.salesSource || 'website_checkout',
+    confirmationEmailSentAt: existing.confirmationEmailSentAt || (opts.silentBackfill ? null : nowIso),
     ...(shouldSendStaffEmail ? { staffEmailSentAt: nowIso } : {}),
   };
 
@@ -380,7 +384,7 @@ export async function markOrderPaidIdempotently(
     }
   }
 
-  return updated;
+  return onOrderPaid(updated, { silentBackfill: opts.silentBackfill });
 }
 
 export async function verifyPaymentIntentAndFinalizeOrder(
@@ -575,7 +579,11 @@ export async function validateAndSaveStripeKey(
     'payment_intent.canceled',
     'checkout.session.completed',
     'checkout.session.async_payment_succeeded',
+    'checkout.session.async_payment_failed',
     'checkout.session.expired',
+    'charge.succeeded',
+    'charge.refunded',
+    'invoice.paid',
   ];
 
   if (webhookEndpointId) {
@@ -652,7 +660,11 @@ export async function syncPaymentWebhookEvents(
     'payment_intent.canceled',
     'checkout.session.completed',
     'checkout.session.async_payment_succeeded',
+    'checkout.session.async_payment_failed',
     'checkout.session.expired',
+    'charge.succeeded',
+    'charge.refunded',
+    'invoice.paid',
   ];
   const body = new URLSearchParams();
   events.forEach((ev, idx) => body.set(`enabled_events[${idx}]`, ev));

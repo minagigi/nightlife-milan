@@ -176,6 +176,91 @@ export type SinglePassOrderItem = {
   lineBaseCents: number;
   lineFeeCents: number;
   lineTotalCents: number;
+  /** Data evento leggibile copiata dallo SKU (es. "31 dicembre 2026"). */
+  eventDateLabel?: string;
+  /** Data evento normalizzata YYYY-MM-DD quando ricavabile. */
+  eventDate?: string;
+};
+
+/** Canale di vendita dell'ordine (cosa/come/quando nel CRM). */
+export type OrderSalesSource =
+  | 'website_checkout'
+  | 'whatsapp_concierge_stripe'
+  | 'stripe_payment_link'
+  | 'stripe_other';
+
+/** Stato operativo post-vendita: acquisto biglietto al locale e invio al cliente. */
+export type OrderFulfillmentStatus =
+  | 'da_acquistare'
+  | 'acquistato_da_inviare'
+  | 'inviato_cliente'
+  | 'non_richiesto'
+  | 'annullato'
+  | 'completato_storico';
+
+export type OrderFulfillmentSupplier =
+  | 'xceed'
+  | 'portale_locale'
+  | 'referente_locale'
+  | 'lista_diretta'
+  | 'altro';
+
+export type OrderFulfillmentDetails = {
+  status: OrderFulfillmentStatus;
+  supplier?: OrderFulfillmentSupplier;
+  /** PNR, codice biglietto o nome tavolo/lista presso il locale. */
+  externalReference?: string;
+  /** Costo vivo pagato al locale, in centesimi EUR. */
+  supplierCostCents?: number | null;
+  purchasedAt?: string | null;
+  sentToCustomerAt?: string | null;
+  operatorNotes?: string;
+  updatedAt: string;
+};
+
+/** Campi operativi modificabili dal CRM (data evento, lista/tavolo, orario, note). */
+export type OrderOperationalOverrides = {
+  eventDate?: string | null;
+  eventName?: string;
+  venueName?: string;
+  listOrTableName?: string;
+  arrivalTime?: string;
+  guestCount?: number;
+  notes?: string;
+  updatedAt: string;
+};
+
+export type CrmOrderDocumentMeta = {
+  id: string;
+  orderId: string;
+  customerId: string;
+  filename: string;
+  contentType: 'application/pdf' | 'image/png' | 'image/jpeg' | 'image/webp';
+  sizeBytes: number;
+  blobPathname: string;
+  uploadedAt: string;
+};
+
+/** Riga Stripe "come è stato venduto" per ordini esterni al checkout del sito. */
+export type OrderStripeDetails = {
+  checkoutSessionId?: string | null;
+  paymentIntentId?: string | null;
+  paymentLinkId?: string | null;
+  chargeId?: string | null;
+  customerId?: string | null;
+  receiptUrl?: string | null;
+  dashboardUrl?: string | null;
+  /** Testo naturale: "Visa •••• 4242 (IT)", "Apple Pay (Mastercard •••• 1111)", "Klarna". */
+  paymentMethodLabel?: string | null;
+  paymentMethodType?: string | null;
+  linkCreatedAt?: string | null;
+  linkUrl?: string | null;
+  expiresAt?: string | null;
+  refundedCents?: number;
+  refundedAt?: string | null;
+  livemode?: boolean;
+  metadata?: Record<string, string>;
+  customFields?: Array<{ label: string; value: string }>;
 };
 
 export type SinglePassOrderStatus =
@@ -268,6 +353,19 @@ export type SinglePassOrder = {
   lastPaymentError?: PaymentFailureRecord | null;
   paymentFailures?: PaymentFailureRecord[];
   cartSessionId?: string | null;
+  salesSource?: OrderSalesSource;
+  /** Data evento YYYY-MM-DD (dalla prima riga o dal campo operativo). */
+  eventDate?: string | null;
+  /** true quando il prezzo Stripe include già il servizio senza riga fee separata. */
+  feeIncludedInLineItems?: boolean;
+  stripe?: OrderStripeDetails;
+  fulfillment?: OrderFulfillmentDetails;
+  operational?: OrderOperationalOverrides;
+  documents?: CrmOrderDocumentMeta[];
+  /** Ora in cui sono partiti avviso staff e WhatsApp titolare "da acquistare". */
+  opsAlertAt?: string | null;
+  /** Anagrafica corretta a mano nel CRM: la sincronizzazione Stripe non la sovrascrive. */
+  customerEditedAt?: string | null;
 };
 
 export type SinglePassMember = {
@@ -318,6 +416,11 @@ export type SinglePassOrderSummary = {
   paymentAttempts?: number;
   lastPaymentError?: PaymentFailureRecord | null;
   cartSessionId?: string | null;
+  salesSource?: OrderSalesSource;
+  eventDate?: string | null;
+  stripeSessionId?: string | null;
+  stripePaymentIntentId?: string | null;
+  fulfillmentStatus?: OrderFulfillmentStatus;
 };
 
 export type CartDraftCustomer = {

@@ -3,6 +3,7 @@ import Link from '@/components/LocalizedLink';
 import { ArrowLeft, Mail, MessageCircle, Save } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
+import { customerIdForIdentity } from '@/lib/crmIdentity';
 import { readCrmDatabase } from '@/lib/crmStore';
 import { updateCrmEmailPermission } from '../../actions';
 
@@ -35,14 +36,23 @@ export default async function CrmContactPage({ params }: { params: Promise<{ loc
     .filter((attendance) => attendance.contactId === contact.id)
     .sort((a, b) => (b.eventStartUtc || b.registeredAt).localeCompare(a.eventStartUtc || a.registeredAt));
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
+  const customer360Id = customerIdForIdentity(contact.email, contact.phone, contact.id);
 
   return (
     <main className="crm-shell min-h-screen bg-[#101113] px-4 py-8 text-white sm:px-6">
       <div className="mx-auto max-w-6xl">
-        <Link href={crmPath} className="inline-flex items-center gap-2 text-sm text-white/50 hover:text-white">
-          <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-          CRM clienti
-        </Link>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <Link href={crmPath} className="inline-flex items-center gap-2 text-sm text-white/50 hover:text-white">
+            <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+            CRM clienti
+          </Link>
+          <a
+            href={`${crmPath}/customer/${customer360Id}`}
+            className="inline-flex min-h-[40px] items-center border border-[#E8C068] bg-[#E8C068] px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#050505] hover:bg-[#F5D480]"
+          >
+            Apri scheda cliente 360 →
+          </a>
+        </div>
 
         <header className="mt-6 flex flex-col gap-5 border-b border-white/10 pb-6 md:flex-row md:items-end md:justify-between">
           <div>
