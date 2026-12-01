@@ -24350,7 +24350,8 @@
           "sha256": "895de51ba6eba5a62898ddef4df7ffe0be5e38e9d78322ae0272dd4a11a0d245",
           "alt": "Wednesday 02.12.26 Club Party from 23:00 · DJ Set Francesco Campanini · Just Me Milano"
         }
-      ]
+      ],
+      "shortName": "Wednesday Night"
     },
     {
       "id": "fiftyfive-20261202",
@@ -24992,7 +24993,8 @@
           "sha256": "46d6052814e4282d9fe60afc4324bd76e2a8d5911dd33d085fe2231e55195ce4",
           "alt": "Thursday 03.12.2026 · 105 VidaLoca Urban & Reggaeton Party · Just Me Milano"
         }
-      ]
+      ],
+      "shortName": "Thursday Night"
     },
     {
       "id": "dazi-20261203",
@@ -26029,7 +26031,8 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
-      "dressCodeDetail": "men-long-trousers"
+      "dressCodeDetail": "men-long-trousers",
+      "shortName": "Friday Night"
     },
     {
       "id": "dazi-20261204",
@@ -27706,7 +27709,8 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
-      "dressCodeDetail": "men-long-trousers"
+      "dressCodeDetail": "men-long-trousers",
+      "shortName": "Saturday Night"
     },
     {
       "id": "251833",
@@ -29754,7 +29758,8 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
-      "dressCodeDetail": "men-long-trousers"
+      "dressCodeDetail": "men-long-trousers",
+      "shortName": "Sunday Night"
     },
     {
       "id": "250300",
