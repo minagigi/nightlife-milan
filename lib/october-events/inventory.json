@@ -23744,11 +23744,11 @@
         "longitude": null
       },
       "image": {
-        "src": "/images/events/october-2026/249218-8f528f39a989.webp",
+        "src": "/images/events/october-2026/249218-university-01dic.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 205768,
-        "sha256": "e6adc1448c2ceb94ef4f43f3d982668248fc89a6bd6329b57fbe05677768f459"
+        "bytes": 188810,
+        "sha256": "cefd8df6b03aa4c5297601f5943a393b619b4f7aafdd4719713b76ef76febdb8"
       },
       "age": "18+",
       "dressCode": "Elegant",
@@ -23757,7 +23757,11 @@
         "Hip-hop",
         "Hits"
       ],
-      "performers": [],
+      "performers": [
+        {
+          "name": "University Party Resident DJs"
+        }
+      ],
       "offers": [
         {
           "name": "Dehor Table",
@@ -24240,7 +24244,7 @@
       "sourceUrl": "https://xceed.me/en/milano/event/wednesday-night-229/249243",
       "affiliateUrl": "https://xceed.me/en/milano/event/wednesday-night-229/249243/channel/nightlifemilan-1",
       "affiliateStatus": "verified",
-      "officialName": "Wednesday Night",
+      "officialName": "Wednesday Night · The Gentlemen Show & DJ Francesco Campanini",
       "startISO": "2026-12-02T19:30:00+01:00",
       "endISO": "2026-12-03T05:00:00+01:00",
       "venue": {
@@ -24257,11 +24261,11 @@
         "longitude": null
       },
       "image": {
-        "src": "/images/events/october-2026/249169-gentlemen-show-25nov.webp",
+        "src": "/images/events/october-2026/249243-gentlemen-show-02dic.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 80008,
-        "sha256": "3f032a31c2910d8595f86c79f6f54d1676cdaa1bf4f0a6bec736db3b2a64d2bc"
+        "bytes": 128108,
+        "sha256": "bb0c7721e109fdc5d002a5198747938c5e0937a88d403e907ade489bc80eddcc"
       },
       "age": "21+",
       "dressCode": "Elegant",
@@ -24272,10 +24276,10 @@
       ],
       "performers": [
         {
-          "name": "The Gentlemen Show"
+          "name": "The Gentlemen Show (22:20)"
         },
         {
-          "name": "DJ Francesco Campanini"
+          "name": "DJ Francesco Campanini (23:00)"
         }
       ],
       "offers": [
@@ -24336,7 +24340,17 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
-      "dressCodeDetail": "men-long-trousers"
+      "dressCodeDetail": "men-long-trousers",
+      "secondaryImages": [
+        {
+          "src": "/images/events/october-2026/249243-club-campanini-02dic.webp",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 122350,
+          "sha256": "895de51ba6eba5a62898ddef4df7ffe0be5e38e9d78322ae0272dd4a11a0d245",
+          "alt": "Wednesday 02.12.26 Club Party from 23:00 · DJ Set Francesco Campanini · Just Me Milano"
+        }
+      ]
     },
     {
       "id": "fiftyfive-20261202",
@@ -24872,7 +24886,7 @@
       "sourceUrl": "https://xceed.me/en/milano/event/thursday-night-349/249244",
       "affiliateUrl": "https://xceed.me/en/milano/event/thursday-night-349/249244/channel/nightlifemilan-1",
       "affiliateStatus": "verified",
-      "officialName": "Thursday Night",
+      "officialName": "Opening Christmas Garden & 105 VidaLoca",
       "startISO": "2026-12-03T19:30:00+01:00",
       "endISO": "2026-12-04T05:00:00+01:00",
       "venue": {
@@ -24889,11 +24903,11 @@
         "longitude": null
       },
       "image": {
-        "src": "/images/events/october-2026/249244-d9640cb369be.webp",
+        "src": "/images/events/october-2026/249244-christmas-garden-03dic.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 228784,
-        "sha256": "a4af44e72fff5acf7a886a8e174dc63a64af990874158409f485f41d0e2eb318"
+        "bytes": 258576,
+        "sha256": "944db39161675b3f5a228c737aeae2ac7caee421243eb2dc21476f687fe22f24"
       },
       "age": "21+",
       "dressCode": "Elegant",
@@ -24902,7 +24916,14 @@
         "Hip-hop",
         "Hits"
       ],
-      "performers": [],
+      "performers": [
+        {
+          "name": "Giovanni Ursoleo (Christmas Garden)"
+        },
+        {
+          "name": "105 VidaLoca"
+        }
+      ],
       "offers": [
         {
           "name": "Dehor Table",
@@ -24961,7 +24982,17 @@
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
-      "dressCodeDetail": "men-long-trousers"
+      "dressCodeDetail": "men-long-trousers",
+      "secondaryImages": [
+        {
+          "src": "/images/events/october-2026/249244-vidaloca-03dic.webp",
+          "width": 1080,
+          "height": 1350,
+          "bytes": 130720,
+          "sha256": "46d6052814e4282d9fe60afc4324bd76e2a8d5911dd33d085fe2231e55195ce4",
+          "alt": "Thursday 03.12.2026 · 105 VidaLoca Urban & Reggaeton Party · Just Me Milano"
+        }
+      ]
     },
     {
       "id": "dazi-20261203",
@@ -25848,11 +25879,11 @@
         "longitude": null
       },
       "image": {
-        "src": "/images/events/october-2026/249130-4cb1a6cdf184.webp",
+        "src": "/images/events/october-2026/249130-pineta-fri-dec.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 237440,
-        "sha256": "d770755d440745739bd222876b2af269c0c87b685096a4aaedb8aba471332d5f"
+        "bytes": 244478,
+        "sha256": "7d2f240418db6f865d2e445c68c8cc4967465f3e6238c232af962f24f190b047"
       },
       "age": "18+",
       "dressCode": "Elegant",
@@ -25910,7 +25941,7 @@
       "sourceUrl": "https://xceed.me/en/milano/event/friday-night-728/249246",
       "affiliateUrl": "https://xceed.me/en/milano/event/friday-night-728/249246/channel/nightlifemilan-1",
       "affiliateStatus": "verified",
-      "officialName": "Friday Night",
+      "officialName": "4th December Friday Night · Yana Bandysik & Gallucci + Guadagno",
       "startISO": "2026-12-04T19:30:00+01:00",
       "endISO": "2026-12-05T05:00:00+01:00",
       "venue": {
@@ -25927,11 +25958,11 @@
         "longitude": null
       },
       "image": {
-        "src": "/images/events/october-2026/249246-521dc4a275f7.webp",
+        "src": "/images/events/october-2026/249246-friday-gallucci-04dic.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 153440,
-        "sha256": "19188a1146def449df63553d9096bec70e438463041d5443ef7268dc5c1822a2"
+        "bytes": 205830,
+        "sha256": "6c62c1c1f4425723eec8e51a8f483c404c1706f2fc66cbbeaca87ec34fef726f"
       },
       "age": "21+",
       "dressCode": "Elegant",
@@ -25940,7 +25971,14 @@
         "Hip-hop",
         "Hits"
       ],
-      "performers": [],
+      "performers": [
+        {
+          "name": "Gallucci + Guadagno"
+        },
+        {
+          "name": "Yana Bandysik (Dinner Show)"
+        }
+      ],
       "offers": [
         {
           "name": "Dehor Table",
@@ -27509,11 +27547,11 @@
         "longitude": null
       },
       "image": {
-        "src": "/images/events/october-2026/249139-e33432d48dd4.webp",
+        "src": "/images/events/october-2026/249139-pineta-sat-05dic.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 164842,
-        "sha256": "fba4ceb6fd1cbecb397d0e1ed7122c9de2f591b6bee1c49ebeebb1bb2dbc5a22"
+        "bytes": 173398,
+        "sha256": "5bc0462414ded6150b6ee873007ff70ebe0deaf0f1c0c848a7d6eb91202bd780"
       },
       "age": "18+",
       "dressCode": "Elegant",
@@ -27580,7 +27618,7 @@
       "sourceUrl": "https://xceed.me/en/milano/event/saturday-night-786/249247",
       "affiliateUrl": "https://xceed.me/en/milano/event/saturday-night-786/249247/channel/nightlifemilan-1",
       "affiliateStatus": "verified",
-      "officialName": "Saturday Night",
+      "officialName": "Saturday Party · Yana Bandysik & DJ Carlo Piacente",
       "startISO": "2026-12-05T19:30:00+01:00",
       "endISO": "2026-12-06T05:00:00+01:00",
       "venue": {
@@ -27597,11 +27635,11 @@
         "longitude": null
       },
       "image": {
-        "src": "/images/events/october-2026/249247-5dc576b2176d.webp",
+        "src": "/images/events/october-2026/249247-saturday-piacente-05dic.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 175968,
-        "sha256": "fa43e40c428fcb874e63151908c60ec2243ee2aaf7c5d76cf9835b1bacb198aa"
+        "bytes": 155812,
+        "sha256": "2d242eb1f8af2457979bcbbf6dbd2e6343c87419e3a4e92cabc546024aa55e88"
       },
       "age": "21+",
       "dressCode": "Elegant",
@@ -27610,7 +27648,14 @@
         "Hip-hop",
         "Hits"
       ],
-      "performers": [],
+      "performers": [
+        {
+          "name": "Carlo Piacente"
+        },
+        {
+          "name": "Yana Bandysik (Dinner Show)"
+        }
+      ],
       "offers": [
         {
           "name": "Dehor Table",
@@ -29616,7 +29661,7 @@
       "sourceUrl": "https://xceed.me/en/milano/event/sunday-night-213/249249",
       "affiliateUrl": "https://xceed.me/en/milano/event/sunday-night-213/249249/channel/nightlifemilan-1",
       "affiliateStatus": "verified",
-      "officialName": "Sunday Night",
+      "officialName": "Sunday Night · Uptown Nights × Epasuka Milano",
       "startISO": "2026-12-06T19:30:00+01:00",
       "endISO": "2026-12-07T05:00:00+01:00",
       "venue": {
@@ -29633,11 +29678,11 @@
         "longitude": null
       },
       "image": {
-        "src": "/images/events/october-2026/249249-7dc5bf90f25c.webp",
+        "src": "/images/events/october-2026/249249-sunday-uptown-06dic.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 135274,
-        "sha256": "4d54026ee597ff4ce95fae62cfebd7bdae0cdb53f4d4e90341b4ff789e0f94af"
+        "bytes": 112598,
+        "sha256": "ede4d60a0fff55953d16249609669d305f7705c938889c12286102bdd84baabf"
       },
       "age": "21+",
       "dressCode": "Elegant",
@@ -29646,7 +29691,11 @@
         "Hip-hop",
         "Hits"
       ],
-      "performers": [],
+      "performers": [
+        {
+          "name": "Uptown Nights × Epasuka Milano"
+        }
+      ],
       "offers": [
         {
           "name": "Dehor Table",
@@ -32096,11 +32145,11 @@
         "longitude": null
       },
       "image": {
-        "src": "/images/events/october-2026/250224-f5771edc9b83.webp",
+        "src": "/images/events/october-2026/250224-university-dec.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 205768,
-        "sha256": "e6adc1448c2ceb94ef4f43f3d982668248fc89a6bd6329b57fbe05677768f459"
+        "bytes": 207742,
+        "sha256": "9d8c091a1dc85a5fc28e6490b4301654dca732961754edfb0dc02a8a600faa24"
       },
       "age": "18+",
       "dressCode": "Elegant",
@@ -32109,7 +32158,11 @@
         "Hip-hop",
         "Hits"
       ],
-      "performers": [],
+      "performers": [
+        {
+          "name": "University Party Resident DJs"
+        }
+      ],
       "offers": [
         {
           "name": "Dehor Table",
@@ -32460,7 +32513,7 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unknown",
-      "officialName": "inCANTAmi · La Cena che si Canta con Benny Camaro",
+      "officialName": "InCANTAmi · La Cena che si Canta @ Signorvino Navigli",
       "shortName": "inCANTAmi Dinner",
       "startISO": "2026-12-09T19:00:00+01:00",
       "endISO": "2026-12-10T00:00:00+01:00",
@@ -32495,26 +32548,23 @@
       ],
       "performers": [
         {
-          "name": "Benny Camaro"
+          "name": "InCANTAmi Live Sing-Along"
         }
       ],
       "offers": [
         {
-          "name": "Cena Cantata Menu Completo (6 antipasti condivisi, piatto principale, dolce, acqua e caffè)",
+          "name": "Cena Cantata Menu Guidato dalle 20:00 (antipasto, piatto principale, dolce, acqua e caffè · vino escluso · su verifica disponibilità gruppi)",
           "price": 40,
           "category": "ticket",
           "availability": "available",
-          "url": null,
-          "admissionFrom": "20:00"
+          "url": "https://wa.me/393519127047"
         },
         {
-          "name": "Aperitivo in Enoteca alla carta",
+          "name": "Aperitivo alla carta dalle 19:00 (possibilità tavolo fino alle 20:30)",
           "price": null,
           "category": "other",
           "availability": "available",
-          "url": null,
-          "admissionFrom": "19:00",
-          "admissionUntil": "20:00"
+          "url": "https://wa.me/393519127047"
         }
       ],
       "provenance": "Official COMUNICATI & FLYER weekly format ('Ogni Mercoledì menù cena 40€') · checked 2026-11-26",
@@ -38452,7 +38502,7 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unknown",
-      "officialName": "inCANTAmi · La Cena che si Canta con Benny Camaro",
+      "officialName": "InCANTAmi · La Cena che si Canta @ Signorvino Navigli",
       "shortName": "inCANTAmi Dinner",
       "startISO": "2026-12-16T19:00:00+01:00",
       "endISO": "2026-12-17T00:00:00+01:00",
@@ -38487,26 +38537,23 @@
       ],
       "performers": [
         {
-          "name": "Benny Camaro"
+          "name": "InCANTAmi Live Sing-Along"
         }
       ],
       "offers": [
         {
-          "name": "Cena Cantata Menu Completo (6 antipasti condivisi, piatto principale, dolce, acqua e caffè)",
+          "name": "Cena Cantata Menu Guidato dalle 20:00 (antipasto, piatto principale, dolce, acqua e caffè · vino escluso · su verifica disponibilità gruppi)",
           "price": 40,
           "category": "ticket",
           "availability": "available",
-          "url": null,
-          "admissionFrom": "20:00"
+          "url": "https://wa.me/393519127047"
         },
         {
-          "name": "Aperitivo in Enoteca alla carta",
+          "name": "Aperitivo alla carta dalle 19:00 (possibilità tavolo fino alle 20:30)",
           "price": null,
           "category": "other",
           "availability": "available",
-          "url": null,
-          "admissionFrom": "19:00",
-          "admissionUntil": "20:00"
+          "url": "https://wa.me/393519127047"
         }
       ],
       "provenance": "Official COMUNICATI & FLYER weekly format ('Ogni Mercoledì menù cena 40€') · checked 2026-11-26",
@@ -42309,63 +42356,63 @@
           "price": 350,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003"
+          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         },
         {
           "name": "Dance Floor Table",
           "price": 450,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003"
+          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         },
         {
           "name": "Prive Ploom Table",
           "price": 600,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003"
+          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         },
         {
           "name": "DJ Dance Floor Table",
           "price": 600,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003"
+          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         },
         {
           "name": "Stool Table",
           "price": 800,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003"
+          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         },
         {
           "name": "Prive Armand Table",
           "price": 900,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003"
+          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         },
         {
           "name": "VIP Table",
           "price": 2000,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003"
+          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         },
         {
           "name": "Early bird - Woman + 1 Drink",
           "price": 10,
           "category": "ticket",
           "availability": "available",
-          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003"
+          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         },
         {
           "name": "Early bird - Man + 1 Drink",
           "price": 15,
           "category": "ticket",
           "availability": "available",
-          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003"
+          "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         }
       ],
       "provenance": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003 · owned affiliate HTML SHA-256 81577ffb10a6c8f977e8ddef370788e87df67bc0388e5aafd4aa3d05bd8bb94a · checked 2026-12-01T07:20:19.000Z",
@@ -44296,7 +44343,7 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unknown",
-      "officialName": "inCANTAmi · La Cena che si Canta con Benny Camaro",
+      "officialName": "InCANTAmi · La Cena che si Canta @ Signorvino Navigli",
       "shortName": "inCANTAmi Dinner",
       "startISO": "2026-12-23T19:00:00+01:00",
       "endISO": "2026-12-24T00:00:00+01:00",
@@ -44331,26 +44378,23 @@
       ],
       "performers": [
         {
-          "name": "Benny Camaro"
+          "name": "InCANTAmi Live Sing-Along"
         }
       ],
       "offers": [
         {
-          "name": "Cena Cantata Menu Completo (6 antipasti condivisi, piatto principale, dolce, acqua e caffè)",
+          "name": "Cena Cantata Menu Guidato dalle 20:00 (antipasto, piatto principale, dolce, acqua e caffè · vino escluso · su verifica disponibilità gruppi)",
           "price": 40,
           "category": "ticket",
           "availability": "available",
-          "url": null,
-          "admissionFrom": "20:00"
+          "url": "https://wa.me/393519127047"
         },
         {
-          "name": "Aperitivo in Enoteca alla carta",
+          "name": "Aperitivo alla carta dalle 19:00 (possibilità tavolo fino alle 20:30)",
           "price": null,
           "category": "other",
           "availability": "available",
-          "url": null,
-          "admissionFrom": "19:00",
-          "admissionUntil": "20:00"
+          "url": "https://wa.me/393519127047"
         }
       ],
       "provenance": "Official COMUNICATI & FLYER weekly format ('Ogni Mercoledì menù cena 40€') · checked 2026-11-26",
@@ -50413,7 +50457,7 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unavailable",
-      "officialName": "inCANTAmi · La Cena che si Canta con Benny Camaro",
+      "officialName": "InCANTAmi · La Cena che si Canta @ Signorvino Navigli",
       "shortName": "inCANTAmi Dinner",
       "startISO": "2026-12-30T19:00:00+01:00",
       "endISO": "2026-12-31T00:00:00+01:00",
@@ -50446,26 +50490,23 @@
       ],
       "performers": [
         {
-          "name": "Benny Camaro"
+          "name": "InCANTAmi Live Sing-Along"
         }
       ],
       "offers": [
         {
-          "name": "Cena Cantata Menu Completo (6 antipasti condivisi, piatto principale, dolce, acqua e caffè)",
+          "name": "Cena Cantata Menu Guidato dalle 20:00 (antipasto, piatto principale, dolce, acqua e caffè · vino escluso · su verifica disponibilità gruppi)",
           "price": 40,
           "category": "ticket",
           "availability": "available",
-          "url": null,
-          "admissionFrom": "20:00"
+          "url": "https://wa.me/393519127047"
         },
         {
-          "name": "Aperitivo in Enoteca alla carta",
+          "name": "Aperitivo alla carta dalle 19:00 (possibilità tavolo fino alle 20:30)",
           "price": null,
           "category": "other",
           "availability": "available",
-          "url": null,
-          "admissionFrom": "19:00",
-          "admissionUntil": "20:00"
+          "url": "https://wa.me/393519127047"
         }
       ],
       "provenance": "https://incantami.netlify.app/?date=2026-12-30 · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",

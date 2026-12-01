@@ -1,5 +1,16 @@
 // Auto-generated V4 4:5 (1080x1350) Couture Noir card poster map (zero cross-venue fallbacks).
 const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
+  "/images/events/october-2026/249218-university-01dic.webp": "/images/events/cards-4x5/october-2026/249218-university-01dic.webp",
+  "/images/events/october-2026/249243-gentlemen-show-02dic.webp": "/images/events/cards-4x5/october-2026/249243-gentlemen-show-02dic.webp",
+  "/images/events/october-2026/249243-club-campanini-02dic.webp": "/images/events/cards-4x5/october-2026/249243-club-campanini-02dic.webp",
+  "/images/events/october-2026/249244-christmas-garden-03dic.webp": "/images/events/cards-4x5/october-2026/249244-christmas-garden-03dic.webp",
+  "/images/events/october-2026/249244-vidaloca-03dic.webp": "/images/events/cards-4x5/october-2026/249244-vidaloca-03dic.webp",
+  "/images/events/october-2026/249246-friday-gallucci-04dic.webp": "/images/events/cards-4x5/october-2026/249246-friday-gallucci-04dic.webp",
+  "/images/events/october-2026/249247-saturday-piacente-05dic.webp": "/images/events/cards-4x5/october-2026/249247-saturday-piacente-05dic.webp",
+  "/images/events/october-2026/249249-sunday-uptown-06dic.webp": "/images/events/cards-4x5/october-2026/249249-sunday-uptown-06dic.webp",
+  "/images/events/october-2026/249130-pineta-fri-dec.webp": "/images/events/cards-4x5/october-2026/249130-pineta-fri-dec.webp",
+  "/images/events/october-2026/249139-pineta-sat-05dic.webp": "/images/events/cards-4x5/october-2026/249139-pineta-sat-05dic.webp",
+  "/images/events/october-2026/250224-university-dec.webp": "/images/events/cards-4x5/october-2026/250224-university-dec.webp",
   "/images/events/october-2026/252700-partner-xceed.webp": "/images/events/cards-4x5/october-2026/252700-partner-xceed.webp",
   "/images/events/october-2026/252701-partner-xceed.webp": "/images/events/cards-4x5/october-2026/252701-partner-xceed.webp",
   "/images/events/october-2026/252702-partner-xceed.webp": "/images/events/cards-4x5/october-2026/252702-partner-xceed.webp",

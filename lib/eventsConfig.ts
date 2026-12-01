@@ -126,7 +126,7 @@ export const weeklyEvents: WeeklyEvent[] = [
       it: 'Smart Casual. Camicia elegante per gli uomini. No abbigliamento sportivo.'
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '18+', 'Smart Casual', 'Commercial and Reggaeton'),
-    image: '/images/events/october-2026/249161-university-party-24nov.webp',
+    image: '/images/events/october-2026/249218-university-01dic.webp',
     xceedLink: 'https://xceed.me/en/milano/event/university-party-58/249218/channel/nightlifemilan-1',
     priority: 100
   },
@@ -150,7 +150,7 @@ export const weeklyEvents: WeeklyEvent[] = [
       it: 'Elegante e curato.'
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '23+', 'Elegant and Fashion-forward', 'House, Commercial and Live Show'),
-    image: '/images/events/weekly-posters/justme-wednesday-gentlemen-show.webp',
+    image: '/images/events/october-2026/249243-gentlemen-show-02dic.webp',
     xceedLink: 'https://xceed.me/en/milano/event/wednesday-night-229/249243/channel/nightlifemilan-1',
     priority: 100
   },
@@ -174,7 +174,7 @@ export const weeklyEvents: WeeklyEvent[] = [
       it: 'Strettamente Elegante.'
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant', 'Reggaeton, Hip-Hop and Commercial'),
-    image: '/images/events/thanksgiving-2026/thanksgiving-justme-milano-2026.webp',
+    image: '/images/events/october-2026/249244-christmas-garden-03dic.webp',
     xceedLink: 'https://xceed.me/en/milano/event/thursday-night-349/249244/channel/nightlifemilan-1',
     priority: 100
   },
@@ -198,7 +198,7 @@ export const weeklyEvents: WeeklyEvent[] = [
       it: 'Strettamente Elegante. Vestiti per impressionare.'
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant', 'House and Electronic'),
-    image: '/images/events/partenopea-2026/justme-friday-27-nov-luciani.webp',
+    image: '/images/events/october-2026/249246-friday-gallucci-04dic.webp',
     xceedLink: 'https://xceed.me/en/milano/event/friday-night-728/249246/channel/nightlifemilan-1',
     priority: 100
   },
@@ -222,7 +222,7 @@ export const weeklyEvents: WeeklyEvent[] = [
       it: 'Strettamente Elegante. Vestiti per impressionare.'
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant', 'Commercial and House'),
-    image: '/images/events/october-2026/249197-carlo-piacente-28nov.webp',
+    image: '/images/events/october-2026/249247-saturday-piacente-05dic.webp',
     xceedLink: 'https://xceed.me/en/milano/event/saturday-night-786/249247/channel/nightlifemilan-1',
     priority: 100
   },
@@ -246,7 +246,7 @@ export const weeklyEvents: WeeklyEvent[] = [
       it: 'Urban Chic. Lo streetwear elegante è consentito, ma mantienilo premium.'
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Urban Chic', 'Hip-Hop and R&B'),
-    image: '/images/events/october-2026/249199-9373e4ee381b.webp',
+    image: '/images/events/october-2026/249249-sunday-uptown-06dic.webp',
     xceedLink: 'https://xceed.me/en/milano/event/sunday-night-213/249249/channel/nightlifemilan-1',
     priority: 100
   },
@@ -296,7 +296,7 @@ export const weeklyEvents: WeeklyEvent[] = [
       it: 'Elegante e Chic. Camicia con colletto per gli uomini.'
     },
     faqs: defaultFaqs('Pineta Club', 'Via Messina 38, Milan', '25+', 'Elegant and Chic', 'Live Music and Commercial'),
-    image: '/images/events/october-2026/243822-fa1698470cb9.webp',
+    image: '/images/events/october-2026/249130-pineta-fri-dec.webp',
     xceedLink: 'https://xceed.me/en/milano/event/friday-night-702/249130/channel/nightlifemilan-1',
     priority: 95
   },
@@ -320,7 +320,7 @@ export const weeklyEvents: WeeklyEvent[] = [
       it: 'Strettamente Elegante.'
     },
     faqs: defaultFaqs('Pineta Club', 'Via Messina 38, Milan', '25+', 'Strictly Elegant', 'Live Music and Commercial'),
-    image: '/images/events/october-2026/243815-e33432d48dd4.webp',
+    image: '/images/events/october-2026/249139-pineta-sat-05dic.webp',
     xceedLink: 'https://xceed.me/en/milano/event/saturday-night-767/249139/channel/nightlifemilan-1',
     priority: 95
   },

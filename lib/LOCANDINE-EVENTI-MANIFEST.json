@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-11-29.v3",
-  "updated_at": "2026-12-01T08:17:42.953554+01:00",
+  "updated_at": "2026-12-01T19:47:57.130907+00:00",
   "entries": {
     "alessandro-winter-2026/super-g-campiglio-apres-ski-dicembre-2026.webp": {
       "source_kind": "official_flyer",
@@ -9617,6 +9617,330 @@
       "source_kind": "official_flyer",
       "verified_official_source": "official_club_or_xceed_flyer:248553-7ee294113782",
       "sha256": "04515f5129a8d2d8bbae6d24b693d683b1958b7fa41d82bd69cbdeee7acc1e7e"
+    },
+    "october-2026/249218-university-01dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://justmemilano.com/media/events/milano/universityparty-2026-12-01-436970a0.webp",
+      "sha256": "cefd8df6b03aa4c5297601f5943a393b619b4f7aafdd4719713b76ef76febdb8",
+      "evaluated_sha256": "cefd8df6b03aa4c5297601f5943a393b619b4f7aafdd4719713b76ef76febdb8"
+    },
+    "october-2026/249243-gentlemen-show-02dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "whatsapp:120363424620006482@g.us:3A3AFBFCBCD1F4C581DE",
+      "sha256": "bb0c7721e109fdc5d002a5198747938c5e0937a88d403e907ade489bc80eddcc",
+      "evaluated_sha256": "bb0c7721e109fdc5d002a5198747938c5e0937a88d403e907ade489bc80eddcc"
+    },
+    "october-2026/249243-club-campanini-02dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "whatsapp:120363424620006482@g.us:3A19538021DA60F00AC1",
+      "sha256": "895de51ba6eba5a62898ddef4df7ffe0be5e38e9d78322ae0272dd4a11a0d245",
+      "evaluated_sha256": "895de51ba6eba5a62898ddef4df7ffe0be5e38e9d78322ae0272dd4a11a0d245"
+    },
+    "october-2026/249244-christmas-garden-03dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://justmemilano.com/media/events/milano/opening-christmas-garden-2026-12-03-b8154e3f.webp",
+      "sha256": "944db39161675b3f5a228c737aeae2ac7caee421243eb2dc21476f687fe22f24",
+      "evaluated_sha256": "944db39161675b3f5a228c737aeae2ac7caee421243eb2dc21476f687fe22f24"
+    },
+    "october-2026/249244-vidaloca-03dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://justmemilano.com/media/events/milano/vida-loca-2026-12-03-f23def0b.webp",
+      "sha256": "46d6052814e4282d9fe60afc4324bd76e2a8d5911dd33d085fe2231e55195ce4",
+      "evaluated_sha256": "46d6052814e4282d9fe60afc4324bd76e2a8d5911dd33d085fe2231e55195ce4"
+    },
+    "october-2026/249246-friday-gallucci-04dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "whatsapp:120363424620006482@g.us:3A51E594B74F6D2A8BE7",
+      "sha256": "6c62c1c1f4425723eec8e51a8f483c404c1706f2fc66cbbeaca87ec34fef726f",
+      "evaluated_sha256": "6c62c1c1f4425723eec8e51a8f483c404c1706f2fc66cbbeaca87ec34fef726f"
+    },
+    "october-2026/249247-saturday-piacente-05dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://justmemilano.com/media/events/milano/saturdayparty-2026-12-05-488683b6.webp",
+      "sha256": "2d242eb1f8af2457979bcbbf6dbd2e6343c87419e3a4e92cabc546024aa55e88",
+      "evaluated_sha256": "2d242eb1f8af2457979bcbbf6dbd2e6343c87419e3a4e92cabc546024aa55e88"
+    },
+    "october-2026/249249-sunday-uptown-06dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://justmemilano.com/media/events/milano/uptown-nights-2026-12-06-1dce949b.webp",
+      "sha256": "ede4d60a0fff55953d16249609669d305f7705c938889c12286102bdd84baabf",
+      "evaluated_sha256": "ede4d60a0fff55953d16249609669d305f7705c938889c12286102bdd84baabf"
+    },
+    "october-2026/249130-pineta-fri-dec.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/friday-night-702/249130/channel/nightlifemilan-1",
+      "sha256": "7d2f240418db6f865d2e445c68c8cc4967465f3e6238c232af962f24f190b047",
+      "evaluated_sha256": "7d2f240418db6f865d2e445c68c8cc4967465f3e6238c232af962f24f190b047"
+    },
+    "october-2026/249139-pineta-sat-05dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/saturday-night-767/249139/channel/nightlifemilan-1",
+      "sha256": "5bc0462414ded6150b6ee873007ff70ebe0deaf0f1c0c848a7d6eb91202bd780",
+      "evaluated_sha256": "5bc0462414ded6150b6ee873007ff70ebe0deaf0f1c0c848a7d6eb91202bd780"
+    },
+    "october-2026/250224-university-dec.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "Official club flyer archive (JustMe Milano December 2026): justme_tue_square.webp",
+      "sha256": "9d8c091a1dc85a5fc28e6490b4301654dca732961754edfb0dc02a8a600faa24",
+      "evaluated_sha256": "9d8c091a1dc85a5fc28e6490b4301654dca732961754edfb0dc02a8a600faa24"
+    },
+    "october-2026/252700-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1",
+      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
+      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+    },
+    "october-2026/252701-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252702-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1",
+      "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1",
+      "evaluated_sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+    },
+    "october-2026/252703-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1",
+      "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa",
+      "evaluated_sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+    },
+    "october-2026/252704-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252706-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252708-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1",
+      "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660",
+      "evaluated_sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+    },
+    "october-2026/252709-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252710-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1",
+      "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa",
+      "evaluated_sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+    },
+    "october-2026/252711-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1",
+      "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1",
+      "evaluated_sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+    },
+    "october-2026/252712-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1",
+      "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660",
+      "evaluated_sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+    },
+    "october-2026/252713-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252714-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1",
+      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
+      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+    },
+    "october-2026/252718-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1",
+      "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa",
+      "evaluated_sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+    },
+    "october-2026/252719-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1",
+      "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1",
+      "evaluated_sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+    },
+    "october-2026/252720-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252721-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252723-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1",
+      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
+      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+    },
+    "october-2026/252724-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1",
+      "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa",
+      "evaluated_sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+    },
+    "october-2026/252725-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252726-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1",
+      "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1",
+      "evaluated_sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+    },
+    "october-2026/252727-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252728-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252731-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252732-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1",
+      "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1",
+      "evaluated_sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+    },
+    "october-2026/252733-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1",
+      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
+      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+    },
+    "october-2026/252737-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252738-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1",
+      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
+      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+    },
+    "october-2026/252740-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1",
+      "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660",
+      "evaluated_sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+    },
+    "october-2026/252741-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1",
+      "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660",
+      "evaluated_sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+    },
+    "october-2026/252744-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1",
+      "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa",
+      "evaluated_sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+    },
+    "october-2026/252745-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252746-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252747-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1",
+      "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660",
+      "evaluated_sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+    },
+    "october-2026/252748-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/friday-night-754/252748/channel/nightlifemilan-1",
+      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
+      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+    },
+    "october-2026/252750-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/saturday-night-811/252750/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252752-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/sunday-night-252/252752/channel/nightlifemilan-1",
+      "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1",
+      "evaluated_sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+    },
+    "october-2026/252753-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/monday-night-308/252753/channel/nightlifemilan-1",
+      "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa",
+      "evaluated_sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+    },
+    "october-2026/252754-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/university-party-82/252754/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252755-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/wednesday-night-250/252755/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/252756-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/thursday-night-393/252756/channel/nightlifemilan-1",
+      "sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660",
+      "evaluated_sha256": "b9ec3ad467fcfdcfd082d3613bc18bf3f50ee8c08eaedd8b28fcb3b69a023660"
+    },
+    "october-2026/252757-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/friday-night-755/252757/channel/nightlifemilan-1",
+      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
+      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+    },
+    "october-2026/252758-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/saturday-night-812/252758/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
     }
   }
 }

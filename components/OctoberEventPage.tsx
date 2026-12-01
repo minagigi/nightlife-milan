@@ -660,6 +660,44 @@ export default async function OctoberEventPage({
                   </p>
                 </figcaption>
               </figure>
+              {event.secondaryImages && event.secondaryImages.length > 0
+                ? event.secondaryImages.map((secImg) => {
+                    const secDims = getPublicImageDimensions(secImg.src, {
+                      width: secImg.width,
+                      height: secImg.height,
+                    });
+                    return (
+                      <figure
+                        key={secImg.src}
+                        className="mt-8 grid grid-cols-1 gap-6 border-t border-[#F6F1E7]/16 pt-8 lg:grid-cols-12 lg:items-center lg:gap-10"
+                        data-october-secondary-poster
+                      >
+                        <div
+                          className="w-full overflow-hidden border border-[#F6F1E7]/18 bg-[#050505] lg:col-span-5"
+                          style={{ aspectRatio: `${secDims.width} / ${secDims.height}` }}
+                        >
+                          <Image
+                            quality={95}
+                            src={secImg.src}
+                            alt={secImg.alt || `${event.officialName} · ${event.venue.name}`}
+                            width={secDims.width}
+                            height={secDims.height}
+                            sizes="(max-width: 1080px) 100vw, 1080px"
+                            className="block h-full w-full object-cover"
+                          />
+                        </div>
+                        <figcaption className="space-y-3 text-sm leading-relaxed text-[#C2B9AA] lg:col-span-7">
+                          <span className="inline-block border border-[#F6F1E7]/35 bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#F6F1E7]">
+                            {seoPack.poster.badgeLabel} · {event.venue.name}
+                          </span>
+                          <p className="text-[#EAE3D5]">
+                            <strong>{event.officialName}:</strong> {secImg.alt || event.venue.name}
+                          </p>
+                        </figcaption>
+                      </figure>
+                    );
+                  })
+                : null}
             </div>
           </div>
 

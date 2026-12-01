@@ -63,6 +63,7 @@ export type OctoberEventRecord = Readonly<{
   admissionStatus?: 'sold_out';
   venue: OctoberVenue;
   image: OctoberEventImage;
+  secondaryImages?: readonly OctoberEventImage[];
   imageKind?: 'artist-photo'|'programme-artwork';
   imageSubjects?: string;
   age: string | null;
