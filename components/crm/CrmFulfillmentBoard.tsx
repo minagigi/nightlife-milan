@@ -102,10 +102,10 @@ export default function CrmFulfillmentBoard({
           className="c360-card"
           style={{ display: 'block', background: '#D9381E', borderColor: '#D9381E', color: '#FFFFFF', textDecoration: 'none' }}
         >
-          <strong className="c360-display" style={{ fontSize: 28 }}>
+          <span className="c360-display c360-alert-title">
             🔴 {toBuy.length} {toBuy.length === 1 ? 'biglietto da acquistare' : 'biglietti da acquistare'}
-          </strong>
-          <span style={{ display: 'block', fontSize: 16, marginTop: 4 }}>
+          </span>
+          <span style={{ display: 'block', fontSize: 15, lineHeight: 1.45, marginTop: 4 }}>
             {urgentCount > 0 ? `${urgentCount} per eventi di oggi o domani. ` : ''}
             Prossimo: {toBuy[0].customer.fullName} · {orderHeadline(toBuy[0])} · {dayLabel(orderEventDate(toBuy[0])).text}
           </span>
@@ -179,7 +179,7 @@ export default function CrmFulfillmentBoard({
                 </h3>
                 {inStage.slice(0, 60).map((c) => (
                   <a key={c.id} className="c360-pipeline-card" href={`${crmPath}/customer/${c.id}`}>
-                    <strong>{c.fullName}</strong>
+                    <span style={{ fontWeight: 600 }}>{c.fullName}</span>
                     <span className="c360-muted" style={{ display: 'block' }}>
                       {c.paidOrders.length ? `${c.paidOrders.length} acquisti · ${eur(c.totalSpentCents)}` : 'Nessun acquisto'}
                     </span>
@@ -212,7 +212,7 @@ export default function CrmFulfillmentBoard({
                     {status && <span className={`c360-badge c360-badge--${FULFILLMENT_LABELS[status].tone}`}>{FULFILLMENT_LABELS[status].label}</span>}
                     <span className="c360-badge c360-badge--info">{channelLabel(o)}</span>
                   </div>
-                  <p style={{ margin: '6px 0 0', fontSize: 18, fontWeight: 700 }}>
+                  <p style={{ margin: '6px 0 0', fontSize: 17, fontWeight: 600 }}>
                     <a href={href} style={{ color: '#0A0A0C' }}>
                       {c?.fullName || o.customer.fullName}
                     </a>
@@ -222,7 +222,7 @@ export default function CrmFulfillmentBoard({
                   </p>
                 </div>
                 <div>
-                  <p style={{ margin: 0, fontSize: 20, fontWeight: 800 }}>{eur(o.totalCents)}</p>
+                  <p style={{ margin: 0, fontSize: 19, fontWeight: 600, fontVariantNumeric: 'tabular-nums' }}>{eur(o.totalCents)}</p>
                   <p className="c360-muted" style={{ margin: 0 }}>
                     Quota {eur(o.subtotalBaseCents)} + servizio {o.feeCents ? eur(o.feeCents) : 'incluso'}
                   </p>

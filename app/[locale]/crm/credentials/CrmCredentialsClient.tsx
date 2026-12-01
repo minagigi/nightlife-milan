@@ -146,7 +146,7 @@ export default function CrmCredentialsClient({
                 <ShieldCheck className="h-4 w-4 text-[#0A0A0C]" aria-hidden="true" />
                 <span>NIGHTLIFE MILAN · CRM</span>
               </div>
-              <h1 className="mt-2 text-2xl font-bold text-[#0A0A0C]">
+              <h1 className="mt-2 text-2xl font-semibold tracking-tight text-[#0A0A0C]">
                 {copy.changePasswordSectionTitle}
               </h1>
             </div>

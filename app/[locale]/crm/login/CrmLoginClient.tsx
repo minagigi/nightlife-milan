@@ -307,10 +307,10 @@ export default function CrmLoginClient({
                 <input type="hidden" name="next" value={next} />
 
                 <div>
-                  <h1 className="text-2xl font-bold tracking-tight text-[#0A0A0C] lg:hidden">
+                  <h1 className="text-2xl font-semibold tracking-tight text-[#0A0A0C] lg:hidden">
                     {copy.loginHeading}
                   </h1>
-                  <h2 className="hidden text-2xl font-bold tracking-tight text-[#0A0A0C] lg:block">
+                  <h2 className="hidden text-2xl font-semibold tracking-tight text-[#0A0A0C] lg:block">
                     {copy.loginHeading}
                   </h2>
                   <p className="mt-1.5 text-sm leading-6 text-[#3A3C42]">{copy.loginLead}</p>
@@ -473,10 +473,10 @@ export default function CrmLoginClient({
                 <input type="hidden" name="locale" value={locale} />
 
                 <div>
-                  <h1 className="text-2xl font-bold tracking-tight text-[#0A0A0C] lg:hidden">
+                  <h1 className="text-2xl font-semibold tracking-tight text-[#0A0A0C] lg:hidden">
                     {copy.recoverHeading}
                   </h1>
-                  <h2 className="hidden text-2xl font-bold tracking-tight text-[#0A0A0C] lg:block">
+                  <h2 className="hidden text-2xl font-semibold tracking-tight text-[#0A0A0C] lg:block">
                     {copy.recoverHeading}
                   </h2>
                   <p className="mt-1.5 text-sm leading-6 text-[#3A3C42]">{copy.recoverLead}</p>

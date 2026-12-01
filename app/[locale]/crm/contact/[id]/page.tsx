@@ -48,7 +48,7 @@ export default async function CrmContactPage({ params }: { params: Promise<{ loc
           </Link>
           <a
             href={`${crmPath}/customer/${customer360Id}`}
-            className="inline-flex min-h-[40px] items-center border border-[#E8C068] bg-[#E8C068] px-4 py-2 text-xs font-extrabold uppercase tracking-wider text-[#050505] hover:bg-[#F5D480]"
+            className="inline-flex min-h-[40px] items-center border border-[#E8C068] bg-[#E8C068] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-[#F5D480]"
           >
             Apri scheda cliente 360 →
           </a>

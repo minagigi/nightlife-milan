@@ -274,7 +274,7 @@ function OrderCard({
             </label>
             <div>
               <p className="c360-muted" style={{ margin: 0 }}>Margine netto</p>
-              <p style={{ margin: 0, fontSize: 22, fontWeight: 800 }}>{margin === null ? 'inserisci il costo vivo' : eur(margin)}</p>
+              <p style={{ margin: 0, fontSize: 21, fontWeight: 600, fontVariantNumeric: 'tabular-nums' }}>{margin === null ? 'inserisci il costo vivo' : eur(margin)}</p>
             </div>
             <label className="c360-span">
               Note operative
@@ -681,7 +681,7 @@ export default async function Customer360Page({
                       </Badge>
                       <span className="c360-muted">{dateTime(c.at)}</span>
                     </div>
-                    {c.subject && <p style={{ margin: '4px 0 0', fontWeight: 700 }}>{c.subject}</p>}
+                    {c.subject && <p style={{ margin: '4px 0 0', fontWeight: 600 }}>{c.subject}</p>}
                     <details>
                       <summary>Testo inviato{c.documentIds.length ? ` e ${c.documentIds.length} allegati` : ''}</summary>
                       <p style={{ whiteSpace: 'pre-wrap' }}>{c.text}</p>

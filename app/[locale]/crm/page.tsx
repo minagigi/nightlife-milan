@@ -476,7 +476,7 @@ export default async function CrmPage({
                   : 'NON CONFIGURATO'}
               </span>
             </div>
-            <h1 className="text-3xl font-semibold tracking-tight text-white">
+            <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-[28px]">
               CRM E-Commerce &amp; Clienti Nightlife Milan
             </h1>
             <p className="mt-2 max-w-4xl text-sm text-white/60">
@@ -495,7 +495,7 @@ export default async function CrmPage({
               <input type="hidden" name="vista" value={vista} />
               <button
                 type="submit"
-                className="inline-flex h-10 shrink-0 items-center gap-1.5 border border-[#E8C068]/60 bg-[#E8C068] px-4 text-xs font-extrabold uppercase tracking-wider text-[#050505] hover:bg-[#f2cf7e]"
+                className="inline-flex h-10 shrink-0 items-center gap-1.5 border border-[#E8C068]/60 bg-[#E8C068] px-4 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-[#f2cf7e]"
               >
                 <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
                 Sincronizza Pagamenti
@@ -504,7 +504,7 @@ export default async function CrmPage({
 
             <a
               href={ecomExportHref}
-              className="inline-flex h-10 shrink-0 items-center gap-1.5 border border-white/25 bg-white px-4 text-xs font-extrabold uppercase tracking-wider text-[#050505] hover:bg-emerald-300"
+              className="inline-flex h-10 shrink-0 items-center gap-1.5 border border-white/25 bg-white px-4 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-emerald-300"
             >
               <Download className="h-3.5 w-3.5" aria-hidden="true" />
               Esporta CSV E-Commerce
@@ -700,7 +700,7 @@ export default async function CrmPage({
                   channel: tab.key === 'contacts' ? undefined : channelFilter,
                   venue: tab.key === 'contacts' ? undefined : ecomVenueFilter,
                 })}
-                className={`inline-flex h-10 items-center px-4 text-xs font-extrabold uppercase tracking-wider transition ${
+                className={`inline-flex h-10 items-center px-4 text-xs font-semibold uppercase tracking-wider transition ${
                   active
                     ? 'bg-[#E8C068] text-[#050505]'
                     : 'border border-white/20 bg-white/[0.03] text-white/80 hover:border-white/45 hover:text-white'
@@ -825,7 +825,7 @@ export default async function CrmPage({
 
                 <button
                   type="submit"
-                  className="mt-auto inline-flex h-10 items-center justify-center gap-2 bg-[#E8C068] px-5 text-xs font-extrabold uppercase tracking-wider text-[#050505] hover:bg-[#f2cf7e]"
+                  className="mt-auto inline-flex h-10 items-center justify-center gap-2 bg-[#E8C068] px-5 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-[#f2cf7e]"
                 >
                   <Search className="h-4 w-4" aria-hidden="true" />
                   Filtra ({filteredEcommerceRows.length})
@@ -910,7 +910,7 @@ export default async function CrmPage({
                             {/* Col 1: Status & ID */}
                             <td className="p-3 align-top">
                               <span
-                                className={`inline-block px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider ${badgeConfig.cls}`}
+                                className={`inline-block px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider ${badgeConfig.cls}`}
                               >
                                 {badgeConfig.label}
                               </span>
@@ -995,7 +995,7 @@ export default async function CrmPage({
                             <td className="max-w-[300px] p-3 align-top space-y-2">
                               {o.lastPaymentError && row.bucket !== 'paid' && (
                                 <div className="border border-rose-400/50 bg-rose-950/45 p-2.5 text-rose-100">
-                                  <p className="flex items-center gap-1.5 font-mono text-[10px] font-extrabold uppercase text-rose-200">
+                                  <p className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase text-rose-200">
                                     <XCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                                     Rifiuto ({o.paymentAttempts || 1} tentativ
                                     {(o.paymentAttempts || 1) === 1 ? 'o' : 'i'})
@@ -1071,7 +1071,7 @@ export default async function CrmPage({
                                     href={`https://wa.me/${waDigits}?text=${encodeURIComponent(waText)}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex h-8 items-center gap-1.5 bg-[#25D366] px-3 text-[11px] font-extrabold uppercase tracking-wider text-[#050505] hover:brightness-105"
+                                    className="inline-flex h-8 items-center gap-1.5 bg-[#25D366] px-3 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:brightness-105"
                                   >
                                     <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                                     {row.bucket === 'paid' ? 'WhatsApp' : 'Recupera WA'}
@@ -1115,7 +1115,7 @@ export default async function CrmPage({
                                   />
                                   <button
                                     type="submit"
-                                    className="inline-flex h-7 items-center gap-1 bg-white px-2 text-[10px] font-extrabold uppercase text-[#050505] hover:bg-emerald-300"
+                                    className="inline-flex h-7 items-center gap-1 bg-white px-2 text-[10px] font-semibold uppercase text-[#050505] hover:bg-emerald-300"
                                   >
                                     <Users className="h-3 w-3" aria-hidden="true" />
                                     Salva
@@ -1184,7 +1184,7 @@ export default async function CrmPage({
                       return (
                         <tr key={`cart-${c.cartSessionId}`} className="hover:bg-white/[0.025]">
                           <td className="p-3 align-top">
-                            <span className="inline-block bg-[#E8C068] px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-[#050505]">
+                            <span className="inline-block bg-[#E8C068] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#050505]">
                               CARRELLO PRE-CHECKOUT
                             </span>
                             <p className="mt-2 font-mono text-xs font-bold text-white">
@@ -1256,7 +1256,7 @@ export default async function CrmPage({
 
                           <td className="max-w-[300px] p-3 align-top space-y-2">
                             <div className="border border-[#E8C068]/45 bg-[#E8C068]/10 p-2.5 text-amber-100">
-                              <p className="flex items-center gap-1.5 font-mono text-[10px] font-extrabold uppercase text-[#E8C068]">
+                              <p className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase text-[#E8C068]">
                                 <ShoppingCart className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                                 {c.stage === 'checkout_form'
                                   ? 'Modulo checkout iniziato (non inviato)'
@@ -1312,7 +1312,7 @@ export default async function CrmPage({
                                   href={`https://wa.me/${waDigits}?text=${encodeURIComponent(waCartText)}`}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="inline-flex h-8 items-center gap-1.5 bg-[#25D366] px-3 text-[11px] font-extrabold uppercase tracking-wider text-[#050505] hover:brightness-105"
+                                  className="inline-flex h-8 items-center gap-1.5 bg-[#25D366] px-3 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:brightness-105"
                                 >
                                   <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                                   Recupera WA

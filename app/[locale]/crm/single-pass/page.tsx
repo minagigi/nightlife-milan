@@ -182,7 +182,7 @@ export default async function CrmSinglePassPage({
             <p className="font-mono text-xs uppercase tracking-widest text-white/50">
               NIGHTLIFE MILAN CRM · SINGLE PASS &amp; E-COMMERCE
             </p>
-            <h1 className="mt-1 font-serif text-3xl font-bold text-white">
+            <h1 className="mt-1 text-2xl font-semibold tracking-tight text-white sm:text-[26px]">
               E-Commerce Single Pass &amp; Eventi · Ordini, Persone &amp; Flusso Acquisizione
             </h1>
           </div>
@@ -202,7 +202,7 @@ export default async function CrmSinglePassPage({
             </a>
             <a
               href={`${lp}/crm/single-pass/export?venue=${encodeURIComponent(venueFilter)}&status=${encodeURIComponent(statusFilter)}`}
-              className="inline-flex h-10 items-center gap-2 bg-white px-4 text-xs font-extrabold uppercase tracking-wider text-black hover:bg-emerald-300"
+              className="inline-flex h-10 items-center gap-2 bg-white px-4 text-xs font-semibold uppercase tracking-wider text-black hover:bg-emerald-300"
             >
               <Download className="h-4 w-4" aria-hidden="true" />
               Esporta CSV Completo
@@ -262,7 +262,7 @@ export default async function CrmSinglePassPage({
         {/* Breakdown: Chi ha acquistato cosa */}
         <section className="grid gap-6 lg:grid-cols-12">
           <div className="border border-white/10 bg-white/[0.02] p-5 lg:col-span-6">
-            <h2 className="font-serif text-xl font-bold text-white">
+            <h2 className="text-lg font-semibold tracking-tight text-white">
               Chi ha acquistato cosa (Pacchetti &amp; Persone Confermate)
             </h2>
             {productRows.length === 0 ? (
@@ -300,7 +300,7 @@ export default async function CrmSinglePassPage({
 
           {/* Attribution Funnel Analytics */}
           <div className="border border-white/10 bg-white/[0.02] p-5 space-y-5 lg:col-span-6">
-            <h2 className="font-serif text-xl font-bold text-white">
+            <h2 className="text-lg font-semibold tracking-tight text-white">
               Flusso di Acquisizione (Da quale pagina è arrivato l’acquisto)
             </h2>
             <div className="grid gap-4 sm:grid-cols-3 text-xs">
@@ -363,7 +363,7 @@ export default async function CrmSinglePassPage({
         <section className="border border-white/15 bg-white/[0.03] p-6">
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div>
-              <h2 className="flex items-center gap-2 font-serif text-xl font-bold">
+              <h2 className="flex items-center gap-2 text-lg font-semibold tracking-tight text-white">
                 <KeyRound className="h-5 w-5 text-emerald-300" aria-hidden="true" />
                 Connessione Gateway Pagamento &amp; Webhook (Account: {gatewayStatus.accountId})
               </h2>
@@ -405,7 +405,7 @@ export default async function CrmSinglePassPage({
                 />
                 <button
                   type="submit"
-                  className="h-10 bg-emerald-400 px-4 text-xs font-extrabold uppercase tracking-wider text-black hover:bg-emerald-300"
+                  className="h-10 bg-emerald-400 px-4 text-xs font-semibold uppercase tracking-wider text-black hover:bg-emerald-300"
                 >
                   Salva nel Vault Cifrato
                 </button>

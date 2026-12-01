@@ -186,7 +186,7 @@ export default function CrmRecoverClient({
 
         {tokenState === 'invalid' || tokenState === 'used' ? (
           <div className="mt-6 space-y-6">
-            <h1 className="text-2xl font-bold tracking-tight text-[#0A0A0C]">
+            <h1 className="text-2xl font-semibold tracking-tight text-[#0A0A0C]">
               {copy.invalidTokenTitle}
             </h1>
             <div
@@ -197,7 +197,7 @@ export default function CrmRecoverClient({
             </div>
             <a
               href={loginRecoverHref}
-              className="inline-flex h-12 w-full items-center justify-center gap-2 bg-[#D9381E] px-5 text-sm font-bold text-[#FFFFFF] hover:bg-[#B82C15]"
+              className="inline-flex h-12 w-full items-center justify-center gap-2 bg-[#D9381E] px-5 text-sm font-semibold text-[#FFFFFF] hover:bg-[#B82C15]"
             >
               <KeyRound className="h-4 w-4" aria-hidden="true" />
               {copy.requestNewLinkCta}
@@ -206,7 +206,7 @@ export default function CrmRecoverClient({
         ) : tokenState === 'ready' ? (
           <form noValidate onSubmit={handleUnlock} className="mt-6 space-y-6">
             <div>
-              <h1 className="text-2xl font-bold tracking-tight text-[#0A0A0C] sm:text-3xl">
+              <h1 className="text-2xl font-semibold tracking-tight text-[#0A0A0C] sm:text-3xl">
                 {copy.recoverPageHeading}
               </h1>
               <p className="mt-2 text-sm leading-6 text-[#3A3C42]">{copy.recoverPageLead}</p>
@@ -214,7 +214,7 @@ export default function CrmRecoverClient({
             <button
               type="submit"
               disabled={unlocking}
-              className="inline-flex h-12 w-full items-center justify-center gap-2 bg-[#D9381E] px-5 text-sm font-bold text-[#FFFFFF] transition-colors hover:bg-[#B82C15] disabled:opacity-65"
+              className="inline-flex h-12 w-full items-center justify-center gap-2 bg-[#D9381E] px-5 text-sm font-semibold text-[#FFFFFF] transition-colors hover:bg-[#B82C15] disabled:opacity-65"
             >
               <KeyRound className="h-4 w-4" aria-hidden="true" />
               {unlocking ? copy.unlockingButton : copy.unlockButton}
@@ -223,7 +223,7 @@ export default function CrmRecoverClient({
         ) : (
           <div className="mt-6 space-y-8">
             <div className="border-2 border-[#15803D] bg-[#F0FDF4] p-5">
-              <div className="flex items-center gap-2 text-lg font-bold text-[#14532D]">
+              <div className="flex items-center gap-2 text-lg font-semibold tracking-tight text-[#14532D]">
                 <CheckCircle2 className="h-5 w-5 shrink-0" aria-hidden="true" />
                 <h1>{copy.foundBoxTitle}</h1>
               </div>
@@ -292,7 +292,7 @@ export default function CrmRecoverClient({
 
             <form noValidate onSubmit={handleSaveNewCredentials} className="space-y-4 border-t border-[#E5E2DC] pt-6">
               <div>
-                <h2 className="text-lg font-bold text-[#0A0A0C]">{copy.changePasswordSectionTitle}</h2>
+                <h2 className="text-lg font-semibold tracking-tight text-[#0A0A0C]">{copy.changePasswordSectionTitle}</h2>
                 <p className="mt-1 text-sm leading-6 text-[#3A3C42]">{copy.changePasswordSectionLead}</p>
               </div>
 

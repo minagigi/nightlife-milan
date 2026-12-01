@@ -462,3 +462,33 @@ test('pre-November-1st 2026 Europe/Rome cutoff rejects old Stripe sales, purges 
   assert.equal(remainingProfiles.some((p) => p.id === orphanPid), false);
   assert.equal(remainingProfiles.some((p) => p.fullName === 'Lead Ottobre Reale'), true);
 });
+
+test('CRM headings use loaded sans font at weight 600 without Impact, Big Shoulders or 800 bolding', async () => {
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+  const root = path.resolve(__dirname, '..');
+
+  const crmCss = fs.readFileSync(path.join(root, 'app/[locale]/crm/crm.css'), 'utf8');
+  assert.equal(/Impact|Big Shoulders/i.test(crmCss), false, 'crm.css must never fall back to Impact or Big Shoulders');
+  assert.equal(/font-weight:\s*800/.test(crmCss), false, 'crm.css must not use font-weight: 800');
+  assert.match(crmCss, /\.c360-display\s*\{[\s\S]*?var\(--font-sans\)/);
+  assert.match(crmCss, /\.c360-display\s*\{[\s\S]*?font-weight:\s*600/);
+  assert.match(crmCss, /\.c360-display\s*\{[\s\S]*?text-transform:\s*none/);
+  assert.match(crmCss, /\.c360\s+\.c360-alert-title\s*\{[\s\S]*?font-weight:\s*600/);
+
+  const board = fs.readFileSync(path.join(root, 'components/crm/CrmFulfillmentBoard.tsx'), 'utf8');
+  assert.equal(board.includes('<strong className="c360-display"'), false, 'banner title must not wrap c360-display in <strong>');
+  assert.equal(/fontWeight:\s*800/.test(board), false, 'board must not use fontWeight: 800');
+  assert.equal(board.includes('c360-display c360-alert-title'), true);
+
+  for (const rel of [
+    'app/[locale]/crm/page.tsx',
+    'app/[locale]/crm/single-pass/page.tsx',
+    'app/[locale]/crm/contact/[id]/page.tsx',
+    'app/[locale]/crm/customer/[id]/page.tsx',
+  ]) {
+    const src = fs.readFileSync(path.join(root, rel), 'utf8');
+    assert.equal(src.includes('font-extrabold'), false, `${rel} must not use font-extrabold`);
+    assert.equal(/fontWeight:\s*800/.test(src), false, `${rel} must not use fontWeight: 800`);
+  }
+});
