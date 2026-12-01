@@ -52,7 +52,11 @@ body:has(.crm-shell) > div.fixed {
   max-width: 1320px;
   margin: 0 auto;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 20px;
+}
+.c360 > * {
+  min-width: 0;
 }
 .c360-display {
   font-family: var(--font-sans), system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -76,6 +80,7 @@ body:has(.crm-shell) > div.fixed {
   background: var(--c360-card);
   border: 1px solid var(--c360-line);
   padding: 20px;
+  min-width: 0;
 }
 .c360-card--ink {
   background: var(--c360-ink);
@@ -86,15 +91,15 @@ body:has(.crm-shell) > div.fixed {
   background: #fff8e6;
   border: 2px solid var(--c360-ink);
 }
-.c360-grid-2 { display: grid; gap: 20px; grid-template-columns: 1fr; }
-.c360-grid-3 { display: grid; gap: 14px; grid-template-columns: 1fr; }
+.c360-grid-2 { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+.c360-grid-3 { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 900px) {
   .c360-grid-2 { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
   .c360-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 .c360-kpis { display: grid; gap: 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 900px) { .c360-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.c360-kpi { background: var(--c360-card); border: 1px solid var(--c360-line); padding: 14px 16px; }
+.c360-kpi { background: var(--c360-card); border: 1px solid var(--c360-line); padding: 14px 16px; min-width: 0; }
 .c360-kpi dt { font-size: 14px; color: var(--c360-soft); }
 .c360-kpi dd { margin: 4px 0 0; font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .c360-muted { color: var(--c360-soft); font-size: 15px; }
@@ -107,8 +112,10 @@ body:has(.crm-shell) > div.fixed {
   font-size: 14px;
   font-weight: 600;
   border: 1px solid transparent;
-  white-space: nowrap;
+  max-width: 100%;
+  white-space: normal;
 }
+.c360 input[type='file'] { max-width: 100%; }
 .c360-badge--urgent { background: var(--c360-accent); color: #ffffff; }
 .c360-badge--warn { background: #fef3c7; color: #78350f; border-color: #f59e0b; }
 .c360-badge--ok { background: #dcfce7; color: #14532d; border-color: #22c55e; }
@@ -164,7 +171,7 @@ body:has(.crm-shell) > div.fixed {
 .c360-btn--wa { background: #25d366; border-color: #25d366; color: #050505; }
 .c360-btn--wa:hover { background: #1fb457; }
 .c360-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-.c360-form-grid { display: grid; gap: 12px; grid-template-columns: 1fr; }
+.c360-form-grid { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 700px) { .c360-form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .c360-form-grid .c360-span { grid-column: 1 / -1; }
 .c360-notice { border-left: 6px solid var(--c360-accent); background: #ffffff; padding: 12px 16px; font-weight: 600; }
@@ -173,14 +180,14 @@ body:has(.crm-shell) > div.fixed {
 .c360-breakdown td:last-child { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .c360-breakdown tr.c360-total td { border-bottom: 0; border-top: 2px solid var(--c360-ink); font-size: 18px; }
 .c360-timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-.c360-timeline li { display: grid; grid-template-columns: 130px 1fr; gap: 12px; font-size: 15px; border-bottom: 1px solid #e7e5e4; padding-bottom: 8px; }
-@media (max-width: 600px) { .c360-timeline li { grid-template-columns: 1fr; gap: 2px; } }
+.c360-timeline li { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 12px; font-size: 15px; border-bottom: 1px solid #e7e5e4; padding-bottom: 8px; }
+@media (max-width: 600px) { .c360-timeline li { grid-template-columns: minmax(0, 1fr); gap: 2px; } }
 .c360 details > summary { cursor: pointer; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
 .c360-queue { display: grid; gap: 12px; }
 .c360-queue-item {
   display: grid;
   gap: 10px;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   background: #ffffff;
   border: 1px solid var(--c360-line);
   border-left: 8px solid var(--c360-line);
