@@ -1,0 +1,1347 @@
+// Classificatore deterministico "Checkout Non Recuperabili" vs "Abbandonati Recuperabili"
+// e Motore Automatico di Recupero (massimo 7 giorni = 168 ore, 4 step su Email + WhatsApp).
+import crypto from 'node:crypto';
+import { formatShortDateForLocale, unsubscribeSignature } from '@/lib/attendeeEmail';
+import {
+  cleanCustomerFirstName,
+  renderRecoveryMessages,
+  type RecoveryStepId,
+} from '@/lib/crmAbandonedRecoveryCopy';
+import { updateCustomerProfile } from '@/lib/crmCustomer360';
+import { customerIdForIdentity, normalizeCustomerEmail } from '@/lib/crmIdentity';
+import type { CrmDatabase } from '@/lib/crmModel';
+import { readCrmDatabase } from '@/lib/crmStore';
+import {
+  enqueueWhatsappOutboxItem,
+  isBlockedWhatsappRecipient,
+  normalizeWhatsappDigits,
+} from '@/lib/crmWhatsappOutbox';
+import { isBlockedEmailRecipient, sendAttendeeEmail } from '@/lib/emailTransport';
+import { parseEventDateToIso, todayInRome } from '@/lib/eventDateParse';
+import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
+import { createCartResumeToken, createOrderResumeToken } from '@/lib/single-pass/auth';
+import { formatEurFromCents } from '@/lib/single-pass/catalog';
+import { formatMinorCurrency } from '@/lib/single-pass/currency';
+import {
+  listAllCartDrafts,
+  listAllOrders,
+  readCrmBlobJson,
+  writeCrmBlobJson,
+} from '@/lib/single-pass/store';
+import type { AbandonedCartRecord, SinglePassOrder } from '@/lib/single-pass/types';
+
+export type { RecoveryStepId };
+
+export const RECOVERY_STATE_BLOB_PATH = 'crm/v1/abandoned-recovery-state.json';
+export const RECOVERY_LOCK_BLOB_PATH = 'crm/v1/abandoned-recovery-lock.json';
+
+/** Durata massima tassativa del flow di recupero: 7 giorni (168 ore). */
+export const RECOVERY_MAX_DAYS = 7;
+export const RECOVERY_MAX_WINDOW_MS = RECOVERY_MAX_DAYS * 24 * 60 * 60 * 1000;
+/** Distanza minima tra due step inviati allo stesso contatto (20 ore). */
+export const RECOVERY_MIN_COOLDOWN_MS = 20 * 60 * 60 * 1000;
+const RECOVERY_LOCK_TTL_MS = 90_000;
+
+export type RecoveryStepSpec = {
+  id: RecoveryStepId;
+  index: 1 | 2 | 3 | 4;
+  minAgeHours: number;
+  maxAgeHours: number;
+  labelIt: string;
+  shortTagIt: string;
+};
+
+export const RECOVERY_STEPS: readonly RecoveryStepSpec[] = [
+  {
+    id: 'step_1_1h',
+    index: 1,
+    minAgeHours: 1,
+    maxAgeHours: 24,
+    labelIt: 'Step 1 (+1h) · Promemoria rapido e link 1-clic',
+    shortTagIt: '+1h',
+  },
+  {
+    id: 'step_2_24h',
+    index: 2,
+    minAgeHours: 24,
+    maxAgeHours: 72,
+    labelIt: 'Step 2 (Giorno 1 · +24h) · Supporto Concierge e metodi pagamento',
+    shortTagIt: '+24h',
+  },
+  {
+    id: 'step_3_72h',
+    index: 3,
+    minAgeHours: 72,
+    maxAgeHours: 144,
+    labelIt: 'Step 3 (Giorno 3 · +72h) · Disponibilità reale e conferma posti',
+    shortTagIt: '+72h',
+  },
+  {
+    id: 'step_4_144h',
+    index: 4,
+    minAgeHours: 144,
+    maxAgeHours: 168,
+    labelIt: 'Step 4 (Giorno 6 · +144h) · Ultimo avviso prima della chiusura a 7gg',
+    shortTagIt: '+6gg',
+  },
+] as const;
+
+export type UnrecoverableReason =
+  | 'missing_contact'
+  | 'already_converted'
+  | 'superseded_duplicate'
+  | 'past_event'
+  | 'window_7d_expired'
+  | 'technical_test'
+  | 'cancelled_or_opted_out';
+
+export const UNRECOVERABLE_REASON_META: Record<
+  UnrecoverableReason,
+  { labelIt: string; shortIt: string; badgeCls: string; descriptionIt: string }
+> = {
+  missing_contact: {
+    labelIt: 'Senza email né WhatsApp validi',
+    shortIt: 'Senza recapito',
+    badgeCls: 'bg-zinc-600 text-white',
+    descriptionIt: 'Visitatore uscito prima di inserire un numero WhatsApp o un indirizzo email reale.',
+  },
+  already_converted: {
+    labelIt: 'Cliente già pagante su altro ordine',
+    shortIt: 'Già acquistato',
+    badgeCls: 'bg-emerald-500/85 text-[#050505]',
+    descriptionIt: 'Lo stesso contatto (email o WhatsApp) risulta già confermato e pagato in un ordine valido.',
+  },
+  superseded_duplicate: {
+    labelIt: 'Sostituito da checkout più recente',
+    shortIt: 'Duplicato superato',
+    badgeCls: 'bg-sky-400/85 text-[#050505]',
+    descriptionIt: 'Lo stesso cliente ha generato un tentativo più recente: solo l\'ultimo resta nel flow attivo.',
+  },
+  past_event: {
+    labelIt: 'Data evento già trascorsa',
+    shortIt: 'Evento passato',
+    badgeCls: 'bg-orange-400/90 text-[#050505]',
+    descriptionIt: 'La serata richiesta appartiene a una data già trascorsa nel fuso di Milano.',
+  },
+  window_7d_expired: {
+    labelIt: 'Finestra massima di 7 giorni conclusa',
+    shortIt: 'Oltre 7 giorni',
+    badgeCls: 'bg-purple-400/90 text-[#050505]',
+    descriptionIt: 'Superato il limite massimo di 7 giorni (168 ore) dall\'abbandono senza pagamento.',
+  },
+  technical_test: {
+    labelIt: 'Prova tecnica interna',
+    shortIt: 'Prova tecnica',
+    badgeCls: 'bg-zinc-500 text-white',
+    descriptionIt: 'Sessione di test interna (es. PROVA TECNICA - non pagare) esclusa dai conteggi commerciali.',
+  },
+  cancelled_or_opted_out: {
+    labelIt: 'Annullato o disiscritto dai solleciti',
+    shortIt: 'Annullato / Opt-out',
+    badgeCls: 'bg-rose-400/90 text-[#050505]',
+    descriptionIt: 'Ordine annullato, segnato manualmente non recuperabile o contatto disiscritto su tutti i canali.',
+  },
+};
+
+export type RecoveryChannelOutcome =
+  | 'sent'
+  | 'queued'
+  | 'failed'
+  | 'dry_run'
+  | 'skipped_no_channel'
+  | 'skipped_opted_out'
+  | 'skipped_concierge_15m'
+  | 'skipped_window'
+  | 'skipped_catchup';
+
+export type RecoveryStepExecution = {
+  stepId: RecoveryStepId;
+  at: string;
+  emailOutcome: RecoveryChannelOutcome;
+  emailTo?: string;
+  emailError?: string | null;
+  whatsappOutcome: RecoveryChannelOutcome;
+  whatsappTo?: string;
+  whatsappOutboxId?: string | null;
+  whatsappError?: string | null;
+};
+
+export type RecoveryRecordState = {
+  targetKey: string;
+  kind: 'order' | 'cart';
+  targetId: string;
+  customerKey: string;
+  paused?: boolean;
+  markedUnrecoverable?: boolean;
+  manualReason?: string | null;
+  steps: Partial<Record<RecoveryStepId, RecoveryStepExecution>>;
+  recoveredOrderId?: string | null;
+  recoveredAt?: string | null;
+  completedAt?: string | null;
+  lastStepSentAt?: string | null;
+  lastEvaluatedAt?: string | null;
+};
+
+export type AbandonedRecoveryRunSummary = {
+  at: string;
+  trigger: string;
+  dryRun: boolean;
+  evaluatedRecoverable: number;
+  dueCount: number;
+  emailsSent: number;
+  emailsDryRun: number;
+  whatsappQueued: number;
+  newlyRecovered: number;
+  skippedCooldownOrWindow: number;
+  errors: number;
+};
+
+export type AbandonedRecoveryStateDoc = {
+  version: 1;
+  updatedAt: string;
+  records: Record<string, RecoveryRecordState>;
+  optedOutEmails: Record<string, string>;
+  optedOutPhones: Record<string, string>;
+  lastRunAt?: string | null;
+  lastRunSummary?: AbandonedRecoveryRunSummary | null;
+};
+
+export type ClassifiedAbandonedEntry = (
+  | { kind: 'order'; order: SinglePassOrder; targetId: string }
+  | { kind: 'cart'; cart: AbandonedCartRecord; targetId: string }
+) & {
+  targetKey: string;
+  isPaymentFailedOrder: boolean;
+  referenceAt: string;
+  ageHours: number;
+  remainingHoursIn7d: number;
+  totalCents: number;
+  subtotalBaseCents: number;
+  feeCents: number;
+  validEmail: string;
+  validPhoneDigits: string;
+  emailOptedOut: boolean;
+  phoneOptedOut: boolean;
+  canSendEmail: boolean;
+  canSendWhatsapp: boolean;
+  eventDatesIso: string[];
+  customerIdentityKey: string;
+  recoverable: boolean;
+  unrecoverableReason: UnrecoverableReason | null;
+  supersededByTargetKey?: string | null;
+  convertedByOrderId?: string | null;
+  flowState: RecoveryRecordState | null;
+  completedStepsCount: number;
+  lastSentStep: RecoveryStepId | null;
+  nextStepSpec: RecoveryStepSpec | null;
+  nextStepDueAtIso: string | null;
+  isDueNow: boolean;
+};
+
+export type EcommerceRecoveryClassification = {
+  /** Abbandonati non-payment_failed realmente recuperabili entro 7 giorni (sezione vista=abandoned). */
+  recoverableAbandoned: ClassifiedAbandonedEntry[];
+  /** Ordini payment_failed recuperabili entro 7 giorni (mostrati in vista=failed ma inclusi nel Flow 7gg). */
+  recoverableFailedOrders: ClassifiedAbandonedEntry[];
+  /** Tutti i candidati arruolati nel Flow 7gg (recoverableAbandoned + recoverableFailedOrders). */
+  allFlowCandidates: ClassifiedAbandonedEntry[];
+  /** Checkout e carrelli NON recuperabili (sezione separata vista=unrecoverable, esclude payment_failed già in vista=failed). */
+  unrecoverableAbandoned: ClassifiedAbandonedEntry[];
+  /** Eventuali payment_failed non più recuperabili (restano visibili in vista=failed con nota diagnostica). */
+  unrecoverableFailedOrders: ClassifiedAbandonedEntry[];
+  byTargetKey: Map<string, ClassifiedAbandonedEntry>;
+  unrecoverableCountsByReason: Record<UnrecoverableReason, { count: number; totalCents: number }>;
+  metrics: {
+    recoverableCount: number;
+    recoverableCents: number;
+    recoverableCheckoutsCount: number;
+    recoverableCartsCount: number;
+    unrecoverableCount: number;
+    unrecoverableCents: number;
+    unrecoverableCheckoutsCount: number;
+    unrecoverableCartsCount: number;
+    activeFlowsCount: number;
+    pausedFlowsCount: number;
+    totalStepsSentCount: number;
+    totalEmailsSentCount: number;
+    totalWhatsappSentOrQueuedCount: number;
+    recoveredViaFlowCount: number;
+    recoveredViaFlowCents: number;
+  };
+};
+
+export function emptyRecoveryStateDoc(nowIso = new Date().toISOString()): AbandonedRecoveryStateDoc {
+  return {
+    version: 1,
+    updatedAt: nowIso,
+    records: {},
+    optedOutEmails: {},
+    optedOutPhones: {},
+    lastRunAt: null,
+    lastRunSummary: null,
+  };
+}
+
+export async function readAbandonedRecoveryState(): Promise<AbandonedRecoveryStateDoc> {
+  const doc = await readCrmBlobJson<AbandonedRecoveryStateDoc>(RECOVERY_STATE_BLOB_PATH);
+  if (!doc || doc.version !== 1 || typeof doc.records !== 'object') {
+    return emptyRecoveryStateDoc();
+  }
+  return {
+    version: 1,
+    updatedAt: doc.updatedAt || new Date().toISOString(),
+    records: doc.records || {},
+    optedOutEmails: doc.optedOutEmails || {},
+    optedOutPhones: doc.optedOutPhones || {},
+    lastRunAt: doc.lastRunAt || null,
+    lastRunSummary: doc.lastRunSummary || null,
+  };
+}
+
+export async function writeAbandonedRecoveryState(doc: AbandonedRecoveryStateDoc): Promise<void> {
+  doc.updatedAt = new Date().toISOString();
+  await writeCrmBlobJson(RECOVERY_STATE_BLOB_PATH, doc);
+}
+
+export async function recordRecoveryEmailOptOut(rawEmail: string, nowIso = new Date().toISOString()): Promise<void> {
+  const clean = normalizeCustomerEmail(rawEmail);
+  if (!clean) return;
+  const doc = await readAbandonedRecoveryState();
+  doc.optedOutEmails[clean] = nowIso;
+  await writeAbandonedRecoveryState(doc);
+}
+
+export function buildRecoveryUnsubscribeUrl(email: string, locale: string, siteOrigin?: string): string {
+  const clean = normalizeCustomerEmail(email);
+  const contactToken = `abn:${clean}`;
+  const base = (siteOrigin || process.env.APP_URL || 'https://nightlifemilan.com').replace(/\/+$/, '');
+  try {
+    const sig = unsubscribeSignature(contactToken);
+    return `${base}/api/crm/email-unsubscribe?c=${encodeURIComponent(contactToken)}&l=${encodeURIComponent(locale || 'en')}&t=${sig}`;
+  } catch {
+    const fallbackSecret =
+      (process.env.SINGLE_PASS_AUTH_SECRET || '').trim() ||
+      (process.env.BLOB_READ_WRITE_TOKEN || '').trim() ||
+      'nlm-recovery-unsubscribe';
+    const sig = crypto.createHmac('sha256', fallbackSecret).update(contactToken).digest('hex').slice(0, 32);
+    return `${base}/api/crm/email-unsubscribe?c=${encodeURIComponent(contactToken)}&l=${encodeURIComponent(locale || 'en')}&t=${sig}&m=fb`;
+  }
+}
+
+export function verifyFallbackUnsubscribeSig(contactToken: string, providedSig: string): boolean {
+  const fallbackSecret =
+    (process.env.SINGLE_PASS_AUTH_SECRET || '').trim() ||
+    (process.env.BLOB_READ_WRITE_TOKEN || '').trim() ||
+    'nlm-recovery-unsubscribe';
+  const expected = crypto.createHmac('sha256', fallbackSecret).update(contactToken).digest('hex').slice(0, 32);
+  if (expected.length !== providedSig.length) return false;
+  return crypto.timingSafeEqual(Buffer.from(expected), Buffer.from(providedSig));
+}
+
+export function targetKeyForOrder(orderId: string): string {
+  return `ord:${orderId.trim().toUpperCase()}`;
+}
+
+export function targetKeyForCart(cartSessionId: string): string {
+  return `cart:${cartSessionId.trim().toLowerCase()}`;
+}
+
+function isTechnicalTestRecord(
+  fullName: string | undefined,
+  email: string | undefined,
+  totalCents: number,
+  texts: string[],
+): boolean {
+  const joined = texts.join(' | ').toLowerCase();
+  if (/\bprova\s+tecnica\b|\bnon\s+pagare\b|\btest\s+tecnico\b|\bdummy\s+test\b/i.test(joined)) {
+    return true;
+  }
+  const cleanName = (fullName || '').trim().toLowerCase();
+  if ((cleanName === 'prova' || cleanName === 'test') && totalCents <= 200) {
+    return true;
+  }
+  const cleanEmail = (email || '').trim().toLowerCase();
+  if (/@example\.(com|org|net)$|^test@nightlifemilan\.com$/i.test(cleanEmail)) {
+    return true;
+  }
+  return false;
+}
+
+function extractRecordEventDates(
+  createdAtIso: string,
+  explicitEventDate: string | null | undefined,
+  items: Array<{ eventDate?: string; eventDateLabel?: string; title?: string; venueName?: string; eventSlug?: string }>,
+): string[] {
+  const refDate = new Date(Date.parse(createdAtIso) || Date.now());
+  const found = new Set<string>();
+
+  if (explicitEventDate) {
+    const parsed = parseEventDateToIso(explicitEventDate, refDate);
+    if (parsed) found.add(parsed);
+  }
+
+  for (const item of items) {
+    let itemDate: string | null = null;
+    for (const candidate of [item.eventDate, item.eventDateLabel, item.title, item.venueName, item.eventSlug]) {
+      if (!candidate) continue;
+      const parsed = parseEventDateToIso(candidate, refDate);
+      if (parsed) {
+        itemDate = parsed;
+        break;
+      }
+    }
+    if (itemDate) found.add(itemDate);
+  }
+
+  return Array.from(found).sort();
+}
+
+/**
+ * A Milano una serata club della data YYYY-MM-DD dura fino alle 05:30 del mattino successivo:
+ * consideriamo quindi una data evento "già trascorsa" usando l'orologio traslato di -6 ore su Europe/Rome.
+ */
+export function effectiveNightlifeDateInRome(now: Date = new Date()): string {
+  const shifted = new Date(now.getTime() - 6 * 60 * 60 * 1000);
+  return todayInRome(shifted);
+}
+
+export function romeHourMinute(now: Date = new Date()): { hour: number; minute: number } {
+  const parts = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Europe/Rome',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
+  }).formatToParts(now);
+  const hour = Number(parts.find((p) => p.type === 'hour')?.value || '0') % 24;
+  const minute = Number(parts.find((p) => p.type === 'minute')?.value || '0');
+  return { hour, minute };
+}
+
+export function isWithinEmailSendWindow(now: Date = new Date()): boolean {
+  const { hour, minute } = romeHourMinute(now);
+  const totalMin = hour * 60 + minute;
+  return totalMin >= 9 * 60 && totalMin <= 21 * 60 + 30;
+}
+
+/** Regola di Luigi: invii automatici WhatsApp solo in fascia diurna 10:00 - 19:30 ora di Milano. */
+export function isWithinWhatsappSendWindow(now: Date = new Date()): boolean {
+  const { hour, minute } = romeHourMinute(now);
+  const totalMin = hour * 60 + minute;
+  return totalMin >= 10 * 60 && totalMin <= 19 * 60 + 30;
+}
+
+function stepWasDeliveredOrHandled(exec: RecoveryStepExecution | undefined): boolean {
+  if (!exec) return false;
+  const emailDone =
+    exec.emailOutcome === 'sent' ||
+    exec.emailOutcome === 'dry_run' ||
+    exec.emailOutcome === 'skipped_no_channel' ||
+    exec.emailOutcome === 'skipped_opted_out' ||
+    exec.emailOutcome === 'skipped_catchup';
+  const waDone =
+    exec.whatsappOutcome === 'sent' ||
+    exec.whatsappOutcome === 'queued' ||
+    exec.whatsappOutcome === 'dry_run' ||
+    exec.whatsappOutcome === 'skipped_no_channel' ||
+    exec.whatsappOutcome === 'skipped_opted_out' ||
+    exec.whatsappOutcome === 'skipped_concierge_15m' ||
+    exec.whatsappOutcome === 'skipped_catchup';
+  return emailDone && waDone && (exec.emailOutcome !== 'skipped_catchup' || exec.whatsappOutcome !== 'skipped_catchup');
+}
+
+function stepWasProcessed(exec: RecoveryStepExecution | undefined): boolean {
+  if (!exec) return false;
+  if (exec.emailOutcome === 'skipped_catchup' && exec.whatsappOutcome === 'skipped_catchup') {
+    return true;
+  }
+  return stepWasDeliveredOrHandled(exec);
+}
+
+export function classifyEcommerceRecovery(input: {
+  orders: SinglePassOrder[];
+  carts: AbandonedCartRecord[];
+  crmDatabase?: CrmDatabase | null;
+  recoveryState?: AbandonedRecoveryStateDoc | null;
+  now?: Date;
+}): EcommerceRecoveryClassification {
+  const now = input.now || new Date();
+  const nowMs = now.getTime();
+  const nightlifeTodayIso = effectiveNightlifeDateInRome(now);
+  const stateDoc = input.recoveryState || emptyRecoveryStateDoc(now.toISOString());
+
+  // 1. Build set of opted-out emails & phones
+  const optedOutEmails = new Set<string>(
+    Object.keys(stateDoc.optedOutEmails || {}).map((e) => normalizeCustomerEmail(e)).filter(Boolean),
+  );
+  const optedOutPhones = new Set<string>(
+    Object.keys(stateDoc.optedOutPhones || {}).map((p) => normalizeWhatsappDigits(p)).filter(Boolean),
+  );
+  if (input.crmDatabase?.contacts) {
+    for (const c of Object.values(input.crmDatabase.contacts)) {
+      if (c.emailMarketing?.status === 'opted_out' && c.email) {
+        const em = normalizeCustomerEmail(c.email);
+        if (em) optedOutEmails.add(em);
+      }
+      if (c.whatsappMarketing?.status === 'opted_out' && c.phone) {
+        const ph = normalizeWhatsappDigits(c.phone);
+        if (ph) optedOutPhones.add(ph);
+      }
+    }
+  }
+
+  // 2. Map paid orders by normalized email and phone
+  const paidOrderByEmail = new Map<string, string>();
+  const paidOrderByPhone = new Map<string, string>();
+  const paidOrdersById = new Map<string, SinglePassOrder>();
+  for (const o of input.orders) {
+    if (o.status !== 'paid') continue;
+    paidOrdersById.set(o.id, o);
+    const em = normalizeCustomerEmail(o.customer?.email);
+    const ph = normalizeWhatsappDigits(o.customer?.whatsapp);
+    if (em && !paidOrderByEmail.has(em)) paidOrderByEmail.set(em, o.id);
+    if (ph && !isBlockedWhatsappRecipient(ph) && !paidOrderByPhone.has(ph)) {
+      paidOrderByPhone.set(ph, o.id);
+    }
+  }
+
+  // 3. Build raw candidate list (all non-paid orders + all active pre-checkout carts)
+  type DistributiveOmit<T, K extends PropertyKey> = T extends unknown ? Omit<T, K> : never;
+  type DraftEntry = DistributiveOmit<
+    ClassifiedAbandonedEntry,
+    | 'recoverable'
+    | 'unrecoverableReason'
+    | 'supersededByTargetKey'
+    | 'nextStepSpec'
+    | 'nextStepDueAtIso'
+    | 'isDueNow'
+  > & {
+    prelimReason: UnrecoverableReason | null;
+  };
+
+  const drafts: DraftEntry[] = [];
+
+  for (const o of input.orders) {
+    if (o.status === 'paid') continue;
+    const targetKey = targetKeyForOrder(o.id);
+    const rawEmail = o.customer?.email || '';
+    const validEmail = !isBlockedEmailRecipient(rawEmail) ? normalizeCustomerEmail(rawEmail) : '';
+    const rawDigits = normalizeWhatsappDigits(o.customer?.whatsapp);
+    const validPhoneDigits = !isBlockedWhatsappRecipient(rawDigits) ? rawDigits : '';
+    const emailOptedOut = Boolean(validEmail && optedOutEmails.has(validEmail));
+    const phoneOptedOut = Boolean(validPhoneDigits && optedOutPhones.has(validPhoneDigits));
+    const canSendEmail = Boolean(validEmail && !emailOptedOut);
+    const canSendWhatsapp = Boolean(validPhoneDigits && !phoneOptedOut);
+
+    const refIso = o.createdAt || o.updatedAt;
+    const refMs = Date.parse(refIso) || nowMs;
+    const ageMs = Math.max(0, nowMs - refMs);
+    const ageHours = ageMs / (3600 * 1000);
+    const remainingHoursIn7d = Math.max(0, (RECOVERY_MAX_WINDOW_MS - ageMs) / (3600 * 1000));
+    const eventDatesIso = extractRecordEventDates(refIso, o.eventDate, o.items);
+    const customerIdentityKey = customerIdForIdentity(validEmail, validPhoneDigits, o.id);
+    const flowState = stateDoc.records[targetKey] || null;
+
+    const convertedByOrderId =
+      (validEmail && paidOrderByEmail.get(validEmail)) ||
+      (validPhoneDigits && paidOrderByPhone.get(validPhoneDigits)) ||
+      null;
+
+    const texts = [
+      o.customer?.fullName || '',
+      ...o.items.flatMap((i) => [i.venueName || '', i.title || '']),
+    ];
+
+    let prelimReason: UnrecoverableReason | null = null;
+    if (isTechnicalTestRecord(o.customer?.fullName, rawEmail, o.totalCents, texts)) {
+      prelimReason = 'technical_test';
+    } else if (convertedByOrderId) {
+      prelimReason = 'already_converted';
+    } else if (!validEmail && !validPhoneDigits) {
+      prelimReason = 'missing_contact';
+    } else if (
+      o.status === 'cancelled' ||
+      flowState?.markedUnrecoverable ||
+      (!canSendEmail && !canSendWhatsapp)
+    ) {
+      prelimReason = 'cancelled_or_opted_out';
+    } else if (
+      eventDatesIso.length > 0 &&
+      eventDatesIso.every((d) => d < nightlifeTodayIso)
+    ) {
+      prelimReason = 'past_event';
+    } else if (ageMs > RECOVERY_MAX_WINDOW_MS) {
+      prelimReason = 'window_7d_expired';
+    }
+
+    const sentStepIds = RECOVERY_STEPS.map((s) => s.id).filter((id) =>
+      stepWasDeliveredOrHandled(flowState?.steps?.[id]),
+    );
+
+    drafts.push({
+      kind: 'order',
+      order: o,
+      targetId: o.id,
+      targetKey,
+      isPaymentFailedOrder: o.status === 'payment_failed',
+      referenceAt: refIso,
+      ageHours,
+      remainingHoursIn7d,
+      totalCents: o.totalCents,
+      subtotalBaseCents: o.subtotalBaseCents,
+      feeCents: o.feeCents,
+      validEmail,
+      validPhoneDigits,
+      emailOptedOut,
+      phoneOptedOut,
+      canSendEmail,
+      canSendWhatsapp,
+      eventDatesIso,
+      customerIdentityKey,
+      convertedByOrderId,
+      flowState,
+      completedStepsCount: sentStepIds.length,
+      lastSentStep: sentStepIds.length > 0 ? sentStepIds[sentStepIds.length - 1] : null,
+      prelimReason,
+    });
+  }
+
+  for (const c of input.carts) {
+    if (c.convertedOrderId || c.clearedAt || c.items.length === 0) continue;
+    const targetKey = targetKeyForCart(c.cartSessionId);
+    const rawEmail = c.customer?.email || '';
+    const validEmail = !isBlockedEmailRecipient(rawEmail) ? normalizeCustomerEmail(rawEmail) : '';
+    const rawDigits = normalizeWhatsappDigits(c.customer?.whatsapp);
+    const validPhoneDigits = !isBlockedWhatsappRecipient(rawDigits) ? rawDigits : '';
+    const emailOptedOut = Boolean(validEmail && optedOutEmails.has(validEmail));
+    const phoneOptedOut = Boolean(validPhoneDigits && optedOutPhones.has(validPhoneDigits));
+    const canSendEmail = Boolean(validEmail && !emailOptedOut);
+    const canSendWhatsapp = Boolean(validPhoneDigits && !phoneOptedOut);
+
+    const refIso = c.updatedAt || c.createdAt;
+    const refMs = Date.parse(refIso) || nowMs;
+    const ageMs = Math.max(0, nowMs - refMs);
+    const ageHours = ageMs / (3600 * 1000);
+    const remainingHoursIn7d = Math.max(0, (RECOVERY_MAX_WINDOW_MS - ageMs) / (3600 * 1000));
+    const eventDatesIso = extractRecordEventDates(refIso, undefined, c.items);
+    const customerIdentityKey = customerIdForIdentity(validEmail, validPhoneDigits, c.cartSessionId);
+    const flowState = stateDoc.records[targetKey] || null;
+
+    const convertedByOrderId =
+      (validEmail && paidOrderByEmail.get(validEmail)) ||
+      (validPhoneDigits && paidOrderByPhone.get(validPhoneDigits)) ||
+      null;
+
+    const texts = [
+      c.customer?.fullName || '',
+      c.itemSummary || '',
+      ...c.items.flatMap((i) => [i.venueName || '', i.title || '']),
+    ];
+
+    let prelimReason: UnrecoverableReason | null = null;
+    if (isTechnicalTestRecord(c.customer?.fullName, rawEmail, c.totalCents, texts)) {
+      prelimReason = 'technical_test';
+    } else if (convertedByOrderId) {
+      prelimReason = 'already_converted';
+    } else if (!validEmail && !validPhoneDigits) {
+      prelimReason = 'missing_contact';
+    } else if (flowState?.markedUnrecoverable || (!canSendEmail && !canSendWhatsapp)) {
+      prelimReason = 'cancelled_or_opted_out';
+    } else if (
+      eventDatesIso.length > 0 &&
+      eventDatesIso.every((d) => d < nightlifeTodayIso)
+    ) {
+      prelimReason = 'past_event';
+    } else if (ageMs > RECOVERY_MAX_WINDOW_MS) {
+      prelimReason = 'window_7d_expired';
+    }
+
+    const sentStepIds = RECOVERY_STEPS.map((s) => s.id).filter((id) =>
+      stepWasDeliveredOrHandled(flowState?.steps?.[id]),
+    );
+
+    drafts.push({
+      kind: 'cart',
+      cart: c,
+      targetId: c.cartSessionId,
+      targetKey,
+      isPaymentFailedOrder: false,
+      referenceAt: refIso,
+      ageHours,
+      remainingHoursIn7d,
+      totalCents: c.totalCents,
+      subtotalBaseCents: c.subtotalBaseCents,
+      feeCents: c.feeCents,
+      validEmail,
+      validPhoneDigits,
+      emailOptedOut,
+      phoneOptedOut,
+      canSendEmail,
+      canSendWhatsapp,
+      eventDatesIso,
+      customerIdentityKey,
+      convertedByOrderId,
+      flowState,
+      completedStepsCount: sentStepIds.length,
+      lastSentStep: sentStepIds.length > 0 ? sentStepIds[sentStepIds.length - 1] : null,
+      prelimReason,
+    });
+  }
+
+  // 4. Deduplicate multiple active checkouts/carts from the same contact (Union-Find over email & phone)
+  const parent = new Map<string, string>();
+  const find = (x: string): string => {
+    let cur = x;
+    while (parent.has(cur) && parent.get(cur) !== cur) {
+      cur = parent.get(cur)!;
+    }
+    return cur;
+  };
+  const union = (a: string, b: string) => {
+    const ra = find(a);
+    const rb = find(b);
+    if (ra !== rb) parent.set(rb, ra);
+  };
+
+  const activeDrafts = drafts.filter((d) => d.prelimReason === null);
+  const tokenOwner = new Map<string, string>();
+  for (const d of activeDrafts) {
+    parent.set(d.targetKey, d.targetKey);
+    const tokens: string[] = [];
+    if (d.validEmail) tokens.push(`e:${d.validEmail}`);
+    if (d.validPhoneDigits) tokens.push(`p:${d.validPhoneDigits}`);
+    for (const tk of tokens) {
+      const prev = tokenOwner.get(tk);
+      if (prev) union(prev, d.targetKey);
+      else tokenOwner.set(tk, d.targetKey);
+    }
+  }
+
+  const groups = new Map<string, DraftEntry[]>();
+  for (const d of activeDrafts) {
+    const root = find(d.targetKey);
+    const arr = groups.get(root) || [];
+    arr.push(d);
+    groups.set(root, arr);
+  }
+
+  const supersededMap = new Map<string, string>();
+  for (const arr of groups.values()) {
+    if (arr.length <= 1) continue;
+    // Prefer submitted order over cart draft, and most recent referenceAt (tie-break: both channels > single channel)
+    arr.sort((a, b) => {
+      const aOrd = a.kind === 'order' ? 1 : 0;
+      const bOrd = b.kind === 'order' ? 1 : 0;
+      if (aOrd !== bOrd) return bOrd - aOrd;
+      const aTime = Date.parse(a.referenceAt) || 0;
+      const bTime = Date.parse(b.referenceAt) || 0;
+      if (Math.abs(bTime - aTime) > 5 * 60 * 1000) return bTime - aTime;
+      const aCh = (a.canSendEmail ? 1 : 0) + (a.canSendWhatsapp ? 1 : 0);
+      const bCh = (b.canSendEmail ? 1 : 0) + (b.canSendWhatsapp ? 1 : 0);
+      if (aCh !== bCh) return bCh - aCh;
+      return bTime - aTime;
+    });
+    const winner = arr[0];
+    for (let i = 1; i < arr.length; i += 1) {
+      supersededMap.set(arr[i].targetKey, winner.targetKey);
+    }
+  }
+
+  // 5. Finalize entries and next-step scheduling
+  const unrecoverableCountsByReason: Record<UnrecoverableReason, { count: number; totalCents: number }> = {
+    missing_contact: { count: 0, totalCents: 0 },
+    already_converted: { count: 0, totalCents: 0 },
+    superseded_duplicate: { count: 0, totalCents: 0 },
+    past_event: { count: 0, totalCents: 0 },
+    window_7d_expired: { count: 0, totalCents: 0 },
+    technical_test: { count: 0, totalCents: 0 },
+    cancelled_or_opted_out: { count: 0, totalCents: 0 },
+  };
+
+  const recoverableAbandoned: ClassifiedAbandonedEntry[] = [];
+  const recoverableFailedOrders: ClassifiedAbandonedEntry[] = [];
+  const unrecoverableAbandoned: ClassifiedAbandonedEntry[] = [];
+  const unrecoverableFailedOrders: ClassifiedAbandonedEntry[] = [];
+  const byTargetKey = new Map<string, ClassifiedAbandonedEntry>();
+
+  for (const d of drafts) {
+    const supersededBy = supersededMap.get(d.targetKey) || null;
+    const unrecoverableReason: UnrecoverableReason | null =
+      d.prelimReason || (supersededBy ? 'superseded_duplicate' : null);
+    const recoverable = unrecoverableReason === null;
+
+    let nextStepSpec: RecoveryStepSpec | null = null;
+    let nextStepDueAtIso: string | null = null;
+    let isDueNow = false;
+
+    if (recoverable && !d.flowState?.paused) {
+      const refMs = Date.parse(d.referenceAt) || nowMs;
+      const lastSentMs = d.flowState?.lastStepSentAt ? Date.parse(d.flowState.lastStepSentAt) : 0;
+      const cooldownEndMs = lastSentMs > 0 ? lastSentMs + RECOVERY_MIN_COOLDOWN_MS : 0;
+
+      // Pick the current age-appropriate unprocessed step (smart catch-up: if age is 80h and 0 steps sent,
+      // target step_3_72h directly rather than spamming step 1 + 2 + 3 back-to-back!)
+      const unprocessed = RECOVERY_STEPS.filter((s) => !stepWasProcessed(d.flowState?.steps?.[s.id]));
+      if (unprocessed.length > 0) {
+        const matchingCurrentWindow = unprocessed.filter((s) => d.ageHours >= s.minAgeHours);
+        if (matchingCurrentWindow.length > 0) {
+          nextStepSpec = matchingCurrentWindow[matchingCurrentWindow.length - 1];
+        } else {
+          nextStepSpec = unprocessed[0];
+        }
+        const minStepMs = refMs + nextStepSpec.minAgeHours * 3600 * 1000;
+        const effectiveDueMs = Math.max(minStepMs, cooldownEndMs);
+        if (effectiveDueMs <= refMs + RECOVERY_MAX_WINDOW_MS) {
+          nextStepDueAtIso = new Date(effectiveDueMs).toISOString();
+          isDueNow = nowMs >= effectiveDueMs && d.ageHours <= RECOVERY_MAX_DAYS * 24;
+        } else {
+          nextStepSpec = null;
+        }
+      }
+    }
+
+    const entry: ClassifiedAbandonedEntry = {
+      ...d,
+      recoverable,
+      unrecoverableReason,
+      supersededByTargetKey: supersededBy,
+      nextStepSpec,
+      nextStepDueAtIso,
+      isDueNow,
+    };
+    byTargetKey.set(entry.targetKey, entry);
+
+    if (entry.isPaymentFailedOrder) {
+      if (recoverable) recoverableFailedOrders.push(entry);
+      else unrecoverableFailedOrders.push(entry);
+    } else if (recoverable) {
+      recoverableAbandoned.push(entry);
+    } else {
+      unrecoverableAbandoned.push(entry);
+      if (unrecoverableReason) {
+        unrecoverableCountsByReason[unrecoverableReason].count += 1;
+        unrecoverableCountsByReason[unrecoverableReason].totalCents += entry.totalCents;
+      }
+    }
+  }
+
+  // Sort newest first
+  const sortNewest = (a: ClassifiedAbandonedEntry, b: ClassifiedAbandonedEntry) =>
+    (Date.parse(b.referenceAt) || 0) - (Date.parse(a.referenceAt) || 0);
+  recoverableAbandoned.sort(sortNewest);
+  recoverableFailedOrders.sort(sortNewest);
+  unrecoverableAbandoned.sort(sortNewest);
+  unrecoverableFailedOrders.sort(sortNewest);
+
+  const allFlowCandidates = [...recoverableAbandoned, ...recoverableFailedOrders].sort(sortNewest);
+
+  // Metrics across flow state (including orders that already converted after receiving >=1 step!)
+  let totalStepsSentCount = 0;
+  let totalEmailsSentCount = 0;
+  let totalWhatsappSentOrQueuedCount = 0;
+  let recoveredViaFlowCount = 0;
+  let recoveredViaFlowCents = 0;
+  const countedRecoveredOrderIds = new Set<string>();
+
+  for (const rec of Object.values(stateDoc.records)) {
+    let hadRealStep = false;
+    for (const s of RECOVERY_STEPS) {
+      const ex = rec.steps?.[s.id];
+      if (!ex) continue;
+      const realEmail = ex.emailOutcome === 'sent' || ex.emailOutcome === 'dry_run';
+      const realWa = ex.whatsappOutcome === 'sent' || ex.whatsappOutcome === 'queued' || ex.whatsappOutcome === 'dry_run';
+      if (realEmail) totalEmailsSentCount += 1;
+      if (realWa) totalWhatsappSentOrQueuedCount += 1;
+      if (realEmail || realWa) {
+        totalStepsSentCount += 1;
+        hadRealStep = true;
+      }
+    }
+    if (hadRealStep) {
+      let paidOrd: SinglePassOrder | undefined;
+      if (rec.recoveredOrderId && paidOrdersById.has(rec.recoveredOrderId)) {
+        paidOrd = paidOrdersById.get(rec.recoveredOrderId);
+      } else if (rec.kind === 'order' && paidOrdersById.has(rec.targetId)) {
+        paidOrd = paidOrdersById.get(rec.targetId);
+      } else {
+        const clsEntry = byTargetKey.get(rec.targetKey);
+        if (clsEntry?.convertedByOrderId && paidOrdersById.has(clsEntry.convertedByOrderId)) {
+          paidOrd = paidOrdersById.get(clsEntry.convertedByOrderId);
+        }
+      }
+      if (paidOrd && !countedRecoveredOrderIds.has(paidOrd.id)) {
+        countedRecoveredOrderIds.add(paidOrd.id);
+        recoveredViaFlowCount += 1;
+        recoveredViaFlowCents += paidOrd.totalCents;
+      }
+    }
+  }
+
+  const activeFlowsCount = allFlowCandidates.filter((e) => !e.flowState?.paused).length;
+  const pausedFlowsCount = allFlowCandidates.filter((e) => Boolean(e.flowState?.paused)).length;
+
+  return {
+    recoverableAbandoned,
+    recoverableFailedOrders,
+    allFlowCandidates,
+    unrecoverableAbandoned,
+    unrecoverableFailedOrders,
+    byTargetKey,
+    unrecoverableCountsByReason,
+    metrics: {
+      recoverableCount: recoverableAbandoned.length,
+      recoverableCents: recoverableAbandoned.reduce((s, e) => s + e.totalCents, 0),
+      recoverableCheckoutsCount: recoverableAbandoned.filter((e) => e.kind === 'order').length,
+      recoverableCartsCount: recoverableAbandoned.filter((e) => e.kind === 'cart').length,
+      unrecoverableCount: unrecoverableAbandoned.length,
+      unrecoverableCents: unrecoverableAbandoned.reduce((s, e) => s + e.totalCents, 0),
+      unrecoverableCheckoutsCount: unrecoverableAbandoned.filter((e) => e.kind === 'order').length,
+      unrecoverableCartsCount: unrecoverableAbandoned.filter((e) => e.kind === 'cart').length,
+      activeFlowsCount,
+      pausedFlowsCount,
+      totalStepsSentCount,
+      totalEmailsSentCount,
+      totalWhatsappSentOrQueuedCount,
+      recoveredViaFlowCount,
+      recoveredViaFlowCents,
+    },
+  };
+}
+
+export function buildRecoveryUrlForEntry(
+  entry: Pick<ClassifiedAbandonedEntry, 'kind'> &
+    ({ kind: 'order'; order: SinglePassOrder } | { kind: 'cart'; cart: AbandonedCartRecord }),
+  siteOrigin = 'https://nightlifemilan.com',
+  nowSec = Math.floor(Date.now() / 1000),
+): string {
+  const origin = siteOrigin.replace(/\/+$/, '');
+  if (entry.kind === 'order') {
+    const o = entry.order;
+    const lp = localePrefix((o.locale || 'it') as LocaleCode);
+    const rt = createOrderResumeToken(o.id, o.customer.email, nowSec);
+    return `${origin}${lp}/checkout?order=${encodeURIComponent(o.id)}&rt=${encodeURIComponent(rt)}`;
+  }
+  const c = entry.cart;
+  const lp = localePrefix((c.locale || 'it') as LocaleCode);
+  const ct = createCartResumeToken(c.cartSessionId, nowSec);
+  return `${origin}${lp}/checkout?cart=${encodeURIComponent(c.cartSessionId)}&ct=${encodeURIComponent(ct)}`;
+}
+
+async function acquireRecoveryLock(now: Date): Promise<boolean> {
+  const existing = await readCrmBlobJson<{ expiresAt?: string }>(RECOVERY_LOCK_BLOB_PATH);
+  if (existing?.expiresAt && Date.parse(existing.expiresAt) > now.getTime()) {
+    return false;
+  }
+  await writeCrmBlobJson(RECOVERY_LOCK_BLOB_PATH, {
+    lockedAt: now.toISOString(),
+    expiresAt: new Date(now.getTime() + RECOVERY_LOCK_TTL_MS).toISOString(),
+  });
+  return true;
+}
+
+async function releaseRecoveryLock(): Promise<void> {
+  await writeCrmBlobJson(RECOVERY_LOCK_BLOB_PATH, {
+    lockedAt: null,
+    expiresAt: new Date(0).toISOString(),
+  });
+}
+
+/** Aggiornato da POST /api/crm/whatsapp-outbox quando crm_sync.py consegna o salta un messaggio. */
+export async function recordAbandonedRecoveryWhatsappOutcome(
+  targetKey: string | null | undefined,
+  stepId: string | null | undefined,
+  outcome: 'sent' | 'failed',
+  error: string | null = null,
+): Promise<void> {
+  if (!targetKey || !stepId) return;
+  const doc = await readAbandonedRecoveryState();
+  const rec = doc.records[targetKey];
+  if (!rec) return;
+  const ex = rec.steps?.[stepId as RecoveryStepId];
+  if (!ex) return;
+  ex.whatsappOutcome = outcome;
+  ex.whatsappError = error ? String(error).slice(0, 260) : null;
+  await writeAbandonedRecoveryState(doc);
+}
+
+export async function setRecoveryFlowPaused(targetKey: string, paused: boolean): Promise<void> {
+  const doc = await readAbandonedRecoveryState();
+  const cur = doc.records[targetKey] || {
+    targetKey,
+    kind: targetKey.startsWith('cart:') ? 'cart' : 'order',
+    targetId: targetKey.replace(/^(ord|cart):/, ''),
+    customerKey: '',
+    steps: {},
+  };
+  cur.paused = paused;
+  doc.records[targetKey] = cur;
+  await writeAbandonedRecoveryState(doc);
+}
+
+export async function setCheckoutMarkedUnrecoverable(
+  targetKey: string,
+  markedUnrecoverable: boolean,
+  reason?: string,
+): Promise<void> {
+  const doc = await readAbandonedRecoveryState();
+  const cur = doc.records[targetKey] || {
+    targetKey,
+    kind: targetKey.startsWith('cart:') ? 'cart' : 'order',
+    targetId: targetKey.replace(/^(ord|cart):/, ''),
+    customerKey: '',
+    steps: {},
+  };
+  cur.markedUnrecoverable = markedUnrecoverable;
+  cur.manualReason = markedUnrecoverable ? (reason || 'Segnato manualmente dallo staff CRM').slice(0, 180) : null;
+  doc.records[targetKey] = cur;
+  await writeAbandonedRecoveryState(doc);
+}
+
+/**
+ * Esegue un ciclo idempotente del Flow di Recupero (max 7 giorni, Email + WhatsApp).
+ */
+export async function runAbandonedRecoveryCycle(options?: {
+  dryRun?: boolean;
+  trigger?: string;
+  maxSendPerRun?: number;
+  now?: Date;
+  siteOrigin?: string;
+  forceOutsideHours?: boolean;
+}): Promise<{ ok: boolean; locked?: boolean; summary: AbandonedRecoveryRunSummary }> {
+  const now = options?.now || new Date();
+  const nowIso = now.toISOString();
+  const dryRun = Boolean(options?.dryRun);
+  const trigger = options?.trigger || 'cron';
+  const maxSendPerRun = Math.max(1, Math.min(25, options?.maxSendPerRun ?? 8));
+  const siteOrigin = (options?.siteOrigin || process.env.APP_URL || 'https://nightlifemilan.com').replace(/\/+$/, '');
+
+  if (!dryRun) {
+    const acquired = await acquireRecoveryLock(now);
+    if (!acquired) {
+      return {
+        ok: true,
+        locked: true,
+        summary: {
+          at: nowIso,
+          trigger,
+          dryRun,
+          evaluatedRecoverable: 0,
+          dueCount: 0,
+          emailsSent: 0,
+          emailsDryRun: 0,
+          whatsappQueued: 0,
+          newlyRecovered: 0,
+          skippedCooldownOrWindow: 0,
+          errors: 0,
+        },
+      };
+    }
+  }
+
+  try {
+    const [orders, carts, crmDb, stateDoc] = await Promise.all([
+      listAllOrders(1000),
+      listAllCartDrafts(500),
+      readCrmDatabase().catch(() => null),
+      readAbandonedRecoveryState(),
+    ]);
+
+    const cls = classifyEcommerceRecovery({
+      orders,
+      carts,
+      crmDatabase: crmDb,
+      recoveryState: stateDoc,
+      now,
+    });
+
+    let newlyRecovered = 0;
+    const paidById = new Map(orders.filter((o) => o.status === 'paid').map((o) => [o.id, o]));
+
+    // Reconcile any previously active flows whose customer has since paid!
+    for (const rec of Object.values(stateDoc.records)) {
+      if (rec.recoveredOrderId) continue;
+      if (rec.kind === 'order' && paidById.has(rec.targetId)) {
+        rec.recoveredOrderId = rec.targetId;
+        rec.recoveredAt = paidById.get(rec.targetId)?.paidAt || nowIso;
+        newlyRecovered += 1;
+        continue;
+      }
+      const clsEntry = cls.byTargetKey.get(rec.targetKey);
+      if (clsEntry?.convertedByOrderId) {
+        rec.recoveredOrderId = clsEntry.convertedByOrderId;
+        rec.recoveredAt = paidById.get(clsEntry.convertedByOrderId)?.paidAt || nowIso;
+        newlyRecovered += 1;
+      }
+    }
+
+    const emailWindowOpen = Boolean(options?.forceOutsideHours) || isWithinEmailSendWindow(now);
+    const waWindowOpen = Boolean(options?.forceOutsideHours) || isWithinWhatsappSendWindow(now);
+
+    let dueCount = 0;
+    let emailsSent = 0;
+    let emailsDryRun = 0;
+    let whatsappQueued = 0;
+    let skippedCooldownOrWindow = 0;
+    let errors = 0;
+    let sentTargetsThisRun = 0;
+
+    for (const entry of cls.allFlowCandidates) {
+      if (!entry.isDueNow || !entry.nextStepSpec) continue;
+      dueCount += 1;
+
+      if (sentTargetsThisRun >= maxSendPerRun) {
+        skippedCooldownOrWindow += 1;
+        continue;
+      }
+
+      const wantEmail = entry.canSendEmail;
+      const isConciergeStep1 =
+        entry.kind === 'order' &&
+        entry.order.salesSource === 'whatsapp_concierge_stripe' &&
+        entry.nextStepSpec.id === 'step_1_1h';
+      const wantWa = entry.canSendWhatsapp && !isConciergeStep1;
+
+      // Wait until every active channel for this step is inside its permitted daytime window
+      // so we don't split a single step across night/day or drop the WhatsApp half!
+      if ((wantEmail && !emailWindowOpen) || (wantWa && !waWindowOpen)) {
+        skippedCooldownOrWindow += 1;
+        continue;
+      }
+
+      // Build recovery message context
+      const stepSpec = entry.nextStepSpec;
+      const locale = (entry.kind === 'order' ? entry.order.locale : entry.cart.locale) || 'en';
+      const fullName =
+        entry.kind === 'order' ? entry.order.customer.fullName : entry.cart.customer?.fullName || '';
+      const items = entry.kind === 'order' ? entry.order.items : entry.cart.items;
+      const venueNames = Array.from(new Set(items.map((i) => i.venueName).filter(Boolean)));
+      const venueSummary = venueNames.join(', ') || 'Nightlife Milan';
+      const packageSummary = items
+        .map((i) => `${i.venueName} (${i.title} x${i.quantity})`)
+        .join(', ');
+
+      const cur = (
+        (entry.kind === 'order' ? entry.order.presentmentCurrency : entry.cart.presentmentCurrency) || 'EUR'
+      ).toUpperCase();
+      const presMinor =
+        (entry.kind === 'order' ? entry.order.presentmentTotalMinor : entry.cart.presentmentTotalMinor) ??
+        entry.totalCents;
+      const totalFormatted =
+        cur !== 'EUR'
+          ? `${formatMinorCurrency(presMinor, cur, 'en')} (${formatEurFromCents(entry.totalCents, 'it')})`
+          : formatEurFromCents(entry.totalCents, locale === 'it' ? 'it' : 'en');
+
+      const referenceCode =
+        entry.kind === 'order'
+          ? entry.order.id
+          : `CART-${entry.cart.cartSessionId.slice(0, 8).toUpperCase()}`;
+      const recoveryUrl = buildRecoveryUrlForEntry(entry, siteOrigin, Math.floor(now.getTime() / 1000));
+      const unsubscribeUrl = entry.validEmail
+        ? buildRecoveryUnsubscribeUrl(entry.validEmail, locale, siteOrigin)
+        : `${siteOrigin}/api/crm/email-unsubscribe`;
+      const eventDateFormatted =
+        entry.eventDatesIso.length > 0
+          ? formatShortDateForLocale(`${entry.eventDatesIso[0]}T20:30:00Z`, (locale as LocaleCode) || 'en')
+          : null;
+      const whatsappHelpUrl = `https://wa.me/393519127047?text=${encodeURIComponent(
+        locale === 'it'
+          ? `Ciao Nightlife Milan, vorrei supporto per la mia richiesta ${referenceCode} (${venueSummary}).`
+          : `Hi Nightlife Milan, I need help with my request ${referenceCode} (${venueSummary}).`,
+      )}`;
+
+      const rendered = renderRecoveryMessages({
+        stepId: stepSpec.id,
+        locale,
+        customerFirstName: cleanCustomerFirstName(fullName),
+        referenceCode,
+        packageSummary,
+        venueSummary,
+        totalFormatted,
+        eventDateFormatted,
+        recoveryUrl,
+        unsubscribeUrl,
+        whatsappHelpUrl,
+        isPaymentFailed: entry.isPaymentFailedOrder,
+      });
+
+      let emailOutcome: RecoveryChannelOutcome = entry.validEmail
+        ? entry.emailOptedOut
+          ? 'skipped_opted_out'
+          : 'skipped_no_channel'
+        : 'skipped_no_channel';
+      let emailError: string | null = null;
+
+      let whatsappOutcome: RecoveryChannelOutcome = isConciergeStep1
+        ? 'skipped_concierge_15m'
+        : entry.validPhoneDigits
+          ? entry.phoneOptedOut
+            ? 'skipped_opted_out'
+            : 'skipped_no_channel'
+          : 'skipped_no_channel';
+      let whatsappOutboxId: string | null = null;
+      let whatsappError: string | null = null;
+
+      const emailCommId = `abne_${crypto.randomBytes(7).toString('hex')}`;
+      const waCommId = `abnw_${crypto.randomBytes(7).toString('hex')}`;
+
+      if (wantEmail) {
+        if (dryRun) {
+          emailOutcome = 'dry_run';
+          emailsDryRun += 1;
+        } else {
+          const emailRes = await sendAttendeeEmail({
+            to: entry.validEmail,
+            subject: rendered.emailSubject,
+            html: rendered.emailHtml,
+            text: rendered.emailText,
+            listUnsubscribeUrl: unsubscribeUrl,
+            idempotencyKey: `${entry.targetKey.replace(/[^a-zA-Z0-9_-]/g, '-')}-${stepSpec.id}`,
+          });
+          if (emailRes.outcome === 'sent') {
+            emailOutcome = 'sent';
+            emailsSent += 1;
+          } else if (emailRes.outcome === 'dry_run') {
+            emailOutcome = 'dry_run';
+            emailsDryRun += 1;
+          } else {
+            emailOutcome = 'failed';
+            emailError = emailRes.error || 'Email send failed';
+            errors += 1;
+          }
+        }
+      }
+
+      if (wantWa) {
+        if (dryRun) {
+          whatsappOutcome = 'dry_run';
+        } else {
+          const waRes = await enqueueWhatsappOutboxItem({
+            kind: 'abandoned_recovery',
+            toDigits: entry.validPhoneDigits,
+            device: 'secondo',
+            text: rendered.whatsappText,
+            customerId: entry.customerIdentityKey,
+            orderId: entry.kind === 'order' ? entry.order.id : null,
+            communicationId: waCommId,
+            recoveryTargetKey: entry.targetKey,
+            recoveryStepId: stepSpec.id,
+          });
+          if (waRes.ok) {
+            whatsappOutcome = 'queued';
+            whatsappOutboxId = waRes.item.id;
+            whatsappQueued += 1;
+          } else {
+            whatsappOutcome = 'failed';
+            whatsappError = waRes.error;
+            errors += 1;
+          }
+        }
+      }
+
+      if (!dryRun) {
+        const rec: RecoveryRecordState = stateDoc.records[entry.targetKey] || {
+          targetKey: entry.targetKey,
+          kind: entry.kind,
+          targetId: entry.targetId,
+          customerKey: entry.customerIdentityKey,
+          steps: {},
+        };
+
+        // Mark any earlier missed steps as skipped_catchup so they never fire retroactively!
+        for (const earlier of RECOVERY_STEPS) {
+          if (earlier.index < stepSpec.index && !rec.steps[earlier.id]) {
+            rec.steps[earlier.id] = {
+              stepId: earlier.id,
+              at: nowIso,
+              emailOutcome: 'skipped_catchup',
+              whatsappOutcome: 'skipped_catchup',
+            };
+          }
+        }
+
+        rec.steps[stepSpec.id] = {
+          stepId: stepSpec.id,
+          at: nowIso,
+          emailOutcome,
+          ...(entry.validEmail ? { emailTo: entry.validEmail } : {}),
+          emailError,
+          whatsappOutcome,
+          ...(entry.validPhoneDigits ? { whatsappTo: entry.validPhoneDigits } : {}),
+          whatsappOutboxId,
+          whatsappError,
+        };
+        rec.lastStepSentAt = nowIso;
+        rec.lastEvaluatedAt = nowIso;
+        if (stepSpec.id === 'step_4_144h') {
+          rec.completedAt = nowIso;
+        }
+        stateDoc.records[entry.targetKey] = rec;
+
+        // Also log into Customer 360 profile timeline
+        await updateCustomerProfile(entry.customerIdentityKey, (p) => {
+          if (entry.validEmail && !p.emails.includes(entry.validEmail)) p.emails.push(entry.validEmail);
+          if (entry.validPhoneDigits && !p.phones.includes(entry.validPhoneDigits)) {
+            p.phones.push(entry.validPhoneDigits);
+          }
+          if (fullName && !p.fullName) p.fullName = fullName;
+          if (wantEmail && (emailOutcome === 'sent' || emailOutcome === 'dry_run' || emailOutcome === 'failed')) {
+            p.communications.unshift({
+              id: emailCommId,
+              at: nowIso,
+              channel: 'email',
+              template: `recovery_${stepSpec.id}`,
+              to: entry.validEmail,
+              subject: rendered.emailSubject,
+              text: rendered.emailText.slice(0, 1500),
+              orderId: entry.kind === 'order' ? entry.order.id : null,
+              documentIds: [],
+              outcome: emailOutcome,
+              error: emailError,
+            });
+          }
+          if (wantWa && (whatsappOutcome === 'queued' || whatsappOutcome === 'failed')) {
+            p.communications.unshift({
+              id: waCommId,
+              at: nowIso,
+              channel: 'whatsapp',
+              template: `recovery_${stepSpec.id}`,
+              to: entry.validPhoneDigits,
+              text: rendered.whatsappText,
+              orderId: entry.kind === 'order' ? entry.order.id : null,
+              documentIds: [],
+              outcome: whatsappOutcome,
+              error: whatsappError,
+            });
+          }
+        }).catch(() => {});
+      }
+
+      sentTargetsThisRun += 1;
+    }
+
+    const summary: AbandonedRecoveryRunSummary = {
+      at: nowIso,
+      trigger,
+      dryRun,
+      evaluatedRecoverable: cls.allFlowCandidates.length,
+      dueCount,
+      emailsSent,
+      emailsDryRun,
+      whatsappQueued,
+      newlyRecovered,
+      skippedCooldownOrWindow,
+      errors,
+    };
+
+    if (!dryRun) {
+      stateDoc.lastRunAt = nowIso;
+      stateDoc.lastRunSummary = summary;
+      await writeAbandonedRecoveryState(stateDoc);
+    }
+
+    return { ok: true, summary };
+  } finally {
+    if (!dryRun) {
+      await releaseRecoveryLock().catch(() => {});
+    }
+  }
+}

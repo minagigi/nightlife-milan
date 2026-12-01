@@ -30,6 +30,8 @@ export default async function SinglePassCheckoutPage({
   const loc = (getLocaleDef(locale)?.code || DEFAULT_LOCALE) as LocaleCode;
   const orderParam = typeof sp.order === 'string' ? sp.order : undefined;
   const resumeToken = typeof sp.rt === 'string' ? sp.rt : undefined;
+  const cartParam = typeof sp.cart === 'string' ? sp.cart : undefined;
+  const cartToken = typeof sp.ct === 'string' ? sp.ct : undefined;
   const cancelled = typeof sp.cancelled === 'string' && sp.cancelled === '1';
 
   return (
@@ -38,6 +40,8 @@ export default async function SinglePassCheckoutPage({
         locale={loc}
         resumeOrderId={orderParam}
         resumeToken={resumeToken}
+        resumeCartId={cartParam}
+        cartResumeToken={cartToken}
         cancelled={cancelled}
       />
     </main>

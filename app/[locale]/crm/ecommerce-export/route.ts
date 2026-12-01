@@ -1,6 +1,17 @@
 import { cookies } from 'next/headers';
+import {
+  UNRECOVERABLE_REASON_META,
+  classifyEcommerceRecovery,
+  readAbandonedRecoveryState,
+  targetKeyForCart,
+  targetKeyForOrder,
+  type ClassifiedAbandonedEntry,
+  type UnrecoverableReason,
+} from '@/lib/crmAbandonedRecovery';
 import { verifyActiveNodeCrmSession } from '@/lib/crmAuthVault';
 import { CRM_SESSION_COOKIE } from '@/lib/crmSession';
+import { readCrmDatabase } from '@/lib/crmStore';
+import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { resolveOrderChannels } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import { listAllCartDrafts, listAllOrders } from '@/lib/single-pass/store';
@@ -15,31 +26,47 @@ function csvCell(val: string | number | null | undefined): string {
   return `"${sanitized.replace(/"/g, '""')}"`;
 }
 
-type EcommerceBucket = 'paid' | 'failed' | 'abandoned_checkout' | 'abandoned_cart';
+type EcommerceExportBucket =
+  | 'paid'
+  | 'failed'
+  | 'recoverable_checkout'
+  | 'recoverable_cart'
+  | 'unrecoverable_checkout'
+  | 'unrecoverable_cart';
 
-function classifyOrderBucket(order: SinglePassOrder): EcommerceBucket {
-  if (order.status === 'paid') return 'paid';
-  if (order.status === 'payment_failed') return 'failed';
-  return 'abandoned_checkout';
-}
-
-function matchesBucketFilter(
-  bucket: EcommerceBucket,
+function matchesExportFilter(
+  bucket: EcommerceExportBucket,
+  unrecReason: UnrecoverableReason | null,
   vista: string,
   sub: string,
 ): boolean {
   if (vista === 'paid') return bucket === 'paid';
   if (vista === 'failed') return bucket === 'failed';
   if (vista === 'abandoned') {
-    if (sub === 'abandoned_checkout') return bucket === 'abandoned_checkout';
-    if (sub === 'abandoned_cart') return bucket === 'abandoned_cart';
-    return bucket === 'abandoned_checkout' || bucket === 'abandoned_cart';
+    if (sub === 'abandoned_checkout') return bucket === 'recoverable_checkout';
+    if (sub === 'abandoned_cart') return bucket === 'recoverable_cart';
+    return bucket === 'recoverable_checkout' || bucket === 'recoverable_cart';
+  }
+  if (vista === 'unrecoverable') {
+    const isUnrec = bucket === 'unrecoverable_checkout' || bucket === 'unrecoverable_cart';
+    if (!isUnrec) return false;
+    if (sub === 'unrec_checkout') return bucket === 'unrecoverable_checkout';
+    if (sub === 'unrec_cart') return bucket === 'unrecoverable_cart';
+    if (sub.startsWith('reason_')) {
+      return unrecReason === (sub.slice('reason_'.length) as UnrecoverableReason);
+    }
+    return true;
   }
   if (sub === 'paid') return bucket === 'paid';
   if (sub === 'failed') return bucket === 'failed';
-  if (sub === 'abandoned_all') return bucket === 'abandoned_checkout' || bucket === 'abandoned_cart';
-  if (sub === 'abandoned_checkout') return bucket === 'abandoned_checkout';
-  if (sub === 'abandoned_cart') return bucket === 'abandoned_cart';
+  if (sub === 'abandoned_all') {
+    return bucket === 'recoverable_checkout' || bucket === 'recoverable_cart';
+  }
+  if (sub === 'abandoned_checkout') return bucket === 'recoverable_checkout';
+  if (sub === 'abandoned_cart') return bucket === 'recoverable_cart';
+  if (sub === 'unrecoverable_all') {
+    return bucket === 'unrecoverable_checkout' || bucket === 'unrecoverable_cart';
+  }
   return true;
 }
 
@@ -47,6 +74,17 @@ function extractCrmCookieFromRequest(request: Request): string | undefined {
   const header = request.headers.get('cookie') || '';
   const m = header.match(new RegExp(`(?:^|;\\s*)${CRM_SESSION_COOKIE}=([^;]+)`));
   return m ? decodeURIComponent(m[1]) : undefined;
+}
+
+function describeFlowCsv(entry: ClassifiedAbandonedEntry | undefined): string {
+  if (!entry) return '-';
+  if (!entry.recoverable) {
+    return entry.unrecoverableReason
+      ? `UNRECOVERABLE:${entry.unrecoverableReason} (${UNRECOVERABLE_REASON_META[entry.unrecoverableReason].shortIt})`
+      : 'UNRECOVERABLE';
+  }
+  if (entry.flowState?.paused) return `PAUSED (${entry.completedStepsCount}/4 steps)`;
+  return `ACTIVE_7D (${entry.completedStepsCount}/4 steps${entry.nextStepSpec ? `, next=${entry.nextStepSpec.id}` : ', completed'})`;
 }
 
 export async function GET(request: Request) {
@@ -75,12 +113,28 @@ export async function GET(request: Request) {
   const venueFilter = (url.searchParams.get('venue') || 'all').trim();
   const q = (url.searchParams.get('q') || '').trim().toLowerCase();
 
-  const [orders, carts] = await Promise.all([listAllOrders(500), listAllCartDrafts(500)]);
+  const [orders, carts, crmDb, recoveryState] = await Promise.all([
+    listAllOrders(1000),
+    listAllCartDrafts(500),
+    readCrmDatabase({ allowCachedFallbackOn5xx: true }).catch(() => null),
+    readAbandonedRecoveryState(),
+  ]);
+
+  const activeCarts = carts.filter(
+    (c) => !c.convertedOrderId && !c.clearedAt && c.items.length > 0,
+  );
+  const recovery = classifyEcommerceRecovery({
+    orders,
+    carts: activeCarts,
+    crmDatabase: crmDb,
+    recoveryState,
+  });
 
   const headers = [
     'Record Type',
     'ID',
     'Status',
+    'Recoverability / 7d Flow',
     'Stage',
     'Channels',
     'Full Name',
@@ -111,9 +165,18 @@ export async function GET(request: Request) {
 
   const csvRows: string[] = [headers.map(csvCell).join(',')];
 
-  for (const o of orders) {
-    const bucket = classifyOrderBucket(o);
-    if (!matchesBucketFilter(bucket, vista, sub)) continue;
+  for (const o of orders as SinglePassOrder[]) {
+    const clsEntry = recovery.byTargetKey.get(targetKeyForOrder(o.id));
+    const bucket: EcommerceExportBucket =
+      o.status === 'paid'
+        ? 'paid'
+        : o.status === 'payment_failed'
+          ? 'failed'
+          : clsEntry?.recoverable
+            ? 'recoverable_checkout'
+            : 'unrecoverable_checkout';
+
+    if (!matchesExportFilter(bucket, clsEntry?.unrecoverableReason || null, vista, sub)) continue;
     const channels = resolveOrderChannels(o.items);
     if (channelFilter !== 'all' && !channels.includes(channelFilter as 'single-pass' | 'venue')) {
       continue;
@@ -128,14 +191,16 @@ export async function GET(request: Request) {
           `${i.quantity}x ${i.venueName} - ${i.title}${i.dietaryChoice ? ` [${i.dietaryChoice}]` : ''}`,
       )
       .join(' | ');
+    const displayEmail = isBlockedEmailRecipient(o.customer.email) ? '' : o.customer.email;
     if (q) {
       const hay = [
         o.id,
         o.customer.fullName,
-        o.customer.email,
+        displayEmail,
         o.customer.whatsapp,
         venues,
         pkgs,
+        clsEntry?.unrecoverableReason || '',
         o.lastPaymentError?.code || '',
         o.lastPaymentError?.declineCode || '',
         o.lastPaymentError?.message || '',
@@ -165,22 +230,28 @@ export async function GET(request: Request) {
       ? `UTM: ${o.attribution.utmSource}${o.attribution.utmCampaign ? ` / ${o.attribution.utmCampaign}` : ''}`
       : o.attribution?.initialReferrer || 'direct';
 
+    const recordTypeLabel =
+      bucket === 'paid'
+        ? 'PAID_ORDER'
+        : bucket === 'failed'
+          ? 'FAILED_PAYMENT'
+          : bucket === 'recoverable_checkout'
+            ? 'RECOVERABLE_CHECKOUT'
+            : 'UNRECOVERABLE_CHECKOUT';
+
     csvRows.push(
       [
-        bucket === 'paid'
-          ? 'PAID_ORDER'
-          : bucket === 'failed'
-            ? 'FAILED_PAYMENT'
-            : 'ABANDONED_CHECKOUT',
+        recordTypeLabel,
         o.id,
         o.status,
+        o.status === 'paid' ? 'PAID' : describeFlowCsv(clsEntry),
         'order_submitted',
         channels.join('+'),
         o.customer.fullName,
         o.customer.age,
         o.customer.country || o.attribution?.ipCountry || '',
         o.customer.whatsapp,
-        o.customer.email,
+        displayEmail,
         headcount,
         venues,
         pkgs,
@@ -206,9 +277,12 @@ export async function GET(request: Request) {
     );
   }
 
-  for (const c of carts as AbandonedCartRecord[]) {
-    const bucket: EcommerceBucket = 'abandoned_cart';
-    if (!matchesBucketFilter(bucket, vista, sub)) continue;
+  for (const c of activeCarts as AbandonedCartRecord[]) {
+    const clsEntry = recovery.byTargetKey.get(targetKeyForCart(c.cartSessionId));
+    const bucket: EcommerceExportBucket = clsEntry?.recoverable
+      ? 'recoverable_cart'
+      : 'unrecoverable_cart';
+    if (!matchesExportFilter(bucket, clsEntry?.unrecoverableReason || null, vista, sub)) continue;
     const channels = c.channels?.length ? c.channels : resolveOrderChannels(c.items);
     if (channelFilter !== 'all' && !channels.includes(channelFilter as 'single-pass' | 'venue')) {
       continue;
@@ -231,6 +305,7 @@ export async function GET(request: Request) {
         c.customer?.whatsapp || '',
         venues,
         pkgs,
+        clsEntry?.unrecoverableReason || '',
         c.lastValidationError || '',
       ]
         .join(' ')
@@ -245,9 +320,12 @@ export async function GET(request: Request) {
 
     csvRows.push(
       [
-        'ABANDONED_PRE_CHECKOUT_CART',
+        bucket === 'recoverable_cart'
+          ? 'RECOVERABLE_PRE_CHECKOUT_CART'
+          : 'UNRECOVERABLE_PRE_CHECKOUT_CART',
         `CART-${c.cartSessionId.slice(0, 10).toUpperCase()}`,
         'abandoned_cart',
+        describeFlowCsv(clsEntry),
         c.stage,
         channels.join('+'),
         c.customer?.fullName || 'Visitatore pre-checkout',

@@ -2,6 +2,11 @@
 
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
+import {
+  runAbandonedRecoveryCycle,
+  setCheckoutMarkedUnrecoverable,
+  setRecoveryFlowPaused,
+} from '@/lib/crmAbandonedRecovery';
 import { requireCrmActionSession } from '@/lib/crmAuthVault';
 import type { CrmPermissionStatus } from '@/lib/crmModel';
 import { setCrmEmailMarketingStatus } from '@/lib/crmStore';
@@ -118,5 +123,50 @@ export async function updateCrmOrderWhatsappGroupAction(formData: FormData): Pro
     updatedAt: new Date().toISOString(),
   });
 
+  revalidateAllCrmViews(locale);
+}
+
+export async function runAbandonedRecoveryNowAction(formData: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const locale = String(formData.get('locale') || 'it').trim();
+  const vista = String(formData.get('vista') || 'abandoned').trim();
+  const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
+
+  const res = await runAbandonedRecoveryCycle({
+    dryRun: false,
+    trigger: 'crm_manual',
+    maxSendPerRun: 10,
+  });
+  revalidateAllCrmViews(locale);
+
+  const params = new URLSearchParams();
+  if (vista && vista !== 'ecommerce') params.set('vista', vista);
+  const s = res.summary;
+  params.set(
+    'flowrun',
+    res.locked
+      ? 'locked'
+      : `ok:${s.evaluatedRecoverable}:${s.dueCount}:${s.emailsSent + s.emailsDryRun}:${s.whatsappQueued}:${s.newlyRecovered}:${s.skippedCooldownOrWindow}`,
+  );
+  redirect(`${crmPath}?${params.toString()}`);
+}
+
+export async function toggleRecoveryFlowPauseAction(formData: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const targetKey = String(formData.get('targetKey') || '').trim();
+  const paused = String(formData.get('paused') || '') === '1';
+  const locale = String(formData.get('locale') || 'it').trim();
+  if (!/^(ord|cart):[A-Za-z0-9_-]{6,80}$/.test(targetKey)) return;
+  await setRecoveryFlowPaused(targetKey, paused);
+  revalidateAllCrmViews(locale);
+}
+
+export async function markCheckoutUnrecoverableAction(formData: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const targetKey = String(formData.get('targetKey') || '').trim();
+  const mark = String(formData.get('mark') || '') === '1';
+  const locale = String(formData.get('locale') || 'it').trim();
+  if (!/^(ord|cart):[A-Za-z0-9_-]{6,80}$/.test(targetKey)) return;
+  await setCheckoutMarkedUnrecoverable(targetKey, mark);
   revalidateAllCrmViews(locale);
 }

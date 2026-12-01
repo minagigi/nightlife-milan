@@ -18,15 +18,31 @@ import {
   Users,
   XCircle,
 } from 'lucide-react';
+import {
+  UNRECOVERABLE_REASON_META,
+  classifyEcommerceRecovery,
+  readAbandonedRecoveryState,
+  targetKeyForCart,
+  targetKeyForOrder,
+  type ClassifiedAbandonedEntry,
+  type UnrecoverableReason,
+} from '@/lib/crmAbandonedRecovery';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
 import { buildCustomer360List, listCustomerIndex } from '@/lib/crmCustomer360';
 import { customerIdForIdentity } from '@/lib/crmIdentity';
 import CrmFulfillmentBoard, { parseCoda } from '@/components/crm/CrmFulfillmentBoard';
+import {
+  CrmRecoveryFlow7dPanel,
+  CrmRowRecoveryActions,
+  CrmRowRecoveryStatusBox,
+  CrmUnrecoverableBreakdownPanel,
+} from '@/components/crm/CrmRecoverySections';
 import { crmFilterOptions, filterCrmContacts, type CrmPermissionStatus } from '@/lib/crmModel';
 import { crmStorageConfigured, readCrmDatabase } from '@/lib/crmStore';
+import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { localePrefix } from '@/lib/i18n/locales';
-import { createOrderResumeToken } from '@/lib/single-pass/auth';
+import { createCartResumeToken, createOrderResumeToken } from '@/lib/single-pass/auth';
 import {
   SINGLE_PASS_VENUES,
   VENUE_BY_ID,
@@ -54,29 +70,35 @@ export const metadata: Metadata = {
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 
-type VistaTab = 'ecommerce' | 'paid' | 'failed' | 'abandoned' | 'contacts';
+type VistaTab = 'ecommerce' | 'paid' | 'failed' | 'abandoned' | 'unrecoverable' | 'contacts';
 type SubBucket =
   | 'all'
   | 'paid'
   | 'failed'
   | 'abandoned_all'
   | 'abandoned_checkout'
-  | 'abandoned_cart';
+  | 'abandoned_cart'
+  | 'unrecoverable_all'
+  | 'unrec_checkout'
+  | 'unrec_cart'
+  | `reason_${UnrecoverableReason}`;
 
 type UnifiedEcommerceRow =
   | {
       kind: 'order';
-      bucket: 'paid' | 'failed' | 'abandoned_checkout';
+      bucket: 'paid' | 'failed' | 'abandoned_checkout' | 'unrecoverable_checkout';
       sortIso: string;
       channels: Array<'single-pass' | 'venue'>;
       order: SinglePassOrder;
+      recoveryEntry?: ClassifiedAbandonedEntry;
     }
   | {
       kind: 'cart';
-      bucket: 'abandoned_cart';
+      bucket: 'abandoned_cart' | 'unrecoverable_cart';
       sortIso: string;
       channels: Array<'single-pass' | 'venue'>;
       cart: AbandonedCartRecord;
+      recoveryEntry?: ClassifiedAbandonedEntry;
     };
 
 function param(
@@ -173,13 +195,15 @@ export default async function CrmPage({
   const [{ locale }, queryParams] = await Promise.all([params, searchParams]);
   await requireCrmServerSession(locale);
 
-  const [database, allOrders, allCartDrafts, gatewayStatus, customerIndex] = await Promise.all([
-    readCrmDatabase({ allowCachedFallbackOn5xx: true }),
-    listAllOrders(1000),
-    listAllCartDrafts(250),
-    getStripeCredentialStatus(),
-    listCustomerIndex(),
-  ]);
+  const [database, allOrders, allCartDrafts, gatewayStatus, customerIndex, recoveryState] =
+    await Promise.all([
+      readCrmDatabase({ allowCachedFallbackOn5xx: true }),
+      listAllOrders(1000),
+      listAllCartDrafts(500),
+      getStripeCredentialStatus(),
+      listCustomerIndex(),
+      readAbandonedRecoveryState(),
+    ]);
 
   const authCopy = getCrmAuthCopy(locale);
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
@@ -211,17 +235,25 @@ export default async function CrmPage({
     rawVista === 'paid' ||
     rawVista === 'failed' ||
     rawVista === 'abandoned' ||
+    rawVista === 'unrecoverable' ||
     rawVista === 'contacts'
       ? rawVista
       : 'ecommerce';
 
   const rawSub = param(queryParams, 'sub', 'all');
+  const isReasonSub = (val: string): val is `reason_${UnrecoverableReason}` =>
+    val.startsWith('reason_') &&
+    Object.prototype.hasOwnProperty.call(UNRECOVERABLE_REASON_META, val.slice('reason_'.length));
   const sub: SubBucket =
     rawSub === 'paid' ||
     rawSub === 'failed' ||
     rawSub === 'abandoned_all' ||
     rawSub === 'abandoned_checkout' ||
-    rawSub === 'abandoned_cart'
+    rawSub === 'abandoned_cart' ||
+    rawSub === 'unrecoverable_all' ||
+    rawSub === 'unrec_checkout' ||
+    rawSub === 'unrec_cart' ||
+    isReasonSub(rawSub)
       ? rawSub
       : 'all';
 
@@ -229,17 +261,20 @@ export default async function CrmPage({
   const ecomVenueFilter = param(queryParams, 'venue', 'all');
   const query = param(queryParams, 'q');
   const syncBannerRaw = param(queryParams, 'sync');
+  const flowRunBannerRaw = param(queryParams, 'flowrun');
 
   // Classify all e-commerce records across 100% of nightlifemilan.com
   const paidOrders = allOrders.filter((o) => o.status === 'paid');
   const failedOrders = allOrders.filter((o) => o.status === 'payment_failed');
-  const abandonedCheckouts = allOrders.filter(
-    (o) =>
-      o.status === 'awaiting_payment' || o.status === 'expired' || o.status === 'cancelled',
-  );
   const abandonedCarts = allCartDrafts.filter(
     (c) => !c.convertedOrderId && !c.clearedAt && c.items.length > 0,
   );
+  const recovery = classifyEcommerceRecovery({
+    orders: allOrders,
+    carts: abandonedCarts,
+    crmDatabase: database,
+    recoveryState,
+  });
 
   const paidGrossCents = paidOrders.reduce((s, o) => s + o.totalCents, 0);
   const paidBaseCents = paidOrders.reduce((s, o) => s + o.subtotalBaseCents, 0);
@@ -252,10 +287,10 @@ export default async function CrmPage({
     0,
   );
 
-  const abandonedCheckoutCents = abandonedCheckouts.reduce((s, o) => s + o.totalCents, 0);
-  const abandonedCartCents = abandonedCarts.reduce((s, c) => s + c.totalCents, 0);
-  const totalAbandonedCount = abandonedCheckouts.length + abandonedCarts.length;
-  const totalAbandonedCents = abandonedCheckoutCents + abandonedCartCents;
+  const recoverableCount = recovery.metrics.recoverableCount;
+  const recoverableCents = recovery.metrics.recoverableCents;
+  const unrecoverableCount = recovery.metrics.unrecoverableCount;
+  const unrecoverableCents = recovery.metrics.unrecoverableCents;
 
   const avgPaidOrderCents =
     paidOrders.length > 0 ? Math.round(paidGrossCents / paidOrders.length) : 0;
@@ -311,29 +346,36 @@ export default async function CrmPage({
   // Build unified e-commerce rows and apply active filters
   const unifiedRows: UnifiedEcommerceRow[] = [
     ...allOrders.map((order): UnifiedEcommerceRow => {
+      const recoveryEntry = recovery.byTargetKey.get(targetKeyForOrder(order.id));
       const bucket =
         order.status === 'paid'
           ? 'paid'
           : order.status === 'payment_failed'
             ? 'failed'
-            : 'abandoned_checkout';
+            : recoveryEntry?.recoverable
+              ? 'abandoned_checkout'
+              : 'unrecoverable_checkout';
       return {
         kind: 'order',
         bucket,
         sortIso: order.paidAt || order.failedAt || order.updatedAt || order.createdAt,
         channels: resolveOrderChannels(order.items),
         order,
+        recoveryEntry,
       };
     }),
-    ...abandonedCarts.map(
-      (cart): UnifiedEcommerceRow => ({
+    ...abandonedCarts.map((cart): UnifiedEcommerceRow => {
+      const recoveryEntry = recovery.byTargetKey.get(targetKeyForCart(cart.cartSessionId));
+      const bucket = recoveryEntry?.recoverable ? 'abandoned_cart' : 'unrecoverable_cart';
+      return {
         kind: 'cart',
-        bucket: 'abandoned_cart',
+        bucket,
         sortIso: cart.updatedAt || cart.createdAt,
         channels: cart.channels?.length ? cart.channels : resolveOrderChannels(cart.items),
         cart,
-      }),
-    ),
+        recoveryEntry,
+      };
+    }),
   ].sort((a, b) => b.sortIso.localeCompare(a.sortIso));
 
   const qLower = vista !== 'contacts' ? query.trim().toLowerCase() : '';
@@ -344,6 +386,16 @@ export default async function CrmPage({
       if (sub === 'abandoned_checkout' && row.bucket !== 'abandoned_checkout') return false;
       if (sub === 'abandoned_cart' && row.bucket !== 'abandoned_cart') return false;
       if (row.bucket !== 'abandoned_checkout' && row.bucket !== 'abandoned_cart') return false;
+    } else if (vista === 'unrecoverable') {
+      if (row.bucket !== 'unrecoverable_checkout' && row.bucket !== 'unrecoverable_cart') {
+        return false;
+      }
+      if (sub === 'unrec_checkout' && row.bucket !== 'unrecoverable_checkout') return false;
+      if (sub === 'unrec_cart' && row.bucket !== 'unrecoverable_cart') return false;
+      if (sub.startsWith('reason_')) {
+        const wantedReason = sub.slice('reason_'.length) as UnrecoverableReason;
+        if (row.recoveryEntry?.unrecoverableReason !== wantedReason) return false;
+      }
     } else if (vista === 'ecommerce') {
       if (sub === 'paid' && row.bucket !== 'paid') return false;
       if (sub === 'failed' && row.bucket !== 'failed') return false;
@@ -356,6 +408,13 @@ export default async function CrmPage({
       }
       if (sub === 'abandoned_checkout' && row.bucket !== 'abandoned_checkout') return false;
       if (sub === 'abandoned_cart' && row.bucket !== 'abandoned_cart') return false;
+      if (
+        sub === 'unrecoverable_all' &&
+        row.bucket !== 'unrecoverable_checkout' &&
+        row.bucket !== 'unrecoverable_cart'
+      ) {
+        return false;
+      }
     }
 
     if (
@@ -457,6 +516,21 @@ export default async function CrmPage({
           : kind === 'storage'
             ? `Errore temporaneo dell'archivio cloud durante la sincronizzazione (${detail}). Riprova tra pochi secondi.`
             : `Errore temporaneo di connessione al gateway pagamenti (${detail}). Riprova tra pochi secondi.`,
+    };
+  }
+
+  let flowNotice: { tone: 'ok' | 'warn'; text: string } | null = null;
+  if (flowRunBannerRaw === 'locked') {
+    flowNotice = {
+      tone: 'warn',
+      text: 'Un giro del Flow di recupero 7 giorni è già in esecuzione; attendi qualche secondo e aggiorna la pagina.',
+    };
+  } else if (flowRunBannerRaw.startsWith('ok:')) {
+    const [, evalN = '0', dueN = '0', emN = '0', waN = '0', recN = '0', skipN = '0'] =
+      flowRunBannerRaw.split(':');
+    flowNotice = {
+      tone: 'ok',
+      text: `Giro Flow 7gg completato: ${evalN} recuperabili valutati (${dueN} dovuti ora) · ${emN} email inviate · ${waN} messaggi WhatsApp accodati · ${recN} nuovi ordini recuperati${Number(skipN) > 0 ? ` (${skipN} rinviati alla fascia diurna 10:00-19:30 o per limite anti-raffica)` : ''}.`,
     };
   }
 
@@ -570,8 +644,21 @@ export default async function CrmPage({
           </div>
         )}
 
-        {/* 6 Executive KPI Cards */}
-        <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-6">
+        {flowNotice && (
+          <div
+            className={`flex items-center gap-2.5 border px-4 py-3 text-sm font-medium ${
+              flowNotice.tone === 'ok'
+                ? 'border-emerald-400/50 bg-emerald-950/40 text-emerald-100'
+                : 'border-amber-300/50 bg-amber-950/40 text-amber-100'
+            }`}
+          >
+            <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-300" aria-hidden="true" />
+            <span>{flowNotice.text}</span>
+          </div>
+        )}
+
+        {/* 7 Executive KPI Cards */}
+        <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7">
           <Link
             href={buildTabHref(crmPath, { vista: 'paid' })}
             className="block border border-emerald-400/30 bg-emerald-950/20 p-4 transition hover:border-emerald-300"
@@ -610,14 +697,32 @@ export default async function CrmPage({
             className="block border border-amber-300/35 bg-amber-950/20 p-4 transition hover:border-amber-200"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
-              Carrelli Abbandonati
+              Abbandonati Recuperabili
             </p>
-            <p className="mt-1 font-mono text-2xl font-bold text-white">{totalAbandonedCount}</p>
+            <p className="mt-1 font-mono text-2xl font-bold text-white">{recoverableCount}</p>
             <p className="mt-1 font-mono text-xs text-amber-200">
-              {formatEurFromCents(totalAbandonedCents, 'it')} recuperabili
+              {formatEurFromCents(recoverableCents, 'it')} entro 7gg
+            </p>
+            <p className="mt-0.5 text-[11px] text-white/55">
+              {recovery.metrics.activeFlowsCount} nel Flow Email+WA ·{' '}
+              {recovery.metrics.recoveredViaFlowCount} recuperati
+            </p>
+          </Link>
+
+          <Link
+            href={buildTabHref(crmPath, { vista: 'unrecoverable' })}
+            className="block border border-zinc-400/35 bg-zinc-900/45 p-4 transition hover:border-zinc-200"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-zinc-300">
+              Checkout Non Recuperabili
+            </p>
+            <p className="mt-1 font-mono text-2xl font-bold text-white">{unrecoverableCount}</p>
+            <p className="mt-1 font-mono text-xs text-zinc-300">
+              {formatEurFromCents(unrecoverableCents, 'it')} isolati
             </p>
             <p className="mt-0.5 text-[11px] text-white/45">
-              {abandonedCheckouts.length} checkout · {abandonedCarts.length} pre-checkout
+              {recovery.metrics.unrecoverableCheckoutsCount} checkout ·{' '}
+              {recovery.metrics.unrecoverableCartsCount} carrelli
             </p>
           </Link>
 
@@ -683,7 +788,11 @@ export default async function CrmPage({
               },
               {
                 key: 'abandoned' as const,
-                label: `Carrelli Abbandonati (${totalAbandonedCount})`,
+                label: `Abbandonati Recuperabili (${recoverableCount})`,
+              },
+              {
+                key: 'unrecoverable' as const,
+                label: `Checkout Non Recuperabili (${unrecoverableCount})`,
               },
               {
                 key: 'contacts' as const,
@@ -714,8 +823,28 @@ export default async function CrmPage({
 
         {vista !== 'contacts' ? (
           <>
-            {/* Sub-filter Pills for E-Commerce / Abandoned */}
-            {(vista === 'ecommerce' || vista === 'abandoned') && (
+            {vista === 'abandoned' && (
+              <CrmRecoveryFlow7dPanel
+                recovery={recovery}
+                recoveryState={recoveryState}
+                locale={locale}
+                vista={vista}
+              />
+            )}
+
+            {vista === 'unrecoverable' && (
+              <CrmUnrecoverableBreakdownPanel
+                recovery={recovery}
+                crmPath={crmPath}
+                activeSub={sub}
+                channelFilter={channelFilter}
+                venueFilter={ecomVenueFilter}
+                query={query}
+              />
+            )}
+
+            {/* Sub-filter Pills for E-Commerce / Abandoned / Unrecoverable */}
+            {(vista === 'ecommerce' || vista === 'abandoned' || vista === 'unrecoverable') && (
               <div className="flex flex-wrap items-center gap-2">
                 {(vista === 'ecommerce'
                   ? ([
@@ -724,31 +853,50 @@ export default async function CrmPage({
                       { id: 'failed', label: `Falliti (${failedOrders.length})` },
                       {
                         id: 'abandoned_all',
-                        label: `Tutti gli Abbandonati (${totalAbandonedCount})`,
+                        label: `Abbandonati Recuperabili (${recoverableCount})`,
                       },
                       {
                         id: 'abandoned_checkout',
-                        label: `Checkout Non Saldati (${abandonedCheckouts.length})`,
+                        label: `Checkout Recuperabili (${recovery.metrics.recoverableCheckoutsCount})`,
                       },
                       {
                         id: 'abandoned_cart',
-                        label: `Carrelli Pre-Checkout (${abandonedCarts.length})`,
+                        label: `Carrelli Recuperabili (${recovery.metrics.recoverableCartsCount})`,
+                      },
+                      {
+                        id: 'unrecoverable_all',
+                        label: `Non Recuperabili (${unrecoverableCount})`,
                       },
                     ] as const)
-                  : ([
-                      {
-                        id: 'all',
-                        label: `Tutti gli Abbandonati (${totalAbandonedCount})`,
-                      },
-                      {
-                        id: 'abandoned_checkout',
-                        label: `Checkout Inviati Non Saldati (${abandonedCheckouts.length})`,
-                      },
-                      {
-                        id: 'abandoned_cart',
-                        label: `Carrelli Pre-Checkout (${abandonedCarts.length})`,
-                      },
-                    ] as const)
+                  : vista === 'abandoned'
+                    ? ([
+                        {
+                          id: 'all',
+                          label: `Tutti i Recuperabili (${recoverableCount})`,
+                        },
+                        {
+                          id: 'abandoned_checkout',
+                          label: `Checkout Inviati (${recovery.metrics.recoverableCheckoutsCount})`,
+                        },
+                        {
+                          id: 'abandoned_cart',
+                          label: `Carrelli Pre-Checkout (${recovery.metrics.recoverableCartsCount})`,
+                        },
+                      ] as const)
+                    : ([
+                        {
+                          id: 'all',
+                          label: `Tutti i Non Recuperabili (${unrecoverableCount})`,
+                        },
+                        {
+                          id: 'unrec_checkout',
+                          label: `Checkout Non Saldati (${recovery.metrics.unrecoverableCheckoutsCount})`,
+                        },
+                        {
+                          id: 'unrec_cart',
+                          label: `Carrelli Pre-Checkout (${recovery.metrics.unrecoverableCartsCount})`,
+                        },
+                      ] as const)
                 ).map((pill) => {
                   const activePill = sub === pill.id;
                   return (
@@ -895,15 +1043,21 @@ export default async function CrmPage({
                                   label: 'PAGAMENTO FALLITO',
                                   cls: 'bg-rose-400 text-[#050505]',
                                 }
-                              : {
-                                  label:
-                                    o.status === 'expired'
-                                      ? 'CHECKOUT SCADUTO'
-                                      : o.status === 'cancelled'
-                                        ? 'CHECKOUT ANNULLATO'
-                                        : 'CHECKOUT ABBANDONATO',
-                                  cls: 'bg-amber-300 text-[#050505]',
-                                };
+                              : row.bucket === 'unrecoverable_checkout'
+                                ? {
+                                    label: 'CHECKOUT NON RECUPERABILE',
+                                    cls: 'bg-zinc-400 text-[#050505]',
+                                  }
+                                : {
+                                    label:
+                                      o.status === 'expired'
+                                        ? 'CHECKOUT SCADUTO · RECUPERABILE'
+                                        : 'CHECKOUT ABBANDONATO · RECUPERABILE',
+                                    cls: 'bg-amber-300 text-[#050505]',
+                                  };
+                        const realOrderEmail = isBlockedEmailRecipient(o.customer.email)
+                          ? ''
+                          : o.customer.email;
 
                         return (
                           <tr key={`ord-${o.id}`} className="hover:bg-white/[0.025]">
@@ -950,7 +1104,11 @@ export default async function CrmPage({
                               <p className="mt-0.5 font-mono text-emerald-300">
                                 {o.customer.whatsapp}
                               </p>
-                              <p className="text-white/80">{o.customer.email}</p>
+                              <p className="text-white/80">
+                                {realOrderEmail || (
+                                  <span className="text-white/40">Email non fornita</span>
+                                )}
+                              </p>
                               <p className="mt-1 text-[11px] text-white/50">
                                 {o.customer.country || o.attribution?.ipCountry || '-'} ·{' '}
                                 {o.customer.spokenLanguages.join(', ')}
@@ -993,6 +1151,9 @@ export default async function CrmPage({
 
                             {/* Col 4: Diagnostic / Attribution / Email Confirmation */}
                             <td className="max-w-[300px] p-3 align-top space-y-2">
+                              {row.bucket !== 'paid' && (
+                                <CrmRowRecoveryStatusBox entry={row.recoveryEntry} />
+                              )}
                               {o.lastPaymentError && row.bucket !== 'paid' && (
                                 <div className="border border-rose-400/50 bg-rose-950/45 p-2.5 text-rose-100">
                                   <p className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase text-rose-200">
@@ -1077,9 +1238,9 @@ export default async function CrmPage({
                                     {row.bucket === 'paid' ? 'WhatsApp' : 'Recupera WA'}
                                   </a>
                                 )}
-                                {o.customer.email && (
+                                {realOrderEmail && (
                                   <a
-                                    href={`mailto:${o.customer.email}?subject=${encodeURIComponent(`Ordine ${o.id} - Nightlife Milan`)}`}
+                                    href={`mailto:${realOrderEmail}?subject=${encodeURIComponent(`Ordine ${o.id} - Nightlife Milan`)}`}
                                     className="inline-flex h-8 items-center gap-1 border border-white/25 bg-white/10 px-2.5 text-[11px] font-bold text-white hover:bg-white/20"
                                   >
                                     <Mail className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1087,6 +1248,10 @@ export default async function CrmPage({
                                   </a>
                                 )}
                               </div>
+
+                              {row.bucket !== 'paid' && (
+                                <CrmRowRecoveryActions entry={row.recoveryEntry} locale={locale} />
+                              )}
 
                               {row.bucket === 'paid' && (
                                 <form
@@ -1173,19 +1338,29 @@ export default async function CrmPage({
                       const presMinor = c.presentmentTotalMinor ?? c.totalCents;
                       const waDigits = cleanWhatsappDigits(c.customer?.whatsapp);
                       const cartLp = localePrefix(c.locale || 'it');
-                      const cartCheckoutUrl = `${siteOrigin}${cartLp}/checkout`;
+                      const cartResumeTok = createCartResumeToken(c.cartSessionId);
+                      const cartCheckoutUrl = `${siteOrigin}${cartLp}/checkout?cart=${encodeURIComponent(c.cartSessionId)}&ct=${encodeURIComponent(cartResumeTok)}`;
                       const shortCartCode = `CART-${c.cartSessionId.slice(0, 8).toUpperCase()}`;
                       const pkgSummaryShort = c.items
                         .map((i) => `${i.venueName} (${i.title} x${i.quantity})`)
                         .join(', ');
                       const guestName = c.customer?.fullName || '';
                       const waCartText = `${guestName ? `Ciao ${guestName}, ` : 'Ciao, '}abbiamo visto il tuo carrello su Nightlife Milan per ${pkgSummaryShort}. Se hai bisogno di supporto o vuoi completare la prenotazione puoi riprendere da qui: ${cartCheckoutUrl}`;
+                      const isUnrecCart = row.bucket === 'unrecoverable_cart';
 
                       return (
                         <tr key={`cart-${c.cartSessionId}`} className="hover:bg-white/[0.025]">
                           <td className="p-3 align-top">
-                            <span className="inline-block bg-[#E8C068] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#050505]">
-                              CARRELLO PRE-CHECKOUT
+                            <span
+                              className={`inline-block px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider ${
+                                isUnrecCart
+                                  ? 'bg-zinc-400 text-[#050505]'
+                                  : 'bg-[#E8C068] text-[#050505]'
+                              }`}
+                            >
+                              {isUnrecCart
+                                ? 'CARRELLO NON RECUPERABILE'
+                                : 'CARRELLO RECUPERABILE'}
                             </span>
                             <p className="mt-2 font-mono text-xs font-bold text-white">
                               {shortCartCode}
@@ -1255,6 +1430,7 @@ export default async function CrmPage({
                           </td>
 
                           <td className="max-w-[300px] p-3 align-top space-y-2">
+                            <CrmRowRecoveryStatusBox entry={row.recoveryEntry} />
                             <div className="border border-[#E8C068]/45 bg-[#E8C068]/10 p-2.5 text-amber-100">
                               <p className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase text-[#E8C068]">
                                 <ShoppingCart className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -1322,7 +1498,7 @@ export default async function CrmPage({
                                   In attesa recapito
                                 </span>
                               )}
-                              {c.customer?.email && (
+                              {c.customer?.email && !isBlockedEmailRecipient(c.customer.email) && (
                                 <a
                                   href={`mailto:${c.customer.email}?subject=${encodeURIComponent('La tua prenotazione su Nightlife Milan')}`}
                                   className="inline-flex h-8 items-center gap-1 border border-white/25 bg-white/10 px-2.5 text-[11px] font-bold text-white hover:bg-white/20"
@@ -1332,6 +1508,8 @@ export default async function CrmPage({
                                 </a>
                               )}
                             </div>
+
+                            <CrmRowRecoveryActions entry={row.recoveryEntry} locale={locale} />
 
                             <form action={deleteCrmCartDraftAction}>
                               <input

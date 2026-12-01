@@ -1,6 +1,10 @@
 import { timingSafeEqual } from 'node:crypto';
 import { unsubscribeSignature } from '@/lib/attendeeEmail';
 import { getAttendeeEmailCopy } from '@/lib/attendeeEmailCopy';
+import {
+  recordRecoveryEmailOptOut,
+  verifyFallbackUnsubscribeSig,
+} from '@/lib/crmAbandonedRecovery';
 import type { CrmContact } from '@/lib/crmModel';
 import { crmStorageConfigured, readCrmDatabase, writeCrmDatabase } from '@/lib/crmStore';
 import { isEnabledLocale, type LocaleCode } from '@/lib/i18n/locales';
@@ -51,16 +55,29 @@ async function applyUnsubscribe(request: Request): Promise<UnsubscribeResult> {
   const c = searchParams.get('c');
   const t = searchParams.get('t');
   const l = searchParams.get('l') || '';
+  const m = searchParams.get('m') || '';
 
   if (!c || !t) return { ok: false, status: 400, message: 'Missing parameters' };
 
-  const expected = unsubscribeSignature(c);
-  if (!safeEqual(expected, t)) return { ok: false, status: 400, message: 'Invalid signature' };
+  let sigValid = false;
+  if (m === 'fb') {
+    sigValid = verifyFallbackUnsubscribeSig(c, t);
+  } else {
+    try {
+      const expected = unsubscribeSignature(c);
+      sigValid = safeEqual(expected, t);
+    } catch {
+      sigValid = verifyFallbackUnsubscribeSig(c, t);
+    }
+  }
+  if (!sigValid) return { ok: false, status: 400, message: 'Invalid signature' };
 
   const locale: LocaleCode = isEnabledLocale(l) ? l : 'en';
 
   try {
-    if (crmStorageConfigured()) {
+    if (c.startsWith('abn:')) {
+      await recordRecoveryEmailOptOut(c.slice(4));
+    } else if (crmStorageConfigured()) {
       const db = await readCrmDatabase();
       const now = new Date().toISOString();
       const existing = db.contacts[c];

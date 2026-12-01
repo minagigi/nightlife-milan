@@ -118,6 +118,10 @@ type SinglePassCartContextValue = {
   updateDietary: (skuId: string, dietaryChoice: string, channel?: 'single-pass' | 'venue') => void;
   removeItem: (skuId: string, channel?: 'single-pass' | 'venue') => void;
   clearCart: (opts?: { converted?: boolean }) => void;
+  hydrateCartItems: (
+    nextItems: SinglePassCartItem[],
+    opts?: { cartSessionId?: string },
+  ) => void;
   cartSessionId: string;
   itemCount: number;
   totalGuests: number;
@@ -424,6 +428,49 @@ export function SinglePassCartProvider({
     setItems([]);
   };
 
+  const hydrateCartItems = (
+    nextItems: SinglePassCartItem[],
+    opts?: { cartSessionId?: string },
+  ) => {
+    const valid = (nextItems || []).flatMap((entry) => {
+      if (!entry || typeof entry.skuId !== 'string') return [];
+      const resolved = resolveCatalogSku(entry.skuId);
+      if (!resolved) return [];
+      const entryChannel: 'single-pass' | 'venue' =
+        entry.channel === 'single-pass'
+          ? 'single-pass'
+          : entry.channel === 'venue'
+            ? 'venue'
+            : isSinglePassStorefrontPath(entry.addedFromPath)
+              ? 'single-pass'
+              : 'venue';
+      if (!isCheckoutItemAllowed(resolved, entryChannel).ok) return [];
+      const maxQty = getSkuMaxQuantity(resolved);
+      return [
+        {
+          skuId: entry.skuId,
+          quantity: Math.max(1, Math.min(maxQty, Math.floor(Number(entry.quantity) || 1))),
+          ...(entry.dietaryChoice ? { dietaryChoice: String(entry.dietaryChoice).slice(0, 60) } : {}),
+          ...(entry.addedFromPath ? { addedFromPath: String(entry.addedFromPath).slice(0, 200) } : {}),
+          ...(entry.addedFromTitle ? { addedFromTitle: String(entry.addedFromTitle).slice(0, 140) } : {}),
+          channel: entryChannel,
+        },
+      ];
+    });
+    if (valid.length === 0) return;
+    userMutatedRef.current = false;
+    if (opts?.cartSessionId && /^[a-f0-9]{32,64}$/i.test(opts.cartSessionId.trim())) {
+      const adopted = opts.cartSessionId.trim().toLowerCase();
+      setCartSessionId(adopted);
+      try {
+        localStorage.setItem(CART_SESSION_STORAGE_KEY, adopted);
+      } catch {
+        // Ignore storage errors
+      }
+    }
+    setItems(valid);
+  };
+
   const totals = useMemo(() => {
     let itemCount = 0;
     let totalGuests = 0;
@@ -567,6 +614,7 @@ export function SinglePassCartProvider({
         updateDietary,
         removeItem,
         clearCart,
+        hydrateCartItems,
         cartSessionId,
         ...totals,
         currency,

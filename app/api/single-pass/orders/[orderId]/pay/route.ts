@@ -1,3 +1,4 @@
+import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { checkOriginOrReject, jsonError, jsonOk } from '@/lib/single-pass/apiHelpers';
 import {
   applySessionCookie,
@@ -121,7 +122,7 @@ export async function POST(
       items: order.items,
       customer: {
         fullName: order.customer.fullName,
-        email: order.customer.email,
+        email: isBlockedEmailRecipient(order.customer.email) ? '' : order.customer.email,
         whatsapp: order.customer.whatsapp,
       },
     });

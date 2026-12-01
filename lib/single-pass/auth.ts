@@ -87,6 +87,51 @@ export function verifySessionToken(
 }
 
 const RESUME_TOKEN_TTL_SEC = 30 * 24 * 60 * 60; // 30 days for WhatsApp payment recovery links
+const CART_RESUME_TOKEN_TTL_SEC = 14 * 24 * 60 * 60; // 14 days for cart recovery links
+
+export function createCartResumeToken(
+  cartSessionId: string,
+  nowSec = Math.floor(Date.now() / 1000),
+): string {
+  const payload = {
+    cid: cartSessionId.trim().toLowerCase(),
+    exp: nowSec + CART_RESUME_TOKEN_TTL_SEC,
+  };
+  const encoded = Buffer.from(JSON.stringify(payload), 'utf8').toString('base64url');
+  const sig = signTokenData(`cartresume:${encoded}`);
+  return `${encoded}.${sig}`;
+}
+
+export function verifyCartResumeToken(
+  token: string | undefined | null,
+  expectedCartSessionId: string,
+  nowSec = Math.floor(Date.now() / 1000),
+): boolean {
+  if (!token || typeof token !== 'string') return false;
+  const parts = token.trim().split('.');
+  if (parts.length !== 2) return false;
+  const [encoded, sig] = parts;
+  if (!encoded || !sig) return false;
+
+  const expectedSig = signTokenData(`cartresume:${encoded}`);
+  const sigBuf = Buffer.from(sig);
+  const expBuf = Buffer.from(expectedSig);
+  if (sigBuf.length !== expBuf.length || !crypto.timingSafeEqual(sigBuf, expBuf)) {
+    return false;
+  }
+
+  try {
+    const parsed = JSON.parse(Buffer.from(encoded, 'base64url').toString('utf8')) as {
+      cid?: string;
+      exp?: number;
+    };
+    if (!parsed.cid || typeof parsed.exp !== 'number') return false;
+    if (parsed.exp < nowSec) return false;
+    return parsed.cid === expectedCartSessionId.trim().toLowerCase();
+  } catch {
+    return false;
+  }
+}
 
 export function createOrderResumeToken(
   orderId: string,

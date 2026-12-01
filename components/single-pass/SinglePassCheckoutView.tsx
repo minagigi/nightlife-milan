@@ -114,15 +114,20 @@ export default function SinglePassCheckoutView({
   locale,
   resumeOrderId,
   resumeToken,
+  resumeCartId,
+  cartResumeToken,
   cancelled,
 }: {
   locale: string;
   resumeOrderId?: string;
   resumeToken?: string;
+  resumeCartId?: string;
+  cartResumeToken?: string;
   cancelled?: boolean;
 }) {
   const {
     items,
+    hydrateCartItems,
     updateQuantity,
     updateDietary,
     removeItem,
@@ -317,6 +322,27 @@ export default function SinglePassCheckoutView({
       });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [resumeOrderId]);
+
+  useEffect(() => {
+    if (!resumeCartId || !cartResumeToken || resumeOrderId) return;
+    fetch(
+      `/api/single-pass/cart-resume?cart=${encodeURIComponent(resumeCartId)}&ct=${encodeURIComponent(cartResumeToken)}`,
+    )
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!data?.ok || !Array.isArray(data.items) || data.items.length === 0) return;
+        hydrateCartItems(data.items, { cartSessionId: data.cartSessionId });
+        if (data.customer) {
+          if (data.customer.fullName) setFullName((prev) => prev || data.customer.fullName);
+          if (data.customer.email) setEmail((prev) => prev || data.customer.email);
+          if (data.customer.whatsapp) setWhatsapp((prev) => prev || data.customer.whatsapp);
+          if (data.customer.age) setAgeRaw((prev) => prev || String(data.customer.age));
+          if (data.customer.country) setCountry((prev) => prev || data.customer.country);
+        }
+      })
+      .catch(() => {});
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [resumeCartId, cartResumeToken, resumeOrderId]);
 
   const parsedAge = Number(ageRaw);
   const cartSkus = useMemo(() => {

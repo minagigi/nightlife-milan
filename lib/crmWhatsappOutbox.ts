@@ -17,7 +17,7 @@ export const NUMERI_MAI = new Set(['38640776644']);
 
 export type WhatsappOutboxItem = {
   id: string;
-  kind: 'customer_message' | 'ops_alert';
+  kind: 'customer_message' | 'ops_alert' | 'abandoned_recovery';
   toDigits: string;
   /** 'secondo' = Concierge Nightlife +39 351 912 7047, 'personale' = numero del titolare. */
   device: 'secondo' | 'personale';
@@ -26,6 +26,8 @@ export type WhatsappOutboxItem = {
   customerId?: string | null;
   orderId?: string | null;
   communicationId?: string | null;
+  recoveryTargetKey?: string | null;
+  recoveryStepId?: string | null;
   status: 'queued' | 'processing' | 'sent' | 'failed';
   attempts: number;
   leaseExpiresAt?: string | null;
@@ -55,6 +57,8 @@ export async function enqueueWhatsappOutboxItem(input: {
   customerId?: string | null;
   orderId?: string | null;
   communicationId?: string | null;
+  recoveryTargetKey?: string | null;
+  recoveryStepId?: string | null;
 }): Promise<{ ok: true; item: WhatsappOutboxItem } | { ok: false; error: string }> {
   const toDigits = normalizeWhatsappDigits(input.toDigits);
   if (isBlockedWhatsappRecipient(toDigits)) {
@@ -71,6 +75,8 @@ export async function enqueueWhatsappOutboxItem(input: {
     customerId: input.customerId || null,
     orderId: input.orderId || null,
     communicationId: input.communicationId || null,
+    recoveryTargetKey: input.recoveryTargetKey || null,
+    recoveryStepId: input.recoveryStepId || null,
     status: 'queued',
     attempts: 0,
     createdAt: nowIso,
@@ -81,13 +87,19 @@ export async function enqueueWhatsappOutboxItem(input: {
 }
 
 /** Prende in carico fino a `limit` messaggi in coda (o con lease scaduto). */
-export async function leaseWhatsappOutbox(limit = 10, now: Date = new Date()): Promise<WhatsappOutboxItem[]> {
+export async function leaseWhatsappOutbox(
+  limit = 10,
+  now: Date = new Date(),
+  options?: { includeAbandoned?: boolean },
+): Promise<WhatsappOutboxItem[]> {
+  const includeAbandoned = options?.includeAbandoned ?? true;
   const paths = (await listCrmBlobPaths(OUTBOX_PREFIX, 200)).filter((p) => p.endsWith('.json')).sort();
   const leased: WhatsappOutboxItem[] = [];
   for (const path of paths) {
     if (leased.length >= limit) break;
     const item = await readCrmBlobJson<WhatsappOutboxItem>(path);
     if (!item) continue;
+    if (!includeAbandoned && item.kind === 'abandoned_recovery') continue;
     const leaseExpired = item.status === 'processing' && Date.parse(item.leaseExpiresAt || '') < now.getTime();
     if (item.status !== 'queued' && !leaseExpired) continue;
     if (item.attempts >= MAX_ATTEMPTS) {
@@ -105,6 +117,23 @@ export async function leaseWhatsappOutbox(limit = 10, now: Date = new Date()): P
     leased.push(next);
   }
   return leased;
+}
+
+/** Rimette in coda un messaggio differito (es. cap per giro o fascia notturna) senza bruciare tentativi. */
+export async function deferWhatsappOutboxItem(id: string): Promise<WhatsappOutboxItem | null> {
+  if (!/^wao_[a-f0-9]{16}$/.test(id)) return null;
+  const path = `${OUTBOX_PREFIX}${id}.json`;
+  const item = await readCrmBlobJson<WhatsappOutboxItem>(path);
+  if (!item) return null;
+  const next: WhatsappOutboxItem = {
+    ...item,
+    status: 'queued',
+    attempts: Math.max(0, item.attempts - 1),
+    leaseExpiresAt: null,
+    updatedAt: new Date().toISOString(),
+  };
+  await writeCrmBlobJson(path, next);
+  return next;
 }
 
 /** Registra l'esito e sposta il messaggio nello storico. */
