@@ -1,5 +1,6 @@
 // Scheda Cliente 360: un cliente = tutte le sue vendite (sito, Concierge Stripe, link), carrelli,
 // lead WhatsApp, note, invii e documenti. Identità unita per email normalizzata e WhatsApp in cifre.
+import { mapWithConcurrency } from '@/lib/blobPrivateRead';
 import {
   effectiveFulfillmentStatus,
   orderEventDate,
@@ -12,6 +13,7 @@ import {
 } from '@/lib/crmIdentity';
 import { normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
 import {
+  deleteCrmBlob,
   listCrmBlobPaths,
   readCrmBlobJson,
   writeCrmBlobJson,
@@ -211,6 +213,113 @@ export async function removeCustomerFromIndex(id: string): Promise<void> {
     updatedAt: new Date().toISOString(),
     customers: doc.customers.filter((c) => c.id !== id),
   });
+}
+
+function hasConciergeLeadData(lead?: CrmConciergeLead): boolean {
+  if (!lead) return false;
+  return Boolean(
+    lead.firstContactAt ||
+      lead.lastContactAt ||
+      lead.lastMessage?.trim() ||
+      lead.request?.trim() ||
+      (lead.stripeLinks && lead.stripeLinks.length > 0),
+  );
+}
+
+/**
+ * Rimuove da `crm/v1/customers/` solo eventuali profili orfani generati esclusivamente da ordini
+ * pre-1-novembre eliminati, preservando al 100% tutti i lead WhatsApp (anche di ottobre), i lead
+ * manuali, le note, i tag, le comunicazioni e i profili con ordini o carrelli residui.
+ */
+export async function purgeOrphanPreNov1CustomerProfiles(
+  purgedOrders: SinglePassOrder[],
+  remainingSummaries: SinglePassOrderSummary[],
+  remainingCarts: AbandonedCartRecord[],
+): Promise<string[]> {
+  if (purgedOrders.length === 0) return [];
+
+  const doc = await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH);
+  const byId = new Map((doc?.customers || []).map((c) => [c.id, c]));
+  const paths = await listCrmBlobPaths(PROFILES_PREFIX, 10_000);
+  const missingIds = paths
+    .map((p) => p.slice(PROFILES_PREFIX.length, -5))
+    .filter((id) => isCustomerId(id) && !byId.has(id));
+  if (missingIds.length > 0) {
+    const missingProfiles = await mapWithConcurrency(missingIds, 8, (id) => readCustomerProfile(id));
+    for (const p of missingProfiles) {
+      if (p) byId.set(p.id, toIndexEntry(p));
+    }
+  }
+  const allProfiles = [...byId.values()];
+  if (allProfiles.length === 0) return [];
+
+  const touchedDerivedIds = new Set<string>();
+  const touchedEmails = new Set<string>();
+  const touchedPhones = new Set<string>();
+  const docBearingDerivedIds = new Set<string>();
+  for (const o of purgedOrders) {
+    const cid = customerIdForOrder(o);
+    touchedDerivedIds.add(cid);
+    const em = normalizeCustomerEmail(o.customer.email);
+    const ph = normalizeWhatsappDigits(o.customer.whatsapp);
+    if (em) touchedEmails.add(em);
+    if (ph) touchedPhones.add(ph);
+    if ((o.documents?.length || 0) > 0) docBearingDerivedIds.add(cid);
+  }
+
+  const groupsAfter = groupCustomerIdentities(
+    remainingSummaries.map((s) => ({
+      id: s.id,
+      email: s.email,
+      whatsapp: s.whatsapp,
+      createdAt: s.createdAt,
+    })),
+    remainingCarts,
+    allProfiles,
+  );
+
+  const candidateProfileIds: string[] = [];
+  for (const g of groupsAfter) {
+    if (g.orderIds.length > 0 || g.cartIds.length > 0) continue;
+    const touched =
+      g.profileIds.some((pid) => touchedDerivedIds.has(pid)) ||
+      g.aliasIds.some((aid) => touchedDerivedIds.has(aid)) ||
+      g.emails.some((em) => touchedEmails.has(em)) ||
+      g.phones.some((ph) => touchedPhones.has(ph));
+    if (!touched) continue;
+    if (g.aliasIds.some((aid) => docBearingDerivedIds.has(aid))) continue;
+    candidateProfileIds.push(...g.profileIds);
+  }
+
+  if (candidateProfileIds.length === 0) return [];
+
+  const deletedIds: string[] = [];
+  await mapWithConcurrency(Array.from(new Set(candidateProfileIds)), 6, async (pid) => {
+    const p = await readCustomerProfile(pid);
+    if (!p) {
+      deletedIds.push(pid);
+      return;
+    }
+    if (p.source === 'manuale' || p.source === 'whatsapp') return;
+    if (hasConciergeLeadData(p.conciergeLead)) return;
+    if (p.pinnedNotes?.trim()) return;
+    if (p.notes.length > 0 || p.communications.length > 0 || p.activity.length > 0 || p.tags.length > 0) return;
+    if (p.followUpAt || p.leadStageManual) return;
+
+    await deleteCrmBlob(profilePath(pid));
+    deletedIds.push(pid);
+  });
+
+  if (deletedIds.length > 0 && doc) {
+    const delSet = new Set(deletedIds);
+    await writeCrmBlobJson(PROFILES_INDEX_PATH, {
+      version: 1,
+      updatedAt: new Date().toISOString(),
+      customers: doc.customers.filter((c) => !delSet.has(c.id)),
+    } satisfies ProfilesIndexDoc);
+  }
+
+  return deletedIds;
 }
 
 /** Legge (o crea) il profilo, applica la modifica e aggiorna l'indice (salvo `skipIndex` nei lotti). */

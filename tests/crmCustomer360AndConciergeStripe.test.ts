@@ -352,3 +352,113 @@ test('concierge leads sync and document WhatsApp/email communication flow work w
     assert.equal(updatedOrder?.fulfillment?.status, 'inviato_cliente');
   }
 });
+
+test('pre-November-1st 2026 Europe/Rome cutoff rejects old Stripe sales, purges pre-Nov-1 paid orders and preserves Nov+ sales & Oct WhatsApp leads', async () => {
+  clearMemoryStoreForTests();
+  const {
+    NLM_CRM_MIN_ORDER_ISO,
+    NLM_CRM_MIN_ORDER_UNIX,
+    listAllOrders,
+    listAllOrderSummaries,
+    purgePreNov1OrdersFromStore,
+    saveOrder,
+  } = await import('../lib/single-pass/store');
+  const {
+    listCustomerIndex,
+    purgeOrphanPreNov1CustomerProfiles,
+    updateCustomerProfile,
+  } = await import('../lib/crmCustomer360');
+
+  assert.equal(NLM_CRM_MIN_ORDER_UNIX, 1_793_487_600);
+  assert.equal(NLM_CRM_MIN_ORDER_ISO, '2026-10-31T23:00:00.000Z');
+  assert.equal(Date.parse('2026-11-01T00:00:00+01:00'), NLM_CRM_MIN_ORDER_UNIX * 1000);
+
+  // 1 secondo prima di mezzanotte 1 novembre Europe/Rome -> scartato alla fonte
+  const beforeCutoff = buildExternalOrderFromStripe({
+    session: conciergeSession({
+      id: 'cs_live_old_oct31',
+      created: NLM_CRM_MIN_ORDER_UNIX - 1,
+      payment_intent: {
+        id: 'pi_old_oct31',
+        created: NLM_CRM_MIN_ORDER_UNIX - 1,
+        status: 'succeeded',
+        amount: 2700,
+        currency: 'eur',
+        latest_charge: { id: 'ch_old_oct31', created: NLM_CRM_MIN_ORDER_UNIX - 1 },
+      },
+    }),
+  });
+  assert.equal(beforeCutoff, null);
+
+  // Esattamente mezzanotte 1 novembre Europe/Rome -> accettato
+  const atCutoff = buildExternalOrderFromStripe({
+    session: conciergeSession({
+      id: 'cs_live_nov1_0000',
+      created: NLM_CRM_MIN_ORDER_UNIX,
+      payment_intent: {
+        id: 'pi_nov1_0000',
+        created: NLM_CRM_MIN_ORDER_UNIX,
+        status: 'succeeded',
+        amount: 72_000,
+        currency: 'eur',
+        latest_charge: { id: 'ch_nov1_0000', created: NLM_CRM_MIN_ORDER_UNIX },
+      },
+    }),
+  });
+  assert.ok(atCutoff);
+  assert.equal(atCutoff.status, 'paid');
+
+  // Simula 1 ordine valido di novembre + 1 vecchio ordine pagato pre-1-novembre già salvato su Blob + 1 lead WhatsApp di ottobre
+  await saveOrder(atCutoff);
+  const oldPaidOrder = {
+    ...atCutoff,
+    id: 'NLM-STRP-20250708-F04035',
+    createdAt: '2025-07-08T02:01:13.000Z',
+    paidAt: '2025-07-08T02:01:13.000Z',
+    customer: {
+      ...atCutoff.customer,
+      fullName: 'Gary Belich',
+      email: 'gary558@yahoo.com',
+      whatsapp: '',
+    },
+  };
+  await saveOrder(oldPaidOrder);
+
+  const orphanPid = customerIdForIdentity('gary558@yahoo.com', '', oldPaidOrder.id);
+  await updateCustomerProfile(orphanPid, (p) => {
+    p.fullName = 'Gary Belich';
+    p.emails = ['gary558@yahoo.com'];
+    p.source = 'vendita';
+  });
+
+  await applyConciergeLeads([
+    {
+      whatsapp: '393471112233',
+      name: 'Lead Ottobre Reale',
+      firstContactAt: '2026-10-22T13:59:00Z',
+      lastContactAt: '2026-10-22T14:10:00Z',
+      request: 'Locale: Just Me · Capodanno',
+    },
+  ]);
+
+  // Difesa in profondità in lettura prima ancora del purge
+  assert.equal((await listAllOrders()).length, 1);
+  assert.equal((await listAllOrderSummaries()).length, 1);
+
+  // Purge batch completo su Blob e profili orfani
+  const purged = await purgePreNov1OrdersFromStore();
+  assert.deepEqual(purged.deletedOrderIds, ['NLM-STRP-20250708-F04035']);
+  assert.equal(await getOrderById('NLM-STRP-20250708-F04035'), null);
+  assert.equal((await getOrderById(atCutoff.id))?.status, 'paid');
+
+  const purgedCust = await purgeOrphanPreNov1CustomerProfiles(
+    purged.purgedOrders,
+    purged.remainingSummaries,
+    [],
+  );
+  assert.deepEqual(purgedCust, [orphanPid]);
+
+  const remainingProfiles = await listCustomerIndex();
+  assert.equal(remainingProfiles.some((p) => p.id === orphanPid), false);
+  assert.equal(remainingProfiles.some((p) => p.fullName === 'Lead Ottobre Reale'), true);
+});

@@ -192,12 +192,12 @@ export async function syncAllStripeSalesAction(form: FormData): Promise<void> {
   await requireCrmActionSession();
   const base = crmBase(field(form, 'locale'));
   await syncPaymentWebhookEvents().catch(() => null);
-  const [external, site] = await Promise.all([
-    syncAllStripeSales({ silentBackfill: true, maxPages: 5 }),
-    reconcileEcommerceWithGateway(100),
-  ]);
+  const external = await syncAllStripeSales({ silentBackfill: true, maxPages: 5 });
+  const site = await reconcileEcommerceWithGateway(100);
+  const purgedNote =
+    external.purgedPreNov1Count > 0 ? `, ${external.purgedPreNov1Count} acquisti pre-1-novembre rimossi` : '';
   const notice = external.ok
-    ? `Stripe sincronizzato: ${external.sessionsScanned} sessioni e ${external.linksScanned} link letti, ${external.created} nuove vendite, ${external.updated} aggiornate, ${site.markedPaid} pagamenti del sito confermati${external.nextCursor ? '. Le vendite più vecchie di queste 500 sessioni arrivano con l\'import storico completo' : ''}.`
+    ? `Stripe sincronizzato: ${external.sessionsScanned} sessioni e ${external.linksScanned} link letti, ${external.created} nuove vendite, ${external.updated} aggiornate, ${site.markedPaid} pagamenti del sito confermati${purgedNote}${external.nextCursor ? '. Le vendite più vecchie di queste 500 sessioni arrivano con l\'import storico completo' : ''}.`
     : `Sincronizzazione Stripe non riuscita: ${external.error || 'errore'}`;
   revalidatePath(base);
   redirect(`${base}?coda=tutti&esito=${encodeURIComponent(notice)}`);

@@ -2,8 +2,15 @@
 // sito: link Concierge WhatsApp (Checkout Session), Payment Link, altri incassi. Idempotente:
 // lo stesso oggetto Stripe produce sempre lo stesso ordine NLM-CONC-/NLM-STRP-.
 import { mapWithConcurrency } from '@/lib/blobPrivateRead';
+import { purgeOrphanPreNov1CustomerProfiles } from '@/lib/crmCustomer360';
 import { onOrderPaid } from '@/lib/crmFulfillment';
-import { getOrderById, saveOrder } from './store';
+import {
+  NLM_CRM_MIN_ORDER_UNIX,
+  getOrderById,
+  listAllCartDrafts,
+  purgePreNov1OrdersFromStore,
+  saveOrder,
+} from './store';
 import {
   buildExternalOrderFromStripe,
   mergeExternalOrder,
@@ -189,6 +196,7 @@ async function ingestUnopenedPaymentLink(
   link: StripePaymentLinkLike,
   opts: { silentBackfill?: boolean },
 ): Promise<IngestOutcome> {
+  if (link.active === false) return { orderId: null, action: 'skipped', becamePaid: false };
   const sessions = await stripeGet<{ data?: Array<{ id: string }> }>(
     `checkout/sessions?payment_link=${encodeURIComponent(link.id)}&limit=1`,
   );
@@ -210,6 +218,8 @@ export type StripeSalesSyncSummary = {
   created: number;
   updated: number;
   becamePaid: number;
+  purgedPreNov1Count: number;
+  purgedOrphanCustomersCount: number;
   bySource: Record<string, number>;
   errors: number;
   nextCursor: string | null;
@@ -217,8 +227,8 @@ export type StripeSalesSyncSummary = {
 };
 
 /**
- * Sincronizza tutte le sessioni di Checkout (pagate, aperte, scadute) e i Payment Link Concierge.
- * `startingAfter` + `maxPages` permettono il backfill a lotti senza superare il tempo del server.
+ * Sincronizza tutte le sessioni di Checkout (pagate, aperte, scadute) e i Payment Link Concierge
+ * dal 1 novembre 2026 in poi, eliminando eventuali residui pre-1-novembre.
  */
 export async function syncAllStripeSales(opts: {
   silentBackfill?: boolean;
@@ -233,6 +243,8 @@ export async function syncAllStripeSales(opts: {
     created: 0,
     updated: 0,
     becamePaid: 0,
+    purgedPreNov1Count: 0,
+    purgedOrphanCustomersCount: 0,
     bySource: {},
     errors: 0,
     nextCursor: null,
@@ -249,12 +261,27 @@ export async function syncAllStripeSales(opts: {
   };
 
   try {
+    if (!opts.startingAfter) {
+      const purged = await purgePreNov1OrdersFromStore();
+      summary.purgedPreNov1Count = purged.deletedOrderIds.length;
+      if (purged.purgedOrders.length > 0) {
+        const carts = await listAllCartDrafts(500);
+        const orphanCustomers = await purgeOrphanPreNov1CustomerProfiles(
+          purged.purgedOrders,
+          purged.remainingSummaries,
+          carts,
+        );
+        summary.purgedOrphanCustomersCount = orphanCustomers.length;
+      }
+    }
+
     const seenPaymentIntents = new Set<string>();
+    const sessionCreatedFloor = NLM_CRM_MIN_ORDER_UNIX - 7 * 86_400;
     let cursor = opts.startingAfter || null;
     const maxPages = Math.max(1, Math.min(20, opts.maxPages ?? 3));
     for (let page = 0; page < maxPages; page += 1) {
       const list = await stripeGet<{ data?: StripeCheckoutSessionLike[]; has_more?: boolean }>(
-        `checkout/sessions?limit=100${cursor ? `&starting_after=${encodeURIComponent(cursor)}` : ''}`,
+        `checkout/sessions?limit=100&created[gte]=${sessionCreatedFloor}${cursor ? `&starting_after=${encodeURIComponent(cursor)}` : ''}`,
       );
       const items = list?.data || [];
       summary.sessionsScanned += items.length;
@@ -277,7 +304,7 @@ export async function syncAllStripeSales(opts: {
     if (opts.includePaymentLinks !== false && !opts.startingAfter) {
       const links = await stripeGet<{ data?: StripePaymentLinkLike[] }>('payment_links?limit=100');
       for (const link of links?.data || []) {
-        if (!link.metadata?.whatsapp) continue;
+        if (!link.metadata?.whatsapp || link.active === false) continue;
         summary.linksScanned += 1;
         try {
           await count(await ingestUnopenedPaymentLink(link, opts));
@@ -286,23 +313,33 @@ export async function syncAllStripeSales(opts: {
         }
       }
 
-      // Cattura anche PaymentIntent diretti o da Invoice privi di CheckoutSession e privi di NLM-SP order_id
+      // Cattura anche PaymentIntent diretti o da Invoice privi di CheckoutSession e privi di NLM-SP order_id dal 1 nov 2026
       try {
-        const piList = await stripeGet<{ data?: StripePaymentIntentLike[] }>('payment_intents?limit=100');
-        const standalonePis = (piList?.data || []).filter(
-          (pi) =>
-            pi.id &&
-            !seenPaymentIntents.has(pi.id) &&
-            !pi.metadata?.order_id?.startsWith('NLM-SP-') &&
-            (pi.status === 'succeeded' || Boolean(pi.last_payment_error)),
-        );
-        await mapWithConcurrency(standalonePis, 4, async (pi) => {
-          try {
-            await count(await ingestPaymentIntent(pi.id, opts));
-          } catch {
-            summary.errors += 1;
-          }
-        });
+        let piCursor: string | null = null;
+        for (let piPage = 0; piPage < 5; piPage += 1) {
+          const piList: { data?: StripePaymentIntentLike[]; has_more?: boolean } | null =
+            await stripeGet<{ data?: StripePaymentIntentLike[]; has_more?: boolean }>(
+              `payment_intents?limit=100&created[gte]=${NLM_CRM_MIN_ORDER_UNIX}${piCursor ? `&starting_after=${encodeURIComponent(piCursor)}` : ''}`,
+            );
+          const pageItems: StripePaymentIntentLike[] = piList?.data || [];
+          const standalonePis = pageItems.filter(
+            (pi) =>
+              pi.id &&
+              (!pi.created || pi.created >= NLM_CRM_MIN_ORDER_UNIX) &&
+              !seenPaymentIntents.has(pi.id) &&
+              !pi.metadata?.order_id?.startsWith('NLM-SP-') &&
+              (pi.status === 'succeeded' || Boolean(pi.last_payment_error)),
+          );
+          await mapWithConcurrency(standalonePis, 4, async (pi) => {
+            try {
+              await count(await ingestPaymentIntent(pi.id, opts));
+            } catch {
+              summary.errors += 1;
+            }
+          });
+          if (!piList?.has_more || pageItems.length === 0) break;
+          piCursor = pageItems[pageItems.length - 1].id;
+        }
       } catch {
         // se la chiave non ha accesso alla lista PI, le sessioni e i webhook coprono il resto
       }

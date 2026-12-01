@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import { normalizeSpokenLanguageToIso } from '@/lib/crmMessageTemplates';
 import { parseEventDateToIso } from '@/lib/eventDateParse';
 import type { LocaleCode } from '@/lib/i18n/locales';
+import { NLM_CRM_MIN_ORDER_ISO, NLM_CRM_MIN_ORDER_UNIX } from './store';
 import type {
   OrderSalesSource,
   OrderStripeDetails,
@@ -12,6 +13,8 @@ import type {
   SinglePassOrderItem,
   SinglePassOrderStatus,
 } from './types';
+
+export { NLM_CRM_MIN_ORDER_ISO, NLM_CRM_MIN_ORDER_UNIX };
 
 export type StripeChargeLike = {
   id: string;
@@ -284,6 +287,10 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
 
   const canonicalId = paymentLinkId || session?.id || pi?.id;
   if (!canonicalId) return null;
+  const effectiveSec = Math.max(session?.created || 0, pi?.created || 0, charge?.created || 0);
+  if (effectiveSec > 0 && effectiveSec < NLM_CRM_MIN_ORDER_UNIX) {
+    return null;
+  }
   const source = resolveSalesSource(metadata, paymentLinkId);
   const createdSec = session?.created || pi?.created || charge?.created || 0;
   const orderId = externalOrderId(source, canonicalId, createdSec);

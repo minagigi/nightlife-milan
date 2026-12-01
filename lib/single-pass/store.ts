@@ -19,6 +19,35 @@ const ORDERS_INDEX_PATH = 'single-pass/v1/orders-index.json';
 const CARTS_PREFIX = 'single-pass/v1/carts/';
 const CARTS_INDEX_PATH = 'single-pass/v1/carts-index.json';
 const STRIPE_VAULT_PATH = 'single-pass/v1/config/stripe-credentials.json';
+const OPS_ALERT_PREFIX = 'crm/v1/ops-alerts/';
+
+/** 1 novembre 2026 00:00:00 Europe/Rome (CET UTC+1): prima di questa data nessun acquisto appartiene a Nightlife Milan CRM. */
+export const NLM_CRM_MIN_ORDER_UNIX = 1_793_487_600;
+export const NLM_CRM_MIN_ORDER_MS = 1_793_487_600_000;
+export const NLM_CRM_MIN_ORDER_ISO = '2026-10-31T23:00:00.000Z';
+
+export function isExcludedPreNov1Order(entry: {
+  id: string;
+  status: string;
+  createdAt: string;
+  paidAt?: string | null;
+}): boolean {
+  const paidMs = entry.paidAt ? Date.parse(entry.paidAt) : Number.NaN;
+  const createdMs = entry.createdAt ? Date.parse(entry.createdAt) : Number.NaN;
+  const effectiveMs = Number.isFinite(paidMs) ? paidMs : createdMs;
+  if ((entry.status === 'paid' || Boolean(entry.paidAt)) && Number.isFinite(effectiveMs) && effectiveMs < NLM_CRM_MIN_ORDER_MS) {
+    return true;
+  }
+  if (
+    !entry.id.startsWith('NLM-SP-') &&
+    Number.isFinite(createdMs) &&
+    createdMs < NLM_CRM_MIN_ORDER_MS &&
+    (!Number.isFinite(paidMs) || paidMs < NLM_CRM_MIN_ORDER_MS)
+  ) {
+    return true;
+  }
+  return false;
+}
 
 type OrdersIndexDoc = {
   version: 1;
@@ -452,7 +481,7 @@ export async function getOrdersForMember(member: SinglePassMember): Promise<Sing
   }
   const orders = await Promise.all(Array.from(ids).map((id) => getOrderById(id)));
   return orders
-    .filter((o): o is SinglePassOrder => Boolean(o))
+    .filter((o): o is SinglePassOrder => o !== null && !isExcludedPreNov1Order(o))
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
 
@@ -494,7 +523,9 @@ export async function listAllOrderSummaries(): Promise<SinglePassOrderSummary[]>
       allowCachedFallbackOn5xx: true,
     });
     if (indexed?.orders) {
-      for (const s of indexed.orders) byId.set(s.id, s);
+      for (const s of indexed.orders) {
+        if (!isExcludedPreNov1Order(s)) byId.set(s.id, s);
+      }
     }
   } catch {
     // Proceed to list() recovery sweep if index read fails
@@ -506,7 +537,9 @@ export async function listAllOrderSummaries(): Promise<SinglePassOrderSummary[]>
       if (k.startsWith(ORDERS_PREFIX) && k.endsWith('.json')) {
         try {
           const order = JSON.parse(raw) as SinglePassOrder;
-          if (!byId.has(order.id)) byId.set(order.id, toOrderSummary(order));
+          if (!byId.has(order.id) && !isExcludedPreNov1Order(order)) {
+            byId.set(order.id, toOrderSummary(order));
+          }
         } catch {}
       }
     }
@@ -537,7 +570,7 @@ export async function listAllOrderSummaries(): Promise<SinglePassOrderSummary[]>
           (p) => readPrivateJson<SinglePassOrder>(p),
         );
         for (const o of recovered) {
-          if (o?.id) byId.set(o.id, toOrderSummary(o));
+          if (o?.id && !isExcludedPreNov1Order(o)) byId.set(o.id, toOrderSummary(o));
         }
       }
     } catch {
@@ -556,8 +589,124 @@ export async function listAllOrders(limit = 500): Promise<SinglePassOrder[]> {
     (s) => getOrderById(s.id),
   );
   return orders
-    .filter((o): o is SinglePassOrder => Boolean(o))
+    .filter((o): o is SinglePassOrder => o !== null && !isExcludedPreNov1Order(o))
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+}
+
+export async function purgePreNov1OrdersFromStore(): Promise<{
+  purgedOrders: SinglePassOrder[];
+  deletedOrderIds: string[];
+  remainingSummaries: SinglePassOrderSummary[];
+}> {
+  const rawIndex = await readPrivateJson<OrdersIndexDoc>(ORDERS_INDEX_PATH);
+  const allBlobIds = new Set<string>();
+
+  if (!singlePassBlobConfigured()) {
+    for (const k of memoryBlobs.keys()) {
+      if (k.startsWith(ORDERS_PREFIX) && k.endsWith('.json')) {
+        allBlobIds.add(normalizeOrderIdKey(k.slice(ORDERS_PREFIX.length, -5)));
+      }
+    }
+  } else {
+    const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
+    let cursor: string | undefined;
+    for (;;) {
+      const listed = await list({
+        prefix: ORDERS_PREFIX,
+        limit: 500,
+        ...(cursor ? { cursor } : {}),
+        token,
+      });
+      for (const b of listed.blobs) {
+        if (b.pathname.endsWith('.json')) {
+          allBlobIds.add(normalizeOrderIdKey(b.pathname.slice(ORDERS_PREFIX.length, -5)));
+        }
+      }
+      if (!listed.hasMore || !listed.cursor) break;
+      cursor = listed.cursor;
+    }
+  }
+
+  const candidateIds = new Set<string>();
+  const indexedExcludedIds = new Set<string>();
+  for (const s of rawIndex?.orders || []) {
+    const norm = normalizeOrderIdKey(s.id);
+    if (isExcludedPreNov1Order(s)) {
+      candidateIds.add(norm);
+      indexedExcludedIds.add(norm);
+    }
+  }
+  const indexedAllIds = new Set((rawIndex?.orders || []).map((s) => normalizeOrderIdKey(s.id)));
+  for (const id of allBlobIds) {
+    if (!indexedAllIds.has(id)) candidateIds.add(id);
+  }
+
+  if (candidateIds.size === 0) {
+    return {
+      purgedOrders: [],
+      deletedOrderIds: [],
+      remainingSummaries: (rawIndex?.orders || []).filter((s) => !isExcludedPreNov1Order(s)),
+    };
+  }
+
+  const loadedCandidates = await mapWithConcurrency(
+    Array.from(candidateIds),
+    8,
+    (id) => getOrderById(id),
+  );
+  const purgedOrders = loadedCandidates.filter(
+    (o): o is SinglePassOrder => o !== null && isExcludedPreNov1Order(o),
+  );
+  const deletedSet = new Set<string>([
+    ...indexedExcludedIds,
+    ...purgedOrders.map((o) => normalizeOrderIdKey(o.id)),
+  ]);
+
+  if (deletedSet.size === 0) {
+    return {
+      purgedOrders: [],
+      deletedOrderIds: [],
+      remainingSummaries: (rawIndex?.orders || []).filter((s) => !isExcludedPreNov1Order(s)),
+    };
+  }
+
+  const deletedOrderIds = Array.from(deletedSet);
+  await mapWithConcurrency(deletedOrderIds, 6, async (id) => {
+    await deletePrivateBlob(orderStorageKey(id));
+    await deletePrivateBlob(`${OPS_ALERT_PREFIX}${id}.json`);
+  });
+
+  const emailsToClean = new Map<string, Set<string>>();
+  for (const o of purgedOrders) {
+    const em = normalizeEmail(o.customer?.email || '');
+    if (!em) continue;
+    if (!emailsToClean.has(em)) emailsToClean.set(em, new Set());
+    emailsToClean.get(em)!.add(o.id);
+  }
+  await mapWithConcurrency(Array.from(emailsToClean.entries()), 6, async ([em, ids]) => {
+    const member = await getMemberByEmail(em);
+    if (member && member.orderIds.some((oid) => ids.has(oid) || deletedSet.has(normalizeOrderIdKey(oid)))) {
+      await saveMember({
+        ...member,
+        orderIds: member.orderIds.filter((oid) => !ids.has(oid) && !deletedSet.has(normalizeOrderIdKey(oid))),
+        updatedAt: new Date().toISOString(),
+      });
+    }
+  });
+
+  const latestIndex = (await readPrivateJson<OrdersIndexDoc>(ORDERS_INDEX_PATH)) || rawIndex;
+  const remainingSummaries = (latestIndex?.orders || []).filter(
+    (s) => !deletedSet.has(normalizeOrderIdKey(s.id)) && !isExcludedPreNov1Order(s),
+  );
+  if (latestIndex) {
+    await writePrivateJson(ORDERS_INDEX_PATH, {
+      version: 1 as const,
+      updatedAt: new Date().toISOString(),
+      orders: remainingSummaries,
+    });
+  }
+
+  return { purgedOrders, deletedOrderIds, remainingSummaries };
 }
 
 const MAX_INDEXED_CARTS = 500;
@@ -796,7 +945,9 @@ export async function listAllCartDrafts(limit = 250): Promise<AbandonedCartRecor
 export async function readIndexedOrderSummariesOnly(): Promise<SinglePassOrderSummary[]> {
   const indexed = await readPrivateJson<OrdersIndexDoc>(ORDERS_INDEX_PATH);
   if (!indexed?.orders || !Array.isArray(indexed.orders)) return [];
-  return [...indexed.orders].sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+  return indexed.orders
+    .filter((s) => !isExcludedPreNov1Order(s))
+    .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
 
 export async function readIndexedCartDraftsOnly(): Promise<AbandonedCartRecord[]> {

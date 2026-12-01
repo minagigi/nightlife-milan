@@ -6,7 +6,9 @@ import { SINGLE_PASS_FEE_RATE } from './catalog';
 import { buildSinglePassOrderEmail, buildStaffActivationEmail } from './email';
 import { formatFeeLabel35 } from './i18n35';
 import {
+  NLM_CRM_MIN_ORDER_UNIX,
   getOrderById,
+  isExcludedPreNov1Order,
   listAllOrderSummaries,
   listExistingOrderIds,
   normalizeOrderIdKey,
@@ -750,6 +752,9 @@ export async function reconcileEcommerceWithGateway(limit = 100): Promise<Gatewa
     let skippedErrors = 0;
 
     for (const pi of items) {
+      if (typeof pi.created === 'number' && pi.created > 0 && pi.created < NLM_CRM_MIN_ORDER_UNIX) {
+        continue;
+      }
       const rawOrderId = (pi.metadata?.order_id || '').trim();
       if (!rawOrderId) continue;
 
@@ -784,7 +789,7 @@ export async function reconcileEcommerceWithGateway(limit = 100): Promise<Gatewa
 
       try {
         const existing = await getOrderById(normId);
-        if (!existing) continue;
+        if (!existing || isExcludedPreNov1Order(existing)) continue;
 
         if (pi.status === 'succeeded') {
           if (existing.status !== 'paid') {
