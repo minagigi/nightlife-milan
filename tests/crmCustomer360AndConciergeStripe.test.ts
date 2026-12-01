@@ -206,6 +206,18 @@ test('customer 360 groups site orders, Concierge sales and WhatsApp leads by ema
   assert.equal(mario.id, leadId, 'resta l\'ID del profilo già esistente');
   assert.ok(mario.aliasIds.includes(customerIdForIdentity('mario.rossi@example.com', '', '')));
   assert.equal(groups.length, 2);
+
+  // Regressione live: se si salvano note/documenti su un cliente nato da un ordine (profilo con emails/phones vuoti),
+  // il profilo e l'ordine restano nello stesso gruppo unico grazie al legame su derivedId.
+  const orderOnlyId = customerIdForIdentity('solo-ordine@example.com', '', 'NLM-STRP-1');
+  const regGroups = groupCustomerIdentities(
+    [{ id: 'NLM-STRP-1', email: 'solo-ordine@example.com', whatsapp: '', createdAt: '2026-11-10' }],
+    [],
+    [{ id: orderOnlyId, emails: [], phones: [], createdAt: '2026-12-01' }],
+  );
+  assert.equal(regGroups.length, 1);
+  assert.equal(regGroups[0].id, orderOnlyId);
+  assert.deepEqual(regGroups[0].orderIds, ['NLM-STRP-1']);
 });
 
 test('lead stage follows sales unless the operator chose it after the last sale', () => {

@@ -294,6 +294,7 @@ export function groupCustomerIdentities(
     const phones = node.phones.map(normalizeWhatsappDigits).filter(Boolean);
     nodes.set(key, { ...node, emails, phones });
     uf.find(key);
+    if (node.derivedId) uf.union(key, `id:${node.derivedId}`);
     for (const em of emails) uf.union(key, `e:${em}`);
     for (const ph of phones) uf.union(key, `p:${ph}`);
   };
