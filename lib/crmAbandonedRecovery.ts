@@ -7,9 +7,10 @@ import {
   renderRecoveryMessages,
   type RecoveryStepId,
 } from '@/lib/crmAbandonedRecoveryCopy';
-import { updateCustomerProfile } from '@/lib/crmCustomer360';
+import { listCustomerIndex, readCustomerProfile, updateCustomerProfile } from '@/lib/crmCustomer360';
 import { customerIdForIdentity, normalizeCustomerEmail } from '@/lib/crmIdentity';
 import type { CrmDatabase } from '@/lib/crmModel';
+import { resolveCustomerRecoveryLocale } from '@/lib/crmRecoveryLocale';
 import { readCrmDatabase } from '@/lib/crmStore';
 import {
   enqueueWhatsappOutboxItem,
@@ -20,7 +21,7 @@ import { isBlockedEmailRecipient, sendAttendeeEmail } from '@/lib/emailTransport
 import { parseEventDateToIso, todayInRome } from '@/lib/eventDateParse';
 import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { createCartResumeToken, createOrderResumeToken } from '@/lib/single-pass/auth';
-import { formatEurFromCents } from '@/lib/single-pass/catalog';
+import { formatEurFromCents, resolveCatalogSku } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import {
   listAllCartDrafts,
@@ -912,18 +913,41 @@ export function buildRecoveryUrlForEntry(
     ({ kind: 'order'; order: SinglePassOrder } | { kind: 'cart'; cart: AbandonedCartRecord }),
   siteOrigin = 'https://nightlifemilan.com',
   nowSec = Math.floor(Date.now() / 1000),
+  customerLocale?: LocaleCode,
 ): string {
   const origin = siteOrigin.replace(/\/+$/, '');
   if (entry.kind === 'order') {
     const o = entry.order;
-    const lp = localePrefix((o.locale || 'it') as LocaleCode);
+    const lp = localePrefix(customerLocale || ((o.locale || 'it') as LocaleCode));
     const rt = createOrderResumeToken(o.id, o.customer.email, nowSec);
     return `${origin}${lp}/checkout?order=${encodeURIComponent(o.id)}&rt=${encodeURIComponent(rt)}`;
   }
   const c = entry.cart;
-  const lp = localePrefix((c.locale || 'it') as LocaleCode);
+  const lp = localePrefix(customerLocale || ((c.locale || 'it') as LocaleCode));
   const ct = createCartResumeToken(c.cartSessionId, nowSec);
   return `${origin}${lp}/checkout?cart=${encodeURIComponent(c.cartSessionId)}&ct=${encodeURIComponent(ct)}`;
+}
+
+/** Language recorded by the concierge bot for this customer, looked up by phone and by identity. */
+async function readChatLanguage(
+  entry: ClassifiedAbandonedEntry,
+  phoneToProfileId: Map<string, string>,
+): Promise<string> {
+  const ids = new Set(
+    [phoneToProfileId.get(entry.validPhoneDigits), entry.customerIdentityKey].filter(
+      (x): x is string => Boolean(x),
+    ),
+  );
+  for (const id of ids) {
+    try {
+      const profile = await readCustomerProfile(id);
+      const language = profile?.conciergeLead?.language || profile?.language;
+      if (language) return language;
+    } catch {
+      // A missing profile must never stop a recovery message: the phone prefix still decides.
+    }
+  }
+  return '';
 }
 
 async function acquireRecoveryLock(now: Date): Promise<boolean> {
@@ -1076,6 +1100,18 @@ export async function runAbandonedRecoveryCycle(options?: {
     const emailWindowOpen = Boolean(options?.forceOutsideHours) || isWithinEmailSendWindow(now);
     const waWindowOpen = Boolean(options?.forceOutsideHours) || isWithinWhatsappSendWindow(now);
 
+    const phoneToProfileId = new Map<string, string>();
+    try {
+      for (const p of await listCustomerIndex()) {
+        for (const ph of p.phones) {
+          const digits = normalizeWhatsappDigits(ph);
+          if (digits) phoneToProfileId.set(digits, p.id);
+        }
+      }
+    } catch {
+      // Index unavailable: the language falls back to identity profile, then phone prefix.
+    }
+
     let dueCount = 0;
     let emailsSent = 0;
     let emailsDryRun = 0;
@@ -1109,14 +1145,22 @@ export async function runAbandonedRecoveryCycle(options?: {
 
       // Build recovery message context
       const stepSpec = entry.nextStepSpec;
-      const locale = (entry.kind === 'order' ? entry.order.locale : entry.cart.locale) || 'en';
+      const locale = resolveCustomerRecoveryLocale({
+        recordLocale: entry.kind === 'order' ? entry.order.locale : entry.cart.locale,
+        chatLanguage: await readChatLanguage(entry, phoneToProfileId),
+        phoneDigits: entry.validPhoneDigits,
+      });
       const fullName =
         entry.kind === 'order' ? entry.order.customer.fullName : entry.cart.customer?.fullName || '';
       const items = entry.kind === 'order' ? entry.order.items : entry.cart.items;
       const venueNames = Array.from(new Set(items.map((i) => i.venueName).filter(Boolean)));
       const venueSummary = venueNames.join(', ') || 'Nightlife Milan';
       const packageSummary = items
-        .map((i) => `${i.venueName} (${i.title} x${i.quantity})`)
+        .map((i) => {
+          const sku = resolveCatalogSku(i.skuId);
+          const title = sku ? (locale === 'it' ? sku.titleIt : sku.titleEn) : i.title;
+          return `${i.venueName} (${title} x${i.quantity})`;
+        })
         .join(', ');
 
       const cur = (
@@ -1134,7 +1178,7 @@ export async function runAbandonedRecoveryCycle(options?: {
         entry.kind === 'order'
           ? entry.order.id
           : `CART-${entry.cart.cartSessionId.slice(0, 8).toUpperCase()}`;
-      const recoveryUrl = buildRecoveryUrlForEntry(entry, siteOrigin, Math.floor(now.getTime() / 1000));
+      const recoveryUrl = buildRecoveryUrlForEntry(entry, siteOrigin, Math.floor(now.getTime() / 1000), locale);
       const unsubscribeUrl = entry.validEmail
         ? buildRecoveryUnsubscribeUrl(entry.validEmail, locale, siteOrigin)
         : `${siteOrigin}/api/crm/email-unsubscribe`;
