@@ -939,8 +939,3 @@ main img[data-lightbox-ready='true']:focus-visible {
     display: none;
   }
 }
-
-.nlm-cv-band {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 760px;
-}
