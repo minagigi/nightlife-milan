@@ -1,6 +1,7 @@
 import { mockEvents, mockVenues } from './data';
 import { OCTOBER_EVENTS } from './octoberEvents';
 import { weeklyEvents, WeeklyEvent } from './eventsConfig';
+import { isTemporarilyHiddenEventRecord } from './temporarilyHiddenVenues';
 import { MusicGenre, type Event, type Venue } from './types';
 import { physicalEventKey, eventNameCore } from './eventIdentity';
 import {
@@ -384,7 +385,9 @@ export async function getAllCalendarEvents(): Promise<{ event: Event; venue: Ven
   );
 
   // Deduplica finale per identità: una sola card per evento, ovunque.
-  return dedupeEventsByIdentity([...concreteItems, ...weeklyItems]);
+  return dedupeEventsByIdentity([...concreteItems, ...weeklyItems]).filter(
+    ({ event }) => !isTemporarilyHiddenEventRecord(event),
+  );
 }
 
 /** True se l'evento è di oggi o futuro nel fuso di Roma. Confronto per

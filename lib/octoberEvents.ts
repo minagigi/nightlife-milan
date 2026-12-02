@@ -2,6 +2,7 @@ import { resolveEventSlugToCanonical } from '@/lib/i18n/localizedSlugs35';
 import inventory from '@/lib/october-events/inventory.json';
 import { getOctoberEventCopy, getOctoberEventSlug } from '@/lib/october-events/copy';
 import { enabledLocaleCodes, type LocaleCode } from '@/lib/i18n/locales';
+import { isTemporarilyHiddenEventRecord } from '@/lib/temporarilyHiddenVenues';
 import type { OctoberEventRecord, OctoberInventory } from '@/lib/october-events/types';
 
 const OCTOBER_START = Date.parse('2026-10-01T00:00:00+02:00');
@@ -74,7 +75,7 @@ function validateInventory(source: OctoberInventory): readonly OctoberEventRecor
     if (seenSources.has(sourceKey)) throw new Error(`Duplicate October source occurrence: ${sourceKey}`);
     seenIds.add(event.id);
     seenSources.add(sourceKey);
-    return !event.excluded;
+    return !event.excluded && !isTemporarilyHiddenEventRecord(event);
   });
 }
 

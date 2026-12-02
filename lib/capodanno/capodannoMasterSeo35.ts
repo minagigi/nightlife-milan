@@ -982,6 +982,28 @@ export const CAPODANNO_MASTER_SEO_35: Readonly<Record<LocaleCode, CapodannoMaste
   },
 };
 
+import { TEMPORARILY_HIDDEN_VENUE_IDS } from '@/lib/temporarilyHiddenVenues';
+
+if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) {
+  for (const key of Object.keys(CAPODANNO_MASTER_SEO_35) as LocaleCode[]) {
+    const item = CAPODANNO_MASTER_SEO_35[key];
+    if (!item) continue;
+    (CAPODANNO_MASTER_SEO_35 as Record<LocaleCode, CapodannoMasterLocaleSeo>)[key] = {
+      ...item,
+      tocPartners: item.tocPartners.replace(/\b21\b/g, '20'),
+      partnerEyebrow: item.partnerEyebrow.replace(/\b21\b/g, '20'),
+      partnerTitle: item.partnerTitle.replace(/\b21\b/g, '20'),
+      partnerIntro: item.partnerIntro.replace(/\b21\b/g, '20'),
+      cityGuideCards: item.cityGuideCards.map((card) => ({
+        ...card,
+        body: card.body
+          .replace(/[,،、]\s*Il Gattopardo/gu, '')
+          .replace(/\s+وIl Gattopardo/gu, ''),
+      })) as unknown as CapodannoMasterLocaleSeo['cityGuideCards'],
+    };
+  }
+}
+
 export function getCapodannoMasterSeo35(locale: string): CapodannoMasterLocaleSeo {
   return CAPODANNO_MASTER_SEO_35[(locale as LocaleCode)] || CAPODANNO_MASTER_SEO_35.en;
 }

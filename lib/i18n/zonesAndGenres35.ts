@@ -1221,6 +1221,8 @@ interface GenreBaseMeta {
   topClubs: string[];
 }
 
+import { isTemporarilyHiddenVenueName } from '@/lib/temporarilyHiddenVenues';
+
 const GENRES_BASE: Record<string, GenreBaseMeta> = {
   techno: {
     nameEn: 'Techno & Underground', nameIt: 'Techno & Underground',
@@ -1593,4 +1595,11 @@ export function getTaxonomyHubUi35(kind: 'zones' | 'genres', locale: LocaleCode)
 
 export function getSupported35LocalesCount(): number {
   return ALL_35_LOCALES.length;
+}
+
+for (const zoneMeta of Object.values(ZONES_BASE)) {
+  zoneMeta.topClubs = zoneMeta.topClubs.filter((c) => !isTemporarilyHiddenVenueName(c));
+}
+for (const genreMeta of Object.values(GENRES_BASE)) {
+  genreMeta.topClubs = genreMeta.topClubs.filter((c) => !isTemporarilyHiddenVenueName(c));
 }

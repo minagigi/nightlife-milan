@@ -9,7 +9,14 @@ import {
 } from '../lib/capodannoEvents';
 import { getCapodannoLocalizedEventContent } from '../lib/capodanno/i18n';
 import { capodannoEventPath } from '../lib/capodanno/routes';
-import { mockGuides, mockVenues, getVenues, getGuideBySlug } from '../lib/data';
+import {
+  mockGuides,
+  mockVenues,
+  getVenues,
+  getGuideBySlug,
+  getRawVenueByIdIncludingHidden,
+} from '../lib/data';
+import { isTemporarilyHiddenVenueId } from '../lib/temporarilyHiddenVenues';
 import { GUIDE_HERO_IMAGES_114, GUIDE_INLINE_IMAGES_114 } from '../lib/guideImagesMap114';
 import { GUIDE_100_SLUGS_MAP } from '../lib/i18n/guideSlugs100Map';
 import { ALL_35_LOCALES, resolveExistingGuideId } from '../lib/i18n/localizedSlugs35';
@@ -244,8 +251,11 @@ test('Reggaeton 35L, Just Me (ex Just Cavalli, zero Roberto Cavalli), Gattopardo
 
   const justMe = mockVenues.find((v) => v.id === 'v-justme');
   assert.ok(justMe, 'Missing v-justme venue');
-  const gattopardo = mockVenues.find((v) => v.id === 'v-gattopardo');
-  assert.ok(gattopardo, 'Missing v-gattopardo venue');
+  if (isTemporarilyHiddenVenueId('v-gattopardo')) {
+    assert.equal(mockVenues.some((v) => v.id === 'v-gattopardo'), false);
+  }
+  const gattopardo = getRawVenueByIdIncludingHidden('v-gattopardo');
+  assert.ok(gattopardo, 'Missing raw v-gattopardo venue');
 
   for (const loc of ALL_35_LOCALES) {
     const jmName = justMe.localizedContent.name[loc] || justMe.localizedContent.name.en;
@@ -331,9 +341,10 @@ test('PILLAR_HEADLINE_35 & buildTasteExplorerData preserve SEO headlines, honest
     }
   }
 
+  const expectedPartnerExplorerCount = isTemporarilyHiddenVenueId('v-gattopardo') ? 18 : 19;
   for (const loc of ALL_35_LOCALES) {
     const clubExp = buildTasteExplorerData('clubbing', loc, `https://nightlifemilan.com/${loc}/guides/test`);
-    assert.equal(clubExp.items.length, 19, `Expected 19 partner clubs for ${loc}`);
+    assert.equal(clubExp.items.length, expectedPartnerExplorerCount, `Expected ${expectedPartnerExplorerCount} partner clubs for ${loc}`);
     assert.ok(clubExp.filterOptions.length >= 4);
     for (const item of clubExp.items) {
       assert.ok(item.waHref.startsWith('https://wa.me/393519127047'), `Invalid WhatsApp link on ${item.id} (${loc})`);

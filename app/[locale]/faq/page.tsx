@@ -6,6 +6,7 @@ import Link from '@/components/LocalizedLink';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { getHubSeoMeta35 } from '@/lib/i18n/hubSeoMeta35';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
+import { TEMPORARILY_HIDDEN_VENUE_IDS } from '@/lib/temporarilyHiddenVenues';
 import { EntryFormulaMatrix, VipQuoteCalculator } from '@/components/NightlifeExpansionModules';
 import EditorialPageSections from '@/components/EditorialPageSections';
 import PageContextualToc from '@/components/PageContextualToc';
@@ -115,7 +116,9 @@ export default async function FAQPage({ params }: Props) {
       faqs: [
         {
           q: tr(locale, "What is the dress code for Milan clubs?", "Qual è il dress code per i club di Milano?"),
-          a: tr(locale, 'Milan has one of the strictest dress codes in Europe. Luxury clubs (Just Me, Armani Privé, Gattopardo) require strictly elegant attire: long trousers for men, no technical sneakers, no caps, no tracksuits. Younger clubs (Play Club, Repvblic) accept smart casual or urban chic.', 'Milano ha uno dei dress code più rigorosi in Europa. I club di lusso (Just Me, Armani Privé, Gattopardo) richiedono abbigliamento elegante obbligatorio: pantaloni lunghi per uomo, no sneakers tecniche, no cappelli, no tute. I club più giovani (Play Club, Repvblic) accettano uno stile smart casual o urban chic.'),
+          a: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+            ? tr(locale, 'Milan has one of the strictest dress codes in Europe. Luxury clubs (Just Me, Armani Privé) require strictly elegant attire: long trousers for men, no technical sneakers, no caps, no tracksuits. Younger clubs (Play Club, Repvblic) accept smart casual or urban chic.', 'Milano ha uno dei dress code più rigorosi in Europa. I club di lusso (Just Me, Armani Privé) richiedono abbigliamento elegante obbligatorio: pantaloni lunghi per uomo, no sneakers tecniche, no cappelli, no tute. I club più giovani (Play Club, Repvblic) accettano uno stile smart casual o urban chic.')
+            : tr(locale, 'Milan has one of the strictest dress codes in Europe. Luxury clubs (Just Me, Armani Privé, Gattopardo) require strictly elegant attire: long trousers for men, no technical sneakers, no caps, no tracksuits. Younger clubs (Play Club, Repvblic) accept smart casual or urban chic.', 'Milano ha uno dei dress code più rigorosi in Europa. I club di lusso (Just Me, Armani Privé, Gattopardo) richiedono abbigliamento elegante obbligatorio: pantaloni lunghi per uomo, no sneakers tecniche, no cappelli, no tute. I club più giovani (Play Club, Repvblic) accettano uno stile smart casual o urban chic.'),
         },
         {
           q: tr(locale, "Can I get in wearing sneakers?", "Posso entrare in sneakers?"),

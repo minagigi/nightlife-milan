@@ -18,6 +18,7 @@ import { enabledLocaleCodes, localePrefix } from '../lib/i18n/locales';
 import { getLocalizedVenueSlug35, SLUG_TOKENS_35 } from '../lib/i18n/localizedSlugs35';
 import { generateClubSchema, getLocalizedText } from '../lib/seo';
 import { buildCoreHubSitemapEntries, buildEventsSitemapEntries } from '../lib/sitemapBuilder';
+import { isTemporarilyHiddenVenueId } from '../lib/temporarilyHiddenVenues';
 import {
   buildCityQualifiedVenueH1,
   buildVenueAuthorityFaqs,
@@ -25,7 +26,7 @@ import {
 } from '../lib/venueAuthority33';
 import { middleware } from '../middleware';
 
-const OFFICIAL_21_PARTNER_SPECS = [
+const OFFICIAL_21_PARTNER_SPECS = ([
   { id: 'v-justme', stem: 'Just Me', capSlug: 'capodanno-justme-milano-torre-branca' },
   { id: 'v-pineta', stem: 'Pineta', capSlug: 'capodanno-pineta-milano' },
   { id: 'v-voya', stem: 'Voya Rooftop', capSlug: 'capodanno-voya-rooftop-milano' },
@@ -47,7 +48,7 @@ const OFFICIAL_21_PARTNER_SPECS = [
   { id: 'v-11clubroom', stem: '11Clubroom', capSlug: 'capodanno-11clubroom-milano' },
   { id: 'v-gattopardo', stem: 'Il Gattopardo', capSlug: 'capodanno-il-gattopardo-milano' },
   { id: 'v-justme-garda', stem: 'JustMe Garda Lake', capSlug: 'capodanno-justme-garda-lake' },
-] as const;
+] as const).filter((p) => !isTemporarilyHiddenVenueId(p.id));
 
 test('Deliverable A: CAPODANNO_MASTER_SEO_35 puts native Capodanno Milano keyword at index 0 across all 35 languages', () => {
   assert.equal(enabledLocaleCodes.length, 35);

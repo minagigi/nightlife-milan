@@ -27,10 +27,11 @@ import type { PublishedLanguagePaths } from '@/lib/languageRouteResolver';
 import { halloweenNavigation, halloweenPath } from '@/lib/halloween/routes';
 import { capodannoNavigation, capodannoPath } from '@/lib/capodanno/routes';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
+import { isTemporarilyHiddenClubSlug } from '@/lib/temporarilyHiddenVenues';
 
 const anyLocalePrefixRe = new RegExp(`^\\/(${LOCALES.map((l) => l.code).join('|')})(\\/|$)`);
 
-const MEGA_FEATURED_CLUBS = [
+const MEGA_FEATURED_CLUBS = ([
   { name: 'Just Me Milano', zone: 'Parco Sempione · Torre Branca', slug: 'just-me-milano' },
   { name: 'Pineta Milano', zone: 'Porta Garibaldi · Via Messina 38', slug: 'pineta-club-milano' },
   { name: 'Voya Rooftop', zone: 'Portello Skyline · 20° Piano', slug: 'voya-rooftop-milan' },
@@ -53,7 +54,7 @@ const MEGA_FEATURED_CLUBS = [
   { name: 'Il Gattopardo', zone: 'Sempione · Ex Chiesa', slug: 'gattopardo-milano' },
   { name: 'JustMe Garda Lake', zone: 'Lago di Garda · Lonato del Garda', slug: 'justme-garda-lake' },
   { name: 'Terrazza Duomo 21', zone: 'Piazza del Duomo 21', slug: 'terrazza-21' },
-] as const;
+] as const).filter((club) => !isTemporarilyHiddenClubSlug(club.slug));
 
 const MOBILE_MENU_COPY = {
   en: { menu: 'Navigation menu', close: 'Close navigation menu' },

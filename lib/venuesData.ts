@@ -1,9 +1,10 @@
 import { rooftopVenueBatch } from './venueRooftopBatch';
 import { superClubVenueBatch } from './venueSuperClubBatch';
 import { bergamoBresciaVenueBatch } from './bergamo-brescia/clubsSeed';
+import { isTemporarilyHiddenVenueId } from './temporarilyHiddenVenues';
 import { Venue, MilanZone, VenueCategory } from './types';
 
-export const venuesData: Venue[] = [
+const ALL_RAW_VENUES_DATA: Venue[] = [
   {
     id: "v-justme",
     slugs: { en: "just-me-milano", it: "just-me-milano" },
@@ -1251,10 +1252,10 @@ export const venuesData: Venue[] = [
   }
 ];
 
-const existingIds = new Set(venuesData.map((v) => v.id));
+const existingIds = new Set(ALL_RAW_VENUES_DATA.map((v) => v.id));
 for (const extra of [...rooftopVenueBatch, ...superClubVenueBatch, ...bergamoBresciaVenueBatch]) {
   if (!existingIds.has(extra.id)) {
-    venuesData.push(extra);
+    ALL_RAW_VENUES_DATA.push(extra);
     existingIds.add(extra.id);
   }
 }
@@ -1283,7 +1284,7 @@ const OFFICIAL_PARTNER_IDS = new Set<string>([
   'v-justme-garda',
 ]);
 
-for (const v of venuesData) {
+for (const v of ALL_RAW_VENUES_DATA) {
   if (OFFICIAL_PARTNER_IDS.has(v.id)) {
     v.isManaged = true;
   }
@@ -1298,7 +1299,7 @@ const EXACT_VENUE_PRIORITY_SCORES: Record<string, number> = {
   'v-repvblic': 950,
 };
 
-for (const v of venuesData) {
+for (const v of ALL_RAW_VENUES_DATA) {
   const exactScore = EXACT_VENUE_PRIORITY_SCORES[v.id];
   if (exactScore !== undefined) {
     v.priorityScore = exactScore;
@@ -1312,10 +1313,16 @@ for (const v of venuesData) {
   }
 }
 
-venuesData.sort((a, b) => {
+ALL_RAW_VENUES_DATA.sort((a, b) => {
   const rankA = EXACT_VENUE_PRIORITY_SCORES[a.id] ?? -1;
   const rankB = EXACT_VENUE_PRIORITY_SCORES[b.id] ?? -1;
   if (rankA !== rankB) return rankB - rankA;
   if (b.priorityScore !== a.priorityScore) return b.priorityScore - a.priorityScore;
   return a.localizedContent.name.en.localeCompare(b.localizedContent.name.en);
 });
+
+export const allVenuesIncludingTemporarilyHidden: readonly Venue[] = ALL_RAW_VENUES_DATA;
+
+export const venuesData: Venue[] = ALL_RAW_VENUES_DATA.filter(
+  (v) => !isTemporarilyHiddenVenueId(v.id),
+);

@@ -1,5 +1,9 @@
 import { getCapodannoOfficialPosterSrc } from '@/lib/seoEventImages';
 import { OCTOBER_EVENTS_INVENTORY } from '@/lib/octoberEvents';
+import {
+  isTemporarilyHiddenEventRecord,
+  isTemporarilyHiddenSinglePassVenueId,
+} from '@/lib/temporarilyHiddenVenues';
 import type { OctoberEventOffer, OctoberEventRecord } from '@/lib/october-events/types';
 import {
   THANKSGIVING_JUSTME_POSTER_SRC,
@@ -5807,6 +5811,13 @@ export function isCheckoutItemAllowed(
   sku: Pick<SinglePassSku, 'venueId'>,
   channel: 'single-pass' | 'venue',
 ): { ok: true } | { ok: false; code: 'VENUE_BOOKING_EXTERNAL_ONLY' | 'VENUE_DIRECT_CHECKOUT_DISABLED'; message: string } {
+  if (isTemporarilyHiddenSinglePassVenueId(sku.venueId)) {
+    return {
+      ok: false,
+      code: 'VENUE_DIRECT_CHECKOUT_DISABLED',
+      message: 'This venue is temporarily unavailable for online booking.',
+    };
+  }
   if (DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has(sku.venueId)) {
     return {
       ok: false,
@@ -5909,6 +5920,7 @@ export function getVenueIdByEventSlug(eventSlug: string): SinglePassVenueId | nu
 }
 
 export function getSkusForVenue(venueId: SinglePassVenueId): SinglePassSku[] {
+  if (isTemporarilyHiddenSinglePassVenueId(venueId)) return [];
   return SINGLE_PASS_SKUS.filter((s) => s.venueId === venueId);
 }
 
@@ -5976,6 +5988,7 @@ export function isConfirmedUpcomingInventoryEvent(
   nowMs = Date.now(),
 ): event is OctoberEventRecord {
   if (!event) return false;
+  if (isTemporarilyHiddenEventRecord(event)) return false;
   if (isDirectCheckoutExcludedInventoryVenue(event)) return false;
   if (event.excluded || event.sourceConflict) return false;
   if (

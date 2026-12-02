@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { CAPODANNO_EVENTS } from '../lib/capodannoEvents';
+import { getTemporarilyHiddenCapodannoSlugs } from '../lib/temporarilyHiddenVenues';
 import { HALLOWEEN_ASSETS, HALLOWEEN_CONTENT, HALLOWEEN_MEMBERSHIP } from '../lib/halloween/content';
 import { selectHalloweenEvents, validateHalloweenContent } from '../lib/halloween/contract';
 import { halloweenHubCollections } from '../lib/halloween/selection';
@@ -28,7 +29,7 @@ test('Halloween hub selection and canonical invariants hold after Stage Entertai
 });
 
 test('Capodanno and October inventories exclude removed Stage Entertainment venues', () => {
-  assert.equal(CAPODANNO_EVENTS.length, 158);
+  assert.equal(CAPODANNO_EVENTS.length, 158 - getTemporarilyHiddenCapodannoSlugs().size);
   for (const ev of CAPODANNO_EVENTS) {
     assert.equal(/teatro-lirico|teatro-nazionale|lirico.*nazionale/i.test(ev.slug), false);
   }

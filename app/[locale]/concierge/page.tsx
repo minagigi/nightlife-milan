@@ -11,6 +11,7 @@ import { CONTACT } from '@/config/contact';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { getHubSeoMeta35 } from '@/lib/i18n/hubSeoMeta35';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
+import { isTemporarilyHiddenVenueName } from '@/lib/temporarilyHiddenVenues';
 import {
   VipQuoteCalculator,
   PrioritySixShowcase,
@@ -483,7 +484,9 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
               ))}
             </div>
             <div className="flex flex-wrap gap-2">
-              {['Just Me', 'Pineta Club', 'Voya Rooftop', 'Repvblic', '55 Milano', 'Carlsberg ØL', 'Magazzini Generali', 'Bobino', 'The Club', 'Tocqueville 13', 'TOM.', 'MIB Milano', 'Dazi', 'Hollywood', 'Gattopardo', 'Terrazza Duomo 21'].map((v) => (
+              {['Just Me', 'Pineta Club', 'Voya Rooftop', 'Repvblic', '55 Milano', 'Carlsberg ØL', 'Magazzini Generali', 'Bobino', 'The Club', 'Tocqueville 13', 'TOM.', 'MIB Milano', 'Dazi', 'Hollywood', 'Gattopardo', 'Terrazza Duomo 21']
+                .filter((v) => !isTemporarilyHiddenVenueName(v))
+                .map((v) => (
                 <span key={v} className="px-3.5 py-1.5 border border-[#F6F1E7]/14 bg-[#0B0A09] text-[#E4DDD0] text-xs font-mono tracking-wider">
                   {v}
                 </span>

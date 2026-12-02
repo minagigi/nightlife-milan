@@ -28,9 +28,10 @@ import {
   getVenueAuthoritySpec,
   VENUE_AUTHORITY_33,
 } from '../lib/venueAuthority33';
+import { TEMPORARILY_HIDDEN_VENUE_IDS } from '../lib/temporarilyHiddenVenues';
 
 test('Pillar A: all 47 active public venues have full authority specs, SERP meta, FAQs, and rich Club schema', () => {
-  assert.equal(mockVenues.length, 47);
+  assert.equal(mockVenues.length, 47 - TEMPORARILY_HIDDEN_VENUE_IDS.size);
   assert.equal(Object.keys(VENUE_AUTHORITY_33).length, 47);
   assert.equal(Object.keys(CLUB_SERP_35).length, 35);
 

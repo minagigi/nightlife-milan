@@ -10,6 +10,12 @@ import {
   getCapodannoPriorityRank as getBaseCapodannoPriorityRank,
 } from './capodanno/partnerPrioritySlugs';
 import type { CapodannoHubCluster } from './capodanno/partnerPrioritySlugs';
+import {
+  TEMPORARILY_HIDDEN_VENUE_IDS,
+  isTemporarilyHiddenCapodannoSlug,
+  isTemporarilyHiddenClubSlug,
+  isTemporarilyHiddenVenueName,
+} from './temporarilyHiddenVenues';
 
 export {
   CAPODANNO_HEAD_13_SLUGS,
@@ -1674,18 +1680,29 @@ const UNSORTED_CAPODANNO_EVENTS: CapodannoEventItem[] = SEEDS.map((rawSeed: any[
   };
 });
 
-export const CAPODANNO_EVENTS: readonly CapodannoEventItem[] = [...UNSORTED_CAPODANNO_EVENTS].sort(
+export const allCapodannoEventsIncludingTemporarilyHidden: readonly CapodannoEventItem[] = [...UNSORTED_CAPODANNO_EVENTS].sort(
   (a, b) =>
     getCapodannoPriorityRank(a.slug, 'capodanno-2027', a.province, a.city) -
     getCapodannoPriorityRank(b.slug, 'capodanno-2027', b.province, b.city)
 );
 
+export const CAPODANNO_EVENTS: readonly CapodannoEventItem[] =
+  allCapodannoEventsIncludingTemporarilyHidden.filter(
+    (item) => !isTemporarilyHiddenCapodannoSlug(item.slug),
+  );
+
 export const OPEN_CAPODANNO_EVENTS_COUNT: number = CAPODANNO_EVENTS.filter(
   (item) => !item.closedForNye && !item.soldOutForNye,
 ).length;
 
+const cleanCapodannoTextIfHidden = (value: string): string => {
+  const withCount = value.replace(/__OPEN_COUNT__/g, String(OPEN_CAPODANNO_EVENTS_COUNT));
+  if (!TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) return withCount;
+  return withCount.replace(/,\s*Il Gattopardo/g, '');
+};
+
 const replaceOpenCapodannoCount = (value: string): string =>
-  value.replace(/__OPEN_COUNT__/g, String(OPEN_CAPODANNO_EVENTS_COUNT));
+  cleanCapodannoTextIfHidden(value);
 
 export const CAPODANNO_CATEGORY_PAGES: readonly CapodannoCategoryPageDef[] = RAW_CAPODANNO_CATEGORY_PAGES.map(
   (page) => ({
@@ -1723,6 +1740,7 @@ export function getCapodannoHubClusterForEvent(item: Pick<CapodannoEventItem, 's
 }
 
 export function getCapodannoEventBySlug(slug: string): CapodannoEventItem | undefined {
+  if (isTemporarilyHiddenCapodannoSlug(slug)) return undefined;
   return CAPODANNO_EVENTS.find((item) => item.slug === slug);
 }
 
@@ -1944,6 +1962,9 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
 };
 
 export function getCapodannoEventForClub(clubSlug: string, clubName?: string): CapodannoEventItem | undefined {
+  if (isTemporarilyHiddenClubSlug(clubSlug) || isTemporarilyHiddenVenueName(clubName)) {
+    return undefined;
+  }
   const normalized = (clubSlug || '').toLowerCase().trim();
   const mappedSlug = CLUB_SLUG_TO_CAPODANNO_SLUG[normalized];
   if (mappedSlug) {

@@ -18,12 +18,14 @@ import {
   isLightboxEligibleSrc,
   resolveFullResImageSrc,
 } from '../lib/lightboxEligibility';
+import { getTemporarilyHiddenCapodannoSlugs } from '../lib/temporarilyHiddenVenues';
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
 test('Capodanno 2027 ordering places all 20 head+partner venues before non-partners and pins Ortodosso + Garda Lake to the tail', () => {
+  const expectedPartnerCount = 20 - getTemporarilyHiddenCapodannoSlugs().size;
   assert.equal(CAPODANNO_HEAD_13_SLUGS.length, 13);
-  assert.equal(CAPODANNO_PARTNER_PRIORITY_SLUGS.length, 20);
+  assert.equal(CAPODANNO_PARTNER_PRIORITY_SLUGS.length, expectedPartnerCount);
   assert.equal(CAPODANNO_PARTNER_PRIORITY_SLUGS[0], 'capodanno-justme-milano-torre-branca');
   assert.equal(CAPODANNO_PARTNER_PRIORITY_SLUGS[1], 'capodanno-pineta-milano');
   assert.equal(CAPODANNO_PARTNER_PRIORITY_SLUGS[2], 'capodanno-voya-rooftop-milano');
@@ -52,7 +54,12 @@ test('Capodanno 2027 ordering places all 20 head+partner venues before non-partn
   const stkIndex = CAPODANNO_EVENTS.findIndex((e) => e.slug === 'capodanno-stk-milan');
   const td21Index = CAPODANNO_EVENTS.findIndex((e) => e.slug === 'capodanno-terrazza-duomo-21');
   const radioIndex = CAPODANNO_EVENTS.findIndex((e) => e.slug === 'capodanno-radio-rooftop-milano');
-  assert.ok(stkIndex >= 20 && td21Index >= 20 && radioIndex >= 20, `Expected STK/TD21/Radio after all 20 partners`);
+  assert.ok(
+    stkIndex >= expectedPartnerCount &&
+      td21Index >= expectedPartnerCount &&
+      radioIndex >= expectedPartnerCount,
+    `Expected STK/TD21/Radio after all ${expectedPartnerCount} active partners`,
+  );
 
   for (const partnerSlug of CAPODANNO_PARTNER_PRIORITY_SLUGS) {
     const idx = CAPODANNO_EVENTS.findIndex((e) => e.slug === partnerSlug);

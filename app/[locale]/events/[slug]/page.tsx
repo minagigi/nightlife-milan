@@ -91,6 +91,8 @@ import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import PageContextualToc from '@/components/PageContextualToc';
 import { getTocLabel35 } from '@/lib/i18n/contextualSilo35';
 import { seoRobots } from '@/lib/seoMetadata';
+import { isHiddenCapodannoEventLocalizedSlug } from '@/lib/capodanno/routes';
+import { isTemporarilyHiddenEventSlug } from '@/lib/temporarilyHiddenVenues';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { tr } from '@/lib/i18n/t';
 import { getLocaleDef, hreflangAlternates, indexedLocaleCodes, localePrefix, canonicalPageUrl, type LocaleCode } from '@/lib/i18n/locales';
@@ -299,6 +301,9 @@ function buildCapodannoEventMetadata(baseSlug: string, locale: string): Metadata
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug: rawSlug } = await params;
+  if (isHiddenCapodannoEventLocalizedSlug(rawSlug) || isTemporarilyHiddenEventSlug(rawSlug)) {
+    notFound();
+  }
   const slug = rawSlug === 'keinemusik-milano-25-settembre-2026' ? 'keinemusik-milan-25-september-2026' : rawSlug;
   if (slug === halloweenNavigation(locale).slug) return halloweenMetadata(locale as LocaleCode);
   if (resolveChristmasVoyaSlug(slug)) {
@@ -711,6 +716,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function EventPage({ params }: Props) {
   const { locale, slug } = await params;
+  if (isHiddenCapodannoEventLocalizedSlug(slug) || isTemporarilyHiddenEventSlug(slug)) {
+    notFound();
+  }
   if (slug === 'keinemusik-milano-25-settembre-2026') {
     permanentRedirect(`${localePrefix(locale)}/${getLocalizedDir35('events', locale)}/keinemusik-milan-25-september-2026`);
   }

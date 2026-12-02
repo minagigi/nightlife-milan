@@ -135,11 +135,11 @@
 - **Profile:** Historic indoor club and monumental summer garden inside the Triennale di Milano park. Famous for Wednesday International University Nights (`International Week`) and weekend garden parties.
 - **Music:** Commercial, Reggaeton, House, EDM. **VIP Tables:** `€250–€800`.
 
-#### 11. Il Gattopardo (`https://nightlifemilan.com/clubs/gattopardo-milano`)
-- **Address:** Via Piero della Francesca 47, 20154 Milano (`M5 Gerusalemme`)
-- **Open:** Wednesday, Friday, Saturday (`20:00–05:00`)
-- **Profile:** Breathtaking early-20th-century deconsecrated neo-Baroque church converted into a luxury dinner-show theatre and nightclub with a giant central crystal chandelier above the DJ altar.
-- **Music:** Dinner Show, Italian Sing-Along, Commercial House. **VIP Tables:** `€300–€1,000`.
+#### 11. Dazi Milano (`https://nightlifemilan.com/clubs/dazi-milano`)
+- **Address:** Piazza Sempione 1 (Arco della Pace), 20154 Milano (`M5 Domodossola` / `M2 Lanza`)
+- **Open:** Wednesday to Sunday (`19:00–03:30`)
+- **Profile:** Historic neoclassical tollhouse pavilion flanking Arco della Pace, offering refined cocktail mixology, dinner service, and vibrant late-night DJ sets overlooking Parco Sempione.
+- **Music:** Cocktail Lounge, House, Commercial. **VIP Tables:** `€250–€800`.
 
 #### 12. Volt Club (`https://nightlifemilan.com/clubs/volt-club-milano`)
 - **Address:** Via Molino delle Armi 16, 20123 Milano (Porta Genova / Ticinese / Navigli)
@@ -272,7 +272,7 @@
 - **Wednesday:** **Just Me Milano** · **Aria Club San Siro** (Midweek Garden/Arena & Champions League Afterparty) · **Pineta Milano** · **Repvblic** · **Old Fashion** (`International Week`) · **55 Milano** · **Voya Rooftop**.
 - **Thursday:** **Just Me Milano** · **Pineta Milano** (Singing Dinner & Club) · **55 Milano** · **Voya Rooftop** · **Volt Club** · **The Club**.
 - **Friday:** **Just Me Milano** · **Pineta Milano** (`Aperitivo Cantato` + `Noche de Perreo` Reggaeton) · **Aria Club San Siro** · **55 Milano** (1,000 sqm Dinner Show & Graduation Hub) · **Voya Rooftop 20th Floor** · **Repvblic** · **Volt** · **Alcatraz** · **Magazzini Generali**.
-- **Saturday:** **Just Me Milano** · **Pineta Milano** · **Aria Club San Siro** · **55 Milano** · **Voya Rooftop 20th Floor** · **Repvblic** · **Amnesia** · **Volt** · **Gattopardo** · **Tocqueville 13** · **Alcatraz**.
+- **Saturday:** **Just Me Milano** · **Pineta Milano** · **Aria Club San Siro** · **55 Milano** · **Voya Rooftop 20th Floor** · **Repvblic** · **Amnesia** · **Volt** · **Tocqueville 13** · **Alcatraz**.
 - **Sunday:** **Just Me Milano** (Open 7/7 Sunday Luxury Party) · **Aria Club San Siro** (Sunday Ritual & Serie A Post-Match) · **Pineta Milano** (Sunday Singing Aperitivo & Club) · **55 Milano** (Grand Sunday Apericena) · **Voya Rooftop** (Sunset Skyline Session).
 
 ---
@@ -280,9 +280,9 @@
 ## 8. Map of the 14 Milan Nightlife Districts (`/zones/[slug]`)
 
 1. **Corso Como & Porta Nuova (`/zones/corso-como`):** Pedestrian luxury nightlife runway. Home to **Pineta**, **Hollywood**, **Loolapaloosa**, **Tocqueville 13**.
-2. **Parco Sempione & Arco della Pace (`/zones/parco-sempione`):** Green monumental park & open-air cocktail lounges. Home to **Just Me (Torre Branca)** and **Old Fashion (Triennale)**.
+2. **Parco Sempione & Arco della Pace (`/zones/parco-sempione`):** Green monumental park & open-air cocktail lounges. Home to **Just Me (Torre Branca)** and **Dazi Milano (Arco della Pace)**.
 3. **San Siro & Ippodromo (`/zones/san-siro`):** Stadium & green garden district (`M5 Lilla`). Home to **Aria Club (150m from San Siro)**.
-4. **CityLife & Portello (`/zones/citylife-portello`):** Futuristic skyscraper & loft district. Home to **55 Milano**, **Voya Rooftop (20th Floor)**, and **Il Gattopardo**.
+4. **CityLife & Portello (`/zones/citylife-portello`):** Futuristic skyscraper & loft district. Home to **55 Milano** and **Voya Rooftop (20th Floor)**.
 5. **Brera (`/zones/brera`):** Cobblestone artistic quarter with luxury wine bars, boutique hotels, and pre-club dining.
 6. **Navigli & Porta Genova (`/zones/navigli`):** Canal-side aperitivo strip and underground electronic clubs (**Volt Club** nearby).
 7. **Isola (`/zones/isola`):** Creative neighborhood beneath Bosco Verticale with craft cocktail bars, jazz clubs (Blue Note), and **Alcatraz** nearby.
@@ -302,7 +302,7 @@
 2. `milan-nightlife-ultimate-guide-2026` · Complete Insider Guide to Milan Clubs & VIP Tables.
 3. `milan-vip-table-booking-bottle-service-guide` · How VIP Table Minimum Spend & Bottle Service Work in Milan.
 4. `milan-club-dress-code-door-selection-guide` · How to Pass Door Selection (`Selezione all'Ingresso`) at Every Milan Club.
-5. `best-aperitivo-cantato-dinner-show-milan` · Guide to Singing Aperitivo & Dinner Shows (Pineta, 55 Milano, Just Me, Gattopardo).
+5. `best-aperitivo-cantato-dinner-show-milan` · Guide to Singing Aperitivo & Dinner Shows (Pineta, 55 Milano, Just Me, MIB Milano).
 6. `best-rooftop-bars-sky-lounges-milan` · Panoramic Rooftops & Sky Bars (Voya 20th Floor, Terrazza Duomo 21).
 7. `graduation-party-festa-di-laurea-milan-guide` · Organizing a Graduation Party (`Festa di Laurea`) in Milan.
 8. `bachelorette-hen-stag-party-milan-guide` · Bachelorette & Bachelor VIP Packages in Milan.
@@ -319,7 +319,7 @@
 
 1. **House & Tech-House (`/genres/house`):** Just Me, Aria Club, Voya Rooftop, Amnesia, Volt.
 2. **Afro-House & Tribal (`/genres/afro-house`):** Voya Rooftop 20th Floor, Just Me, Volt, Aria Club.
-3. **Dinner Show & Singing Aperitivo (`/genres/dinner-show`):** Pineta Milano, 55 Milano, Just Me, Il Gattopardo.
+3. **Dinner Show & Singing Aperitivo (`/genres/dinner-show`):** Pineta Milano, 55 Milano, Just Me, MIB Milano.
 4. **Reggaeton & Urban Latin (`/genres/reggaeton`):** Pineta Milano (`Noche de Perreo`), Aria Club, Tocqueville 13, Alcatraz.
 5. **Hip-Hop, Trap & R&B (`/genres/hip-hop`):** Repvblic Milano (`Dirty Monday`), The Club, Aria Club, Tocqueville 13.
 6. **Techno & Underground (`/genres/techno`):** Volt Club, Magazzini Generali, Tunnel Club, Amnesia.

@@ -29,11 +29,12 @@ import {
   THANKSGIVING_JUSTME_SLUGS_35,
   getThanksgivingJustMeContent,
 } from '../lib/thanksgiving/justme35';
+import { isTemporarilyHiddenCapodannoSlug } from '../lib/temporarilyHiddenVenues';
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
 test('Partner & non-partner venues with verified prices enable internal checkout at +20% Concierge & Transaction Fees (29 Nov 2026 rule)', () => {
-  const verifiedPartnerCheckouts: ReadonlyArray<readonly [string, string]> = [
+  const verifiedPartnerCheckouts: ReadonlyArray<readonly [string, string]> = ([
     ['capodanno-justme-milano-torre-branca', 'justme'],
     ['capodanno-justme-garda-lake', 'justme-garda'],
     ['capodanno-pineta-milano', 'pineta'],
@@ -43,7 +44,7 @@ test('Partner & non-partner venues with verified prices enable internal checkout
     ['capodanno-gate-milano', 'gate'],
     ['capodanno-tom-the-ordinary-market-milano', 'tom-milano'],
     ['capodanno-il-gattopardo-milano', 'il-gattopardo'],
-  ];
+  ] as const).filter(([slug]) => !isTemporarilyHiddenCapodannoSlug(slug));
 
   for (const [slug, expectedVid] of verifiedPartnerCheckouts) {
     const ev = CAPODANNO_EVENTS.find((e) => e.slug === slug);

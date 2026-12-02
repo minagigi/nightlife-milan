@@ -1,4 +1,5 @@
 import { resolveEventSlugToCanonical } from './i18n/localizedSlugs35';
+import { isTemporarilyHiddenEventRecord } from './temporarilyHiddenVenues';
 export interface WeeklyEvent {
   id: string;
   clubSlug: string;
@@ -81,7 +82,7 @@ export const getWeeklyEventBySlug = (slug: string): WeeklyEvent | undefined => {
   );
 };
 
-export const weeklyEvents: WeeklyEvent[] = [
+const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
   {
     id: 'justme-monday',
     clubSlug: 'justme',
@@ -4268,3 +4269,9 @@ export const weeklyEvents: WeeklyEvent[] = [
     priority: 84
   }
 ];
+
+export const allWeeklyEventsIncludingTemporarilyHidden: readonly WeeklyEvent[] = RAW_WEEKLY_EVENTS;
+
+export const weeklyEvents: WeeklyEvent[] = RAW_WEEKLY_EVENTS.filter(
+  (ev) => !isTemporarilyHiddenEventRecord(ev),
+);

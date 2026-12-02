@@ -11,6 +11,7 @@ import Link from '@/components/LocalizedLink';
 import Image from 'next/image';
 import { mockZones } from '@/lib/data';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
+import { TEMPORARILY_HIDDEN_VENUE_IDS } from '@/lib/temporarilyHiddenVenues';
 import {
   NeighborhoodCommutePlanner,
   VipQuoteCalculator,
@@ -193,7 +194,9 @@ export default async function ZonesPage({
             {
               label: getZoneLocalized35('navigli', loc).vibe,
               zone: 'Navigli · Brera · Arco della Pace',
-              desc: '55 Milano (Via Piero della Francesca 55), Volt Club, Il Gattopardo & canal cocktail terraces.',
+              desc: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+                ? '55 Milano (Via Piero della Francesca 55), Volt Club, Dazi Milano & canal cocktail terraces.'
+                : '55 Milano (Via Piero della Francesca 55), Volt Club, Il Gattopardo & canal cocktail terraces.',
             },
             {
               label: getZoneLocalized35('citylife-portello', loc).vibe,

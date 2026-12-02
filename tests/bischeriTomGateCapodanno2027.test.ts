@@ -29,13 +29,15 @@ import {
   ALL_35_LOCALES,
   resolveLegacyOrExpiredEventRedirect,
 } from '../lib/i18n/localizedSlugs35';
+import { getTemporarilyHiddenCapodannoSlugs } from '../lib/temporarilyHiddenVenues';
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 const FORBIDDEN_THIRD_PARTY_RE = /331[\s\-]?478[\s\-]?8258|umberto-falcone|perreoxl\.com|origgigallery|gatemilano\.it/i;
 
 test('Capodanno 2027 catalog reconciled cleanly to 126 events (T-032 + WA Audit + Church 81 + Carlsberg Ol + Malpaga Sold Out)', () => {
-  assert.equal(CAPODANNO_EVENT_BASE_SLUGS.length, 157);
-  assert.equal(CAPODANNO_EVENTS.length, 158);
+  const hiddenCount = getTemporarilyHiddenCapodannoSlugs().size;
+  assert.equal(CAPODANNO_EVENT_BASE_SLUGS.length, 157 - hiddenCount);
+  assert.equal(CAPODANNO_EVENTS.length, 158 - hiddenCount);
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-carlsberg-ol-milano'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-il-marchese-milano'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-frezza-milano-cascina-romana'));

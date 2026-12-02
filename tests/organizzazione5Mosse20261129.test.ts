@@ -44,7 +44,7 @@ test('5 Architectural Moves (35 Locales): Capodanno 5 Contiguous Bands, Alps Hub
     [...CAPODANNO_HEAD_13_SLUGS],
   );
   assert.deepEqual(
-    openNye.slice(13, 20).map((e) => e.slug),
+    openNye.slice(13, 13 + CAPODANNO_REMAINING_PARTNER_SLUGS.length).map((e) => e.slug),
     [...CAPODANNO_REMAINING_PARTNER_SLUGS],
   );
   assert.deepEqual(

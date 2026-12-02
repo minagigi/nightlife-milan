@@ -6,6 +6,7 @@ import { CLUBBING_PILLAR_35 } from './i18n/pillarClubbing35';
 import { TERME_PILLAR_35 } from './i18n/pillarTerme35';
 import { capodannoEventPath } from './capodanno/routes';
 import { EXPLORER_VENUE_PHOTOS } from './guideEditorialMedia';
+import { isTemporarilyHiddenClubSlug } from './temporarilyHiddenVenues';
 
 export type ExplorerMode = 'clubbing' | 'terme';
 
@@ -917,7 +918,7 @@ export function buildTasteExplorerData(
   const p = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = p.tableLabels;
 
-  const clubSpecs: Array<{
+  const rawClubSpecs: Array<{
     id: string;
     name: string;
     district: string;
@@ -1153,6 +1154,7 @@ export function buildTasteExplorerData(
       filters: ['all', 'house', 'dinner-show', 'nye-open'],
     },
   ];
+  const clubSpecs = rawClubSpecs.filter((sp) => !isTemporarilyHiddenClubSlug(sp.clubSlug || sp.id));
 
   const items: TasteExplorerItem[] = clubSpecs.map((sp) => {
     const nyeHref = capodannoEventPath(sp.nyeSlug, locale);

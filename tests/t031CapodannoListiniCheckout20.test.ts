@@ -8,10 +8,15 @@ import {
   CLOSED_CAPODANNO_SLUGS,
   PARTNER_CAPODANNO_SLUGS,
   SOLDOUT_CAPODANNO_SLUGS,
+  allCapodannoEventsIncludingTemporarilyHidden,
   getCapodannoEventBySlug,
   getCapodannoEventsForMode,
   isPartnerCapodannoSlug,
 } from '../lib/capodannoEvents';
+import {
+  getTemporarilyHiddenCapodannoSlugs,
+  isTemporarilyHiddenCapodannoSlug,
+} from '../lib/temporarilyHiddenVenues';
 import { getCapodannoLocalizedEventContent, getCapodannoUiCopy } from '../lib/capodanno/i18n';
 import { getCapodannoFilterOptions35 } from '../lib/capodanno/capodannoUi35';
 import { getT031OverrideContent } from '../lib/capodanno/t031Venues35';
@@ -30,7 +35,11 @@ import {
 const REPO_ROOT = path.resolve(__dirname, '..');
 
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
-  assert.equal(CAPODANNO_EVENTS.length, 158, `Expected 158 events, got ${CAPODANNO_EVENTS.length}`);
+  assert.equal(
+    CAPODANNO_EVENTS.length,
+    158 - getTemporarilyHiddenCapodannoSlugs().size,
+    `Expected ${158 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
+  );
   const expectedPartners = [
     'capodanno-pineta-milano',
     'capodanno-justme-milano-torre-branca',
@@ -44,6 +53,14 @@ test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolea
     'capodanno-tom-the-ordinary-market-milano',
   ];
   for (const slug of expectedPartners) {
+    if (isTemporarilyHiddenCapodannoSlug(slug)) {
+      assert.equal(getCapodannoEventBySlug(slug), undefined);
+      const rawEv = allCapodannoEventsIncludingTemporarilyHidden.find((e) => e.slug === slug);
+      assert.ok(rawEv, `Missing raw partner event ${slug}`);
+      assert.equal(rawEv.partner, true);
+      assert.equal(isPartnerCapodannoSlug(slug), true);
+      continue;
+    }
     const ev = getCapodannoEventBySlug(slug);
     assert.ok(ev, `Missing partner event ${slug}`);
     assert.equal(ev.partner, true, `Expected partner=true on ${slug}`);

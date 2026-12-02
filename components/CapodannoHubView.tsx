@@ -37,6 +37,7 @@ import {
   getCapodannoCategoryPageDef,
   getCapodannoEventsForMode,
 } from '@/lib/capodannoEvents';
+import { isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 
 type Props = {
   locale: string;
@@ -73,7 +74,7 @@ const OFFICIAL_21_PARTNER_VENUES: ReadonlyArray<{
   { venueId: 'v-11clubroom', brandName: '11Clubroom', capodannoSlug: 'capodanno-11clubroom-milano', district: 'Corso Como · Via Tocqueville 11' },
   { venueId: 'v-gattopardo', brandName: 'Il Gattopardo', capodannoSlug: 'capodanno-il-gattopardo-milano', district: 'Sempione · Via Piero della Francesca 47' },
   { venueId: 'v-justme-garda', brandName: 'JustMe Garda Lake', capodannoSlug: 'capodanno-justme-garda-lake', district: 'Lago di Garda · Lonato del Garda (BS)' },
-];
+].filter((p) => !isTemporarilyHiddenVenueId(p.venueId));
 
 export default function CapodannoHubView({ locale, mode, canonicalPath }: Props) {
   const isIt = locale === 'it';

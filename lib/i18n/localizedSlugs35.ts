@@ -23,10 +23,15 @@ import {
   capodannoCategorySlug,
   capodannoEventPath,
   capodannoEventSlug,
+  isHiddenCapodannoEventLocalizedSlug,
   resolveCapodannoCategoryIdByLocalizedSlug,
   resolveCapodannoEventBaseSlugByLocalizedSlug,
 } from '@/lib/capodanno/routes';
 import { getEventBatchProfile, getEventBatchSlug } from '@/lib/eventBatchProfiles';
+import {
+  isTemporarilyHiddenClubSlug,
+  isTemporarilyHiddenEventSlug,
+} from '@/lib/temporarilyHiddenVenues';
 import { UNIVERSITY_PARTY_CANONICAL_SLUG } from '@/lib/universityPartyPt';
 import routeSlugsJson from '@/lib/october-events/routeSlugs.json';
 
@@ -658,6 +663,9 @@ export function resolveVenueSlug(slug: string): string {
 
 export function isKnownActiveVenueSlug(slug: string): boolean {
   const resolved = resolveVenueSlug(slug);
+  if (isTemporarilyHiddenClubSlug(resolved) || isTemporarilyHiddenClubSlug(slug)) {
+    return false;
+  }
   return Boolean(VENUE_SLUGS_35[resolved]);
 }
 
@@ -1405,7 +1413,9 @@ const DATED_PARTY_PREFIXES: readonly string[] = (() => {
   return [...s].sort((a, b) => b.length - a.length);
 })();
 
-const OCTOBER_ROUTE_SLUGS_SET: ReadonlySet<string> = new Set(routeSlugsJson as string[]);
+const OCTOBER_ROUTE_SLUGS_SET: ReadonlySet<string> = new Set(
+  (routeSlugsJson as string[]).filter((s) => !isTemporarilyHiddenEventSlug(s)),
+);
 
 function stripDatedPartyPrefix(slug: string): string {
   for (const prefix of DATED_PARTY_PREFIXES) {
@@ -2195,8 +2205,45 @@ const LEGACY_NYE_2027_RE = new RegExp(`(?:^|-)(?:${LEGACY_NYE_TOKENS.join('|')})
 const LEGACY_NYE_PREFIX_START_RE = new RegExp(`^(?:${LEGACY_NYE_TOKENS.join('|')})-`, 'i');
 const HISTORICAL_PAST_EVENT_DATE_RE = /(?:^|-)(?:202[45]-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\d|3[01])|2026-0[1-9]-(?:0[1-9]|[12]\d|3[01])|(?:0[1-9]|[12]\d|3[01])-0[1-9]-2026|(?:0[1-9]|[12]\d|3[01])-(?:0[1-9]|1[0-2])-202[45]|(?:january|february|march|april|may|june|july|august|september|gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre)-\d{1,2}-202[456]|\d{1,2}-(?:january|february|march|april|may|june|july|august|september|gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre)-202[456])(?:$|-)/i;
 
+export function resolveTemporarilyHiddenEventRedirect(
+  rawSlug: string,
+  targetLocale: LocaleCode,
+): string | null {
+  if (!rawSlug) return null;
+  const slug = sanitizeAsciiSlug(rawSlug) || rawSlug;
+  const stripped = stripDatedPartyPrefix(slug);
+
+  const isHiddenNyeExact =
+    isHiddenCapodannoEventLocalizedSlug(rawSlug) ||
+    isHiddenCapodannoEventLocalizedSlug(slug) ||
+    isHiddenCapodannoEventLocalizedSlug(stripped);
+
+  const isHiddenAny =
+    isHiddenNyeExact ||
+    isTemporarilyHiddenEventSlug(rawSlug) ||
+    isTemporarilyHiddenEventSlug(slug) ||
+    isTemporarilyHiddenEventSlug(stripped);
+
+  if (!isHiddenAny) return null;
+
+  const capLegacy = CAPODANNO_REVERSE_TO_EN[rawSlug] || CAPODANNO_REVERSE_TO_EN[slug];
+  if (
+    isHiddenNyeExact ||
+    capLegacy?.type === 'venue' ||
+    LEGACY_NYE_2027_RE.test(stripped) ||
+    LEGACY_NYE_PREFIX_START_RE.test(stripped)
+  ) {
+    return capodannoCategoryPath('capodanno-2027', targetLocale);
+  }
+
+  const eventsHub = targetLocale === 'en' ? '/events' : `/${targetLocale}/events`;
+  return localizeInternalHref(eventsHub, targetLocale);
+}
+
 export function resolveLegacyOrExpiredEventRedirect(rawSlug: string, targetLocale: LocaleCode): string | null {
   if (!rawSlug) return null;
+  const hiddenDest = resolveTemporarilyHiddenEventRedirect(rawSlug, targetLocale);
+  if (hiddenDest) return hiddenDest;
   const slug = sanitizeAsciiSlug(rawSlug) || rawSlug;
   const stripped = stripDatedPartyPrefix(slug);
 

@@ -12,6 +12,7 @@ import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { getLocalizedText } from '@/lib/seo';
 import { getVenueAuthoritySpec } from '@/lib/venueAuthority33';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
+import { isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 import {
   getVenueCardPhoto4x5,
   getZoneCardPhoto4x5,
@@ -673,21 +674,31 @@ export default function EditorialPageSections({ locale, path }: Props) {
       },
     ];
 
+    const filteredCategories = categories.map((cat) => {
+      const visibleItems = cat.items.filter((item) => !isTemporarilyHiddenVenueId(item.venueId));
+      const adjustedTitle =
+        visibleItems.length !== cat.items.length
+          ? cat.title.replace(/\b12\b/, String(visibleItems.length))
+          : cat.title;
+      return { ...cat, title: adjustedTitle, items: visibleItems };
+    });
+    const activeAtlasCount = mockVenues.length;
+
     return (
     <>
       <aside className="w-full border-t border-[#F6F1E7]/14 bg-[#0B0A09] text-[#F6F1E7]" aria-label="Master Directory">
         <div className="mx-auto max-w-[1280px] border-x border-[#F6F1E7]/14 divide-y divide-[#F6F1E7]/14">
           <section id="catalogo-club-milano" className="scroll-mt-24 px-6 py-14 sm:px-14">
             <p className="mb-2 font-sans tabular-nums text-[13px] font-bold uppercase tracking-[0.04em] text-[#C2B9AA]">
-              {isIt ? 'ATLANTE CATEGORIALE DEI 41 LOCALI VERIFICATI · 2026/2027' : 'CATEGORICAL ATLAS OF ALL 41 VERIFIED VENUES · 2026/2027'}
+              {isIt ? `ATLANTE CATEGORIALE DEI ${activeAtlasCount} LOCALI VERIFICATI · 2026/2027` : `CATEGORICAL ATLAS OF ALL ${activeAtlasCount} VERIFIED VENUES · 2026/2027`}
             </p>
             <h2 className="mb-8 font-display text-3xl text-[#F6F1E7] sm:text-4xl">
               {isIt
-                ? 'Tutti i 41 Locali Verificati Suddivisi per Categoria: Fashion Club, Rooftop, Dinner Show e Techno Warehouse'
-                : 'All 41 Verified Venues by Category: Fashion Clubs, Rooftops, Dinner Shows & Techno Warehouses'}
+                ? `Tutti i ${activeAtlasCount} Locali Verificati Suddivisi per Categoria: Fashion Club, Rooftop, Dinner Show e Techno Warehouse`
+                : `All ${activeAtlasCount} Verified Venues by Category: Fashion Clubs, Rooftops, Dinner Shows & Techno Warehouses`}
             </h2>
             <div className="space-y-10">
-              {categories.map((cat) => (
+              {filteredCategories.map((cat) => (
                 <div key={cat.title}>
                   <h3 className="mb-4 font-display text-2xl text-[#F6F1E7] border-b border-[#F6F1E7]/14 pb-2">{cat.title}</h3>
                   <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">

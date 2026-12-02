@@ -313,7 +313,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 // ─── All 21 Official Partner Venues in Axel priority order + Terrazza Duomo 21 ─
-const PARTNER_22_ORDER: readonly { kind: 'venue'; id: string }[] = [
+const PARTNER_22_ORDER: readonly { kind: 'venue'; id: string }[] = ([
   { kind: 'venue', id: 'v-justme' },
   { kind: 'venue', id: 'v-pineta' },
   { kind: 'venue', id: 'v-voya' },
@@ -336,7 +336,7 @@ const PARTNER_22_ORDER: readonly { kind: 'venue'; id: string }[] = [
   { kind: 'venue', id: 'v-gattopardo' },
   { kind: 'venue', id: 'v-justme-garda' },
   { kind: 'venue', id: 'v-terrazza21' },
-];
+] as const).filter((entry) => Boolean(venuesData.find((v) => v.id === entry.id)));
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;

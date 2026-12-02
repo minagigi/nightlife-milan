@@ -2656,10 +2656,21 @@ const EXTRA_V01_COPY: Record<ExtraLocaleKey, V01SiteCopy> = {
   },
 };
 
+import { cleanPartnerClubsSubtitle35, TEMPORARILY_HIDDEN_VENUE_IDS } from '@/lib/temporarilyHiddenVenues';
+
 export const V01_SITE_COPY_35: Record<LocaleCode, V01SiteCopy> = {
   ...(CORE_V01_COPY as Record<CoreLocaleKey, V01SiteCopy>),
   ...EXTRA_V01_COPY,
 };
+
+if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) {
+  for (const loc of Object.keys(V01_SITE_COPY_35) as LocaleCode[]) {
+    const entry = V01_SITE_COPY_35[loc];
+    if (entry?.partner?.subtitle) {
+      entry.partner.subtitle = cleanPartnerClubsSubtitle35(entry.partner.subtitle);
+    }
+  }
+}
 
 export function getV01SiteCopy(locale: string): V01SiteCopy {
   const code = locale as LocaleCode;

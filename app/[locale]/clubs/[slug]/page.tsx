@@ -17,6 +17,7 @@ import { MapPin, Clock, Shirt, MessageCircle, Star, Calendar, ArrowLeft, Music, 
 import { getDictionary } from '../../../../dictionaries/get-dictionary';
 import { CONTACT } from '@/config/contact';
 import { getVenueBySlug, mockVenues, mockZones, mockGuides } from '@/lib/data';
+import { isTemporarilyHiddenClubSlug, isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 import { VenueCategory } from '@/lib/types';
 import { generateClubSchema, generateEventListSchema, getLocalizedText, jsonLdString } from '@/lib/seo';
 import { getAllCalendarEvents, isUpcomingRome } from '@/lib/calendarEvents';
@@ -1526,9 +1527,10 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
+  if (isTemporarilyHiddenClubSlug(slug)) notFound();
   const venue = getVenueBySlug(slug, locale);
 
-  if (!venue) notFound();
+  if (!venue || isTemporarilyHiddenVenueId(venue.id)) notFound();
 
   const name = getLocalizedText(venue.localizedContent.name, locale);
   const rawDescription = getLocalizedText(venue.localizedContent.description, locale);
@@ -1600,9 +1602,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function ClubPage({ params }: Props) {
   const { locale, slug } = await params;
+  if (isTemporarilyHiddenClubSlug(slug)) {
+    notFound();
+  }
   const venue = getVenueBySlug(slug, locale);
 
-  if (!venue) {
+  if (!venue || isTemporarilyHiddenVenueId(venue.id)) {
     notFound();
   }
 

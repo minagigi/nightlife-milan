@@ -17,6 +17,7 @@ import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
 import { capodannoCategoryPath } from '@/lib/capodanno/routes';
 import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
 import { getAccessibilityStatement35 } from '@/lib/legal/accessibilityStatement35';
+import { isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 
 const FOOTER_PARTNER_CLUBS_22: ReadonlyArray<{ id: string; label: string }> = [
   { id: 'v-justme', label: 'Just Me Milano' },
@@ -41,7 +42,7 @@ const FOOTER_PARTNER_CLUBS_22: ReadonlyArray<{ id: string; label: string }> = [
   { id: 'v-gattopardo', label: 'Il Gattopardo' },
   { id: 'v-justme-garda', label: 'JustMe Garda Lake' },
   { id: 'v-terrazza21', label: 'Terrazza Duomo 21' },
-];
+].filter((club) => !isTemporarilyHiddenVenueId(club.id));
 
 interface FooterProps {
   lang: LocaleCode;

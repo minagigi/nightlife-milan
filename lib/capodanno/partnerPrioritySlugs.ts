@@ -33,6 +33,8 @@ export const CAPODANNO_HEAD_13_SLUGS: readonly string[] = [
   'capodanno-dazi-milano-arco-della-pace',
 ];
 
+import { isTemporarilyHiddenCapodannoSlug } from '@/lib/temporarilyHiddenVenues';
+
 export const CAPODANNO_REMAINING_PARTNER_SLUGS: readonly string[] = [
   'capodanno-bischeri-milano',
   'capodanno-gate-milano',
@@ -41,7 +43,7 @@ export const CAPODANNO_REMAINING_PARTNER_SLUGS: readonly string[] = [
   'capodanno-hollywood-milano',
   'capodanno-11clubroom-milano',
   'capodanno-il-gattopardo-milano',
-];
+].filter((slug) => !isTemporarilyHiddenCapodannoSlug(slug));
 
 export const CAPODANNO_TAIL_2_SLUGS: readonly string[] = [
   'capodanno-ortodosso-justme-milano',

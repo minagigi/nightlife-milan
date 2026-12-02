@@ -11,6 +11,10 @@ import { getOctoberEventSlug } from './october-events/copy';
 import { weeklyEvents } from './eventsConfig';
 import { CAPODANNO_EVENTS } from './capodannoEvents';
 import { getConciergeBookingUrl } from './conciergeBooking';
+import {
+  TEMPORARILY_HIDDEN_VENUE_IDS,
+  isTemporarilyHiddenVenueName,
+} from './temporarilyHiddenVenues';
 import { capodannoEventPath } from './capodanno/routes';
 import { christmasVoyaPath } from './christmas/voya35';
 import {
@@ -401,7 +405,7 @@ export function getOccasionsCatalog(locale: string): VerticalCardItem[] {
       timingAndLogistics: isIt
         ? 'Tavolo d’appoggio garantito tutta la sera · Taglio torta a mezzanotte con fontane luminose'
         : 'Guaranteed reserved seating all night · Midnight cake & sparkler bottle presentation',
-      recommendedVenues: ['Just Me Milano', 'Pineta Milano', '55 Milano', 'Terrazza Duomo 21', 'Gattopardo', 'Tocqueville 13'],
+      recommendedVenues: ['Just Me Milano', 'Pineta Milano', '55 Milano', 'Terrazza Duomo 21', 'Gattopardo', 'Tocqueville 13'].filter((v) => !isTemporarilyHiddenVenueName(v)),
       highlights: isIt
         ? [
             'Selezione del locale in base all’età reale del gruppo (18–23 anni, 25–35 anni, 35–50+ anni)',
@@ -494,7 +498,7 @@ export function getOccasionsCatalog(locale: string): VerticalCardItem[] {
       timingAndLogistics: isIt
         ? 'Sopralluogo tecnico gratuito · Accoglienza accrediti hostess · Impianto voce, proiettore e DJ set'
         : 'Free technical site inspection · Hostess registration desk · Projectors, wireless mics & DJ set',
-      recommendedVenues: ['55 Milano (1.600 mq)', 'Just Me Milano', 'Gattopardo (Chiesa Sconsacrata)', 'MIB Milano', 'Ceresio 7', 'Terrazza Gallia'],
+      recommendedVenues: ['55 Milano (1.600 mq)', 'Just Me Milano', 'Gattopardo (Chiesa Sconsacrata)', 'MIB Milano', 'Ceresio 7', 'Terrazza Gallia'].filter((v) => !isTemporarilyHiddenVenueName(v)),
       highlights: isIt
         ? [
             'Preventivo unico con dettaglio analitico IVA, SIAE, guardaroba dedicato e open bar',
@@ -508,7 +512,9 @@ export function getOccasionsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/private-parties`,
       whatsappText: 'Ciao Nightlife Milan, richiedo preventivo con fattura per un Evento Aziendale / Cena Spettacolo a Milano',
-      imageSrc: '/images/venues/gattopardo/gattopardo-interior-01.webp',
+      imageSrc: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+        ? '/images/venues/55-milano/55-milano-friday-dinner-show-01.webp'
+        : '/images/venues/gattopardo/gattopardo-interior-01.webp',
     },
     {
       id: 'occ-san-siro-concerti',
@@ -847,16 +853,20 @@ export function getHolidaysCatalog(locale: string): VerticalCardItem[] {
       timingAndLogistics: isIt
         ? 'Maschera/trucco a tema consigliato ma non obbligatorio · Prevendita indispensabile contro il sold-out'
         : 'Themed costume/makeup encouraged · Advance booking essential as all clubs sell out early',
-      recommendedVenues: ['Alcatraz (3 Piste)', 'Fabrique Milano', 'Just Me Milano', 'Pineta Milano', '55 Milano', 'Gattopardo'],
+      recommendedVenues: ['Alcatraz (3 Piste)', 'Fabrique Milano', 'Just Me Milano', 'Pineta Milano', '55 Milano', 'Gattopardo'].filter((v) => !isTemporarilyHiddenVenueName(v)),
       highlights: isIt
         ? [
             'Alcatraz & Fabrique per chi cerca i più grandi show scenografici da 3.000 persone',
-            'Just Me, Pineta e Gattopardo per chi preferisce Halloween elegante con cena cantata e privé',
+            TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+              ? 'Just Me, Pineta e 55 Milano per chi preferisce Halloween elegante con cena cantata e privé'
+              : 'Just Me, Pineta e Gattopardo per chi preferisce Halloween elegante con cena cantata e privé',
             'Saltafoda garantito con voucher nominale o bracciale tavolo VIP',
           ]
         : [
             'Alcatraz & Fabrique for 3,000-capacity festival production and international headliners',
-            'Just Me, Pineta, and Gattopardo for upscale Halloween dinner shows and VIP bottle service',
+            TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+              ? 'Just Me, Pineta, and 55 Milano for upscale Halloween dinner shows and VIP bottle service'
+              : 'Just Me, Pineta, and Gattopardo for upscale Halloween dinner shows and VIP bottle service',
             'Guaranteed skip-the-line entry with official presale or VIP table wristbands',
           ],
       href: `/${locale}/events/special`,
@@ -878,7 +888,7 @@ export function getHolidaysCatalog(locale: string): VerticalCardItem[] {
       timingAndLogistics: isIt
         ? 'Opzione Kick-Off di Gennaio con tariffe agevolate -20% e piena disponibilità di giovedì/venerdì'
         : 'January Kick-Off Party option with 20% preferred corporate rates and prime Thursday/Friday dates',
-      recommendedVenues: ['55 Milano', 'Gattopardo', 'MIB Milano', 'Just Me Milano', 'Pineta Milano', 'Ceresio 7'],
+      recommendedVenues: ['55 Milano', 'Gattopardo', 'MIB Milano', 'Just Me Milano', 'Pineta Milano', 'Ceresio 7'].filter((v) => !isTemporarilyHiddenVenueName(v)),
       highlights: isIt
         ? [
             'Pacchetti chiavi in mano con open bar, brindisi con panettone artigianale milanese e DJ set',

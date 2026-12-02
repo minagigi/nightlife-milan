@@ -11,6 +11,7 @@ import { mockVenues } from '@/lib/data';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { getHubSeoMeta35 } from '@/lib/i18n/hubSeoMeta35';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
+import { TEMPORARILY_HIDDEN_VENUE_IDS } from '@/lib/temporarilyHiddenVenues';
 import {
   DressCodeInstantChecker,
   VelvetRopeChecklist,
@@ -185,8 +186,12 @@ const generalRules = [
   {
     rule: 'No sneakers at luxury clubs',
     ruleIt: 'Niente sneakers nei club di lusso',
-    detail: 'Just Me, Armani Privé, Gattopardo have absolute bans on all types of sneakers.',
-    detailIt: 'Just Me, Armani Privé, Gattopardo hanno divieti assoluti su qualsiasi tipo di sneakers.',
+    detail: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+      ? 'Just Me and Armani Privé have absolute bans on all types of sneakers.'
+      : 'Just Me, Armani Privé, Gattopardo have absolute bans on all types of sneakers.',
+    detailIt: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+      ? 'Just Me e Armani Privé hanno divieti assoluti su qualsiasi tipo di sneakers.'
+      : 'Just Me, Armani Privé, Gattopardo hanno divieti assoluti su qualsiasi tipo di sneakers.',
   },
   {
     rule: 'No sportswear anywhere',
@@ -223,7 +228,9 @@ const faqSchema = {
       name: 'What is the dress code for Milan nightclubs?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Milan has strict dress codes. Luxury clubs (Just Me, Armani Privé, Gattopardo) require elegant attire: collared shirts for men, no sneakers, no sportswear. Smart casual clubs (Play Club, The Club, Hollywood) allow dark jeans and leather sneakers. Techno venues (Volt) are more relaxed with an all-black aesthetic.',
+        text: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+          ? 'Milan has strict dress codes. Luxury clubs (Just Me, Armani Privé) require elegant attire: collared shirts for men, no sneakers, no sportswear. Smart casual clubs (Play Club, The Club, Hollywood) allow dark jeans and leather sneakers. Techno venues (Volt) are more relaxed with an all-black aesthetic.'
+          : 'Milan has strict dress codes. Luxury clubs (Just Me, Armani Privé, Gattopardo) require elegant attire: collared shirts for men, no sneakers, no sportswear. Smart casual clubs (Play Club, The Club, Hollywood) allow dark jeans and leather sneakers. Techno venues (Volt) are more relaxed with an all-black aesthetic.',
       },
     },
     {
@@ -231,7 +238,9 @@ const faqSchema = {
       name: 'Can I wear sneakers to a Milan club?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'It depends on the venue. At Just Me, Armani Privé and Gattopardo, all sneakers are banned. At mid-tier clubs like Play Club or Hollywood, clean leather sneakers or fashion sneakers (Jordans, Air Force) are usually allowed. At Volt, any sneakers are fine.',
+        text: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+          ? 'It depends on the venue. At Just Me and Armani Privé, all sneakers are banned. At mid-tier clubs like Play Club or Hollywood, clean leather sneakers or fashion sneakers (Jordans, Air Force) are usually allowed. At Volt, any sneakers are fine.'
+          : 'It depends on the venue. At Just Me, Armani Privé and Gattopardo, all sneakers are banned. At mid-tier clubs like Play Club or Hollywood, clean leather sneakers or fashion sneakers (Jordans, Air Force) are usually allowed. At Volt, any sneakers are fine.',
       },
     },
     {
@@ -285,7 +294,9 @@ export default async function DoorPolicyPage({ params }: Props) {
           <div className="p-5 rounded-xl border border-champagne/20 bg-champagne/[0.04] mb-12 max-w-2xl">
             <p className="font-sans text-champagne/60 text-[9px] tracking-[0.3em] uppercase mb-3">Quick Answer</p>
             <p className="font-sans text-white/70 text-sm leading-relaxed">
-              {tr(locale, 'Basic rule: at luxury clubs (Just Me, Armani Privé, Gattopardo) elegant is mandatory, no sneakers, no tracksuits. At smart-casual clubs (Play Club, The Club) dark jeans and leather sneakers are fine. Min age 18 everywhere, 21+ at top clubs.', 'Regola base: nei club di lusso (Just Me, Armani Privé, Gattopardo) elegante obbligatorio, no sneakers, no tute. Nei club smart-casual (Play Club, The Club) jeans scuri e sneakers in pelle vanno bene. Età minima 18 anni ovunque, 21+ nei top club.')}
+              {TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+                ? tr(locale, 'Basic rule: at luxury clubs (Just Me, Armani Privé) elegant is mandatory, no sneakers, no tracksuits. At smart-casual clubs (Play Club, The Club) dark jeans and leather sneakers are fine. Min age 18 everywhere, 21+ at top clubs.', 'Regola base: nei club di lusso (Just Me, Armani Privé) elegante obbligatorio, no sneakers, no tute. Nei club smart-casual (Play Club, The Club) jeans scuri e sneakers in pelle vanno bene. Età minima 18 anni ovunque, 21+ nei top club.')
+                : tr(locale, 'Basic rule: at luxury clubs (Just Me, Armani Privé, Gattopardo) elegant is mandatory, no sneakers, no tracksuits. At smart-casual clubs (Play Club, The Club) dark jeans and leather sneakers are fine. Min age 18 everywhere, 21+ at top clubs.', 'Regola base: nei club di lusso (Just Me, Armani Privé, Gattopardo) elegante obbligatorio, no sneakers, no tute. Nei club smart-casual (Play Club, The Club) jeans scuri e sneakers in pelle vanno bene. Età minima 18 anni ovunque, 21+ nei top club.')}
             </p>
           </div>
         </section>

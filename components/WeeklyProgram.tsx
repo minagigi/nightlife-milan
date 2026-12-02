@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { usePathname } from 'next/navigation';
+import { isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 import { tr } from '@/lib/i18n/t';
 import { MessageCircle } from 'lucide-react';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
@@ -79,7 +80,7 @@ export default function WeeklyProgram({ venueId, venueName, locale }: WeeklyProg
 
   const program = programs[venueId];
 
-  if (!program || program.length === 0) {
+  if (!program || program.length === 0 || isTemporarilyHiddenVenueId(venueId)) {
     return null;
   }
 

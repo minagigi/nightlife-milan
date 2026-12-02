@@ -1,4 +1,9 @@
 import type { LocaleCode } from './localeRegistry';
+import {
+  TEMPORARILY_HIDDEN_VENUE_IDS,
+  isTemporarilyHiddenCapodannoSlug,
+  isTemporarilyHiddenClubSlug,
+} from '@/lib/temporarilyHiddenVenues';
 
 export interface CenaCantataVenueLink {
   name: string;
@@ -8,7 +13,7 @@ export interface CenaCantataVenueLink {
   eventSlug?: string;
 }
 
-export const CENA_CANTATA_VENUES: ReadonlyArray<CenaCantataVenueLink> = [
+const RAW_CENA_CANTATA_VENUES: ReadonlyArray<CenaCantataVenueLink> = [
   {
     name: 'Pineta Milano · Aperitivo Cantato & Moulin Rouge',
     district: 'Via Messina 38 (Porta Garibaldi / M5 Cenisio)',
@@ -78,6 +83,13 @@ export const CENA_CANTATA_VENUES: ReadonlyArray<CenaCantataVenueLink> = [
     eventSlug: 'capodanno-terrazza-duomo-21',
   },
 ];
+
+export const CENA_CANTATA_VENUES: ReadonlyArray<CenaCantataVenueLink> =
+  RAW_CENA_CANTATA_VENUES.filter(
+    (v) =>
+      !isTemporarilyHiddenClubSlug(v.clubSlug) &&
+      !isTemporarilyHiddenCapodannoSlug(v.eventSlug),
+  );
 
 export interface CenaCantataPack {
   seoTitle: string;
@@ -694,3 +706,14 @@ export const CENA_CANTATA_35_PACKS: Record<LocaleCode, CenaCantataPack> = {
     "clubCta": "Водич"
   }
 };
+
+if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) {
+  for (const loc of Object.keys(CENA_CANTATA_35_PACKS) as LocaleCode[]) {
+    const pack = CENA_CANTATA_35_PACKS[loc];
+    if (pack?.nyeFaqA) {
+      pack.nyeFaqA = pack.nyeFaqA
+        .replace(/\s*(?:&|and|e)\s+Il Gattopardo/gi, '')
+        .replace(/,\s*Il Gattopardo/gi, '');
+    }
+  }
+}

@@ -6,6 +6,10 @@ import { getGenreLocalized35 } from '@/lib/i18n/zonesAndGenres35';
 import { REGGAETON_35_PACKS, REGGAETON_PARTNER_VENUES } from '@/lib/i18n/reggaetonSeo35';
 import { CENA_CANTATA_35_PACKS, CENA_CANTATA_VENUES } from '@/lib/i18n/cenaCantataSeo35';
 import { capodannoCategoryPath, capodannoEventPath } from '@/lib/capodanno/routes';
+import {
+  TEMPORARILY_HIDDEN_VENUE_IDS,
+  isTemporarilyHiddenVenueName,
+} from '@/lib/temporarilyHiddenVenues';
 import GuideToc from '@/components/GuideToc';
 import { Metadata } from 'next';
 import Link from '@/components/LocalizedLink';
@@ -230,14 +234,18 @@ export const genreData: Record<
       it: 'Cena Cantata & Dinner Show a Milano: Dalla Cena Spettacolo alla Pista',
     },
     editorial: {
-      en: 'Milan’s most coveted nightlife formula combines gourmet seated dining or a monumental Royal Singing Aperitivo with live vocalists, saxophonists, theatrical performers, and a seamless midnight transition into a high-energy nightclub while keeping your reserved table. Experience it at Pineta Milano, Carlsberg Øl (75 EUR adults, 40 EUR kids up to 12 NYE Cena Cantata), MIB Milano (LOVE AFFAIR & BILLIONS), Philipp’s Milano at The Plein Hotel (The Philipp’s Show), 55 Milano, Just Me under Torre Branca (VIZIATISSIMA), Voya Rooftop on the 20th floor, Bischeri, and Il Gattopardo.',
-      it: 'La formula più ricercata della notte milanese unisce la Cena Cantata servita o il Royal Aperitivo Cantato a vocalist dal vivo, sassofonisti, performer teatrali e trasformazione a mezzanotte in vera discoteca mantenendo il proprio tavolo riservato. Vivila da Pineta Milano, Carlsberg Øl Porta Nuova (Cenone + Cena Cantata 75€ adulti e 40€ bambini fino a 12 anni), MIB Milano (LOVE AFFAIR e BILLIONS), Philipp’s Milano al The Plein Hotel (The Philipp’s Show ore 21:45), 55 Milano, Just Me sotto Torre Branca (VIZIATISSIMA), Voya Rooftop al 20° piano, Bischeri e Il Gattopardo.',
+      en: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+        ? 'Milan’s most coveted nightlife formula combines gourmet seated dining or a monumental Royal Singing Aperitivo with live vocalists, saxophonists, theatrical performers, and a seamless midnight transition into a high-energy nightclub while keeping your reserved table. Experience it at Pineta Milano, Carlsberg Øl (75 EUR adults, 40 EUR kids up to 12 NYE Cena Cantata), MIB Milano (LOVE AFFAIR & BILLIONS), Philipp’s Milano at The Plein Hotel (The Philipp’s Show), 55 Milano, Just Me under Torre Branca (VIZIATISSIMA), Voya Rooftop on the 20th floor, and Bischeri.'
+        : 'Milan’s most coveted nightlife formula combines gourmet seated dining or a monumental Royal Singing Aperitivo with live vocalists, saxophonists, theatrical performers, and a seamless midnight transition into a high-energy nightclub while keeping your reserved table. Experience it at Pineta Milano, Carlsberg Øl (75 EUR adults, 40 EUR kids up to 12 NYE Cena Cantata), MIB Milano (LOVE AFFAIR & BILLIONS), Philipp’s Milano at The Plein Hotel (The Philipp’s Show), 55 Milano, Just Me under Torre Branca (VIZIATISSIMA), Voya Rooftop on the 20th floor, Bischeri, and Il Gattopardo.',
+      it: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+        ? 'La formula più ricercata della notte milanese unisce la Cena Cantata servita o il Royal Aperitivo Cantato a vocalist dal vivo, sassofonisti, performer teatrali e trasformazione a mezzanotte in vera discoteca mantenendo il proprio tavolo riservato. Vivila da Pineta Milano, Carlsberg Øl Porta Nuova (Cenone + Cena Cantata 75€ adulti e 40€ bambini fino a 12 anni), MIB Milano (LOVE AFFAIR e BILLIONS), Philipp’s Milano al The Plein Hotel (The Philipp’s Show ore 21:45), 55 Milano, Just Me sotto Torre Branca (VIZIATISSIMA), Voya Rooftop al 20° piano e Bischeri.'
+        : 'La formula più ricercata della notte milanese unisce la Cena Cantata servita o il Royal Aperitivo Cantato a vocalist dal vivo, sassofonisti, performer teatrali e trasformazione a mezzanotte in vera discoteca mantenendo il proprio tavolo riservato. Vivila da Pineta Milano, Carlsberg Øl Porta Nuova (Cenone + Cena Cantata 75€ adulti e 40€ bambini fino a 12 anni), MIB Milano (LOVE AFFAIR e BILLIONS), Philipp’s Milano al The Plein Hotel (The Philipp’s Show ore 21:45), 55 Milano, Just Me sotto Torre Branca (VIZIATISSIMA), Voya Rooftop al 20° piano, Bischeri e Il Gattopardo.',
     },
     soundOf: {
       en: 'Live sax & vocalists during dinner, Italian & international sing-along anthems at dessert, and full club DJ sets from midnight to 05:00.',
       it: 'Sax e vocalist dal vivo durante la cena, grandi classici italiani e hit internazionali da cantare al dessert e DJ set club da mezzanotte alle 05:00.',
     },
-    topClubs: ['Pineta Milano', 'Carlsberg Øl Milano', 'MIB Milano', "Philipp's Milano", '55 Milano', 'Just Me Milano', 'Voya Rooftop', 'Il Gattopardo'],
+    topClubs: ['Pineta Milano', 'Carlsberg Øl Milano', 'MIB Milano', "Philipp's Milano", '55 Milano', 'Just Me Milano', 'Voya Rooftop', 'Il Gattopardo'].filter((c) => !isTemporarilyHiddenVenueName(c)),
     metaTitle: {
       en: 'Dinner Show & Cena Cantata Milan 2026/2027: Top 10 Venues',
       it: 'Cena Cantata Milano 2026/2027: Migliori Locali, Prezzi e VIP',

@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Link from '@/components/LocalizedLink';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
+import { TEMPORARILY_HIDDEN_VENUE_IDS } from '@/lib/temporarilyHiddenVenues';
 import Image from 'next/image';
 import {
   MessageCircle,
@@ -77,8 +78,12 @@ const TIERS: Record<
   'luxury-flagship': {
     labelIt: 'Top Luxury & Icone di Milano',
     labelEn: 'Top Luxury & Milan Icons',
-    venuesIt: '1. Just Me (Torre Branca) · Armani/Privé · Gattopardo',
-    venuesEn: '1. Just Me (Torre Branca) · Armani/Privé · Gattopardo',
+    venuesIt: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+      ? '1. Just Me (Torre Branca) · Armani/Privé · Philipp’s Milano'
+      : '1. Just Me (Torre Branca) · Armani/Privé · Gattopardo',
+    venuesEn: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+      ? '1. Just Me (Torre Branca) · Armani/Privé · Philipp’s Milano'
+      : '1. Just Me (Torre Branca) · Armani/Privé · Gattopardo',
     basePrices: {
       'aperitivo-table': 250,
       'dancefloor-vip': 500,
@@ -828,8 +833,12 @@ export function EntryFormulaMatrix({ locale }: { locale: string }) {
       queueEn: 'Zero queue · Dedicated host',
       seatingIt: 'Tavolo garantito a cena + possibilità di tenerlo nel dopocena',
       seatingEn: 'Guaranteed dinner table + option to keep it for clubbing',
-      idealIt: 'Addio al nubilato/celibato, compleanni 25–45 anni e gruppi misti (Pineta, 55 Milano, Just Me, Gattopardo)',
-      idealEn: 'Bachelorette/bachelor parties, 25–45 birthdays & mixed groups (Pineta, 55 Milano, Just Me, Gattopardo)',
+      idealIt: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+        ? 'Addio al nubilato/celibato, compleanni 25–45 anni e gruppi misti (Pineta, 55 Milano, Just Me, MIB Milano)'
+        : 'Addio al nubilato/celibato, compleanni 25–45 anni e gruppi misti (Pineta, 55 Milano, Just Me, Gattopardo)',
+      idealEn: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
+        ? 'Bachelorette/bachelor parties, 25–45 birthdays & mixed groups (Pineta, 55 Milano, Just Me, MIB Milano)'
+        : 'Bachelorette/bachelor parties, 25–45 birthdays & mixed groups (Pineta, 55 Milano, Just Me, Gattopardo)',
     },
     {
       nameIt: '3. Lista Nominale (Guestlist)',

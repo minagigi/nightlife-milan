@@ -20,6 +20,10 @@ import { applyGscGuidesBatch20261130 } from '@/lib/guidesGscBatch20261130';
 import { applyGscGuidesBatch20261201 } from '@/lib/guidesGscBatch20261201';
 import { applyGscGuidesBatch20261202S1 } from '@/lib/guidesGscBatch20261202S1';
 import { renderVoyaNyeMenuEditorialHtml } from '@/lib/capodanno/voya35';
+import {
+  TEMPORARILY_HIDDEN_VENUE_IDS,
+  isTemporarilyHiddenEventRecord,
+} from '@/lib/temporarilyHiddenVenues';
 
 // Mock Data for Zones
 export const mockZones: Zone[] = [
@@ -320,9 +324,31 @@ export const mockZones: Zone[] = [
 ];
 
 // Mock Data for Venues
-import { venuesData } from './venuesData';
+import { venuesData, allVenuesIncludingTemporarilyHidden } from './venuesData';
 
+if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) {
+  for (const z of mockZones) {
+    if (z.id === MilanZone.CITY_LIFE) {
+      z.tags = z.tags.filter((tag) => !/gattopardo/i.test(tag));
+      z.description.en = z.description.en.replace(/,\s*and Gattopardo\./g, '.');
+      if (z.description.it) {
+        z.description.it = z.description.it.replace(/\s+e del Gattopardo\./g, '.');
+      }
+      if (z.metaDescription) {
+        z.metaDescription.en = z.metaDescription.en.replace(/,\s*and Gattopardo\./g, '.');
+        if (z.metaDescription.it) {
+          z.metaDescription.it = z.metaDescription.it.replace(/\s+e Gattopardo\./g, '.');
+        }
+      }
+    }
+  }
+}
+
+export { allVenuesIncludingTemporarilyHidden };
 export const mockVenues: Venue[] = venuesData;
+
+export const getRawVenueByIdIncludingHidden = (id: string): Venue | undefined =>
+  allVenuesIncludingTemporarilyHidden.find((v) => v.id === id);
 
 export const mockPerformers: Performer[] = [
   {
@@ -340,7 +366,7 @@ export const mockPerformers: Performer[] = [
 ];
 
 // June 2026 Events — verified from official venue websites and ticketing platforms
-export const mockEvents: Event[] = [
+const RAW_MOCK_EVENTS: Event[] = [
   {
     id: 'e-keinemusik-milan-2026-09-25',
     venueId: 'v-dock22',
@@ -1632,7 +1658,7 @@ export const mockEvents: Event[] = [
 // Unione delle traduzioni (33 lingue mancanti, generate in-sessione) nei campi
 // localizzati di ogni mock event: le card mostrano titolo/descrizione nella lingua
 // selezionata su TUTTE le 35 lingue (prima solo en/it → fallback inglese).
-for (const ev of mockEvents) {
+for (const ev of RAW_MOCK_EVENTS) {
   const tr = MOCK_EVENT_I18N[ev.id];
   if (!tr) continue;
   const title = ev.localizedContent.title as Record<string, string>;
@@ -1642,6 +1668,12 @@ for (const ev of mockEvents) {
     if (desc && tr[lang].shortDescription) desc[lang] = tr[lang].shortDescription;
   }
 }
+
+export const allMockEventsIncludingTemporarilyHidden: readonly Event[] = RAW_MOCK_EVENTS;
+
+export const mockEvents: Event[] = RAW_MOCK_EVENTS.filter(
+  (ev) => !isTemporarilyHiddenEventRecord(ev),
+);
 
 // Helper functions to simulate DB queries
 export const getVenues = (): Venue[] => {
@@ -2805,7 +2837,7 @@ for (const g of mockGuides) {
     g.image = GUIDE_HERO_IMAGES_114[g.id];
   }
 }
-for (const v of mockVenues) {
+for (const v of allVenuesIncludingTemporarilyHidden) {
   const map35 = VENUE_SLUGS_35[v.id] || VENUE_SLUGS_35[v.slugs.en];
   if (map35) {
     v.slugs = { ...v.slugs, ...map35, en: v.slugs.en };

@@ -15,13 +15,19 @@ import {
   resolveExistingGuideId,
   resolveLegacyOrExpiredEventRedirect,
   resolveSeoHubPathToCanonical,
+  resolveTemporarilyHiddenEventRedirect,
 } from '@/lib/i18n/localizedSlugs35';
 import {
   capodannoCategoryPath,
   capodannoEventPath,
+  isHiddenCapodannoEventLocalizedSlug,
   resolveCapodannoCategoryIdByLocalizedSlug,
   resolveCapodannoEventBaseSlugByLocalizedSlug,
 } from '@/lib/capodanno/routes';
+import {
+  isTemporarilyHiddenClubSlug,
+  isTemporarilyHiddenEventSlug,
+} from '@/lib/temporarilyHiddenVenues';
 import { halloweenPath } from '@/lib/halloween/routes';
 import { UNIVERSITY_PARTY_CANONICAL_SLUG } from '@/lib/universityPartyPt';
 import {
@@ -94,6 +100,49 @@ function safeDecodeSegment(seg: string): string {
   } catch {
     return seg;
   }
+}
+
+function resolveTemporarilyHiddenSubpathForLocale(
+  subPath: string,
+  targetLocale: LocaleCode,
+): string | null {
+  const nestedCapMatch = subPath.match(capodannoNestedRe);
+  if (nestedCapMatch) {
+    const rawSubSlug = safeDecodeSegment(nestedCapMatch[1]);
+    if (isHiddenCapodannoEventLocalizedSlug(rawSubSlug) || isTemporarilyHiddenEventSlug(rawSubSlug)) {
+      return capodannoCategoryPath('capodanno-2027', targetLocale);
+    }
+  }
+  const cleanSub = subPath !== '/' && subPath.endsWith('/') ? subPath.slice(0, -1) : subPath;
+  const segs = cleanSub.split('/').filter(Boolean);
+  if (segs.length === 1) {
+    const rawSeg = safeDecodeSegment(segs[0]).toLowerCase();
+    if (isHiddenCapodannoEventLocalizedSlug(rawSeg)) {
+      return capodannoCategoryPath('capodanno-2027', targetLocale);
+    }
+    if (isTemporarilyHiddenClubSlug(rawSeg)) {
+      const clubsHub = targetLocale === 'en' ? '/clubs' : `/${targetLocale}/clubs`;
+      return localizeInternalHref(clubsHub, targetLocale);
+    }
+  }
+  if (segs.length === 2) {
+    const rawFirst = safeDecodeSegment(segs[0]).toLowerCase();
+    const rawLeaf = safeDecodeSegment(segs[1]);
+    if (isLegacyNewYearsEveHubSlug(rawFirst)) {
+      if (isHiddenCapodannoEventLocalizedSlug(rawLeaf) || isTemporarilyHiddenEventSlug(rawLeaf)) {
+        return capodannoCategoryPath('capodanno-2027', targetLocale);
+      }
+    }
+    const parentCanonical = resolveLocalizedDirToCanonical(rawFirst);
+    if (parentCanonical === '/clubs' && isTemporarilyHiddenClubSlug(rawLeaf)) {
+      const clubsHub = targetLocale === 'en' ? '/clubs' : `/${targetLocale}/clubs`;
+      return localizeInternalHref(clubsHub, targetLocale);
+    }
+    if (parentCanonical === '/events') {
+      return resolveTemporarilyHiddenEventRedirect(rawLeaf, targetLocale);
+    }
+  }
+  return null;
 }
 
 function resolveLegacySubpathForLocale(
@@ -332,6 +381,44 @@ export async function middleware(request: NextRequest) {
         'X-Robots-Tag': 'noindex, nofollow, noarchive',
       },
     });
+  }
+
+  // 1-hop HTTP 307 Temporary Redirect for temporarily hidden venues & all their past/present/future events across all 35 locales
+  if (
+    !analyticsRe.test(pathname) &&
+    !analyticsTypoRe.test(pathname) &&
+    !crmRe.test(pathname)
+  ) {
+    const depMatchForHidden = pathname.match(deprecatedLocalePrefixRe);
+    let hiddenLocale: LocaleCode = 'en';
+    let hiddenSubPath = pathname;
+    let hiddenPersistCookie = false;
+    if (depMatchForHidden) {
+      hiddenLocale = DEPRECATED_LOCALE_MAP[depMatchForHidden[1].toLowerCase()] || 'en';
+      hiddenSubPath = depMatchForHidden[2] ? `/${depMatchForHidden[2]}` : '/';
+    } else {
+      const topFirstSeg = pathname.split('/')[1] || '';
+      if (locales.includes(topFirstSeg)) {
+        hiddenLocale = topFirstSeg === 'en' ? 'en' : (topFirstSeg as LocaleCode);
+        hiddenSubPath = pathname.slice(topFirstSeg.length + 1) || '/';
+        hiddenPersistCookie = true;
+      }
+    }
+    const hiddenDestination = resolveTemporarilyHiddenSubpathForLocale(hiddenSubPath, hiddenLocale);
+    if (hiddenDestination && hiddenDestination !== cleanTopPathname) {
+      const hiddenUrl = new URL(hiddenDestination, request.url);
+      const cleanedHiddenSearch = new URLSearchParams(request.nextUrl.searchParams);
+      cleanedHiddenSearch.delete('q');
+      cleanedHiddenSearch.delete('query');
+      cleanedHiddenSearch.delete('search');
+      const hiddenQs = cleanedHiddenSearch.toString();
+      hiddenUrl.search = hiddenQs ? `?${hiddenQs}` : '';
+      const hiddenRes = NextResponse.redirect(hiddenUrl, 307);
+      if (hiddenPersistCookie) {
+        maybePersistLocaleCookie(request, hiddenRes, hiddenLocale, isBot);
+      }
+      return hiddenRes;
+    }
   }
 
   // 1-hop HTTP 308 strip of SEO-polluting query params (?q=, ?query=, ?search=) on public routes
