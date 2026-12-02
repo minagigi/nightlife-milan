@@ -96,6 +96,7 @@ function CarouselBand({
     wrapperHandlers,
     trackHandlers,
   } = useHumanAutoScroll(trackRef, { locale });
+  void deferOffscreen;
 
   return (
     <section
@@ -106,9 +107,7 @@ function CarouselBand({
       data-human-autoscroll-state={state}
       data-human-autoscroll-scrollable={canScroll ? 'true' : 'false'}
       data-no-lightbox="true"
-      className={`w-full border-b border-[#F6F1E7]/14 ${surfaceClass} text-[#F6F1E7]${
-        deferOffscreen ? ' [content-visibility:auto] [contain-intrinsic-size:auto_780px]' : ''
-      }`}
+      className={`w-full border-b border-[#F6F1E7]/14 ${surfaceClass} text-[#F6F1E7]`}
       aria-labelledby={`${id}-heading`}
       {...wrapperHandlers}
     >
