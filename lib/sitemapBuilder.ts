@@ -215,6 +215,7 @@ function buildCoreHubEntriesInternal(freshCatalogDate: Date): MetadataRoute.Site
     { path: '/milan-fashion-week', priority: 0.9, changeFrequency: 'weekly' as const },
     { path: '/milan-fashion-week/calendar', priority: 0.85, changeFrequency: 'weekly' as const },
     { path: '/single-pass', priority: 0.9, changeFrequency: 'daily' as const },
+    { path: '/accessibility', priority: 0.3, changeFrequency: 'yearly' as const },
     { path: '/privacy', priority: 0.2, changeFrequency: 'yearly' as const },
     { path: '/terms', priority: 0.2, changeFrequency: 'yearly' as const },
     { path: '/cookie-policy', priority: 0.2, changeFrequency: 'yearly' as const },

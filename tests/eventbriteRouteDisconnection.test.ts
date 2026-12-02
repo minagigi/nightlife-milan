@@ -154,10 +154,11 @@ test('vercel.json retains only non-Eventbrite crons and next.config.ts drops evb
   const vercelCfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8')) as {
     crons?: Array<{ path: string; schedule: string }>;
   };
-  assert.equal(vercelCfg.crons?.length, 2);
+  assert.equal(vercelCfg.crons?.length, 3);
+  assert.ok(vercelCfg.crons?.every((c) => !/eventbrite/i.test(c.path)));
   assert.deepEqual(
     vercelCfg.crons?.map((c) => c.path),
-    ['/api/analytics/aggregate', '/api/indexing/sitemap-watch'],
+    ['/api/analytics/aggregate', '/api/crm/abandoned-recovery/run', '/api/indexing/sitemap-watch'],
   );
 
   const nextConfigText = fs.readFileSync(path.join(ROOT, 'next.config.ts'), 'utf8');

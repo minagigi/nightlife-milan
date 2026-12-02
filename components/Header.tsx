@@ -9,7 +9,7 @@ import { getAlpineNavAndHomeCopy35 } from '@/lib/alpine-winter/navCopy35';
 import { useFavorites } from './FavoritesContext';
 import { useSinglePassCart } from './single-pass/SinglePassCartContext';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
-import GlobalSearch from './GlobalSearch';
+import GlobalSearchLazy from './GlobalSearchLazy';
 import LanguageSwitcher from './LanguageSwitcher';
 import { SITE_CONTACT } from '@/config/contact';
 import Logo from './Logo';
@@ -534,7 +534,7 @@ export default function Header({
 
             {/* Right Actions */}
             <div className="nlm-header-actions flex shrink-0 items-center justify-end gap-1 sm:gap-2">
-              <GlobalSearch currentLocale={currentLocale} />
+              <GlobalSearchLazy currentLocale={currentLocale} />
 
               <Link
                 href={accountHref}

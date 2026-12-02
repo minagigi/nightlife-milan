@@ -2,6 +2,9 @@
 
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
+import Link from '@/components/LocalizedLink';
+import { localePrefix } from '@/lib/i18n/locales';
+import { getNewsletterConsentCopy } from '@/lib/i18n/newsletterConsent35';
 import { tr } from '@/lib/i18n/t';
 import { getConciergeBookingUrl, resolveFullPageUrl } from '@/lib/conciergeBooking';
 
@@ -19,12 +22,20 @@ interface NewsletterHubProps {
 export default function NewsletterHub({ lang, labels }: NewsletterHubProps) {
   const pathname = usePathname() || '/';
   const [email, setEmail] = useState('');
-  const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
+  const [consent, setConsent] = useState(false);
+  const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error_email' | 'error_consent'>('idle');
+
+  const lp = localePrefix(lang);
+  const consentCopy = getNewsletterConsentCopy(lang);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!email || !/^\S+@\S+\.\S+$/.test(email)) {
-      setStatus('error');
+      setStatus('error_email');
+      return;
+    }
+    if (!consent) {
+      setStatus('error_consent');
       return;
     }
 
@@ -36,9 +47,12 @@ export default function NewsletterHub({ lang, labels }: NewsletterHubProps) {
 
     setStatus('success');
     setEmail('');
+    setConsent(false);
   };
 
   const placeholderText = labels?.emailPlaceholder || tr(lang, 'Your email address', 'La tua email');
+  const isEmailError = status === 'error_email';
+  const isConsentError = status === 'error_consent';
 
   return (
     <div className="w-full bg-[#0B0A09] text-[#F6F1E7] border-t border-[#F6F1E7]/14 py-16 px-4 sm:px-6 lg:px-8">
@@ -57,37 +71,79 @@ export default function NewsletterHub({ lang, labels }: NewsletterHubProps) {
             </p>
           </div>
         ) : (
-          <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 max-w-xl mx-auto bg-[#141311] p-2.5 border border-[#EAE3D5]/28">
-            <div className="flex-1 relative">
-              <label htmlFor="newsletter-email-input" className="sr-only">
-                {placeholderText}
-              </label>
-              <input
-                id="newsletter-email-input"
-                type="email"
-                aria-label={placeholderText}
-                value={email}
-                onChange={(e) => {
-                  setEmail(e.target.value);
-                  if (status === 'error') setStatus('idle');
-                }}
-                placeholder={placeholderText}
-                className={`w-full min-h-[48px] bg-[#050505] border ${status === 'error' ? 'border-red-500/70' : 'border-[#F6F1E7]/20'} px-5 py-3.5 text-base text-[#F6F1E7] placeholder:text-[#A8A093] focus:outline-none focus:border-[#25D366] focus:ring-1 focus:ring-[#25D366] transition-colors`}
-                required
-              />
-              {status === 'error' && (
-                <p className="mt-2 text-left text-red-400 text-[13px]">
-                  {labels?.invalidEmail || tr(lang, 'Please enter a valid email address.', 'Inserisci un indirizzo email valido.')}
-                </p>
-              )}
+          <form
+            noValidate
+            onSubmit={handleSubmit}
+            className="flex flex-col gap-3 max-w-xl mx-auto bg-[#141311] p-3.5 border border-[#EAE3D5]/28"
+          >
+            <div className="flex flex-col sm:flex-row gap-3">
+              <div className="flex-1 relative">
+                <label htmlFor="newsletter-email-input" className="sr-only">
+                  {placeholderText}
+                </label>
+                <input
+                  id="newsletter-email-input"
+                  name="email"
+                  type="email"
+                  aria-label={placeholderText}
+                  aria-invalid={isEmailError ? 'true' : undefined}
+                  value={email}
+                  onChange={(e) => {
+                    setEmail(e.target.value);
+                    if (isEmailError) setStatus('idle');
+                  }}
+                  placeholder={placeholderText}
+                  className={`w-full min-h-[48px] bg-[#050505] border ${isEmailError ? 'border-red-500/80' : 'border-[#F6F1E7]/20'} px-5 py-3.5 text-base text-[#F6F1E7] placeholder:text-[#A8A093] focus:outline-none focus:border-[#25D366] focus:ring-1 focus:ring-[#25D366] transition-colors`}
+                  required
+                />
+              </div>
+              <button
+                type="submit"
+                disabled={status === 'loading'}
+                className="nlm-pressable min-h-[48px] bg-[#25D366] text-[#050505] font-sans text-[13px] font-bold px-8 py-3.5 hover:bg-[#2EE472] transition-colors duration-200 disabled:opacity-70 whitespace-nowrap"
+              >
+                {status === 'loading' ? '...' : (labels?.subscribe || tr(lang, 'Subscribe', 'Iscriviti'))}
+              </button>
             </div>
-            <button
-              type="submit"
-              disabled={status === 'loading'}
-              className="nlm-pressable min-h-[48px] bg-[#25D366] text-[#050505] font-sans text-[13px] font-bold px-8 py-3.5 hover:bg-[#2EE472] transition-colors duration-200 disabled:opacity-70 whitespace-nowrap"
-            >
-              {status === 'loading' ? '...' : (labels?.subscribe || tr(lang, 'Subscribe', 'Iscriviti'))}
-            </button>
+
+            <div className="flex items-start gap-2.5 px-1 pt-0.5 text-left">
+              <input
+                id="newsletter-privacy-consent"
+                name="privacyConsent"
+                type="checkbox"
+                checked={consent}
+                onChange={(e) => {
+                  setConsent(e.target.checked);
+                  if (isConsentError) setStatus('idle');
+                }}
+                aria-invalid={isConsentError ? 'true' : undefined}
+                required
+                className="mt-1 h-4 w-4 shrink-0 accent-[#25D366] cursor-pointer"
+              />
+              <label
+                htmlFor="newsletter-privacy-consent"
+                className="font-sans text-xs leading-relaxed text-[#C2B9AA] cursor-pointer"
+              >
+                {consentCopy.consentPrefix}
+                <Link
+                  href={`${lp}/privacy`}
+                  locale={lang}
+                  prefetch={false}
+                  className="text-[#F6F1E7] underline underline-offset-2 hover:text-[#25D366]"
+                >
+                  {consentCopy.privacyLinkLabel}
+                </Link>
+                {consentCopy.consentSuffix}
+              </label>
+            </div>
+
+            {(isEmailError || isConsentError) && (
+              <p role="alert" className="px-1 text-left text-red-400 text-[13px]">
+                {isEmailError
+                  ? (labels?.invalidEmail || tr(lang, 'Please enter a valid email address.', 'Inserisci un indirizzo email valido.'))
+                  : consentCopy.consentRequiredError}
+              </p>
+            )}
           </form>
         )}
       </div>

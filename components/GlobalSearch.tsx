@@ -1328,9 +1328,15 @@ const HighlightText = ({ text, query }: { text: string; query: string }) => {
   );
 };
 
-export default function GlobalSearch({ currentLocale }: { currentLocale: string }) {
+export default function GlobalSearch({
+  currentLocale,
+  initialOpen = false,
+}: {
+  currentLocale: string;
+  initialOpen?: boolean;
+}) {
   const [mounted, setMounted] = useState(false);
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(initialOpen);
   const [query, setQuery] = useState('');
   const [activeTab, setActiveTab] = useState<SearchTabId>('all');
   const [capodannoCatalog, setCapodannoCatalog] = useState<readonly CapodannoEventItem[] | null>(null);

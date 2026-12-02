@@ -288,7 +288,9 @@ export default function V01HomeCarousels({
               alt={ev.venueAltText || `${ev.title} · ${ev.venueName}`}
               fill
               quality={92}
-              sizes="(max-width: 640px) 84vw, (max-width: 1024px) 46vw, 380px"
+              loading="lazy"
+              decoding="async"
+              sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
               className="object-cover"
             />
             <span className="absolute left-3 top-3 border border-[#EAE3D5]/35 bg-[#050505]/90 px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-[#EAE3D5]">
@@ -377,7 +379,9 @@ export default function V01HomeCarousels({
                   alt={`${ev.venueName} · ${ev.title}`}
                   fill
                   quality={92}
-                  sizes="(max-width: 640px) 84vw, (max-width: 1024px) 46vw, 380px"
+                  loading="lazy"
+                  decoding="async"
+                  sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
                   className="object-cover"
                 />
                 <span className="absolute left-3 top-3 border border-[#EAE3D5]/40 bg-[#050505]/92 px-2.5 py-1 font-mono text-[11px] font-bold text-[#EAE3D5]">
@@ -480,7 +484,9 @@ export default function V01HomeCarousels({
                     alt={`${ev.venueName} · ${ev.title}`}
                     fill
                     quality={92}
-                    sizes="(max-width: 640px) 84vw, (max-width: 1024px) 46vw, 380px"
+                    loading="lazy"
+                    decoding="async"
+                    sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
                     className="object-cover"
                   />
                   <span className="absolute left-3 top-3 border border-[#EAE3D5]/40 bg-[#050505]/92 px-2.5 py-1 font-mono text-[11px] font-bold text-[#EAE3D5]">
@@ -551,7 +557,9 @@ export default function V01HomeCarousels({
                   alt={`${club.name} · ${club.zone}`}
                   fill
                   quality={92}
-                  sizes="(max-width: 640px) 84vw, (max-width: 1024px) 46vw, 380px"
+                  loading="lazy"
+                  decoding="async"
+                  sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
                   className="object-cover"
                 />
                 <span className="absolute left-3 top-3 border border-[#EAE3D5]/40 bg-[#050505]/92 px-2.5 py-1 font-mono text-[11px] font-bold text-[#EAE3D5]">

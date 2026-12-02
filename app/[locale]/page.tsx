@@ -386,7 +386,20 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   // Rome-day windows at hydration, on visibility return and at midnight; no
   // weekly programme can reappear from an indefinitely cached home document.
   const initialNow = new Date();
-  const dateSensitiveEvents = selectPriorityVenueEvents(await getDateSensitiveCarouselInventory(locale), initialNow);
+  const dateSensitiveEvents = selectPriorityVenueEvents(await getDateSensitiveCarouselInventory(locale), initialNow).map(
+    (ev) => ({
+      id: ev.id,
+      slug: ev.slug,
+      title: ev.title,
+      venueName: ev.venueName,
+      venueAltText: ev.venueAltText,
+      image: ev.image,
+      dateISO: ev.dateISO,
+      endDateISO: ev.endDateISO,
+      verificationExpiresAt: ev.verificationExpiresAt,
+      labels: ev.labels,
+    }),
+  );
   const capodannoCarouselSlugs = [
     ...CAPODANNO_HEAD_13_SLUGS,
     ...CAPODANNO_REMAINING_PARTNER_SLUGS,
@@ -566,7 +579,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         </div>
 
         {/* ── 3. San Siro Banner (Alternativa 02 · Capitolo Carta Calda #F6F1E7 + Plinto #050505) ─── */}
-        <section id="dopo-partita-san-siro" className="scroll-mt-24 w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505]">
+        <section id="dopo-partita-san-siro" className="nlm-cv-band scroll-mt-24 w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505]">
           <div className="mx-auto flex max-w-[1440px] flex-col items-start justify-between gap-6 border-x border-[#050505]/18 px-5 py-10 md:flex-row md:items-center sm:px-14 sm:py-12">
             <div>
               <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#4A453E]">
@@ -592,14 +605,14 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         </section>
 
         {/* ── 4. Formule d'Accesso Rapido (Intent Cards · 1 colonna mobile) ───────────────────────── */}
-        <div id="formule-accesso" data-cialdini="liking reciprocity" className="scroll-mt-24 w-full border-b border-[#F6F1E7]/14 bg-[#050505]">
+        <div id="formule-accesso" data-cialdini="liking reciprocity" className="nlm-cv-band scroll-mt-24 w-full border-b border-[#F6F1E7]/14 bg-[#050505]">
           <div className="mx-auto max-w-[1440px] border-x border-[#F6F1E7]/14">
             <IntentCards locale={locale} />
           </div>
         </div>
 
         {/* ── 5. Esplora per Categoria, Hub Capodanno 2027 e Quartiere (Alternativa 02 · Capitolo Carta Calda #F6F1E7 · 1 colonna mobile) ── */}
-        <section id="categorie-quartieri" className="scroll-mt-24 w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505]">
+        <section id="categorie-quartieri" className="nlm-cv-band scroll-mt-24 w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505]">
           <div className="mx-auto max-w-[1440px] border-x border-[#050505]/18 px-5 py-12 sm:px-14 sm:py-16">
             {(() => {
               const priorityHubCopy = getNyeInternationalHubCards35(locale);

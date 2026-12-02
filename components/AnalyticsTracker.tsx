@@ -12,6 +12,19 @@ import {
 
 const WHATSAPP_RE = /\/\/(wa\.me|api\.whatsapp\.com)\//i;
 
+function normalizeSingleAnchor(a: HTMLAnchorElement, currentPath?: string) {
+  const rawHref = a.getAttribute('href');
+  if (!rawHref || !isSiteWhatsAppUrl(rawHref)) return;
+  const locale = resolveWhatsAppLocale(currentPath || window.location.pathname);
+  const pageUrl = currentPath
+    ? resolveFullPageUrl(`${currentPath}${window.location.search || ''}`, locale)
+    : resolveFullPageUrl(window.location.href, locale);
+  const normalized = normalizeWhatsAppHrefForPage(rawHref, locale, pageUrl);
+  if (normalized && normalized !== rawHref) {
+    a.setAttribute('href', normalized);
+  }
+}
+
 function syncDocumentWhatsAppLinks(currentPath?: string) {
   if (typeof document === 'undefined' || typeof window === 'undefined') return;
   const pageUrl = currentPath
@@ -19,7 +32,7 @@ function syncDocumentWhatsAppLinks(currentPath?: string) {
     : resolveFullPageUrl(window.location.href, resolveWhatsAppLocale(window.location.pathname));
   const locale = resolveWhatsAppLocale(currentPath || window.location.pathname);
 
-  const anchors = document.querySelectorAll<HTMLAnchorElement>('a[href]');
+  const anchors = document.querySelectorAll<HTMLAnchorElement>('a[href*="wa.me"], a[href*="api.whatsapp.com"]');
   anchors.forEach((a) => {
     const rawHref = a.getAttribute('href');
     if (!rawHref || !isSiteWhatsAppUrl(rawHref)) return;
@@ -32,39 +45,49 @@ function syncDocumentWhatsAppLinks(currentPath?: string) {
 
 /**
  * Tracker globale montato una volta nel layout:
- * - pageview a ogni navigazione (l'App Router non ricarica la pagina, quindi
- *   serve ascoltare il pathname, non solo il primo mount);
- * - normalizzazione universale di tutti i link WhatsApp (+39 351 912 7047)
- *   nella lingua esatta della pagina e con il link completo della pagina;
- * - delega dei click a livello documento per i link in uscita verso
- *   WhatsApp / Xceed / Eventbrite.
+ * - pageview a ogni navigazione;
+ * - normalizzazione leggera O(1) su hover/focus/click dei link WhatsApp (+39 351 912 7047)
+ *   più passata in idle, evitando MutationObserver costosi sul main thread durante l'idratazione;
+ * - delega dei click a livello documento per i link in uscita verso WhatsApp / Xceed.
  */
 export default function AnalyticsTracker() {
   const pathname = usePathname();
 
   useEffect(() => {
-    syncDocumentWhatsAppLinks(pathname || undefined);
-    if (!document.body) return;
-    let rafId = 0;
-    const observer = new MutationObserver(() => {
-      if (rafId) return;
-      rafId = window.requestAnimationFrame(() => {
-        rafId = 0;
-        syncDocumentWhatsAppLinks(pathname || undefined);
-      });
-    });
-    observer.observe(document.body, {
-      subtree: true,
-      childList: true,
-    });
+    const idleWin = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+
+    let timerId: number | null = null;
+    let idleId: number | null = null;
+
+    if (typeof idleWin.requestIdleCallback === 'function') {
+      idleId = idleWin.requestIdleCallback(() => syncDocumentWhatsAppLinks(pathname || undefined), { timeout: 1800 });
+    } else {
+      timerId = window.setTimeout(() => syncDocumentWhatsAppLinks(pathname || undefined), 1200);
+    }
+
+    const onAnchorHint = (e: Event) => {
+      const target = e.target as HTMLElement | null;
+      const a = target?.closest?.('a[href]') as HTMLAnchorElement | null;
+      if (a) normalizeSingleAnchor(a, pathname || undefined);
+    };
+
+    document.addEventListener('pointerover', onAnchorHint, { passive: true });
+    document.addEventListener('focusin', onAnchorHint, { passive: true });
+
     return () => {
-      observer.disconnect();
-      if (rafId) window.cancelAnimationFrame(rafId);
+      if (idleId !== null && typeof idleWin.cancelIdleCallback === 'function') {
+        idleWin.cancelIdleCallback(idleId);
+      }
+      if (timerId !== null) window.clearTimeout(timerId);
+      document.removeEventListener('pointerover', onAnchorHint);
+      document.removeEventListener('focusin', onAnchorHint);
     };
   }, [pathname]);
 
   useEffect(() => {
-    // La dashboard interna non si auto-conta
     if (!pathname || pathname.includes('/analytics')) return;
     trackEvent('pageview', {
       page_path: pathname,
@@ -77,15 +100,7 @@ export default function AnalyticsTracker() {
       const target = e.target as HTMLElement | null;
       const a = target?.closest?.('a[href]') as HTMLAnchorElement | null;
       if (!a) return;
-      const rawHref = a.getAttribute('href') || a.href;
-      if (isSiteWhatsAppUrl(rawHref)) {
-        const locale = resolveWhatsAppLocale(window.location.pathname);
-        const pageUrl = resolveFullPageUrl(window.location.href, locale);
-        const normalized = normalizeWhatsAppHrefForPage(rawHref, locale, pageUrl);
-        if (normalized && normalized !== rawHref) {
-          a.setAttribute('href', normalized);
-        }
-      }
+      normalizeSingleAnchor(a);
       const href = a.href;
       const source = a.getAttribute('data-analytics-source') || 'link';
       const page_path = window.location.pathname;
@@ -96,7 +111,6 @@ export default function AnalyticsTracker() {
         trackEvent('xceed_click', { source, page_path });
       }
     }
-    // capture: intercetta anche i link che aprono in nuova tab prima della navigazione
     document.addEventListener('click', onClick, { capture: true, passive: true });
     return () => document.removeEventListener('click', onClick, { capture: true });
   }, []);

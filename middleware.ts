@@ -145,6 +145,8 @@ function resolveLegacySubpathForLocale(
       'capodanno-single-pass': '/single-pass',
       search: '/clubs',
       cerca: '/clubs',
+      accessibilita: '/accessibility',
+      'dichiarazione-accessibilita': '/accessibility',
     };
     const canonicalHub = naturalHubAliases[rawSeg];
     if (canonicalHub) {
@@ -300,6 +302,17 @@ async function guardCrmRoute(
 }
 
 export async function middleware(request: NextRequest) {
+  const reqHost = (request.headers.get('host') || '').split(':')[0].toLowerCase();
+  if (reqHost === 'mta-sts.nightlifemilan.com') {
+    return new NextResponse('Not Found', {
+      status: 404,
+      headers: {
+        'Content-Type': 'text/plain; charset=utf-8',
+        'X-Robots-Tag': 'noindex, nofollow, noarchive',
+      },
+    });
+  }
+
   const { pathname } = request.nextUrl;
   const cleanTopPathname = pathname !== '/' && pathname.endsWith('/') ? pathname.slice(0, -1) : pathname;
   const isBot = BOT_OR_AUDITOR_UA_RE.test(request.headers.get('user-agent') || '');

@@ -16,6 +16,7 @@ import { getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
 import { capodannoCategoryPath } from '@/lib/capodanno/routes';
 import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
+import { getAccessibilityStatement35 } from '@/lib/legal/accessibilityStatement35';
 
 const FOOTER_PARTNER_CLUBS_22: ReadonlyArray<{ id: string; label: string }> = [
   { id: 'v-justme', label: 'Just Me Milano' },
@@ -74,6 +75,7 @@ export default function Footer({ lang, editorialFields = {}, copyrightYear }: Fo
     terms: `${lp}/terms`,
     cookies: `${lp}/cookie-policy`,
     refund: `${lp}/refund-policy`,
+    accessibility: `${lp}/accessibility`,
   };
   const defaultMenu: FooterMenu = {
     version: 1,
@@ -222,6 +224,11 @@ export default function Footer({ lang, editorialFields = {}, copyrightYear }: Fo
                 <li>
                   <Link href={links.refund} prefetch={false} className="text-[#C2B9AA] hover:text-[#F6F1E7] transition-colors text-sm">
                     {utilityText(lang, 'Refund Policy', 'Politica di Rimborso')}
+                  </Link>
+                </li>
+                <li>
+                  <Link href={links.accessibility} prefetch={false} className="text-[#C2B9AA] hover:text-[#F6F1E7] transition-colors text-sm">
+                    {getAccessibilityStatement35(lang).footerLabel}
                   </Link>
                 </li>
               </ul>
