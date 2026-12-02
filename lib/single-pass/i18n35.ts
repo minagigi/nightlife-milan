@@ -1,4 +1,4 @@
-import { DEFAULT_LOCALE, type LocaleCode } from '@/lib/i18n/locales';
+import { DEFAULT_LOCALE, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import type { SinglePassPackageCategory, SinglePassVenueId } from './types';
 import {
   SP_PACKS_33,

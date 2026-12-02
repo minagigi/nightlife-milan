@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
+import { buildPageCspHeader, generateCspNonce, STATIC_STRICT_CSP } from '@/lib/csp';
 import { enabledLocaleCodes, LOCALES, localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { getEventBatchProfile, isEventBatchLocaleHttpIndexable } from '@/lib/eventBatchProfiles';
 import { isRemovedCuratedSitePath } from '@/lib/eventVisibility';
@@ -350,6 +351,33 @@ async function guardCrmRoute(
   return null;
 }
 
+function nextWithCsp(request: NextRequest, csp: string, nonce: string): NextResponse {
+  const requestHeaders = new Headers(request.headers);
+  requestHeaders.set('x-nonce', nonce);
+  requestHeaders.set('Content-Security-Policy', csp);
+  const res = NextResponse.next({
+    request: { headers: requestHeaders },
+  });
+  res.headers.set('Content-Security-Policy', csp);
+  return res;
+}
+
+function rewriteWithCsp(
+  request: NextRequest,
+  rewriteUrl: URL,
+  csp: string,
+  nonce: string,
+): NextResponse {
+  const requestHeaders = new Headers(request.headers);
+  requestHeaders.set('x-nonce', nonce);
+  requestHeaders.set('Content-Security-Policy', csp);
+  const res = NextResponse.rewrite(rewriteUrl, {
+    request: { headers: requestHeaders },
+  });
+  res.headers.set('Content-Security-Policy', csp);
+  return res;
+}
+
 export async function middleware(request: NextRequest) {
   const reqHost = (request.headers.get('host') || '').split(':')[0].toLowerCase();
   if (reqHost === 'mta-sts.nightlifemilan.com') {
@@ -358,6 +386,7 @@ export async function middleware(request: NextRequest) {
       headers: {
         'Content-Type': 'text/plain; charset=utf-8',
         'X-Robots-Tag': 'noindex, nofollow, noarchive',
+        'Content-Security-Policy': STATIC_STRICT_CSP,
       },
     });
   }
@@ -379,9 +408,13 @@ export async function middleware(request: NextRequest) {
       headers: {
         'Cache-Control': 'public, max-age=0, s-maxage=86400',
         'X-Robots-Tag': 'noindex, nofollow, noarchive',
+        'Content-Security-Policy': STATIC_STRICT_CSP,
       },
     });
   }
+
+  const nonce = generateCspNonce();
+  const pageCsp = buildPageCspHeader(nonce);
 
   // 1-hop HTTP 307 Temporary Redirect for temporarily hidden venues & all their past/present/future events across all 35 locales
   if (
@@ -530,7 +563,11 @@ export async function middleware(request: NextRequest) {
     const authRes = await analyticsAuth(request);
     if (authRes) return authRes;
     if (!locales.some((l) => pathname.startsWith(`/${l}/`) || pathname === `/${l}`)) {
-      return applyAnalyticsPrivateHeaders(NextResponse.next());
+      const analyticsRewriteUrl = new URL(`/en${pathname}`, request.url);
+      analyticsRewriteUrl.search = request.nextUrl.search;
+      return applyAnalyticsPrivateHeaders(
+        rewriteWithCsp(request, analyticsRewriteUrl, pageCsp, nonce),
+      );
     }
   }
 
@@ -559,7 +596,7 @@ export async function middleware(request: NextRequest) {
     if (crmRe.test(cleanPathname)) {
       const crmRedirect = await guardCrmRoute(request, firstSegment);
       if (crmRedirect) return crmRedirect;
-      const res = applyCrmPrivateHeaders(NextResponse.next());
+      const res = applyCrmPrivateHeaders(nextWithCsp(request, pageCsp, nonce));
       maybePersistLocaleCookie(request, res, firstSegment, isBot);
       return res;
     }
@@ -581,9 +618,9 @@ export async function middleware(request: NextRequest) {
       if (canonicalSeoPath && canonicalSeoPath !== rawRestPath) {
         const rewriteUrl = new URL(`/${firstSegment}${canonicalSeoPath}`, request.url);
         rewriteUrl.search = request.nextUrl.search;
-        res = NextResponse.rewrite(rewriteUrl);
+        res = rewriteWithCsp(request, rewriteUrl, pageCsp, nonce);
       } else {
-        res = NextResponse.next();
+        res = nextWithCsp(request, pageCsp, nonce);
       }
       maybePersistLocaleCookie(request, res, firstSegment, isBot);
       const localizedEventPage = cleanPathname.match(localizedEventPageRe);
@@ -595,7 +632,7 @@ export async function middleware(request: NextRequest) {
       return res;
     }
 
-    const res = NextResponse.next();
+    const res = nextWithCsp(request, pageCsp, nonce);
     maybePersistLocaleCookie(request, res, firstSegment, isBot);
     if (analyticsRe.test(cleanPathname)) {
       return applyAnalyticsPrivateHeaders(res);
@@ -660,7 +697,7 @@ export async function middleware(request: NextRequest) {
       if (canonicalEnPath !== cleanRootPath) {
         const rewriteUrl = new URL(`/en${canonicalEnPath}`, request.url);
         rewriteUrl.search = request.nextUrl.search;
-        return NextResponse.rewrite(rewriteUrl);
+        return rewriteWithCsp(request, rewriteUrl, pageCsp, nonce);
       }
     }
   }
@@ -670,13 +707,13 @@ export async function middleware(request: NextRequest) {
     if (crmRedirect) return crmRedirect;
     const rewriteUrl = new URL(`/en${pathname}`, request.url);
     rewriteUrl.search = request.nextUrl.search;
-    return applyCrmPrivateHeaders(NextResponse.rewrite(rewriteUrl));
+    return applyCrmPrivateHeaders(rewriteWithCsp(request, rewriteUrl, pageCsp, nonce));
   }
 
   // Rewrite to /en/pathname if no locale is present (so English is served on root)
   const rewriteUrl = new URL(`/en${pathname}`, request.url);
   rewriteUrl.search = request.nextUrl.search;
-  return NextResponse.rewrite(rewriteUrl);
+  return rewriteWithCsp(request, rewriteUrl, pageCsp, nonce);
 }
 
 /** Migliore lingua attiva dall'header Accept-Language (q-value desc, subtag primario) */

@@ -34,6 +34,10 @@ import { venuesData } from '@/lib/venuesData';
 import { getLocalizedText } from '@/lib/seo';
 
 import WhatsAppFloating from '@/components/WhatsAppFloating';
+import {
+  buildCapodannoCategorySlugsForLocale,
+  buildHeaderResolvedNav,
+} from '@/lib/headerResolvedNav';
 
 // `subsets` chooses preloads, not the glyphs included in the generated CSS.
 // Preload only the common Latin files. Extended Latin/Cyrillic unicode ranges
@@ -71,14 +75,17 @@ export interface SiteShellProps {
   editorialFields: EditorialFields;
   copyrightYear?: number;
   publicPath?: string;
+  nonce?: string;
   children: React.ReactNode;
 }
 
-export default async function SiteShell({ locale, editorialFields, copyrightYear, publicPath, children }: SiteShellProps) {
+export default async function SiteShell({ locale, editorialFields, copyrightYear, publicPath, nonce, children }: SiteShellProps) {
   const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
   const localeDef = getLocaleDef(locale) || getLocaleDef(DEFAULT_LOCALE)!;
   const scriptFont = getScriptFont(locale);
   const initialNow = new Date();
+  const resolvedNav = buildHeaderResolvedNav(locale, editorialFields);
+  const capodannoCategorySlugs = buildCapodannoCategorySlugsForLocale(locale);
   const recommendedEvents = getTopPriorityVenueRecommendations(locale, 6);
   const selectionCopy = getEventSelectionCopy(locale);
   const calendarCopy = getEventCalendarCopy(locale);
@@ -138,17 +145,18 @@ export default async function SiteShell({ locale, editorialFields, copyrightYear
       className={`${montserrat.variable} ${cormorant.variable} ${bodoni.variable} ${jakarta.variable} ${jetbrains.variable} ${scriptFont?.variableClass ?? ''}`.trim()}
     >
       <head>
+        {nonce ? <meta name="csp-nonce" content={nonce} /> : null}
         {scriptFont ? <link rel="stylesheet" href={scriptFont.cssHref} /> : null}
         {/* GA loads on first interaction (see GoogleAnalytics.tsx) — dns-prefetch only, no premature preconnect */}
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(orgSchema) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(websiteSchema) }} />
+        <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(orgSchema) }} />
+        <script nonce={nonce} type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(websiteSchema) }} />
       </head>
       <body className="font-sans antialiased bg-[#050505] text-[#F6F1E7] min-h-screen flex flex-col pb-[calc(env(safe-area-inset-bottom)+6.5rem)]" suppressHydrationWarning>
         <Providers lang={locale}>
           <a className="skip-link" href="#main-content">{getSkipToMainContent(locale)}</a>
-          <Header publicPath={publicPath} currentLocale={locale} editorialFields={editorialFields} favoritesTitle={getFavoritesCopy(locale).title} />
+          <Header publicPath={publicPath} currentLocale={locale} editorialFields={editorialFields} favoritesTitle={getFavoritesCopy(locale).title} resolvedNav={resolvedNav} />
           <MainContent>{children}</MainContent>
           <GlobalPriorityRecommendations events={recommendedEvents} locale={locale} initialNow={initialNow.toISOString()}
             priorityClubSlugs={priorityClubSlugs}
@@ -156,7 +164,7 @@ export default async function SiteShell({ locale, editorialFields, copyrightYear
             viewEvent={selectionCopy.shared.viewEvent} scrollLeft={calendarCopy.scrollLeft} scrollRight={calendarCopy.scrollRight} />
           <BackToTop label={getBackToTopLabel(locale)} />
           <Footer lang={locale} editorialFields={editorialFields} copyrightYear={copyrightYear} />
-          <WhatsAppFloating locale={locale} />
+          <WhatsAppFloating locale={locale} capodannoCategorySlugs={capodannoCategorySlugs} />
         </Providers>
         <GoogleAnalytics />
         <AnalyticsTracker />

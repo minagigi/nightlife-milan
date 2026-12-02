@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import Image from 'next/image';
 import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
 import { usePathname } from 'next/navigation';
-import Link from '@/components/LocalizedLink';
+import Link from 'next/link';
 import { useHumanAutoScroll } from '@/components/HumanEventCarousel';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
@@ -39,13 +39,15 @@ export type V01PartnerClubSlide = {
   waHref: string;
 };
 
+type DateCarouselItem = TableConciergeEvent & { href?: string };
+
 type Props = {
   locale: string;
   localePrefix: string;
   initialNow: string;
   capodannoEvents: readonly V01CapodannoSlide[];
   alpineEvents?: readonly V01CapodannoSlide[];
-  dateSensitiveEvents: readonly TableConciergeEvent[];
+  dateSensitiveEvents: readonly DateCarouselItem[];
   partnerClubs: readonly V01PartnerClubSlide[];
   capodannoHubHref: string;
   alpineHubHref?: string;
@@ -269,7 +271,8 @@ export default function V01HomeCarousels({
   const cardShellClass =
     'shrink-0 w-[292px] sm:w-[332px] lg:w-[356px] snap-start flex flex-col justify-between bg-[#141311] border border-[#F6F1E7]/14 hover:border-[#EAE3D5]/55 transition-colors';
 
-  const renderDateEventCard = (ev: TableConciergeEvent, copy: V01CarouselCopy) => {
+  const renderDateEventCard = (ev: DateCarouselItem, copy: V01CarouselCopy) => {
+    const evHref = ev.href || `${lp}/events/${ev.slug}`;
     const waHref = getConciergeBookingUrl(
       locale,
       `${ev.title} (${ev.venueName}) · ${ev.labels.longDate}`,
@@ -279,7 +282,7 @@ export default function V01HomeCarousels({
       <article key={ev.id} className={cardShellClass}>
         <div>
           <Link
-            href={`${lp}/events/${ev.slug}`}
+            href={evHref}
             prefetch={false}
             className="relative block aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#050505]"
           >
@@ -305,7 +308,7 @@ export default function V01HomeCarousels({
               {ev.venueName}
             </p>
             <h3 className="mt-1.5 font-serif text-xl font-normal leading-snug text-[#F6F1E7]">
-              <Link href={`${lp}/events/${ev.slug}`} prefetch={false} className="hover:underline">
+              <Link href={evHref} prefetch={false} className="hover:underline">
                 {ev.title}
               </Link>
             </h3>
@@ -313,7 +316,7 @@ export default function V01HomeCarousels({
         </div>
         <div className="grid grid-cols-2 border-t border-[#F6F1E7]/14">
           <Link
-            href={`${lp}/events/${ev.slug}`}
+            href={evHref}
             prefetch={false}
             className="flex min-h-[46px] items-center justify-center border-r border-[#F6F1E7]/14 bg-[#141311] px-3 py-2.5 text-[12px] font-bold uppercase tracking-[0.06em] text-[#F6F1E7] transition-colors hover:bg-[#1E1C19]"
           >

@@ -26,7 +26,8 @@ type RotatorState = {
 
 // Full-bleed 16:9 backdrop inside an up-to-830px tall mobile/desktop Hero with object-fit: cover
 // requires >= 830 * 1.778 = 1476px horizontal resolution (sizes * crop_factor rule) to avoid mobile upscaling.
-const HERO_IMAGE_SIZES = '1920px';
+// On 1.75x+ DPR phones (860 * 1.75 = 1505px), Next.js selects w=1536 instead of w=2048 (~45% lighter LCP).
+const HERO_IMAGE_SIZES = '(max-width: 640px) 860px, 1920px';
 const IDLE_UNLOCK_AFTER_LOAD_MS = 9000;
 
 export default function HomeHeroBackdropRotator({

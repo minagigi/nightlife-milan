@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
-import Link from '@/components/LocalizedLink';
+import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowRight, ChevronDown, MapPin, MessageCircle, Mountain, ShoppingBag, User, X } from 'lucide-react';
 import { getAlpineNavAndHomeCopy35 } from '@/lib/alpine-winter/navCopy35';
@@ -13,23 +13,17 @@ import GlobalSearchLazy from './GlobalSearchLazy';
 import LanguageSwitcher from './LanguageSwitcher';
 import { SITE_CONTACT } from '@/config/contact';
 import Logo from './Logo';
-import { LOCALES, getLocaleDef, localePrefix as urlLocalePrefix, type LocaleCode } from '@/lib/i18n/locales';
-import { localizeInternalHref, resolveSeoHubPathToCanonical } from '@/lib/i18n/localizedSlugs35';
+import { LOCALES, getLocaleDef, localePrefix as urlLocalePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { getChrome } from '@/lib/i18n/chrome';
 import { editorialValue, type EditorialFields } from '@/lib/editorialPresentation';
 import { BAR_COPY } from '@/lib/i18n/mobileBarCopy';
 import { getConciergeBookingUrl, resolveFullPageUrl } from '@/lib/conciergeBooking';
-import { getMfwBookingLabel, isMfwPathname } from '@/lib/mfw/bookingLabels';
 import { isInformationOnlyClubPath } from '@/lib/clubContactRoute';
 import { getClubInformationContactLabel } from '@/lib/clubOperationalStatus';
-import { headerMenuFromFields, resolveMenuItems, type HeaderMenu } from '@/lib/editorialMenus';
 import type { PublishedLanguagePaths } from '@/lib/languageRouteResolver';
-import { halloweenNavigation, halloweenPath } from '@/lib/halloween/routes';
-import { capodannoNavigation, capodannoPath } from '@/lib/capodanno/routes';
+import type { HeaderFeaturedClubItem, HeaderNavItem, HeaderResolvedNav } from '@/lib/headerResolvedNav';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
 import { isTemporarilyHiddenClubSlug } from '@/lib/temporarilyHiddenVenues';
-
-const anyLocalePrefixRe = new RegExp(`^\\/(${LOCALES.map((l) => l.code).join('|')})(\\/|$)`);
 
 const MEGA_FEATURED_CLUBS = ([
   { name: 'Just Me Milano', zone: 'Parco Sempione · Torre Branca', slug: 'just-me-milano' },
@@ -90,26 +84,11 @@ const MOBILE_MENU_COPY = {
   uk: { menu: 'Меню навігації', close: 'Закрити меню навігації' },
   sq: { menu: 'Menyja e navigimit', close: 'Mbyll menynë e navigimit' },
   sr: { menu: 'Navigacioni meni', close: 'Zatvori navigacioni meni' },
-  bs: { menu: 'Navigacijski meni', close: 'Zatvori navigacioni meni' },
+  bs: { menu: 'Navigacijski meni', close: 'Zatvori navigacijski meni' },
   mk: { menu: 'Мени за навигација', close: 'Затвори го менито за навигација' },
 } satisfies Record<LocaleCode, { menu: string; close: string }>;
 
 const menuFocusableSelector = 'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
-
-export function resolveSeasonalHeaderLinks(items: HeaderMenu['primary'], locale: string) {
-  return resolveMenuItems(items, locale).map((item) => {
-    const seasonal =
-      item.id === 'mfw'
-        ? {
-            ...item,
-            label: halloweenNavigation(locale).menuLabel,
-            href: halloweenPath(locale),
-            match: halloweenPath(locale),
-          }
-        : item;
-    return { ...seasonal, name: seasonal.label };
-  });
-}
 
 export default function Header({
   currentLocale,
@@ -117,12 +96,14 @@ export default function Header({
   editorialFields = {},
   publicPath,
   languagePaths,
+  resolvedNav,
 }: {
   currentLocale: string;
   favoritesTitle: string;
   editorialFields?: EditorialFields;
   publicPath?: string;
   languagePaths?: PublishedLanguagePaths | null;
+  resolvedNav?: HeaderResolvedNav;
 }) {
   const observedPathname = usePathname();
   const pathname = publicPath ?? observedPathname;
@@ -240,18 +221,26 @@ export default function Header({
     };
   }, [isMobileMenuOpen]);
 
-  // Preserve getAlternatePath helper contract cleanly if used across routes
   void LOCALES;
   void getLocaleDef;
-  void resolveSeoHubPathToCanonical;
   void languagePaths;
 
+  const localePrefix = urlLocalePrefix(currentLocale);
   const defaultChrome = getChrome(currentLocale);
   const informationOnlyClub = isInformationOnlyClubPath(pathname || '');
+  const mfwHref = resolvedNav?.mfwHref || `${localePrefix}/milan-fashion-week`;
+  const isMfwActive =
+    Boolean(pathname) &&
+    (pathname!.includes('/milan-fashion-week') ||
+      pathname!.includes('/fashion-week') ||
+      pathname!.startsWith(mfwHref));
   const bookingLabel = informationOnlyClub
     ? getClubInformationContactLabel(currentLocale)
-    : isMfwPathname(pathname || '')
-      ? getMfwBookingLabel(currentLocale)
+    : isMfwActive
+      ? resolvedNav?.mfwBookingLabel ||
+        (currentLocale === 'it'
+          ? 'Concierge VIP Fashion Week · WhatsApp'
+          : 'Fashion Week VIP Concierge · WhatsApp')
       : defaultChrome.concierge || defaultChrome.bookWhatsApp;
   const menuCopy = MOBILE_MENU_COPY[currentLocale as LocaleCode] || MOBILE_MENU_COPY.en;
   const t = {
@@ -271,101 +260,47 @@ export default function Header({
     disclaimer: editorialValue(editorialFields, 'header.disclaimer', defaultInfoCopy.sub),
   };
 
-  const localePrefix = urlLocalePrefix(currentLocale);
-  const defaultMenu: HeaderMenu = {
-    version: 1,
-    primary: [
-      { id: 'clubs', label: t.clubs },
-      { id: 'events', label: t.calendar },
-      { id: 'mfw', label: halloweenNavigation(currentLocale).menuLabel },
-      { id: 'zones', label: t.zones },
-      { id: 'guides', label: t.guides },
-      { id: 'vip', label: t.vipTables },
-    ],
-    mobileExtra: [
-      { id: 'aperitivo', label: 'APERITIVO' },
-      { id: 'bottles', label: t.bottlePrices },
-      { id: 'doorPolicy', label: 'DRESS CODE' },
-      { id: 'faq', label: 'FAQ' },
-    ],
-  };
-  const menu = headerMenuFromFields(editorialFields, defaultMenu);
-  const rawNavLinks = resolveSeasonalHeaderLinks(menu.primary, currentLocale);
-  const halloweenHref = halloweenPath(currentLocale);
-  const capodannoHref = capodannoPath(currentLocale);
-  const capodannoLabel = `${capodannoNavigation(currentLocale).menuLabel} 2027`;
   const spCopy = getSinglePassCopy(currentLocale);
-  const singlePassHref = `${localePrefix}/single-pass`;
-  const accountHref = `${localePrefix}/account`;
-  const eventsHref = localizeInternalHref(`${localePrefix}/events`, currentLocale as LocaleCode);
-  const clubsHref = localizeInternalHref(`${localePrefix}/clubs`, currentLocale as LocaleCode);
-  const sanSiroHref = localizeInternalHref(
-    `${localePrefix}/football-afterparties`,
-    currentLocale as LocaleCode,
-  );
-  const guidesHref = localizeInternalHref(`${localePrefix}/guides`, currentLocale as LocaleCode);
-  const vipHref = localizeInternalHref(`${localePrefix}/vip-tables`, currentLocale as LocaleCode);
-  const zonesHref = localizeInternalHref(`${localePrefix}/zones`, currentLocale as LocaleCode);
-  const alpsHubHref = localizeInternalHref(`${localePrefix}/alps-apres-ski`, currentLocale as LocaleCode);
-  const bgBsHubHref = localizeInternalHref(`${localePrefix}/bergamo-brescia`, currentLocale as LocaleCode);
   const alpineNav = getAlpineNavAndHomeCopy35(currentLocale);
-
-  const navLinks = (() => {
-    const filtered = rawNavLinks.filter(
-      (item) => item.href !== halloweenHref && item.href !== capodannoHref && item.id !== 'mfw',
-    );
-    const sanSiroDesktopLabel = 'SAN SIRO';
-    const seasonalPair = [
-      {
-        id: 'events' as const,
-        label: capodannoLabel,
-        name: capodannoLabel,
-        href: capodannoHref,
-        match: capodannoHref,
-        gold: true,
-      },
-      {
-        id: 'events' as const,
-        label: spCopy.navShopLabel,
-        name: spCopy.navShopLabel,
-        href: singlePassHref,
-        match: singlePassHref,
-        gold: true,
-      },
-      {
-        id: 'events' as const,
-        label: sanSiroDesktopLabel,
-        name: sanSiroDesktopLabel,
-        href: sanSiroHref,
-        match: sanSiroHref,
-        gold: false,
-      },
-    ];
-    const eventsIdx = filtered.findIndex((item) => item.id === 'events');
-    if (eventsIdx !== -1) {
-      filtered.splice(eventsIdx + 1, 0, ...seasonalPair);
-      return filtered;
-    }
-    return [...seasonalPair, ...filtered];
-  })();
-
-  const weeklyHref = localizeInternalHref(
-    `${localePrefix}/events/this-week`,
-    currentLocale as LocaleCode,
-  );
   const v01 = getV01SiteCopy(currentLocale);
-  const weeklyMobileItem = {
-    id: 'events' as const,
-    label: v01.settimana.titleBefore + v01.settimana.titleAccent,
-    name: v01.settimana.titleBefore + v01.settimana.titleAccent,
-    href: weeklyHref,
-    match: weeklyHref,
-    gold: false,
-  };
-  const mobileExtraLinks = [
-    weeklyMobileItem,
+
+  const capodannoHref = resolvedNav?.capodannoHref || `${localePrefix}/events/capodanno-2027`;
+  const capodannoLabel =
+    resolvedNav?.capodannoLabel || (currentLocale === 'it' ? 'Capodanno 2027' : 'NYE 2027');
+  const singlePassHref = resolvedNav?.singlePassHref || `${localePrefix}/single-pass`;
+  const accountHref = resolvedNav?.accountHref || `${localePrefix}/account`;
+  const cartHref = resolvedNav?.cartHref || `${localePrefix}/cart`;
+  const eventsHref = resolvedNav?.eventsHref || `${localePrefix}/events`;
+  const clubsHref = resolvedNav?.clubsHref || `${localePrefix}/clubs`;
+  const sanSiroHref = resolvedNav?.sanSiroHref || `${localePrefix}/football-afterparties`;
+  const guidesHref = resolvedNav?.guidesHref || `${localePrefix}/guides`;
+  const vipHref = resolvedNav?.vipHref || `${localePrefix}/vip-tables`;
+  const zonesHref = resolvedNav?.zonesHref || `${localePrefix}/zones`;
+  const alpsHubHref = resolvedNav?.alpsHubHref || `${localePrefix}/alps-apres-ski`;
+  const bgBsHubHref = resolvedNav?.bgBsHubHref || `${localePrefix}/bergamo-brescia`;
+
+  const navLinks: HeaderNavItem[] = resolvedNav?.navLinks || [
+    { id: 'clubs', label: t.clubs, name: t.clubs, href: clubsHref, match: clubsHref },
+    { id: 'events', label: t.calendar, name: t.calendar, href: eventsHref, match: eventsHref },
+    { id: 'events', label: capodannoLabel, name: capodannoLabel, href: capodannoHref, match: capodannoHref, gold: true },
+    { id: 'events', label: spCopy.navShopLabel, name: spCopy.navShopLabel, href: singlePassHref, match: singlePassHref, gold: true },
+    { id: 'events', label: 'SAN SIRO', name: 'SAN SIRO', href: sanSiroHref, match: sanSiroHref, gold: false },
+    { id: 'zones', label: t.zones, name: t.zones, href: zonesHref, match: zonesHref },
+    { id: 'guides', label: t.guides, name: t.guides, href: guidesHref, match: guidesHref },
+    { id: 'vip', label: t.vipTables, name: t.vipTables, href: vipHref, match: vipHref },
+  ];
+
+  const mobileExtraLinks: HeaderNavItem[] = resolvedNav?.mobileExtraLinks || [
     {
-      id: 'events' as const,
+      id: 'events',
+      label: v01.settimana.titleBefore + v01.settimana.titleAccent,
+      name: v01.settimana.titleBefore + v01.settimana.titleAccent,
+      href: `${localePrefix}/events/this-week`,
+      match: `${localePrefix}/events/this-week`,
+      gold: false,
+    },
+    {
+      id: 'events',
       label: alpineNav.mobileAlpsLabel,
       name: alpineNav.mobileAlpsLabel,
       href: alpsHubHref,
@@ -373,17 +308,21 @@ export default function Header({
       gold: true,
     },
     {
-      id: 'clubs' as const,
+      id: 'clubs',
       label: alpineNav.mobileBgBsLabel,
       name: alpineNav.mobileBgBsLabel,
       href: bgBsHubHref,
       match: bgBsHubHref,
       gold: false,
     },
-    ...resolveSeasonalHeaderLinks(menu.mobileExtra, currentLocale).filter(
-      (item) => item.href !== halloweenHref && item.href !== capodannoHref && item.id !== 'mfw',
-    ),
   ];
+
+  const featuredClubs: HeaderFeaturedClubItem[] =
+    resolvedNav?.featuredClubs ||
+    MEGA_FEATURED_CLUBS.map((club) => ({
+      ...club,
+      href: `${localePrefix}/clubs/${club.slug}`,
+    }));
 
   const waMenuLink = informationOnlyClub
     ? SITE_CONTACT.whatsapp.link
@@ -512,7 +451,6 @@ export default function Header({
 
               <Link
                 href={singlePassHref}
-                locale={currentLocale}
                 prefetch={false}
                 aria-current={pathname?.startsWith(singlePassHref) ? 'page' : undefined}
                 className="nlm-header-link is-accent whitespace-nowrap font-sans text-sm font-bold"
@@ -539,7 +477,6 @@ export default function Header({
 
               <Link
                 href={accountHref}
-                locale={currentLocale}
                 prefetch={false}
                 aria-label={spCopy.navAccountLabel}
                 title={spCopy.navAccountLabel}
@@ -652,11 +589,10 @@ export default function Header({
                 </Link>
               </div>
               <div className="grid grid-cols-4 gap-2.5 2xl:grid-cols-5">
-                {MEGA_FEATURED_CLUBS.map((club) => (
+                {featuredClubs.map((club) => (
                   <Link
                     key={club.slug}
-                    href={`${localePrefix}/clubs/${club.slug}`}
-                    locale={currentLocale}
+                    href={club.href}
                     prefetch={false}
                     onClick={() => setOpenDropdown(null)}
                     className="group flex flex-col justify-between border border-[#F6F1E7]/14 bg-[#141311] p-2.5 transition-colors hover:border-[#EAE3D5] hover:bg-[#1E1C19]"
@@ -744,7 +680,6 @@ export default function Header({
                   <div className="flex items-center gap-2">
                     <Link
                       href={accountHref}
-                      locale={currentLocale}
                       prefetch={false}
                       onClick={() => setIsMobileMenuOpen(false)}
                       className="flex min-h-[44px] items-center justify-center gap-1.5 border border-[#F6F1E7]/24 bg-[#0B0A09] px-3 py-2 text-[13px] font-bold text-[#F6F1E7]"
@@ -753,8 +688,7 @@ export default function Header({
                       <span>{spCopy.navAccountLabel}</span>
                     </Link>
                     <Link
-                      href={`${localePrefix}/cart`}
-                      locale={currentLocale}
+                      href={cartHref}
                       prefetch={false}
                       onClick={() => setIsMobileMenuOpen(false)}
                       className="flex min-h-[44px] items-center justify-center gap-1.5 border border-[#F6F1E7]/24 bg-[#0B0A09] px-3 py-2 text-[13px] font-bold text-[#F6F1E7]"
@@ -770,7 +704,7 @@ export default function Header({
 
                 {[...navLinks, ...mobileExtraLinks].map((link) => {
                   const isActive = pathname?.startsWith(link.match);
-                  const isGold = (link as { gold?: boolean }).gold;
+                  const isGold = link.gold;
                   return (
                     <div
                       key={link.name}

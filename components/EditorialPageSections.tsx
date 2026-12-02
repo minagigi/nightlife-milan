@@ -1228,8 +1228,10 @@ export default function EditorialPageSections({ locale, path }: Props) {
                   alt={item.label}
                   width={1080}
                   height={1350}
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 220px"
+                  sizes="(max-width: 640px) 92vw, (max-width: 1200px) 33vw, 220px"
                   quality={92}
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover"
                 />
               </div>

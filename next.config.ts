@@ -1,5 +1,10 @@
 import type {NextConfig} from 'next';
 
+// Strict static fallback CSP (object-src 'none'; base-uri 'self'; frame-ancestors 'none') for non-HTML routes;
+// HTML routes receive per-request cryptographic nonce CSP via middleware.ts.
+const STATIC_ROUTE_CSP =
+  "default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self';";
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
   async rewrites() {
@@ -145,7 +150,6 @@ const nextConfig: NextConfig = {
   },
   // Allow access to remote image placeholder.
   async headers() {
-    const scriptEvalDirective = process.env.NODE_ENV === 'development' ? " 'unsafe-eval'" : '';
     return [
       {
         source: '/.well-known/mta-sts.txt',
@@ -161,6 +165,28 @@ const nextConfig: NextConfig = {
           {
             key: 'X-Robots-Tag',
             value: 'noindex, nofollow, noarchive',
+          },
+          {
+            key: 'Content-Security-Policy',
+            value: STATIC_ROUTE_CSP,
+          },
+        ],
+      },
+      {
+        source: '/api/:path*',
+        headers: [
+          {
+            key: 'Content-Security-Policy',
+            value: STATIC_ROUTE_CSP,
+          },
+        ],
+      },
+      {
+        source: '/:path*\\.:ext(html|htm|txt|xml|json|ico|svg|webp|png|jpg|jpeg)',
+        headers: [
+          {
+            key: 'Content-Security-Policy',
+            value: STATIC_ROUTE_CSP,
           },
         ],
       },
@@ -201,10 +227,6 @@ const nextConfig: NextConfig = {
             key: 'Permissions-Policy',
             value: 'camera=(), microphone=(), geolocation=()',
           },
-          {
-            key: 'Content-Security-Policy',
-            value: `default-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; frame-src https://www.google.com https://js.stripe.com https://*.js.stripe.com https://hooks.stripe.com https://m.stripe.network https://pay.google.com; script-src 'self' 'unsafe-inline'${scriptEvalDirective} https://www.googletagmanager.com https://js.stripe.com; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data: https://images.unsplash.com https://storage.googleapis.com https://www.googletagmanager.com https://img.magnific.com https://img.freepik.com https://ai-images.freepik.com https://nightlifemilan.com https://www.nightlifemilan.com https://*.tile.openstreetmap.org https://*.stripe.com https://*.google.com https://*.google.it https://*.google-analytics.com https://*.analytics.google.com; font-src 'self' data:; connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://region1.google-analytics.com https://stats.g.doubleclick.net https://*.tile.openstreetmap.org https://api.stripe.com https://r.stripe.com https://q.stripe.com https://m.stripe.com https://m.stripe.network https://errors.stripe.com https://pay.google.com;`,
-          }
         ],
       },
       {
@@ -223,7 +245,7 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
     qualities: [40, 45, 50, 65, 75, 80, 85, 92, 95],
     minimumCacheTTL: 86400,
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048],
+    deviceSizes: [640, 750, 828, 1080, 1200, 1536, 1920, 2048],
     imageSizes: [512, 600],
     remotePatterns: [
       { protocol: 'https', hostname: 'picsum.photos', pathname: '/**' },

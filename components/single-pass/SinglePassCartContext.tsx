@@ -7,19 +7,7 @@ import {
   writeCartFunnelSnapshot,
 } from '@/lib/analytics';
 import { readClientAttribution } from './AttributionTracker';
-import {
-  SINGLE_PASS_FEE_RATE,
-  computeSinglePassPrice,
-  getSkuFeeRate,
-  getSkuMaxQuantity,
-  isCheckoutItemAllowed,
-  isSinglePassStorefrontPath,
-  resolveCatalogSku,
-  validateApricaCart,
-  validateCarlsbergKidsCart,
-  validateTerrazzaDuomoCart,
-  type CartValidationResult,
-} from '@/lib/single-pass/catalog';
+import type { CartValidationResult } from '@/lib/single-pass/catalog';
 import {
   SUPPORTED_CURRENCIES,
   convertEurBreakdown,
@@ -29,6 +17,29 @@ import {
   normalizeSupportedCurrency,
   type SupportedCurrency,
 } from '@/lib/single-pass/currency';
+
+type CatalogModule = typeof import('@/lib/single-pass/catalog');
+let cachedCatalogMod: CatalogModule | null = null;
+let catalogModPromise: Promise<CatalogModule> | null = null;
+
+function loadCatalogModule(): Promise<CatalogModule> {
+  if (cachedCatalogMod) return Promise.resolve(cachedCatalogMod);
+  if (!catalogModPromise) {
+    catalogModPromise = import('@/lib/single-pass/catalog')
+      .then((mod) => {
+        cachedCatalogMod = mod;
+        return mod;
+      })
+      .catch((err) => {
+        catalogModPromise = null;
+        throw err;
+      });
+  }
+  return catalogModPromise;
+}
+
+const DEFAULT_FEE_RATE = 0.2;
+const TRANSACTIONAL_PATH_RE = /\/(single-pass|capodanno-single-pass|cart|carrello|checkout|cassa|pagamento|account|area-riservata|i-miei-pass|thank-you|grazie|ordine-confermato)(\/|$)/i;
 
 export type SinglePassCartItem = {
   skuId: string;
@@ -147,6 +158,49 @@ type SinglePassCartContextValue = {
 
 const SinglePassCartContext = createContext<SinglePassCartContextValue | undefined>(undefined);
 
+function validateStoredEntries(cat: CatalogModule, parsed: unknown): SinglePassCartItem[] {
+  if (!Array.isArray(parsed)) return [];
+  return parsed
+    .filter(
+      (entry): entry is SinglePassCartItem =>
+        Boolean(entry) &&
+        typeof entry === 'object' &&
+        typeof (entry as SinglePassCartItem).skuId === 'string',
+    )
+    .flatMap((entry) => {
+      const resolved = cat.resolveCatalogSku(entry.skuId);
+      if (!resolved) return [];
+      const entryChannel: 'single-pass' | 'venue' =
+        entry.channel === 'single-pass'
+          ? 'single-pass'
+          : entry.channel === 'venue'
+            ? 'venue'
+            : cat.isSinglePassStorefrontPath(entry.addedFromPath)
+              ? 'single-pass'
+              : 'venue';
+      if (!cat.isCheckoutItemAllowed(resolved, entryChannel).ok) {
+        return [];
+      }
+      const maxQty = cat.getSkuMaxQuantity(resolved);
+      return [
+        {
+          skuId: entry.skuId,
+          quantity: Math.max(1, Math.min(maxQty, Math.floor(Number(entry.quantity) || 1))),
+          ...(entry.dietaryChoice
+            ? { dietaryChoice: String(entry.dietaryChoice).slice(0, 60) }
+            : {}),
+          ...(entry.addedFromPath
+            ? { addedFromPath: String(entry.addedFromPath).slice(0, 200) }
+            : {}),
+          ...(entry.addedFromTitle
+            ? { addedFromTitle: String(entry.addedFromTitle).slice(0, 140) }
+            : {}),
+          channel: entryChannel,
+        },
+      ];
+    });
+}
+
 export function SinglePassCartProvider({
   children,
   locale = 'en',
@@ -157,6 +211,7 @@ export function SinglePassCartProvider({
   const [items, setItems] = useState<SinglePassCartItem[]>([]);
   const [isCartOpen, setCartOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
+  const [catalogTick, setCatalogTick] = useState(0);
   const [currency, setCurrencyState] = useState<SupportedCurrency>(() =>
     defaultCurrencyForLocaleAndCountry(locale),
   );
@@ -164,84 +219,116 @@ export function SinglePassCartProvider({
   const [fxUpdatedAt, setFxUpdatedAt] = useState<string | null>(null);
   const [cartSessionId, setCartSessionId] = useState<string>('');
   const userMutatedRef = useRef(false);
+  const hydratedRef = useRef(false);
+  const mutationGenRef = useRef(0);
+  const pendingOpsRef = useRef(0);
 
   useEffect(() => {
-    setMounted(true);
+    let cancelled = false;
     setCartSessionId(readOrCreateCartSessionId());
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as unknown;
-        if (Array.isArray(parsed)) {
-          const valid = parsed
-            .filter(
-              (entry): entry is SinglePassCartItem =>
-                Boolean(entry) &&
-                typeof entry === 'object' &&
-                typeof (entry as SinglePassCartItem).skuId === 'string',
-            )
-            .flatMap((entry) => {
-              const resolved = resolveCatalogSku(entry.skuId);
-              if (!resolved) return [];
-              const entryChannel: 'single-pass' | 'venue' =
-                entry.channel === 'single-pass'
-                  ? 'single-pass'
-                  : entry.channel === 'venue'
-                    ? 'venue'
-                    : isSinglePassStorefrontPath(entry.addedFromPath)
-                      ? 'single-pass'
-                      : 'venue';
-              if (!isCheckoutItemAllowed(resolved, entryChannel).ok) {
-                return [];
-              }
-              const maxQty = getSkuMaxQuantity(resolved);
-              return [
-                {
-                  skuId: entry.skuId,
-                  quantity: Math.max(1, Math.min(maxQty, Math.floor(Number(entry.quantity) || 1))),
-                  ...(entry.dietaryChoice
-                    ? { dietaryChoice: String(entry.dietaryChoice).slice(0, 60) }
-                    : {}),
-                  ...(entry.addedFromPath
-                    ? { addedFromPath: String(entry.addedFromPath).slice(0, 200) }
-                    : {}),
-                  ...(entry.addedFromTitle
-                    ? { addedFromTitle: String(entry.addedFromTitle).slice(0, 140) }
-                    : {}),
-                  channel: entryChannel,
-                },
-              ];
-            });
-          setItems(valid);
-        }
-      }
 
+    let hasStoredItems = false;
+    let parsedStored: unknown = null;
+    try {
       const savedCurrency = localStorage.getItem(CURRENCY_STORAGE_KEY);
       if (savedCurrency) {
         setCurrencyState(normalizeSupportedCurrency(savedCurrency));
+      }
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw && raw !== '[]') {
+        const parsed = JSON.parse(raw) as unknown;
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          hasStoredItems = true;
+          parsedStored = parsed;
+        }
       }
     } catch {
       // Ignore corrupted storage
     }
 
-    fetch(`/api/single-pass/fx?locale=${encodeURIComponent(locale)}`)
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
-        if (!data?.ok || !data?.rates) return;
-        setFxRates((prev) => ({ ...prev, ...data.rates }));
-        if (data.updatedAt) setFxUpdatedAt(String(data.updatedAt));
-        const hasManual = Boolean(localStorage.getItem(CURRENCY_STORAGE_KEY));
-        if (!hasManual && data.defaultCurrency) {
-          setCurrencyState(normalizeSupportedCurrency(data.defaultCurrency));
-        }
-      })
-      .catch(() => {
-        // Keep baseline rates
-      });
+    const mountGen = mutationGenRef.current;
+    if (!hasStoredItems) {
+      hydratedRef.current = true;
+      setMounted(true);
+    } else if (cachedCatalogMod) {
+      const valid = validateStoredEntries(cachedCatalogMod, parsedStored);
+      setItems(valid);
+      hydratedRef.current = true;
+      setMounted(true);
+    } else {
+      loadCatalogModule()
+        .then((cat) => {
+          if (cancelled) return;
+          setCatalogTick((t) => t + 1);
+          if (mutationGenRef.current === mountGen) {
+            const valid = validateStoredEntries(cat, parsedStored);
+            setItems(valid);
+          }
+          hydratedRef.current = true;
+          if (pendingOpsRef.current === 0) {
+            setMounted(true);
+          }
+        })
+        .catch(() => {
+          if (cancelled) return;
+          hydratedRef.current = true;
+          if (pendingOpsRef.current === 0) {
+            setMounted(true);
+          }
+        });
+    }
+
+    const fetchFx = () => {
+      if (cancelled) return;
+      fetch(`/api/single-pass/fx?locale=${encodeURIComponent(locale)}`)
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          if (cancelled || !data?.ok || !data?.rates) return;
+          setFxRates((prev) => ({ ...prev, ...data.rates }));
+          if (data.updatedAt) setFxUpdatedAt(String(data.updatedAt));
+          const hasManual = Boolean(localStorage.getItem(CURRENCY_STORAGE_KEY));
+          if (!hasManual && data.defaultCurrency) {
+            setCurrencyState(normalizeSupportedCurrency(data.defaultCurrency));
+          }
+        })
+        .catch(() => {
+          // Keep baseline rates
+        });
+    };
+
+    const currentPath = typeof window !== 'undefined' ? window.location.pathname : '/';
+    if (hasStoredItems || TRANSACTIONAL_PATH_RE.test(currentPath)) {
+      fetchFx();
+      return () => {
+        cancelled = true;
+      };
+    }
+
+    let fxTriggered = false;
+    let fxTimer: number | null = null;
+    const events = ['pointerdown', 'keydown', 'touchstart', 'scroll'] as const;
+    const triggerOnce = () => {
+      if (fxTriggered) return;
+      fxTriggered = true;
+      if (fxTimer !== null) {
+        window.clearTimeout(fxTimer);
+        fxTimer = null;
+      }
+      events.forEach((ev) => window.removeEventListener(ev, triggerOnce));
+      fetchFx();
+    };
+    events.forEach((ev) => window.addEventListener(ev, triggerOnce, { once: true, passive: true }));
+    fxTimer = window.setTimeout(triggerOnce, 4500);
+
+    return () => {
+      cancelled = true;
+      if (fxTimer !== null) window.clearTimeout(fxTimer);
+      events.forEach((ev) => window.removeEventListener(ev, triggerOnce));
+    };
   }, [locale]);
 
   useEffect(() => {
-    if (!mounted) return;
+    if (!mounted || !hydratedRef.current) return;
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
     } catch {
@@ -250,7 +337,7 @@ export function SinglePassCartProvider({
   }, [items, mounted]);
 
   useEffect(() => {
-    if (!mounted || !cartSessionId || !userMutatedRef.current) return;
+    if (!mounted || !hydratedRef.current || !cartSessionId || !userMutatedRef.current) return;
     const timer = window.setTimeout(() => {
       const attr = readClientAttribution();
       fetch('/api/single-pass/cart-sync', {
@@ -281,50 +368,45 @@ export function SinglePassCartProvider({
     }
   };
 
-  const addItem = (
+  const applyAddItemWithCatalog = (
+    cat: CatalogModule,
     skuId: string,
-    quantity = 1,
-    dietaryChoice?: string,
-    openDrawer = true,
-    addedFromPath?: string,
-    addedFromTitle?: string,
-    channel?: 'single-pass' | 'venue',
+    quantity: number,
+    dietaryChoice: string | undefined,
+    openDrawer: boolean,
+    originPath: string | undefined,
+    originTitle: string | undefined,
+    channel: 'single-pass' | 'venue' | undefined,
   ) => {
-    const sku = resolveCatalogSku(skuId);
+    const sku = cat.resolveCatalogSku(skuId);
     if (!sku) return;
-    const maxQty = getSkuMaxQuantity(sku);
+    const maxQty = cat.getSkuMaxQuantity(sku);
     const safeQty = Math.max(1, Math.min(maxQty, Math.floor(quantity)));
-    const originPath =
-      addedFromPath ||
-      (typeof window !== 'undefined' ? window.location.pathname.slice(0, 200) : undefined);
-    const originTitle =
-      addedFromTitle ||
-      (typeof document !== 'undefined' ? document.title.slice(0, 140) : undefined);
     const resolvedChannel: 'single-pass' | 'venue' =
       channel ||
-      (isSinglePassStorefrontPath(originPath) ? 'single-pass' : 'venue');
-    if (!isCheckoutItemAllowed(sku, resolvedChannel).ok) return;
+      (cat.isSinglePassStorefrontPath(originPath) ? 'single-pass' : 'venue');
+    if (!cat.isCheckoutItemAllowed(sku, resolvedChannel).ok) return;
     userMutatedRef.current = true;
 
-      const linePricing = computeSinglePassPrice(
-        sku.basePriceCents,
-        safeQty,
-        getSkuFeeRate(sku, resolvedChannel),
-      );
-      trackEcommerceEvent('add_to_cart', {
-        currency: 'EUR',
-        value: linePricing.lineTotalCents / 100,
-        item_count: safeQty,
-        items: [
-          {
-            item_id: sku.id,
-            item_name: sku.titleIt || sku.titleEn,
-            item_category: resolvedChannel,
-            price: Number((linePricing.unitTotalCents / 100).toFixed(2)),
-            quantity: safeQty,
-          },
-        ],
-      });
+    const linePricing = cat.computeSinglePassPrice(
+      sku.basePriceCents,
+      safeQty,
+      cat.getSkuFeeRate(sku, resolvedChannel),
+    );
+    trackEcommerceEvent('add_to_cart', {
+      currency: 'EUR',
+      value: linePricing.lineTotalCents / 100,
+      item_count: safeQty,
+      items: [
+        {
+          item_id: sku.id,
+          item_name: sku.titleIt || sku.titleEn,
+          item_category: resolvedChannel,
+          price: Number((linePricing.unitTotalCents / 100).toFixed(2)),
+          quantity: safeQty,
+        },
+      ],
+    });
 
     setItems((prev) => {
       const idx = prev.findIndex(
@@ -360,6 +442,62 @@ export function SinglePassCartProvider({
     if (openDrawer) setCartOpen(true);
   };
 
+  const addItem = (
+    skuId: string,
+    quantity = 1,
+    dietaryChoice?: string,
+    openDrawer = true,
+    addedFromPath?: string,
+    addedFromTitle?: string,
+    channel?: 'single-pass' | 'venue',
+  ) => {
+    mutationGenRef.current += 1;
+    const originPath =
+      addedFromPath ||
+      (typeof window !== 'undefined' ? window.location.pathname.slice(0, 200) : undefined);
+    const originTitle =
+      addedFromTitle ||
+      (typeof document !== 'undefined' ? document.title.slice(0, 140) : undefined);
+
+    if (cachedCatalogMod) {
+      applyAddItemWithCatalog(
+        cachedCatalogMod,
+        skuId,
+        quantity,
+        dietaryChoice,
+        openDrawer,
+        originPath,
+        originTitle,
+        channel,
+      );
+      return;
+    }
+
+    pendingOpsRef.current += 1;
+    setMounted(false);
+    loadCatalogModule()
+      .then((cat) => {
+        setCatalogTick((t) => t + 1);
+        applyAddItemWithCatalog(
+          cat,
+          skuId,
+          quantity,
+          dietaryChoice,
+          openDrawer,
+          originPath,
+          originTitle,
+          channel,
+        );
+      })
+      .finally(() => {
+        pendingOpsRef.current = Math.max(0, pendingOpsRef.current - 1);
+        hydratedRef.current = true;
+        if (pendingOpsRef.current === 0) {
+          setMounted(true);
+        }
+      });
+  };
+
   const updateQuantity = (
     skuId: string,
     quantity: number,
@@ -370,16 +508,29 @@ export function SinglePassCartProvider({
       removeItem(skuId, channel);
       return;
     }
-    const sku = resolveCatalogSku(skuId);
-    const maxQty = sku ? getSkuMaxQuantity(sku) : 10;
-    userMutatedRef.current = true;
-    setItems((prev) =>
-      prev.map((item) =>
-        item.skuId === skuId && (!channel || (item.channel || 'venue') === channel)
-          ? { ...item, quantity: Math.max(1, Math.min(maxQty, safeQty)) }
-          : item,
-      ),
-    );
+    mutationGenRef.current += 1;
+    const applyQty = (cat: CatalogModule | null) => {
+      const sku = cat ? cat.resolveCatalogSku(skuId) : null;
+      const maxQty = sku ? cat!.getSkuMaxQuantity(sku) : 10;
+      userMutatedRef.current = true;
+      setItems((prev) =>
+        prev.map((item) =>
+          item.skuId === skuId && (!channel || (item.channel || 'venue') === channel)
+            ? { ...item, quantity: Math.max(1, Math.min(maxQty, safeQty)) }
+            : item,
+        ),
+      );
+    };
+    if (cachedCatalogMod) {
+      applyQty(cachedCatalogMod);
+    } else {
+      loadCatalogModule()
+        .then((cat) => {
+          setCatalogTick((t) => t + 1);
+          applyQty(cat);
+        })
+        .catch(() => applyQty(null));
+    }
   };
 
   const updateDietary = (
@@ -387,6 +538,7 @@ export function SinglePassCartProvider({
     dietaryChoice: string,
     channel?: 'single-pass' | 'venue',
   ) => {
+    mutationGenRef.current += 1;
     userMutatedRef.current = true;
     setItems((prev) =>
       prev.map((item) =>
@@ -398,6 +550,7 @@ export function SinglePassCartProvider({
   };
 
   const removeItem = (skuId: string, channel?: 'single-pass' | 'venue') => {
+    mutationGenRef.current += 1;
     userMutatedRef.current = true;
     setItems((prev) =>
       prev.filter(
@@ -407,6 +560,8 @@ export function SinglePassCartProvider({
   };
 
   const clearCart = (opts?: { converted?: boolean }) => {
+    mutationGenRef.current += 1;
+    hydratedRef.current = true;
     if (opts?.converted) {
       userMutatedRef.current = false;
       const prevSnap = readCartFunnelSnapshot();
@@ -417,6 +572,7 @@ export function SinglePassCartProvider({
       setCartSessionId(nextSessionId);
       try {
         localStorage.setItem(CART_SESSION_STORAGE_KEY, nextSessionId);
+        localStorage.setItem(STORAGE_KEY, '[]');
       } catch {
         // Ignore storage errors
       }
@@ -425,6 +581,11 @@ export function SinglePassCartProvider({
     }
     userMutatedRef.current = true;
     writeCartFunnelSnapshot(null);
+    try {
+      localStorage.setItem(STORAGE_KEY, '[]');
+    } catch {
+      // Ignore storage errors
+    }
     setItems([]);
   };
 
@@ -432,46 +593,67 @@ export function SinglePassCartProvider({
     nextItems: SinglePassCartItem[],
     opts?: { cartSessionId?: string },
   ) => {
-    const valid = (nextItems || []).flatMap((entry) => {
-      if (!entry || typeof entry.skuId !== 'string') return [];
-      const resolved = resolveCatalogSku(entry.skuId);
-      if (!resolved) return [];
-      const entryChannel: 'single-pass' | 'venue' =
-        entry.channel === 'single-pass'
-          ? 'single-pass'
-          : entry.channel === 'venue'
-            ? 'venue'
-            : isSinglePassStorefrontPath(entry.addedFromPath)
-              ? 'single-pass'
-              : 'venue';
-      if (!isCheckoutItemAllowed(resolved, entryChannel).ok) return [];
-      const maxQty = getSkuMaxQuantity(resolved);
-      return [
-        {
-          skuId: entry.skuId,
-          quantity: Math.max(1, Math.min(maxQty, Math.floor(Number(entry.quantity) || 1))),
-          ...(entry.dietaryChoice ? { dietaryChoice: String(entry.dietaryChoice).slice(0, 60) } : {}),
-          ...(entry.addedFromPath ? { addedFromPath: String(entry.addedFromPath).slice(0, 200) } : {}),
-          ...(entry.addedFromTitle ? { addedFromTitle: String(entry.addedFromTitle).slice(0, 140) } : {}),
-          channel: entryChannel,
-        },
-      ];
-    });
-    if (valid.length === 0) return;
-    userMutatedRef.current = false;
-    if (opts?.cartSessionId && /^[a-f0-9]{32,64}$/i.test(opts.cartSessionId.trim())) {
-      const adopted = opts.cartSessionId.trim().toLowerCase();
-      setCartSessionId(adopted);
-      try {
-        localStorage.setItem(CART_SESSION_STORAGE_KEY, adopted);
-      } catch {
-        // Ignore storage errors
+    mutationGenRef.current += 1;
+    const applyHydrate = (cat: CatalogModule) => {
+      const valid = validateStoredEntries(cat, nextItems);
+      if (valid.length === 0) return;
+      userMutatedRef.current = false;
+      if (opts?.cartSessionId && /^[a-f0-9]{32,64}$/i.test(opts.cartSessionId.trim())) {
+        const adopted = opts.cartSessionId.trim().toLowerCase();
+        setCartSessionId(adopted);
+        try {
+          localStorage.setItem(CART_SESSION_STORAGE_KEY, adopted);
+        } catch {
+          // Ignore storage errors
+        }
       }
+      hydratedRef.current = true;
+      setItems(valid);
+    };
+    if (cachedCatalogMod) {
+      applyHydrate(cachedCatalogMod);
+    } else {
+      pendingOpsRef.current += 1;
+      setMounted(false);
+      loadCatalogModule()
+        .then((cat) => {
+          setCatalogTick((t) => t + 1);
+          applyHydrate(cat);
+        })
+        .finally(() => {
+          pendingOpsRef.current = Math.max(0, pendingOpsRef.current - 1);
+          hydratedRef.current = true;
+          if (pendingOpsRef.current === 0) {
+            setMounted(true);
+          }
+        });
     }
-    setItems(valid);
   };
 
   const totals = useMemo(() => {
+    void catalogTick;
+    const rate = fxRates[currency] || 1;
+    const cat = cachedCatalogMod;
+
+    if (items.length === 0 || !cat) {
+      const convertedEmpty = convertEurBreakdown(0, 0, currency, rate);
+      return {
+        itemCount: 0,
+        totalGuests: 0,
+        subtotalBaseCents: 0,
+        totalFeeCents: 0,
+        grandTotalCents: 0,
+        effectiveFeeRate: DEFAULT_FEE_RATE,
+        hasMixedFeeRates: false,
+        hasTerrazzaDuomo21: false,
+        cartValidation: { ok: true } as CartValidationResult,
+        convertedSubtotalMinor: convertedEmpty.subtotalMinor,
+        convertedFeeMinor: convertedEmpty.feeMinor,
+        convertedTotalMinor: convertedEmpty.totalMinor,
+        currentFxRate: convertedEmpty.rate,
+      };
+    }
+
     let itemCount = 0;
     let totalGuests = 0;
     let subtotalBaseCents = 0;
@@ -479,17 +661,17 @@ export function SinglePassCartProvider({
     let grandTotalCents = 0;
     const distinctFeeRates = new Set<number>();
     let hasTerrazzaDuomo21 = false;
-    const resolvedPairs: Array<{ sku: NonNullable<ReturnType<typeof resolveCatalogSku>>; quantity: number }> = [];
+    const resolvedPairs: Array<{ sku: NonNullable<ReturnType<CatalogModule['resolveCatalogSku']>>; quantity: number }> = [];
 
     for (const item of items) {
-      const sku = resolveCatalogSku(item.skuId);
+      const sku = cat.resolveCatalogSku(item.skuId);
       if (!sku) continue;
       const itemChannel = item.channel || 'venue';
-      if (!isCheckoutItemAllowed(sku, itemChannel).ok) continue;
+      if (!cat.isCheckoutItemAllowed(sku, itemChannel).ok) continue;
       if (sku.venueId === 'terrazza-duomo-21') hasTerrazzaDuomo21 = true;
-      const skuFeeRate = getSkuFeeRate(sku, itemChannel);
+      const skuFeeRate = cat.getSkuFeeRate(sku, itemChannel);
       distinctFeeRates.add(skuFeeRate);
-      const pricing = computeSinglePassPrice(sku.basePriceCents, item.quantity, skuFeeRate);
+      const pricing = cat.computeSinglePassPrice(sku.basePriceCents, item.quantity, skuFeeRate);
       itemCount += item.quantity;
       totalGuests += Math.max(0, sku.guestsPerUnit ?? 1) * item.quantity;
       subtotalBaseCents += pricing.lineBaseCents;
@@ -504,17 +686,16 @@ export function SinglePassCartProvider({
         ? Array.from(distinctFeeRates)[0]
         : subtotalBaseCents > 0
           ? Math.round((totalFeeCents / subtotalBaseCents) * 10000) / 10000
-          : SINGLE_PASS_FEE_RATE;
-    const terrazzaValidation = validateTerrazzaDuomoCart(resolvedPairs);
-    const apricaValidation = validateApricaCart(resolvedPairs);
-    const carlsbergValidation = validateCarlsbergKidsCart(resolvedPairs);
+          : cat.SINGLE_PASS_FEE_RATE;
+    const terrazzaValidation = cat.validateTerrazzaDuomoCart(resolvedPairs);
+    const apricaValidation = cat.validateApricaCart(resolvedPairs);
+    const carlsbergValidation = cat.validateCarlsbergKidsCart(resolvedPairs);
     const cartValidation: CartValidationResult = !terrazzaValidation.ok
       ? terrazzaValidation
       : !apricaValidation.ok
         ? apricaValidation
         : carlsbergValidation;
 
-    const rate = fxRates[currency] || 1;
     const converted = convertEurBreakdown(subtotalBaseCents, totalFeeCents, currency, rate);
     return {
       itemCount,
@@ -531,7 +712,7 @@ export function SinglePassCartProvider({
       convertedTotalMinor: converted.totalMinor,
       currentFxRate: converted.rate,
     };
-  }, [items, currency, fxRates]);
+  }, [items, currency, fxRates, catalogTick]);
 
   const formatConvertedEurCents = (eurCents: number) => {
     const minor = convertEurCentsSingle(eurCents, currency, totals.currentFxRate);
@@ -539,7 +720,7 @@ export function SinglePassCartProvider({
   };
 
   useEffect(() => {
-    if (!mounted) return;
+    if (!mounted || !hydratedRef.current) return;
     const ABANDON_IDLE_MS = 25 * 60 * 1000;
     const prev = readCartFunnelSnapshot();
     const now = Date.now();

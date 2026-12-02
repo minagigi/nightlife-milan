@@ -4,11 +4,30 @@ import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { X } from 'lucide-react';
-import { ENABLED_LOCALES, LOCALES, getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/locales';
-import {
-  resolveSeoHubPathToCanonical,
-  localizeInternalHref,
-} from '@/lib/i18n/localizedSlugs35';
+import { ENABLED_LOCALES, LOCALES, getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
+
+type SlugsFallbackMod = Pick<
+  typeof import('@/lib/i18n/localizedSlugs35'),
+  'resolveSeoHubPathToCanonical' | 'localizeInternalHref'
+>;
+
+let cachedSlugsFallback: SlugsFallbackMod | null = null;
+let slugsFallbackPromise: Promise<SlugsFallbackMod> | null = null;
+
+function loadSlugsFallback(): Promise<SlugsFallbackMod> {
+  if (cachedSlugsFallback) return Promise.resolve(cachedSlugsFallback);
+  if (slugsFallbackPromise) return slugsFallbackPromise;
+  const p: Promise<SlugsFallbackMod> = import('@/lib/i18n/localizedSlugs35').then((m) => {
+    const mod: SlugsFallbackMod = {
+      resolveSeoHubPathToCanonical: m.resolveSeoHubPathToCanonical,
+      localizeInternalHref: m.localizeInternalHref,
+    };
+    cachedSlugsFallback = mod;
+    return mod;
+  });
+  slugsFallbackPromise = p;
+  return p;
+}
 
 const anyLocaleRe = new RegExp(`^\\/(${LOCALES.map((l) => l.code).join('|')})(\\/|$)`);
 
@@ -40,6 +59,7 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
   const observedPathname = usePathname();
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
+  const [slugsReady, setSlugsReady] = useState(false);
   const [isMobileSheet, setIsMobileSheet] = useState(false);
   const [desktopPos, setDesktopPos] = useState<{ top: number; left: number }>({ top: 64, left: 16 });
   const triggerRef = useRef<HTMLButtonElement>(null);
@@ -75,6 +95,11 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
   useEffect(() => {
     if (!open) return;
     updatePosition();
+    if (!cachedSlugsFallback) {
+      loadSlugsFallback()
+        .then(() => setSlugsReady(true))
+        .catch(() => {});
+    }
 
     const onPointerDown = (e: PointerEvent) => {
       const target = e.target as Node | null;
@@ -106,6 +131,7 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
   }, [open, updatePosition]);
 
   const getAlternatePath = (targetLocale: string) => {
+    void slugsReady;
     const loc = (targetLocale || 'en') as LocaleCode;
     const hreflangCode = getLocaleDef(loc)?.hreflang || targetLocale;
     const activePathname =
@@ -118,23 +144,32 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
       if (altLink?.href) {
         try {
           const parsed = new URL(altLink.href).pathname;
-          if (parsed && parsed !== '/') return localizeInternalHref(parsed, loc);
+          if (parsed && parsed !== '/') return parsed;
           if (parsed === '/' && loc === 'en') return '/';
         } catch {}
       }
     }
 
     const pathWithoutLocale = activePathname.replace(anyLocaleRe, '/');
-    const canonicalOrRaw = resolveSeoHubPathToCanonical(pathWithoutLocale, loc)
-      || resolveSeoHubPathToCanonical(pathWithoutLocale, currentLocale as LocaleCode)
-      || pathWithoutLocale;
     const prefix = localePrefix(targetLocale);
-    const candidate = !prefix
-      ? canonicalOrRaw
-      : canonicalOrRaw === '/'
+    if (cachedSlugsFallback) {
+      const canonicalOrRaw =
+        cachedSlugsFallback.resolveSeoHubPathToCanonical(pathWithoutLocale, loc)
+        || cachedSlugsFallback.resolveSeoHubPathToCanonical(pathWithoutLocale, currentLocale as LocaleCode)
+        || pathWithoutLocale;
+      const candidate = !prefix
+        ? canonicalOrRaw
+        : canonicalOrRaw === '/'
+          ? prefix
+          : `${prefix}${canonicalOrRaw}`;
+      return cachedSlugsFallback.localizeInternalHref(candidate, loc);
+    }
+
+    return !prefix
+      ? pathWithoutLocale
+      : pathWithoutLocale === '/'
         ? prefix
-        : `${prefix}${canonicalOrRaw}`;
-    return localizeInternalHref(candidate, loc);
+        : `${prefix}${pathWithoutLocale}`;
   };
 
   const current = ENABLED_LOCALES.find((l) => l.code === currentLocale) || ENABLED_LOCALES[0];

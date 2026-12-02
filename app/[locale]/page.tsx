@@ -45,7 +45,7 @@ import { venueLocationLabel } from '@/lib/venueLocation';
 import { selectPriorityVenueEvents } from '@/lib/priorityVenueEvents';
 import { getLocalizedText } from '@/lib/seo';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
-import { getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
+import { getLocalizedVenueSlug35, localizeInternalHref } from '@/lib/i18n/localizedSlugs35';
 import { OFFICIAL_SERP_NAME_BY_ID } from '@/lib/clubSeoMeta35';
 
 // Cache senza scadenza. Gli aggiornamenti avvengono solo al deploy o tramite
@@ -398,6 +398,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
       endDateISO: ev.endDateISO,
       verificationExpiresAt: ev.verificationExpiresAt,
       labels: ev.labels,
+      href: localizeInternalHref(`${lp}/events/${ev.slug}`, locale as LocaleCode),
     }),
   );
   const capodannoCarouselSlugs = [
@@ -571,10 +572,10 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             dateSensitiveEvents={dateSensitiveEvents}
             partnerClubs={partnerClubs}
             capodannoHubHref={capodannoPath(locale)}
-            alpineHubHref={`${lp}/alps-apres-ski`}
-            tonightHref={`${lp}/events/tonight`}
-            weekHref={`${lp}/events/this-week`}
-            clubsHref={`${lp}/clubs`}
+            alpineHubHref={localizeInternalHref(`${lp}/alps-apres-ski`, locale as LocaleCode)}
+            tonightHref={localizeInternalHref(`${lp}/events/tonight`, locale as LocaleCode)}
+            weekHref={localizeInternalHref(`${lp}/events/this-week`, locale as LocaleCode)}
+            clubsHref={localizeInternalHref(`${lp}/clubs`, locale as LocaleCode)}
           />
         </div>
 
@@ -644,8 +645,10 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
                             alt={card.label}
                             width={1080}
                             height={1350}
-                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 340px"
+                            sizes="(max-width: 640px) 92vw, (max-width: 1200px) 46vw, 340px"
                             quality={92}
+                            loading="lazy"
+                            decoding="async"
                             className="h-full w-full object-cover"
                           />
                           <span className="absolute top-3 left-3 bg-[#050505]/90 border border-[#F6F1E7]/25 px-2.5 py-1 font-serif text-sm font-bold italic tabular-nums text-[#F6F1E7]">
@@ -705,8 +708,10 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
                       alt={tag.label}
                       width={1080}
                       height={1350}
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 340px"
+                      sizes="(max-width: 640px) 92vw, (max-width: 1200px) 46vw, 340px"
                       quality={92}
+                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-cover"
                     />
                     <span className="absolute top-3 left-3 bg-[#050505]/90 border border-[#F6F1E7]/25 px-2.5 py-1 font-serif text-sm font-bold italic tabular-nums text-[#F6F1E7]">

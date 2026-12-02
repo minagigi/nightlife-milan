@@ -100,7 +100,9 @@ export default function SeoAuthorityHub({ lang, pageKey, pagePath }: SeoAuthorit
                       alt={card.title}
                       fill
                       quality={92}
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 320px"
+                      loading="lazy"
+                      decoding="async"
+                      sizes="(max-width: 640px) 92vw, (max-width: 1200px) 46vw, 320px"
                       className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                     />
                     <span className="absolute top-3 left-3 border border-[#F6F1E7]/25 bg-[#050505]/90 px-2.5 py-1 font-sans text-[13px] font-bold uppercase tracking-[0.04em] text-[#EAE3D5]">

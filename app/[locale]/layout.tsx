@@ -1,5 +1,6 @@
 import '@/app/globals.css';
 import type { Metadata, Viewport } from 'next';
+import { headers } from 'next/headers';
 import { notFound } from 'next/navigation';
 import {
   ENABLED_LOCALES,
@@ -308,6 +309,11 @@ export default async function RootLayout({
 }) {
   const { locale } = await params;
   if (!isEnabledLocale(locale)) notFound();
+  const nonce = (await headers()).get('x-nonce') || undefined;
   const sharedEditorialFields = await readEditorialFields('shared', locale);
-  return <SiteShell locale={locale} editorialFields={sharedEditorialFields}>{children}</SiteShell>;
+  return (
+    <SiteShell locale={locale} editorialFields={sharedEditorialFields} nonce={nonce}>
+      {children}
+    </SiteShell>
+  );
 }

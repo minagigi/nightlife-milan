@@ -2,14 +2,15 @@
 
 import { useState } from 'react';
 import { usePathname } from 'next/navigation';
-import Link from '@/components/LocalizedLink';
-import { localePrefix } from '@/lib/i18n/locales';
+import Link from 'next/link';
+import { localePrefix } from '@/lib/i18n/localeRegistry';
 import { getNewsletterConsentCopy } from '@/lib/i18n/newsletterConsent35';
 import { tr } from '@/lib/i18n/t';
 import { getConciergeBookingUrl, resolveFullPageUrl } from '@/lib/conciergeBooking';
 
 interface NewsletterHubProps {
   lang: string;
+  privacyHref?: string;
   labels?: {
     description: string;
     welcome: string;
@@ -19,7 +20,7 @@ interface NewsletterHubProps {
   };
 }
 
-export default function NewsletterHub({ lang, labels }: NewsletterHubProps) {
+export default function NewsletterHub({ lang, privacyHref, labels }: NewsletterHubProps) {
   const pathname = usePathname() || '/';
   const [email, setEmail] = useState('');
   const [consent, setConsent] = useState(false);
@@ -126,8 +127,7 @@ export default function NewsletterHub({ lang, labels }: NewsletterHubProps) {
               >
                 {consentCopy.consentPrefix}
                 <Link
-                  href={`${lp}/privacy`}
-                  locale={lang}
+                  href={privacyHref || `${lp}/privacy`}
                   prefetch={false}
                   className="text-[#F6F1E7] underline underline-offset-2 hover:text-[#25D366]"
                 >

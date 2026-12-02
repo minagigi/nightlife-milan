@@ -5,12 +5,11 @@ import { usePathname } from 'next/navigation';
 import { MessageCircle, X } from 'lucide-react';
 import { SITE_CONTACT } from '@/config/contact';
 import { ALL_EVENT_DIR_TOKENS, resolveLocalizedDirToCanonical } from '@/lib/i18n/dirTokens35';
-import { CAPODANNO_CATEGORY_IDS, resolveCapodannoCategoryIdByLocalizedSlug } from '@/lib/capodanno/routes';
 import {
   getWhatsAppConciergeBubbleCopy,
   type WhatsAppPageKind,
 } from '@/lib/i18n/whatsappConciergeBubble35';
-import { LOCALES } from '@/lib/i18n/locales';
+import { LOCALES } from '@/lib/i18n/localeRegistry';
 
 const SESSION_KEY = 'nlm_wa_bubble_closed';
 const CROSS_TAB_UNTIL_KEY = 'nlm_wa_bubble_closed_until';
@@ -19,7 +18,20 @@ const AUTO_OPEN_DELAY_MS = 7000;
 
 const LOCALE_SET = new Set<string>(LOCALES.map((l) => l.code));
 const EVENT_DIR_SET = new Set<string>(ALL_EVENT_DIR_TOKENS.map((d) => d.toLowerCase()));
-const CAPODANNO_CAT_SET = new Set<string>(CAPODANNO_CATEGORY_IDS);
+const BASE_CAPODANNO_CAT_SET = new Set<string>([
+  'capodanno-2027',
+  'capodanno-discoteche-milano',
+  'capodanno-locali-cenone-milano',
+  'capodanno-hotel-lusso-milano',
+  'capodanno-ville-castelli-milano',
+  'capodanno-rooftop-milano',
+  'capodanno-famiglie-bambini-milano',
+  'capodanno-single-milano',
+  'capodanno-coppie-romantico-milano',
+  'capodanno-terme-spa-lombardia',
+  'capodanno-montagna-alpi',
+  'capodanno-lago-como-garda',
+]);
 
 function isDismissedInCurrentSession(): boolean {
   try {
@@ -82,7 +94,10 @@ function clampContextSubject(raw: string): string {
   return `${base}…`;
 }
 
-function detectPageContext(pathname: string, locale: string): { kind: WhatsAppPageKind; subject: string } {
+function detectPageContext(
+  pathname: string,
+  capodannoCategorySlugs?: readonly string[],
+): { kind: WhatsAppPageKind; subject: string } {
   const segments = (pathname || '/').split('/').filter(Boolean);
   const rest = segments.length > 0 && LOCALE_SET.has(segments[0]) ? segments.slice(1) : segments;
 
@@ -91,13 +106,16 @@ function detectPageContext(pathname: string, locale: string): { kind: WhatsAppPa
     const firstSeg = rest[0].toLowerCase();
     const canonicalParent = resolveLocalizedDirToCanonical(firstSeg);
     const leaf = decodeURIComponent(rest[1] || '');
+    const leafLower = leaf.toLowerCase();
+    const isCapHub =
+      BASE_CAPODANNO_CAT_SET.has(leafLower) ||
+      Boolean(capodannoCategorySlugs?.some((s) => s.toLowerCase() === leafLower));
     if (canonicalParent === '/guides' || firstSeg === 'guide' || firstSeg === 'guides') {
       kind = 'guide';
     } else if (canonicalParent === '/clubs' || firstSeg === 'locali' || firstSeg === 'clubs') {
       kind = 'club';
     } else if (canonicalParent === '/events' || EVENT_DIR_SET.has(firstSeg)) {
-      const capCat = resolveCapodannoCategoryIdByLocalizedSlug(leaf, locale);
-      if (capCat || CAPODANNO_CAT_SET.has(leaf)) {
+      if (isCapHub) {
         kind = 'capodannoHub';
       } else if (['tonight', 'this-week', 'special', 'best', 'past', '18-plus', '21-plus', 'international', 'university-erasmus'].includes(leaf)) {
         kind = 'general';
@@ -126,7 +144,13 @@ function detectPageContext(pathname: string, locale: string): { kind: WhatsAppPa
   return { kind, subject };
 }
 
-export default function WhatsAppFloating({ locale = 'en' }: { locale?: string }) {
+export default function WhatsAppFloating({
+  locale = 'en',
+  capodannoCategorySlugs,
+}: {
+  locale?: string;
+  capodannoCategorySlugs?: readonly string[];
+}) {
   const pathname = usePathname() || '/';
   const [bubbleOpen, setBubbleOpen] = useState(false);
   const [dismissed, setDismissed] = useState(false);
@@ -192,7 +216,7 @@ export default function WhatsAppFloating({ locale = 'en' }: { locale?: string })
     setDismissed(alreadyDismissed);
 
     const syncContext = () => {
-      setPageCtx(detectPageContext(pathname, locale));
+      setPageCtx(detectPageContext(pathname, capodannoCategorySlugs));
     };
 
     const rafId = window.requestAnimationFrame(syncContext);
@@ -212,7 +236,7 @@ export default function WhatsAppFloating({ locale = 'en' }: { locale?: string })
       timerRef.current = window.setTimeout(() => {
         timerRef.current = null;
         if (!isDismissedInCurrentSession()) {
-          setPageCtx(detectPageContext(window.location.pathname || pathname, locale));
+          setPageCtx(detectPageContext(window.location.pathname || pathname, capodannoCategorySlugs));
           setBubbleOpen(true);
         }
       }, AUTO_OPEN_DELAY_MS);
@@ -222,7 +246,7 @@ export default function WhatsAppFloating({ locale = 'en' }: { locale?: string })
       window.cancelAnimationFrame(rafId);
       window.clearTimeout(settleId);
     };
-  }, [pathname, locale, isInternalOrCheckout, bubbleOpen, clearOpenTimer]);
+  }, [pathname, locale, capodannoCategorySlugs, isInternalOrCheckout, bubbleOpen, clearOpenTimer]);
 
   useEffect(() => {
     return () => clearOpenTimer();

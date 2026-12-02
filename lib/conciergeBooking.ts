@@ -6,7 +6,6 @@ import {
   localePrefix,
   type LocaleCode,
 } from '@/lib/i18n/localeRegistry';
-import { canonicalPageUrl } from '@/lib/i18n/locales';
 
 export const SITE_ORIGIN = 'https://nightlifemilan.com';
 
@@ -378,8 +377,7 @@ export function getWhatsAppPageLabel(locale?: string | null): string {
 export function resolveFullPageUrl(pageUrlOrPath?: string | null, locale?: string | null): string {
   const code = resolveWhatsAppLocale(locale || pageUrlOrPath);
   if (!pageUrlOrPath || !pageUrlOrPath.trim()) {
-    const fallback = canonicalPageUrl(SITE_ORIGIN, code, '/');
-    return fallback === SITE_ORIGIN ? `${SITE_ORIGIN}/` : fallback;
+    return `${SITE_ORIGIN}${localePrefix(code) || '/'}`;
   }
 
   const raw = pageUrlOrPath.trim();

@@ -12,7 +12,7 @@ import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
 import { mockGuides } from '@/lib/data';
 import { getLocalizedGuideSlug35 } from '@/lib/guides100Catalog';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
-import { getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
+import { getLocalizedVenueSlug35, localizeInternalHref } from '@/lib/i18n/localizedSlugs35';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
 import { capodannoCategoryPath } from '@/lib/capodanno/routes';
 import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
@@ -104,7 +104,7 @@ export default function Footer({ lang, editorialFields = {}, copyrightYear }: Fo
 
   return (
     <div className="mt-auto w-full">
-      <NewsletterHub lang={lang} />
+      <NewsletterHub lang={lang} privacyHref={localizeInternalHref(links.privacy, lang)} />
       <footer className="nlm-footer w-full bg-[#050505] border-t border-[#F6F1E7]/14">
         <div className="max-w-[1440px] mx-auto border-x border-[#F6F1E7]/14">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#F6F1E7]/14">
