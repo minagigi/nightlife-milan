@@ -208,7 +208,7 @@ export function buildPartner18MatrixHtml(locale: LocaleCode): string {
       'Revival 80/90, Vocal House & Aperitivo',
       tl.dressSmartChic,
       tl.fiftyFiveRates,
-      tl.statusBenchmark,
+      tl.statusConfirmed,
     ],
     [
       `${linkTag(clubUrl('hollywood-club-milano', locale), 'Hollywood Milano (Rythmoteque)')} · ${linkTag(capodannoEventPath('capodanno-hollywood-milano', locale), 'NYE 2027')}`,

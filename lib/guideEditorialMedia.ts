@@ -16,6 +16,7 @@ import { getGsc20261128DisplayHeadline } from './guidesGscBatch20261128';
 import { getGsc20261129DisplayHeadline } from './guidesGscBatch20261129';
 import { getGsc20261130DisplayHeadline } from './guidesGscBatch20261130';
 import { getGsc20261201DisplayHeadline } from './guidesGscBatch20261201';
+import { getGsc20261202S1DisplayHeadline } from './guidesGscBatch20261202S1';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -309,6 +310,11 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const gsc20261202s1 = getGsc20261202S1DisplayHeadline(guideId, locale);
+  if (gsc20261202s1) {
+    return clampConciseHeadline(gsc20261202s1);
+  }
+
   const gsc20261201 = getGsc20261201DisplayHeadline(guideId, locale);
   if (gsc20261201) {
     return clampConciseHeadline(gsc20261201);

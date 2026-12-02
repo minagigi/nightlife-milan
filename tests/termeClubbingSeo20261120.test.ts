@@ -8,6 +8,7 @@ import {
   isPartnerCapodannoSlug,
 } from '../lib/capodannoEvents';
 import { getCapodannoLocalizedEventContent } from '../lib/capodanno/i18n';
+import { capodannoEventPath } from '../lib/capodanno/routes';
 import { mockGuides, mockVenues, getVenues, getGuideBySlug } from '../lib/data';
 import { GUIDE_HERO_IMAGES_114, GUIDE_INLINE_IMAGES_114 } from '../lib/guideImagesMap114';
 import { GUIDE_100_SLUGS_MAP } from '../lib/i18n/guideSlugs100Map';
@@ -525,5 +526,55 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     }
     const cover = getGuideCardCover(guide.id);
     assert.ok(fs.existsSync(path.join(REPO_ROOT, 'public', cover.replace(/^\//, ''))));
+  }
+});
+
+test('Sprint Capodanno 3x (2026-12-02-s1): g-15, g-16, g-18, g-20 & g-19 include exact-match primary_money_route link in paragraph 1 & tables across all 35 locales with zero cross-page <p> boilerplate', () => {
+  const moneyPairs = [
+    ['g-15', 'capodanno-justme-milano-torre-branca'],
+    ['g-16', 'capodanno-pineta-milano'],
+    ['g-18', 'capodanno-voya-rooftop-milano'],
+    ['g-20', 'capodanno-repvblic-milano'],
+    ['g-19', 'capodanno-55-milano'],
+  ] as const;
+
+  for (const loc of ALL_35_LOCALES) {
+    const pCounts = new Map<string, number>();
+    for (const [gid, eventSlug] of moneyPairs) {
+      const guide = mockGuides.find((g) => g.id === gid);
+      assert.ok(guide, `Missing guide ${gid}`);
+      const expectedHref = capodannoEventPath(eventSlug, loc);
+      const sec1 = guide.sections[0].content[loc] || '';
+      const firstPMatch = sec1.match(/<p>([\s\S]*?)<\/p>/i);
+      assert.ok(firstPMatch, `${gid} (${loc}) missing first <p> in section 1`);
+      assert.ok(
+        firstPMatch[1].includes(`href="${expectedHref}"`),
+        `${gid} (${loc}) first <p> missing primary_money_route ${expectedHref}`,
+      );
+      const tables = sec1.match(/<table[\s\S]*?<\/table>/gi) || [];
+      assert.ok(tables.length >= 2, `${gid} (${loc}) expected >= 2 tables in section 1`);
+      for (const tbl of tables) {
+        assert.ok(
+          tbl.includes(`href="${expectedHref}"`),
+          `${gid} (${loc}) table missing primary_money_route ${expectedHref}`,
+        );
+      }
+
+      const fullHtml = guide.sections.map((s) => s.content[loc] || '').join('\n');
+      if (gid === 'g-20') {
+        assert.ok(!/Xceed|ClubbingApp/i.test(fullHtml), `g-20 (${loc}) leaked external ticketing`);
+      }
+
+      const pMatches = fullHtml.match(/<p>([\s\S]*?)<\/p>/gi) || [];
+      for (const rawP of pMatches) {
+        const plain = stripTags(rawP);
+        if (plain.length >= 320) {
+          pCounts.set(plain, (pCounts.get(plain) || 0) + 1);
+        }
+      }
+    }
+    for (const [txt, cnt] of pCounts.entries()) {
+      assert.ok(cnt < 3, `Cross-page <p> boilerplate (${cnt}x in ${loc}): ${txt.slice(0, 90)}`);
+    }
   }
 });

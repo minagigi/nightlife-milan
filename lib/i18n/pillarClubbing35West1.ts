@@ -168,7 +168,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
       magazziniRates: 'NYE Confirmed: Buffet 80 EUR · We Love 2000 30 EUR · Tables 300/600/900 EUR',
       theClubRates: 'NYE Confirmed: Entry 50 EUR F / 70 EUR M · Buffet 90 EUR · Privé 150 EUR · VIP 900–2,000 EUR',
       ariaRates: 'Weekly 250–500+ EUR · NYE Ref: Club 45–55 EUR, Buffet 65 EUR, Gala 130 EUR, VIP 300–1,000 EUR',
-      fiftyFiveRates: 'Weekly 200–350+ EUR · NYE Ref: Club 30/40/50 EUR (00:10), Buffet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
+      fiftyFiveRates: 'Weekly 200–350+ EUR · NYE La Dolce Vita: Club 30/40/50 EUR (00:10), Buffet 100 EUR, Gala 160 EUR, VIP 350 EUR · Keep 200 EUR',
       hollywoodRates: 'NYE Ref: Club 40+ EUR, Buffet 60+ EUR, Gala 130+ EUR, Tables 300–1,200 EUR',
       elevenRates: 'NYE Ref: Club 40+ EUR, Buffet 65+ EUR, Privé Tables 350–1,000 EUR',
       tocquevilleRates: 'NYE Ref: Club 35–45 EUR, Buffet 60 EUR, Dinner 110–120 EUR, VIP 600–2,000 EUR',
