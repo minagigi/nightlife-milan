@@ -265,7 +265,7 @@ const nextConfig: NextConfig = {
     optimizeCss: true,
     // Inline the compact critical stylesheet to remove the mobile render-blocking
     // round trip. Revalidate this choice if the global stylesheet grows again.
-    inlineCss: false,
+    inlineCss: true,
     ...(process.env.NEXT_BUILD_CPUS ? { cpus: Number(process.env.NEXT_BUILD_CPUS) } : {}),
   },
   webpack: (config, {dev}) => {

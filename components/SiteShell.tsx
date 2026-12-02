@@ -59,11 +59,13 @@ const bodoni = Bodoni_Moda({
   style: ['normal', 'italic'],
   variable: '--font-bodoni',
   display: 'swap',
+  preload: false,
 });
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin', 'latin-ext'],
   variable: '--font-jakarta',
   display: 'swap',
+  preload: false,
 });
 const jetbrains = JetBrains_Mono({
   subsets: ['latin'],
