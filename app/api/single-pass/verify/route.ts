@@ -47,6 +47,8 @@ function sanitizeOrderForClient(order: SinglePassOrder) {
     fxRate: order.fxRate ?? 1,
     whatsappGroupStatus: order.whatsappGroupStatus,
     whatsappGroupInviteUrl: order.whatsappGroupInviteUrl,
+    termsAcceptedAt: order.termsAcceptedAt || null,
+    termsVersion: order.termsVersion || null,
     documents: customerFacingDocuments(order),
   };
 }

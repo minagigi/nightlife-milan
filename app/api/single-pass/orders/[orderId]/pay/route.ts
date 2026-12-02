@@ -11,6 +11,7 @@ import {
   isSinglePassStorefrontPath,
   resolveCatalogSku,
 } from '@/lib/single-pass/catalog';
+import { CURRENT_TERMS_VERSION } from '@/lib/single-pass/mandateCopy35';
 import { getOrderById, normalizeEmail, saveOrder } from '@/lib/single-pass/store';
 import {
   PUBLIC_PAYMENT_PUBLISHABLE_KEY,
@@ -34,10 +35,22 @@ export async function POST(
   }
 
   let resumeToken = '';
+  let acceptedTermsBody: boolean | undefined;
+  let termsVersionBody: string | undefined;
   try {
-    const body = (await request.json().catch(() => null)) as { resumeToken?: string } | null;
+    const body = (await request.json().catch(() => null)) as {
+      resumeToken?: string;
+      acceptedTerms?: boolean;
+      termsVersion?: string;
+    } | null;
     if (body && typeof body.resumeToken === 'string') {
       resumeToken = body.resumeToken.trim();
+    }
+    if (body && typeof body.acceptedTerms === 'boolean') {
+      acceptedTermsBody = body.acceptedTerms;
+    }
+    if (body && typeof body.termsVersion === 'string') {
+      termsVersionBody = body.termsVersion.trim();
     }
   } catch {
     // Empty body allowed when authenticated via session cookie
@@ -53,7 +66,29 @@ export async function POST(
   }
 
   if (order.status === 'paid') {
-    return jsonOk({ orderId: order.id, status: order.status, clientSecret: null });
+    return jsonOk({
+      orderId: order.id,
+      status: order.status,
+      clientSecret: null,
+      termsAccepted: Boolean(order.termsAcceptedAt && order.termsVersion === CURRENT_TERMS_VERSION),
+      termsAcceptedAt: order.termsAcceptedAt || null,
+      termsVersion: order.termsVersion || null,
+    });
+  }
+
+  if (acceptedTermsBody !== undefined) {
+    if (
+      acceptedTermsBody !== true ||
+      (termsVersionBody && termsVersionBody !== CURRENT_TERMS_VERSION)
+    ) {
+      return jsonError(
+        'Purchase mandate and Terms & Conditions acceptance is required',
+        'TERMS_REQUIRED',
+        400,
+      );
+    }
+    order.termsAcceptedAt = new Date().toISOString();
+    order.termsVersion = CURRENT_TERMS_VERSION;
   }
 
   for (const item of order.items) {
@@ -105,6 +140,10 @@ export async function POST(
       updatedAt: new Date().toISOString(),
     });
 
+    const termsAccepted = Boolean(
+      order.termsAcceptedAt && order.termsVersion === CURRENT_TERMS_VERSION,
+    );
+
     const response = jsonOk({
       orderId: order.id,
       status: preservedStatus,
@@ -119,6 +158,9 @@ export async function POST(
       presentmentFeeMinor: nextFeeMinor,
       presentmentTotalMinor: pi.amountMinorUsed,
       fxRate: nextFxRate,
+      termsAccepted,
+      termsAcceptedAt: order.termsAcceptedAt || null,
+      termsVersion: order.termsVersion || null,
       items: order.items,
       customer: {
         fullName: order.customer.fullName,

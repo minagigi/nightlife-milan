@@ -118,8 +118,8 @@ const IT_PACK: SinglePassCopyPack = {
   navShopLabel: 'SINGLE PASS',
   navCartLabel: 'Carrello',
   navAccountLabel: 'Area Riservata',
-  heroEyebrow: 'E-COMMERCE UFFICIALE · CAPODANNO 2027 PER CHI VIENE DA SOLO O IN PICCOLI GRUPPI',
-  heroH1: 'Single Pass Capodanno Milano 2027: scegli il locale per età e acquista sul sito',
+  heroEyebrow: 'SERVIZIO CONCIERGE E PRENOTAZIONE · CAPODANNO 2027 PER CHI VIENE DA SOLO O IN PICCOLI GRUPPI',
+  heroH1: 'Single Pass Capodanno Milano 2027: scegli il locale per età e prenota sul sito',
   heroSubtitle:
     'Vuoi festeggiare il 31 dicembre nei migliori club di Milano ma non hai una compagnia numerosa o vuoi unirti a un tavolo della tua stessa fascia d’età? Scegli tra Gate, Pineta, REPVBLIC, Just Me Torre Branca, Bobino Legends, Voya Rooftop, JustMe Garda e Bischeri Over 50, aggiungi il pacchetto al carrello e completa il pagamento direttamente su Nightlife Milan.',
   trustOnlinePayment:
@@ -266,7 +266,7 @@ const IT_PACK: SinglePassCopyPack = {
     'aprica-world-winter-week': 'World Winter Week Aprica (30/12 - 03/01)',
     'club-event': 'Serata Club Milano',
   },
-  embeddedBannerTitle: 'Acquista online i biglietti ufficiali confermati',
+  embeddedBannerTitle: 'Prenota online accesso, cena o tavolo confermati',
   embeddedBannerBody:
     'Prezzi di listino del locale, pagamento sicuro con carta direttamente sul sito nella tua valuta senza reindirizzamenti esterni.',
   embeddedBannerCta: 'Vedi Shop Single Pass',
@@ -275,11 +275,11 @@ const IT_PACK: SinglePassCopyPack = {
 const EN_PACK: SinglePassCopyPack = {
   seoTitle: 'Milan New Year’s Eve 2027 Single Pass · Direct Online Storefront',
   seoDescription:
-    'Official Milan NYE 2027 Single Pass e-commerce: 8 confirmed venues by age bracket, official venue list prices with secure on-site card payment, WhatsApp groups from Dec 20.',
+    'Milan NYE 2027 Single Pass concierge and booking service: 8 confirmed venues by age bracket, official venue list prices with secure on-site card payment, WhatsApp groups from Dec 20.',
   navShopLabel: 'SINGLE PASS',
   navCartLabel: 'Cart',
   navAccountLabel: 'Account',
-  heroEyebrow: 'OFFICIAL E-COMMERCE · NYE 2027 FOR SOLO GUESTS & SMALL GROUPS',
+  heroEyebrow: 'CONCIERGE & BOOKING SERVICE · NYE 2027 FOR SOLO GUESTS & SMALL GROUPS',
   heroH1: 'Milan NYE 2027 Single Pass: pick your venue by age and book directly on-site',
   heroSubtitle:
     'Celebrating New Year’s Eve solo or in a duo without booking an entire private booth? Select from Gate, Pineta Under 30, REPVBLIC, Just Me Torre Branca, Bobino Legends, Voya Rooftop, JustMe Garda Lake, and Bischeri Over 50, add your package to the cart, and check out seamlessly on nightlifemilan.com in your preferred currency.',
@@ -427,7 +427,7 @@ const EN_PACK: SinglePassCopyPack = {
     'aprica-world-winter-week': 'World Winter Week Aprica (Dec 30 - Jan 3)',
     'club-event': 'Milan Official Club Event',
   },
-  embeddedBannerTitle: 'Buy confirmed-price tickets directly online',
+  embeddedBannerTitle: 'Book confirmed packages and reservations online',
   embeddedBannerBody:
     'Official venue list prices, secure card payment directly on nightlifemilan.com in your preferred currency.',
   embeddedBannerCta: 'Explore Single Pass Shop',

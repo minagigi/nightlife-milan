@@ -38,12 +38,29 @@ test('accessibility statement covers all 35 locales with valid TOC anchors and z
   }
 });
 
-test('Footer links to accessibility statement and excludes corporate details per owner rule', () => {
+test('Footer links to accessibility statement and displays Magister Mida LLC, EIN 36-5071848 and NY address across all 35 locales without P.IVA/VAT', () => {
+  const { FOOTER_COPY } = require('../lib/footerLocaleCopy') as typeof import('../lib/footerLocaleCopy');
   const footerSrc = fs.readFileSync(path.join(repoRoot, 'components', 'Footer.tsx'), 'utf8');
   assert.match(footerSrc, /\/accessibility/);
-  const lower = footerSrc.toLowerCase();
-  for (const forbidden of ['magister mida', 'wyoming', 'luigi minaudo', '447 broadway', 'p.iva']) {
-    assert.equal(lower.includes(forbidden), false, `Footer must not expose '${forbidden}'`);
+  assert.match(footerSrc, /copyrightLine1/);
+  assert.match(footerSrc, /brandOwnerLine2/);
+  assert.match(footerSrc, /addressLine3/);
+
+  const forbiddenTaxTerms =
+    /(?<![\p{L}\p{N}])(?:p\.?\s*iva|partita\s*iva|vat|tva|ust-idnr|2023-001288676|luigi\s*minaudo)(?![\p{L}\p{N}])/iu;
+  assert.equal(forbiddenTaxTerms.test(footerSrc), false, 'Footer.tsx must never call EIN P.IVA/VAT or expose extra IDs');
+
+  for (const code of enabledLocaleCodes) {
+    const f = FOOTER_COPY[code];
+    assert.ok(f.copyrightLine1.includes('© 2026 Nightlife Milan'), `Missing © 2026 Nightlife Milan in ${code}`);
+    assert.ok(f.brandOwnerLine2.includes('Magister Mida LLC'), `Missing Magister Mida LLC in ${code}`);
+    assert.ok(f.brandOwnerLine2.includes('EIN 36-5071848'), `Missing EIN 36-5071848 in ${code}`);
+    assert.ok(
+      f.addressLine3.includes('447 Broadway, New York, NY 10013, USA'),
+      `Missing 447 Broadway, New York, NY 10013, USA in ${code}`,
+    );
+    const allLines = `${f.copyrightLine1} ${f.brandOwnerLine2} ${f.addressLine3}`;
+    assert.equal(forbiddenTaxTerms.test(allLines), false, `Forbidden tax label found in ${code}: ${allLines}`);
   }
 });
 

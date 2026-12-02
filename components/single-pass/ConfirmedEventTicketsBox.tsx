@@ -7,6 +7,7 @@ import { localePrefix } from '@/lib/i18n/locales';
 import { formatEurFromCents, getSkuFeeRate } from '@/lib/single-pass/catalog';
 import { getSinglePassCopy, localizeSinglePassSku } from '@/lib/single-pass/i18n35';
 import { getCapodannoUiCopy } from '@/lib/capodanno/i18n';
+import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import type { SinglePassSku } from '@/lib/single-pass/types';
 import { useSinglePassCart } from './SinglePassCartContext';
 
@@ -36,7 +37,7 @@ export default function ConfirmedEventTicketsBox({
       <div className="flex flex-col gap-2 border-b border-[#F6F1E7]/15 pb-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-[#C9A84C]">
-            {ui.officialDirectTicketingEyebrow}
+            {getMandateCopy35(locale).conciergeBadge}
           </p>
           <h3 className="mt-1 font-serif text-2xl font-bold text-[#F6F1E7]">
             {`${ui.bookPackagesOnlinePrefix} ${venueName}`}

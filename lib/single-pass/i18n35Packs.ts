@@ -257,7 +257,7 @@ function makePackFromSeed(loc: string, cfg: LocaleSpSeed): SinglePassCopyPack {
 
 const SEEDS_33: Record<string, LocaleSpSeed> = {
   es: {
-    seoTitle: 'Single Pass Nochevieja Milán 2027 · Tienda Oficial Online',
+    seoTitle: 'Single Pass Nochevieja Milán 2027 · Reserva Online',
     seoDescription: 'Single Pass Nochevieja Milán 2027: 8 clubes confirmados por edad, precios oficiales de sala y mini-grupo WhatsApp desde el 20/12.',
     heroH1: 'Single Pass Nochevieja Milán 2027: elige tu club por edad y paga en el sitio',
     checkoutTitle: 'Checkout Seguro en el Sitio · Nightlife Milan',

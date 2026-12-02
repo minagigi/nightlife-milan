@@ -1,5 +1,5 @@
 import type { EmailMessage } from '@/lib/attendeeEmailTypes';
-import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
+import { localePrefix } from '@/lib/i18n/locales';
 import { SITE_CONTACT } from '@/config/contact';
 import {
   SINGLE_PASS_FEE_RATE,
@@ -8,8 +8,8 @@ import {
   isSinglePassMiniGroupOrder,
 } from './catalog';
 import { formatMinorCurrency } from './currency';
+import { getOrderEmailCopy35 } from './emailCopy35';
 import {
-  formatFeeLabel35,
   formatZeroGuestAddonBadge35,
   getSinglePassCopy,
   getTerrazzaCheckoutUi35,
@@ -24,158 +24,6 @@ function escapeHtml(raw: string): string {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
-}
-
-type OrderEmailLocaleStrings = {
-  subjectPrefix: string;
-  headingFor: (name: string) => string;
-  introStandard: string;
-  colPackage: string;
-  colBaseEur: string;
-  allergiesLabel: string;
-};
-
-const EMAIL_LOCALE_OVERRIDES: Partial<Record<LocaleCode, OrderEmailLocaleStrings>> = {
-  it: {
-    subjectPrefix: 'Conferma Ordine',
-    headingFor: (n) => `Ordine registrato per ${n}`,
-    introStandard:
-      'Il pagamento online è stato registrato con successo. Conserva questa ricevuta e accedi in qualsiasi momento alla tua Area Riservata o alla pagina voucher.',
-    colPackage: 'Pacchetto',
-    colBaseEur: 'Tariffa EUR',
-    allergiesLabel: 'Allergie / Note',
-  },
-  es: {
-    subjectPrefix: 'Confirmación de Reserva',
-    headingFor: (n) => `Reserva registrada para ${n}`,
-    introStandard:
-      'Tu pago online se ha registrado correctamente. Conserva este comprobante y accede en cualquier momento a tu Área Privada.',
-    colPackage: 'Paquete',
-    colBaseEur: 'Base EUR',
-    allergiesLabel: 'Alergias / Notas',
-  },
-  fr: {
-    subjectPrefix: 'Confirmation de Réservation',
-    headingFor: (n) => `Réservation enregistrée pour ${n}`,
-    introStandard:
-      'Votre paiement en ligne a bien été enregistré. Conservez ce reçu officiel et ouvrez votre Espace Membre à tout moment.',
-    colPackage: 'Formule',
-    colBaseEur: 'Base EUR',
-    allergiesLabel: 'Allergies / Notes',
-  },
-  de: {
-    subjectPrefix: 'Buchungsbestätigung',
-    headingFor: (n) => `Buchung erfasst für ${n}`,
-    introStandard:
-      'Ihre Online-Zahlung wurde erfolgreich registriert. Bewahren Sie diesen Beleg auf und öffnen Sie Ihren Kundenbereich jederzeit.',
-    colPackage: 'Paket',
-    colBaseEur: 'Basis EUR',
-    allergiesLabel: 'Allergien / Hinweise',
-  },
-  pt: {
-    subjectPrefix: 'Confirmação de Reserva',
-    headingFor: (n) => `Reserva registada para ${n}`,
-    introStandard:
-      'O teu pagamento online foi registado com sucesso. Guarda este comprovativo e acede à tua Área Reservada.',
-    colPackage: 'Pacote',
-    colBaseEur: 'Base EUR',
-    allergiesLabel: 'Alergias / Notas',
-  },
-  nl: {
-    subjectPrefix: 'Boekingsbevestiging',
-    headingFor: (n) => `Boeking geregistreerd voor ${n}`,
-    introStandard:
-      'Je online betaling is geregistreerd. Bewaar deze bevestiging en open je klantenzone op elk moment.',
-    colPackage: 'Pakket',
-    colBaseEur: 'Basis EUR',
-    allergiesLabel: 'Allergieën / Notities',
-  },
-  ru: {
-    subjectPrefix: 'Подтверждение заказа',
-    headingFor: (n) => `Заказ оформлен на имя ${n}`,
-    introStandard:
-      'Ваш онлайн-платёж успешно зарегистрирован. Сохраните этот ваучер и открывайте Личный кабинет в любое время.',
-    colPackage: 'Пакет',
-    colBaseEur: 'База EUR',
-    allergiesLabel: 'Аллергии / Примечания',
-  },
-  tr: {
-    subjectPrefix: 'Rezervasyon Onayı',
-    headingFor: (n) => `${n} için rezervasyon kaydedildi`,
-    introStandard:
-      'Online ödemeniz başarıyla kaydedildi. Bu resmi makbuzu saklayın ve hesabınıza istediğiniz zaman erişin.',
-    colPackage: 'Paket',
-    colBaseEur: 'Taban EUR',
-    allergiesLabel: 'Alerjiler / Notlar',
-  },
-  zh: {
-    subjectPrefix: '订单确认',
-    headingFor: (n) => `${n} 的预订已登记`,
-    introStandard:
-      '您的在线支付已成功登记。请保留此官方凭证邮件，并可随时登录个人中心查看详情。',
-    colPackage: '套餐',
-    colBaseEur: '基础价 EUR',
-    allergiesLabel: '过敏与备注',
-  },
-  ar: {
-    subjectPrefix: 'تأكيد الحجز',
-    headingFor: (n) => `تم تسجيل الحجز باسم ${n}`,
-    introStandard:
-      'تم تسجيل الدفع عبر الإنترنت بنجاح. احتفظ بهذا الإيصال الرسمي وافتح حسابك في أي وقت.',
-    colPackage: 'الباقة',
-    colBaseEur: 'السعر الأساسي EUR',
-    allergiesLabel: 'الحساسية / الملاحظات',
-  },
-  pl: {
-    subjectPrefix: 'Potwierdzenie rezerwacji',
-    headingFor: (n) => `Rezerwacja zarejestrowana dla ${n}`,
-    introStandard:
-      'Twoja płatność online została pomyślnie zarejestrowana. Zachowaj ten voucher i otwieraj Moje konto w dowolnym momencie.',
-    colPackage: 'Pakiet',
-    colBaseEur: 'Baza EUR',
-    allergiesLabel: 'Alergie / Uwagi',
-  },
-  ro: {
-    subjectPrefix: 'Confirmare rezervare',
-    headingFor: (n) => `Rezervare înregistrată pentru ${n}`,
-    introStandard:
-      'Plata ta online a fost înregistrată cu succes. Păstrează acest voucher și accesează Contul tău oricând.',
-    colPackage: 'Pachet',
-    colBaseEur: 'Bază EUR',
-    allergiesLabel: 'Alergii / Note',
-  },
-  el: {
-    subjectPrefix: 'Επιβεβαίωση κράτησης',
-    headingFor: (n) => `Η κράτηση καταχωρήθηκε για ${n}`,
-    introStandard:
-      'Η ηλεκτρονική πληρωμή σας καταχωρήθηκε με επιτυχία. Κρατήστε αυτό το επίσημο voucher.',
-    colPackage: 'Πακέτο',
-    colBaseEur: 'Βάση EUR',
-    allergiesLabel: 'Αλλεργίες / Σημειώσεις',
-  },
-  uk: {
-    subjectPrefix: 'Підтвердження замовлення',
-    headingFor: (n) => `Замовлення оформлено для ${n}`,
-    introStandard:
-      'Ваш онлайн-платіж успішно зареєстровано. Збережіть цей ваучер та відкривайте Особистий кабінет у будь-який час.',
-    colPackage: 'Пакет',
-    colBaseEur: 'База EUR',
-    allergiesLabel: 'Алергії / Примітки',
-  },
-};
-
-const DEFAULT_EMAIL_STRINGS: OrderEmailLocaleStrings = {
-  subjectPrefix: 'Order Confirmed',
-  headingFor: (n) => `Booking recorded for ${n}`,
-  introStandard:
-    'Your online payment has been completed and registered. Keep this official voucher email and open your Reserved Area anytime.',
-  colPackage: 'Package',
-  colBaseEur: 'Base EUR',
-  allergiesLabel: 'Allergies / Notes',
-};
-
-function getOrderEmailStrings(locale: string): OrderEmailLocaleStrings {
-  return (EMAIL_LOCALE_OVERRIDES as Record<string, OrderEmailLocaleStrings>)[locale] || DEFAULT_EMAIL_STRINGS;
 }
 
 function getOrderFeeInfo(order: SinglePassOrder): { rate: number; isMixed: boolean } {
@@ -220,7 +68,11 @@ export function buildSinglePassOrderEmail(
   const lp = localePrefix(order.locale);
   const copy = getSinglePassCopy(order.locale);
   const terrazzaUi = getTerrazzaCheckoutUi35(order.locale);
-  const strings = getOrderEmailStrings(order.locale);
+  const strings = getOrderEmailCopy35(order.locale);
+  const isRtl = order.locale === 'ar';
+  const dirAttr = isRtl ? ' dir="rtl"' : '';
+  const alignStart = isRtl ? 'right' : 'left';
+  const alignEnd = isRtl ? 'left' : 'right';
   const accountUrl = `${baseUrl}${lp}/account`;
   const thankYouUrl = `${baseUrl}${lp}/thank-you?order=${encodeURIComponent(order.id)}`;
   const paidCur = (order.presentmentCurrency || 'EUR').toUpperCase();
@@ -232,24 +84,23 @@ export function buildSinglePassOrderEmail(
   const eurStr = formatEurFromCents(order.totalCents, order.locale);
   const hasTerrazzaDuomo21 = order.items.some((i) => i.venueId === 'terrazza-duomo-21');
   const hasCapodannoPass = isSinglePassMiniGroupOrder(order.items);
-  const feeInfo = getOrderFeeInfo(order);
-  const feeLabel = formatFeeLabel35(order.locale, feeInfo.rate, feeInfo.isMixed);
   const headcount = resolveOrderHeadcount(order);
+  const headingLine = `${strings.headingPrefix} ${order.customer.fullName}`.trim();
 
   const subject = `Nightlife Milan · ${strings.subjectPrefix} #${order.id}`;
 
   const linesHtml = order.items
     .map((item) => {
       const paxCount = typeof item.totalGuests === 'number' ? item.totalGuests : item.quantity;
-      const guestWord = order.locale === 'it' ? (paxCount === 1 ? 'ospite' : 'ospiti') : (paxCount === 1 ? 'guest' : 'guests');
+      const guestWord = paxCount === 1 ? strings.guestSingular : strings.guestPlural;
       const paxLabel =
         paxCount > 0 ? `${paxCount} ${guestWord}` : formatZeroGuestAddonBadge35(order.locale, item.venueId);
       return `<tr>
-          <td style="padding:10px 8px;border-bottom:1px solid #222;color:#F6F1E7;">
+          <td style="padding:10px 8px;border-bottom:1px solid #222;text-align:${alignStart};color:#F6F1E7;">
             <strong>${escapeHtml(item.venueName)}</strong><br/>
             <span style="color:#C2B9AA;font-size:13px;">${escapeHtml(item.title)} x ${item.quantity} (${escapeHtml(paxLabel)})${item.dietaryChoice ? ` · ${escapeHtml(item.dietaryChoice)}` : ''}</span>
           </td>
-          <td style="padding:10px 8px;border-bottom:1px solid #222;text-align:right;color:#F6F1E7;white-space:nowrap;">
+          <td style="padding:10px 8px;border-bottom:1px solid #222;text-align:${alignEnd};color:#F6F1E7;white-space:nowrap;">
             ${escapeHtml(formatEurFromCents(item.lineBaseCents, order.locale))}
           </td>
         </tr>`;
@@ -257,17 +108,17 @@ export function buildSinglePassOrderEmail(
     .join('');
 
   const html = `<!doctype html>
-<html>
+<html lang="${escapeHtml(order.locale)}"${dirAttr}>
 <body style="margin:0;padding:24px;background:#050505;color:#F6F1E7;font-family:Arial,Helvetica,sans-serif;">
-  <div style="max-width:600px;margin:0 auto;border:1px solid #2B2720;background:#0B0A09;padding:28px;">
+  <div${dirAttr} style="max-width:600px;margin:0 auto;border:1px solid #2B2720;background:#0B0A09;padding:28px;">
     <p style="margin:0 0 8px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#EAE3D5;">
-      NIGHTLIFE MILAN · OFFICIAL VOUCHER
+      ${escapeHtml(strings.eyebrow)}
     </p>
     <h1 style="margin:0 0 16px;font-size:24px;color:#F6F1E7;">
-      ${escapeHtml(strings.headingFor(order.customer.fullName))}
+      ${escapeHtml(headingLine)}
     </h1>
-    <p style="margin:0 0 18px;font-size:15px;line-height:1.55;color:#C2B9AA;">
-      ${escapeHtml(strings.introStandard)}
+    <p style="margin:0 0 18px;font-size:15px;line-height:1.55;color:#EAE3D5;">
+      ${escapeHtml(strings.mandateIntro)}
     </p>
     ${
       hasTerrazzaDuomo21
@@ -278,11 +129,12 @@ export function buildSinglePassOrderEmail(
         : ''
     }
     <div style="background:#141210;border:1px solid #2B2720;padding:14px 16px;margin-bottom:20px;font-size:14px;line-height:1.6;">
-      <div><strong>${escapeHtml(copy.orderIdLabel)}:</strong> ${escapeHtml(order.id)}</div>
-      <div><strong>PIN:</strong> ${escapeHtml(order.accessPin)}</div>
-      <div><strong>${escapeHtml(copy.guestsLabel)}:</strong> ${headcount}</div>
-      <div><strong>Email:</strong> ${escapeHtml(order.customer.email)}</div>
-      <div><strong>WhatsApp / Tel:</strong> ${escapeHtml(order.customer.whatsapp)}</div>
+      <div><strong>${escapeHtml(copy.orderIdLabel)}:</strong> <span dir="ltr">${escapeHtml(order.id)}</span></div>
+      <div><strong>PIN:</strong> <span dir="ltr">${escapeHtml(order.accessPin)}</span></div>
+      <div><strong>${escapeHtml(strings.guestLabel)}:</strong> ${escapeHtml(order.customer.fullName)}</div>
+      <div><strong>${escapeHtml(strings.guestsCountLabel)}:</strong> ${headcount}</div>
+      <div><strong>Email:</strong> <span dir="ltr">${escapeHtml(order.customer.email)}</span></div>
+      <div><strong>WhatsApp / Tel:</strong> <span dir="ltr">${escapeHtml(order.customer.whatsapp)}</span></div>
       ${
         order.customer.dietaryNotes
           ? `<div><strong>${escapeHtml(strings.allergiesLabel)}:</strong> ${escapeHtml(order.customer.dietaryNotes)}</div>`
@@ -292,33 +144,29 @@ export function buildSinglePassOrderEmail(
     <table style="width:100%;border-collapse:collapse;margin-bottom:16px;font-size:14px;">
       <thead>
         <tr>
-          <th style="text-align:left;padding:8px;border-bottom:1px solid #333;color:#8E8577;">${escapeHtml(strings.colPackage)}</th>
-          <th style="text-align:right;padding:8px;border-bottom:1px solid #333;color:#8E8577;">${escapeHtml(strings.colBaseEur)}</th>
+          <th style="text-align:${alignStart};padding:8px;border-bottom:1px solid #333;color:#8E8577;">${escapeHtml(strings.colPackage)}</th>
+          <th style="text-align:${alignEnd};padding:8px;border-bottom:1px solid #333;color:#8E8577;">${escapeHtml(strings.colVenuePrice)}</th>
         </tr>
       </thead>
       <tbody>${linesHtml}</tbody>
       <tfoot>
         <tr>
-          <td style="padding:10px 8px;border-top:1px solid #333;color:#C2B9AA;">${escapeHtml(copy.basePriceLabel)}</td>
-          <td style="padding:10px 8px;border-top:1px solid #333;text-align:right;color:#EAE3D5;">${escapeHtml(formatEurFromCents(order.subtotalBaseCents, order.locale))}</td>
+          <td style="padding:10px 8px;border-top:1px solid #333;color:#C2B9AA;">${escapeHtml(strings.venuePriceLabel)}</td>
+          <td style="padding:10px 8px;border-top:1px solid #333;text-align:${alignEnd};color:#EAE3D5;white-space:nowrap;">${escapeHtml(formatEurFromCents(order.subtotalBaseCents, order.locale))}</td>
         </tr>
-        ${
-          order.feeCents > 0
-            ? `<tr>
-          <td style="padding:10px 8px;color:#C2B9AA;">${escapeHtml(feeLabel)}</td>
-          <td style="padding:10px 8px;text-align:right;color:#EAE3D5;">${escapeHtml(formatEurFromCents(order.feeCents, order.locale))}</td>
-        </tr>`
-            : ''
-        }
         <tr>
-          <td style="padding:12px 8px;border-top:1px solid #444;font-weight:bold;color:#F6F1E7;">${escapeHtml(copy.totalLabel)} (EUR)</td>
-          <td style="padding:12px 8px;border-top:1px solid #444;text-align:right;font-weight:bold;color:#F6F1E7;">${escapeHtml(eurStr)}</td>
+          <td style="padding:10px 8px;color:#C2B9AA;">${escapeHtml(strings.bookingFeeLabel)}</td>
+          <td style="padding:10px 8px;text-align:${alignEnd};color:#EAE3D5;white-space:nowrap;">${escapeHtml(formatEurFromCents(order.feeCents, order.locale))}</td>
+        </tr>
+        <tr>
+          <td style="padding:12px 8px;border-top:1px solid #444;font-weight:bold;color:#F6F1E7;">${escapeHtml(strings.totalLabel)} (EUR)</td>
+          <td style="padding:12px 8px;border-top:1px solid #444;text-align:${alignEnd};font-weight:bold;color:#F6F1E7;white-space:nowrap;">${escapeHtml(eurStr)}</td>
         </tr>
         ${
           paidCur !== 'EUR'
             ? `<tr>
-          <td style="padding:8px;color:#C9A84C;font-weight:bold;">${escapeHtml(copy.chargedInCurrencyLabel)} (${escapeHtml(paidCur)})</td>
-          <td style="padding:8px;text-align:right;color:#C9A84C;font-weight:bold;">${escapeHtml(paidStr)} (FX 1 EUR = ${order.fxRate?.toFixed(4)})</td>
+          <td style="padding:8px;color:#C9A84C;font-weight:bold;">${escapeHtml(strings.chargedInLabel)} (${escapeHtml(paidCur)})</td>
+          <td style="padding:8px;text-align:${alignEnd};color:#C9A84C;font-weight:bold;">${escapeHtml(paidStr)} (FX 1 EUR = ${order.fxRate?.toFixed(4)})</td>
         </tr>`
             : ''
         }
@@ -333,45 +181,50 @@ export function buildSinglePassOrderEmail(
     }
     <p style="margin:0 0 18px;">
       <a href="${escapeHtml(thankYouUrl)}" style="display:inline-block;background:#F6F1E7;color:#050505;padding:12px 20px;font-weight:bold;text-decoration:none;text-transform:uppercase;font-size:12px;letter-spacing:1px;margin-right:10px;">
-        ${escapeHtml(copy.viewVoucherCta)}
+        ${escapeHtml(strings.voucherLabel)}
       </a>
       <a href="${escapeHtml(accountUrl)}" style="display:inline-block;border:1px solid #F6F1E7;color:#F6F1E7;padding:11px 18px;font-weight:bold;text-decoration:none;text-transform:uppercase;font-size:12px;letter-spacing:1px;">
-        ${escapeHtml(copy.navAccountLabel)}
+        ${escapeHtml(strings.reservedAreaLabel)}
       </a>
     </p>
     <p style="margin:0 0 10px;font-size:12px;color:#8E8577;">
-      Concierge 24/7: ${escapeHtml(SITE_CONTACT.whatsapp.number)} · www.nightlifemilan.com
+      Concierge 24/7: <span dir="ltr">${escapeHtml(SITE_CONTACT.whatsapp.number)}</span> · <span dir="ltr">www.nightlifemilan.com</span>
     </p>
     <p style="margin:0;font-size:11px;line-height:1.45;color:#6E675C;border-top:1px solid #222;padding-top:10px;">
-      Nightlife Milan · ${escapeHtml(baseUrl)} · Terms &amp; Conditions: ${escapeHtml(`${baseUrl}${lp}/terms`)}
+      Nightlife Milan · <span dir="ltr">${escapeHtml(baseUrl)}</span> · ${escapeHtml(strings.termsLinkLabel)}: <span dir="ltr">${escapeHtml(`${baseUrl}${lp}/terms`)}</span>
     </p>
   </div>
 </body>
 </html>`;
 
   const text = [
-    `NIGHTLIFE MILAN · ${order.id}`,
+    `${strings.eyebrow} · ${order.id}`,
+    headingLine,
+    strings.mandateIntro,
+    '',
+    `${copy.orderIdLabel}: ${order.id}`,
     `PIN: ${order.accessPin}`,
     ...(hasTerrazzaDuomo21 ? ['', terrazzaUi.confirmationRefundNotice, terrazzaUi.entryCheckpointNotice, ''] : []),
-    `Guest: ${order.customer.fullName} (${order.customer.whatsapp}, ${order.customer.email})`,
-    `Guests: ${headcount}`,
+    `${strings.guestLabel}: ${order.customer.fullName} (${order.customer.whatsapp}, ${order.customer.email})`,
+    `${strings.guestsCountLabel}: ${headcount}`,
     ...(order.customer.dietaryNotes ? [`${strings.allergiesLabel}: ${order.customer.dietaryNotes}`] : []),
     ...order.items.map((i) => {
       const paxCount = typeof i.totalGuests === 'number' ? i.totalGuests : i.quantity;
+      const guestWord = paxCount === 1 ? strings.guestSingular : strings.guestPlural;
       const paxLabel =
-        paxCount > 0 ? `${paxCount} pax` : formatZeroGuestAddonBadge35(order.locale, i.venueId);
+        paxCount > 0 ? `${paxCount} ${guestWord}` : formatZeroGuestAddonBadge35(order.locale, i.venueId);
       return `- ${i.venueName}: ${i.title} x${i.quantity} (${paxLabel})${i.dietaryChoice ? ` [${i.dietaryChoice}]` : ''} = ${formatEurFromCents(i.lineBaseCents, order.locale)}`;
     }),
-    `${copy.basePriceLabel}: ${formatEurFromCents(order.subtotalBaseCents, order.locale)}`,
-    ...(order.feeCents > 0 ? [`${feeLabel}: ${formatEurFromCents(order.feeCents, order.locale)}`] : []),
-    `${copy.totalLabel} (EUR): ${eurStr}`,
-    ...(paidCur !== 'EUR' ? [`Charged in ${paidCur}: ${paidStr} (1 EUR = ${order.fxRate})`] : []),
+    `${strings.venuePriceLabel}: ${formatEurFromCents(order.subtotalBaseCents, order.locale)}`,
+    `${strings.bookingFeeLabel}: ${formatEurFromCents(order.feeCents, order.locale)}`,
+    `${strings.totalLabel} (EUR): ${eurStr}`,
+    ...(paidCur !== 'EUR' ? [`${strings.chargedInLabel} (${paidCur}): ${paidStr} (1 EUR = ${order.fxRate})`] : []),
     ...(hasCapodannoPass ? ['', copy.miniGroupNoticeBody] : []),
     '',
-    `Voucher: ${thankYouUrl}`,
-    `Reserved Area: ${accountUrl}`,
+    `${strings.voucherLabel}: ${thankYouUrl}`,
+    `${strings.reservedAreaLabel}: ${accountUrl}`,
     `Concierge 24/7: ${SITE_CONTACT.whatsapp.number} · www.nightlifemilan.com`,
-    `Nightlife Milan · ${baseUrl} · Terms & Conditions: ${baseUrl}${lp}/terms`,
+    `Nightlife Milan · ${baseUrl} · ${strings.termsLinkLabel}: ${baseUrl}${lp}/terms`,
   ].join('\n');
 
   return {

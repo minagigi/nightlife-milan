@@ -11,12 +11,12 @@ import {
 } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import {
-  formatFeeLabel35,
   formatZeroGuestAddonBadge35,
   getCheckoutUxCopy,
   getSinglePassCopy,
   getTerrazzaCheckoutUi35,
 } from '@/lib/single-pass/i18n35';
+import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
 import { trackEcommerceEvent } from '@/lib/analytics';
 import { cartRowKey, useSinglePassCart } from './SinglePassCartContext';
@@ -58,6 +58,7 @@ export default function SinglePassThankYouView({
   const { clearCart } = useSinglePassCart();
   const copy = getSinglePassCopy(locale);
   const uxCopy = getCheckoutUxCopy(locale);
+  const mandate = getMandateCopy35(locale);
   const lp = localePrefix(locale);
   const isIt = locale === 'it';
 
@@ -173,24 +174,6 @@ export default function SinglePassThankYouView({
   const terrazzaUi = getTerrazzaCheckoutUi35(locale);
   const hasTerrazzaDuomo21 = order.items.some((i) => i.venueId === 'terrazza-duomo-21');
   const hasCapodannoPass = isSinglePassMiniGroupOrder(order.items);
-  const feeRates = new Set(
-    order.items.map((i) =>
-      typeof i.feeRate === 'number'
-        ? i.feeRate
-        : i.venueId === 'terrazza-duomo-21'
-          ? 0.2
-          : SINGLE_PASS_FEE_RATE,
-    ),
-  );
-  const orderFeeLabel = formatFeeLabel35(
-    locale,
-    typeof order.feeRate === 'number'
-      ? order.feeRate
-      : feeRates.size === 1
-        ? Array.from(feeRates)[0]
-        : SINGLE_PASS_FEE_RATE,
-    feeRates.size > 1,
-  );
 
   return (
     <section className="mx-auto max-w-4xl space-y-8 px-4 py-12 sm:px-6 lg:px-8">
@@ -203,7 +186,7 @@ export default function SinglePassThankYouView({
           {copy.thankYouHeading}
         </h1>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#4A453E]">
-          {copy.thankYouSubtitle}
+          {mandate.thankYouMandateSubtitle}
         </p>
 
         <div className="mt-6 grid gap-3 text-sm tabular-nums sm:grid-cols-3">
@@ -255,17 +238,15 @@ export default function SinglePassThankYouView({
           </h2>
           <div className="space-y-1.5 text-sm tabular-nums">
             <div className="flex justify-between text-[#4F4D48]">
-              <span>{copy.basePriceLabel}</span>
+              <span>{mandate.venuePriceLabel}</span>
               <span>{formatEurFromCents(order.subtotalBaseCents, locale)}</span>
             </div>
-            {order.feeCents > 0 && (
-              <div className="flex justify-between text-[#4F4D48]">
-                <span>{orderFeeLabel}</span>
-                <span>+{formatEurFromCents(order.feeCents, locale)}</span>
-              </div>
-            )}
+            <div className="flex justify-between text-[#4F4D48]">
+              <span>{mandate.bookingFeeLabel}</span>
+              <span>+{formatEurFromCents(order.feeCents, locale)}</span>
+            </div>
             <div className="flex justify-between border-t border-[#0A0A0C]/14 pt-2 font-extrabold text-[#0A0A0C]">
-              <span>{copy.totalLabel} (EUR)</span>
+              <span>{mandate.totalLabel} (EUR)</span>
               <span>{formatEurFromCents(order.totalCents, locale)}</span>
             </div>
             {paidCur !== 'EUR' && (
@@ -392,7 +373,7 @@ export default function SinglePassThankYouView({
       <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[#050505] bg-[#050505] p-6 text-[#F6F1E7]">
         <p className="inline-flex items-center gap-2 text-xs text-[#C2B9AA]">
           <ShieldCheck className="h-4 w-4 text-[#25D366]" aria-hidden="true" />
-          Nightlife Milan · nightlifemilan.com · Official Digital Pass
+          {mandate.conciergeBadge}
         </p>
         <Link
           href={`${lp}/account`}

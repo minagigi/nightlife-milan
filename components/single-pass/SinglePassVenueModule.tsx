@@ -18,6 +18,7 @@ import {
   localizeVenueAgeBand,
 } from '@/lib/single-pass/i18n35';
 import { getCapodannoUiCopy } from '@/lib/capodanno/i18n';
+import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import type { SinglePassVenueId } from '@/lib/single-pass/types';
 import { useSinglePassCart } from './SinglePassCartContext';
 
@@ -48,7 +49,7 @@ export default function SinglePassVenueModule({
       <div className="flex flex-col gap-3 border-b border-[#050505]/15 pb-5 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p className="font-mono text-[11px] font-bold uppercase tracking-[0.18em] text-[#3D3830]">
-            NIGHTLIFE MILAN E-COMMERCE · {localizeVenueAgeBand(venue, locale)}
+            {getMandateCopy35(locale).conciergeBadge} · {localizeVenueAgeBand(venue, locale)}
           </p>
           <h2 className="mt-1 font-serif text-2xl font-bold text-[#050505]">
             {`${ui.bookPackagesOnlinePrefix} ${venue.name}`}

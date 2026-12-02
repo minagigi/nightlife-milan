@@ -6,7 +6,6 @@ import { ENABLED_LOCALES, localePrefix, type LocaleCode } from '@/lib/i18n/local
 import { getFooterCopy } from '@/lib/footerLocaleCopy';
 import { editorialValue, type EditorialFields } from '@/lib/editorialPresentation';
 import { footerMenuFromFields, resolveMenuItems, type FooterMenu } from '@/lib/editorialMenus';
-import { utilityText } from '@/lib/i18n/utilityCopy';
 import { tr } from '@/lib/i18n/t';
 import EventVenueMap from './EventVenueMap';
 import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
@@ -51,7 +50,27 @@ interface FooterProps {
   copyrightYear?: number;
 }
 
-export default function Footer({ lang, editorialFields = {}, copyrightYear }: FooterProps) {
+function renderBidiSafeTokens(line: string) {
+  const tokens = [
+    '© 2026 Nightlife Milan',
+    'Magister Mida LLC',
+    'EIN 36-5071848',
+    '447 Broadway, New York, NY 10013, USA',
+  ];
+  const pattern = /(© 2026 Nightlife Milan|Magister Mida LLC|EIN 36-5071848|447 Broadway, New York, NY 10013, USA)/g;
+  const parts = line.split(pattern);
+  return parts.map((part, idx) =>
+    tokens.includes(part) ? (
+      <bdi key={idx} dir="ltr">
+        {part}
+      </bdi>
+    ) : (
+      part
+    ),
+  );
+}
+
+export default function Footer({ lang, editorialFields = {} }: FooterProps) {
   const defaults = getFooterCopy(lang);
   const v01 = getV01SiteCopy(lang);
   const masterNyeSeo = getCapodannoMasterSeo35(lang);
@@ -217,26 +236,26 @@ export default function Footer({ lang, editorialFields = {}, copyrightYear }: Fo
 
             {/* Col 4: Legal & Social */}
             <div className="flex flex-col space-y-4 p-8 sm:p-12">
-              <h3 className="font-sans text-[#EAE3D5] font-bold text-[15px]">{t.legal}</h3>
+              <h3 className="font-sans text-[#EAE3D5] font-bold text-[15px]">{defaults.legal}</h3>
               <ul className="flex flex-col space-y-3 mb-4">
                 <li>
                   <Link href={links.terms} prefetch={false} className="text-[#C2B9AA] hover:text-[#F6F1E7] transition-colors text-sm">
-                    {utilityText(lang, 'Terms & Conditions', 'Termini e Condizioni')}
+                    {defaults.navTerms}
                   </Link>
                 </li>
                 <li>
                   <Link href={links.privacy} prefetch={false} className="text-[#C2B9AA] hover:text-[#F6F1E7] transition-colors text-sm">
-                    {t.privacy}
+                    {defaults.privacy}
                   </Link>
                 </li>
                 <li>
                   <Link href={links.cookies} prefetch={false} className="text-[#C2B9AA] hover:text-[#F6F1E7] transition-colors text-sm">
-                    {utilityText(lang, 'Cookie Policy', 'Cookie Policy')}
+                    {defaults.navCookies}
                   </Link>
                 </li>
                 <li>
                   <Link href={links.refund} prefetch={false} className="text-[#C2B9AA] hover:text-[#F6F1E7] transition-colors text-sm">
-                    {utilityText(lang, 'Refund Policy', 'Politica di Rimborso')}
+                    {defaults.navRefund}
                   </Link>
                 </li>
                 <li>
@@ -281,11 +300,16 @@ export default function Footer({ lang, editorialFields = {}, copyrightYear }: Fo
             </p>
           </div>
 
-          <div className="px-6 sm:px-12 py-6 border-t border-[#F6F1E7]/14 flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="font-sans text-[#C2B9AA] text-[13px] tabular-nums">
-              © {copyrightYear ?? new Date().getFullYear()} Nightlife Milan. {t.rights}
-            </p>
-            <div className="flex flex-wrap justify-center gap-x-3 gap-y-1 font-sans text-[13px] text-[#C2B9AA]">
+          <div
+            data-footer-corporate-legal="true"
+            className="px-6 sm:px-12 py-6 border-t border-[#F6F1E7]/14 flex flex-col lg:flex-row justify-between items-center lg:items-end gap-5"
+          >
+            <div className="space-y-1 text-center lg:text-start font-sans text-[#C2B9AA] text-[13px] leading-relaxed tabular-nums">
+              <p>{renderBidiSafeTokens(defaults.copyrightLine1)}</p>
+              <p>{renderBidiSafeTokens(defaults.brandOwnerLine2)}</p>
+              <p>{renderBidiSafeTokens(defaults.addressLine3)}</p>
+            </div>
+            <div className="flex flex-wrap justify-center lg:justify-end gap-x-3 gap-y-1 font-sans text-[13px] text-[#C2B9AA] lg:max-w-[50%]">
               {ENABLED_LOCALES.map((l) => (
                 <Link
                   key={l.code}

@@ -154,8 +154,10 @@ test('Multi-currency converter respects EUR, USD, JPY zero-decimal, and ISK/HUF 
 test('Zero public Stripe wording exists across all public pages, UI components, legal docs, email templates & 35 locales', () => {
   const stripeWordRe = /\bstripe\b/i;
 
-  const wyomingOrAgentRe =
-    /(wyoming|cheyenne|fbra|lincolnway|82001|вайоминг|вајоминг|уайоминг|怀俄明|وايومنغ|vaioming|vajoming)/i;
+  const registeredAgentOrFilingRe =
+    /(cheyenne|fbra|lincolnway|82001|2023-001288676|info@magistermidallc\.com)/i;
+  const wyomingRe =
+    /(wyoming|вайоминг|вајоминг|уайоминг|怀俄明|وايومنغ|vaioming|vajoming)/i;
 
   for (const loc of ALL_35_LOCALES) {
     const pack = SINGLE_PASS_COPY_35[loc];
@@ -188,15 +190,28 @@ test('Zero public Stripe wording exists across all public pages, UI components, 
     for (const kind of ['terms', 'privacy', 'cookies', 'refund'] as const) {
       const legal = getMagisterMidaLegalDocument(loc, kind);
       const legalJson = JSON.stringify(legal);
-      assert.equal(wyomingOrAgentRe.test(legalJson), false, `Wyoming/agent ref found in ${loc} ${kind}`);
-      assert.ok(legalJson.includes('447 Broadway, 2nd Floor #2242, New York, NY 10013'), `Missing NY address in ${loc} ${kind}`);
+      assert.equal(
+        registeredAgentOrFilingRe.test(legalJson),
+        false,
+        `Forbidden Cheyenne/agent/filingId ref found in ${loc} ${kind}`,
+      );
+      assert.ok(
+        legalJson.includes('447 Broadway, 2nd Floor #2242, New York, NY 10013, USA'),
+        `Missing full NY #2242 address in ${loc} ${kind}`,
+      );
+      assert.ok(
+        legalJson.includes('Magister Mida LLC'),
+        `Missing Magister Mida LLC in ${loc} ${kind}`,
+      );
       if (kind === 'terms') {
-        assert.ok(legalJson.includes('Magister Mida LLC'), `Missing Magister Mida LLC in ${loc} terms`);
-        assert.ok(legalJson.includes(MAGISTER_MIDA_COMPANY.filingId));
         assert.ok(legalJson.includes(MAGISTER_MIDA_COMPANY.ein));
-      } else {
-        assert.equal(/magister|36-5071848|2023-001288676/i.test(legalJson), false, `Magister Mida/ID leaked into non-terms ${loc} ${kind}`);
+        assert.ok(wyomingRe.test(legalJson), `Terms §2.1 must state Wyoming formation in ${loc}`);
       }
+      assert.equal(
+        /\bp\.?\s*iva\b|partita\s*iva|\bvat\b/i.test(legalJson),
+        false,
+        `Forbidden P.IVA/VAT label in legal ${loc} ${kind}`,
+      );
       assert.equal(stripeWordRe.test(legalJson), false, `Stripe mention in legal ${loc} ${kind}`);
     }
   }
@@ -247,11 +262,8 @@ test('Zero public Stripe wording exists across all public pages, UI components, 
 
   const filesDisallowingMagisterAndNyAddress = new Set([
     'app/[locale]/single-pass/page.tsx',
-    'components/Footer.tsx',
     'components/single-pass/SinglePassCartPageView.tsx',
-    'components/single-pass/SinglePassCheckoutView.tsx',
     'components/single-pass/SinglePassThankYouView.tsx',
-    'components/single-pass/EmbeddedPaymentForm.tsx',
     'lib/single-pass/i18n35.ts',
     'lib/single-pass/email.ts',
     'lib/thanksgiving/justme35.ts',
@@ -271,10 +283,14 @@ test('Zero public Stripe wording exists across all public pages, UI components, 
             .replace(/\/stripe\/gi/g, '')
         : content;
     assert.equal(stripeWordRe.test(visibleTextContent), false, `Found forbidden "Stripe" word in public file: ${rel}`);
-    assert.equal(wyomingOrAgentRe.test(content), false, `Found forbidden Wyoming/Cheyenne/FBRA ref in public file: ${rel}`);
+    assert.equal(
+      registeredAgentOrFilingRe.test(content),
+      false,
+      `Found forbidden Cheyenne/FBRA/filingId ref in public file: ${rel}`,
+    );
     if (filesDisallowingMagisterAndNyAddress.has(rel)) {
-      assert.equal(/magister/i.test(content), false, `Found Magister Mida outside Terms in: ${rel}`);
-      assert.equal(/447\s+broadway/i.test(content), false, `Found street address outside legal pages in: ${rel}`);
+      assert.equal(/magister/i.test(content), false, `Found Magister Mida in: ${rel}`);
+      assert.equal(/447\s+broadway/i.test(content), false, `Found street address in: ${rel}`);
     }
   }
 });

@@ -51,6 +51,7 @@ import {
   PUBLIC_PAYMENT_PUBLISHABLE_KEY,
   createEmbeddedPaymentIntentForOrder,
 } from '@/lib/single-pass/stripe';
+import { CURRENT_TERMS_VERSION } from '@/lib/single-pass/mandateCopy35';
 import type {
   CheckoutFieldKey,
   OrderAttribution,
@@ -78,6 +79,7 @@ type CheckoutBody = {
   spokenLanguages?: string[];
   dietaryNotes?: string;
   acceptedTerms?: boolean;
+  termsVersion?: string;
   attribution?: Partial<OrderAttribution>;
 };
 
@@ -264,9 +266,16 @@ export async function POST(request: Request) {
     fieldErrors.password = 'INVALID_PASSWORD';
     fieldMessages.password = 'Password must be at least 8 characters long';
   }
-  if (!body.acceptedTerms) {
+  const rawTermsVersion =
+    typeof body.termsVersion === 'string' ? body.termsVersion.trim() : undefined;
+  if (
+    body.acceptedTerms !== true ||
+    (rawTermsVersion !== undefined &&
+      rawTermsVersion !== '' &&
+      rawTermsVersion !== CURRENT_TERMS_VERSION)
+  ) {
     fieldErrors.acceptedTerms = 'TERMS_REQUIRED';
-    fieldMessages.acceptedTerms = 'Terms & Conditions acceptance is required';
+    fieldMessages.acceptedTerms = 'Purchase mandate and Terms & Conditions acceptance is required';
   }
 
   const orderedFieldKeys: CheckoutFieldKey[] = [
@@ -495,6 +504,8 @@ export async function POST(request: Request) {
     whatsappGroupStatus: 'scheduled_dec_20',
     whatsappGroupInviteUrl: null,
     attribution,
+    termsAcceptedAt: nowIso,
+    termsVersion: CURRENT_TERMS_VERSION,
     confirmationEmailSentAt: null,
     emailDeliveryError: null,
     ...(sanitizeCartSessionId(body.cartSessionId)
@@ -568,6 +579,8 @@ export async function POST(request: Request) {
     fxRate: order.fxRate,
     fxTimestamp: order.fxTimestamp,
     totalHeadcount: order.totalHeadcount,
+    termsAcceptedAt: order.termsAcceptedAt,
+    termsVersion: order.termsVersion,
     ageAdvisory: ageCheck.ok ? ageCheck.advisoryCode : undefined,
     suggestedVenueIds: ageCheck.ok ? undefined : ageCheck.suggestedVenueIds,
   });

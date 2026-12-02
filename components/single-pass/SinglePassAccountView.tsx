@@ -28,6 +28,7 @@ import {
   getSinglePassCopy,
   getTerrazzaCheckoutUi35,
 } from '@/lib/single-pass/i18n35';
+import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
 import { cartRowKey, useSinglePassCart } from './SinglePassCartContext';
 
@@ -878,15 +879,13 @@ export default function SinglePassAccountView({
 
                     <div className="mt-4 grid gap-2 border-t border-[#0A0A0C]/12 pt-4 text-xs tabular-nums sm:grid-cols-3">
                       <div className="text-[#4F4D48]">
-                        {copy.basePriceLabel}: {formatEurFromCents(order.subtotalBaseCents, locale)}
+                        {getMandateCopy35(locale).venuePriceLabel}: {formatEurFromCents(order.subtotalBaseCents, locale)}
                       </div>
-                      {order.feeCents > 0 && (
-                        <div className="text-[#4F4D48]">
-                          {orderFeeLabel}: {formatEurFromCents(order.feeCents, locale)}
-                        </div>
-                      )}
+                      <div className="text-[#4F4D48]">
+                        {getMandateCopy35(locale).bookingFeeLabel}: {formatEurFromCents(order.feeCents, locale)}
+                      </div>
                       <div className="font-bold text-[#0A0A0C] sm:text-right">
-                        {copy.totalLabel}: {formatEurFromCents(order.totalCents, locale)}
+                        {getMandateCopy35(locale).totalLabel}: {formatEurFromCents(order.totalCents, locale)}
                         {order.presentmentCurrency && order.presentmentCurrency !== 'EUR' && (
                           <span className="ml-2 text-[#D9381E]">
                             (

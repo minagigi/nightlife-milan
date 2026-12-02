@@ -51,46 +51,42 @@ export default function LegalDocumentPage({
             {doc.corporateBlockTitle}
           </h2>
           <dl className="mt-5 grid gap-4 text-sm sm:grid-cols-2">
-            {isTerms && (
-              <>
-                <div className="border border-[#F6F1E7]/10 bg-[#12100E] p-4">
-                  <dt className="font-mono text-[11px] uppercase tracking-wider text-[#8E8577]">
-                    {doc.entityLabel}
-                  </dt>
-                  <dd className="mt-1 font-semibold text-[#F6F1E7]">
-                    {MAGISTER_MIDA_COMPANY.legalName}
-                  </dd>
-                  <dd className="mt-0.5 text-xs text-[#C2B9AA]">
-                    {MAGISTER_MIDA_COMPANY.entityType} · {MAGISTER_MIDA_COMPANY.formationDate}
-                  </dd>
-                </div>
-                <div className="border border-[#F6F1E7]/10 bg-[#12100E] p-4">
-                  <dt className="font-mono text-[11px] uppercase tracking-wider text-[#8E8577]">
-                    {doc.registryLabel} &amp; {doc.einLabel}
-                  </dt>
-                  <dd className="mt-1 font-mono text-xs text-[#F6F1E7]">
-                    Filing ID: {MAGISTER_MIDA_COMPANY.filingId}
-                  </dd>
-                  <dd className="mt-1 font-mono text-xs text-[#EAE3D5]">
-                    Federal EIN: {MAGISTER_MIDA_COMPANY.ein}
-                  </dd>
-                </div>
-              </>
-            )}
+            <div className="border border-[#F6F1E7]/10 bg-[#12100E] p-4">
+              <dt className="font-mono text-[11px] uppercase tracking-wider text-[#8E8577]">
+                {doc.entityLabel}
+              </dt>
+              <dd className="mt-1 font-semibold text-[#F6F1E7]">
+                <bdi dir="ltr">{MAGISTER_MIDA_COMPANY.legalName}</bdi>
+              </dd>
+              {isTerms && (
+                <dd className="mt-0.5 text-xs text-[#C2B9AA]">{doc.entityTypeLabel}</dd>
+              )}
+            </div>
+            <div className="border border-[#F6F1E7]/10 bg-[#12100E] p-4">
+              <dt className="font-mono text-[11px] uppercase tracking-wider text-[#8E8577]">
+                {doc.einLabel}
+              </dt>
+              <dd className="mt-1 font-mono text-xs text-[#EAE3D5]">
+                <bdi dir="ltr">EIN {MAGISTER_MIDA_COMPANY.ein}</bdi>
+              </dd>
+            </div>
             <div className="border border-[#F6F1E7]/10 bg-[#12100E] p-4 sm:col-span-2">
               <dt className="font-mono text-[11px] uppercase tracking-wider text-[#8E8577]">
                 {doc.officeLabel}
               </dt>
-              <dd className="mt-1 text-[#EAE3D5]">{MAGISTER_MIDA_COMPANY.principalAddress}</dd>
+              <dd className="mt-1 text-[#EAE3D5]">
+                <bdi dir="ltr">{MAGISTER_MIDA_COMPANY.principalAddress}</bdi>
+              </dd>
             </div>
             <div className="border border-[#F6F1E7]/10 bg-[#12100E] p-4 sm:col-span-2">
               <dt className="font-mono text-[11px] uppercase tracking-wider text-[#8E8577]">
                 {doc.contactLabel}
               </dt>
               <dd className="mt-1 flex flex-wrap gap-x-6 gap-y-1 text-[#EAE3D5]">
-                {isTerms && <span>{MAGISTER_MIDA_COMPANY.corporateEmail}</span>}
-                <span>{MAGISTER_MIDA_COMPANY.conciergeEmail}</span>
-                <span className="font-mono">{MAGISTER_MIDA_COMPANY.phone}</span>
+                <bdi dir="ltr">{MAGISTER_MIDA_COMPANY.conciergeEmail}</bdi>
+                <bdi dir="ltr" className="font-mono">
+                  {MAGISTER_MIDA_COMPANY.phone}
+                </bdi>
               </dd>
             </div>
           </dl>
@@ -119,18 +115,20 @@ export default function LegalDocumentPage({
 
         {/* Legal Clauses */}
         <article className="space-y-6 border border-[#F6F1E7]/15 bg-[#0B0A09] p-6 sm:p-10">
-          {doc.sections.map((section) => (
+          {doc.sections.map((section, idx) => (
             <section
-              key={section.heading}
+              key={section.id || `sec-${idx}`}
               id={section.id}
               className="scroll-mt-28 border-b border-[#F6F1E7]/10 pb-6 last:border-b-0 last:pb-0"
             >
               <h2 className="font-serif text-xl font-bold text-[#F6F1E7] sm:text-2xl">
                 {section.heading}
               </h2>
-              <p className="mt-3 text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
-                {section.body}
-              </p>
+              <div className="mt-3 space-y-3 text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
+                {section.paragraphs.map((p, pIdx) => (
+                  <p key={pIdx}>{p}</p>
+                ))}
+              </div>
             </section>
           ))}
         </article>

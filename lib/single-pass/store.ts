@@ -279,6 +279,8 @@ export function toOrderSummary(order: SinglePassOrder): SinglePassOrderSummary {
     ...(order.stripeSessionId ? { stripeSessionId: order.stripeSessionId } : {}),
     ...(order.stripePaymentIntentId ? { stripePaymentIntentId: order.stripePaymentIntentId } : {}),
     ...(order.fulfillment?.status ? { fulfillmentStatus: order.fulfillment.status } : {}),
+    ...(order.termsAcceptedAt ? { termsAcceptedAt: order.termsAcceptedAt } : {}),
+    ...(order.termsVersion ? { termsVersion: order.termsVersion } : {}),
   };
 }
 

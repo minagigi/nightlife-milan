@@ -3,8 +3,10 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { AlertCircle, ArrowLeft, Lock, ShieldCheck } from 'lucide-react';
+import Link from '@/components/LocalizedLink';
 import { localePrefix } from '@/lib/i18n/locales';
 import { getCheckoutUxCopy, getSinglePassCopy } from '@/lib/single-pass/i18n35';
+import { CURRENT_TERMS_VERSION, getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 
 type GatewayError = {
   message?: string;
@@ -85,9 +87,13 @@ export default function EmbeddedPaymentForm({
   fullName,
   email,
   phone,
+  venuePriceDisplay,
+  bookingFeeDisplay,
   billingTotalDisplay,
   eurTotalDisplay,
   showEurReference,
+  requiresTermsAcceptance = false,
+  resumeToken,
   onBack,
   clearCart,
 }: {
@@ -98,15 +104,20 @@ export default function EmbeddedPaymentForm({
   fullName: string;
   email: string;
   phone: string;
+  venuePriceDisplay: string;
+  bookingFeeDisplay: string;
   billingTotalDisplay: string;
   eurTotalDisplay: string;
   showEurReference: boolean;
+  requiresTermsAcceptance?: boolean;
+  resumeToken?: string;
   onBack?: () => void;
   clearCart: (opts?: { converted?: boolean }) => void;
 }) {
   const router = useRouter();
   const copy = getSinglePassCopy(locale);
   const uxCopy = getCheckoutUxCopy(locale);
+  const mandate = getMandateCopy35(locale);
   const lp = localePrefix(locale);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const gatewayRef = useRef<GatewayClientInstance | null>(null);
@@ -116,6 +127,8 @@ export default function EmbeddedPaymentForm({
   const [elementReady, setElementReady] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [resumeAcceptedTerms, setResumeAcceptedTerms] = useState(false);
+  const [resumeTermsRecorded, setResumeTermsRecorded] = useState(!requiresTermsAcceptance);
 
   useEffect(() => {
     let cancelled = false;
@@ -210,11 +223,34 @@ export default function EmbeddedPaymentForm({
   const handleConfirm = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!gatewayRef.current || !elementsRef.current || !elementReady || confirmLockRef.current) return;
+
+    if (!resumeTermsRecorded && !resumeAcceptedTerms) {
+      setErrorMessage(uxCopy.errTermsRequired);
+      return;
+    }
+
     confirmLockRef.current = true;
     setErrorMessage(null);
     setSubmitting(true);
 
     try {
+      if (!resumeTermsRecorded) {
+        const acceptRes = await fetch(`/api/single-pass/orders/${encodeURIComponent(orderId)}/pay`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            ...(resumeToken ? { resumeToken } : {}),
+            acceptedTerms: true,
+            termsVersion: CURRENT_TERMS_VERSION,
+          }),
+        });
+        if (!acceptRes.ok) {
+          setErrorMessage(uxCopy.errTermsRequired);
+          return;
+        }
+        setResumeTermsRecorded(true);
+      }
+
       const returnUrl = `${window.location.origin}${lp}/thank-you?order=${encodeURIComponent(orderId)}`;
       const { error, paymentIntent } = await gatewayRef.current.confirmPayment({
         elements: elementsRef.current,
@@ -318,9 +354,24 @@ export default function EmbeddedPaymentForm({
           )}
         </div>
 
-        <div className="border border-[#050505] bg-[#EAE3D5] p-4 tabular-nums">
-          <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <span className="text-sm font-bold uppercase text-[#050505]">{copy.billingTotalLabel}</span>
+        <div
+          data-checkout-step2-breakdown="true"
+          className="space-y-2 border border-[#050505] bg-[#EAE3D5] p-4 text-sm tabular-nums"
+        >
+          <div className="flex justify-between gap-3 text-[#4A453E]">
+            <span>{mandate.venuePriceLabel}</span>
+            <span className="font-mono font-semibold text-[#050505]">{venuePriceDisplay}</span>
+          </div>
+          <div className="flex justify-between gap-3 text-[#4A453E]">
+            <span>{mandate.bookingFeeLabel}</span>
+            <span className="shrink-0 font-mono font-semibold text-[#050505]">
+              +{bookingFeeDisplay}
+            </span>
+          </div>
+          <div className="flex flex-wrap items-baseline justify-between gap-2 border-t border-[#050505] pt-2.5">
+            <span className="text-sm font-extrabold uppercase text-[#050505]">
+              {mandate.totalLabel}
+            </span>
             <span className="font-display text-3xl font-extrabold text-[#050505]">
               {billingTotalDisplay}
             </span>
@@ -344,6 +395,43 @@ export default function EmbeddedPaymentForm({
             elementReady ? 'opacity-100' : 'opacity-40'
           }`}
         />
+
+        {!resumeTermsRecorded && (
+          <div className="space-y-2.5 border border-[#050505] bg-[#FFFFFF] p-4">
+            <div className="flex items-start justify-between gap-2">
+              <div className="flex min-h-[44px] items-start gap-3 text-sm leading-relaxed text-[#050505]">
+                <input
+                  id="sp-terms"
+                  type="checkbox"
+                  checked={resumeAcceptedTerms}
+                  onChange={(e) => {
+                    setResumeAcceptedTerms(e.target.checked);
+                    if (e.target.checked) setErrorMessage(null);
+                  }}
+                  className="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-[#050505]"
+                />
+                <div>
+                  <label htmlFor="sp-terms" className="cursor-pointer">
+                    {mandate.checkboxBeforeLink}
+                  </label>
+                  <Link
+                    href={`${lp}/terms`}
+                    locale={locale}
+                    className="font-bold underline underline-offset-2"
+                  >
+                    {mandate.checkboxTermsLink}
+                  </Link>
+                  <label htmlFor="sp-terms" className="cursor-pointer">
+                    {mandate.checkboxAfterLink} *
+                  </label>
+                </div>
+              </div>
+              <span className="shrink-0 whitespace-nowrap bg-[#050505] px-2 py-0.5 text-xs font-bold text-[#F6F1E7]">
+                {uxCopy.requiredBadge} *
+              </span>
+            </div>
+          </div>
+        )}
 
         {errorMessage && (
           <div

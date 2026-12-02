@@ -16,12 +16,12 @@ import {
 import { formatMinorCurrency, type SupportedCurrency } from '@/lib/single-pass/currency';
 import {
   formatCartValidationError35,
-  formatFeeLabelNoPct35,
   formatZeroGuestAddonBadge35,
   getCheckoutUxCopy,
   getSinglePassCopy,
   localizeSinglePassSku,
 } from '@/lib/single-pass/i18n35';
+import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import { cartRowKey, useSinglePassCart } from './SinglePassCartContext';
 
 export default function SinglePassCartPageView({ locale }: { locale: string }) {
@@ -47,7 +47,7 @@ export default function SinglePassCartPageView({ locale }: { locale: string }) {
 
   const copy = getSinglePassCopy(locale);
   const uxCopy = getCheckoutUxCopy(locale);
-  const feeLabel = formatFeeLabelNoPct35(locale);
+  const mandate = getMandateCopy35(locale);
   const lp = localePrefix(locale);
   const isIt = locale === 'it';
   const viewedRef = useRef(false);
@@ -297,19 +297,17 @@ export default function SinglePassCartPageView({ locale }: { locale: string }) {
                       <span className="font-mono font-bold">{totalGuests}</span>
                     </div>
                     <div className="flex justify-between text-[#050505]">
-                      <span>{copy.basePriceLabel}</span>
+                      <span>{mandate.venuePriceLabel}</span>
                       <span className="font-mono font-semibold">
                         {formatEurFromCents(subtotalBaseCents, locale)}
                       </span>
                     </div>
-                    {totalFeeCents > 0 && (
-                      <div className="flex justify-between gap-4 text-[#050505]">
-                        <span className="font-semibold">{feeLabel}</span>
-                        <span className="shrink-0 font-mono font-bold">
-                          +{formatEurFromCents(totalFeeCents, locale)}
-                        </span>
-                      </div>
-                    )}
+                    <div className="flex justify-between gap-4 text-[#050505]">
+                      <span className="font-semibold">{mandate.bookingFeeLabel}</span>
+                      <span className="shrink-0 font-mono font-bold">
+                        +{formatEurFromCents(totalFeeCents, locale)}
+                      </span>
+                    </div>
                     {!cartValidation.ok && (
                       <div
                         role="alert"
@@ -320,7 +318,7 @@ export default function SinglePassCartPageView({ locale }: { locale: string }) {
                       </div>
                     )}
                     <div className="flex items-baseline justify-between border-t-2 border-[#050505] pt-3 text-lg font-extrabold text-[#050505]">
-                      <span className="font-display text-2xl">{copy.totalLabel} (EUR)</span>
+                      <span className="font-display text-2xl">{mandate.totalLabel} (EUR)</span>
                       <span className="font-display text-3xl text-[#050505]">
                         {formatEurFromCents(grandTotalCents, locale)}
                       </span>
@@ -375,7 +373,7 @@ export default function SinglePassCartPageView({ locale }: { locale: string }) {
               <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs text-[#C2B9AA]">
                 <span className="inline-flex items-center gap-1.5">
                   <ShieldCheck className="h-4 w-4 text-[#25D366]" aria-hidden="true" />
-                  <span>Nightlife Milan · Official E-Commerce</span>
+                  <span>{mandate.conciergeBadge}</span>
                 </span>
                 <Link
                   href={`${lp}/account?tab=register`}

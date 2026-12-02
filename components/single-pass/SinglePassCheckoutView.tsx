@@ -32,14 +32,13 @@ import {
 import { formatMinorCurrency, type SupportedCurrency } from '@/lib/single-pass/currency';
 import {
   formatCartValidationError35,
-  formatFeeLabel35,
-  formatTermsLabel35,
   formatZeroGuestAddonBadge35,
   getCheckoutUxCopy,
   getSinglePassCopy,
   getTerrazzaCheckoutUi35,
   localizeSinglePassSku,
 } from '@/lib/single-pass/i18n35';
+import { CURRENT_TERMS_VERSION, getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import type {
   CheckoutFieldKey,
   SinglePassApiErrorCode,
@@ -70,6 +69,7 @@ type PaymentIntentSession = {
   fullName: string;
   email: string;
   phone: string;
+  termsAccepted: boolean;
 };
 
 type SummaryErrorItem = {
@@ -224,8 +224,7 @@ export default function SinglePassCheckoutView({
   const [paymentSession, setPaymentSession] = useState<PaymentIntentSession | null>(null);
 
   const activeFeeRate = paymentSession ? paymentSession.feeRate : effectiveFeeRate;
-  const activeMixed = paymentSession ? paymentSession.hasMixedFeeRates : hasMixedFeeRates;
-  const feeLabel = formatFeeLabel35(locale, activeFeeRate, activeMixed);
+  const mandate = getMandateCopy35(locale);
   const activeFeePct = Math.round(activeFeeRate * 100);
   const headerFeeTag =
     activeFeePct > 0
@@ -267,6 +266,7 @@ export default function SinglePassCheckoutView({
               error?: string;
               items?: Array<{ feeRate?: number }>;
               customer?: { fullName?: string; email?: string; whatsapp?: string };
+              termsAccepted?: boolean;
             })
           | null;
         if (!res.ok || !data?.ok || !data.clientSecret) {
@@ -312,6 +312,7 @@ export default function SinglePassCheckoutView({
           fullName: data.customer?.fullName || fullName,
           email: data.customer?.email || email,
           phone: data.customer?.whatsapp || whatsapp,
+          termsAccepted: Boolean(data.termsAccepted),
         });
       })
       .catch(() => {
@@ -654,6 +655,7 @@ export default function SinglePassCheckoutView({
           spokenLanguages,
           dietaryNotes: dietaryNotes.trim(),
           acceptedTerms,
+          termsVersion: CURRENT_TERMS_VERSION,
           attribution: {
             ...attr,
             checkoutPath:
@@ -746,6 +748,7 @@ export default function SinglePassCheckoutView({
         fullName: fullName.trim(),
         email: email.trim(),
         phone: whatsapp.trim(),
+        termsAccepted: true,
       });
     } catch {
       setGeneralError(uxCopy.errNetwork);
@@ -932,6 +935,8 @@ export default function SinglePassCheckoutView({
                 fullName={paymentSession.fullName}
                 email={paymentSession.email}
                 phone={paymentSession.phone}
+                venuePriceDisplay={formatEurFromCents(paymentSession.subtotalBaseCents, locale)}
+                bookingFeeDisplay={formatEurFromCents(paymentSession.feeCents, locale)}
                 billingTotalDisplay={formatMinorCurrency(
                   paymentSession.presentmentTotalMinor,
                   paymentSession.presentmentCurrency,
@@ -939,6 +944,8 @@ export default function SinglePassCheckoutView({
                 )}
                 eurTotalDisplay={formatEurFromCents(paymentSession.totalEurCents, locale)}
                 showEurReference={paymentSession.presentmentCurrency !== 'EUR'}
+                requiresTermsAcceptance={!paymentSession.termsAccepted}
+                resumeToken={resumeToken || undefined}
                 onBack={resumeOrderId ? undefined : () => setPaymentSession(null)}
                 clearCart={clearCart}
               />
@@ -962,27 +969,19 @@ export default function SinglePassCheckoutView({
                 </div>
                 <div className="space-y-2 border-t border-[#050505]/20 pt-3 text-sm tabular-nums">
                   <div className="flex justify-between text-[#4A453E]">
-                    <span>{copy.basePriceLabel}</span>
+                    <span>{mandate.venuePriceLabel}</span>
                     <span className="font-semibold text-[#050505]">
                       {formatEurFromCents(paymentSession.subtotalBaseCents, locale)}
                     </span>
                   </div>
-                  {paymentSession.feeCents > 0 && (
-                    <div className="flex justify-between gap-3 text-[#4A453E]">
-                      <span>
-                        {formatFeeLabel35(
-                          locale,
-                          paymentSession.feeRate,
-                          paymentSession.hasMixedFeeRates,
-                        )}
-                      </span>
-                      <span className="shrink-0 font-semibold text-[#050505]">
-                        +{formatEurFromCents(paymentSession.feeCents, locale)}
-                      </span>
-                    </div>
-                  )}
+                  <div className="flex justify-between gap-3 text-[#4A453E]">
+                    <span>{mandate.bookingFeeLabel}</span>
+                    <span className="shrink-0 font-semibold text-[#050505]">
+                      +{formatEurFromCents(paymentSession.feeCents, locale)}
+                    </span>
+                  </div>
                   <div className="flex items-baseline justify-between border-t border-[#050505] pt-3 text-base font-extrabold text-[#050505]">
-                    <span>{copy.totalLabel} (EUR)</span>
+                    <span>{mandate.totalLabel} (EUR)</span>
                     <span className="font-display text-3xl font-extrabold text-[#050505]">
                       {formatEurFromCents(paymentSession.totalEurCents, locale)}
                     </span>
@@ -1230,22 +1229,20 @@ export default function SinglePassCheckoutView({
                   <span className="font-mono font-bold text-[#050505]">{totalGuests}</span>
                 </div>
                 <div className="flex justify-between text-[#4A453E]">
-                  <span>{copy.basePriceLabel}</span>
+                  <span>{mandate.venuePriceLabel}</span>
                   <span className="font-mono font-semibold text-[#050505]">
                     {formatEurFromCents(subtotalBaseCents, locale)}
                   </span>
                 </div>
-                {totalFeeCents > 0 && (
-                  <div className="flex justify-between gap-4 text-[#050505]">
-                    <span className="font-semibold">{feeLabel}</span>
-                    <span className="shrink-0 font-mono font-bold">
-                      +{formatEurFromCents(totalFeeCents, locale)}
-                    </span>
-                  </div>
-                )}
+                <div className="flex justify-between gap-4 text-[#050505]">
+                  <span className="font-semibold">{mandate.bookingFeeLabel}</span>
+                  <span className="shrink-0 font-mono font-bold">
+                    +{formatEurFromCents(totalFeeCents, locale)}
+                  </span>
+                </div>
                 <div className="flex items-baseline justify-between border-t border-[#050505] pt-3.5">
                   <span className="text-base font-extrabold uppercase tracking-wide text-[#050505]">
-                    {copy.totalLabel} (EUR)
+                    {mandate.totalLabel} (EUR)
                   </span>
                   <span className="font-display text-3xl font-extrabold text-[#050505] sm:text-4xl">
                     {formatEurFromCents(grandTotalCents, locale)}
@@ -1747,17 +1744,66 @@ export default function SinglePassCheckoutView({
                   <p className="mt-1 text-xs text-[#4A453E]">{terrazzaUi.entryCheckpointNotice}</p>
                 </div>
               )}
+            </div>
+          </div>
 
-              {/* Terms Acceptance Card on #FFFFFF */}
+          {/* CAPITOLO 04 — PLINTO NOTTE #050505: Riepilogo Separato, Mandato Obbligatorio & Pagamento #25D366 */}
+          <div className="border-t border-[#F6F1E7]/16 bg-[#050505] py-8 text-[#F6F1E7]">
+            <div className="mx-auto max-w-4xl space-y-5 px-4 sm:px-6 lg:px-8">
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <div>
+                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
+                    04 · {isIt ? 'CONFERMA & PAGAMENTO IMMEDIATO' : 'INSTANT SECURE PAYMENT'}
+                  </p>
+                  <p className="mt-1 text-xs text-[#C2B9AA]">
+                    {isIt
+                      ? 'Apple Pay · Google Pay · Carta di credito o debito · Pass QR istantaneo'
+                      : 'Apple Pay · Google Pay · Credit or Debit Card · Instant QR Pass'}
+                  </p>
+                </div>
+                <p className="font-display text-3xl font-extrabold tabular-nums text-[#F6F1E7]">
+                  {currency !== 'EUR'
+                    ? formatMinorCurrency(convertedTotalMinor, currency, locale)
+                    : formatEurFromCents(grandTotalCents, locale)}
+                </p>
+              </div>
+
+              {/* Pre-Payment Separate Breakdown: Prezzo del locale · Booking fee · Totale */}
               <div
-                className={`space-y-2.5 p-4 ${
+                data-checkout-mandate-breakdown="true"
+                className="space-y-2 border border-[#F6F1E7]/22 bg-[#141311] p-4 text-sm tabular-nums text-[#EAE3D5]"
+              >
+                <div className="flex justify-between gap-3">
+                  <span className="text-[#C2B9AA]">{mandate.venuePriceLabel}</span>
+                  <span className="font-mono font-semibold text-[#F6F1E7]">
+                    {formatEurFromCents(subtotalBaseCents, locale)}
+                  </span>
+                </div>
+                <div className="flex justify-between gap-3">
+                  <span className="text-[#C2B9AA]">{mandate.bookingFeeLabel}</span>
+                  <span className="shrink-0 font-mono font-semibold text-[#F6F1E7]">
+                    +{formatEurFromCents(totalFeeCents, locale)}
+                  </span>
+                </div>
+                <div className="flex items-baseline justify-between border-t border-[#F6F1E7]/20 pt-2.5 text-base font-extrabold text-[#F6F1E7]">
+                  <span>{mandate.totalLabel} (EUR)</span>
+                  <span className="font-mono text-xl font-extrabold text-[#F6F1E7]">
+                    {formatEurFromCents(grandTotalCents, locale)}
+                  </span>
+                </div>
+              </div>
+
+              {/* Mandatory Non-Preselected Mandate & Terms Checkbox right next to Payment */}
+              <div
+                data-checkout-mandate-box="true"
+                className={`space-y-2.5 p-4 text-[#050505] ${
                   fieldErrors.acceptedTerms
                     ? 'border-2 border-[#991B1B] bg-[#FEF2F2]'
                     : 'border border-[#050505] bg-[#FFFFFF]'
                 }`}
               >
                 <div className="flex items-start justify-between gap-2">
-                  <label className="flex min-h-[44px] cursor-pointer items-start gap-3 text-sm leading-relaxed text-[#050505]">
+                  <div className="flex min-h-[44px] items-start gap-3 text-sm leading-relaxed text-[#050505]">
                     <input
                       id="sp-terms"
                       type="checkbox"
@@ -1768,19 +1814,24 @@ export default function SinglePassCheckoutView({
                       }}
                       aria-invalid={Boolean(fieldErrors.acceptedTerms)}
                       aria-describedby={fieldErrors.acceptedTerms ? 'sp-terms-error' : undefined}
-                      className="mt-1 h-5 w-5 shrink-0 accent-[#050505]"
+                      className="mt-1 h-5 w-5 shrink-0 cursor-pointer accent-[#050505]"
                     />
-                    <span>
-                      {totalFeeCents > 0
-                        ? formatTermsLabel35(locale, activeFeeRate, hasTerrazzaDuomo21)
-                        : hasTerrazzaDuomo21
-                          ? formatTermsLabel35(locale, 0, true)
-                          : isIt
-                            ? 'Accetto Termini e Condizioni, Privacy Policy e Politica di Rimborso di nightlifemilan.com e confermo i requisiti d’età del locale.'
-                            : 'I accept the Terms & Conditions, Privacy Policy, and Refund Policy of nightlifemilan.com and confirm venue age requirements.'}{' '}
-                      *
-                    </span>
-                  </label>
+                    <div>
+                      <label htmlFor="sp-terms" className="cursor-pointer">
+                        {mandate.checkboxBeforeLink}
+                      </label>
+                      <Link
+                        href={`${lp}/terms`}
+                        locale={locale}
+                        className="font-bold underline underline-offset-2"
+                      >
+                        {mandate.checkboxTermsLink}
+                      </Link>
+                      <label htmlFor="sp-terms" className="cursor-pointer">
+                        {mandate.checkboxAfterLink} *
+                      </label>
+                    </div>
+                  </div>
                   <span className="shrink-0 whitespace-nowrap bg-[#050505] px-2 py-0.5 text-xs font-bold text-[#F6F1E7]">
                     {uxCopy.requiredBadge} *
                   </span>
@@ -1801,29 +1852,6 @@ export default function SinglePassCheckoutView({
                     {copy.refundPolicyLabel}
                   </Link>
                 </div>
-              </div>
-            </div>
-          </div>
-
-          {/* CAPITOLO 04 — PLINTO NOTTE #050505: Azione Pagamento #25D366 */}
-          <div className="border-t border-[#F6F1E7]/16 bg-[#050505] py-8 text-[#F6F1E7]">
-            <div className="mx-auto max-w-4xl space-y-4 px-4 sm:px-6 lg:px-8">
-              <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <div>
-                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
-                    04 · {isIt ? 'CONFERMA & PAGAMENTO IMMEDIATO' : 'INSTANT SECURE PAYMENT'}
-                  </p>
-                  <p className="mt-1 text-xs text-[#C2B9AA]">
-                    {isIt
-                      ? 'Apple Pay · Google Pay · Carta di credito o debito · Pass QR istantaneo'
-                      : 'Apple Pay · Google Pay · Credit or Debit Card · Instant QR Pass'}
-                  </p>
-                </div>
-                <p className="font-display text-3xl font-extrabold tabular-nums text-[#F6F1E7]">
-                  {currency !== 'EUR'
-                    ? formatMinorCurrency(convertedTotalMinor, currency, locale)
-                    : formatEurFromCents(grandTotalCents, locale)}
-                </p>
               </div>
 
               {submittedOnce && summaryItems.length > 0 && (
@@ -1846,7 +1874,7 @@ export default function SinglePassCheckoutView({
 
               <p className="flex items-center justify-center gap-2 text-center text-xs text-[#C2B9AA]">
                 <ShieldCheck className="h-4 w-4 shrink-0 text-[#25D366]" aria-hidden="true" />
-                <span>nightlifemilan.com · Official Concierge & Encrypted Checkout</span>
+                <span>{mandate.conciergeBadge}</span>
               </p>
             </div>
           </div>

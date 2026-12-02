@@ -27,7 +27,7 @@ export const PAYMENT_TERMS_35: Record<LocaleCode, PaymentTermsCopy> = {
       '5. Conferma ufficiale da parte del Concierge di ricevuto pagamento.',
       '6. Ricezione da parte del cliente dell’email di conferma con dati di prenotazione e conferma del pagamento effettuato.',
     ],
-    note: `Assistenza diretta 24 ore su 24, 7 giorni su 7 su WhatsApp ${PHONE}. Nessun costo di agenzia nascosto.`,
+    note: `Assistenza diretta 24 ore su 24, 7 giorni su 7 su WhatsApp ${PHONE} con importi indicati in chiaro prima del pagamento.`,
   },
   en: {
     tocLabel: 'Payment Terms & Confirmation (100% Prepayment)',
@@ -75,7 +75,7 @@ export const PAYMENT_TERMS_35: Record<LocaleCode, PaymentTermsCopy> = {
       '5. Confirmation de bonne réception du paiement par le Concierge.',
       '6. Réception par le client de l’email de confirmation avec les détails de réservation et l’attestation de paiement.',
     ],
-    note: `Assistance directe 24h/24 et 7j/7 sur WhatsApp au ${PHONE}, tarifs officiels sans frais cachés.`,
+    note: `Assistance directe 24h/24 et 7j/7 sur WhatsApp au ${PHONE}, détail complet des montants affiché avant paiement.`,
   },
   de: {
     tocLabel: 'Zahlungsbedingungen & Bestätigung (100% Vorauszahlung)',
@@ -139,7 +139,7 @@ export const PAYMENT_TERMS_35: Record<LocaleCode, PaymentTermsCopy> = {
       '5. Подтверждение получения оплаты от консьержа.',
       '6. Получение клиентом электронного письма с данными бронирования и подтверждением проведённой оплаты.',
     ],
-    note: `Круглосуточная поддержка консьержа в WhatsApp ${PHONE} без скрытых комиссий.`,
+    note: `Круглосуточная поддержка консьержа в WhatsApp ${PHONE} с прозрачным расчётом сумм до оплаты.`,
   },
   tr: {
     tocLabel: 'Ödeme Koşulları ve Onay (%100 Ön Ödeme)',
@@ -171,7 +171,7 @@ export const PAYMENT_TERMS_35: Record<LocaleCode, PaymentTermsCopy> = {
       '5. 礼宾团队核对后发出收款确认。',
       '6. 客户收到包含完整预订信息及付款完成确认的官方确认邮件。',
     ],
-    note: `官方 WhatsApp 礼宾 ${PHONE} 提供 24/7 实时服务，无任何隐藏加价。`,
+    note: `官方 WhatsApp 礼宾 ${PHONE} 提供 24/7 实时服务，付款前清晰列明各项金额。`,
   },
   ar: {
     tocLabel: 'شروط الدفع والتأكيد (دفع مسبق 100%)',

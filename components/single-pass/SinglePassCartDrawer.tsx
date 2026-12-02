@@ -15,11 +15,11 @@ import {
 import { formatMinorCurrency, type SupportedCurrency } from '@/lib/single-pass/currency';
 import {
   formatCartValidationError35,
-  formatFeeLabelNoPct35,
   getCheckoutUxCopy,
   getSinglePassCopy,
   localizeSinglePassSku,
 } from '@/lib/single-pass/i18n35';
+import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import { cartRowKey, useSinglePassCart } from './SinglePassCartContext';
 
 export default function SinglePassCartDrawer({ lang }: { lang: string }) {
@@ -43,7 +43,7 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
 
   const copy = getSinglePassCopy(lang);
   const uxCopy = getCheckoutUxCopy(lang);
-  const feeLabel = formatFeeLabelNoPct35(lang);
+  const mandate = getMandateCopy35(lang);
   const lp = localePrefix(lang);
   const isIt = lang === 'it';
 
@@ -250,19 +250,17 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
                     </select>
                   </div>
                   <div className="flex justify-between text-[#050505]">
-                    <span>{copy.drawerSubtotalLabel}</span>
+                    <span>{mandate.venuePriceLabel}</span>
                     <span className="font-mono font-bold text-[#050505]">
                       {formatEurFromCents(subtotalBaseCents, lang)}
                     </span>
                   </div>
-                  {totalFeeCents > 0 && (
-                    <div className="flex justify-between gap-3 text-[#050505]">
-                      <span className="font-semibold">{feeLabel}</span>
-                      <span className="shrink-0 font-mono font-bold text-[#050505]">
-                        +{formatEurFromCents(totalFeeCents, lang)}
-                      </span>
-                    </div>
-                  )}
+                  <div className="flex justify-between gap-3 text-[#050505]">
+                    <span className="font-semibold">{mandate.bookingFeeLabel}</span>
+                    <span className="shrink-0 font-mono font-bold text-[#050505]">
+                      +{formatEurFromCents(totalFeeCents, lang)}
+                    </span>
+                  </div>
                   {!cartValidation.ok && (
                     <div
                       role="alert"
@@ -273,7 +271,7 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
                     </div>
                   )}
                   <div className="flex items-baseline justify-between border-t-2 border-[#050505] pt-2 text-base font-extrabold text-[#050505]">
-                    <span>{copy.totalLabel}</span>
+                    <span>{mandate.totalLabel}</span>
                     <span className="font-display text-2xl text-[#050505]">
                       {formatEurFromCents(grandTotalCents, lang)}
                     </span>

@@ -123,6 +123,12 @@ export function buildPaymentIntentParams(
   params.set('metadata[fee_rate]', String(effectiveFeeRate));
   params.set('metadata[venue_net_eur_cents]', String(order.subtotalBaseCents));
   params.set('metadata[fee_eur_cents]', String(order.feeCents));
+  if (order.termsAcceptedAt) {
+    params.set('metadata[terms_accepted_at]', String(order.termsAcceptedAt).slice(0, 64));
+  }
+  if (order.termsVersion) {
+    params.set('metadata[terms_version]', String(order.termsVersion).slice(0, 32));
+  }
   if (order.attribution?.firstLandingPath) {
     params.set('metadata[first_landing]', order.attribution.firstLandingPath.slice(0, 120));
   }
@@ -194,6 +200,24 @@ export async function createEmbeddedPaymentIntentForOrder(
       existing.automatic_payment_methods?.enabled === true &&
       matchesAmountAndCurrency
     ) {
+      if (
+        existing.id &&
+        order.termsAcceptedAt &&
+        order.termsVersion &&
+        existing.metadata?.terms_version !== order.termsVersion
+      ) {
+        const metaUpdate = new URLSearchParams();
+        metaUpdate.set('metadata[terms_accepted_at]', order.termsAcceptedAt.slice(0, 64));
+        metaUpdate.set('metadata[terms_version]', order.termsVersion.slice(0, 32));
+        await fetch(`${STRIPE_API_BASE}/payment_intents/${encodeURIComponent(existing.id)}`, {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${creds.secretKey}`,
+            'Content-Type': 'application/x-www-form-urlencoded',
+          },
+          body: metaUpdate.toString(),
+        }).catch(() => null);
+      }
       return {
         paymentIntentId: existing.id || order.stripePaymentIntentId,
         clientSecret: existing.client_secret,
@@ -298,6 +322,14 @@ export function buildCheckoutSessionParams(order: SinglePassOrder, siteOrigin: s
   params.set('metadata[locale]', order.locale);
   params.set('metadata[fee_rate]', String(effectiveFeeRate));
   params.set('payment_intent_data[metadata][order_id]', order.id);
+  if (order.termsAcceptedAt) {
+    params.set('metadata[terms_accepted_at]', order.termsAcceptedAt.slice(0, 64));
+    params.set('payment_intent_data[metadata][terms_accepted_at]', order.termsAcceptedAt.slice(0, 64));
+  }
+  if (order.termsVersion) {
+    params.set('metadata[terms_version]', order.termsVersion.slice(0, 32));
+    params.set('payment_intent_data[metadata][terms_version]', order.termsVersion.slice(0, 32));
+  }
   return params;
 }
 

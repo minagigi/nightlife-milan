@@ -102,9 +102,13 @@ test('Home critical client bundle modules remain free of static localizedSlugs35
 
   const footerSrc = fs.readFileSync(path.join(REPO_ROOT, 'components/Footer.tsx'), 'utf8');
   assert.equal(
-    /Magister Mida|P\.?\s*IVA|Wyoming|447 Broadway|Luigi Minaudo|36-5071848|2023-001288676/i.test(footerSrc),
+    /P\.?\s*IVA|\bVAT\b|2023-001288676|Luigi Minaudo/i.test(footerSrc),
     false,
-    'Footer.tsx must never contain corporate company details',
+    'Footer.tsx must never call EIN P.IVA/VAT or include extra fiscal/filing IDs',
+  );
+  assert.ok(
+    footerSrc.includes('EIN 36-5071848') && footerSrc.includes('447 Broadway, New York, NY 10013, USA'),
+    'Footer.tsx bidi tokens must preserve exact Magister Mida LLC EIN and NY address',
   );
 });
 
