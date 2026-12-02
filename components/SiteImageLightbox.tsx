@@ -153,8 +153,24 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
       });
     };
 
-    syncEligibilityAttributes();
-    const timer = window.setTimeout(syncEligibilityAttributes, 350);
+    const isHomeSurface = pathname === '/' || /^\/[a-z]{2}\/?$/i.test(pathname || '');
+    let timer: number | undefined;
+    let idleId: number | undefined;
+    const winWithIdle = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+
+    if (isHomeSurface) {
+      if (typeof winWithIdle.requestIdleCallback === 'function') {
+        idleId = winWithIdle.requestIdleCallback(syncEligibilityAttributes, { timeout: 2200 });
+      } else {
+        timer = window.setTimeout(syncEligibilityAttributes, 1500);
+      }
+    } else {
+      syncEligibilityAttributes();
+      timer = window.setTimeout(syncEligibilityAttributes, 350);
+    }
 
     const observer = new MutationObserver(scheduleSync);
     observer.observe(root, { childList: true, subtree: true, attributes: true, attributeFilter: ['src', 'class', 'data-no-lightbox', 'data-hero-backdrop'] });
@@ -191,7 +207,10 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
     window.addEventListener('resize', scheduleSync, { passive: true });
 
     return () => {
-      window.clearTimeout(timer);
+      if (timer !== undefined) window.clearTimeout(timer);
+      if (idleId !== undefined && typeof winWithIdle.cancelIdleCallback === 'function') {
+        winWithIdle.cancelIdleCallback(idleId);
+      }
       if (rafId !== null) window.cancelAnimationFrame(rafId);
       observer.disconnect();
       root.removeEventListener('load', onCaptureLoad, true);

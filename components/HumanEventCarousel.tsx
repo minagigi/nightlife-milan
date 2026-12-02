@@ -24,6 +24,9 @@ function easeOutQuart(t: number): number {
 
 function isRtlElement(el: HTMLElement): boolean {
   if (typeof window === 'undefined') return false;
+  const dirAttr = el.closest('[dir]')?.getAttribute('dir') || document.documentElement.getAttribute('dir');
+  if (dirAttr === 'rtl') return true;
+  if (dirAttr === 'ltr') return false;
   return window.getComputedStyle(el).direction === 'rtl';
 }
 
@@ -179,10 +182,14 @@ export function useHumanAutoScroll(
     const isRtl = isRtlElement(el);
     const offset = getNormalizedScrollOffset(el, isRtl, maxScroll);
 
-    setCanScroll(scrollable);
-    setCanScrollPrev(scrollable && offset > 6);
-    setCanScrollNext(scrollable && offset < maxScroll - 6);
-    setProgress(scrollable && maxScroll > 0 ? clamp(offset / maxScroll, 0, 1) : 0);
+    const nextCanPrev = scrollable && offset > 6;
+    const nextCanNext = scrollable && offset < maxScroll - 6;
+    const nextProgress = scrollable && maxScroll > 0 ? clamp(offset / maxScroll, 0, 1) : 0;
+
+    setCanScroll((prev) => (prev === scrollable ? prev : scrollable));
+    setCanScrollPrev((prev) => (prev === nextCanPrev ? prev : nextCanPrev));
+    setCanScrollNext((prev) => (prev === nextCanNext ? prev : nextCanNext));
+    setProgress((prev) => (Math.abs(prev - nextProgress) < 0.002 ? prev : nextProgress));
   }, [trackRef]);
 
   const glideToNormalizedOffset = useCallback(
@@ -341,7 +348,16 @@ export function useHumanAutoScroll(
     reducedMotionRef.current = mql.matches;
     tabVisibleRef.current = document.visibilityState === 'visible';
 
-    syncScrollBounds();
+    let boundsRafId: number | null = null;
+    const scheduleSyncBounds = () => {
+      if (boundsRafId !== null) return;
+      boundsRafId = window.requestAnimationFrame(() => {
+        boundsRafId = null;
+        syncScrollBounds();
+      });
+    };
+
+    scheduleSyncBounds();
 
     const onReducedMotionChange = (e: MediaQueryListEvent) => {
       reducedMotionRef.current = e.matches;
@@ -359,7 +375,7 @@ export function useHumanAutoScroll(
         clearTimers();
         cancelGlide();
       } else {
-        syncScrollBounds();
+        scheduleSyncBounds();
         scheduleNextAutoStep();
       }
     };
@@ -372,7 +388,7 @@ export function useHumanAutoScroll(
         inViewportRef.current = visible;
         setIsVisibleState(visible);
         if (visible) {
-          syncScrollBounds();
+          scheduleSyncBounds();
           scheduleNextAutoStep();
         } else {
           clearTimers();
@@ -384,7 +400,7 @@ export function useHumanAutoScroll(
     io.observe(observeTarget);
 
     const ro = new ResizeObserver(() => {
-      syncScrollBounds();
+      scheduleSyncBounds();
       if (inViewportRef.current && !isGlidingRef.current && dwellTimerRef.current === null) {
         scheduleNextAutoStep();
       }
@@ -392,7 +408,7 @@ export function useHumanAutoScroll(
     ro.observe(el);
 
     const mo = new MutationObserver(() => {
-      syncScrollBounds();
+      scheduleSyncBounds();
       if (inViewportRef.current && !isGlidingRef.current && dwellTimerRef.current === null) {
         scheduleNextAutoStep();
       }
@@ -403,6 +419,7 @@ export function useHumanAutoScroll(
     document.addEventListener('visibilitychange', onVisibilityChange);
 
     return () => {
+      if (boundsRafId !== null) window.cancelAnimationFrame(boundsRafId);
       clearTimers();
       cancelGlide();
       if (scrollDebounceRef.current !== null) {

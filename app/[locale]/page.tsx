@@ -339,18 +339,29 @@ const PARTNER_22_ORDER: readonly { kind: 'venue'; id: string }[] = ([
   { kind: 'venue', id: 'v-terrazza21' },
 ] as const).filter((entry) => Boolean(venuesData.find((v) => v.id === entry.id)));
 
-export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
-  await headers();
-  const { locale } = await params;
-  if (!isEnabledLocale(locale)) notFound();
+import type { ComponentProps } from 'react';
+type CachedHomeLocaleBundle = {
+  expiresAt: number;
+  homeCopy: ReturnType<typeof applyEditorialFields<ReturnType<typeof getHomeSafeCopy>>>;
+  partnerClubs: V01PartnerClubSlide[];
+  dateSensitiveEvents: ComponentProps<typeof V01HomeCarousels>['dateSensitiveEvents'];
+  capodannoSlides: V01CapodannoSlide[];
+  alpineSlides: V01CapodannoSlide[];
+};
+const HOME_LOCALE_CACHE = new Map<string, CachedHomeLocaleBundle>();
+const HOME_LOCALE_TTL_MS = 5 * 60 * 1000;
+
+async function getCachedHomeLocaleBundle(locale: string, initialNow: Date): Promise<CachedHomeLocaleBundle> {
+  const nowMs = initialNow.getTime();
+  const hit = HOME_LOCALE_CACHE.get(locale);
+  if (hit && hit.expiresAt > nowMs) return hit;
+
+  const lp = localePrefix(locale);
+  const clubsDir = getLocalizedDir35('clubs', locale as LocaleCode);
   const homeCopy = applyEditorialFields(
     getHomeSafeCopy(locale),
     await readEditorialFields('home', locale),
   );
-  const homeGridAlts = currentHomeGridAlts(locale);
-  const v01 = getV01SiteCopy(locale);
-  const lp = localePrefix(locale);
-  const clubsDir = getLocalizedDir35('clubs', locale as LocaleCode);
 
   const partnerClubs: V01PartnerClubSlide[] = PARTNER_22_ORDER.map((entry, idx) => {
     const rank = String(idx + 1).padStart(2, '0');
@@ -384,25 +395,26 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
     };
   });
 
-  // Send the whole verified dated future catalog once. The client recomputes
-  // Rome-day windows at hydration, on visibility return and at midnight; no
-  // weekly programme can reappear from an indefinitely cached home document.
-  const initialNow = new Date();
-  const dateSensitiveEvents = selectPriorityVenueEvents(await getDateSensitiveCarouselInventory(locale), initialNow).map(
-    (ev) => ({
-      id: ev.id,
-      slug: ev.slug,
-      title: ev.title,
-      venueName: ev.venueName,
-      venueAltText: ev.venueAltText,
-      image: ev.image,
-      dateISO: ev.dateISO,
-      endDateISO: ev.endDateISO,
-      verificationExpiresAt: ev.verificationExpiresAt,
-      labels: ev.labels,
-      href: localizeInternalHref(`${lp}/events/${ev.slug}`, locale as LocaleCode),
-    }),
-  );
+  const fullInventory = await getDateSensitiveCarouselInventory(locale);
+  const nearWindow = selectPriorityVenueEvents(fullInventory, initialNow, { nextRomeDays: 10 });
+  const chosenEvents =
+    nearWindow.length >= 12
+      ? nearWindow
+      : selectPriorityVenueEvents(fullInventory, initialNow).slice(0, 14);
+  const dateSensitiveEvents = chosenEvents.map((ev) => ({
+    id: ev.id,
+    slug: ev.slug,
+    title: ev.title,
+    venueName: ev.venueName,
+    venueAltText: ev.venueAltText,
+    image: ev.image,
+    dateISO: ev.dateISO,
+    endDateISO: ev.endDateISO,
+    verificationExpiresAt: ev.verificationExpiresAt,
+    labels: ev.labels,
+    href: localizeInternalHref(`${lp}/events/${ev.slug}`, locale as LocaleCode),
+  }));
+
   const capodannoCarouselSlugs = [
     ...CAPODANNO_HEAD_13_SLUGS,
     ...CAPODANNO_REMAINING_PARTNER_SLUGS,
@@ -457,6 +469,36 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         waHref: getConciergeBookingUrl(locale, `${ev.venueName} · Capodanno Alpi 2027`, lp || '/'),
       };
     });
+
+  const fresh: CachedHomeLocaleBundle = {
+    expiresAt: nowMs + HOME_LOCALE_TTL_MS,
+    homeCopy,
+    partnerClubs,
+    dateSensitiveEvents,
+    capodannoSlides,
+    alpineSlides,
+  };
+  HOME_LOCALE_CACHE.set(locale, fresh);
+  return fresh;
+}
+
+export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
+  await headers();
+  const { locale } = await params;
+  if (!isEnabledLocale(locale)) notFound();
+  const initialNow = new Date();
+  const {
+    homeCopy,
+    partnerClubs,
+    dateSensitiveEvents,
+    capodannoSlides,
+    alpineSlides,
+  } = await getCachedHomeLocaleBundle(locale, initialNow);
+  const homeGridAlts = currentHomeGridAlts(locale);
+  const v01 = getV01SiteCopy(locale);
+  const lp = localePrefix(locale);
+  void homeGridAlts;
+  void v01;
 
   const waLink = getConciergeBookingUrl(locale, undefined, lp || '/');
   void waLink;
@@ -582,7 +624,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         </div>
 
         {/* ── 3. San Siro Banner (Alternativa 02 · Capitolo Carta Calda #F6F1E7 + Plinto #050505) ─── */}
-        <section id="dopo-partita-san-siro" className="scroll-mt-24 w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505]">
+        <section id="dopo-partita-san-siro" className="scroll-mt-24 w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505] [content-visibility:auto] [contain-intrinsic-size:auto_240px]">
           <div className="mx-auto flex max-w-[1440px] flex-col items-start justify-between gap-6 border-x border-[#050505]/18 px-5 py-10 md:flex-row md:items-center sm:px-14 sm:py-12">
             <div>
               <p className="mb-2 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#4A453E]">
@@ -608,14 +650,14 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
         </section>
 
         {/* ── 4. Formule d'Accesso Rapido (Intent Cards · 1 colonna mobile) ───────────────────────── */}
-        <div id="formule-accesso" data-cialdini="liking reciprocity" className="scroll-mt-24 w-full border-b border-[#F6F1E7]/14 bg-[#050505]">
+        <div id="formule-accesso" data-cialdini="liking reciprocity" className="scroll-mt-24 w-full border-b border-[#F6F1E7]/14 bg-[#050505] [content-visibility:auto] [contain-intrinsic-size:auto_620px]">
           <div className="mx-auto max-w-[1440px] border-x border-[#F6F1E7]/14">
             <IntentCards locale={locale} />
           </div>
         </div>
 
         {/* ── 5. Esplora per Categoria, Hub Capodanno 2027 e Quartiere (Alternativa 02 · Capitolo Carta Calda #F6F1E7 · 1 colonna mobile) ── */}
-        <section id="categorie-quartieri" className="scroll-mt-24 w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505]">
+        <section id="categorie-quartieri" className="scroll-mt-24 w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505] [content-visibility:auto] [contain-intrinsic-size:auto_1400px]">
           <div className="mx-auto max-w-[1440px] border-x border-[#050505]/18 px-5 py-12 sm:px-14 sm:py-16">
             {(() => {
               const priorityHubCopy = getNyeInternationalHubCards35(locale);
@@ -650,6 +692,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
                             sizes="(max-width: 640px) 92vw, (max-width: 1200px) 46vw, 340px"
                             quality={92}
                             loading="lazy"
+                            fetchPriority="low"
                             decoding="async"
                             className="h-full w-full object-cover"
                           />
@@ -713,6 +756,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
                       sizes="(max-width: 640px) 92vw, (max-width: 1200px) 46vw, 340px"
                       quality={92}
                       loading="lazy"
+                      fetchPriority="low"
                       decoding="async"
                       className="h-full w-full object-cover"
                     />

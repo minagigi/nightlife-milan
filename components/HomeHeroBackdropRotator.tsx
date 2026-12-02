@@ -24,10 +24,11 @@ type RotatorState = {
   prevIndex: number | null;
 };
 
-// Full-bleed 16:9 backdrop inside an up-to-830px tall mobile/desktop Hero with object-fit: cover
-// requires >= 830 * 1.778 = 1476px horizontal resolution (sizes * crop_factor rule) to avoid mobile upscaling.
-// On 1.75x+ DPR phones (860 * 1.75 = 1505px), Next.js selects w=1536 instead of w=2048 (~45% lighter LCP).
-const HERO_IMAGE_SIZES = '(max-width: 640px) 860px, 1920px';
+// Responsive mobile/tablet/desktop hero widths:
+// - <= 640px: 470px CSS slot -> 828w on 1.75x DPR (~45 KB AVIF), 1080w on 2x DPR, 1536w on 3x DPR
+// - <= 1024px: 1080px slot
+// - > 1024px: 1920px full HD desktop slot
+const HERO_IMAGE_SIZES = '(max-width: 640px) 470px, (max-width: 1024px) 1080px, 1920px';
 const IDLE_UNLOCK_AFTER_LOAD_MS = 9000;
 
 export default function HomeHeroBackdropRotator({

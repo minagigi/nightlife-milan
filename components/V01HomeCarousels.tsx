@@ -61,6 +61,7 @@ function CarouselBand({
   locale,
   cialdini,
   surfaceClass,
+  deferOffscreen = false,
   copy,
   countValue,
   viewAllHref,
@@ -72,6 +73,7 @@ function CarouselBand({
   locale: string;
   cialdini: 'scarcity' | 'social-proof';
   surfaceClass: string;
+  deferOffscreen?: boolean;
   copy: V01CarouselCopy;
   countValue: string;
   viewAllHref: string;
@@ -104,7 +106,9 @@ function CarouselBand({
       data-human-autoscroll-state={state}
       data-human-autoscroll-scrollable={canScroll ? 'true' : 'false'}
       data-no-lightbox="true"
-      className={`w-full border-b border-[#F6F1E7]/14 ${surfaceClass} text-[#F6F1E7]`}
+      className={`w-full border-b border-[#F6F1E7]/14 ${surfaceClass} text-[#F6F1E7]${
+        deferOffscreen ? ' [content-visibility:auto] [contain-intrinsic-size:auto_780px]' : ''
+      }`}
       aria-labelledby={`${id}-heading`}
       {...wrapperHandlers}
     >
@@ -218,8 +222,44 @@ export default function V01HomeCarousels({
 }: Props) {
   const pathname = usePathname() || lp || '/';
   const [now, setNow] = useState(() => new Date(initialNow));
+  const [deferredCardsReady, setDeferredCardsReady] = useState(false);
   const v01 = getV01SiteCopy(locale);
   const alpineCopy = getAlpineNavAndHomeCopy35(locale).homeCarousel;
+
+  useEffect(() => {
+    if (deferredCardsReady) return;
+    let loadTimer: number | null = null;
+    let unlocked = false;
+    const events = ['scroll', 'pointerdown', 'touchstart', 'wheel', 'keydown', 'mousemove'] as const;
+    const cleanup = () => {
+      events.forEach((ev) => window.removeEventListener(ev, unlock));
+      window.removeEventListener('load', scheduleAfterLoad);
+    };
+    function unlock() {
+      if (unlocked) return;
+      unlocked = true;
+      if (loadTimer !== null) {
+        window.clearTimeout(loadTimer);
+        loadTimer = null;
+      }
+      cleanup();
+      setDeferredCardsReady(true);
+    }
+    function scheduleAfterLoad() {
+      if (loadTimer !== null) window.clearTimeout(loadTimer);
+      loadTimer = window.setTimeout(unlock, 2200);
+    }
+    events.forEach((ev) => window.addEventListener(ev, unlock, { once: true, passive: true }));
+    if (document.readyState === 'complete') {
+      scheduleAfterLoad();
+    } else {
+      window.addEventListener('load', scheduleAfterLoad, { once: true });
+    }
+    return () => {
+      if (loadTimer !== null) window.clearTimeout(loadTimer);
+      cleanup();
+    };
+  }, [deferredCardsReady]);
 
   useEffect(() => {
     let timer: number | undefined;
@@ -235,7 +275,12 @@ export default function V01HomeCarousels({
       setNow(new Date());
       scheduleRefresh();
     };
-    refresh();
+    const initialMs = Date.parse(initialNow);
+    if (!Number.isFinite(initialMs) || Math.abs(Date.now() - initialMs) > 120_000) {
+      refresh();
+    } else {
+      scheduleRefresh();
+    }
     document.addEventListener('visibilitychange', refresh);
     window.addEventListener('focus', refresh);
     return () => {
@@ -243,7 +288,7 @@ export default function V01HomeCarousels({
       document.removeEventListener('visibilitychange', refresh);
       window.removeEventListener('focus', refresh);
     };
-  }, [dateSensitiveEvents]);
+  }, [dateSensitiveEvents, initialNow]);
 
   const seasonalEvents = useMemo(() => {
     const m = now.getMonth() + 1;
@@ -271,13 +316,14 @@ export default function V01HomeCarousels({
   const cardShellClass =
     'shrink-0 w-[292px] sm:w-[332px] lg:w-[356px] snap-start flex flex-col justify-between bg-[#141311] border border-[#F6F1E7]/14 hover:border-[#EAE3D5]/55 transition-colors';
 
-  const renderDateEventCard = (ev: DateCarouselItem, copy: V01CarouselCopy) => {
+  const renderDateEventCard = (ev: DateCarouselItem, copy: V01CarouselCopy, index: number, eagerSlots: number) => {
     const evHref = ev.href || `${lp}/events/${ev.slug}`;
     const waHref = getConciergeBookingUrl(
       locale,
       `${ev.title} (${ev.venueName}) · ${ev.labels.longDate}`,
       pathname,
     );
+    const shouldRenderImg = index < eagerSlots || deferredCardsReady;
     return (
       <article key={ev.id} className={cardShellClass}>
         <div>
@@ -286,16 +332,19 @@ export default function V01HomeCarousels({
             prefetch={false}
             className="relative block aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#050505]"
           >
-            <Image
-              src={toCardPoster4x5(ev.image)}
-              alt={ev.venueAltText || `${ev.title} · ${ev.venueName}`}
-              fill
-              quality={92}
-              loading="lazy"
-              decoding="async"
-              sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
-              className="object-cover"
-            />
+            {shouldRenderImg && (
+              <Image
+                src={toCardPoster4x5(ev.image)}
+                alt={ev.venueAltText || `${ev.title} · ${ev.venueName}`}
+                fill
+                quality={92}
+                loading="lazy"
+                fetchPriority="low"
+                decoding="async"
+                sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
+                className="object-cover"
+              />
+            )}
             <span className="absolute left-3 top-3 border border-[#EAE3D5]/35 bg-[#050505]/90 px-2.5 py-1 font-mono text-[11px] font-semibold uppercase tracking-[0.08em] text-[#EAE3D5]">
               {ev.labels.longDate}
             </span>
@@ -346,13 +395,14 @@ export default function V01HomeCarousels({
       locale={locale}
       cialdini="scarcity"
       surfaceClass={hasTonightRainSpecial ? 'bg-[#050505]' : 'bg-[#0B0A09]'}
+      deferOffscreen={!hasTonightRainSpecial}
       copy={v01.stasera}
       countValue={v01.stasera.countBadge}
       viewAllHref={tonightHref}
       prevAria={v01.prevAria}
       nextAria={v01.nextAria}
     >
-      {tonightEvents.map((ev) => renderDateEventCard(ev, v01.stasera))}
+      {tonightEvents.map((ev, index) => renderDateEventCard(ev, v01.stasera, index, hasTonightRainSpecial ? 4 : 2))}
     </CarouselBand>
   );
 
@@ -363,6 +413,7 @@ export default function V01HomeCarousels({
         locale={locale}
         cialdini="scarcity"
         surfaceClass={hasTonightRainSpecial ? 'bg-[#0B0A09]' : 'bg-[#050505]'}
+        deferOffscreen={hasTonightRainSpecial}
         copy={v01.capodanno}
         countValue={String(capodannoEvents.length).padStart(2, '0')}
         viewAllHref={capodannoHubHref}
@@ -377,16 +428,19 @@ export default function V01HomeCarousels({
                 prefetch={false}
                 className="relative block aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#0B0A09]"
               >
-                <Image
-                  src={toCardPoster4x5(ev.image)}
-                  alt={`${ev.venueName} · ${ev.title}`}
-                  fill
-                  quality={92}
-                  loading="lazy"
-                  decoding="async"
-                  sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
-                  className="object-cover"
-                />
+                {(index < 4 || deferredCardsReady) && (
+                  <Image
+                    src={toCardPoster4x5(ev.image)}
+                    alt={`${ev.venueName} · ${ev.title}`}
+                    fill
+                    quality={92}
+                    loading="lazy"
+                    fetchPriority="low"
+                    decoding="async"
+                    sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
+                    className="object-cover"
+                  />
+                )}
                 <span className="absolute left-3 top-3 border border-[#EAE3D5]/40 bg-[#050505]/92 px-2.5 py-1 font-mono text-[11px] font-bold text-[#EAE3D5]">
                   #{String(index + 1).padStart(2, '0')} · 31 DEC
                 </span>
@@ -452,13 +506,14 @@ export default function V01HomeCarousels({
         locale={locale}
         cialdini="social-proof"
         surfaceClass="bg-[#050505]"
+        deferOffscreen={true}
         copy={v01.settimana}
         countValue={v01.settimana.countBadge}
         viewAllHref={weekHref}
         prevAria={v01.prevAria}
         nextAria={v01.nextAria}
       >
-        {weekEvents.map((ev) => renderDateEventCard(ev, v01.settimana))}
+        {weekEvents.map((ev, index) => renderDateEventCard(ev, v01.settimana, index, 2))}
       </CarouselBand>
 
       {/* 3b. CAROSELLO ORIZZONTALE — INVERNO SULLE ALPI, APRÈS-SKI & CAPODANNO IN QUOTA */}
@@ -468,13 +523,14 @@ export default function V01HomeCarousels({
           locale={locale}
           cialdini="scarcity"
           surfaceClass="bg-[#0B0A09]"
+          deferOffscreen={true}
           copy={alpineCopy}
           countValue={alpineCopy.countBadge}
           viewAllHref={alpineHubHref}
           prevAria={v01.prevAria}
           nextAria={v01.nextAria}
         >
-          {alpineEvents.map((ev) => (
+          {alpineEvents.map((ev, index) => (
             <article key={ev.slug} className={cardShellClass}>
               <div>
                 <Link
@@ -482,16 +538,19 @@ export default function V01HomeCarousels({
                   prefetch={false}
                   className="relative block aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#0B0A09]"
                 >
-                  <Image
-                    src={toCardPoster4x5(ev.image)}
-                    alt={`${ev.venueName} · ${ev.title}`}
-                    fill
-                    quality={92}
-                    loading="lazy"
-                    decoding="async"
-                    sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
-                    className="object-cover"
-                  />
+                  {(index < 2 || deferredCardsReady) && (
+                    <Image
+                      src={toCardPoster4x5(ev.image)}
+                      alt={`${ev.venueName} · ${ev.title}`}
+                      fill
+                      quality={92}
+                      loading="lazy"
+                      fetchPriority="low"
+                      decoding="async"
+                      sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
+                      className="object-cover"
+                    />
+                  )}
                   <span className="absolute left-3 top-3 border border-[#EAE3D5]/40 bg-[#050505]/92 px-2.5 py-1 font-mono text-[11px] font-bold text-[#EAE3D5]">
                     {ev.city} · 31 DEC
                   </span>
@@ -541,13 +600,14 @@ export default function V01HomeCarousels({
         locale={locale}
         cialdini="social-proof"
         surfaceClass="bg-[#0B0A09]"
+        deferOffscreen={true}
         copy={v01.partner}
         countValue={String(partnerClubs.length).padStart(2, '0')}
         viewAllHref={clubsHref}
         prevAria={v01.prevAria}
         nextAria={v01.nextAria}
       >
-        {partnerClubs.map((club) => (
+        {partnerClubs.map((club, index) => (
           <article key={club.id} className={cardShellClass}>
             <div>
               <Link
@@ -555,16 +615,19 @@ export default function V01HomeCarousels({
                 prefetch={false}
                 className="relative block aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#050505]"
               >
-                <Image
-                  src={toCardPoster4x5(club.image)}
-                  alt={`${club.name} · ${club.zone}`}
-                  fill
-                  quality={92}
-                  loading="lazy"
-                  decoding="async"
-                  sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
-                  className="object-cover"
-                />
+                {(index < 2 || deferredCardsReady) && (
+                  <Image
+                    src={toCardPoster4x5(club.image)}
+                    alt={`${club.name} · ${club.zone}`}
+                    fill
+                    quality={92}
+                    loading="lazy"
+                    fetchPriority="low"
+                    decoding="async"
+                    sizes="(max-width: 639px) 292px, (max-width: 1023px) 332px, 356px"
+                    className="object-cover"
+                  />
+                )}
                 <span className="absolute left-3 top-3 border border-[#EAE3D5]/40 bg-[#050505]/92 px-2.5 py-1 font-mono text-[11px] font-bold text-[#EAE3D5]">
                   #{club.rank} · {v01.partnerBadgePrefix}
                 </span>

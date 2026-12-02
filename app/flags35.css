@@ -1,0 +1,57 @@
+.fi,
+.fib {
+  background-size: contain;
+  background-position: 50%;
+  background-repeat: no-repeat;
+}
+
+.fi {
+  position: relative;
+  display: inline-block;
+  width: 1.333333em;
+  line-height: 1em;
+}
+
+.fi::before {
+  content: "\00a0";
+}
+
+.fi.fis {
+  width: 1em;
+}
+
+.fi-al { background-image: url('../node_modules/flag-icons/flags/4x3/al.svg'); }
+.fi-ba { background-image: url('../node_modules/flag-icons/flags/4x3/ba.svg'); }
+.fi-bg { background-image: url('../node_modules/flag-icons/flags/4x3/bg.svg'); }
+.fi-cn { background-image: url('../node_modules/flag-icons/flags/4x3/cn.svg'); }
+.fi-cz { background-image: url('../node_modules/flag-icons/flags/4x3/cz.svg'); }
+.fi-de { background-image: url('../node_modules/flag-icons/flags/4x3/de.svg'); }
+.fi-dk { background-image: url('../node_modules/flag-icons/flags/4x3/dk.svg'); }
+.fi-ee { background-image: url('../node_modules/flag-icons/flags/4x3/ee.svg'); }
+.fi-es { background-image: url('../node_modules/flag-icons/flags/4x3/es.svg'); }
+.fi-fi { background-image: url('../node_modules/flag-icons/flags/4x3/fi.svg'); }
+.fi-fr { background-image: url('../node_modules/flag-icons/flags/4x3/fr.svg'); }
+.fi-gb { background-image: url('../node_modules/flag-icons/flags/4x3/gb.svg'); }
+.fi-gr { background-image: url('../node_modules/flag-icons/flags/4x3/gr.svg'); }
+.fi-hr { background-image: url('../node_modules/flag-icons/flags/4x3/hr.svg'); }
+.fi-hu { background-image: url('../node_modules/flag-icons/flags/4x3/hu.svg'); }
+.fi-ie { background-image: url('../node_modules/flag-icons/flags/4x3/ie.svg'); }
+.fi-is { background-image: url('../node_modules/flag-icons/flags/4x3/is.svg'); }
+.fi-it { background-image: url('../node_modules/flag-icons/flags/4x3/it.svg'); }
+.fi-lt { background-image: url('../node_modules/flag-icons/flags/4x3/lt.svg'); }
+.fi-lv { background-image: url('../node_modules/flag-icons/flags/4x3/lv.svg'); }
+.fi-mk { background-image: url('../node_modules/flag-icons/flags/4x3/mk.svg'); }
+.fi-mt { background-image: url('../node_modules/flag-icons/flags/4x3/mt.svg'); }
+.fi-nl { background-image: url('../node_modules/flag-icons/flags/4x3/nl.svg'); }
+.fi-no { background-image: url('../node_modules/flag-icons/flags/4x3/no.svg'); }
+.fi-pl { background-image: url('../node_modules/flag-icons/flags/4x3/pl.svg'); }
+.fi-pt { background-image: url('../node_modules/flag-icons/flags/4x3/pt.svg'); }
+.fi-ro { background-image: url('../node_modules/flag-icons/flags/4x3/ro.svg'); }
+.fi-rs { background-image: url('../node_modules/flag-icons/flags/4x3/rs.svg'); }
+.fi-ru { background-image: url('../node_modules/flag-icons/flags/4x3/ru.svg'); }
+.fi-sa { background-image: url('../node_modules/flag-icons/flags/4x3/sa.svg'); }
+.fi-se { background-image: url('../node_modules/flag-icons/flags/4x3/se.svg'); }
+.fi-si { background-image: url('../node_modules/flag-icons/flags/4x3/si.svg'); }
+.fi-sk { background-image: url('../node_modules/flag-icons/flags/4x3/sk.svg'); }
+.fi-tr { background-image: url('../node_modules/flag-icons/flags/4x3/tr.svg'); }
+.fi-ua { background-image: url('../node_modules/flag-icons/flags/4x3/ua.svg'); }

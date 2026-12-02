@@ -104,3 +104,20 @@ test('Home critical client bundle modules remain free of static localizedSlugs35
     'Footer.tsx must never contain corporate company details',
   );
 });
+
+test('Mobile LCP & TBT guardrails: flags35.css covers all 35 locales, hero sizes & carousel deferral active', () => {
+  const { ENABLED_LOCALES } = require('../lib/i18n/localeRegistry') as typeof import('../lib/i18n/localeRegistry');
+  const flagsCss = fs.readFileSync(path.join(REPO_ROOT, 'app/flags35.css'), 'utf8');
+  for (const loc of ENABLED_LOCALES) {
+    assert.ok(flagsCss.includes(`.fi-${loc.country}`), `Missing .fi-${loc.country} in app/flags35.css`);
+  }
+  const shellSrc = fs.readFileSync(path.join(REPO_ROOT, 'components/SiteShell.tsx'), 'utf8');
+  assert.equal(shellSrc.includes('flag-icons.min.css'), false, 'SiteShell must import flags35.css instead of full 260-country flag-icons.min.css');
+  assert.ok(shellSrc.includes('@/app/flags35.css'));
+
+  const heroSrc = fs.readFileSync(path.join(REPO_ROOT, 'components/HomeHeroBackdropRotator.tsx'), 'utf8');
+  assert.ok(heroSrc.includes('(max-width: 640px) 470px'), 'Hero mobile sizes must serve compact Retina slot');
+
+  const carouselSrc = fs.readFileSync(path.join(REPO_ROOT, 'components/V01HomeCarousels.tsx'), 'utf8');
+  assert.ok(carouselSrc.includes('deferredCardsReady'), 'V01HomeCarousels must defer offscreen horizontal card images');
+});

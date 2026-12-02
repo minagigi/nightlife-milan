@@ -25,7 +25,7 @@ export default function GlobalPriorityRecommendations({
   if (topEvents.length === 0) return null;
   const lp = localePrefix(locale);
   return (
-    <section className="w-full bg-[#050505] border-t border-[#F6F1E7]/14" aria-label={heading}>
+    <section className="w-full bg-[#050505] border-t border-[#F6F1E7]/14 [content-visibility:auto] [contain-intrinsic-size:auto_680px]" aria-label={heading}>
       <div className="max-w-[1440px] mx-auto border-x border-[#F6F1E7]/14 px-5 sm:px-14 py-12">
         <h2 className="font-display text-2xl sm:text-4xl font-bold uppercase text-[#F6F1E7] mb-2">{heading}</h2>
         <p className="font-sans text-[13px] font-semibold text-[#C2B9AA] mb-6">
@@ -44,6 +44,9 @@ export default function GlobalPriorityRecommendations({
                         alt={ev.title}
                         width={1080}
                         height={1350}
+                        loading="lazy"
+                        fetchPriority="low"
+                        decoding="async"
                         sizes="(max-width: 768px) 78vw, 340px"
                         quality={92}
                         className="h-full w-full object-cover"

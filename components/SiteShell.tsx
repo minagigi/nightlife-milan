@@ -23,7 +23,7 @@ import { getSkipToMainContent } from '@/lib/i18n/skipLink';
 import { getBackToTopLabel } from '@/lib/i18n/backToTopCopy';
 import { getScriptFont } from '@/lib/scriptFonts';
 import '@/app/globals.css';
-import 'flag-icons/css/flag-icons.min.css';
+import '@/app/flags35.css';
 import GlobalPriorityRecommendations from '@/components/GlobalPriorityRecommendations';
 import { getTopPriorityVenueRecommendations } from '@/lib/priorityVenueRecommendations';
 import { getEventSelectionCopy } from '@/lib/i18n/eventSelectionCopy';
@@ -69,7 +69,36 @@ const jetbrains = JetBrains_Mono({
   subsets: ['latin'],
   variable: '--font-jetbrains',
   display: 'swap',
+  preload: false,
 });
+
+type CachedShellLocaleData = {
+  expiresAt: number;
+  capodannoCategorySlugs: ReturnType<typeof buildCapodannoCategorySlugsForLocale>;
+  recommendedEvents: ReturnType<typeof getTopPriorityVenueRecommendations>;
+  priorityClubSlugs: string[];
+};
+const SHELL_LOCALE_CACHE = new Map<string, CachedShellLocaleData>();
+const SHELL_LOCALE_TTL_MS = 5 * 60 * 1000;
+
+function getCachedShellLocaleData(locale: LocaleCode): CachedShellLocaleData {
+  const nowMs = Date.now();
+  const hit = SHELL_LOCALE_CACHE.get(locale);
+  if (hit && hit.expiresAt > nowMs) return hit;
+  const fresh: CachedShellLocaleData = {
+    expiresAt: nowMs + SHELL_LOCALE_TTL_MS,
+    capodannoCategorySlugs: buildCapodannoCategorySlugsForLocale(locale),
+    recommendedEvents: getTopPriorityVenueRecommendations(locale, 6),
+    priorityClubSlugs: PRIORITY_VENUE_IDS.map((id) => {
+      const venue = venuesData.find((item) => item.id === id);
+      if (!venue) throw new Error(`Missing priority venue ${id}`);
+      return getLocalizedText(venue.slugs, locale);
+    }),
+  };
+  SHELL_LOCALE_CACHE.set(locale, fresh);
+  return fresh;
+}
+
 export interface SiteShellProps {
   locale: LocaleCode;
   editorialFields: EditorialFields;
@@ -85,15 +114,9 @@ export default async function SiteShell({ locale, editorialFields, copyrightYear
   const scriptFont = getScriptFont(locale);
   const initialNow = new Date();
   const resolvedNav = buildHeaderResolvedNav(locale, editorialFields);
-  const capodannoCategorySlugs = buildCapodannoCategorySlugsForLocale(locale);
-  const recommendedEvents = getTopPriorityVenueRecommendations(locale, 6);
+  const { capodannoCategorySlugs, recommendedEvents, priorityClubSlugs } = getCachedShellLocaleData(locale);
   const selectionCopy = getEventSelectionCopy(locale);
   const calendarCopy = getEventCalendarCopy(locale);
-  const priorityClubSlugs = PRIORITY_VENUE_IDS.map(id => {
-    const venue = venuesData.find(item => item.id === id);
-    if (!venue) throw new Error(`Missing priority venue ${id}`);
-    return getLocalizedText(venue.slugs, locale);
-  });
 
   const orgSchema = {
     '@context': 'https://schema.org',
