@@ -1,8 +1,6 @@
-import { headers } from 'next/headers';
 import Link from 'next/link';
 
-export default async function NotFound() {
-  await headers();
+export default function NotFound() {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center px-4 text-center">
       <div className="max-w-md space-y-8">

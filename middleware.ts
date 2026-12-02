@@ -357,7 +357,17 @@ async function guardCrmRoute(
   return null;
 }
 
-function nextWithCsp(request: NextRequest, csp: string, nonce: string): NextResponse {
+function nextWithCsp(
+  request: NextRequest,
+  csp: string,
+  nonce: string,
+  strictNonce = true,
+): NextResponse {
+  if (!strictNonce) {
+    const res = NextResponse.next();
+    res.headers.set('Content-Security-Policy', csp);
+    return res;
+  }
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set('x-nonce', nonce);
   requestHeaders.set('Content-Security-Policy', csp);
@@ -373,7 +383,13 @@ function rewriteWithCsp(
   rewriteUrl: URL,
   csp: string,
   nonce: string,
+  strictNonce = true,
 ): NextResponse {
+  if (!strictNonce) {
+    const res = NextResponse.rewrite(rewriteUrl);
+    res.headers.set('Content-Security-Policy', csp);
+    return res;
+  }
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set('x-nonce', nonce);
   requestHeaders.set('Content-Security-Policy', csp);
@@ -625,13 +641,14 @@ export async function middleware(request: NextRequest) {
       }
       let res: NextResponse;
       const effectiveRest = canonicalSeoPath || rawRestPath;
-      const chosenCsp = pickCsp(effectiveRest);
+      const isStrict = shouldUseStrictNonceCsp(effectiveRest);
+      const chosenCsp = isStrict ? pageCsp : cachedPageCsp;
       if (canonicalSeoPath && canonicalSeoPath !== rawRestPath) {
         const rewriteUrl = new URL(`/${firstSegment}${canonicalSeoPath}`, request.url);
         rewriteUrl.search = request.nextUrl.search;
-        res = rewriteWithCsp(request, rewriteUrl, chosenCsp, nonce);
+        res = rewriteWithCsp(request, rewriteUrl, chosenCsp, nonce, isStrict);
       } else {
-        res = nextWithCsp(request, chosenCsp, nonce);
+        res = nextWithCsp(request, chosenCsp, nonce, isStrict);
       }
       maybePersistLocaleCookie(request, res, firstSegment, isBot);
       const localizedEventPage = cleanPathname.match(localizedEventPageRe);
@@ -708,7 +725,8 @@ export async function middleware(request: NextRequest) {
       if (canonicalEnPath !== cleanRootPath) {
         const rewriteUrl = new URL(`/en${canonicalEnPath}`, request.url);
         rewriteUrl.search = request.nextUrl.search;
-        return rewriteWithCsp(request, rewriteUrl, pickCsp(canonicalEnPath), nonce);
+        const isStrictEn = shouldUseStrictNonceCsp(canonicalEnPath);
+        return rewriteWithCsp(request, rewriteUrl, pickCsp(canonicalEnPath), nonce, isStrictEn);
       }
     }
   }
@@ -718,13 +736,14 @@ export async function middleware(request: NextRequest) {
     if (crmRedirect) return crmRedirect;
     const rewriteUrl = new URL(`/en${pathname}`, request.url);
     rewriteUrl.search = request.nextUrl.search;
-    return applyCrmPrivateHeaders(rewriteWithCsp(request, rewriteUrl, pageCsp, nonce));
+    return applyCrmPrivateHeaders(rewriteWithCsp(request, rewriteUrl, pageCsp, nonce, true));
   }
 
   // Rewrite to /en/pathname if no locale is present (so English is served on root)
   const rewriteUrl = new URL(`/en${pathname}`, request.url);
   rewriteUrl.search = request.nextUrl.search;
-  return rewriteWithCsp(request, rewriteUrl, pickCsp(cleanTopPathname), nonce);
+  const isStrictRoot = shouldUseStrictNonceCsp(cleanTopPathname);
+  return rewriteWithCsp(request, rewriteUrl, pickCsp(cleanTopPathname), nonce, isStrictRoot);
 }
 
 /** Migliore lingua attiva dall'header Accept-Language (q-value desc, subtag primario) */

@@ -72,32 +72,6 @@ const STRICT_NONCE_EXACT_PATHS = new Set<string>([
   '/calendar/this-week',
 ]);
 
-const ISR_STATIC_HUB_FIRST_SEGMENTS = new Set<string>([
-  'clubs',
-  'events',
-  'guides',
-  'zones',
-  'genres',
-  'vip-tables',
-  'concierge',
-  'aperitivo',
-  'rooftops',
-  'bottle-prices',
-  'guest-lists',
-  'door-policy',
-  'faq',
-  'private-parties',
-  'alps-apres-ski',
-  'bergamo-brescia',
-  'football-afterparties',
-  'concert-afterparties',
-  'milan-fashion-week',
-  'fashion-week',
-  'new-years-eve',
-  'seo-landing',
-  'booking',
-]);
-
 export function shouldUseStrictNonceCsp(canonicalOrRawRestPath: string): boolean {
   const clean =
     !canonicalOrRawRestPath || canonicalOrRawRestPath === '/'
@@ -107,11 +81,6 @@ export function shouldUseStrictNonceCsp(canonicalOrRawRestPath: string): boolean
         : canonicalOrRawRestPath;
   if (STRICT_NONCE_EXACT_PATHS.has(clean)) return true;
   if (clean === '/crm' || clean.startsWith('/crm/') || clean.startsWith('/analytics/')) {
-    return true;
-  }
-  const segs = clean.split('/').filter(Boolean);
-  if (segs.length === 1 && !ISR_STATIC_HUB_FIRST_SEGMENTS.has(segs[0].toLowerCase())) {
-    // Unknown single-segment routes render not-found.tsx dynamically with nonce
     return true;
   }
   return false;
