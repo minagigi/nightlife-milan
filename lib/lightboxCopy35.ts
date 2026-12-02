@@ -1,4 +1,4 @@
-import type { LocaleCode } from './i18n/locales';
+import type { LocaleCode } from './i18n/localeRegistry';
 import { getEventGalleryControls } from './eventPageControls';
 
 export interface LightboxCopyEntry {

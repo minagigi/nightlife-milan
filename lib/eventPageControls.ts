@@ -1,4 +1,4 @@
-import { enabledLocaleCodes, type LocaleCode } from './i18n/locales';
+import { enabledLocaleCodes, type LocaleCode } from './i18n/localeRegistry';
 
 export interface EventGalleryControls {
   closeGallery: string;

@@ -10,7 +10,7 @@ import type {
 } from '@/lib/capodannoEvents';
 import type { CapodannoLocalizedEventContent } from '@/lib/capodanno/repvblic35';
 import { capodannoNavigation } from '@/lib/capodanno/routes';
-import { enabledLocaleCodes, type LocaleCode } from '@/lib/i18n/locales';
+import { enabledLocaleCodes, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { EURO_WORDS_24 } from './capodannoUi35Euro';
 
 export type LocaleWords35 = {

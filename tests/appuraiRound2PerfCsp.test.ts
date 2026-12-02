@@ -47,8 +47,11 @@ test('Home critical client bundle modules remain free of static localizedSlugs35
     'components/NewsletterHub.tsx',
     'components/V01HomeCarousels.tsx',
     'components/Providers.tsx',
+    'components/SiteImageLightbox.tsx',
     'components/single-pass/SinglePassCartContext.tsx',
     'lib/conciergeBooking.ts',
+    'lib/eventPageControls.ts',
+    'lib/lightboxCopy35.ts',
   ];
 
   for (const rel of clientFiles) {

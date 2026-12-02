@@ -1,4 +1,4 @@
-import { isEnabledLocale, type LocaleCode } from '@/lib/i18n/locales';
+import { isEnabledLocale, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { getTableConciergeControlCopy } from '@/lib/tableConciergeCopy';
 export type CalendarControlsCopy = { month: string; date: string; allMonths: string; allDates: string };
 const COPY: Record<LocaleCode, Omit<CalendarControlsCopy, 'date'>> = {
