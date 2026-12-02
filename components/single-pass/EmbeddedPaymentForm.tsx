@@ -59,7 +59,10 @@ function loadPaymentGatewayScript(): Promise<void> {
     const script = document.createElement('script');
     script.src = 'https://js.stripe.com/v3/';
     script.async = true;
-    const nonce = document.querySelector('meta[name="csp-nonce"]')?.getAttribute('content') || undefined;
+    const nonce =
+      document.querySelector('meta[name="csp-nonce"]')?.getAttribute('content') ||
+      document.querySelector<HTMLScriptElement>('script[nonce]')?.nonce ||
+      undefined;
     if (nonce) script.nonce = nonce;
     script.dataset.nlmPaymentSdk = '1';
     script.onload = () => resolve();

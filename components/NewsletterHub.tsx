@@ -5,13 +5,13 @@ import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import { localePrefix } from '@/lib/i18n/localeRegistry';
 import { getNewsletterConsentCopy } from '@/lib/i18n/newsletterConsent35';
-import { tr } from '@/lib/i18n/t';
 import { getConciergeBookingUrl, resolveFullPageUrl } from '@/lib/conciergeBooking';
 
 interface NewsletterHubProps {
   lang: string;
   privacyHref?: string;
   labels?: {
+    heading?: string;
     description: string;
     welcome: string;
     emailPlaceholder: string;
@@ -51,7 +51,8 @@ export default function NewsletterHub({ lang, privacyHref, labels }: NewsletterH
     setConsent(false);
   };
 
-  const placeholderText = labels?.emailPlaceholder || tr(lang, 'Your email address', 'La tua email');
+  const isIt = lang === 'it';
+  const placeholderText = labels?.emailPlaceholder || (isIt ? 'La tua email' : 'Your email address');
   const isEmailError = status === 'error_email';
   const isConsentError = status === 'error_consent';
 
@@ -59,16 +60,16 @@ export default function NewsletterHub({ lang, privacyHref, labels }: NewsletterH
     <div className="w-full bg-[#0B0A09] text-[#F6F1E7] border-t border-[#F6F1E7]/14 py-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-3xl mx-auto text-center">
         <h2 className="font-display text-3xl md:text-5xl font-bold text-[#F6F1E7] mb-3">
-          {tr(lang, 'Join the Inner Circle', "Entra nell'Inner Circle")}
+          {labels?.heading || (isIt ? "Entra nell'Inner Circle" : 'Join the Inner Circle')}
         </h2>
         <p className="mx-auto max-w-[58ch] text-[#DED8CC] text-base sm:text-lg mb-8">
-          {labels?.description || tr(lang, 'Get the best tables and secret guestlists every Thursday.', 'Ricevi i migliori tavoli e le liste segrete ogni giovedì.')}
+          {labels?.description || (isIt ? 'Ricevi i migliori tavoli e le liste segrete ogni giovedì.' : 'Get the best tables and secret guestlists every Thursday.')}
         </p>
 
         {status === 'success' ? (
           <div className="bg-[#141311] border border-[#25D366] p-6 inline-block">
             <p className="text-[#25D366] font-display text-2xl font-bold">
-              {labels?.welcome || tr(lang, 'Welcome to the club.', 'Benvenuto nel club.')}
+              {labels?.welcome || (isIt ? 'Benvenuto nel club.' : 'Welcome to the club.')}
             </p>
           </div>
         ) : (
@@ -103,7 +104,7 @@ export default function NewsletterHub({ lang, privacyHref, labels }: NewsletterH
                 disabled={status === 'loading'}
                 className="nlm-pressable min-h-[48px] bg-[#25D366] text-[#050505] font-sans text-[13px] font-bold px-8 py-3.5 hover:bg-[#2EE472] transition-colors duration-200 disabled:opacity-70 whitespace-nowrap"
               >
-                {status === 'loading' ? '...' : (labels?.subscribe || tr(lang, 'Subscribe', 'Iscriviti'))}
+                {status === 'loading' ? '...' : (labels?.subscribe || (isIt ? 'Iscriviti' : 'Subscribe'))}
               </button>
             </div>
 
@@ -140,7 +141,7 @@ export default function NewsletterHub({ lang, privacyHref, labels }: NewsletterH
             {(isEmailError || isConsentError) && (
               <p role="alert" className="px-1 text-left text-red-400 text-[13px]">
                 {isEmailError
-                  ? (labels?.invalidEmail || tr(lang, 'Please enter a valid email address.', 'Inserisci un indirizzo email valido.'))
+                  ? (labels?.invalidEmail || (isIt ? 'Inserisci un indirizzo email valido.' : 'Please enter a valid email address.'))
                   : consentCopy.consentRequiredError}
               </p>
             )}

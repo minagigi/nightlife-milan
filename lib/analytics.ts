@@ -43,7 +43,10 @@ export function ensureGoogleAnalyticsLoaded(): void {
   const s = document.createElement('script');
   s.src = `https://www.googletagmanager.com/gtag/js?id=${NLM_GA4_ID}`;
   s.async = true;
-  const nonce = document.querySelector('meta[name="csp-nonce"]')?.getAttribute('content') || undefined;
+  const nonce =
+    document.querySelector('meta[name="csp-nonce"]')?.getAttribute('content') ||
+    document.querySelector<HTMLScriptElement>('script[nonce]')?.nonce ||
+    undefined;
   if (nonce) s.nonce = nonce;
   document.head.appendChild(s);
 }

@@ -7,6 +7,7 @@ import { getFooterCopy } from '@/lib/footerLocaleCopy';
 import { editorialValue, type EditorialFields } from '@/lib/editorialPresentation';
 import { footerMenuFromFields, resolveMenuItems, type FooterMenu } from '@/lib/editorialMenus';
 import { utilityText } from '@/lib/i18n/utilityCopy';
+import { tr } from '@/lib/i18n/t';
 import EventVenueMap from './EventVenueMap';
 import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
 import { mockGuides } from '@/lib/data';
@@ -104,7 +105,18 @@ export default function Footer({ lang, editorialFields = {}, copyrightYear }: Fo
 
   return (
     <div className="mt-auto w-full">
-      <NewsletterHub lang={lang} privacyHref={localizeInternalHref(links.privacy, lang)} />
+      <NewsletterHub
+        lang={lang}
+        privacyHref={localizeInternalHref(links.privacy, lang)}
+        labels={{
+          heading: tr(lang, 'Join the Inner Circle', "Entra nell'Inner Circle"),
+          description: tr(lang, 'Get the best tables and secret guestlists every Thursday.', 'Ricevi i migliori tavoli e le liste segrete ogni giovedì.'),
+          welcome: tr(lang, 'Welcome to the club.', 'Benvenuto nel club.'),
+          emailPlaceholder: tr(lang, 'Your email address', 'La tua email'),
+          invalidEmail: tr(lang, 'Please enter a valid email address.', 'Inserisci un indirizzo email valido.'),
+          subscribe: tr(lang, 'Subscribe', 'Iscriviti'),
+        }}
+      />
       <footer className="nlm-footer w-full bg-[#050505] border-t border-[#F6F1E7]/14">
         <div className="max-w-[1440px] mx-auto border-x border-[#F6F1E7]/14">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#F6F1E7]/14">

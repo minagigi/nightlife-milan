@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { headers } from 'next/headers';
 import EventVenueMap from '@/components/EventVenueMap';
 import Link from '@/components/LocalizedLink';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
@@ -76,6 +77,7 @@ export default async function SinglePassPage({
 }: {
   params: Promise<{ locale: string }>;
 }) {
+  await headers();
   const { locale } = await params;
   const loc = (getLocaleDef(locale)?.code || DEFAULT_LOCALE) as LocaleCode;
   const copy = getSinglePassCopy(loc);

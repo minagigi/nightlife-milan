@@ -13,6 +13,7 @@ import { localePrefix as urlLocalePrefix, type LocaleCode } from '@/lib/i18n/loc
 import { localizeInternalHref } from '@/lib/i18n/localizedSlugs35';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
 import { getMfwBookingLabel } from '@/lib/mfw/bookingLabels';
+import { getClubInformationContactLabel } from '@/lib/clubOperationalStatus';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { isTemporarilyHiddenClubSlug } from '@/lib/temporarilyHiddenVenues';
 
@@ -48,6 +49,10 @@ export type HeaderResolvedNav = {
   bgBsHubHref: string;
   mfwHref: string;
   mfwBookingLabel: string;
+  clubInfoContactLabel: string;
+  navShopLabel: string;
+  navAccountLabel: string;
+  navCartLabel: string;
   navLinks: HeaderNavItem[];
   mobileExtraLinks: HeaderNavItem[];
   featuredClubs: HeaderFeaturedClubItem[];
@@ -240,6 +245,10 @@ export function buildHeaderResolvedNav(
     bgBsHubHref,
     mfwHref,
     mfwBookingLabel: getMfwBookingLabel(currentLocale),
+    clubInfoContactLabel: getClubInformationContactLabel(currentLocale),
+    navShopLabel: spCopy.navShopLabel,
+    navAccountLabel: spCopy.navAccountLabel,
+    navCartLabel: spCopy.navCartLabel,
     navLinks,
     mobileExtraLinks,
     featuredClubs,

@@ -49,7 +49,6 @@ test('Home critical client bundle modules remain free of static localizedSlugs35
     'components/Providers.tsx',
     'components/single-pass/SinglePassCartContext.tsx',
     'lib/conciergeBooking.ts',
-    'lib/single-pass/i18n35.ts',
   ];
 
   for (const rel of clientFiles) {
@@ -79,6 +78,16 @@ test('Home critical client bundle modules remain free of static localizedSlugs35
         spec.includes('single-pass/catalog'),
         false,
         `${rel} must not statically runtime-import single-pass/catalog (${spec})`,
+      );
+      assert.equal(
+        spec.includes('single-pass/i18n35'),
+        false,
+        `${rel} must not statically runtime-import single-pass/i18n35 (${spec})`,
+      );
+      assert.equal(
+        spec === '@/lib/i18n/t' || spec.endsWith('/i18n/t'),
+        false,
+        `${rel} must not statically runtime-import 1.2MB i18n/t dictionary (${spec})`,
       );
     }
   }

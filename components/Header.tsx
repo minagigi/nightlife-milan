@@ -8,7 +8,6 @@ import { ArrowRight, ChevronDown, MapPin, MessageCircle, Mountain, ShoppingBag, 
 import { getAlpineNavAndHomeCopy35 } from '@/lib/alpine-winter/navCopy35';
 import { useFavorites } from './FavoritesContext';
 import { useSinglePassCart } from './single-pass/SinglePassCartContext';
-import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import GlobalSearchLazy from './GlobalSearchLazy';
 import LanguageSwitcher from './LanguageSwitcher';
 import { SITE_CONTACT } from '@/config/contact';
@@ -19,7 +18,6 @@ import { editorialValue, type EditorialFields } from '@/lib/editorialPresentatio
 import { BAR_COPY } from '@/lib/i18n/mobileBarCopy';
 import { getConciergeBookingUrl, resolveFullPageUrl } from '@/lib/conciergeBooking';
 import { isInformationOnlyClubPath } from '@/lib/clubContactRoute';
-import { getClubInformationContactLabel } from '@/lib/clubOperationalStatus';
 import type { PublishedLanguagePaths } from '@/lib/languageRouteResolver';
 import type { HeaderFeaturedClubItem, HeaderNavItem, HeaderResolvedNav } from '@/lib/headerResolvedNav';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
@@ -235,7 +233,8 @@ export default function Header({
       pathname!.includes('/fashion-week') ||
       pathname!.startsWith(mfwHref));
   const bookingLabel = informationOnlyClub
-    ? getClubInformationContactLabel(currentLocale)
+    ? resolvedNav?.clubInfoContactLabel ||
+      (currentLocale === 'it' ? 'Richiedi informazioni su WhatsApp' : 'Ask on WhatsApp')
     : isMfwActive
       ? resolvedNav?.mfwBookingLabel ||
         (currentLocale === 'it'
@@ -260,7 +259,11 @@ export default function Header({
     disclaimer: editorialValue(editorialFields, 'header.disclaimer', defaultInfoCopy.sub),
   };
 
-  const spCopy = getSinglePassCopy(currentLocale);
+  const spCopy = {
+    navShopLabel: resolvedNav?.navShopLabel || 'Single Pass',
+    navAccountLabel: resolvedNav?.navAccountLabel || (currentLocale === 'it' ? 'Area riservata' : 'Account'),
+    navCartLabel: resolvedNav?.navCartLabel || (currentLocale === 'it' ? 'Carrello' : 'Cart'),
+  };
   const alpineNav = getAlpineNavAndHomeCopy35(currentLocale);
   const v01 = getV01SiteCopy(currentLocale);
 

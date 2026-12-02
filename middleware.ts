@@ -1,6 +1,12 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
-import { buildPageCspHeader, generateCspNonce, STATIC_STRICT_CSP } from '@/lib/csp';
+import {
+  buildCachedPageCspHeader,
+  buildPageCspHeader,
+  generateCspNonce,
+  shouldUseStrictNonceCsp,
+  STATIC_STRICT_CSP,
+} from '@/lib/csp';
 import { enabledLocaleCodes, LOCALES, localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { getEventBatchProfile, isEventBatchLocaleHttpIndexable } from '@/lib/eventBatchProfiles';
 import { isRemovedCuratedSitePath } from '@/lib/eventVisibility';
@@ -415,6 +421,9 @@ export async function middleware(request: NextRequest) {
 
   const nonce = generateCspNonce();
   const pageCsp = buildPageCspHeader(nonce);
+  const cachedPageCsp = buildCachedPageCspHeader();
+  const pickCsp = (restPath: string) =>
+    shouldUseStrictNonceCsp(restPath) ? pageCsp : cachedPageCsp;
 
   // 1-hop HTTP 307 Temporary Redirect for temporarily hidden venues & all their past/present/future events across all 35 locales
   if (
@@ -615,12 +624,14 @@ export async function middleware(request: NextRequest) {
         return redirectRes;
       }
       let res: NextResponse;
+      const effectiveRest = canonicalSeoPath || rawRestPath;
+      const chosenCsp = pickCsp(effectiveRest);
       if (canonicalSeoPath && canonicalSeoPath !== rawRestPath) {
         const rewriteUrl = new URL(`/${firstSegment}${canonicalSeoPath}`, request.url);
         rewriteUrl.search = request.nextUrl.search;
-        res = rewriteWithCsp(request, rewriteUrl, pageCsp, nonce);
+        res = rewriteWithCsp(request, rewriteUrl, chosenCsp, nonce);
       } else {
-        res = nextWithCsp(request, pageCsp, nonce);
+        res = nextWithCsp(request, chosenCsp, nonce);
       }
       maybePersistLocaleCookie(request, res, firstSegment, isBot);
       const localizedEventPage = cleanPathname.match(localizedEventPageRe);
@@ -697,7 +708,7 @@ export async function middleware(request: NextRequest) {
       if (canonicalEnPath !== cleanRootPath) {
         const rewriteUrl = new URL(`/en${canonicalEnPath}`, request.url);
         rewriteUrl.search = request.nextUrl.search;
-        return rewriteWithCsp(request, rewriteUrl, pageCsp, nonce);
+        return rewriteWithCsp(request, rewriteUrl, pickCsp(canonicalEnPath), nonce);
       }
     }
   }
@@ -713,7 +724,7 @@ export async function middleware(request: NextRequest) {
   // Rewrite to /en/pathname if no locale is present (so English is served on root)
   const rewriteUrl = new URL(`/en${pathname}`, request.url);
   rewriteUrl.search = request.nextUrl.search;
-  return rewriteWithCsp(request, rewriteUrl, pageCsp, nonce);
+  return rewriteWithCsp(request, rewriteUrl, pickCsp(cleanTopPathname), nonce);
 }
 
 /** Migliore lingua attiva dall'header Accept-Language (q-value desc, subtag primario) */

@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import { headers } from 'next/headers';
 import EditorialPageSections from '@/components/EditorialPageSections';
 import PageContextualToc from '@/components/PageContextualToc';
 import {
@@ -64,6 +65,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function AccessibilityStatementPage({ params }: Props) {
+  await headers();
   const { locale } = await params;
   const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
   const lp = localePrefix(locale);

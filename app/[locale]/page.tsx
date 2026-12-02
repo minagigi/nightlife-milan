@@ -27,6 +27,7 @@ import { orthodoxNyeJustMePath } from '@/lib/orthodox-nye/justme35';
 import { getNyeInternationalHubCards35 } from '@/lib/i18n/nyeInternationalHubCards35';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
 import Image from 'next/image';
+import { headers } from 'next/headers';
 import Link from '@/components/LocalizedLink';
 import { notFound } from 'next/navigation';
 import { SITE_CONTACT } from '@/config/contact';
@@ -339,6 +340,7 @@ const PARTNER_22_ORDER: readonly { kind: 'venue'; id: string }[] = ([
 ] as const).filter((entry) => Boolean(venuesData.find((v) => v.id === entry.id)));
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
+  await headers();
   const { locale } = await params;
   if (!isEnabledLocale(locale)) notFound();
   const homeCopy = applyEditorialFields(

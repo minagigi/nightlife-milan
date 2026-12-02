@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { headers } from 'next/headers';
 import LegalDocumentPage from '@/components/LegalDocumentPage';
 import { getMagisterMidaLegalDocument } from '@/lib/legal/magisterMidaLegal35';
 import { canonicalPageUrl, getLocaleDef, hreflangAlternates } from '@/lib/i18n/locales';
@@ -30,6 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 export default async function RefundPolicyPage({ params }: { params: Promise<{ locale: string }> }) {
+  await headers();
   const { locale } = await params;
   return <LegalDocumentPage locale={locale} kind="refund" />;
 }
