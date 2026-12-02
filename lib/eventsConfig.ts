@@ -127,7 +127,7 @@ export const weeklyEvents: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '18+', 'Smart Casual', 'Commercial and Reggaeton'),
     image: '/images/events/october-2026/249218-university-01dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/university-party-58/249218/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/university-party-59/250224/channel/nightlifemilan-1',
     priority: 100
   },
   {
