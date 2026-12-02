@@ -189,14 +189,18 @@ export type OrderSalesSource =
   | 'stripe_payment_link'
   | 'stripe_other';
 
-/** Stato operativo post-vendita: acquisto biglietto al locale e invio al cliente. */
+/** Stato operativo post-vendita: acquisto biglietto o sola prenotazione al locale. */
 export type OrderFulfillmentStatus =
   | 'da_acquistare'
   | 'acquistato_da_inviare'
   | 'inviato_cliente'
+  | 'prenotazione_confermata'
+  | 'rifiutata_location'
   | 'non_richiesto'
   | 'annullato'
   | 'completato_storico';
+
+export type OrderFulfillmentWorkMode = 'solo_prenotazione' | 'acquisto_completo';
 
 export type OrderFulfillmentSupplier =
   | 'xceed'
@@ -207,6 +211,7 @@ export type OrderFulfillmentSupplier =
 
 export type OrderFulfillmentDetails = {
   status: OrderFulfillmentStatus;
+  workMode?: OrderFulfillmentWorkMode;
   supplier?: OrderFulfillmentSupplier;
   /** PNR, codice biglietto o nome tavolo/lista presso il locale. */
   externalReference?: string;
@@ -214,6 +219,12 @@ export type OrderFulfillmentDetails = {
   supplierCostCents?: number | null;
   purchasedAt?: string | null;
   sentToCustomerAt?: string | null;
+  confirmedDoneAt?: string | null;
+  rejectedByVenueAt?: string | null;
+  rejectionEmailSentAt?: string | null;
+  rejectionEmailTo?: string | null;
+  rejectionEmailError?: string | null;
+  rejectionReasonNote?: string;
   operatorNotes?: string;
   updatedAt: string;
 };
@@ -256,6 +267,7 @@ export type OrderStripeDetails = {
   linkCreatedAt?: string | null;
   linkUrl?: string | null;
   expiresAt?: string | null;
+  refundId?: string | null;
   refundedCents?: number;
   refundedAt?: string | null;
   livemode?: boolean;

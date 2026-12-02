@@ -65,7 +65,13 @@ async function persistExternalOrder(
   const becamePaid = merged.status === 'paid' && existing?.status !== 'paid';
   const leavingPaid = existing?.status === 'paid' && merged.status !== 'paid';
   if (merged.status === 'cancelled' && merged.paidAt && merged.fulfillment) {
-    merged.fulfillment = { ...merged.fulfillment, status: 'annullato', updatedAt: merged.updatedAt };
+    const nextFulfillmentStatus =
+      merged.fulfillment.status === 'rifiutata_location' ? 'rifiutata_location' : 'annullato';
+    merged.fulfillment = {
+      ...merged.fulfillment,
+      status: nextFulfillmentStatus,
+      updatedAt: merged.updatedAt,
+    };
   }
   const unchanged =
     existing &&

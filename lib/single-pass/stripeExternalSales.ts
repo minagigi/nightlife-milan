@@ -365,9 +365,12 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
   });
 
   if (items.length === 0) {
-    const title = (eventName || pi?.description || 'Pagamento Stripe').trim();
-    const total = rawLines.length ? baseCents : eurTotal;
-    baseCents = total;
+    const firstRawName = rawLines[0] ? lineName(rawLines[0]) : '';
+    const title = (eventName || firstRawName || pi?.description || 'Pagamento Stripe').trim();
+    const isFeeOnlyLines = rawLines.length > 0 && feeCents > 0 && baseCents === 0;
+    const total = isFeeOnlyLines ? feeCents : rawLines.length ? baseCents : eurTotal;
+    if (!isFeeOnlyLines) baseCents = total;
+    const itemQty = Number.isFinite(guests) && guests > 0 ? guests : Math.max(1, rawLines[0]?.quantity || 1);
     items.push({
       skuId: 'stripe-payment',
       venueId: 'club-event',
@@ -377,14 +380,14 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
       title,
       arrivalTime: metadata.orario || '',
       guestsPerUnit: 1,
-      totalGuests: Number.isFinite(guests) && guests > 0 ? guests : 1,
-      unitBaseCents: total,
-      unitFeeCents: 0,
-      unitTotalCents: total,
+      totalGuests: itemQty,
+      unitBaseCents: isFeeOnlyLines ? 0 : total,
+      unitFeeCents: isFeeOnlyLines ? Math.round(total / Math.max(1, rawLines[0]?.quantity || 1)) : 0,
+      unitTotalCents: Math.round(total / Math.max(1, rawLines[0]?.quantity || 1)),
       feeRate: 0,
-      quantity: 1,
-      lineBaseCents: total,
-      lineFeeCents: 0,
+      quantity: Math.max(1, rawLines[0]?.quantity || 1),
+      lineBaseCents: isFeeOnlyLines ? 0 : total,
+      lineFeeCents: isFeeOnlyLines ? total : 0,
       lineTotalCents: total,
       ...(eventDate ? { eventDate } : {}),
     });
@@ -549,6 +552,9 @@ export function mergeExternalOrder(existing: SinglePassOrder | null, fresh: Sing
     stripe: {
       ...existing.stripe,
       ...fresh.stripe,
+      refundId: fresh.stripe?.refundId || existing.stripe?.refundId || null,
+      refundedAt: existing.stripe?.refundedAt || fresh.stripe?.refundedAt || null,
+      refundedCents: Math.max(existing.stripe?.refundedCents || 0, fresh.stripe?.refundedCents || 0),
       paymentMethodLabel: fresh.stripe?.paymentMethodLabel || existing.stripe?.paymentMethodLabel || null,
       receiptUrl: fresh.stripe?.receiptUrl || existing.stripe?.receiptUrl || null,
       checkoutSessionId: fresh.stripe?.checkoutSessionId || existing.stripe?.checkoutSessionId || null,

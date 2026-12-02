@@ -28,6 +28,7 @@ function csvCell(val: string | number | null | undefined): string {
 
 type EcommerceExportBucket =
   | 'paid'
+  | 'refunded'
   | 'failed'
   | 'recoverable_checkout'
   | 'recoverable_cart'
@@ -58,6 +59,7 @@ function matchesExportFilter(
     return true;
   }
   if (sub === 'paid') return bucket === 'paid';
+  if (sub === 'refunded') return bucket === 'refunded';
   if (sub === 'failed') return bucket === 'failed';
   if (sub === 'abandoned_all') {
     return bucket === 'recoverable_checkout' || bucket === 'recoverable_cart';
@@ -170,11 +172,13 @@ export async function GET(request: Request) {
     const bucket: EcommerceExportBucket =
       o.status === 'paid'
         ? 'paid'
-        : o.status === 'payment_failed'
-          ? 'failed'
-          : clsEntry?.recoverable
-            ? 'recoverable_checkout'
-            : 'unrecoverable_checkout';
+        : o.status === 'cancelled' && Boolean(o.paidAt)
+          ? 'refunded'
+          : o.status === 'payment_failed'
+            ? 'failed'
+            : clsEntry?.recoverable
+              ? 'recoverable_checkout'
+              : 'unrecoverable_checkout';
 
     if (!matchesExportFilter(bucket, clsEntry?.unrecoverableReason || null, vista, sub)) continue;
     const channels = resolveOrderChannels(o.items);
@@ -233,18 +237,22 @@ export async function GET(request: Request) {
     const recordTypeLabel =
       bucket === 'paid'
         ? 'PAID_ORDER'
-        : bucket === 'failed'
-          ? 'FAILED_PAYMENT'
-          : bucket === 'recoverable_checkout'
-            ? 'RECOVERABLE_CHECKOUT'
-            : 'UNRECOVERABLE_CHECKOUT';
+        : bucket === 'refunded'
+          ? o.fulfillment?.status === 'rifiutata_location'
+            ? 'VENUE_REJECTED_REFUNDED'
+            : 'REFUNDED_ORDER'
+          : bucket === 'failed'
+            ? 'FAILED_PAYMENT'
+            : bucket === 'recoverable_checkout'
+              ? 'RECOVERABLE_CHECKOUT'
+              : 'UNRECOVERABLE_CHECKOUT';
 
     csvRows.push(
       [
         recordTypeLabel,
         o.id,
         o.status,
-        o.status === 'paid' ? 'PAID' : describeFlowCsv(clsEntry),
+        o.status === 'paid' ? 'PAID' : bucket === 'refunded' ? 'REFUNDED' : describeFlowCsv(clsEntry),
         'order_submitted',
         channels.join('+'),
         o.customer.fullName,

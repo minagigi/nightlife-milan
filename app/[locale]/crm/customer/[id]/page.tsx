@@ -15,6 +15,8 @@ import {
   FULFILLMENT_LABELS,
   SUPPLIER_LABELS,
   effectiveFulfillmentStatus,
+  fulfillmentBadgeForOrder,
+  isReservationOnlyOrder,
   netMarginCents,
   orderEventDate,
 } from '@/lib/crmFulfillment';
@@ -26,19 +28,23 @@ import {
   templateLangForLocale,
   type CrmTemplateLang,
 } from '@/lib/crmMessageTemplates';
-import { loadCustomer360, templateValuesForOrder } from '@/lib/crmOperations';
+import { formatOrderAmountForCustomer, loadCustomer360, templateValuesForOrder } from '@/lib/crmOperations';
+import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
 import {
   addCustomerNoteAction,
+  confirmReservationDoneAction,
   deleteCustomerNoteAction,
   deleteDocumentAction,
+  rejectReservationAndRefundAction,
   saveCustomerProfileAction,
   saveFulfillmentAction,
   saveOperationalAction,
   savePinnedNotesAction,
   savePipelineAction,
   sendCommunicationAction,
+  setOrderWorkModeAction,
 } from '../actions';
 
 export const dynamic = 'force-dynamic';
@@ -96,7 +102,12 @@ function statusBadge(order: SinglePassOrder): { text: string; tone: string } {
   if (order.status === 'paid') return { text: 'Pagato', tone: 'ok' };
   if (order.status === 'payment_failed') return { text: 'Pagamento rifiutato', tone: 'urgent' };
   if (order.status === 'expired') return { text: 'Link scaduto', tone: 'muted' };
-  if (order.status === 'cancelled') return { text: order.paidAt ? 'Rimborsato' : 'Annullato', tone: 'muted' };
+  if (order.status === 'cancelled') {
+    if (order.paidAt && order.fulfillment?.status === 'rifiutata_location') {
+      return { text: 'Rifiutata dalla location · Rimborsata', tone: 'urgent' };
+    }
+    return { text: order.paidAt ? 'Rimborsato' : 'Annullato', tone: 'muted' };
+  }
   return { text: 'In attesa di pagamento', tone: 'warn' };
 }
 
@@ -159,19 +170,29 @@ function OrderCard({
 }) {
   const badge = statusBadge(order);
   const fStatus = effectiveFulfillmentStatus(order);
+  const fBadge = fulfillmentBadgeForOrder(order, fStatus);
+  const isResOnly = isReservationOnlyOrder(order);
   const margin = netMarginCents(order);
   const feePct = Math.round((order.feeRate || 0) * 100);
   const docs = order.documents || [];
   const values = templateValuesForOrder(order, customer.fullName);
   const phone = (order.customer.whatsapp || customer.phones[0] || '').replace(/\D/g, '');
   const docLinks = docs.map((d) => signedDocumentUrl(d.id)).join('\n');
+  const realCustomerEmail =
+    (!isBlockedEmailRecipient(order.customer.email) ? order.customer.email : '') ||
+    customer.emails.find((e) => !isBlockedEmailRecipient(e)) ||
+    order.fulfillment?.rejectionEmailTo ||
+    '';
 
   return (
     <article id={`ordine-${order.id}`} className="c360-card" style={{ display: 'grid', gap: 18 }}>
       <header className="c360-row" style={{ justifyContent: 'space-between' }}>
         <div className="c360-row">
           <Badge tone={badge.tone}>{badge.text}</Badge>
-          {fStatus && <Badge tone={FULFILLMENT_LABELS[fStatus].tone}>{FULFILLMENT_LABELS[fStatus].label}</Badge>}
+          {fBadge && <Badge tone={fBadge.tone}>{fBadge.label}</Badge>}
+          {(order.status === 'paid' || order.paidAt) && isResOnly && (
+            <Badge tone="warn">Sola prenotazione</Badge>
+          )}
         </div>
         <span className="c360-tech">{order.id}</span>
       </header>
@@ -234,7 +255,170 @@ function OrderCard({
       </div>
 
       {order.status === 'paid' || order.paidAt ? (
-        <details open={fStatus === 'da_acquistare' || fStatus === 'acquistato_da_inviare'}>
+        <section className="c360-card" style={{ background: '#f7f5f0', display: 'grid', gap: 14 }}>
+          <div className="c360-row" style={{ justifyContent: 'space-between' }}>
+            <div>
+              <h3 style={{ margin: 0 }}>
+                {isResOnly ? 'Lavorazione sola prenotazione al locale' : 'Modalità lavorazione ordine'}
+              </h3>
+              <p className="c360-muted" style={{ margin: '2px 0 0' }}>
+                {isResOnly
+                  ? 'Ordine senza biglietti, cena completa o tavolo completo: conferma il lavoro fatto (senza notifiche al cliente) oppure registra il rifiuto della location con rimborso ed email.'
+                  : 'Ordine classificato come acquisto completo (biglietti, cena completa o tavolo). Puoi passarlo a sola prenotazione se hai incassato solo la quota di prenotazione.'}
+              </p>
+            </div>
+            <form action={setOrderWorkModeAction} className="c360-row">
+              <Hidden customerId={customer.id} locale={locale} />
+              <input type="hidden" name="orderId" value={order.id} />
+              <input type="hidden" name="originView" value="customer" />
+              <input
+                type="hidden"
+                name="workMode"
+                value={isResOnly ? 'acquisto_completo' : 'solo_prenotazione'}
+              />
+              <button type="submit" className="c360-btn c360-btn--ghost">
+                {isResOnly
+                  ? 'Passa a biglietti / cena / tavolo completo'
+                  : 'Imposta come sola prenotazione'}
+              </button>
+            </form>
+          </div>
+
+          {isResOnly && fStatus === 'prenotazione_confermata' && (
+            <div className="c360-card" style={{ background: '#dcfce7', borderColor: '#22c55e' }}>
+              <p style={{ margin: 0, fontWeight: 600, color: '#14532d' }}>
+                ✓ Lavoro fatto confermato il {dateTime(order.fulfillment?.confirmedDoneAt)}. Nessuna notifica è stata inviata al cliente finale.
+              </p>
+              {order.fulfillment?.operatorNotes && (
+                <p className="c360-muted" style={{ margin: '6px 0 0' }}>
+                  Nota interna: {order.fulfillment.operatorNotes}
+                </p>
+              )}
+            </div>
+          )}
+
+          {isResOnly && fStatus === 'rifiutata_location' && (
+            <div className="c360-card" style={{ background: '#fff8f6', borderColor: '#d9381e', display: 'grid', gap: 10 }}>
+              <p style={{ margin: 0, fontWeight: 600, color: '#b52d16' }}>
+                ✕ Prenotazione rifiutata dalla location il {dateTime(order.fulfillment?.rejectedByVenueAt)} · Rimborso registrato ({eur(order.stripe?.refundedCents || order.totalCents)}).
+              </p>
+              {order.fulfillment?.rejectionEmailSentAt ? (
+                <p style={{ margin: 0 }}>
+                  Email di rifiuto e rimborso inviata a <strong>{order.fulfillment.rejectionEmailTo || realCustomerEmail}</strong> il {dateTime(order.fulfillment.rejectionEmailSentAt)}.
+                </p>
+              ) : (
+                <form action={rejectReservationAndRefundAction} className="c360-form-grid">
+                  <Hidden customerId={customer.id} locale={locale} />
+                  <input type="hidden" name="orderId" value={order.id} />
+                  <input type="hidden" name="originView" value="customer" />
+                  <p className="c360-span" style={{ margin: 0, color: '#b52d16', fontWeight: 600 }}>
+                    Il rimborso sul gateway è già stato registrato, ma l&apos;email al cliente non risulta consegnata
+                    {order.fulfillment?.rejectionEmailError ? ` (${order.fulfillment.rejectionEmailError})` : ''}.
+                  </p>
+                  <label>
+                    Email cliente per l&apos;avviso
+                    <input
+                      type="email"
+                      name="customerEmail"
+                      required
+                      defaultValue={realCustomerEmail}
+                      placeholder="nome@esempio.it"
+                    />
+                  </label>
+                  <div style={{ display: 'flex', alignItems: 'end' }}>
+                    <button type="submit" className="c360-btn c360-btn--accent">
+                      Reinvia email rifiuto al cliente
+                    </button>
+                  </div>
+                </form>
+              )}
+            </div>
+          )}
+
+          {isResOnly && order.status === 'paid' && fStatus !== 'prenotazione_confermata' && fStatus !== 'rifiutata_location' && (
+            <div className="c360-grid-2">
+              <form
+                action={confirmReservationDoneAction}
+                className="c360-card"
+                style={{ display: 'grid', gap: 10, borderColor: '#22c55e' }}
+              >
+                <Hidden customerId={customer.id} locale={locale} />
+                <input type="hidden" name="orderId" value={order.id} />
+                <input type="hidden" name="originView" value="customer" />
+                <h3 style={{ margin: 0, color: '#14532d' }}>Esito positivo · Prenotazione effettuata</h3>
+                <p className="c360-muted" style={{ margin: 0 }}>
+                  Segna il lavoro come completato. Al cliente finale <strong>non arriverà alcuna notifica</strong> (né email né WhatsApp).
+                </p>
+                <label>
+                  Nota interna o riferimento locale (facoltativo)
+                  <input
+                    type="text"
+                    name="operatorNotes"
+                    defaultValue={order.fulfillment?.operatorNotes || ''}
+                    placeholder="Es. Confermato al telefono con responsabile sala"
+                  />
+                </label>
+                <div>
+                  <button
+                    type="submit"
+                    className="c360-btn"
+                    style={{ background: '#14532d', borderColor: '#14532d' }}
+                  >
+                    ✓ Conferma avvenuto lavoro fatto
+                  </button>
+                </div>
+              </form>
+
+              <details className="c360-card" style={{ borderColor: '#d9381e', background: '#fff8f6' }}>
+                <summary style={{ color: '#b52d16' }}>
+                  ✕ Esito negativo · La location ha rifiutato (Rimborsa + Email)
+                </summary>
+                <form
+                  action={rejectReservationAndRefundAction}
+                  style={{ marginTop: 10, display: 'grid', gap: 10 }}
+                >
+                  <Hidden customerId={customer.id} locale={locale} />
+                  <input type="hidden" name="orderId" value={order.id} />
+                  <input type="hidden" name="originView" value="customer" />
+                  <p style={{ margin: 0 }}>
+                    Rimborsa integralmente <strong>{formatOrderAmountForCustomer(order)}</strong> sul metodo di pagamento del cliente e invia l&apos;email che comunica il rifiuto della prenotazione da parte della location.
+                  </p>
+                  <label>
+                    Email cliente per l&apos;avviso (obbligatoria)
+                    <input
+                      type="email"
+                      name="customerEmail"
+                      required
+                      defaultValue={realCustomerEmail}
+                      placeholder="nome@esempio.it"
+                    />
+                  </label>
+                  <label>
+                    Nota interna sul rifiuto (facoltativa)
+                    <input
+                      type="text"
+                      name="reasonNote"
+                      placeholder="Es. Location al completo / lista chiusa"
+                    />
+                  </label>
+                  <label style={{ display: 'flex', gap: 8, alignItems: 'center', fontWeight: 400, fontSize: 14 }}>
+                    <input type="checkbox" name="confirmAlreadyRefunded" />
+                    Procedi anche se il pagamento risultava già rimborsato manualmente
+                  </label>
+                  <div>
+                    <button type="submit" className="c360-btn c360-btn--accent">
+                      Conferma rifiuto: rimborsa e invia email al cliente
+                    </button>
+                  </div>
+                </form>
+              </details>
+            </div>
+          )}
+        </section>
+      ) : null}
+
+      {order.status === 'paid' || order.paidAt ? (
+        <details open={!isResOnly && (fStatus === 'da_acquistare' || fStatus === 'acquistato_da_inviare')}>
           <summary>Gestione acquisto biglietto e margine</summary>
           <form action={saveFulfillmentAction} className="c360-form-grid" style={{ marginTop: 10 }}>
             <Hidden customerId={customer.id} locale={locale} />

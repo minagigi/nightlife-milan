@@ -26,8 +26,11 @@ type GatewayWebhookEvent = {
     object?: {
       id?: string;
       object?: string;
-      status?: string;
+      status: string;
       payment_status?: string;
+      refunded?: boolean;
+      amount?: number;
+      amount_refunded?: number;
       client_reference_id?: string | null;
       payment_intent?: string | { id?: string } | null;
       metadata?: Record<string, string>;
@@ -156,6 +159,29 @@ export async function POST(request: Request) {
         updatedAt: new Date().toISOString(),
       });
     }
+  } else if (event.type === 'charge.refunded' && obj?.refunded) {
+    const latest = (await getOrderById(orderId)) || siteOrder;
+    const nowIso = new Date().toISOString();
+    const prevFulfillment = latest.fulfillment;
+    await saveOrder(
+      {
+        ...latest,
+        status: 'cancelled',
+        stripe: {
+          ...latest.stripe,
+          chargeId: obj.id || latest.stripe?.chargeId || null,
+          refundedCents: latest.totalCents,
+          refundedAt: latest.stripe?.refundedAt || nowIso,
+        },
+        fulfillment: {
+          ...(prevFulfillment || { updatedAt: nowIso }),
+          status: prevFulfillment?.status === 'rifiutata_location' ? 'rifiutata_location' : 'annullato',
+          updatedAt: nowIso,
+        },
+        updatedAt: nowIso,
+      },
+      { allowLeavingPaid: true },
+    );
   }
 
   return jsonOk({ received: true, eventType: event.type || 'unknown' });

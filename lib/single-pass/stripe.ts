@@ -865,3 +865,266 @@ export async function reconcileEcommerceWithGateway(limit = 100): Promise<Gatewa
   }
 }
 
+export type StripeRefundExecutionResult =
+  | {
+      ok: true;
+      alreadyRefunded: boolean;
+      wasCrmVenueRejection: boolean;
+      refundId: string;
+      refundedEurCents: number;
+      refundedPresentmentMinor: number;
+      currency: string;
+      discoveredCustomerEmail: string | null;
+      paymentIntentId: string | null;
+      chargeId: string | null;
+    }
+  | {
+      ok: false;
+      errorCode: 'NOT_CONFIGURED' | 'MISSING_STRIPE_REFERENCE' | 'GATEWAY_ERROR';
+      error: string;
+    };
+
+type StripeRefundObjLike = {
+  id?: string;
+  amount?: number;
+  currency?: string;
+  status?: string;
+  metadata?: Record<string, string> | null;
+};
+
+type StripeChargeForRefundLike = {
+  id?: string;
+  amount?: number;
+  amount_refunded?: number;
+  refunded?: boolean;
+  currency?: string;
+  billing_details?: { email?: string | null } | null;
+  refunds?: { data?: StripeRefundObjLike[] } | null;
+};
+
+type StripePiForRefundLike = {
+  id?: string;
+  amount?: number;
+  amount_received?: number;
+  currency?: string;
+  receipt_email?: string | null;
+  latest_charge?: string | StripeChargeForRefundLike | null;
+};
+
+export async function refundOrderOnStripe(
+  order: SinglePassOrder,
+): Promise<StripeRefundExecutionResult> {
+  const creds = await resolveStripeCredentials();
+  if (!creds) {
+    return {
+      ok: false,
+      errorCode: 'NOT_CONFIGURED',
+      error: 'Credenziali del gateway pagamenti non configurate',
+    };
+  }
+
+  const headers = { Authorization: `Bearer ${creds.secretKey}` };
+  let piId = (order.stripe?.paymentIntentId || order.stripePaymentIntentId || '').trim() || null;
+  let chargeId = (order.stripe?.chargeId || '').trim() || null;
+  const sessionId = (order.stripe?.checkoutSessionId || order.stripeSessionId || '').trim() || null;
+  let discoveredEmail: string | null = null;
+
+  try {
+    if (!piId && !chargeId && sessionId && sessionId.startsWith('cs_')) {
+      const sessRes = await fetch(
+        `${STRIPE_API_BASE}/checkout/sessions/${encodeURIComponent(sessionId)}?expand[]=payment_intent.latest_charge`,
+        { headers, cache: 'no-store' },
+      );
+      if (sessRes.ok) {
+        const sess = (await sessRes.json()) as {
+          customer_details?: { email?: string | null } | null;
+          customer_email?: string | null;
+          payment_intent?: string | StripePiForRefundLike | null;
+        };
+        discoveredEmail =
+          (sess.customer_details?.email || sess.customer_email || '').trim().toLowerCase() || null;
+        if (typeof sess.payment_intent === 'string') {
+          piId = sess.payment_intent;
+        } else if (sess.payment_intent?.id) {
+          piId = sess.payment_intent.id;
+          if (typeof sess.payment_intent.latest_charge === 'string') {
+            chargeId = sess.payment_intent.latest_charge;
+          } else if (sess.payment_intent.latest_charge?.id) {
+            chargeId = sess.payment_intent.latest_charge.id;
+          }
+        }
+      }
+    }
+
+    if (!piId && !chargeId) {
+      return {
+        ok: false,
+        errorCode: 'MISSING_STRIPE_REFERENCE',
+        error: `Nessun riferimento di transazione (PaymentIntent o Charge) trovato per l'ordine ${order.id}`,
+      };
+    }
+
+    let chargeObj: StripeChargeForRefundLike | null = null;
+    let capturedMinor = order.presentmentTotalMinor || order.totalCents;
+    let currency = (order.presentmentCurrency || 'EUR').toUpperCase();
+
+    if (piId) {
+      const piRes = await fetch(
+        `${STRIPE_API_BASE}/payment_intents/${encodeURIComponent(piId)}?expand[]=latest_charge&expand[]=latest_charge.refunds`,
+        { headers, cache: 'no-store' },
+      );
+      if (piRes.ok) {
+        const pi = (await piRes.json()) as StripePiForRefundLike;
+        capturedMinor = pi.amount_received || pi.amount || capturedMinor;
+        currency = (pi.currency || currency).toUpperCase();
+        if (pi.receipt_email && !discoveredEmail) {
+          discoveredEmail = pi.receipt_email.trim().toLowerCase();
+        }
+        if (typeof pi.latest_charge === 'string') {
+          chargeId = chargeId || pi.latest_charge;
+        } else if (pi.latest_charge) {
+          chargeObj = pi.latest_charge;
+          chargeId = chargeId || pi.latest_charge.id || null;
+        }
+      }
+    }
+
+    if (!chargeObj && chargeId) {
+      const chRes = await fetch(
+        `${STRIPE_API_BASE}/charges/${encodeURIComponent(chargeId)}?expand[]=refunds`,
+        { headers, cache: 'no-store' },
+      );
+      if (chRes.ok) {
+        chargeObj = (await chRes.json()) as StripeChargeForRefundLike;
+        capturedMinor = chargeObj.amount || capturedMinor;
+        currency = (chargeObj.currency || currency).toUpperCase();
+      }
+    }
+
+    if (chargeObj?.billing_details?.email && !discoveredEmail) {
+      discoveredEmail = chargeObj.billing_details.email.trim().toLowerCase();
+    }
+
+    const alreadyFullRefund =
+      Boolean(chargeObj?.refunded) ||
+      Boolean(
+        chargeObj &&
+          typeof chargeObj.amount_refunded === 'number' &&
+          typeof chargeObj.amount === 'number' &&
+          chargeObj.amount > 0 &&
+          chargeObj.amount_refunded >= chargeObj.amount,
+      );
+
+    if (alreadyFullRefund) {
+      const existingRefunds = chargeObj?.refunds?.data || [];
+      const matchingCrmRefund = existingRefunds.find(
+        (r) => r.metadata?.crm_action === 'venue_rejected_reservation',
+      );
+      const wasCrmVenueRejection =
+        Boolean(matchingCrmRefund) || order.fulfillment?.status === 'rifiutata_location';
+      const refundedMinor = chargeObj?.amount_refunded || capturedMinor;
+      const ratio = capturedMinor > 0 ? Math.min(1, refundedMinor / capturedMinor) : 1;
+      return {
+        ok: true,
+        alreadyRefunded: true,
+        wasCrmVenueRejection,
+        refundId:
+          matchingCrmRefund?.id ||
+          existingRefunds[0]?.id ||
+          order.stripe?.refundId ||
+          'already_refunded',
+        refundedEurCents: Math.round(order.totalCents * ratio),
+        refundedPresentmentMinor: refundedMinor,
+        currency,
+        discoveredCustomerEmail: discoveredEmail,
+        paymentIntentId: piId,
+        chargeId,
+      };
+    }
+
+    const body = new URLSearchParams();
+    if (piId) {
+      body.set('payment_intent', piId);
+    } else if (chargeId) {
+      body.set('charge', chargeId);
+    }
+    body.set('reason', 'requested_by_customer');
+    body.set('metadata[order_id]', order.id);
+    body.set('metadata[crm_action]', 'venue_rejected_reservation');
+
+    const refundRes = await fetch(`${STRIPE_API_BASE}/refunds`, {
+      method: 'POST',
+      headers: {
+        ...headers,
+        'Content-Type': 'application/x-www-form-urlencoded',
+        'Idempotency-Key': `crm-venue-reject-refund-${order.id}`,
+      },
+      body: body.toString(),
+      cache: 'no-store',
+    });
+
+    const rawText = await refundRes.text();
+    if (!refundRes.ok) {
+      let msg = rawText.slice(0, 200);
+      try {
+        const parsed = JSON.parse(rawText) as { error?: { message?: string; code?: string } };
+        if (parsed.error?.code === 'charge_already_refunded') {
+          return {
+            ok: true,
+            alreadyRefunded: true,
+            wasCrmVenueRejection: order.fulfillment?.status === 'rifiutata_location',
+            refundId: order.stripe?.refundId || 'already_refunded',
+            refundedEurCents: order.totalCents,
+            refundedPresentmentMinor: capturedMinor,
+            currency,
+            discoveredCustomerEmail: discoveredEmail,
+            paymentIntentId: piId,
+            chargeId,
+          };
+        }
+        msg = parsed.error?.message || msg;
+      } catch {}
+      return {
+        ok: false,
+        errorCode: 'GATEWAY_ERROR',
+        error: `Rimborso rifiutato dal gateway (${refundRes.status}): ${msg.replace(/stripe/gi, 'gateway')}`,
+      };
+    }
+
+    const refund = JSON.parse(rawText) as StripeRefundObjLike;
+    const status = (refund.status || '').toLowerCase();
+    if (status && status !== 'succeeded' && status !== 'pending') {
+      return {
+        ok: false,
+        errorCode: 'GATEWAY_ERROR',
+        error: `Stato rimborso non valido: ${refund.status}`,
+      };
+    }
+
+    const refundedMinor = typeof refund.amount === 'number' && refund.amount > 0 ? refund.amount : capturedMinor;
+    const ratio = capturedMinor > 0 ? Math.min(1, refundedMinor / capturedMinor) : 1;
+    const refundedEurCents =
+      refundedMinor >= capturedMinor ? order.totalCents : Math.round(order.totalCents * ratio);
+
+    return {
+      ok: true,
+      alreadyRefunded: false,
+      wasCrmVenueRejection: true,
+      refundId: refund.id || `re_${order.id}`,
+      refundedEurCents,
+      refundedPresentmentMinor: refundedMinor,
+      currency: (refund.currency || currency).toUpperCase(),
+      discoveredCustomerEmail: discoveredEmail,
+      paymentIntentId: piId,
+      chargeId,
+    };
+  } catch (err) {
+    const rawMsg = (err instanceof Error ? err.message : String(err)).slice(0, 180);
+    return {
+      ok: false,
+      errorCode: 'GATEWAY_ERROR',
+      error: `Errore durante il rimborso: ${rawMsg.replace(/stripe/gi, 'gateway')}`,
+    };
+  }
+}
+

@@ -3,16 +3,22 @@ import {
   type Customer360,
 } from '@/lib/crmCustomer360';
 import {
-  FULFILLMENT_LABELS,
   effectiveFulfillmentStatus,
+  fulfillmentBadgeForOrder,
+  isReservationOnlyOrder,
   orderEventDate,
   orderHeadline,
 } from '@/lib/crmFulfillment';
+import { customerIdForOrder } from '@/lib/crmIdentity';
+import { formatOrderAmountForCustomer } from '@/lib/crmOperations';
+import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { daysUntilEvent } from '@/lib/eventDateParse';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
 import {
+  confirmReservationDoneAction,
   createCustomerAction,
   quickFulfillmentAction,
+  rejectReservationAndRefundAction,
   syncAllStripeSalesAction,
 } from '@/app/[locale]/crm/customer/actions';
 
@@ -70,17 +76,39 @@ export default function CrmFulfillmentBoard({
   const toBuy = withStatus.filter((x) => x.status === 'da_acquistare').map((x) => x.order).sort((a, b) => sortKey(a) - sortKey(b));
   const toSend = withStatus.filter((x) => x.status === 'acquistato_da_inviare').map((x) => x.order).sort((a, b) => sortKey(a) - sortKey(b));
   const completed = withStatus
-    .filter((x) => x.status === 'inviato_cliente' || x.status === 'completato_storico' || x.status === 'non_richiesto')
+    .filter(
+      (x) =>
+        x.status === 'inviato_cliente' ||
+        x.status === 'prenotazione_confermata' ||
+        x.status === 'rifiutata_location' ||
+        x.status === 'completato_storico' ||
+        x.status === 'non_richiesto',
+    )
     .map((x) => x.order)
     .slice(0, 120);
+  const pendingRejectionEmails = withStatus
+    .filter((x) => x.status === 'rifiutata_location' && !x.order.fulfillment?.rejectionEmailSentAt)
+    .map((x) => x.order);
+  const reservationOnlyCount = toBuy.filter((o) => isReservationOnlyOrder(o)).length;
+  const ticketBuyCount = toBuy.length - reservationOnlyCount;
   const urgentCount = toBuy.filter((o) => {
     const d = daysUntilEvent(orderEventDate(o));
     return d === 0 || d === 1;
   }).length;
 
+  const alertHeadline =
+    reservationOnlyCount > 0 && ticketBuyCount === 0
+      ? `🔴 ${toBuy.length} ${toBuy.length === 1 ? 'prenotazione da confermare al locale' : 'prenotazioni da confermare al locale'}`
+      : reservationOnlyCount > 0
+        ? `🔴 ${ticketBuyCount} ${ticketBuyCount === 1 ? 'biglietto da acquistare' : 'biglietti da acquistare'} e ${reservationOnlyCount} ${reservationOnlyCount === 1 ? 'prenotazione da fare' : 'prenotazioni da fare'}`
+        : `🔴 ${toBuy.length} ${toBuy.length === 1 ? 'biglietto da acquistare' : 'biglietti da acquistare'}`;
+
   const tabs: Array<{ id: CrmCoda; label: string }> = [
     { id: 'tutti', label: 'Tutti' },
-    { id: 'da_acquistare', label: `Biglietti da acquistare (${toBuy.length})` },
+    {
+      id: 'da_acquistare',
+      label: reservationOnlyCount > 0 ? `Biglietti e prenotazioni (${toBuy.length})` : `Biglietti da acquistare (${toBuy.length})`,
+    },
     { id: 'da_inviare', label: `Acquistati da inviare (${toSend.length})` },
     { id: 'completati', label: 'Inviati e completati' },
     { id: 'pipeline', label: `Pipeline lead (${customers.length})` },
@@ -96,6 +124,50 @@ export default function CrmFulfillmentBoard({
         </p>
       )}
 
+      {pendingRejectionEmails.length > 0 && (
+        <div className="c360-card" style={{ borderColor: '#d9381e', background: '#fff8f6', display: 'grid', gap: 10 }}>
+          <p style={{ margin: 0, fontWeight: 600, color: '#b52d16' }}>
+            Attenzione: {pendingRejectionEmails.length}{' '}
+            {pendingRejectionEmails.length === 1
+              ? 'prenotazione rifiutata e già rimborsata attende il reinvio dell\'email al cliente'
+              : 'prenotazioni rifiutate e già rimborsate attendono il reinvio dell\'email al cliente'}
+          </p>
+          {pendingRejectionEmails.map((po) => {
+            const pc = customerByOrder.get(po.id);
+            const pCustId = pc?.id || customerIdForOrder(po);
+            const prefillEmail =
+              (!isBlockedEmailRecipient(po.customer.email) ? po.customer.email : '') ||
+              pc?.emails.find((e) => !isBlockedEmailRecipient(e)) ||
+              po.fulfillment?.rejectionEmailTo ||
+              '';
+            return (
+              <form key={`retry-${po.id}`} action={rejectReservationAndRefundAction} className="c360-row">
+                <input type="hidden" name="customerId" value={pCustId} />
+                <input type="hidden" name="locale" value={locale} />
+                <input type="hidden" name="orderId" value={po.id} />
+                <input type="hidden" name="originView" value="board" />
+                <input type="hidden" name="coda" value={coda} />
+                <span style={{ fontWeight: 600 }}>
+                  {po.customer.fullName} · {orderHeadline(po)} ({po.id})
+                </span>
+                <input
+                  type="email"
+                  name="customerEmail"
+                  required
+                  defaultValue={prefillEmail}
+                  placeholder="Email cliente"
+                  aria-label={`Email cliente per ${po.id}`}
+                  style={{ maxWidth: 260 }}
+                />
+                <button type="submit" className="c360-btn c360-btn--accent">
+                  Reinvia email rifiuto al cliente
+                </button>
+              </form>
+            );
+          })}
+        </div>
+      )}
+
       {toBuy.length > 0 && (
         <a
           href={`${crmPath}?coda=da_acquistare`}
@@ -103,7 +175,7 @@ export default function CrmFulfillmentBoard({
           style={{ display: 'block', background: '#D9381E', borderColor: '#D9381E', color: '#FFFFFF', textDecoration: 'none' }}
         >
           <span className="c360-display c360-alert-title">
-            🔴 {toBuy.length} {toBuy.length === 1 ? 'biglietto da acquistare' : 'biglietti da acquistare'}
+            {alertHeadline}
           </span>
           <span style={{ display: 'block', fontSize: 15, lineHeight: 1.45, marginTop: 4 }}>
             {urgentCount > 0 ? `${urgentCount} per eventi di oggi o domani. ` : ''}
@@ -200,16 +272,25 @@ export default function CrmFulfillmentBoard({
         <div className="c360-queue">
           {queue.map((o) => {
             const c = customerByOrder.get(o.id);
+            const custId = c?.id || customerIdForOrder(o);
             const date = orderEventDate(o);
             const day = dayLabel(date);
             const status = effectiveFulfillmentStatus(o);
-            const href = c ? `${crmPath}/customer/${c.id}#ordine-${o.id}` : crmPath;
+            const badge = fulfillmentBadgeForOrder(o, status);
+            const isResOnly = isReservationOnlyOrder(o);
+            const realEmail =
+              (!isBlockedEmailRecipient(o.customer.email) ? o.customer.email : '') ||
+              c?.emails.find((e) => !isBlockedEmailRecipient(e)) ||
+              o.fulfillment?.rejectionEmailTo ||
+              '';
+            const href = `${crmPath}/customer/${custId}#ordine-${o.id}`;
             return (
               <article key={o.id} className={`c360-queue-item c360-queue-item--${day.tone === 'urgent' ? 'urgent' : day.tone === 'warn' ? 'warn' : 'muted'}`}>
                 <div>
                   <div className="c360-row">
                     <span className={`c360-badge c360-badge--${day.tone}`}>{day.text}</span>
-                    {status && <span className={`c360-badge c360-badge--${FULFILLMENT_LABELS[status].tone}`}>{FULFILLMENT_LABELS[status].label}</span>}
+                    {badge && <span className={`c360-badge c360-badge--${badge.tone}`}>{badge.label}</span>}
+                    {isResOnly && <span className="c360-badge c360-badge--warn">Sola prenotazione</span>}
                     <span className="c360-badge c360-badge--info">{channelLabel(o)}</span>
                   </div>
                   <p style={{ margin: '6px 0 0', fontSize: 17, fontWeight: 600 }}>
@@ -228,24 +309,89 @@ export default function CrmFulfillmentBoard({
                   </p>
                   <p className="c360-tech" style={{ margin: 0 }}>{o.id}</p>
                 </div>
-                <div className="c360-row">
-                  <a className="c360-btn c360-btn--ghost" href={href}>
-                    Apri scheda
-                  </a>
-                  {c && status === 'da_acquistare' && (
-                    <form action={quickFulfillmentAction}>
-                      <input type="hidden" name="customerId" value={c.id} />
-                      <input type="hidden" name="locale" value={locale} />
-                      <input type="hidden" name="orderId" value={o.id} />
-                      <input type="hidden" name="coda" value={coda} />
-                      <input type="hidden" name="status" value="acquistato_da_inviare" />
-                      <button type="submit" className="c360-btn">Segna acquistato</button>
-                    </form>
-                  )}
-                  {c && status === 'acquistato_da_inviare' && (
-                    <a className="c360-btn c360-btn--accent" href={href}>
-                      Invia al cliente
+                <div style={{ display: 'grid', gap: 8 }}>
+                  <div className="c360-row">
+                    <a className="c360-btn c360-btn--ghost" href={href}>
+                      Apri scheda
                     </a>
+                    {status === 'da_acquistare' && isResOnly && (
+                      <form action={confirmReservationDoneAction}>
+                        <input type="hidden" name="customerId" value={custId} />
+                        <input type="hidden" name="locale" value={locale} />
+                        <input type="hidden" name="orderId" value={o.id} />
+                        <input type="hidden" name="originView" value="board" />
+                        <input type="hidden" name="coda" value={coda} />
+                        <button
+                          type="submit"
+                          className="c360-btn"
+                          style={{ background: '#14532d', borderColor: '#14532d' }}
+                        >
+                          ✓ Conferma lavoro fatto
+                        </button>
+                      </form>
+                    )}
+                    {status === 'da_acquistare' && !isResOnly && (
+                      <form action={quickFulfillmentAction}>
+                        <input type="hidden" name="customerId" value={custId} />
+                        <input type="hidden" name="locale" value={locale} />
+                        <input type="hidden" name="orderId" value={o.id} />
+                        <input type="hidden" name="coda" value={coda} />
+                        <input type="hidden" name="status" value="acquistato_da_inviare" />
+                        <button type="submit" className="c360-btn">Segna acquistato</button>
+                      </form>
+                    )}
+                    {status === 'acquistato_da_inviare' && (
+                      <a className="c360-btn c360-btn--accent" href={href}>
+                        Invia al cliente
+                      </a>
+                    )}
+                  </div>
+                  {status === 'da_acquistare' && isResOnly && (
+                    <>
+                      <span className="c360-muted" style={{ fontSize: 13 }}>
+                        Confermando il lavoro fatto non parte alcuna notifica al cliente.
+                      </span>
+                      <details>
+                        <summary style={{ color: '#b52d16', fontSize: 14 }}>
+                          ✕ Location ha rifiutato · Rimborsa e invia email
+                        </summary>
+                        <form
+                          action={rejectReservationAndRefundAction}
+                          className="c360-card"
+                          style={{ marginTop: 8, display: 'grid', gap: 10, background: '#fff8f6', borderColor: '#d9381e' }}
+                        >
+                          <input type="hidden" name="customerId" value={custId} />
+                          <input type="hidden" name="locale" value={locale} />
+                          <input type="hidden" name="orderId" value={o.id} />
+                          <input type="hidden" name="originView" value="board" />
+                          <input type="hidden" name="coda" value={coda} />
+                          <p style={{ margin: 0, fontSize: 14 }}>
+                            Rimborsa integralmente <strong>{formatOrderAmountForCustomer(o)}</strong> e avvisa il cliente via email che la location ha rifiutato la prenotazione.
+                          </p>
+                          <label>
+                            Email cliente per l&apos;avviso
+                            <input
+                              type="email"
+                              name="customerEmail"
+                              required
+                              defaultValue={realEmail}
+                              placeholder="nome@esempio.it"
+                            />
+                          </label>
+                          <label>
+                            Nota interna (facoltativa)
+                            <input type="text" name="reasonNote" placeholder="Es. Sala piena / lista chiusa" />
+                          </label>
+                          <label style={{ display: 'flex', gap: 8, alignItems: 'center', fontWeight: 400, fontSize: 14 }}>
+                            <input type="checkbox" name="confirmAlreadyRefunded" />
+                            Procedi anche se il pagamento risultava già rimborsato manualmente
+                          </label>
+                          <button type="submit" className="c360-btn c360-btn--accent">
+                            Conferma rifiuto: rimborsa e invia email
+                          </button>
+                        </form>
+                      </details>
+                    </>
                   )}
                 </div>
               </article>

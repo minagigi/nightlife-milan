@@ -1,12 +1,13 @@
 // Modelli di messaggio al cliente (email e WhatsApp) in IT/EN/FR/DE/ES, modificabili prima dell'invio.
-// Segnaposto: {nome} {evento} {locale} {data} {orario} {persone} {lista} {ordine} {documenti}.
+// Segnaposto: {nome} {evento} {locale} {data} {orario} {persone} {lista} {ordine} {importo} {documenti}.
 
-export type CrmTemplateKind = 'biglietti' | 'tavolo' | 'segnalazione' | 'libero';
+export type CrmTemplateKind = 'biglietti' | 'tavolo' | 'rifiuto_location' | 'segnalazione' | 'libero';
 export type CrmTemplateLang = 'it' | 'en' | 'fr' | 'de' | 'es';
 
 export const TEMPLATE_KINDS: Array<{ id: CrmTemplateKind; label: string }> = [
   { id: 'biglietti', label: 'Invio biglietti e dettagli ingresso' },
   { id: 'tavolo', label: 'Conferma tavolo VIP' },
+  { id: 'rifiuto_location', label: 'Rifiuto prenotazione dalla location e rimborso' },
   { id: 'segnalazione', label: 'Segnalazione importante' },
   { id: 'libero', label: 'Messaggio libero' },
 ];
@@ -33,6 +34,10 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
       subject: 'Tavolo confermato: {locale}, {data}',
       body: `Ciao {nome},\nil tuo tavolo da {locale} per {evento} è confermato.\n\nData: {data}\nArrivo: {orario}\nPersone: {persone}\nNome al tavolo: {lista}\n\nAll'ingresso dai il nome indicato sopra e lo staff ti accompagna al tavolo. Se cambiano l'orario di arrivo o il numero di persone, scrivici su WhatsApp al ${WA}.\n\nA presto,\nNightlife Milan Concierge`,
     },
+    rifiuto_location: {
+      subject: 'Aggiornamento sulla tua prenotazione da {locale} ({data})',
+      body: `Ciao {nome},\npurtroppo la location ({locale}) ha rifiutato la richiesta di prenotazione per {evento} ({data}), quindi non ci è possibile confermare i posti richiesti.\n\nAbbiamo già disposto il rimborso integrale dell'importo incassato ({importo}) sullo stesso metodo di pagamento che hai utilizzato. L'accredito sarà visibile tra i movimenti secondo i normali tempi bancari del circuito, di solito entro pochi giorni lavorativi.\n\nCi dispiace per l'inconveniente. Se vuoi valutare un altro locale per la stessa serata, rispondi pure a questa email o scrivici su WhatsApp al ${WA}.\n\nUn saluto,\nNightlife Milan Concierge`,
+    },
     segnalazione: {
       subject: 'Aggiornamento importante sulla tua prenotazione {ordine}',
       body: `Ciao {nome},\nti scriviamo per un aggiornamento importante sulla tua prenotazione per {evento} ({data}):\n\n[scrivi qui l'aggiornamento]\n\nSe hai domande rispondi a questo messaggio o scrivici su WhatsApp al ${WA}.\n\nNightlife Milan Concierge`,
@@ -50,6 +55,10 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     tavolo: {
       subject: 'Table confirmed: {locale}, {data}',
       body: `Hi {nome},\nyour table at {locale} for {evento} is confirmed.\n\nDate: {data}\nArrival: {orario}\nGuests: {persone}\nTable name: {lista}\n\nGive the name above at the door and the staff will take you to your table. If your arrival time or group size changes, message us on WhatsApp at ${WA}.\n\nSee you soon,\nNightlife Milan Concierge`,
+    },
+    rifiuto_location: {
+      subject: 'Update on your booking at {locale} ({data})',
+      body: `Hi {nome},\nunfortunately the venue ({locale}) has declined the booking request for {evento} ({data}), so we are unable to confirm the places you requested.\n\nWe have already issued a full refund of the amount collected ({importo}) back to your original payment method. Depending on your bank or card issuer, it usually appears on your statement within a few business days.\n\nWe are sorry for the inconvenience. If you would like to look at another venue for the same night, reply to this email or message us on WhatsApp at ${WA}.\n\nBest regards,\nNightlife Milan Concierge`,
     },
     segnalazione: {
       subject: 'Important update on your booking {ordine}',
@@ -69,6 +78,10 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
       subject: 'Table confirmée : {locale}, {data}',
       body: `Bonjour {nome},\nvotre table chez {locale} pour {evento} est confirmée.\n\nDate : {data}\nArrivée : {orario}\nPersonnes : {persone}\nNom de la table : {lista}\n\nDonnez ce nom à l'entrée et l'équipe vous accompagnera à votre table. Si l'heure d'arrivée ou le nombre de personnes change, écrivez-nous sur WhatsApp au ${WA}.\n\nÀ très vite,\nNightlife Milan Concierge`,
     },
+    rifiuto_location: {
+      subject: 'Information sur votre réservation chez {locale} ({data})',
+      body: `Bonjour {nome},\nmalheureusement l'établissement ({locale}) a refusé la demande de réservation pour {evento} ({data}), nous ne sommes donc pas en mesure de confirmer les places demandées.\n\nNous avons déjà lancé le remboursement intégral du montant encaissé ({importo}) sur le moyen de paiement que vous avez utilisé. Selon votre banque, la somme apparaît généralement sur votre relevé sous quelques jours ouvrés.\n\nNous sommes désolés pour ce contretemps. Si vous souhaitez envisager un autre établissement pour la même soirée, répondez simplement à cet e-mail ou écrivez-nous sur WhatsApp au ${WA}.\n\nBien cordialement,\nNightlife Milan Concierge`,
+    },
     segnalazione: {
       subject: 'Information importante sur votre réservation {ordine}',
       body: `Bonjour {nome},\nnous avons une information importante concernant votre réservation pour {evento} ({data}) :\n\n[écrivez ici l'information]\n\nPour toute question, répondez à ce message ou écrivez-nous sur WhatsApp au ${WA}.\n\nNightlife Milan Concierge`,
@@ -87,6 +100,10 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
       subject: 'Tisch bestätigt: {locale}, {data}',
       body: `Hallo {nome},\ndein Tisch im {locale} für {evento} ist bestätigt.\n\nDatum: {data}\nAnkunft: {orario}\nPersonen: {persone}\nName am Tisch: {lista}\n\nNenn am Eingang den Namen oben, das Team bringt dich zu deinem Tisch. Wenn sich Ankunftszeit oder Personenzahl ändern, schreib uns auf WhatsApp unter ${WA}.\n\nBis bald,\nNightlife Milan Concierge`,
     },
+    rifiuto_location: {
+      subject: 'Update zu deiner Reservierung im {locale} ({data})',
+      body: `Hallo {nome},\nleider hat die Location ({locale}) die Reservierungsanfrage für {evento} ({data}) abgelehnt, sodass wir die gewünschten Plätze nicht bestätigen können.\n\nWir haben die vollständige Rückerstattung des eingezogenen Betrags ({importo}) auf dein ursprünglich genutztes Zahlungsmittel bereits veranlasst. Je nach Bank oder Kartenanbieter ist die Gutschrift in der Regel innerhalb weniger Werktage sichtbar.\n\nEs tut uns leid für die Unannehmlichkeiten. Wenn du für denselben Abend eine andere Location in Betracht ziehen möchtest, antworte einfach auf diese E-Mail oder schreib uns auf WhatsApp unter ${WA}.\n\nViele Grüße,\nNightlife Milan Concierge`,
+    },
     segnalazione: {
       subject: 'Wichtige Info zu deiner Reservierung {ordine}',
       body: `Hallo {nome},\nwir haben eine wichtige Information zu deiner Reservierung für {evento} ({data}):\n\n[hier die Information eintragen]\n\nBei Fragen antworte einfach auf diese Nachricht oder schreib uns auf WhatsApp unter ${WA}.\n\nNightlife Milan Concierge`,
@@ -104,6 +121,10 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     tavolo: {
       subject: 'Mesa confirmada: {locale}, {data}',
       body: `Hola {nome}:\ntu mesa en {locale} para {evento} está confirmada.\n\nFecha: {data}\nLlegada: {orario}\nPersonas: {persone}\nNombre de la mesa: {lista}\n\nDa este nombre en la puerta y el equipo te acompañará a tu mesa. Si cambia la hora de llegada o el número de personas, escríbenos por WhatsApp al ${WA}.\n\nHasta pronto,\nNightlife Milan Concierge`,
+    },
+    rifiuto_location: {
+      subject: 'Actualización sobre tu reserva en {locale} ({data})',
+      body: `Hola {nome}:\nlamentablemente el local ({locale}) ha rechazado la solicitud de reserva para {evento} ({data}), por lo que no podemos confirmar las plazas solicitadas.\n\nYa hemos tramitado el reembolso íntegro del importe cobrado ({importo}) en el mismo método de pago que utilizaste. Según tu entidad bancaria, el abono suele reflejarse en unos pocos días laborables.\n\nSentimos las molestias. Si quieres valorar otro local para la misma noche, responde a este correo o escríbenos por WhatsApp al ${WA}.\n\nUn saludo,\nNightlife Milan Concierge`,
     },
     segnalazione: {
       subject: 'Aviso importante sobre tu reserva {ordine}',
@@ -153,7 +174,7 @@ export function templateLangForLocale(locale: string | null | undefined): CrmTem
 }
 
 export function fillTemplate(text: string, values: Record<string, string>): string {
-  return text.replace(/\{(nome|evento|locale|data|orario|persone|lista|ordine|documenti)\}/g, (_, key: string) =>
+  return text.replace(/\{(nome|evento|locale|data|orario|persone|lista|ordine|importo|documenti)\}/g, (_, key: string) =>
     (values[key] || '').trim() || '-',
   );
 }

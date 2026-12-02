@@ -522,7 +522,7 @@ export function classifyEcommerceRecovery(input: {
   const drafts: DraftEntry[] = [];
 
   for (const o of input.orders) {
-    if (o.status === 'paid') continue;
+    if (o.status === 'paid' || (o.status === 'cancelled' && Boolean(o.paidAt))) continue;
     const targetKey = targetKeyForOrder(o.id);
     const rawEmail = o.customer?.email || '';
     const validEmail = !isBlockedEmailRecipient(rawEmail) ? normalizeCustomerEmail(rawEmail) : '';

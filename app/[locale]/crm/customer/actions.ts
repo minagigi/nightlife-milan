@@ -8,8 +8,11 @@ import { updateCustomerProfile } from '@/lib/crmCustomer360';
 import { documentMetaPath, readDocumentMeta } from '@/lib/crmDocuments';
 import { isCustomerId } from '@/lib/crmIdentity';
 import {
+  confirmReservationDoneOrder,
   createManualCustomer,
+  rejectReservationAndRefundOrder,
   sendCustomerCommunication,
+  setOrderWorkMode,
   updateCustomerPipeline,
   updateOrderFulfillment,
   updateOrderOperational,
@@ -36,6 +39,98 @@ function customerPath(form: FormData): { id: string; path: string } {
 function done(path: string, notice: string): never {
   revalidatePath(path);
   redirect(`${path}?esito=${encodeURIComponent(notice)}`);
+}
+
+const SAFE_CODAS = new Set(['tutti', 'da_acquistare', 'da_inviare', 'completati', 'pipeline']);
+const SAFE_VISTAS = new Set(['ecommerce', 'paid', 'failed', 'abandoned', 'unrecoverable']);
+const SAFE_SUBS = new Set([
+  'all',
+  'paid',
+  'refunded',
+  'failed',
+  'abandoned_all',
+  'abandoned_checkout',
+  'abandoned_cart',
+  'unrecoverable_all',
+  'unrec_checkout',
+  'unrec_cart',
+]);
+
+function finishOrderAction(form: FormData, customerId: string, orderId: string, notice: string): never {
+  const base = crmBase(field(form, 'locale'));
+  const custPath = `${base}/customer/${customerId}`;
+  revalidatePath(base);
+  revalidatePath(custPath);
+
+  const originView = field(form, 'originView');
+  if (originView === 'board') {
+    const rawCoda = field(form, 'coda');
+    const coda = SAFE_CODAS.has(rawCoda) ? rawCoda : 'da_acquistare';
+    const sp = new URLSearchParams();
+    if (coda !== 'tutti') sp.set('coda', coda);
+    sp.set('esito', notice);
+    redirect(`${base}?${sp.toString()}`);
+  }
+  if (originView === 'paid_table') {
+    const rawVista = field(form, 'vista');
+    const rawSub = field(form, 'sub');
+    const vista = SAFE_VISTAS.has(rawVista) ? rawVista : 'ecommerce';
+    const sub = SAFE_SUBS.has(rawSub) ? rawSub : 'all';
+    const sp = new URLSearchParams();
+    if (vista !== 'ecommerce') sp.set('vista', vista);
+    if (sub !== 'all') sp.set('sub', sub);
+    sp.set('esito', notice);
+    redirect(`${base}?${sp.toString()}`);
+  }
+  redirect(`${custPath}?esito=${encodeURIComponent(notice)}${orderId ? `#ordine-${encodeURIComponent(orderId)}` : ''}`);
+}
+
+export async function setOrderWorkModeAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const { id } = customerPath(form);
+  const orderId = field(form, 'orderId');
+  const rawMode = field(form, 'workMode');
+  const workMode = rawMode === 'acquisto_completo' ? 'acquisto_completo' : 'solo_prenotazione';
+  await setOrderWorkMode(id, orderId, workMode);
+  const label =
+    workMode === 'solo_prenotazione'
+      ? 'Ordine impostato come sola prenotazione al locale'
+      : 'Ordine impostato come acquisto completo (biglietti, cena o tavolo)';
+  finishOrderAction(form, id, orderId, label);
+}
+
+export async function confirmReservationDoneAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const { id } = customerPath(form);
+  const orderId = field(form, 'orderId');
+  const notes = field(form, 'operatorNotes');
+  const res = await confirmReservationDoneOrder(id, orderId, notes ? { operatorNotes: notes } : undefined);
+  const notice = res.ok
+    ? `Prenotazione confermata per l'ordine ${orderId}. Nessuna notifica è stata inviata al cliente.`
+    : `Conferma non riuscita: ${res.error || 'errore'}`;
+  finishOrderAction(form, id, orderId, notice);
+}
+
+export async function rejectReservationAndRefundAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const { id } = customerPath(form);
+  const orderId = field(form, 'orderId');
+  const res = await rejectReservationAndRefundOrder({
+    customerId: id,
+    orderId,
+    customerEmailOverride: field(form, 'customerEmail') || undefined,
+    reasonNote: field(form, 'reasonNote') || undefined,
+    confirmAlreadyRefunded: form.get('confirmAlreadyRefunded') === 'on',
+  });
+  let notice: string;
+  if (!res.ok) {
+    notice = `Rifiuto/rimborso non completato per ${orderId}: ${res.error || 'errore'}`;
+  } else if (res.emailSent) {
+    notice = `Ordine ${orderId}: rimborso integrale registrato e email di rifiuto location inviata a ${res.effectiveEmail || 'cliente'}.`;
+  } else {
+    notice = `Ordine ${orderId}: rimborso su gateway eseguito, ma l'invio dell'email non è riuscito (${res.error || 'errore trasporto'}). Usa il pulsante 'Reinvia email rifiuto' per completare l'avviso al cliente.`;
+  }
+  finishOrderAction(form, id, orderId, notice);
 }
 
 export async function saveCustomerProfileAction(form: FormData): Promise<void> {

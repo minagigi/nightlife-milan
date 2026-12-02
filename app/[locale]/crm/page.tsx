@@ -30,7 +30,13 @@ import {
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
 import { buildCustomer360List, listCustomerIndex } from '@/lib/crmCustomer360';
-import { customerIdForIdentity } from '@/lib/crmIdentity';
+import {
+  effectiveFulfillmentStatus,
+  fulfillmentBadgeForOrder,
+  isReservationOnlyOrder,
+} from '@/lib/crmFulfillment';
+import { customerIdForIdentity, customerIdForOrder } from '@/lib/crmIdentity';
+import { formatOrderAmountForCustomer } from '@/lib/crmOperations';
 import CrmFulfillmentBoard, { parseCoda } from '@/components/crm/CrmFulfillmentBoard';
 import {
   CrmRecoveryFlow7dPanel,
@@ -59,6 +65,10 @@ import {
   reconcileCrmEcommerceAction,
   updateCrmOrderWhatsappGroupAction,
 } from './actions';
+import {
+  confirmReservationDoneAction,
+  rejectReservationAndRefundAction,
+} from './customer/actions';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 300;
@@ -74,6 +84,7 @@ type VistaTab = 'ecommerce' | 'paid' | 'failed' | 'abandoned' | 'unrecoverable' 
 type SubBucket =
   | 'all'
   | 'paid'
+  | 'refunded'
   | 'failed'
   | 'abandoned_all'
   | 'abandoned_checkout'
@@ -86,7 +97,7 @@ type SubBucket =
 type UnifiedEcommerceRow =
   | {
       kind: 'order';
-      bucket: 'paid' | 'failed' | 'abandoned_checkout' | 'unrecoverable_checkout';
+      bucket: 'paid' | 'refunded' | 'failed' | 'abandoned_checkout' | 'unrecoverable_checkout';
       sortIso: string;
       channels: Array<'single-pass' | 'venue'>;
       order: SinglePassOrder;
@@ -246,6 +257,7 @@ export default async function CrmPage({
     Object.prototype.hasOwnProperty.call(UNRECOVERABLE_REASON_META, val.slice('reason_'.length));
   const sub: SubBucket =
     rawSub === 'paid' ||
+    rawSub === 'refunded' ||
     rawSub === 'failed' ||
     rawSub === 'abandoned_all' ||
     rawSub === 'abandoned_checkout' ||
@@ -265,6 +277,7 @@ export default async function CrmPage({
 
   // Classify all e-commerce records across 100% of nightlifemilan.com
   const paidOrders = allOrders.filter((o) => o.status === 'paid');
+  const refundedPaidOrders = allOrders.filter((o) => o.status === 'cancelled' && Boolean(o.paidAt));
   const failedOrders = allOrders.filter((o) => o.status === 'payment_failed');
   const abandonedCarts = allCartDrafts.filter(
     (c) => !c.convertedOrderId && !c.clearedAt && c.items.length > 0,
@@ -350,15 +363,17 @@ export default async function CrmPage({
       const bucket =
         order.status === 'paid'
           ? 'paid'
-          : order.status === 'payment_failed'
-            ? 'failed'
-            : recoveryEntry?.recoverable
-              ? 'abandoned_checkout'
-              : 'unrecoverable_checkout';
+          : order.status === 'cancelled' && Boolean(order.paidAt)
+            ? 'refunded'
+            : order.status === 'payment_failed'
+              ? 'failed'
+              : recoveryEntry?.recoverable
+                ? 'abandoned_checkout'
+                : 'unrecoverable_checkout';
       return {
         kind: 'order',
         bucket,
-        sortIso: order.paidAt || order.failedAt || order.updatedAt || order.createdAt,
+        sortIso: order.stripe?.refundedAt || order.paidAt || order.failedAt || order.updatedAt || order.createdAt,
         channels: resolveOrderChannels(order.items),
         order,
         recoveryEntry,
@@ -398,6 +413,7 @@ export default async function CrmPage({
       }
     } else if (vista === 'ecommerce') {
       if (sub === 'paid' && row.bucket !== 'paid') return false;
+      if (sub === 'refunded' && row.bucket !== 'refunded') return false;
       if (sub === 'failed' && row.bucket !== 'failed') return false;
       if (
         sub === 'abandoned_all' &&
@@ -848,26 +864,29 @@ export default async function CrmPage({
               <div className="flex flex-wrap items-center gap-2">
                 {(vista === 'ecommerce'
                   ? ([
-                      { id: 'all', label: `Tutti (${unifiedRows.length})` },
-                      { id: 'paid', label: `Pagati (${paidOrders.length})` },
-                      { id: 'failed', label: `Falliti (${failedOrders.length})` },
+                      { id: 'all' as const, label: `Tutti (${unifiedRows.length})` },
+                      { id: 'paid' as const, label: `Pagati (${paidOrders.length})` },
+                      ...(refundedPaidOrders.length > 0
+                        ? [{ id: 'refunded' as const, label: `Rimborsati (${refundedPaidOrders.length})` }]
+                        : []),
+                      { id: 'failed' as const, label: `Falliti (${failedOrders.length})` },
                       {
-                        id: 'abandoned_all',
+                        id: 'abandoned_all' as const,
                         label: `Abbandonati Recuperabili (${recoverableCount})`,
                       },
                       {
-                        id: 'abandoned_checkout',
+                        id: 'abandoned_checkout' as const,
                         label: `Checkout Recuperabili (${recovery.metrics.recoverableCheckoutsCount})`,
                       },
                       {
-                        id: 'abandoned_cart',
+                        id: 'abandoned_cart' as const,
                         label: `Carrelli Recuperabili (${recovery.metrics.recoverableCartsCount})`,
                       },
                       {
-                        id: 'unrecoverable_all',
+                        id: 'unrecoverable_all' as const,
                         label: `Non Recuperabili (${unrecoverableCount})`,
                       },
-                    ] as const)
+                    ])
                   : vista === 'abandoned'
                     ? ([
                         {
@@ -1032,31 +1051,48 @@ export default async function CrmPage({
                               ? `Ciao ${o.customer.fullName}, abbiamo visto che il pagamento per il tuo ordine ${o.id} (${pkgSummaryShort}) su Nightlife Milan non e andato a buon fine. Puoi completarlo subito in sicurezza da qui: ${recoveryUrl}`
                               : `Ciao ${o.customer.fullName}, i tuoi posti per ${pkgSummaryShort} (ordine ${o.id}) su Nightlife Milan sono pronti per la conferma. Puoi completare il pagamento da qui: ${recoveryUrl}`;
 
+                        const fStatus = effectiveFulfillmentStatus(o);
+                        const isResOnly = isReservationOnlyOrder(o);
+                        const fBadge = fulfillmentBadgeForOrder(o, fStatus);
+                        const custId = customerIdByOrder.get(o.id) || customerIdForOrder(o);
+
                         const badgeConfig =
                           row.bucket === 'paid'
                             ? {
                                 label: 'ORDINE PAGATO',
                                 cls: 'bg-emerald-400 text-[#050505]',
                               }
-                            : row.bucket === 'failed'
-                              ? {
-                                  label: 'PAGAMENTO FALLITO',
-                                  cls: 'bg-rose-400 text-[#050505]',
-                                }
-                              : row.bucket === 'unrecoverable_checkout'
+                            : row.bucket === 'refunded'
+                              ? fStatus === 'rifiutata_location'
                                 ? {
-                                    label: 'CHECKOUT NON RECUPERABILE',
-                                    cls: 'bg-zinc-400 text-[#050505]',
+                                    label: 'RIFIUTATA LOCATION · RIMBORSATO',
+                                    cls: 'bg-rose-300 text-[#050505]',
                                   }
                                 : {
-                                    label:
-                                      o.status === 'expired'
-                                        ? 'CHECKOUT SCADUTO · RECUPERABILE'
-                                        : 'CHECKOUT ABBANDONATO · RECUPERABILE',
-                                    cls: 'bg-amber-300 text-[#050505]',
-                                  };
+                                    label: 'ORDINE RIMBORSATO',
+                                    cls: 'bg-zinc-300 text-[#050505]',
+                                  }
+                              : row.bucket === 'failed'
+                                ? {
+                                    label: 'PAGAMENTO FALLITO',
+                                    cls: 'bg-rose-400 text-[#050505]',
+                                  }
+                                : row.bucket === 'unrecoverable_checkout'
+                                  ? {
+                                      label: 'CHECKOUT NON RECUPERABILE',
+                                      cls: 'bg-zinc-400 text-[#050505]',
+                                    }
+                                  : {
+                                      label:
+                                        o.status === 'expired'
+                                          ? 'CHECKOUT SCADUTO · RECUPERABILE'
+                                          : 'CHECKOUT ABBANDONATO · RECUPERABILE',
+                                      cls: 'bg-amber-300 text-[#050505]',
+                                    };
                         const realOrderEmail = isBlockedEmailRecipient(o.customer.email)
-                          ? ''
+                          ? o.fulfillment?.rejectionEmailTo && !isBlockedEmailRecipient(o.fulfillment.rejectionEmailTo)
+                            ? o.fulfillment.rejectionEmailTo
+                            : ''
                           : o.customer.email;
 
                         return (
@@ -1068,6 +1104,21 @@ export default async function CrmPage({
                               >
                                 {badgeConfig.label}
                               </span>
+                              {(row.bucket === 'paid' || row.bucket === 'refunded') && isResOnly && (
+                                <span className="mt-1 block w-fit border border-[#E8C068]/60 bg-[#E8C068]/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#E8C068]">
+                                  Sola prenotazione
+                                </span>
+                              )}
+                              {fStatus === 'prenotazione_confermata' && (
+                                <span className="mt-1 block w-fit bg-emerald-300 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#050505]">
+                                  ✓ Lavoro fatto
+                                </span>
+                              )}
+                              {fBadge && row.bucket === 'paid' && fStatus !== 'prenotazione_confermata' && (
+                                <p className="mt-1 text-[11px] font-semibold text-amber-200">
+                                  {fBadge.label}
+                                </p>
+                              )}
                               <p className="mt-2 font-mono text-xs font-bold text-white">{o.id}</p>
                               <p className="font-mono text-[10px] text-white/50">
                                 PIN: {o.accessPin}
@@ -1080,7 +1131,12 @@ export default async function CrmPage({
                                   Pagato: {formatDateTime(o.paidAt)}
                                 </p>
                               )}
-                              {o.failedAt && row.bucket !== 'paid' && (
+                              {o.stripe?.refundedAt && (
+                                <p className="font-mono text-[11px] text-rose-300">
+                                  Rimborsato: {formatDateTime(o.stripe.refundedAt)}
+                                </p>
+                              )}
+                              {o.failedAt && row.bucket !== 'paid' && row.bucket !== 'refunded' && (
                                 <p className="font-mono text-[11px] text-rose-300">
                                   Fallito: {formatDateTime(o.failedAt)}
                                 </p>
@@ -1093,9 +1149,9 @@ export default async function CrmPage({
                                 {o.customer.fullName}
                                 {o.customer.age ? ` · ${o.customer.age} anni` : ''}
                               </p>
-                              {customerIdByOrder.get(o.id) && (
+                              {custId && (
                                 <a
-                                  href={`${crmPath}/customer/${customerIdByOrder.get(o.id)}#ordine-${o.id}`}
+                                  href={`${crmPath}/customer/${custId}#ordine-${o.id}`}
                                   className="mt-1 inline-flex min-h-[32px] items-center border border-[#E8C068]/70 px-2 text-[12px] font-bold text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]"
                                 >
                                   Scheda cliente 360 →
@@ -1151,10 +1207,10 @@ export default async function CrmPage({
 
                             {/* Col 4: Diagnostic / Attribution / Email Confirmation */}
                             <td className="max-w-[300px] p-3 align-top space-y-2">
-                              {row.bucket !== 'paid' && (
+                              {row.bucket !== 'paid' && row.bucket !== 'refunded' && (
                                 <CrmRowRecoveryStatusBox entry={row.recoveryEntry} />
                               )}
-                              {o.lastPaymentError && row.bucket !== 'paid' && (
+                              {o.lastPaymentError && row.bucket !== 'paid' && row.bucket !== 'refunded' && (
                                 <div className="border border-rose-400/50 bg-rose-950/45 p-2.5 text-rose-100">
                                   <p className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase text-rose-200">
                                     <XCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -1170,6 +1226,34 @@ export default async function CrmPage({
                                   <p className="mt-0.5 text-[11px] leading-snug text-rose-100">
                                     {o.lastPaymentError.message}
                                   </p>
+                                </div>
+                              )}
+
+                              {row.bucket === 'paid' && fStatus === 'prenotazione_confermata' && (
+                                <div className="border border-emerald-300/50 bg-emerald-950/45 p-2 text-[11px] text-emerald-100">
+                                  <p className="font-semibold text-emerald-200">
+                                    ✓ Prenotazione confermata al locale ({formatDateTime(o.fulfillment?.confirmedDoneAt)})
+                                  </p>
+                                  <p className="mt-0.5 text-[10px] text-emerald-200/80">
+                                    Nessuna notifica inviata al cliente finale
+                                  </p>
+                                </div>
+                              )}
+
+                              {row.bucket === 'refunded' && (
+                                <div className="border border-rose-400/45 bg-rose-950/35 p-2.5 text-[11px] text-rose-100 space-y-1">
+                                  <p className="font-semibold text-rose-200">
+                                    {fStatus === 'rifiutata_location'
+                                      ? `Location ha rifiutato · Rimborsati ${formatEurFromCents(o.stripe?.refundedCents || o.totalCents, 'it')}`
+                                      : `Ordine rimborsato (${formatEurFromCents(o.stripe?.refundedCents || o.totalCents, 'it')})`}
+                                  </p>
+                                  {fStatus === 'rifiutata_location' && (
+                                    <p className="text-[10px] text-rose-100/85">
+                                      {o.fulfillment?.rejectionEmailSentAt
+                                        ? `Email rifiuto inviata a ${o.fulfillment.rejectionEmailTo || realOrderEmail || 'cliente'} (${formatDateTime(o.fulfillment.rejectionEmailSentAt)})`
+                                        : `Email rifiuto NON ancora inviata${o.fulfillment?.rejectionEmailError ? `: ${o.fulfillment.rejectionEmailError}` : ''}`}
+                                    </p>
+                                  )}
                                 </div>
                               )}
 
@@ -1249,8 +1333,107 @@ export default async function CrmPage({
                                 )}
                               </div>
 
-                              {row.bucket !== 'paid' && (
+                              {row.bucket !== 'paid' && row.bucket !== 'refunded' && (
                                 <CrmRowRecoveryActions entry={row.recoveryEntry} locale={locale} />
+                              )}
+
+                              {row.bucket === 'paid' && isResOnly && fStatus === 'da_acquistare' && (
+                                <div className="space-y-2 border border-[#E8C068]/45 bg-[#E8C068]/10 p-2.5">
+                                  <p className="text-[10px] font-semibold uppercase tracking-wider text-[#E8C068]">
+                                    Sola prenotazione al locale
+                                  </p>
+                                  <form action={confirmReservationDoneAction}>
+                                    <input type="hidden" name="customerId" value={custId} />
+                                    <input type="hidden" name="locale" value={locale} />
+                                    <input type="hidden" name="orderId" value={o.id} />
+                                    <input type="hidden" name="originView" value="paid_table" />
+                                    <input type="hidden" name="vista" value={vista} />
+                                    <input type="hidden" name="sub" value={sub} />
+                                    <button
+                                      type="submit"
+                                      className="inline-flex min-h-[34px] w-full items-center justify-center gap-1.5 bg-emerald-400 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-emerald-300"
+                                    >
+                                      <CheckCircle2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                                      Conferma lavoro fatto
+                                    </button>
+                                  </form>
+                                  <p className="text-[10px] text-white/70">
+                                    Nessuna notifica viene inviata al cliente finale.
+                                  </p>
+                                  <details className="border-t border-white/15 pt-1.5">
+                                    <summary className="cursor-pointer select-none text-[11px] font-semibold text-rose-300 hover:text-rose-200">
+                                      ✕ Location ha rifiutato · Rimborsa + Email
+                                    </summary>
+                                    <form
+                                      action={rejectReservationAndRefundAction}
+                                      className="mt-2 space-y-2 border border-rose-400/45 bg-rose-950/45 p-2.5 text-[11px] text-white"
+                                    >
+                                      <input type="hidden" name="customerId" value={custId} />
+                                      <input type="hidden" name="locale" value={locale} />
+                                      <input type="hidden" name="orderId" value={o.id} />
+                                      <input type="hidden" name="originView" value="paid_table" />
+                                      <input type="hidden" name="vista" value={vista} />
+                                      <input type="hidden" name="sub" value={sub} />
+                                      <p className="text-[10px] text-rose-100">
+                                        Rimborsa {formatOrderAmountForCustomer(o)} e invia l&apos;email di rifiuto prenotazione.
+                                      </p>
+                                      <input
+                                        type="email"
+                                        name="customerEmail"
+                                        required
+                                        defaultValue={realOrderEmail}
+                                        placeholder="Email cliente obbligatoria"
+                                        aria-label={`Email cliente per ${o.id}`}
+                                        className="h-8 w-full border border-white/25 bg-black/60 px-2 text-xs text-white"
+                                      />
+                                      <input
+                                        type="text"
+                                        name="reasonNote"
+                                        placeholder="Nota interna (facoltativa)"
+                                        aria-label={`Nota interna rifiuto per ${o.id}`}
+                                        className="h-8 w-full border border-white/20 bg-black/40 px-2 text-xs text-white"
+                                      />
+                                      <button
+                                        type="submit"
+                                        className="inline-flex min-h-[34px] w-full items-center justify-center bg-rose-400 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-rose-300"
+                                      >
+                                        Conferma rifiuto e rimborsa
+                                      </button>
+                                    </form>
+                                  </details>
+                                </div>
+                              )}
+
+                              {fStatus === 'rifiutata_location' && !o.fulfillment?.rejectionEmailSentAt && (
+                                <form
+                                  action={rejectReservationAndRefundAction}
+                                  className="space-y-1.5 border border-rose-400/50 bg-rose-950/45 p-2.5"
+                                >
+                                  <input type="hidden" name="customerId" value={custId} />
+                                  <input type="hidden" name="locale" value={locale} />
+                                  <input type="hidden" name="orderId" value={o.id} />
+                                  <input type="hidden" name="originView" value="paid_table" />
+                                  <input type="hidden" name="vista" value={vista} />
+                                  <input type="hidden" name="sub" value={sub} />
+                                  <p className="text-[10px] font-semibold text-rose-200">
+                                    Rimborso eseguito · Reinvia email rifiuto
+                                  </p>
+                                  <input
+                                    type="email"
+                                    name="customerEmail"
+                                    required
+                                    defaultValue={realOrderEmail}
+                                    placeholder="Email cliente"
+                                    aria-label={`Email cliente reinvio per ${o.id}`}
+                                    className="h-8 w-full border border-white/25 bg-black/60 px-2 text-xs text-white"
+                                  />
+                                  <button
+                                    type="submit"
+                                    className="inline-flex min-h-[32px] w-full items-center justify-center bg-rose-400 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-rose-300"
+                                  >
+                                    Reinvia email rifiuto al cliente
+                                  </button>
+                                </form>
                               )}
 
                               {row.bucket === 'paid' && (

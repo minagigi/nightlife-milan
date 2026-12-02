@@ -497,11 +497,19 @@ export function effectiveLeadStage(
   const statuses = orders.map((o) => effectiveFulfillmentStatus(o, now)).filter(Boolean) as OrderFulfillmentStatus[];
   if (statuses.includes('da_acquistare')) return 'pagato_da_acquistare';
   if (statuses.includes('acquistato_da_inviare')) return 'biglietto_acquistato';
-  if (statuses.some((s) => s === 'inviato_cliente' || s === 'completato_storico' || s === 'non_richiesto')) {
+  if (
+    statuses.some(
+      (s) =>
+        s === 'inviato_cliente' ||
+        s === 'prenotazione_confermata' ||
+        s === 'completato_storico' ||
+        s === 'non_richiesto',
+    )
+  ) {
     return 'confermato_evaso';
   }
   if (orders.some((o) => o.status === 'awaiting_payment' || o.status === 'payment_failed')) return 'link_stripe_inviato';
-  if (statuses.length && statuses.every((s) => s === 'annullato')) return 'perso';
+  if (statuses.length && statuses.every((s) => s === 'annullato' || s === 'rifiutata_location')) return 'perso';
   return profile?.leadStage || (orders.length ? 'link_stripe_inviato' : 'nuovo_lead');
 }
 
@@ -599,6 +607,22 @@ export function buildCustomerTimeline(
     }
     if (o.status === 'expired') out.push({ at: o.stripe?.expiresAt || o.updatedAt, kind: 'scaduto', text: `Link o checkout scaduto senza pagamento (${o.id})`, orderId: o.id });
     if (o.fulfillment?.purchasedAt) out.push({ at: o.fulfillment.purchasedAt, kind: 'biglietto', text: `Biglietto acquistato al locale per ${o.id}`, orderId: o.id });
+    if (o.fulfillment?.confirmedDoneAt) {
+      out.push({
+        at: o.fulfillment.confirmedDoneAt,
+        kind: 'prenotazione',
+        text: `Prenotazione confermata al locale per ${o.id} (nessuna notifica al cliente)`,
+        orderId: o.id,
+      });
+    }
+    if (o.fulfillment?.rejectedByVenueAt) {
+      out.push({
+        at: o.fulfillment.rejectedByVenueAt,
+        kind: 'rifiuto_location',
+        text: `Prenotazione rifiutata dalla location per ${o.id}`,
+        orderId: o.id,
+      });
+    }
     for (const d of o.documents || []) out.push({ at: d.uploadedAt, kind: 'documento', text: `Documento caricato: ${d.filename}`, orderId: o.id });
     if (o.stripe?.refundedAt) out.push({ at: o.stripe.refundedAt, kind: 'rimborso', text: `Rimborso registrato per ${o.id}`, orderId: o.id });
   }

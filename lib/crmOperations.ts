@@ -7,6 +7,7 @@ import {
   isLeadStage,
   listCustomerIndex,
   profileIndexEntry,
+  readCustomerProfile,
   resolveCustomerIdForIdentity,
   updateCustomerProfile,
   upsertIndexEntries,
@@ -19,13 +20,25 @@ import {
   readDocumentMeta,
   signedDocumentUrl,
 } from '@/lib/crmDocuments';
-import { orderEventDate, orderHeadline } from '@/lib/crmFulfillment';
-import { customerIdForOrder } from '@/lib/crmIdentity';
+import {
+  effectiveFulfillmentStatus,
+  orderEventDate,
+  orderHeadline,
+} from '@/lib/crmFulfillment';
+import {
+  customerIdForOrder,
+  customerIdForIdentity,
+  isCustomerId,
+  normalizeCustomerEmail,
+} from '@/lib/crmIdentity';
 import {
   fillTemplate,
   isTemplateKind,
+  renderTemplate,
+  templateLangForLocale,
   type CrmTemplateKind,
 } from '@/lib/crmMessageTemplates';
+import { resolveCustomerRecoveryLocale } from '@/lib/crmRecoveryLocale';
 import {
   enqueueWhatsappOutboxItem,
   isBlockedWhatsappRecipient,
@@ -34,7 +47,7 @@ import {
 import { isBlockedEmailRecipient, sendAttendeeEmail } from '@/lib/emailTransport';
 import { readCrmDatabase } from '@/lib/crmStore';
 import { parseEventDateToIso } from '@/lib/eventDateParse';
-import { customerIdForIdentity, normalizeCustomerEmail } from '@/lib/crmIdentity';
+import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import {
   getOrderById,
   listAllCartDrafts,
@@ -43,10 +56,12 @@ import {
   readIndexedOrderSummariesOnly,
   saveOrder,
 } from '@/lib/single-pass/store';
+import { refundOrderOnStripe } from '@/lib/single-pass/stripe';
 import type {
   CrmOrderDocumentMeta,
   OrderFulfillmentStatus,
   OrderFulfillmentSupplier,
+  OrderFulfillmentWorkMode,
   SinglePassOrder,
 } from '@/lib/single-pass/types';
 
@@ -57,6 +72,8 @@ const FULFILLMENT_STATUSES = new Set<OrderFulfillmentStatus>([
   'da_acquistare',
   'acquistato_da_inviare',
   'inviato_cliente',
+  'prenotazione_confermata',
+  'rifiutata_location',
   'non_richiesto',
   'annullato',
   'completato_storico',
@@ -140,11 +157,13 @@ export async function updateOrderFulfillment(
   const saved = await saveOrder({
     ...order,
     fulfillment: {
+      ...(prev || {}),
       status,
       ...(SUPPLIERS.has(input.supplier as OrderFulfillmentSupplier) ? { supplier: input.supplier as OrderFulfillmentSupplier } : prev?.supplier ? { supplier: prev.supplier } : {}),
       externalReference: (input.externalReference ?? prev?.externalReference ?? '').slice(0, 200),
       supplierCostCents: input.supplierCost !== undefined ? parseEurToCents(input.supplierCost) : prev?.supplierCostCents ?? null,
       purchasedAt,
+      confirmedDoneAt: status === 'prenotazione_confermata' ? prev?.confirmedDoneAt || nowIso : prev?.confirmedDoneAt || null,
       sentToCustomerAt: status === 'inviato_cliente' ? prev?.sentToCustomerAt || nowIso : prev?.sentToCustomerAt || null,
       operatorNotes: (input.operatorNotes ?? prev?.operatorNotes ?? '').slice(0, 2000),
       updatedAt: nowIso,
@@ -155,6 +174,340 @@ export async function updateOrderFulfillment(
     await logActivity(groupCustomerId, 'stato', `Ordine ${orderId}: stato biglietto "${status.replace(/_/g, ' ')}"`, orderId);
   }
   return saved;
+}
+
+export async function setOrderWorkMode(
+  groupCustomerId: string,
+  orderId: string,
+  workMode: OrderFulfillmentWorkMode,
+): Promise<SinglePassOrder | null> {
+  const order = await getOrderById(orderId);
+  if (!order) return null;
+  const nowIso = new Date().toISOString();
+  const prev = order.fulfillment;
+  const fallbackStatus = effectiveFulfillmentStatus(order) || 'da_acquistare';
+  const saved = await saveOrder({
+    ...order,
+    fulfillment: {
+      ...(prev || { status: fallbackStatus, updatedAt: nowIso }),
+      status: prev?.status || fallbackStatus,
+      workMode,
+      updatedAt: nowIso,
+    },
+    updatedAt: nowIso,
+  });
+  const effectiveCustomerId = isCustomerId(groupCustomerId) ? groupCustomerId : customerIdForOrder(order);
+  await logActivity(
+    effectiveCustomerId,
+    'modalita',
+    `Ordine ${orderId}: modalità impostata su "${workMode === 'solo_prenotazione' ? 'sola prenotazione' : 'acquisto completo'}"`,
+    orderId,
+  );
+  return saved;
+}
+
+/**
+ * Conferma l'avvenuto lavoro fatto per un ordine di sola prenotazione.
+ * REGOLA TASSATIVA: non invia alcuna notifica (né Email né WhatsApp) al cliente finale.
+ */
+export async function confirmReservationDoneOrder(
+  groupCustomerId: string,
+  orderId: string,
+  opts?: { operatorNotes?: string },
+): Promise<{ ok: boolean; order?: SinglePassOrder; error?: string }> {
+  const order = await getOrderById(orderId);
+  if (!order) return { ok: false, error: 'Ordine non trovato' };
+  if (order.status !== 'paid') {
+    return { ok: false, error: 'Solo un ordine pagato può essere confermato come lavoro fatto' };
+  }
+  const nowIso = new Date().toISOString();
+  const prev = order.fulfillment;
+  const saved = await saveOrder({
+    ...order,
+    fulfillment: {
+      ...(prev || {}),
+      status: 'prenotazione_confermata',
+      workMode: 'solo_prenotazione',
+      confirmedDoneAt: prev?.confirmedDoneAt || nowIso,
+      supplierCostCents: typeof prev?.supplierCostCents === 'number' ? prev.supplierCostCents : 0,
+      ...(opts?.operatorNotes !== undefined ? { operatorNotes: opts.operatorNotes.slice(0, 2000) } : {}),
+      updatedAt: nowIso,
+    },
+    updatedAt: nowIso,
+  });
+  const effectiveCustomerId = isCustomerId(groupCustomerId) ? groupCustomerId : customerIdForOrder(order);
+  await updateCustomerProfile(effectiveCustomerId, (p) => {
+    p.leadStage = 'confermato_evaso';
+    p.leadStageManual = false;
+    p.leadStageUpdatedAt = nowIso;
+    p.activity.unshift({
+      at: nowIso,
+      kind: 'prenotazione',
+      text: `Prenotazione confermata al locale per ${order.id} (nessuna notifica inviata al cliente)`,
+      orderId: order.id,
+    });
+  });
+  return { ok: true, order: saved };
+}
+
+export function formatOrderAmountForCustomer(
+  order: SinglePassOrder,
+  opts?: { presentmentMinor?: number | null; currency?: string | null; eurCents?: number | null },
+): string {
+  const eurCents = typeof opts?.eurCents === 'number' && opts.eurCents > 0 ? opts.eurCents : order.totalCents;
+  const eurText = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(eurCents / 100);
+  const cur = (opts?.currency || order.presentmentCurrency || 'EUR').toUpperCase();
+  const presMinor =
+    typeof opts?.presentmentMinor === 'number' && opts.presentmentMinor > 0
+      ? opts.presentmentMinor
+      : order.presentmentTotalMinor;
+  if (cur !== 'EUR' && typeof presMinor === 'number' && presMinor > 0) {
+    return `${formatMinorCurrency(presMinor, cur, 'en')} (${eurText})`;
+  }
+  return eurText;
+}
+
+export type RejectReservationResult = {
+  ok: boolean;
+  alreadyRefunded?: boolean;
+  emailSent: boolean;
+  emailOutcome?: string;
+  effectiveEmail?: string;
+  refundedEurCents?: number;
+  refundId?: string;
+  needsConfirmAlreadyRefunded?: boolean;
+  error?: string;
+};
+
+/**
+ * Esito negativo per una prenotazione rifiutata dalla location:
+ * 1) valida l'email reale del cliente prima del rimborso;
+ * 2) rimborsa integralmente l'importo incassato sul gateway in modo idempotente;
+ * 3) aggiorna lo stato ordine a 'cancelled' + fulfillment 'rifiutata_location' (anti-race con webhook);
+ * 4) invia l'email nella lingua del cliente comunicando il rifiuto della location e il rimborso integrale.
+ */
+export async function rejectReservationAndRefundOrder(input: {
+  customerId: string;
+  orderId: string;
+  customerEmailOverride?: string;
+  reasonNote?: string;
+  confirmAlreadyRefunded?: boolean;
+}): Promise<RejectReservationResult> {
+  const order = await getOrderById(input.orderId);
+  if (!order) return { ok: false, emailSent: false, error: 'Ordine non trovato' };
+  if (order.status !== 'paid' && !order.paidAt) {
+    return {
+      ok: false,
+      emailSent: false,
+      error: 'Questo ordine non risulta incassato: nessun pagamento da rimborsare',
+    };
+  }
+
+  const effectiveCustomerId = isCustomerId(input.customerId) ? input.customerId : customerIdForOrder(order);
+  const profile = await readCustomerProfile(effectiveCustomerId);
+
+  const rawOverride = (input.customerEmailOverride || '').trim();
+  if (rawOverride && isBlockedEmailRecipient(rawOverride)) {
+    return {
+      ok: false,
+      emailSent: false,
+      error: 'Indirizzo email non valido: inserisci un recapito email reale del cliente',
+    };
+  }
+
+  const profileValidEmail = profile?.emails?.find((e) => !isBlockedEmailRecipient(e)) || '';
+  const candidateEmail =
+    (rawOverride ? normalizeCustomerEmail(rawOverride) : '') ||
+    (!isBlockedEmailRecipient(order.customer.email) ? normalizeCustomerEmail(order.customer.email) : '') ||
+    (profileValidEmail ? normalizeCustomerEmail(profileValidEmail) : '') ||
+    (order.fulfillment?.rejectionEmailTo && !isBlockedEmailRecipient(order.fulfillment.rejectionEmailTo)
+      ? normalizeCustomerEmail(order.fulfillment.rejectionEmailTo)
+      : '');
+
+  if (!candidateEmail || isBlockedEmailRecipient(candidateEmail)) {
+    return {
+      ok: false,
+      emailSent: false,
+      error: 'Manca un indirizzo email valido del cliente: inseriscilo nel campo email prima di procedere col rimborso',
+    };
+  }
+
+  const alreadyMarkedRejected =
+    order.status === 'cancelled' &&
+    order.fulfillment?.status === 'rifiutata_location' &&
+    (order.stripe?.refundedCents || 0) > 0;
+
+  if (alreadyMarkedRejected && order.fulfillment?.rejectionEmailSentAt) {
+    return {
+      ok: true,
+      alreadyRefunded: true,
+      emailSent: true,
+      emailOutcome: 'sent',
+      effectiveEmail: order.fulfillment.rejectionEmailTo || candidateEmail,
+      refundedEurCents: order.stripe?.refundedCents || order.totalCents,
+      refundId: order.stripe?.refundId || 'already_refunded',
+    };
+  }
+
+  let refundRes: Awaited<ReturnType<typeof refundOrderOnStripe>> | null = null;
+  if (!alreadyMarkedRejected) {
+    refundRes = await refundOrderOnStripe(order);
+    if (!refundRes.ok) {
+      return { ok: false, emailSent: false, error: refundRes.error };
+    }
+    if (refundRes.alreadyRefunded && !refundRes.wasCrmVenueRejection && !input.confirmAlreadyRefunded) {
+      return {
+        ok: false,
+        emailSent: false,
+        needsConfirmAlreadyRefunded: true,
+        error:
+          'Questo pagamento risultava già rimborsato manualmente fuori da questa procedura. Spunta la casella di conferma per registrare comunque il rifiuto della location e inviare l\'email al cliente.',
+      };
+    }
+  }
+
+  // Rilettura anti-race con eventuale webhook charge.refunded arrivato nel frattempo
+  const latest = (await getOrderById(order.id)) || order;
+  const nowIso = new Date().toISOString();
+  const prevF = latest.fulfillment;
+  const refundedEurCents = refundRes
+    ? refundRes.refundedEurCents
+    : latest.stripe?.refundedCents || latest.totalCents;
+  const refundId = refundRes ? refundRes.refundId : latest.stripe?.refundId || 'already_refunded';
+
+  let savedOrder = await saveOrder(
+    {
+      ...latest,
+      status: 'cancelled',
+      customer: isBlockedEmailRecipient(latest.customer.email)
+        ? { ...latest.customer, email: candidateEmail }
+        : latest.customer,
+      stripe: {
+        ...(latest.stripe || {}),
+        ...(refundRes?.paymentIntentId ? { paymentIntentId: refundRes.paymentIntentId } : {}),
+        ...(refundRes?.chargeId ? { chargeId: refundRes.chargeId } : {}),
+        refundedCents: Math.max(latest.stripe?.refundedCents || 0, refundedEurCents),
+        refundedAt: latest.stripe?.refundedAt || nowIso,
+        refundId,
+      },
+      fulfillment: {
+        ...(prevF || { updatedAt: nowIso }),
+        status: 'rifiutata_location',
+        workMode: 'solo_prenotazione',
+        rejectedByVenueAt: prevF?.rejectedByVenueAt || nowIso,
+        rejectionEmailTo: candidateEmail,
+        ...(input.reasonNote?.trim() ? { rejectionReasonNote: input.reasonNote.trim().slice(0, 1000) } : {}),
+        updatedAt: nowIso,
+      },
+      updatedAt: nowIso,
+    },
+    { allowLeavingPaid: true },
+  );
+
+  if (savedOrder.fulfillment?.rejectionEmailSentAt) {
+    return {
+      ok: true,
+      alreadyRefunded: Boolean(refundRes?.alreadyRefunded || alreadyMarkedRejected),
+      emailSent: true,
+      emailOutcome: 'sent',
+      effectiveEmail: savedOrder.fulfillment.rejectionEmailTo || candidateEmail,
+      refundedEurCents,
+      refundId,
+    };
+  }
+
+  const customerName = profile?.fullName || savedOrder.customer.fullName || 'Cliente';
+  const resolvedLocale = resolveCustomerRecoveryLocale({
+    recordLocale: savedOrder.locale || savedOrder.customer.spokenLanguages?.[0] || profile?.language,
+    chatLanguage: profile?.conciergeLead?.language || profile?.language || savedOrder.stripe?.metadata?.lingua,
+    phoneDigits: savedOrder.customer.whatsapp || profile?.phones?.[0],
+  });
+  const lang = templateLangForLocale(resolvedLocale);
+  const amountFormatted = formatOrderAmountForCustomer(savedOrder, {
+    presentmentMinor: refundRes?.refundedPresentmentMinor,
+    currency: refundRes?.currency,
+    eurCents: refundedEurCents,
+  });
+  const values = {
+    ...templateValuesForOrder(savedOrder, customerName),
+    importo: amountFormatted,
+  };
+  const rendered = renderTemplate('rifiuto_location', lang, values);
+  const emailHash = crypto.createHash('sha1').update(candidateEmail).digest('hex').slice(0, 8);
+
+  const mailRes = await sendAttendeeEmail({
+    to: candidateEmail,
+    subject: rendered.subject,
+    text: rendered.body,
+    html: emailHtml(rendered.body, []),
+    from: CUSTOMER_EMAIL_FROM,
+    replyTo: CUSTOMER_EMAIL_REPLY_TO,
+    idempotencyKey: `crm-venue-reject-mail-${savedOrder.id}-${emailHash}`,
+  });
+
+  const sentOk = mailRes.outcome === 'sent';
+  const emailErr = sentOk
+    ? null
+    : mailRes.error ||
+      (mailRes.outcome === 'dry_run'
+        ? 'Trasporto email non attivo in questo ambiente (dry_run)'
+        : 'Invio email non riuscito');
+
+  savedOrder = await saveOrder(
+    {
+      ...savedOrder,
+      fulfillment: {
+        ...(savedOrder.fulfillment || { status: 'rifiutata_location', updatedAt: nowIso }),
+        status: 'rifiutata_location',
+        workMode: 'solo_prenotazione',
+        rejectionEmailTo: mailRes.effectiveTo || candidateEmail,
+        rejectionEmailSentAt: sentOk ? nowIso : null,
+        rejectionEmailError: emailErr,
+        updatedAt: nowIso,
+      },
+      updatedAt: nowIso,
+    },
+    { allowLeavingPaid: true },
+  );
+
+  const commId = `com_${crypto.randomBytes(8).toString('hex')}`;
+  await updateCustomerProfile(effectiveCustomerId, (p) => {
+    if (!p.emails.includes(candidateEmail)) {
+      p.emails = [candidateEmail, ...p.emails];
+    }
+    p.communications.unshift({
+      id: commId,
+      at: nowIso,
+      channel: 'email',
+      template: 'rifiuto_location',
+      to: mailRes.effectiveTo || candidateEmail,
+      subject: rendered.subject,
+      text: rendered.body,
+      orderId: savedOrder.id,
+      documentIds: [],
+      outcome: mailRes.outcome,
+      error: emailErr,
+    });
+    p.activity.unshift({
+      at: nowIso,
+      kind: 'rifiuto_location',
+      text: `Location ha rifiutato la prenotazione ${savedOrder.id}: rimborsati ${amountFormatted}${
+        sentOk ? ` e avvisato ${mailRes.effectiveTo || candidateEmail}` : ` (invio email fallito: ${emailErr})`
+      }`.slice(0, 300),
+      orderId: savedOrder.id,
+    });
+  });
+
+  return {
+    ok: true,
+    alreadyRefunded: Boolean(refundRes?.alreadyRefunded || alreadyMarkedRejected),
+    emailSent: sentOk,
+    emailOutcome: mailRes.outcome,
+    effectiveEmail: mailRes.effectiveTo || candidateEmail,
+    refundedEurCents,
+    refundId,
+    ...(emailErr ? { error: emailErr } : {}),
+  };
 }
 
 export async function updateOrderOperational(
@@ -199,6 +552,7 @@ export function templateValuesForOrder(order: SinglePassOrder | null, fullName: 
     persone: order ? String(order.operational?.guestCount || order.totalHeadcount || '') : '',
     lista: order?.operational?.listOrTableName || order?.fulfillment?.externalReference || fullName,
     ordine: order?.id || '',
+    importo: order ? formatOrderAmountForCustomer(order) : '',
     documenti: '{documenti}',
   };
 }

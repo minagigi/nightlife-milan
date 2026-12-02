@@ -22,10 +22,92 @@ export const FULFILLMENT_LABELS: Record<OrderFulfillmentStatus, { label: string;
   da_acquistare: { label: 'Biglietto da acquistare', tone: 'urgent' },
   acquistato_da_inviare: { label: 'Acquistato, da inviare al cliente', tone: 'warn' },
   inviato_cliente: { label: 'Inviato al cliente', tone: 'ok' },
+  prenotazione_confermata: { label: 'Prenotazione confermata (lavoro fatto)', tone: 'ok' },
+  rifiutata_location: { label: 'Rifiutata dalla location e rimborsata', tone: 'urgent' },
   non_richiesto: { label: 'Nessun acquisto necessario', tone: 'muted' },
   annullato: { label: 'Annullato o rimborsato', tone: 'muted' },
   completato_storico: { label: 'Evento passato, archiviato', tone: 'muted' },
 };
+
+const HOLIDAY_OR_FULL_EVENT_RE =
+  /\b(?:capodanno|31\s*[/.-]\s*12|31\s+dicembre|new\s*year|\bnye\b|silvester|r[eé]veillon|nochevieja|natale|25\s*[/.-]\s*12|25\s+dicembre|christmas|cenone|gran\s+gal[aà]|single\s*pass|world\s+winter\s+week)\b/i;
+
+const FULL_TICKET_DINNER_TABLE_RE =
+  /\b(?:bigliett[oi]|tickets?|billets?|entradas?|prevendit[ae]|spending\s+budget|minimum\s+spend(?:ing)?|bronze|silver|gold|super\s*priv[eé]|bottigli[ae]|bottles?|cena\s+completa|cena\s+servita|cena\s+cantata|royal\s+buffet|all[- ]night|dinner\s+plac[eé]e)\b/i;
+
+const RESERVATION_ONLY_ITEM_RE =
+  /\b(?:booking\s*fee|concierge\s*fee|servizio\s+(?:di\s+)?concierg(?:e|erie)?(?:\s*(?:&|e)\s*booking)?|quota\s+prenotazione|solo\s+prenotazione|tavolo\s+d['’]appoggio|prenotazione\s+(?:aperitivo|cena|ristorante|tavolo))\b/i;
+
+/**
+ * Riconosce gli ordini in cui dobbiamo solo fare la prenotazione al locale (avendo incassato
+ * unicamente booking/concierge fee, senza biglietti, cena completa o tavolo completo).
+ */
+export function isReservationOnlyOrder(order: SinglePassOrder): boolean {
+  const mode = order.fulfillment?.workMode;
+  if (mode === 'solo_prenotazione') return true;
+  if (mode === 'acquisto_completo') return false;
+  if (
+    order.fulfillment?.status === 'prenotazione_confermata' ||
+    order.fulfillment?.status === 'rifiutata_location'
+  ) {
+    return true;
+  }
+
+  const meta = order.stripe?.metadata || {};
+  if (meta.solo_prenotazione === 'true') return true;
+  if (meta.solo_prenotazione === 'false') return false;
+
+  if (order.id.startsWith('NLM-SP-') || (!order.salesSource || order.salesSource === 'website_checkout')) {
+    return false;
+  }
+
+  if (meta.capodanno === 'true' || orderEventDate(order) === '2026-12-31') {
+    return false;
+  }
+
+  const combinedText = [
+    meta.evento || '',
+    meta.prodotto || '',
+    meta.prenotazione_da_fare || '',
+    order.operational?.eventName || '',
+    ...order.items.map((i) => `${i.title} ${i.venueName}`),
+  ].join(' ');
+
+  if (HOLIDAY_OR_FULL_EVENT_RE.test(combinedText) || FULL_TICKET_DINNER_TABLE_RE.test(combinedText)) {
+    return false;
+  }
+
+  const allItemsReservationFee =
+    order.items.length > 0 &&
+    order.items.every(
+      (item) => RESERVATION_ONLY_ITEM_RE.test(item.title) && item.unitTotalCents <= 15_000,
+    );
+  if (allItemsReservationFee) return true;
+
+  if (
+    (meta.prenotazione_fissa === 'true' || Boolean(meta.prenotazione_da_fare)) &&
+    order.items.every((item) => item.unitTotalCents <= 10_000)
+  ) {
+    return true;
+  }
+
+  if (order.subtotalBaseCents === 0 && order.feeCents > 0) {
+    return true;
+  }
+
+  return false;
+}
+
+export function fulfillmentBadgeForOrder(
+  order: SinglePassOrder,
+  status: OrderFulfillmentStatus | null,
+): { label: string; tone: string } | null {
+  if (!status) return null;
+  if (status === 'da_acquistare' && isReservationOnlyOrder(order)) {
+    return { label: 'Prenotazione da fare al locale', tone: 'urgent' };
+  }
+  return FULFILLMENT_LABELS[status];
+}
 
 export const SUPPLIER_LABELS: Record<OrderFulfillmentSupplier, string> = {
   xceed: 'Xceed',
@@ -44,7 +126,9 @@ export function effectiveFulfillmentStatus(
   order: SinglePassOrder,
   now: Date = new Date(),
 ): OrderFulfillmentStatus | null {
-  if (order.status === 'cancelled' && order.paidAt) return 'annullato';
+  if (order.status === 'cancelled' && order.paidAt) {
+    return order.fulfillment?.status === 'rifiutata_location' ? 'rifiutata_location' : 'annullato';
+  }
   if (order.status !== 'paid') return null;
   if (order.fulfillment?.status) return order.fulfillment.status;
   const days = daysUntilEvent(orderEventDate(order), now);
