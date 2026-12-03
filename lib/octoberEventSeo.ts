@@ -8,6 +8,7 @@ import { readOctoberEventCopy } from '@/lib/octoberEditorial';
 import { getRaConditionTexts } from '@/lib/october-events/raConditionsAdapter';
 import { buildSeoEventImagePack } from '@/lib/seoEventImages';
 import { isTerrazza21RegularNight } from '@/lib/terrazza21Nights';
+import { datedVenuePhotos } from '@/lib/verifiedVenuePhotos';
 
 const BASE_URL = 'https://nightlifemilan.com';
 
@@ -76,6 +77,7 @@ export function buildOctoberEventGraph(event: OctoberEventRecord, locale: Locale
     h3List: copy.sections.slice(0, 4).map((s) => s.heading),
     posterSrc: event.image.src,
     isHalloween: eventSlug.includes('halloween') || event.id.includes('halloween'),
+    ...datedVenuePhotos(event),
   });
   const venueAddress = event.venue.addressStatus==='source_conflict'?undefined:event.venue.structuredAddress;
   const offerRows = event.affiliateStatus === 'verified' && event.affiliateUrl

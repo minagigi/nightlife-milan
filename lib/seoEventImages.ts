@@ -845,7 +845,8 @@ export interface SeoEventImagePack {
     description: string;
     badgeLabel: string;
   };
-  gallery: [SeoImageItem, SeoImageItem, SeoImageItem, SeoImageItem];
+  /** Vuota solo con `hideGallery`. */
+  gallery: SeoImageItem[];
   schemaImages: Array<{
     '@type': 'ImageObject';
     url: string;
@@ -1234,6 +1235,8 @@ export function buildSeoEventImagePack(params: {
   customAssetKeys?: [string, string, string, string];
   /** Event-specific shot labels (e.g. party-only events with no dinner/show). */
   shotLabels?: [string, string, string, string];
+  /** Nessuna foto verificata di quel locale: galleria vuota, nello schema solo la locandina. */
+  hideGallery?: boolean;
 }): SeoEventImagePack {
   const pack = getSeoLocalePack(params.locale);
   const shots = params.shotLabels || pack.shots;
@@ -1255,7 +1258,9 @@ export function buildSeoEventImagePack(params: {
   const h3B = params.h3List[1] || h2B;
   const anchors: [string, string, string, string] = [params.h1, h2A, h3A, h3B];
 
-  const assetKeys = params.customAssetKeys || selectMasterAssetKeys(params.eventSlug, params.venueName, params.categorySlug);
+  const assetKeys: readonly string[] = params.hideGallery
+    ? []
+    : params.customAssetKeys || selectMasterAssetKeys(params.eventSlug, params.venueName, params.categorySlug);
 
   const venueCore = params.venueName.split('(')[0].trim().toLowerCase();
   const h1HasVenue = venueCore.length > 2 && params.h1.toLowerCase().includes(venueCore);
@@ -1302,7 +1307,7 @@ export function buildSeoEventImagePack(params: {
       shotLabel,
       assetKey,
     };
-  }) as [SeoImageItem, SeoImageItem, SeoImageItem, SeoImageItem];
+  });
 
   const origin = 'https://nightlifemilan.com';
   const safePosterSrc = typeof params.posterSrc === 'string' && params.posterSrc ? params.posterSrc : '/images/milan-nightclub-luxury-vip-champagne.webp';

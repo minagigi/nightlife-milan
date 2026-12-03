@@ -36,6 +36,7 @@ import { buildSeoEventImagePack } from '@/lib/seoEventImages';
 import { getOctoberEventSlug } from '@/lib/october-events/copy';
 import { getPublicImageDimensions } from '@/lib/imageDimensions';
 import { applyTerrazza21Copy, isTerrazza21RegularNight } from '@/lib/terrazza21Nights';
+import { datedVenuePhotos } from '@/lib/verifiedVenuePhotos';
 
 export default async function OctoberEventPage({
   event,
@@ -91,6 +92,7 @@ export default async function OctoberEventPage({
     h3List: copy.sections.slice(0, 4).map((s) => s.heading),
     posterSrc: event.image.src,
     isHalloween: eventSlug.includes('halloween') || event.id.includes('halloween'),
+    ...datedVenuePhotos(event),
   });
   const posterDims = getPublicImageDimensions(event.image.src, {
     width: event.image.width,
@@ -163,7 +165,9 @@ export default async function OctoberEventPage({
           id: `october-section-${idx}`,
           heading: sec.heading,
         })),
-        { id: 'october-gallery', heading: venueGalleryCopy.labels.gallery.replace('{venue}', event.venue.name) },
+        ...(seoPack.gallery.length > 0
+          ? [{ id: 'october-gallery', heading: venueGalleryCopy.labels.gallery.replace('{venue}', event.venue.name) }]
+          : []),
         { id: 'october-faq', heading: copy.headings.faq },
       ];
 
@@ -592,52 +596,54 @@ export default async function OctoberEventPage({
                 </section>
               ) : null}
 
-              <section
-                aria-labelledby="october-gallery"
-                data-october-gallery
-                data-seo-flow-gallery
-                className="space-y-6"
-              >
-                <div>
-                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
-                    {seoPack.eyebrow}
-                  </p>
-                  <h3
-                    id="october-gallery"
-                    className="mt-1 font-display text-2xl font-bold uppercase text-[#F6F1E7] sm:text-3xl"
-                  >
-                    {seoPack.sectionHeading}
-                  </h3>
-                  <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#C2B9AA]">
-                    {seoPack.sectionSubtitle}
-                  </p>
-                  <p className="mt-2 text-xs text-[#EAE3D5]">
-                    {seoPack.targetPrefix}: {seoPack.targetLabel} · {seoPack.outfitPrefix}: {seoPack.outfitLabel}
-                  </p>
-                </div>
-
-                <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-                  {seoPack.gallery.map((img, idx) => (
-                    <figure
-                      key={img.src}
-                      data-seo-flow-item={idx + 1}
-                      className="min-w-0"
+              {seoPack.gallery.length > 0 ? (
+                <section
+                  aria-labelledby="october-gallery"
+                  data-october-gallery
+                  data-seo-flow-gallery
+                  className="space-y-6"
+                >
+                  <div>
+                    <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
+                      {seoPack.eyebrow}
+                    </p>
+                    <h3
+                      id="october-gallery"
+                      className="mt-1 font-display text-2xl font-bold uppercase text-[#F6F1E7] sm:text-3xl"
                     >
-                      <div className="relative aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/16 bg-[#050505]">
-                        <img
-                          src={img.src}
-                          alt={img.alt}
-                          width={1080}
-                          height={1350}
-                          loading="lazy"
-                          decoding="async"
-                          className="block h-full w-full object-cover"
-                        />
-                      </div>
-                    </figure>
-                  ))}
-                </div>
-              </section>
+                      {seoPack.sectionHeading}
+                    </h3>
+                    <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#C2B9AA]">
+                      {seoPack.sectionSubtitle}
+                    </p>
+                    <p className="mt-2 text-xs text-[#EAE3D5]">
+                      {seoPack.targetPrefix}: {seoPack.targetLabel} · {seoPack.outfitPrefix}: {seoPack.outfitLabel}
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+                    {seoPack.gallery.map((img, idx) => (
+                      <figure
+                        key={img.src}
+                        data-seo-flow-item={idx + 1}
+                        className="min-w-0"
+                      >
+                        <div className="relative aspect-[4/5] w-full overflow-hidden border border-[#F6F1E7]/16 bg-[#050505]">
+                          <img
+                            src={img.src}
+                            alt={img.alt}
+                            width={1080}
+                            height={1350}
+                            loading="lazy"
+                            decoding="async"
+                            className="block h-full w-full object-cover"
+                          />
+                        </div>
+                      </figure>
+                    ))}
+                  </div>
+                </section>
+              ) : null}
 
               <figure
                 className="grid grid-cols-1 gap-6 border-t border-[#F6F1E7]/16 pt-8 lg:grid-cols-12 lg:items-center lg:gap-10"

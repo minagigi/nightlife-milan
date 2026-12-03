@@ -133,6 +133,7 @@ import { getPublicImageDimensions } from '@/lib/imageDimensions';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { getCapodannoCategoryCardPoster4x5 } from '@/lib/siteCardAssets4x5';
 import { buildSeoEventImagePack } from '@/lib/seoEventImages';
+import { weeklyVenuePhotoKeys } from '@/lib/verifiedVenuePhotos';
 import { compareEventDiscoveryItems, getEventDiscoveryItems } from '@/lib/eventDiscovery';
 import {
   buildEventQuickAnswer,
@@ -824,6 +825,7 @@ export default async function EventPage({ params }: Props) {
     const weeklyUrl = canonicalPageUrl(baseUrl, locale, `/events/${weeklyEvent.clubSlug}-${weeklyEvent.day}-${weeklyEvent.eventSlug}`);
     const weeklyWaHref = getConciergeBookingUrl(locale, `${weeklyEvent.name} · ${weeklyEvent.clubName}`, weeklyUrl);
     const isTerrazza21 = isTerrazza21Weekly(weeklyEvent);
+    const venuePhotoKeys = isTerrazza21 ? TERRAZZA21_ASSET_KEYS : weeklyVenuePhotoKeys(weeklyEvent);
     const priceText = (raw: string) =>
       isTerrazza21 ? terrazza21PriceLabel(raw, locale, getVenueUi35(locale).fromPrice) : raw;
     const weeklySeoImages = buildSeoEventImagePack({
@@ -842,7 +844,7 @@ export default async function EventPage({ params }: Props) {
       music: weeklyEvent.genres.join(' · '),
       dressCode,
       posterSrc: weeklyEvent.image,
-      ...(isTerrazza21 ? { customAssetKeys: TERRAZZA21_ASSET_KEYS } : {}),
+      ...(venuePhotoKeys ? { customAssetKeys: venuePhotoKeys } : {}),
     });
 
     // Generate JSON-LD
