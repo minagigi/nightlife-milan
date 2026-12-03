@@ -24,10 +24,13 @@ export default function LegalDocumentPage({
     { id: 'cookies', href: `${lp}/cookie-policy`, label: doc.navLabels.cookies },
     { id: 'refund', href: `${lp}/refund-policy`, label: doc.navLabels.refund },
   ];
-  const tocItems = doc.sections.map((section, idx) => ({
-    id: section.id || `sec-${idx + 1}`,
-    label: section.heading,
-  }));
+  const tocItems = [
+    { id: 'corporate-identity', label: doc.corporateBlockTitle },
+    ...doc.sections.map((section, idx) => ({
+      id: section.id || `sec-${idx + 1}`,
+      label: section.heading,
+    })),
+  ];
 
   return (
     <main className="min-h-screen w-full bg-[#050505] px-4 py-24 text-[#F6F1E7] sm:px-6 lg:px-8">
@@ -49,8 +52,9 @@ export default function LegalDocumentPage({
 
         {/* Corporate / Office Identity Card */}
         <section
+          id="corporate-identity"
           aria-label={doc.corporateBlockTitle}
-          className="border border-[#F6F1E7]/15 bg-[#0B0A09] p-6 sm:p-8"
+          className="scroll-mt-28 border border-[#F6F1E7]/15 bg-[#0B0A09] p-6 sm:p-8"
         >
           <h2 className="font-serif text-2xl font-bold text-[#F6F1E7]">
             {doc.corporateBlockTitle}
