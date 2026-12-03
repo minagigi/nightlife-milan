@@ -22,6 +22,17 @@ const JUSTME_ASSET_KEYS: AssetKeys = [
   'just-me-milano-party-01',
 ];
 
+/**
+ * Foto vere di Signorvino Navigli rifatte con Flow (3 dic 2026, richiesta dell'utente).
+ * Ordine secondo le etichette: esterno, sala, brindisi, spettacolo.
+ */
+const SIGNORVINO_ASSET_KEYS: AssetKeys = [
+  'signorvino-navigli-04',
+  'signorvino-navigli-03',
+  'signorvino-navigli-01',
+  'signorvino-navigli-02',
+];
+
 const PLAY_CLUB_ASSET_KEYS: AssetKeys = [
   'play-club-milano-interior-01',
   'play-club-milano-interior-03',
@@ -46,7 +57,6 @@ const WEEKLY_HIDDEN = new Set([
   'innocenti-evasioni-terrazza-triennale',
 ]);
 const DATED_HIDDEN_VENUES = new Set([
-  'v-signorvino-navigli',
   'v-museoscienza',
   'v-museo-duomo',
   'v-planetario',
@@ -67,6 +77,7 @@ export function datedVenuePhotos(
   event: Pick<OctoberEventRecord, 'id' | 'venue' | 'startISO' | 'officialName'>,
 ): VenuePhotoOptions {
   if (DATED_HIDDEN_VENUES.has(event.venue.id)) return { hideGallery: true };
+  if (event.venue.id === 'v-signorvino-navigli') return { customAssetKeys: SIGNORVINO_ASSET_KEYS };
   // Lo slug con «2027» prendeva le foto di Capodanno anche sulle serate successive.
   if (event.venue.id === 'v-justme' && event.startISO.startsWith('2027-') && !/capodanno/i.test(event.officialName)) {
     return { customAssetKeys: JUSTME_ASSET_KEYS };

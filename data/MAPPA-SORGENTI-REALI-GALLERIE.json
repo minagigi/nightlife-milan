@@ -15078,5 +15078,133 @@
     ],
     "arch_sim": 0.478,
     "mode": "wave0_verified_flow_4x5"
+  },
+  "signorvino-navigli-01": {
+    "club": "signorvino-navigli",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\sorgenti\\interno.jpg",
+    "raw_sha256": "603a87427292898a4d1fd337ee5ec30857156a8e421de7e8f870797c2f8012f9",
+    "raw_size": [
+      1280,
+      853
+    ],
+    "centering": [
+      0.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\pre\\signorvino-navigli-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.966
+  },
+  "signorvino-navigli-01.webp": {
+    "club": "signorvino-navigli",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\sorgenti\\interno.jpg",
+    "raw_sha256": "603a87427292898a4d1fd337ee5ec30857156a8e421de7e8f870797c2f8012f9",
+    "raw_size": [
+      1280,
+      853
+    ],
+    "centering": [
+      0.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\pre\\signorvino-navigli-01.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.966
+  },
+  "signorvino-navigli-02": {
+    "club": "signorvino-navigli",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\sorgenti\\interno.jpg",
+    "raw_sha256": "603a87427292898a4d1fd337ee5ec30857156a8e421de7e8f870797c2f8012f9",
+    "raw_size": [
+      1280,
+      853
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\pre\\signorvino-navigli-02.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.919
+  },
+  "signorvino-navigli-02.webp": {
+    "club": "signorvino-navigli",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\sorgenti\\interno.jpg",
+    "raw_sha256": "603a87427292898a4d1fd337ee5ec30857156a8e421de7e8f870797c2f8012f9",
+    "raw_size": [
+      1280,
+      853
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\pre\\signorvino-navigli-02.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.919
+  },
+  "signorvino-navigli-03": {
+    "club": "signorvino-navigli",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\sorgenti\\interno.jpg",
+    "raw_sha256": "603a87427292898a4d1fd337ee5ec30857156a8e421de7e8f870797c2f8012f9",
+    "raw_size": [
+      1280,
+      853
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\pre\\signorvino-navigli-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.914
+  },
+  "signorvino-navigli-03.webp": {
+    "club": "signorvino-navigli",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\sorgenti\\interno.jpg",
+    "raw_sha256": "603a87427292898a4d1fd337ee5ec30857156a8e421de7e8f870797c2f8012f9",
+    "raw_size": [
+      1280,
+      853
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\pre\\signorvino-navigli-03.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.914
+  },
+  "signorvino-navigli-04": {
+    "club": "signorvino-navigli",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\sorgenti\\esterno.jpg",
+    "raw_sha256": "e1941184c1a9a3f759edd6b57e35b8bb8bd31e012d43d70aeef3feb1a31753d7",
+    "raw_size": [
+      1280,
+      853
+    ],
+    "centering": [
+      0.66,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\pre\\signorvino-navigli-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.806
+  },
+  "signorvino-navigli-04.webp": {
+    "club": "signorvino-navigli",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\sorgenti\\esterno.jpg",
+    "raw_sha256": "e1941184c1a9a3f759edd6b57e35b8bb8bd31e012d43d70aeef3feb1a31753d7",
+    "raw_size": [
+      1280,
+      853
+    ],
+    "centering": [
+      0.66,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\pre\\signorvino-navigli-04.jpg",
+    "mode": "google_flow_nb21_full_bleed_3x4",
+    "arch_sim": 0.806
   }
 }

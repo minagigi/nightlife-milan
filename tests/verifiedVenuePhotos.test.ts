@@ -29,19 +29,20 @@ test('settimanali: foto del locale o nessuna galleria, solo i locali approvati',
   }
 });
 
-test('Signorvino: galleria vuota e nello schema la sola locandina', () => {
+test('Signorvino: quattro foto del locale su sei serate, locandina per prima nello schema', () => {
   const nights = events.filter((e) => e.venue.id === 'v-signorvino-navigli');
   assert.equal(nights.length, 6);
   for (const night of nights) {
     const p = pack(night);
-    assert.equal(p.gallery.length, 0);
-    assert.equal(p.schemaImages.length, 1);
+    assert.equal(p.gallery.length, 4);
+    assert.ok(p.gallery.every((g) => g.assetKey.startsWith('signorvino-navigli-') && masterExists(g.assetKey)));
+    assert.equal(p.schemaImages.length, 5);
     assert.ok(p.schemaImages[0].url.endsWith(night.image.src));
   }
 });
 
 test('Just Me 2027: foto Just Me su 43 serate, Capodanno e Ortodosso intatti', () => {
-  const touched = events.filter((e) => datedVenuePhotos(e).customAssetKeys);
+  const touched = events.filter((e) => e.venue.id === 'v-justme' && datedVenuePhotos(e).customAssetKeys);
   assert.equal(touched.length, 43);
   for (const e of touched) {
     assert.ok(e.venue.id === 'v-justme' && e.startISO.startsWith('2027-'));
@@ -53,7 +54,7 @@ test('Just Me 2027: foto Just Me su 43 serate, Capodanno e Ortodosso intatti', (
   assert.ok(!events.find((e) => e.id === '252712')!.image.src.includes('252712'));
 });
 
-test('galleria nascosta solo su Signorvino e tre musei', () => {
+test('galleria nascosta solo sui tre musei', () => {
   const hidden = new Set(events.filter((e) => datedVenuePhotos(e).hideGallery).map((e) => e.venue.id));
-  assert.deepEqual([...hidden].sort(), ['v-museo-duomo', 'v-museoscienza', 'v-planetario', 'v-signorvino-navigli']);
+  assert.deepEqual([...hidden].sort(), ['v-museo-duomo', 'v-museoscienza', 'v-planetario']);
 });
