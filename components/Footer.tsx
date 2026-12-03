@@ -2,7 +2,8 @@ import Link from '@/components/LocalizedLink';
 import NewsletterHub from './NewsletterHub';
 import Logo from './Logo';
 import FooterWhatsAppContact from './FooterWhatsAppContact';
-import { ENABLED_LOCALES, localePrefix, type LocaleCode } from '@/lib/i18n/locales';
+import FooterLanguageLinks from './FooterLanguageLinks';
+import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { getFooterCopy } from '@/lib/footerLocaleCopy';
 import { editorialValue, type EditorialFields } from '@/lib/editorialPresentation';
 import { footerMenuFromFields, resolveMenuItems, type FooterMenu } from '@/lib/editorialMenus';
@@ -311,20 +312,7 @@ export default function Footer({ lang, editorialFields = {} }: FooterProps) {
               <p>{renderBidiSafeTokens(defaults.brandOwnerLine2)}</p>
               <p>{renderBidiSafeTokens(defaults.addressLine3)}</p>
             </div>
-            <div className="flex flex-wrap justify-center lg:justify-end gap-x-3 gap-y-1 font-sans text-[13px] text-[#C2B9AA] lg:max-w-[50%]">
-              {ENABLED_LOCALES.map((l) => (
-                <Link
-                  key={l.code}
-                  href={localePrefix(l.code) || '/'}
-                  prefetch={false}
-                  lang={l.hreflang}
-                  className="inline-flex min-h-7 min-w-7 items-center justify-center px-1.5 hover:text-[#F6F1E7] transition-colors uppercase focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366]"
-                  aria-label={l.nativeName}
-                >
-                  {l.code}
-                </Link>
-              ))}
-            </div>
+            <FooterLanguageLinks currentLocale={lang} />
           </div>
         </div>
       </footer>

@@ -85,6 +85,22 @@ test('1) Footer in all 35 locales contains exact Magister Mida LLC, EIN 36-50718
       );
     }
   }
+
+  const footerSrc = fs.readFileSync(path.join(REPO_ROOT, 'components/Footer.tsx'), 'utf8');
+  const footerLangSrc = fs.readFileSync(
+    path.join(REPO_ROOT, 'components/FooterLanguageLinks.tsx'),
+    'utf8',
+  );
+  assert.ok(footerSrc.includes('<FooterLanguageLinks currentLocale={lang} />'));
+  assert.ok(footerLangSrc.includes('NEXT_LOCALE='), 'Footer language switcher must persist NEXT_LOCALE cookie');
+  assert.ok(
+    footerLangSrc.includes('link[rel="alternate"][hreflang='),
+    'Footer language switcher must resolve current-page hreflang alternates',
+  );
+  assert.ok(
+    footerLangSrc.includes('window.location.assign'),
+    'Footer language switcher must perform clean full navigation across [locale] layouts',
+  );
 });
 
 test('2, 3, 4) All 4 legal pages (Terms, Privacy, Cookies, Refund) cover all 35 locales natively with clauses 2.1-2.7, #2242 address, updated date & zero contradictions', () => {
