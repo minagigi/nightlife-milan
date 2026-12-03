@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { MessageCircle, Ticket } from 'lucide-react';
 import EventCoverHero from '@/components/EventCoverHero';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import Terrazza21BookingNotice from '@/components/Terrazza21BookingNotice';
 import EventVenueSection from '@/components/EventVenueSection';
 import CuratedSpecialEvents from '@/components/CuratedSpecialEvents';
 import EventMoneyPillarsStrip from '@/components/EventMoneyPillarsStrip';
@@ -34,6 +35,7 @@ import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { buildSeoEventImagePack } from '@/lib/seoEventImages';
 import { getOctoberEventSlug } from '@/lib/october-events/copy';
 import { getPublicImageDimensions } from '@/lib/imageDimensions';
+import { applyTerrazza21Copy, isTerrazza21RegularNight } from '@/lib/terrazza21Nights';
 
 export default async function OctoberEventPage({
   event,
@@ -46,7 +48,8 @@ export default async function OctoberEventPage({
   initialNow: string;
   children?: ReactNode;
 }) {
-  const copy = await readOctoberEventCopy(event, locale);
+  const copy = applyTerrazza21Copy(await readOctoberEventCopy(event, locale), event, locale);
+  const isTerrazza21 = isTerrazza21RegularNight(event);
   const hub = getOctoberHubCopy(locale);
   const prefix = localePrefix(locale);
   const date = formatOctoberEventDate(locale, event.startISO);
@@ -259,7 +262,11 @@ export default async function OctoberEventPage({
             </div>
           </div>
 
-          <BnplPaymentStrip locale={locale} placement="after-hero" />
+          {isTerrazza21 ? (
+            <Terrazza21BookingNotice locale={locale} />
+          ) : (
+            <BnplPaymentStrip locale={locale} placement="after-hero" />
+          )}
 
           {/* CAPITOLO 02 — CARTA CALDA #F6F1E7: Offerte, Biglietti & Prenotazione Immediata */}
           <section
@@ -267,18 +274,20 @@ export default async function OctoberEventPage({
             className="border-y border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]"
           >
             <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
-              <div
-                role="alert"
-                data-urgency-alert
-                className="border border-[#050505]/25 bg-[#EAE3D5] p-4 text-[#050505] sm:p-5"
-              >
-                <p className="text-xs font-extrabold uppercase tracking-wider text-[#050505] sm:text-sm">
-                  {scarcity.urgencyAlertTitle}
-                </p>
-                <p className="mt-1.5 text-sm leading-relaxed text-[#24201B]">
-                  {scarcity.urgencyAlertBody}
-                </p>
-              </div>
+              {isTerrazza21 ? null : (
+                <div
+                  role="alert"
+                  data-urgency-alert
+                  className="border border-[#050505]/25 bg-[#EAE3D5] p-4 text-[#050505] sm:p-5"
+                >
+                  <p className="text-xs font-extrabold uppercase tracking-wider text-[#050505] sm:text-sm">
+                    {scarcity.urgencyAlertTitle}
+                  </p>
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#24201B]">
+                    {scarcity.urgencyAlertBody}
+                  </p>
+                </div>
+              )}
 
               <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_360px] lg:items-start">
                 <div className="space-y-5">

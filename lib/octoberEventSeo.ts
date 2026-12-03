@@ -7,6 +7,7 @@ import type { OctoberEventRecord, OctoberEventCopy } from '@/lib/october-events/
 import { readOctoberEventCopy } from '@/lib/octoberEditorial';
 import { getRaConditionTexts } from '@/lib/october-events/raConditionsAdapter';
 import { buildSeoEventImagePack } from '@/lib/seoEventImages';
+import { isTerrazza21RegularNight } from '@/lib/terrazza21Nights';
 
 const BASE_URL = 'https://nightlifemilan.com';
 
@@ -86,6 +87,8 @@ export function buildOctoberEventGraph(event: OctoberEventRecord, locale: Locale
     && Date.parse(computedEndISO || event.startISO) < Date.now();
   const inLang = getLocaleDef(locale)?.hreflang || locale;
   const fullDesc = [copy.summary, ...getRaConditionTexts(locale, event.admissionConditions || [])].join(' ');
+  // Terrazza 21, serate regolari: l'evento resta nello schema senza Offer del biglietto singolo.
+  const withoutTicketOffer = isTerrazza21RegularNight(event);
   const primaryEntityId = offerRows.length ? eventId : `${canonical}#service`;
   const primaryEntityNode: Record<string, unknown> = offerRows.length
     ? {
@@ -112,7 +115,7 @@ export function buildOctoberEventGraph(event: OctoberEventRecord, locale: Locale
         performer: event.performers.length
           ? event.performers.map((performer) => ({ '@type': 'PerformingGroup', name: performer.name }))
           : [{ '@type': 'PerformingGroup', name: `${event.venue.name} Resident DJs` }],
-        offers: offerRows.map((offer) => ({
+        ...(withoutTicketOffer ? {} : { offers: offerRows.map((offer) => ({
           '@type': 'Offer',
           name: offer.name,
           price: offer.price,
@@ -120,7 +123,7 @@ export function buildOctoberEventGraph(event: OctoberEventRecord, locale: Locale
           availability: isPastOctoberEvent ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
           validFrom: '2026-09-01T00:00:00+02:00',
           url: (event.affiliateStatus === 'verified' && event.affiliateUrl ? offer.url : null) || canonical,
-        })),
+        })) }),
         mainEntityOfPage: { '@id': pageId },
       }
     : {

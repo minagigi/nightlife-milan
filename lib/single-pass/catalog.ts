@@ -5,6 +5,7 @@ import {
   isTemporarilyHiddenSinglePassVenueId,
 } from '@/lib/temporarilyHiddenVenues';
 import type { OctoberEventOffer, OctoberEventRecord } from '@/lib/october-events/types';
+import { isTerrazza21SingleTicket } from '@/lib/terrazza21Nights';
 import {
   THANKSGIVING_JUSTME_POSTER_SRC,
   THANKSGIVING_JUSTME_SLUGS_35,
@@ -6015,6 +6016,7 @@ export function getConfirmedSkusForInventoryEvent(
   const deduped = new Map<string, SinglePassSku>();
   event.offers.forEach((offer, idx) => {
     if (offer.availability !== 'available') return;
+    if (isTerrazza21SingleTicket(event, offer)) return;
     if (typeof offer.price !== 'number' || offer.price <= 0) return;
 
     const cleanGroupLabel = offer.name.replace(/\s*[-–]\s*[A-Z]?\d+\s*$/i, '').trim() || offer.name;
@@ -6065,6 +6067,7 @@ export function resolveCatalogSku(skuId: string, nowMs = Date.now()): SinglePass
   if (!isConfirmedUpcomingInventoryEvent(event, nowMs)) return null;
   const offer = event.offers[offerIndex];
   if (!offer || offer.availability !== 'available') return null;
+  if (isTerrazza21SingleTicket(event, offer)) return null;
   if (typeof offer.price !== 'number' || !Number.isFinite(offer.price) || offer.price <= 0) {
     return null;
   }

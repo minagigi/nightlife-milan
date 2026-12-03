@@ -1,5 +1,7 @@
 import CapodannoHubView from '@/components/CapodannoHubView';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import Terrazza21BookingNotice from '@/components/Terrazza21BookingNotice';
+import { isTerrazza21Weekly, TERRAZZA21_ASSET_KEYS, terrazza21PriceLabel } from '@/lib/terrazza21Nights';
 import CapodannoDetailView from '@/components/CapodannoDetailView';
 import ChristmasVoyaDetailView from '@/components/ChristmasVoyaDetailView';
 import OrthodoxNyeJustMeDetailView from '@/components/OrthodoxNyeJustMeDetailView';
@@ -821,6 +823,9 @@ export default async function EventPage({ params }: Props) {
 
     const weeklyUrl = canonicalPageUrl(baseUrl, locale, `/events/${weeklyEvent.clubSlug}-${weeklyEvent.day}-${weeklyEvent.eventSlug}`);
     const weeklyWaHref = getConciergeBookingUrl(locale, `${weeklyEvent.name} · ${weeklyEvent.clubName}`, weeklyUrl);
+    const isTerrazza21 = isTerrazza21Weekly(weeklyEvent);
+    const priceText = (raw: string) =>
+      isTerrazza21 ? terrazza21PriceLabel(raw, locale, getVenueUi35(locale).fromPrice) : raw;
     const weeklySeoImages = buildSeoEventImagePack({
       locale,
       eventSlug: `${weeklyEvent.clubSlug}-${weeklyEvent.day}-${weeklyEvent.eventSlug}`,
@@ -837,6 +842,7 @@ export default async function EventPage({ params }: Props) {
       music: weeklyEvent.genres.join(' · '),
       dressCode,
       posterSrc: weeklyEvent.image,
+      ...(isTerrazza21 ? { customAssetKeys: TERRAZZA21_ASSET_KEYS } : {}),
     });
 
     // Generate JSON-LD
@@ -873,14 +879,14 @@ export default async function EventPage({ params }: Props) {
                 addressCountry: 'IT',
               },
             },
-            offers: {
+            ...(isTerrazza21 ? {} : { offers: {
               '@type': 'Offer',
               url: weeklyEvent.xceedLink || weeklyWaHref,
               price: weeklyPrice,
               priceCurrency: 'EUR',
               availability: 'https://schema.org/InStock',
               validFrom: '2026-09-01T00:00:00+02:00',
-            },
+            } }),
             performer: {
               '@type': 'PerformingGroup',
               name: `${weeklyEvent.clubName} Resident DJs`,
@@ -952,7 +958,11 @@ export default async function EventPage({ params }: Props) {
           </div>
         </section>
 
-        <BnplPaymentStrip locale={locale} placement="after-hero" />
+        {isTerrazza21 ? (
+          <Terrazza21BookingNotice locale={locale} />
+        ) : (
+          <BnplPaymentStrip locale={locale} placement="after-hero" />
+        )}
 
         <PageContextualToc
           locale={locale}
@@ -982,7 +992,7 @@ export default async function EventPage({ params }: Props) {
                       {tr(locale, 'Aperitif', 'Aperitivo')}
                     </h3>
                     <p className="mt-1 font-display text-2xl font-extrabold text-[#050505]">
-                      {weeklyEvent.pricing.aperitif}
+                      {priceText(weeklyEvent.pricing.aperitif)}
                     </p>
                   </div>
                 )}
@@ -991,7 +1001,7 @@ export default async function EventPage({ params }: Props) {
                     {tr(locale, 'Club Entry', 'Ingresso Club')}
                   </h3>
                   <p className="mt-1 font-display text-2xl font-extrabold text-[#050505]">
-                    {weeklyEvent.pricing.club}
+                    {priceText(weeklyEvent.pricing.club)}
                   </p>
                 </div>
                 <div className="py-4 text-[#050505]">
@@ -999,7 +1009,7 @@ export default async function EventPage({ params }: Props) {
                     {tr(locale, 'VIP Tables', 'Tavoli VIP')}
                   </h3>
                   <p className="mt-1 font-display text-2xl font-extrabold text-[#050505]">
-                    {weeklyEvent.pricing.tables}
+                    {priceText(weeklyEvent.pricing.tables)}
                   </p>
                   <p className="mt-1 text-xs text-[#3D3830]">
                     {tr(
