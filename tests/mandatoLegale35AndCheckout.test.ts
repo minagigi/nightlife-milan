@@ -123,7 +123,7 @@ test('2, 3, 4) All 4 legal pages (Terms, Privacy, Cookies, Refund) cover all 35 
   );
   assert.equal(
     sec2.paragraphs[1],
-    "2.2 Con l'acquisto di un servizio sul sito (accesso, aperitivo, cena o tavolo), il cliente incarica Magister Mida LLC di acquistare il biglietto o effettuare la prenotazione in suo nome e per suo conto, presso la biglietteria ufficiale o il canale di prenotazione autorizzato del locale selezionato.",
+    "2.2 Con l'acquisto di un servizio sul sito (accesso, aperitivo, cena o tavolo), il cliente incarica Nightlife Milan (brand di Magister Mida LLC) di acquistare il biglietto o effettuare la prenotazione in suo nome e per suo conto, presso la biglietteria ufficiale o il canale di prenotazione autorizzato del locale selezionato.",
   );
   assert.equal(
     sec2.paragraphs[2],
@@ -227,7 +227,7 @@ test('2, 3, 4) All 4 legal pages (Terms, Privacy, Cookies, Refund) cover all 35 
 test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcceptedAt + termsVersion across checkout and resume /pay (zero real payments)', async () => {
   assert.equal(
     formatFullMandateCheckboxText35('it'),
-    'Incarico Magister Mida LLC (Nightlife Milan) di acquistare il biglietto o effettuare la prenotazione in mio nome e per mio conto e accetto i Termini e Condizioni.',
+    'Incarico Nightlife Milan (brand di Magister Mida LLC) di acquistare il biglietto o effettuare la prenotazione in mio nome e per mio conto e accetto i Termini e Condizioni.',
   );
 
   for (const loc of ALL_35_LOCALES) {
@@ -235,7 +235,7 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
     assert.ok(m, `Missing MANDATE_COPY_35 for ${loc}`);
     const full = formatFullMandateCheckboxText35(loc);
     assert.ok(
-      full.includes('Magister Mida LLC') && full.includes('(Nightlife Milan)'),
+      full.includes('Magister Mida LLC') && full.includes('Nightlife Milan') && !full.includes('(Nightlife Milan)'),
       `Missing entity in ${loc} checkbox`,
     );
     assert.ok(m.bookingFeeLabel.includes('Booking fee'), `Missing Booking fee in ${loc}`);
@@ -378,12 +378,12 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
     };
     assert.equal(jsonOk.ok, true);
     assert.ok(jsonOk.orderId);
-    assert.equal(jsonOk.termsVersion, '2026-12-04');
+    assert.equal(jsonOk.termsVersion, '2026-12-04.2');
     assert.ok(jsonOk.termsAcceptedAt);
 
     const savedOrder = await getOrderById(jsonOk.orderId);
     assert.ok(savedOrder);
-    assert.equal(savedOrder.termsVersion, '2026-12-04');
+    assert.equal(savedOrder.termsVersion, '2026-12-04.2');
     assert.ok(savedOrder.termsAcceptedAt);
     const parsedTs = Date.parse(savedOrder.termsAcceptedAt);
     assert.ok(parsedTs >= beforeMs - 1000 && parsedTs <= afterMs + 1000);
@@ -392,12 +392,12 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
     const summaries = await listAllOrderSummaries();
     const summary = summaries.find((s) => s.id === jsonOk.orderId);
     assert.ok(summary);
-    assert.equal(summary.termsVersion, '2026-12-04');
+    assert.equal(summary.termsVersion, '2026-12-04.2');
     assert.equal(summary.termsAcceptedAt, savedOrder.termsAcceptedAt);
 
     assert.ok(capturedStripeBodies.length >= 1);
     const piParams = new URLSearchParams(capturedStripeBodies[0]);
-    assert.equal(piParams.get('metadata[terms_version]'), '2026-12-04');
+    assert.equal(piParams.get('metadata[terms_version]'), '2026-12-04.2');
     assert.equal(piParams.get('metadata[terms_accepted_at]'), savedOrder.termsAcceptedAt);
 
     // 5d. Legacy unpaid order resumed via /pay requires termsAccepted and records it upon acceptance
@@ -438,7 +438,7 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
     const resumeJson2 = (await resumeAccept.json()) as { termsAccepted?: boolean };
     assert.equal(resumeJson2.termsAccepted, true);
     const updatedLegacy = await getOrderById(legacyOrder.id);
-    assert.equal(updatedLegacy?.termsVersion, '2026-12-04');
+    assert.equal(updatedLegacy?.termsVersion, '2026-12-04.2');
     assert.ok(updatedLegacy?.termsAcceptedAt);
   } finally {
     globalThis.fetch = origFetch;

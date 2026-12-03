@@ -1,6 +1,6 @@
 import { DEFAULT_LOCALE, type LocaleCode } from '@/lib/i18n/localeRegistry';
 
-export const CURRENT_TERMS_VERSION = '2026-12-04';
+export const CURRENT_TERMS_VERSION = '2026-12-04.2';
 
 export type MandateLocaleCopy = {
   checkboxBeforeLink: string;
@@ -16,7 +16,7 @@ export type MandateLocaleCopy = {
 export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = {
   it: {
     checkboxBeforeLink:
-      'Incarico Magister Mida LLC (Nightlife Milan) di acquistare il biglietto o effettuare la prenotazione in mio nome e per mio conto e accetto i ',
+      'Incarico Nightlife Milan (brand di Magister Mida LLC) di acquistare il biglietto o effettuare la prenotazione in mio nome e per mio conto e accetto i ',
     checkboxTermsLink: 'Termini e Condizioni',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Prezzo del locale',
@@ -28,7 +28,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   en: {
     checkboxBeforeLink:
-      'I instruct Magister Mida LLC (Nightlife Milan) to purchase the ticket or make the reservation in my name and on my behalf and I accept the ',
+      'I instruct Nightlife Milan (a brand of Magister Mida LLC) to purchase the ticket or make the reservation in my name and on my behalf and I accept the ',
     checkboxTermsLink: 'Terms & Conditions',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Venue price',
@@ -40,7 +40,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   es: {
     checkboxBeforeLink:
-      'Encargo a Magister Mida LLC (Nightlife Milan) comprar la entrada o efectuar la reserva en mi nombre y por mi cuenta y acepto los ',
+      'Encargo a Nightlife Milan (marca de Magister Mida LLC) comprar la entrada o efectuar la reserva en mi nombre y por mi cuenta y acepto los ',
     checkboxTermsLink: 'Términos y Condiciones',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Precio del local',
@@ -52,7 +52,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   fr: {
     checkboxBeforeLink:
-      'Je donne mandat à Magister Mida LLC (Nightlife Milan) d’acheter le billet ou d’effectuer la réservation en mon nom et pour mon compte et j’accepte les ',
+      'Je donne mandat à Nightlife Milan (marque de Magister Mida LLC) d’acheter le billet ou d’effectuer la réservation en mon nom et pour mon compte et j’accepte les ',
     checkboxTermsLink: 'Conditions Générales',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Prix de l’établissement',
@@ -64,7 +64,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   de: {
     checkboxBeforeLink:
-      'Ich beauftrage die Magister Mida LLC (Nightlife Milan), das Ticket oder die Reservierung in meinem Namen und für meine Rechnung zu erwerben bzw. vorzunehmen, und akzeptiere die ',
+      'Ich beauftrage Nightlife Milan (Marke der Magister Mida LLC), das Ticket oder die Reservierung in meinem Namen und für meine Rechnung zu erwerben bzw. vorzunehmen, und akzeptiere die ',
     checkboxTermsLink: 'Allgemeinen Geschäftsbedingungen',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Preis des Lokals',
@@ -76,7 +76,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   pt: {
     checkboxBeforeLink:
-      'Incumbido a Magister Mida LLC (Nightlife Milan) de adquirir o bilhete ou efetuar a reserva em meu nome e por minha conta e aceito os ',
+      'Incumbido a Nightlife Milan (marca da Magister Mida LLC) de adquirir o bilhete ou efetuar a reserva em meu nome e por minha conta e aceito os ',
     checkboxTermsLink: 'Termos e Condições',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Preço do estabelecimento',
@@ -88,7 +88,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   nl: {
     checkboxBeforeLink:
-      'Ik geef Magister Mida LLC (Nightlife Milan) opdracht om op mijn naam en voor mijn rekening het ticket te kopen of de reservering te plaatsen en ik ga akkoord met de ',
+      'Ik geef Nightlife Milan (merk van Magister Mida LLC) opdracht om op mijn naam en voor mijn rekening het ticket te kopen of de reservering te plaatsen en ik ga akkoord met de ',
     checkboxTermsLink: 'Algemene Voorwaarden',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Prijs van de locatie',
@@ -100,7 +100,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   ru: {
     checkboxBeforeLink:
-      'Поручаю компании Magister Mida LLC (Nightlife Milan) приобрести билет или оформить бронирование от моего имени и за мой счёт и принимаю ',
+      'Поручаю Nightlife Milan (бренд компании Magister Mida LLC) приобрести билет или оформить бронирование от моего имени и за мой счёт и принимаю ',
     checkboxTermsLink: 'Условия и положения',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Цена заведения',
@@ -112,7 +112,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   tr: {
     checkboxBeforeLink:
-      'Magister Mida LLC (Nightlife Milan) şirketini kendi adıma ve kendi hesabıma bilet satın almak veya rezervasyon yapmak üzere görevlendiriyor ve ',
+      'Nightlife Milan’ı (Magister Mida LLC markası) kendi adıma ve kendi hesabıma bilet satın almak veya rezervasyon yapmak üzere görevlendiriyor ve ',
     checkboxTermsLink: 'Şartlar ve Koşulları',
     checkboxAfterLink: ' kabul ediyorum.',
     venuePriceLabel: 'Mekân fiyatı',
@@ -124,7 +124,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   zh: {
     checkboxBeforeLink:
-      '我委托 Magister Mida LLC (Nightlife Milan) 以我的名义并代我购买门票或办理预订，并同意',
+      '我委托 Nightlife Milan（Magister Mida LLC 旗下品牌）以我的名义并代我购买门票或办理预订，并同意',
     checkboxTermsLink: '《条款与条件》',
     checkboxAfterLink: '。',
     venuePriceLabel: '场所价格',
@@ -136,7 +136,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   ar: {
     checkboxBeforeLink:
-      'أكلّف شركة Magister Mida LLC (Nightlife Milan) بشراء التذكرة أو إجراء الحجز باسمي ولحسابي وأوافق على ',
+      'أكلّف Nightlife Milan (علامة تجارية لشركة Magister Mida LLC) بشراء التذكرة أو إجراء الحجز باسمي ولحسابي وأوافق على ',
     checkboxTermsLink: 'الشروط والأحكام',
     checkboxAfterLink: '.',
     venuePriceLabel: 'سعر المكان',
@@ -148,7 +148,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   bg: {
     checkboxBeforeLink:
-      'Възлагам на Magister Mida LLC (Nightlife Milan) да закупи билета или да извърши резервацията от мое име и за моя сметка и приемам ',
+      'Възлагам на Nightlife Milan (марка на Magister Mida LLC) да закупи билета или да извърши резервацията от мое име и за моя сметка и приемам ',
     checkboxTermsLink: 'Общите условия',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Цена на заведението',
@@ -160,7 +160,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   hr: {
     checkboxBeforeLink:
-      'Dajem nalog društvu Magister Mida LLC (Nightlife Milan) da u moje ime i za moj račun kupi ulaznicu ili izvrši rezervaciju te prihvaćam ',
+      'Dajem nalog Nightlife Milan (marka društva Magister Mida LLC) da u moje ime i za moj račun kupi ulaznicu ili izvrši rezervaciju te prihvaćam ',
     checkboxTermsLink: 'Uvjete i odredbe',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cijena lokala',
@@ -172,7 +172,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   cs: {
     checkboxBeforeLink:
-      'Pověřuji společnost Magister Mida LLC (Nightlife Milan), aby mým jménem a na můj účet zakoupila vstupenku nebo provedla rezervaci, a přijímám ',
+      'Pověřuji Nightlife Milan (značka společnosti Magister Mida LLC), aby mým jménem a na můj účet zakoupila vstupenku nebo provedla rezervaci, a přijímám ',
     checkboxTermsLink: 'Obchodní podmínky',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cena podniku',
@@ -184,7 +184,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   da: {
     checkboxBeforeLink:
-      'Jeg giver Magister Mida LLC (Nightlife Milan) opdrag til at købe billetten eller foretage reservationen i mit navn og for min regning, og jeg accepterer ',
+      'Jeg giver Nightlife Milan (et varemærke tilhørende Magister Mida LLC) opdrag til at købe billetten eller foretage reservationen i mit navn og for min regning, og jeg accepterer ',
     checkboxTermsLink: 'Vilkår og betingelser',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Stedets pris',
@@ -196,7 +196,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   et: {
     checkboxBeforeLink:
-      'Annan ettevõttele Magister Mida LLC (Nightlife Milan) käsundi osta pilet või teha broneering minu nimel ja minu arvel ning nõustun dokumendiga ',
+      'Annan Nightlife Milanile (ettevõtte Magister Mida LLC kaubamärk) käsundi osta pilet või teha broneering minu nimel ja minu arvel ning nõustun dokumendiga ',
     checkboxTermsLink: 'Kasutustingimused',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Toimumiskoha hind',
@@ -208,7 +208,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   fi: {
     checkboxBeforeLink:
-      'Annan Magister Mida LLC:lle (Nightlife Milan) toimeksiannon ostaa lipun tai tehdä varauksen nimissäni ja lukuuni sekä hyväksyn ',
+      'Annan Nightlife Milanille (Magister Mida LLC:n brändi) toimeksiannon ostaa lipun tai tehdä varauksen nimissäni ja lukuuni sekä hyväksyn ',
     checkboxTermsLink: 'Käyttöehdot',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Tapahtumapaikan hinta',
@@ -220,7 +220,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   el: {
     checkboxBeforeLink:
-      'Αναθέτω στη Magister Mida LLC (Nightlife Milan) να αγοράσει το εισιτήριο ή να πραγματοποιήσει την κράτηση επ’ ονόματί μου και για λογαριασμό μου και αποδέχομαι τους ',
+      'Αναθέτω στο Nightlife Milan (σήμα της Magister Mida LLC) να αγοράσει το εισιτήριο ή να πραγματοποιήσει την κράτηση επ’ ονόματί μου και για λογαριασμό μου και αποδέχομαι τους ',
     checkboxTermsLink: 'Όρους και Προϋποθέσεις',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Τιμή χώρου',
@@ -232,7 +232,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   hu: {
     checkboxBeforeLink:
-      'Megbízom a Magister Mida LLC-t (Nightlife Milan), hogy a nevemben és a javamra megvásárolja a jegyet vagy elvégezze a foglalást, és elfogadom az ',
+      'Megbízom a Nightlife Milant (a Magister Mida LLC márkája), hogy a nevemben és a javamra megvásárolja a jegyet vagy elvégezze a foglalást, és elfogadom az ',
     checkboxTermsLink: 'Általános Szerződési Feltételeket',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Helyszín ára',
@@ -244,7 +244,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   ga: {
     checkboxBeforeLink:
-      'Tugaim sainordú do Magister Mida LLC (Nightlife Milan) an ticéad a cheannach nó an áirithint a dhéanamh i m’ainm agus thar mo cheann agus glacaim leis na ',
+      'Tugaim sainordú do Nightlife Milan (branda de chuid Magister Mida LLC) an ticéad a cheannach nó an áirithint a dhéanamh i m’ainm agus thar mo cheann agus glacaim leis na ',
     checkboxTermsLink: 'Téarmaí agus Coinníollacha',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Praghas an ionaid',
@@ -256,7 +256,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   lv: {
     checkboxBeforeLink:
-      'Uzdodu Magister Mida LLC (Nightlife Milan) manā vārdā un uz mana rēķina iegādāties biļeti vai veikt rezervāciju un piekrītu ',
+      'Uzdodu Nightlife Milan (Magister Mida LLC zīmols) manā vārdā un uz mana rēķina iegādāties biļeti vai veikt rezervāciju un piekrītu ',
     checkboxTermsLink: 'Noteikumiem un nosacījumiem',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Norises vietas cena',
@@ -268,7 +268,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   lt: {
     checkboxBeforeLink:
-      'Pavedu Magister Mida LLC (Nightlife Milan) mano vardu ir mano sąskaita nupirkti bilietą arba atlikti rezervaciją ir sutinku su ',
+      'Pavedu Nightlife Milan (Magister Mida LLC prekių ženklas) mano vardu ir mano sąskaita nupirkti bilietą arba atlikti rezervaciją ir sutinku su ',
     checkboxTermsLink: 'Taisyklėmis ir sąlygomis',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Vietos kaina',
@@ -280,7 +280,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   mt: {
     checkboxBeforeLink:
-      'Nagħti mandat lil Magister Mida LLC (Nightlife Milan) sabiex tixtri l-biljett jew tagħmel il-prenotazzjoni f’ismi u għan-nom tiegħi u naċċetta t-',
+      'Nagħti mandat lil Nightlife Milan (marka ta’ Magister Mida LLC) sabiex tixtri l-biljett jew tagħmel il-prenotazzjoni f’ismi u għan-nom tiegħi u naċċetta t-',
     checkboxTermsLink: 'Termini u Kundizzjonijiet',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Prezz tal-post',
@@ -292,7 +292,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   pl: {
     checkboxBeforeLink:
-      'Zlecam spółce Magister Mida LLC (Nightlife Milan) zakup biletu lub dokonanie rezerwacji w moim imieniu i na moją rzecz oraz akceptuję ',
+      'Zlecam Nightlife Milan (marka spółki Magister Mida LLC) zakup biletu lub dokonanie rezerwacji w moim imieniu i na moją rzecz oraz akceptuję ',
     checkboxTermsLink: 'Regulamin',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cena lokalu',
@@ -304,7 +304,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   ro: {
     checkboxBeforeLink:
-      'Împuternicesc Magister Mida LLC (Nightlife Milan) să cumpere biletul sau să efectueze rezervarea în numele și pe seama mea și accept ',
+      'Împuternicesc Nightlife Milan (marcă a Magister Mida LLC) să cumpere biletul sau să efectueze rezervarea în numele și pe seama mea și accept ',
     checkboxTermsLink: 'Termenii și Condițiile',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Prețul localului',
@@ -316,7 +316,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   sk: {
     checkboxBeforeLink:
-      'Poverujem spoločnosť Magister Mida LLC (Nightlife Milan), aby v mojom mene a na môj účet zakúpila vstupenku alebo vykonala rezerváciu, a prijímam ',
+      'Poverujem Nightlife Milan (značka spoločnosti Magister Mida LLC), aby v mojom mene a na môj účet zakúpila vstupenku alebo vykonala rezerváciu, a prijímam ',
     checkboxTermsLink: 'Obchodné podmienky',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cena podniku',
@@ -328,7 +328,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   sl: {
     checkboxBeforeLink:
-      'Družbi Magister Mida LLC (Nightlife Milan) naročam, da v mojem imenu in za moj račun kupi vstopnico ali opravi rezervacijo, ter sprejemam ',
+      'Nightlife Milan (znamka družbe Magister Mida LLC) naročam, da v mojem imenu in za moj račun kupi vstopnico ali opravi rezervacijo, ter sprejemam ',
     checkboxTermsLink: 'Splošne pogoje poslovanja',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cena lokala',
@@ -340,7 +340,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   sv: {
     checkboxBeforeLink:
-      'Jag ger Magister Mida LLC (Nightlife Milan) i uppdrag att köpa biljetten eller genomföra bokningen i mitt namn och för min räkning och jag godkänner ',
+      'Jag ger Nightlife Milan (ett varumärke som tillhör Magister Mida LLC) i uppdrag att köpa biljetten eller genomföra bokningen i mitt namn och för min räkning och jag godkänner ',
     checkboxTermsLink: 'Allmänna villkor',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Lokalens pris',
@@ -352,7 +352,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   no: {
     checkboxBeforeLink:
-      'Jeg gir Magister Mida LLC (Nightlife Milan) i oppdrag å kjøpe billetten eller foreta reservasjonen i mitt navn og for min regning, og jeg godtar ',
+      'Jeg gir Nightlife Milan (et varemerke som tilhører Magister Mida LLC) i oppdrag å kjøpe billetten eller foreta reservasjonen i mitt navn og for min regning, og jeg godtar ',
     checkboxTermsLink: 'Vilkår og betingelser',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Utestedets pris',
@@ -364,7 +364,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   is: {
     checkboxBeforeLink:
-      'Ég fel Magister Mida LLC (Nightlife Milan) umboð til að kaupa miðann eða bóka í mínu nafni og fyrir minn reikning og samþykki ',
+      'Ég fel Nightlife Milan (vörumerki Magister Mida LLC) umboð til að kaupa miðann eða bóka í mínu nafni og fyrir minn reikning og samþykki ',
     checkboxTermsLink: 'Skilmála',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Verð staðar',
@@ -376,7 +376,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   uk: {
     checkboxBeforeLink:
-      'Доручаю компанії Magister Mida LLC (Nightlife Milan) придбати квиток або здійснити бронювання від мого імені та за мій рахунок і приймаю ',
+      'Доручаю Nightlife Milan (бренд компанії Magister Mida LLC) придбати квиток або здійснити бронювання від мого імені та за мій рахунок і приймаю ',
     checkboxTermsLink: 'Умови та положення',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Ціна закладу',
@@ -388,7 +388,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   sq: {
     checkboxBeforeLink:
-      'Ngarkoj Magister Mida LLC (Nightlife Milan) të blejë biletën ose të kryejë rezervimin në emrin tim dhe për llogarinë time dhe pranoj ',
+      'Ngarkoj Nightlife Milan (markë e Magister Mida LLC) të blejë biletën ose të kryejë rezervimin në emrin tim dhe për llogarinë time dhe pranoj ',
     checkboxTermsLink: 'Kushtet dhe Afatet',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Çmimi i lokalit',
@@ -400,7 +400,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   sr: {
     checkboxBeforeLink:
-      'Dajem nalog kompaniji Magister Mida LLC (Nightlife Milan) da u moje ime i za moj račun kupi kartu ili izvrši rezervaciju i prihvatam ',
+      'Dajem nalog Nightlife Milan (brend kompanije Magister Mida LLC) da u moje ime i za moj račun kupi kartu ili izvrši rezervaciju i prihvatam ',
     checkboxTermsLink: 'Uslove korišćenja',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cena lokala',
@@ -412,7 +412,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   bs: {
     checkboxBeforeLink:
-      'Dajem nalog kompaniji Magister Mida LLC (Nightlife Milan) da u moje ime i za moj račun kupi kartu ili izvrši rezervaciju i prihvatam ',
+      'Dajem nalog Nightlife Milan (brend društva Magister Mida LLC) da u moje ime i za moj račun kupi kartu ili izvrši rezervaciju i prihvatam ',
     checkboxTermsLink: 'Uslove poslovanja',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Cijena objekta',
@@ -424,7 +424,7 @@ export const MANDATE_COPY_35: Readonly<Record<LocaleCode, MandateLocaleCopy>> = 
   },
   mk: {
     checkboxBeforeLink:
-      'Му давам налог на Magister Mida LLC (Nightlife Milan) да го купи билетот или да изврши резервација во мое име и за моја сметка и ги прифаќам ',
+      'Му давам налог на Nightlife Milan (бренд на Magister Mida LLC) да го купи билетот или да изврши резервација во мое име и за моја сметка и ги прифаќам ',
     checkboxTermsLink: 'Условите за користење',
     checkboxAfterLink: '.',
     venuePriceLabel: 'Цена на локалот',

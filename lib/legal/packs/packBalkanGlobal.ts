@@ -35,7 +35,7 @@ export const PACK_BALKAN_GLOBAL: Record<BalkanGlobalLocale, LegalLocaleBundle> =
       h2: '2. Priroda usluge i nalog za kupnju',
       p2: [
         `2.1 Nightlife Milan je marka pod kojom Magister Mida LLC, društvo s ograničenom odgovornošću (USA), pruža uslugu conciergea i pomoći pri rezervaciji. Magister Mida LLC ne organizira događaje i ne upravlja lokalima.`,
-        `2.2 Kupnjom usluge na stranici (ulaz, aperitivo, večera ili stol) klijent daje nalog i ovlašćuje Magister Mida LLC da u njegovo ime i za njegov račun kupi ulaznicu ili izvrši rezervaciju na službenoj blagajni ili putem ovlaštenog kanala rezervacije odabranog lokala.`,
+        `2.2 Kupnjom usluge na stranici (ulaz, aperitivo, večera ili stol) klijent daje nalog i ovlašćuje Nightlife Milan (marka društva Magister Mida LLC) da u njegovo ime i za njegov račun kupi ulaznicu ili izvrši rezervaciju na službenoj blagajni ili putem ovlaštenog kanala rezervacije odabranog lokala.`,
         `2.3 Ugovor koji se odnosi na ulaz, pića, večeru, stol i sam događaj sklapa se izravno između klijenta i lokala ili organizatora. Ugovor s društvom Magister Mida LLC odnosi se na uslugu conciergea, za koju društvo ostaje odgovorno.`,
         `2.4 Prije plaćanja zasebno su naznačeni: (a) cijena lokala ili blagajne, uključujući njihove eventualne naknade; (b) naknada za uslugu conciergea (Booking fee); (c) ukupan iznos. Iznos pod točkom (a) prima se radi izvršenja kupnje za račun klijenta i prosljeđuje se lokalu ili blagajni bez marže.`,
         `2.5 Klijent prima: (a) ulaznicu ili potvrdu, uz račun, fiskalni dokument ili fakturu, gdje je predviđeno, koje za svoju uslugu izdaju lokal, organizator ili blagajna; (b) zasebno, račun društva Magister Mida LLC isključivo za uslugu conciergea.`,
@@ -116,7 +116,7 @@ export const PACK_BALKAN_GLOBAL: Record<BalkanGlobalLocale, LegalLocaleBundle> =
       h2: '2. Narava storitve in naročilo nakupa',
       p2: [
         `2.1 Nightlife Milan je blagovna znamka, pod katero družba Magister Mida LLC, družba z omejeno odgovornostjo (USA), ponuja storitev concierge in pomoč pri rezervacijah. Magister Mida LLC ne organizira dogodkov in ne upravlja lokalov.`,
-        `2.2 Z nakupom storitve na spletnem mestu (vstop, aperitivo, večerja ali miza) stranka pooblasti in naroči družbi Magister Mida LLC, da v njenem imenu in za njen račun kupi vstopnico ali opravi rezervacijo pri uradni blagajni ali pooblaščenem rezervacijskem kanalu izbranega lokala.`,
+        `2.2 Z nakupom storitve na spletnem mestu (vstop, aperitivo, večerja ali miza) stranka pooblasti in naroči Nightlife Milan (znamka družbe Magister Mida LLC), da v njenem imenu in za njen račun kupi vstopnico ali opravi rezervacijo pri uradni blagajni ali pooblaščenem rezervacijskem kanalu izbranega lokala.`,
         `2.3 Pogodba glede vstopa, pijače, večerje, mize in dogodka je sklenjena neposredno med stranko in lokalom ali organizatorjem. Pogodba z družbo Magister Mida LLC zadeva storitev concierge, za katero družba ostaja odgovorna.`,
         `2.4 Pred plačilom so ločeno navedeni: (a) cena lokala ali blagajne, vključno z morebitnimi lastnimi provizijami; (b) nadomestilo za storitev concierge (Booking fee); (c) skupni znesek. Znesek pod točko (a) je prejet za izvedbo nakupa za račun stranke in je brez pribitka namenjen lokalu ali blagajni.`,
         `2.5 Stranka prejme: (a) vstopnico ali potrditev skupaj s potrdilom, davčnim dokumentom ali računom, kjer je predviden, ki ga za svojo storitev izda lokal, organizator ali blagajna; (b) ločeno račun družbe Magister Mida LLC izključno za storitev concierge.`,
@@ -197,7 +197,7 @@ export const PACK_BALKAN_GLOBAL: Record<BalkanGlobalLocale, LegalLocaleBundle> =
       h2: '2. Priroda usluge i nalog za kupovinu',
       p2: [
         `2.1 Nightlife Milan je brend pod kojim Magister Mida LLC, društvo sa ograničenom odgovornošću (USA), pruža concierge uslugu i pomoć pri rezervaciji. Magister Mida LLC ne organizuje događaje i ne upravlja lokalima.`,
-        `2.2 Kupovinom usluge na sajtu (ulaz, aperitivo, večera ili sto) klijent ovlašćuje i daje nalog kompaniji Magister Mida LLC da u njegovo ime i za njegov račun kupi kartu ili izvrši rezervaciju na zvaničnoj blagajni ili putem ovlašćenog kanala rezervacije izabranog lokala.`,
+        `2.2 Kupovinom usluge na sajtu (ulaz, aperitivo, večera ili sto) klijent ovlašćuje i daje nalog Nightlife Milan (brend kompanije Magister Mida LLC) da u njegovo ime i za njegov račun kupi kartu ili izvrši rezervaciju na zvaničnoj blagajni ili putem ovlašćenog kanala rezervacije izabranog lokala.`,
         `2.3 Ugovor koji se odnosi na ulaz, piće, večeru, sto i događaj zaključuje se direktno između klijenta i lokala ili organizatora. Ugovor sa Magister Mida LLC odnosi se na concierge uslugu, za koju kompanija ostaje odgovorna.`,
         `2.4 Pre plaćanja posebno su prikazani: (a) cena lokala ili blagajne, uključujući njihove eventualne provizije; (b) naknada za concierge uslugu (Booking fee); (c) ukupan iznos. Iznos pod tačkom (a) prima se radi izvršenja kupovine za račun klijenta i prosleđuje se lokalu ili blagajni bez marže.`,
         `2.5 Klijent dobija: (a) kartu ili potvrdu, uz priznanicu, fiskalni dokument ili fakturu, gde je predviđeno, izdate od strane lokala, organizatora ili blagajne za njihovu uslugu; (b) odvojeno, fakturu kompanije Magister Mida LLC isključivo za concierge uslugu.`,
@@ -278,7 +278,7 @@ export const PACK_BALKAN_GLOBAL: Record<BalkanGlobalLocale, LegalLocaleBundle> =
       h2: '2. Priroda usluge i nalog za kupovinu',
       p2: [
         `2.1 Nightlife Milan je brend pod kojim Magister Mida LLC, društvo s ograničenom odgovornošću (USA), pruža concierge uslugu i pomoć pri rezervaciji. Magister Mida LLC ne organizuje događaje i ne upravlja objektima.`,
-        `2.2 Kupovinom usluge na stranici (ulaz, aperitivo, večera ili sto) klijent ovlašćuje i daje nalog kompaniji Magister Mida LLC da u njegovo ime i za njegov račun kupi kartu ili izvrši rezervaciju na zvaničnoj blagajni ili putem ovlaštenog kanala rezervacije odabranog objekta.`,
+        `2.2 Kupovinom usluge na stranici (ulaz, aperitivo, večera ili sto) klijent ovlašćuje i daje nalog Nightlife Milan (brend društva Magister Mida LLC) da u njegovo ime i za njegov račun kupi kartu ili izvrši rezervaciju na zvaničnoj blagajni ili putem ovlaštenog kanala rezervacije odabranog objekta.`,
         `2.3 Ugovor koji se odnosi na ulaz, piće, večeru, sto i događaj zaključuje se direktno između klijenta i objekta ili organizatora. Ugovor sa Magister Mida LLC odnosi se na concierge uslugu, za koju kompanija ostaje odgovorna.`,
         `2.4 Prije plaćanja zasebno su prikazani: (a) cijena objekta ili blagajne, uključujući njihove eventualne provizije; (b) naknada za concierge uslugu (Booking fee); (c) ukupan iznos. Iznos pod tačkom (a) prima se radi izvršenja kupovine za račun klijenta i prosljeđuje se objektu ili blagajni bez marže.`,
         `2.5 Klijent dobija: (a) kartu ili potvrdu, uz priznanicu, fiskalni dokument ili fakturu, gdje je predviđeno, izdate od strane objekta, organizatora ili blagajne za njihovu uslugu; (b) odvojeno, fakturu kompanije Magister Mida LLC isključivo za concierge uslugu.`,
@@ -359,7 +359,7 @@ export const PACK_BALKAN_GLOBAL: Record<BalkanGlobalLocale, LegalLocaleBundle> =
       h2: '2. Природа на услугата и налог за купување',
       p2: [
         `2.1 Nightlife Milan е брендот под кој Magister Mida LLC, друштво со ограничена одговорност (USA), нуди консиерж услуга и помош при резервација. Magister Mida LLC не ги организира настаните и не управува со локалите.`,
-        `2.2 Со купување услуга на страницата (влез, аперитиво, вечера или маса), клиентот го овластува и му дава налог на Magister Mida LLC во негово име и за негова сметка да го купи билетот или да изврши резервација на официјалната билетарница или преку овластениот канал за резервација на избраниот локал.`,
+        `2.2 Со купување услуга на страницата (влез, аперитиво, вечера или маса), клиентот го овластува и му дава налог на Nightlife Milan (бренд на Magister Mida LLC) во негово име и за негова сметка да го купи билетот или да изврши резервација на официјалната билетарница или преку овластениот канал за резервација на избраниот локал.`,
         `2.3 Договорот за влез, пијалаци, вечера, маса и настан се склучува директно меѓу клиентот и локалот или организаторот. Договорот со Magister Mida LLC се однесува на консиерж услугата, за која компанијата останува одговорна.`,
         `2.4 Пред плаќањето одделно се прикажуваат: (a) цената на локалот или билетарницата, вклучително и нивните евентуални провизии; (b) надоместокот за консиерж услугата (Booking fee); (c) вкупниот износ. Износот од точка (a) се прима за извршување на купувањето за сметка на клиентот и е наменет за локалот или билетарницата без маржа.`,
         `2.5 Клиентот добива: (a) билет или потврда, заедно со сметка, фискален документ или фактура, каде што е предвидено, издадени од локалот, организаторот или билетарницата за нивната услуга; (b) одделно, фактура од Magister Mida LLC единствено за консиерж услугата.`,
@@ -440,7 +440,7 @@ export const PACK_BALKAN_GLOBAL: Record<BalkanGlobalLocale, LegalLocaleBundle> =
       h2: '2. Natyra e shërbimit dhe porosia e blerjes',
       p2: [
         `2.1 Nightlife Milan është marka nën të cilën Magister Mida LLC, shoqëri me përgjegjësi të kufizuar (USA), ofron shërbim concierge dhe asistencë për rezervime. Magister Mida LLC nuk organizon eventet dhe nuk menaxhon lokalet.`,
-        `2.2 Me blerjen e një shërbimi në faqe (hyrje, aperitivo, darkë ose tavolinë), klienti ngarkon dhe autorizon Magister Mida LLC të blejë biletën ose të kryejë rezervimin në emër të tij dhe për llogari të tij pranë biletarisë zyrtare ose kanalit të autorizuar të rezervimit të lokalit të përzgjedhur.`,
+        `2.2 Me blerjen e një shërbimi në faqe (hyrje, aperitivo, darkë ose tavolinë), klienti ngarkon dhe autorizon Nightlife Milan (markë e Magister Mida LLC) të blejë biletën ose të kryejë rezervimin në emër të tij dhe për llogari të tij pranë biletarisë zyrtare ose kanalit të autorizuar të rezervimit të lokalit të përzgjedhur.`,
         `2.3 Kontrata lidhur me hyrjen, pijet, darkën, tavolinën dhe eventin lidhet drejtpërdrejt ndërmjet klientit dhe lokalit ose organizatorit. Kontrata me Magister Mida LLC ka të bëjë me shërbimin concierge, për të cilin shoqëria mbetet përgjegjëse.`,
         `2.4 Para pagesës tregohen veçmas: (a) çmimi i lokalit ose i biletarisë, përfshirë komisionet e tyre eventuale; (b) shpërblimi i shërbimit concierge (Booking fee); (c) totali. Shuma sipas shkronjës (a) merret për të kryer blerjen për llogari të klientit dhe i destinohet lokalit ose biletarisë pa mbishmim.`,
         `2.5 Klienti merr: (a) biletën ose konfirmimin, bashkë me dëftesën, dokumentin tatimor ose faturën, kur parashikohet, të lëshuara nga lokali, organizatori ose biletaria për shërbimin e tyre; (b) veçmas, faturën e Magister Mida LLC vetëm për shërbimin concierge.`,
@@ -521,7 +521,7 @@ export const PACK_BALKAN_GLOBAL: Record<BalkanGlobalLocale, LegalLocaleBundle> =
       h2: '2. Hizmetin Niteliği ve Satın Alma Görevlendirmesi',
       p2: [
         `2.1 Nightlife Milan, bir limited şirket (USA) olan Magister Mida LLC’nin concierge ve rezervasyon destek hizmeti sunduğu markadır. Magister Mida LLC etkinlikleri organize etmez ve mekânları işletmez.`,
-        `2.2 Müşteri, siteden bir hizmet (giriş, aperitivo, akşam yemeği veya masa) satın alarak Magister Mida LLC’yi seçilen mekânın resmi gişesinden veya yetkili rezervasyon kanalından kendi adına ve kendi hesabına bilet satın almak ya da rezervasyon yapmak üzere görevlendirir ve yetkilendirir.`,
+        `2.2 Müşteri, siteden bir hizmet (giriş, aperitivo, akşam yemeği veya masa) satın alarak Nightlife Milan’ı (Magister Mida LLC markası) seçilen mekânın resmi gişesinden veya yetkili rezervasyon kanalından kendi adına ve kendi hesabına bilet satın almak ya da rezervasyon yapmak üzere görevlendirir ve yetkilendirir.`,
         `2.3 Giriş, içecekler, yemek, masa ve etkinliğe ilişkin sözleşme doğrudan müşteri ile mekân veya organizatör arasında kurulur. Magister Mida LLC ile kurulan sözleşme yalnızca şirketin sorumlu olduğu concierge hizmetini kapsar.`,
         `2.4 Ödeme öncesinde ayrı ayrı gösterilir: (a) varsa kendi komisyonları dahil mekân veya gişe fiyatı; (b) concierge hizmeti bedeli (Booking fee); (c) toplam tutar. (a) bendindeki tutar, müşteri hesabına satın alma işlemini gerçekleştirmek üzere tahsil edilir ve herhangi bir fiyat farkı eklenmeksizin mekâna veya gişeye aktarılır.`,
         `2.5 Müşteri şunları alır: (a) bilet veya onay ile birlikte, öngörüldüğü hallerde mekân, organizatör veya gişe tarafından kendi hizmetleri için düzenlenen makbuz, mali belge veya fatura; (b) ayrı olarak, yalnızca concierge hizmeti için Magister Mida LLC tarafından düzenlenen fatura.`,
@@ -602,7 +602,7 @@ export const PACK_BALKAN_GLOBAL: Record<BalkanGlobalLocale, LegalLocaleBundle> =
       h2: '2. 服务性质与购买委托',
       p2: [
         `2.1 Nightlife Milan 是美国有限责任公司 Magister Mida LLC 提供礼宾与预订协助服务所使用的品牌。Magister Mida LLC 不主办活动，也不经营场所。`,
-        `2.2 客户在网站上购买服务（入场、开胃酒、晚宴或卡座）即委托并授权 Magister Mida LLC 以客户名义并代客户本人，通过所选场所的官方售票处或授权预订渠道购买门票或办理预订。`,
+        `2.2 客户在网站上购买服务（入场、开胃酒、晚宴或卡座）即委托并授权 Nightlife Milan（Magister Mida LLC 旗下品牌）以客户名义并代客户本人，通过所选场所的官方售票处或授权预订渠道购买门票或办理预订。`,
         `2.3 有关入场、酒水消费、晚宴、卡座及活动本身的合同由客户与场所或主办方直接缔结。与 Magister Mida LLC 缔结的合同仅涉及礼宾服务，公司对该项礼宾服务承担责任。`,
         `2.4 付款前将分别列明：(a) 场所或售票处的价格（含其可能收取的手续费）；(b) 礼宾服务对价（Booking fee）；(c) 总金额。第 (a) 项款项系为代客户执行购买而收取，并原额转付予场所或售票处，不加收差价。`,
         `2.5 客户将收到：(a) 门票或预订确认函，以及场所、主办方或售票处就其服务按规定开具的收据、税务凭证或发票（如适用）；(b) 由 Magister Mida LLC 仅就礼宾服务另行开具的发票。`,
@@ -683,7 +683,7 @@ export const PACK_BALKAN_GLOBAL: Record<BalkanGlobalLocale, LegalLocaleBundle> =
       h2: '2. طبيعة الخدمة وتفويض الشراء',
       p2: [
         `2.1 Nightlife Milan هي العلامة التجارية التي تقدم من خلالها شركة Magister Mida LLC، وهي شركة ذات مسؤولية محدودة (USA)، خدمة الكونسيرج والمساعدة في الحجز. لا تنظم Magister Mida LLC الفعاليات ولا تدير الأماكن.`,
-        `2.2 عند شراء خدمة عبر الموقع (دخول أو أبيريتيفو أو عشاء أو طاولة)، يكلّف العميل شركة Magister Mida LLC ويفوضها بشراء التذكرة أو إجراء الحجز باسمه ولحسابه لدى شباك التذاكر الرسمي أو قناة الحجز المعتمدة للمكان المختار.`,
+        `2.2 عند شراء خدمة عبر الموقع (دخول أو أبيريتيفو أو عشاء أو طاولة)، يكلّف العميل Nightlife Milan (علامة تجارية لشركة Magister Mida LLC) ويفوضها بشراء التذكرة أو إجراء الحجز باسمه ولحسابه لدى شباك التذاكر الرسمي أو قناة الحجز المعتمدة للمكان المختار.`,
         `2.3 ينعقد العقد المتعلق بالدخول والمشروبات والعشاء والطاولة والفعالية مباشرةً بين العميل والمكان أو المنظم. أما العقد المبرم مع Magister Mida LLC فيتعلق بخدمة الكونسيرج التي تظل الشركة مسؤولة عنها.`,
         `2.4 قبل الدفع تُبيَّن بشكل منفصل: (أ) سعر المكان أو شباك التذاكر شاملاً أي رسوم خاصة بهما؛ (ب) مقابل خدمة الكونسيرج (Booking fee)؛ (ج) المبلغ الإجمالي. يُستلم المبلغ المذكور في البند (أ) لتنفيذ الشراء لحساب العميل ويُحوَّل بالكامل إلى المكان أو شباك التذاكر دون أي زيادة.`,
         `2.5 يستلم العميل: (أ) التذكرة أو تأكيد الحجز مرفقاً بالإيصال أو المستند الضريبي أو الفاتورة، متى كانت مقررة، الصادرة عن المكان أو المنظم أو شباك التذاكر مقابل خدمتهم؛ (ب) وبشكل منفصل، فاتورة Magister Mida LLC الخاصة بخدمة الكونسيرج فقط.`,
