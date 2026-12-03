@@ -374,6 +374,7 @@ const CONDITIONS_IT = [
   'Ingresso dedicato da Via Silvio Pellico 2 (Piazza del Duomo 21).',
   'In caso di ritardo non è garantito il recupero delle portate già servite.',
   'Allergie e intolleranze alimentari vanno comunicate obbligatoriamente entro e non oltre il 28 dicembre 2026.',
+  'I minori possono partecipare se accompagnati dai genitori; l’accesso avviene con voucher nominativo valido per il numero di ospiti confermati.',
   'La sera del 31 dicembre saranno presenti 9 varchi presidiati dalle forze dell’ordine intorno a Piazza del Duomo: presentarsi con almeno 45 minuti di anticipo.',
 ];
 
@@ -385,6 +386,7 @@ const CONDITIONS_EN = [
   'Guest entrance is via Via Silvio Pellico 2 (Piazza del Duomo 21).',
   'In case of late arrival, recovery of already served courses cannot be guaranteed.',
   'Allergies and dietary intolerances must be communicated no later than December 28, 2026.',
+  'Minors may attend when accompanied by their parents; guest entry is granted via the named voucher issued for the confirmed party size.',
   'On December 31, Piazza del Duomo operates 9 security checkpoints staffed by authorities: arrive at least 45 minutes in advance.',
 ];
 
@@ -431,6 +433,10 @@ const IT_PACK: TerrazzaLocalePack = {
     {
       q: 'Da dove si entra e con quanto anticipo arrivare a Piazza del Duomo il 31 dicembre?',
       a: 'L’ingresso ufficiale è da Via Silvio Pellico 2 (Piazza del Duomo 21). La notte del 31 dicembre Piazza del Duomo è presidiata da 9 varchi di sicurezza delle forze dell’ordine: è richiesto di presentarsi con almeno 45 minuti di anticipo rispetto all’orario della propria formula. In caso di ritardo non è garantito il recupero delle portate già servite.',
+    },
+    {
+      q: 'I minori possono partecipare al Capodanno a Terrazza Duomo 21?',
+      a: 'Sì, i minori possono partecipare alla serata di Capodanno se accompagnati dai genitori, prenotando la formula scelta per ciascun partecipante. L’accesso avviene con voucher nominativo valido per il numero di ospiti confermati.',
     },
   ],
   tiers: TIERS_IT,
@@ -481,6 +487,10 @@ const EN_PACK: TerrazzaLocalePack = {
     {
       q: 'Where is the entrance and how early should we arrive at Piazza del Duomo on Dec 31?',
       a: 'Guest access is via Via Silvio Pellico 2 (Piazza del Duomo 21). On December 31, Piazza del Duomo is protected by 9 official security checkpoints manned by authorities: arrive at least 45 minutes before your booking time. Late arrivals cannot be guaranteed recovery of previously served courses.',
+    },
+    {
+      q: 'Can minors attend New Year’s Eve at Terrazza Duomo 21?',
+      a: 'Yes, minors may attend New Year’s Eve when accompanied by their parents, with a per-person formula booked for each guest. Access is granted via the named voucher issued for the confirmed party size.',
     },
   ],
   tiers: TIERS_EN,

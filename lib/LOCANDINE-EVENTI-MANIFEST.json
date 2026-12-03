@@ -3716,25 +3716,25 @@
         ],
         "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
         "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
+        "layout_anchor": "bottom-editorial-lower-third",
         "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "e84f851a2c644659a179253b5da89bd7ab004a94b16eba02611ba61f2c6e9fd4",
-      "evaluated_sha256": "e84f851a2c644659a179253b5da89bd7ab004a94b16eba02611ba61f2c6e9fd4",
+      "sha256": "066d4f3ce8116209c6a088130c1c695d1d22345ae137a9c602fccc54bb299ee3",
+      "evaluated_sha256": "066d4f3ce8116209c6a088130c1c695d1d22345ae137a9c602fccc54bb299ee3",
       "venue_or_hub_key": "hub-terme-spa",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\justme-garda\\justme-garda_real_01.jpg",
-      "raw_sha256": "8db5d12a11172087291e644c6ec5dd8fa331d636f212e9ac121c07eace71ee8e",
+      "raw_real_photo": "D:\\nightlife milan\\optical-sources-verified\\qcterme-bormio\\qcterme-bormio-bagni-vecchi-real-01.jpg",
+      "raw_sha256": "cbbaea41594753fddc8473c3e59723b1b41bcfc857a6ea4f99faba6c9f756859",
       "raw_size": [
-        1024,
-        683
+        1920,
+        1080
       ],
       "centering": [
         0.5,
         0.44
       ],
-      "arch_sim": 0.8227,
+      "arch_sim": 0.7384,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -3915,13 +3915,13 @@
         "layout_anchor": "bottom-monolith-swiss-grid",
         "notes": "Derivato direttamente dai veri flyer ufficiali REPVBLIC (DEMON TIME, HOME, BURAKA): fotografia fashion rosso/nero + sans svizzero pesante, zero aquile d'oro, zero busti di marmo o corone"
       },
-      "design_score": 9.7,
+      "design_score": 9.6,
       "critic_verified": true,
-      "sha256": "43942b0f5ed13ae23406a956b047b2941bfbc4839f4ca87c13c45b53100426f5",
-      "evaluated_sha256": "43942b0f5ed13ae23406a956b047b2941bfbc4839f4ca87c13c45b53100426f5",
+      "sha256": "940b2413a30a29a4f37b9dc0c1a33dfaed8a36380eb89413c716190b726d9d5b",
+      "evaluated_sha256": "940b2413a30a29a4f37b9dc0c1a33dfaed8a36380eb89413c716190b726d9d5b",
       "venue_or_hub_key": "repvblic",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_10_salone_principale_led_griglia.jpg",
-      "raw_sha256": "7a44ea3d1539cafb7a3a1164d0c2fa8a51deb4396d130f1831fb00d88dcbc605",
+      "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\repvblic\\sorgenti\\rep_04_sala_monogramma_palco_dj.jpg",
+      "raw_sha256": "0af6916f674b74fc7d9c9825312b15521242ba4e41b609f0c649274913396d63",
       "raw_size": [
         2048,
         1365
@@ -3930,7 +3930,7 @@
         0.5,
         0.44
       ],
-      "arch_sim": 0.6978,
+      "arch_sim": 0.7743,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -5805,18 +5805,8 @@
     "october-2026/251336-partner-xceed.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "official_club_or_xceed_flyer:251336-partner-xceed",
-      "sha256": "767e2c5828aa76ffce0ab46d6ad88f3a37ada727e19d8c5b9a5efb63d9a933bf",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\just-me\\sorgenti\\jm_03_torre_branca_padiglione_parco.jpg",
-      "raw_sha256": "862259409e5f7c3626b4c7b768dc302b702d7c8dd15c8d4f2598d35ce44faaec",
-      "raw_size": [
-        2048,
-        1365
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.6815
+      "sha256": "2b637993f30f86d24aacc43418ea7331a1bbe9f41160ce321a4c721fafd3a521",
+      "evaluated_sha256": "2b637993f30f86d24aacc43418ea7331a1bbe9f41160ce321a4c721fafd3a521"
     },
     "october-2026/251337-partner-xceed.webp": {
       "source_kind": "official_flyer",
@@ -9687,8 +9677,8 @@
     "october-2026/252700-partner-xceed.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1",
-      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
-      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      "sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755",
+      "evaluated_sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755"
     },
     "october-2026/252701-partner-xceed.webp": {
       "source_kind": "official_flyer",
@@ -9759,8 +9749,8 @@
     "october-2026/252714-partner-xceed.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1",
-      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
-      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      "sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755",
+      "evaluated_sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755"
     },
     "october-2026/252718-partner-xceed.webp": {
       "source_kind": "official_flyer",
@@ -9789,8 +9779,8 @@
     "october-2026/252723-partner-xceed.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1",
-      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
-      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      "sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755",
+      "evaluated_sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755"
     },
     "october-2026/252724-partner-xceed.webp": {
       "source_kind": "official_flyer",
@@ -9837,8 +9827,8 @@
     "october-2026/252733-partner-xceed.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1",
-      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
-      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      "sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755",
+      "evaluated_sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755"
     },
     "october-2026/252737-partner-xceed.webp": {
       "source_kind": "official_flyer",
@@ -9849,8 +9839,8 @@
     "october-2026/252738-partner-xceed.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1",
-      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
-      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      "sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755",
+      "evaluated_sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755"
     },
     "october-2026/252740-partner-xceed.webp": {
       "source_kind": "official_flyer",
@@ -9891,8 +9881,8 @@
     "october-2026/252748-partner-xceed.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "https://xceed.me/en/milano/event/friday-night-754/252748/channel/nightlifemilan-1",
-      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
-      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      "sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755",
+      "evaluated_sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755"
     },
     "october-2026/252750-partner-xceed.webp": {
       "source_kind": "official_flyer",
@@ -9933,8 +9923,8 @@
     "october-2026/252757-partner-xceed.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "https://xceed.me/en/milano/event/friday-night-755/252757/channel/nightlifemilan-1",
-      "sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440",
-      "evaluated_sha256": "90133f569171c2048967c4d4d1bc436f3ccd35dc0f5b2af558217cef57e60440"
+      "sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755",
+      "evaluated_sha256": "2e250dfd94b57378829a458d022944b634a826bc9c9d3af1f6984e600f846755"
     },
     "october-2026/252758-partner-xceed.webp": {
       "source_kind": "official_flyer",

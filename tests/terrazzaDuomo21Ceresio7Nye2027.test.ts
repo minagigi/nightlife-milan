@@ -194,6 +194,17 @@ test('All 35 locales cover Terrazza Duomo 21 / MA.RE & Ceresio 7 closed with zer
     assert.ok(ui35.confirmationRefundNotice.length > 20);
   }
 
+  const tdIt = getTerrazzaDuomo21NyeContent('it');
+  const tdEn = getTerrazzaDuomo21NyeContent('en');
+  assert.ok(
+    tdIt.conditions?.some((c) => /minori possono partecipare se accompagnati dai genitori/i.test(c)),
+    'Missing accompanied minors condition in IT',
+  );
+  assert.ok(
+    tdEn.conditions?.some((c) => /Minors may attend when accompanied by their parents/i.test(c)),
+    'Missing accompanied minors condition in EN',
+  );
+
   assert.equal(
     formatFeeLabel35('it', 0.2, false),
     'Servizio di Conciergerie & Transaction Fees (20%) · consulenza concierge e pagamento elettronico',
@@ -402,10 +413,10 @@ test('Post-payment emails generate localized customer confirmation/refund notice
   assert.equal(custMail.to, 'giulia@example.com');
   assert.ok(custMail.html.includes('verifica della disponibilità col locale'));
   assert.ok(custMail.html.includes('rimborso completo'));
-  assert.ok(custMail.html.includes('Quota del locale (EUR)'));
-  assert.ok(custMail.html.includes('Servizio di Conciergerie &amp; Transaction Fees (20%) · consulenza concierge e pagamento elettronico') || custMail.html.includes('Servizio di Conciergerie & Transaction Fees (20%) · consulenza concierge e pagamento elettronico'));
-  assert.ok(custMail.text.includes('Quota del locale (EUR)'));
-  assert.ok(custMail.text.includes('Servizio di Conciergerie & Transaction Fees (20%) · consulenza concierge e pagamento elettronico'));
+  assert.ok(custMail.html.includes('Prezzo del locale (EUR)'));
+  assert.ok(custMail.html.includes('Corrispettivo del servizio di concierge (Booking fee)'));
+  assert.ok(custMail.text.includes('Prezzo del locale:'));
+  assert.ok(custMail.text.includes('Corrispettivo del servizio di concierge (Booking fee)'));
   assert.ok(custMail.html.includes('Via Silvio Pellico 2'));
   assert.ok(custMail.html.includes('Intolleranza al lattosio'));
   assert.equal(/\bstripe\b/i.test(custMail.html), false);
@@ -644,7 +655,11 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
     const partnerSavedOrder = await getOrderById(partnerOk.orderId);
     assert.ok(partnerSavedOrder);
     const partnerMail = buildSinglePassOrderEmail(partnerSavedOrder);
-    assert.equal(partnerMail.html.includes('Transaction Fees'), true, 'Partner +20% email must include Concierge & Transaction Fees row');
+    assert.equal(
+      partnerMail.html.includes('Corrispettivo del servizio di concierge (Booking fee)'),
+      true,
+      'Partner +20% email must include concierge booking fee row',
+    );
 
     // 7. T-031 New non-partner location checkout (channel: 'venue'): Barchetta Como 175€ + 20% (35€) = 210€
     const barchettaRes = await checkoutPost(
