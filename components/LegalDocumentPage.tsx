@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from '@/components/LocalizedLink';
+import PageContextualToc from '@/components/PageContextualToc';
 import { localePrefix } from '@/lib/i18n/locales';
 import {
   MAGISTER_MIDA_COMPANY,
@@ -23,6 +24,10 @@ export default function LegalDocumentPage({
     { id: 'cookies', href: `${lp}/cookie-policy`, label: doc.navLabels.cookies },
     { id: 'refund', href: `${lp}/refund-policy`, label: doc.navLabels.refund },
   ];
+  const tocItems = doc.sections.map((section, idx) => ({
+    id: section.id || `sec-${idx + 1}`,
+    label: section.heading,
+  }));
 
   return (
     <main className="min-h-screen w-full bg-[#050505] px-4 py-24 text-[#F6F1E7] sm:px-6 lg:px-8">
@@ -113,24 +118,35 @@ export default function LegalDocumentPage({
           ))}
         </nav>
 
+        {/* Contextual SSR Table of Contents */}
+        <PageContextualToc
+          locale={locale}
+          items={tocItems}
+          variant="compact"
+          className="[&>div]:px-0 [&>div]:py-0"
+        />
+
         {/* Legal Clauses */}
         <article className="space-y-6 border border-[#F6F1E7]/15 bg-[#0B0A09] p-6 sm:p-10">
-          {doc.sections.map((section, idx) => (
-            <section
-              key={section.id || `sec-${idx}`}
-              id={section.id}
-              className="scroll-mt-28 border-b border-[#F6F1E7]/10 pb-6 last:border-b-0 last:pb-0"
-            >
-              <h2 className="font-serif text-xl font-bold text-[#F6F1E7] sm:text-2xl">
-                {section.heading}
-              </h2>
-              <div className="mt-3 space-y-3 text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
-                {section.paragraphs.map((p, pIdx) => (
-                  <p key={pIdx}>{p}</p>
-                ))}
-              </div>
-            </section>
-          ))}
+          {doc.sections.map((section, idx) => {
+            const secId = section.id || `sec-${idx + 1}`;
+            return (
+              <section
+                key={secId}
+                id={secId}
+                className="scroll-mt-28 border-b border-[#F6F1E7]/10 pb-6 last:border-b-0 last:pb-0"
+              >
+                <h2 className="font-serif text-xl font-bold text-[#F6F1E7] sm:text-2xl">
+                  {section.heading}
+                </h2>
+                <div className="mt-3 space-y-3 text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
+                  {section.paragraphs.map((p, pIdx) => (
+                    <p key={pIdx}>{p}</p>
+                  ))}
+                </div>
+              </section>
+            );
+          })}
         </article>
       </div>
     </main>

@@ -26,6 +26,21 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       type: 'website',
       siteName: 'Nightlife Milan',
       locale: getLocaleDef(locale)?.ogLocale || 'en_US',
+      images: [
+        {
+          url: `${baseUrl}/images/events/cards-4x5/pillars/concierge-desk-card.webp`,
+          width: 1080,
+          height: 1350,
+          alt: doc.title,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: doc.metaTitle,
+      description: doc.metaDescription,
+      images: [`${baseUrl}/images/events/cards-4x5/pillars/concierge-desk-card.webp`],
+      site: '@nightlifemilan',
     },
   };
 }
