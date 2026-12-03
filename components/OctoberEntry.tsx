@@ -13,6 +13,7 @@ import { getCapodannoLocalizedEventContent } from '@/lib/capodanno/i18n';
 import { isRepvblicNyeSlug } from '@/lib/capodanno/repvblic35';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
+import { getCapodannoCategoryCardPoster4x5 } from '@/lib/siteCardAssets4x5';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 
@@ -392,22 +393,22 @@ export function HomeHalloweenAndCapodannoSections({
               {
                 href: capodannoPath(locale),
                 label: isIt ? `Tutti i ${OPEN_CAPODANNO_EVENTS_COUNT} Eventi Ufficiali ↗` : `All ${OPEN_CAPODANNO_EVENTS_COUNT} Official Events ↗`,
-                img: '/images/events/cards-4x5/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp',
+                img: getCapodannoCategoryCardPoster4x5('capodanno-2027'),
               },
               {
                 href: capodannoCategoryPath('capodanno-speciale', locale),
                 label: isIt ? '16 Speciali, Tram & Terme ↗' : '16 Special, Tram & Spa ↗',
-                img: '/images/events/cards-4x5/capodanno-2027-posters/capodanno-tram-storico-milano-atmosfera.webp',
+                img: getCapodannoCategoryCardPoster4x5('capodanno-speciale'),
               },
               {
                 href: capodannoCategoryPath('capodanno-lombardia', locale),
                 label: isIt ? 'Tutte le 12 Province ↗' : 'All 12 Provinces ↗',
-                img: '/images/events/cards-4x5/capodanno-2027-posters/capodanno-como-made-club-villa-erba-palace-hotel.webp',
+                img: getCapodannoCategoryCardPoster4x5('capodanno-lombardia'),
               },
               {
                 href: capodannoCategoryPath('capodanno-in-piazza', locale),
                 label: isIt ? 'Capodanno in Piazza Gratis ↗' : 'Free Public Squares ↗',
-                img: '/images/events/cards-4x5/capodanno-2027-posters/capodanno-piazza-duomo-milano.webp',
+                img: getCapodannoCategoryCardPoster4x5('capodanno-in-piazza'),
               },
             ].map((hub) => (
               <Link
@@ -422,7 +423,7 @@ export function HomeHalloweenAndCapodannoSections({
                     alt={hub.label}
                     width={1080}
                     height={1350}
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 320px"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 540px"
                     quality={92}
                     className="h-full w-full object-cover"
                   />

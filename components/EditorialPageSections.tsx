@@ -1012,7 +1012,7 @@ export default function EditorialPageSections({ locale, path }: Props) {
                   className="group relative block aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#050505]"
                 >
                   <Image
-                    src="/images/events/cards-4x5/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
+                    src="/images/pillars/capodanno-hub-gala-01.webp"
                     alt={isIt ? 'Capodanno a Milano 2027' : 'New Year’s Eve Milan 2027'}
                     fill
                     quality={92}
@@ -1188,32 +1188,32 @@ export default function EditorialPageSections({ locale, path }: Props) {
             {
               href: `${lp}/clubs`,
               label: `${v01.partnerClubsCta} ↗`,
-              img: '/images/events/cards-4x5/partner-clubs/just-me-milano.webp',
+              img: '/images/events/cards-4x5/hubs-typology/clubs-hub.webp',
             },
             {
               href: `${lp}/vip-tables`,
               label: `${v01.formulaVip} ↗`,
-              img: '/images/events/cards-4x5/pillars/vip-prive-bottles-card.webp',
+              img: '/images/events/cards-4x5/hubs-typology/vip-tables-hub.webp',
             },
             {
               href: `${lp}/bottle-prices`,
               label: isIt ? 'Listino Bottiglie ↗' : 'Bottle Prices ↗',
-              img: '/images/events/cards-4x5/partner-clubs/armani-prive-milano.webp',
+              img: '/images/events/cards-4x5/hubs-typology/bottle-prices-hub.webp',
             },
             {
               href: `${lp}/guides/${isIt ? 'speakeasy-nascosti-navigli' : 'hidden-speakeasies-navigli'}`,
               label: isIt ? '12 Speakeasy Segreti ↗' : '12 Secret Speakeasies ↗',
-              img: '/images/events/cards-4x5/pillars/speakeasy-secret-card.webp',
+              img: '/images/events/cards-4x5/hubs-typology/speakeasy-hub.webp',
             },
             {
               href: `${lp}/guides/${isIt ? 'intervista-sound-of-milan' : 'interview-sound-of-milan'}`,
               label: isIt ? '7 Interviste Insider ↗' : '7 Insider Interviews ↗',
-              img: '/images/events/cards-4x5/pillars/insider-interviews-card.webp',
+              img: '/images/events/cards-4x5/hubs-typology/interviews-hub.webp',
             },
             {
               href: `${lp}/events/special`,
               label: isIt ? 'Eventi Speciali ↗' : 'Special Events ↗',
-              img: '/images/events/cards-4x5/capodanno-2027-posters/capodanno-pineta-milano.webp',
+              img: '/images/events/cards-4x5/pillars/special-events-hub-card.webp',
             },
           ].map((item) => (
             <Link
@@ -1228,7 +1228,7 @@ export default function EditorialPageSections({ locale, path }: Props) {
                   alt={item.label}
                   width={1080}
                   height={1350}
-                  sizes="(max-width: 640px) 92vw, (max-width: 1200px) 33vw, 220px"
+                  sizes="(max-width: 640px) 92vw, (max-width: 1200px) 33vw, 420px"
                   quality={92}
                   loading="lazy"
                   decoding="async"

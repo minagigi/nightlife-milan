@@ -23,6 +23,7 @@ import {
   getCapodannoLocalizedEventContent,
 } from '@/lib/capodanno/i18n';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from '@/lib/capodanno/routes';
+import { getCapodannoCategoryCardPoster4x5 } from '@/lib/siteCardAssets4x5';
 import { orthodoxNyeJustMePath } from '@/lib/orthodox-nye/justme35';
 import { getNyeInternationalHubCards35 } from '@/lib/i18n/nyeInternationalHubCards35';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
@@ -662,10 +663,10 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             {(() => {
               const priorityHubCopy = getNyeInternationalHubCards35(locale);
               const priorityHubCards = [
-                { label: priorityHubCopy.nyeMasterLabel, href: capodannoCategoryPath('capodanno-2027', locale), img: '/images/events/cards-4x5/partner-clubs/55-milano.webp' },
-                { label: priorityHubCopy.nyeDinnerFamilyLabel, href: capodannoCategoryPath('capodanno-locali-cenone-milano', locale), img: '/images/events/cards-4x5/partner-clubs/carlsberg-ol-milano.webp' },
-                { label: priorityHubCopy.nyeClubsLabel, href: capodannoCategoryPath('capodanno-discoteche-milano', locale), img: '/images/events/cards-4x5/partner-clubs/the-club-milano.webp' },
-                { label: priorityHubCopy.guestListsLabel, href: `${lp}/guest-lists`, img: '/images/events/cards-4x5/pillars/vip-prive-bottles-card.webp' },
+                { label: priorityHubCopy.nyeMasterLabel, href: capodannoCategoryPath('capodanno-2027', locale), img: getCapodannoCategoryCardPoster4x5('capodanno-2027') },
+                { label: priorityHubCopy.nyeDinnerFamilyLabel, href: capodannoCategoryPath('capodanno-locali-cenone-milano', locale), img: getCapodannoCategoryCardPoster4x5('capodanno-locali-cenone-milano') },
+                { label: priorityHubCopy.nyeClubsLabel, href: capodannoCategoryPath('capodanno-discoteche-milano', locale), img: getCapodannoCategoryCardPoster4x5('capodanno-discoteche-milano') },
+                { label: priorityHubCopy.guestListsLabel, href: `${lp}/guest-lists`, img: '/images/events/cards-4x5/hubs-typology/guest-lists-hub.webp' },
               ];
               return (
                 <div className="mb-12 sm:mb-14">
@@ -689,7 +690,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
                             alt={card.label}
                             width={1080}
                             height={1350}
-                            sizes="(max-width: 640px) 92vw, (max-width: 1200px) 46vw, 340px"
+                            sizes="(max-width: 640px) 92vw, (max-width: 1200px) 46vw, 540px"
                             quality={92}
                             loading="lazy"
                             fetchPriority="low"
@@ -732,14 +733,14 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
             </h2>
             <div className="grid grid-cols-1 border-l border-t border-[#050505]/20 bg-[#FFFFFF] md:grid-cols-2 lg:grid-cols-4">
               {[
-                { label: homeCopy.categoryLabels[0], href: `${lp}/genres/techno`, img: '/images/events/cards-4x5/genres/techno-underground-card.webp' },
-                { label: homeCopy.categoryLabels[1], href: `${lp}/vip-tables`, img: '/images/events/cards-4x5/pillars/vip-prive-card.webp' },
-                { label: homeCopy.categoryLabels[2], href: `${lp}/aperitivo`, img: '/images/events/cards-4x5/partner-clubs/terrazza-21.webp' },
-                { label: homeCopy.categoryLabels[3], href: `${lp}/zones/navigli`, img: '/images/events/cards-4x5/zones/navigli-district-card.webp' },
-                { label: homeCopy.categoryLabels[4], href: `${lp}/zones/corso-como`, img: '/images/events/cards-4x5/zones/corso-como-district-card.webp' },
-                { label: homeCopy.categoryLabels[5], href: `${lp}/guides`, img: '/images/events/cards-4x5/pillars/guides-official-card.webp' },
-                { label: homeCopy.categoryLabels[6], href: `${lp}/concierge`, img: '/images/events/cards-4x5/pillars/concierge-desk-card.webp' },
-                { label: homeCopy.categoryLabels[7], href: `${lp}/clubs`, img: '/images/events/cards-4x5/partner-clubs/pineta-club-milano.webp' },
+                { label: homeCopy.categoryLabels[0], href: `${lp}/genres/techno`, img: '/images/events/cards-4x5/hubs-typology/genre-techno-hub.webp' },
+                { label: homeCopy.categoryLabels[1], href: `${lp}/vip-tables`, img: '/images/events/cards-4x5/hubs-typology/vip-prive-hub.webp' },
+                { label: homeCopy.categoryLabels[2], href: `${lp}/aperitivo`, img: '/images/events/cards-4x5/hubs-typology/aperitivo-hub.webp' },
+                { label: homeCopy.categoryLabels[3], href: `${lp}/zones/navigli`, img: '/images/events/cards-4x5/hubs-typology/zone-navigli-hub.webp' },
+                { label: homeCopy.categoryLabels[4], href: `${lp}/zones/corso-como`, img: '/images/events/cards-4x5/hubs-typology/zone-corso-como-hub.webp' },
+                { label: homeCopy.categoryLabels[5], href: `${lp}/guides`, img: '/images/events/cards-4x5/hubs-typology/guides-hub.webp' },
+                { label: homeCopy.categoryLabels[6], href: `${lp}/concierge`, img: '/images/events/cards-4x5/hubs-typology/concierge-vip-desk.webp' },
+                { label: homeCopy.categoryLabels[7], href: `${lp}/clubs`, img: '/images/events/cards-4x5/hubs-typology/clubs-hub.webp' },
               ].map((tag, idx) => (
                 <Link
                   key={tag.href}
@@ -753,7 +754,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
                       alt={tag.label}
                       width={1080}
                       height={1350}
-                      sizes="(max-width: 640px) 92vw, (max-width: 1200px) 46vw, 340px"
+                      sizes="(max-width: 640px) 92vw, (max-width: 1200px) 46vw, 540px"
                       quality={92}
                       loading="lazy"
                       fetchPriority="low"

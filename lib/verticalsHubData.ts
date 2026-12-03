@@ -388,7 +388,7 @@ export function getOccasionsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/private-parties`,
       whatsappText: 'Ciao Nightlife Milan, vorrei organizzare una Festa di Laurea a Milano: mi mandi le proposte locali e prezzi?',
-      imageSrc: '/images/venues/55-milano/55-milano-interior-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/occ-graduation-hub.webp',
     },
     {
       id: 'occ-compleanni',
@@ -419,7 +419,7 @@ export function getOccasionsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/private-parties`,
       whatsappText: 'Ciao Nightlife Milan, vorrei un preventivo per una Festa di Compleanno a Milano',
-      imageSrc: '/images/venues/just-me-milano/just-me-milano-torre-branca-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/occ-birthdays-hub.webp',
     },
     {
       id: 'occ-celibato-nubilato',
@@ -450,7 +450,7 @@ export function getOccasionsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/private-parties`,
       whatsappText: 'Ciao Nightlife Milan, vorrei i pacchetti per Addio al Celibato / Nubilato a Milano',
-      imageSrc: '/images/venues/pineta-milano/pineta-milano-interior-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/occ-bachelor-hub.webp',
     },
     {
       id: 'occ-divorzio-sorpresa',
@@ -481,7 +481,7 @@ export function getOccasionsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/private-parties`,
       whatsappText: 'Ciao Nightlife Milan, vorrei organizzare una Festa a Sorpresa / Festa Nuovo Inizio a Milano',
-      imageSrc: '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/occ-surprise-hub.webp',
     },
     {
       id: 'occ-aziendali-cena-show',
@@ -512,9 +512,7 @@ export function getOccasionsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/private-parties`,
       whatsappText: 'Ciao Nightlife Milan, richiedo preventivo con fattura per un Evento Aziendale / Cena Spettacolo a Milano',
-      imageSrc: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')
-        ? '/images/venues/55-milano/55-milano-friday-dinner-show-01.webp'
-        : '/images/venues/gattopardo/gattopardo-interior-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/occ-corporate-hub.webp',
     },
     {
       id: 'occ-san-siro-concerti',
@@ -545,7 +543,7 @@ export function getOccasionsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/football-afterparties`,
       whatsappText: 'Ciao Nightlife Milan, vorrei prenotare lista/tavolo per il Dopo-Partita / Dopo-Concerto a Milano',
-      imageSrc: '/images/venues/aria-club-milano/aria-club-milano-interior-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/san-siro-afterparty-hub.webp',
     },
   ];
 }
@@ -582,7 +580,7 @@ export function getTradeFairsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/milan-fashion-week`,
       whatsappText: 'Ciao Nightlife Milan, vorrei il calendario eventi e listino tavoli per la Milan Fashion Week',
-      imageSrc: '/images/venues/armani-prive-milano/armani-prive-milano-interior-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/fair-mfw-hub.webp',
     },
     {
       id: 'fair-salone-fuorisalone',
@@ -613,7 +611,7 @@ export function getTradeFairsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/events/special`,
       whatsappText: 'Ciao Nightlife Milan, vorrei organizzare cena/tavoli durante il Salone del Mobile & Fuorisalone',
-      imageSrc: '/images/venues/ceresio-7/ceresio-7-interior-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/fair-design-week-hub.webp',
     },
     {
       id: 'fair-mido-bit-micam-lineapelle',
@@ -644,7 +642,7 @@ export function getTradeFairsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/events/special`,
       whatsappText: 'Ciao Nightlife Milan, siamo espositori/visitatori fiera (MIDO/BIT/MICAM/Lineapelle) e cerchiamo cena/tavolo a Milano',
-      imageSrc: '/images/venues/mib-milano/mib-milano-interior-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/fair-b2b-expo-hub.webp',
     },
     {
       id: 'fair-f1-host-eicma-tuttofood',
@@ -675,7 +673,7 @@ export function getTradeFairsCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/events/special`,
       whatsappText: 'Ciao Nightlife Milan, vorrei prenotare per il weekend F1 Monza / HostMilano / EICMA / TuttoFood',
-      imageSrc: '/images/venues/terrazza-21/terrazza-21-interior-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/fair-f1-motorsport-hub.webp',
     },
   ];
 }
@@ -712,7 +710,7 @@ export function getHolidaysCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/events/capodanno-2027`,
       whatsappText: 'Ciao Nightlife Milan, vorrei il catalogo completo e i prezzi di Capodanno a Milano (Cenone, Buffet e Tavoli)',
-      imageSrc: '/images/venues/just-me-milano/just-me-milano-lounge-01.webp',
+      imageSrc: '/images/events/cards-4x5/capodanno-categories/capodanno-2027.webp',
     },
     {
       id: 'hol-natale-voya',
@@ -871,7 +869,7 @@ export function getHolidaysCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/events/special`,
       whatsappText: 'Ciao Nightlife Milan, vorrei prevendite o tavolo VIP per la notte di Halloween (31 Ottobre) a Milano',
-      imageSrc: '/images/pillars/venue-alcatraz.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/hol-halloween-hub.webp',
     },
     {
       id: 'hol-natale-santambrogio',
@@ -902,7 +900,7 @@ export function getHolidaysCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/private-parties`,
       whatsappText: 'Ciao Nightlife Milan, vorrei un preventivo per Cena di Natale Aziendale / Ponte Sant’Ambrogio a Milano',
-      imageSrc: '/images/venues/55-milano/55-milano-friday-dinner-show-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/hol-christmas-corp-hub.webp',
     },
     {
       id: 'hol-sanvalentino-donna-ponti-ferragosto',
@@ -933,7 +931,7 @@ export function getHolidaysCatalog(locale: string): VerticalCardItem[] {
           ],
       href: `/${locale}/events/special`,
       whatsappText: 'Ciao Nightlife Milan, vorrei informazioni per San Valentino / Festa della Donna / Carnevale / Ferragosto a Milano',
-      imageSrc: '/images/venues/aria-club-milano/aria-club-milano-garden-01.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/hol-valentines-summer-bridges-hub.webp',
     },
   ];
 }

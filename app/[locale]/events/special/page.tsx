@@ -20,7 +20,8 @@ import {
   justSingingRainPath,
 } from '@/lib/just-singing-rain/justme35';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
-import { resolveCardImageByHref } from '@/lib/siteCardAssets4x5';
+import { getCapodannoCategoryCardPoster4x5, resolveCardImageByHref } from '@/lib/siteCardAssets4x5';
+import { capodannoPath } from '@/lib/capodanno/routes';
 import { getEventDiscoveryItems, slimDiscoveryItemsForClient } from '@/lib/eventDiscovery';
 import { PrioritySixShowcase, VipQuoteCalculator } from '@/components/NightlifeExpansionModules';
 import EditorialPageSections from '@/components/EditorialPageSections';
@@ -60,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const canonical = canonicalPageUrl(baseUrl, locale, '/events/special');
   const heroPoster = isJustSingingRainActive()
     ? toCardPoster4x5(JUST_SINGING_RAIN_POSTER_SRC)
-    : toCardPoster4x5(THANKSGIVING_JUSTME_POSTER_SRC);
+    : '/images/events/cards-4x5/pillars/special-events-hub-card.webp';
 
   return {
     title,
@@ -107,7 +108,7 @@ type MajorSpecialEventCard = {
   venuesEn: string;
   descIt: string;
   descEn: string;
-  linkKind?: 'orthodox-nye' | 'thanksgiving-justme' | 'partenopea-justme' | 'just-singing-rain';
+  linkKind?: 'orthodox-nye' | 'thanksgiving-justme' | 'partenopea-justme' | 'just-singing-rain' | 'capodanno-2027';
   activeOnly?: boolean;
   linkLabelIt?: string;
   linkLabelEn?: string;
@@ -186,6 +187,9 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
       'La notte più richiesta dell’anno: Pineta Moulin Rouge (Royal Buffet 40€, Solo Disco 40€, Gala Servito 160€, VIP 300€–1.500€ · Xceed nightlifemilan-1), REPVBLIC (Early Bird 45€, Tavoli 600€–1.200€), Voya Rooftop 20° Piano (300€ menu 6 portate + DJ set, Servizio di Conciergerie & Transaction Fees calcolato al checkout online), Just Me, Aria Club e 55 Milano.',
     descEn:
       'Milan’s flagship December 31 celebration: Pineta Moulin Rouge (Royal Buffet €40, Club €40, Seated Gala €160, VIP €300–€1,500 · Xceed nightlifemilan-1), REPVBLIC (Early Bird €45, Tables €600–€1,200), Voya Rooftop 20th Floor (€300 6-course Gala + DJ Set, Concierge Service & Transaction Fees calculated at checkout), Just Me, Aria Club & 55 Milano.',
+    linkKind: 'capodanno-2027',
+    linkLabelIt: 'Tutti gli Eventi Capodanno 2027 →',
+    linkLabelEn: 'All NYE 2027 Events →',
   },
   {
     badgeIt: '25 Dicembre · Natale 2026',
@@ -427,7 +431,9 @@ export default async function SpecialEventsPage({ params }: Props) {
                     ? partenopeaJustMePath(locale)
                     : ev.linkKind === 'just-singing-rain'
                       ? justSingingRainPath(locale)
-                      : `${lp}/football-afterparties`;
+                      : ev.linkKind === 'capodanno-2027'
+                        ? capodannoPath(locale)
+                        : `${lp}/football-afterparties`;
             const posterSrc =
               ev.linkKind === 'orthodox-nye'
                 ? toCardPoster4x5(ORTHODOX_NYE_JUSTME_POSTER_SRC)
@@ -437,7 +443,9 @@ export default async function SpecialEventsPage({ params }: Props) {
                     ? toCardPoster4x5(PARTENOPEA_JUSTME_POSTER_SRC)
                     : ev.linkKind === 'just-singing-rain'
                       ? toCardPoster4x5(JUST_SINGING_RAIN_POSTER_SRC)
-                      : resolveCardImageByHref(cardHref, evIdx);
+                      : ev.linkKind === 'capodanno-2027'
+                        ? getCapodannoCategoryCardPoster4x5('capodanno-2027')
+                        : resolveCardImageByHref(cardHref, evIdx);
             return (
               <div
                 key={ev.titleEn}

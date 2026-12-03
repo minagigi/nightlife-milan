@@ -139,14 +139,8 @@ export default function AxelGroupDatedEventDetailView({
     seed.venueType === 'pineta'
       ? '/images/events/cards-4x5/capodanno-2027-posters/capodanno-pineta-milano.webp'
       : '/images/events/cards-4x5/capodanno-2027-posters/capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale.webp';
-  const fourthCardImg =
-    seed.venueType === 'pineta'
-      ? '/images/events/cards-4x5/weekly-posters/zangola-capodanno-mazay-2026-12-31.webp'
-      : '/images/events/cards-4x5/weekly-posters/check-love-pineta-2026-12-04.webp';
-  const fourthCardHref =
-    seed.venueType === 'pineta'
-      ? detail.specialHubPath
-      : detail.specialHubPath;
+  const fourthCardImg = '/images/events/cards-4x5/pillars/special-events-hub-card.webp';
+  const fourthCardHref = detail.specialHubPath;
 
   return (
     <article className="min-h-screen bg-[#050505] text-[#F6F1E7]">

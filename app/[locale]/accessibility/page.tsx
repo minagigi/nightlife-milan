@@ -15,7 +15,7 @@ import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 
 export const revalidate = 86400;
 
-const HERO_CARD_PATH = '/images/events/cards-4x5/pillars/concierge-desk-card.webp';
+const HERO_CARD_PATH = '/images/events/cards-4x5/hubs-typology/concierge-vip-desk.webp';
 
 type Props = {
   params: Promise<{ locale: string }>;

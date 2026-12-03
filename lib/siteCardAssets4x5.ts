@@ -1,10 +1,14 @@
 import { toCardPoster4x5 } from './cardPoster4x5';
+import {
+  CAPODANNO_EVENT_BASE_SLUGS,
+  CAPODANNO_NAVIGATION,
+} from './capodanno/routes';
 
 /**
  * Deterministic, verified 4:5 (1080x1350 <= 300 KB) asset resolvers for all
  * navigable card sections across nightlifemilan.com:
  *  - Venue / Club cards -> 100% real club photography (partner-clubs/*.webp), zero NYE flyers, zero cross-venue swaps.
- *  - Event / NYE category cards -> 100% genuine graphic event posters (cards-4x5/**).
+ *  - Single-event cards -> genuine graphic event posters; Capodanno category / hub / pillar cards -> dedicated 4:5 typology photography (capodanno-categories/*.webp, pillars/*.webp), zero single-event flyers.
  *  - Zone / Genre / Guide / Pillar cards -> dedicated 4:5 editorial WebP assets.
  */
 
@@ -306,29 +310,76 @@ export function getGenreCardPhoto4x5(genreSlug: string | undefined | null, fallb
 }
 
 const CAPODANNO_CATEGORY_POSTER_4X5: Readonly<Record<string, string>> = {
-  'capodanno-2027': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp',
-  'eventi-capodanno-milano-2027': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp',
-  'capodanno-rooftop-milano': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-voya-rooftop-milano.webp',
-  'capodanno-discoteche-milano': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-pineta-milano.webp',
-  'capodanno-locali-cenone-milano': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-55-milano.webp',
-  'capodanno-famiglie-bambini-milano': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-carlsberg-ol-milano.webp',
-  'capodanno-hotel-5-stelle-ville-castelli': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-hotel-principe-di-savoia-milano.webp',
-  'capodanno-coppie-romantico-milano': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-terrazza-duomo-21.webp',
-  'capodanno-single-milano': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-repvblic-milano.webp',
-  'capodanno-over-30-40-milano': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-bobino-milano.webp',
-  'capodanno-techno-elettronica-milano': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-volt-club-milano.webp',
-  'capodanno-latino-reggaeton-hiphop-milano': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-the-club-milano.webp',
-  'capodanno-economico-low-cost-milano': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-alcatraz-milano.webp',
-  'capodanno-terme-spa-baita-montagna': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-qc-terme-milano-porta-romana.webp',
-  'capodanno-speciale': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-tram-storico-milano-atmosfera.webp',
-  'capodanno-lombardia': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-como-made-club-villa-erba-palace-hotel.webp',
-  'capodanno-in-piazza': '/images/events/cards-4x5/capodanno-2027-posters/capodanno-piazza-duomo-milano.webp',
+  'capodanno-2027': '/images/events/cards-4x5/capodanno-categories/capodanno-2027.webp',
+  'eventi-capodanno-milano-2027': '/images/events/cards-4x5/capodanno-categories/capodanno-2027.webp',
+  'capodanno-rooftop-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-rooftop-milano.webp',
+  'capodanno-discoteche-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-discoteche-milano.webp',
+  'capodanno-locali-cenone-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-locali-cenone-milano.webp',
+  'capodanno-famiglie-bambini-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-famiglie-bambini-milano.webp',
+  'capodanno-hotel-5-stelle-ville-castelli': '/images/events/cards-4x5/capodanno-categories/capodanno-hotel-5-stelle-ville-castelli.webp',
+  'capodanno-coppie-romantico-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-coppie-romantico-milano.webp',
+  'capodanno-single-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-single-milano.webp',
+  'capodanno-over-30-40-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-over-30-40-milano.webp',
+  'capodanno-techno-elettronica-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-techno-elettronica-milano.webp',
+  'capodanno-latino-reggaeton-hiphop-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-latino-reggaeton-hiphop-milano.webp',
+  'capodanno-economico-low-cost-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-economico-low-cost-milano.webp',
+  'capodanno-terme-spa-baita-montagna': '/images/events/cards-4x5/capodanno-categories/capodanno-terme-spa-baita-montagna.webp',
+  'capodanno-speciale': '/images/events/cards-4x5/capodanno-categories/capodanno-speciale.webp',
+  'capodanno-lombardia': '/images/events/cards-4x5/capodanno-categories/capodanno-lombardia.webp',
+  'capodanno-in-piazza': '/images/events/cards-4x5/capodanno-categories/capodanno-in-piazza.webp',
 };
 
+const REVERSE_CAPODANNO_CATEGORY_SLUG_MAP: Readonly<Record<string, string>> = (() => {
+  const m: Record<string, string> = {
+    'capodanno-2027': 'capodanno-2027',
+    'new-years-eve-2027': 'capodanno-2027',
+    'eventi-capodanno-milano-2027': 'capodanno-2027',
+    'capodanno-speciale-milano': 'capodanno-speciale',
+    'capodanno-speciale-milano-2027': 'capodanno-speciale',
+    'capodanno-in-piazza-milano': 'capodanno-in-piazza',
+    'capodanno-in-piazza-milano-2027': 'capodanno-in-piazza',
+  };
+  for (const k of Object.keys(CAPODANNO_CATEGORY_POSTER_4X5)) {
+    m[k] = k === 'eventi-capodanno-milano-2027' ? 'capodanno-2027' : k;
+  }
+  for (const nav of Object.values(CAPODANNO_NAVIGATION)) {
+    if (nav.slug) m[nav.slug.toLowerCase()] = 'capodanno-2027';
+    for (const [catId, locSlug] of Object.entries(nav.categories)) {
+      if (locSlug) {
+        const ls = locSlug.toLowerCase();
+        m[ls] = catId;
+        m[ls.replace(/-2027$/, '')] = catId;
+      }
+    }
+  }
+  return m;
+})();
+
+const CAPODANNO_SINGLE_EVENT_BASE_SET = new Set<string>(
+  CAPODANNO_EVENT_BASE_SLUGS.map((s) => s.toLowerCase()),
+);
+
+export function isCapodannoCategorySlugAnyLocale(slugOrPath: string | undefined | null): boolean {
+  const clean = (slugOrPath || '').trim().toLowerCase().split('?')[0].split('#')[0].split('/').filter(Boolean).pop() || '';
+  if (!clean) return false;
+  const stripped = clean === 'capodanno-2027' || clean === 'new-years-eve-2027' ? clean : clean.replace(/-2027$/, '');
+  return Boolean(REVERSE_CAPODANNO_CATEGORY_SLUG_MAP[clean] || REVERSE_CAPODANNO_CATEGORY_SLUG_MAP[stripped]);
+}
+
 export function getCapodannoCategoryCardPoster4x5(catSlug: string | undefined | null): string {
-  const clean = (catSlug || '').trim().toLowerCase().split('/').pop() || '';
+  const clean = (catSlug || '').trim().toLowerCase().split('?')[0].split('#')[0].split('/').filter(Boolean).pop() || '';
+  const canonicalId =
+    REVERSE_CAPODANNO_CATEGORY_SLUG_MAP[clean] ||
+    REVERSE_CAPODANNO_CATEGORY_SLUG_MAP[
+      clean === 'capodanno-2027' || clean === 'eventi-capodanno-milano-2027'
+        ? clean
+        : clean.replace(/-2027$/, '')
+    ];
+  if (canonicalId && CAPODANNO_CATEGORY_POSTER_4X5[canonicalId]) {
+    return CAPODANNO_CATEGORY_POSTER_4X5[canonicalId];
+  }
   if (CAPODANNO_CATEGORY_POSTER_4X5[clean]) return CAPODANNO_CATEGORY_POSTER_4X5[clean];
-  return '/images/events/cards-4x5/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp';
+  return '/images/events/cards-4x5/capodanno-categories/capodanno-2027.webp';
 }
 
 const VENUE_GUIDE_ID_MAP: Readonly<Record<string, string>> = {
@@ -445,9 +496,12 @@ export function getGuideCardPhoto4x5(guideIdOrSlug: string | undefined | null, i
   if (clean.includes('san-siro') || clean.includes('football')) return '/images/pillars/football-afterparties-01.webp';
   if (clean.includes('speakeasy') || clean.includes('secret')) return '/images/pillars/zone-inline-02-a.webp';
   if (clean.includes('interview') || clean.includes('intervista')) return '/images/pillars/intent-international-02.webp';
-  if (clean.includes('techno')) return '/images/genres/techno-hero.webp';
-  if (clean === 'g-118' || clean.includes('new-years-eve') || clean.includes('capodanno')) {
-    return '/images/events/cards-4x5/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp';
+  if (clean.includes('techno')) return '/images/pillars/genre-card-02.webp';
+  if (clean === 'g-new-years-eve-2027') {
+    return '/images/pillars/capodanno-hub-gala-01.webp';
+  }
+  if (clean === 'g-118') {
+    return '/images/pillars/capodanno-partner-clubs-01.webp';
   }
   const pos = (stableHash(clean || String(index)) + index * 7) % DISJOINT_EDITORIAL_GUIDE_POOL.length;
   return DISJOINT_EDITORIAL_GUIDE_POOL[pos];
@@ -459,7 +513,7 @@ export function getHubOrPillarCardPhoto4x5(hrefOrKey: string | undefined | null,
     return '/images/seo-events/master/capodanno-baita-neve-flow-01.webp';
   }
   if (clean.includes('bergamo-brescia')) {
-    return '/images/events/weekly-posters/bergamo-brescia-hub-2026.webp';
+    return '/images/pillars/capodanno-partner-clubs-01.webp';
   }
   if (clean.includes('vip-tables') || clean.includes('tavoli-vip')) return '/images/pillars/vip-tables-01.webp';
   if (clean.includes('bottle-prices') || clean.includes('prezzi-bottiglie')) return '/images/pillars/bottle-prices-01.webp';
@@ -477,7 +531,7 @@ export function getHubOrPillarCardPhoto4x5(hrefOrKey: string | undefined | null,
   if (clean.includes('21-plus')) return '/images/pillars/intent-21plus-01.webp';
   if (clean.includes('international')) return '/images/pillars/intent-international-01.webp';
   if (clean.includes('capodanno') || clean.includes('new-year')) {
-    return '/images/events/cards-4x5/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp';
+    return '/images/pillars/capodanno-hub-gala-01.webp';
   }
   if (clean.includes('halloween')) return '/images/pillars/events-special-01.webp';
   if (clean.includes('special')) return '/images/pillars/events-special-01.webp';
@@ -523,9 +577,16 @@ export function resolveCardImageByHref(
   if (clean.includes('alps-apres-ski') || clean.includes('montagna-apres-ski') || clean.includes('apres-ski')) {
     return '/images/seo-events/master/capodanno-baita-neve-flow-01.webp';
   }
-  if (clean.includes('capodanno-')) {
-    const slug = clean.split('/').filter(Boolean).pop() || '';
-    return getCapodannoCategoryCardPoster4x5(slug);
+  const lastSlug = clean.split('/').filter(Boolean).pop() || '';
+  if (isCapodannoCategorySlugAnyLocale(lastSlug)) {
+    return getCapodannoCategoryCardPoster4x5(lastSlug);
+  }
+  const eventBaseCandidate = lastSlug.replace(/-2027$/, '');
+  if (CAPODANNO_SINGLE_EVENT_BASE_SET.has(lastSlug)) {
+    return `/images/events/cards-4x5/capodanno-2027-posters/${lastSlug}.webp`;
+  }
+  if (CAPODANNO_SINGLE_EVENT_BASE_SET.has(eventBaseCandidate)) {
+    return `/images/events/cards-4x5/capodanno-2027-posters/${eventBaseCandidate}.webp`;
   }
   return getHubOrPillarCardPhoto4x5(clean, resolvedIndex);
 }

@@ -267,7 +267,7 @@ export default function CapodannoInteractiveFilter({
   return (
     <div className="mt-8 space-y-10" data-capodanno-interactive-filter>
       {/* 16 Dedicated SEO Category Pages — Horizontal Human Carousel */}
-      <div id="categorie-capodanno" className="border-b border-[#F6F1E7]/14 pb-8 text-[#F6F1E7]">
+      <div id="categorie-capodanno" data-capodanno-category-cards="true" className="border-b border-[#F6F1E7]/14 pb-8 text-[#F6F1E7]">
         <div className="mb-4 flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
@@ -303,7 +303,7 @@ export default function CapodannoInteractiveFilter({
                     alt={catLabel}
                     width={1080}
                     height={1350}
-                    sizes="(max-width: 768px) 74vw, 280px"
+                    sizes="(max-width: 768px) 85vw, 540px"
                     quality={92}
                     className="h-full w-full object-cover"
                   />

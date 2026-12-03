@@ -66,7 +66,7 @@ export default function EventMoneyPillarsStrip({ locale }: Props) {
     },
     {
       href: `${prefix}/events/capodanno-2027`,
-      imageSrc: '/images/events/cards-4x5/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp',
+      imageSrc: '/images/pillars/capodanno-hub-gala-01.webp',
       eyebrow: `${nyeNav.menuLabel.toUpperCase()} 2027`,
       title: nyeNav.h1,
       desc: `31/12/2026 · ${ui35.bookWhatsApp} +39 351 912 7047`,

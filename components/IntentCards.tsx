@@ -26,7 +26,7 @@ export default function IntentCards({ locale }: { locale: string }) {
       title: copy.vipTitle,
       subtitle: copy.vipSubtitle,
       href: `${lp}/vip-tables`,
-      imageSrc: '/images/events/cards-4x5/pillars/vip-tables-bottle-card.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/vip-tables-hub.webp',
       isGold: true,
     },
     {
@@ -34,21 +34,21 @@ export default function IntentCards({ locale }: { locale: string }) {
       title: copy.danceTitle,
       subtitle: copy.danceSubtitle,
       href: `${lp}/clubs`,
-      imageSrc: '/images/events/cards-4x5/partner-clubs/just-me-milano.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/clubs-hub.webp',
     },
     {
       icon: <Wine className="w-5 h-5" />,
       title: copy.aperitivoTitle,
       subtitle: copy.aperitivoSubtitle,
       href: `${lp}/aperitivo`,
-      imageSrc: '/images/events/cards-4x5/partner-clubs/voya-rooftop-milan.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/aperitivo-hub.webp',
     },
     {
       icon: <MessageCircle className="w-5 h-5" />,
       title: copy.conciergeTitle,
       subtitle: copy.conciergeSubtitle,
       href: waLink,
-      imageSrc: '/images/events/cards-4x5/pillars/concierge-7x7-card.webp',
+      imageSrc: '/images/events/cards-4x5/hubs-typology/concierge-hub.webp',
       isWhatsApp: true,
     },
   ];
