@@ -15,6 +15,8 @@ import {
 } from 'lucide-react';
 import EventVenueMap from '@/components/EventVenueMap';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import RegularNightBookingNotice from '@/components/RegularNightBookingNotice';
+import { classifyAxelSeed } from '@/lib/regularNights';
 import Link from '@/components/LocalizedLink';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
@@ -39,6 +41,7 @@ export default function AxelGroupDatedEventDetailView({
   if (!detail) return notFound();
 
   const { seed } = detail;
+  const isRegularNight = classifyAxelSeed(seed) === 'regular';
   const lp = localePrefix(locale);
   const eventsDir = getLocalizedDir35('events', locale);
   const canonicalUrl = `${BASE_URL}${detail.canonicalPath}`;
@@ -106,15 +109,19 @@ export default function AxelGroupDatedEventDetailView({
       url: BASE_URL,
       telephone: '+39 351 912 7047',
     },
-    offers: {
-      '@type': 'Offer',
-      name: `${seed.seriesName} · ${seed.venueName}`,
-      price: String(seed.entryEur),
-      priceCurrency: 'EUR',
-      availability: 'https://schema.org/InStock',
-      url: canonicalUrl,
-      validFrom: '2026-11-27T00:00:00+01:00',
-    },
+    ...(isRegularNight
+      ? {}
+      : {
+          offers: {
+            '@type': 'Offer',
+            name: `${seed.seriesName} · ${seed.venueName}`,
+            price: String(seed.entryEur),
+            priceCurrency: 'EUR',
+            availability: 'https://schema.org/InStock',
+            url: canonicalUrl,
+            validFrom: '2026-11-27T00:00:00+01:00',
+          },
+        }),
   };
 
   const faqJsonLd = {
@@ -291,7 +298,11 @@ export default function AxelGroupDatedEventDetailView({
         </nav>
       </header>
 
-      <BnplPaymentStrip locale={locale} placement="after-hero" />
+      {isRegularNight ? (
+        <RegularNightBookingNotice locale={locale} />
+      ) : (
+        <BnplPaymentStrip locale={locale} placement="after-hero" />
+      )}
 
       {/* 2-Step WhatsApp Concierge Strip */}
       <section

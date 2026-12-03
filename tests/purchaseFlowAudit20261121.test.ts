@@ -38,7 +38,7 @@ test('REPVBLIC, Gate, Bischeri & all partner venues apply +20% Concierge & Trans
     }
   }
 
-  // Gate NYE duplicate inventory event 247797 AND regular weekly event 240987 both apply +20% at internal checkout
+  // Gate NYE inventory event 247797 applies +20% at internal checkout
   const gateNyeSkus = getConfirmedSkusForInventoryEvent('247797', Date.parse('2026-11-20T12:00:00Z'));
   assert.ok(gateNyeSkus.length >= 1, 'Expected Gate 247797 upcoming confirmed offers');
   const gateNyeSku = resolveCatalogSku(gateNyeSkus[0].id, Date.parse('2026-11-20T12:00:00Z'));
@@ -46,10 +46,9 @@ test('REPVBLIC, Gate, Bischeri & all partner venues apply +20% Concierge & Trans
   assert.equal(getSkuFeeRate(gateNyeSku, 'venue'), 0.2);
 
   const regularGateSkus = getConfirmedSkusForInventoryEvent('240987', Date.parse('2026-11-16T22:00:00Z'));
-  assert.ok(regularGateSkus.length >= 1, 'Expected Gate 240987 upcoming confirmed offers');
-  const regularGateSku = resolveCatalogSku(regularGateSkus[0].id, Date.parse('2026-11-16T22:00:00Z'));
-  assert.ok(regularGateSku, `Missing resolved SKU ${regularGateSkus[0].id}`);
-  assert.equal(getSkuFeeRate(regularGateSku, 'venue'), 0.2);
+  // Regular weekly night 240987 is booked, never sold (user rule, 3 Dec 2026)
+  assert.deepEqual(regularGateSkus, []);
+  assert.equal(resolveCatalogSku('xceed:240987:0', Date.parse('2026-11-16T22:00:00Z')), null);
 });
 
 test('Mini-group WhatsApp eligibility includes bobino on single-pass and excludes non-solo venue orders', () => {

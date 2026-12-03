@@ -14,7 +14,7 @@ import {
   Wine,
 } from 'lucide-react';
 import EditorialPageSections from '@/components/EditorialPageSections';
-import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import RegularNightBookingNotice from '@/components/RegularNightBookingNotice';
 import EventVenueMap from '@/components/EventVenueMap';
 import Link from '@/components/LocalizedLink';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
@@ -301,7 +301,7 @@ export default function BergamoBresciaEventDetailView({
         </nav>
       </header>
 
-      <BnplPaymentStrip locale={locale} placement="after-hero" />
+      <RegularNightBookingNotice locale={locale} />
 
       {/* Warm Paper Chapter Strip — Booking & Cross-Link */}
       <section className="w-full border-y border-[#050505] bg-[#F6F1E7] text-[#050505]">

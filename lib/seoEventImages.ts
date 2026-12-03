@@ -6,6 +6,7 @@ import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getLocalizedEventSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { COMPACT_LOCALE_OVERRIDES_22, getUxCopyForLocale35 } from '@/lib/seoEventImages35';
 import { imageRightsFields, type ImageRightsFields } from '@/lib/imageLicense';
+import { normalizeNightText } from '@/lib/regularNights';
 
 export type TargetArchetype =
   | 'couples_vip'
@@ -751,6 +752,85 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   return VENUE_MASTER_KEYS['dinner-show-generic'];
 }
 
+/**
+ * Foto del solo locale (serate regolari e speciali di città, mai Capodanno): nome intero
+ * del locale a parole intere, mai slug, mai gruppi generici o misti. Nessuna
+ * corrispondenza = nessuna galleria, perché una foto di un altro locale è un errore.
+ */
+const STRICT_VENUE_ALIASES: ReadonlyArray<readonly [RegExp, keyof typeof VENUE_MASTER_KEYS]> = [
+  [/\bjust ?me( in)?( milano)? garda\b|\bjustme garda\b|\bgarda lake\b/, 'justme-garda'],
+  [/\bjust ?me\b|\btorre branca\b/, 'justme'],
+  [/\bterrazza (duomo )?21\b|\bterrazza ma ?re\b/, 'terrazza-duomo-21'],
+  [/\bterrazza gallia\b/, 'terrazza-gallia'],
+  [/\bradio rooftop\b/, 'radio-rooftop'],
+  [/\bceresio 7\b/, 'ceresio-7'],
+  [/\bvoya\b/, 'voya'],
+  [/\b(55 milano|55 club|fiftyfive|fifty five)\b/, '55-milano'],
+  [/\barmani prive\b/, 'armani'],
+  [/\bphilipp ?s?\b/, 'philipps'],
+  [/\bpineta( club| milano)?\b/, 'pineta'],
+  [/\baria club\b/, 'aria'],
+  [/\bhollywood\b/, 'hollywood'],
+  [/\bthe club( milano)?$/, 'the-club'],
+  [/\b11 ?club ?room\b/, '11clubroom'],
+  [/\bvolt( club| milano)?\b/, 'volt'],
+  [/\bmagazzini generali\b/, 'magazzini'],
+  [/\bplay club\b/, 'play-club'],
+  [/\brepvblic\b/, 'repvblic'],
+  [/\bbischeri\b/, 'bischeri'],
+  [/\btom\b.*\bordinary market\b|^tom( milano)?$|\bthe ordinary market\b/, 'tom-the-ordinary-market'],
+  [/\bgate milano\b|^gate$/, 'gate'],
+  [/\bgattopardo\b/, 'gattopardo'],
+  [/\bapollo( club| milano)\b|^apollo$/, 'apollo'],
+  [/\bstk milan\b/, 'stk-milan'],
+  [/\bmib( milano)?\b/, 'mib'],
+  [/\bdazi( milano)?\b/, 'dazi'],
+  [/\bchurch 81\b/, 'church-81'],
+  [/\bcarlsberg\b/, 'carlsberg-ol'],
+  [/\bil marchese\b/, 'il-marchese'],
+  [/\bfrezza\b/, 'frezza-milano'],
+  [/\bbeach garden\b/, 'beach-garden'],
+  [/\bmood live\b/, 'mood-live'],
+  [/\bthe beach( milano)?\b/, 'the-beach-milano'],
+  [/\bzelig( cabaret)?\b/, 'zelig-cabaret'],
+  [/\bbobino\b/, 'bobino'],
+  [/\bfabrique\b/, 'fabrique'],
+  [/\balcatraz\b/, 'alcatraz'],
+  [/\bamnesia milano\b|^amnesia$/, 'amnesia'],
+  [/\btempio del futuro perduto\b/, 'tempio'],
+  [/\btunnel( club| milano)\b|^tunnel$/, 'tunnel'],
+  [/\bcircolo magnolia\b|^magnolia$/, 'magnolia'],
+  [/\bfabbrica del vapore\b/, 'fabbrica'],
+  [/\bpelledoca\b/, 'pelledoca'],
+  [/\bbase milano\b/, 'base-milano'],
+  [/\barci bellezza\b/, 'arci-bellezza'],
+  [/\bmasada\b/, 'masada'],
+  [/\btocqueville\b/, 'tocqueville'],
+  [/\bspirit de milan\b/, 'spirit-de-milan'],
+  [/\bblue note\b/, 'blue-note'],
+  [/\bsuper club( milano)?\b/, 'super-club'],
+  [/\bbackdoor ?43\b/, 'backdoor43'],
+  [/\bteatro manzoni\b/, 'teatro-manzoni'],
+  [/\batmosfera\b/, 'atmosfera'],
+  [/\bbarchetta\b/, 'barchetta-como'],
+  [/\bterminus( como)?\b/, 'terminus-como'],
+  [/\bpalace hotel como\b/, 'palace-como'],
+  [/\bpalace grand hotel varese\b/, 'palace-varese'],
+  [/\bnepentha\b/, 'nepentha-milano'],
+  [/\bcapogiro\b/, 'capogiro'],
+  [/\bsetai\b/, 'setai'],
+  [/\btiky\b/, 'tiky'],
+  [/\bzero ?club\b/, 'zeroclub'],
+  [/\bqi ?clubbing\b/, 'qiclubbing'],
+  [/\bnumber one( franciacorta)\b/, 'numberone'],
+];
+
+export function strictVenueAssetKeys(venueName: string): readonly string[] {
+  const name = normalizeNightText(venueName);
+  const hit = STRICT_VENUE_ALIASES.find(([re]) => re.test(name));
+  return hit ? VENUE_MASTER_KEYS[hit[1]] : [];
+}
+
 export function getCapodannoOfficialPosterSrc(eventSlug: string): string {
   return `/images/events/capodanno-2027-posters/${eventSlug}.webp`;
 }
@@ -845,7 +925,8 @@ export interface SeoEventImagePack {
     description: string;
     badgeLabel: string;
   };
-  gallery: [SeoImageItem, SeoImageItem, SeoImageItem, SeoImageItem];
+  /** Vuota quando `strictVenue` non trova foto verificate di quel locale. */
+  gallery: SeoImageItem[];
   schemaImages: Array<{
     '@type': 'ImageObject';
     url: string;
@@ -1234,10 +1315,12 @@ export function buildSeoEventImagePack(params: {
   customAssetKeys?: [string, string, string, string];
   /** Event-specific shot labels (e.g. party-only events with no dinner/show). */
   shotLabels?: [string, string, string, string];
+  /** Solo foto di quel locale, altrimenti galleria vuota. Mai per Capodanno. */
+  strictVenue?: boolean;
 }): SeoEventImagePack {
   const pack = getSeoLocalePack(params.locale);
   const shots = params.shotLabels || pack.shots;
-  const { target, outfit } = inferTargetAndOutfit({
+  const inferred = inferTargetAndOutfit({
     slug: params.eventSlug,
     venueName: params.venueName,
     categorySlug: params.categorySlug,
@@ -1245,6 +1328,10 @@ export function buildSeoEventImagePack(params: {
     dressCode: params.dressCode,
     isHalloween: params.isHalloween,
   });
+  const target = inferred.target;
+  // L'abito da gala Gatsby è di Capodanno: una serata di città non lo suggerisce.
+  const outfit: OutfitArchetype =
+    params.strictVenue && inferred.outfit === 'black_tie_gatsby' ? 'smart_chic_aperitivo' : inferred.outfit;
   const targetLabel = pack.targets[target];
   const outfitLabel = pack.outfits[outfit];
   const phone = SITE_CONTACT.whatsapp.number;
@@ -1255,7 +1342,11 @@ export function buildSeoEventImagePack(params: {
   const h3B = params.h3List[1] || h2B;
   const anchors: [string, string, string, string] = [params.h1, h2A, h3A, h3B];
 
-  const assetKeys = params.customAssetKeys || selectMasterAssetKeys(params.eventSlug, params.venueName, params.categorySlug);
+  const assetKeys: readonly string[] =
+    params.customAssetKeys ||
+    (params.strictVenue
+      ? strictVenueAssetKeys(params.venueName)
+      : selectMasterAssetKeys(params.eventSlug, params.venueName, params.categorySlug));
 
   const venueCore = params.venueName.split('(')[0].trim().toLowerCase();
   const h1HasVenue = venueCore.length > 2 && params.h1.toLowerCase().includes(venueCore);
@@ -1302,7 +1393,7 @@ export function buildSeoEventImagePack(params: {
       shotLabel,
       assetKey,
     };
-  }) as [SeoImageItem, SeoImageItem, SeoImageItem, SeoImageItem];
+  });
 
   const origin = 'https://nightlifemilan.com';
   const safePosterSrc = typeof params.posterSrc === 'string' && params.posterSrc ? params.posterSrc : '/images/milan-nightclub-luxury-vip-champagne.webp';

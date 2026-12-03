@@ -116,9 +116,10 @@ test('Catalog includes all confirmed Capodanno + partner venues + holidays + ver
     assert.equal(p1.unitTotalCents, p1.unitBaseCents + p1.unitFeeCents);
   }
 
-  // Dynamic upcoming paid offer (Gate Milano 240987 verified upcoming vs past October event)
-  const gateSkus = getConfirmedSkusForInventoryEvent('240987', Date.parse('2026-11-16T22:00:00Z'));
-  assert.ok(gateSkus.length >= 2, 'Expected Gate Milano upcoming confirmed paid offers');
+  // Dynamic upcoming paid offer: special and New Year's Eve nights only (3 Dec 2026 rule: regular nights are booked, not sold)
+  const gateSkus = getConfirmedSkusForInventoryEvent('247797', Date.parse('2026-11-16T22:00:00Z'));
+  assert.ok(gateSkus.length >= 1, 'Expected Gate Milano NYE confirmed paid offers');
+  assert.deepEqual(getConfirmedSkusForInventoryEvent('240987', Date.parse('2026-11-16T22:00:00Z')), []);
   const firstSku = resolveCatalogSku(gateSkus[0].id, Date.parse('2026-11-16T22:00:00Z'));
   assert.ok(firstSku);
   assert.ok(firstSku.basePriceCents > 0);

@@ -1,6 +1,7 @@
 import { Event, Venue, Performer, LocalizedString } from './types';
 import { getConciergeBookingUrl } from './conciergeBooking';
 import { localePrefix, type LocaleCode } from './i18n/locales';
+import { classifyCalendarEvent, isXceedSaleUrl } from './regularNights';
 import { getLocalizedDir35 } from './i18n/dirTokens35';
 import {
   getLocalizedEventSlug35,
@@ -98,7 +99,10 @@ export const generateEventSchema = (
 
   // Offers Schema (Pricing) - solo se abbiamo un prezzo reale confermato.
   // Un Offer con un prezzo inventato/sbagliato è peggio di nessun Offer.
-  const offer = buildOfferSchema(event.pricing, eventUrl, event.dateISO);
+  // Serate regolari: noi non vendiamo biglietti, quindi l'unica offerta possibile è quella di Xceed.
+  const isRegular = classifyCalendarEvent(event) === 'regular';
+  const offerUrl = isRegular ? (isXceedSaleUrl(event.xceedUrl) ? event.xceedUrl : null) : eventUrl;
+  const offer = offerUrl ? buildOfferSchema(event.pricing, offerUrl, event.dateISO) : null;
   if (offer) schema.offers = offer;
 
   return schema;
