@@ -7,8 +7,6 @@ import type { OctoberEventRecord, OctoberEventCopy } from '@/lib/october-events/
 import { readOctoberEventCopy } from '@/lib/octoberEditorial';
 import { getRaConditionTexts } from '@/lib/october-events/raConditionsAdapter';
 import { buildSeoEventImagePack } from '@/lib/seoEventImages';
-import { classifyInventoryEvent, usesStrictVenueGallery } from '@/lib/regularNights';
-import { isBookingOnlyInventoryNight } from '@/lib/regularNightEventCopy';
 
 const BASE_URL = 'https://nightlifemilan.com';
 
@@ -77,24 +75,19 @@ export function buildOctoberEventGraph(event: OctoberEventRecord, locale: Locale
     h3List: copy.sections.slice(0, 4).map((s) => s.heading),
     posterSrc: event.image.src,
     isHalloween: eventSlug.includes('halloween') || event.id.includes('halloween'),
-    strictVenue: usesStrictVenueGallery(classifyInventoryEvent(event), event.venue.id),
   });
   const venueAddress = event.venue.addressStatus==='source_conflict'?undefined:event.venue.structuredAddress;
-  const ticketRows = event.affiliateStatus === 'verified' && event.affiliateUrl
+  const offerRows = event.affiliateStatus === 'verified' && event.affiliateUrl
     ? event.offers.filter((offer) => offer.category === 'ticket' && !offer.audience && offer.availability === 'available' && offer.price !== null && offer.url === event.affiliateUrl)
     : event.offers.filter((offer) => offer.category === 'ticket' && !offer.audience && offer.availability === 'available' && offer.price !== null);
-  // Serate regolari solo su prenotazione: non vendiamo biglietti, quindi nessun Offer nostro.
-  const bookingOnly = isBookingOnlyInventoryNight(event);
-  const offerRows = bookingOnly ? [] : ticketRows;
-  const isEventNode = offerRows.length > 0 || (bookingOnly && ticketRows.length > 0 && Boolean(venueAddress));
   const computedEndISO = event.endISO
     || (Number.isFinite(Date.parse(event.startISO)) ? new Date(Date.parse(event.startISO) + 5 * 3600 * 1000).toISOString() : undefined);
   const isPastOctoberEvent = Number.isFinite(Date.parse(computedEndISO || event.startISO))
     && Date.parse(computedEndISO || event.startISO) < Date.now();
   const inLang = getLocaleDef(locale)?.hreflang || locale;
   const fullDesc = [copy.summary, ...getRaConditionTexts(locale, event.admissionConditions || [])].join(' ');
-  const primaryEntityId = isEventNode ? eventId : `${canonical}#service`;
-  const primaryEntityNode: Record<string, unknown> = isEventNode
+  const primaryEntityId = offerRows.length ? eventId : `${canonical}#service`;
+  const primaryEntityNode: Record<string, unknown> = offerRows.length
     ? {
         '@type': event.schemaType || 'MusicEvent',
         '@id': eventId,
@@ -119,19 +112,15 @@ export function buildOctoberEventGraph(event: OctoberEventRecord, locale: Locale
         performer: event.performers.length
           ? event.performers.map((performer) => ({ '@type': 'PerformingGroup', name: performer.name }))
           : [{ '@type': 'PerformingGroup', name: `${event.venue.name} Resident DJs` }],
-        ...(offerRows.length
-          ? {
-              offers: offerRows.map((offer) => ({
-                '@type': 'Offer',
-                name: offer.name,
-                price: offer.price,
-                priceCurrency: 'EUR',
-                availability: isPastOctoberEvent ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
-                validFrom: '2026-09-01T00:00:00+02:00',
-                url: (event.affiliateStatus === 'verified' && event.affiliateUrl ? offer.url : null) || canonical,
-              })),
-            }
-          : {}),
+        offers: offerRows.map((offer) => ({
+          '@type': 'Offer',
+          name: offer.name,
+          price: offer.price,
+          priceCurrency: 'EUR',
+          availability: isPastOctoberEvent ? 'https://schema.org/SoldOut' : 'https://schema.org/InStock',
+          validFrom: '2026-09-01T00:00:00+02:00',
+          url: (event.affiliateStatus === 'verified' && event.affiliateUrl ? offer.url : null) || canonical,
+        })),
         mainEntityOfPage: { '@id': pageId },
       }
     : {

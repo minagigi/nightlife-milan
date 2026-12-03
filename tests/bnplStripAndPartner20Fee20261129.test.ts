@@ -31,7 +31,7 @@ test('BNPL Variant A 35-locale copy has zero English fallback, zero forbidden te
   }
 });
 
-test('BnplPaymentStrip is pure vector SVG (zero <text>, zero <img>, zero <p>) and mounted on all 13 event & Capodanno surfaces', () => {
+test('BnplPaymentStrip is pure vector SVG (zero <text>, zero <img>, zero <p>) and mounted on all 14 event & Capodanno surfaces', () => {
   const stripSrc = fs.readFileSync(path.join(REPO_ROOT, 'components/BnplPaymentStrip.tsx'), 'utf8');
   assert.equal(stripSrc.includes('data-bnpl-strip="A"'), true);
   assert.equal(stripSrc.includes('data-no-lightbox="true"'), true);
@@ -52,6 +52,7 @@ test('BnplPaymentStrip is pure vector SVG (zero <text>, zero <img>, zero <p>) an
     'components/PartenopeaJustMeDetailView.tsx',
     'components/JustSingingJustMeDetailView.tsx',
     'components/AxelGroupDatedEventDetailView.tsx',
+    'components/BergamoBresciaEventDetailView.tsx',
     'components/OctoberEventPage.tsx',
     'app/[locale]/events/[slug]/page.tsx',
   ];

@@ -5,7 +5,6 @@ import {
   isTemporarilyHiddenSinglePassVenueId,
 } from '@/lib/temporarilyHiddenVenues';
 import type { OctoberEventOffer, OctoberEventRecord } from '@/lib/october-events/types';
-import { isRegularInventoryNight } from '@/lib/regularNights';
 import {
   THANKSGIVING_JUSTME_POSTER_SRC,
   THANKSGIVING_JUSTME_SLUGS_35,
@@ -5991,8 +5990,6 @@ export function isConfirmedUpcomingInventoryEvent(
   if (!event) return false;
   if (isTemporarilyHiddenEventRecord(event)) return false;
   if (isDirectCheckoutExcludedInventoryVenue(event)) return false;
-  // Serate regolari: prenotiamo tavoli e ingressi, non vendiamo e non incassiamo (3 dic 2026).
-  if (isRegularInventoryNight(event)) return false;
   if (event.excluded || event.sourceConflict) return false;
   if (
     event.affiliateStatus !== 'verified' &&
@@ -6006,13 +6003,6 @@ export function isConfirmedUpcomingInventoryEvent(
   return Array.isArray(event.offers) && event.offers.some(
     (o) => o.availability === 'available' && typeof o.price === 'number' && o.price > 0,
   );
-}
-
-/** SKU dinamico di una serata regolare: non si vende più, nemmeno da carrelli salvati prima. */
-export function isRegularNightSkuId(skuId: string): boolean {
-  const match = /^xceed:([a-zA-Z0-9_-]+):\d+$/.exec(skuId.trim());
-  const event = match ? INVENTORY_BY_ID.get(match[1]) : undefined;
-  return event ? isRegularInventoryNight(event) : false;
 }
 
 export function getConfirmedSkusForInventoryEvent(

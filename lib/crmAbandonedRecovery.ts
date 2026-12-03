@@ -21,7 +21,7 @@ import { isBlockedEmailRecipient, sendAttendeeEmail } from '@/lib/emailTransport
 import { parseEventDateToIso, todayInRome } from '@/lib/eventDateParse';
 import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { createCartResumeToken, createOrderResumeToken } from '@/lib/single-pass/auth';
-import { formatEurFromCents, isRegularNightSkuId, resolveCatalogSku } from '@/lib/single-pass/catalog';
+import { formatEurFromCents, resolveCatalogSku } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import {
   listAllCartDrafts,
@@ -950,20 +950,6 @@ async function readChatLanguage(
   return '';
 }
 
-/**
- * Regola del 3 dic 2026: niente solleciti di pagamento per serate regolari. Un ordine ha un
- * importo unico già calcolato, quindi basta una riga regolare; un carrello misto si riprende
- * con le sole righe ancora in vendita (il checkout scarta le altre).
- */
-export function isRecoverableEntryItems(
-  kind: 'order' | 'cart',
-  items: ReadonlyArray<{ skuId: string }>,
-): boolean {
-  const regular = items.filter((i) => isRegularNightSkuId(i.skuId)).length;
-  if (regular === 0) return true;
-  return kind === 'cart' && regular < items.length;
-}
-
 async function acquireRecoveryLock(now: Date): Promise<boolean> {
   const existing = await readCrmBlobJson<{ expiresAt?: string }>(RECOVERY_LOCK_BLOB_PATH);
   if (existing?.expiresAt && Date.parse(existing.expiresAt) > now.getTime()) {
@@ -1136,11 +1122,6 @@ export async function runAbandonedRecoveryCycle(options?: {
 
     for (const entry of cls.allFlowCandidates) {
       if (!entry.isDueNow || !entry.nextStepSpec) continue;
-      // Le serate regolari non si vendono più: un ordine che ne contiene una, o un carrello
-      // fatto solo di quelle, non ha un pagamento da riprendere e non si sollecita.
-      if (!isRecoverableEntryItems(entry.kind, entry.kind === 'order' ? entry.order.items : entry.cart.items)) {
-        continue;
-      }
       dueCount += 1;
 
       if (sentTargetsThisRun >= maxSendPerRun) {
@@ -1171,11 +1152,7 @@ export async function runAbandonedRecoveryCycle(options?: {
       });
       const fullName =
         entry.kind === 'order' ? entry.order.customer.fullName : entry.cart.customer?.fullName || '';
-      const allItems = entry.kind === 'order' ? entry.order.items : entry.cart.items;
-      const items = allItems.filter((i) => !isRegularNightSkuId(i.skuId));
-      // Carrello misto: il totale mostrato è quello delle sole righe ancora in vendita.
-      const isPartialCart = items.length < allItems.length;
-      const sellableCents = items.reduce((sum, i) => sum + i.lineTotalCents, 0);
+      const items = entry.kind === 'order' ? entry.order.items : entry.cart.items;
       const venueNames = Array.from(new Set(items.map((i) => i.venueName).filter(Boolean)));
       const venueSummary = venueNames.join(', ') || 'Nightlife Milan';
       const packageSummary = items
@@ -1192,9 +1169,8 @@ export async function runAbandonedRecoveryCycle(options?: {
       const presMinor =
         (entry.kind === 'order' ? entry.order.presentmentTotalMinor : entry.cart.presentmentTotalMinor) ??
         entry.totalCents;
-      const totalFormatted = isPartialCart
-        ? formatEurFromCents(sellableCents, locale === 'it' ? 'it' : 'en')
-        : cur !== 'EUR'
+      const totalFormatted =
+        cur !== 'EUR'
           ? `${formatMinorCurrency(presMinor, cur, 'en')} (${formatEurFromCents(entry.totalCents, 'it')})`
           : formatEurFromCents(entry.totalCents, locale === 'it' ? 'it' : 'en');
 

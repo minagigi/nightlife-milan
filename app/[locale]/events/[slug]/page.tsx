@@ -1,7 +1,5 @@
 import CapodannoHubView from '@/components/CapodannoHubView';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
-import RegularNightBookingNotice from '@/components/RegularNightBookingNotice';
-import { classifyCalendarEvent, isXceedSaleUrl, usesStrictVenueGallery } from '@/lib/regularNights';
 import CapodannoDetailView from '@/components/CapodannoDetailView';
 import ChristmasVoyaDetailView from '@/components/ChristmasVoyaDetailView';
 import OrthodoxNyeJustMeDetailView from '@/components/OrthodoxNyeJustMeDetailView';
@@ -823,8 +821,6 @@ export default async function EventPage({ params }: Props) {
 
     const weeklyUrl = canonicalPageUrl(baseUrl, locale, `/events/${weeklyEvent.clubSlug}-${weeklyEvent.day}-${weeklyEvent.eventSlug}`);
     const weeklyWaHref = getConciergeBookingUrl(locale, `${weeklyEvent.name} · ${weeklyEvent.clubName}`, weeklyUrl);
-    // Serate settimanali: sempre regolari. Vendita solo se il link è davvero di Xceed.
-    const weeklyXceedUrl = isXceedSaleUrl(weeklyEvent.xceedLink) ? weeklyEvent.xceedLink : null;
     const weeklySeoImages = buildSeoEventImagePack({
       locale,
       eventSlug: `${weeklyEvent.clubSlug}-${weeklyEvent.day}-${weeklyEvent.eventSlug}`,
@@ -841,7 +837,6 @@ export default async function EventPage({ params }: Props) {
       music: weeklyEvent.genres.join(' · '),
       dressCode,
       posterSrc: weeklyEvent.image,
-      strictVenue: true,
     });
 
     // Generate JSON-LD
@@ -878,18 +873,14 @@ export default async function EventPage({ params }: Props) {
                 addressCountry: 'IT',
               },
             },
-            ...(weeklyXceedUrl
-              ? {
-                  offers: {
-                    '@type': 'Offer',
-                    url: weeklyXceedUrl,
-                    price: weeklyPrice,
-                    priceCurrency: 'EUR',
-                    availability: 'https://schema.org/InStock',
-                    validFrom: '2026-09-01T00:00:00+02:00',
-                  },
-                }
-              : {}),
+            offers: {
+              '@type': 'Offer',
+              url: weeklyEvent.xceedLink || weeklyWaHref,
+              price: weeklyPrice,
+              priceCurrency: 'EUR',
+              availability: 'https://schema.org/InStock',
+              validFrom: '2026-09-01T00:00:00+02:00',
+            },
             performer: {
               '@type': 'PerformingGroup',
               name: `${weeklyEvent.clubName} Resident DJs`,
@@ -961,7 +952,7 @@ export default async function EventPage({ params }: Props) {
           </div>
         </section>
 
-        <RegularNightBookingNotice locale={locale} hasXceedLink={Boolean(weeklyXceedUrl)} />
+        <BnplPaymentStrip locale={locale} placement="after-hero" />
 
         <PageContextualToc
           locale={locale}
@@ -1053,9 +1044,9 @@ export default async function EventPage({ params }: Props) {
                 >
                   {tr(locale, 'Book on WhatsApp', 'Prenota su WhatsApp')}
                 </a>
-                {weeklyXceedUrl && (
+                {weeklyEvent.xceedLink && (
                   <a
-                    href={weeklyXceedUrl}
+                    href={weeklyEvent.xceedLink}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex min-h-[48px] w-full items-center justify-center gap-2 bg-[#EAE3D5] px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#F6F1E7]"
@@ -1068,8 +1059,7 @@ export default async function EventPage({ params }: Props) {
           </div>
         </section>
 
-        {/* CAPITOLO 02B — GALLERIA REALE 4:5 DEL LOCALE (#050505): solo foto di quel locale */}
-        {weeklySeoImages.gallery.length > 0 && (
+        {/* CAPITOLO 02B — GALLERIA REALE 4:5 DEL LOCALE (#050505) */}
         <section
           id="galleria-seo"
           aria-label={weeklySeoImages.sectionHeading}
@@ -1110,8 +1100,6 @@ export default async function EventPage({ params }: Props) {
             </div>
           </div>
         </section>
-
-        )}
 
         {/* CAPITOLO 03 — CHAMPAGNE #EAE3D5: Esperienza & Dress Code */}
         <section id="programma-dettagli" className="scroll-mt-24 border-b border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">
@@ -1253,12 +1241,9 @@ export default async function EventPage({ params }: Props) {
   const venueName = getLocalizedText(venue.localizedContent.name, locale);
   const description = localizedEventContent?.seoSummary || getLocalizedText(event.localizedContent.shortDescription, locale);
   const eventIntroduction = localizedEventContent?.answerFirst || description;
-  // Se il biglietto è su Xceed, l'offerta nello schema è la sua, non la nostra.
-  const xceedSaleUrl = [event.xceedUrl, localizedEventContent?.affiliateUrl].find(isXceedSaleUrl);
   const eventForSchema: Event = localizedEventContent || eventVisualGallery
     ? {
         ...event,
-        ...(xceedSaleUrl ? { xceedUrl: xceedSaleUrl } : {}),
         image: eventHeroImage,
         localizedContent: {
           ...event.localizedContent,
@@ -1268,8 +1253,6 @@ export default async function EventPage({ params }: Props) {
       }
     : event;
 
-  const nightKind = classifyCalendarEvent(event);
-  const isRegularNight = nightKind === 'regular';
   const standardSeoImages = buildSeoEventImagePack({
     locale,
     eventSlug: event.localizedContent.slug.en,
@@ -1278,7 +1261,6 @@ export default async function EventPage({ params }: Props) {
     h2List: [venueName],
     h3List: performer ? [performer.name] : [],
     posterSrc: eventHeroImage,
-    strictVenue: usesStrictVenueGallery(nightKind, event.venueId),
   });
 
   // Generate JSON-LD Schemas
@@ -1444,14 +1426,7 @@ export default async function EventPage({ params }: Props) {
           </div>
         </section>
 
-        {isRegularNight ? (
-          <RegularNightBookingNotice
-            locale={locale}
-            hasXceedLink={Boolean(xceedSaleUrl)}
-          />
-        ) : (
-          <BnplPaymentStrip locale={locale} placement="after-hero" />
-        )}
+        <BnplPaymentStrip locale={locale} placement="after-hero" />
 
         <PageContextualToc
           locale={locale}
@@ -1710,7 +1685,6 @@ export default async function EventPage({ params }: Props) {
                 <p className="leading-relaxed text-[#DED8CC]">
                   {localizedEventContent?.venueDescription || buildVenueDescription(locale, venueName, venue.address.streetAddress)}
                 </p>
-                {standardSeoImages.gallery.length > 0 && (
                 <section
                   aria-label={standardSeoImages.sectionHeading}
                   data-seo-flow-gallery={`event-${event.id}`}
@@ -1746,7 +1720,6 @@ export default async function EventPage({ params }: Props) {
                     ))}
                   </div>
                 </section>
-                )}
               </>
             )}
 

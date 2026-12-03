@@ -4,7 +4,6 @@ import Image from 'next/image';
 import { MessageCircle, Ticket } from 'lucide-react';
 import EventCoverHero from '@/components/EventCoverHero';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
-import RegularNightBookingNotice from '@/components/RegularNightBookingNotice';
 import EventVenueSection from '@/components/EventVenueSection';
 import CuratedSpecialEvents from '@/components/CuratedSpecialEvents';
 import EventMoneyPillarsStrip from '@/components/EventMoneyPillarsStrip';
@@ -35,8 +34,6 @@ import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { buildSeoEventImagePack } from '@/lib/seoEventImages';
 import { getOctoberEventSlug } from '@/lib/october-events/copy';
 import { getPublicImageDimensions } from '@/lib/imageDimensions';
-import { classifyInventoryEvent, isXceedSaleUrl, usesStrictVenueGallery } from '@/lib/regularNights';
-import { applyRegularNightCopy } from '@/lib/regularNightEventCopy';
 
 export default async function OctoberEventPage({
   event,
@@ -49,11 +46,7 @@ export default async function OctoberEventPage({
   initialNow: string;
   children?: ReactNode;
 }) {
-  const justmePage = getJustmePage(event, locale);
-  const baseCopy = await readOctoberEventCopy(event, locale);
-  const copy = justmePage ? baseCopy : applyRegularNightCopy(baseCopy, event, locale);
-  const nightKind = classifyInventoryEvent(event);
-  const isRegularNight = nightKind === 'regular';
+  const copy = await readOctoberEventCopy(event, locale);
   const hub = getOctoberHubCopy(locale);
   const prefix = localePrefix(locale);
   const date = formatOctoberEventDate(locale, event.startISO);
@@ -80,6 +73,7 @@ export default async function OctoberEventPage({
   const venueGalleryCopy = getMonthEventLocalePack(locale);
   const venue = getOctoberVenue(event, locale);
   const admissionNotices = getRaConditionTexts(locale, event.admissionConditions || []);
+  const justmePage = getJustmePage(event, locale);
   const justmeImages = justmeBodyImages(event, locale);
   const scarcity = getScarcityAndChatCopy(locale);
   const eventSlug = getOctoberEventSlug(event);
@@ -94,7 +88,6 @@ export default async function OctoberEventPage({
     h3List: copy.sections.slice(0, 4).map((s) => s.heading),
     posterSrc: event.image.src,
     isHalloween: eventSlug.includes('halloween') || event.id.includes('halloween'),
-    strictVenue: usesStrictVenueGallery(nightKind, event.venue.id),
   });
   const posterDims = getPublicImageDimensions(event.image.src, {
     width: event.image.width,
@@ -167,9 +160,7 @@ export default async function OctoberEventPage({
           id: `october-section-${idx}`,
           heading: sec.heading,
         })),
-        ...(seoPack.gallery.length
-          ? [{ id: 'october-gallery', heading: venueGalleryCopy.labels.gallery.replace('{venue}', event.venue.name) }]
-          : []),
+        { id: 'october-gallery', heading: venueGalleryCopy.labels.gallery.replace('{venue}', event.venue.name) },
         { id: 'october-faq', heading: copy.headings.faq },
       ];
 
@@ -268,14 +259,7 @@ export default async function OctoberEventPage({
             </div>
           </div>
 
-          {isRegularNight ? (
-            <RegularNightBookingNotice
-              locale={locale}
-              hasXceedLink={hasXceed && isXceedSaleUrl(event.affiliateUrl)}
-            />
-          ) : (
-            <BnplPaymentStrip locale={locale} placement="after-hero" />
-          )}
+          <BnplPaymentStrip locale={locale} placement="after-hero" />
 
           {/* CAPITOLO 02 — CARTA CALDA #F6F1E7: Offerte, Biglietti & Prenotazione Immediata */}
           <section
@@ -283,20 +267,18 @@ export default async function OctoberEventPage({
             className="border-y border-[#050505] bg-[#F6F1E7] py-10 text-[#050505]"
           >
             <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
-              {isRegularNight ? null : (
-                <div
-                  role="alert"
-                  data-urgency-alert
-                  className="border border-[#050505]/25 bg-[#EAE3D5] p-4 text-[#050505] sm:p-5"
-                >
-                  <p className="text-xs font-extrabold uppercase tracking-wider text-[#050505] sm:text-sm">
-                    {scarcity.urgencyAlertTitle}
-                  </p>
-                  <p className="mt-1.5 text-sm leading-relaxed text-[#24201B]">
-                    {scarcity.urgencyAlertBody}
-                  </p>
-                </div>
-              )}
+              <div
+                role="alert"
+                data-urgency-alert
+                className="border border-[#050505]/25 bg-[#EAE3D5] p-4 text-[#050505] sm:p-5"
+              >
+                <p className="text-xs font-extrabold uppercase tracking-wider text-[#050505] sm:text-sm">
+                  {scarcity.urgencyAlertTitle}
+                </p>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#24201B]">
+                  {scarcity.urgencyAlertBody}
+                </p>
+              </div>
 
               <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_360px] lg:items-start">
                 <div className="space-y-5">
@@ -601,7 +583,6 @@ export default async function OctoberEventPage({
                 </section>
               ) : null}
 
-              {seoPack.gallery.length ? (
               <section
                 aria-labelledby="october-gallery"
                 data-october-gallery
@@ -648,7 +629,6 @@ export default async function OctoberEventPage({
                   ))}
                 </div>
               </section>
-              ) : null}
 
               <figure
                 className="grid grid-cols-1 gap-6 border-t border-[#F6F1E7]/16 pt-8 lg:grid-cols-12 lg:items-center lg:gap-10"
