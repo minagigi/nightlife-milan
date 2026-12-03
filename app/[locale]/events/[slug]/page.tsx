@@ -133,7 +133,7 @@ import { getPublicImageDimensions } from '@/lib/imageDimensions';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { getCapodannoCategoryCardPoster4x5 } from '@/lib/siteCardAssets4x5';
 import { buildSeoEventImagePack } from '@/lib/seoEventImages';
-import { weeklyVenuePhotoKeys } from '@/lib/verifiedVenuePhotos';
+import { weeklyVenuePhotos } from '@/lib/verifiedVenuePhotos';
 import { compareEventDiscoveryItems, getEventDiscoveryItems } from '@/lib/eventDiscovery';
 import {
   buildEventQuickAnswer,
@@ -825,7 +825,7 @@ export default async function EventPage({ params }: Props) {
     const weeklyUrl = canonicalPageUrl(baseUrl, locale, `/events/${weeklyEvent.clubSlug}-${weeklyEvent.day}-${weeklyEvent.eventSlug}`);
     const weeklyWaHref = getConciergeBookingUrl(locale, `${weeklyEvent.name} · ${weeklyEvent.clubName}`, weeklyUrl);
     const isTerrazza21 = isTerrazza21Weekly(weeklyEvent);
-    const venuePhotoKeys = isTerrazza21 ? TERRAZZA21_ASSET_KEYS : weeklyVenuePhotoKeys(weeklyEvent);
+    const venuePhotos = isTerrazza21 ? { customAssetKeys: TERRAZZA21_ASSET_KEYS } : weeklyVenuePhotos(weeklyEvent);
     const priceText = (raw: string) =>
       isTerrazza21 ? terrazza21PriceLabel(raw, locale, getVenueUi35(locale).fromPrice) : raw;
     const weeklySeoImages = buildSeoEventImagePack({
@@ -844,7 +844,7 @@ export default async function EventPage({ params }: Props) {
       music: weeklyEvent.genres.join(' · '),
       dressCode,
       posterSrc: weeklyEvent.image,
-      ...(venuePhotoKeys ? { customAssetKeys: venuePhotoKeys } : {}),
+      ...venuePhotos,
     });
 
     // Generate JSON-LD
@@ -1072,46 +1072,48 @@ export default async function EventPage({ params }: Props) {
         </section>
 
         {/* CAPITOLO 02B — GALLERIA REALE 4:5 DEL LOCALE (#050505) */}
-        <section
-          id="galleria-seo"
-          aria-label={weeklySeoImages.sectionHeading}
-          data-seo-flow-gallery={`weekly-${weeklyEvent.id}`}
-          className="border-b border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]"
-        >
-          <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
-            <div className="space-y-2">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#EAE3D5]">
-                {weeklySeoImages.eyebrow}
-              </p>
-              <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
-                {weeklySeoImages.sectionHeading}
-              </h2>
-              <p className="max-w-3xl text-sm text-[#C2B9AA]">
-                {weeklySeoImages.sectionSubtitle}
-              </p>
+        {weeklySeoImages.gallery.length > 0 ? (
+          <section
+            id="galleria-seo"
+            aria-label={weeklySeoImages.sectionHeading}
+            data-seo-flow-gallery={`weekly-${weeklyEvent.id}`}
+            className="border-b border-[#F6F1E7]/14 bg-[#050505] py-10 text-[#F6F1E7]"
+          >
+            <div className="mx-auto max-w-5xl space-y-6 px-4 sm:px-6 lg:px-8">
+              <div className="space-y-2">
+                <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#EAE3D5]">
+                  {weeklySeoImages.eyebrow}
+                </p>
+                <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-3xl">
+                  {weeklySeoImages.sectionHeading}
+                </h2>
+                <p className="max-w-3xl text-sm text-[#C2B9AA]">
+                  {weeklySeoImages.sectionSubtitle}
+                </p>
+              </div>
+              <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+                {weeklySeoImages.gallery.map((item) => (
+                  <figure
+                    key={item.src}
+                    className="overflow-hidden border border-[#F6F1E7]/16 bg-[#0B0A09]"
+                  >
+                    <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505]">
+                      <img
+                        src={item.src}
+                        alt={item.alt}
+                        width={1080}
+                        height={1350}
+                        loading="lazy"
+                        decoding="async"
+                        className="block h-full w-full object-cover"
+                      />
+                    </div>
+                  </figure>
+                ))}
+              </div>
             </div>
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-              {weeklySeoImages.gallery.map((item) => (
-                <figure
-                  key={item.src}
-                  className="overflow-hidden border border-[#F6F1E7]/16 bg-[#0B0A09]"
-                >
-                  <div className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505]">
-                    <img
-                      src={item.src}
-                      alt={item.alt}
-                      width={1080}
-                      height={1350}
-                      loading="lazy"
-                      decoding="async"
-                      className="block h-full w-full object-cover"
-                    />
-                  </div>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </section>
+          </section>
+        ) : null}
 
         {/* CAPITOLO 03 — CHAMPAGNE #EAE3D5: Esperienza & Dress Code */}
         <section id="programma-dettagli" className="scroll-mt-24 border-b border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">

@@ -1,9 +1,8 @@
 import type { OctoberEventRecord } from '@/lib/october-events/types';
 
 /**
- * Foto del locale giusto su tre casi segnalati (ordine dell'utente, 3 dic 2026): le
- * settimanali di Aria, le serate di Signorvino Navigli e Just Me del 14 gennaio 2027.
- * Nessun'altra pagina passa di qui: ogni estensione si concorda prima.
+ * Foto del locale giusto sui soli casi approvati dall'utente (3 dic 2026). Nessun'altra
+ * pagina passa di qui: ogni estensione si concorda prima.
  */
 type AssetKeys = [string, string, string, string];
 
@@ -23,20 +22,53 @@ const JUSTME_ASSET_KEYS: AssetKeys = [
   'just-me-milano-party-01',
 ];
 
-/** Thursday Night del 14 gennaio 2027: lo slug con «2027» prendeva le foto di Capodanno. */
-const JUSTME_14_JANUARY_ID = '252712';
-const SIGNORVINO_VENUE_ID = 'v-signorvino-navigli';
+const PLAY_CLUB_ASSET_KEYS: AssetKeys = [
+  'play-club-milano-interior-01',
+  'play-club-milano-interior-03',
+  'play-club-milano-interior-05',
+  'play-club-milano-interior-07',
+];
 
-export function weeklyVenuePhotoKeys(weekly: { clubSlug: string }): AssetKeys | null {
-  return weekly.clubSlug === 'aria' ? ARIA_ASSET_KEYS : null;
+const TOM_ASSET_KEYS: AssetKeys = ['tom-milano-01', 'tom-milano-02', 'tom-milano-03', 'tom-milano-04'];
+
+const WEEKLY_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = {
+  aria: ARIA_ASSET_KEYS,
+  playclub: PLAY_CLUB_ASSET_KEYS,
+  tom: TOM_ASSET_KEYS,
+};
+
+/** Nessuna foto affidabile di questi locali: meglio nessuna galleria che un altro locale. */
+const WEEKLY_HIDDEN = new Set([
+  'loolapaloosa',
+  'dock22',
+  'the-roof-milano',
+  'terrazza-aperol-milano',
+  'innocenti-evasioni-terrazza-triennale',
+]);
+const DATED_HIDDEN_VENUES = new Set([
+  'v-signorvino-navigli',
+  'v-museoscienza',
+  'v-museo-duomo',
+  'v-planetario',
+]);
+
+export interface VenuePhotoOptions {
+  customAssetKeys?: AssetKeys;
+  hideGallery?: boolean;
+}
+
+export function weeklyVenuePhotos(weekly: { clubSlug: string }): VenuePhotoOptions {
+  if (WEEKLY_HIDDEN.has(weekly.clubSlug)) return { hideGallery: true };
+  const customAssetKeys = WEEKLY_ASSET_KEYS[weekly.clubSlug];
+  return customAssetKeys ? { customAssetKeys } : {};
 }
 
 export function datedVenuePhotos(
-  event: Pick<OctoberEventRecord, 'id' | 'venue'>,
-): { customAssetKeys?: AssetKeys; hideGallery?: boolean } {
-  // Di Signorvino Navigli non abbiamo ancora foto vere: meglio nessuna galleria che un altro locale.
-  if (event.venue.id === SIGNORVINO_VENUE_ID) return { hideGallery: true };
-  if (event.venue.id === 'v-justme' && event.id === JUSTME_14_JANUARY_ID) {
+  event: Pick<OctoberEventRecord, 'id' | 'venue' | 'startISO' | 'officialName'>,
+): VenuePhotoOptions {
+  if (DATED_HIDDEN_VENUES.has(event.venue.id)) return { hideGallery: true };
+  // Lo slug con «2027» prendeva le foto di Capodanno anche sulle serate successive.
+  if (event.venue.id === 'v-justme' && event.startISO.startsWith('2027-') && !/capodanno/i.test(event.officialName)) {
     return { customAssetKeys: JUSTME_ASSET_KEYS };
   }
   return {};

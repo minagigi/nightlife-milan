@@ -5,7 +5,7 @@ import { OCTOBER_EVENTS_INVENTORY } from '@/lib/octoberEvents';
 import { weeklyEvents } from '@/lib/eventsConfig';
 import { getOctoberEventSlug } from '@/lib/october-events/copy';
 import { buildSeoEventImagePack } from '@/lib/seoEventImages';
-import { datedVenuePhotos, weeklyVenuePhotoKeys } from '@/lib/verifiedVenuePhotos';
+import { datedVenuePhotos, weeklyVenuePhotos } from '@/lib/verifiedVenuePhotos';
 
 const events = OCTOBER_EVENTS_INVENTORY.events;
 const pack = (event: (typeof events)[number]) =>
@@ -21,14 +21,12 @@ const pack = (event: (typeof events)[number]) =>
   });
 const masterExists = (key: string) => fs.existsSync(`public/images/seo-events/master/${key}.webp`);
 
-test('settimanali Aria: solo foto di Aria, nessun altro locale toccato', () => {
-  const touched = weeklyEvents.filter((w) => weeklyVenuePhotoKeys(w));
-  assert.deepEqual(touched.map((w) => w.clubSlug), ['aria', 'aria', 'aria']);
-  for (const key of weeklyVenuePhotoKeys({ clubSlug: 'aria' })!) {
-    assert.match(key, /^aria-club-milano-/);
-    assert.ok(masterExists(key), key);
+test('settimanali: foto del locale o nessuna galleria, solo i locali approvati', () => {
+  const touched = new Set(weeklyEvents.filter((w) => Object.keys(weeklyVenuePhotos(w)).length > 0).map((w) => w.clubSlug));
+  assert.deepEqual([...touched].sort(), ['aria', 'dock22', 'innocenti-evasioni-terrazza-triennale', 'loolapaloosa', 'playclub', 'terrazza-aperol-milano', 'the-roof-milano', 'tom']);
+  for (const [slug, prefix] of [['aria', 'aria-club-'], ['playclub', 'play-club-'], ['tom', 'tom-milano-']]) {
+    for (const key of weeklyVenuePhotos({ clubSlug: slug }).customAssetKeys!) assert.ok(key.startsWith(prefix) && masterExists(key), key);
   }
-  assert.equal(weeklyVenuePhotoKeys({ clubSlug: 'justme' }), null);
 });
 
 test('Signorvino: galleria vuota e nello schema la sola locandina', () => {
@@ -42,19 +40,20 @@ test('Signorvino: galleria vuota e nello schema la sola locandina', () => {
   }
 });
 
-test('Just Me: cambia solo il 14 gennaio 2027, Capodanno e le altre date restano', () => {
-  const touched = events.filter((e) => e.venue.id === 'v-justme' && datedVenuePhotos(e).customAssetKeys);
-  assert.deepEqual(touched.map((e) => [e.id, e.startISO.slice(0, 10)]), [['252712', '2027-01-14']]);
-  for (const item of pack(touched[0]).gallery) {
-    assert.match(item.assetKey, /^just-me-milano-/);
-    assert.ok(masterExists(item.assetKey), item.assetKey);
+test('Just Me 2027: foto Just Me su 43 serate, Capodanno e Ortodosso intatti', () => {
+  const touched = events.filter((e) => datedVenuePhotos(e).customAssetKeys);
+  assert.equal(touched.length, 43);
+  for (const e of touched) {
+    assert.ok(e.venue.id === 'v-justme' && e.startISO.startsWith('2027-'));
+    assert.ok(pack(e).gallery.every((g) => g.assetKey.startsWith('just-me-milano-') && masterExists(g.assetKey)));
   }
   const nye = events.find((e) => e.venue.id === 'v-justme' && e.startISO.startsWith('2026-12-31'));
   assert.ok(nye);
   assert.ok(pack(nye).gallery.every((g) => g.assetKey.startsWith('capodanno-justme-gatsby-')));
+  assert.ok(!events.find((e) => e.id === '252712')!.image.src.includes('252712'));
 });
 
-test('nessun altro evento passa dalla correzione', () => {
-  const touched = events.filter((e) => Object.keys(datedVenuePhotos(e)).length > 0);
-  assert.equal(touched.length, 7);
+test('galleria nascosta solo su Signorvino e tre musei', () => {
+  const hidden = new Set(events.filter((e) => datedVenuePhotos(e).hideGallery).map((e) => e.venue.id));
+  assert.deepEqual([...hidden].sort(), ['v-museo-duomo', 'v-museoscienza', 'v-planetario', 'v-signorvino-navigli']);
 });
