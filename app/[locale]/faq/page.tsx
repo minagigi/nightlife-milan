@@ -1,3 +1,4 @@
+import { getBookingFeeCopy } from '@/lib/legal/bookingFee35';
 import Image from 'next/image';
 import { Metadata } from 'next';
 import { tr } from '@/lib/i18n/t';
@@ -86,7 +87,7 @@ export default async function FAQPage({ params }: Props) {
         },
         {
           q: tr(locale, "What if I change my mind after booking?", "Cosa succede se cambio idea dopo la prenotazione?"),
-          a: tr(locale, 'It depends on the venue and timing. Generally, cancellations more than 48 hours in advance are free. For special nights, tables may have a non-refundable deposit. We always inform you of the policy before confirming.', 'Dipende dal locale e dall\'anticipo. In generale, le cancellazioni oltre 48 ore prima sono gratuite. Per serate speciali, i tavoli possono avere una caparra non rimborsabile. Ti informeremo sempre della policy prima di confermare.'),
+          a: `${getBookingFeeCopy(locale).n} ${getBookingFeeCopy(locale).r}`,
         },
       ],
     },

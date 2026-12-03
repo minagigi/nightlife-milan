@@ -37,7 +37,7 @@ test('1) Footer in all 35 locales contains exact Magister Mida LLC, EIN 36-50718
   );
   assert.equal(
     itFooter.brandOwnerLine2,
-    'Il marchio Nightlife Milan è di titolarità di Magister Mida LLC, società costituita nel Wyoming (USA), EIN 36-5071848.',
+    'Il marchio Nightlife Milan è di titolarità di Magister Mida LLC, società statunitense, EIN 36-5071848.',
   );
   assert.equal(
     itFooter.addressLine3,
@@ -109,7 +109,7 @@ test('2, 3, 4) All 4 legal pages (Terms, Privacy, Cookies, Refund) cover all 35 
     '447 Broadway, 2nd Floor #2242, New York, NY 10013, USA',
   );
   assert.equal(MAGISTER_MIDA_COMPANY.ein, '36-5071848');
-  assert.equal(MAGISTER_MIDA_COMPANY.lastUpdatedIso, '2026-12-02');
+  assert.equal(MAGISTER_MIDA_COMPANY.lastUpdatedIso, '2026-12-04');
   assert.equal('filingId' in MAGISTER_MIDA_COMPANY, false);
 
   const itTerms = getMagisterMidaLegalDocument('it', 'terms');
@@ -119,7 +119,7 @@ test('2, 3, 4) All 4 legal pages (Terms, Privacy, Cookies, Refund) cover all 35 
   assert.equal(sec2.paragraphs.length, 7);
   assert.equal(
     sec2.paragraphs[0],
-    '2.1 Nightlife Milan è il marchio con cui Magister Mida LLC, società a responsabilità limitata costituita nel Wyoming (USA), offre un servizio di concierge e assistenza alla prenotazione. Magister Mida LLC non organizza gli eventi e non gestisce i locali.',
+    '2.1 Nightlife Milan è il marchio con cui Magister Mida LLC, società a responsabilità limitata (USA), offre un servizio di concierge e assistenza alla prenotazione. Magister Mida LLC non organizza gli eventi e non gestisce i locali.',
   );
   assert.equal(
     sec2.paragraphs[1],
@@ -378,12 +378,12 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
     };
     assert.equal(jsonOk.ok, true);
     assert.ok(jsonOk.orderId);
-    assert.equal(jsonOk.termsVersion, '2026-12-02');
+    assert.equal(jsonOk.termsVersion, '2026-12-04');
     assert.ok(jsonOk.termsAcceptedAt);
 
     const savedOrder = await getOrderById(jsonOk.orderId);
     assert.ok(savedOrder);
-    assert.equal(savedOrder.termsVersion, '2026-12-02');
+    assert.equal(savedOrder.termsVersion, '2026-12-04');
     assert.ok(savedOrder.termsAcceptedAt);
     const parsedTs = Date.parse(savedOrder.termsAcceptedAt);
     assert.ok(parsedTs >= beforeMs - 1000 && parsedTs <= afterMs + 1000);
@@ -392,12 +392,12 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
     const summaries = await listAllOrderSummaries();
     const summary = summaries.find((s) => s.id === jsonOk.orderId);
     assert.ok(summary);
-    assert.equal(summary.termsVersion, '2026-12-02');
+    assert.equal(summary.termsVersion, '2026-12-04');
     assert.equal(summary.termsAcceptedAt, savedOrder.termsAcceptedAt);
 
     assert.ok(capturedStripeBodies.length >= 1);
     const piParams = new URLSearchParams(capturedStripeBodies[0]);
-    assert.equal(piParams.get('metadata[terms_version]'), '2026-12-02');
+    assert.equal(piParams.get('metadata[terms_version]'), '2026-12-04');
     assert.equal(piParams.get('metadata[terms_accepted_at]'), savedOrder.termsAcceptedAt);
 
     // 5d. Legacy unpaid order resumed via /pay requires termsAccepted and records it upon acceptance
@@ -438,7 +438,7 @@ test('5) Checkout mandate checkbox, separate breakdown & persistence of termsAcc
     const resumeJson2 = (await resumeAccept.json()) as { termsAccepted?: boolean };
     assert.equal(resumeJson2.termsAccepted, true);
     const updatedLegacy = await getOrderById(legacyOrder.id);
-    assert.equal(updatedLegacy?.termsVersion, '2026-12-02');
+    assert.equal(updatedLegacy?.termsVersion, '2026-12-04');
     assert.ok(updatedLegacy?.termsAcceptedAt);
   } finally {
     globalThis.fetch = origFetch;

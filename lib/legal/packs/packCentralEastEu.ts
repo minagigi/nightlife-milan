@@ -1,3 +1,4 @@
+import { BOOKING_FEE_35 } from '../bookingFee35';
 import {
   LEGAL_ADDRESS_FULL,
   LEGAL_CONCIERGE_EMAIL,
@@ -12,11 +13,11 @@ export type CentralEastEuLocale = 'pl' | 'cs' | 'sk' | 'hu' | 'ro' | 'bg' | 'el'
 export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle> = {
   pl: makeLocaleBundle({
     eyebrow: 'DOKUMENTACJA PRAWNA · MAGISTER MIDA LLC',
-    updatedLabel: 'Ostatnia aktualizacja: 2 grudnia 2026 r.',
+    updatedLabel: 'Ostatnia aktualizacja: 4 grudnia 2026 r.',
     brandOwnershipNotice: `Znak towarowy Nightlife Milan (nightlifemilan.com) należy do spółki Magister Mida LLC, EIN ${LEGAL_EIN_CODE}, adres: ${LEGAL_ADDRESS_FULL}. Usługa concierge i wsparcia przy rezerwacji.`,
     corporateBlockTitle: 'Dane spółki i kontakt',
     entityLabel: 'Właściciel znaku towarowego',
-    entityTypeLabel: 'Spółka z ograniczoną odpowiedzialnością utworzona w stanie Wyoming (USA)',
+    entityTypeLabel: 'Spółka z ograniczoną odpowiedzialnością (USA)',
     einLabel: 'Federalny numer identyfikacyjny USA (EIN)',
     officeLabel: 'Adres prawny i administracyjny',
     contactLabel: 'Oficjalny kontakt Concierge',
@@ -33,7 +34,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       p1: [`Niniejszy Regulamin określa zasady korzystania z serwisu nightlifemilan.com oraz powierzania zleceń concierge spółce Magister Mida LLC (EIN ${LEGAL_EIN_CODE}, ${LEGAL_ADDRESS_FULL}). Zlecenia oraz wstęp do klubów nocnych we Włoszech są dostępne wyłącznie dla osób pełnoletnich (co najmniej 18 lat lub 21+ zgodnie z zasadami wybranego lokalu).`],
       h2: '2. Charakter usługi i zlecenie zakupu',
       p2: [
-        `2.1 Nightlife Milan jest marką, pod którą Magister Mida LLC, spółka z ograniczoną odpowiedzialnością utworzona w stanie Wyoming (USA), świadczy usługę concierge oraz wsparcia przy rezerwacji. Magister Mida LLC nie organizuje wydarzeń i nie prowadzi lokali.`,
+        `2.1 Nightlife Milan jest marką, pod którą Magister Mida LLC, spółka z ograniczoną odpowiedzialnością (USA), świadczy usługę concierge oraz wsparcia przy rezerwacji. Magister Mida LLC nie organizuje wydarzeń i nie prowadzi lokali.`,
         `2.2 Nabywając usługę w serwisie (wstęp, aperitivo, kolację lub stolik), klient zleca i upoważnia Magister Mida LLC do zakupu biletu lub dokonania rezerwacji w jego imieniu i na jego rzecz w oficjalnej kasie biletowej lub za pośrednictwem autoryzowanego kanału rezerwacji wybranego lokalu.`,
         `2.3 Umowa dotycząca wstępu, konsumpcji, kolacji, stolika oraz wydarzenia zostaje zawarta bezpośrednio pomiędzy klientem a lokalem lub organizatorem. Umowa z Magister Mida LLC dotyczy usługi concierge, za którą spółka ponosi odpowiedzialność.`,
         `2.4 Przed dokonaniem płatności wskazane są odrębnie: (a) cena lokalu lub kasy biletowej, wraz z jej ewentualnymi opłatami; (b) wynagrodzenie za usługę concierge (Booking fee); (c) kwota łączna. Kwota z lit. (a) jest przyjmowana w celu realizacji zakupu na rzecz klienta i przekazywana lokalowi lub kasie biletowej bez narzutu.`,
@@ -50,7 +51,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       h6: '6. Własność intelektualna i licencja na wizerunki',
       p6: [`Teksty, oprogramowanie, znak Nightlife Milan oraz fotografie w serwisie nightlifemilan.com stanowią własność lub przedmiot licencji Magister Mida LLC i nie mogą być wykorzystywane komercyjnie bez pisemnej zgody uzyskanej pod adresem ${LEGAL_CONCIERGE_EMAIL}.`],
       h7: '7. Prawo właściwe i ochrona konsumenta',
-      p7: [`Kontakt w sprawach usługi concierge: ${LEGAL_CONCIERGE_EMAIL} oraz WhatsApp ${LEGAL_WHATSAPP_PHONE}. Regulamin podlega prawu właściwemu dla Magister Mida LLC, z zachowaniem bezwzględnie obowiązujących przepisów ochrony konsumenta państwa zwykłego pobytu klienta.`],
+      p7: [`Kontakt w sprawach usługi concierge: ${LEGAL_CONCIERGE_EMAIL} oraz WhatsApp ${LEGAL_WHATSAPP_PHONE}.`, BOOKING_FEE_35.pl.l],
     },
     privacy: {
       h1: '1. Administrator danych osobowych',
@@ -93,11 +94,11 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
 
   cs: makeLocaleBundle({
     eyebrow: 'PRÁVNÍ DOKUMENTACE · MAGISTER MIDA LLC',
-    updatedLabel: 'Poslední aktualizace: 2. prosince 2026',
+    updatedLabel: 'Poslední aktualizace: 4. prosince 2026',
     brandOwnershipNotice: `Ochranná známka Nightlife Milan (nightlifemilan.com) je ve vlastnictví společnosti Magister Mida LLC, EIN ${LEGAL_EIN_CODE}, se sídlem ${LEGAL_ADDRESS_FULL}. Služba concierge a asistence při rezervaci.`,
     corporateBlockTitle: 'Údaje o společnosti a kontakt',
     entityLabel: 'Vlastník ochranné známky',
-    entityTypeLabel: 'Společnost s ručením omezeným založená ve státě Wyoming (USA)',
+    entityTypeLabel: 'Společnost s ručením omezeným (USA)',
     einLabel: 'Federální daňové identifikační číslo USA (EIN)',
     officeLabel: 'Právní a administrativní adresa',
     contactLabel: 'Oficiální kontakt Concierge',
@@ -114,7 +115,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       p1: [`Tyto Obchodní podmínky upravují užívání webu nightlifemilan.com a zadávání příkazů concierge společnosti Magister Mida LLC (EIN ${LEGAL_EIN_CODE}, ${LEGAL_ADDRESS_FULL}). Služby a vstup do nočních podniků v Itálii jsou určeny výhradně osobám starším 18 let (nebo 21+ dle podmínek vybraného podniku).`],
       h2: '2. Povaha služby a příkaz ke koupi',
       p2: [
-        `2.1 Nightlife Milan je značka, pod níž společnost Magister Mida LLC, společnost s ručením omezeným založená ve státě Wyoming (USA), poskytuje službu concierge a asistenci při rezervaci. Magister Mida LLC nepořádá akce a neprovozuje podniky.`,
+        `2.1 Nightlife Milan je značka, pod níž společnost Magister Mida LLC, společnost s ručením omezeným (USA), poskytuje službu concierge a asistenci při rezervaci. Magister Mida LLC nepořádá akce a neprovozuje podniky.`,
         `2.2 Zakoupením služby na webu (vstup, aperitiv, večeře nebo stůl) klient pověřuje společnost Magister Mida LLC, aby jeho jménem a na jeho účet zakoupila vstupenku nebo provedla rezervaci u oficiální pokladny či autorizovaného rezervačního kanálu vybraného podniku.`,
         `2.3 Smlouva týkající se vstupu, konzumace, večeře, stolu a akce se uzavírá přímo mezi klientem a podnikem nebo pořadatelem. Smlouva se společností Magister Mida LLC se týká služby concierge, za kterou společnost nese odpovědnost.`,
         `2.4 Před platbou jsou samostatně uvedeny: (a) cena podniku nebo pokladny včetně jejích případných poplatků; (b) odměna za službu concierge (Booking fee); (c) celková částka. Částka podle písm. (a) je přijata k provedení nákupu na účet klienta a je bez přirážky určena podniku nebo pokladně.`,
@@ -131,7 +132,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       h6: '6. Duševní vlastnictví a licence k fotografiím',
       p6: [`Texty, software, značka Nightlife Milan a fotografie na nightlifemilan.com náleží společnosti Magister Mida LLC nebo jsou užívány na základě licence a nesmějí být komerčně šířeny bez písemného souhlasu přes ${LEGAL_CONCIERGE_EMAIL}.`],
       h7: '7. Rozhodné právo a ochrana spotřebitele',
-      p7: [`Dotazy a reklamace ke službě concierge přijímáme na ${LEGAL_CONCIERGE_EMAIL} a WhatsApp ${LEGAL_WHATSAPP_PHONE}. Podmínky se řídí právem příslušným pro Magister Mida LLC, aniž jsou dotčena kogentní práva spotřebitele v zemi jeho obvyklého bydliště.`],
+      p7: [`Dotazy a reklamace ke službě concierge přijímáme na ${LEGAL_CONCIERGE_EMAIL} a WhatsApp ${LEGAL_WHATSAPP_PHONE}.`, BOOKING_FEE_35.cs.l],
     },
     privacy: {
       h1: '1. Správce osobních údajů',
@@ -174,11 +175,11 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
 
   sk: makeLocaleBundle({
     eyebrow: 'PRÁVNA DOKUMENTÁCIA · MAGISTER MIDA LLC',
-    updatedLabel: 'Posledná aktualizácia: 2. decembra 2026',
+    updatedLabel: 'Posledná aktualizácia: 4. decembra 2026',
     brandOwnershipNotice: `Ochranná známka Nightlife Milan (nightlifemilan.com) je vo vlastníctve spoločnosti Magister Mida LLC, EIN ${LEGAL_EIN_CODE}, so sídlom ${LEGAL_ADDRESS_FULL}. Služba concierge a asistencia pri rezervácii.`,
     corporateBlockTitle: 'Údaje o spoločnosti a kontakt',
     entityLabel: 'Vlastník ochrannej známky',
-    entityTypeLabel: 'Spoločnosť s ručením obmedzeným založená v štáte Wyoming (USA)',
+    entityTypeLabel: 'Spoločnosť s ručením obmedzeným (USA)',
     einLabel: 'Federálne daňové identifikačné číslo USA (EIN)',
     officeLabel: 'Právna a administratívna adresa',
     contactLabel: 'Oficiálny kontakt Concierge',
@@ -195,7 +196,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       p1: [`Tieto Obchodné podmienky upravujú používanie stránky nightlifemilan.com a zadávanie príkazov concierge spoločnosti Magister Mida LLC (EIN ${LEGAL_EIN_CODE}, ${LEGAL_ADDRESS_FULL}). Zadanie príkazu a vstup do nočných podnikov v Taliansku sú vyhradené osobám starším ako 18 rokov (alebo 21+ podľa podmienok podniku).`],
       h2: '2. Povaha služby a príkaz na kúpu',
       p2: [
-        `2.1 Nightlife Milan je značka, pod ktorou spoločnosť Magister Mida LLC, spoločnosť s ručením obmedzeným založená v štáte Wyoming (USA), poskytuje službu concierge a asistenciu pri rezervácii. Magister Mida LLC neorganizuje podujatia a neprevádzkuje podniky.`,
+        `2.1 Nightlife Milan je značka, pod ktorou spoločnosť Magister Mida LLC, spoločnosť s ručením obmedzeným (USA), poskytuje službu concierge a asistenciu pri rezervácii. Magister Mida LLC neorganizuje podujatia a neprevádzkuje podniky.`,
         `2.2 Zakúpením služby na stránke (vstup, aperitív, večera alebo stôl) klient poveruje spoločnosť Magister Mida LLC, aby v jeho mene a na jeho účet zakúpila vstupenku alebo vykonala rezerváciu v oficiálnej pokladnici alebo cez autorizovaný rezervačný kanál vybraného podniku.`,
         `2.3 Zmluva týkajúca sa vstupu, konzumácie, večere, stola a podujatia sa uzatvára priamo medzi klientom a podnikom alebo organizátorom. Zmluva so spoločnosťou Magister Mida LLC sa týka služby concierge, za ktorú spoločnosť zodpovedá.`,
         `2.4 Pred platbou sú osobitne uvedené: (a) cena podniku alebo pokladnice vrátane jej prípadných poplatkov; (b) odmena za službu concierge (Booking fee); (c) celková suma. Suma podľa písm. (a) je prijatá na vykonanie nákupu na účet klienta a je bez prirážky určená podniku alebo pokladnici.`,
@@ -212,7 +213,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       h6: '6. Duševné vlastníctvo a licencia na snímky',
       p6: [`Texty, softvér, značka Nightlife Milan a fotografie na nightlifemilan.com patria spoločnosti Magister Mida LLC alebo sú licencované a nesmú sa komerčne šíriť bez písomného súhlasu cez ${LEGAL_CONCIERGE_EMAIL}.`],
       h7: '7. Rozhodné právo a ochrana spotrebiteľa',
-      p7: [`Kontakt pre službu concierge: ${LEGAL_CONCIERGE_EMAIL} a WhatsApp ${LEGAL_WHATSAPP_PHONE}. Tieto Podmienky sa spravujú právom príslušným pre Magister Mida LLC bez dotknutia kogentných práv spotrebiteľa v krajine jeho obvyklého pobytu.`],
+      p7: [`Kontakt pre službu concierge: ${LEGAL_CONCIERGE_EMAIL} a WhatsApp ${LEGAL_WHATSAPP_PHONE}.`, BOOKING_FEE_35.sk.l],
     },
     privacy: {
       h1: '1. Prevádzkovateľ osobných údajov',
@@ -255,11 +256,11 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
 
   hu: makeLocaleBundle({
     eyebrow: 'JOGI DOKUMENTÁCIÓ · MAGISTER MIDA LLC',
-    updatedLabel: 'Utolsó frissítés: 2026. december 2.',
+    updatedLabel: 'Utolsó frissítés: 2026. december 4.',
     brandOwnershipNotice: `A Nightlife Milan védjegy (nightlifemilan.com) tulajdonosa a Magister Mida LLC, EIN ${LEGAL_EIN_CODE}, székhely: ${LEGAL_ADDRESS_FULL}. Concierge- és foglalási asszisztencia-szolgáltatás.`,
     corporateBlockTitle: 'Cégadatok és elérhetőség',
     entityLabel: 'A védjegy jogosultja',
-    entityTypeLabel: 'Wyoming államban (USA) bejegyzett korlátolt felelősségű társaság',
+    entityTypeLabel: 'Korlátolt felelősségű társaság (USA)',
     einLabel: 'USA szövetségi adóazonosító (EIN)',
     officeLabel: 'Jogi és igazgatási cím',
     contactLabel: 'Hivatalos Concierge-kapcsolat',
@@ -276,7 +277,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       p1: [`Jelen Általános Szerződési Feltételek szabályozzák a nightlifemilan.com használatát és a Magister Mida LLC (EIN ${LEGAL_EIN_CODE}, ${LEGAL_ADDRESS_FULL}) részére adott concierge-megbízásokat. A szolgáltatás igénybevétele és az olaszországi éjszakai szórakozóhelyek látogatása kizárólag 18. életévüket betöltött nagykorúak (illetve a helyszín által előzetesen jelzett 21+ korosztály) számára engedélyezett.`],
       h2: '2. A szolgáltatás jellege és a vásárlási megbízás',
       p2: [
-        `2.1 A Nightlife Milan az a márkanév, amely alatt a Wyoming államban (USA) alapított Magister Mida LLC korlátolt felelősségű társaság concierge- és foglalási asszisztencia-szolgáltatást nyújt. A Magister Mida LLC nem szervezi az eseményeket és nem üzemelteti a szórakozóhelyeket.`,
+        `2.1 A Nightlife Milan az a márkanév, amely alatt a Magister Mida LLC korlátolt felelősségű társaság (USA) concierge- és foglalási asszisztencia-szolgáltatást nyújt. A Magister Mida LLC nem szervezi az eseményeket és nem üzemelteti a szórakozóhelyeket.`,
         `2.2 A weboldalon elérhető szolgáltatás (belépés, aperitivo, vacsora vagy asztal) megrendelésével az ügyfél megbízza és meghatalmazza a Magister Mida LLC-t, hogy a saját nevében és a saját javára megvásárolja a jegyet vagy elvégezze a foglalást a kiválasztott helyszín hivatalos jegypénztáránál vagy felhatalmazott foglalási csatornáján.`,
         `2.3 A belépésre, fogyasztásra, vacsorára, asztalra és eseményre vonatkozó szerződés közvetlenül az ügyfél és a helyszín vagy a szervező között jön létre. A Magister Mida LLC-vel kötött szerződés kizárólag a concierge-szolgáltatásra terjed ki, amelyért a társaság felelősséggel tartozik.`,
         `2.4 Fizetés előtt külön-külön feltüntetésre kerül: (a) a helyszín vagy a jegypénztár ára, beleértve annak esetleges díjait; (b) a concierge-szolgáltatás ellenértéke (Booking fee); (c) a végösszeg. Az (a) pont szerinti összeget az ügyfél javára történő vásárlás teljesítésére vesszük át, és felár nélkül a helyszínnek vagy a jegypénztárnak jut.`,
@@ -293,7 +294,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       h6: '6. Szellemi tulajdon és képfelhasználási engedély',
       p6: [`A nightlifemilan.com szövegei, szoftvere, a Nightlife Milan védjegy és a fotók a Magister Mida LLC tulajdonában vagy licencében állnak; kereskedelmi felhasználásuk a ${LEGAL_CONCIERGE_EMAIL} címen kért előzetes írásbeli engedélyhez kötött.`],
       h7: '7. Irányadó jog és fogyasztóvédelem',
-      p7: [`Ügyfélszolgálat és panaszkezelés: ${LEGAL_CONCIERGE_EMAIL} és WhatsApp ${LEGAL_WHATSAPP_PHONE}. Jelen Feltételekre a Magister Mida LLC-re irányadó jog alkalmazandó, a fogyasztó szokásos tartózkodási helye szerinti kötelező fogyasztóvédelmi szabályok sérelme nélkül.`],
+      p7: [`Ügyfélszolgálat és panaszkezelés: ${LEGAL_CONCIERGE_EMAIL} és WhatsApp ${LEGAL_WHATSAPP_PHONE}.`, BOOKING_FEE_35.hu.l],
     },
     privacy: {
       h1: '1. Az adatkezelő megnevezése',
@@ -336,11 +337,11 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
 
   ro: makeLocaleBundle({
     eyebrow: 'DOCUMENTAȚIE JURIDICĂ · MAGISTER MIDA LLC',
-    updatedLabel: 'Ultima actualizare: 2 decembrie 2026',
+    updatedLabel: 'Ultima actualizare: 4 decembrie 2026',
     brandOwnershipNotice: `Marca Nightlife Milan (nightlifemilan.com) este proprietatea Magister Mida LLC, EIN ${LEGAL_EIN_CODE}, cu sediul în ${LEGAL_ADDRESS_FULL}. Serviciu de concierge și asistență la rezervare.`,
     corporateBlockTitle: 'Date societate și contact',
     entityLabel: 'Societatea titulară a mărcii',
-    entityTypeLabel: 'Societate cu răspundere limitată constituită în Wyoming (SUA)',
+    entityTypeLabel: 'Societate cu răspundere limitată (SUA)',
     einLabel: 'Cod federal de identificare fiscală SUA (EIN)',
     officeLabel: 'Adresă juridică și administrativă',
     contactLabel: 'Contact oficial Concierge',
@@ -357,7 +358,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       p1: [`Prezenții Termeni și Condiții guvernează accesul la nightlifemilan.com și acordarea mandatelor de concierge către Magister Mida LLC (EIN ${LEGAL_EIN_CODE}, ${LEGAL_ADDRESS_FULL}). Serviciile și accesul în cluburile de noapte din Italia sunt rezervate exclusiv persoanelor majore de minimum 18 ani (sau 21+ conform regulilor localului afișate înainte de plată).`],
       h2: '2. Natura serviciului și mandatul de achiziție',
       p2: [
-        `2.1 Nightlife Milan este marca sub care Magister Mida LLC, societate cu răspundere limitată constituită în Wyoming (USA), oferă un serviciu de concierge și asistență la rezervare. Magister Mida LLC nu organizează evenimentele și nu administrează localurile.`,
+        `2.1 Nightlife Milan este marca sub care Magister Mida LLC, societate cu răspundere limitată (USA), oferă un serviciu de concierge și asistență la rezervare. Magister Mida LLC nu organizează evenimentele și nu administrează localurile.`,
         `2.2 Prin achiziționarea unui serviciu pe site (acces, aperitivo, cină sau masă), clientul împuternicește Magister Mida LLC să cumpere biletul sau să efectueze rezervarea în numele și pe seama sa, la casa oficială de bilete sau prin canalul autorizat de rezervare al localului selectat.`,
         `2.3 Contractul privind intrarea, consumațiile, cina, masa și evenimentul se încheie direct între client și local sau organizator. Contractul cu Magister Mida LLC privește serviciul de concierge, pentru care societatea rămâne responsabilă.`,
         `2.4 Înainte de plată sunt indicate separat: (a) prețul localului sau al casei de bilete, inclusiv eventualele sale comisioane; (b) remunerația serviciului de concierge (Booking fee); (c) totalul. Suma de la litera (a) este încasată pentru a executa achiziția pe seama clientului și este destinată localului sau casei de bilete, fără adaos.`,
@@ -374,7 +375,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       h6: '6. Proprietate intelectuală și licența imaginilor',
       p6: [`Textele, software-ul, marca Nightlife Milan și fotografiile de pe nightlifemilan.com aparțin sau sunt licențiate către Magister Mida LLC și nu pot fi reproduse comercial fără acord scris obținut la ${LEGAL_CONCIERGE_EMAIL}.`],
       h7: '7. Legea aplicabilă și protecția consumatorului',
-      p7: [`Asistență și sesizări privind serviciul de concierge: ${LEGAL_CONCIERGE_EMAIL} și WhatsApp ${LEGAL_WHATSAPP_PHONE}. Prezenții Termeni sunt guvernați de legea aplicabilă Magister Mida LLC, fără a aduce atingere normelor imperative de protecție a consumatorului din țara de reședință obișnuită a clientului.`],
+      p7: [`Asistență și sesizări privind serviciul de concierge: ${LEGAL_CONCIERGE_EMAIL} și WhatsApp ${LEGAL_WHATSAPP_PHONE}.`, BOOKING_FEE_35.ro.l],
     },
     privacy: {
       h1: '1. Operatorul de date cu caracter personal',
@@ -417,11 +418,11 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
 
   bg: makeLocaleBundle({
     eyebrow: 'ПРАВНА ДОКУМЕНТАЦИЯ · MAGISTER MIDA LLC',
-    updatedLabel: 'Последна актуализация: 2 декември 2026 г.',
+    updatedLabel: 'Последна актуализация: 4 декември 2026 г.',
     brandOwnershipNotice: `Марката Nightlife Milan (nightlifemilan.com) е собственост на Magister Mida LLC, EIN ${LEGAL_EIN_CODE}, с адрес ${LEGAL_ADDRESS_FULL}. Консиерж услуга и съдействие при резервации.`,
     corporateBlockTitle: 'Данни за дружеството и контакти',
     entityLabel: 'Дружество собственик на марката',
-    entityTypeLabel: 'Дружество с ограничена отговорност, учредено в щата Уайоминг (Wyoming, USA)',
+    entityTypeLabel: 'Дружество с ограничена отговорност (USA)',
     einLabel: 'Федерален данъчен номер в САЩ (EIN)',
     officeLabel: 'Правен и административен адрес',
     contactLabel: 'Официален контакт Консиерж',
@@ -438,7 +439,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       p1: [`Настоящите Общи условия уреждат ползването на nightlifemilan.com и възлагането на консиерж поръчки на Magister Mida LLC (EIN ${LEGAL_EIN_CODE}, ${LEGAL_ADDRESS_FULL}). Услугите и достъпът до нощни заведения в Италия са предназначени само за пълнолетни лица над 18 години (или 21+ съгласно правилата на заведението).`],
       h2: '2. Естество на услугата и поръчка за покупка',
       p2: [
-        `2.1 Nightlife Milan е марката, под която Magister Mida LLC, дружество с ограничена отговорност, учредено в Уайоминг (Wyoming, USA), предоставя консиерж услуга и съдействие при резервации. Magister Mida LLC не организира събитията и не стопанисва заведенията.`,
+        `2.1 Nightlife Milan е марката, под която Magister Mida LLC, дружество с ограничена отговорност (USA), предоставя консиерж услуга и съдействие при резервации. Magister Mida LLC не организира събитията и не стопанисва заведенията.`,
         `2.2 С покупката на услуга на сайта (вход, аперитиво, вечеря или маса) клиентът възлага и упълномощава Magister Mida LLC да закупи билета или да извърши резервацията от негово име и за негова сметка от официалната каса или оторизирания канал за резервации на избраното заведение.`,
         `2.3 Договорът относно входа, консумацията, вечерята, масата и събитието се сключва пряко между клиента и заведението или организатора. Договорът с Magister Mida LLC обхваща консиерж услугата, за която дружеството носи отговорност.`,
         `2.4 Преди плащането се посочват поотделно: (a) цената на заведението или касата, включително евентуалните им такси; (b) възнаграждението за консиерж услугата (Booking fee); (c) общата сума. Сумата по буква (a) се приема за изпълнение на покупката за сметка на клиента и е предназначена за заведението или касата без надценка.`,
@@ -455,7 +456,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       h6: '6. Интелектуална собственост и лиценз за изображения',
       p6: [`Текстовете, софтуерът, марката Nightlife Milan и фотографиите на nightlifemilan.com принадлежат на Magister Mida LLC или се ползват по лиценз и не могат да се разпространяват с търговска цел без писмено разрешение чрез ${LEGAL_CONCIERGE_EMAIL}.`],
       h7: '7. Приложимо право и защита на потребителите',
-      p7: [`За въпроси и рекламации: ${LEGAL_CONCIERGE_EMAIL} и WhatsApp ${LEGAL_WHATSAPP_PHONE}. Приложимо е правото по седалището на Magister Mida LLC, без да се засягат императивните норми за защита на потребителите в държавата по обичайното им пребиваване.`],
+      p7: [`За въпроси и рекламации: ${LEGAL_CONCIERGE_EMAIL} и WhatsApp ${LEGAL_WHATSAPP_PHONE}.`, BOOKING_FEE_35.bg.l],
     },
     privacy: {
       h1: '1. Администратор на лични данни',
@@ -498,11 +499,11 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
 
   el: makeLocaleBundle({
     eyebrow: 'ΝΟΜΙΚΗ ΤΕΚΜΗΡΙΩΣΗ · MAGISTER MIDA LLC',
-    updatedLabel: 'Τελευταία ενημέρωση: 2 Δεκεμβρίου 2026',
+    updatedLabel: 'Τελευταία ενημέρωση: 4 Δεκεμβρίου 2026',
     brandOwnershipNotice: `Το εμπορικό σήμα Nightlife Milan (nightlifemilan.com) ανήκει στην Magister Mida LLC, EIN ${LEGAL_EIN_CODE}, με έδρα στη διεύθυνση ${LEGAL_ADDRESS_FULL}. Υπηρεσία concierge και υποστήριξης κρατήσεων.`,
     corporateBlockTitle: 'Εταιρικά στοιχεία και επικοινωνία',
     entityLabel: 'Εταιρεία δικαιούχος του σήματος',
-    entityTypeLabel: 'Εταιρεία περιορισμένης ευθύνης συσταθείσα στο Wyoming (USA)',
+    entityTypeLabel: 'Εταιρεία περιορισμένης ευθύνης (USA)',
     einLabel: 'Ομοσπονδιακός αριθμός φορολογικού μητρώου ΗΠΑ (EIN)',
     officeLabel: 'Νομική και διοικητική διεύθυνση',
     contactLabel: 'Επίσημη επικοινωνία Concierge',
@@ -519,7 +520,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       p1: [`Οι παρόντες Όροι διέπουν τη χρήση του nightlifemilan.com και την ανάθεση εντολών concierge στη Magister Mida LLC (EIN ${LEGAL_EIN_CODE}, ${LEGAL_ADDRESS_FULL}). Η ανάθεση εντολής και η είσοδος σε νυχτερινά κέντρα στην Ιταλία επιτρέπονται αποκλειστικά σε ενήλικες άνω των 18 ετών (ή 21+ όπου ορίζεται από τον χώρο πριν την πληρωμή).`],
       h2: '2. Φύση της υπηρεσίας και εντολή αγοράς',
       p2: [
-        `2.1 Το Nightlife Milan είναι το σήμα υπό το οποίο η Magister Mida LLC, εταιρεία περιορισμένης ευθύνης συσταθείσα στο Wyoming (USA), παρέχει υπηρεσία concierge και υποστήριξη κρατήσεων. Η Magister Mida LLC δεν διοργανώνει τις εκδηλώσεις και δεν διαχειρίζεται τους χώρους.`,
+        `2.1 Το Nightlife Milan είναι το σήμα υπό το οποίο η Magister Mida LLC, εταιρεία περιορισμένης ευθύνης (USA), παρέχει υπηρεσία concierge και υποστήριξη κρατήσεων. Η Magister Mida LLC δεν διοργανώνει τις εκδηλώσεις και δεν διαχειρίζεται τους χώρους.`,
         `2.2 Με την αγορά μιας υπηρεσίας στον ιστότοπο (είσοδος, απεριτίβο, δείπνο ή τραπέζι), ο πελάτης αναθέτει και εξουσιοδοτεί τη Magister Mida LLC να αγοράσει το εισιτήριο ή να πραγματοποιήσει την κράτηση επ’ ονόματί του και για λογαριασμό του από το επίσημο εκδοτήριο ή το εξουσιοδοτημένο κανάλι κρατήσεων του επιλεγμένου χώρου.`,
         `2.3 Η σύμβαση που αφορά την είσοδο, την κατανάλωση, το δείπνο, το τραπέζι και την εκδήλωση συνάπτεται απευθείας μεταξύ του πελάτη και του χώρου ή του διοργανωτή. Η σύμβαση με τη Magister Mida LLC αφορά την υπηρεσία concierge, για την οποία η εταιρεία παραμένει υπεύθυνη.`,
         `2.4 Πριν από την πληρωμή αναγράφονται ξεχωριστά: (α) η τιμή του χώρου ή του εκδοτηρίου, συμπεριλαμβανομένων τυχόν προμηθειών τους· (β) η αμοιβή της υπηρεσίας concierge (Booking fee)· (γ) το σύνολο. Το ποσό του στοιχείου (α) εισπράττεται για την εκτέλεση της αγοράς για λογαριασμό του πελάτη και αποδίδεται στον χώρο ή στο εκδοτήριο χωρίς προσαύξηση.`,
@@ -536,7 +537,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       h6: '6. Πνευματική ιδιοκτησία και άδεια χρήσης εικόνων',
       p6: [`Τα κείμενα, το λογισμικό, το σήμα Nightlife Milan και οι φωτογραφίες στο nightlifemilan.com ανήκουν ή παραχωρούνται με άδεια στη Magister Mida LLC και απαγορεύεται η εμπορική αναπαραγωγή τους χωρίς έγγραφη άδεια μέσω του ${LEGAL_CONCIERGE_EMAIL}.`],
       h7: '7. Εφαρμοστέο δίκαιο και προστασία καταναλωτή',
-      p7: [`Εξυπηρέτηση και αιτήματα: ${LEGAL_CONCIERGE_EMAIL} και WhatsApp ${LEGAL_WHATSAPP_PHONE}. Εφαρμόζεται το δίκαιο της Magister Mida LLC με πλήρη επιφύλαξη των αναγκαστικών διατάξεων προστασίας καταναλωτή της χώρας συνήθους διαμονής του πελάτη.`],
+      p7: [`Εξυπηρέτηση και αιτήματα: ${LEGAL_CONCIERGE_EMAIL} και WhatsApp ${LEGAL_WHATSAPP_PHONE}.`, BOOKING_FEE_35.el.l],
     },
     privacy: {
       h1: '1. Υπεύθυνος επεξεργασίας',
@@ -579,11 +580,11 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
 
   ru: makeLocaleBundle({
     eyebrow: 'ПРАВОВАЯ ДОКУМЕНТАЦИЯ · MAGISTER MIDA LLC',
-    updatedLabel: 'Последнее обновление: 2 декабря 2026 г.',
+    updatedLabel: 'Последнее обновление: 4 декабря 2026 г.',
     brandOwnershipNotice: `Товарный знак Nightlife Milan (nightlifemilan.com) принадлежит компании Magister Mida LLC, EIN ${LEGAL_EIN_CODE}, адрес: ${LEGAL_ADDRESS_FULL}. Консьерж-сервис и помощь с бронированием.`,
     corporateBlockTitle: 'Сведения о компании и контакты',
     entityLabel: 'Компания — правообладатель бренда',
-    entityTypeLabel: 'Общество с ограниченной ответственностью, учреждённое в штате Вайоминг (Wyoming, USA)',
+    entityTypeLabel: 'Общество с ограниченной ответственностью (USA)',
     einLabel: 'Федеральный налоговый номер США (EIN)',
     officeLabel: 'Юридический и административный адрес',
     contactLabel: 'Официальные контакты Консьержа',
@@ -600,7 +601,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       p1: [`Настоящие Условия регулируют использование сайта nightlifemilan.com и передачу консьерж-поручений компании Magister Mida LLC (EIN ${LEGAL_EIN_CODE}, ${LEGAL_ADDRESS_FULL}). Оформление поручений и посещение вечерних мероприятий в Италии разрешены исключительно совершеннолетним лицам старше 18 лет (либо 21+ согласно правилам выбранного заведения).`],
       h2: '2. Характер услуги и поручение на покупку',
       p2: [
-        `2.1 Nightlife Milan — это бренд, под которым Magister Mida LLC, общество с ограниченной ответственностью, учреждённое в штате Вайоминг (Wyoming, USA), оказывает консьерж-услуги и помощь с бронированием. Magister Mida LLC не организует мероприятия и не управляет заведениями.`,
+        `2.1 Nightlife Milan — это бренд, под которым Magister Mida LLC, общество с ограниченной ответственностью (USA), оказывает консьерж-услуги и помощь с бронированием. Magister Mida LLC не организует мероприятия и не управляет заведениями.`,
         `2.2 Приобретая услугу на сайте (вход, аперитив, ужин или стол), клиент поручает и уполномочивает Magister Mida LLC приобрести билет или оформить бронирование от его имени и за его счёт в официальной билетной кассе либо через авторизованный канал бронирования выбранного заведения.`,
         `2.3 Договор, касающийся входа, напитков, ужина, стола и самого мероприятия, заключается непосредственно между клиентом и заведением или организатором. Договор с Magister Mida LLC касается исключительно консьерж-сервиса, за который компания несёт ответственность.`,
         `2.4 До оплаты отдельно указываются: (a) цена заведения или билетной кассы, включая их возможные сборы; (b) вознаграждение за консьерж-сервис (Booking fee); (c) итоговая сумма. Сумма, указанная в пункте (a), принимается для совершения покупки за счёт клиента и направляется заведению или билетной кассе без наценки.`,
@@ -617,7 +618,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       h6: '6. Интеллектуальная собственность и лицензия на изображения',
       p6: [`Тексты, программный код, товарный знак Nightlife Milan и фотографии на nightlifemilan.com принадлежат Magister Mida LLC или используются по лицензии и не подлежат коммерческому копированию без письменного разрешения через ${LEGAL_CONCIERGE_EMAIL}.`],
       h7: '7. Применимое право и защита прав потребителей',
-      p7: [`Служба поддержки и приём обращений: ${LEGAL_CONCIERGE_EMAIL} и WhatsApp ${LEGAL_WHATSAPP_PHONE}. К Условиям применяется право Magister Mida LLC без ущерба для императивных норм защиты прав потребителей страны обычного проживания клиента.`],
+      p7: [`Служба поддержки и приём обращений: ${LEGAL_CONCIERGE_EMAIL} и WhatsApp ${LEGAL_WHATSAPP_PHONE}.`, BOOKING_FEE_35.ru.l],
     },
     privacy: {
       h1: '1. Оператор персональных данных',
@@ -660,11 +661,11 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
 
   uk: makeLocaleBundle({
     eyebrow: 'ПРАВОВА ДОКУМЕНТАЦІЯ · MAGISTER MIDA LLC',
-    updatedLabel: 'Останнє оновлення: 2 грудня 2026 р.',
+    updatedLabel: 'Останнє оновлення: 4 грудня 2026 р.',
     brandOwnershipNotice: `Торговельна марка Nightlife Milan (nightlifemilan.com) належить компанії Magister Mida LLC, EIN ${LEGAL_EIN_CODE}, адреса: ${LEGAL_ADDRESS_FULL}. Консьєрж-сервіс та допомога з бронюванням.`,
     corporateBlockTitle: 'Відомості про компанію та контакти',
     entityLabel: 'Компанія — власник марки',
-    entityTypeLabel: 'Товариство з обмеженою відповідальністю, засноване у штаті Вайомінг (Wyoming, USA)',
+    entityTypeLabel: 'Товариство з обмеженою відповідальністю (USA)',
     einLabel: 'Федеральний податковий номер США (EIN)',
     officeLabel: 'Юридична та адміністративна адреса',
     contactLabel: 'Офіційні контакти Консьєржа',
@@ -681,7 +682,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       p1: [`Ці Умови регулюють користування сайтом nightlifemilan.com та надання консьєрж-доручень компанії Magister Mida LLC (EIN ${LEGAL_EIN_CODE}, ${LEGAL_ADDRESS_FULL}). Оформлення доручень і вхід до нічних закладів в Італії дозволені виключно повнолітнім особам віком від 18 років (або 21+ відповідно до правил обраного закладу).`],
       h2: '2. Характер послуги та доручення на купівлю',
       p2: [
-        `2.1 Nightlife Milan — це марка, під якою Magister Mida LLC, товариство з обмеженою відповідальністю, засноване у штаті Вайомінг (Wyoming, USA), надає консьєрж-послуги та допомогу з бронюванням. Magister Mida LLC не організовує події та не управляє закладами.`,
+        `2.1 Nightlife Milan — це марка, під якою Magister Mida LLC, товариство з обмеженою відповідальністю (USA), надає консьєрж-послуги та допомогу з бронюванням. Magister Mida LLC не організовує події та не управляє закладами.`,
         `2.2 Купуючи послугу на сайті (вхід, аперитив, вечерю або стіл), клієнт доручає та уповноважує Magister Mida LLC придбати квиток або здійснити бронювання від його імені та за його рахунок в офіційній квитковій касі чи через авторизований канал бронювання обраного закладу.`,
         `2.3 Договір щодо входу, напоїв, вечері, столу та самої події укладається безпосередньо між клієнтом і закладом або організатором. Договір із Magister Mida LLC стосується виключно консьєрж-сервісу, за який компанія несе відповідальність.`,
         `2.4 Перед оплатою окремо зазначаються: (a) ціна закладу або квиткової каси, включно з їхніми можливими комісіями; (b) винагорода за консьєрж-сервіс (Booking fee); (c) загальна сума. Сума за пунктом (a) приймається для виконання купівлі за рахунок клієнта і спрямовується закладу або квитковій касі без націнки.`,
@@ -698,7 +699,7 @@ export const PACK_CENTRAL_EAST_EU: Record<CentralEastEuLocale, LegalLocaleBundle
       h6: '6. Інтелектуальна власність і ліцензія на зображення',
       p6: [`Тексти, програмний код, марка Nightlife Milan і фотографії на nightlifemilan.com належать Magister Mida LLC або використовуються за ліцензією і не підлягають комерційному копіюванню без письмової згоди через ${LEGAL_CONCIERGE_EMAIL}.`],
       h7: '7. Застосовне право та захист прав споживачів',
-      p7: [`Підтримка та звернення: ${LEGAL_CONCIERGE_EMAIL} і WhatsApp ${LEGAL_WHATSAPP_PHONE}. До цих Умов застосовується право Magister Mida LLC без шкоди для імперативних норм захисту прав споживачів країни звичайного проживання клієнта.`],
+      p7: [`Підтримка та звернення: ${LEGAL_CONCIERGE_EMAIL} і WhatsApp ${LEGAL_WHATSAPP_PHONE}.`, BOOKING_FEE_35.uk.l],
     },
     privacy: {
       h1: '1. Володілець (контролер) персональних даних',

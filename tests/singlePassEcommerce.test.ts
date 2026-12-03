@@ -205,7 +205,8 @@ test('Zero public Stripe wording exists across all public pages, UI components, 
       );
       if (kind === 'terms') {
         assert.ok(legalJson.includes(MAGISTER_MIDA_COMPANY.ein));
-        assert.ok(wyomingRe.test(legalJson), `Terms §2.1 must state Wyoming formation in ${loc}`);
+        assert.equal(wyomingRe.test(legalJson), false, `Wyoming must not be named in ${loc}`);
+        assert.ok(legal.sections.some((x) => x.id === 'booking-fee' && x.paragraphs.length === 3), `Missing booking-fee in ${loc}`);
       }
       assert.equal(
         /\bp\.?\s*iva\b|partita\s*iva|\bvat\b/i.test(legalJson),

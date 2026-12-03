@@ -7,6 +7,7 @@ import {
   type LegalLocaleBundle,
   type LegalSection,
 } from './legalTypes';
+import { getBookingFeeCopy } from './bookingFee35';
 import { PACK_BALKAN_GLOBAL } from './packs/packBalkanGlobal';
 import { PACK_CENTRAL_EAST_EU } from './packs/packCentralEastEu';
 import { PACK_NORDIC_BALTIC_CELTIC } from './packs/packNordicBalticCeltic';
@@ -34,5 +35,13 @@ export function getMagisterMidaLegalDocument(
   const bundle =
     (LEGAL_BUNDLES_35 as Record<string, LegalLocaleBundle | undefined>)[locale] ||
     LEGAL_BUNDLES_35[DEFAULT_LOCALE];
-  return buildLegalDocumentFromBundle(bundle, kind);
+  const doc = buildLegalDocumentFromBundle(bundle, kind);
+  if (kind === 'terms' || kind === 'refund') {
+    const fee = getBookingFeeCopy(locale);
+    const n = doc.sections.length + 1;
+    const texts = kind === 'terms' ? [fee.n, fee.r, fee.i] : [fee.n, fee.r];
+    const paragraphs = texts.map((text, i) => `${n}.${i + 1} ${text}`);
+    doc.sections.push({ id: 'booking-fee', heading: `${n}. ${fee.t}`, paragraphs, body: paragraphs.join('\n\n') });
+  }
+  return doc;
 }

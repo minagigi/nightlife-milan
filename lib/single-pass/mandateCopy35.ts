@@ -1,6 +1,6 @@
 import { DEFAULT_LOCALE, type LocaleCode } from '@/lib/i18n/localeRegistry';
 
-export const CURRENT_TERMS_VERSION = '2026-12-02';
+export const CURRENT_TERMS_VERSION = '2026-12-04';
 
 export type MandateLocaleCopy = {
   checkboxBeforeLink: string;

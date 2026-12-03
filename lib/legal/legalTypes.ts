@@ -63,7 +63,7 @@ export const MAGISTER_MIDA_COMPANY = {
   conciergeEmail: LEGAL_CONCIERGE_EMAIL,
   phone: LEGAL_WHATSAPP_PHONE,
   domain: 'nightlifemilan.com',
-  lastUpdatedIso: '2026-12-02',
+  lastUpdatedIso: '2026-12-04',
 } as const;
 
 function materializeSections(inputs: readonly LegalSectionInput[]): LegalSection[] {

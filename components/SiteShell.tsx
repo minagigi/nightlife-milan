@@ -8,6 +8,8 @@ import {
 } from 'next/font/google';
 import { ENABLED_LOCALES, getLocaleDef, localePrefix, DEFAULT_LOCALE, type LocaleCode } from '@/lib/i18n/locales';
 import Header from '@/components/Header';
+import BookingFeeNotice from '@/components/BookingFeeNotice';
+import { getBookingFeeCopy } from '@/lib/legal/bookingFee35';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
 import { getFavoritesCopy } from '@/components/favoritesCopy';
@@ -188,6 +190,7 @@ export default async function SiteShell({ locale, editorialFields, copyrightYear
             heading={getPriorityRecommendationsHeading(locale)} empty={calendarCopy.empty}
             viewEvent={selectionCopy.shared.viewEvent} scrollLeft={calendarCopy.scrollLeft} scrollRight={calendarCopy.scrollRight} />
           <BackToTop label={getBackToTopLabel(locale)} />
+          <BookingFeeNotice title={getBookingFeeCopy(locale).t} text={getBookingFeeCopy(locale).n} />
           <Footer lang={locale} editorialFields={editorialFields} copyrightYear={copyrightYear} />
           <WhatsAppFloating locale={locale} capodannoCategorySlugs={capodannoCategorySlugs} />
         </Providers>
