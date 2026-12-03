@@ -152,7 +152,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '23+', 'Elegant and Fashion-forward', 'House, Commercial and Live Show'),
     image: '/images/events/october-2026/249243-gentlemen-show-02dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/wednesday-night-229/249243/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/wednesday-night-230/250225/channel/nightlifemilan-1',
     priority: 100
   },
   {
