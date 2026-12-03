@@ -2,7 +2,8 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { buildSitemapIndexEntriesAsync, renderSitemapIndexXml } from '../lib/sitemapBuilder';
 import { generateClubSchema } from '../lib/seo';
-import { mockGuides, mockVenues } from '../lib/data';
+import { allGuidesIncludingTemporarilyHidden, mockGuides, mockVenues } from '../lib/data';
+import { getTemporarilyHiddenGuideIds } from '../lib/temporarilyHiddenVenues';
 import { getZoneLocalized35, getGenreLocalized35 } from '../lib/i18n/zonesAndGenres35';
 import { ALL_35_LOCALES } from '../lib/i18n/localizedSlugs35';
 
@@ -37,8 +38,9 @@ test('generateClubSchema emits ReserveAction potentialAction and never aggregate
   assert.equal('aggregateRating' in schema, false);
 });
 
-test('mockGuides preserves all 145 guides (g-115, g-116, g-117 & g-118 included) across all 35 locales without em-dash', () => {
-  assert.equal(mockGuides.length, 145);
+test('mockGuides preserves all active guides (g-115, g-116, g-117 & g-118 included) across all 35 locales without em-dash', () => {
+  assert.equal(allGuidesIncludingTemporarilyHidden.length, 145);
+  assert.equal(mockGuides.length, 145 - getTemporarilyHiddenGuideIds().size);
   const geoIds = new Set(mockGuides.map((g) => g.id));
   assert.ok(geoIds.has('g-115'));
   assert.ok(geoIds.has('g-116'));

@@ -14,6 +14,7 @@ import GuideToc from '@/components/GuideToc';
 import { getTocHeading35 } from '@/lib/i18n/contextualSilo35';
 import { Sparkles, MapPin, Clock, MessageCircle, ShieldCheck, CheckCircle2 } from 'lucide-react';
 import { VipQuoteCalculator, PrioritySixShowcase } from '@/components/NightlifeExpansionModules';
+import { isTemporarilyHiddenClubSlug, isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 
 export const revalidate = 3600;
 
@@ -66,7 +67,7 @@ export async function generateMetadata({
   };
 }
 
-const ROOFTOPS = [
+const ALL_ROOFTOPS = [
   {
     rank: 1,
     slug: 'voya-rooftop-milan',
@@ -141,6 +142,10 @@ const ROOFTOPS = [
   },
 ];
 
+const ROOFTOPS = ALL_ROOFTOPS.filter((r) => !isTemporarilyHiddenClubSlug(r.slug)).map(
+  (r, idx) => ({ ...r, rank: idx + 1 }),
+);
+
 export default async function RooftopsPage({
   params,
 }: {
@@ -164,8 +169,12 @@ export default async function RooftopsPage({
         ? 'I rooftop bar di Milano sono aperti anche in autunno e inverno?'
         : 'Are Milan rooftop bars open during autumn and winter?',
       a: isIt
-        ? 'Sì. Voya Rooftop, Ceresio 7, Terrazza Duomo 21 e Just Me dispongono di sky lounge vetrate climatizzate e terrazze esterne riscaldate, risultando perfetti 365 giorni l’anno.'
-        : 'Yes. Voya Rooftop, Ceresio 7, Terrazza Duomo 21, and Just Me feature climate-controlled glass sky lounges and heated outdoor terraces, operating 365 days a year.',
+        ? isTemporarilyHiddenVenueId('v-terrazza21')
+          ? 'Sì. Voya Rooftop, Ceresio 7 e Just Me dispongono di sky lounge vetrate climatizzate e terrazze esterne riscaldate, risultando perfetti 365 giorni l’anno.'
+          : 'Sì. Voya Rooftop, Ceresio 7, Terrazza Duomo 21 e Just Me dispongono di sky lounge vetrate climatizzate e terrazze esterne riscaldate, risultando perfetti 365 giorni l’anno.'
+        : isTemporarilyHiddenVenueId('v-terrazza21')
+          ? 'Yes. Voya Rooftop, Ceresio 7, and Just Me feature climate-controlled glass sky lounges and heated outdoor terraces, operating 365 days a year.'
+          : 'Yes. Voya Rooftop, Ceresio 7, Terrazza Duomo 21, and Just Me feature climate-controlled glass sky lounges and heated outdoor terraces, operating 365 days a year.',
     },
     {
       q: isIt
@@ -254,19 +263,29 @@ export default async function RooftopsPage({
         </h1>
         <p className="text-xl text-white/65 max-w-3xl mb-8">
           {isIt
-            ? 'Dall’ottantesimo metro del Voya Rooftop (20° piano) alle piscine sospese di Ceresio 7, fino alle guglie gotiche di Terrazza Duomo 21: confronta altezze, orari del tramonto, prezzi e prenota il tuo tavolo panoramico.'
-            : 'From 85 meters high at Voya Rooftop (20th floor) to the twin pools of Ceresio 7 and the Gothic spires of Terrazza Duomo 21: compare elevations, sunset timings, prices, and book your panoramic table.'}
+            ? isTemporarilyHiddenVenueId('v-terrazza21')
+              ? 'Dall’ottantesimo metro del Voya Rooftop (20° piano) alle piscine sospese di Ceresio 7, fino all’ascensore panoramico della Torre Branca da Just Me: confronta altezze, orari del tramonto, prezzi e prenota il tuo tavolo panoramico.'
+              : 'Dall’ottantesimo metro del Voya Rooftop (20° piano) alle piscine sospese di Ceresio 7, fino alle guglie gotiche di Terrazza Duomo 21: confronta altezze, orari del tramonto, prezzi e prenota il tuo tavolo panoramico.'
+            : isTemporarilyHiddenVenueId('v-terrazza21')
+              ? 'From 85 meters high at Voya Rooftop (20th floor) to the twin pools of Ceresio 7 and the 108m Torre Branca panoramic lift at Just Me: compare elevations, sunset timings, prices, and book your panoramic table.'
+              : 'From 85 meters high at Voya Rooftop (20th floor) to the twin pools of Ceresio 7 and the Gothic spires of Terrazza Duomo 21: compare elevations, sunset timings, prices, and book your panoramic table.'}
         </p>
 
         {/* AI Quick Answer */}
         <div className="max-w-3xl p-6 rounded-2xl border border-champagne/25 bg-champagne/[0.04] mb-6">
           <p className="font-mono text-champagne text-[10px] tracking-[0.3em] uppercase mb-2">
-            {isIt ? 'Risposta Rapida · Top 4 Terrazze Milano' : 'Quick Answer · Top 4 Milan Rooftops'}
+            {isIt
+              ? `Risposta Rapida · Top ${ROOFTOPS.length} Terrazze Milano`
+              : `Quick Answer · Top ${ROOFTOPS.length} Milan Rooftops`}
           </p>
           <p className="text-sm text-white/75 leading-relaxed">
             {isIt
-              ? '1. Voya Rooftop (20° piano, 85m, vista 360° CityLife e Alpi, aperitivo + DJ set fino alle 02:30). 2. Ceresio 7 (piscine in quota in Porta Volta, alta cucina e mixology). 3. Terrazza Duomo 21 (affaccio frontale sulle guglie del Duomo). 4. Just Me & Torre Branca (giardino Italo Rota + vista a 108m nel Parco Sempione). Prenotazione diretta: WhatsApp +39 351 912 7047.'
-              : '1. Voya Rooftop (20th floor, 85m, 360° CityLife & Alps view, aperitivo + DJ set until 02:30). 2. Ceresio 7 (rooftop pools in Porta Volta, fine dining & mixology). 3. Terrazza Duomo 21 (direct view of the Duomo spires). 4. Just Me & Torre Branca (Italo Rota garden + 108m view in Parco Sempione). Direct booking: WhatsApp +39 351 912 7047.'}
+              ? isTemporarilyHiddenVenueId('v-terrazza21')
+                ? '1. Voya Rooftop (20° piano, 85m, vista 360° CityLife e Alpi, aperitivo + DJ set fino alle 02:30). 2. Ceresio 7 (piscine in quota in Porta Volta, alta cucina e mixology). 3. Just Me & Torre Branca (giardino Italo Rota + vista a 108m nel Parco Sempione). Prenotazione diretta: WhatsApp +39 351 912 7047.'
+                : '1. Voya Rooftop (20° piano, 85m, vista 360° CityLife e Alpi, aperitivo + DJ set fino alle 02:30). 2. Ceresio 7 (piscine in quota in Porta Volta, alta cucina e mixology). 3. Terrazza Duomo 21 (affaccio frontale sulle guglie del Duomo). 4. Just Me & Torre Branca (giardino Italo Rota + vista a 108m nel Parco Sempione). Prenotazione diretta: WhatsApp +39 351 912 7047.'
+              : isTemporarilyHiddenVenueId('v-terrazza21')
+                ? '1. Voya Rooftop (20th floor, 85m, 360° CityLife & Alps view, aperitivo + DJ set until 02:30). 2. Ceresio 7 (rooftop pools in Porta Volta, fine dining & mixology). 3. Just Me & Torre Branca (Italo Rota garden + 108m view in Parco Sempione). Direct booking: WhatsApp +39 351 912 7047.'
+                : '1. Voya Rooftop (20th floor, 85m, 360° CityLife & Alps view, aperitivo + DJ set until 02:30). 2. Ceresio 7 (rooftop pools in Porta Volta, fine dining & mixology). 3. Terrazza Duomo 21 (direct view of the Duomo spires). 4. Just Me & Torre Branca (Italo Rota garden + 108m view in Parco Sempione). Direct booking: WhatsApp +39 351 912 7047.'}
           </p>
         </div>
         <div className="max-w-3xl">

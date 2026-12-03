@@ -34,6 +34,7 @@ import {
 import {
   isTemporarilyHiddenClubSlug,
   isTemporarilyHiddenEventSlug,
+  isTemporarilyHiddenGuideSlug,
 } from '@/lib/temporarilyHiddenVenues';
 import { halloweenPath } from '@/lib/halloween/routes';
 import { UNIVERSITY_PARTY_CANONICAL_SLUG } from '@/lib/universityPartyPt';
@@ -144,6 +145,10 @@ function resolveTemporarilyHiddenSubpathForLocale(
     if (parentCanonical === '/clubs' && isTemporarilyHiddenClubSlug(rawLeaf)) {
       const clubsHub = targetLocale === 'en' ? '/clubs' : `/${targetLocale}/clubs`;
       return localizeInternalHref(clubsHub, targetLocale);
+    }
+    if (parentCanonical === '/guides' && isTemporarilyHiddenGuideSlug(rawLeaf)) {
+      const guidesHub = targetLocale === 'en' ? '/guides' : `/${targetLocale}/guides`;
+      return localizeInternalHref(guidesHub, targetLocale);
     }
     if (parentCanonical === '/events') {
       return resolveTemporarilyHiddenEventRedirect(rawLeaf, targetLocale);

@@ -23,6 +23,8 @@ import { renderVoyaNyeMenuEditorialHtml } from '@/lib/capodanno/voya35';
 import {
   TEMPORARILY_HIDDEN_VENUE_IDS,
   isTemporarilyHiddenEventRecord,
+  isTemporarilyHiddenGuideId,
+  scrubTerrazza21Mentions,
 } from '@/lib/temporarilyHiddenVenues';
 
 // Mock Data for Zones
@@ -338,6 +340,35 @@ if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) {
         z.metaDescription.en = z.metaDescription.en.replace(/,\s*and Gattopardo\./g, '.');
         if (z.metaDescription.it) {
           z.metaDescription.it = z.metaDescription.it.replace(/\s+e Gattopardo\./g, '.');
+        }
+      }
+    }
+  }
+}
+
+if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')) {
+  for (const z of mockZones) {
+    if (z.id === MilanZone.CENTRO_STORICO) {
+      z.description.en = z.description.en.replace(
+        /at Terrazza Duomo 21 or MIB/g,
+        'at Camparino in Galleria or MIB Milano',
+      );
+      if (z.description.it) {
+        z.description.it = z.description.it.replace(
+          /alla Terrazza Duomo 21 o al MIB/g,
+          'da Camparino in Galleria o al MIB Milano',
+        );
+      }
+      if (z.metaDescription) {
+        z.metaDescription.en = z.metaDescription.en.replace(
+          /Terrazza Duomo 21,\s*/g,
+          '',
+        );
+        if (z.metaDescription.it) {
+          z.metaDescription.it = z.metaDescription.it.replace(
+            /Terrazza Duomo 21,\s*/g,
+            '',
+          );
         }
       }
     }
@@ -2900,6 +2931,58 @@ populateGuideSlugs35(mockGuides);
 for (const g of mockGuides) {
   if (GUIDE_HERO_IMAGES_114[g.id]) {
     g.image = GUIDE_HERO_IMAGES_114[g.id];
+  }
+}
+
+export const allGuidesIncludingTemporarilyHidden: Guide[] = [...mockGuides];
+
+if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')) {
+  for (let i = mockGuides.length - 1; i >= 0; i--) {
+    if (isTemporarilyHiddenGuideId(mockGuides[i].id)) {
+      mockGuides.splice(i, 1);
+    }
+  }
+  const scrubLocField = (field: Record<string, string> | undefined) => {
+    if (!field || typeof field !== 'object') return;
+    for (const key of Object.keys(field)) {
+      const desc = Object.getOwnPropertyDescriptor(field, key);
+      if (!desc) continue;
+      if (typeof desc.get === 'function') {
+        const origGet = desc.get;
+        let cached: string | undefined;
+        Object.defineProperty(field, key, {
+          enumerable: true,
+          configurable: true,
+          get() {
+            if (cached === undefined) {
+              const rawVal = origGet.call(field);
+              cached = scrubTerrazza21Mentions(rawVal).replace(
+                /href="[^"]*(?:terrazza-duomo-21|terrazza-21|duomo-21|terrazza-mare)[^"]*"/gi,
+                'href="/rooftops"',
+              );
+            }
+            return cached;
+          },
+        });
+      } else if (typeof desc.value === 'string') {
+        field[key] = scrubTerrazza21Mentions(desc.value).replace(
+          /href="[^"]*(?:terrazza-duomo-21|terrazza-21|duomo-21|terrazza-mare)[^"]*"/gi,
+          'href="/rooftops"',
+        );
+      }
+    }
+  };
+  for (const g of mockGuides) {
+    scrubLocField(g.title as unknown as Record<string, string>);
+    scrubLocField(g.excerpt as unknown as Record<string, string>);
+    for (const sec of g.sections || []) {
+      scrubLocField(sec.heading as unknown as Record<string, string>);
+      scrubLocField(sec.content as unknown as Record<string, string>);
+    }
+    for (const faq of g.faqs || []) {
+      scrubLocField(faq.question as unknown as Record<string, string>);
+      scrubLocField(faq.answer as unknown as Record<string, string>);
+    }
   }
 }
 

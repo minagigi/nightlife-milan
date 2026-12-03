@@ -31,6 +31,7 @@ import {
 import GuideEditorialTemplate, {
   type GuideCanonicalHubBanner,
 } from '@/components/GuideEditorialTemplate';
+import { isTemporarilyHiddenGuideSlug } from '@/lib/temporarilyHiddenVenues';
 
 // ISR Configuration (1 hour)
 export const revalidate = 3600;
@@ -180,6 +181,7 @@ export async function generateStaticParams() {
 // Generate Dynamic SEO Metadata
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
+  if (isTemporarilyHiddenGuideSlug(slug)) return notFound();
   const loc = ((locale as LocaleCode) || 'en') as LocaleCode;
   const guide = getGuideBySlug(slug, loc);
 
@@ -252,6 +254,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function GuidePage({ params }: Props) {
   const { locale, slug } = await params;
+  if (isTemporarilyHiddenGuideSlug(slug)) return notFound();
   const loc = (locale as LocaleCode) || 'en';
   const guide = getGuideBySlug(slug, loc);
 

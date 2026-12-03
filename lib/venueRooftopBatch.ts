@@ -99,8 +99,8 @@ export const rooftopVenueBatch: Venue[] = [
       },
       altTextImg: { en: 'Nightlife Milan editorial illustration for Terrazza Aperol, not a photo of the venue.', it: 'Illustrazione editoriale Nightlife Milan per Terrazza Aperol, non una foto del locale.' },
       insiderTip: {
-        en: 'Outdoor Cathedral-view balcony seats fill rapidly between 17:30 and 20:00; for late-night DJ clubbing nearby, pair your visit with Terrazza Duomo 21 next door.',
-        it: 'I tavolini esterni sul balcone fronte Duomo sono richiestissimi tra le 17:30 e le 20:00; se cerchi serata con DJ set fino a tardi nella stessa piazza, abbina la tappa alla vicina Terrazza Duomo 21.',
+        en: 'Outdoor Cathedral-view balcony seats fill rapidly between 17:30 and 20:00; for late-night DJ clubbing nearby, pair your visit with MIB Milano on Piazza Affari or Armani/Privé.',
+        it: 'I tavolini esterni sul balcone fronte Duomo sono richiestissimi tra le 17:30 e le 20:00; se cerchi serata con DJ set fino a tardi nel centro storico, abbina la tappa al vicino MIB Milano in Piazza Affari o ad Armani/Privé.',
       },
     },
     image: '/images/venues/editorial/terrazza-aperol-milano-card.webp',

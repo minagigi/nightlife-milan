@@ -2663,11 +2663,21 @@ export const V01_SITE_COPY_35: Record<LocaleCode, V01SiteCopy> = {
   ...EXTRA_V01_COPY,
 };
 
-if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) {
+if (
+  TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo') ||
+  TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')
+) {
   for (const loc of Object.keys(V01_SITE_COPY_35) as LocaleCode[]) {
     const entry = V01_SITE_COPY_35[loc];
     if (entry?.partner?.subtitle) {
       entry.partner.subtitle = cleanPartnerClubsSubtitle35(entry.partner.subtitle);
+    }
+    if (
+      TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo') &&
+      TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21') &&
+      entry?.partner?.countBadge
+    ) {
+      entry.partner.countBadge = entry.partner.countBadge.replace(/\b18\b/g, '16');
     }
   }
 }

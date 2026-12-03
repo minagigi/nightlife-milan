@@ -1806,7 +1806,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "voya-rooftop-milan",
       "ceresio-7-milan",
-      "terrazza-duomo-21-milan",
       "aria-club-milan",
       "55-milano",
       "just-me-milan"
@@ -2092,7 +2091,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "just-me-milan",
       "repvblic-milan",
       "ceresio-7-milan",
-      "terrazza-duomo-21-milan",
       "pineta-milan"
     ],
     "slugs35": {
@@ -2728,7 +2726,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     ],
     "relatedVenues": [
       "mib-milan",
-      "terrazza-duomo-21-milan",
       "armani-prive-milan",
       "just-me-milan",
       "55-milano",

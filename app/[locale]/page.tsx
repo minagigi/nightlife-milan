@@ -419,7 +419,6 @@ async function getCachedHomeLocaleBundle(locale: string, initialNow: Date): Prom
   const capodannoCarouselSlugs = [
     ...CAPODANNO_HEAD_13_SLUGS,
     ...CAPODANNO_REMAINING_PARTNER_SLUGS,
-    'capodanno-terrazza-duomo-21',
     ...CAPODANNO_TAIL_2_SLUGS,
   ];
   const capodannoSlides: V01CapodannoSlide[] = capodannoCarouselSlugs

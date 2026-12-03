@@ -109,8 +109,12 @@ export const genreData: Record<
       it: 'House: Il Groove Elegante della Capitale della Moda',
     },
     editorial: {
-      en: 'House music in Milan is synonymous with fashion-crowd elegance and infectious 4/4 grooves. From Just Me beneath Torre Branca and Aria Club in San Siro to panoramic sunset sets at Voya Rooftop, Ceresio 7, and Terrazza Duomo 21, Vocal House, Tech-House, and Deep House dominate the city’s most prestigious VIP tables and Fashion Week afterparties.',
-      it: 'La musica House a Milano è sinonimo di eleganza fashion e groove in 4/4. Da Just Me sotto la Torre Branca e Aria Club a San Siro fino ai tramonti panoramici da Voya Rooftop, Ceresio 7 e Terrazza Duomo 21, la Vocal House, Tech-House e Deep House sono la colonna sonora dei tavoli VIP più esclusivi e degli afterparty della Fashion Week.',
+      en: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')
+        ? 'House music in Milan is synonymous with fashion-crowd elegance and infectious 4/4 grooves. From Just Me beneath Torre Branca and Aria Club in San Siro to panoramic sunset sets at Voya Rooftop and Ceresio 7, Vocal House, Tech-House, and Deep House dominate the city’s most prestigious VIP tables and Fashion Week afterparties.'
+        : 'House music in Milan is synonymous with fashion-crowd elegance and infectious 4/4 grooves. From Just Me beneath Torre Branca and Aria Club in San Siro to panoramic sunset sets at Voya Rooftop, Ceresio 7, and Terrazza Duomo 21, Vocal House, Tech-House, and Deep House dominate the city’s most prestigious VIP tables and Fashion Week afterparties.',
+      it: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')
+        ? 'La musica House a Milano è sinonimo di eleganza fashion e groove in 4/4. Da Just Me sotto la Torre Branca e Aria Club a San Siro fino ai tramonti panoramici da Voya Rooftop e Ceresio 7, la Vocal House, Tech-House e Deep House sono la colonna sonora dei tavoli VIP più esclusivi e degli afterparty della Fashion Week.'
+        : 'La musica House a Milano è sinonimo di eleganza fashion e groove in 4/4. Da Just Me sotto la Torre Branca e Aria Club a San Siro fino ai tramonti panoramici da Voya Rooftop, Ceresio 7 e Terrazza Duomo 21, la Vocal House, Tech-House e Deep House sono la colonna sonora dei tavoli VIP più esclusivi e degli afterparty della Fashion Week.',
     },
     soundOf: {
       en: 'Soulful vocals, driving tech-house basslines, champagne bottle parades, and fashion-forward crowds.',

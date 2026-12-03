@@ -243,7 +243,7 @@ export default function VibeFinder({ lang }: { lang: string }) {
     {
       id: 'chill',
       label: isIt ? 'Rooftop Aperitivo Vista Skyline' : 'Skyline Rooftop Aperitivo',
-      sub: isIt ? 'Voya Rooftop 20° Piano, Duomo 21' : 'Voya Rooftop 20th Floor, Duomo 21',
+      sub: isIt ? 'Voya Rooftop 20° Piano, Ceresio 7' : 'Voya Rooftop 20th Floor, Ceresio 7',
       icon: Martini,
     },
     {

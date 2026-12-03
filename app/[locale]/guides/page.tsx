@@ -424,8 +424,8 @@ const GUIDE_META: Record<
     categoryIt: 'Terrazze VIP & Rooftop Rho Fiera Milano (M1-M5)',
     readTimeEn: '11 min read',
     readTimeIt: '11 min di lettura',
-    badgeEn: 'Voya 20F 12m · Duomo 21 · 55 Milano',
-    badgeIt: 'Voya 20F 12m · Duomo 21 · 55 Milano',
+    badgeEn: 'Voya 20F 12m · Just Me · 55 Milano',
+    badgeIt: 'Voya 20F 12m · Just Me · 55 Milano',
   },
   'g-35': {
     categoryEn: 'Magazzini Generali Milan Complete Guide',

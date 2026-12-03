@@ -835,9 +835,9 @@ export const GUIDE_I18N: Record<string, Record<string, Partial<Record<LocaleCode
       "ru": "Лучшие руфтопы и панорамные террасы Милана (2026/2027): от аперитива на закате до клуба"
     },
     "excerpt": {
-      "es": "Descubre Voya Rooftop (planta 20 con vistas 360° a CityLife), Terrazza Duomo 21 y Ceresio 7: precios de mesas, código de vestimenta y reserva VIP.",
-      "fr": "Découvrez Voya Rooftop (20e étage avec vue à 360° sur la skyline), Terrazza Duomo 21 et Ceresio 7 : tarifs, dress code et réservation.",
-      "de": "Entdecken Sie das Voya Rooftop (20. Stock mit 360°-Skyline-Blick), Terrazza Duomo 21 und Ceresio 7: Preise, Dresscode und VIP-Reservierung."
+      "es": "Descubre Voya Rooftop (planta 20 con vistas 360° a CityLife), Radio Rooftop y Ceresio 7: precios de mesas, código de vestimenta y reserva VIP.",
+      "fr": "Découvrez Voya Rooftop (20e étage avec vue à 360° sur la skyline), Radio Rooftop et Ceresio 7 : tarifs, dress code et réservation.",
+      "de": "Entdecken Sie das Voya Rooftop (20. Stock mit 360°-Skyline-Blick), Radio Rooftop und Ceresio 7: Preise, Dresscode und VIP-Reservierung."
     }
   },
   "graduation-18th-birthday-corporate-party-venues-milan": {

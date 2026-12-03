@@ -509,7 +509,7 @@ const CLOSED_VENUE_META: Record<
     address: 'Piazza della Repubblica 17, 20124 Milano',
     reasonIt: 'L’Hotel Principe di Savoia sospende l’attività per lavori di restauro a partire dal 28 dicembre 2026 e non è aperto per Capodanno 2027.',
     reasonEn: 'Hotel Principe di Savoia suspends operations for a comprehensive restoration starting December 28, 2026 and is closed for New Year’s Eve 2027.',
-    alternatives: ['capodanno-terrazza-duomo-21', 'capodanno-stk-milan', 'capodanno-radio-rooftop-milano'],
+    alternatives: ['capodanno-voya-rooftop-milano', 'capodanno-stk-milan', 'capodanno-radio-rooftop-milano'],
   },
   'capodanno-spirit-de-milan': {
     name: 'Spirit de Milan',
@@ -541,7 +541,7 @@ const CLOSED_VENUE_META: Record<
     address: 'Ripa di Porta Ticinese 43, 20143 Milano',
     reasonIt: 'Il Farmily Group ha confermato ufficialmente che BackDoor43 rimane chiuso dal 30 dicembre 2026 al 1° gennaio 2027 inclusi. L’evento è dichiarato Sold Out e non prenotabile per San Silvestro.',
     reasonEn: 'Farmily Group officially confirmed that BackDoor43 is closed from December 30, 2026 through January 1, 2027 inclusive. Consequently, this venue is marked Sold Out for New Year’s Eve.',
-    alternatives: ['capodanno-terrazza-duomo-21', 'capodanno-radio-rooftop-milano', 'capodanno-voya-rooftop-milano'],
+    alternatives: ['capodanno-mib-milano-piazza-affari', 'capodanno-radio-rooftop-milano', 'capodanno-voya-rooftop-milano'],
   },
   'capodanno-palace-grand-hotel-varese': {
     name: 'Palace Grand Hotel Varese',
@@ -549,7 +549,7 @@ const CLOSED_VENUE_META: Record<
     address: 'Via Luciano Manara 11, 21100 Varese',
     reasonIt: 'Il Palace Grand Hotel Varese è chiuso per importanti lavori di ristrutturazione e riaprirà a maggio 2027. La serata di Capodanno 2027 risulta pertanto Sold Out senza disponibilità.',
     reasonEn: 'Palace Grand Hotel Varese is closed for major restoration works with reopening scheduled for May 2027. New Year’s Eve 2027 is therefore marked Sold Out with no availability.',
-    alternatives: ['capodanno-hotel-barchetta-excelsior-como', 'capodanno-albergo-terminus-como', 'capodanno-terrazza-duomo-21'],
+    alternatives: ['capodanno-hotel-barchetta-excelsior-como', 'capodanno-albergo-terminus-como', 'capodanno-voya-rooftop-milano'],
   },
   'capodanno-legend-club-milano': {
     name: 'Legend Club Milano',

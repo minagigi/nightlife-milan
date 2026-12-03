@@ -5,9 +5,14 @@ import test from 'node:test';
 import { ALL_35_LOCALES } from '../lib/i18n/localizedSlugs35';
 import {
   CAPODANNO_CATEGORY_PAGES,
+  allCapodannoEventsIncludingTemporarilyHidden,
   getCapodannoEventBySlug,
   getCapodannoEventsForMode,
 } from '../lib/capodannoEvents';
+import {
+  isTemporarilyHiddenCapodannoSlug,
+  isTemporarilyHiddenSinglePassVenueId,
+} from '../lib/temporarilyHiddenVenues';
 import { getCapodannoLocalizedEventContent } from '../lib/capodanno/i18n';
 import {
   TERRAZZA_DUOMO_21_NYE_OFFER_PRICES_EUR,
@@ -224,8 +229,13 @@ test('All 35 locales cover Terrazza Duomo 21 / MA.RE & Ceresio 7 closed with zer
       `Fee leaked in category ${catSlug}`,
     );
   }
-  const tdRaw = getCapodannoEventBySlug('capodanno-terrazza-duomo-21')!;
+  const tdRaw = allCapodannoEventsIncludingTemporarilyHidden.find(
+    (e) => e.slug === 'capodanno-terrazza-duomo-21',
+  )!;
   assert.equal(forbiddenPublicFeeRe.test(JSON.stringify(tdRaw)), false, 'Fee leaked in raw Terrazza event');
+  if (isTemporarilyHiddenCapodannoSlug('capodanno-terrazza-duomo-21')) {
+    assert.equal(getCapodannoEventBySlug('capodanno-terrazza-duomo-21'), undefined);
+  }
 
   // Public booking UI files must not show +15% / +20% / fee breakdown
   for (const rel of [
@@ -268,9 +278,14 @@ test('All 35 locales cover Terrazza Duomo 21 / MA.RE & Ceresio 7 closed with zer
     );
   }
 
-  // Alias slugs redirect cleanly to capodanno-terrazza-duomo-21
-  assert.equal(resolveCapodannoEventBaseSlugByLocalizedSlug('capodanno-terrazza-mare', 'it'), 'capodanno-terrazza-duomo-21');
-  assert.equal(resolveCapodannoEventBaseSlugByLocalizedSlug('new-years-eve-terrazza-mare-2027', 'en'), 'capodanno-terrazza-duomo-21');
+  // Alias slugs redirect cleanly when active, or stay removed when temporarily hidden
+  if (isTemporarilyHiddenCapodannoSlug('capodanno-terrazza-duomo-21')) {
+    assert.equal(resolveCapodannoEventBaseSlugByLocalizedSlug('capodanno-terrazza-mare', 'it'), undefined);
+    assert.equal(resolveCapodannoEventBaseSlugByLocalizedSlug('new-years-eve-terrazza-mare-2027', 'en'), undefined);
+  } else {
+    assert.equal(resolveCapodannoEventBaseSlugByLocalizedSlug('capodanno-terrazza-mare', 'it'), 'capodanno-terrazza-duomo-21');
+    assert.equal(resolveCapodannoEventBaseSlugByLocalizedSlug('new-years-eve-terrazza-mare-2027', 'en'), 'capodanno-terrazza-duomo-21');
+  }
 });
 
 test('Ceresio 7 is excluded from purchasable lists/categories while its detail page resolves cleanly', () => {
@@ -296,8 +311,14 @@ test('Ceresio 7 is excluded from purchasable lists/categories while its detail p
   }
 
   const rooftops = getCapodannoEventsForMode('capodanno-rooftop-milano');
-  assert.ok(rooftops.some((e) => e.slug === 'capodanno-terrazza-duomo-21'));
-  const tdEvent = getCapodannoEventBySlug('capodanno-terrazza-duomo-21')!;
+  if (isTemporarilyHiddenCapodannoSlug('capodanno-terrazza-duomo-21')) {
+    assert.equal(rooftops.some((e) => e.slug === 'capodanno-terrazza-duomo-21'), false);
+  } else {
+    assert.ok(rooftops.some((e) => e.slug === 'capodanno-terrazza-duomo-21'));
+  }
+  const tdEvent = allCapodannoEventsIncludingTemporarilyHidden.find(
+    (e) => e.slug === 'capodanno-terrazza-duomo-21',
+  )!;
   const tdLocalizedIt = getCapodannoLocalizedEventContent(tdEvent, 'it');
   assert.equal(tdLocalizedIt.tiers.length, 10);
 });
@@ -478,6 +499,28 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
     });
 
   try {
+    const td21Hidden = isTemporarilyHiddenSinglePassVenueId('terrazza-duomo-21');
+    if (td21Hidden) {
+      // When Terrazza Duomo 21 is temporarily hidden, checkout rejects its SKUs immediately
+      const blockedRes = await checkoutPost(
+        mkPost({
+          locale: 'it',
+          currency: 'EUR',
+          items: [
+            { skuId: 'terrazza21-f1-terrace-table', quantity: 1 },
+            { skuId: 'terrazza21-f1-brindisi', quantity: 4 },
+          ],
+          fullName: 'Marco Rossi',
+          email: 'marco@example.com',
+          whatsapp: '+39 340 1112233',
+          age: 32,
+          country: 'Italia',
+          dietaryNotes: '',
+          acceptedTerms: true,
+        }),
+      );
+      assert.equal(blockedRes.status, 400);
+    } else {
     // 1. Orphan terrace table blocked (400 TABLE_REQUIRES_FORMULA)
     const orphanRes = await checkoutPost(
       mkPost({
@@ -593,6 +636,7 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
     assert.ok(savedOrder);
     assert.equal(savedOrder.feeRate, 0.2);
     assert.equal(savedOrder.customer.dietaryNotes, 'No shellfish for 1 guest');
+    }
 
     // 5. T-029c / T-031 Single Pass channel checkout: Bischeri Dinner €140 × 1.20 = €168 (€140 base + €28 fee)
     const spRes = await checkoutPost(
@@ -717,23 +761,37 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
     assert.equal(terminusOk.feeCents, 4800);
     assert.equal(terminusOk.totalEurCents, 28800);
 
-    assert.equal(capturedPaymentIntentBodies.length, 7);
-    assert.equal(capturedPaymentIntentBodies[0].get('amount'), '115200');
-    assert.equal(capturedPaymentIntentBodies[0].get('metadata[fee_rate]'), '0.2');
-    assert.equal(capturedPaymentIntentBodies[1].get('amount'), '115200');
-    assert.equal(capturedPaymentIntentBodies[1].get('metadata[fee_rate]'), '0.2');
-    assert.equal(capturedPaymentIntentBodies[2].get('amount'), '216000');
-    assert.equal(capturedPaymentIntentBodies[2].get('metadata[venue_net_eur_cents]'), '180000');
-    assert.equal(capturedPaymentIntentBodies[3].get('amount'), '16800');
-    assert.equal(capturedPaymentIntentBodies[3].get('metadata[fee_rate]'), '0.2');
-    assert.equal(capturedPaymentIntentBodies[3].get('metadata[venue_net_eur_cents]'), '14000');
-    assert.equal(capturedPaymentIntentBodies[4].get('amount'), '16800');
-    assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_rate]'), '0.2');
-    assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_eur_cents]'), '2800');
-    assert.equal(capturedPaymentIntentBodies[5].get('amount'), '21000');
-    assert.equal(capturedPaymentIntentBodies[5].get('metadata[fee_rate]'), '0.2');
-    assert.equal(capturedPaymentIntentBodies[6].get('amount'), '28800');
-    assert.equal(capturedPaymentIntentBodies[6].get('metadata[fee_rate]'), '0.2');
+    if (td21Hidden) {
+      assert.equal(capturedPaymentIntentBodies.length, 4);
+      assert.equal(capturedPaymentIntentBodies[0].get('amount'), '16800');
+      assert.equal(capturedPaymentIntentBodies[0].get('metadata[fee_rate]'), '0.2');
+      assert.equal(capturedPaymentIntentBodies[0].get('metadata[venue_net_eur_cents]'), '14000');
+      assert.equal(capturedPaymentIntentBodies[1].get('amount'), '16800');
+      assert.equal(capturedPaymentIntentBodies[1].get('metadata[fee_rate]'), '0.2');
+      assert.equal(capturedPaymentIntentBodies[1].get('metadata[fee_eur_cents]'), '2800');
+      assert.equal(capturedPaymentIntentBodies[2].get('amount'), '21000');
+      assert.equal(capturedPaymentIntentBodies[2].get('metadata[fee_rate]'), '0.2');
+      assert.equal(capturedPaymentIntentBodies[3].get('amount'), '28800');
+      assert.equal(capturedPaymentIntentBodies[3].get('metadata[fee_rate]'), '0.2');
+    } else {
+      assert.equal(capturedPaymentIntentBodies.length, 7);
+      assert.equal(capturedPaymentIntentBodies[0].get('amount'), '115200');
+      assert.equal(capturedPaymentIntentBodies[0].get('metadata[fee_rate]'), '0.2');
+      assert.equal(capturedPaymentIntentBodies[1].get('amount'), '115200');
+      assert.equal(capturedPaymentIntentBodies[1].get('metadata[fee_rate]'), '0.2');
+      assert.equal(capturedPaymentIntentBodies[2].get('amount'), '216000');
+      assert.equal(capturedPaymentIntentBodies[2].get('metadata[venue_net_eur_cents]'), '180000');
+      assert.equal(capturedPaymentIntentBodies[3].get('amount'), '16800');
+      assert.equal(capturedPaymentIntentBodies[3].get('metadata[fee_rate]'), '0.2');
+      assert.equal(capturedPaymentIntentBodies[3].get('metadata[venue_net_eur_cents]'), '14000');
+      assert.equal(capturedPaymentIntentBodies[4].get('amount'), '16800');
+      assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_rate]'), '0.2');
+      assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_eur_cents]'), '2800');
+      assert.equal(capturedPaymentIntentBodies[5].get('amount'), '21000');
+      assert.equal(capturedPaymentIntentBodies[5].get('metadata[fee_rate]'), '0.2');
+      assert.equal(capturedPaymentIntentBodies[6].get('amount'), '28800');
+      assert.equal(capturedPaymentIntentBodies[6].get('metadata[fee_rate]'), '0.2');
+    }
   } finally {
     globalThis.fetch = origFetch;
     clearMemoryStoreForTests();

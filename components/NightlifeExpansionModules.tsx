@@ -106,8 +106,12 @@ const TIERS: Record<
   'rooftop-skyline': {
     labelIt: 'Rooftop Panoramici & Sky Lounge',
     labelEn: 'Panoramic Rooftops & Sky Lounges',
-    venuesIt: '5. Voya Rooftop (20° Piano) · Terrazza Duomo 21 · Ceresio 7',
-    venuesEn: '5. Voya Rooftop (20th Floor) · Terrazza Duomo 21 · Ceresio 7',
+    venuesIt: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')
+      ? '5. Voya Rooftop (20° Piano) · Ceresio 7 · Radio Rooftop'
+      : '5. Voya Rooftop (20° Piano) · Terrazza Duomo 21 · Ceresio 7',
+    venuesEn: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')
+      ? '5. Voya Rooftop (20th Floor) · Ceresio 7 · Radio Rooftop'
+      : '5. Voya Rooftop (20th Floor) · Terrazza Duomo 21 · Ceresio 7',
     basePrices: {
       'aperitivo-table': 200,
       'dancefloor-vip': 350,

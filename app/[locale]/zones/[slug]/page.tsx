@@ -19,6 +19,7 @@ import EditorialPageSections from '@/components/EditorialPageSections';
 import type { LocaleCode } from '@/lib/i18n/locales';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { getVenueCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
+import { isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 
 export const revalidate = 3600;
 
@@ -114,9 +115,15 @@ const ZONE_LOGISTICS: Record<
     metroIt: 'M1 / M3 Duomo e M1 / M4 San Babila (collegamento diretto Aeroporto di Linate)',
     parkingEn: 'Garage Diaz (Piazza Armando Diaz) & Garage Mascagni (Via Mascagni)',
     parkingIt: 'Garage Diaz (Piazza Armando Diaz) e Garage Mascagni (Via Mascagni)',
-    preDrinkEn: 'Terrazza Duomo 21 (facing the Gothic spires), Camparino in Galleria, Armani Bamboo Bar',
-    preDrinkIt: 'Terrazza Duomo 21 (fronte guglie del Duomo), Camparino in Galleria, Armani Bamboo Bar',
-    flagshipClubs: ['Terrazza Duomo 21', 'Armani Privé'],
+    preDrinkEn: isTemporarilyHiddenVenueId('v-terrazza21')
+      ? 'Camparino in Galleria, MIB Milano (Piazza Affari), Armani Bamboo Bar'
+      : 'Terrazza Duomo 21 (facing the Gothic spires), Camparino in Galleria, Armani Bamboo Bar',
+    preDrinkIt: isTemporarilyHiddenVenueId('v-terrazza21')
+      ? 'Camparino in Galleria, MIB Milano (Piazza Affari), Armani Bamboo Bar'
+      : 'Terrazza Duomo 21 (fronte guglie del Duomo), Camparino in Galleria, Armani Bamboo Bar',
+    flagshipClubs: isTemporarilyHiddenVenueId('v-terrazza21')
+      ? ['Armani Privé', 'MIB Milano']
+      : ['Terrazza Duomo 21', 'Armani Privé'],
   },
   navigli: {
     metroEn: 'M2 Porta Genova / Romolo + Night Bus N90/N91 circular line',

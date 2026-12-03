@@ -27,7 +27,7 @@ test('POST /api/single-pass/checkout collects all failing fields in DOM order wi
       body: JSON.stringify({
         locale: 'it',
         currency: 'EUR',
-        items: [{ skuId: 'terrazza21-f1-brindisi', quantity: 1 }],
+        items: [{ skuId: 'bischeri-dinner-terra', quantity: 1 }],
         fullName: 'A',
         email: 'bad',
         whatsapp: '123',
@@ -67,7 +67,7 @@ test('POST /api/single-pass/checkout collects all failing fields in DOM order wi
   }
 });
 
-test('POST /api/single-pass/checkout accepts Terrazza Duomo 21 with empty optional dietaryNotes', async () => {
+test('POST /api/single-pass/checkout accepts gala dinner order with empty optional dietaryNotes', async () => {
   const prevToken = process.env.BLOB_READ_WRITE_TOKEN;
   const prevStripeKey = process.env.STRIPE_SECRET_KEY;
   const origFetch = globalThis.fetch;
@@ -83,7 +83,7 @@ test('POST /api/single-pass/checkout accepts Terrazza Duomo 21 with empty option
           id: 'pi_test_ux_optional_notes_1',
           client_secret: 'pi_test_ux_optional_notes_1_secret_ok',
           status: 'requires_payment_method',
-          amount: 115200,
+          amount: 16800,
           currency: 'eur',
         }),
         { status: 200, headers: { 'Content-Type': 'application/json' } },
@@ -106,8 +106,7 @@ test('POST /api/single-pass/checkout accepts Terrazza Duomo 21 with empty option
         locale: 'it',
         currency: 'EUR',
         items: [
-          { skuId: 'terrazza21-f1-terrace-table', quantity: 1 },
-          { skuId: 'terrazza21-f1-brindisi', quantity: 4 },
+          { skuId: 'bischeri-dinner-terra', quantity: 1 },
         ],
         fullName: 'Marco Rossi',
         email: 'marco.optional.notes@example.com',

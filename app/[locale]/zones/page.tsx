@@ -201,7 +201,9 @@ export default async function ZonesPage({
             {
               label: getZoneLocalized35('citylife-portello', loc).vibe,
               zone: 'CityLife Portello · Isola · Duomo',
-              desc: 'Voya Rooftop Milan (20th Floor panoramic skyline), Terrazza Duomo 21 & Alcatraz live arena.',
+              desc: TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')
+                ? 'Voya Rooftop Milan (20th Floor panoramic skyline), Armani/Privé & Alcatraz live arena.'
+                : 'Voya Rooftop Milan (20th Floor panoramic skyline), Terrazza Duomo 21 & Alcatraz live arena.',
             },
           ].map((item) => (
             <div key={item.zone} className="p-6 rounded-lg border border-white/8 bg-white/[0.02]">

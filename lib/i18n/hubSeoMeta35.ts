@@ -867,12 +867,12 @@ const DESC_SUMMARY_LEAD: Record<HubKey, Record<'en' | 'it' | 'es' | 'fr' | 'de' 
     pt: 'Festas VIP na Milan Fashion Week, Design Week e F1 Monza: reserve mesas de console em Just Me, Pineta, Aria, 55 Milano e Voya Rooftop.',
   },
   rooftops: {
-    en: 'Compare Milan’s top rooftop bars for sunset aperitivo and skyline DJ sets: Voya Rooftop (20th floor, 85m), Ceresio 7 Pools, Terrazza Duomo 21 & Torre Branca.',
-    it: 'Confronta i migliori rooftop di Milano per aperitivo al tramonto e DJ set: Voya Rooftop (20° piano), Ceresio 7 Pools, Terrazza Duomo 21 e Torre Branca.',
-    es: 'Compara los mejores rooftops de Milán para aperitivo al atardecer y DJ sets: Voya Rooftop (piso 20), Ceresio 7 Pools, Terrazza Duomo 21 y Torre Branca.',
-    fr: 'Comparez les meilleurs rooftops de Milan pour aperitivo au coucher du soleil et DJ sets : Voya Rooftop (20e étage), Ceresio 7 et Terrazza Duomo 21.',
-    de: 'Mailands beste Rooftop-Bars für Sunset-Aperitivo und Skyline-DJ-Sets: Voya Rooftop (20. Etage), Ceresio 7 Pools, Terrazza Duomo 21 & Torre Branca.',
-    pt: 'Compare os melhores rooftops de Milão para aperitivo ao pôr do sol e DJ sets: Voya Rooftop (20º andar), Ceresio 7, Terrazza Duomo 21 e Torre Branca.',
+    en: 'Compare Milan’s top rooftop bars for sunset aperitivo and skyline DJ sets: Voya Rooftop (20th floor, 85m), Ceresio 7 Pools, Radio Rooftop & Torre Branca.',
+    it: 'Confronta i migliori rooftop di Milano per aperitivo al tramonto e DJ set: Voya Rooftop (20° piano), Ceresio 7 Pools, Radio Rooftop e Torre Branca.',
+    es: 'Compara los mejores rooftops de Milán para aperitivo al atardecer y DJ sets: Voya Rooftop (piso 20), Ceresio 7 Pools, Radio Rooftop y Torre Branca.',
+    fr: 'Comparez les meilleurs rooftops de Milan pour aperitivo au coucher du soleil et DJ sets : Voya Rooftop (20e étage), Ceresio 7 et Radio Rooftop.',
+    de: 'Mailands beste Rooftop-Bars für Sunset-Aperitivo und Skyline-DJ-Sets: Voya Rooftop (20. Etage), Ceresio 7 Pools, Radio Rooftop & Torre Branca.',
+    pt: 'Compare os melhores rooftops de Milão para aperitivo ao pôr do sol e DJ sets: Voya Rooftop (20º andar), Ceresio 7, Radio Rooftop e Torre Branca.',
   },
   'private-parties': {
     en: 'Turnkey private party packages in Milan clubs and rooftops for graduations, 18th/30th birthdays, hen nights and corporate events from 25 EUR per person.',

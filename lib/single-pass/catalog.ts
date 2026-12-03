@@ -119,7 +119,7 @@ export function isConfirmedCapodannoSlug(slug: string): boolean {
   return CONFIRMED_CAPODANNO_SLUGS.has(slug);
 }
 
-export const SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
+const RAW_SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
   {
     id: 'gate',
     eventSlug: 'capodanno-gate-milano',
@@ -1699,8 +1699,11 @@ export const SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
   },
 ];
 
+export const SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] =
+  RAW_SINGLE_PASS_VENUES.filter((v) => !isTemporarilyHiddenSinglePassVenueId(v.id));
+
 export const VENUE_BY_ID: Record<SinglePassVenueId, SinglePassVenueSpec> = Object.fromEntries(
-  SINGLE_PASS_VENUES.map((v) => [v.id, v]),
+  RAW_SINGLE_PASS_VENUES.map((v) => [v.id, v]),
 ) as Record<SinglePassVenueId, SinglePassVenueSpec>;
 
 export const STOREFRONT_VENUES: readonly SinglePassVenueSpec[] = SINGLE_PASS_VENUES.filter(

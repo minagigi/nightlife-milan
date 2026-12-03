@@ -276,7 +276,6 @@ const QC_ALTERNATIVES: string[] = [
   'capodanno-justme-garda-lake',
   'capodanno-albergo-terminus-como',
   'capodanno-hotel-barchetta-excelsior-como',
-  'capodanno-terrazza-duomo-21',
   'capodanno-voya-rooftop-milano',
   'capodanno-justme-milano-torre-branca',
   'capodanno-pineta-milano',

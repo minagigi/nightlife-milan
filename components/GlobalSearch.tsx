@@ -867,11 +867,11 @@ const STRATEGIC_HUBS = [
       it: 'Rooftop & Sky Lounge Panoramici',
     },
     subtitle: {
-      en: 'Voya 20th Floor, Terrazza Duomo 21, Ceresio 7, Radio Rooftop & MIB',
-      it: 'Voya 20° Piano, Terrazza Duomo 21, Ceresio 7, Radio Rooftop & MIB',
+      en: 'Voya 20th Floor, Ceresio 7, Radio Rooftop, Terrazza Gallia & MIB',
+      it: 'Voya 20° Piano, Ceresio 7, Radio Rooftop, Terrazza Gallia & MIB',
     },
     searchTerms:
-      'rooftop terrazze panoramiche sky lounge voya 20 piano ventesimo piano terrazza duomo 21 ceresio 7 radio rooftop mib tramonto skyline aperitivo vista',
+      'rooftop terrazze panoramiche sky lounge voya 20 piano ventesimo piano ceresio 7 radio rooftop terrazza gallia mib tramonto skyline aperitivo vista',
   },
   {
     id: 'hub-private-parties',
@@ -962,8 +962,8 @@ const CAPODANNO_CATEGORIES_QUICK = [
   {
     id: 'capodanno-rooftop-milano',
     label: { it: 'Capodanno Rooftop & Terrazze Panoramiche', en: 'NYE Rooftop & Panoramic Terraces' },
-    badge: { it: 'Voya 20° Piano · Torre Branca · Duomo', en: 'Voya 20th Floor · Torre Branca · Duomo' },
-    terms: 'capodanno rooftop milano terrazze panoramiche voya 20 piano just me terrazza duomo 21 ceresio 7 radio rooftop',
+    badge: { it: 'Voya 20° Piano · Torre Branca · Radio Rooftop', en: 'Voya 20th Floor · Torre Branca · Radio Rooftop' },
+    terms: 'capodanno rooftop milano terrazze panoramiche voya 20 piano just me radio rooftop terrazza gallia',
   },
   {
     id: 'capodanno-discoteche-milano',

@@ -917,7 +917,9 @@ export function getHolidaysCatalog(locale: string): VerticalCardItem[] {
       timingAndLogistics: isIt
         ? 'Carnevale Ambrosiano con festa il Sabato Grasso (4 giorni dopo il resto d’Italia) · Estivi nel Parco Sempione e San Siro'
         : 'Ambrosian Carnival peaks on Saturday (4 days after standard Mardi Gras) · Open-air gardens in Sempione & San Siro',
-      recommendedVenues: ['Just Me Milano (Giardino Torre Branca)', 'Aria Club (Open-Air)', 'Terrazza Duomo 21', 'Pineta Milano', '55 Milano'],
+      recommendedVenues: (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')
+        ? ['Just Me Milano (Giardino Torre Branca)', 'Aria Club (Open-Air)', 'Voya Rooftop (20° Piano)', 'Pineta Milano', '55 Milano']
+        : ['Just Me Milano (Giardino Torre Branca)', 'Aria Club (Open-Air)', 'Terrazza Duomo 21', 'Pineta Milano', '55 Milano']),
       highlights: isIt
         ? [
             '14 Febbraio: doppio format tra Cena Romantica a lume di candela sui rooftop e Single Party in discoteca',

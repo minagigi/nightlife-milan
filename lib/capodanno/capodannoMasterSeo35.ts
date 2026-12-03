@@ -982,24 +982,39 @@ export const CAPODANNO_MASTER_SEO_35: Readonly<Record<LocaleCode, CapodannoMaste
   },
 };
 
-import { TEMPORARILY_HIDDEN_VENUE_IDS } from '@/lib/temporarilyHiddenVenues';
+import { TEMPORARILY_HIDDEN_VENUE_IDS, scrubTerrazza21Mentions } from '@/lib/temporarilyHiddenVenues';
 
-if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) {
+if (
+  TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo') ||
+  TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')
+) {
+  const hideGatto = TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo');
+  const hideTd21 = TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21');
   for (const key of Object.keys(CAPODANNO_MASTER_SEO_35) as LocaleCode[]) {
     const item = CAPODANNO_MASTER_SEO_35[key];
     if (!item) continue;
     (CAPODANNO_MASTER_SEO_35 as Record<LocaleCode, CapodannoMasterLocaleSeo>)[key] = {
       ...item,
-      tocPartners: item.tocPartners.replace(/\b21\b/g, '20'),
-      partnerEyebrow: item.partnerEyebrow.replace(/\b21\b/g, '20'),
-      partnerTitle: item.partnerTitle.replace(/\b21\b/g, '20'),
-      partnerIntro: item.partnerIntro.replace(/\b21\b/g, '20'),
-      cityGuideCards: item.cityGuideCards.map((card) => ({
-        ...card,
-        body: card.body
-          .replace(/[,،、]\s*Il Gattopardo/gu, '')
-          .replace(/\s+وIl Gattopardo/gu, ''),
-      })) as unknown as CapodannoMasterLocaleSeo['cityGuideCards'],
+      tocPartners: hideGatto ? item.tocPartners.replace(/\b21\b/g, '20') : item.tocPartners,
+      partnerEyebrow: hideGatto ? item.partnerEyebrow.replace(/\b21\b/g, '20') : item.partnerEyebrow,
+      partnerTitle: hideGatto ? item.partnerTitle.replace(/\b21\b/g, '20') : item.partnerTitle,
+      partnerIntro: hideGatto ? item.partnerIntro.replace(/\b21\b/g, '20') : item.partnerIntro,
+      cityGuideCards: item.cityGuideCards.map((card) => {
+        let body = card.body;
+        if (hideGatto) {
+          body = body
+            .replace(/[,،、]\s*Il Gattopardo/gu, '')
+            .replace(/\s+وIl Gattopardo/gu, '');
+        }
+        if (hideTd21) {
+          body = body
+            .replace(/Terrazza Duomo 21[,،、]\s*/gu, '')
+            .replace(/[,،、]\s*Terrazza Duomo 21/gu, '')
+            .replace(/\s+وTerrazza Duomo 21/gu, '');
+          body = scrubTerrazza21Mentions(body);
+        }
+        return { ...card, body };
+      }) as unknown as CapodannoMasterLocaleSeo['cityGuideCards'],
     };
   }
 }

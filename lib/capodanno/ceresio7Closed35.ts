@@ -1,5 +1,6 @@
 import type { LocaleCode } from '@/lib/i18n/localeRegistry';
 import type { CapodannoLocalizedEventContent } from './repvblic35';
+import { isTemporarilyHiddenCapodannoSlug, scrubTerrazza21Mentions } from '@/lib/temporarilyHiddenVenues';
 
 type CeresioClosedPack = {
   title: string;
@@ -287,21 +288,29 @@ export function getCeresio7ClosedNyeContent(locale: string): CapodannoLocalizedE
           };
 
   return {
-    title: pack.title,
-    subtitle: pack.subtitle,
-    description: pack.description,
+    title: scrubTerrazza21Mentions(pack.title),
+    subtitle: scrubTerrazza21Mentions(pack.subtitle),
+    description: scrubTerrazza21Mentions(pack.description),
     musicAndFormat: pack.statusLabel,
     dressCode: pack.statusLabel,
     priceSummary: pack.statusLabel,
     tiers: [],
-    highlights: pack.highlights,
-    sourceBasis: pack.sourceBasis,
+    highlights: pack.highlights.map(scrubTerrazza21Mentions),
+    sourceBasis: scrubTerrazza21Mentions(pack.sourceBasis),
     soldOutForNye: true,
-    closureBannerTitle: pack.closureBannerTitle,
-    closureBannerBody: pack.closureBannerBody,
-    alternativesHeading: pack.alternativesHeading,
-    alternativesSubheading: pack.alternativesSubheading,
-    alternativeSlugs: ['capodanno-terrazza-duomo-21', 'capodanno-voya-rooftop-milano', 'capodanno-radio-rooftop-milano'],
-    customFaqs: pack.customFaqs,
+    closureBannerTitle: scrubTerrazza21Mentions(pack.closureBannerTitle),
+    closureBannerBody: scrubTerrazza21Mentions(pack.closureBannerBody),
+    alternativesHeading: scrubTerrazza21Mentions(pack.alternativesHeading),
+    alternativesSubheading: scrubTerrazza21Mentions(pack.alternativesSubheading),
+    alternativeSlugs: [
+      'capodanno-terrazza-duomo-21',
+      'capodanno-voya-rooftop-milano',
+      'capodanno-radio-rooftop-milano',
+      'capodanno-terrazza-gallia-excelsior-milano',
+    ].filter((s) => !isTemporarilyHiddenCapodannoSlug(s)).slice(0, 3),
+    customFaqs: pack.customFaqs.map((f) => ({
+      q: scrubTerrazza21Mentions(f.q),
+      a: scrubTerrazza21Mentions(f.a),
+    })),
   };
 }

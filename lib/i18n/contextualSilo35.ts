@@ -16,6 +16,7 @@ import {
   getGenreCardPhoto4x5,
   getHubOrPillarCardPhoto4x5,
 } from '../siteCardAssets4x5';
+import { isTemporarilyHiddenVenueId } from '../temporarilyHiddenVenues';
 
 export type TocTopicKey =
   | 'highlights'
@@ -1399,7 +1400,7 @@ interface PartnerClubNode {
 /**
  * Strictly official partner venues in approved priority order (0 non-partner venues like Alcatraz/Fabrique/The Beach).
  */
-const OFFICIAL_PARTNER_CLUBS: readonly PartnerClubNode[] = [
+const OFFICIAL_PARTNER_CLUBS: readonly PartnerClubNode[] = ([
   { id: 'v-justme', name: 'Just Me Milano', zoneSlug: 'parco-sempione', zoneLabel: 'Parco Sempione · Torre Branca', genreKey: 'dinner' },
   { id: 'v-pineta', name: 'Pineta Milano', zoneSlug: 'isola', zoneLabel: 'Garibaldi · Cenisio', genreKey: 'urban' },
   { id: 'v-voya', name: 'Voya Rooftop Milan', zoneSlug: 'citylife-portello', zoneLabel: 'CityLife · Portello 20F', genreKey: 'rooftop' },
@@ -1414,7 +1415,7 @@ const OFFICIAL_PARTNER_CLUBS: readonly PartnerClubNode[] = [
   { id: 'v-mibmilano', name: 'MIB Milano', zoneSlug: 'brera', zoneLabel: 'Piazza Affari · Duomo', genreKey: 'dinner' },
   { id: 'v-dazi', name: 'Dazi Milano', zoneSlug: 'arco-della-pace', zoneLabel: 'Arco della Pace · Sempione', genreKey: 'dinner' },
   { id: 'v-terrazza21', name: 'Terrazza Duomo 21', zoneSlug: 'brera', zoneLabel: 'Piazza del Duomo', genreKey: 'rooftop' },
-];
+] satisfies readonly PartnerClubNode[]).filter((c) => !isTemporarilyHiddenVenueId(c.id));
 
 function fnvHash(input: string): number {
   let h = 2166136261;

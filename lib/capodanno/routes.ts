@@ -1,6 +1,9 @@
 import { enabledLocaleCodes, getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { ALL_EVENT_DIR_TOKENS, getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
-import { isTemporarilyHiddenCapodannoSlug } from '@/lib/temporarilyHiddenVenues';
+import {
+  getTemporarilyHiddenCapodannoAliases,
+  isTemporarilyHiddenCapodannoSlug,
+} from '@/lib/temporarilyHiddenVenues';
 
 const ORTHODOX_NYE_ROUTE_SLUGS_35: Readonly<Record<LocaleCode, string>> = {
   en: 'orthodox-new-year-justme-milan-2027',
@@ -1042,14 +1045,16 @@ const SLUG_TO_CAPODANNO_TARGET: ReadonlyMap<string, { type: 'category' | 'event'
       map.set(capodannoEventSlug(baseSlug, locale), { type: 'event', id: baseSlug });
     }
   }
-  for (const aliasSlug of [
-    'capodanno-terrazza-mare',
-    'capodanno-terrazza-mare-milano',
-    'new-years-eve-terrazza-mare-2027',
-    'new-years-eve-terrazza-duomo-21-milan-2027',
-    'capodanno-terrazza-duomo-21-milano-2027',
-  ]) {
-    map.set(aliasSlug, { type: 'event', id: 'capodanno-terrazza-duomo-21' });
+  if (!isTemporarilyHiddenCapodannoSlug('capodanno-terrazza-duomo-21')) {
+    for (const aliasSlug of [
+      'capodanno-terrazza-mare',
+      'capodanno-terrazza-mare-milano',
+      'new-years-eve-terrazza-mare-2027',
+      'new-years-eve-terrazza-duomo-21-milan-2027',
+      'capodanno-terrazza-duomo-21-milano-2027',
+    ]) {
+      map.set(aliasSlug, { type: 'event', id: 'capodanno-terrazza-duomo-21' });
+    }
   }
   for (const [aliasSlug, targetId] of [
     ['capodanno-il-marchese-milano-2026-cenone-in-un-ristorante-speciale', 'capodanno-il-marchese-milano'],
@@ -1133,6 +1138,9 @@ export function capodannoAllLocalizedSlugsForLocale(locale: string): string[] {
 
 const HIDDEN_CAPODANNO_EVENT_SLUGS_SET: ReadonlySet<string> = (() => {
   const set = new Set<string>();
+  for (const alias of getTemporarilyHiddenCapodannoAliases()) {
+    set.add(alias.toLowerCase());
+  }
   for (const baseSlug of ALL_RAW_CAPODANNO_EVENT_BASE_SLUGS) {
     if (!isTemporarilyHiddenCapodannoSlug(baseSlug)) continue;
     set.add(baseSlug.toLowerCase());

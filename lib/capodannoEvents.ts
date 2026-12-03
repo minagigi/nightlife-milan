@@ -15,6 +15,7 @@ import {
   isTemporarilyHiddenCapodannoSlug,
   isTemporarilyHiddenClubSlug,
   isTemporarilyHiddenVenueName,
+  scrubTerrazza21Mentions,
 } from './temporarilyHiddenVenues';
 
 export {
@@ -1687,18 +1688,33 @@ export const allCapodannoEventsIncludingTemporarilyHidden: readonly CapodannoEve
 );
 
 export const CAPODANNO_EVENTS: readonly CapodannoEventItem[] =
-  allCapodannoEventsIncludingTemporarilyHidden.filter(
-    (item) => !isTemporarilyHiddenCapodannoSlug(item.slug),
-  );
+  allCapodannoEventsIncludingTemporarilyHidden
+    .filter((item) => !isTemporarilyHiddenCapodannoSlug(item.slug))
+    .map((item) =>
+      TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')
+        ? {
+            ...item,
+            descriptionIt: scrubTerrazza21Mentions(item.descriptionIt),
+            descriptionEn: scrubTerrazza21Mentions(item.descriptionEn),
+            priceSummaryIt: scrubTerrazza21Mentions(item.priceSummaryIt),
+            priceSummaryEn: scrubTerrazza21Mentions(item.priceSummaryEn),
+          }
+        : item,
+    );
 
 export const OPEN_CAPODANNO_EVENTS_COUNT: number = CAPODANNO_EVENTS.filter(
   (item) => !item.closedForNye && !item.soldOutForNye,
 ).length;
 
 const cleanCapodannoTextIfHidden = (value: string): string => {
-  const withCount = value.replace(/__OPEN_COUNT__/g, String(OPEN_CAPODANNO_EVENTS_COUNT));
-  if (!TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) return withCount;
-  return withCount.replace(/,\s*Il Gattopardo/g, '');
+  let out = value.replace(/__OPEN_COUNT__/g, String(OPEN_CAPODANNO_EVENTS_COUNT));
+  if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) {
+    out = out.replace(/,\s*Il Gattopardo/g, '');
+  }
+  if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')) {
+    out = scrubTerrazza21Mentions(out);
+  }
+  return out;
 };
 
 const replaceOpenCapodannoCount = (value: string): string =>
@@ -1713,6 +1729,8 @@ export const CAPODANNO_CATEGORY_PAGES: readonly CapodannoCategoryPageDef[] = RAW
     shortLabelEn: replaceOpenCapodannoCount(page.shortLabelEn),
     titleIt: replaceOpenCapodannoCount(page.titleIt),
     titleEn: replaceOpenCapodannoCount(page.titleEn),
+    subtitleIt: replaceOpenCapodannoCount(page.subtitleIt),
+    subtitleEn: replaceOpenCapodannoCount(page.subtitleEn),
     quickAnswerIt: replaceOpenCapodannoCount(page.quickAnswerIt),
     quickAnswerEn: replaceOpenCapodannoCount(page.quickAnswerEn),
   }),

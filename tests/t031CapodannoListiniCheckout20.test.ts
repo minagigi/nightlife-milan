@@ -16,6 +16,7 @@ import {
 import {
   getTemporarilyHiddenCapodannoSlugs,
   isTemporarilyHiddenCapodannoSlug,
+  isTemporarilyHiddenSinglePassVenueId,
 } from '../lib/temporarilyHiddenVenues';
 import { getCapodannoLocalizedEventContent, getCapodannoUiCopy } from '../lib/capodanno/i18n';
 import { getCapodannoFilterOptions35 } from '../lib/capodanno/capodannoUi35';
@@ -97,6 +98,15 @@ test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolea
   ] as const;
   for (const vid of nonPartnerVenues) {
     assert.equal(isPartnerVenueId(vid), false, `Expected partner=false for ${vid}`);
+    if (isTemporarilyHiddenSinglePassVenueId(vid)) {
+      assert.deepEqual(getSkusForVenue(vid), []);
+      const rawSkus = SINGLE_PASS_SKUS.filter((s) => s.venueId === vid);
+      assert.ok(rawSkus.length >= 1, `Expected preserved raw SKUs for ${vid}`);
+      for (const sku of rawSkus) {
+        assert.equal(getSkuFeeRate(sku, 'venue'), 0.2, `Expected 20% checkout fee on ${sku.id}`);
+      }
+      continue;
+    }
     const skus = getSkusForVenue(vid);
     assert.ok(skus.length >= 1, `Expected SKUs for ${vid}`);
     for (const sku of skus) {
