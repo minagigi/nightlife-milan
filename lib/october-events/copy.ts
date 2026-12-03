@@ -129,6 +129,7 @@ export function getOctoberEventCopy(event:OctoberEventRecord, locale:LocaleCode)
   faqs[11].answer=fill(p.faqs[11].answer);
   if(membership){faqs[6].answer+=` ${membership}`;faqs[11].answer+=` ${membership}`;}
   if(soldOut){faqs[6].answer=`${soldOut} ${faqs[6].answer}`;faqs[7].answer=`${soldOut} ${u.notice}`;}
+  if(event.age==='Open'){faqs[14].answer=`${l.minimumAge}: Open.`;}
   if(!event.age){faqs[14].answer=u.unknown;faqs[15].answer=u.unknown;}
   if(!event.dressCode)faqs[16].answer=u.unknown;
   if(admissionConditions.length){

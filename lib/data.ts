@@ -1830,8 +1830,8 @@ export const mockGuides: Guide[] = [
       {
         question: { en: "What is the minimum age for Milan clubs?", it: "Qual è l'età minima per entrare nei club di Milano?" },
         answer: {
-          en: "The legal minimum age is 18+ with a physical ID. University nights (Alcatraz, Play Club, The Club on Tuesdays) admit 18+, whereas luxury venues (Just Me, Armani/Privé, Voya Rooftop, Pineta on Saturdays) enforce a 21+ or 23+ door target.",
-          it: "L'età minima di legge è 18 anni compiuti con documento fisico. Le serate universitarie (Alcatraz, Play Club, The Club il martedì) sono 18+, mentre i top club (Just Me, Armani/Privé, Voya Rooftop, Pineta il sabato) applicano un target 21+ o 23+."
+          en: "The legal minimum age is 18+ with a physical ID. University nights (Alcatraz, Play Club, The Club on Tuesdays) admit 18+, whereas luxury venues (Just Me, Armani/Privé, Pineta on Saturdays) enforce a 21+ or 23+ door target. Voya Rooftop has no age limit.",
+          it: "L'età minima di legge è 18 anni compiuti con documento fisico. Le serate universitarie (Alcatraz, Play Club, The Club il martedì) sono 18+, mentre i top club (Just Me, Armani/Privé, Pineta il sabato) applicano un target 21+ o 23+. Il Voya Rooftop non ha limite di età."
         }
       },
       {

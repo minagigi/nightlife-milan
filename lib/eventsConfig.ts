@@ -40,7 +40,9 @@ const defaultFaqs = (clubName: string, address: string, age: string, dressCode: 
   },
   {
     q: { en: 'What is the minimum age?', it: 'Qual è l\'età minima?' },
-    a: { en: `The minimum age is ${age}.`, it: `L'età minima è ${age}.` }
+    a: age === 'Open'
+      ? { en: 'There is no minimum age: admission is open to all ages.', it: 'Nessun limite di età: ingresso aperto a tutti.' }
+      : { en: `The minimum age is ${age}.`, it: `L'età minima è ${age}.` }
   },
   {
     q: { en: 'How can I book a table?', it: 'Come posso prenotare un tavolo?' },
@@ -401,7 +403,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     eventSlug: 'rooftop-experience',
     name: 'Rooftop Experience',
     genres: ['Lounge', 'Deep House'],
-    target: '25+, Professionals, Couples',
+    target: 'Open to all ages, Professionals, Couples',
     description: {
       en: 'Elevate your evening at Voya Rooftop. Enjoy a breathtaking 20th-floor skyline dinner and premium cocktails with sophisticated lounge music. The perfect setting for a romantic date or a business meeting.',
       it: 'Eleva la tua serata al Voya Rooftop. Goditi una cena mozzafiato al 20° piano con vista sullo skyline e cocktail premium con sofisticata musica lounge. L\'ambiente perfetto per un appuntamento romantico o un incontro d\'affari.'
@@ -411,7 +413,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Smart Casual. Elegant attire preferred.',
       it: 'Smart Casual. Abbigliamento elegante preferito.'
     },
-    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', '25+', 'Smart Casual', 'Lounge and Deep House'),
+    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', 'Open', 'Smart Casual', 'Lounge and Deep House'),
     image: '/images/events/weekly-posters/voya-tuesday.webp',
     priority: 80
   },
@@ -424,7 +426,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     eventSlug: 'rooftop-experience',
     name: 'Rooftop Experience',
     genres: ['Lounge', 'Deep House'],
-    target: '25+, Professionals, Couples',
+    target: 'Open to all ages, Professionals, Couples',
     description: {
       en: 'Elevate your evening at Voya Rooftop. Enjoy a breathtaking 20th-floor skyline dinner and premium cocktails with sophisticated lounge music. The perfect setting for a romantic date or a business meeting.',
       it: 'Eleva la tua serata al Voya Rooftop. Goditi una cena mozzafiato al 20° piano con vista sullo skyline e cocktail premium con sofisticata musica lounge. L\'ambiente perfetto per un appuntamento romantico o un incontro d\'affari.'
@@ -434,7 +436,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Smart Casual. Elegant attire preferred.',
       it: 'Smart Casual. Abbigliamento elegante preferito.'
     },
-    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', '25+', 'Smart Casual', 'Lounge and Deep House'),
+    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', 'Open', 'Smart Casual', 'Lounge and Deep House'),
     image: '/images/events/weekly-posters/voya-wednesday.webp',
     priority: 80
   },
@@ -447,7 +449,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     eventSlug: 'rooftop-experience',
     name: 'Rooftop Experience',
     genres: ['Lounge', 'Deep House'],
-    target: '25+, Professionals, Couples',
+    target: 'Open to all ages, Professionals, Couples',
     description: {
       en: 'Elevate your evening at Voya Rooftop. Enjoy a breathtaking 20th-floor skyline dinner and premium cocktails with sophisticated lounge music. The perfect setting for a romantic date or a business meeting.',
       it: 'Eleva la tua serata al Voya Rooftop. Goditi una cena mozzafiato al 20° piano con vista sullo skyline e cocktail premium con sofisticata musica lounge. L\'ambiente perfetto per un appuntamento romantico o un incontro d\'affari.'
@@ -457,7 +459,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Smart Casual. Elegant attire preferred.',
       it: 'Smart Casual. Abbigliamento elegante preferito.'
     },
-    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', '25+', 'Smart Casual', 'Lounge and Deep House'),
+    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', 'Open', 'Smart Casual', 'Lounge and Deep House'),
     image: '/images/events/weekly-posters/voya-thursday.webp',
     priority: 80
   },
@@ -470,7 +472,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     eventSlug: 'rooftop-experience',
     name: 'Rooftop Experience',
     genres: ['Lounge', 'Deep House'],
-    target: '25+, Professionals, Couples',
+    target: 'Open to all ages, Professionals, Couples',
     description: {
       en: 'Elevate your evening at Voya Rooftop. Enjoy a breathtaking 20th-floor skyline dinner and premium cocktails with sophisticated lounge music. The perfect setting for a romantic date or a business meeting.',
       it: 'Eleva la tua serata al Voya Rooftop. Goditi una cena mozzafiato al 20° piano con vista sullo skyline e cocktail premium con sofisticata musica lounge. L\'ambiente perfetto per un appuntamento romantico o un incontro d\'affari.'
@@ -480,7 +482,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Smart Casual. Elegant attire preferred.',
       it: 'Smart Casual. Abbigliamento elegante preferito.'
     },
-    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', '25+', 'Smart Casual', 'Lounge and Deep House'),
+    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', 'Open', 'Smart Casual', 'Lounge and Deep House'),
     image: '/images/events/weekly-posters/voya-friday.webp',
     priority: 80
   },
@@ -493,7 +495,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     eventSlug: 'rooftop-experience',
     name: 'Rooftop Experience',
     genres: ['Lounge', 'Deep House'],
-    target: '25+, Professionals, Couples',
+    target: 'Open to all ages, Professionals, Couples',
     description: {
       en: 'Elevate your evening at Voya Rooftop. Enjoy a breathtaking 20th-floor skyline dinner and premium cocktails with sophisticated lounge music. The perfect setting for a romantic date or a business meeting.',
       it: 'Eleva la tua serata al Voya Rooftop. Goditi una cena mozzafiato al 20° piano con vista sullo skyline e cocktail premium con sofisticata musica lounge. L\'ambiente perfetto per un appuntamento romantico o un incontro d\'affari.'
@@ -503,7 +505,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Smart Casual. Elegant attire preferred.',
       it: 'Smart Casual. Abbigliamento elegante preferito.'
     },
-    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', '25+', 'Smart Casual', 'Lounge and Deep House'),
+    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', 'Open', 'Smart Casual', 'Lounge and Deep House'),
     image: '/images/events/weekly-posters/voya-saturday.webp',
     priority: 80
   },
@@ -516,7 +518,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     eventSlug: 'skyline-sunset',
     name: 'Skyline Sunset & Royal Aperitivo',
     genres: ['Lounge', 'Deep House'],
-    target: '25+, Professionals, Couples & Skyline Crowd',
+    target: 'Open to all ages, Professionals, Couples & Skyline Crowd',
     description: {
       en: 'Close the weekend from 19:00 to 23:30 inside Voya Rooftop’s 20th-floor panoramic glass sky-lounge overlooking CityLife and Portello: Skyline Sunset & Royal Aperitivo, signature cocktails, and gourmet à la carte dining.',
       it: 'Chiudi la settimana dalle 19:00 alle 23:30 nella sky-lounge panoramica interamente vetrata al 20° piano del Voya Rooftop di fronte a CityLife e Portello: Skyline Sunset & Royal Aperitivo, cocktail d’autore e cena panoramica.'
@@ -526,7 +528,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Smart Casual & Elegant Evening Attire.',
       it: 'Smart Casual ed Elegante Serale.'
     },
-    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', '25+', 'Smart Casual', 'Lounge and Deep House'),
+    faqs: defaultFaqs('Voya Rooftop', 'Viale Achille Papa 30, Milan', 'Open', 'Smart Casual', 'Lounge and Deep House'),
     image: '/images/events/weekly-posters/voya-sunday.webp',
     priority: 80
   },

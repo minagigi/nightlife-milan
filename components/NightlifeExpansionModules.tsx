@@ -2997,8 +2997,8 @@ export function VelvetRopeChecklist({ locale = 'it' }: { locale?: string }) {
     {
       titleIt: '1. Documento Fisico Originale (18+ / 21+)',
       titleEn: '1. Physical Original ID (18+ / 21+)',
-      descIt: 'Carta d’identità, passaporto o patente in originale. Nei top club come Just Me, Pineta e Voya Rooftop è preferita clientela 21+.',
-      descEn: 'Original national ID, passport, or driving license. Flagship clubs like Just Me, Pineta, and Voya Rooftop prefer a 21+ crowd.',
+      descIt: 'Carta d’identità, passaporto o patente in originale. Nei top club come Just Me e Pineta è preferita clientela 21+.',
+      descEn: 'Original national ID, passport, or driving license. Flagship clubs like Just Me and Pineta prefer a 21+ crowd.',
     },
     {
       titleIt: '2. Camicia, Blazer o Smart Total Black',

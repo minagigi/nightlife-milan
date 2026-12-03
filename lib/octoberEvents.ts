@@ -10,6 +10,11 @@ const NOVEMBER_START = Date.parse('2028-01-02T00:00:00+01:00');
 
 export const OCTOBER_EVENTS_INVENTORY = inventory as OctoberInventory;
 
+// 3 dic 2026: Voya Rooftop senza limite di eta (decisione di Luigi), anche per le date importate da Xceed.
+function openAgeVoya<T extends OctoberEventRecord>(event: T): T {
+  return /voya/iu.test(event.venue.name) ? { ...event, age: 'Open' } : event;
+}
+
 function requiredText(value: unknown, field: string, eventId: string): string {
   if (typeof value !== 'string' || value.trim().length === 0) {
     throw new Error(`October event ${eventId} requires ${field}`);
@@ -69,7 +74,7 @@ function validateInventory(source: OctoberInventory): readonly OctoberEventRecor
 
   const seenIds = new Set<string>();
   const seenSources = new Set<string>();
-  return source.events.map(assertOccurrence).sort((a, b) => Date.parse(a.startISO) - Date.parse(b.startISO) || a.id.localeCompare(b.id)).filter((event) => {
+  return source.events.map(assertOccurrence).map(openAgeVoya).sort((a, b) => Date.parse(a.startISO) - Date.parse(b.startISO) || a.id.localeCompare(b.id)).filter((event) => {
     if (seenIds.has(event.id)) throw new Error(`Duplicate October event id: ${event.id}`);
     const sourceKey=event.sourceScope==='dated-calendar'?`${event.sourceUrl}|${event.venue.id}|${event.startISO}`:event.sourceUrl;
     if (seenSources.has(sourceKey)) throw new Error(`Duplicate October source occurrence: ${sourceKey}`);
