@@ -33,16 +33,21 @@ test('1) Footer in all 35 locales contains exact Magister Mida LLC, EIN 36-50718
   const itFooter = FOOTER_COPY.it;
   assert.equal(
     itFooter.copyrightLine1,
-    '© 2026 Nightlife Milan. Servizio di concierge e assistenza alla prenotazione.',
+    '© 2026 Nightlife Milan. Tutti i diritti riservati. Servizio di concierge e assistenza alla prenotazione.',
   );
   assert.equal(
     itFooter.brandOwnerLine2,
-    'Il marchio Nightlife Milan è di proprietà di Magister Mida LLC, EIN 36-5071848.',
+    'Il marchio Nightlife Milan è di titolarità di Magister Mida LLC, società costituita nel Wyoming (USA), EIN 36-5071848.',
   );
-  assert.equal(itFooter.addressLine3, 'Indirizzo: 447 Broadway, New York, NY 10013, USA.');
+  assert.equal(
+    itFooter.addressLine3,
+    'Indirizzo commerciale: 447 Broadway, New York, NY 10013, USA.',
+  );
 
   const forbiddenTaxRe =
-    /(?<![\p{L}\p{N}])(?:p\.?\s*iva|partita\s*iva|vat|tva|ust-idnr|nif|nip|dič|cui|αφμ|ддс|2023-001288676)(?![\p{L}\p{N}])/iu;
+    /(?<![\p{L}\p{N}])(?:p\.?\s*iva|partita\s*iva|vat|tva|ust-idnr|nif|nip|dič|cui|αφμ|ддс|инн|2023-001288676)(?![\p{L}\p{N}])/iu;
+  const forbiddenOfficeOrSymbolRe =
+    /®|\u2014|sede\s+legale|registered\s+office|siège\s+social|sede\s+social|firmensitz|юридический\s+адрес|юридична\s+адреса/iu;
 
   for (const loc of ALL_35_LOCALES) {
     const f = FOOTER_COPY[loc];
@@ -57,6 +62,11 @@ test('1) Footer in all 35 locales contains exact Magister Mida LLC, EIN 36-50718
     );
     const joined = `${f.copyrightLine1} ${f.brandOwnerLine2} ${f.addressLine3}`;
     assert.equal(forbiddenTaxRe.test(joined), false, `Forbidden tax label in ${loc}: ${joined}`);
+    assert.equal(
+      forbiddenOfficeOrSymbolRe.test(joined),
+      false,
+      `Forbidden office/symbol label in ${loc}: ${joined}`,
+    );
     if (loc !== 'en') {
       assert.notEqual(
         f.copyrightLine1,
@@ -67,6 +77,11 @@ test('1) Footer in all 35 locales contains exact Magister Mida LLC, EIN 36-50718
         f.brandOwnerLine2,
         FOOTER_COPY.en.brandOwnerLine2,
         `English fallback in ${loc}.brandOwnerLine2`,
+      );
+      assert.notEqual(
+        f.addressLine3,
+        FOOTER_COPY.en.addressLine3,
+        `English fallback in ${loc}.addressLine3`,
       );
     }
   }

@@ -53,11 +53,13 @@ interface FooterProps {
 function renderBidiSafeTokens(line: string) {
   const tokens = [
     '© 2026 Nightlife Milan',
+    'Nightlife Milan',
     'Magister Mida LLC',
     'EIN 36-5071848',
     '447 Broadway, New York, NY 10013, USA',
   ];
-  const pattern = /(© 2026 Nightlife Milan|Magister Mida LLC|EIN 36-5071848|447 Broadway, New York, NY 10013, USA)/g;
+  const pattern =
+    /(© 2026 Nightlife Milan|Nightlife Milan|Magister Mida LLC|EIN 36-5071848|447 Broadway, New York, NY 10013, USA)/g;
   const parts = line.split(pattern);
   return parts.map((part, idx) =>
     tokens.includes(part) ? (

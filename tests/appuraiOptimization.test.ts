@@ -47,7 +47,7 @@ test('Footer links to accessibility statement and displays Magister Mida LLC, EI
   assert.match(footerSrc, /addressLine3/);
 
   const forbiddenTaxTerms =
-    /(?<![\p{L}\p{N}])(?:p\.?\s*iva|partita\s*iva|vat|tva|ust-idnr|2023-001288676|luigi\s*minaudo)(?![\p{L}\p{N}])/iu;
+    /(?<![\p{L}\p{N}])(?:p\.?\s*iva|partita\s*iva|vat|tva|ust-idnr|инн|2023-001288676|luigi\s*minaudo)(?![\p{L}\p{N}])/iu;
   assert.equal(forbiddenTaxTerms.test(footerSrc), false, 'Footer.tsx must never call EIN P.IVA/VAT or expose extra IDs');
 
   for (const code of enabledLocaleCodes) {
