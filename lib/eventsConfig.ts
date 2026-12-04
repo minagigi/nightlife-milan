@@ -178,7 +178,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant', 'Reggaeton, Hip-Hop and Commercial'),
     image: '/images/events/october-2026/249244-christmas-garden-03dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/thursday-night-349/249244/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/thursday-night-350/250227/channel/nightlifemilan-1',
     priority: 100
   },
   {
