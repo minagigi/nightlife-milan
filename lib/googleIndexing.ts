@@ -182,7 +182,7 @@ export function revalidateAllSitemapRoutes(): string[] {
     }
   }
   // Versioni per lingua e sotto-file per argomento: /llms/<lingua>.txt, /llms/<lingua>/<argomento>.txt
-  for (const route of ['/llms/[file]', '/llms/[locale]/[file]']) {
+  for (const route of ['/llms/[...path]']) {
     try {
       revalidatePath(route, 'page');
       revalidated.push(route);

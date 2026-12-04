@@ -24,9 +24,17 @@ const fullEn = buildLlmsFull('en', NOW);
 test('llms files are routes generated from site data, not static public files', () => {
   assert.equal(fs.existsSync(path.join(REPO_ROOT, 'public/llms.txt')), false);
   assert.equal(fs.existsSync(path.join(REPO_ROOT, 'public/llms-full.txt')), false);
-  for (const f of ['app/llms.txt/route.ts', 'app/llms-full.txt/route.ts', 'app/llms/[file]/route.ts', 'app/llms/[locale]/[file]/route.ts']) {
+  for (const f of ['app/llms.txt/route.ts', 'app/llms-full.txt/route.ts', 'app/llms/[...path]/route.ts']) {
     assert.ok(fs.existsSync(path.join(REPO_ROOT, f)), f);
   }
+  // Next va in errore 500 a runtime (la build passa) se due cartelle dinamiche sorelle hanno nomi diversi.
+  const walk = (dir: string) => {
+    const subs = fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory());
+    const dyn = new Set(subs.map((d) => d.name).filter((n) => /^\[/.test(n)).map((n) => n.replace(/^\[+(\.\.\.)?|\]+$/g, '')));
+    assert.ok(dyn.size <= 1, `${dir}: dynamic segments with different names ${[...dyn].join(', ')}`);
+    for (const d of subs) walk(path.join(dir, d.name));
+  };
+  walk(path.join(REPO_ROOT, 'app/llms'));
 });
 
 test('every file in every language exists, is under 100 KB and is clean', async () => {
@@ -136,8 +144,8 @@ test('every link to nightlifemilan.com in the files is well formed (live HTTP ch
 test('every refresh of the sitemaps also refreshes the llms files', () => {
   const src = fs.readFileSync(path.join(REPO_ROOT, 'lib/googleIndexing.ts'), 'utf8');
   assert.match(src, /'\/llms\.txt', '\/llms-full\.txt'/);
-  assert.match(src, /'\/llms\/\[file\]', '\/llms\/\[locale\]\/\[file\]'/);
-  for (const f of ['app/llms.txt/route.ts', 'app/llms-full.txt/route.ts', 'app/llms/[file]/route.ts', 'app/llms/[locale]/[file]/route.ts']) {
+  assert.match(src, /'\/llms\/\[\.\.\.path\]'/);
+  for (const f of ['app/llms.txt/route.ts', 'app/llms-full.txt/route.ts', 'app/llms/[...path]/route.ts']) {
     assert.match(fs.readFileSync(path.join(REPO_ROOT, f), 'utf8'), /export const revalidate = 3600/);
   }
 });
