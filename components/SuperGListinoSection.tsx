@@ -12,14 +12,20 @@ export default function SuperGListinoSection({
   listinoVenueId,
   venueName,
   bookingHref,
+  zangolaFirst = false,
 }: {
   locale: string;
   listinoVenueId: string;
   venueName: string;
   bookingHref: string;
+  /** Pagine della Zangola: le bottiglie del club vengono prima del resto del listino Super G Campiglio. */
+  zangolaFirst?: boolean;
 }) {
-  const groups = SUPER_G_LISTINI[listinoVenueId];
-  if (!groups?.length) return null;
+  const all = (SUPER_G_LISTINI[listinoVenueId] || []).filter((g) => g.categories.some((c) => c.items.length > 0));
+  if (!all.length) return null;
+  const groups = zangolaFirst
+    ? [...all.filter((g) => g.key === 'zangola'), ...all.filter((g) => g.key !== 'zangola')]
+    : all;
   const copy = getSuperGListinoCopy35(locale);
   const money = new Intl.NumberFormat(getLocaleDef(locale)?.hreflang || locale, {
     style: 'currency',
@@ -61,14 +67,14 @@ export default function SuperGListinoSection({
             className="group border border-[#D4AF6A]/30 bg-[#0F0E0C] [&_summary::-webkit-details-marker]:hidden"
           >
             <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 px-4 py-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#D4AF6A]">
-              <span className="min-w-0">
+              <div className="min-w-0">
                 <h3 className="font-display text-lg font-bold uppercase tracking-tight text-[#D4AF6A] md:text-2xl">
                   {copy.groups[group.key]}
                 </h3>
-                <span className="mt-0.5 block font-mono text-xs text-[#C2B9AA]">
+                <p className="mt-0.5 font-mono text-xs text-[#C2B9AA]">
                   {count} · {lo === hi ? money.format(lo) : `${money.format(lo)} – ${money.format(hi)}`}
-                </span>
-              </span>
+                </p>
+              </div>
               <span
                 aria-hidden="true"
                 className="shrink-0 text-2xl leading-none text-[#D4AF6A] transition-transform duration-200 group-open:rotate-45"

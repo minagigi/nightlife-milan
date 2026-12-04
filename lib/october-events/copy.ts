@@ -139,11 +139,13 @@ export function getOctoberEventCopy(event:OctoberEventRecord, locale:LocaleCode)
     if(unavailable)faqs[7].answer=`${admissionConditions.join(' ')} ${u.notice}`;
   }
   const isGeneric=genericName.test(event.officialName);
+  // Nel titolo la località vera solo fuori dalla provincia di Milano (Alpi, laghi): l'hinterland (CAP 20xxx) resta «Milano».
+  const titleCity=/^20\d{3}$/u.test(event.venue.structuredAddress?.postalCode||'')?p.city:values.city;
   const compactName=isGeneric?`${event.venue.name} · ${event.officialName}`:(event.shortName||conciseNames[event.id]||event.officialName);
-  const candidates=[`${compactName} · ${values.city} · ${shortDate}`,`${compactName} · ${shortDate}`,`${compactName} · ${event.startISO.slice(0,10)}`,...(isGeneric?[`${event.venue.name} · ${values.city} · ${shortDate}`,`${event.venue.name} · ${shortDate}`]:[])];
+  const candidates=[`${compactName} · ${titleCity} · ${shortDate}`,`${compactName} · ${shortDate}`,`${compactName} · ${event.startISO.slice(0,10)}`,...(isGeneric?[`${event.venue.name} · ${titleCity} · ${shortDate}`,`${event.venue.name} · ${shortDate}`]:[])];
   const metaTitle=candidates.find(t=>t.length<=62);
   if(!metaTitle)throw new Error(`October title needs an editorial short name: ${event.id}/${locale}`);
-  const descriptions=(isGeneric?[`${compactName} · ${values.city} · ${shortDate}.`,`${compactName} · ${shortDate}.`]:[`${compactName} · ${event.venue.name} · ${shortDate}.`,`${compactName} · ${shortDate}.`]).map(s=>withWhatsApp(s,locale,10000));
+  const descriptions=(isGeneric?[`${compactName} · ${titleCity} · ${shortDate}.`,`${compactName} · ${shortDate}.`]:[`${compactName} · ${event.venue.name} · ${shortDate}.`,`${compactName} · ${shortDate}.`]).map(s=>withWhatsApp(s,locale,10000));
   const metaDescription=descriptions.find(s=>s.length<=158);
   if(!metaDescription)throw new Error(`October description exceeds bound: ${event.id}/${locale}`);
   const result = {locale,slug:getOctoberEventSlug(event),title,summary:lead,metaTitle,metaDescription,imageAlt:getOctoberPosterLabel(event,locale),introduction:lead,headings:{overview:fill(p.headings.overview),booking:fill(p.headings.booking),faq:fill(p.headings.faq)},sections,faqs,labels:{source:u.source,venue:v.heading,date:u.date,time:startLabel,music:l.music,age:l.minimumAge,dressCode:l.dressCode,offers:p.labels.offers,faq:p.headings.faq.replace('{event}',official).replace('{venue}',event.venue.name).replace('{city}',p.city),venueSection:v.heading,recommendations:p.labels.related.replace('{city}',p.city),askWhatsApp:p.labels.inquiry,openSource:u.source,noKnownValue:u.unknown}};

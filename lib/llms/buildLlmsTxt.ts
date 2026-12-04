@@ -697,7 +697,7 @@ function superGBlocks(m: Model, l: string): string[] {
     // un blocco per gruppo del listino, così nessun blocco supera la pagina
     for (const g of groups) {
       blocks.push([`#### ${copy.heading.replace('{venue}', sv.name)} · ${copy.groups[g.key]}`, '',
-        ...g.categories.map((c) => `- ${c.name}: ${c.items.map((i) => `${i.name}${i.detail ? ` (${superGListinoDetailLabel(i.detail, copy)})` : ''} €${String(i.price).replace('.', ',')}`).join('; ')}`),
+        ...g.categories.map((c) => `- ${c.name}: ${c.items.map((i) => `${i.name}${i.detail ? ` (${superGListinoDetailLabel(i.detail, copy)})` : ''} ${eur(i.price)}`).join('; ')}`),
       ].join('\n'));
     }
   }

@@ -230,7 +230,9 @@ export default async function AlpsApresSkiHubPage({
     const rawSlug = getOctoberEventSlug(ev);
     const locSlug = getLocalizedEventSlug35(rawSlug, locale);
     const href = `${lp}/${eventsDir}/${locSlug}`;
+    // Prezzo «da»: solo biglietti ancora in vendita (i lotti esauriti non sono acquistabili).
     const pricedOffers = ev.offers
+      .filter((o) => o.availability !== 'sold_out' && o.category !== 'table')
       .map((o) => o.price)
       .filter((p): p is number => typeof p === 'number' && Number.isFinite(p) && p > 0);
     const minPrice = pricedOffers.length > 0 ? Math.min(...pricedOffers) : null;

@@ -31,6 +31,7 @@ import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import { SITE_CONTACT } from '@/config/contact';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
+import SuperGListinoSection from '@/components/SuperGListinoSection';
 import { localePrefix } from '@/lib/i18n/locales';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import {
@@ -63,6 +64,14 @@ type Props = {
 };
 
 const SITE_URL = 'https://nightlifemilan.com';
+
+/** Pagine di Capodanno che mostrano il listino ufficiale Super G (la Zangola usa quello di Campiglio, bottiglie del club in testa). */
+const SUPER_G_NYE_LISTINO: Record<string, { venueId: string; zangolaFirst: boolean }> = {
+  'capodanno-super-g-madonna-di-campiglio': { venueId: 'v-super-g-campiglio', zangolaFirst: false },
+  'capodanno-zangola-club-madonna-di-campiglio': { venueId: 'v-super-g-campiglio', zangolaFirst: true },
+  'capodanno-super-g-cervinia': { venueId: 'v-super-g-cervinia', zangolaFirst: false },
+  'capodanno-super-g-cortina': { venueId: 'v-super-g-cortina', zangolaFirst: false },
+};
 
 export default function CapodannoDetailView({ locale, event }: Props) {
   const prefix = localePrefix(locale);
@@ -917,6 +926,20 @@ export default function CapodannoDetailView({ locale, event }: Props) {
           </div>
         </div>
 
+        {/* Listino prezzi ufficiale Super G (Capodanno nelle sedi Super G e alla Zangola) */}
+        {SUPER_G_NYE_LISTINO[event.slug] && (
+          <SuperGListinoSection
+            locale={locale}
+            listinoVenueId={SUPER_G_NYE_LISTINO[event.slug].venueId}
+            venueName={event.venueName}
+            zangolaFirst={SUPER_G_NYE_LISTINO[event.slug].zangolaFirst}
+            bookingHref={getConciergeBookingUrl(
+              locale,
+              `${title} (${event.venueName} - 31/12/2026)`,
+              `${SITE_URL}${canonicalPath}`,
+            )}
+          />
+        )}
         {/* CAPITOLO 03 — CHAMPAGNE #EAE3D5: Menu Ufficiale a pieno placeholder & Programma arioso */}
         <div className="border-b border-[#050505] bg-[#EAE3D5] py-10 text-[#050505]">
           <div className="mx-auto max-w-5xl space-y-10 px-4 sm:px-6 lg:px-8">

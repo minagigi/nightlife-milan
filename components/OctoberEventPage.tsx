@@ -164,7 +164,7 @@ export default async function OctoberEventPage({
     : [
         { id: 'october-booking', heading: copy.headings.booking },
         ...(superGListinoVenueId
-          ? [{ id: 'listino-super-g', heading: getSuperGListinoCopy35(locale).heading.replace('{venue}', event.venue.name) }]
+          ? [{ id: 'listino-super-g', heading: getSuperGListinoCopy35(locale).heading.replace('{venue}', event.venue.id === 'v-zangola-campiglio' ? 'Zangola Club · Super G Campiglio' : event.venue.name) }]
           : []),
         { id: 'october-overview', heading: copy.headings.overview },
         ...copy.sections.slice(0, 2).map((sec, idx) => ({
@@ -445,8 +445,9 @@ export default async function OctoberEventPage({
             <SuperGListinoSection
               locale={locale}
               listinoVenueId={superGListinoVenueId}
-              venueName={event.venue.name}
+              venueName={event.venue.id === 'v-zangola-campiglio' ? 'Zangola Club · Super G Campiglio' : event.venue.name}
               bookingHref={inquiry}
+              zangolaFirst={event.venue.id === 'v-zangola-campiglio'}
             />
           ) : null}
 

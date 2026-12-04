@@ -27503,7 +27503,8 @@
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 241476,
       "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
-      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-campiglio-2026-12-05"
+      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-campiglio-2026-12-05",
+      "admissionStatus": "sold_out"
     },
     {
       "id": "superg-xceed-246029",
@@ -31320,7 +31321,8 @@
       "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
       "xceedEventId": 241479,
       "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
-      "sourceUrl": "https://nightlifemilan.com/events/ernia-super-g-campiglio-2026-12-07"
+      "sourceUrl": "https://nightlifemilan.com/events/ernia-super-g-campiglio-2026-12-07",
+      "admissionStatus": "sold_out"
     },
     {
       "id": "superg-xceed-246031",
@@ -38618,7 +38620,7 @@
         "src": "/images/events/alessandro-winter-2026/super-g-cortina-apres-ski-dicembre-2026.webp",
         "width": 1080,
         "height": 1350,
-        "alt": "Après-Ski Generation · Super G Cortina · 13/12/2026",
+        "alt": "Super G Cortina · Après-Ski line-up December 2026 (official programme poster)",
         "bytes": 192126,
         "sha256": "dcfb0e9a932121432c64ae94a1cd9269926385a37b447bda66f28f0f7822c90b"
       },
@@ -44639,7 +44641,7 @@
         "src": "/images/events/alessandro-winter-2026/super-g-cortina-apres-ski-dicembre-2026.webp",
         "width": 1080,
         "height": 1350,
-        "alt": "Après-Ski Generation · Super G Cortina · 20/12/2026",
+        "alt": "Super G Cortina · Après-Ski line-up December 2026 (official programme poster)",
         "bytes": 192126,
         "sha256": "dcfb0e9a932121432c64ae94a1cd9269926385a37b447bda66f28f0f7822c90b"
       },
@@ -49205,7 +49207,7 @@
         "src": "/images/events/alessandro-winter-2026/super-g-cortina-apres-ski-dicembre-2026.webp",
         "width": 1080,
         "height": 1350,
-        "alt": "Après-Ski Generation · Super G Cortina · 26/12/2026",
+        "alt": "Super G Cortina · Après-Ski line-up December 2026 (official programme poster)",
         "bytes": 192126,
         "sha256": "dcfb0e9a932121432c64ae94a1cd9269926385a37b447bda66f28f0f7822c90b"
       },
@@ -50851,7 +50853,8 @@
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-cortina-2026-12-27",
       "xceedEventId": 251215,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "admissionStatus": "sold_out"
     },
     {
       "id": "alessandro-superg-mdc-alicante-20261227",
@@ -55948,7 +55951,7 @@
         "src": "/images/events/alessandro-winter-2026/super-g-cortina-apres-ski-gennaio-2027.webp",
         "width": 1080,
         "height": 1350,
-        "alt": "Après-Ski Generation · Super G Cortina · 03/01/2027",
+        "alt": "Super G Cortina · Après-Ski line-up January 2027 (official programme poster)",
         "bytes": 160314,
         "sha256": "8c3db8ea793a2f3e06139b2469703da2fd330cf27962d289639695c14c2434ae"
       },
