@@ -33,6 +33,8 @@ export type PayLinkLabels = {
 type Node = { mount: (n: HTMLElement) => void; destroy: () => void; on: (e: string, f: () => void) => void };
 type Actions = {
   confirm: (o: Record<string, unknown>) => Promise<{ type: string; error?: { message?: string } }>;
+  updateEmail?: (email: string) => Promise<unknown>;
+  updateBillingAddress?: (a: unknown) => Promise<unknown>;
   getSession: () => { total?: { total?: { amount?: string } } };
 };
 type Checkout = {
@@ -66,6 +68,8 @@ const ELEMENT_LOCALES = new Set(
 const INPUT = 'mt-2 w-full px-3.5 text-base text-[#050505] ';
 const BAD = 'border-2 border-[#991B1B] bg-[#FEF2F2]';
 const OK = 'border border-[#050505] bg-[#FFFFFF]';
+
+const billing = (d: PayLinkDetails) => ({ name: d.fullName, address: { country: d.country } });
 
 function CardStep({
   publishableKey,
@@ -128,7 +132,15 @@ function CardStep({
         actions.current = loaded.actions;
         const amount = loaded.actions.getSession().total?.total?.amount;
         if (amount) setTotal(amount);
-        const card = checkout.createPaymentElement({ layout: 'tabs' });
+        // Data already given in the site form is not asked again next to the card.
+        await loaded.actions.updateEmail?.(details.email);
+        await loaded.actions.updateBillingAddress?.(billing(details));
+        if (dead || !box.current) return;
+        const card = checkout.createPaymentElement({
+          layout: 'tabs',
+          wallets: { link: 'never' },
+          terms: { card: 'never', applePay: 'never', googlePay: 'never' },
+        });
         card.on('ready', () => !dead && setReady(true));
         card.mount(box.current);
         mounted.push(card);
@@ -150,7 +162,7 @@ function CardStep({
       clearTimeout(timer);
       mounted.forEach((m) => m.destroy());
     };
-  }, [publishableKey, clientSecret, locale, labels.retry]);
+  }, [publishableKey, clientSecret, locale, details, labels.retry]);
 
   const pay = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -161,7 +173,7 @@ function CardStep({
     try {
       const r = await actions.current.confirm({
         email: details.email,
-        billingAddress: { name: details.fullName, address: { country: details.country } },
+        billingAddress: billing(details),
         returnUrl: `${window.location.origin}${returnPath}`,
       });
       if (r.type === 'error') setError((r.error?.message || labels.retry).replace(/stripe/gi, 'payment'));
