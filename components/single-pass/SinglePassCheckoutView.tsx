@@ -5,7 +5,6 @@ import {
   AlertCircle,
   AlertTriangle,
   ArrowRight,
-  Info,
   Lock,
   Minus,
   Plus,
@@ -107,6 +106,11 @@ function isEmailValidClient(raw: string): boolean {
 function isWhatsappValidClient(raw: string): boolean {
   const digits = raw.replace(/\D/g, '');
   return digits.length >= 7 && digits.length <= 18;
+}
+
+/** Booking-channel wording belongs to the event page, not to the order the customer is paying. */
+function serviceDescription(text: string): string {
+  return text.replace(/\s*(Prenotazione diretta online|Direct online booking) \([^)]*\)[^.]*\./, '').trim();
 }
 
 export default function SinglePassCheckoutView({
@@ -1049,7 +1053,16 @@ export default function SinglePassCheckoutView({
                                 ? sku.titleIt
                                 : sku.titleEn}
                           </h2>
-                          <p className="mt-1 text-xs font-medium text-[#C2B9AA] tabular-nums">
+                          <p className="mt-1.5 max-w-[68ch] text-sm leading-relaxed text-[#C2B9AA]">
+                            {serviceDescription(
+                              sku.venueId === 'aprica-world-winter-week'
+                                ? localizeSinglePassSku(sku, locale, copy, venueName).description
+                                : isIt
+                                  ? sku.descriptionIt
+                                  : sku.descriptionEn,
+                            )}
+                          </p>
+                          <p className="mt-1.5 text-xs font-medium text-[#C2B9AA] tabular-nums">
                             {itemGuestCount > 0
                               ? `${itemGuestCount} ${
                                   itemGuestCount === 1 ? uxCopy.guestUnitSingular : uxCopy.guestsUnit
@@ -1234,20 +1247,7 @@ export default function SinglePassCheckoutView({
                     {isIt ? 'Dati Intestatario Pass' : 'Pass Holder Details'}
                   </h2>
                 </div>
-                <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
-                  <span className="bg-[#050505] px-2.5 py-1 text-[#F6F1E7]">
-                    {uxCopy.requiredBadge} *
-                  </span>
-                  <span className="border border-[#050505]/30 bg-[#EAE3D5] px-2.5 py-1 text-[#050505]">
-                    {uxCopy.optionalBadge}
-                  </span>
-                </div>
               </div>
-
-              <p className="flex items-center gap-2 text-sm font-medium text-[#4A453E]">
-                <Info className="h-4 w-4 shrink-0 text-[#050505]" aria-hidden="true" />
-                <span>{uxCopy.requiredLegend}</span>
-              </p>
 
               {/* Clickable Error Summary Banner */}
               {summaryItems.length > 0 && (
@@ -1459,7 +1459,7 @@ export default function SinglePassCheckoutView({
                     }}
                     aria-invalid={Boolean(fieldErrors.whatsapp)}
                     aria-describedby={
-                      fieldErrors.whatsapp ? 'sp-whatsapp-error sp-whatsapp-hint' : 'sp-whatsapp-hint'
+                      fieldErrors.whatsapp ? 'sp-whatsapp-error' : undefined
                     }
                     placeholder={uxCopy.whatsappPlaceholder}
                     className={`mt-2 h-12 w-full px-3.5 font-mono text-base tabular-nums text-[#050505] placeholder:text-[#4A453E]/65 ${
@@ -1468,9 +1468,6 @@ export default function SinglePassCheckoutView({
                         : 'border border-[#050505] bg-[#FFFFFF]'
                     }`}
                   />
-                  <p id="sp-whatsapp-hint" className="mt-1.5 text-xs text-[#4A453E]">
-                    {copy.formWhatsappHint}
-                  </p>
                   {fieldErrors.whatsapp && (
                     <p id="sp-whatsapp-error" className="mt-1 text-sm font-bold text-[#991B1B]">
                       {fieldErrors.whatsapp}
@@ -1524,9 +1521,6 @@ export default function SinglePassCheckoutView({
                     {uxCopy.optionalBadge}
                   </span>
                 </div>
-                <p className="mt-1 max-w-[54ch] text-xs text-[#4A453E]">
-                  {hasTerrazzaDuomo21 ? terrazzaUi.allergiesHint : uxCopy.allergiesOptionalNote}
-                </p>
 
                 <textarea
                   id="sp-notes"
