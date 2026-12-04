@@ -10,7 +10,19 @@ export type SinglePassSessionPayload = {
   email: string;
   memberId: string;
   exp: number;
+  /** Proven by password or by a link sent to the mailbox: sees every booking of this email. */
+  full?: boolean;
+  /** Proven by one order only (checkout, voucher, order lookup). */
+  orderId?: string;
 };
+
+export function sessionOwnsOrder(
+  session: SinglePassSessionPayload | null,
+  order: { id: string; customer: { email: string } },
+): boolean {
+  if (!session || normalizeEmail(session.email) !== normalizeEmail(order.customer.email)) return false;
+  return session.full === true || session.orderId === order.id;
+}
 
 function getSessionSecret(): string {
   return (
@@ -48,11 +60,17 @@ function signTokenData(encodedPayload: string): string {
     .digest('base64url');
 }
 
-export function createSessionToken(email: string, memberId: string, nowSec = Math.floor(Date.now() / 1000)): string {
+export function createSessionToken(
+  email: string,
+  memberId: string,
+  nowSec = Math.floor(Date.now() / 1000),
+  scope: { full: true } | { orderId: string } = { full: true },
+): string {
   const payload: SinglePassSessionPayload = {
     email: normalizeEmail(email),
     memberId,
     exp: nowSec + SESSION_TTL_SEC,
+    ...scope,
   };
   const encoded = Buffer.from(JSON.stringify(payload), 'utf8').toString('base64url');
   const sig = signTokenData(encoded);
@@ -146,6 +164,44 @@ export function createOrderResumeToken(
   const encoded = Buffer.from(JSON.stringify(payload), 'utf8').toString('base64url');
   const sig = signTokenData(`resume:${encoded}`);
   return `${encoded}.${sig}`;
+}
+
+const RESET_TOKEN_TTL_SEC = 60 * 60;
+
+/** Single use: the fingerprint changes as soon as a new password is saved. */
+function passwordFingerprint(passwordHash: string | undefined): string {
+  return crypto.createHash('sha256').update(`pw:${passwordHash || 'none'}`).digest('hex').slice(0, 24);
+}
+
+export function createPasswordResetToken(
+  email: string,
+  passwordHash: string | undefined,
+  nowSec = Math.floor(Date.now() / 1000),
+): string {
+  const encoded = Buffer.from(
+    JSON.stringify({ eml: normalizeEmail(email), fp: passwordFingerprint(passwordHash), exp: nowSec + RESET_TOKEN_TTL_SEC }),
+    'utf8',
+  ).toString('base64url');
+  return `${encoded}.${signTokenData(`pwreset:${encoded}`)}`;
+}
+
+/** Email inside a correctly signed, unexpired token; the caller still checks the fingerprint. */
+export function readPasswordResetToken(
+  token: string | undefined | null,
+  nowSec = Math.floor(Date.now() / 1000),
+): { email: string; matches: (passwordHash: string | undefined) => boolean } | null {
+  const [encoded, sig, extra] = String(token || '').trim().split('.');
+  if (!encoded || !sig || extra !== undefined) return null;
+  const a = Buffer.from(sig);
+  const b = Buffer.from(signTokenData(`pwreset:${encoded}`));
+  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return null;
+  try {
+    const p = JSON.parse(Buffer.from(encoded, 'base64url').toString('utf8')) as { eml?: string; fp?: string; exp?: number };
+    if (!p.eml || !p.fp || typeof p.exp !== 'number' || p.exp < nowSec) return null;
+    return { email: p.eml, matches: (hash) => passwordFingerprint(hash) === p.fp };
+  } catch {
+    return null;
+  }
 }
 
 export function verifyOrderResumeToken(

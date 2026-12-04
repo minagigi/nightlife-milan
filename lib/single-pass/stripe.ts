@@ -2,6 +2,7 @@ import crypto from 'node:crypto';
 import { onOrderPaid } from '@/lib/crmFulfillment';
 import { localePrefix } from '@/lib/i18n/locales';
 import { sendAttendeeEmail } from '@/lib/emailTransport';
+import { queueWhatsappReceipt } from './whatsappReceipt';
 import { SINGLE_PASS_FEE_RATE } from './catalog';
 import { buildSinglePassOrderEmail, buildStaffActivationEmail } from './email';
 import { formatFeeLabel35 } from './i18n35';
@@ -392,6 +393,11 @@ export async function markOrderPaidIdempotently(
       updated.emailDeliveryError = error instanceof Error ? error.message : String(error);
       await saveOrder(updated);
     }
+  }
+
+  if (!opts.silentBackfill && !updated.whatsappReceiptQueuedAt) {
+    updated.whatsappReceiptQueuedAt = await queueWhatsappReceipt(updated).catch(() => null);
+    if (updated.whatsappReceiptQueuedAt) await saveOrder(updated);
   }
 
   if (shouldSendStaffEmail) {

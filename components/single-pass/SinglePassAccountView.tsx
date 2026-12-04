@@ -4,19 +4,17 @@ import React, { useEffect, useState } from 'react';
 import {
   AlertCircle,
   CheckCircle2,
-  Clock,
   CreditCard,
   LogOut,
   MessageCircle,
   QrCode,
-  ShieldCheck,
   ShoppingBag,
 } from 'lucide-react';
+import { SITE_CONTACT } from '@/config/contact';
 import Link from '@/components/LocalizedLink';
 import { localePrefix } from '@/lib/i18n/locales';
 import {
   SINGLE_PASS_FEE_RATE,
-  SPOKEN_LANGUAGE_OPTIONS,
   VENUE_BY_ID,
   formatEurFromCents,
   isSinglePassMiniGroupOrder,
@@ -29,17 +27,14 @@ import {
   getTerrazzaCheckoutUi35,
 } from '@/lib/single-pass/i18n35';
 import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
+import type { CustomerCopy } from '@/lib/single-pass/customerCopyTypes';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
 import { cartRowKey, useSinglePassCart } from './SinglePassCartContext';
 
 type MemberView = {
-  id: string;
   email: string;
   fullName: string;
   whatsapp: string;
-  age: number;
-  spokenLanguages: string[];
-  dietaryNotes: string;
   hasPassword: boolean;
 };
 
@@ -59,16 +54,18 @@ type AccountOrderView = Omit<SinglePassOrder, 'documents'> & {
 
 export default function SinglePassAccountView({
   locale,
+  c,
   initialCheckoutState,
   initialOrderId,
   initialSessionId,
   initialTab,
 }: {
   locale: string;
+  c: CustomerCopy;
   initialCheckoutState?: string;
   initialOrderId?: string;
   initialSessionId?: string;
-  initialTab?: 'login' | 'register' | 'lookup';
+  initialTab?: 'login' | 'register' | 'lookup' | 'forgot' | 'reset';
 }) {
   const { clearCart } = useSinglePassCart();
   const copy = getSinglePassCopy(locale);
@@ -85,7 +82,7 @@ export default function SinglePassAccountView({
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
 
-  const [authTab, setAuthTab] = useState<'login' | 'register' | 'lookup'>(initialTab || 'login');
+  const [authTab, setAuthTab] = useState<'login' | 'register' | 'lookup' | 'forgot' | 'reset'>(initialTab || 'login');
   const [loginEmail, setLoginEmail] = useState('');
   const [loginPassword, setLoginPassword] = useState('');
 
@@ -93,14 +90,14 @@ export default function SinglePassAccountView({
   const [regAge, setRegAge] = useState('');
   const [regWhatsapp, setRegWhatsapp] = useState('');
   const [regEmail, setRegEmail] = useState('');
-  const [regPassword, setRegPassword] = useState('');
+  const [resetToken, setResetToken] = useState('');
+  const [newPassword, setNewPassword] = useState('');
+  const [limited, setLimited] = useState(false);
+  const [busy, setBusy] = useState(false);
 
   const [lookupEmail, setLookupEmail] = useState('');
   const [lookupOrderId, setLookupOrderId] = useState(initialOrderId || '');
 
-  const [editWhatsapp, setEditWhatsapp] = useState('');
-  const [editLanguages, setEditLanguages] = useState<string[]>([]);
-  const [savingProfile, setSavingProfile] = useState(false);
   const [payingOrderId, setPayingOrderId] = useState<string | null>(null);
 
   const clearErr = (k: string) => {
@@ -126,13 +123,13 @@ export default function SinglePassAccountView({
         member?: MemberView;
         orders?: AccountOrderView[];
         paymentReady?: boolean;
+        limited?: boolean;
       };
       if (data.ok && data.member) {
         setMember(data.member);
         setOrders(data.orders || []);
         setPaymentReady(Boolean(data.paymentReady));
-        setEditWhatsapp(data.member.whatsapp);
-        setEditLanguages(data.member.spokenLanguages || []);
+        setLimited(Boolean(data.limited));
       } else {
         setMember(null);
       }
@@ -155,15 +152,19 @@ export default function SinglePassAccountView({
           const vData = (await vRes.json()) as { ok?: boolean; status?: string };
           if (vRes.ok && vData.ok && vData.status === 'paid' && active) {
             clearCart({ converted: true });
-            setStatusBanner(
-              isIt
-                ? `Pagamento confermato per l’ordine ${initialOrderId}. Il tuo pass digitale è attivo nell’Area Riservata.`
-                : `Online payment confirmed for order ${initialOrderId}. Your digital pass is ready below.`,
-            );
+            setStatusBanner(copy.passStatusPaid);
           }
         } catch {
           // ignore transient network error and fall through to /me
         }
+      }
+      const fromMail = new URLSearchParams(window.location.hash.slice(1)).get('reset');
+      if (fromMail) {
+        setResetToken(fromMail);
+        setAuthTab('reset');
+        window.history.replaceState(null, '', window.location.pathname);
+        if (active) setLoading(false);
+        return;
       }
       if (active) await loadAccount();
     };
@@ -171,14 +172,14 @@ export default function SinglePassAccountView({
     return () => {
       active = false;
     };
-  }, [initialCheckoutState, initialOrderId, initialSessionId, isIt, clearCart]);
+  }, [initialCheckoutState, initialOrderId, initialSessionId, copy.passStatusPaid, clearCart]);
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMsg(null);
     const errs: Record<string, string> = {};
     if (!isEmailValid(loginEmail)) errs.loginEmail = uxCopy.errEmail;
-    if (!loginPassword) errs.loginPassword = uxCopy.errPasswordShort;
+    if (!loginPassword) errs.loginPassword = c.errLogin;
     setFieldErrors(errs);
     if (Object.keys(errs).length > 0) return;
 
@@ -192,7 +193,7 @@ export default function SinglePassAccountView({
       error?: string;
     } | null;
     if (!res.ok || !data?.ok) {
-      setErrorMsg(data?.error || uxCopy.errInvalidCredentials);
+      setErrorMsg(res.status === 429 ? c.tooMany : res.status < 500 ? c.errLogin : c.errGeneric);
       return;
     }
     setFieldErrors({});
@@ -210,7 +211,6 @@ export default function SinglePassAccountView({
     }
     if (!isWhatsappValid(regWhatsapp)) errs.regWhatsapp = uxCopy.errWhatsapp;
     if (!isEmailValid(regEmail)) errs.regEmail = uxCopy.errEmail;
-    if (regPassword.trim().length < 8) errs.regPassword = uxCopy.errPasswordShort;
     setFieldErrors(errs);
     if (Object.keys(errs).length > 0) return;
 
@@ -222,16 +222,17 @@ export default function SinglePassAccountView({
         age: parsedAge,
         whatsapp: regWhatsapp.trim(),
         email: regEmail.trim(),
-        password: regPassword.trim(),
+        locale,
       }),
     });
     const data = (await res.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
     if (!res.ok || !data?.ok) {
-      setErrorMsg(data?.error || 'Registration failed');
+      setErrorMsg(c.errGeneric);
       return;
     }
     setFieldErrors({});
-    await loadAccount();
+    setStatusBanner(c.registerSent);
+    setAuthTab('login');
   };
 
   const handleLookup = async (e: React.FormEvent) => {
@@ -250,7 +251,7 @@ export default function SinglePassAccountView({
     });
     const data = (await res.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
     if (!res.ok || !data?.ok) {
-      setErrorMsg(data?.error || 'Order not found');
+      setErrorMsg(c.errOrder);
       return;
     }
     setFieldErrors({});
@@ -268,51 +269,93 @@ export default function SinglePassAccountView({
     window.location.assign(`${lp}/checkout?order=${encodeURIComponent(orderId)}`);
   };
 
-  const handleSaveProfile = async (e: React.FormEvent) => {
+  const handleForgot = async (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMsg(null);
-    if (!isWhatsappValid(editWhatsapp)) {
-      setFieldErrors({ editWhatsapp: uxCopy.errWhatsapp });
-      return;
-    }
+    if (!isEmailValid(loginEmail)) return setFieldErrors({ loginEmail: uxCopy.errEmail });
     setFieldErrors({});
-    setSavingProfile(true);
+    setBusy(true);
     try {
-      const res = await fetch('/api/single-pass/me', {
-        method: 'PATCH',
+      const res = await fetch('/api/single-pass/auth/forgot', {
+        method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          whatsapp: editWhatsapp.trim(),
-          spokenLanguages: editLanguages,
-        }),
+        body: JSON.stringify({ email: loginEmail.trim(), locale }),
       });
-      const data = (await res.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
-      if (!res.ok || !data?.ok) {
-        setErrorMsg(data?.error || 'Update failed');
-      } else {
-        setStatusBanner(isIt ? 'Dati WhatsApp e lingue aggiornati.' : 'WhatsApp & languages updated.');
-        await loadAccount();
-      }
+      if (!res.ok) return setErrorMsg(c.errGeneric);
+      setStatusBanner(c.linkSent);
+      setAuthTab('login');
+    } catch {
+      setErrorMsg(c.errGeneric);
     } finally {
-      setSavingProfile(false);
+      setBusy(false);
     }
   };
 
-  const toggleEditLang = (l: string) => {
-    setEditLanguages((prev) => (prev.includes(l) ? prev.filter((x) => x !== l) : [...prev, l]));
+  const handleReset = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setErrorMsg(null);
+    if (newPassword.trim().length < 8) return setFieldErrors({ newPassword: c.errPassword });
+    setFieldErrors({});
+    setBusy(true);
+    try {
+      const res = await fetch('/api/single-pass/auth/reset', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token: resetToken, password: newPassword.trim() }),
+      });
+      if (!res.ok) {
+        setErrorMsg(res.status === 401 ? c.linkExpired : c.errGeneric);
+        if (res.status === 401) setAuthTab('forgot');
+        return;
+      }
+      setNewPassword('');
+      setResetToken('');
+      setAuthTab('login');
+      setStatusBanner(c.passwordSaved);
+      await loadAccount();
+    } catch {
+      setErrorMsg(c.errGeneric);
+    } finally {
+      setBusy(false);
+    }
   };
+
+  const openTab = (tab: 'login' | 'register' | 'lookup' | 'forgot') => {
+    setAuthTab(tab);
+    setFieldErrors({});
+    setErrorMsg(null);
+  };
+  const emailField = (
+    <div>
+      <label htmlFor="acc-login-email" className="block text-sm font-bold">
+        Email *
+      </label>
+      <input
+        id="acc-login-email"
+        type="email"
+        autoComplete="email"
+        dir="ltr"
+        value={loginEmail}
+        onChange={(e) => {
+          setLoginEmail(e.target.value);
+          clearErr('loginEmail');
+        }}
+        aria-invalid={Boolean(fieldErrors.loginEmail)}
+        className={`mt-1.5 h-12 w-full px-3 text-base ${
+          fieldErrors.loginEmail ? 'border-2 border-[#B91C1C] bg-[#FEF2F2]' : 'border border-[#0A0A0C]/30 bg-[#FFFFFF]'
+        }`}
+      />
+    </div>
+  );
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
       <div className="mb-8 flex flex-col gap-4 border-b border-[#0A0A0C]/16 pb-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="text-xs font-bold tracking-wide text-[#4F4D48]">
-            NIGHTLIFE MILAN · SINGLE PASS MEMBER PORTAL
-          </p>
           <h1 className="mt-2 font-display text-4xl font-extrabold uppercase text-[#0A0A0C] sm:text-5xl">
             {copy.accountTitle}
           </h1>
-          <p className="mt-2 max-w-2xl text-base text-[#4F4D48]">{copy.accountSubtitle}</p>
+          <p className="mt-2 max-w-2xl text-base text-[#4F4D48]">{c.tyArea}</p>
         </div>
         {member && (
           <button
@@ -350,19 +393,15 @@ export default function SinglePassAccountView({
 
       {loading ? (
         <div className="border border-[#0A0A0C]/16 bg-[#FFFFFF] p-12 text-center text-sm font-semibold text-[#4F4D48]">
-          Loading Reserved Area...
+          {c.loading}
         </div>
       ) : !member ? (
         <div className="mx-auto max-w-xl border border-[#0A0A0C]/18 bg-[#FFFFFF] p-6 text-[#0A0A0C] sm:p-8">
-          <p className="mb-4 text-xs font-medium text-[#4F4D48]">{uxCopy.requiredLegend}</p>
+          {authTab !== 'forgot' && authTab !== 'reset' && (
           <div className="grid grid-cols-3 border-b border-[#0A0A0C]/15 pb-3 text-center text-xs font-bold uppercase">
             <button
               type="button"
-              onClick={() => {
-                setAuthTab('login');
-                setFieldErrors({});
-                setErrorMsg(null);
-              }}
+              onClick={() => openTab('login')}
               className={`min-h-[44px] py-2.5 transition ${
                 authTab === 'login' ? 'bg-[#0A0A0C] text-[#FFFFFF]' : 'text-[#4F4D48] hover:bg-[#EDEBE6]'
               }`}
@@ -371,11 +410,7 @@ export default function SinglePassAccountView({
             </button>
             <button
               type="button"
-              onClick={() => {
-                setAuthTab('register');
-                setFieldErrors({});
-                setErrorMsg(null);
-              }}
+              onClick={() => openTab('register')}
               className={`min-h-[44px] py-2.5 transition ${
                 authTab === 'register'
                   ? 'bg-[#0A0A0C] text-[#FFFFFF]'
@@ -386,11 +421,7 @@ export default function SinglePassAccountView({
             </button>
             <button
               type="button"
-              onClick={() => {
-                setAuthTab('lookup');
-                setFieldErrors({});
-                setErrorMsg(null);
-              }}
+              onClick={() => openTab('lookup')}
               className={`min-h-[44px] py-2.5 transition ${
                 authTab === 'lookup'
                   ? 'bg-[#0A0A0C] text-[#FFFFFF]'
@@ -400,51 +431,21 @@ export default function SinglePassAccountView({
               {copy.tabOrderLookup}
             </button>
           </div>
+          )}
 
           {authTab === 'login' && (
             <form noValidate onSubmit={handleLogin} className="mt-6 space-y-4">
-              <div>
-                <div className="flex items-center justify-between gap-2">
-                  <label htmlFor="acc-login-email" className="text-sm font-bold">
-                    Email *
-                  </label>
-                  <span className="bg-[#0A0A0C] px-2 py-0.5 text-[11px] font-bold text-[#FFFFFF]">
-                    {uxCopy.requiredBadge} *
-                  </span>
-                </div>
-                <input
-                  id="acc-login-email"
-                  type="email"
-                  value={loginEmail}
-                  onChange={(e) => {
-                    setLoginEmail(e.target.value);
-                    clearErr('loginEmail');
-                  }}
-                  aria-invalid={Boolean(fieldErrors.loginEmail)}
-                  className={`mt-1.5 h-12 w-full px-3 text-base ${
-                    fieldErrors.loginEmail
-                      ? 'border-2 border-[#B91C1C] bg-[#FEF2F2]'
-                      : 'border border-[#0A0A0C]/30 bg-[#FFFFFF]'
-                  }`}
-                />
-                {fieldErrors.loginEmail && (
-                  <p className="mt-1 text-sm font-semibold text-[#B91C1C]">
-                    {fieldErrors.loginEmail}
-                  </p>
-                )}
-              </div>
+              {emailField}
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <label htmlFor="acc-login-pwd" className="text-sm font-bold">
                     Password *
                   </label>
-                  <span className="bg-[#0A0A0C] px-2 py-0.5 text-[11px] font-bold text-[#FFFFFF]">
-                    {uxCopy.requiredBadge} *
-                  </span>
                 </div>
                 <input
                   id="acc-login-pwd"
                   type="password"
+                  autoComplete="current-password"
                   value={loginPassword}
                   onChange={(e) => {
                     setLoginPassword(e.target.value);
@@ -468,6 +469,68 @@ export default function SinglePassAccountView({
                 className="min-h-[50px] w-full bg-[#050505] px-5 py-3 text-sm font-extrabold uppercase tracking-wider text-[#F6F1E7] hover:bg-[#1E1C19]"
               >
                 {copy.loginCta}
+              </button>
+              <button
+                type="button"
+                onClick={() => openTab('forgot')}
+                className="min-h-[44px] text-sm font-bold underline underline-offset-4"
+              >
+                {c.forgot}
+              </button>
+            </form>
+          )}
+
+          {authTab === 'forgot' && (
+            <form noValidate onSubmit={handleForgot} className="space-y-4">
+              <p className="text-base leading-relaxed text-[#0A0A0C]">{c.firstAccess}</p>
+              {emailField}
+              <button
+                type="submit"
+                disabled={busy}
+                className="min-h-[50px] w-full bg-[#050505] px-5 py-3 text-sm font-extrabold uppercase tracking-wider text-[#F6F1E7] hover:bg-[#1E1C19] disabled:opacity-60"
+              >
+                {busy ? c.loading : c.sendLink}
+              </button>
+              <button
+                type="button"
+                onClick={() => openTab('login')}
+                className="min-h-[44px] text-sm font-bold underline underline-offset-4"
+              >
+                {c.back}
+              </button>
+            </form>
+          )}
+
+          {authTab === 'reset' && (
+            <form noValidate onSubmit={handleReset} className="space-y-4">
+              <div>
+                <label htmlFor="acc-new-pwd" className="block text-sm font-bold">
+                  {c.newPassword} *
+                </label>
+                <input
+                  id="acc-new-pwd"
+                  type="password"
+                  autoComplete="new-password"
+                  value={newPassword}
+                  onChange={(e) => {
+                    setNewPassword(e.target.value);
+                    clearErr('newPassword');
+                  }}
+                  aria-invalid={Boolean(fieldErrors.newPassword)}
+                  placeholder={uxCopy.passwordPlaceholder}
+                  className={`mt-1.5 h-12 w-full px-3 text-base ${
+                    fieldErrors.newPassword
+                      ? 'border-2 border-[#B91C1C] bg-[#FEF2F2]'
+                      : 'border border-[#0A0A0C]/30 bg-[#FFFFFF]'
+                  }`}
+                />
+              </div>
+              <button
+                type="submit"
+                disabled={busy}
+                className="min-h-[50px] w-full bg-[#050505] px-5 py-3 text-sm font-extrabold uppercase tracking-wider text-[#F6F1E7] hover:bg-[#1E1C19] disabled:opacity-60"
+              >
+                {busy ? c.loading : c.savePassword}
               </button>
             </form>
           )}
@@ -575,32 +638,6 @@ export default function SinglePassAccountView({
                   <p className="mt-1 text-xs font-semibold text-[#B91C1C]">{fieldErrors.regEmail}</p>
                 )}
               </div>
-              <div>
-                <label htmlFor="acc-reg-pwd" className="block text-sm font-bold">
-                  Password (min. 8) *
-                </label>
-                <input
-                  id="acc-reg-pwd"
-                  type="password"
-                  value={regPassword}
-                  onChange={(e) => {
-                    setRegPassword(e.target.value);
-                    clearErr('regPassword');
-                  }}
-                  aria-invalid={Boolean(fieldErrors.regPassword)}
-                  placeholder={uxCopy.passwordPlaceholder}
-                  className={`mt-1.5 h-12 w-full px-3 text-base ${
-                    fieldErrors.regPassword
-                      ? 'border-2 border-[#B91C1C] bg-[#FEF2F2]'
-                      : 'border border-[#0A0A0C]/30 bg-[#FFFFFF]'
-                  }`}
-                />
-                {fieldErrors.regPassword && (
-                  <p className="mt-1 text-xs font-semibold text-[#B91C1C]">
-                    {fieldErrors.regPassword}
-                  </p>
-                )}
-              </div>
               <button
                 type="submit"
                 className="min-h-[50px] w-full bg-[#050505] px-5 py-3 text-sm font-extrabold uppercase tracking-wider text-[#F6F1E7] hover:bg-[#1E1C19]"
@@ -675,89 +712,53 @@ export default function SinglePassAccountView({
       ) : (
         <div className="space-y-8">
           <section className="border border-[#0A0A0C]/16 bg-[#FFFFFF] p-6 text-[#0A0A0C] sm:p-8">
-            <div className="grid gap-6 lg:grid-cols-[1.2fr_1fr]">
-              <div>
-                <p className="text-xs font-bold text-[#4F4D48]">
-                  {member.fullName} · {member.age} anni · {member.email}
-                </p>
-                <h2 className="mt-2 font-display text-3xl font-bold uppercase text-[#0A0A0C]">
-                  {copy.miniGroupHeading}
-                </h2>
-                <p className="mt-2 text-base leading-relaxed text-[#4F4D48]">
-                  {orders.some((o) => o.whatsappGroupInviteUrl)
-                    ? copy.miniGroupActiveBody
-                    : copy.miniGroupScheduledBody}
-                </p>
-                <div className="mt-4 inline-flex items-center gap-2 border border-[#0A0A0C]/20 bg-[#EDEBE6] px-3 py-2 text-xs font-bold text-[#0A0A0C]">
-                  <Clock className="h-4 w-4" aria-hidden="true" />
-                  20/12/2026 · Lista / Tavolo NIGHTLIFE MILAN
-                </div>
-              </div>
-
-              <form
-                noValidate
-                onSubmit={handleSaveProfile}
-                className="space-y-3 border border-[#0A0A0C]/15 bg-[#EDEBE6] p-4"
-              >
-                <div>
-                  <label htmlFor="acc-edit-wa" className="block text-xs font-bold text-[#0A0A0C]">
-                    {copy.formWhatsapp} *
-                  </label>
-                  <input
-                    id="acc-edit-wa"
-                    type="tel"
-                    value={editWhatsapp}
-                    onChange={(e) => {
-                      setEditWhatsapp(e.target.value);
-                      clearErr('editWhatsapp');
-                    }}
-                    aria-invalid={Boolean(fieldErrors.editWhatsapp)}
-                    className={`mt-1 h-11 w-full px-3 text-sm ${
-                      fieldErrors.editWhatsapp
-                        ? 'border-2 border-[#B91C1C] bg-[#FEF2F2]'
-                        : 'border border-[#0A0A0C]/30 bg-[#FFFFFF]'
-                    }`}
-                  />
-                  {fieldErrors.editWhatsapp && (
-                    <p className="mt-1 text-xs font-semibold text-[#B91C1C]">
-                      {fieldErrors.editWhatsapp}
-                    </p>
-                  )}
-                </div>
-                <div>
-                  <p className="text-xs font-bold text-[#0A0A0C]">{copy.formLanguages}</p>
-                  <div className="mt-1.5 flex flex-wrap gap-1.5">
-                    {SPOKEN_LANGUAGE_OPTIONS.slice(0, 6).map((l) => (
-                      <button
-                        key={l}
-                        type="button"
-                        onClick={() => toggleEditLang(l)}
-                        className={`border px-2.5 py-1 text-xs font-semibold ${
-                          editLanguages.includes(l)
-                            ? 'border-[#0A0A0C] bg-[#0A0A0C] text-[#FFFFFF]'
-                            : 'border-[#0A0A0C]/25 bg-[#FFFFFF] text-[#0A0A0C]'
-                        }`}
-                      >
-                        {l}
-                      </button>
-                    ))}
-                  </div>
-                </div>
+            <p className="text-lg font-bold">{member.fullName}</p>
+            <p className="mt-1 break-words text-sm text-[#4F4D48]" dir="ltr">
+              {member.email} · {member.whatsapp}
+            </p>
+            {limited && (
+              <p className="mt-4 text-sm leading-relaxed text-[#0A0A0C]">
+                {c.limited}{' '}
                 <button
-                  type="submit"
-                  disabled={savingProfile}
-                  className="min-h-[44px] w-full bg-[#0A0A0C] px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#D9381E]"
+                  type="button"
+                  className="font-bold underline underline-offset-4"
+                  onClick={() => {
+                    setLoginEmail(member.email);
+                    setMember(null);
+                    openTab('login');
+                  }}
                 >
-                  {savingProfile ? '...' : copy.updateProfileCta}
+                  {copy.loginCta}
                 </button>
-              </form>
-            </div>
+              </p>
+            )}
+            <p
+              data-account-change-notice="true"
+              className="mt-5 border border-[#0A0A0C]/20 bg-[#EDEBE6] p-4 text-sm font-semibold leading-relaxed"
+            >
+              {c.changeNotice}{' '}
+              <a className="underline" href={`mailto:${SITE_CONTACT.email}`} dir="ltr">
+                {SITE_CONTACT.email}
+              </a>{' '}
+              ·{' '}
+              <a className="underline" href={SITE_CONTACT.whatsapp.link} target="_blank" rel="noopener noreferrer" dir="ltr">
+                WhatsApp {SITE_CONTACT.whatsapp.number}
+              </a>
+            </p>
+            {orders.some((o) => isSinglePassMiniGroupOrder(o.items)) && (
+              <div className="mt-5">
+                <p className="text-sm font-bold">{copy.miniGroupHeading}</p>
+                <p className="mt-1 text-sm leading-relaxed text-[#4F4D48]">
+                  {orders.some((o) => o.whatsappGroupInviteUrl) ? copy.miniGroupActiveBody : copy.miniGroupScheduledBody}
+                </p>
+              </div>
+            )}
           </section>
 
           <section className="space-y-5">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <h2 className="font-display text-3xl font-bold uppercase text-[#0A0A0C]">
-                {isIt ? `I tuoi Single Pass (${orders.length})` : `Your Single Passes (${orders.length})`}
+                {c.myBookings} ({orders.length})
               </h2>
               <Link
                 href={`${lp}/single-pass`}
@@ -771,7 +772,7 @@ export default function SinglePassAccountView({
 
             {orders.length === 0 ? (
               <div className="border border-[#0A0A0C]/16 bg-[#FFFFFF] p-8 text-center">
-                <p className="text-base text-[#4F4D48]">{copy.drawerEmptyBody}</p>
+                <p className="text-base text-[#4F4D48]">{c.noBookings}</p>
                 <Link
                   href={`${lp}/single-pass`}
                   locale={locale}
@@ -787,7 +788,6 @@ export default function SinglePassAccountView({
                 const isTerminalUnpaid =
                   order.status === 'cancelled' || order.status === 'expired';
                 const isTerrazzaOrder = order.items.some((i) => i.venueId === 'terrazza-duomo-21');
-                const hasSinglePassVenue = isSinglePassMiniGroupOrder(order.items);
                 const feeRates = new Set(
                   order.items.map((i) =>
                     typeof i.feeRate === 'number'
@@ -825,13 +825,27 @@ export default function SinglePassAccountView({
                           {isPaid
                             ? copy.passStatusPaid
                             : isPaymentFailed
-                              ? isIt
-                                ? 'Pagamento non riuscito'
-                                : 'Payment declined'
-                              : copy.passStatusPending}
+                              ? c.failed
+                              : isTerminalUnpaid
+                                ? c.cancelled
+                                : copy.passStatusPending}
                         </span>
                         <p className="mt-2 text-sm font-bold tabular-nums text-[#0A0A0C]">
-                          {order.id} · PIN {order.accessPin}
+                          {order.id} · {c.pin} {order.accessPin}
+                        </p>
+                        <p className="mt-1 text-sm tabular-nums text-[#4F4D48]">
+                          {[
+                            order.eventDate && /^\d{4}-\d{2}-\d{2}/.test(order.eventDate)
+                              ? new Intl.DateTimeFormat(locale, { dateStyle: 'full', timeZone: 'UTC' }).format(
+                                  new Date(`${order.eventDate.slice(0, 10)}T12:00:00Z`),
+                                )
+                              : order.eventDate,
+                            order.totalHeadcount > 0
+                              ? `${order.totalHeadcount} ${order.totalHeadcount === 1 ? uxCopy.guestUnitSingular : uxCopy.guestsUnit}`
+                              : '',
+                          ]
+                            .filter(Boolean)
+                            .join(' · ')}
                         </p>
                       </div>
                       <div className="flex items-center gap-2 text-xs font-bold text-[#4F4D48]">
@@ -903,7 +917,7 @@ export default function SinglePassAccountView({
                     {order.documents && order.documents.length > 0 && (
                       <div className="mt-4 border border-[#0A0A0C]/20 bg-[#EDEBE6] p-4">
                         <p className="text-xs font-extrabold uppercase tracking-wider text-[#0A0A0C]">
-                          {isIt ? 'Biglietti e Documenti Ufficiali' : 'Official Tickets & Documents'}
+                          {c.docsTitle}
                         </p>
                         <ul className="mt-2 space-y-2">
                           {order.documents.map((doc) => (
@@ -916,13 +930,13 @@ export default function SinglePassAccountView({
                                   rel="noreferrer"
                                   className="inline-flex min-h-[38px] items-center bg-[#0A0A0C] px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#D9381E]"
                                 >
-                                  {isIt ? 'Apri' : 'Open'}
+                                  {c.open}
                                 </a>
                                 <a
                                   href={`${doc.url}&download=1`}
                                   className="inline-flex min-h-[38px] items-center border border-[#0A0A0C] bg-[#FFFFFF] px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-[#0A0A0C] hover:bg-[#FFFFFF]/80"
                                 >
-                                  {isIt ? 'Scarica' : 'Download'}
+                                  {c.download}
                                 </a>
                               </div>
                             </li>
@@ -953,12 +967,6 @@ export default function SinglePassAccountView({
                           <MessageCircle className="h-4 w-4" aria-hidden="true" />
                           {copy.openMiniGroupCta}
                         </a>
-                      )}
-                      {!order.whatsappGroupInviteUrl && hasSinglePassVenue && (
-                        <span className="inline-flex items-center gap-1.5 text-xs text-[#4F4D48]">
-                          <ShieldCheck className="h-4 w-4 text-[#0A0A0C]" aria-hidden="true" />
-                          WhatsApp Group: dal 20 dicembre 2026 su {order.customer.whatsapp}
-                        </span>
                       )}
                       {isTerrazzaOrder && (
                         <p className="w-full border border-[#0A0A0C]/16 bg-[#EDEBE6] p-3 text-xs text-[#0A0A0C]">

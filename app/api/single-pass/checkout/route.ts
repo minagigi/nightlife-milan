@@ -12,7 +12,6 @@ import {
 import {
   applySessionCookie,
   createSessionToken,
-  hashPassword,
   readSessionFromRequest,
   verifyPassword,
 } from '@/lib/single-pass/auth';
@@ -440,13 +439,9 @@ export async function POST(request: Request) {
   const orderId = generateOrderId();
   const accessPin = generateAccessPin();
 
-  let passwordSalt = existingMember?.passwordSalt;
-  let passwordHash = existingMember?.passwordHash;
-  if (password && !passwordHash) {
-    const credsHash = hashPassword(password);
-    passwordSalt = credsHash.salt;
-    passwordHash = credsHash.hash;
-  }
+  // A password is only ever set through a link sent to the mailbox.
+  const passwordSalt = existingMember?.passwordSalt;
+  const passwordHash = existingMember?.passwordHash;
 
   const member = await saveMember({
     id: memberId,
@@ -585,7 +580,8 @@ export async function POST(request: Request) {
     suggestedVenueIds: ageCheck.ok ? undefined : ageCheck.suggestedVenueIds,
   });
 
-  const token = createSessionToken(member.email, member.id);
-  applySessionCookie(response, token);
+  if (!(existingSession?.full && normalizeEmail(existingSession.email) === email)) {
+    applySessionCookie(response, createSessionToken(member.email, member.id, undefined, { orderId: order.id }));
+  }
   return response;
 }

@@ -358,6 +358,7 @@ export type SinglePassOrder = {
   attribution?: OrderAttribution;
   confirmationEmailSentAt: string | null;
   emailDeliveryError: string | null;
+  whatsappReceiptQueuedAt?: string | null;
   staffEmailSentAt?: string | null;
   staffEmailError?: string | null;
   failedAt?: string | null;
@@ -526,6 +527,7 @@ export type SinglePassApiErrorCode =
   | 'TERMS_REQUIRED'
   | 'INVALID_PASSWORD'
   | 'INVALID_CREDENTIALS'
+  | 'TOO_MANY_ATTEMPTS'
   | 'ORDER_NOT_FOUND'
   | 'UNAUTHORIZED'
   | 'PAYMENT_SESSION_ERROR'

@@ -1,8 +1,7 @@
 import { checkOriginOrReject, jsonError, jsonOk } from '@/lib/single-pass/apiHelpers';
-import { readSessionFromRequest } from '@/lib/single-pass/auth';
+import { readSessionFromRequest, sessionOwnsOrder } from '@/lib/single-pass/auth';
 import {
   getOrderById,
-  normalizeEmail,
   recordOrderPaymentFailure,
 } from '@/lib/single-pass/store';
 import { fetchEmbeddedPaymentIntent } from '@/lib/single-pass/stripe';
@@ -51,8 +50,7 @@ export async function POST(
   }
 
   const session = readSessionFromRequest(request);
-  const ownsSession =
-    Boolean(session) && normalizeEmail(session!.email) === normalizeEmail(order.customer.email);
+  const ownsSession = sessionOwnsOrder(session, order);
   const cleanPiId = String(body.paymentIntentId || '').trim().slice(0, 80);
   const matchesOrderPi =
     Boolean(cleanPiId) &&

@@ -73,7 +73,7 @@ export function buildSinglePassOrderEmail(
   const dirAttr = isRtl ? ' dir="rtl"' : '';
   const alignStart = isRtl ? 'right' : 'left';
   const alignEnd = isRtl ? 'left' : 'right';
-  const accountUrl = `${baseUrl}${lp}/account`;
+  const accountUrl = `${baseUrl}${lp}/account?tab=forgot`;
   const thankYouUrl = `${baseUrl}${lp}/thank-you?order=${encodeURIComponent(order.id)}`;
   const paidCur = (order.presentmentCurrency || 'EUR').toUpperCase();
   const paidStr = formatMinorCurrency(

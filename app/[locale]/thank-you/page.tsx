@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import SinglePassThankYouView from '@/components/single-pass/SinglePassThankYouView';
 import { DEFAULT_LOCALE, getLocaleDef, type LocaleCode } from '@/lib/i18n/locales';
+import { getCustomerCopy35 } from '@/lib/single-pass/customerCopy35';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 
 export const dynamic = 'force-dynamic';
@@ -36,6 +37,7 @@ export default async function SinglePassThankYouPage({
     <main className="min-h-screen bg-[#F6F1E7] text-[#050505]">
       <SinglePassThankYouView
         locale={loc}
+        c={getCustomerCopy35(loc)}
         orderId={orderId}
         paymentIntentId={paymentIntentId}
         sessionId={sessionId}

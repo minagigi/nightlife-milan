@@ -17,6 +17,7 @@ import {
   getTerrazzaCheckoutUi35,
 } from '@/lib/single-pass/i18n35';
 import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
+import { fillCopy, type CustomerCopy } from '@/lib/single-pass/customerCopyTypes';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
 import { trackEcommerceEvent } from '@/lib/analytics';
 import { cartRowKey, useSinglePassCart } from './SinglePassCartContext';
@@ -46,11 +47,13 @@ type ThankYouOrderView = {
 
 export default function SinglePassThankYouView({
   locale,
+  c,
   orderId,
   paymentIntentId,
   sessionId,
 }: {
   locale: string;
+  c: CustomerCopy;
   orderId?: string;
   paymentIntentId?: string;
   sessionId?: string;
@@ -60,7 +63,6 @@ export default function SinglePassThankYouView({
   const uxCopy = getCheckoutUxCopy(locale);
   const mandate = getMandateCopy35(locale);
   const lp = localePrefix(locale);
-  const isIt = locale === 'it';
 
   const [loading, setLoading] = useState(true);
   const [order, setOrder] = useState<ThankYouOrderView | null>(null);
@@ -94,7 +96,7 @@ export default function SinglePassThankYouView({
             if (!cancelled) await runVerify(attempt + 1);
             return;
           }
-          setErrorMsg(data?.error || 'Order confirmation pending');
+          setErrorMsg(res.status === 401 ? c.tyArea : c.notConfirmed);
           setLoading(false);
           return;
         }
@@ -134,7 +136,7 @@ export default function SinglePassThankYouView({
   if (loading) {
     return (
       <section className="mx-auto max-w-4xl px-4 py-20 text-center text-base text-[#4F4D48]">
-        Verifying order...
+        {c.verifying}
       </section>
     );
   }
@@ -183,10 +185,13 @@ export default function SinglePassThankYouView({
           {copy.thankYouEyebrow}
         </p>
         <h1 className="mt-3 font-display text-4xl font-extrabold uppercase text-[#050505] sm:text-5xl">
-          {copy.thankYouHeading}
+          {fillCopy(c.tyGreeting, { name: order.customer.fullName.split(' ')[0] })}
         </h1>
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#4A453E]">
           {mandate.thankYouMandateSubtitle}
+        </p>
+        <p className="mt-4 max-w-2xl border-t border-[#050505]/15 pt-4 text-base font-bold leading-relaxed text-[#050505]">
+          {fillCopy(c.tyReceipt, { email: order.customer.email, phone: order.customer.whatsapp })}
         </p>
 
         <div className="mt-6 grid gap-3 text-sm tabular-nums sm:grid-cols-3">
@@ -195,7 +200,7 @@ export default function SinglePassThankYouView({
             <p className="mt-1 font-display text-2xl font-extrabold text-[#050505]">{order.id}</p>
           </div>
           <div className="border border-[#050505] bg-[#050505] p-4 text-[#F6F1E7]">
-            <p className="text-xs font-bold text-[#C2B9AA]">ACCESS PIN</p>
+            <p className="text-xs font-bold text-[#C2B9AA]">{c.pin}</p>
             <p className="mt-1 inline-flex items-center gap-1.5 font-display text-2xl font-extrabold text-[#25D366]">
               <QrCode className="h-5 w-5" aria-hidden="true" />
               {order.accessPin}
@@ -218,7 +223,7 @@ export default function SinglePassThankYouView({
           </h2>
           <div className="space-y-2 text-sm text-[#0A0A0C]">
             <p className="font-bold">
-              {order.customer.fullName} · {order.customer.age} {isIt ? 'anni' : 'yrs'}
+              {order.customer.fullName} · {order.customer.age} {c.years}
               {order.customer.country ? ` (${order.customer.country})` : ''}
             </p>
             <p className="flex items-center gap-2 text-[#4F4D48]">
@@ -234,7 +239,7 @@ export default function SinglePassThankYouView({
 
         <div className="space-y-3 border border-[#0A0A0C]/16 bg-[#FFFFFF] p-6">
           <h2 className="font-display text-2xl font-bold uppercase text-[#0A0A0C]">
-            {isIt ? 'Importi Contabilizzati' : 'Payment Breakdown'}
+            {c.breakdown}
           </h2>
           <div className="space-y-1.5 text-sm tabular-nums">
             <div className="flex justify-between text-[#4F4D48]">
@@ -265,7 +270,7 @@ export default function SinglePassThankYouView({
 
       <div className="border border-[#0A0A0C]/16 bg-[#FFFFFF] p-6">
         <h2 className="mb-4 font-display text-2xl font-bold uppercase text-[#0A0A0C]">
-          {isIt ? 'Dettaglio Pacchetti Acquistati' : 'Purchased Items'}
+          {c.items}
         </h2>
         <div className="divide-y divide-[#0A0A0C]/12">
           {order.items.map((item) => {
@@ -308,12 +313,10 @@ export default function SinglePassThankYouView({
       {order.documents && order.documents.length > 0 && (
         <div className="border-2 border-[#050505] bg-[#FFFFFF] p-6">
           <h2 className="font-display text-2xl font-bold uppercase text-[#0A0A0C]">
-            {isIt ? 'Biglietti e Documenti Ufficiali' : 'Official Tickets & Documents'}
+            {c.docsTitle}
           </h2>
           <p className="mt-1 text-sm text-[#4F4D48]">
-            {isIt
-              ? 'Scarica o apri i documenti della tua prenotazione da mostrare direttamente dal telefono.'
-              : 'Open or download your booking documents to show directly on your phone.'}
+            {c.docsText}
           </p>
           <ul className="mt-4 divide-y divide-[#0A0A0C]/12">
             {order.documents.map((doc) => (
@@ -326,13 +329,13 @@ export default function SinglePassThankYouView({
                     rel="noreferrer"
                     className="inline-flex min-h-[42px] items-center bg-[#0A0A0C] px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#FFFFFF] hover:bg-[#D9381E]"
                   >
-                    {isIt ? 'Apri' : 'Open'}
+                    {c.open}
                   </a>
                   <a
                     href={`${doc.url}&download=1`}
                     className="inline-flex min-h-[42px] items-center border border-[#0A0A0C] bg-[#FFFFFF] px-4 py-2 text-xs font-bold uppercase tracking-wider text-[#0A0A0C] hover:bg-[#EDEBE6]"
                   >
-                    {isIt ? 'Scarica' : 'Download'}
+                    {c.download}
                   </a>
                 </div>
               </li>
@@ -373,7 +376,7 @@ export default function SinglePassThankYouView({
       <div className="flex flex-wrap items-center justify-between gap-4 border-t border-[#050505] bg-[#050505] p-6 text-[#F6F1E7]">
         <p className="inline-flex items-center gap-2 text-xs text-[#C2B9AA]">
           <ShieldCheck className="h-4 w-4 text-[#25D366]" aria-hidden="true" />
-          {mandate.conciergeBadge}
+          {c.tyArea} {c.changeNotice}
         </p>
         <Link
           href={`${lp}/account`}

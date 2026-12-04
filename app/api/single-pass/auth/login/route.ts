@@ -4,6 +4,7 @@ import {
   createSessionToken,
   verifyPassword,
 } from '@/lib/single-pass/auth';
+import { loginBlocked, recordLoginFailure } from '@/lib/single-pass/accountAccess';
 import { getMemberByEmail, normalizeEmail } from '@/lib/single-pass/store';
 
 export const runtime = 'nodejs';
@@ -33,8 +34,13 @@ export async function POST(request: Request) {
     });
   }
 
+  if (await loginBlocked(email)) {
+    return jsonError('Too many attempts', 'TOO_MANY_ATTEMPTS', 429);
+  }
+
   const member = await getMemberByEmail(email);
   if (!member?.passwordHash || !member.passwordSalt) {
+    await recordLoginFailure(email);
     return jsonError('Invalid email or password', 'INVALID_CREDENTIALS', 401, {
       field: 'password',
       fieldErrors: { password: 'INVALID_CREDENTIALS' },
@@ -42,6 +48,7 @@ export async function POST(request: Request) {
   }
 
   if (!verifyPassword(password, member.passwordSalt, member.passwordHash)) {
+    await recordLoginFailure(email);
     return jsonError('Invalid email or password', 'INVALID_CREDENTIALS', 401, {
       field: 'password',
       fieldErrors: { password: 'INVALID_CREDENTIALS' },

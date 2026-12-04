@@ -1,0 +1,53 @@
+/** Customer texts: instalments, concierge fee, thank-you page, reserved area, receipts. */
+export type CustomerCopy = Record<
+  | 'instalments'
+  | 'feeTitle'
+  | 'feeIntro'
+  | 'feeTerms'
+  | 'tyGreeting'
+  | 'tyReceipt'
+  | 'tyArea'
+  | 'verifying'
+  | 'notConfirmed'
+  | 'breakdown'
+  | 'items'
+  | 'docsTitle'
+  | 'docsText'
+  | 'open'
+  | 'download'
+  | 'pin'
+  | 'years'
+  | 'myBookings'
+  | 'noBookings'
+  | 'changeNotice'
+  | 'limited'
+  | 'forgot'
+  | 'firstAccess'
+  | 'sendLink'
+  | 'linkSent'
+  | 'registerSent'
+  | 'newPassword'
+  | 'savePassword'
+  | 'passwordSaved'
+  | 'linkExpired'
+  | 'back'
+  | 'errPassword'
+  | 'errLogin'
+  | 'errOrder'
+  | 'errGeneric'
+  | 'tooMany'
+  | 'failed'
+  | 'cancelled'
+  | 'loading'
+  | 'resetSubject'
+  | 'resetIntro'
+  | 'resetCta'
+  | 'resetExpiry'
+  | 'waReceipt'
+  | 'waArea',
+  string
+>;
+
+export function fillCopy(text: string, values: Record<string, string>): string {
+  return text.replace(/\{(\w+)\}/g, (all, k: string) => values[k] ?? all);
+}

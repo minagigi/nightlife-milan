@@ -9,6 +9,9 @@ export type PayLinkSession = {
   /** Set for sessions paid inside the site; the page charges it only after acceptance is stored. */
   clientSecret: string | null;
   paid: boolean;
+  paymentMethods: string[];
+  /** Where the receipt goes, known once paid. */
+  email: string;
   /** Booking and customer data the concierge already has. */
   metadata: Record<string, string>;
   status: 'open' | 'complete' | 'expired';
@@ -41,6 +44,8 @@ export async function getPayLinkSession(id: string): Promise<PayLinkSession | nu
         ? s.client_secret
         : null,
     paid: s.payment_status === 'paid',
+    paymentMethods: Array.isArray(s.payment_method_types) ? s.payment_method_types : [],
+    email: s.customer_details?.email || s.metadata.email || '',
     metadata: s.metadata,
     status: s.status,
     currency: String(s.currency || 'eur').toUpperCase(),

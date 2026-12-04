@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import SinglePassCheckoutView from '@/components/single-pass/SinglePassCheckoutView';
 import { DEFAULT_LOCALE, getLocaleDef, type LocaleCode } from '@/lib/i18n/locales';
+import { fillCopy, getCustomerCopy35 } from '@/lib/single-pass/customerCopy35';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/paymentPublicKey';
 
@@ -40,6 +41,7 @@ export default async function SinglePassCheckoutPage({
       <SinglePassCheckoutView
         locale={loc}
         publishableKey={PUBLIC_PAYMENT_PUBLISHABLE_KEY}
+        instalmentsText={fillCopy(getCustomerCopy35(loc).instalments, { method: 'Scalapay' })}
         resumeOrderId={orderParam}
         resumeToken={resumeToken}
         resumeCartId={cartParam}

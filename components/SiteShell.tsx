@@ -9,7 +9,7 @@ import {
 import { ENABLED_LOCALES, getLocaleDef, localePrefix, DEFAULT_LOCALE, type LocaleCode } from '@/lib/i18n/locales';
 import Header from '@/components/Header';
 import BookingFeeNotice from '@/components/BookingFeeNotice';
-import { getBookingFeeCopy } from '@/lib/legal/bookingFee35';
+import { getCustomerCopy35 } from '@/lib/single-pass/customerCopy35';
 import HideOnCheckout from '@/components/HideOnCheckout';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
@@ -192,7 +192,7 @@ export default async function SiteShell({ locale, editorialFields, copyrightYear
               heading={getPriorityRecommendationsHeading(locale)} empty={calendarCopy.empty}
               viewEvent={selectionCopy.shared.viewEvent} scrollLeft={calendarCopy.scrollLeft} scrollRight={calendarCopy.scrollRight} />
             <BackToTop label={getBackToTopLabel(locale)} />
-            <BookingFeeNotice title={getBookingFeeCopy(locale).t} text={getBookingFeeCopy(locale).n} />
+            <BookingFeeNotice title={getCustomerCopy35(locale).feeTitle} intro={getCustomerCopy35(locale).feeIntro} terms={getCustomerCopy35(locale).feeTerms} />
           </HideOnCheckout>
           <Footer lang={locale} editorialFields={editorialFields} copyrightYear={copyrightYear} />
           <HideOnCheckout>

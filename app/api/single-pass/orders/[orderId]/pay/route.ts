@@ -4,6 +4,7 @@ import {
   applySessionCookie,
   createSessionToken,
   readSessionFromRequest,
+  sessionOwnsOrder,
   verifyOrderResumeToken,
 } from '@/lib/single-pass/auth';
 import {
@@ -12,7 +13,7 @@ import {
   resolveCatalogSku,
 } from '@/lib/single-pass/catalog';
 import { CURRENT_TERMS_VERSION } from '@/lib/single-pass/mandateCopy35';
-import { getOrderById, normalizeEmail, saveOrder } from '@/lib/single-pass/store';
+import { getOrderById, saveOrder } from '@/lib/single-pass/store';
 import {
   PUBLIC_PAYMENT_PUBLISHABLE_KEY,
   createEmbeddedPaymentIntentForOrder,
@@ -57,8 +58,7 @@ export async function POST(
   }
 
   const session = readSessionFromRequest(request);
-  const ownsSession =
-    Boolean(session) && normalizeEmail(order.customer.email) === normalizeEmail(session!.email);
+  const ownsSession = sessionOwnsOrder(session, order);
   const validResumeToken = verifyOrderResumeToken(resumeToken, order.id, order.customer.email);
 
   if (!ownsSession && !validResumeToken) {
@@ -169,7 +169,7 @@ export async function POST(
       },
     });
     if (validResumeToken && !ownsSession) {
-      applySessionCookie(response, createSessionToken(order.customer.email, order.memberId));
+      applySessionCookie(response, createSessionToken(order.customer.email, order.memberId, undefined, { orderId: order.id }));
     }
     return response;
   } catch (error) {

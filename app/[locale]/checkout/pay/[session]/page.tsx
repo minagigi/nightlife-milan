@@ -1,9 +1,11 @@
 import type { Metadata } from 'next';
+import { CheckCircle2 } from 'lucide-react';
 import { DEFAULT_LOCALE, getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { getCheckoutUxCopy } from '@/lib/single-pass/checkoutUx35';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { CURRENT_TERMS_VERSION, getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import { PAY_LINK_ACCEPT_35, PAY_LINK_TAX_ID_35, payLinkAddressLabels } from '@/lib/single-pass/payLinkCopy35';
+import { fillCopy, getCustomerCopy35, maskEmail, maskPhone } from '@/lib/single-pass/customerCopy35';
 import { getPayLinkSession } from '@/lib/single-pass/payLink';
 import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/paymentPublicKey';
 import { countryFromPhone, listCountries } from '@/lib/single-pass/payLinkCountries';
@@ -51,21 +53,78 @@ export default async function PayLinkPage({
     guests > 0 ? `${guests} ${guests === 1 ? ux.guestUnitSingular : ux.guestsUnit}` : '',
   ].filter(Boolean);
 
+  const c = getCustomerCopy35(loc);
+  const methods = [
+    ['klarna', 'Klarna'],
+    ['scalapay', 'Scalapay'],
+    ['afterpay_clearpay', 'Clearpay'],
+  ].filter(([k]) => s?.paymentMethods.includes(k));
+  const instalments =
+    s?.currency === 'EUR' && methods.length > 0
+      ? fillCopy(c.instalments, { method: methods.map(([, n]) => n).join(' / ') })
+      : '';
+
   return (
     <main className="min-h-screen bg-[#050505] text-[#F6F1E7]">
       <div className={s?.status === 'open' ? 'w-full' : 'mx-auto w-full max-w-xl px-4 pb-16 pt-12'}>
         {s?.status === 'complete' ? (
-          <>
-            <h1 className="font-display text-3xl font-bold">
-              {s.paid ? copy.thankYouHeading : copy.paymentProcessingLabel}
+          <div data-pay-link-thank-you="true">
+            {s.paid && <CheckCircle2 className="h-10 w-10 text-[#25D366]" aria-hidden="true" />}
+            <h1 className="mt-5 font-display text-4xl font-extrabold leading-tight sm:text-5xl">
+              {s.paid
+                ? m.cliente
+                  ? fillCopy(c.tyGreeting, { name: m.cliente.split(' ')[0] })
+                  : copy.thankYouHeading
+                : copy.paymentProcessingLabel}
             </h1>
-            <p className="mt-6 text-base leading-relaxed">
-              WhatsApp{' '}
-              <a className="font-bold underline" href="https://wa.me/393519127047">
+            <p className="mt-5 text-base leading-relaxed text-[#EAE3D5]">
+              {s.paid
+                ? fillCopy(c.tyReceipt, {
+                    email: maskEmail(s.email),
+                    phone: maskPhone(m.whatsapp ? `+${m.whatsapp.replace(/\D/g, '')}` : phone),
+                  })
+                : c.notConfirmed}
+            </p>
+            <div className="mt-8 border border-[#F6F1E7]/18 bg-[#141311] p-5">
+              {booking.length > 0 && <p className="mb-4 font-semibold tabular-nums">{booking.join(' · ')}</p>}
+              <ul className="divide-y divide-[#F6F1E7]/14">
+                {s.lines.map((line, i) => (
+                  <li key={i} className="flex items-baseline justify-between gap-4 py-3">
+                    <span className="text-sm leading-relaxed">
+                      {line.quantity > 1 ? `${line.quantity} × ` : ''}
+                      {line.name}
+                    </span>
+                    <span className="shrink-0 font-bold tabular-nums">{money(line.amount)}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="flex items-baseline justify-between gap-4 border-t border-[#F6F1E7]/30 pt-4 font-bold">
+                <span>{mandate.totalLabel}</span>
+                <span className="font-display text-3xl tabular-nums">{money(s.amountTotal)}</span>
+              </p>
+            </div>
+            {s.paid && (
+              <>
+                <p className="mt-8 text-base leading-relaxed text-[#EAE3D5]">{c.tyArea}</p>
+                <a
+                  href={`${lp}/account?tab=forgot`}
+                  className="mt-4 flex min-h-[52px] items-center justify-center bg-[#25D366] px-6 text-center text-sm font-extrabold uppercase tracking-[0.05em] text-[#050505]"
+                >
+                  {copy.navAccountLabel}
+                </a>
+              </>
+            )}
+            <p className="mt-6 text-sm leading-relaxed text-[#C2B9AA]">
+              {c.changeNotice}{' '}
+              <a className="font-bold underline" href="https://wa.me/393519127047" dir="ltr">
                 +39 351 912 7047
+              </a>{' '}
+              ·{' '}
+              <a className="font-bold underline" href="mailto:concierge@nightlifemilan.com" dir="ltr">
+                concierge@nightlifemilan.com
               </a>
             </p>
-          </>
+          </div>
         ) : !s || s.status !== 'open' ? (
           <p className="mt-6 text-base leading-relaxed">
             {CLOSED[loc] || CLOSED.en}{' '}
@@ -172,6 +231,12 @@ export default async function PayLinkPage({
                   <dt className="text-base font-extrabold uppercase">{mandate.totalLabel}</dt>
                   <dd className="font-display text-3xl font-extrabold sm:text-4xl">{money(s.amountTotal)}</dd>
                 </div>
+                {instalments && (
+                  <div className="font-semibold" data-instalments="true">
+                    <dt className="sr-only">{mandate.totalLabel}</dt>
+                    <dd>{instalments}</dd>
+                  </div>
+                )}
               </dl>
             </div>
           </PayLinkCheckout>

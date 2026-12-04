@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import SinglePassAccountView from '@/components/single-pass/SinglePassAccountView';
 import { DEFAULT_LOCALE, getLocaleDef, type LocaleCode } from '@/lib/i18n/locales';
+import { getCustomerCopy35 } from '@/lib/single-pass/customerCopy35';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 
 export const dynamic = 'force-dynamic';
@@ -33,7 +34,7 @@ export default async function SinglePassAccountPage({
   const sessionId = typeof sp.session_id === 'string' ? sp.session_id : undefined;
   const tabParam = typeof sp.tab === 'string' ? sp.tab : undefined;
   const initialTab =
-    tabParam === 'register' || tabParam === 'lookup' || tabParam === 'login'
+    tabParam === 'forgot' || tabParam === 'register' || tabParam === 'lookup' || tabParam === 'login'
       ? tabParam
       : undefined;
 
@@ -41,6 +42,7 @@ export default async function SinglePassAccountPage({
     <main className="min-h-screen bg-[#F6F1E7] text-[#050505]">
       <SinglePassAccountView
         locale={loc}
+        c={getCustomerCopy35(loc)}
         initialCheckoutState={checkoutState}
         initialOrderId={orderId}
         initialSessionId={sessionId}

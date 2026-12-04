@@ -116,6 +116,7 @@ function serviceDescription(text: string): string {
 export default function SinglePassCheckoutView({
   locale,
   publishableKey,
+  instalmentsText,
   resumeOrderId,
   resumeToken,
   resumeCartId,
@@ -124,6 +125,7 @@ export default function SinglePassCheckoutView({
 }: {
   locale: string;
   publishableKey: string;
+  instalmentsText: string;
   resumeOrderId?: string;
   resumeToken?: string;
   resumeCartId?: string;
@@ -1218,6 +1220,11 @@ export default function SinglePassCheckoutView({
                     {formatEurFromCents(grandTotalCents, locale)}
                   </span>
                 </div>
+                {currency === 'EUR' && grandTotalCents >= 5000 && grandTotalCents <= 150000 && (
+                  <p className="text-sm font-semibold text-[#050505]" data-instalments="true">
+                    {instalmentsText}
+                  </p>
+                )}
 
                 {currency !== 'EUR' && (
                   <div className="mt-3 border border-[#050505] bg-[#F6F1E7] p-4">

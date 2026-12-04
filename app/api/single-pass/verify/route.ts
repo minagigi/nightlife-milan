@@ -1,7 +1,7 @@
 import { customerFacingDocuments } from '@/lib/crmDocuments';
 import { checkOriginOrReject, jsonError, jsonOk } from '@/lib/single-pass/apiHelpers';
-import { applySessionCookie, createSessionToken, readSessionFromRequest } from '@/lib/single-pass/auth';
-import { getOrderById, normalizeEmail } from '@/lib/single-pass/store';
+import { applySessionCookie, createSessionToken, readSessionFromRequest, sessionOwnsOrder } from '@/lib/single-pass/auth';
+import { getOrderById } from '@/lib/single-pass/store';
 import {
   verifyPaymentIntentAndFinalizeOrder,
   verifyStripeSessionAndFinalizeOrder,
@@ -71,7 +71,7 @@ async function handleVerify(
   // If already paid, require matching session cookie OR paymentIntentId/sessionId possession
   if (existing.status === 'paid') {
     const sess = readSessionFromRequest(request);
-    const ownsSession = sess && normalizeEmail(sess.email) === normalizeEmail(existing.customer.email);
+    const ownsSession = sessionOwnsOrder(sess, existing);
     const ownsPi =
       Boolean(paymentIntentId) &&
       Boolean(existing.stripePaymentIntentId) &&
@@ -91,8 +91,12 @@ async function handleVerify(
       whatsappGroupStatus: existing.whatsappGroupStatus,
       order: sanitizeOrderForClient(existing),
     });
-    const token = createSessionToken(existing.customer.email, existing.memberId);
-    applySessionCookie(response, token);
+    if (!ownsSession) {
+      applySessionCookie(
+        response,
+        createSessionToken(existing.customer.email, existing.memberId, undefined, { orderId: existing.id }),
+      );
+    }
     return response;
   }
 
@@ -119,8 +123,12 @@ async function handleVerify(
     whatsappGroupStatus: result.order.whatsappGroupStatus,
     order: sanitizeOrderForClient(result.order),
   });
-  const token = createSessionToken(result.order.customer.email, result.order.memberId);
-  applySessionCookie(response, token);
+  if (!sessionOwnsOrder(readSessionFromRequest(request), result.order)) {
+    applySessionCookie(
+      response,
+      createSessionToken(result.order.customer.email, result.order.memberId, undefined, { orderId: result.order.id }),
+    );
+  }
   return response;
 }
 

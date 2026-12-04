@@ -28,7 +28,7 @@ export async function POST(request: Request) {
     return jsonError('Order not found for this email address', 'ORDER_NOT_FOUND', 404);
   }
 
-  const token = createSessionToken(order.customer.email, order.memberId);
+  const token = createSessionToken(order.customer.email, order.memberId, undefined, { orderId: order.id });
   const response = jsonOk({
     orderId: order.id,
     email: order.customer.email,
