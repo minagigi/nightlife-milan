@@ -148,10 +148,10 @@ export default function SinglePassThankYouView({
           <h1 className="font-display text-3xl font-bold uppercase text-[#0A0A0C]">
             {orderId ? `${copy.orderIdLabel}: ${orderId}` : copy.navAccountLabel}
           </h1>
-          <p className="mt-3 text-base text-[#4F4D48]">{errorMsg || copy.accountSubtitle}</p>
+          <p className="mt-3 text-base text-[#4F4D48]">{errorMsg || c.tyArea}</p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link
-              href={`${lp}/account`}
+              href={`${lp}/account?tab=forgot`}
               locale={locale}
               className="inline-flex min-h-[46px] items-center justify-center bg-[#0A0A0C] px-5 py-2.5 text-sm font-bold text-[#FFFFFF]"
             >
@@ -379,7 +379,7 @@ export default function SinglePassThankYouView({
           {c.tyArea} {c.changeNotice}
         </p>
         <Link
-          href={`${lp}/account`}
+          href={`${lp}/account?tab=forgot`}
           locale={locale}
           className="inline-flex min-h-[48px] items-center justify-center bg-[#25D366] px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-[#050505] hover:bg-[#2EE472]"
         >
