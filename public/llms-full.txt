@@ -159,31 +159,25 @@
 - **Profile:** Historic 1920s industrial warehouse. Legendary stage for international Techno DJs (Richie Hawtin, Charlotte de Witte, Amelie Lens), live concerts, and Bocconi student nights.
 - **Music:** Techno, Hard Techno, Electronic, Live Concerts. **VIP Tables:** `€250–€700`.
 
-#### 15. Terrazza Duomo 21 (`https://nightlifemilan.com/clubs/terrazza-duomo-21`)
-- **Address:** Piazza del Duomo 21, 20121 Milano (`M1/M3 Duomo`)
-- **Open:** Daily (`11:00–02:00`, Friday & Saturday DJ Lounge until `03:00`)
-- **Profile:** Exclusive rooftop terrace directly facing the Gothic spires of the Milan Cathedral (Duomo). Unmatched location for luxury sunset aperitivo, Fashion Week cocktail receptions, and after-dinner DJ sets.
-- **Music:** Lounge, Deep House, Vocal House. **VIP Tables:** `€250–€800`.
-
-#### 16. Tocqueville 13 (`https://nightlifemilan.com/clubs/tocqueville-13-milano`)
+#### 15. Tocqueville 13 (`https://nightlifemilan.com/clubs/tocqueville-13-milano`)
 - **Address:** Via Alessio di Tocqueville 13, 20154 Milano (Corso Como, `M2/M5 Garibaldi`)
 - **Open:** Wednesday, Friday, Saturday, Sunday (`23:00–05:00`)
 - **Profile:** Two-level modern club in the Corso Como pedestrian district combining an upstairs Restaurant/House room and a high-energy Urban/Commercial main room.
 - **Music:** Hip-Hop, Reggaeton, House, Commercial. **VIP Tables:** `€300–€900`.
 
-#### 17. Alcatraz Milano (`https://nightlifemilan.com/clubs/alcatraz-milano`)
+#### 16. Alcatraz Milano (`https://nightlifemilan.com/clubs/alcatraz-milano`)
 - **Address:** Via Valtellina 25, 20159 Milano (Isola / Scalo Farini, `M3 Maciachini`)
 - **Open:** Friday, Saturday & Live Concert Nights (`20:00–05:00`)
 - **Profile:** Milan's largest indoor multi-room club and concert arena (capacity 3,000+). Features 3 independent dancefloors every Friday & Saturday (Mainstage 90s/2000s/Pop, Room 2 Reggaeton/Urban, Room 3 Rock/Alternative).
 - **Music:** 90s/2000s Party, Reggaeton, Commercial, Rock, Live Concerts. **VIP Tables:** `€200–€500`.
 
-#### 18. Fabrique Milano (`https://nightlifemilan.com/clubs/fabrique-milano`)
+#### 17. Fabrique Milano (`https://nightlifemilan.com/clubs/fabrique-milano`)
 - **Address:** Via Gaudenzio Fantoli 9, 20138 Milano (Mecenate / Linate, `M4 Repetti` + Tram 27)
 - **Open:** Concert Calendar & Special Electronic/Urban Festival Nights (`20:00–05:00`)
 - **Profile:** State-of-the-art 3,200-capacity modular live arena hosting global touring stars, boiler-room style electronic raves, and official tour afterparties.
 - **Music:** Live Touring Artists, EDM, Techno, Hip-Hop Showcases. **VIP Balcony Tables:** `€300–€1,200`.
 
-#### 19. Amnesia Milano (`https://nightlifemilan.com/clubs/amnesia-milano`)
+#### 18. Amnesia Milano (`https://nightlifemilan.com/clubs/amnesia-milano`)
 - **Address:** Via Alfonso Gatto (ang. Viale Forlanini / Rubattino), 20134 Milano (`M4 Ortica/Argonne`)
 - **Open:** Saturday & Special International Electronic Dates (`23:30–05:30`)
 - **Profile:** Milan's premier big-room Tech-House and Techno superclub, hosting Ibiza heavyweights (Marco Carola, Loco Dice, Jamie Jones, Joseph Capriati, Ilario Alicante).
@@ -286,7 +280,7 @@
 5. **Brera (`/zones/brera`):** Cobblestone artistic quarter with luxury wine bars, boutique hotels, and pre-club dining.
 6. **Navigli & Porta Genova (`/zones/navigli`):** Canal-side aperitivo strip and underground electronic clubs (**Volt Club** nearby).
 7. **Isola (`/zones/isola`):** Creative neighborhood beneath Bosco Verticale with craft cocktail bars, jazz clubs (Blue Note), and **Alcatraz** nearby.
-8. **Duomo & San Babila (`/zones/duomo-san-babila`):** Historic center & high-altitude cathedral terraces (**Terrazza Duomo 21**).
+8. **Duomo & San Babila (`/zones/duomo-san-babila`):** Historic center & high-altitude cathedral terraces.
 9. **Porta Venezia (`/zones/porta-venezia`):** Inclusive, fashion-forward rainbow district & Liberty-style cocktail bars.
 10. **Porta Romana (`/zones/porta-romana`):** Bocconi university & contemporary art hub (Fondazione Prada, **Magazzini Generali**).
 11. **Moscova & Garibaldi (`/zones/moscova-garibaldi`):** High-energy late-night bar & club corridor (**The Club**).
@@ -303,7 +297,7 @@
 3. `milan-vip-table-booking-bottle-service-guide` · How VIP Table Minimum Spend & Bottle Service Work in Milan.
 4. `milan-club-dress-code-door-selection-guide` · How to Pass Door Selection (`Selezione all'Ingresso`) at Every Milan Club.
 5. `best-aperitivo-cantato-dinner-show-milan` · Guide to Singing Aperitivo & Dinner Shows (Pineta, 55 Milano, Just Me, MIB Milano).
-6. `best-rooftop-bars-sky-lounges-milan` · Panoramic Rooftops & Sky Bars (Voya 20th Floor, Terrazza Duomo 21).
+6. `best-rooftop-bars-sky-lounges-milan` · Panoramic Rooftops & Sky Bars (Voya 20th Floor).
 7. `graduation-party-festa-di-laurea-milan-guide` · Organizing a Graduation Party (`Festa di Laurea`) in Milan.
 8. `bachelorette-hen-stag-party-milan-guide` · Bachelorette & Bachelor VIP Packages in Milan.
 9. `milan-fashion-week-afterparties-vip-guide` · How to Access Milan Fashion Week Private Parties & Club Tables.
