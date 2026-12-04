@@ -7,6 +7,7 @@ import Link from '@/components/LocalizedLink';
 import { localePrefix } from '@/lib/i18n/locales';
 import { getCheckoutUxCopy, getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { CURRENT_TERMS_VERSION, getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
+import { PAYMENT_METHODS } from './paymentAppearance';
 
 type GatewayError = {
   message?: string;
@@ -180,7 +181,7 @@ export default function EmbeddedPaymentForm({
         });
 
         const payEl = els.create('payment', {
-          layout: 'tabs',
+          ...PAYMENT_METHODS,
           terms: {
             card: 'never',
             applePay: 'never',

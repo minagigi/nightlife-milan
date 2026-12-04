@@ -2,7 +2,7 @@
 
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { loadPaymentGatewayScript } from './EmbeddedPaymentForm';
-import { PAYMENT_APPEARANCE, paymentLocale } from './paymentAppearance';
+import { PAYMENT_APPEARANCE, PAYMENT_METHODS, paymentLocale } from './paymentAppearance';
 
 type PayError = {
   message?: string;
@@ -63,7 +63,7 @@ const InlineCardFields = forwardRef<
         const gw = window.Stripe(publishableKey, { locale: paymentLocale(locale) }) as unknown as Gateway;
         const els = gw.elements({ mode: 'payment', ...total.current, appearance: PAYMENT_APPEARANCE });
         node = els.create('payment', {
-          layout: 'tabs',
+          ...PAYMENT_METHODS,
           wallets: { link: 'never', applePay: 'auto', googlePay: 'auto' },
           terms: { card: 'never', applePay: 'never', googlePay: 'never' },
           fields: { billingDetails: { name: 'never', email: 'never', phone: 'never' } },

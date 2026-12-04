@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
-import { PAYMENT_APPEARANCE, paymentLocale } from './paymentAppearance';
+import { PAYMENT_APPEARANCE, PAYMENT_METHODS, paymentLocale } from './paymentAppearance';
 
 export type PayLinkDetails = {
   fullName: string;
@@ -139,7 +139,7 @@ export default function PayLinkCheckout({
         const amount = loaded.actions.getSession().total?.total?.amount;
         if (amount) setTotal(amount);
         const card = checkout.createPaymentElement({
-          layout: 'tabs',
+          ...PAYMENT_METHODS,
           wallets: { link: 'never' },
           // The site form already asks for these.
           fields: { billingDetails: { name: 'never', email: 'never', phone: 'never', address: 'never' } },
