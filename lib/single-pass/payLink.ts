@@ -6,6 +6,9 @@ const SESSION_RE = /^cs_(?:live|test)_[A-Za-z0-9]{10,200}$/;
 export type PayLinkSession = {
   id: string;
   url: string | null;
+  /** Set for sessions paid inside the site; release it only after acceptance. */
+  clientSecret: string | null;
+  acceptedVersion: string | null;
   status: 'open' | 'complete' | 'expired';
   currency: string;
   amountTotal: number;
@@ -31,6 +34,8 @@ export async function getPayLinkSession(id: string): Promise<PayLinkSession | nu
   return {
     id: s.id,
     url: typeof s.url === 'string' ? s.url : null,
+    clientSecret: s.ui_mode === 'embedded' && typeof s.client_secret === 'string' ? s.client_secret : null,
+    acceptedVersion: s.metadata.terms_accepted_at ? s.metadata.terms_version || null : null,
     status: s.status,
     currency: String(s.currency || 'eur').toUpperCase(),
     amountTotal: Number(s.amount_total || 0),

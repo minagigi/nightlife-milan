@@ -25,11 +25,11 @@ const SHARED_CSP_DIRECTIVES = [
   "object-src 'none'",
   "base-uri 'self'",
   "frame-ancestors 'none'",
-  "frame-src 'self' https://www.google.com https://js.stripe.com https://hooks.stripe.com https://m.stripe.network https://pay.google.com",
+  "frame-src 'self' https://www.google.com https://js.stripe.com https://checkout.stripe.com https://hooks.stripe.com https://m.stripe.network https://pay.google.com",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' blob: data: https://images.unsplash.com https://storage.googleapis.com https://www.googletagmanager.com https://img.magnific.com https://img.freepik.com https://ai-images.freepik.com https://nightlifemilan.com https://www.nightlifemilan.com https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://q.stripe.com https://m.stripe.com https://r.stripe.com https://b.stripecdn.com https://files.stripe.com https://www.google.com https://www.google.it https://maps.gstatic.com https://maps.googleapis.com https://www.google-analytics.com https://region1.google-analytics.com https://region2.google-analytics.com https://analytics.google.com https://region1.analytics.google.com https://stats.g.doubleclick.net",
   "font-src 'self' data:",
-  "connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://region2.google-analytics.com https://region1.analytics.google.com https://stats.g.doubleclick.net https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://api.stripe.com https://r.stripe.com https://q.stripe.com https://m.stripe.com https://m.stripe.network https://errors.stripe.com https://pay.google.com",
+  "connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://region2.google-analytics.com https://region1.analytics.google.com https://stats.g.doubleclick.net https://a.tile.openstreetmap.org https://b.tile.openstreetmap.org https://c.tile.openstreetmap.org https://tile.openstreetmap.org https://api.stripe.com https://checkout.stripe.com https://r.stripe.com https://q.stripe.com https://m.stripe.com https://m.stripe.network https://errors.stripe.com https://pay.google.com",
 ];
 
 export function buildPageCspHeader(

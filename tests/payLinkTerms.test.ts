@@ -43,6 +43,13 @@ test('accepted terms are recorded, then Stripe opens', async () => {
   assert.equal(posts.length, 1);
   assert.ok(decodeURIComponent(posts[0]).includes(`metadata[terms_version]=${CURRENT_TERMS_VERSION}`));
 });
+test('sessions paid inside the site never leave it', async () => {
+  session = { ...session, url: null, ui_mode: 'embedded', client_secret: 'cs_secret' };
+  const r = await send(good);
+  assert.equal(r.status, 303);
+  assert.ok(loc(r).endsWith(`/it/checkout/pay/${ID}`));
+  assert.equal(posts.length, 1);
+});
 for (const [name, f] of [
   ['without the checkbox', { ...good, acceptedTerms: '' }],
   ['with an old terms version', { ...good, termsVersion: '2020-01-01' }],

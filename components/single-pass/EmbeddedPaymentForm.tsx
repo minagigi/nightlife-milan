@@ -40,7 +40,7 @@ declare global {
 
 let gatewayScriptPromise: Promise<void> | null = null;
 
-function loadPaymentGatewayScript(): Promise<void> {
+export function loadPaymentGatewayScript(): Promise<void> {
   if (typeof window === 'undefined') return Promise.resolve();
   if (window.Stripe) return Promise.resolve();
   if (gatewayScriptPromise) return gatewayScriptPromise;

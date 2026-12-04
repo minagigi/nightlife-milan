@@ -5,13 +5,15 @@ import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { CURRENT_TERMS_VERSION, getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import { PAY_LINK_ACCEPT_35 } from '@/lib/single-pass/payLinkCopy35';
 import { getPayLinkSession } from '@/lib/single-pass/payLink';
+import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/stripe';
+import PayLinkEmbedded from '@/components/single-pass/PayLinkEmbedded';
 
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Nightlife Milan',
   robots: { index: false, follow: false },
-  referrer: 'no-referrer',
+  referrer: 'strict-origin',
 };
 
 const CLOSED: Record<string, string> = {
@@ -51,6 +53,12 @@ export default async function PayLinkPage({
               +39 351 912 7047
             </a>
           </p>
+        ) : s.clientSecret && s.acceptedVersion === CURRENT_TERMS_VERSION ? (
+          <PayLinkEmbedded
+            publishableKey={PUBLIC_PAYMENT_PUBLISHABLE_KEY}
+            clientSecret={s.clientSecret}
+            errorText={ux.errPaymentSession}
+          />
         ) : (
           <>
             <ul className="mt-6 space-y-4">

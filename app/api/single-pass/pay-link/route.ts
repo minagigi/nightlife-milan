@@ -18,9 +18,9 @@ export async function POST(request: Request) {
   if (!isPayLinkSessionId(session)) {
     return NextResponse.json({ error: 'INVALID_SESSION' }, { status: 400, headers: NO_STORE_HEADERS });
   }
-  const back = (code: string) =>
+  const back = (code?: string) =>
     NextResponse.redirect(
-      `${resolveRequestOrigin(request)}${localePrefix(locale)}/checkout/pay/${session}?e=${code}`,
+      `${resolveRequestOrigin(request)}${localePrefix(locale)}/checkout/pay/${session}${code ? `?e=${code}` : ''}`,
       { status: 303, headers: NO_STORE_HEADERS },
     );
 
@@ -28,7 +28,8 @@ export async function POST(request: Request) {
     return back('terms');
   }
   const s = await getPayLinkSession(session);
-  if (!s || s.status !== 'open' || !s.url || !s.url.startsWith('https://checkout.stripe.com/')) {
+  const hostedUrl = s?.url?.startsWith('https://checkout.stripe.com/') ? s.url : null;
+  if (!s || s.status !== 'open' || !(s.clientSecret || hostedUrl)) {
     return back('closed');
   }
   const saved = await recordPayLinkAcceptance(session, {
@@ -38,5 +39,7 @@ export async function POST(request: Request) {
   });
   // No stored evidence, no payment.
   if (!saved) return back('retry');
-  return NextResponse.redirect(s.url, { status: 303, headers: NO_STORE_HEADERS });
+  // The page now shows the payment form; hosted URLs only serve links created before 4 December 2026.
+  if (s.clientSecret || !hostedUrl) return back();
+  return NextResponse.redirect(hostedUrl, { status: 303, headers: NO_STORE_HEADERS });
 }
