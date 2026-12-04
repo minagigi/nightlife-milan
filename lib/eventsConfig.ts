@@ -898,7 +898,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: "Every Tuesday at Philipp's Milano inside The Plein Hotel (Via Daniele Manin 21): start at 20:00 with the vibrant Brasilian Dinner Show curated by Executive Chef Roberto Conti with live performers, followed from midnight till 04:30 by the From Brasil to Milan luxury club party. Dinner tables and VIP bottle service reserved via WhatsApp +39 351 912 7047.",
       it: "Ogni martedì al Philipp's Milano dentro The Plein Hotel (Via Daniele Manin 21): dalle 20:00 il Brasilian Dinner Show firmato dall'Executive Chef Roberto Conti con performance dal vivo, seguito da mezzanotte alle 04:30 dal party club From Brasil to Milan. Tavoli cena e tavoli VIP club su WhatsApp al +39 351 912 7047."
     },
-    pricing: { aperitif: 'Dinner Show 20:00 (Concierge Quote)', club: 'Club 00:00–04:30 (VIP Concierge)', tables: 'VIP Bottle Service (100% credit via WhatsApp)' },
+    pricing: { aperitif: 'Dinner Show 20:00 (Concierge Quote) · cover €10 à la carte, €35 with Dinner Show', club: 'Club 00:00–04:30 (VIP Concierge)', tables: 'Bronze €320 · Silver €640 · Gold €1,280 · VIP €2,560 spending budget · VIP Bottle Service (100% credit via WhatsApp)' },
     dressCode: { en: 'Haute Couture & Strictly Elegant (blazer/collared shirt mandatory).', it: 'Haute Couture e Rigorosamente Elegante (camicia e giacca richieste).' },
     faqs: defaultFaqs("Philipp's Milano", 'Via Daniele Manin 21 (The Plein Hotel), Milan', '23+', 'Haute Couture & Strictly Elegant', 'Brazilian Rhythms, Afro House and Luxury House'),
     image: '/images/events/weekly-posters/philipps-tuesday-brasil.webp',
@@ -918,7 +918,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: "Wednesday nights at Philipp's Milano (The Plein Hotel, Via Daniele Manin 21) open at 20:00 with The Philipp's Show fine-dining theatrical dinner (live show at 21:45) and ignite at midnight with TUSSY until 04:30 beneath crystal chandeliers. Reserve dining or VIP club tables via WhatsApp +39 351 912 7047.",
       it: "Il mercoledì al Philipp's Milano (The Plein Hotel, Via Daniele Manin 21) si apre alle 20:00 con la cena spettacolo The Philipp's Show (live show 21:45) e prosegue da mezzanotte alle 04:30 con il format club TUSSY sotto i lampadari di cristallo. Prenotazioni cena e tavoli VIP su WhatsApp al +39 351 912 7047."
     },
-    pricing: { aperitif: "The Philipp's Show 20:00", club: 'TUSSY Club 00:00–04:30 (Concierge)', tables: 'Chandelier Floor & Mezzanine Privé via WhatsApp' },
+    pricing: { aperitif: "The Philipp's Show 20:00 · cover €10 à la carte, €35 with Dinner Show", club: 'TUSSY Club 00:00–04:30 (Concierge)', tables: 'Bronze €320 · Silver €640 · Gold €1,280 · VIP €2,560 spending budget · Chandelier Floor & Mezzanine Privé via WhatsApp' },
     dressCode: { en: 'Haute Couture & Strictly Elegant.', it: 'Haute Couture e Rigorosamente Elegante.' },
     faqs: defaultFaqs("Philipp's Milano", 'Via Daniele Manin 21 (The Plein Hotel), Milan', '23+', 'Haute Couture & Strictly Elegant', 'House, Hip-Hop and International Club Hits'),
     image: '/images/events/weekly-posters/philipps-wednesday-tussy.webp',
@@ -938,7 +938,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: "Thursday at Philipp's Milano (Via Daniele Manin 21, The Plein Hotel) pairs Executive Chef Roberto Conti's 20:00 Dinner Show with SAINT from 00:00 to 04:30, delivering Afro-House and Melodic House sets for Milan's fashion crowd. Direct concierge reservations on WhatsApp +39 351 912 7047.",
       it: "Il giovedì del Philipp's Milano (Via Daniele Manin 21, The Plein Hotel) unisce il Dinner Show delle 20:00 dello Chef Roberto Conti al party SAINT dalle 00:00 alle 04:30, tra sonorità Afro-House e House per il pubblico della moda. Prenotazioni Concierge su WhatsApp al +39 351 912 7047."
     },
-    pricing: { aperitif: "The Philipp's Show 20:00", club: 'SAINT Club 00:00–04:30 (Concierge)', tables: 'VIP Bottle Service via WhatsApp' },
+    pricing: { aperitif: "The Philipp's Show 20:00 · cover €10 à la carte, €35 with Dinner Show", club: 'SAINT Club 00:00–04:30 (Concierge)', tables: 'Bronze €320 · Silver €640 · Gold €1,280 · VIP €2,560 spending budget · VIP Bottle Service via WhatsApp' },
     dressCode: { en: 'Haute Couture & Strictly Elegant.', it: 'Haute Couture e Rigorosamente Elegante.' },
     faqs: defaultFaqs("Philipp's Milano", 'Via Daniele Manin 21 (The Plein Hotel), Milan', '23+', 'Haute Couture & Strictly Elegant', 'Afro House and Luxury Vocal House'),
     image: '/images/events/weekly-posters/philipps-thursday-saint.webp',
@@ -958,7 +958,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: "Friday nights come alive with CLUB FOR LIFE at Philipp's Milano inside Philipp Plein's flagship hotel (Via Daniele Manin 21). Begin at 20:00 with The Philipp's Show dinner performance and continue from midnight to 04:30 with luminous Dom Pérignon bottle parades. Book via WhatsApp +39 351 912 7047.",
       it: "Il venerdì notte prende vita con CLUB FOR LIFE al Philipp's Milano dentro The Plein Hotel di Philipp Plein (Via Daniele Manin 21). Dalle 20:00 cena spettacolo The Philipp's Show e dalle 00:00 alle 04:30 clubbing esclusivo e bottle parade. Prenota su WhatsApp al +39 351 912 7047."
     },
-    pricing: { aperitif: "The Philipp's Show 20:00", club: 'ClubForLife 00:00–04:30 (Concierge)', tables: 'Chandelier Floor, Mezzanine & Console VIP' },
+    pricing: { aperitif: "The Philipp's Show 20:00 · cover €10 à la carte, €35 with Dinner Show", club: 'ClubForLife 00:00–04:30 (Concierge)', tables: 'Bronze €320 · Silver €640 · Gold €1,280 · VIP €2,560 spending budget · Chandelier Floor, Mezzanine & Console VIP' },
     dressCode: { en: 'Haute Couture & Strictly Elegant.', it: 'Haute Couture e Rigorosamente Elegante.' },
     faqs: defaultFaqs("Philipp's Milano", 'Via Daniele Manin 21 (The Plein Hotel), Milan', '25+', 'Haute Couture & Strictly Elegant', 'House, Afro House and Luxury Clubbing'),
     image: '/images/events/weekly-posters/philipps-friday-clubforlife.webp',
@@ -978,7 +978,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: "Saturday flagship night KONEKT at Philipp's Milano (The Plein Hotel, Via Daniele Manin 21): theatrical fine dining from 20:00 with Chef Roberto Conti and live performers, transitioning at 00:00 into Milan's high-jewelry House and Afro-House sanctuary until 04:30. VIP tables via WhatsApp +39 351 912 7047.",
       it: "Il sabato sera di punta KONEKT al Philipp's Milano (The Plein Hotel, Via Daniele Manin 21): alta cucina teatrale dalle 20:00 con lo Chef Roberto Conti e show dal vivo, seguita a mezzanotte dal club House e Afro-House fino alle 04:30. Tavoli VIP su WhatsApp al +39 351 912 7047."
     },
-    pricing: { aperitif: "The Philipp's Show 20:00", club: 'KONEKT 00:00–04:30 (Concierge)', tables: 'VIP Bottle Service on Request' },
+    pricing: { aperitif: "The Philipp's Show 20:00 · cover €10 à la carte, €35 with Dinner Show", club: 'KONEKT 00:00–04:30 (Concierge)', tables: 'Bronze €320 · Silver €640 · Gold €1,280 · VIP €2,560 spending budget · VIP Bottle Service on Request' },
     dressCode: { en: 'Haute Couture & Strictly Elegant.', it: 'Haute Couture e Rigorosamente Elegante.' },
     faqs: defaultFaqs("Philipp's Milano", 'Via Daniele Manin 21 (The Plein Hotel), Milan', '25+', 'Haute Couture & Strictly Elegant', 'House and Afro House'),
     image: '/images/events/weekly-posters/philipps-saturday-konekt.webp',
@@ -998,7 +998,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: "Every Sunday at Philipp's Milano (The Plein Hotel, Via Daniele Manin 21): start at 20:00 with The Philipp's Show dinner experience and stay for SWEETIE Urban Night from 00:00 to 04:30 featuring luxury Hip-Hop and R&B sets. Concierge booking via WhatsApp +39 351 912 7047.",
       it: "Ogni domenica al Philipp's Milano (The Plein Hotel, Via Daniele Manin 21): dalle 20:00 cena spettacolo The Philipp's Show e da mezzanotte alle 04:30 SWEETIE Urban Night con selezioni Hip-Hop e R&B di fascia luxury. Prenotazioni Concierge su WhatsApp al +39 351 912 7047."
     },
-    pricing: { aperitif: "The Philipp's Show 20:00", club: 'SWEETIE 00:00–04:30 (Concierge)', tables: 'VIP Bottle Service via WhatsApp' },
+    pricing: { aperitif: "The Philipp's Show 20:00 · cover €10 à la carte, €35 with Dinner Show", club: 'SWEETIE 00:00–04:30 (Concierge)', tables: 'Bronze €320 · Silver €640 · Gold €1,280 · VIP €2,560 spending budget · VIP Bottle Service via WhatsApp' },
     dressCode: { en: 'Luxury Urban Glamour & Smart Tailoring.', it: 'Luxury Urban Glamour e Sartoriale Curato.' },
     faqs: defaultFaqs("Philipp's Milano", 'Via Daniele Manin 21 (The Plein Hotel), Milan', '23+', 'Luxury Urban Glamour', 'Hip-Hop and R&B'),
     image: '/images/events/weekly-posters/philipps-sunday-sweetie.webp',
@@ -1018,7 +1018,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: "Running Wednesday through Sunday inside The Plein Hotel (Via Daniele Manin 21), The Philipp's Show combines Executive Chef Roberto Conti's Italian haute cuisine (seating at 20:00) with a theatrical live vocal and choreography show at 21:45 before the midnight club transformation. Book on WhatsApp +39 351 912 7047.",
       it: "In scena dal mercoledì alla domenica dentro The Plein Hotel (Via Daniele Manin 21), The Philipp's Show fonde l'alta cucina dell'Executive Chef Roberto Conti (ingresso cena ore 20:00) con lo spettacolo vocale e coreografico dal vivo delle 21:45 prima del club di mezzanotte. Prenota su WhatsApp al +39 351 912 7047."
     },
-    pricing: { aperitif: 'Seated Dinner Show 20:00 (Concierge)', club: 'Direct Midnight Club Transition', tables: 'Dinner + Club VIP Table Combos' },
+    pricing: { aperitif: 'Seated Dinner Show 20:00 (Concierge) · cover €10 à la carte, €35 with Dinner Show', club: 'Direct Midnight Club Transition', tables: 'Bronze €320 · Silver €640 · Gold €1,280 · VIP €2,560 spending budget · Dinner + Club VIP Table Combos' },
     dressCode: { en: 'Evening Elegance & Haute Couture.', it: 'Eleganza da Sera e Haute Couture.' },
     faqs: defaultFaqs("Philipp's Milano", 'Via Daniele Manin 21 (The Plein Hotel), Milan', '25+', 'Evening Elegance', 'Live Vocal Show & House'),
     image: '/images/events/weekly-posters/philipps-dinnershow.webp',
@@ -1305,7 +1305,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Flagship Saturday night at Setai Club Bergamo (Orio al Serio): Juice Tech-House showcase, international guest DJs, commercial room, and DJ Console Super Privé via WhatsApp +39 351 912 7047.',
       it: 'Il sabato sera di punta al Setai Club Bergamo (Orio al Serio): showcase Juice Tech-House, guest DJ internazionali, sala commerciale e Super Privé Consolle su WhatsApp +39 351 912 7047.'
     },
-    pricing: { club: 'Upon request via WhatsApp', tables: 'VIP Privé upon request via WhatsApp' },
+    pricing: { club: 'Upon request via WhatsApp', tables: 'Table with bottle from €120 incl. 2 entries (Prosecco table €70) up to €1,400' },
     dressCode: { en: 'Club Chic & Fashion.', it: 'Club Chic & Fashion.' },
     faqs: defaultFaqs('Setai Club Bergamo', 'Località Portico 21, Orio al Serio (BG)', '20+', 'Club Chic', 'Tech-House, House and Commercial'),
     image: '/images/events/weekly-posters/setai-bergamo-saturday.webp',
@@ -1325,7 +1325,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Every Friday at Capogiro Joyclub (Via Trento 14, Curno BG): 21:00 Singing Dinner Party, 23:30 live karaoke Voice Bar, and Main Room clubbing for a polished 25+ adult crowd.',
       it: 'Ogni venerdì al Capogiro Joyclub (Via Trento 14, Curno BG): Cena Party cantata dalle 21:00, Voice Bar karaoke dal vivo dalle 23:30 e Main Room per un pubblico adulto 25+ e over 30.'
     },
-    pricing: { aperitif: 'Dinner Show upon request', club: 'Upon request via WhatsApp', tables: 'VIP Privé upon request via WhatsApp' },
+    pricing: { aperitif: 'Feel dinner + Capogiro night €65 per person', club: 'Men €20 · Women €15 (drink included)', tables: 'From €390 minimum spend (1 complimentary extra per bottle)' },
     dressCode: { en: 'Adult Smart Elegant (25+).', it: 'Adult Smart Elegant (25+).' },
     faqs: defaultFaqs('Capogiro Joyclub Bergamo', 'Via Trento 14, Curno (BG)', '25+', 'Adult Smart Elegant', 'Dinner Show, Voice Bar and House/Revival'),
     image: '/images/events/weekly-posters/capogiro-bergamo-friday.webp',
@@ -1345,7 +1345,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Saturday night at Capogiro Joyclub Curno (Bergamo): 21:00 Singing Dinner Show, live karaoke Voice Bar, and Main Room House & Commercial party tailored to 25+ guests.',
       it: 'Il sabato sera al Capogiro Joyclub di Curno (Bergamo): Cena Spettacolo cantata dalle 21:00, Voice Bar live karaoke e Main Room House e Commerciale per ospiti 25+.'
     },
-    pricing: { aperitif: 'Dinner Show upon request', club: 'Upon request via WhatsApp', tables: 'VIP Privé upon request via WhatsApp' },
+    pricing: { aperitif: 'Feel dinner + Capogiro night €65 per person', club: 'Men €20 · Women €15 (drink included)', tables: 'From €390 minimum spend (1 complimentary extra per bottle)' },
     dressCode: { en: 'Adult Smart Elegant (25+).', it: 'Adult Smart Elegant (25+).' },
     faqs: defaultFaqs('Capogiro Joyclub Bergamo', 'Via Trento 14, Curno (BG)', '25+', 'Adult Smart Elegant', 'Singing Dinner, Voice Bar and Club'),
     image: '/images/events/weekly-posters/capogiro-bergamo-saturday.webp',
@@ -1525,7 +1525,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Monumental Saturday multi-room night at Number One in Corte Franca (Via Provinciale 1/B, BS): EDM, Commercial, Tech-House, Urban, and panoramic VIP Balconies.',
       it: 'Il monumentale sabato multisala al Number One di Corte Franca (Via Provinciale 1/B, BS): EDM, Commerciale, Tech-House, Urban e Balconate VIP panoramiche.'
     },
-    pricing: { club: 'Upon request via WhatsApp', tables: 'VIP Balcony upon request via WhatsApp' },
+    pricing: { club: 'Upon request via WhatsApp', tables: 'VIP Balcony upon request via WhatsApp · full bottle list below' },
     dressCode: { en: 'Smart Club Casual (original physical ID mandatory).', it: 'Smart Club Casual (documento fisico originale obbligatorio).' },
     faqs: defaultFaqs('Number One Franciacorta', 'Via Provinciale 1/B, Corte Franca (BS)', '18+', 'Smart Club Casual', 'EDM, Commercial, Tech-House and Urban'),
     image: '/images/events/weekly-posters/number-one-brescia-saturday.webp',

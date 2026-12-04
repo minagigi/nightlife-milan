@@ -39,6 +39,8 @@ import {
   resolvePartenopeaJustMeSlug,
 } from '@/lib/partenopea/justme35';
 import BergamoBresciaEventDetailView from '@/components/BergamoBresciaEventDetailView';
+import BergamoBresciaListinoSection from '@/components/BergamoBresciaListinoSection';
+import { getBgBsListinoForNight } from '@/lib/bergamo-brescia/listini';
 import {
   bergamoBresciaNightHreflangAlternates,
   bergamoBresciaNightPath,
@@ -1070,6 +1072,19 @@ export default async function EventPage({ params }: Props) {
             </aside>
           </div>
         </section>
+
+        {/* CAPITOLO 02A — Listino ufficiale dei locali Bergamo/Brescia (Setai, Capogiro, Number One) */}
+        {getBgBsListinoForNight(`v-${weeklyEvent.clubSlug}`, weeklyEvent.day) ? (
+          <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6 lg:px-8">
+            <BergamoBresciaListinoSection
+              locale={locale}
+              venueId={`v-${weeklyEvent.clubSlug}`}
+              venueName={weeklyEvent.clubName}
+              bookingHref={weeklyWaHref}
+              day={weeklyEvent.day}
+            />
+          </div>
+        ) : null}
 
         {/* CAPITOLO 02B — GALLERIA REALE 4:5 DEL LOCALE (#050505) */}
         {weeklySeoImages.gallery.length > 0 ? (

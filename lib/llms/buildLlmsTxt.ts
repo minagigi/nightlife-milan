@@ -29,6 +29,7 @@ import { getCapodannoPriorityRank } from '@/lib/capodanno/partnerPrioritySlugs';
 import { OCTOBER_EVENTS } from '@/lib/octoberEvents';
 import { SUPER_G_LISTINI, SUPER_G_VENUES, getSuperGListinoCopy35, superGListinoDetailLabel } from '@/lib/superGListini';
 import { BERGAMO_BRESCIA_ACTIVE_NIGHTS, bergamoBresciaNightPath } from '@/lib/bergamo-brescia/activeNights35';
+import { BG_BS_LISTINI, bgBsListinoSummary } from '@/lib/bergamo-brescia/listini';
 import { AXEL_GROUP_DATED_EVENTS, axelGroupEventPath } from '@/lib/axel-group-events/events35';
 import { buildEventsSitemapEntriesAsync } from '@/lib/sitemapBuilder';
 import { octoberEventCanonical } from '@/lib/octoberEventSeo';
@@ -587,6 +588,11 @@ function venuesCompactSection(m: Model, l: string, tier = 0): string {
     .map((v) => `- [${en(v.localizedContent.name)}](${venueUrl(v, l)})${tier >= 1 ? '' : ` · ${venueAddress(v)}`} · ${v.category.toLowerCase()}`);
   const bgbs = BERGAMO_BRESCIA_ACTIVE_NIGHTS.filter((n) => n.kind === 'weekly');
   const bgbsRows = bgbs.map((n) => `- **${n.venueName}** (${n.city}, ${n.province}) · ${llmsT(l, 'every')} ${dayName(n.dayOfWeek ?? 0, l)} · ${oneLine(n.titleEn.split(' · ')[0])} · ${abs(bergamoBresciaNightPath(n.id, l))}`);
+  const bgbsPriceRows = Object.keys(BG_BS_LISTINI).flatMap((id) => {
+    const first = BERGAMO_BRESCIA_ACTIVE_NIGHTS.find((n) => n.venueId === id);
+    const sum = bgBsListinoSummary(id, l);
+    return first && sum ? [`- **${first.venueName}** · ${sum}`] : []; // il link è già nella riga della serata qui sopra
+  });
   const known = new Set([...m.venues.map((v) => en(v.localizedContent.name).toLowerCase()), ...bgbs.map((n) => n.venueName.toLowerCase())]);
   const places = new Map<string, string>();
   for (const e of m.dated) if (e.venue && !known.has(e.venue.toLowerCase()) && !isForbiddenLlmsText(e.venue)) places.set(e.venue.toLowerCase(), e.venue);
@@ -594,7 +600,7 @@ function venuesCompactSection(m: Model, l: string, tier = 0): string {
   const placeList = [...places.values()].sort((a, b) => a.localeCompare(b));
   return [
     `## ${llmsT(l, 'h_venues', { n: m.venues.length })}`, '', ...rows, '',
-    `### ${llmsT(l, 'h_bgbs', { n: bgbs.length })}`, '', ...bgbsRows, '',
+    `### ${llmsT(l, 'h_bgbs', { n: bgbs.length })}`, '', ...bgbsRows, '', ...bgbsPriceRows, ...(bgbsPriceRows.length ? [''] : []),
     ...(tier >= 3 ? [] : [`### ${llmsT(l, 'h_venues_events', { n: placeList.length })}`, '', placeList.join(' · '), '']), // sono comunque nei sotto-file eventi e Capodanno
     moreVenuesBlock(l),
   ].join('\n');

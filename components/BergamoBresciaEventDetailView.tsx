@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import EditorialPageSections from '@/components/EditorialPageSections';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import BergamoBresciaListinoSection from '@/components/BergamoBresciaListinoSection';
 import EventVenueMap from '@/components/EventVenueMap';
 import Link from '@/components/LocalizedLink';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
@@ -427,6 +428,15 @@ export default function BergamoBresciaEventDetailView({
             ))}
           </div>
         </section>
+
+        {/* 3b. Listino ufficiale del locale (ingressi, tavoli, bottiglie) */}
+        <BergamoBresciaListinoSection
+          locale={locale}
+          venueId={seed.venueId}
+          venueName={seed.venueName}
+          bookingHref={detail.waMainUrl}
+          day={seed.kind === 'weekly' ? seed.dayKey : undefined}
+        />
 
         {/* 4. Real Venue & Outfit 16:9 SEO Gallery */}
         <section

@@ -1,0 +1,386 @@
+/**
+ * Listini ufficiali dei locali Bergamo/Brescia ricevuti dal nostro referente di zona (chat WhatsApp, 30 nov - 3 dic 2026).
+ * Richiesta utente del 4 dic 2026: «aggiorna su nightlifemilan tutti i locali e prezzi con le informazioni che ci ha dato».
+ * - Setai Club: «Saturday / Winter 2026», prezzo del tavolo = bottiglia scelta, con gli ingressi indicati (PDF del 30/11).
+ * - Capogiro (con Feel Party Restaurant ed Elysium Privé): ingressi, cena + serata, tavoli (testo del 3/12) e programma di dicembre (immagine del 3/12).
+ * - Number One: listino bottiglie «Winter Season 2026-2027» (immagine del 3/12).
+ * Voci senza prezzo nel listino (es. «su richiesta») non sono riportate. Il nome del referente non si scrive nei contenuti pubblici.
+ */
+import type { BergamoBresciaVenueId } from './clubsSeed';
+
+export const BG_BS_LISTINO_CHECKED = '2026-12-04';
+
+export type BgBsDetail =
+  | { kind: 'pass'; n: number }
+  | { kind: 'noPass' }
+  | { kind: 'perPerson' }
+  | { kind: 'availability' }
+  | { kind: 'freeGift' };
+
+/** Nome: testo letterale (marchi, formati) oppure chiave tradotta. */
+export type BgBsItem = { name?: string; key?: BgBsItemKey; price: number; from?: boolean; details?: BgBsDetail[] };
+export type BgBsCategory = { name?: string; key?: BgBsCatKey; items: BgBsItem[] };
+export type BgBsGroupKey = 'entry' | 'tables' | 'bottles';
+export type BgBsGroup = { key: BgBsGroupKey; note?: 'tablesNote'; categories: BgBsCategory[] };
+export type BgBsItemKey = 'man' | 'woman' | 'dinnerNight' | 'tableMin';
+export type BgBsCatKey = 'catBase' | 'catRum' | 'catSparkling';
+
+const p = (n: number): BgBsDetail[] => [{ kind: 'pass', n }];
+const t = (name: string, price: number, pass: number): BgBsItem => ({ name, price, details: p(pass) });
+const b = (name: string, price: number, details?: BgBsDetail[]): BgBsItem => ({ name, price, details });
+
+export const BG_BS_LISTINI: Partial<Record<BergamoBresciaVenueId, BgBsGroup[]>> = {
+  'v-setai-bergamo': [
+    {
+      key: 'tables',
+      note: 'tablesNote',
+      categories: [
+        {
+          name: 'Champagne',
+          items: [
+            t('Moët & Chandon 0,75 L', 150, 2),
+            t('Moët & Chandon Rosé', 200, 2),
+            t('Moët & Chandon Ice 0,75 L', 180, 2),
+            t('Moët & Chandon Ice Rosé', 220, 2),
+            t('Moët & Chandon Nectar (Nir)', 220, 2),
+            t('Moët & Chandon Magnum 1,5 L', 300, 4),
+            t('Moët & Chandon Magnum Luminous Gold', 350, 4),
+            t('Moët & Chandon Magnum Luminous Brite', 350, 4),
+            t('Moët & Chandon Ice Magnum 1,5 L', 350, 4),
+            t('Moët & Chandon Nectar (Nir) Magnum', 450, 2),
+            t('Moët & Chandon 3 L', 700, 6),
+            t('Moët & Chandon 6 L', 1400, 8),
+            t('Ruinart R (Brut)', 150, 2),
+            t('Ruinart Blanc 0,70 L', 200, 2),
+            t('Ruinart Rosé', 250, 2),
+            t('Ruinart Magnum 1,5 L', 450, 4),
+            t('Perrier-Jouët Brut', 160, 2),
+            t('Perrier-Jouët Belle Époque', 350, 2),
+            t('Perrier-Jouët Belle Époque Magnum', 750, 4),
+            t('Laurent-Perrier Rosé', 200, 2),
+            t('Dom Pérignon Luminous', 450, 2),
+            t('Dom Pérignon Rosé', 650, 2),
+            t('Dom Pérignon Magnum 1,5 L', 1100, 4),
+            t('Armand de Brignac Gold', 450, 2),
+            t('Armand de Brignac Green', 570, 2),
+            t('Krug', 450, 2),
+            t('Cristal', 500, 2),
+          ],
+        },
+        {
+          key: 'catSparkling',
+          items: [t('Bellavista', 110, 2), t("Ca' del Bosco", 110, 2), b('Prosecco', 70, [{ kind: 'noPass' }])],
+        },
+        {
+          name: 'Vodka',
+          items: [
+            t('AU Vodka', 150, 2),
+            t('AU Vodka 1,5 L', 340, 4),
+            t('AU Vodka 3 L', 650, 8),
+            t('Grey Goose 0,70 L', 150, 2),
+            t('Grey Goose 1,5 L', 340, 4),
+            t('Grey Goose 3 L', 650, 8),
+            t('Grey Goose 6 L', 1300, 10),
+            t('Cîroc 0,70 L', 150, 2),
+            t('Cîroc 1,75 L', 340, 4),
+            t('Cîroc 6 L', 1300, 10),
+            t('Belvedere 10', 270, 2),
+          ],
+        },
+        {
+          name: 'Gin',
+          items: [
+            t("Hendrick's", 150, 2),
+            t('Tanqueray Ten', 150, 2),
+            t('Cubical Kiss / Premium', 150, 2),
+            t('Gin Mare', 150, 2),
+            t('Gin Mare Magnum', 370, 2),
+            t('Malfy Rosa', 150, 2),
+            t('Bombay Premium', 150, 2),
+            t('Bombay Magnum 1,5 L', 240, 4),
+            t('Roku / Nordés', 170, 2),
+          ],
+        },
+        {
+          name: 'Tequila',
+          items: [t('Patrón Silver', 220, 2), t('Volcán', 370, 2), t('Clase Azul', 550, 2)],
+        },
+        {
+          key: 'catRum',
+          items: [
+            t('Zacapa 23', 250, 2),
+            t('Havana Club 1 L', 130, 2),
+            t('Montenegro', 120, 2),
+            t('Montenegro 1,5 L', 250, 4),
+            t('Montenegro 3 L', 500, 8),
+            t('Disaronno', 120, 2),
+            t('Disaronno Magnum', 250, 4),
+          ],
+        },
+        {
+          key: 'catBase',
+          items: [
+            t('Gin, Bombay, 42 Below, Rum, Havana, Malibu, Tanqueray', 120, 2),
+            t("Jack Daniel's / Jägermeister", 120, 2),
+            t('Vodka menta', 120, 2),
+          ],
+        },
+      ],
+    },
+  ],
+  'v-capogiro-bergamo': [
+    {
+      key: 'entry',
+      categories: [
+        {
+          name: 'Capogiro Joy Club · Feel Party Restaurant',
+          items: [
+            { key: 'dinnerNight', price: 65, details: [{ kind: 'perPerson' }] },
+            { key: 'man', price: 20 },
+            { key: 'woman', price: 15 },
+          ],
+        },
+      ],
+    },
+    {
+      key: 'tables',
+      categories: [
+        {
+          name: 'Capogiro Joy Club',
+          items: [{ key: 'tableMin', price: 390, from: true, details: [{ kind: 'freeGift' }] }],
+        },
+      ],
+    },
+  ],
+  'v-number-one-brescia': [
+    {
+      key: 'bottles',
+      categories: [
+        {
+          name: 'Champagne',
+          items: [
+            b('Moët Brut', 140),
+            b('Moët Ice', 180),
+            b('Moët Nir', 200),
+            b('Ruinart', 200),
+            b('Ruinart Rosé', 200),
+            b('Dom Pérignon Vintage', 450),
+            b('Dom Pérignon Luminous', 500),
+            b('Dom Pérignon Rosé', 600),
+            b('Armand de Brignac', 500),
+            b('Cristal', 600),
+          ],
+        },
+        {
+          name: 'Champagne Magnum 1,5 L',
+          items: [
+            b('Moët Magnum', 300),
+            b('Moët Ice Magnum', 400),
+            b('Moët Nir Magnum', 450),
+            b('Ruinart Magnum', 450),
+            b('Ruinart Rosé Magnum', 450),
+            b('Dom Pérignon Magnum', 1000, [{ kind: 'availability' }]),
+          ],
+        },
+        { name: 'Champagne Jeroboam 3 L', items: [b('Moët Jeroboam', 800, [{ kind: 'availability' }])] },
+        {
+          key: 'catSparkling',
+          items: [
+            b('Bersi Serlini Magnum 1,5 L', 140),
+            b('Bersi Serlini Jeroboam 3 L', 300),
+            b('Prosecco Mood Green', 60),
+            b('Prosecco Mood Rosé', 80),
+          ],
+        },
+        {
+          name: 'Vodka premium',
+          items: [
+            b('Grey Goose 0,70 L', 140),
+            b('Grey Goose Altius 0,70 L', 300),
+            b('Grey Goose Magnum 1,5 L', 320),
+            b('Grey Goose Jeroboam 3 L', 600),
+            b('Grey Goose Mathusalem 6 L', 1200),
+            b('Belvedere 0,70 L', 160),
+            b('Belvedere Chrome 0,70 L', 180),
+            b('Belvedere Magnum 1,75 L', 350),
+            b('Belvedere Magnum Lum 1,75 L', 400),
+            b('Belvedere Jeroboam 3 L', 650),
+            b('Belvedere Mathusalem 6 L', 1300),
+          ],
+        },
+        {
+          name: 'Gin premium',
+          items: [b('Gin Mare 0,70 L', 140), b("Hendrick's 0,70 L", 140), b('Cubical Kiss 0,70 L', 150), b('Malfy Pompelmo 0,70 L', 140)],
+        },
+        {
+          name: 'Tequila',
+          items: [b('Clase Azul', 600), b('Patrón Silver', 130), b('Patrón Reposado', 150), b('Patrón El Cielo', 300), b('Patrón El Alto', 450)],
+        },
+        { key: 'catBase', items: [b("Vodka, Gin, Jägermeister, Montenegro, Jack Daniel's", 100)] },
+      ],
+    },
+  ],
+};
+
+/** Programma di dicembre 2026 di Capogiro (immagine ufficiale ricevuta il 3/12/2026). */
+export type CapogiroCell = string | 'SOLD_OUT' | 'DINNER_LIVE' | '';
+export const CAPOGIRO_DECEMBER_2026: ReadonlyArray<{ date: string; capogiro: CapogiroCell; feel: CapogiroCell; elysium: CapogiroCell }> = [
+  { date: '2026-12-04', capogiro: 'Jolie', feel: 'SOLD_OUT', elysium: 'DINNER_LIVE' },
+  { date: '2026-12-05', capogiro: 'Please', feel: 'DINNER_LIVE', elysium: 'DINNER_LIVE' },
+  { date: '2026-12-07', capogiro: 'Spicy', feel: 'SOLD_OUT', elysium: 'SOLD_OUT' },
+  { date: '2026-12-11', capogiro: 'Extasi', feel: 'Extasi Spanish Dinner', elysium: 'Iconic' },
+  { date: '2026-12-12', capogiro: 'Call Me', feel: 'SOLD_OUT', elysium: 'BSK' },
+  { date: '2026-12-18', capogiro: 'Cliché', feel: 'SOLD_OUT', elysium: 'Encore' },
+  { date: '2026-12-19', capogiro: 'Tocame', feel: 'SOLD_OUT', elysium: '4US' },
+  { date: '2026-12-20', capogiro: '', feel: 'DINNER_LIVE', elysium: '' },
+  { date: '2026-12-23', capogiro: 'Jolie', feel: 'SOLD_OUT', elysium: 'SOLD_OUT' },
+  { date: '2026-12-25', capogiro: 'Xmas', feel: '', elysium: '' },
+  { date: '2026-12-26', capogiro: 'Cheri', feel: '', elysium: '' },
+  { date: '2026-12-31', capogiro: 'Capodanno a Rio', feel: 'Gala di Capodanno', elysium: '' },
+];
+
+export type BgBsListinoCopy = {
+  heading: string; // {venue}
+  groups: Record<BgBsGroupKey, string>;
+  pass: string; // {n}
+  noPass: string;
+  perPerson: string;
+  availability: string;
+  freeGift: string;
+  items: Record<BgBsItemKey, string>;
+  cats: Record<BgBsCatKey, string>;
+  progHeading: string;
+  dinnerLive: string;
+  tablesNote: string;
+};
+
+// lingua | heading | entry | tables | bottles | pass | noPass | perPerson | availability | man | woman | dinnerNight | tableMin | freeGift | catBase | catRum | catSparkling | progHeading | dinnerLive | tablesNote
+const ROWS = `
+en|{venue} prices: entry, tables and bottles|Entry and dinner|Tables with bottle (entries included)|Bottles|{n} entries included|entries not included|per person|subject to availability|Men's entry with drink|Women's entry with drink|Dinner at Feel + Capogiro night|Table, minimum spend from|1 complimentary extra with every bottle|Base spirits|Rum, whisky and liqueurs|Franciacorta and prosecco|December 2026 programme|Live-singing dinner|The table price is the price of the bottle you choose; entries included as listed.
+it|Prezzi {venue}: ingressi, tavoli e bottiglie|Ingressi e cena|Tavoli con bottiglia (ingressi inclusi)|Bottiglie|{n} ingressi inclusi|ingressi non inclusi|a persona|previa verifica disponibilità|Ingresso uomo con drink|Ingresso donna con drink|Cena al Feel + serata Capogiro|Tavolo, spesa minima da|1 omaggio per ogni bottiglia|Superalcolici base|Rum, whisky e amari|Franciacorta e prosecco|Programma di dicembre 2026|Cena cantata|Il prezzo del tavolo è quello della bottiglia scelta; ingressi inclusi come indicato.
+es|Precios de {venue}: entrada, mesas y botellas|Entrada y cena|Mesas con botella (entradas incluidas)|Botellas|{n} entradas incluidas|entradas no incluidas|por persona|sujeto a disponibilidad|Entrada hombre con copa|Entrada mujer con copa|Cena en Feel + noche en Capogiro|Mesa, consumo mínimo desde|1 obsequio por cada botella|Destilados básicos|Ron, whisky y licores|Franciacorta y prosecco|Programación de diciembre 2026|Cena con cantantes en directo|El precio de la mesa es el de la botella elegida; entradas incluidas según se indica.
+fr|Prix {venue} : entrée, tables et bouteilles|Entrée et dîner|Tables avec bouteille (entrées incluses)|Bouteilles|{n} entrées incluses|entrées non incluses|par personne|sous réserve de disponibilité|Entrée homme avec boisson|Entrée femme avec boisson|Dîner au Feel + soirée au Capogiro|Table, dépense minimum à partir de|1 offert pour chaque bouteille|Spiritueux de base|Rhum, whisky et liqueurs|Franciacorta et prosecco|Programme de décembre 2026|Dîner avec chanteurs en live|Le prix de la table est celui de la bouteille choisie ; entrées incluses comme indiqué.
+de|Preise {venue}: Eintritt, Tische und Flaschen|Eintritt und Dinner|Tische mit Flasche (Eintritt inklusive)|Flaschen|{n} Eintritte inklusive|Eintritt nicht inklusive|pro Person|je nach Verfügbarkeit|Eintritt Herren mit Drink|Eintritt Damen mit Drink|Dinner im Feel + Nacht im Capogiro|Tisch, Mindestverzehr ab|1 Gratis-Extra pro Flasche|Basis-Spirituosen|Rum, Whisky und Liköre|Franciacorta und Prosecco|Programm Dezember 2026|Dinner mit Live-Gesang|Der Tischpreis ist der Preis der gewählten Flasche; Eintritte wie angegeben inklusive.
+pt|Preços {venue}: entrada, mesas e garrafas|Entrada e jantar|Mesas com garrafa (entradas incluídas)|Garrafas|{n} entradas incluídas|entradas não incluídas|por pessoa|sujeito a disponibilidade|Entrada homem com bebida|Entrada mulher com bebida|Jantar no Feel + noite no Capogiro|Mesa, consumo mínimo a partir de|1 oferta por cada garrafa|Destilados base|Rum, whisky e licores|Franciacorta e prosecco|Programação de dezembro de 2026|Jantar com música ao vivo|O preço da mesa é o da garrafa escolhida; entradas incluídas conforme indicado.
+nl|Prijzen {venue}: entree, tafels en flessen|Entree en diner|Tafels met fles (entree inbegrepen)|Flessen|{n} entrees inbegrepen|entree niet inbegrepen|per persoon|onder voorbehoud van beschikbaarheid|Entree heren met drankje|Entree dames met drankje|Diner bij Feel + avond in Capogiro|Tafel, minimale besteding vanaf|1 extra gratis bij elke fles|Basisgedistilleerd|Rum, whisky en likeuren|Franciacorta en prosecco|Programma december 2026|Diner met livezang|De tafelprijs is de prijs van de gekozen fles; entrees inbegrepen zoals vermeld.
+ru|Цены {venue}: вход, столы и бутылки|Вход и ужин|Столы с бутылкой (вход включён)|Бутылки|входов включено: {n}|вход не включён|с человека|при наличии|Вход для мужчин с напитком|Вход для женщин с напитком|Ужин в Feel + вечер в Capogiro|Стол, минимальный заказ от|1 подарок к каждой бутылке|Базовые крепкие напитки|Ром, виски и ликёры|Франчакорта и просекко|Программа на декабрь 2026|Ужин с живым вокалом|Цена стола равна цене выбранной бутылки; вход включён, как указано.
+tr|{venue} fiyatları: giriş, masalar ve şişeler|Giriş ve akşam yemeği|Şişeli masalar (giriş dahil)|Şişeler|{n} giriş dahil|giriş dahil değil|kişi başı|müsaitliğe bağlı|Erkek girişi, içecekli|Kadın girişi, içecekli|Feel'de akşam yemeği + Capogiro gecesi|Masa, minimum harcama başlangıcı|Her şişeye 1 ikram|Temel içkiler|Rom, viski ve likörler|Franciacorta ve prosecco|Aralık 2026 programı|Canlı şarkılı akşam yemeği|Masa fiyatı seçilen şişenin fiyatıdır; girişler belirtildiği gibi dahildir.
+zh|{venue} 价格：入场、卡座与酒水|入场与晚餐|含酒卡座（含入场）|酒水|含 {n} 张入场|不含入场|每人|视供应情况而定|男士入场（含一杯饮品）|女士入场（含一杯饮品）|Feel 晚餐 + Capogiro 夜场|卡座最低消费起|每瓶赠送 1 份|基础烈酒|朗姆酒、威士忌与利口酒|Franciacorta 与普罗塞克|2026 年 12 月节目|现场驻唱晚餐|卡座价格即所选酒水的价格；入场按所示包含。
+ar|أسعار {venue}: الدخول والطاولات والزجاجات|الدخول والعشاء|طاولات مع زجاجة (الدخول مشمول)|الزجاجات|{n} تذاكر دخول مشمولة|الدخول غير مشمول|للشخص|حسب التوفر|دخول الرجال مع مشروب|دخول النساء مع مشروب|عشاء في Feel + سهرة في Capogiro|طاولة، حد أدنى للإنفاق من|هدية واحدة مع كل زجاجة|مشروبات روحية أساسية|روم وويسكي وليكيور|فرانشاكورتا وبروسيكو|برنامج ديسمبر 2026|عشاء مع غناء حي|سعر الطاولة هو سعر الزجاجة المختارة؛ الدخول مشمول كما هو مبين.
+bg|Цени {venue}: вход, маси и бутилки|Вход и вечеря|Маси с бутилка (входът е включен)|Бутилки|включени входове: {n}|входът не е включен|на човек|при наличност|Вход за мъже с напитка|Вход за жени с напитка|Вечеря във Feel + вечер в Capogiro|Маса, минимална консумация от|1 подарък към всяка бутилка|Основни спиртни напитки|Ром, уиски и ликьори|Франчакорта и просеко|Програма за декември 2026|Вечеря с жива музика|Цената на масата е цената на избраната бутилка; входовете са включени, както е посочено.
+hr|Cijene {venue}: ulaz, stolovi i boce|Ulaz i večera|Stolovi s bocom (ulaz uključen)|Boce|uključeno ulaza: {n}|ulaz nije uključen|po osobi|ovisno o dostupnosti|Ulaz za muškarce s pićem|Ulaz za žene s pićem|Večera u Feelu + večer u Capogiru|Stol, minimalna potrošnja od|1 poklon uz svaku bocu|Osnovna žestoka pića|Rum, viski i likeri|Franciacorta i prosecco|Program za prosinac 2026.|Večera uz pjevanje uživo|Cijena stola je cijena odabrane boce; ulazi uključeni kako je navedeno.
+cs|Ceny {venue}: vstup, stoly a lahve|Vstup a večeře|Stoly s lahví (vstupy v ceně)|Lahve|vstupů v ceně: {n}|vstup není v ceně|za osobu|dle dostupnosti|Vstup pro muže s nápojem|Vstup pro ženy s nápojem|Večeře ve Feel + večer v Capogiru|Stůl, minimální útrata od|1 dárek ke každé lahvi|Základní lihoviny|Rum, whisky a likéry|Franciacorta a prosecco|Program na prosinec 2026|Večeře s živým zpěvem|Cena stolu je cena zvolené lahve; vstupy v ceně podle údajů.
+da|Priser {venue}: entré, borde og flasker|Entré og middag|Borde med flaske (entré inkluderet)|Flasker|{n} entréer inkluderet|entré ikke inkluderet|pr. person|efter tilgængelighed|Entré for mænd med drink|Entré for kvinder med drink|Middag på Feel + aften på Capogiro|Bord, minimumsforbrug fra|1 ekstra gratis til hver flaske|Basisspiritus|Rom, whisky og likører|Franciacorta og prosecco|Program for december 2026|Middag med livesang|Bordprisen er prisen på den valgte flaske; entréer inkluderet som angivet.
+et|{venue} hinnad: sissepääs, lauad ja pudelid|Sissepääs ja õhtusöök|Lauad pudeliga (sissepääs hinnas)|Pudelid|hinnas {n} sissepääsu|sissepääs ei ole hinnas|inimese kohta|vastavalt saadavusele|Meeste sissepääs koos joogiga|Naiste sissepääs koos joogiga|Õhtusöök Feelis + õhtu Capogiros|Laud, miinimumkulu alates|Iga pudeliga 1 kingitus|Põhilised kanged joogid|Rumm, viski ja liköörid|Franciacorta ja prosecco|Detsembri 2026 kava|Õhtusöök elava lauluga|Laua hind on valitud pudeli hind; sissepääsud hinnas nagu märgitud.
+fi|{venue} hinnat: sisäänpääsy, pöydät ja pullot|Sisäänpääsy ja illallinen|Pöydät pullolla (sisäänpääsy sisältyy)|Pullot|{n} sisäänpääsyä sisältyy|sisäänpääsy ei sisälly|per henkilö|saatavuuden mukaan|Miesten sisäänpääsy ja juoma|Naisten sisäänpääsy ja juoma|Illallinen Feelissä + ilta Capogirossa|Pöytä, vähimmäisostos alkaen|1 kaupanpäällinen jokaisesta pullosta|Perusviinat|Rommi, viski ja liköörit|Franciacorta ja prosecco|Joulukuun 2026 ohjelma|Illallinen livelaululla|Pöydän hinta on valitun pullon hinta; sisäänpääsyt sisältyvät kuten mainittu.
+el|Τιμές {venue}: είσοδος, τραπέζια και φιάλες|Είσοδος και δείπνο|Τραπέζια με φιάλη (περιλαμβάνεται είσοδος)|Φιάλες|περιλαμβάνονται {n} είσοδοι|δεν περιλαμβάνεται είσοδος|ανά άτομο|ανάλογα με τη διαθεσιμότητα|Είσοδος ανδρών με ποτό|Είσοδος γυναικών με ποτό|Δείπνο στο Feel + βραδιά στο Capogiro|Τραπέζι, ελάχιστη κατανάλωση από|1 δώρο με κάθε φιάλη|Βασικά ποτά|Ρούμι, ουίσκι και λικέρ|Franciacorta και prosecco|Πρόγραμμα Δεκεμβρίου 2026|Δείπνο με ζωντανό τραγούδι|Η τιμή του τραπεζιού είναι η τιμή της φιάλης που επιλέγετε· οι είσοδοι περιλαμβάνονται όπως αναγράφεται.
+hu|{venue} árak: belépő, asztalok és palackok|Belépő és vacsora|Asztalok palackkal (belépővel)|Palackok|{n} belépő az árban|a belépő nincs az árban|fejenként|elérhetőség szerint|Férfi belépő itallal|Női belépő itallal|Vacsora a Feelben + este a Capogiróban|Asztal, minimális fogyasztás|Minden palackhoz 1 ajándék|Alap röviditalok|Rum, whisky és likőrök|Franciacorta és prosecco|2026. decemberi program|Vacsora élő énekkel|Az asztal ára a választott palack ára; a belépők a feltüntetett módon az árban vannak.
+ga|Praghsanna {venue}: iontráil, táblaí agus buidéil|Iontráil agus dinnéar|Táblaí le buidéal (iontráil san áireamh)|Buidéil|{n} iontráil san áireamh|iontráil gan áireamh|an duine|ag brath ar infhaighteacht|Iontráil fir le deoch|Iontráil ban le deoch|Dinnéar ag Feel + oíche ag Capogiro|Tábla, íoschaiteachas ó|1 rud breise saor in aisce le gach buidéal|Biotáille bhunúsach|Rum, fuisce agus licéir|Franciacorta agus prosecco|Clár Mhí na Nollag 2026|Dinnéar le hamhránaíocht bheo|Is é praghas an tábla praghas an bhuidéil a roghnaíonn tú; iontrálacha san áireamh mar a léirítear.
+lv|{venue} cenas: ieeja, galdi un pudeles|Ieeja un vakariņas|Galdi ar pudeli (ieeja iekļauta)|Pudeles|iekļautas {n} ieejas|ieeja nav iekļauta|par personu|atkarībā no pieejamības|Ieeja vīriešiem ar dzērienu|Ieeja sievietēm ar dzērienu|Vakariņas Feel + vakars Capogiro|Galds, minimālais tēriņš no|1 dāvana katrai pudelei|Pamata stiprie dzērieni|Rums, viskijs un liķieri|Franciacorta un prosecco|2026. gada decembra programma|Vakariņas ar dzīvo dziedājumu|Galda cena ir izvēlētās pudeles cena; ieejas iekļautas, kā norādīts.
+lt|{venue} kainos: įėjimas, staliukai ir buteliai|Įėjimas ir vakarienė|Staliukai su buteliu (įėjimas įskaičiuotas)|Buteliai|įskaičiuota įėjimų: {n}|įėjimas neįskaičiuotas|asmeniui|priklauso nuo galimybių|Įėjimas vyrams su gėrimu|Įėjimas moterims su gėrimu|Vakarienė Feel + vakaras Capogiro|Staliukas, minimali išlaidų suma nuo|1 dovana prie kiekvieno butelio|Baziniai stiprieji gėrimai|Romas, viskis ir likeriai|Franciacorta ir prosecco|2026 m. gruodžio programa|Vakarienė su gyvu dainavimu|Staliuko kaina yra pasirinkto butelio kaina; įėjimai įskaičiuoti, kaip nurodyta.
+mt|Prezzijiet ta' {venue}: dħul, mwejjed u fliexken|Dħul u ikla|Mwejjed bi flixkun (dħul inkluż)|Fliexken|{n} dħul inklużi|dħul mhux inkluż|għal kull persuna|soġġett għad-disponibbiltà|Dħul għall-irġiel b'xarba|Dħul għan-nisa b'xarba|Ikla f'Feel + lejla f'Capogiro|Mejda, nefqa minima minn|1 rigal ma' kull flixkun|Spirti bażiċi|Rum, whisky u likuri|Franciacorta u prosecco|Programm ta' Diċembru 2026|Ikla b'kant live|Il-prezz tal-mejda huwa l-prezz tal-flixkun li tagħżel; id-dħul inkluż kif indikat.
+pl|Ceny {venue}: wejście, stoliki i butelki|Wejście i kolacja|Stoliki z butelką (wejścia w cenie)|Butelki|wejść w cenie: {n}|wejście nie w cenie|za osobę|w zależności od dostępności|Wejście dla mężczyzn z drinkiem|Wejście dla kobiet z drinkiem|Kolacja w Feel + wieczór w Capogiro|Stolik, minimalne wydatki od|1 gratis do każdej butelki|Podstawowe alkohole|Rum, whisky i likiery|Franciacorta i prosecco|Program na grudzień 2026|Kolacja ze śpiewem na żywo|Cena stolika to cena wybranej butelki; wejścia w cenie zgodnie z opisem.
+ro|Prețuri {venue}: intrare, mese și sticle|Intrare și cină|Mese cu sticlă (intrări incluse)|Sticle|{n} intrări incluse|intrarea nu este inclusă|de persoană|în funcție de disponibilitate|Intrare bărbați cu băutură|Intrare femei cu băutură|Cină la Feel + seară la Capogiro|Masă, consum minim de la|1 cadou la fiecare sticlă|Băuturi spirtoase de bază|Rom, whisky și lichioruri|Franciacorta și prosecco|Programul din decembrie 2026|Cină cu cântăreți live|Prețul mesei este prețul sticlei alese; intrările sunt incluse conform indicațiilor.
+sk|Ceny {venue}: vstup, stoly a fľaše|Vstup a večera|Stoly s fľašou (vstupy v cene)|Fľaše|vstupov v cene: {n}|vstup nie je v cene|na osobu|podľa dostupnosti|Vstup pre mužov s nápojom|Vstup pre ženy s nápojom|Večera vo Feel + večer v Capogiro|Stôl, minimálna útrata od|1 darček ku každej fľaši|Základné liehoviny|Rum, whisky a likéry|Franciacorta a prosecco|Program na december 2026|Večera so živým spevom|Cena stola je cena zvolenej fľaše; vstupy v cene podľa údajov.
+sl|Cene {venue}: vstop, mize in steklenice|Vstop in večerja|Mize s steklenico (vstopi vključeni)|Steklenice|vključenih vstopov: {n}|vstop ni vključen|na osebo|glede na razpoložljivost|Vstop za moške s pijačo|Vstop za ženske s pijačo|Večerja v Feelu + večer v Capogiru|Miza, minimalna poraba od|1 darilo ob vsaki steklenici|Osnovne žgane pijače|Rum, viski in likerji|Franciacorta in prosecco|Program za december 2026|Večerja z živim petjem|Cena mize je cena izbrane steklenice; vstopi vključeni, kot je navedeno.
+sv|Priser {venue}: entré, bord och flaskor|Entré och middag|Bord med flaska (entré ingår)|Flaskor|{n} entréer ingår|entré ingår inte|per person|i mån av tillgång|Entré herrar med drink|Entré damer med drink|Middag på Feel + kväll på Capogiro|Bord, minimikonsumtion från|1 extra på köpet till varje flaska|Basspritsorter|Rom, whisky och likörer|Franciacorta och prosecco|Program för december 2026|Middag med livesång|Bordspriset är priset för den flaska du väljer; entréer ingår enligt uppgift.
+no|Priser {venue}: inngang, bord og flasker|Inngang og middag|Bord med flaske (inngang inkludert)|Flasker|{n} innganger inkludert|inngang ikke inkludert|per person|etter tilgjengelighet|Inngang menn med drink|Inngang kvinner med drink|Middag på Feel + kveld på Capogiro|Bord, minimumsforbruk fra|1 ekstra gratis til hver flaske|Basisbrennevin|Rom, whisky og likører|Franciacorta og prosecco|Program for desember 2026|Middag med livesang|Bordprisen er prisen på flasken du velger; innganger inkludert som oppgitt.
+is|Verð {venue}: aðgangur, borð og flöskur|Aðgangur og kvöldverður|Borð með flösku (aðgangur innifalinn)|Flöskur|{n} aðgangar innifaldir|aðgangur ekki innifalinn|á mann|háð framboði|Aðgangur karla með drykk|Aðgangur kvenna með drykk|Kvöldverður á Feel + kvöld á Capogiro|Borð, lágmarkseyðsla frá|1 kaupauki með hverri flösku|Grunnsterkir drykkir|Romm, viskí og líkjörar|Franciacorta og prosecco|Dagskrá desember 2026|Kvöldverður með lifandi söng|Verð borðsins er verð flöskunnar sem þú velur; aðgangur innifalinn eins og fram kemur.
+uk|Ціни {venue}: вхід, столи та пляшки|Вхід і вечеря|Столи з пляшкою (вхід включено)|Пляшки|входів включено: {n}|вхід не включено|з особи|за наявності|Вхід для чоловіків з напоєм|Вхід для жінок з напоєм|Вечеря у Feel + вечір у Capogiro|Стіл, мінімальне замовлення від|1 подарунок до кожної пляшки|Базові міцні напої|Ром, віскі та лікери|Франчакорта і просекко|Програма на грудень 2026|Вечеря з живим співом|Ціна столу дорівнює ціні обраної пляшки; вхід включено, як зазначено.
+sq|Çmimet e {venue}: hyrja, tavolinat dhe shishet|Hyrja dhe darka|Tavolina me shishe (hyrjet të përfshira)|Shishet|{n} hyrje të përfshira|hyrja nuk përfshihet|për person|sipas disponueshmërisë|Hyrje për burra me pije|Hyrje për gra me pije|Darkë në Feel + mbrëmje në Capogiro|Tavolinë, shpenzim minimal nga|1 dhuratë me çdo shishe|Pije alkoolike bazë|Rum, uiski dhe liker|Franciacorta dhe prosecco|Programi i dhjetorit 2026|Darkë me këngë live|Çmimi i tavolinës është çmimi i shishes që zgjidhni; hyrjet të përfshira siç tregohet.
+sr|Cene {venue}: ulaz, stolovi i flaše|Ulaz i večera|Stolovi sa flašom (ulaz uključen)|Flaše|uključeno ulaza: {n}|ulaz nije uključen|po osobi|u zavisnosti od dostupnosti|Ulaz za muškarce sa pićem|Ulaz za žene sa pićem|Večera u Feelu + veče u Capogiru|Sto, minimalna potrošnja od|1 poklon uz svaku flašu|Osnovna žestoka pića|Rum, viski i likeri|Franciacorta i prosecco|Program za decembar 2026.|Večera uz pevanje uživo|Cena stola je cena izabrane flaše; ulazi uključeni kako je navedeno.
+bs|Cijene {venue}: ulaz, stolovi i flaše|Ulaz i večera|Stolovi s flašom (ulaz uključen)|Flaše|uključeno ulaza: {n}|ulaz nije uključen|po osobi|ovisno o dostupnosti|Ulaz za muškarce s pićem|Ulaz za žene s pićem|Večera u Feelu + večer u Capogiru|Sto, minimalna potrošnja od|1 poklon uz svaku flašu|Osnovna žestoka pića|Rum, viski i likeri|Franciacorta i prosecco|Program za decembar 2026.|Večera uz pjevanje uživo|Cijena stola je cijena odabrane flaše; ulazi uključeni kako je navedeno.
+mk|Цени {venue}: влез, маси и шишиња|Влез и вечера|Маси со шише (влезот е вклучен)|Шишиња|вклучени влезови: {n}|влезот не е вклучен|по лице|според достапноста|Влез за мажи со пијалак|Влез за жени со пијалак|Вечера во Feel + вечер во Capogiro|Маса, минимална потрошувачка од|1 подарок со секое шише|Основни жестоки пијалаци|Рум, виски и ликери|Франчакорта и просеко|Програма за декември 2026|Вечера со живо пеење|Цената на масата е цената на избраното шише; влезовите се вклучени како што е наведено.
+`;
+
+const COPY: Record<string, BgBsListinoCopy> = {};
+for (const line of ROWS.trim().split('\n')) {
+  const f = line.split('|');
+  if (f.length !== 20) throw new Error(`listini BG/BS: riga ${f[0]} con ${f.length} campi`);
+  const [lang, heading, entry, tables, bottles, pass, noPass, perPerson, availability, man, woman, dinnerNight, tableMin, freeGift, catBase, catRum, catSparkling, progHeading, dinnerLive, tablesNote] = f;
+  COPY[lang] = {
+    heading,
+    groups: { entry, tables, bottles },
+    pass,
+    noPass,
+    perPerson,
+    availability,
+    freeGift,
+    items: { man, woman, dinnerNight, tableMin },
+    cats: { catBase, catRum, catSparkling },
+    progHeading,
+    dinnerLive,
+    tablesNote,
+  };
+}
+export const BG_BS_LISTINO_LOCALES = Object.keys(COPY);
+
+export function getBgBsListinoCopy35(locale: string): BgBsListinoCopy {
+  return COPY[locale] || COPY.en;
+}
+
+/** Il listino Setai è quello del sabato («Saturday / Winter 2026»): sulle altre serate Setai non si mostra. */
+const LISTINO_ONLY_ON_DAY: Partial<Record<string, string>> = { 'v-setai-bergamo': 'saturday' };
+export function getBgBsListinoForNight(venueId: string, day?: string): BgBsGroup[] | null {
+  const only = LISTINO_ONLY_ON_DAY[venueId];
+  if (only && (day || '').toLowerCase() !== only) return null;
+  return getBgBsListino(venueId);
+}
+
+export function getBgBsListino(venueId: string): BgBsGroup[] | null {
+  const g = BG_BS_LISTINI[venueId as BergamoBresciaVenueId];
+  return g && g.length ? g : null;
+}
+
+/** Etichetta del gruppo: «Tavoli con bottiglia (ingressi inclusi)» solo dove il listino lo dice (Setai); altrove senza parentesi. */
+export function bgBsGroupLabel(group: BgBsGroup, copy: BgBsListinoCopy): string {
+  const label = copy.groups[group.key];
+  return group.key === 'tables' && !group.note ? label.replace(/\s*[（(][^）)]*[）)]\s*$/, '') : label;
+}
+
+export function bgBsItemName(item: BgBsItem, copy: BgBsListinoCopy): string {
+  return item.key ? copy.items[item.key] : item.name || '';
+}
+export function bgBsCatName(cat: BgBsCategory, copy: BgBsListinoCopy): string {
+  return cat.key ? copy.cats[cat.key] : cat.name || '';
+}
+export function bgBsDetailLabel(d: BgBsDetail, copy: BgBsListinoCopy): string {
+  switch (d.kind) {
+    case 'pass':
+      return copy.pass.replace('{n}', String(d.n));
+    case 'noPass':
+      return copy.noPass;
+    case 'perPerson':
+      return copy.perPerson;
+    case 'availability':
+      return copy.availability;
+    case 'freeGift':
+      return copy.freeGift;
+  }
+}
+
+/** Date del programma Capogiro ancora da venire (fuso Europe/Rome). */
+export function upcomingCapogiroDates(now: Date = new Date()) {
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Rome' }).format(now);
+  return CAPOGIRO_DECEMBER_2026.filter((r) => r.date >= today);
+}
+
+/** Riga di sintesi per llms.txt / llms-full.txt nella lingua del file: voci brevi per intero, gruppi lunghi come numero e forchetta. */
+export function bgBsListinoSummary(venueId: string, locale = 'en'): string | null {
+  const groups = getBgBsListino(venueId);
+  if (!groups) return null;
+  const copy = getBgBsListinoCopy35(locale);
+  const eur = (n: number) => `€${n.toLocaleString('en-US')}`;
+  return groups
+    .map((g) => {
+      const items = g.categories.flatMap((c) => c.items);
+      if (items.length <= 3) {
+        return `${bgBsGroupLabel(g, copy)}: ${items
+          .map((i) => `${bgBsItemName(i, copy)} ${eur(i.price)}${(i.details || []).map((d) => ` (${bgBsDetailLabel(d, copy)})`).join('')}`)
+          .join('; ')}`;
+      }
+      const prices = items.map((i) => i.price);
+      return `${bgBsGroupLabel(g, copy)}: ${items.length} · ${eur(Math.min(...prices))}–${eur(Math.max(...prices))}`;
+    })
+    .join(' · ');
+}
