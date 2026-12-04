@@ -171,7 +171,9 @@ export const ALL_PRODUCTION_SITEMAP_PATHS = [
  */
 export function revalidateAllSitemapRoutes(): string[] {
   const revalidated: string[] = [];
-  for (const path of ALL_PRODUCTION_SITEMAP_PATHS) {
+  // /llms.txt e /llms-full.txt si rigenerano insieme alle sitemap: ogni contenuto
+  // nuovo del sito entra subito anche nei file per le IA (regola del 4 dic 2026).
+  for (const path of [...ALL_PRODUCTION_SITEMAP_PATHS, '/llms.txt', '/llms-full.txt']) {
     try {
       revalidatePath(path);
       revalidated.push(path);

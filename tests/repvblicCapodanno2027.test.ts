@@ -86,8 +86,7 @@ test('no stale Mecenate/Fantoli/Dinner Show strings remain on REPVBLIC cards acr
     'components/EditorialPageSections.tsx',
     'components/VibeFinder.tsx',
     'lib/venuesData.ts',
-    'public/llms.txt',
-    'public/llms-full.txt',
+    'lib/llms/llmsCurated.ts',
   ];
   for (const rel of filesToCheck) {
     const content = fs.readFileSync(path.join(REPO_ROOT, rel), 'utf8');
