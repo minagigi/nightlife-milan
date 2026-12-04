@@ -5,6 +5,8 @@ import { MessageCircle, Ticket } from 'lucide-react';
 import EventCoverHero from '@/components/EventCoverHero';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import Terrazza21BookingNotice from '@/components/Terrazza21BookingNotice';
+import SuperGListinoSection from '@/components/SuperGListinoSection';
+import { getSuperGListinoCopy35, getSuperGListinoVenueId } from '@/lib/superGListini';
 import EventVenueSection from '@/components/EventVenueSection';
 import CuratedSpecialEvents from '@/components/CuratedSpecialEvents';
 import EventMoneyPillarsStrip from '@/components/EventMoneyPillarsStrip';
@@ -51,6 +53,7 @@ export default async function OctoberEventPage({
 }) {
   const copy = applyTerrazza21Copy(await readOctoberEventCopy(event, locale), event, locale);
   const isTerrazza21 = isTerrazza21RegularNight(event);
+  const superGListinoVenueId = getSuperGListinoVenueId(event.venue.id);
   const hub = getOctoberHubCopy(locale);
   const prefix = localePrefix(locale);
   const date = formatOctoberEventDate(locale, event.startISO);
@@ -160,6 +163,9 @@ export default async function OctoberEventPage({
     ? justmePage.primaryH3
     : [
         { id: 'october-booking', heading: copy.headings.booking },
+        ...(superGListinoVenueId
+          ? [{ id: 'listino-super-g', heading: getSuperGListinoCopy35(locale).heading.replace('{venue}', event.venue.name) }]
+          : []),
         { id: 'october-overview', heading: copy.headings.overview },
         ...copy.sections.slice(0, 2).map((sec, idx) => ({
           id: `october-section-${idx}`,
@@ -434,6 +440,15 @@ export default async function OctoberEventPage({
               ) : null}
             </div>
           </section>
+
+          {superGListinoVenueId ? (
+            <SuperGListinoSection
+              locale={locale}
+              listinoVenueId={superGListinoVenueId}
+              venueName={event.venue.name}
+              bookingHref={inquiry}
+            />
+          ) : null}
 
           {/* CAPITOLO 03 — CHAMPAGNE #EAE3D5: Guida alla Serata, Format & Dettagli */}
           <section

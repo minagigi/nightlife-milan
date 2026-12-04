@@ -86,6 +86,13 @@ const DATED_ALPINE_VENUE_META: Readonly<
     altitudeBadge: '1.224 m',
     fallbackPriceBadge: '40 €',
   },
+  'v-super-g-courmayeur': {
+    cluster: 'courmayeur',
+    city: 'Courmayeur',
+    province: 'AO',
+    altitudeBadge: '1.704 m',
+    fallbackPriceBadge: 'Après-ski',
+  },
   'v-super-g-campiglio': {
     cluster: 'campiglio',
     city: 'Madonna di Campiglio',

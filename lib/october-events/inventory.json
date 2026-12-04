@@ -27362,6 +27362,208 @@
       "sourceUrl": "https://nightlifemilan.com/events/singing-lunch-meraviglioso-cortina-2026-12-05"
     },
     {
+      "id": "superg-xceed-241431",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Aperol Orange Wave presents Vida Loca",
+      "shortName": "Vida Loca",
+      "startISO": "2026-12-05T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-05T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-vida-loca-05-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Aperol Orange Wave presents Vida Loca · Super G Courmayeur · 05/12/2026",
+        "bytes": 165350,
+        "sha256": "d9dbc7a7b509938f7411ae3bb51472167c1ff4fa30ef955af4b9c0a78f4707f4"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Vida Loca"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 20,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 40,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "3RD RELEASE | Super G Après-ski",
+          "price": 60,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 241431,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/vida-loca-super-g-courmayeur-2026-12-05"
+    },
+    {
+      "id": "superg-xceed-241476",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Tonicx presents Il Pagante",
+      "shortName": "Il Pagante",
+      "startISO": "2026-12-05T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-05T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-il-pagante-05-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Tonicx presents Il Pagante · Super G Campiglio · 05/12/2026",
+        "bytes": 178610,
+        "sha256": "c83608a0db3e615d8d9973c807d4e0d9793eeaa1951ba3fcd848ed45f19cd2f5"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Il Pagante"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 28,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G - Après-ski",
+          "price": 53,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "3RD RELEASE | Super G - Après-ski",
+          "price": 68,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 241476,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-campiglio-2026-12-05"
+    },
+    {
+      "id": "superg-xceed-246029",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "House Of Peroni Nastro Azzurro presents Vida Loca",
+      "shortName": "Vida Loca",
+      "startISO": "2026-12-05T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-05T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-vida-loca-05-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "House Of Peroni Nastro Azzurro presents Vida Loca · Super G Cortina · 05/12/2026",
+        "bytes": 140114,
+        "sha256": "eede4c3c85aa137b6fb1aaaf5fe003a23293ef0e7f094c1f7a654da13f802856"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Vida Loca"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 25,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 246029,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/vida-loca-super-g-cortina-2026-12-05"
+    },
+    {
       "id": "bobino-20261205",
       "sourceUrl": "https://bobino.it/eventi/",
       "sourceScope": "dated-calendar",
@@ -29594,6 +29796,71 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
+      "id": "superg-xceed-252183",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Ciuffo DJ & Frankie P. DJ",
+      "shortName": "Ciuffo DJ & Frankie P. DJ",
+      "startISO": "2026-12-05T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2026-12-06T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-ciuffo-dj-frankie-p-dj-05-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Ciuffo DJ & Frankie P. DJ · Zangola Club Campiglio · 05/12/2026",
+        "bytes": 108422,
+        "sha256": "b2f6bd4f5cab14dd259ae1eb9c068edcc42a09e3b42da579e18b4c0454458b3e"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Ciuffo DJ & Frankie P. DJ"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 252183,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/ciuffo-dj-frankie-p-dj-zangola-club-campiglio-2026-12-05"
+    },
+    {
       "id": "axel-meraviglioso-crt-lunch-20261206",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -29645,6 +29912,215 @@
       ],
       "provenance": "Official Winter 2026/2027 Meraviglioso Cortina Flyer & Alta Quota Menu",
       "sourceUrl": "https://nightlifemilan.com/events/singing-lunch-meraviglioso-cortina-2026-12-06"
+    },
+    {
+      "id": "superg-xceed-241432",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "House Of Peroni Nastro Azzurro presents Il Pagante",
+      "shortName": "Il Pagante",
+      "startISO": "2026-12-06T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-06T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-il-pagante-06-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "House Of Peroni Nastro Azzurro presents Il Pagante · Super G Courmayeur · 06/12/2026",
+        "bytes": 179860,
+        "sha256": "86dffed2f824c0c427c3c2cc13487fa73c0eb8edceee373855a27561ab1d9ecc"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Il Pagante"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 40,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 60,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "3RD RELEASE | Super G Après-ski",
+          "price": 80,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 241432,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-courmayeur-2026-12-06"
+    },
+    {
+      "id": "superg-xceed-241477",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Aperol Orange Wave presents Ralf & Andrea Oliva",
+      "shortName": "Ralf & Andrea Oliva",
+      "startISO": "2026-12-06T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-06T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-ralf-andrea-oliva-06-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Aperol Orange Wave presents Ralf & Andrea Oliva · Super G Campiglio · 06/12/2026",
+        "bytes": 172120,
+        "sha256": "4767f8fe86b57fa32687f5a3d7efc7bef321b8ba3e0d5c2b83d7fe12aa909931"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Ralf & Andrea Oliva"
+        }
+      ],
+      "offers": [
+        {
+          "name": "EARLY ENTRY | Super G - Après-ski",
+          "price": 8,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 28,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 241477,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/ralf-andrea-oliva-super-g-campiglio-2026-12-06"
+    },
+    {
+      "id": "superg-xceed-246030",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Après-Ski Generation presents Benja",
+      "shortName": "Benja",
+      "startISO": "2026-12-06T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-06T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-benja-06-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Après-Ski Generation presents Benja · Super G Cortina · 06/12/2026",
+        "bytes": 262734,
+        "sha256": "de162b68af02a3ab2d9bed05aff512cf3949d937c4ff67de81d1f3626e5b002c"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Benja"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 5,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G - Après-ski",
+          "price": 25,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "3RD RELEASE | Super G - Après-ski",
+          "price": 45,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 246030,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/benja-super-g-cortina-2026-12-06"
     },
     {
       "id": "bobino-20261206",
@@ -30606,6 +31082,71 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
+      "id": "superg-xceed-252188",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Sante Sansone",
+      "shortName": "Sante Sansone",
+      "startISO": "2026-12-06T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2026-12-07T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-sante-sansone-06-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Sante Sansone · Zangola Club Campiglio · 06/12/2026",
+        "bytes": 76312,
+        "sha256": "4f18a2744010e0a632a2004119161a82f893349d28cc61abe7c4b41f35afe8ff"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Sante Sansone"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 252188,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/sante-sansone-zangola-club-campiglio-2026-12-06"
+    },
+    {
       "id": "axel-meraviglioso-crt-lunch-20261207",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -30657,6 +31198,187 @@
       ],
       "provenance": "Official Winter 2026/2027 Meraviglioso Cortina Flyer & Alta Quota Menu",
       "sourceUrl": "https://nightlifemilan.com/events/singing-lunch-meraviglioso-cortina-2026-12-07"
+    },
+    {
+      "id": "superg-xceed-241433",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Warm Up presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2026-12-07T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-07T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-mazay-07-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Warm Up presents Mazay · Super G Courmayeur · 07/12/2026",
+        "bytes": 123136,
+        "sha256": "37d688e4affbc33188d21caba81b3d98e7b370f5f108354bae2fa7ed65caffc9"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 20,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 40,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 241433,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-courmayeur-2026-12-07"
+    },
+    {
+      "id": "superg-xceed-241479",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Ernia · Gifted By Ploom",
+      "shortName": "Ernia",
+      "startISO": "2026-12-07T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-07T19:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-ernia-07-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Ernia · Gifted By Ploom · Super G Campiglio · 07/12/2026",
+        "bytes": 145510,
+        "sha256": "f42e40966ed5e8132aa0ea58448de2dcbc93c90ce978466e4b1e4be217d61592"
+      },
+      "age": "18+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Ernia"
+        }
+      ],
+      "offers": [
+        {
+          "name": "FREE ENTRY gifted by PLOOM || ERNIA @Super G",
+          "price": 0,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 241479,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/ernia-super-g-campiglio-2026-12-07"
+    },
+    {
+      "id": "superg-xceed-246031",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Black & White presents Ralf",
+      "shortName": "Ralf",
+      "startISO": "2026-12-07T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-07T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-ralf-07-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Black & White presents Ralf · Super G Cortina · 07/12/2026",
+        "bytes": 116674,
+        "sha256": "07041368303bd3fcbbccb4e48b04ec1259a3f2260148208fcc4d3653bcd8c65f"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Ralf"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 25,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 246031,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/ralf-super-g-cortina-2026-12-07"
     },
     {
       "id": "bobino-20261207",
@@ -32104,6 +32826,71 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
+      "id": "superg-xceed-252190",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "F**k Summer presents Bollo DJ",
+      "shortName": "Bollo DJ",
+      "startISO": "2026-12-07T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2026-12-08T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-bollo-dj-07-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "F**k Summer presents Bollo DJ · Zangola Club Campiglio · 07/12/2026",
+        "bytes": 87338,
+        "sha256": "a78582fa05a0c06d22c00e19d0e03a4a0949ff0965cf37aac34c99c808f2f4e3"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Bollo DJ"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 252190,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/bollo-dj-zangola-club-campiglio-2026-12-07"
+    },
+    {
       "id": "alessandro-superg-crt-dec-20261208",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -32173,6 +32960,64 @@
       },
       "imageKind": "programme-artwork",
       "sourceUrl": "https://nightlifemilan.com/events/apres-ski-dicembre-super-g-cortina-2026-12-08"
+    },
+    {
+      "id": "superg-xceed-251208",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "KIS presents Fonti",
+      "shortName": "Fonti",
+      "startISO": "2026-12-08T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-08T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-fonti-08-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "KIS presents Fonti · Super G Cortina · 08/12/2026",
+        "bytes": 262706,
+        "sha256": "24552b25671c923d0b035d0c32e7eb0cecae52c64b906c09854b7492d909b672"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Fonti"
+        }
+      ],
+      "offers": [
+        {
+          "name": "FREE ENTRY @Super G",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251208,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/fonti-super-g-cortina-2026-12-08"
     },
     {
       "id": "voya-20261208",
@@ -35543,6 +36388,64 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
+      "id": "superg-xceed-251209",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "24AURAS presents Call Me Aura",
+      "shortName": "Call Me Aura",
+      "startISO": "2026-12-12T14:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "14:30",
+      "endISO": "2026-12-12T17:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-call-me-aura-12-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "24AURAS presents Call Me Aura · Super G Cortina · 12/12/2026",
+        "bytes": 178214,
+        "sha256": "4952c8f1baabe3a788fe7c2c002ec1abb6dda7f26e05dda5593bec1e5c1eccf1"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Call Me Aura"
+        }
+      ],
+      "offers": [
+        {
+          "name": "EARLY BIRD - FREE ENTRY @Super G",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251209,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/call-me-aura-super-g-cortina-2026-12-12"
+    },
+    {
       "id": "alessandro-superg-mdc-dec-20261212",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -35616,6 +36519,136 @@
       },
       "imageKind": "programme-artwork",
       "sourceUrl": "https://nightlifemilan.com/events/apres-ski-dicembre-super-g-campiglio-2026-12-12"
+    },
+    {
+      "id": "superg-xceed-251133",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Tonicx presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2026-12-12T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-12T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-mazay-12-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Tonicx presents Mazay · Super G Courmayeur · 12/12/2026",
+        "bytes": 166080,
+        "sha256": "1d5d64dff478dac82f36d1bc7c21d37c35e04b89a8470140627e6de939eb5be3"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251133,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-courmayeur-2026-12-12"
+    },
+    {
+      "id": "superg-xceed-241480",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "24AURAS presents Twish",
+      "shortName": "Twish",
+      "startISO": "2026-12-12T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-12T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-twish-12-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "24AURAS presents Twish · Super G Campiglio · 12/12/2026",
+        "bytes": 126714,
+        "sha256": "69e5f6820d0690c15aa41d4be34055894f6e4938af9c1ddc4756ddef47474d0d"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Twish"
+        }
+      ],
+      "offers": [
+        {
+          "name": "EARLY ENTRY | Super G - Après-ski",
+          "price": 2,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 241480,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/twish-super-g-campiglio-2026-12-12"
     },
     {
       "id": "bobino-20261212",
@@ -37490,6 +38523,130 @@
       "provenance": "https://tocqueville13.club/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
       "halloween": false,
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
+    },
+    {
+      "id": "superg-xceed-253445",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Alessio Sisani",
+      "shortName": "Alessio Sisani",
+      "startISO": "2026-12-12T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2026-12-13T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-alessio-sisani-12-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Alessio Sisani · Zangola Club Campiglio · 12/12/2026",
+        "bytes": 76264,
+        "sha256": "77f863b6510c40c18b1d6574eb310ce8d495544fff77f1338053ad0025382f6a"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Alessio Sisani"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 2,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253445,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/alessio-sisani-zangola-club-campiglio-2026-12-12"
+    },
+    {
+      "id": "superg-xceed-251210",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Après-Ski Generation",
+      "shortName": "Après-Ski Generation",
+      "startISO": "2026-12-13T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-13T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-apres-ski-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Après-Ski Generation · Super G Cortina · 13/12/2026",
+        "bytes": 192126,
+        "sha256": "dcfb0e9a932121432c64ae94a1cd9269926385a37b447bda66f28f0f7822c90b"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Après-Ski Generation"
+        }
+      ],
+      "offers": [
+        {
+          "name": "FREE ENTRY @Super G",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251210,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/apres-ski-generation-super-g-cortina-2026-12-13",
+      "imageKind": "programme-artwork"
     },
     {
       "id": "bobino-20261213",
@@ -40160,6 +41317,64 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
+      "id": "superg-xceed-251452",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "24AURAS presents Magh & Gino Lanzafame",
+      "shortName": "Magh & Gino Lanzafame",
+      "startISO": "2026-12-18T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-18T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-magh-gino-lanzafame-18-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "24AURAS presents Magh & Gino Lanzafame · Super G Cortina · 18/12/2026",
+        "bytes": 191976,
+        "sha256": "896cad317a28f030d67702cf5b2a00ecf4be9553b10ee2f4128acb7dfc4475dc"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Magh & Gino Lanzafame"
+        }
+      ],
+      "offers": [
+        {
+          "name": "FREE ENTRY @Super G",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251452,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/magh-gino-lanzafame-super-g-cortina-2026-12-18"
+    },
+    {
       "id": "bobino-20261218",
       "sourceUrl": "https://bobino.it/eventi/",
       "sourceScope": "dated-calendar",
@@ -41594,11 +42809,11 @@
       "affiliateStatus": "unavailable",
       "officialName": "Bresh DJ Set · Après-Ski Madonna di Campiglio",
       "shortName": "Bresh Après-Ski",
-      "startISO": "2026-12-19T15:30:00+01:00",
+      "startISO": "2026-12-19T15:00:00+01:00",
       "startTimeKnown": true,
       "timeKind": "doors",
-      "doorTime": "15:30",
-      "endISO": "2026-12-19T20:00:00+01:00",
+      "doorTime": "15:00",
+      "endISO": "2026-12-19T19:00:00+01:00",
       "venue": {
         "id": "v-super-g-campiglio",
         "name": "Super G Campiglio",
@@ -41631,9 +42846,149 @@
           "name": "Bresh"
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "name": "EARLY ENTRY | Super G - Après-ski",
+          "price": 2,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
-      "sourceUrl": "https://nightlifemilan.com/events/bresh-apres-ski-super-g-campiglio-2026-12-19"
+      "sourceUrl": "https://nightlifemilan.com/events/bresh-apres-ski-super-g-campiglio-2026-12-19",
+      "xceedEventId": 251162,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+    },
+    {
+      "id": "superg-xceed-251134",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "24AURAS presents Call Me Aura",
+      "shortName": "Call Me Aura",
+      "startISO": "2026-12-19T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-19T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-call-me-aura-19-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "24AURAS presents Call Me Aura · Super G Courmayeur · 19/12/2026",
+        "bytes": 162776,
+        "sha256": "e8b3b873a67882c7dbbee600026a1f110e498749de547cb3c4ca25200f0c3fca"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Call Me Aura"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251134,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/call-me-aura-super-g-courmayeur-2026-12-19"
+    },
+    {
+      "id": "superg-xceed-251211",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Tonicx presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2026-12-19T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-19T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-mazay-19-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Tonicx presents Mazay · Super G Cortina · 19/12/2026",
+        "bytes": 158942,
+        "sha256": "4a5a824965c5f0001455df0c35eaf3b2fa632ed44dcbcae231e2c261f23e3294"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 5,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251211,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-cortina-2026-12-19"
     },
     {
       "id": "bobino-20261219",
@@ -43189,6 +44544,130 @@
       "provenance": "https://tocqueville13.club/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
       "halloween": false,
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
+    },
+    {
+      "id": "superg-xceed-253446",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2026-12-19T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2026-12-20T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-mazay-19-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Mazay · Zangola Club Campiglio · 19/12/2026",
+        "bytes": 78808,
+        "sha256": "5f6d07789fc3e4f4a7044d8f0969db01031b540dd6bdf521018f2c05533d4c4a"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 2,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253446,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-zangola-club-campiglio-2026-12-19"
+    },
+    {
+      "id": "superg-xceed-251212",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Après-Ski Generation",
+      "shortName": "Après-Ski Generation",
+      "startISO": "2026-12-20T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-20T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-apres-ski-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Après-Ski Generation · Super G Cortina · 20/12/2026",
+        "bytes": 192126,
+        "sha256": "dcfb0e9a932121432c64ae94a1cd9269926385a37b447bda66f28f0f7822c90b"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Après-Ski Generation"
+        }
+      ],
+      "offers": [
+        {
+          "name": "FREE ENTRY @Super G",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251212,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/apres-ski-generation-super-g-cortina-2026-12-20",
+      "imageKind": "programme-artwork"
     },
     {
       "id": "bobino-20261220",
@@ -47582,6 +49061,181 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
+      "id": "superg-xceed-251241",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Black & White presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2026-12-26T15:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:00",
+      "endISO": "2026-12-26T19:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-mazay-26-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Black & White presents Mazay · Super G Campiglio · 26/12/2026",
+        "bytes": 153292,
+        "sha256": "f946b493f4af09131292870c7a9ae5c331b24e2e0edac9e403fbe28e7e1bedd4"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "FREE ENTRY || Après-ski @Super G",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251241,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-campiglio-2026-12-26"
+    },
+    {
+      "id": "superg-xceed-251135",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "24AURAS presents Call Me Aura",
+      "shortName": "Call Me Aura",
+      "startISO": "2026-12-26T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-26T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-call-me-aura-26-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "24AURAS presents Call Me Aura · Super G Courmayeur · 26/12/2026",
+        "bytes": 131380,
+        "sha256": "4e31c13dd4f9ab68886404435b5f3e2d4aeedc83e1c3cbbdc2faddd5ced8e36c"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Call Me Aura"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251135,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/call-me-aura-super-g-courmayeur-2026-12-26"
+    },
+    {
+      "id": "superg-xceed-251218",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Après-Ski Generation",
+      "shortName": "Après-Ski Generation",
+      "startISO": "2026-12-26T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-26T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-apres-ski-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Après-Ski Generation · Super G Cortina · 26/12/2026",
+        "bytes": 192126,
+        "sha256": "dcfb0e9a932121432c64ae94a1cd9269926385a37b447bda66f28f0f7822c90b"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Après-Ski Generation"
+        }
+      ],
+      "offers": [
+        {
+          "name": "FREE ENTRY @Super G",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251218,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/apres-ski-generation-super-g-cortina-2026-12-26",
+      "imageKind": "programme-artwork"
+    },
+    {
       "id": "bobino-20261226",
       "sourceUrl": "https://bobino.it/eventi/",
       "sourceScope": "dated-calendar",
@@ -49063,6 +50717,71 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
+      "id": "superg-xceed-253450",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2026-12-26T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2026-12-27T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-mazay-26-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Mazay · Zangola Club Campiglio · 26/12/2026",
+        "bytes": 79224,
+        "sha256": "ba15b3393c81aea3bc42629b4bf7ffec341ef87efb07d08ecf42ae68e8a7e93c"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 2,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 800,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253450,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-zangola-club-campiglio-2026-12-26"
+    },
+    {
       "id": "alessandro-superg-crt-pagante-20261227",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -49073,7 +50792,7 @@
       "startTimeKnown": true,
       "timeKind": "doors",
       "doorTime": "15:30",
-      "endISO": "2026-12-27T20:00:00+01:00",
+      "endISO": "2026-12-27T18:30:00+01:00",
       "venue": {
         "id": "v-super-g-cortina",
         "name": "Super G Cortina",
@@ -49106,9 +50825,33 @@
           "name": "Il Pagante"
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 25,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G - Après-ski",
+          "price": 45,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "3D RELEASE | Super G - Après-ski",
+          "price": 65,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        }
+      ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
-      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-cortina-2026-12-27"
+      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-cortina-2026-12-27",
+      "xceedEventId": 251215,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
     },
     {
       "id": "alessandro-superg-mdc-alicante-20261227",
@@ -49121,7 +50864,7 @@
       "startTimeKnown": true,
       "timeKind": "doors",
       "doorTime": "15:30",
-      "endISO": "2026-12-27T20:00:00+01:00",
+      "endISO": "2026-12-27T18:30:00+01:00",
       "venue": {
         "id": "v-super-g-campiglio",
         "name": "Super G Campiglio",
@@ -49154,9 +50897,84 @@
           "name": "Ilario Alicante"
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 28,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
-      "sourceUrl": "https://nightlifemilan.com/events/ilario-alicante-super-g-campiglio-2026-12-27"
+      "sourceUrl": "https://nightlifemilan.com/events/ilario-alicante-super-g-campiglio-2026-12-27",
+      "xceedEventId": 251163,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+    },
+    {
+      "id": "superg-xceed-251137",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Black & White presents Bresh",
+      "shortName": "Bresh",
+      "startISO": "2026-12-27T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-27T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-bresh-27-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Black & White presents Bresh · Super G Courmayeur · 27/12/2026",
+        "bytes": 121956,
+        "sha256": "f187ec831dc0988c3e01a5fe21aa46172460840c1098567fd4c04c9e191f3df6"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Bresh"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 20,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 40,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251137,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/bresh-super-g-courmayeur-2026-12-27"
     },
     {
       "id": "bobino-20261227",
@@ -49918,6 +51736,71 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
+      "id": "superg-xceed-253451",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Toy Tonics",
+      "shortName": "Toy Tonics",
+      "startISO": "2026-12-27T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2026-12-28T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-toy-tonics-27-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Toy Tonics · Zangola Club Campiglio · 27/12/2026",
+        "bytes": 96240,
+        "sha256": "b03ba882366569ccd4e0bc45f1ec41db0263626b91fadd5e488692a2088664f3"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Toy Tonics"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253451,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/toy-tonics-zangola-club-campiglio-2026-12-27"
+    },
+    {
       "id": "alessandro-superg-mdc-pagante-20261228",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -49928,7 +51811,7 @@
       "startTimeKnown": true,
       "timeKind": "doors",
       "doorTime": "15:30",
-      "endISO": "2026-12-28T20:00:00+01:00",
+      "endISO": "2026-12-28T18:30:00+01:00",
       "venue": {
         "id": "v-super-g-campiglio",
         "name": "Super G Campiglio",
@@ -49961,9 +51844,142 @@
           "name": "Il Pagante"
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 28,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
-      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-campiglio-2026-12-28"
+      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-campiglio-2026-12-28",
+      "xceedEventId": 251164,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+    },
+    {
+      "id": "superg-xceed-251143",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Aperol Orange Wave presents Matrix",
+      "shortName": "Matrix",
+      "startISO": "2026-12-28T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-28T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-matrix-28-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Aperol Orange Wave presents Matrix · Super G Courmayeur · 28/12/2026",
+        "bytes": 115142,
+        "sha256": "54186fbcf1434fcf5b9e1cc72756262de3f2bca5bffe68193a2e29507866a666"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Matrix"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 20,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 40,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251143,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/matrix-super-g-courmayeur-2026-12-28"
+    },
+    {
+      "id": "superg-xceed-251216",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Warm Up presents Toy Tonics",
+      "shortName": "Toy Tonics",
+      "startISO": "2026-12-28T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-28T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-toy-tonics-28-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Warm Up presents Toy Tonics · Super G Cortina · 28/12/2026",
+        "bytes": 170316,
+        "sha256": "f117aec0f764f6459653e3b0f6577538f350207b31dae8721767f741844f87fa"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Toy Tonics"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 25,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251216,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/toy-tonics-super-g-cortina-2026-12-28"
     },
     {
       "id": "251351",
@@ -50147,6 +52163,252 @@
       ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
       "sourceUrl": "https://nightlifemilan.com/events/xclsv-diivas-the-box-courmayeur-2026-12-28"
+    },
+    {
+      "id": "superg-xceed-253452",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Club Splendore",
+      "shortName": "Club Splendore",
+      "startISO": "2026-12-28T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2026-12-29T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-club-splendore-28-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Club Splendore · Zangola Club Campiglio · 28/12/2026",
+        "bytes": 114278,
+        "sha256": "90e5d7758d90c14a36a871a1f750b559739c1123e633b873f0a4b640d65f52c1"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Club Splendore"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253452,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/club-splendore-zangola-club-campiglio-2026-12-28"
+    },
+    {
+      "id": "superg-xceed-251145",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "The House Of Peroni Nastro Azzurro presents A-Clark & Vinny",
+      "shortName": "A-Clark & Vinny",
+      "startISO": "2026-12-29T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-29T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-a-clark-vinny-29-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "The House Of Peroni Nastro Azzurro presents A-Clark & Vinny · Super G Courmayeur · 29/12/2026",
+        "bytes": 220844,
+        "sha256": "257063ccfdbe1d36bfe40b373408ef26033e87b82e55437124f4a674ec412916"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "A-Clark & Vinny"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251145,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/a-clark-vinny-super-g-courmayeur-2026-12-29"
+    },
+    {
+      "id": "superg-xceed-251174",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Aperol Orange Wave presents Kybba",
+      "shortName": "Kybba",
+      "startISO": "2026-12-29T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-29T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-kybba-29-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Aperol Orange Wave presents Kybba · Super G Campiglio · 29/12/2026",
+        "bytes": 221674,
+        "sha256": "326c2dda0a9640b415f561a9941d5f1fa75e4f969bb0aa45cab89860c8509c77"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Kybba"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 28,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251174,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/kybba-super-g-campiglio-2026-12-29"
+    },
+    {
+      "id": "superg-xceed-251219",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Winterland presents Ludwig",
+      "shortName": "Ludwig",
+      "startISO": "2026-12-29T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-29T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-ludwig-29-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Winterland presents Ludwig · Super G Cortina · 29/12/2026",
+        "bytes": 164830,
+        "sha256": "9e791fcf4f6869621ecae6d6f46b83bf1e9cb85f0c2d0c4f7db8c0f59a62ad0d"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Ludwig"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 25,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G - Après-ski",
+          "price": 45,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251219,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/ludwig-super-g-cortina-2026-12-29"
     },
     {
       "id": "voya-20261229",
@@ -50673,6 +52935,259 @@
       "provenance": "https://nightlifemilan.com/clubs/play-club · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
       "halloween": false,
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
+    },
+    {
+      "id": "superg-xceed-253453",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Twish",
+      "shortName": "Twish",
+      "startISO": "2026-12-29T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2026-12-30T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-twish-29-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Twish · Zangola Club Campiglio · 29/12/2026",
+        "bytes": 78710,
+        "sha256": "dac9fe00475d050e35716e6c2b2db8161e6bbd3e97565eca03549e66b3b1cce2"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Twish"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253453,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/twish-zangola-club-campiglio-2026-12-29"
+    },
+    {
+      "id": "superg-xceed-251146",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Black & White presents Room9",
+      "shortName": "Room9",
+      "startISO": "2026-12-30T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-30T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-room9-30-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Black & White presents Room9 · Super G Courmayeur · 30/12/2026",
+        "bytes": 100972,
+        "sha256": "cbe2590149cbe7ababc061e185405fd947ae5663d4ed3a7ec60410a0af9ab33f"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Room9"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 20,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 40,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251146,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/room9-super-g-courmayeur-2026-12-30"
+    },
+    {
+      "id": "superg-xceed-251176",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Aperol Orange Wave presents Matrix",
+      "shortName": "Matrix",
+      "startISO": "2026-12-30T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-30T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-matrix-30-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Aperol Orange Wave presents Matrix · Super G Campiglio · 30/12/2026",
+        "bytes": 118112,
+        "sha256": "fecf9b87517ae1dd820fcbb19c4c16cfef3a53b7490cadeb041de84858c36fef"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Matrix"
+        }
+      ],
+      "offers": [
+        {
+          "name": "EARLY ENTRY | Super G - Après-ski",
+          "price": 2,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251176,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/matrix-super-g-campiglio-2026-12-30"
+    },
+    {
+      "id": "superg-xceed-251220",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Black & White presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2026-12-30T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-30T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-mazay-30-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Black & White presents Mazay · Super G Cortina · 30/12/2026",
+        "bytes": 130938,
+        "sha256": "1542955b42b296e35beb6227e21fe91911c1658e450df8deb591fd56cf883d79"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 25,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251220,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-cortina-2026-12-30"
     },
     {
       "id": "incantami-signorvino-2026-12-30",
@@ -51332,6 +53847,71 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
+      "id": "superg-xceed-253454",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Double Clash",
+      "shortName": "Double Clash",
+      "startISO": "2026-12-30T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2026-12-31T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-double-clash-30-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Double Clash · Zangola Club Campiglio · 30/12/2026",
+        "bytes": 98738,
+        "sha256": "f9a72c558eede899dd0e0198fcb9531d3779f41c2d99e6d176f8ec183262fe59"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Double Clash"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253454,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/double-clash-zangola-club-campiglio-2026-12-30"
+    },
+    {
       "id": "alessandro-superg-crt-aura-20261231",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -51342,7 +53922,7 @@
       "startTimeKnown": true,
       "timeKind": "doors",
       "doorTime": "15:30",
-      "endISO": "2026-12-31T19:30:00+01:00",
+      "endISO": "2026-12-31T18:30:00+01:00",
       "venue": {
         "id": "v-super-g-cortina",
         "name": "Super G Cortina",
@@ -51375,9 +53955,19 @@
           "name": "Call Me Aura"
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 25,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
-      "sourceUrl": "https://nightlifemilan.com/events/call-me-aura-super-g-cortina-2026-12-31"
+      "sourceUrl": "https://nightlifemilan.com/events/call-me-aura-super-g-cortina-2026-12-31",
+      "xceedEventId": 251221,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
     },
     {
       "id": "alessandro-superg-mdc-vidaloca-20261231",
@@ -51390,7 +53980,7 @@
       "startTimeKnown": true,
       "timeKind": "doors",
       "doorTime": "15:30",
-      "endISO": "2026-12-31T19:30:00+01:00",
+      "endISO": "2026-12-31T18:30:00+01:00",
       "venue": {
         "id": "v-super-g-campiglio",
         "name": "Super G Campiglio",
@@ -51424,9 +54014,98 @@
           "name": "Vidaloca"
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "name": "EARLY ENTRY | Super G - Après-ski",
+          "price": 2,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
-      "sourceUrl": "https://nightlifemilan.com/events/vidaloca-apres-ski-super-g-campiglio-2026-12-31"
+      "sourceUrl": "https://nightlifemilan.com/events/vidaloca-apres-ski-super-g-campiglio-2026-12-31",
+      "xceedEventId": 251177,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+    },
+    {
+      "id": "superg-xceed-251147",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Aperol Orange Wave presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2026-12-31T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-31T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-mazay-31-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Aperol Orange Wave presents Mazay · Super G Courmayeur · 31/12/2026",
+        "bytes": 144120,
+        "sha256": "09fc2b951f001203a398703c1223f38b6717f2cb88a1c4c300039f78ed148b70"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 20,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 40,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "3RD RELEASE | Super G Après-ski",
+          "price": 60,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251147,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-courmayeur-2026-12-31"
     },
     {
       "id": "248439",
@@ -51766,6 +54445,64 @@
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
     },
     {
+      "id": "superg-xceed-244898",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "New Year's Eve Night Après-Ski",
+      "shortName": "New Year's Eve Night Après-Ski",
+      "startISO": "2026-12-31T22:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "22:30",
+      "endISO": "2027-01-01T02:00:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-new-year-s-eve-night-apres-ski-31-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "New Year's Eve Night Après-Ski · Super G Courmayeur · 31/12/2026",
+        "bytes": 141844,
+        "sha256": "c3e431a7cdbf7f39150bcc68649eb3d6524bf6e7e2788f6b3752ba79ec0abaf3"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "New Year's Eve Night Après-Ski"
+        }
+      ],
+      "offers": [
+        {
+          "name": "NEW YEAR'S EVE | Night Après-ski",
+          "price": 185,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 244898,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/new-year-s-eve-night-apres-ski-super-g-courmayeur-2026-12-31"
+    },
+    {
       "id": "247797",
       "sourceUrl": "https://xceed.me/en/milano/event/perreo-xl-new-years-eve-1/247797",
       "affiliateUrl": null,
@@ -52103,6 +54840,71 @@
       "shortName": "The Midnight Ball"
     },
     {
+      "id": "superg-xceed-244899",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "New Year's Eve presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2026-12-31T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2027-01-01T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-mazay-31-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "New Year's Eve presents Mazay · Zangola Club Campiglio · 31/12/2026",
+        "bytes": 108500,
+        "sha256": "e76f6ea80850acf55a6f4b1cb17bb501c884e7acbfbbd656c780ac5268fbe275"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "NEW YEAR'S EVE @ZANGOLA",
+          "price": 90,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 2000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 244899,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-zangola-club-campiglio-2026-12-31"
+    },
+    {
       "id": "alessandro-superg-crt-jan-20270101",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -52230,6 +55032,194 @@
       },
       "imageKind": "programme-artwork",
       "sourceUrl": "https://nightlifemilan.com/events/apres-ski-gennaio-super-g-campiglio-2027-01-01"
+    },
+    {
+      "id": "superg-xceed-251150",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "24AURAS presents Call Me Aura",
+      "shortName": "Call Me Aura",
+      "startISO": "2027-01-01T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-01T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-call-me-aura-01-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "24AURAS presents Call Me Aura · Super G Courmayeur · 01/01/2027",
+        "bytes": 151534,
+        "sha256": "0a996950dd2034ce95eefba195911afadcb9ff322a66ce600f231e6e79c3e53d"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Call Me Aura"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251150,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/call-me-aura-super-g-courmayeur-2027-01-01"
+    },
+    {
+      "id": "superg-xceed-251179",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "White Circus",
+      "shortName": "White Circus",
+      "startISO": "2027-01-01T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-01T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-white-circus-01-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "White Circus · Super G Campiglio · 01/01/2027",
+        "bytes": 184170,
+        "sha256": "ede4978f66917372371a44f82e9123ebcd69dbadb801f21a0f51421bd80301dd"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "White Circus"
+        }
+      ],
+      "offers": [
+        {
+          "name": "EARLY ENTRY | Super G - Après-ski",
+          "price": 2,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251179,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/white-circus-super-g-campiglio-2027-01-01"
+    },
+    {
+      "id": "superg-xceed-251222",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Aperol Orange Wave presents Vida Loca",
+      "shortName": "Vida Loca",
+      "startISO": "2027-01-01T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-01T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-vida-loca-01-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Aperol Orange Wave presents Vida Loca · Super G Cortina · 01/01/2027",
+        "bytes": 188082,
+        "sha256": "6cddc614699faaf2f190703bdb4fe3d8547aaddf1ec449cfece951671d8e9d72"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Vida Loca"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 5,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251222,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/vida-loca-super-g-cortina-2027-01-01"
     },
     {
       "id": "252700",
@@ -52398,7 +55388,7 @@
       "startTimeKnown": true,
       "timeKind": "doors",
       "doorTime": "15:30",
-      "endISO": "2027-01-02T20:00:00+01:00",
+      "endISO": "2027-01-02T18:30:00+01:00",
       "venue": {
         "id": "v-super-g-campiglio",
         "name": "Super G Campiglio",
@@ -52434,9 +55424,156 @@
           "name": "Qobra"
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 28,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
-      "sourceUrl": "https://nightlifemilan.com/events/seth-troxler-super-g-campiglio-2027-01-02"
+      "sourceUrl": "https://nightlifemilan.com/events/seth-troxler-super-g-campiglio-2027-01-02",
+      "xceedEventId": 251181,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+    },
+    {
+      "id": "superg-xceed-251151",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Aperol Orange Wave presents Voglio Tornare Negli Anni '90",
+      "shortName": "Voglio Tornare Negli Anni '90",
+      "startISO": "2027-01-02T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-02T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-voglio-tornare-negli-anni-90-02-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Aperol Orange Wave presents Voglio Tornare Negli Anni '90 · Super G Courmayeur · 02/01/2027",
+        "bytes": 238086,
+        "sha256": "992d0ed312cb645b6f30e774342ef20247e7b8d22f1e7f1b2af82a7b18bb8e0d"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Voglio Tornare Negli Anni '90"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 30,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "3RD RELEASE | Super G Après-ski",
+          "price": 50,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251151,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/voglio-tornare-negli-anni-90-super-g-courmayeur-2027-01-02"
+    },
+    {
+      "id": "superg-xceed-251223",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Black & White presents Matrix",
+      "shortName": "Matrix",
+      "startISO": "2027-01-02T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-02T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-matrix-02-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Black & White presents Matrix · Super G Cortina · 02/01/2027",
+        "bytes": 96846,
+        "sha256": "862edc8945694f7445af02648693b3bb76c6af72529bdda8c19037b6df44bfd7"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Matrix"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 5,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G - Après-ski",
+          "price": 25,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251223,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/matrix-super-g-cortina-2027-01-02"
     },
     {
       "id": "252701",
@@ -52595,6 +55732,253 @@
       "sourceUrl": "https://nightlifemilan.com/events/mamacita-the-box-courmayeur-2027-01-02"
     },
     {
+      "id": "superg-xceed-253456",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents DJ A-Ninetyfour + Andrerrated",
+      "shortName": "DJ A-Ninetyfour + Andrerrated",
+      "startISO": "2027-01-02T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2027-01-03T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-dj-a-ninetyfour-andrerrated-02-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents DJ A-Ninetyfour + Andrerrated · Zangola Club Campiglio · 02/01/2027",
+        "bytes": 93852,
+        "sha256": "870df882f8fd6b0be32484730cf9beffc1a9fd911820c3abfacb5c4a6852e81e"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "DJ A-Ninetyfour + Andrerrated"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253456,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/dj-a-ninetyfour-andrerrated-zangola-club-campiglio-2027-01-02"
+    },
+    {
+      "id": "superg-xceed-251153",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "White Party presents Giovanni Ursoleo",
+      "shortName": "Giovanni Ursoleo",
+      "startISO": "2027-01-03T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-03T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-giovanni-ursoleo-03-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "White Party presents Giovanni Ursoleo · Super G Courmayeur · 03/01/2027",
+        "bytes": 98174,
+        "sha256": "aa3e799a0009dab8baec15a56ec7e6231a15584edd8c7f0cd1eee23c14839e74"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Giovanni Ursoleo"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251153,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/giovanni-ursoleo-super-g-courmayeur-2027-01-03"
+    },
+    {
+      "id": "superg-xceed-251185",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Black & White presents Ludwig",
+      "shortName": "Ludwig",
+      "startISO": "2027-01-03T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-03T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-ludwig-03-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Black & White presents Ludwig · Super G Campiglio · 03/01/2027",
+        "bytes": 162002,
+        "sha256": "e9626d5d093e39e910df4ee284d1a40bb8e4b3ab1a24194a6ade3294993c4362"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Ludwig"
+        }
+      ],
+      "offers": [
+        {
+          "name": "EARLY ENTRY | Super G - Après-ski",
+          "price": 2,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251185,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/ludwig-super-g-campiglio-2027-01-03"
+    },
+    {
+      "id": "superg-xceed-251224",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Après-Ski Generation",
+      "shortName": "Après-Ski Generation",
+      "startISO": "2027-01-03T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-03T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-apres-ski-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Après-Ski Generation · Super G Cortina · 03/01/2027",
+        "bytes": 160314,
+        "sha256": "8c3db8ea793a2f3e06139b2469703da2fd330cf27962d289639695c14c2434ae"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Après-Ski Generation"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 5,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251224,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/apres-ski-generation-super-g-cortina-2027-01-03",
+      "imageKind": "programme-artwork"
+    },
+    {
       "id": "252702",
       "sourceUrl": "https://xceed.me/en/milano/event/sunday-night-247/252702",
       "sourceScope": "dated-calendar",
@@ -52660,6 +56044,259 @@
       ],
       "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1) · COMUNICATI & FLYER",
       "halloween": false
+    },
+    {
+      "id": "superg-xceed-253457",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Ale Maestri + Guests",
+      "shortName": "Ale Maestri + Guests",
+      "startISO": "2027-01-03T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2027-01-04T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-ale-maestri-guests-03-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Ale Maestri + Guests · Zangola Club Campiglio · 03/01/2027",
+        "bytes": 70518,
+        "sha256": "8ee479942c470708a9b717cf0c0e88093fac5d2fe70fac649124077e714df6e9"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Ale Maestri + Guests"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253457,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/ale-maestri-guests-zangola-club-campiglio-2027-01-03"
+    },
+    {
+      "id": "superg-xceed-251154",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Aperol Orange Wave presents Il Pagante",
+      "shortName": "Il Pagante",
+      "startISO": "2027-01-04T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-04T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-il-pagante-04-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Aperol Orange Wave presents Il Pagante · Super G Courmayeur · 04/01/2027",
+        "bytes": 192108,
+        "sha256": "851fadd18c34cd02789fb8f5935ad0d069f20c754abbcc85a28ff0b5a3fd65ad"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Il Pagante"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 40,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 60,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "3RD RELEASE | Super G Après-ski",
+          "price": 80,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251154,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-courmayeur-2027-01-04"
+    },
+    {
+      "id": "superg-xceed-251330",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Tonicx presents Gemelli Diversi & Voglio Tornare Negli Anni '90",
+      "shortName": "Gemelli Diversi & Anni '90",
+      "startISO": "2027-01-04T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-04T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-gemelli-diversi-anni-90-04-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Tonicx presents Gemelli Diversi & Voglio Tornare Negli Anni '90 · Super G Campiglio · 04/01/2027",
+        "bytes": 173070,
+        "sha256": "1f6d13f9ece63c2521888c1af8be95ddeb0f84ce03739d1d4ef1f7b8cedf3a63"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Gemelli Diversi & Anni '90"
+        }
+      ],
+      "offers": [
+        {
+          "name": "FREE ENTRY || Après-ski @Super G",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251330,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/gemelli-diversi-anni-90-super-g-campiglio-2027-01-04"
+    },
+    {
+      "id": "superg-xceed-251227",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Aperol Orange Wave presents A-Clark & Vinny",
+      "shortName": "A-Clark & Vinny",
+      "startISO": "2027-01-04T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-04T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-cortina",
+        "name": "Super G Cortina",
+        "address": "Rifugio Faloria, 32043 Cortina d'Ampezzo BL, IT",
+        "structuredAddress": {
+          "streetAddress": "Località Faloria",
+          "addressLocality": "Cortina d'Ampezzo",
+          "addressCountry": "IT",
+          "postalCode": "32043"
+        },
+        "latitude": 46.5332,
+        "longitude": 12.1648
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-cortina-a-clark-vinny-04-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Aperol Orange Wave presents A-Clark & Vinny · Super G Cortina · 04/01/2027",
+        "bytes": 203638,
+        "sha256": "12512ca75844c2adaba66e2b912ebbb475cfec688d74a4c2e3b5f6b407b81c27"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "A-Clark & Vinny"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 5,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251227,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/a-clark-vinny-super-g-cortina-2027-01-04"
     },
     {
       "id": "252703",
@@ -52729,6 +56366,71 @@
       "halloween": false
     },
     {
+      "id": "superg-xceed-253459",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "I'M Zangola presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2027-01-04T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2027-01-05T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-mazay-04-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "I'M Zangola presents Mazay · Zangola Club Campiglio · 04/01/2027",
+        "bytes": 76970,
+        "sha256": "96990a9c2b1fe64285344e5cbb284c552ef4d902071496157d99ad3f84a06e79"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253459,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-zangola-club-campiglio-2027-01-04"
+    },
+    {
       "id": "alessandro-superg-crt-bresh-20270105",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -52739,7 +56441,7 @@
       "startTimeKnown": true,
       "timeKind": "doors",
       "doorTime": "15:30",
-      "endISO": "2027-01-05T20:00:00+01:00",
+      "endISO": "2027-01-05T18:30:00+01:00",
       "venue": {
         "id": "v-super-g-cortina",
         "name": "Super G Cortina",
@@ -52772,9 +56474,26 @@
           "name": "Bresh"
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 5,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G - Après-ski",
+          "price": 25,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
-      "sourceUrl": "https://nightlifemilan.com/events/bresh-apres-ski-super-g-cortina-2027-01-05"
+      "sourceUrl": "https://nightlifemilan.com/events/bresh-apres-ski-super-g-cortina-2027-01-05",
+      "xceedEventId": 251230,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
     },
     {
       "id": "alessandro-superg-mdc-tedua-20270105",
@@ -52787,7 +56506,7 @@
       "startTimeKnown": true,
       "timeKind": "doors",
       "doorTime": "15:30",
-      "endISO": "2027-01-05T20:00:00+01:00",
+      "endISO": "2027-01-05T18:30:00+01:00",
       "venue": {
         "id": "v-super-g-campiglio",
         "name": "Super G Campiglio",
@@ -52820,9 +56539,77 @@
           "name": "Tedua"
         }
       ],
-      "offers": [],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
       "provenance": "Official Winter 2026/2027 Alpine Flyer & Rate Card",
-      "sourceUrl": "https://nightlifemilan.com/events/tedua-dj-set-super-g-campiglio-2027-01-05"
+      "sourceUrl": "https://nightlifemilan.com/events/tedua-dj-set-super-g-campiglio-2027-01-05",
+      "xceedEventId": 251186,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00"
+    },
+    {
+      "id": "superg-xceed-251157",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "The House Of Peroni Nastro Azzurro presents Toy Tonics",
+      "shortName": "Toy Tonics",
+      "startISO": "2027-01-05T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-05T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-toy-tonics-05-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "The House Of Peroni Nastro Azzurro presents Toy Tonics · Super G Courmayeur · 05/01/2027",
+        "bytes": 147784,
+        "sha256": "9ea3251ea3ed0adbc897518bf1350997442a2aa95db99db1d65c7970be5837e8"
+      },
+      "age": "16+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Toy Tonics"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251157,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/toy-tonics-super-g-courmayeur-2027-01-05"
     },
     {
       "id": "252737",
@@ -52890,6 +56677,71 @@
       ],
       "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1) · COMUNICATI & FLYER",
       "halloween": false
+    },
+    {
+      "id": "superg-xceed-253460",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Papeete F**k Summer presents Bollo",
+      "shortName": "Bollo",
+      "startISO": "2027-01-05T23:59:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "23:59",
+      "endISO": "2027-01-06T04:00:00+01:00",
+      "venue": {
+        "id": "v-zangola-campiglio",
+        "name": "Zangola Club Campiglio",
+        "address": "Via Nambino, 17, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Nambino, 17",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2361,
+        "longitude": 10.8318
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/zangola-campiglio-bollo-05-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Papeete F**k Summer presents Bollo · Zangola Club Campiglio · 05/01/2027",
+        "bytes": 84420,
+        "sha256": "2a425265e6cf4c74ff08670dc92b8f5554518104e3682e8b812b951260c7504b"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Bollo"
+        }
+      ],
+      "offers": [
+        {
+          "name": "STANDING ENTRANCE @ZANGOLA",
+          "price": 12,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        },
+        {
+          "name": "PRIVATE TABLE",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 253460,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/bollo-zangola-club-campiglio-2027-01-05"
     },
     {
       "id": "252704",

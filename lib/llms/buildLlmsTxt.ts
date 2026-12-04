@@ -15,6 +15,7 @@ import { CAPODANNO_EVENTS, type CapodannoEventItem } from '@/lib/capodannoEvents
 import { capodannoEventPath, capodannoCategoryPath } from '@/lib/capodanno/routes';
 import { getCapodannoPriorityRank } from '@/lib/capodanno/partnerPrioritySlugs';
 import { OCTOBER_EVENTS } from '@/lib/octoberEvents';
+import { SUPER_G_LISTINI, SUPER_G_LISTINO_CHECKED, SUPER_G_VENUES, superGListinoPlainLines } from '@/lib/superGListini';
 import { BERGAMO_BRESCIA_ACTIVE_NIGHTS, bergamoBresciaNightPath } from '@/lib/bergamo-brescia/activeNights35';
 import { AXEL_GROUP_DATED_EVENTS, axelGroupEventPath } from '@/lib/axel-group-events/events35';
 import { buildEventsSitemapEntriesAsync } from '@/lib/sitemapBuilder';
@@ -441,6 +442,41 @@ function holidaysSection(ctx: Ctx, variant: LlmsVariant): string {
   });
 }
 
+function superGSection(ctx: Ctx, variant: LlmsVariant): string {
+  return section(ctx, 'Super G après-ski (Cortina, Madonna di Campiglio, Courmayeur, Cervinia): every event and price list', () => {
+    const out: string[] = [
+      `Official 2026/27 winter line-up and venue price lists, checked ${SUPER_G_LISTINO_CHECKED}. Venue prices are the "classic" list paid at the venue and may change on guest-DJ nights and some dates. Tables, bottles and tickets booked via the WhatsApp Concierge or the site checkout: + 20% Conciergerie Service & Transaction Fees.`,
+    ];
+    for (const sv of SUPER_G_VENUES) {
+      const evs = OCTOBER_EVENTS.filter(
+        (oe) => oe.venue.id === sv.id && !oe.programmeDateRange && !isTemporarilyHiddenEventRecord(oe)
+          && Date.parse(oe.endISO || oe.startISO) >= ctx.nowMs - 6 * 3600000,
+      ).sort((a, b) => a.startISO.localeCompare(b.startISO));
+      const listino = SUPER_G_LISTINI[sv.id];
+      if (!evs.length && !listino) continue;
+      out.push('', `### ${sv.name} · ${sv.place}`);
+      if (evs.length) {
+        out.push(`Events (${evs.length}, in date order):`);
+        for (const oe of evs) {
+          const priced = oe.offers.filter((o) => o.price != null);
+          const tickets = priced.map((o) => `${oneLine(o.name)} ${eur(o.price)}${o.availability === 'sold_out' ? ' (sold out)' : ''}`).join('; ');
+          out.push(`- ${fmtDate(oe.startISO)} · ${oneLine(oe.officialName)} · ${abs(octoberEventCanonical(oe, 'en'))}${tickets ? ` · ${tickets}` : ''}`);
+        }
+      } else {
+        out.push('- No dated events published for this venue yet; tables and restaurant on request via the WhatsApp Concierge.');
+      }
+      if (listino) {
+        if (variant === 'full') {
+          out.push('Venue price list:', ...superGListinoPlainLines(sv.id));
+        } else {
+          out.push('- Full venue price list (drinks, bottles, restaurant, bar) in llms-full.txt.');
+        }
+      }
+    }
+    return out.join('\n');
+  });
+}
+
 const guideTitle = (g: Guide) => oneLine(en(g.title)).replace(GENERIC_TITLE_SUFFIX, '');
 /** Come scrubSentences, più le frasi superate dai dati (prezzi «TBA»). */
 function scrubGuide(ctx: Ctx, text: string): string {
@@ -619,6 +655,7 @@ export async function buildLlmsTxt(variant: LlmsVariant, now: Date = new Date())
     bookingSection(ctx),
     capodannoSection(ctx, variant),
     holidaysSection(ctx, variant),
+    superGSection(ctx, variant),
     eventsSection(ctx, variant, dated),
     weeklySection(ctx, variant, weekly),
     venuesSection(ctx, variant, weekly),

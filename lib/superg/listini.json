@@ -1,0 +1,3956 @@
+{
+ "v-super-g-courmayeur": [
+  {
+   "key": "apres",
+   "categories": [
+    {
+     "name": "Cocktail",
+     "items": [
+      {
+       "name": "Malfy Tonicx",
+       "price": 20
+      },
+      {
+       "name": "Malfy Gin & Lemon",
+       "price": 20
+      },
+      {
+       "name": "Malfy Rosa & Tonic",
+       "price": 20
+      },
+      {
+       "name": "Negroni",
+       "price": 20
+      },
+      {
+       "name": "Paloma",
+       "price": 20
+      },
+      {
+       "name": "Vodka Tonic",
+       "price": 20
+      },
+      {
+       "name": "Vodka Lemon",
+       "price": 20
+      },
+      {
+       "name": "Vodka Red Bull",
+       "price": 20
+      },
+      {
+       "name": "Moscow Mule",
+       "price": 20
+      },
+      {
+       "name": "Cuba Libre",
+       "price": 20
+      },
+      {
+       "name": "Aperol Spritz",
+       "price": 20
+      },
+      {
+       "name": "Campari Spritz",
+       "price": 20
+      },
+      {
+       "name": "Cynar Spritz",
+       "price": 20
+      },
+      {
+       "name": "Mondoro Hugo Spritz",
+       "price": 20
+      },
+      {
+       "name": "Santi Rosa Spritz",
+       "price": 20
+      }
+     ]
+    },
+    {
+     "name": "Mocktails",
+     "items": [
+      {
+       "name": "Wildtrak",
+       "price": 15
+      },
+      {
+       "name": "Wolftrak",
+       "price": 15
+      },
+      {
+       "name": "Molinari Paloma 00",
+       "price": 15
+      }
+     ]
+    },
+    {
+     "name": "Beer",
+     "items": [
+      {
+       "name": "Peroni Nastro Azzurro",
+       "price": 15,
+       "detail": {
+        "kind": "size",
+        "value": "0,4 L"
+       }
+      },
+      {
+       "name": "Peroni Gran Riserva Rossa",
+       "price": 15,
+       "detail": {
+        "kind": "size",
+        "value": "0,33 L"
+       }
+      },
+      {
+       "name": "Peroni 0.0",
+       "price": 15,
+       "detail": {
+        "kind": "size",
+        "value": "0,33 L"
+       }
+      },
+      {
+       "name": "Peroni Stile Capri",
+       "price": 15,
+       "detail": {
+        "kind": "size",
+        "value": "0,33 L"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Red bull",
+     "items": [
+      {
+       "name": "Red Bull e Red Bull Zero",
+       "price": 10
+      },
+      {
+       "name": "Red Bull Pink Edition Sugarfree",
+       "price": 10
+      }
+     ]
+    },
+    {
+     "name": "F.A.M.E.",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge",
+       "price": 2500,
+       "detail": {
+        "kind": "bottles10"
+       }
+      },
+      {
+       "name": "Giulio Ferrari",
+       "price": 5000,
+       "detail": {
+        "kind": "bottles10"
+       }
+      },
+      {
+       "name": "Dom Pérignon Vintage",
+       "price": 6500,
+       "detail": {
+        "kind": "bottles10"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Buckets",
+     "items": [
+      {
+       "name": "Molinari Shotski",
+       "price": 150,
+       "detail": {
+        "kind": "shots10"
+       }
+      },
+      {
+       "name": "Spirits Shotski",
+       "price": 150,
+       "detail": {
+        "kind": "shots10"
+       }
+      },
+      {
+       "name": "Aperol Spritz Bucket",
+       "price": 250,
+       "detail": {
+        "kind": "drinks10"
+       }
+      },
+      {
+       "name": "Peroni Nastro Azzurro Bucket",
+       "price": 250,
+       "detail": {
+        "kind": "drinks10"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Champagne",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge",
+       "price": 250
+      },
+      {
+       "name": "Mumm RSRV Rosé",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Blanc de Blancs",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Blanc de Noirs",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Cuvée 4.5",
+       "price": 300
+      },
+      {
+       "name": "Ruinart Blanc de Blancs",
+       "price": 450
+      },
+      {
+       "name": "Ruinart Rosé",
+       "price": 450
+      },
+      {
+       "name": "Dom Pérignon Vintage",
+       "price": 650
+      },
+      {
+       "name": "Dom Pérignon Vintage Rosé",
+       "price": 900
+      },
+      {
+       "name": "Dom Pérignon P2",
+       "price": 1000
+      },
+      {
+       "name": "Krug Grande Cuvée",
+       "price": 700
+      },
+      {
+       "name": "Krug Rosé",
+       "price": 950
+      }
+     ]
+    },
+    {
+     "name": "Champagne grandi formati",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge Magnum 1.5 L",
+       "price": 500
+      },
+      {
+       "name": "Mumm Cordon Rouge Jeroboam 3 L",
+       "price": 1000
+      },
+      {
+       "name": "Mumm RSRV Rosé Magnum 1.5 L",
+       "price": 600
+      },
+      {
+       "name": "Ruinart Blanc de Blancs Magnum 1.5 L",
+       "price": 900
+      },
+      {
+       "name": "Dom Pérignon Vintage Magnum 1.5 L",
+       "price": 1300
+      }
+     ]
+    },
+    {
+     "name": "Bollicine italiane",
+     "items": [
+      {
+       "name": "Giulio Ferrari",
+       "price": 500
+      },
+      {
+       "name": "Giulio Ferrari Magnum 1.5 L",
+       "price": 1000
+      }
+     ]
+    },
+    {
+     "name": "Rosé wine",
+     "items": [
+      {
+       "name": "Whispering Angel",
+       "price": 250
+      },
+      {
+       "name": "Whispering Angel Magnum 1.5 L",
+       "price": 500
+      },
+      {
+       "name": "Whispering Angel Jeroboam 3 L",
+       "price": 1000
+      }
+     ]
+    },
+    {
+     "name": "Gin",
+     "items": [
+      {
+       "name": "Malfy Gin Originale",
+       "price": 350,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Malfy Gin Rosa",
+       "price": 350,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Monkey 47 0.5 L",
+       "price": 450,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Vodka",
+     "items": [
+      {
+       "name": "Vodka Absolut Elyx",
+       "price": 350,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Vodka Absolut Elyx Magnum 1.5 L",
+       "price": 700,
+       "detail": {
+        "kind": "soft",
+        "n": 12
+       }
+      }
+     ]
+    },
+    {
+     "name": "Tequila",
+     "items": [
+      {
+       "name": "Tequila Codigo Blanco",
+       "price": 350,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Tequila Codigo Reposado",
+       "price": 400,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Rum",
+     "items": [
+      {
+       "name": "Bumbu Original",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Whiskey",
+     "items": [
+      {
+       "name": "Jameson Black Barrel",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Soft drinks",
+     "items": [
+      {
+       "name": "Soft Drinks",
+       "price": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "restaurant",
+   "categories": [
+    {
+     "name": "Da condividere",
+     "items": [
+      {
+       "name": "Patate fritte",
+       "price": 14
+      },
+      {
+       "name": "Vitello tonnato",
+       "price": 28
+      },
+      {
+       "name": "Tartare di manzetta",
+       "price": 28
+      },
+      {
+       "name": "Cloche Italian Food Philosophy by Ferrarini",
+       "price": 36
+      },
+      {
+       "name": "Polpette al sugo",
+       "price": 25
+      },
+      {
+       "name": "Pata Negra",
+       "price": 40
+      },
+      {
+       "name": "Calvisius Caviar Cup 30 g",
+       "price": 90
+      },
+      {
+       "name": "Calvisius Caviar Cup 50 g",
+       "price": 150
+      },
+      {
+       "name": "Calvisius Caviar Cup 100 g",
+       "price": 300
+      },
+      {
+       "name": "Calvisius Caviar Cup 250 g",
+       "price": 750
+      }
+     ]
+    },
+    {
+     "name": "Pizza",
+     "items": [
+      {
+       "name": "La Culatta",
+       "price": 34
+      },
+      {
+       "name": "La Diavola",
+       "price": 28
+      },
+      {
+       "name": "La Capricciosa",
+       "price": 32
+      }
+     ]
+    },
+    {
+     "name": "Primi",
+     "items": [
+      {
+       "name": "Tagliatella al ragù",
+       "price": 28
+      },
+      {
+       "name": "Raviolo alla carbonara",
+       "price": 30
+      },
+      {
+       "name": "Risotto allo zafferano",
+       "price": 32
+      },
+      {
+       "name": "Pappardelle ai funghi",
+       "price": 30
+      }
+     ]
+    },
+    {
+     "name": "Secondi",
+     "items": [
+      {
+       "name": "Guancia di manzo",
+       "price": 34
+      },
+      {
+       "name": "Tagliata di manzo",
+       "price": 36
+      },
+      {
+       "name": "Trancio di salmone",
+       "price": 30
+      },
+      {
+       "name": "Pollo al rosmarino",
+       "price": 30
+      }
+     ]
+    },
+    {
+     "name": "Dolci",
+     "items": [
+      {
+       "name": "Millefoglie",
+       "price": 12
+      },
+      {
+       "name": "Pistacchio di Bronte",
+       "price": 12
+      }
+     ]
+    },
+    {
+     "name": "Dolci to share",
+     "items": [
+      {
+       "name": "Pizza alla Nutella",
+       "price": 26
+      },
+      {
+       "name": "Maritozzo",
+       "price": 5
+      },
+      {
+       "name": "Tiramisù",
+       "price": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bar",
+   "categories": [
+    {
+     "name": "Hot",
+     "items": [
+      {
+       "name": "Espresso",
+       "price": 2.5
+      },
+      {
+       "name": "Macchiato",
+       "price": 2.5
+      },
+      {
+       "name": "Orzo",
+       "price": 2.5
+      },
+      {
+       "name": "Espresso doppio",
+       "price": 3.5
+      },
+      {
+       "name": "Caffè corretto",
+       "price": 3
+      },
+      {
+       "name": "Cappuccino",
+       "price": 3.5
+      },
+      {
+       "name": "Ginseng",
+       "price": 3
+      },
+      {
+       "name": "Caffè americano",
+       "price": 4
+      },
+      {
+       "name": "Cioccolata calda",
+       "price": 6
+      },
+      {
+       "name": "Cioccolata calda con panna",
+       "price": 7
+      },
+      {
+       "name": "Camomilla",
+       "price": 5
+      },
+      {
+       "name": "Tea bio",
+       "price": 5
+      }
+     ]
+    },
+    {
+     "name": "Sweet",
+     "items": [
+      {
+       "name": "Croissant vuoto e farcito",
+       "price": 2.5
+      },
+      {
+       "name": "Bombolone farcito",
+       "price": 2.5
+      },
+      {
+       "name": "Muffin",
+       "price": 3.5
+      },
+      {
+       "name": "Cookies",
+       "price": 2
+      }
+     ]
+    },
+    {
+     "name": "Cakes",
+     "items": [
+      {
+       "name": "Sbrisolona",
+       "price": 7
+      },
+      {
+       "name": "Strudel",
+       "price": 7
+      },
+      {
+       "name": "Crostata",
+       "price": 7
+      }
+     ]
+    },
+    {
+     "name": "Sandwich",
+     "items": [
+      {
+       "name": "Paninetto al latte con salumi Ferrarini",
+       "price": 3
+      },
+      {
+       "name": "Toast cotto big storico Ferrarini e formaggio",
+       "price": 8
+      },
+      {
+       "name": "Focaccia mortadella italica Ferrarini e brie",
+       "price": 10
+      },
+      {
+       "name": "Focaccia culatta Ferrarini e fontina",
+       "price": 10
+      }
+     ]
+    },
+    {
+     "name": "Soft drinks",
+     "items": [
+      {
+       "name": "Acqua San Benedetto Millenium naturale",
+       "price": 3.5
+      },
+      {
+       "name": "Acqua San Benedetto Millenium frizzante",
+       "price": 3.5
+      },
+      {
+       "name": "Tè San Benedetto pesca / limone",
+       "price": 5
+      },
+      {
+       "name": "Bibite",
+       "price": 5
+      },
+      {
+       "name": "Crodino XL",
+       "price": 6
+      },
+      {
+       "name": "Succhi",
+       "price": 5
+      },
+      {
+       "name": "Spremuta fresca",
+       "price": 6
+      }
+     ]
+    },
+    {
+     "name": "Beer",
+     "items": [
+      {
+       "name": "Peroni nastro azzurro",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "40 cl"
+       }
+      },
+      {
+       "name": "Peroni gran riserva rossa",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "33 cl"
+       }
+      },
+      {
+       "name": "Peroni nastro azzurro stile capri",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "33 cl"
+       }
+      },
+      {
+       "name": "Peroni nastro azzurro 0.0",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "33 cl"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Red bull",
+     "items": [
+      {
+       "name": "Red bull e red bull zero",
+       "price": 6
+      },
+      {
+       "name": "Red bull pink edition sugarfree",
+       "price": 6
+      }
+     ]
+    },
+    {
+     "name": "Hot drinks",
+     "items": [
+      {
+       "name": "Bumbardino",
+       "price": 7
+      },
+      {
+       "name": "Vin brulè",
+       "price": 7
+      },
+      {
+       "name": "Calimero",
+       "price": 7
+      },
+      {
+       "name": "Bombardino",
+       "price": 7
+      }
+     ]
+    },
+    {
+     "name": "Cocktails & mocktails",
+     "items": [
+      {
+       "name": "Cocktails",
+       "price": 12
+      },
+      {
+       "name": "Mocktails",
+       "price": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fastFood",
+   "categories": [
+    {
+     "name": "Fast food",
+     "items": [
+      {
+       "name": "Hamburger smash",
+       "price": 12
+      },
+      {
+       "name": "Cheeseburger bacon smash",
+       "price": 16
+      },
+      {
+       "name": "Crispy chicken bun",
+       "price": 14
+      },
+      {
+       "name": "Bbq pork bite bun",
+       "price": 14
+      },
+      {
+       "name": "French fries",
+       "price": 7
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "v-super-g-cervinia": [
+  {
+   "key": "restaurant",
+   "categories": [
+    {
+     "name": "Da condividere",
+     "items": [
+      {
+       "name": "Patate fritte",
+       "price": 14
+      },
+      {
+       "name": "Vitello tonnato",
+       "price": 28
+      },
+      {
+       "name": "Tartare di manzetta",
+       "price": 28
+      },
+      {
+       "name": "Cloche Italian Food Philosophy by Ferrarini",
+       "price": 36
+      },
+      {
+       "name": "Polpette al sugo",
+       "price": 25
+      },
+      {
+       "name": "Pata Negra",
+       "price": 40
+      },
+      {
+       "name": "Calvisius Caviar Cup 30 g",
+       "price": 90
+      },
+      {
+       "name": "Calvisius Caviar Cup 50 g",
+       "price": 150
+      },
+      {
+       "name": "Calvisius Caviar Cup 100 g",
+       "price": 300
+      },
+      {
+       "name": "Calvisius Caviar Cup 250 g",
+       "price": 750
+      }
+     ]
+    },
+    {
+     "name": "Pizza",
+     "items": [
+      {
+       "name": "La Culatta",
+       "price": 34
+      },
+      {
+       "name": "La Diavola",
+       "price": 28
+      },
+      {
+       "name": "La Capricciosa",
+       "price": 32
+      }
+     ]
+    },
+    {
+     "name": "Primi",
+     "items": [
+      {
+       "name": "Tagliatella al ragù",
+       "price": 28
+      },
+      {
+       "name": "Raviolo alla carbonara",
+       "price": 30
+      },
+      {
+       "name": "Risotto allo zafferano",
+       "price": 32
+      },
+      {
+       "name": "Pappardelle ai funghi",
+       "price": 30
+      }
+     ]
+    },
+    {
+     "name": "Secondi",
+     "items": [
+      {
+       "name": "Guancia di manzo",
+       "price": 34
+      },
+      {
+       "name": "Tagliata di manzo",
+       "price": 36
+      },
+      {
+       "name": "Trancio di salmone",
+       "price": 30
+      },
+      {
+       "name": "Pollo al rosmarino",
+       "price": 30
+      }
+     ]
+    },
+    {
+     "name": "Dolci",
+     "items": [
+      {
+       "name": "Millefoglie",
+       "price": 12
+      },
+      {
+       "name": "Pistacchio di Bronte",
+       "price": 12
+      }
+     ]
+    },
+    {
+     "name": "Dolci to share",
+     "items": [
+      {
+       "name": "Pizza alla Nutella",
+       "price": 26
+      },
+      {
+       "name": "Maritozzo",
+       "price": 5
+      },
+      {
+       "name": "Tiramisù",
+       "price": 25
+      }
+     ]
+    },
+    {
+     "name": "Champagne",
+     "items": [
+      {
+       "name": "Cordon Rouge - Maison Mumm",
+       "price": 170
+      },
+      {
+       "name": "Rsrv Cuvée 4.5 - Maison Mumm",
+       "price": 170
+      },
+      {
+       "name": "Rsrv Rosé Foujita - Maison Mumm",
+       "price": 220
+      },
+      {
+       "name": "Rsrv Blanc de Blancs - Maison Mumm",
+       "price": 220
+      },
+      {
+       "name": "Rsrv Blanc de Noirs - Maison Mumm",
+       "price": 300
+      },
+      {
+       "name": "Rsrv Cuvée Lalou - Maison Mumm",
+       "price": 380
+      },
+      {
+       "name": "Blanc de Blancs - Ruinart",
+       "price": 220
+      },
+      {
+       "name": "Rosé - Ruinart",
+       "price": 230
+      },
+      {
+       "name": "Grand Cuvée - Krug",
+       "price": 430
+      },
+      {
+       "name": "Rosé - Krug",
+       "price": 500
+      },
+      {
+       "name": "Vintage - Dom Pérignon",
+       "price": 420
+      },
+      {
+       "name": "Rosé - Dom Pérignon",
+       "price": 550
+      },
+      {
+       "name": "P2 - Dom Pérignon",
+       "price": 850
+      },
+      {
+       "name": "Gold - Armand de Brignac",
+       "price": 600
+      },
+      {
+       "name": "Rosé - Armand de Brignac",
+       "price": 1050
+      }
+     ]
+    },
+    {
+     "name": "Champagne grandi formati",
+     "items": [
+      {
+       "name": "Cordon Rouge Magnum 1.5 L - Maison Mumm",
+       "price": 340
+      },
+      {
+       "name": "Rsrv Rosé Foujita - Maison Mumm",
+       "price": 450
+      },
+      {
+       "name": "Blanc de Blancs Magnum 1.5 L - Ruinart",
+       "price": 450
+      },
+      {
+       "name": "Rosé Magnum 1.5 L - Ruinart",
+       "price": 460
+      },
+      {
+       "name": "Vintage Magnum 1.5 L - Dom Pérignon",
+       "price": 920
+      },
+      {
+       "name": "Gold Mathusalem 6 L - Armand de Brignac",
+       "price": 12650
+      }
+     ]
+    },
+    {
+     "name": "Bollicine italiane",
+     "items": [
+      {
+       "name": "Maximum Blanc de Blancs - Ferrari Trento",
+       "price": 80
+      },
+      {
+       "name": "Maximum Rosé - Ferrari Trento",
+       "price": 90
+      },
+      {
+       "name": "Perlé - Ferrari Trento",
+       "price": 110
+      },
+      {
+       "name": "Perlé Bianco - Ferrari Trento",
+       "price": 110
+      },
+      {
+       "name": "Perlé Rosé - Ferrari Trento",
+       "price": 130
+      },
+      {
+       "name": "Perlé Nero - Ferrari Trento",
+       "price": 150
+      },
+      {
+       "name": "Perlé Zero - Ferrari Trento",
+       "price": 140
+      },
+      {
+       "name": "Riserva Lunelli - Ferrari Trento",
+       "price": 190
+      },
+      {
+       "name": "Giulio Ferrari Riserva del Fondatore - Ferrari Trento",
+       "price": 300
+      },
+      {
+       "name": "Giulio Ferrari Riserva del Fondatore Rosé - Ferrari Trento",
+       "price": 330
+      },
+      {
+       "name": "Cuvée Prestige - Ca' del Bosco",
+       "price": 110
+      },
+      {
+       "name": "Cuvée Prestige Rosé - Ca' del Bosco",
+       "price": 150
+      },
+      {
+       "name": "Annamaria Clementi - Ca' del Bosco",
+       "price": 220
+      }
+     ]
+    },
+    {
+     "name": "Bollicine italiane grandi formati",
+     "items": [
+      {
+       "name": "Maximum Blanc de Blancs Magnum 1.5 L - Ferrari Trento",
+       "price": 160
+      },
+      {
+       "name": "Maximum Blanc de Blancs Jeroboam 3 L - Ferrari Trento",
+       "price": 460
+      },
+      {
+       "name": "Maximum Blanc de Blancs Mathusalem 6 L - Ferrari Trento",
+       "price": 950
+      },
+      {
+       "name": "Perlé Magnum 1.5 L - Ferrari Trento",
+       "price": 220
+      },
+      {
+       "name": "Perlé Rosé Magnum 1.5 L - Ferrari Trento",
+       "price": 260
+      },
+      {
+       "name": "Riserva Lunelli Magnum 1.5 L - Ferrari Trento",
+       "price": 380
+      },
+      {
+       "name": "Giulio Ferrari Riserva del Fondatore Magnum 1.5 L - Ferrari Trento",
+       "price": 620
+      },
+      {
+       "name": "Cuvée Prestige Magnum 1.5 L - Ca' del Bosco",
+       "price": 220
+      }
+     ]
+    },
+    {
+     "name": "Vini rossi",
+     "items": [
+      {
+       "name": "Fumin - Maison Anselmet",
+       "price": 100
+      },
+      {
+       "name": "Pinot Nero - Maison Anselmet",
+       "price": 80
+      },
+      {
+       "name": "Torrette Superiore - Les Crêtes",
+       "price": 85
+      },
+      {
+       "name": "Barolo Dagromis - Gaja",
+       "price": 200
+      },
+      {
+       "name": "Sito Moresco - Gaja",
+       "price": 140
+      },
+      {
+       "name": "Nebbiolo Langhe - Pio Cesare",
+       "price": 95
+      },
+      {
+       "name": "Sebino Rosso Maurizio Zanella - Ca’ Del Bosco",
+       "price": 110
+      },
+      {
+       "name": "Corte del Lupo Cortefranca - Ca' del Bosco",
+       "price": 95
+      },
+      {
+       "name": "Amarone della Valpolicella Classico - Allegrini",
+       "price": 130
+      },
+      {
+       "name": "Masseto - Tenuta Masseto",
+       "price": 1400
+      },
+      {
+       "name": "Massetino - Tenuta Masseto",
+       "price": 590
+      },
+      {
+       "name": "Ludovico 2021 Magnum 1.5 L - Podere Orma",
+       "price": 1650
+      },
+      {
+       "name": "Ornellaia Bolgheri Superiori Rosso - Tenuta dell'Ornellaia",
+       "price": 560
+      },
+      {
+       "name": "Le Serre Nuove dell'Ornellaia - Ornellaia",
+       "price": 140
+      },
+      {
+       "name": "Le Volte dell'Ornellaia - Tenuta dell'Ornellaia",
+       "price": 100
+      },
+      {
+       "name": "Le Volte dell'Ornellaia Magnum 1.5 L - Tenuta dell'Ornellaia",
+       "price": 430
+      },
+      {
+       "name": "Bolgheri Superiore Guado al Tasso - Marchesi Antinori",
+       "price": 300
+      },
+      {
+       "name": "Tignanello - Marchesi Antinori",
+       "price": 280
+      },
+      {
+       "name": "Brunello di Montalcino Pian delle Vigne - Marchesi Antinori",
+       "price": 140
+      },
+      {
+       "name": "Villa Antinori Chianti Classico - Marchesi Antinori",
+       "price": 100
+      },
+      {
+       "name": "Ca' Marcanda Promis - Gaja",
+       "price": 120
+      },
+      {
+       "name": "Tassinaia - Castello del Terriccio",
+       "price": 100
+      },
+      {
+       "name": "Passi di Orma Bolgheri Rosso - Podere Orma",
+       "price": 100
+      },
+      {
+       "name": "Crognolo Magnum 1.5 L - Tenuta Sette Ponti",
+       "price": 190
+      },
+      {
+       "name": "Gorgona rosso Costa Toscana IGT - Gorgona",
+       "price": 430
+      },
+      {
+       "name": "Luce Brunello - Tenuta Luce",
+       "price": 300
+      },
+      {
+       "name": "Luce Brunello Magnum 1.5 L - Tenuta Luce",
+       "price": 660
+      },
+      {
+       "name": "Luce - Tenuta Luce",
+       "price": 300
+      },
+      {
+       "name": "Lucente - Tenuta Luce",
+       "price": 90
+      },
+      {
+       "name": "Lucente Magnum 1.5 L - Tenuta Luce",
+       "price": 190
+      },
+      {
+       "name": "Giramonte Toscana IGT - Tenuta Castiglioni",
+       "price": 300
+      },
+      {
+       "name": "Mormoreto Toscana IGT - Castello Nipozzano",
+       "price": 170
+      },
+      {
+       "name": "Mormoreto Toscana IGT Magnum 1.5 L - Castello Nipozzano",
+       "price": 400
+      },
+      {
+       "name": "Lamaione Toscana IGT Magnum 1.5 L - Tenuta CastelGiocondo",
+       "price": 380
+      },
+      {
+       "name": "CastelGiocondo Brunello di Montalcino DOCG - Tenuta CastelGiocondo",
+       "price": 140
+      },
+      {
+       "name": "CastelGiocondo Brunello di Montalcino DOCG Magnum 1.5 L - Tenuta CastelGiocondo",
+       "price": 280
+      },
+      {
+       "name": "Campo ai Sassi Rosso di Montalcino DOC - Tenuta CastelGiocondo",
+       "price": 80
+      },
+      {
+       "name": "Vino Nobile di Montepulciano DOCG - Tenuta Calimaia",
+       "price": 85
+      },
+      {
+       "name": "Chianti Classico DOCG - Tenuta Perano",
+       "price": 80
+      },
+      {
+       "name": "Ziggurat - Tenute Lunelli",
+       "price": 70
+      },
+      {
+       "name": "Turriga - Argiolas",
+       "price": 240
+      },
+      {
+       "name": "Cronas - Domaine Auguste Clape",
+       "price": 370
+      },
+      {
+       "name": "Bourgogne - Regnard",
+       "price": 100
+      },
+      {
+       "name": "Bourgogne Rouge - Domaine des Chauchoux",
+       "price": 90
+      },
+      {
+       "name": "Pinot Noir - Cloudy Bay",
+       "price": 100
+      }
+     ]
+    },
+    {
+     "name": "Vini bianchi",
+     "items": [
+      {
+       "name": "Petit Arvine Fleur - Les Crêtes",
+       "price": 80
+      },
+      {
+       "name": "Pinot Grigio Brulant - Les Crêtes",
+       "price": 80
+      },
+      {
+       "name": "Pinot Grigio - Maison Anselmet",
+       "price": 90
+      },
+      {
+       "name": "Chambave Muscat - Maison Anselmet",
+       "price": 70
+      },
+      {
+       "name": "Chardonnay - Maison Anselmet",
+       "price": 85
+      },
+      {
+       "name": "Piemonte Chardonnay DOC Monteriolo - Coppo",
+       "price": 100
+      },
+      {
+       "name": "Piemonte Chardonnay DOC Monteriolo Magnum 1.5 L - Coppo",
+       "price": 220
+      },
+      {
+       "name": "Gavi La Rocca - Coppo",
+       "price": 70
+      },
+      {
+       "name": "Lugana Riserva - Ca' Maiol",
+       "price": 100
+      },
+      {
+       "name": "Corte del Lupo Bianco - Ca' del Bosco",
+       "price": 85
+      },
+      {
+       "name": "Lugana Riserva Sergio Zenato - Zenato",
+       "price": 90
+      },
+      {
+       "name": "Pietragrande - Tenute Lunelli",
+       "price": 70
+      },
+      {
+       "name": "Ribolla Gialla - Attems",
+       "price": 70
+      },
+      {
+       "name": "Sauvignon Blanc - Attems",
+       "price": 70
+      },
+      {
+       "name": "Vistamare Ca' Marcanda - Gaja",
+       "price": 120
+      },
+      {
+       "name": "Gorgona Costa Toscana IGT - Gorgona",
+       "price": 250
+      },
+      {
+       "name": "Benefizio Pomino DOC Riserva - Castello Pomino",
+       "price": 100
+      },
+      {
+       "name": "Massovivo Toscana IGT Vermentino - Tenuta Ammiraglia",
+       "price": 70
+      },
+      {
+       "name": "Conte della Vipera - Castello della Sala Antinori",
+       "price": 85
+      },
+      {
+       "name": "Didyme Malvasia - Tasc d'Almerita (Capofaro)",
+       "price": 80
+      },
+      {
+       "name": "Baron de L Magnum 1.5 L - Baron de Ladoucette",
+       "price": 380
+      },
+      {
+       "name": "Sancerre Compe Lafond - Baron de Ladoucette",
+       "price": 95
+      },
+      {
+       "name": "Sauvignon - Cloudy Bay",
+       "price": 90
+      }
+     ]
+    },
+    {
+     "name": "Vini rosati",
+     "items": [
+      {
+       "name": "Alìe Toscana IGT - Tenuta Ammiraglia",
+       "price": 70
+      },
+      {
+       "name": "Garrus - Château d'Esclans",
+       "price": 280
+      },
+      {
+       "name": "Minuty 281 - Château Minuty",
+       "price": 140
+      },
+      {
+       "name": "Minuty 281 Magnum 1.5 L - Château Minuty",
+       "price": 300
+      },
+      {
+       "name": "Minuty Prestige - Château Minuty",
+       "price": 90
+      }
+     ]
+    },
+    {
+     "name": "Vini da dessert",
+     "items": [
+      {
+       "name": "Recioto della Valpolicella Classico DOCG - Zenato",
+       "price": 95
+      }
+     ]
+    },
+    {
+     "name": "Cocktails",
+     "items": [
+      {
+       "name": "Spicy Margarita",
+       "price": 20
+      },
+      {
+       "name": "Mary al Meraviglioso",
+       "price": 20
+      },
+      {
+       "name": "Gin Gin",
+       "price": 20
+      },
+      {
+       "name": "Aperol Fizz",
+       "price": 20
+      },
+      {
+       "name": "Bumbu'n Stormy",
+       "price": 20
+      },
+      {
+       "name": "Mezcal Mule",
+       "price": 20
+      },
+      {
+       "name": "Malfy Fizz",
+       "price": 20
+      },
+      {
+       "name": "Coffee Break",
+       "price": 20
+      },
+      {
+       "name": "Super Coffee",
+       "price": 20
+      },
+      {
+       "name": "Irish Coffee",
+       "price": 20
+      },
+      {
+       "name": "Boulevardier",
+       "price": 20
+      },
+      {
+       "name": "Negroni affumicato",
+       "price": 20
+      },
+      {
+       "name": "Old Fashioned",
+       "price": 20
+      },
+      {
+       "name": "Whiskey Sour",
+       "price": 20
+      }
+     ]
+    },
+    {
+     "name": "Mocktails",
+     "items": [
+      {
+       "name": "Stormtrak",
+       "price": 20
+      },
+      {
+       "name": "Wolftrack",
+       "price": 20
+      },
+      {
+       "name": "Molinari 0 Highball",
+       "price": 20
+      }
+     ]
+    },
+    {
+     "name": "Birre",
+     "items": [
+      {
+       "name": "Peroni Nastro Azzurro",
+       "price": 10,
+       "detail": {
+        "kind": "size",
+        "value": "40 cl"
+       }
+      },
+      {
+       "name": "Peroni Gran Riserva Rossa",
+       "price": 12,
+       "detail": {
+        "kind": "size",
+        "value": "20 cl"
+       }
+      },
+      {
+       "name": "Peroni Nastro Azzurro Stile Capri",
+       "price": 12,
+       "detail": {
+        "kind": "size",
+        "value": "33 cl"
+       }
+      },
+      {
+       "name": "Peroni Nastro Azzurro 0.0",
+       "price": 12,
+       "detail": {
+        "kind": "size",
+        "value": "33 cl"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bar",
+   "categories": [
+    {
+     "name": "Sweet",
+     "items": [
+      {
+       "name": "Croissant Vuoto o Farcito",
+       "price": 2.5
+      },
+      {
+       "name": "Bombolone Farcito",
+       "price": 2.5
+      },
+      {
+       "name": "Cookies",
+       "price": 2
+      },
+      {
+       "name": "Muffin",
+       "price": 3.5
+      }
+     ]
+    },
+    {
+     "name": "Savoury",
+     "items": [
+      {
+       "name": "Croissant Salati",
+       "price": 2.5
+      },
+      {
+       "name": "Paninetto al Latte con Salumi Ferrarini",
+       "price": 3
+      }
+     ]
+    },
+    {
+     "name": "Cakes",
+     "items": [
+      {
+       "name": "Sbrisolona",
+       "price": 7
+      },
+      {
+       "name": "Crostata",
+       "price": 7
+      },
+      {
+       "name": "Strudel di Mele",
+       "price": 7
+      }
+     ]
+    },
+    {
+     "name": "Cocktails",
+     "items": [
+      {
+       "name": "Malfy Tonicx",
+       "price": 12
+      },
+      {
+       "name": "Malfy Rosa & Tonic",
+       "price": 12
+      },
+      {
+       "name": "Malfy Gin & Lemon",
+       "price": 12
+      },
+      {
+       "name": "Dry Martini",
+       "price": 12
+      },
+      {
+       "name": "Vodka Red Bull",
+       "price": 12
+      },
+      {
+       "name": "Vodka Tonic",
+       "price": 12
+      },
+      {
+       "name": "Vodka Lemon",
+       "price": 12
+      },
+      {
+       "name": "Negroni",
+       "price": 12
+      },
+      {
+       "name": "Moscow Mule",
+       "price": 12
+      },
+      {
+       "name": "Cuba Libre",
+       "price": 12
+      },
+      {
+       "name": "Old Fashioned",
+       "price": 12
+      },
+      {
+       "name": "Tommy's Margarita",
+       "price": 12
+      },
+      {
+       "name": "bitterTass",
+       "price": 12
+      },
+      {
+       "name": "Paloma",
+       "price": 12
+      },
+      {
+       "name": "Molinari Paloma",
+       "price": 12
+      },
+      {
+       "name": "Santi Rosa Spritz",
+       "price": 12
+      },
+      {
+       "name": "Aperol Spritz",
+       "price": 12
+      },
+      {
+       "name": "Campari Spritz",
+       "price": 12
+      },
+      {
+       "name": "Cynar Spritz",
+       "price": 12
+      },
+      {
+       "name": "Mondoro Hugo Spritz",
+       "price": 12
+      }
+     ]
+    },
+    {
+     "name": "Mocktails",
+     "items": [
+      {
+       "name": "Wildtrack",
+       "price": 12
+      },
+      {
+       "name": "Wolftrack",
+       "price": 12
+      },
+      {
+       "name": "Molinari 0 Highball",
+       "price": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fastFood",
+   "categories": [
+    {
+     "name": "Fast-food",
+     "items": [
+      {
+       "name": "Patatine",
+       "price": 7
+      },
+      {
+       "name": "Hamburger smash",
+       "price": 12
+      },
+      {
+       "name": "Cheeseburger bacon smash",
+       "price": 16
+      },
+      {
+       "name": "Crispy chicken bun",
+       "price": 14
+      },
+      {
+       "name": "Bbq pork bite bun",
+       "price": 14
+      }
+     ]
+    },
+    {
+     "name": "Beer",
+     "items": [
+      {
+       "name": "Peroni nastro azzurro",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "40 cl"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "v-super-g-campiglio": [
+  {
+   "key": "apres",
+   "categories": [
+    {
+     "name": "Cocktail",
+     "items": [
+      {
+       "name": "Malfy Tonicx",
+       "price": 12
+      },
+      {
+       "name": "Malfy Gin & Lemon",
+       "price": 12
+      },
+      {
+       "name": "Malfy Rosa & Tonic",
+       "price": 12
+      },
+      {
+       "name": "Negroni",
+       "price": 12
+      },
+      {
+       "name": "Paloma",
+       "price": 12
+      },
+      {
+       "name": "Vodka Tonic",
+       "price": 12
+      },
+      {
+       "name": "Vodka Lemon",
+       "price": 12
+      },
+      {
+       "name": "Vodka Red Bull",
+       "price": 12
+      },
+      {
+       "name": "Moscow Mule",
+       "price": 12
+      },
+      {
+       "name": "Cuba Libre",
+       "price": 12
+      },
+      {
+       "name": "Aperol Spritz",
+       "price": 12
+      },
+      {
+       "name": "Campari Spritz",
+       "price": 12
+      },
+      {
+       "name": "Cynar Spritz",
+       "price": 12
+      },
+      {
+       "name": "Mondoro Hugo Spritz",
+       "price": 12
+      },
+      {
+       "name": "Santi Rosa Spritz",
+       "price": 12
+      }
+     ]
+    },
+    {
+     "name": "Mocktails",
+     "items": [
+      {
+       "name": "Wildtrak",
+       "price": 10
+      },
+      {
+       "name": "Wolftrak",
+       "price": 10
+      },
+      {
+       "name": "Molinari Paloma 00",
+       "price": 10
+      }
+     ]
+    },
+    {
+     "name": "Beer",
+     "items": [
+      {
+       "name": "Peroni Nastro Azzurro",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "0,4 L"
+       }
+      },
+      {
+       "name": "Peroni Gran Riserva Rossa",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "0,33 L"
+       }
+      },
+      {
+       "name": "Peroni 0.0",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "0,33 L"
+       }
+      },
+      {
+       "name": "Peroni Stile Capri",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "0,33 L"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Red bull",
+     "items": [
+      {
+       "name": "Red Bull e Red Bull Zero",
+       "price": 7
+      },
+      {
+       "name": "Red Bull Pink Edition Sugarfree",
+       "price": 7
+      }
+     ]
+    },
+    {
+     "name": "F.A.M.E.",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge",
+       "price": 2500,
+       "detail": {
+        "kind": "bottles10"
+       }
+      },
+      {
+       "name": "Giulio Ferrari",
+       "price": 5000,
+       "detail": {
+        "kind": "bottles10"
+       }
+      },
+      {
+       "name": "Dom Pérignon Vintage",
+       "price": 6500,
+       "detail": {
+        "kind": "bottles10"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Buckets",
+     "items": [
+      {
+       "name": "Molinari Shotski",
+       "price": 100,
+       "detail": {
+        "kind": "shots10"
+       }
+      },
+      {
+       "name": "Spirits Shotski",
+       "price": 100,
+       "detail": {
+        "kind": "shots10"
+       }
+      },
+      {
+       "name": "Aperol Spritz Bucket",
+       "price": 140,
+       "detail": {
+        "kind": "drinks10"
+       }
+      },
+      {
+       "name": "Peroni Nastro Azzurro Bucket",
+       "price": 100,
+       "detail": {
+        "kind": "drinks10"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Champagne",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge",
+       "price": 250
+      },
+      {
+       "name": "Mumm RSRV Rosé",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Blanc de Blancs",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Blanc de Noirs",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Cuvée 4.5",
+       "price": 300
+      },
+      {
+       "name": "Ruinart Blanc de Blancs",
+       "price": 400
+      },
+      {
+       "name": "Ruinart Rosé",
+       "price": 450
+      },
+      {
+       "name": "Dom Pérignon Vintage",
+       "price": 650
+      },
+      {
+       "name": "Dom Pérignon Vintage Rosé",
+       "price": 850
+      },
+      {
+       "name": "Dom Pérignon P2",
+       "price": 1000
+      },
+      {
+       "name": "Krug Grande Cuvée",
+       "price": 650
+      },
+      {
+       "name": "Krug Rosé",
+       "price": 950
+      }
+     ]
+    },
+    {
+     "name": "Champagne grandi formati",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge Magnum 1.5 L",
+       "price": 500
+      },
+      {
+       "name": "Mumm Cordon Rouge Jeroboam 3 L",
+       "price": 1000
+      },
+      {
+       "name": "Mumm RSRV Rosé Magnum 1.5 L",
+       "price": 600
+      },
+      {
+       "name": "Ruinart Blanc de Blancs Magnum 1.5 L",
+       "price": 850
+      },
+      {
+       "name": "Dom Pérignon Vintage Magnum 1.5 L",
+       "price": 1300
+      }
+     ]
+    },
+    {
+     "name": "Bollicine italiane",
+     "items": [
+      {
+       "name": "Giulio Ferrari",
+       "price": 500
+      },
+      {
+       "name": "Giulio Ferrari Magnum 1.5 L",
+       "price": 1000
+      }
+     ]
+    },
+    {
+     "name": "Rosé wine",
+     "items": [
+      {
+       "name": "Minuty Prestige Rosé",
+       "price": 260
+      },
+      {
+       "name": "Minuty Prestige Rosé Magnum 1.5 L",
+       "price": 500
+      }
+     ]
+    },
+    {
+     "name": "Gin",
+     "items": [
+      {
+       "name": "Malfy Gin Originale",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Malfy Gin Rosa",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Monkey 47 0.5 L",
+       "price": 400,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Vodka",
+     "items": [
+      {
+       "name": "Vodka Absolut Elyx",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Vodka Absolut Elyx Magnum 1.5 L",
+       "price": 650,
+       "detail": {
+        "kind": "soft",
+        "n": 12
+       }
+      }
+     ]
+    },
+    {
+     "name": "Tequila",
+     "items": [
+      {
+       "name": "Tequila Codigo Blanco",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Tequila Codigo Reposado",
+       "price": 400,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Rum",
+     "items": [
+      {
+       "name": "Bumbu Original",
+       "price": 250,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Whiskey",
+     "items": [
+      {
+       "name": "Jameson Black Barrel",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Soft drinks",
+     "items": [
+      {
+       "name": "Soft Drinks",
+       "price": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "zangola",
+   "categories": [
+    {
+     "name": "Champagne",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge",
+       "price": 250
+      },
+      {
+       "name": "Mumm RSRV Rosé",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Blanc de Blancs",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Blanc de Noirs",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Cuvée 4.5",
+       "price": 300
+      },
+      {
+       "name": "Ruinart Blanc de Blancs",
+       "price": 400
+      },
+      {
+       "name": "Ruinart Rosé",
+       "price": 450
+      },
+      {
+       "name": "Dom Pérignon Vintage",
+       "price": 650
+      },
+      {
+       "name": "Dom Pérignon Vintage Rosé",
+       "price": 850
+      },
+      {
+       "name": "Dom Pérignon P2",
+       "price": 1000
+      },
+      {
+       "name": "Krug Grande Cuvée",
+       "price": 650
+      },
+      {
+       "name": "Krug Rosé",
+       "price": 950
+      }
+     ]
+    },
+    {
+     "name": "Champagne grandi formati",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge Magnum 1.5 L",
+       "price": 500
+      },
+      {
+       "name": "Mumm Cordon Rouge Jeroboam 3 L",
+       "price": 1000
+      },
+      {
+       "name": "Mumm RSRV Rosé Magnum 1.5 L",
+       "price": 600
+      },
+      {
+       "name": "Ruinart Blanc de Blancs Magnum 1.5 L",
+       "price": 850
+      },
+      {
+       "name": "Dom Pérignon Vintage Magnum 1.5 L",
+       "price": 1300
+      }
+     ]
+    },
+    {
+     "name": "Bollicine italiane",
+     "items": [
+      {
+       "name": "Giulio Ferrari",
+       "price": 500
+      },
+      {
+       "name": "Giulio Ferrari Magnum 1.5 L",
+       "price": 1000
+      }
+     ]
+    },
+    {
+     "name": "Rosé wine",
+     "items": [
+      {
+       "name": "Minuty Prestige Rosé",
+       "price": 250
+      },
+      {
+       "name": "Minuty Prestige Rosé Magnum 1.5 L",
+       "price": 500
+      }
+     ]
+    },
+    {
+     "name": "Gin",
+     "items": [
+      {
+       "name": "Malfy Gin Originale",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Malfy Gin Rosa",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Monkey 47 0.5 L",
+       "price": 400,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Vodka",
+     "items": [
+      {
+       "name": "Vodka Absolut Elyx",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Vodka Absolut Elyx Magnum 1.5 L",
+       "price": 650,
+       "detail": {
+        "kind": "soft",
+        "n": 12
+       }
+      }
+     ]
+    },
+    {
+     "name": "Tequila",
+     "items": [
+      {
+       "name": "Tequila Codigo Blanco",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Tequila Codigo Reposado",
+       "price": 400,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Rum",
+     "items": [
+      {
+       "name": "Bumbu Original",
+       "price": 250,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Whiskey",
+     "items": [
+      {
+       "name": "Jameson Black Barrel",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Soft drinks",
+     "items": [
+      {
+       "name": "Soft Drinks",
+       "price": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "restaurant",
+   "categories": [
+    {
+     "name": "Da condividere",
+     "items": [
+      {
+       "name": "Patate fritte",
+       "price": 12
+      },
+      {
+       "name": "Vitello tonnato",
+       "price": 26
+      },
+      {
+       "name": "Tartare di manzetta",
+       "price": 26
+      },
+      {
+       "name": "Cloche Italian Food Philosophy by Ferrarini",
+       "price": 36
+      },
+      {
+       "name": "Polpette al sugo",
+       "price": 25
+      },
+      {
+       "name": "Pata Negra",
+       "price": 40
+      },
+      {
+       "name": "Calvisius Caviar Cup 30 g",
+       "price": 90
+      },
+      {
+       "name": "Calvisius Caviar Cup 50 g",
+       "price": 150
+      },
+      {
+       "name": "Calvisius Caviar Cup 100 g",
+       "price": 300
+      },
+      {
+       "name": "Calvisius Caviar Cup 250 g",
+       "price": 750
+      }
+     ]
+    },
+    {
+     "name": "Pizza",
+     "items": [
+      {
+       "name": "La Culatta",
+       "price": 34
+      },
+      {
+       "name": "La Diavola",
+       "price": 28
+      },
+      {
+       "name": "La Capricciosa",
+       "price": 32
+      }
+     ]
+    },
+    {
+     "name": "Primi",
+     "items": [
+      {
+       "name": "Tagliatella al ragù",
+       "price": 26
+      },
+      {
+       "name": "Raviolo alla carbonara",
+       "price": 28
+      },
+      {
+       "name": "Risotto allo zafferano",
+       "price": 30
+      },
+      {
+       "name": "Pappardelle ai funghi",
+       "price": 28
+      }
+     ]
+    },
+    {
+     "name": "Secondi",
+     "items": [
+      {
+       "name": "Guancia di manzo",
+       "price": 32
+      },
+      {
+       "name": "Tagliata di manzo",
+       "price": 36
+      },
+      {
+       "name": "Trancio di salmone",
+       "price": 30
+      },
+      {
+       "name": "Pollo al rosmarino",
+       "price": 30
+      }
+     ]
+    },
+    {
+     "name": "Dolci",
+     "items": [
+      {
+       "name": "Millefoglie",
+       "price": 12
+      },
+      {
+       "name": "Sorbetto al limone",
+       "price": 12
+      }
+     ]
+    },
+    {
+     "name": "Dolci to share",
+     "items": [
+      {
+       "name": "Pizza alla Nutella",
+       "price": 24
+      },
+      {
+       "name": "Maritozzo",
+       "price": 5
+      },
+      {
+       "name": "Tiramisù",
+       "price": 25
+      }
+     ]
+    },
+    {
+     "name": "Champagne",
+     "items": [
+      {
+       "name": "Cordon Rouge - Maison Mumm",
+       "price": 170
+      },
+      {
+       "name": "Rsrv Cuvée 4.5 - Maison Mumm",
+       "price": 170
+      },
+      {
+       "name": "Rsrv Rosé Foujita - Maison Mumm",
+       "price": 220
+      },
+      {
+       "name": "Rsrv Blanc de Blancs - Maison Mumm",
+       "price": 220
+      },
+      {
+       "name": "Rsrv Cuvée Lalou - Maison Mumm",
+       "price": 380
+      },
+      {
+       "name": "Blanc de Blancs - Ruinart",
+       "price": 220
+      },
+      {
+       "name": "Rosé - Ruinart",
+       "price": 230
+      },
+      {
+       "name": "Grand Cuvée - Krug",
+       "price": 430
+      },
+      {
+       "name": "Rosé - Krug",
+       "price": 500
+      },
+      {
+       "name": "Vintage - Dom Pérignon",
+       "price": 420
+      },
+      {
+       "name": "Rosé - Dom Pérignon",
+       "price": 550
+      },
+      {
+       "name": "P2 - Dom Pérignon",
+       "price": 850
+      },
+      {
+       "name": "Rosé - Armand de Brignac",
+       "price": 1050
+      }
+     ]
+    },
+    {
+     "name": "Champagne grandi formati",
+     "items": [
+      {
+       "name": "Cordon Rouge Magnum 1.5 L - Maison Mumm",
+       "price": 340
+      },
+      {
+       "name": "Rsrv Rosé Foujita Magnum 1.5 L - Maison Mumm",
+       "price": 450
+      },
+      {
+       "name": "Blanc de Blancs Magnum 1.5 L - Ruinart",
+       "price": 450
+      },
+      {
+       "name": "Rosé Magnum 1.5 L - Ruinart",
+       "price": 460
+      },
+      {
+       "name": "Vintage Magnum 1.5 L - Dom Pérignon",
+       "price": 920
+      },
+      {
+       "name": "Rosé Magnum 1.5 L - Armand de Brignac",
+       "price": 1850
+      }
+     ]
+    },
+    {
+     "name": "Bollicine italiane",
+     "items": [
+      {
+       "name": "Maximum Blanc de Blancs - Ferrari Trento",
+       "price": 80
+      },
+      {
+       "name": "Maximum Rosé - Ferrari Trento",
+       "price": 90
+      },
+      {
+       "name": "Perlé - Ferrari Trento",
+       "price": 110
+      },
+      {
+       "name": "Perlé Bianco - Ferrari Trento",
+       "price": 110
+      },
+      {
+       "name": "Perlé Rosé - Ferrari Trento",
+       "price": 130
+      },
+      {
+       "name": "Perlé Nero - Ferrari Trento",
+       "price": 150
+      },
+      {
+       "name": "Perlé Zero - Ferrari Trento",
+       "price": 140
+      },
+      {
+       "name": "Riserva Lunelli - Ferrari Trento",
+       "price": 190
+      },
+      {
+       "name": "Giulio Ferrari Riserva del Fondatore - Ferrari Trento",
+       "price": 300
+      },
+      {
+       "name": "Giulio Ferrari Riserva del Fondatore Rosé - Ferrari Trento",
+       "price": 330
+      },
+      {
+       "name": "Cuvée Prestige - Ca' del Bosco",
+       "price": 110
+      },
+      {
+       "name": "Cuvée Prestige Rosé - Ca' del Bosco",
+       "price": 150
+      },
+      {
+       "name": "Annamaria Clementi - Ca' del Bosco",
+       "price": 220
+      }
+     ]
+    },
+    {
+     "name": "Bollicine italiane grandi formati",
+     "items": [
+      {
+       "name": "Maximum Blanc de Blancs Magnum 1.5 L - Ferrari Trento",
+       "price": 160
+      },
+      {
+       "name": "Ferrari Maximum Blanc de Blancs Jeroboam 3 L - Ferrari Trento",
+       "price": 460
+      },
+      {
+       "name": "Ferrari Maximum Blanc de Blancs Mathusalem 6 L - Ferrari Trento",
+       "price": 950
+      },
+      {
+       "name": "Perlé Magnum 1.5 L - Cantine Ferrari",
+       "price": 220
+      },
+      {
+       "name": "Perlé Rosé Magnum 1.5 L - Cantine Ferrari",
+       "price": 260
+      },
+      {
+       "name": "Riserva Lunelli Magnum 1.5 L - Cantine Ferrari",
+       "price": 380
+      },
+      {
+       "name": "Giulio Ferrari Riserva del Fondatore Magnum 1.5 L - Cantine Ferrari",
+       "price": 620
+      },
+      {
+       "name": "Cuvée Prestige Magnum 1.5 L - Ca' del Bosco",
+       "price": 220
+      }
+     ]
+    },
+    {
+     "name": "Vini rossi",
+     "items": [
+      {
+       "name": "Pinot Nero \"Ludwig\" - Elena Walch",
+       "price": 100
+      },
+      {
+       "name": "Lagrein - Elena Walch",
+       "price": 90
+      },
+      {
+       "name": "Merlot - Elena Walch",
+       "price": 80
+      },
+      {
+       "name": "Merlot Sintesi dei Capitoli Magnum 1.5 L - Ronco del Gelso",
+       "price": 150
+      },
+      {
+       "name": "Amarone della Valpolicella Classico - Zenato",
+       "price": 130
+      },
+      {
+       "name": "Valpolicella Ripasso Superiore Ripassa - Zenato",
+       "price": 95
+      },
+      {
+       "name": "Garda Cabernet Sauvignon Santa Cristina - Zenato",
+       "price": 80
+      },
+      {
+       "name": "Valpolicella Classico Superiore - Zenato",
+       "price": 80
+      },
+      {
+       "name": "Sebino Rosso Maurizio Zanella - Ca’ Del Bosco",
+       "price": 110
+      },
+      {
+       "name": "Corte del Lupo Curtefranca - Ca' del Bosco",
+       "price": 95
+      },
+      {
+       "name": "Barolo Dagromis - Gaja",
+       "price": 200
+      },
+      {
+       "name": "Barbaresco - Pio Cesare",
+       "price": 150
+      },
+      {
+       "name": "Nebbiolo Langhe - Pio Cesare",
+       "price": 85
+      },
+      {
+       "name": "Pomorosso Nizza - Coppo",
+       "price": 120
+      },
+      {
+       "name": "Camp du Rouss - Coppo",
+       "price": 80
+      },
+      {
+       "name": "Masseto - Tenuta Masseto",
+       "price": 1400
+      },
+      {
+       "name": "Massetino - Tenuta Masseto",
+       "price": 590
+      },
+      {
+       "name": "Ornellaia Bolgheri Superiori Rosso - Tenuta dell'Ornellaia",
+       "price": 560
+      },
+      {
+       "name": "Le Serre Nuove dell'Ornellaia - Tenuta dell'Ornellaia",
+       "price": 140
+      },
+      {
+       "name": "Le Serre Nuove dell'Ornellaia Magnum 1.5 L - Tenuta dell'Ornellaia",
+       "price": 300
+      },
+      {
+       "name": "Le Volte dell'Ornellaia - Tenuta dell'Ornellaia",
+       "price": 100
+      },
+      {
+       "name": "Bolgheri Superiore Guado al Tasso - Marchesi Antinori",
+       "price": 300
+      },
+      {
+       "name": "Brunello di Montalcino Pian delle Vigne - Marchesi Antinori",
+       "price": 140
+      },
+      {
+       "name": "Tassinaia - Castello del Terriccio",
+       "price": 100
+      },
+      {
+       "name": "Crognolo Magnum 1.5 L - Tenuta Sette Ponti",
+       "price": 190
+      },
+      {
+       "name": "Gorgona rosso Costa Toscana IGT - Gorgona",
+       "price": 430
+      },
+      {
+       "name": "Luce Brunello - Tenuta Luce",
+       "price": 300
+      },
+      {
+       "name": "Luce Brunello Magnum 1.5 L - Tenuta Luce",
+       "price": 660
+      },
+      {
+       "name": "Luce - Tenuta Luce",
+       "price": 300
+      },
+      {
+       "name": "Lucente - Tenuta Luce",
+       "price": 90
+      },
+      {
+       "name": "Lucente Magnum 1.5 L - Tenuta Luce",
+       "price": 190
+      },
+      {
+       "name": "Giramonte Toscana IGT - Tenuta Castiglioni",
+       "price": 300
+      },
+      {
+       "name": "Mormoreto Toscana IGT - Castello Nipozzano",
+       "price": 170
+      },
+      {
+       "name": "Mormoreto Toscana IGT Magnum 1.5 L - Castello Nipozzano",
+       "price": 400
+      },
+      {
+       "name": "CastelGiocondo Brunello di Montalcino DOCG - Tenuta CastelGiocondo",
+       "price": 140
+      },
+      {
+       "name": "CastelGiocondo Brunello di Montalcino DOCG Magnum 1.5 L - Tenuta CastelGiocondo",
+       "price": 280
+      },
+      {
+       "name": "Campo ai Sassi Rosso di Montalcino DOC - Tenuta CastelGiocondo",
+       "price": 80
+      },
+      {
+       "name": "Lamaione Toscana IGT Magnum 1.5 L - Tenuta CastelGiocondo",
+       "price": 380
+      },
+      {
+       "name": "Vino Nobile di Montepulciano DOCG - Tenuta Calimaia",
+       "price": 85
+      },
+      {
+       "name": "Chianti Classico DOCG - Tenuta Perano",
+       "price": 80
+      },
+      {
+       "name": "Ziggurat - Tenute Lunelli",
+       "price": 70
+      },
+      {
+       "name": "Animavulcano Etna rosso - Animaetnea",
+       "price": 70
+      },
+      {
+       "name": "Pinot Noir - Pierre Ferraud",
+       "price": 80
+      },
+      {
+       "name": "Pinot Noir - Cloudy Bay",
+       "price": 100
+      }
+     ]
+    },
+    {
+     "name": "Vini bianchi",
+     "items": [
+      {
+       "name": "Grand Cuvée Beyond the Clouds - Elena Walch",
+       "price": 180
+      },
+      {
+       "name": "Sauvignon - Elena Walch",
+       "price": 80
+      },
+      {
+       "name": "Gewürztraminer - Elena Walch",
+       "price": 80
+      },
+      {
+       "name": "Chardonnay - Elena Walch",
+       "price": 70
+      },
+      {
+       "name": "Pinot Grigio - Elena Walch",
+       "price": 70
+      },
+      {
+       "name": "Sauvignon S.S. Winkl - Terlano",
+       "price": 95
+      },
+      {
+       "name": "Chardonnay A.A. Kreuth - Terlano",
+       "price": 95
+      },
+      {
+       "name": "Pinot Bianco - Terlano",
+       "price": 80
+      },
+      {
+       "name": "Gewürztraminer - Terlano",
+       "price": 80
+      },
+      {
+       "name": "Villa Margon - Tenute Lunelli",
+       "price": 100
+      },
+      {
+       "name": "Pietragrande - Tenute Lunelli",
+       "price": 70
+      },
+      {
+       "name": "Vintage Tunina - Jermann",
+       "price": 160
+      },
+      {
+       "name": "Friulano Toc Bas - Ronco del Gelso",
+       "price": 80
+      },
+      {
+       "name": "Ribolla Gialla - Ronco del Gelso",
+       "price": 70
+      },
+      {
+       "name": "Ribolla Gialla - Attems",
+       "price": 70
+      },
+      {
+       "name": "Sauvignon Blanc - Attems",
+       "price": 70
+      },
+      {
+       "name": "Lugana Riserva Sergio Zenato - Zenato",
+       "price": 90
+      },
+      {
+       "name": "San Benedetto Lugana DOC - Zenato",
+       "price": 70
+      },
+      {
+       "name": "Soave Colombara DOC Classico - Zenato",
+       "price": 70
+      },
+      {
+       "name": "Corte del Lupo Bianco - Ca' del Bosco",
+       "price": 85
+      },
+      {
+       "name": "Piemonte Chardonnay DOC Monteriolo - Coppo",
+       "price": 100
+      },
+      {
+       "name": "Gavi La Rocca - Coppo",
+       "price": 70
+      },
+      {
+       "name": "Conte della Vipera - Castello della Sala Antinori",
+       "price": 85
+      },
+      {
+       "name": "Gorgona Costa Toscana IGT - Gorgona",
+       "price": 250
+      },
+      {
+       "name": "Benefizio Pomino DOC Riserva - Castello Pomino",
+       "price": 100
+      },
+      {
+       "name": "Massovivo Toscana IGT Vermentino - Tenuta Ammiraglia",
+       "price": 70
+      },
+      {
+       "name": "Family and Friends Terre Siciliane Bianco - Feudo Maccari",
+       "price": 80
+      },
+      {
+       "name": "Baron de L - Baron de Ladoucette",
+       "price": 200
+      },
+      {
+       "name": "Sauvignon - Cloudy Bay",
+       "price": 90
+      }
+     ]
+    },
+    {
+     "name": "Vini rosati",
+     "items": [
+      {
+       "name": "Alìe Toscana IGT - Tenuta Ammiraglia",
+       "price": 70
+      },
+      {
+       "name": "Campania IGP Rosato Anna - Tredaniele",
+       "price": 70
+      },
+      {
+       "name": "Minuty 281 - Château Minuty",
+       "price": 140
+      },
+      {
+       "name": "Minuty 281 Magnum 1.5 L - Château Minuty",
+       "price": 300
+      },
+      {
+       "name": "Minuty Prestige - Château Minuty",
+       "price": 90
+      },
+      {
+       "name": "Minuty Prestige Magnum 1.5 L - Château Minuty",
+       "price": 180
+      }
+     ]
+    },
+    {
+     "name": "Vini da dessert",
+     "items": [
+      {
+       "name": "Recioto della Valpolicella Classico DOCG - Zenato",
+       "price": 95
+      },
+      {
+       "name": "Muffato della Sala - Castello della Sala",
+       "price": 95
+      }
+     ]
+    },
+    {
+     "name": "Cocktails",
+     "items": [
+      {
+       "name": "Spicy Margarita",
+       "price": 20
+      },
+      {
+       "name": "Mary al Meraviglioso",
+       "price": 20
+      },
+      {
+       "name": "Gin Gin",
+       "price": 20
+      },
+      {
+       "name": "Aperol Fizz",
+       "price": 20
+      },
+      {
+       "name": "Bumbu'n Stormy",
+       "price": 20
+      },
+      {
+       "name": "Mezcal Mule",
+       "price": 20
+      },
+      {
+       "name": "Malfy Fizz",
+       "price": 20
+      },
+      {
+       "name": "Coffee Break",
+       "price": 20
+      },
+      {
+       "name": "Super Coffee",
+       "price": 20
+      },
+      {
+       "name": "Irish Coffee",
+       "price": 20
+      },
+      {
+       "name": "Boulevardier",
+       "price": 20
+      },
+      {
+       "name": "Negroni affumicato",
+       "price": 20
+      },
+      {
+       "name": "Old Fashioned",
+       "price": 20
+      },
+      {
+       "name": "Whiskey Sour",
+       "price": 20
+      }
+     ]
+    },
+    {
+     "name": "Mocktails",
+     "items": [
+      {
+       "name": "Stormtrak",
+       "price": 20
+      },
+      {
+       "name": "Wolftrack",
+       "price": 20
+      },
+      {
+       "name": "Molinari 0 Highball",
+       "price": 20
+      }
+     ]
+    },
+    {
+     "name": "Birre",
+     "items": [
+      {
+       "name": "Peroni Nastro Azzurro",
+       "price": 10,
+       "detail": {
+        "kind": "size",
+        "value": "40 cl"
+       }
+      },
+      {
+       "name": "Peroni Gran Riserva Rossa",
+       "price": 12,
+       "detail": {
+        "kind": "size",
+        "value": "20 cl"
+       }
+      },
+      {
+       "name": "Peroni Nastro Azzurro Stile Capri",
+       "price": 12,
+       "detail": {
+        "kind": "size",
+        "value": "33 cl"
+       }
+      },
+      {
+       "name": "Peroni Nastro Azzurro 0.0",
+       "price": 12,
+       "detail": {
+        "kind": "size",
+        "value": "33 cl"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "v-super-g-cortina": [
+  {
+   "key": "apres",
+   "categories": [
+    {
+     "name": "Cocktail",
+     "items": [
+      {
+       "name": "Malfy Tonicx",
+       "price": 15
+      },
+      {
+       "name": "Malfy Gin & Lemon",
+       "price": 15
+      },
+      {
+       "name": "Malfy Rosa & Tonic",
+       "price": 15
+      },
+      {
+       "name": "Negroni",
+       "price": 15
+      },
+      {
+       "name": "Paloma",
+       "price": 15
+      },
+      {
+       "name": "Vodka Tonic",
+       "price": 15
+      },
+      {
+       "name": "Vodka Lemon",
+       "price": 15
+      },
+      {
+       "name": "Vodka Red Bull",
+       "price": 15
+      },
+      {
+       "name": "Moscow Mule",
+       "price": 15
+      },
+      {
+       "name": "Cuba Libre",
+       "price": 15
+      },
+      {
+       "name": "Aperol Spritz",
+       "price": 15
+      },
+      {
+       "name": "Campari Spritz",
+       "price": 15
+      },
+      {
+       "name": "Cynar Spritz",
+       "price": 15
+      },
+      {
+       "name": "Mondoro Hugo Spritz",
+       "price": 15
+      },
+      {
+       "name": "Santi Rosa Spritz",
+       "price": 15
+      }
+     ]
+    },
+    {
+     "name": "Mocktails",
+     "items": [
+      {
+       "name": "Wildtrak",
+       "price": 12
+      },
+      {
+       "name": "Wolftrak",
+       "price": 12
+      },
+      {
+       "name": "Molinari Paloma 00",
+       "price": 12
+      }
+     ]
+    },
+    {
+     "name": "Beer",
+     "items": [
+      {
+       "name": "Peroni Nastro Azzurro",
+       "price": 10,
+       "detail": {
+        "kind": "size",
+        "value": "0,4 L"
+       }
+      },
+      {
+       "name": "Peroni Gran Riserva Rossa",
+       "price": 10,
+       "detail": {
+        "kind": "size",
+        "value": "0,33 L"
+       }
+      },
+      {
+       "name": "Peroni 0.0",
+       "price": 10,
+       "detail": {
+        "kind": "size",
+        "value": "0,33 L"
+       }
+      },
+      {
+       "name": "Peroni Stile Capri",
+       "price": 10,
+       "detail": {
+        "kind": "size",
+        "value": "0,33 L"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Red bull",
+     "items": [
+      {
+       "name": "Red Bull e Red Bull Zero",
+       "price": 10
+      },
+      {
+       "name": "Red Bull Pink Edition Sugarfree",
+       "price": 10
+      }
+     ]
+    },
+    {
+     "name": "F.A.M.E.",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge",
+       "price": 2500,
+       "detail": {
+        "kind": "bottles10"
+       }
+      },
+      {
+       "name": "Giulio Ferrari",
+       "price": 5000,
+       "detail": {
+        "kind": "bottles10"
+       }
+      },
+      {
+       "name": "Dom Pérignon Vintage",
+       "price": 6500,
+       "detail": {
+        "kind": "bottles10"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Buckets",
+     "items": [
+      {
+       "name": "Molinari Shotski",
+       "price": 100,
+       "detail": {
+        "kind": "shots10"
+       }
+      },
+      {
+       "name": "Spirits Shotski",
+       "price": 100,
+       "detail": {
+        "kind": "shots10"
+       }
+      },
+      {
+       "name": "Aperol Spritz Bucket",
+       "price": 140,
+       "detail": {
+        "kind": "drinks10"
+       }
+      },
+      {
+       "name": "Peroni Nastro Azzurro Bucket",
+       "price": 100,
+       "detail": {
+        "kind": "drinks10"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Champagne",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge",
+       "price": 250
+      },
+      {
+       "name": "Mumm RSRV Rosé",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Blanc de Blancs",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Blanc de Noirs",
+       "price": 300
+      },
+      {
+       "name": "Mumm RSRV Cuvée 4.5",
+       "price": 300
+      },
+      {
+       "name": "Ruinart Blanc de Blancs",
+       "price": 400
+      },
+      {
+       "name": "Ruinart Rosé",
+       "price": 450
+      },
+      {
+       "name": "Dom Pérignon Vintage",
+       "price": 650
+      },
+      {
+       "name": "Dom Pérignon Vintage Rosé",
+       "price": 850
+      },
+      {
+       "name": "Dom Pérignon P2",
+       "price": 1000
+      },
+      {
+       "name": "Krug Grande Cuvée",
+       "price": 650
+      },
+      {
+       "name": "Krug Rosé",
+       "price": 950
+      }
+     ]
+    },
+    {
+     "name": "Champagne grandi formati",
+     "items": [
+      {
+       "name": "Mumm Cordon Rouge Magnum 1.5 L",
+       "price": 500
+      },
+      {
+       "name": "Mumm Cordon Rouge Jeroboam 3 L",
+       "price": 1000
+      },
+      {
+       "name": "Mumm RSRV Rosé Magnum 1.5 L",
+       "price": 600
+      },
+      {
+       "name": "Ruinart Blanc de Blancs Magnum 1.5 L",
+       "price": 850
+      },
+      {
+       "name": "Dom Pérignon Vintage Magnum 1.5 L",
+       "price": 1300
+      }
+     ]
+    },
+    {
+     "name": "Bollicine italiane",
+     "items": [
+      {
+       "name": "Giulio Ferrari",
+       "price": 500
+      },
+      {
+       "name": "Giulio Ferrari Magnum 1.5 L",
+       "price": 1000
+      }
+     ]
+    },
+    {
+     "name": "Rosé wine",
+     "items": [
+      {
+       "name": "Minuty Prestige Rosé",
+       "price": 260
+      },
+      {
+       "name": "Minuty Prestige Rosé Magnum 1.5 L",
+       "price": 500
+      }
+     ]
+    },
+    {
+     "name": "Gin",
+     "items": [
+      {
+       "name": "Malfy Gin Originale",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Malfy Gin Rosa",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Monkey 47 0.5 L",
+       "price": 400,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Vodka",
+     "items": [
+      {
+       "name": "Vodka Absolut Elyx",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Vodka Absolut Elyx Magnum 1.5 L",
+       "price": 650,
+       "detail": {
+        "kind": "soft",
+        "n": 12
+       }
+      }
+     ]
+    },
+    {
+     "name": "Tequila",
+     "items": [
+      {
+       "name": "Tequila Codigo Blanco",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      },
+      {
+       "name": "Tequila Codigo Reposado",
+       "price": 400,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Rum",
+     "items": [
+      {
+       "name": "Bumbu Original",
+       "price": 250,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Whiskey",
+     "items": [
+      {
+       "name": "Jameson Black Barrel",
+       "price": 300,
+       "detail": {
+        "kind": "soft",
+        "n": 6
+       }
+      }
+     ]
+    },
+    {
+     "name": "Soft drinks",
+     "items": [
+      {
+       "name": "Soft Drinks",
+       "price": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "restaurant",
+   "categories": [
+    {
+     "name": "Da condividere",
+     "items": [
+      {
+       "name": "Patate fritte",
+       "price": 14
+      },
+      {
+       "name": "Vitello tonnato",
+       "price": 26
+      },
+      {
+       "name": "Tartare di manzetta",
+       "price": 26
+      },
+      {
+       "name": "Cloche Italian Food Philosophy by Ferrarini",
+       "price": 36
+      },
+      {
+       "name": "Polpette al sugo",
+       "price": 25
+      },
+      {
+       "name": "Pata Negra",
+       "price": 40
+      },
+      {
+       "name": "Calvisius Caviar Cup 30 g",
+       "price": 90
+      },
+      {
+       "name": "Calvisius Caviar Cup 50 g",
+       "price": 150
+      },
+      {
+       "name": "Calvisius Caviar Cup 100 g",
+       "price": 300
+      },
+      {
+       "name": "Calvisius Caviar Cup 250 g",
+       "price": 750
+      }
+     ]
+    },
+    {
+     "name": "Pizza",
+     "items": [
+      {
+       "name": "La Culatta",
+       "price": 34
+      },
+      {
+       "name": "La Diavola",
+       "price": 28
+      },
+      {
+       "name": "La Capricciosa",
+       "price": 32
+      }
+     ]
+    },
+    {
+     "name": "Primi",
+     "items": [
+      {
+       "name": "Tagliatella al ragù",
+       "price": 26
+      },
+      {
+       "name": "Raviolo alla carbonara",
+       "price": 28
+      },
+      {
+       "name": "Risotto allo zafferano",
+       "price": 30
+      },
+      {
+       "name": "Pappardelle ai funghi",
+       "price": 28
+      }
+     ]
+    },
+    {
+     "name": "Secondi",
+     "items": [
+      {
+       "name": "Guancia di manzo",
+       "price": 32
+      },
+      {
+       "name": "Tagliata di manzo",
+       "price": 36
+      },
+      {
+       "name": "Trancio di salmone",
+       "price": 30
+      },
+      {
+       "name": "Pollo al rosmarino",
+       "price": 30
+      }
+     ]
+    },
+    {
+     "name": "Dolci",
+     "items": [
+      {
+       "name": "Millefoglie",
+       "price": 12
+      },
+      {
+       "name": "Pistacchio di Bronte",
+       "price": 12
+      }
+     ]
+    },
+    {
+     "name": "Dolci to share",
+     "items": [
+      {
+       "name": "Pizza alla Nutella",
+       "price": 24
+      },
+      {
+       "name": "Maritozzo",
+       "price": 5
+      },
+      {
+       "name": "Tiramisù",
+       "price": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bar",
+   "categories": [
+    {
+     "name": "Hot",
+     "items": [
+      {
+       "name": "Espresso",
+       "price": 2.5
+      },
+      {
+       "name": "Macchiato",
+       "price": 2.5
+      },
+      {
+       "name": "Orzo",
+       "price": 2.5
+      },
+      {
+       "name": "Espresso doppio",
+       "price": 3.5
+      },
+      {
+       "name": "Caffè corretto",
+       "price": 3
+      },
+      {
+       "name": "Cappuccino",
+       "price": 3.5
+      },
+      {
+       "name": "Ginseng",
+       "price": 3
+      },
+      {
+       "name": "Caffè americano",
+       "price": 4
+      },
+      {
+       "name": "Cioccolata calda",
+       "price": 6
+      },
+      {
+       "name": "Cioccolata calda con panna",
+       "price": 7
+      },
+      {
+       "name": "Camomilla",
+       "price": 5
+      },
+      {
+       "name": "Tea bio",
+       "price": 5
+      }
+     ]
+    },
+    {
+     "name": "Sweet",
+     "items": [
+      {
+       "name": "Croissant vuoto e farcito",
+       "price": 2.5
+      },
+      {
+       "name": "Bombolone farcito",
+       "price": 2.5
+      },
+      {
+       "name": "Muffin",
+       "price": 3.5
+      },
+      {
+       "name": "Cookies",
+       "price": 2
+      }
+     ]
+    },
+    {
+     "name": "Cakes",
+     "items": [
+      {
+       "name": "Sbrisolona",
+       "price": 7
+      },
+      {
+       "name": "Strudel",
+       "price": 7
+      },
+      {
+       "name": "Crostata",
+       "price": 7
+      }
+     ]
+    },
+    {
+     "name": "Sandwich",
+     "items": [
+      {
+       "name": "Paninetto al latte con salumi Ferrarini",
+       "price": 3
+      },
+      {
+       "name": "Toast cotto big storico Ferrarini e formaggio",
+       "price": 8
+      },
+      {
+       "name": "Pizzetta margherita",
+       "price": 5
+      }
+     ]
+    },
+    {
+     "name": "Soft drinks",
+     "items": [
+      {
+       "name": "Acqua San Benedetto Millenium naturale",
+       "price": 3.5
+      },
+      {
+       "name": "Acqua San Benedetto Millenium frizzante",
+       "price": 3.5
+      },
+      {
+       "name": "Tè San Benedetto pesca / limone",
+       "price": 5
+      },
+      {
+       "name": "Bibite",
+       "price": 5
+      },
+      {
+       "name": "Crodino XL",
+       "price": 6
+      },
+      {
+       "name": "Succhi",
+       "price": 5
+      },
+      {
+       "name": "Spremuta fresca",
+       "price": 6
+      }
+     ]
+    },
+    {
+     "name": "Beer",
+     "items": [
+      {
+       "name": "Peroni nastro azzurro",
+       "price": 7,
+       "detail": {
+        "kind": "size",
+        "value": "40 cl"
+       }
+      },
+      {
+       "name": "Peroni gran riserva rossa",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "33 cl"
+       }
+      },
+      {
+       "name": "Peroni nastro azzurro stile capri",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "33 cl"
+       }
+      },
+      {
+       "name": "Peroni nastro azzurro 0.0",
+       "price": 8,
+       "detail": {
+        "kind": "size",
+        "value": "33 cl"
+       }
+      }
+     ]
+    },
+    {
+     "name": "Red bull",
+     "items": [
+      {
+       "name": "Red bull e red bull zero",
+       "price": 6
+      },
+      {
+       "name": "Red bull pink edition sugarfree",
+       "price": 6
+      }
+     ]
+    },
+    {
+     "name": "Hot drinks",
+     "items": [
+      {
+       "name": "Bumbardino",
+       "price": 7
+      },
+      {
+       "name": "Vin brulè",
+       "price": 7
+      },
+      {
+       "name": "Calimero",
+       "price": 7
+      },
+      {
+       "name": "Bombardino",
+       "price": 7
+      }
+     ]
+    },
+    {
+     "name": "Cocktails & mocktails",
+     "items": [
+      {
+       "name": "Cocktails",
+       "price": 12
+      },
+      {
+       "name": "Mocktails",
+       "price": 10
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

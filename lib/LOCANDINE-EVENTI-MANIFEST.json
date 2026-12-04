@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-11-29.v3",
-  "updated_at": "2026-12-04T16:40:00.000000+00:00",
+  "updated_at": "2026-12-04T16:41:11.723322+00:00",
   "entries": {
     "alessandro-winter-2026/super-g-campiglio-apres-ski-dicembre-2026.webp": {
       "source_kind": "official_flyer",
@@ -9961,6 +9961,281 @@
       "verified_official_source": "whatsapp:120363424620006482@g.us:27a58fed48bb30e33342a5ed9d541b609183ed55c0465ef41d56e47f40464bb8",
       "sha256": "d71e4e300ecef79ce7ce862d1040799485383b5d4829756166f0916da56a9aea",
       "evaluated_sha256": "d71e4e300ecef79ce7ce862d1040799485383b5d4829756166f0916da56a9aea"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-vida-loca-05-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:241431",
+      "sha256": "d9dbc7a7b509938f7411ae3bb51472167c1ff4fa30ef955af4b9c0a78f4707f4"
+    },
+    "alessandro-winter-2026/super-g-campiglio-il-pagante-05-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:241476",
+      "sha256": "c83608a0db3e615d8d9973c807d4e0d9793eeaa1951ba3fcd848ed45f19cd2f5"
+    },
+    "alessandro-winter-2026/super-g-cortina-vida-loca-05-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:246029",
+      "sha256": "eede4c3c85aa137b6fb1aaaf5fe003a23293ef0e7f094c1f7a654da13f802856"
+    },
+    "alessandro-winter-2026/zangola-campiglio-ciuffo-dj-frankie-p-dj-05-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:252183",
+      "sha256": "b2f6bd4f5cab14dd259ae1eb9c068edcc42a09e3b42da579e18b4c0454458b3e"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-il-pagante-06-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:241432",
+      "sha256": "86dffed2f824c0c427c3c2cc13487fa73c0eb8edceee373855a27561ab1d9ecc"
+    },
+    "alessandro-winter-2026/super-g-campiglio-ralf-andrea-oliva-06-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:241477",
+      "sha256": "4767f8fe86b57fa32687f5a3d7efc7bef321b8ba3e0d5c2b83d7fe12aa909931"
+    },
+    "alessandro-winter-2026/super-g-cortina-benja-06-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:246030",
+      "sha256": "de162b68af02a3ab2d9bed05aff512cf3949d937c4ff67de81d1f3626e5b002c"
+    },
+    "alessandro-winter-2026/zangola-campiglio-sante-sansone-06-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:252188",
+      "sha256": "4f18a2744010e0a632a2004119161a82f893349d28cc61abe7c4b41f35afe8ff"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-mazay-07-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:241433",
+      "sha256": "37d688e4affbc33188d21caba81b3d98e7b370f5f108354bae2fa7ed65caffc9"
+    },
+    "alessandro-winter-2026/super-g-campiglio-ernia-07-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:241479",
+      "sha256": "f42e40966ed5e8132aa0ea58448de2dcbc93c90ce978466e4b1e4be217d61592"
+    },
+    "alessandro-winter-2026/super-g-cortina-ralf-07-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:246031",
+      "sha256": "07041368303bd3fcbbccb4e48b04ec1259a3f2260148208fcc4d3653bcd8c65f"
+    },
+    "alessandro-winter-2026/zangola-campiglio-bollo-dj-07-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:252190",
+      "sha256": "a78582fa05a0c06d22c00e19d0e03a4a0949ff0965cf37aac34c99c808f2f4e3"
+    },
+    "alessandro-winter-2026/super-g-cortina-fonti-08-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251208",
+      "sha256": "24552b25671c923d0b035d0c32e7eb0cecae52c64b906c09854b7492d909b672"
+    },
+    "alessandro-winter-2026/super-g-cortina-call-me-aura-12-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251209",
+      "sha256": "4952c8f1baabe3a788fe7c2c002ec1abb6dda7f26e05dda5593bec1e5c1eccf1"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-mazay-12-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251133",
+      "sha256": "1d5d64dff478dac82f36d1bc7c21d37c35e04b89a8470140627e6de939eb5be3"
+    },
+    "alessandro-winter-2026/super-g-campiglio-twish-12-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:241480",
+      "sha256": "69e5f6820d0690c15aa41d4be34055894f6e4938af9c1ddc4756ddef47474d0d"
+    },
+    "alessandro-winter-2026/zangola-campiglio-alessio-sisani-12-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253445",
+      "sha256": "77f863b6510c40c18b1d6574eb310ce8d495544fff77f1338053ad0025382f6a"
+    },
+    "alessandro-winter-2026/super-g-cortina-magh-gino-lanzafame-18-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251452",
+      "sha256": "896cad317a28f030d67702cf5b2a00ecf4be9553b10ee2f4128acb7dfc4475dc"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-call-me-aura-19-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251134",
+      "sha256": "e8b3b873a67882c7dbbee600026a1f110e498749de547cb3c4ca25200f0c3fca"
+    },
+    "alessandro-winter-2026/super-g-cortina-mazay-19-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251211",
+      "sha256": "4a5a824965c5f0001455df0c35eaf3b2fa632ed44dcbcae231e2c261f23e3294"
+    },
+    "alessandro-winter-2026/zangola-campiglio-mazay-19-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253446",
+      "sha256": "5f6d07789fc3e4f4a7044d8f0969db01031b540dd6bdf521018f2c05533d4c4a"
+    },
+    "alessandro-winter-2026/super-g-campiglio-mazay-26-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251241",
+      "sha256": "f946b493f4af09131292870c7a9ae5c331b24e2e0edac9e403fbe28e7e1bedd4"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-call-me-aura-26-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251135",
+      "sha256": "4e31c13dd4f9ab68886404435b5f3e2d4aeedc83e1c3cbbdc2faddd5ced8e36c"
+    },
+    "alessandro-winter-2026/zangola-campiglio-mazay-26-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253450",
+      "sha256": "ba15b3393c81aea3bc42629b4bf7ffec341ef87efb07d08ecf42ae68e8a7e93c"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-bresh-27-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251137",
+      "sha256": "f187ec831dc0988c3e01a5fe21aa46172460840c1098567fd4c04c9e191f3df6"
+    },
+    "alessandro-winter-2026/zangola-campiglio-toy-tonics-27-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253451",
+      "sha256": "b03ba882366569ccd4e0bc45f1ec41db0263626b91fadd5e488692a2088664f3"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-matrix-28-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251143",
+      "sha256": "54186fbcf1434fcf5b9e1cc72756262de3f2bca5bffe68193a2e29507866a666"
+    },
+    "alessandro-winter-2026/super-g-cortina-toy-tonics-28-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251216",
+      "sha256": "f117aec0f764f6459653e3b0f6577538f350207b31dae8721767f741844f87fa"
+    },
+    "alessandro-winter-2026/zangola-campiglio-club-splendore-28-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253452",
+      "sha256": "90e5d7758d90c14a36a871a1f750b559739c1123e633b873f0a4b640d65f52c1"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-a-clark-vinny-29-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251145",
+      "sha256": "257063ccfdbe1d36bfe40b373408ef26033e87b82e55437124f4a674ec412916"
+    },
+    "alessandro-winter-2026/super-g-campiglio-kybba-29-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251174",
+      "sha256": "326c2dda0a9640b415f561a9941d5f1fa75e4f969bb0aa45cab89860c8509c77"
+    },
+    "alessandro-winter-2026/super-g-cortina-ludwig-29-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251219",
+      "sha256": "9e791fcf4f6869621ecae6d6f46b83bf1e9cb85f0c2d0c4f7db8c0f59a62ad0d"
+    },
+    "alessandro-winter-2026/zangola-campiglio-twish-29-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253453",
+      "sha256": "dac9fe00475d050e35716e6c2b2db8161e6bbd3e97565eca03549e66b3b1cce2"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-room9-30-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251146",
+      "sha256": "cbe2590149cbe7ababc061e185405fd947ae5663d4ed3a7ec60410a0af9ab33f"
+    },
+    "alessandro-winter-2026/super-g-campiglio-matrix-30-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251176",
+      "sha256": "fecf9b87517ae1dd820fcbb19c4c16cfef3a53b7490cadeb041de84858c36fef"
+    },
+    "alessandro-winter-2026/super-g-cortina-mazay-30-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251220",
+      "sha256": "1542955b42b296e35beb6227e21fe91911c1658e450df8deb591fd56cf883d79"
+    },
+    "alessandro-winter-2026/zangola-campiglio-double-clash-30-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253454",
+      "sha256": "f9a72c558eede899dd0e0198fcb9531d3779f41c2d99e6d176f8ec183262fe59"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-mazay-31-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251147",
+      "sha256": "09fc2b951f001203a398703c1223f38b6717f2cb88a1c4c300039f78ed148b70"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-new-year-s-eve-night-apres-ski-31-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:244898",
+      "sha256": "c3e431a7cdbf7f39150bcc68649eb3d6524bf6e7e2788f6b3752ba79ec0abaf3"
+    },
+    "alessandro-winter-2026/zangola-campiglio-mazay-31-dicembre-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:244899",
+      "sha256": "e76f6ea80850acf55a6f4b1cb17bb501c884e7acbfbbd656c780ac5268fbe275"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-call-me-aura-01-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251150",
+      "sha256": "0a996950dd2034ce95eefba195911afadcb9ff322a66ce600f231e6e79c3e53d"
+    },
+    "alessandro-winter-2026/super-g-campiglio-white-circus-01-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251179",
+      "sha256": "ede4978f66917372371a44f82e9123ebcd69dbadb801f21a0f51421bd80301dd"
+    },
+    "alessandro-winter-2026/super-g-cortina-vida-loca-01-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251222",
+      "sha256": "6cddc614699faaf2f190703bdb4fe3d8547aaddf1ec449cfece951671d8e9d72"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-voglio-tornare-negli-anni-90-02-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251151",
+      "sha256": "992d0ed312cb645b6f30e774342ef20247e7b8d22f1e7f1b2af82a7b18bb8e0d"
+    },
+    "alessandro-winter-2026/super-g-cortina-matrix-02-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251223",
+      "sha256": "862edc8945694f7445af02648693b3bb76c6af72529bdda8c19037b6df44bfd7"
+    },
+    "alessandro-winter-2026/zangola-campiglio-dj-a-ninetyfour-andrerrated-02-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253456",
+      "sha256": "870df882f8fd6b0be32484730cf9beffc1a9fd911820c3abfacb5c4a6852e81e"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-giovanni-ursoleo-03-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251153",
+      "sha256": "aa3e799a0009dab8baec15a56ec7e6231a15584edd8c7f0cd1eee23c14839e74"
+    },
+    "alessandro-winter-2026/super-g-campiglio-ludwig-03-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251185",
+      "sha256": "e9626d5d093e39e910df4ee284d1a40bb8e4b3ab1a24194a6ade3294993c4362"
+    },
+    "alessandro-winter-2026/zangola-campiglio-ale-maestri-guests-03-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253457",
+      "sha256": "8ee479942c470708a9b717cf0c0e88093fac5d2fe70fac649124077e714df6e9"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-il-pagante-04-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251154",
+      "sha256": "851fadd18c34cd02789fb8f5935ad0d069f20c754abbcc85a28ff0b5a3fd65ad"
+    },
+    "alessandro-winter-2026/super-g-campiglio-gemelli-diversi-anni-90-04-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251330",
+      "sha256": "1f6d13f9ece63c2521888c1af8be95ddeb0f84ce03739d1d4ef1f7b8cedf3a63"
+    },
+    "alessandro-winter-2026/super-g-cortina-a-clark-vinny-04-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251227",
+      "sha256": "12512ca75844c2adaba66e2b912ebbb475cfec688d74a4c2e3b5f6b407b81c27"
+    },
+    "alessandro-winter-2026/zangola-campiglio-mazay-04-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253459",
+      "sha256": "96990a9c2b1fe64285344e5cbb284c552ef4d902071496157d99ad3f84a06e79"
+    },
+    "alessandro-winter-2026/super-g-courmayeur-toy-tonics-05-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:251157",
+      "sha256": "9ea3251ea3ed0adbc897518bf1350997442a2aa95db99db1d65c7970be5837e8"
+    },
+    "alessandro-winter-2026/zangola-campiglio-bollo-05-gennaio-2027.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "xceed_event:253460",
+      "sha256": "2a425265e6cf4c74ff08670dc92b8f5554518104e3682e8b812b951260c7504b"
     }
   }
 }

@@ -74,7 +74,7 @@ test('Alessandro Conti 2027 Import: 7 Alpine NYE events in 35 locales (+20% chec
   const apricaIt = JSON.stringify(getCapodannoLocalizedEventContent(apricaEv, 'it'));
   assert.match(apricaIt, /Dichiarazione (?:di )?esonero di responsabilità per minori/i);
 
-  // Verify 25 winter dated events (10 The Box Courmayeur + 15 Super G / Zangola) in OCTOBER_EVENTS
+  // Verify winter dated events (10 The Box Courmayeur + 74 Super G / Zangola: 6 programme records + 68 official dated nights, 4 Dec 2026) in OCTOBER_EVENTS
   const theBoxDated = OCTOBER_EVENTS.filter((e) => e.venue.id === 'v-the-box-courmayeur');
   assert.equal(theBoxDated.length, 10, `Expected 10 The Box Courmayeur dated winter nights, got ${theBoxDated.length}`);
   for (const tb of theBoxDated) {
@@ -82,7 +82,7 @@ test('Alessandro Conti 2027 Import: 7 Alpine NYE events in 35 locales (+20% chec
   }
 
   const superGZangolaDated = OCTOBER_EVENTS.filter((e) =>
-    ['v-super-g-campiglio', 'v-zangola-campiglio', 'v-super-g-cortina'].includes(e.venue.id),
+    ['v-super-g-campiglio', 'v-zangola-campiglio', 'v-super-g-cortina', 'v-super-g-courmayeur'].includes(e.venue.id),
   );
-  assert.equal(superGZangolaDated.length, 15, `Expected 15 Super G / Zangola winter events, got ${superGZangolaDated.length}`);
+  assert.equal(superGZangolaDated.length, 74, `Expected 74 Super G / Zangola winter events, got ${superGZangolaDated.length}`);
 });
