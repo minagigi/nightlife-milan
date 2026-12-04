@@ -181,6 +181,15 @@ export function revalidateAllSitemapRoutes(): string[] {
       // Safe no-op outside Next.js server runtime (e.g. CLI unit tests).
     }
   }
+  // Versioni per lingua e sotto-file per argomento: /llms/<lingua>.txt, /llms/<lingua>/<argomento>.txt
+  for (const route of ['/llms/[file]', '/llms/[locale]/[file]']) {
+    try {
+      revalidatePath(route, 'page');
+      revalidated.push(route);
+    } catch {
+      // idem
+    }
+  }
   return revalidated;
 }
 

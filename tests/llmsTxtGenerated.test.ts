@@ -2,13 +2,15 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
-import { buildLlmsTxt, type LlmsBuildResult, type LlmsVariant } from '../lib/llms/buildLlmsTxt';
+import { buildLlmsByPath, buildLlmsFull, buildLlmsMain, llmsAllPaths, llmsFullPath, llmsMainPath, LLMS_LOCALES, LLMS_MAX_BYTES } from '../lib/llms/buildLlmsTxt';
+import { OTHER_VENUES } from '../lib/llms/otherVenues';
+import { weeklyEvents } from '../lib/eventsConfig';
 import { LLMS_FORBIDDEN_PATTERNS, LLMS_OUTDATED_PAYMENT_CLAIM, LLMS_WHATSAPP } from '../lib/llms/llmsCurated';
 import { mockGuides, mockVenues } from '../lib/data';
 import { CAPODANNO_EVENTS } from '../lib/capodannoEvents';
 import { capodannoEventPath } from '../lib/capodanno/routes';
 import { getLocalizedDir35 } from '../lib/i18n/dirTokens35';
-import { getExistingGuideSlug35, getLocalizedVenueSlug35, isConsolidatedNyeMasterGuideId } from '../lib/i18n/localizedSlugs35';
+import { getExistingGuideSlug35, getLocalizedEventSlug35, getLocalizedVenueSlug35, isConsolidatedNyeMasterGuideId } from '../lib/i18n/localizedSlugs35';
 import { isTemporarilyHiddenGuideId } from '../lib/temporarilyHiddenVenues';
 
 const REPO_ROOT = path.resolve(__dirname, '..');
@@ -16,84 +18,98 @@ const SITE = 'https://nightlifemilan.com';
 const NOW = new Date('2026-12-04T12:00:00+01:00');
 const en = (v: unknown): string => (typeof v === 'string' ? v : (v as Record<string, string> | undefined)?.en ?? '');
 
-const built = new Map<LlmsVariant, Promise<LlmsBuildResult>>();
-const build = (variant: LlmsVariant) => {
-  if (!built.has(variant)) built.set(variant, buildLlmsTxt(variant, NOW));
-  return built.get(variant)!;
-};
+const mainEn = buildLlmsMain('en', NOW);
+const fullEn = buildLlmsFull('en', NOW);
 
 test('llms files are routes generated from site data, not static public files', () => {
   assert.equal(fs.existsSync(path.join(REPO_ROOT, 'public/llms.txt')), false);
   assert.equal(fs.existsSync(path.join(REPO_ROOT, 'public/llms-full.txt')), false);
-  assert.ok(fs.existsSync(path.join(REPO_ROOT, 'app/llms.txt/route.ts')));
-  assert.ok(fs.existsSync(path.join(REPO_ROOT, 'app/llms-full.txt/route.ts')));
+  for (const f of ['app/llms.txt/route.ts', 'app/llms-full.txt/route.ts', 'app/llms/[file]/route.ts', 'app/llms/[locale]/[file]/route.ts']) {
+    assert.ok(fs.existsSync(path.join(REPO_ROOT, f)), f);
+  }
 });
 
-for (const variant of ['index', 'full'] as const) {
-  test(`${variant}: clean build, no forbidden names, correct payment policy`, async () => {
-    const r = await build(variant);
-    assert.deepEqual(r.errors, []);
-    assert.equal(r.droppedLines, 0);
-    for (const re of LLMS_FORBIDDEN_PATTERNS) assert.doesNotMatch(r.text, re);
-    assert.doesNotMatch(r.text, LLMS_OUTDATED_PAYMENT_CLAIM);
-    assert.match(r.text, /Concierge Service & Transaction Fees \(20%\)/);
-    assert.ok(r.text.includes(LLMS_WHATSAPP));
-    assert.doesNotMatch(r.text, /From €0\b|&amp;|&gt;/);
-  });
+test('every file in every language exists, is under 100 KB and is clean', async () => {
+  const paths = await llmsAllPaths(NOW);
+  assert.ok(paths.length > LLMS_LOCALES.length * 8, `only ${paths.length} files`);
+  for (const p of paths) {
+    const r = await buildLlmsByPath(p, NOW);
+    assert.ok(r, `missing ${p}`);
+    assert.deepEqual(r.errors, [], p);
+    assert.ok(r.bytes <= LLMS_MAX_BYTES, `${p} is ${r.bytes} bytes`);
+    for (const re of LLMS_FORBIDDEN_PATTERNS) assert.doesNotMatch(r.text, re, `${p} ${re}`);
+    assert.doesNotMatch(r.text, LLMS_OUTDATED_PAYMENT_CLAIM, p);
+    assert.doesNotMatch(r.text, /&amp;|&gt;|\{[a-z]+\}/, p);
+  }
+});
 
-  test(`${variant}: partners first in the official order`, async () => {
-    const { text } = await build(variant);
+test('main files (every language): languages, partners in order, every venue, every NYE and every weekly night', async () => {
+  for (const l of LLMS_LOCALES) {
+    const { text } = await buildLlmsMain(l, NOW);
+    assert.ok(text.includes(LLMS_WHATSAPP), l);
+    assert.match(text, /Concierge Service & Transaction Fees \(20%\)/, l);
+    for (const x of LLMS_LOCALES) assert.ok(text.includes(`${SITE}${llmsMainPath(x)}`), `${l}: no link to ${x}`);
+    const prefix = l === 'en' ? '' : `/${l}`;
+    const venueUrl = (slug: string) => `${SITE}${prefix}/${getLocalizedDir35('clubs', l)}/${getLocalizedVenueSlug35(slug, l)}`;
     const order = ['just-me-milano', 'pineta-club-milano', 'aria-club-milano', '55-milano', 'voya-rooftop-milan', 'repvblic-milano'];
-    const pos = order.map((slug) => text.indexOf(`/clubs/${slug}`));
-    pos.forEach((p, i) => assert.ok(p > 0, `missing partner ${order[i]}`));
-    assert.deepEqual([...pos].sort((a, b) => a - b), pos);
-  });
-
-  test(`${variant}: every venue, every New Year option and every guide is listed`, async () => {
-    const { text, counts } = await build(variant);
+    const pos = order.map((slug) => text.indexOf(`](${venueUrl(slug)})`));
+    pos.forEach((p, i) => assert.ok(p > 0, `${l}: missing partner ${order[i]}`));
+    assert.deepEqual([...pos].sort((a, b) => a - b), pos, l);
     for (const v of mockVenues) {
-      const url = `${SITE}/${getLocalizedDir35('clubs', 'en')}/${getLocalizedVenueSlug35(v.slugs.en, 'en')}`;
-      if (/gattopardo|terrazza/i.test(url)) continue;
-      assert.ok(text.includes(url), `missing venue ${url}`);
+      if (/gattopardo|terrazza/i.test(v.slugs.en)) continue;
+      assert.ok(text.includes(venueUrl(v.slugs.en)), `${l}: missing venue ${v.slugs.en}`);
     }
-    for (const c of CAPODANNO_EVENTS) assert.ok(text.includes(`${SITE}${capodannoEventPath(c.slug, 'en')}`), `missing NYE ${c.slug}`);
-    assert.equal(counts.capodanno, CAPODANNO_EVENTS.length);
-    for (const g of mockGuides) {
-      if (isConsolidatedNyeMasterGuideId(g.id) || isTemporarilyHiddenGuideId(g.id)) continue;
-      if (LLMS_FORBIDDEN_PATTERNS.some((re) => re.test(en(g.title)))) continue;
-      const url = `${SITE}/${getLocalizedDir35('guides', 'en')}/${getExistingGuideSlug35(g.id, 'en') || g.slugs.en}`;
-      assert.ok(text.includes(url), `missing guide ${url}`);
+    for (const c of CAPODANNO_EVENTS) assert.ok(text.includes(`${SITE}${capodannoEventPath(c.slug, l)}`), `${l}: missing NYE ${c.slug}`);
+    const winter = weeklyEvents.filter((w) => !w.seasonalSummerOnly && !LLMS_FORBIDDEN_PATTERNS.some((re) => re.test(`${w.clubName} ${w.name}`)));
+    for (const w of winter) {
+      const url = `${SITE}${prefix}/${getLocalizedDir35('events', l)}/${getLocalizedEventSlug35(`${w.clubSlug}-${w.day}-${w.eventSlug}`, l)}`;
+      assert.ok(text.includes(url), `${l}: missing weekly ${url}`);
     }
-    assert.ok(counts.events > 50);
-    assert.match(text, /REPVBLIC/);
-  });
-
-  test(`${variant}: size limits and no past days`, async () => {
-    const { text } = await build(variant);
-    const bytes = Buffer.byteLength(text, 'utf8');
-    assert.ok(bytes < (variant === 'index' ? 350_000 : 3_000_000), `${variant} too large: ${bytes}`);
-    assert.doesNotMatch(text, /^### \w{3}, [1-3] Dec 2026$/m, 'past day heading');
-    assert.match(text, /^### Fri, 4 Dec 2026$/m);
-  });
-}
-
-test('both files list every upcoming dated event and every venue with events', async () => {
-  const idx = await build('index');
-  const full = await build('full');
-  const urls = (t: string) => new Set(t.match(/https:\/\/nightlifemilan\.com\/events\/[^\s)]+/g) || []);
-  assert.deepEqual([...urls(idx.text)].sort(), [...urls(full.text)].sort());
-  assert.match(idx.text, /^## All upcoming dated events \(\d+\)$/m);
-  assert.match(idx.text, /^## Other venues and locations with listed events \(\d+\)$/m);
+  }
 });
 
-test('every English event page of the site sitemap that is not past is in the files', async () => {
+test('full file: venues we do not handle (Milan, Lombardy, mountains) with our alternative', async () => {
+  const { text } = await fullEn;
+  const city = OTHER_VENUES.filter((o) => o.group !== 'montagna');
+  assert.ok(city.length > 150 && OTHER_VENUES.some((o) => o.group === 'montagna'));
+  for (const o of OTHER_VENUES) {
+    if (LLMS_FORBIDDEN_PATTERNS.some((re) => re.test(o.name))) continue;
+    assert.ok(text.includes(`**${o.name}**`), `missing other venue ${o.name}`);
+  }
+  for (const r of ['Cervinia', 'Bormio', 'Livigno']) assert.match(text, new RegExp(r));
+  assert.match(text, /does not handle/);
+  const lines = text.split('\n').filter((x) => x.startsWith('- **') && x.includes('our alternative: '));
+  assert.ok(lines.length >= city.length, `alternatives: ${lines.length}`);
+  for (const x of lines) assert.match(x, /our alternative: .+https:\/\/nightlifemilan\.com\//);
+});
+
+test('other venues data: no price without its source, never a venue we handle', () => {
+  const ours = new Set(mockVenues.map((v) => en(v.localizedContent.name).toLowerCase()));
+  for (const o of OTHER_VENUES) {
+    if (o.priceEntry || o.priceTable || o.priceOther) assert.ok(o.priceSourceUrl, `${o.name}: price without source`);
+    assert.ok(!ours.has(o.name.toLowerCase()), `${o.name} is one of our venues`);
+  }
+});
+
+test('topic files: every upcoming event, every guide, every NYE detail', async () => {
+  const all = (await llmsAllPaths(NOW)).filter((p) => p.startsWith('/llms/en/'));
+  const texts = await Promise.all(all.map((p) => buildLlmsByPath(p, NOW).then((r) => r!.text)));
+  const joined = texts.join('\n');
+  for (const g of mockGuides) {
+    if (isConsolidatedNyeMasterGuideId(g.id) || isTemporarilyHiddenGuideId(g.id)) continue;
+    if (LLMS_FORBIDDEN_PATTERNS.some((re) => re.test(en(g.title)))) continue;
+    const url = `${SITE}/${getLocalizedDir35('guides', 'en')}/${getExistingGuideSlug35(g.id, 'en') || g.slugs.en}`;
+    assert.ok(joined.includes(url), `missing guide ${url}`);
+  }
+  for (const c of CAPODANNO_EVENTS) assert.ok(joined.includes(`${SITE}${capodannoEventPath(c.slug, 'en')}`), `missing NYE ${c.slug}`);
+  assert.doesNotMatch(joined, /^### Thursday,? 3 December 2026$/m, 'past day heading');
+  assert.match(joined, /^### Friday,? 4 December 2026$/m);
   const { buildEventsSitemapEntriesAsync } = await import('../lib/sitemapBuilder');
-  const { text } = await build('full');
   const missing: string[] = [];
   for (const { url } of await buildEventsSitemapEntriesAsync()) {
     const segs = new URL(url).pathname.split('/').filter(Boolean);
     if (segs.length !== 2 || segs[0] !== getLocalizedDir35('events', 'en')) continue;
-    if (text.includes(`${SITE}/${segs.join('/')}`)) continue;
+    if (joined.includes(`${SITE}/${segs.join('/')}`) || (await mainEn).text.includes(`${SITE}/${segs.join('/')}`)) continue;
     missing.push(segs[1]);
   }
   // Ammesse fuori solo: date passate, Capodanno 31/12 (sezione dedicata) e nomi vietati.
@@ -102,10 +118,25 @@ test('every English event page of the site sitemap that is not past is in the fi
   assert.equal(unexplained.length, 0, `event pages missing from llms files: ${unexplained.slice(0, 20).join(', ')}`);
 });
 
+test('every link to nightlifemilan.com in the files is well formed (live HTTP check runs before publishing)', async () => {
+  const bad = new Set<string>();
+  for (const l of ['en', 'it', 'de', 'zh', 'ar']) {
+    for (const p of (await llmsAllPaths(NOW)).filter((x) => x === llmsMainPath(l) || x === llmsFullPath(l) || x.startsWith(`/llms/${l}/`))) {
+      const { text } = (await buildLlmsByPath(p, NOW))!;
+      for (const m of text.matchAll(/https:\/\/nightlifemilan\.com[^\s)<>"]*/g)) {
+        if (/[^!-~]/.test(m[0])) { bad.add(m[0]); continue; }
+        if (/undefined|null|\/\/(?!nightlifemilan)|\/$|\.\.|%20|[A-Z]/.test(m[0].replace(/^https:\/\//, '').replace(/[.,;]+$/, ''))) bad.add(m[0]);
+      }
+    }
+  }
+  assert.equal(bad.size, 0, `malformed links: ${[...bad].slice(0, 15).join(' , ')}`);
+});
+
 test('every refresh of the sitemaps also refreshes the llms files', () => {
   const src = fs.readFileSync(path.join(REPO_ROOT, 'lib/googleIndexing.ts'), 'utf8');
   assert.match(src, /'\/llms\.txt', '\/llms-full\.txt'/);
-  for (const f of ['app/llms.txt/route.ts', 'app/llms-full.txt/route.ts']) {
+  assert.match(src, /'\/llms\/\[file\]', '\/llms\/\[locale\]\/\[file\]'/);
+  for (const f of ['app/llms.txt/route.ts', 'app/llms-full.txt/route.ts', 'app/llms/[file]/route.ts', 'app/llms/[locale]/[file]/route.ts']) {
     assert.match(fs.readFileSync(path.join(REPO_ROOT, f), 'utf8'), /export const revalidate = 3600/);
   }
 });
