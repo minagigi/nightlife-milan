@@ -323,7 +323,7 @@ export default function PayLinkCheckout({
           {clientSecret && (
             <div className="border border-[#050505] bg-[#FFFFFF] p-4">
               <div ref={currencyBox} />
-              <div ref={box} className="min-h-[200px]" />
+              <div ref={box} className="min-h-[110px]" />
             </div>
           )}
           <div

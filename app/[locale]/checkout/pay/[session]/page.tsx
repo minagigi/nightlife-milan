@@ -168,13 +168,6 @@ export default async function PayLinkPage({
             </div>
             <div className="border-y border-[#050505] bg-[#EAE3D5] py-8 text-[#050505]">
               <dl className="mx-auto max-w-4xl space-y-2.5 px-4 text-sm tabular-nums sm:px-6 sm:text-base lg:px-8">
-                {s.lines.length > 1 &&
-                  s.lines.map((line, i) => (
-                    <div key={i} className="flex justify-between gap-4 text-[#4A453E]">
-                      <dt>{line.name}</dt>
-                      <dd className="shrink-0 font-semibold text-[#050505]">{money(line.amount)}</dd>
-                    </div>
-                  ))}
                 <div className="flex items-baseline justify-between gap-4">
                   <dt className="text-base font-extrabold uppercase">{mandate.totalLabel}</dt>
                   <dd className="font-display text-3xl font-extrabold sm:text-4xl">{money(s.amountTotal)}</dd>

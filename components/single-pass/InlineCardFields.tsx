@@ -116,7 +116,7 @@ const InlineCardFields = forwardRef<
   return (
     <div className="border border-[#050505] bg-[#FFFFFF] p-4" data-inline-card="true">
       {failed && <p role="alert" className="mb-3 text-sm font-bold text-[#991B1B]">{errorText}</p>}
-      <div ref={box} className="min-h-[200px]" />
+      <div ref={box} className="min-h-[110px]" />
     </div>
   );
 });
