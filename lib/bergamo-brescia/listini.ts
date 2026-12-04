@@ -20,9 +20,9 @@ export type BgBsDetail =
 /** Nome: testo letterale (marchi, formati) oppure chiave tradotta. */
 export type BgBsItem = { name?: string; key?: BgBsItemKey; price: number; from?: boolean; details?: BgBsDetail[] };
 export type BgBsCategory = { name?: string; key?: BgBsCatKey; items: BgBsItem[] };
-export type BgBsGroupKey = 'entry' | 'tables' | 'bottles';
+export type BgBsGroupKey = 'entry' | 'entryOnly' | 'tables' | 'bottles';
 export type BgBsGroup = { key: BgBsGroupKey; note?: 'tablesNote'; categories: BgBsCategory[] };
-export type BgBsItemKey = 'man' | 'woman' | 'dinnerNight' | 'tableMin';
+export type BgBsItemKey = 'man' | 'woman' | 'dinnerNight' | 'tableMin' | 'guestList' | 'uniList';
 export type BgBsCatKey = 'catBase' | 'catRum' | 'catSparkling';
 
 const p = (n: number): BgBsDetail[] => [{ kind: 'pass', n }];
@@ -150,6 +150,25 @@ export const BG_BS_LISTINI: Partial<Record<BergamoBresciaVenueId, BgBsGroup[]>> 
           items: [{ key: 'tableMin', price: 390, from: true, details: [{ kind: 'freeGift' }] }],
         },
       ],
+    },
+  ],
+  // Zero Club: prezzi del venerdì dalla biglietteria ufficiale del locale (Fourvenues, Unibg Party 9 ottobre 2026, stagione 2026/27).
+  'v-zero-club-bergamo': [
+    {
+      key: 'entryOnly',
+      categories: [
+        {
+          name: 'Zero Club Bergamo',
+          items: [
+            { key: 'guestList', price: 15 },
+            { key: 'uniList', price: 10 },
+          ],
+        },
+      ],
+    },
+    {
+      key: 'tables',
+      categories: [{ name: 'Superprivé', items: [{ key: 'tableMin', price: 150, from: true, details: p(5) }] }],
     },
   ],
   'v-number-one-brescia': [
@@ -300,18 +319,63 @@ for (const line of ROWS.trim().split('\n')) {
   const [lang, heading, entry, tables, bottles, pass, noPass, perPerson, availability, man, woman, dinnerNight, tableMin, freeGift, catBase, catRum, catSparkling, progHeading, dinnerLive, tablesNote] = f;
   COPY[lang] = {
     heading,
-    groups: { entry, tables, bottles },
+    groups: { entry, entryOnly: '', tables, bottles },
     pass,
     noPass,
     perPerson,
     availability,
     freeGift,
-    items: { man, woman, dinnerNight, tableMin },
+    items: { man, woman, dinnerNight, tableMin, guestList: '', uniList: '' },
     cats: { catBase, catRum, catSparkling },
     progHeading,
     dinnerLive,
     tablesNote,
   };
+}
+// lingua | entryOnly | guestList | uniList (ingressi senza cena, liste del locale)
+const ROWS_LISTE = `
+en|Entry|Guest-list entry with drink|University-list entry with drink
+it|Ingressi|Ingresso in lista nominale con drink|Ingresso lista universitaria con drink
+es|Entrada|Entrada en lista con consumición|Entrada lista universitaria con consumición
+fr|Entrée|Entrée sur liste avec boisson|Entrée liste étudiante avec boisson
+de|Eintritt|Eintritt über Gästeliste mit Drink|Eintritt über Uni-Liste mit Drink
+pt|Entrada|Entrada na lista com bebida|Entrada na lista universitária com bebida
+nl|Entree|Entree via gastenlijst met drankje|Entree via studentenlijst met drankje
+ru|Вход|Вход по списку с напитком|Вход по студенческому списку с напитком
+tr|Giriş|Misafir listesiyle giriş, içecek dahil|Üniversite listesiyle giriş, içecek dahil
+zh|入场|名单入场（含一杯饮品）|大学生名单入场（含一杯饮品）
+ar|الدخول|الدخول عبر قائمة الضيوف مع مشروب|الدخول عبر قائمة الطلاب مع مشروب
+bg|Вход|Вход по списък с напитка|Вход по студентски списък с напитка
+hr|Ulaz|Ulaz s liste uz piće|Ulaz sa studentske liste uz piće
+cs|Vstup|Vstup na jmenný seznam s drinkem|Vstup na studentský seznam s drinkem
+da|Entré|Entré på gæsteliste med drink|Entré på studieliste med drink
+et|Sissepääs|Sissepääs külalisnimekirjas koos joogiga|Sissepääs üliõpilasnimekirjas koos joogiga
+fi|Sisäänpääsy|Sisäänpääsy vieraslistalla, juoma sisältyy|Sisäänpääsy opiskelijalistalla, juoma sisältyy
+el|Είσοδος|Είσοδος με λίστα και ποτό|Είσοδος με φοιτητική λίστα και ποτό
+hu|Belépő|Belépő vendéglistán itallal|Belépő egyetemista listán itallal
+ga|Iontráil|Iontráil ar an liosta aíonna le deoch|Iontráil ar liosta na mac léinn le deoch
+lv|Ieeja|Ieeja viesu sarakstā ar dzērienu|Ieeja studentu sarakstā ar dzērienu
+lt|Įėjimas|Įėjimas pagal svečių sąrašą su gėrimu|Įėjimas pagal studentų sąrašą su gėrimu
+mt|Dħul|Dħul bil-lista tal-mistednin b'xarba|Dħul bil-lista tal-istudenti b'xarba
+pl|Wejście|Wejście z listy z drinkiem|Wejście z listy studenckiej z drinkiem
+ro|Intrare|Intrare pe listă cu o băutură|Intrare pe lista de studenți cu o băutură
+sk|Vstup|Vstup na menný zoznam s drinkom|Vstup na študentský zoznam s drinkom
+sl|Vstop|Vstop s seznama gostov s pijačo|Vstop s študentskega seznama s pijačo
+sv|Entré|Entré via gästlista med drink|Entré via studentlista med drink
+no|Inngang|Inngang på gjesteliste med drink|Inngang på studentliste med drink
+is|Aðgangur|Aðgangur á gestalista með drykk|Aðgangur á nemendalista með drykk
+uk|Вхід|Вхід за списком із напоєм|Вхід за студентським списком із напоєм
+sq|Hyrja|Hyrje me listë me një pije|Hyrje me listën e studentëve me një pije
+sr|Ulaz|Ulaz sa liste uz piće|Ulaz sa studentske liste uz piće
+bs|Ulaz|Ulaz s liste uz piće|Ulaz sa studentske liste uz piće
+mk|Влез|Влез преку листа со пијалак|Влез преку студентска листа со пијалак
+`;
+for (const line of ROWS_LISTE.trim().split('\n')) {
+  const [lang, entryOnly, guestList, uniList, ...rest] = line.split('|');
+  if (rest.length || !uniList || !COPY[lang]) throw new Error(`listini BG/BS: riga liste ${lang} non valida`);
+  COPY[lang].groups.entryOnly = entryOnly;
+  COPY[lang].items.guestList = guestList;
+  COPY[lang].items.uniList = uniList;
 }
 export const BG_BS_LISTINO_LOCALES = Object.keys(COPY);
 
@@ -320,7 +384,7 @@ export function getBgBsListinoCopy35(locale: string): BgBsListinoCopy {
 }
 
 /** Il listino Setai è quello del sabato («Saturday / Winter 2026»): sulle altre serate Setai non si mostra. */
-const LISTINO_ONLY_ON_DAY: Partial<Record<string, string>> = { 'v-setai-bergamo': 'saturday' };
+const LISTINO_ONLY_ON_DAY: Partial<Record<string, string>> = { 'v-setai-bergamo': 'saturday', 'v-zero-club-bergamo': 'friday' };
 export function getBgBsListinoForNight(venueId: string, day?: string): BgBsGroup[] | null {
   const only = LISTINO_ONLY_ON_DAY[venueId];
   if (only && (day || '').toLowerCase() !== only) return null;
@@ -375,7 +439,9 @@ export function bgBsListinoSummary(venueId: string, locale = 'en'): string | nul
     .map((g) => {
       const items = g.categories.flatMap((c) => c.items);
       if (items.length <= 3) {
-        return `${bgBsGroupLabel(g, copy)}: ${items
+        // voci con chiave tradotta («Ingresso uomo con drink», «Tavolo, spesa minima da») si spiegano da sole: niente etichetta del gruppo (tetto di 100 KB di llms.txt)
+        const label = items.every((i) => i.key) ? '' : `${bgBsGroupLabel(g, copy)}: `;
+        return `${label}${items
           .map((i) => `${bgBsItemName(i, copy)} ${eur(i.price)}${(i.details || []).map((d) => ` (${bgBsDetailLabel(d, copy)})`).join('')}`)
           .join('; ')}`;
       }
