@@ -400,7 +400,6 @@ const VENUE_GUIDE_ID_MAP: Readonly<Record<string, string>> = {
   'g-29': 'v-11clubroom',
   'g-30': 'v-gattopardo',
   'g-31': 'v-mibmilano',
-  'g-32': 'v-terrazza21',
   'g-33': 'v-ceresio-7',
   'g-34': 'v-apollo',
   'g-35': 'v-magazzini',
@@ -425,7 +424,7 @@ const DISJOINT_EDITORIAL_GUIDE_POOL: readonly string[] = [
   '/images/guides-editorial/gattopardo-nave.webp',
   '/images/guides-editorial/hollywood-corso-como.webp',
   '/images/guides-editorial/philipps-plein-chandeliers.webp',
-  '/images/guides-editorial/terrazza-duomo-skyline.webp',
+  '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-03.webp',
   '/images/guides-editorial/the-club-brera.webp',
   '/images/guides-editorial/tom-milano-dinner.webp',
   '/images/guides-editorial/bischeri-dinner.webp',
@@ -490,6 +489,8 @@ export function getGuideCardPhoto4x5(guideIdOrSlug: string | undefined | null, i
   if (VENUE_GUIDE_ID_MAP[clean]) {
     return getVenueCardPhoto4x5(VENUE_GUIDE_ID_MAP[clean]);
   }
+  // Voya skyline: g-18 already carries the Voya venue card.
+  if (clean === 'g-32') return '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01.webp';
   if (clean.includes('dress-code')) return '/images/pillars/door-policy-01.webp';
   if (clean.includes('vip') || clean.includes('bottle')) return '/images/pillars/bottle-prices-01.webp';
   if (clean.includes('rooftop')) return '/images/pillars/rooftops-01.webp';

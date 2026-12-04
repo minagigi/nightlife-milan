@@ -570,7 +570,7 @@ function renderMilanNye2027Guide(locale: LocaleCode): RenderedGuide {
   const flyInLogisticsTable = makeTable(
     [tl.thFormula, tl.thDistrict, tl.thWeeklyRef, tl.thStatus],
     [
-      ['Milan Linate Airport (LIN) -> Metro M4 Blue', '12 min to San Babila · Direct M1/M2/M3 Transfers', 'Fastest Access to Duomo 21, MIB, Armani & Volt', linkTag(airportsGuide, tl.statusConfirmed, locale)],
+      ['Milan Linate Airport (LIN) -> Metro M4 Blue', '12 min to San Babila · Direct M1/M2/M3 Transfers', 'Fastest Access to MIB, Armani & Volt', linkTag(airportsGuide, tl.statusConfirmed, locale)],
       ['Milan Malpensa (MXP) -> Malpensa Express', '37 min to Cadorna FS & Porta Garibaldi FS', '5-10 min Walk/Taxi to Just Me, 55, Pineta & Corso Como', linkTag(airportsGuide, tl.statusConfirmed, locale)],
       ['Bergamo Orio al Serio (BGY) -> Centrale Shuttle', '50 min to Milano Centrale (M2 / M3 Hub)', 'Direct M2/M3 to REPVBLIC, Tunnel, Garibaldi & Navigli', linkTag(masterNye, tl.statusConfirmed, locale)],
       ['Thermal Spa Add-On (Dec 31 / Jan 1 Recovery)', 'Terme di Sirmione (198 EUR) · QC Terme (TBA 0 EUR)', 'Official Waitlist & Verified Lake Garda Packages', linkTag(termeGuide, tl.statusConfirmed, locale)],
@@ -812,7 +812,7 @@ export function applyGscGuidesBatch20261129(guidesList: Guide[]): void {
       id: 'g-136',
       renderer: renderMilanNye2027Guide,
       genres: [MusicGenre.COMMERCIAL, MusicGenre.HOUSE, MusicGenre.LIVE_MUSIC],
-      hero: '/images/guides-editorial/terrazza-duomo-skyline.webp',
+      hero: '/images/seo-events/master/voya-rooftop-milan-skyline-01.webp',
     },
     {
       id: 'g-137',

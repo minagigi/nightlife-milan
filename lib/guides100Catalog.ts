@@ -2772,22 +2772,22 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
   {
     "id": "g-32",
     "cluster": "venue",
-    "slugKey": "terrazza-duomo-21-milan",
-    "venueSlug": "terrazza-duomo-21-milan",
-    "name": "Terrazza Duomo 21 Milano",
-    "shortName": "Terrazza Duomo 21",
-    "zone": "Piazza del Duomo & Galleria Vittorio Emanuele II",
-    "address": "Piazza del Duomo 21, 20121 Milano MI",
-    "hours": "18:00 – 02:30 (Daily Aperitivo, Dinner & Weekend DJ Set)",
-    "age": "21+ Women / 23+ Men",
-    "metro": "M1/M3 Duomo (exit right in front of the entrance)",
-    "parking": "Via Agnello / Piazza Diaz 24h guarded parking",
-    "aperitivoPrice": "25€–40€ Cathedral View Aperitivo / 70€–110€ Dinner",
-    "listPrice": "20€–25€ Accredited Evening Lounge Entry",
-    "pistaPrice": "300€–400€ (up to 6–8 guests, Indoor Lounge Table)",
-    "privePrice": "500€–900€ (up to 8–10 guests, Duomo View Terrace Table)",
-    "consolePrice": "1.000€–2.000€+ (10–15 guests, Front-Row Cathedral Privé)",
-    "image": "/images/venues/terrazza-21/terrazza-21-interior-01.webp",
+    "slugKey": "rooftop-piazza-duomo-voya",
+    "venueSlug": "voya-rooftop-milan",
+    "name": "Voya Rooftop Milano · from Piazza Duomo",
+    "shortName": "Voya Rooftop",
+    "zone": "Piazza del Duomo, CityLife & Portello",
+    "address": "Viale Achille Papa 30 (20th Floor), 20149 Milano MI",
+    "hours": "19:30 – 04:30 (Thu, Fri, Sat, Sun)",
+    "age": "",
+    "metro": "M1 Duomo to Lotto, then M5 one stop to Portello (400 m walk)",
+    "parking": "Via Achille Papa / Portello underground 24h guarded garage",
+    "aperitivoPrice": "25€–35€ Sunset Panoramic Aperitivo",
+    "listPrice": "25€–35€ Sunset Panoramic Aperitivo",
+    "pistaPrice": "300€+ (6–8 guests, Lounge Table)",
+    "privePrice": "500€+ (8–10 guests, Privé)",
+    "consolePrice": "300€ New Year’s Eve 2027 (6 courses, 20:00–05:00)",
+    "image": "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01.webp",
     "inlineImages": [
       "/images/pillars/rooftops-01.webp",
       "/images/pillars/rooftops-02.webp",
@@ -2795,7 +2795,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/fw-04.webp"
     ],
     "relatedVenues": [
-      "terrazza-duomo-21-milan",
       "voya-rooftop-milan",
       "ceresio-7-milan",
       "mib-milan",
@@ -2803,41 +2802,41 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "just-me-milan"
     ],
     "slugs35": {
-      "en": "terrazza-duomo-21-milan-vip-tables-dress-code-guide",
-      "it": "guida-terrazza-duomo-21-milano-tavoli-vip-dress-code",
-      "es": "guia-terrazza-duomo-21-milan-mesas-vip-dress-code",
-      "fr": "guide-terrazza-duomo-21-milan-tables-vip-dress-code",
-      "de": "guide-terrazza-duomo-21-mailand-vip-tische-dresscode",
-      "pt": "guia-terrazza-duomo-21-milao-mesas-vip-dress-code",
-      "nl": "gids-terrazza-duomo-21-milaan-vip-tafels-dresscode",
-      "ru": "gid-terrazza-duomo-21-milan-vip-stoly-dress-kod",
-      "tr": "rehber-terrazza-duomo-21-milano-vip-masa",
-      "zh": "zhinan-terrazza-duomo-21-milan-vip-kazuo-zhuozhuang",
-      "ar": "dalil-terrazza-duomo-21-milano-tawilat-vip",
-      "bg": "gajd-terrazza-duomo-21-milano-vip-masi",
-      "hr": "vodic-terrazza-duomo-21-milano-vip-stolovi",
-      "cs": "pruvodce-terrazza-duomo-21-milan-vip-stoly",
-      "da": "guide-terrazza-duomo-21-milano-vip-borde",
-      "et": "teejuht-terrazza-duomo-21-milano-vip-lauad",
-      "fi": "opas-terrazza-duomo-21-milano-vip-poydat",
-      "el": "odigos-terrazza-duomo-21-milano-trapezia-vip",
-      "hu": "utmutato-terrazza-duomo-21-milano-vip-asztalok",
-      "ga": "treoir-terrazza-duomo-21-milano-boird-vip",
-      "lv": "celvedis-terrazza-duomo-21-milana-vip-galdini",
-      "lt": "gidas-terrazza-duomo-21-milanas-vip-staliukai",
-      "mt": "gwida-terrazza-duomo-21-milan-imwejjed-vip",
-      "pl": "przewodnik-terrazza-duomo-21-mediolan-stoliki-vip",
-      "ro": "ghid-terrazza-duomo-21-milano-mese-vip",
-      "sk": "sprievodca-terrazza-duomo-21-milano-vip-stoly",
-      "sl": "vodnik-terrazza-duomo-21-milano-vip-mize",
-      "sv": "guide-terrazza-duomo-21-milano-vip-bord",
-      "no": "guide-terrazza-duomo-21-milano-vip-bord",
-      "is": "handbok-terrazza-duomo-21-milano-vip-bord",
-      "uk": "putivnyk-terrazza-duomo-21-milan-vip-stoly",
-      "sq": "udhezues-terrazza-duomo-21-milano-tavolina-vip",
-      "sr": "vodic-terrazza-duomo-21-milano-vip-stolovi",
-      "bs": "vodic-terrazza-duomo-21-milano-vip-stolovi",
-      "mk": "vodic-terrazza-duomo-21-milano-vip-masi"
+      "en": "rooftop-from-piazza-duomo-milan-voya-20th-floor-guide",
+      "it": "rooftop-da-piazza-duomo-milano-voya-20-piano",
+      "es": "rooftop-desde-piazza-duomo-milan-voya-piso-20",
+      "fr": "rooftop-depuis-piazza-duomo-milan-voya-20e-etage",
+      "de": "rooftop-ab-piazza-duomo-mailand-voya-20-stock",
+      "pt": "rooftop-desde-piazza-duomo-milao-voya-20-andar",
+      "nl": "rooftop-vanaf-piazza-duomo-milaan-voya-20e-verdieping",
+      "ru": "rooftop-ot-piazza-duomo-milan-voya-20-etazh",
+      "tr": "piazza-duomodan-rooftop-milano-voya-20-kat",
+      "zh": "duomo-guangchang-rooftop-milan-voya-20-lou",
+      "ar": "rooftop-min-piazza-duomo-milano-voya-tabiq-20",
+      "bg": "rooftop-ot-piazza-duomo-milano-voya-20-etazh",
+      "hr": "rooftop-od-piazza-duomo-milano-voya-20-kat",
+      "cs": "rooftop-z-piazza-duomo-milan-voya-20-patro",
+      "da": "rooftop-fra-piazza-duomo-milano-voya-20-sal",
+      "et": "rooftop-piazza-duomost-milano-voya-20-korrus",
+      "fi": "rooftop-piazza-duomolta-milano-voya-20-kerros",
+      "el": "rooftop-apo-piazza-duomo-milano-voya-20os-orofos",
+      "hu": "rooftop-a-piazza-duomotol-milano-voya-20-emelet",
+      "ga": "rooftop-o-piazza-duomo-milano-voya-20u-hurlar",
+      "lv": "rooftop-no-piazza-duomo-milana-voya-20-stavs",
+      "lt": "rooftop-nuo-piazza-duomo-milanas-voya-20-aukstas",
+      "mt": "rooftop-minn-piazza-duomo-milan-voya-sular-20",
+      "pl": "rooftop-z-piazza-duomo-mediolan-voya-20-pietro",
+      "ro": "rooftop-din-piazza-duomo-milano-voya-etaj-20",
+      "sk": "rooftop-z-piazza-duomo-milano-voya-20-poschodie",
+      "sl": "rooftop-od-piazza-duomo-milano-voya-20-nadstropje",
+      "sv": "rooftop-fran-piazza-duomo-milano-voya-20-vaningen",
+      "no": "rooftop-fra-piazza-duomo-milano-voya-20-etasje",
+      "is": "rooftop-fra-piazza-duomo-milano-voya-20-haed",
+      "uk": "rooftop-vid-piazza-duomo-milan-voya-20-poverkh",
+      "sq": "rooftop-nga-piazza-duomo-milano-voya-kati-20",
+      "sr": "rooftop-od-piazza-duomo-milano-voya-20-sprat",
+      "bs": "rooftop-od-piazza-duomo-milano-voya-kat-20",
+      "mk": "rooftop-od-piazza-duomo-milano-voya-kat-20"
     }
   },
   {
@@ -2868,7 +2867,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "ceresio-7-milan",
       "voya-rooftop-milan",
-      "terrazza-duomo-21-milan",
       "pineta-milan",
       "armani-prive-milan",
       "just-me-milan"
@@ -3485,7 +3483,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa di Laurea Università Cattolica Milano (Sant’Ambrogio, Sempione & Rooftop)",
     "shortName": "Laurea Cattolica",
     "zone": "Sant’Ambrogio, Parco Sempione & Duomo",
-    "address": "Largo Agostino Gemelli 1 → Just Me, 55 Milano, Il Gattopardo, MIB, Terrazza Duomo 21",
+    "address": "Largo Agostino Gemelli 1 → Just Me, 55 Milano, Il Gattopardo, MIB, Voya Rooftop",
     "hours": "19:00 – 05:00 (Proclamation Toast, Royal Aperitivo & VIP Privé)",
     "age": "21+ Graduates, Parents & Friends",
     "metro": "M2/M4 Sant’Ambrogio → 5 min to Parco Sempione (Cadorna) or Duomo",
@@ -3508,7 +3506,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "gattopardo-milano",
       "mib-milan",
       "old-fashion-milan",
-      "terrazza-duomo-21-milan"
+      "voya-rooftop-milan"
     ],
     "slugs35": {
       "en": "cattolica-graduation-party-vip-guide",
@@ -3555,7 +3553,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa di Laurea Università Statale di Milano UNIMI (Festa del Perdono, Duomo & Club)",
     "shortName": "Laurea Statale UNIMI",
     "zone": "Duomo, Missori, Sempione & Corso Como",
-    "address": "Via Festa del Perdono 7 → MIB, Terrazza Duomo 21, Just Me, 55 Milano, Pineta",
+    "address": "Via Festa del Perdono 7 → MIB, Voya Rooftop, Just Me, 55 Milano, Pineta",
     "hours": "19:30 – 05:00 (Aperitivo + DJ Set)",
     "age": "21+ UNIMI Graduates & Guests",
     "metro": "M3 Missori / M4 Sforza-Policlinico / M1 Duomo",
@@ -3574,7 +3572,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     ],
     "relatedVenues": [
       "mib-milan",
-      "terrazza-duomo-21-milan",
+      "voya-rooftop-milan",
       "just-me-milan",
       "55-milano",
       "gattopardo-milano",
@@ -4045,7 +4043,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa di Compleanno 40 Anni a Milano (Ristoranti con Musica, Rooftop & Club Adulti)",
     "shortName": "Compleanno 40 Anni",
     "zone": "Porta Volta, Duomo, Brera & Parco Sempione",
-    "address": "Ceresio 7, Voya Rooftop, Terrazza Duomo 21, Just Me Restaurant, Pineta Luxury Hall, 55 Milano",
+    "address": "Ceresio 7, Voya Rooftop, Just Me Restaurant, Pineta Luxury Hall, 55 Milano",
     "hours": "19:30 – 04:30",
     "age": "30+ / 40+ Sophisticated Adult Crowd",
     "metro": "M5 Monumentale/Portello, M1/M3 Duomo, M3 Montenapoleone",
@@ -4065,7 +4063,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "ceresio-7-milan",
       "voya-rooftop-milan",
-      "terrazza-duomo-21-milan",
       "just-me-milan",
       "pineta-milan",
       "armani-prive-milan"
@@ -4115,7 +4112,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa di Compleanno 50 Anni a Milano (Terrazze Panoramice, Cena Cantata & Sale Riservate)",
     "shortName": "Compleanno 50 Anni",
     "zone": "Duomo, Porta Volta, CityLife & Sempione",
-    "address": "Ceresio 7, Terrazza Duomo 21, Voya Rooftop, 55 Milano, Just Me Torre Branca, MIB",
+    "address": "Ceresio 7, Voya Rooftop, 55 Milano, Just Me Torre Branca, MIB",
     "hours": "19:00 – 03:30",
     "age": "35+ / 50+ Exclusive Private Celebration",
     "metro": "M1/M3 Duomo, M5 Monumentale/Portello/Gerusalemme",
@@ -4134,7 +4131,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     ],
     "relatedVenues": [
       "ceresio-7-milan",
-      "terrazza-duomo-21-milan",
       "voya-rooftop-milan",
       "55-milano",
       "just-me-milan",
@@ -4255,7 +4251,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Addio al Nubilato a Milano: Cena Cantata, Rooftop Panoramici, Limousine e Tavoli VIP",
     "shortName": "Addio al Nubilato",
     "zone": "Corso Como, Parco Sempione, CityLife & Duomo",
-    "address": "Pineta, Voya Rooftop, Just Me, Tocqueville 13, The Grace Club, Terrazza Duomo 21, 55 Milano",
+    "address": "Pineta, Voya Rooftop, Just Me, Tocqueville 13, The Grace Club, 55 Milano",
     "hours": "19:30 – 05:00 (Sunset Rooftop → Singing Dinner → VIP Club Privé)",
     "age": "21+ Bride-to-Be & Friends",
     "metro": "M5 Cenisio/Portello, M2 Garibaldi, M1/M3 Duomo + Pink/White Limousine Tour",
@@ -4277,8 +4273,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "voya-rooftop-milan",
       "just-me-milan",
       "tocqueville-13-milan",
-      "the-grace-club-milan",
-      "terrazza-duomo-21-milan"
+      "the-grace-club-milan"
     ],
     "slugs35": {
       "en": "hen-bachelorette-party-milan-vip-guide",
@@ -4465,7 +4460,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa a Sorpresa in Discoteca e sui Rooftop a Milano (Regia Segreta Nightlife Milan Concierge, Torta & Privé)",
     "shortName": "Festa a Sorpresa",
     "zone": "CityLife, Sempione, Corso Como & Duomo",
-    "address": "Voya Rooftop, 55 Milano, Just Me, Pineta, Il Gattopardo, Terrazza Duomo 21",
+    "address": "Voya Rooftop, 55 Milano, Just Me, Pineta, Il Gattopardo",
     "hours": "19:30 – 05:00 (Staggered Guest Arrival at 19:45 + Guest of Honor Arrival at 20:15)",
     "age": "18+ / 21+ / 30+",
     "metro": "All Metro Lines M1/M2/M3/M4/M5",
@@ -4487,8 +4482,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "55-milano",
       "just-me-milan",
       "pineta-milan",
-      "gattopardo-milano",
-      "terrazza-duomo-21-milan"
+      "gattopardo-milano"
     ],
     "slugs35": {
       "en": "surprise-party-club-rooftop-milan-vip-guide",
@@ -4675,7 +4669,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Lancio Prodotto, Brand Party & PR Event nei Rooftop e Club di Milano",
     "shortName": "Lancio Prodotto & PR Event",
     "zone": "Brera, Duomo, Porta Nuova, Corso Como & CityLife",
-    "address": "Armani Privé, Ceresio 7, Terrazza Duomo 21, Voya Rooftop, Just Me, Repvblic, Pineta",
+    "address": "Armani Privé, Ceresio 7, Voya Rooftop, Just Me, Repvblic, Pineta",
     "hours": "18:30 – 04:30 (Press Preview, Influencer Cocktail & Afterparty)",
     "age": "Press, Buyers, Influencers, Creators & VIP Clients",
     "metro": "M3 Montenapoleone/Repubblica, M1/M3 Duomo, M5 Monumentale/Portello",
@@ -4695,7 +4689,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "armani-prive-milan",
       "ceresio-7-milan",
-      "terrazza-duomo-21-milan",
       "voya-rooftop-milan",
       "just-me-milan",
       "repvblic-milan"
@@ -5235,7 +5228,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Milano Fashion Week Donna Settembre (Spring/Summer): Rooftop Party, Aftershow & Club VIP",
     "shortName": "Fashion Week Donna Settembre",
     "zone": "Brera, Parco Sempione, Porta Nuova, CityLife & Duomo",
-    "address": "Just Me Garden, Ceresio 7 Pools, Voya Rooftop, Terrazza Duomo 21, Armani Privé, Pineta, Repvblic",
+    "address": "Just Me Garden, Ceresio 7 Pools, Voya Rooftop, Armani Privé, Pineta, Repvblic",
     "hours": "18:30 Sunset Rooftop – 05:30 Super Club Afterparties",
     "age": "21+ / 23+ International Fashion Industry & VIPs",
     "metro": "M3 Montenapoleone/Duomo, M5 Monumentale/Portello, M2 Garibaldi",
@@ -5257,8 +5250,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "ceresio-7-milan",
       "voya-rooftop-milan",
       "armani-prive-milan",
-      "pineta-milan",
-      "terrazza-duomo-21-milan"
+      "pineta-milan"
     ],
     "slugs35": {
       "en": "milan-fashion-week-womens-september-parties-vip-guide",
@@ -5515,7 +5507,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Formula 1 Gran Premio d’Italia Monza: Guida ai Party Ufficiali F1 e Tavoli VIP a Milano",
     "shortName": "Formula 1 Monza GP Party",
     "zone": "Parco Sempione, Brera, Corso Como, Porta Nuova & CityLife",
-    "address": "Just Me Torre Branca, Armani Privé, Pineta, Repvblic, Voya Rooftop, Ceresio 7, Terrazza Duomo 21",
+    "address": "Just Me Torre Branca, Armani Privé, Pineta, Repvblic, Voya Rooftop, Ceresio 7",
     "hours": "19:30 Post-Qualifying/Race Dinner – 05:30 F1 Paddock Afterparties",
     "age": "23+ F1 Paddock Club Guests, Sponsors, Drivers & International Jet-Set",
     "metro": "Garibaldi FS / Centrale FS (15 min train from Monza) + Helicopter/Mercedes V-Class Transfer",
@@ -5585,7 +5577,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "MIDO Eyewear Show Fiera Milano Rho: Dove Cenare e Fare Serata (Rooftop, Dinner Show & Club)",
     "shortName": "MIDO Eyewear Fiera Milano",
     "zone": "Fiera Rho M1 → Sempione, CityLife, Duomo & Corso Como",
-    "address": "Direct M1 Red Line from Rho Fiera to Lotto (Voya), Cadorna (Just Me / 55 Milano) & Duomo (MIB / Terrazza 21)",
+    "address": "Direct M1 Red Line from Rho Fiera to Lotto (Voya), Cadorna (Just Me / 55 Milano) & Duomo (MIB)",
     "hours": "18:30 Fair Closing – 04:30 AM",
     "age": "23+ International Optical Buyers, Exhibitors & Brand Teams",
     "metro": "M1 Rho Fiera (12 min to Lotto/Portello, 18 min to Cadorna, 22 min to Duomo)",
@@ -5607,8 +5599,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "just-me-milan",
       "55-milano",
       "pineta-milan",
-      "mib-milan",
-      "terrazza-duomo-21-milan"
+      "mib-milan"
     ],
     "slugs35": {
       "en": "mido-eyewear-fiera-milano-afterparty-vip-guide",
@@ -5655,7 +5646,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "BIT Borsa Internazionale del Turismo Milano: Eventi Networking Serali, Cene e Rooftop",
     "shortName": "BIT Fiera Turismo Milano",
     "zone": "Allianz MiCo Portello (M5) / Rho Fiera (M1) → CityLife, Sempione & Duomo",
-    "address": "Voya Rooftop (400m from MiCo Portello), 55 Milano, Il Gattopardo, Just Me, Terrazza Duomo 21, MIB",
+    "address": "Voya Rooftop (400m from MiCo Portello), 55 Milano, Il Gattopardo, Just Me, MIB",
     "hours": "18:30 – 04:00",
     "age": "Tourism Boards, Hospitality Executives, Airlines & Tour Operators",
     "metro": "M5 Portello / Tre Torri & M1 Lotto / Cadorna / Duomo",
@@ -5677,7 +5668,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "55-milano",
       "gattopardo-milano",
       "just-me-milan",
-      "terrazza-duomo-21-milan",
       "mib-milan"
     ],
     "slugs35": {
@@ -5865,7 +5855,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "HostMilano Fiera Hospitality: Guida ai Migliori Rooftop, Dinner Show e Club di Milano",
     "shortName": "HostMilano Fiera",
     "zone": "Fiera Rho M1 → CityLife, Sempione, Duomo & Navigli",
-    "address": "Voya Rooftop, Ceresio 7, Terrazza Duomo 21, 55 Milano, Just Me, Pineta, Bobino",
+    "address": "Voya Rooftop, Ceresio 7, 55 Milano, Just Me, Pineta, Bobino",
     "hours": "18:30 – 04:30",
     "age": "25+ Global Hospitality, Ho.Re.Ca., Foodservice & Mixology Leaders",
     "metro": "M1 Rho Fiera direct to Lotto, Cadorna & Duomo",
@@ -5885,7 +5875,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "voya-rooftop-milan",
       "ceresio-7-milan",
-      "terrazza-duomo-21-milan",
       "55-milano",
       "just-me-milan",
       "pineta-milan"
@@ -6005,7 +5994,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "TuttoFood Milano World Food Exhibition: Cene Aziendali, Rooftop Panoramici e Afterparty",
     "shortName": "TuttoFood Milano",
     "zone": "Rho Fiera M1 → Sempione, Porta Volta, Duomo & Corso Como",
-    "address": "Ceresio 7, Voya Rooftop, 55 Milano, Just Me Restaurant, Terrazza Duomo 21, Pineta, MIB",
+    "address": "Ceresio 7, Voya Rooftop, 55 Milano, Just Me Restaurant, Pineta, MIB",
     "hours": "19:00 – 04:30",
     "age": "25+ Food & Beverage Producers, Export Managers & International Buyers",
     "metro": "M1 Rho Fiera direct to Lotto, Cadorna, Cordusio & Duomo",
@@ -6027,7 +6016,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "voya-rooftop-milan",
       "55-milano",
       "just-me-milan",
-      "terrazza-duomo-21-milan",
       "pineta-milan"
     ],
     "slugs35": {
@@ -6215,7 +6203,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Milano Wine Week: Degustazioni sui Rooftop Panoramici, Cene Cantate e Club Esclusivi",
     "shortName": "Milano Wine Week",
     "zone": "Duomo, Porta Volta, CityLife, Sempione & Corso Como",
-    "address": "Terrazza Duomo 21, Ceresio 7, Voya Rooftop, 55 Milano, Just Me, Pineta, Il Gattopardo, MIB",
+    "address": "Ceresio 7, Voya Rooftop, 55 Milano, Just Me, Pineta, Il Gattopardo, MIB",
     "hours": "18:30 Sunset Tasting – 04:30 Nightclub & Champagne Privé",
     "age": "23+ Wine Lovers, Sommeliers, Producers & Elegant Crowd",
     "metro": "M1/M3 Duomo, M5 Monumentale/Portello/Gerusalemme/Cenisio",
@@ -6233,7 +6221,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/vip-tables-01.webp"
     ],
     "relatedVenues": [
-      "terrazza-duomo-21-milan",
       "ceresio-7-milan",
       "voya-rooftop-milan",
       "55-milano",
@@ -6285,7 +6272,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Eventi Aziendali Post-Fiera Milano Rho: I Migliori Locali Diretti con Metro M1 Rossa",
     "shortName": "Post-Fiera Milano Rho (M1)",
     "zone": "Lotto/Portello, Cadorna/Sempione, Cordusio & Duomo (Asse Diretto M1 Rossa)",
-    "address": "Aria Club, Voya Rooftop, Just Me, Old Fashion, 55 Milano, MIB Piazza Affari, Terrazza Duomo 21",
+    "address": "Aria Club, Voya Rooftop, Just Me, Old Fashion, 55 Milano, MIB Piazza Affari",
     "hours": "18:30 Expo Closing – 04:00 Corporate Dinner & Clubbing",
     "age": "Trade Fair Exhibitors, Stand Teams & International Clients",
     "metro": "Direct M1 Red Line from Rho Fieramilano without traffic (12–22 minutes to venue)",
@@ -6307,7 +6294,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "just-me-milan",
       "55-milano",
       "mib-milan",
-      "terrazza-duomo-21-milan",
       "aria-club-milan"
     ],
     "slugs35": {
@@ -6495,7 +6481,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Luxury Brand Gala Dinner & Affitto Esclusivo (Full Buyout) di Rooftop e Club a Milano",
     "shortName": "Luxury Gala Dinner & Buyout",
     "zone": "Duomo, Porta Volta, Sempione, Brera & Corso Como",
-    "address": "Il Gattopardo (Deconsecrated Church), Ceresio 7, Just Me, Voya Rooftop, 55 Milano, Terrazza Duomo 21, Pineta",
+    "address": "Il Gattopardo (Deconsecrated Church), Ceresio 7, Just Me, Voya Rooftop, 55 Milano, Pineta",
     "hours": "19:00 Red Carpet Arrival – 04:00 Private Gala & Afterparty",
     "age": "C-Suite Executives, Luxury Maisons, Banks & Law Firms (50–800 Guests)",
     "metro": "Private Chauffeur Fleet + Central Metro Access",
@@ -6517,8 +6503,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "ceresio-7-milan",
       "just-me-milan",
       "voya-rooftop-milan",
-      "55-milano",
-      "terrazza-duomo-21-milan"
+      "55-milano"
     ],
     "slugs35": {
       "en": "luxury-brand-gala-dinner-club-buyout-milan-vip-guide",
@@ -6635,7 +6620,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Capodanno sui Rooftop Panoramici di Milano: Vista Fuochi d’Artificio, Cenone e Party al 20° Piano",
     "shortName": "Capodanno sui Rooftop Milano",
     "zone": "CityLife/Portello, Piazza del Duomo & Porta Volta",
-    "address": "Voya Rooftop (20th Floor), Terrazza Duomo 21, Ceresio 7 Pools & Restaurant, Just Me Tower View",
+    "address": "Voya Rooftop (20th Floor), Ceresio 7 Pools & Restaurant, Just Me Tower View",
     "hours": "20:00 Panoramic NYE Dinner – 05:00 Skyline DJ Set",
     "age": "23+ International Couples, Friends & VIP Groups",
     "metro": "M5 Portello/Monumentale, M1/M3 Duomo, M1 Cadorna",
@@ -6654,7 +6639,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     ],
     "relatedVenues": [
       "voya-rooftop-milan",
-      "terrazza-duomo-21-milan",
       "ceresio-7-milan",
       "just-me-milan",
       "55-milano",
@@ -6845,7 +6829,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Cene Aziendali di Natale a Milano (Dicembre): Rooftop, Chiese Sconsacrate, Cena Cantata & Open Bar",
     "shortName": "Cene Aziendali di Natale",
     "zone": "Piazza Affari, Sempione, CityLife, Corso Como & Porta Volta",
-    "address": "Il Gattopardo, 55 Milano, Voya Rooftop, MIB Piazza Affari, Pineta, Ceresio 7, Just Me, Terrazza Duomo 21",
+    "address": "Il Gattopardo, 55 Milano, Voya Rooftop, MIB Piazza Affari, Pineta, Ceresio 7, Just Me",
     "hours": "19:00 Christmas Toast – 03:30 Corporate DJ Party",
     "age": "Companies from 10 to 800 Employees (Full VAT Invoice)",
     "metro": "M1 Cordusio/Duomo/Cadorna, M5 Portello/Gerusalemme/Cenisio/Monumentale",
@@ -6915,7 +6899,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Kick-Off Aziendale di Gennaio e Convention Party nei Rooftop e Club di Milano",
     "shortName": "Kick-Off Aziendale Gennaio",
     "zone": "CityLife/Portello, Piazza Affari, Sempione & Duomo",
-    "address": "Voya Rooftop, 55 Milano, Il Gattopardo, MIB Milano, Terrazza Duomo 21, Just Me, Pineta",
+    "address": "Voya Rooftop, 55 Milano, Il Gattopardo, MIB Milano, Just Me, Pineta",
     "hours": "18:30 Presentation & Awards – 03:00 Networking & DJ Set",
     "age": "Sales Networks, Corporate Teams & International Partners",
     "metro": "M5 Portello/Gerusalemme, M1 Cordusio/Duomo",
@@ -6937,7 +6921,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "55-milano",
       "gattopardo-milano",
       "mib-milan",
-      "terrazza-duomo-21-milan",
       "just-me-milan"
     ],
     "slugs35": {
@@ -6985,7 +6968,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Ponte di Sant’Ambrogio e Immacolata (7–8 Dicembre) a Milano: Serate, Rooftop e Tavoli VIP",
     "shortName": "Ponte Sant’Ambrogio 7-8 Dicembre",
     "zone": "Duomo, Brera, Parco Sempione, Corso Como & CityLife",
-    "address": "Just Me, Pineta, Armani Privé, Voya Rooftop, Terrazza Duomo 21, 55 Milano, Tocqueville 13",
+    "address": "Just Me, Pineta, Armani Privé, Voya Rooftop, 55 Milano, Tocqueville 13",
     "hours": "19:30 Prima della Scala Weekend – 05:00 Long Holiday Weekend Clubbing",
     "age": "21+ / 25+ Milanese Tradition & Holiday Visitors",
     "metro": "All Metro Lines M1/M2/M3/M4/M5",
@@ -7007,7 +6990,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "pineta-milan",
       "armani-prive-milan",
       "voya-rooftop-milan",
-      "terrazza-duomo-21-milan",
       "55-milano"
     ],
     "slugs35": {
@@ -7055,7 +7037,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "San Valentino a Milano (14 Febbraio): Cene Romantiche sui Rooftop e Feste Single in Discoteca",
     "shortName": "San Valentino 14 Febbraio",
     "zone": "Duomo, Porta Volta, CityLife, Sempione & Corso Como",
-    "address": "Ceresio 7, Voya Rooftop, Terrazza Duomo 21, Just Me, Pineta, 55 Milano, Tocqueville 13, Hollywood",
+    "address": "Ceresio 7, Voya Rooftop, Just Me, Pineta, 55 Milano, Tocqueville 13, Hollywood",
     "hours": "20:00 Candlelight Rooftop Dinner – 05:00 Couples & Singles Party",
     "age": "21+ Couples & Singles Groups",
     "metro": "M1/M3 Duomo, M5 Monumentale/Portello/Cenisio, M2 Garibaldi",
@@ -7075,7 +7057,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "ceresio-7-milan",
       "voya-rooftop-milan",
-      "terrazza-duomo-21-milan",
       "just-me-milan",
       "pineta-milan",
       "tocqueville-13-milan"
@@ -7405,7 +7386,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa della Repubblica 2 Giugno a Milano: Inaugurazione Giardini Estivi, Piscine e Rooftop",
     "shortName": "Ponte 2 Giugno Estate Milano",
     "zone": "Parco Sempione, San Siro, Porta Volta, CityLife & Duomo",
-    "address": "Just Me Summer Garden, Aria Club Open-Air, Old Fashion Park, Ceresio 7 Pools, Voya Rooftop, Terrazza Duomo 21",
+    "address": "Just Me Summer Garden, Aria Club Open-Air, Old Fashion Park, Ceresio 7 Pools, Voya Rooftop",
     "hours": "18:30 Sunset Pool/Garden Aperitivo – 05:00 Under the Stars",
     "age": "21+ / 23+ Summer Opening Crowd",
     "metro": "M1 Cadorna/Duomo, M5 San Siro/Portello/Monumentale",
@@ -7427,8 +7408,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "aria-club-milan",
       "old-fashion-milan",
       "ceresio-7-milan",
-      "voya-rooftop-milan",
-      "terrazza-duomo-21-milan"
+      "voya-rooftop-milan"
     ],
     "slugs35": {
       "en": "june-2-republic-day-summer-opening-milan-clubs-vip-guide",
@@ -7475,7 +7455,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Ferragosto Aperto a Milano (15 Agosto e tutto Agosto): Club Estivi, Giardini e Rooftop Aperti",
     "shortName": "Ferragosto Aperto a Milano",
     "zone": "Parco Sempione, San Siro, Corso Como & Duomo",
-    "address": "Just Me Milano (7/7), Aria Club, Old Fashion, Terrazza Duomo 21, Hollywood, Bobino",
+    "address": "Just Me Milano (7/7), Aria Club, Old Fashion, Voya Rooftop, Hollywood, Bobino",
     "hours": "19:30 Ferragosto Garden Buffet & Dinner – 05:00 Open-Air Dancing",
     "age": "20+ International Tourists & Milan Summer Crowd",
     "metro": "M1 Cadorna/Duomo, M5 San Siro, M2 Garibaldi/Porta Genova",
@@ -7496,7 +7476,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "just-me-milan",
       "aria-club-milan",
       "old-fashion-milan",
-      "terrazza-duomo-21-milan",
+      "voya-rooftop-milan",
       "hollywood-milan",
       "bobino-milan"
     ],
@@ -7615,7 +7595,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Guida Nightlife Brera, Via Montenapoleone & Quadrilatero della Moda: Luxury Club e Rooftop",
     "shortName": "Brera & Montenapoleone",
     "zone": "Brera, Via Montenapoleone, Duomo & Piazza Affari",
-    "address": "Armani Privé, Terrazza Duomo 21, MIB Piazza Affari, The Club Moscova, Just Me Sempione",
+    "address": "Armani Privé, Voya Rooftop, MIB Piazza Affari, The Club Moscova, Just Me Sempione",
     "hours": "18:30 Luxury Cocktail – 04:30 High-Fashion Clubbing",
     "age": "23+ / 25+ Luxury & Fashion Crowd",
     "metro": "M3 Montenapoleone, M2 Lanza/Moscova, M1/M3 Duomo, M1 San Babila",
@@ -7634,7 +7614,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     ],
     "relatedVenues": [
       "armani-prive-milan",
-      "terrazza-duomo-21-milan",
+      "voya-rooftop-milan",
       "mib-milan",
       "the-club-milan",
       "just-me-milan",
@@ -7895,7 +7875,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Guida Nightlife Porta Romana, Fondazione Prada & Zona Bocconi: Club, Concerti e Feste di Laurea",
     "shortName": "Porta Romana & Bocconi",
     "zone": "Porta Romana, Via Ripamonti, Scalo Romana & Mecenate",
-    "address": "Magazzini Generali (Via Pietrasanta 16), Fabrique & Amnesia (10 min East), Volt Club, Terrazza Duomo 21",
+    "address": "Magazzini Generali (Via Pietrasanta 16), Fabrique & Amnesia (10 min East), Volt Club, Voya Rooftop",
     "hours": "19:30 Porta Romana Aperitivo – 05:00 Warehouse & Electronic Clubbing",
     "age": "19+ / 22+ Bocconi Students, Fashion Crowd & Techno Lovers",
     "metro": "M3 Porta Romana / Lodi TIBB + Tram 9 & 24",
@@ -7918,7 +7898,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "amnesia-milan",
       "volt-club-milan",
       "apollo-club-milan",
-      "terrazza-duomo-21-milan"
+      "voya-rooftop-milan"
     ],
     "slugs35": {
       "en": "porta-romana-fondazione-prada-bocconi-nightlife-guide-vip-guide",
@@ -8175,7 +8155,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Guida Nightlife Porta Venezia, Corso Buenos Aires & NoLo: Aperitivo, Cocktail Bar e Club M1/M3",
     "shortName": "Porta Venezia & NoLo",
     "zone": "Porta Venezia, Repubblica, Centrale & Corso Buenos Aires",
-    "address": "Repvblic (Piazza Repubblica 12), Armani Privé (M1 San Babila), Terrazza Duomo 21, Tocqueville 13, Fabrique",
+    "address": "Repvblic (Piazza Repubblica 12), Armani Privé (M1 San Babila), Voya Rooftop, Tocqueville 13, Fabrique",
     "hours": "18:30 Via Melzo / Via Lecco Aperitivo – 05:00 Clubbing",
     "age": "20+ / 23+ Cosmopolitan & Fashion Crowd",
     "metro": "M1 Porta Venezia /Lima / Loreto + M3 Repubblica / Centrale + Passante Porta Venezia",
@@ -8195,7 +8175,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "repvblic-milan",
       "armani-prive-milan",
-      "terrazza-duomo-21-milan",
+      "voya-rooftop-milan",
       "tocqueville-13-milan",
       "alcatraz-milan",
       "fabrique-milan"

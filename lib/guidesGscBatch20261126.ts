@@ -18,6 +18,7 @@ import { TERME_PILLAR_35 } from './i18n/pillarTerme35';
 import { CLUBBING_PILLAR_35 } from './i18n/pillarClubbing35';
 import { GSC_BATCH_20261122_LEX } from './i18n/pillarGuides20261122';
 import { GSC_BATCH_20261126_LEX } from './i18n/pillarGuides20261126';
+import { ROOFTOP_DUOMO_VOYA_35 } from './i18n/rooftopDuomoVoya35';
 import { buildClosedVenuesHtml, buildPartner18MatrixHtml } from './guidesGscBatch20261124';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from './capodanno/routes';
 import { MusicGenre, type FAQ, type Guide, type GuideSection, type LocalizedString } from './types';
@@ -163,7 +164,6 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
   const carlGuide = guideUrl('g-125', locale);
   const dinGuide = guideUrl('g-60', locale);
   const phGuide = guideUrl('g-126', locale);
-  const duomoNye = capodannoEventPath('capodanno-terrazza-duomo-21', locale);
   const bobNye = capodannoEventPath('capodanno-bobino-milano', locale);
   const gardaNye = capodannoEventPath('capodanno-justme-garda-lake', locale);
   const fenNye = capodannoEventPath('capodanno-in-villa-borromeo-fenaroli-reale', locale);
@@ -183,7 +183,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
       ['55 Milano & Dazi Arco della Pace', 'Sempione · Via P. della Francesca 55 / P.za Sempione', '160 EUR Gala · 100 EUR Buffet', tl.dressEveningElegance, linkTag(fifNye, tl.statusConfirmed, locale)],
       ['Hotel Barchetta Excelsior Como', 'Como · Piazza Cavour 1 (Lake Fireworks)', '175 EUR 5-Course DOCG Gala', tl.dressEveningElegance, linkTag(barchNye, tl.statusConfirmed, locale)],
       ['Just Me Milano (ex Just Cavalli)', 'Parco Sempione · Torre Branca (0% Fee)', '300 EUR Gatsby Gala · 80 Party', tl.dressBlackTie, linkTag(jmNye, tl.statusConfirmed, locale)],
-      ['Voya Rooftop 20F & Terrazza Duomo 21', 'CityLife (M5 Portello) & Piazza Duomo 21', '300 EUR (Voya 360 Online · MA.RE 380)', tl.dressBlackTie, linkTag(voyaNye, tl.statusConfirmed, locale)],
+      ['Voya Rooftop Milano (20F · 85 m)', 'CityLife · Viale Achille Papa 30 (M5 Portello)', '300 EUR (360 EUR Online)', tl.dressBlackTie, linkTag(voyaNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,
@@ -194,7 +194,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
     [
       ['M5 Lilla · Sempione / Portello / Cenisio', 'Just Me · Voya 20F · Pineta · 55 Milano · Il Gattopardo · Dazi', '2-5 min walk from M5 stops', '40 - 300 EUR + VIP Booths'],
       ['M2 / M3 · Porta Nuova / Brera / Scala', "Carlsberg Øl · Radio Rooftop · Philipp's · Il Marchese · The Club", 'M2 Moscova / Garibaldi & M3 Turati', '40 - 200 EUR + On Request'],
-      ['M1 / M2 / M3 · Duomo / Navigli / Sud-Est', 'Terrazza Duomo 21 · Bobino · Bischeri · Pelledoca', 'Piazza Duomo / Porta Genova / Forlanini', '120 - 380 EUR All-Night'],
+      ['M2 · Navigli / Sud-Est', 'Bobino · Bischeri · Pelledoca', 'Porta Genova / Forlanini', '120 - 140 EUR All-Night'],
       ['A4 / A8 / A9 / SS36 · 12 Provinces', 'JustMe Garda · Villa Fenaroli · Barchetta Como · Mascara Mantova', 'Free Private Parking Outside ZTL', '50 - 240 EUR Confirmed'],
     ],
     locale,
@@ -206,7 +206,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
 <h3>${escapeHtml(cp.h3[0], locale)}</h3>
 ${proximityDinnerTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
-<p>${linkTag(cenoneCat, lx.cen_disp, locale)} · ${linkTag(lombardiaCat, lx.lombardy, locale)} · ${linkTag(dinGuide, 'Cena Cantata Milano', locale)} · ${linkTag(carlGuide, 'Carlsberg Øl 75 / 40 EUR', locale)} · ${linkTag(duomoNye, 'Terrazza Duomo 21', locale)} · ${linkTag(daziNye, 'Dazi Arco della Pace', locale)} · ${linkTag(phGuide, "Philipp's Milano", locale)}.</p>`;
+<p>${linkTag(cenoneCat, lx.cen_disp, locale)} · ${linkTag(lombardiaCat, lx.lombardy, locale)} · ${linkTag(dinGuide, 'Cena Cantata Milano', locale)} · ${linkTag(carlGuide, 'Carlsberg Øl 75 / 40 EUR', locale)} · ${linkTag(voyaNye, 'Voya Rooftop 20F', locale)} · ${linkTag(daziNye, 'Dazi Arco della Pace', locale)} · ${linkTag(phGuide, "Philipp's Milano", locale)}.</p>`;
 
   const s2 = `<h3>${escapeHtml(cp.h3[16], locale)}</h3>
 <p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)}</p>
@@ -413,7 +413,6 @@ function renderRadioRooftopGuide(locale: LocaleCode): RenderedGuide {
   const duomoGuide = guideUrl('g-32', locale);
   const repGuide = guideUrl('g-20', locale);
   const voyaNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
-  const duomoNye = capodannoEventPath('capodanno-terrazza-duomo-21', locale);
   const jmNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
   const repNye = capodannoEventPath('capodanno-repvblic-milano', locale);
   const cerNye = capodannoEventPath('capodanno-ceresio-7-milano', locale);
@@ -435,7 +434,6 @@ function renderRadioRooftopGuide(locale: LocaleCode): RenderedGuide {
     [
       ['Radio Rooftop Milano (10° Piano)', 'Via Marco Polo 18 (ME Milan Il Duca)', 'Skyline Tapas & Deep House Lounge', '200 EUR F&B (130+70) / 200 Drinks', linkTag(radNye, tl.statusConfirmed, locale)],
       ['Voya Rooftop Milano (20° Piano · 85m)', 'Viale Achille Papa 30 (CityLife M5)', 'Panoramic Dining & VIP 300-500+ EUR', '300 EUR 6-Course (360 Online)', linkTag(voyaNye, tl.statusConfirmed, locale)],
-      ['Terrazza Duomo 21 & Terrazza MA.RE 5F', 'Piazza del Duomo 21 (Cathedral View)', 'Aperitivo, Dinner & Late DJ Set', '70-300 EUR (1F) · 380 EUR (5F 2-Star)', linkTag(duomoNye, tl.statusConfirmed, locale)],
       ['Just Me Milano · Torre Branca Dome', 'Viale Luigi Camoens 2 (Parco Sempione)', 'Open 7/7 · VIP 320-1.000 EUR', '80 EUR Party · 300 EUR Gatsby Gala', linkTag(jmNye, tl.statusConfirmed, locale)],
       ['REPVBLIC Milano (200 m Walk)', 'Piazza della Repubblica 12 (M3)', 'VIP 300 / 600 EUR (WhatsApp 0% Fee)', '45 EUR · VIP 600 / 1.200 EUR', linkTag(repNye, tl.statusConfirmed, locale)],
       ['Ceresio 7 Milano (Holiday Closure)', 'Via Ceresio 7 (Porta Volta)', 'Closed Dec 31 - Jan 3 (Reopens Jan 4)', '0 EUR (Sold Out / Closed)', linkTag(cerNye, tl.statusClosed, locale)],
@@ -451,7 +449,7 @@ function renderRadioRooftopGuide(locale: LocaleCode): RenderedGuide {
 ${radioScheduleTable}
 <h3>${escapeHtml(lx.rad_h3, locale)}</h3>
 ${rooftopComparisonTable}
-<p>${linkTag(radClub, 'Radio Rooftop Milano', locale)} · ${linkTag(radNye, `Radio Rooftop ${lx.nye}`, locale)} · ${linkTag(rooftopCat, 'Rooftop 2027', locale)} · ${linkTag(rooftopGuide, 'Rooftop Bars Milano', locale)} · ${linkTag(voyaGuide, 'Voya Rooftop 20F', locale)} · ${linkTag(duomoGuide, 'Terrazza Duomo 21', locale)} · ${linkTag(repGuide, 'REPVBLIC Milano', locale)}.</p>`;
+<p>${linkTag(radClub, 'Radio Rooftop Milano', locale)} · ${linkTag(radNye, `Radio Rooftop ${lx.nye}`, locale)} · ${linkTag(rooftopCat, 'Rooftop 2027', locale)} · ${linkTag(rooftopGuide, 'Rooftop Bars Milano', locale)} · ${linkTag(voyaGuide, 'Voya Rooftop 20F', locale)} · ${linkTag(duomoGuide, (ROOFTOP_DUOMO_VOYA_35[locale] || ROOFTOP_DUOMO_VOYA_35.en).disp, locale)} · ${linkTag(repGuide, 'REPVBLIC Milano', locale)}.</p>`;
 
   const s2 = `<h3>${escapeHtml(cp.h3[4], locale)}</h3>
 <p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
@@ -662,7 +660,7 @@ function renderTeatroMilano2027Guide(locale: LocaleCode): RenderedGuide {
   const specCat = capodannoCategoryPath('capodanno-speciale', locale);
   const famCat = capodannoCategoryPath('capodanno-famiglie-bambini-milano', locale);
   const marcNye = capodannoEventPath('capodanno-il-marchese-milano', locale);
-  const duomoNye = capodannoEventPath('capodanno-terrazza-duomo-21', locale);
+  const voyaNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
   const jmNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
   const tcGuide = guideUrl('g-28', locale);
   const phGuide = guideUrl('g-126', locale);
@@ -685,10 +683,10 @@ function renderTeatroMilano2027Guide(locale: LocaleCode): RenderedGuide {
   const afterTheatreComboTable = makeTable(
     [tl.thFormula, tl.thDistrict, tl.thVenue, tl.thDressCode],
     [
-      ['19:10 Post-Scala Gala Dinner Walk', 'Piazza della Scala / Duomo / Via Manin', "Il Marchese (150 EUR) · Terrazza Duomo 21 (300 EUR) · Philipp's Milano", tl.dressBlackTie],
+      ['19:10 Post-Scala Gala Dinner Walk', 'Piazza della Scala / Via Manin', "Il Marchese (150 EUR) · Philipp's Milano", tl.dressBlackTie],
       ['00:30 Post-Manzoni Quadrilatero & Brera', 'M3 Montenapoleone / Turati / M2 Moscova', "Philipp's Milano (Via Manin 21) · The Club Brera · REPVBLIC (VIP 300/600)", tl.dressEveningElegance],
-      ['00:30 Post-Carcano Porta Romana & Centro', 'Corso di Porta Romana / Piazza Duomo', 'Terrazza Duomo 21 Toast (70-90 EUR) · Bischeri · TOM. Darsena', tl.dressEveningElegance],
-      ['01:00 Guaranteed VIP Table Hold (Until 01:30)', 'Parco Sempione / CityLife / Garibaldi', 'Just Me Torre Branca (80 Party / VIP 600+) · Pineta · Voya 20F', tl.dressBlackTie],
+      ['00:30 Post-Carcano Porta Romana & Darsena', 'Corso di Porta Romana / Darsena', 'Bischeri · TOM. Darsena', tl.dressEveningElegance],
+      ['01:00 Guaranteed VIP Table Hold (Until 01:30)', 'Parco Sempione / CityLife / Garibaldi', 'Voya Rooftop 20F · Just Me Torre Branca (80 Party / VIP 600+) · Pineta', tl.dressBlackTie],
     ],
     locale,
   );
@@ -710,7 +708,7 @@ ${afterTheatreComboTable}
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
 </ul>
-<p>${linkTag(marcNye, 'Il Marchese Scala', locale)} · ${linkTag(duomoNye, 'Terrazza Duomo 21', locale)} · ${linkTag(phGuide, "Philipp's Milano", locale)} · ${linkTag(tcGuide, 'The Club Brera', locale)} · ${linkTag(repGuide, 'REPVBLIC Milano', locale)} · ${linkTag(jmNye, 'Just Me Torre Branca', locale)}.</p>`;
+<p>${linkTag(marcNye, 'Il Marchese Scala', locale)} · ${linkTag(voyaNye, 'Voya Rooftop 20F', locale)} · ${linkTag(phGuide, "Philipp's Milano", locale)} · ${linkTag(tcGuide, 'The Club Brera', locale)} · ${linkTag(repGuide, 'REPVBLIC Milano', locale)} · ${linkTag(jmNye, 'Just Me Torre Branca', locale)}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
 <p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>

@@ -554,7 +554,6 @@ function renderVoyaCapodannoGuide(locale: LocaleCode): RenderedGuide {
   const voyXmas = christmasVoyaPath(locale);
   const rooftopCat = capodannoCategoryPath('capodanno-rooftop-milano', locale);
   const cenoneCat = capodannoCategoryPath('capodanno-locali-cenone-milano', locale);
-  const terNye = capodannoEventPath('capodanno-terrazza-duomo-21', locale);
   const radNye = capodannoEventPath('capodanno-radio-rooftop-milano', locale);
   const cerClosed = capodannoEventPath('capodanno-ceresio-7-milano', locale);
   const rooftopGuide = guideUrl('g-rooftops-milan', locale);
@@ -576,7 +575,6 @@ function renderVoyaCapodannoGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
       ['Voya Rooftop Milano (20th Floor, 85 m)', 'Viale Achille Papa 30 · Portello / CityLife', '25-35 EUR · Sky VIP 300-500 EUR', '300 EUR 6-Course Menu (360 EUR Online)', linkTag(voyNye, lx.voy_anc, locale)],
-      ['Terrazza Duomo 21 & Terrazza MA.RE', 'Piazza del Duomo 21 · 1st & 5th Floor', '25-40 EUR · VIP 300-2.000 EUR', '70 / 90 / 200 / 300 / 380 EUR', linkTag(terNye, tl.statusConfirmed, locale)],
       ['Radio Rooftop Milan (10th Floor)', 'Via Marco Polo 18 · Porta Nuova', '22-35 EUR · Skyline Lounge', '200 EUR Confirmed Rooftop Gala', linkTag(radNye, tl.statusConfirmed, locale)],
       ['Voya Rooftop · Christmas Lunch 25/12', 'Viale Achille Papa 30 · 20th Floor', 'Panoramic Festive Menu + Wine', '100 EUR Menu (120 EUR Online)', linkTag(voyXmas, tl.statusConfirmed, locale)],
       ['Ceresio 7 Milano', 'Via Ceresio 7 · Monumentale', 'Closed Dec 31 - Jan 3', tl.statusClosed, linkTag(cerClosed, tl.statusClosed, locale)],

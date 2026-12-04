@@ -19,6 +19,8 @@ interface HiddenVenueDescriptor {
   readonly capodannoAliases?: readonly string[];
   readonly guideIds?: readonly string[];
   readonly guideAliases?: readonly string[];
+  /** Guide that takes over the old guide URLs of the hidden venue (instead of the guides hub). */
+  readonly guideRedirectId?: string;
   readonly guideSlugPattern?: RegExp;
   readonly clubAliases: readonly string[];
   readonly slugSegmentPattern: RegExp;
@@ -51,14 +53,18 @@ const HIDDEN_VENUE_DESCRIPTORS: Readonly<Record<string, HiddenVenueDescriptor>> 
       'new-years-eve-terrazza-duomo-21-milan-2027',
       'capodanno-terrazza-duomo-21-milano-2027',
     ],
-    guideIds: ['g-32'],
+    // g-32 is public again (4 Dec 2026) as the "from Piazza Duomo to Voya Rooftop" guide:
+    // only its old Terrazza URLs and aliases keep redirecting, now to its new localized slug.
     guideAliases: [
       'g-32',
       'terrazza-duomo-21-milan',
       'terrazza-duomo-21-milano',
       'terrazza-21-milan',
       'terrazza-21-milano',
+      'duomo-21',
+      'terrazza-mare',
     ],
+    guideRedirectId: 'g-32',
     guideSlugPattern: /(?:^|-)(?:terrazza-?21|terrazza-duomo-?21|duomo-?21|terrazza-ma-?re)(?:-|$)/i,
     clubAliases: [
       'terrazza-21',
@@ -152,6 +158,23 @@ export function isTemporarilyHiddenGuideSlug(slug: string | null | undefined): b
   return ACTIVE_DESCRIPTORS.some((d) => d.guideSlugPattern?.test(clean) ?? false);
 }
 
+/**
+ * Guide that replaces the old guide URL of a temporarily hidden venue, if its
+ * descriptor declares one. `null` means the URL falls back to the guides hub.
+ */
+export function getTemporarilyHiddenGuideRedirectId(slug: string | null | undefined): string | null {
+  if (!slug || ACTIVE_DESCRIPTORS.length === 0) return null;
+  const clean = slug.trim().toLowerCase();
+  if (!clean) return null;
+  const match = ACTIVE_DESCRIPTORS.find(
+    (d) =>
+      (d.guideIds?.includes(clean) ?? false) ||
+      (d.guideAliases?.includes(clean) ?? false) ||
+      (d.guideSlugPattern?.test(clean) ?? false),
+  );
+  return match?.guideRedirectId ?? null;
+}
+
 export function isTemporarilyHiddenClubSlug(slug: string | null | undefined): boolean {
   if (!slug || ACTIVE_DESCRIPTORS.length === 0) return false;
   const clean = slug.trim().toLowerCase();
@@ -210,6 +233,59 @@ export function cleanPartnerClubsSubtitle35(subtitle: string): string {
   }
   return out;
 }
+
+const TERRAZZA21_MENTION_SOURCE =
+  '(?:Terrazza\\s*(?:Duomo\\s*)?21(?!\\d)|Duomo\\s*21(?!\\d)|Terrazza\\s*MA\\.?RE(?!\\p{L})|\\bMA\\.RE\\b)';
+const TERRAZZA21_MENTION_RE = new RegExp(TERRAZZA21_MENTION_SOURCE, 'iu');
+const TERRAZZA21_HREF_RE = /href="[^"]*(?:terrazza-?(?:duomo-?)?21|duomo-?21(?!\d)|terrazza-ma-?re)[^"]*"/gi;
+
+/**
+ * Guide-only safety net. Guide sources no longer name Terrazza Duomo 21; if a mention
+ * slips back in, the sentence keeps its structure and the mention becomes Voya Rooftop
+ * (dropped from lists that already name Voya, together with its own parenthetical details).
+ * Kept apart from `scrubTerrazza21Mentions`, which Capodanno pages share.
+ */
+export function scrubTerrazza21GuideText(input: string, voyaHref: string): string {
+  if (!input || !TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')) return input;
+  const hasMention = TERRAZZA21_MENTION_RE.test(input);
+  let s = input.replace(TERRAZZA21_HREF_RE, `href="${voyaHref}"`);
+  if (!hasMention) return s;
+  const mention = `${TERRAZZA21_MENTION_SOURCE}(?:\\s*\\([^()<>]*\\))?`;
+  // Table rows that belong to the hidden venue carry its own prices: drop the whole row.
+  s = s.replace(
+    new RegExp(`<tr\\b[^>]*>\\s*<t[dh]\\b[^>]*>(?:(?!</t[dh]>)[\\s\\S])*${TERRAZZA21_MENTION_SOURCE}(?:(?!</tr>)[\\s\\S])*</tr>`, 'giu'),
+    '',
+  );
+  // Lists that already name Voya: drop the mention with one separator.
+  s = s.replace(/[^<>]+/gu, (textNode) => {
+    if (!TERRAZZA21_MENTION_RE.test(textNode)) return textNode;
+    let node = textNode;
+    if (/\bVoya\b/u.test(node)) {
+      node = node
+        .replace(new RegExp(`\\s*[,，、،·/|]\\s*${mention}`, 'giu'), '')
+        .replace(new RegExp(`${mention}\\s*[,，、،·/|]\\s*`, 'giu'), '');
+    }
+    return node.replace(new RegExp(mention, 'giu'), 'Voya Rooftop');
+  });
+  return s;
+}
+
+/**
+ * Images with neutral file names that actually show Terrazza Duomo 21 (checked by eye and
+ * by dHash on 4 Dec 2026): no public guide may use them while the venue is hidden.
+ */
+export const TERRAZZA21_LOOKALIKE_SRCS: ReadonlySet<string> = new Set<string>([
+  '/images/pillars/zone-inline-09-b.webp',
+  '/images/pillars/zone-inline-09-c.webp',
+  '/images/pillars/zone-inline-11-c.webp',
+  '/images/pillars/zone-inline-12-a.webp',
+  '/images/pillars/zone-09.webp',
+  '/images/pillars/zone-12.webp',
+  '/images/zones/zone-porta-romana.webp',
+  '/images/seo-events/master/capodanno-piazza-duomo-flow-01.webp',
+  '/images/seo-events/master/live-club-trezzo.webp',
+  '/images/seo-events/master/loolapaloosa-milano.webp',
+]);
 
 /**
  * Deterministically strips any residual mention of Terrazza Duomo 21 / Terrazza 21 /

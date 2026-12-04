@@ -32,6 +32,7 @@ import {
   resolveCapodannoEventBaseSlugByLocalizedSlug,
 } from '@/lib/capodanno/routes';
 import {
+  getTemporarilyHiddenGuideRedirectId,
   isTemporarilyHiddenClubSlug,
   isTemporarilyHiddenEventSlug,
   isTemporarilyHiddenGuideSlug,
@@ -147,6 +148,11 @@ function resolveTemporarilyHiddenSubpathForLocale(
       return localizeInternalHref(clubsHub, targetLocale);
     }
     if (parentCanonical === '/guides' && isTemporarilyHiddenGuideSlug(rawLeaf)) {
+      const guideRedirectId = getTemporarilyHiddenGuideRedirectId(rawLeaf);
+      if (guideRedirectId) {
+        const guideSlug = getExistingGuideSlug35(guideRedirectId, targetLocale);
+        return `${localePrefix(targetLocale)}/${getLocalizedDir35('guides', targetLocale)}/${guideSlug}`;
+      }
       const guidesHub = targetLocale === 'en' ? '/guides' : `/${targetLocale}/guides`;
       return localizeInternalHref(guidesHub, targetLocale);
     }
@@ -456,6 +462,7 @@ export async function middleware(request: NextRequest) {
     let hiddenLocale: LocaleCode = 'en';
     let hiddenSubPath = pathname;
     let hiddenPersistCookie = false;
+    let hiddenHasLocale = true;
     if (depMatchForHidden) {
       hiddenLocale = DEPRECATED_LOCALE_MAP[depMatchForHidden[1].toLowerCase()] || 'en';
       hiddenSubPath = depMatchForHidden[2] ? `/${depMatchForHidden[2]}` : '/';
@@ -465,6 +472,24 @@ export async function middleware(request: NextRequest) {
         hiddenLocale = topFirstSeg === 'en' ? 'en' : (topFirstSeg as LocaleCode);
         hiddenSubPath = pathname.slice(topFirstSeg.length + 1) || '/';
         hiddenPersistCookie = true;
+      } else {
+        hiddenHasLocale = false;
+      }
+    }
+    // Unprefixed guide URLs opened by people: straight to their own language, so the
+    // browser-locale switch further down does not add a second hop.
+    if (!hiddenHasLocale && !isBot) {
+      const hiddenSegs = hiddenSubPath.split('/').filter(Boolean);
+      if (
+        hiddenSegs.length === 2 &&
+        resolveLocalizedDirToCanonical(safeDecodeSegment(hiddenSegs[0]).toLowerCase()) === '/guides' &&
+        getTemporarilyHiddenGuideRedirectId(safeDecodeSegment(hiddenSegs[1]))
+      ) {
+        const cookieLoc = request.cookies.get('NEXT_LOCALE')?.value;
+        const humanLoc = cookieLoc
+          ? cookieLoc
+          : matchBrowserLocale(request.headers.get('accept-language')) || 'en';
+        hiddenLocale = locales.includes(humanLoc) ? (humanLoc as LocaleCode) : 'en';
       }
     }
     const hiddenDestination = resolveTemporarilyHiddenSubpathForLocale(hiddenSubPath, hiddenLocale);

@@ -190,7 +190,7 @@ function renderDressCodeGuide(locale: LocaleCode): RenderedGuide {
     [
       ['Armani Privé & Philipp’s Milano (21+/23+)', 'Via Gastone Pisoni 1 & Via Daniele Manin 21', tl.dressBlackTie, 'Blazer, Collar Shirt, Loafers · Evening Gown', linkTag(armClub, tl.statusBenchmark, locale)],
       ['Just Me Milano (ex Just Cavalli · 7/7)', 'Parco Sempione · Viale Camoens 2 (Torre Branca)', tl.dressBlackTie, 'Collared Shirt, Tailored Trousers, Leather Shoes', linkTag(jmClub, '0% Partner', locale)],
-      ['Voya Rooftop 20F & Terrazza Duomo 21', 'Viale Achille Papa 30 & Piazza del Duomo 21', tl.dressEveningElegance, 'Cocktail Chic, Smart Jacket, Zero Sportswear', linkTag(voyaClub, tl.statusConfirmed, locale)],
+      ['Voya Rooftop Milano (20F · 85 m)', 'Viale Achille Papa 30 (M5 Portello)', tl.dressEveningElegance, 'Cocktail Chic, Smart Jacket, Zero Sportswear', linkTag(voyaClub, tl.statusConfirmed, locale)],
       ['Pineta Milano · The Grace Club · 55 Milano', 'Via Messina 38 (M5) & Via P. della Francesca 55', tl.dressSmartChic, 'Shirt + Dark Leather Low-Tops Accepted w/ Blazer', linkTag(pinClub, '0% Partner', locale)],
       ['REPVBLIC · Gattopardo · MIB · Dazi · The Club', 'Repubblica · Sempione · Affari · Brera / Como', tl.dressSmartChic, 'Smart Casual Chic · Balanced M/F or VIP Table', linkTag(repClub, 'WhatsApp 0%', locale)],
       ['Volt · Amnesia · Gate · Tunnel · Magazzini', 'Vetra M4 · Repetti · Isola M5 · Ripamonti', tl.dressUrbanChic, 'Curated Monochrome Black & Street-Luxury (18+/21+)', linkTag(voltClub, tl.statusConfirmed, locale)],
@@ -202,7 +202,7 @@ function renderDressCodeGuide(locale: LocaleCode): RenderedGuide {
   const footwearChecklistTable = makeTable(
     [tl.thFormula, tl.thDressCode, tl.thVenue, tl.thWeeklyRef],
     [
-      ['Leather Loafers, Derbies, Chelsea Boots & Heels', '100% Approved Across All 3 Tiers', 'Armani Privé, Just Me, Voya 20F, Duomo 21, Pineta, 55', 'Priority Door Pass'],
+      ['Leather Loafers, Derbies, Chelsea Boots & Heels', '100% Approved Across All 3 Tiers', 'Voya Rooftop 20F, Armani Privé, Just Me, Pineta, 55', 'Priority Door Pass'],
       ['Minimalist Dark Leather Low-Tops (Zero Neon Logos)', 'Approved Tier 1-2 (Pair w/ Collar Shirt)', 'Pineta, 55 Milano, The Club, Tocqueville, Bobino, MIB', 'Guestlist / Dinner / VIP'],
       ['Monochrome Black Designer / Underground Footwear', 'Approved Tier 1 Electronic & Warehouse', 'Volt Club, Amnesia, Gate Isola, Super Club, Magazzini', 'Selector Door Check'],
       ['Running Trainers, Flip-Flops, Ripped Denim, Caps, Tracksuits', 'Refused at Door (Even With Paid Ticket)', 'Strict Refusal Across Luxury & Smart-Chic Venues', 'Zero Exceptions'],
@@ -296,7 +296,6 @@ function renderRhoFieraTerracesGuide(locale: LocaleCode): RenderedGuide {
   const tl = cp.tableLabels;
 
   const voyaClub = clubUrl('voya-rooftop-milan', locale);
-  const duomoClub = clubUrl('terrazza-duomo-21-milano', locale);
   const fifClub = clubUrl('55-milano', locale);
   const jmClub = clubUrl('just-me-milano', locale);
   const pinClub = clubUrl('pineta-club-milano', locale);
@@ -310,12 +309,12 @@ function renderRhoFieraTerracesGuide(locale: LocaleCode): RenderedGuide {
   const rhoMetroTerracesTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thDressCode, tl.thStatus],
     [
-      ['Voya Rooftop 20° Piano (85 m Sky Terrace)', 'Viale Achille Papa 30 · M1->M5 Portello (12 min)', tl.voyaRates, tl.dressBlackTie, linkTag(voyaClub, tl.statusBenchmark, locale)],
+      ['Voya Rooftop 20° Piano (85 m Sky Terrace)', 'Viale Achille Papa 30 · M1->M5 Portello (12 min)', tl.voyaRates, tl.dressBlackTie, linkTag(voyaClub, tl.statusConfirmed, locale)],
       ['55 Milano (1.000 sqm Loft + Open Terrace)', 'Via P. della Francesca 55 · M1->M5 Gerusalemme (15 min)', tl.fiftyFiveRates, tl.dressSmartChic, linkTag(fifClub, 'WhatsApp 0%', locale)],
       ['Just Me Milano (Torre Branca Garden & Dome)', 'Parco Sempione · M1 Cadorna / Lotto (16 min · 7/7)', tl.justMeRates, tl.dressBlackTie, linkTag(jmClub, '0% Partner', locale)],
       ['Pineta Milano & The Grace Club (Dinner Show)', 'Via Messina 38 · M1->M5 Cenisio (17 min)', tl.pinetaRates, tl.dressSmartChic, linkTag(pinClub, '0% Partner', locale)],
       ['Radio Rooftop 10F & Carlsberg Øl Porta Nuova', 'Via Marco Polo 18 & Bastioni P.ta Nuova 9 (20 min)', 'Skyline Tapas · 75 EUR Corporate Dinner', tl.dressEveningElegance, linkTag(radioGuide, tl.statusConfirmed, locale)],
-      ['Terrazza Duomo 21 & MIB Piazza Affari', 'Direct M1 Red Cadorna / Cordusio / Duomo (22-24 min)', 'Cathedral View Aperitivo, Dinner & VIP Club', tl.dressBlackTie, linkTag(duomoClub, tl.statusConfirmed, locale)],
+      ['MIB Piazza Affari', 'Direct M1 Red Cadorna / Cordusio (22 min)', 'Singing Dinner & VIP Club', tl.dressSmartChic, linkTag(mibClub, tl.statusConfirmed, locale)],
     ],
     locale,
     true,

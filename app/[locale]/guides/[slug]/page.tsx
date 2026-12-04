@@ -94,7 +94,7 @@ const SINGLE_VENUE_GUIDE_RAW_SLUGS: Readonly<Record<string, string>> = {
   'g-29': '11-clubroom-milan',
   'g-30': 'gattopardo-milano',
   'g-31': 'mib-milan',
-  'g-32': 'terrazza-duomo-21-milan',
+  'g-32': 'voya-rooftop-milan',
   'g-33': 'ceresio-7-milan',
   'g-34': 'apollo-club-milan',
   'g-35': 'magazzini-generali-milan',
@@ -195,7 +195,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = buildDeCannibalizedGuideMetaTitle(
     rawTitle,
     loc,
-    primaryVenue,
+    // g-32 is a route from Piazza Duomo: its title cannot be mistaken for the venue page.
+    guide.id === 'g-32' ? undefined : primaryVenue,
     NYE_VERTICAL_GUIDE_IDS.has(guide.id),
   );
   const description = withWhatsApp(getLocalizedText(guide.excerpt, loc).replace(/\u2014/g, ' - '), loc);
@@ -464,7 +465,10 @@ export default async function GuidePage({ params }: Props) {
         : null;
   const resolvedMedia = resolveDistinctGuidePageMedia(
     guide,
-    allVenues,
+    // g-32 is the Voya guide: its partner cards open with Voya.
+    guide.id === 'g-32' && primaryVenue
+      ? [primaryVenue, ...allVenues.filter((v) => v.id !== primaryVenue.id)]
+      : allVenues,
     otherGuides,
     bundle,
     rawExplorerData,

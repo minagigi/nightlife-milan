@@ -3,7 +3,9 @@ import { MOCK_EVENT_I18N } from '@/lib/mockEventI18n';
 import { GUIDE_I18N } from '@/lib/guideI18n.generated';
 import { EXTRA_100_GUIDES, populateGuideSlugs35 } from '@/lib/guides100Catalog';
 import { GSC_PILLAR_GUIDES_20261120 } from '@/lib/guidesGscPillar20261120';
-import { VENUE_SLUGS_35, resolveVenueSlug, resolveExistingGuideId, ALL_35_LOCALES, sanitizeAsciiSlug, SLUG_TOKENS_35, registerMockEventSlugs35 } from '@/lib/i18n/localizedSlugs35';
+import { VENUE_SLUGS_35, resolveVenueSlug, resolveExistingGuideId, ALL_35_LOCALES, getLocalizedVenueSlug35, sanitizeAsciiSlug, SLUG_TOKENS_35, registerMockEventSlugs35 } from '@/lib/i18n/localizedSlugs35';
+import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
+import { localePrefix } from '@/lib/i18n/locales';
 import { GUIDE_HERO_IMAGES_114 } from '@/lib/guideImagesMap114';
 import { applyFlagshipGuides35 } from '@/lib/i18n/flagshipGuides35';
 import { applyGscGuidesBatch20261122 } from '@/lib/guidesGscBatch20261122';
@@ -24,7 +26,7 @@ import {
   TEMPORARILY_HIDDEN_VENUE_IDS,
   isTemporarilyHiddenEventRecord,
   isTemporarilyHiddenGuideId,
-  scrubTerrazza21Mentions,
+  scrubTerrazza21GuideText,
 } from '@/lib/temporarilyHiddenVenues';
 
 // Mock Data for Zones
@@ -1805,8 +1807,8 @@ export const mockGuides: Guide[] = [
           it: "2. Dress Code per Categoria di Locale: Luxury, Corso Como, Rooftop e Techno"
         },
         content: {
-          en: "<p>Not every Milan club requires the same uniform. Match your outfit to the venue's specific aesthetic:</p><ul><li><strong>Tier 1 — Haute Couture & Luxury Flagships (Just Me Milano, Armani/Privé, Gattopardo):</strong> Strictly Elegant. Men must wear a collared shirt (white, black, or dark silk/cotton), blazer or tailored jacket, formal trousers or dark tailored chinos, and leather dress shoes. Women wear cocktail dresses, tailored jumpsuits, or evening separates with heels or dressy flats. Zero running sneakers, zero hoodies, zero caps.</li><li><strong>Tier 2 — Dinner Show, Corso Como & Garden Clubs (Pineta Club, Aria Club, 55 Milano, Tocqueville 13, 11Clubroom, Hollywood):</strong> Smart Chic & Glamour. Men can wear a collared shirt or a fine-knit cashmere/merino polo under a jacket with dark slim trousers and minimalist leather shoes. Women opt for chic two-piece sets, mini/midi dresses, or leather blazer combinations.</li><li><strong>Tier 3 — Panoramic Rooftops (Voya Rooftop 20th Floor, Terrazza Duomo 21, Ceresio 7):</strong> Smart Elegant Aperitivo. Linen or cotton shirts in warm months, turtleneck + blazer in autumn/winter. Clean minimalist leather sneakers (e.g., Common Projects) are tolerated at sunset aperitivo, though loafers remain superior after 22:30.</li><li><strong>Tier 4 — Underground Techno & Warehouses (Volt Club, Magazzini Generali, Amnesia, Fabrique):</strong> Total Black & Minimal Streetwear. Monochrome black T-shirts, cargo or wide-leg dark trousers, combat boots or dark sneakers built for 6 hours of dancing. Avoid formal suits here—they look out of place.</li></ul>",
-          it: "<p>Non tutte le discoteche di Milano richiedono la stessa divisa. Adatta il tuo outfit all'estetica specifica del locale:</p><ul><li><strong>Fascia 1 — Luxury Flagship & Alta Moda (Just Me Milano, Armani/Privé, Gattopardo):</strong> Rigorosamente Elegante. Per l'uomo sono obbligatori camicia con colletto (bianca, nera o scura), blazer o giacca sartoriale, pantalone elegante e scarpa in pelle o mocassino. Per la donna abito da cocktail, tailleur pantalone o jumpsuit elegante con tacco o stivale curato. Vietate sneakers sportive, felpe e cappellini.</li><li><strong>Fascia 2 — Dinner Show, Corso Como & Garden Club (Pineta Club, Aria Club, 55 Milano, Tocqueville 13, 11Clubroom, Hollywood):</strong> Smart Chic & Glamour. L'uomo entra perfettamente con camicia o polo in maglia fine sotto la giacca, jeans scuri privi di strappi e calzature in pelle pulite.</li><li><strong>Fascia 3 — Rooftop Panoramici (Voya Rooftop 20° Piano, Terrazza Duomo 21, Ceresio 7):</strong> Smart Elegant da Terrazza. Camicia o dolcevita sartoriale con giacca in autunno/inverno; ammesse sneakers minimaliste in pelle liscia durante l'aperitivo al tramonto, ma il mocassino resta preferito nel dopocena.</li><li><strong>Fascia 4 — Techno & Warehouse (Volt Club, Magazzini Generali, Amnesia, Fabrique):</strong> Total Black & Minimal Clubwear. T-shirt nera, pantaloni scuri comodi e sneakers scure o stivali per ballare fino all'alba.</li></ul>"
+          en: "<p>Not every Milan club requires the same uniform. Match your outfit to the venue's specific aesthetic:</p><ul><li><strong>Tier 1 — Haute Couture & Luxury Flagships (Just Me Milano, Armani/Privé, Gattopardo):</strong> Strictly Elegant. Men must wear a collared shirt (white, black, or dark silk/cotton), blazer or tailored jacket, formal trousers or dark tailored chinos, and leather dress shoes. Women wear cocktail dresses, tailored jumpsuits, or evening separates with heels or dressy flats. Zero running sneakers, zero hoodies, zero caps.</li><li><strong>Tier 2 — Dinner Show, Corso Como & Garden Clubs (Pineta Club, Aria Club, 55 Milano, Tocqueville 13, 11Clubroom, Hollywood):</strong> Smart Chic & Glamour. Men can wear a collared shirt or a fine-knit cashmere/merino polo under a jacket with dark slim trousers and minimalist leather shoes. Women opt for chic two-piece sets, mini/midi dresses, or leather blazer combinations.</li><li><strong>Tier 3 — Panoramic Rooftops (Voya Rooftop 20th Floor, Ceresio 7):</strong> Smart Elegant Aperitivo. Linen or cotton shirts in warm months, turtleneck + blazer in autumn/winter. Clean minimalist leather sneakers (e.g., Common Projects) are tolerated at sunset aperitivo, though loafers remain superior after 22:30.</li><li><strong>Tier 4 — Underground Techno & Warehouses (Volt Club, Magazzini Generali, Amnesia, Fabrique):</strong> Total Black & Minimal Streetwear. Monochrome black T-shirts, cargo or wide-leg dark trousers, combat boots or dark sneakers built for 6 hours of dancing. Avoid formal suits here—they look out of place.</li></ul>",
+          it: "<p>Non tutte le discoteche di Milano richiedono la stessa divisa. Adatta il tuo outfit all'estetica specifica del locale:</p><ul><li><strong>Fascia 1 — Luxury Flagship & Alta Moda (Just Me Milano, Armani/Privé, Gattopardo):</strong> Rigorosamente Elegante. Per l'uomo sono obbligatori camicia con colletto (bianca, nera o scura), blazer o giacca sartoriale, pantalone elegante e scarpa in pelle o mocassino. Per la donna abito da cocktail, tailleur pantalone o jumpsuit elegante con tacco o stivale curato. Vietate sneakers sportive, felpe e cappellini.</li><li><strong>Fascia 2 — Dinner Show, Corso Como & Garden Club (Pineta Club, Aria Club, 55 Milano, Tocqueville 13, 11Clubroom, Hollywood):</strong> Smart Chic & Glamour. L'uomo entra perfettamente con camicia o polo in maglia fine sotto la giacca, jeans scuri privi di strappi e calzature in pelle pulite.</li><li><strong>Fascia 3 — Rooftop Panoramici (Voya Rooftop 20° Piano, Ceresio 7):</strong> Smart Elegant da Terrazza. Camicia o dolcevita sartoriale con giacca in autunno/inverno; ammesse sneakers minimaliste in pelle liscia durante l'aperitivo al tramonto, ma il mocassino resta preferito nel dopocena.</li><li><strong>Fascia 4 — Techno & Warehouse (Volt Club, Magazzini Generali, Amnesia, Fabrique):</strong> Total Black & Minimal Clubwear. T-shirt nera, pantaloni scuri comodi e sneakers scure o stivali per ballare fino all'alba.</li></ul>"
         }
       },
       {
@@ -1921,8 +1923,8 @@ export const mockGuides: Guide[] = [
           it: "3. Indirizzi 7–12 e l'Itinerario Pre-Clubbing Verso il Tuo Tavolo VIP"
         },
         content: {
-          en: "<p>Rounding out the top 12: <strong>7. Nik's & Co.</strong> (Isola speakeasy), <strong>8. Botanical Club</strong> (Via Pastrengo 11 in Isola & Via Tortona 33 — Milan's first urban gin micro-distillery), <strong>9. Rita & Cocktails</strong> (Via Fumagalli 1, Navigli institution since 2002), <strong>10. Iter</strong> (fusion travel bar on Via Fusetti), <strong>11. Camparino in Galleria</strong> (Piazza del Duomo 21, historic icon since 1915), and <strong>12. Bar Basso</strong> (Via Plinio 39, home of the original Negroni Sbagliato).</p><p><strong>The Insider Pre-Clubbing Formula:</strong> Reserve your cocktail bar table from <strong>20:30 to 22:45</strong>, enjoy two craft cocktails, then take a 10-minute taxi directly to your reserved VIP Table at <strong>Just Me</strong>, <strong>Pineta</strong>, <strong>Aria Club</strong>, <strong>55 Milano</strong>, <strong>Voya Rooftop</strong>, or <strong>Repvblic</strong>.</p>",
-          it: "<p>Completano la classifica dei 12 indirizzi d'élite: <strong>7. Nik's & Co.</strong> (speakeasy contemporaneo in Isola), <strong>8. Botanical Club</strong> (Via Pastrengo 11 in Isola e Via Tortona 33 — prima micro-distilleria urbana di gin a Milano), <strong>9. Rita & Cocktails</strong> (Via Fumagalli 1, istituzione dei Navigli dal 2002), <strong>10. Iter</strong> (Via Fusetti 1), <strong>11. Camparino in Galleria</strong> (Piazza del Duomo 21, leggenda dal 1915) e <strong>12. Bar Basso</strong> (Via Plinio 39, patria del Negroni Sbagliato).</p><p><strong>La Formula Pre-Clubbing Perfetta:</strong> Prenota lo speakeasy nello slot <strong>20:30–22:45</strong> per due drink d'autore, poi spostati in 10 minuti di taxi verso il tuo Tavolo VIP riservato da <strong>Just Me</strong>, <strong>Pineta</strong>, <strong>Aria Club</strong>, <strong>55 Milano</strong>, <strong>Voya Rooftop</strong> o <strong>Repvblic</strong>.</p>"
+          en: "<p>Rounding out the top 12: <strong>7. Nik's & Co.</strong> (Isola speakeasy), <strong>8. Botanical Club</strong> (Via Pastrengo 11 in Isola & Via Tortona 33 — Milan's first urban gin micro-distillery), <strong>9. Rita & Cocktails</strong> (Via Fumagalli 1, Navigli institution since 2002), <strong>10. Iter</strong> (fusion travel bar on Via Fusetti), <strong>11. Camparino in Galleria</strong> (Galleria Vittorio Emanuele II, Piazza del Duomo, historic icon since 1915), and <strong>12. Bar Basso</strong> (Via Plinio 39, home of the original Negroni Sbagliato).</p><p><strong>The Insider Pre-Clubbing Formula:</strong> Reserve your cocktail bar table from <strong>20:30 to 22:45</strong>, enjoy two craft cocktails, then take a 10-minute taxi directly to your reserved VIP Table at <strong>Just Me</strong>, <strong>Pineta</strong>, <strong>Aria Club</strong>, <strong>55 Milano</strong>, <strong>Voya Rooftop</strong>, or <strong>Repvblic</strong>.</p>",
+          it: "<p>Completano la classifica dei 12 indirizzi d'élite: <strong>7. Nik's & Co.</strong> (speakeasy contemporaneo in Isola), <strong>8. Botanical Club</strong> (Via Pastrengo 11 in Isola e Via Tortona 33 — prima micro-distilleria urbana di gin a Milano), <strong>9. Rita & Cocktails</strong> (Via Fumagalli 1, istituzione dei Navigli dal 2002), <strong>10. Iter</strong> (Via Fusetti 1), <strong>11. Camparino in Galleria</strong> (Galleria Vittorio Emanuele II, Piazza del Duomo, leggenda dal 1915) e <strong>12. Bar Basso</strong> (Via Plinio 39, patria del Negroni Sbagliato).</p><p><strong>La Formula Pre-Clubbing Perfetta:</strong> Prenota lo speakeasy nello slot <strong>20:30–22:45</strong> per due drink d'autore, poi spostati in 10 minuti di taxi verso il tuo Tavolo VIP riservato da <strong>Just Me</strong>, <strong>Pineta</strong>, <strong>Aria Club</strong>, <strong>55 Milano</strong>, <strong>Voya Rooftop</strong> o <strong>Repvblic</strong>.</p>"
         }
       }
     ],
@@ -2269,8 +2271,8 @@ export const mockGuides: Guide[] = [
       it: "I Migliori Rooftop, Terrazze Panoramiche e Sky Lounge a Milano (2026/2027): Aperitivo e DJ Set"
     },
     excerpt: {
-      en: "From the 20th floor of Voya Rooftop to the Cathedral spires at Terrazza Duomo 21 and the pools of Ceresio 7: where to drink and dance above Milan.",
-      it: "Dal 20° piano di Voya Rooftop alle guglie di Terrazza Duomo 21 fino alle piscine di Ceresio 7: dove fare aperitivo e ballare sui tetti di Milano."
+      en: "From the 20th floor of Voya Rooftop, 85 metres above CityLife, to the pools of Ceresio 7: where to drink and dance above Milan.",
+      it: "Dal 20° piano di Voya Rooftop, a 85 metri sopra CityLife, alle piscine di Ceresio 7: dove fare aperitivo e ballare sui tetti di Milano."
     },
     author: "Nightlife Milan Rooftop & Aperitivo Desk",
     datePublished: "2026-10-18T08:00:00Z",
@@ -2284,8 +2286,8 @@ export const mockGuides: Guide[] = [
           it: "1. La Classifica Definitiva dei Migliori Rooftop Panoramici di Milano (Aperti Tutto l'Anno)"
         },
         content: {
-          en: "<p>With Rank Intel recording an Opportunity Score of <strong>88/100</strong> for Milan rooftop bars, sky lounges are the most requested venues for sunset aperitivo, dates, corporate events, and chic late-night DJ sets. Importantly, Milan's top rooftops feature climate-controlled panoramic glass lounges so they operate 12 months a year:</p><ul><li><strong>1. Voya Rooftop Milan (#5 Priority — Via Achille Papa 30, 20th Floor):</strong> Perched on the 20th floor with 360-degree floor-to-ceiling glass overlooking the CityLife and Porta Nuova skyscrapers. Sunset Aperitivo from 18:00 (€20–€30) seamlessly transitioning into a sophisticated Lounge & Deep House club night with window VIP tables (€250–€600).</li><li><strong>2. Terrazza Duomo 21 (Piazza del Duomo 21):</strong> Eye-level view of the illuminated Madonnina and Cathedral spires. Aperitivo from 18:00 and late-night DJ set until 02:00 AM.</li><li><strong>3. Ceresio 7 Pools & Restaurant (Via Ceresio 7, Porta Volta / Isola):</strong> Designed by Dsquared2 on the historic Enel rooftop with two heated pools, American bar, and skyline views over Porta Nuova.</li><li><strong>4. MIB Milano & Radio Rooftop / Organics SkyGarden:</strong> Central business and fashion aperitivo terraces ideal for golden-hour cocktails.</li></ul>",
-          it: "<p>Con un Opportunity Score di <strong>88/100</strong> rilevato da Rank Intel, i rooftop panoramici sono i locali più cercati a Milano per aperitivi al tramonto, appuntamenti romantici, compleanni eleganti ed eventi aziendali. Grazie alle vetrate panoramiche climatizzate, i migliori sky lounge milanesi sono attivi 12 mesi l'anno:</p><ul><li><strong>1. Voya Rooftop Milan (#5 Priorità — Via Achille Papa 30, 20° Piano):</strong> Ventesimo piano con vetrate a tutta altezza sullo skyline dei grattacieli di CityLife e Porta Nuova. Aperitivo al tramonto dalle 18:00 (20–30€) che scivola in un elegante DJ set Lounge & Deep House con tavoli VIP vista skyline (250–600€).</li><li><strong>2. Terrazza Duomo 21 (Piazza del Duomo 21):</strong> Affaccio diretto sulle guglie del Duomo illuminate; aperitivo e dopocena con DJ set fino alle 02:00.</li><li><strong>3. Ceresio 7 Pools & Restaurant (Via Ceresio 7, Isola / Monumentale):</strong> Il celebre rooftop firmato Dsquared2 con due piscine a sfioro e vista sui grattacieli di Porta Nuova.</li><li><strong>4. MIB Milano & Sky Lounge del Centro:</strong> Terrazze ideali per il golden hour nel cuore finanziario e della moda.</li></ul>"
+          en: "<p>With Rank Intel recording an Opportunity Score of <strong>88/100</strong> for Milan rooftop bars, sky lounges are the most requested venues for sunset aperitivo, dates, corporate events, and chic late-night DJ sets. Importantly, Milan's top rooftops feature climate-controlled panoramic glass lounges so they operate 12 months a year:</p><ul><li><strong>1. Voya Rooftop Milan (#5 Priority — Via Achille Papa 30, 20th Floor):</strong> Perched on the 20th floor with 360-degree floor-to-ceiling glass overlooking the CityLife and Porta Nuova skyscrapers. Sunset Aperitivo from 18:00 (€20–€30) seamlessly transitioning into a sophisticated Lounge & Deep House club night with window VIP tables (€250–€600).</li><li><strong>2. Ceresio 7 Pools & Restaurant (Via Ceresio 7, Porta Volta / Isola):</strong> Designed by Dsquared2 on the historic Enel rooftop with two heated pools, American bar, and skyline views over Porta Nuova.</li><li><strong>3. MIB Milano & Radio Rooftop / Organics SkyGarden:</strong> Central business and fashion aperitivo terraces ideal for golden-hour cocktails.</li></ul>",
+          it: "<p>Con un Opportunity Score di <strong>88/100</strong> rilevato da Rank Intel, i rooftop panoramici sono i locali più cercati a Milano per aperitivi al tramonto, appuntamenti romantici, compleanni eleganti ed eventi aziendali. Grazie alle vetrate panoramiche climatizzate, i migliori sky lounge milanesi sono attivi 12 mesi l'anno:</p><ul><li><strong>1. Voya Rooftop Milan (#5 Priorità — Via Achille Papa 30, 20° Piano):</strong> Ventesimo piano con vetrate a tutta altezza sullo skyline dei grattacieli di CityLife e Porta Nuova. Aperitivo al tramonto dalle 18:00 (20–30€) che scivola in un elegante DJ set Lounge & Deep House con tavoli VIP vista skyline (250–600€).</li><li><strong>2. Ceresio 7 Pools & Restaurant (Via Ceresio 7, Isola / Monumentale):</strong> Il celebre rooftop firmato Dsquared2 con due piscine a sfioro e vista sui grattacieli di Porta Nuova.</li><li><strong>3. MIB Milano & Sky Lounge del Centro:</strong> Terrazze ideali per il golden hour nel cuore finanziario e della moda.</li></ul>"
         }
       },
       {
@@ -2295,8 +2297,8 @@ export const mockGuides: Guide[] = [
           it: "2. Orario Golden Hour, Prenotazione Tavoli Vetrata e Dress Code"
         },
         content: {
-          en: "<p>Window-side tables at <strong>Voya Rooftop</strong> and <strong>Terrazza Duomo 21</strong> sell out 24–48 hours in advance on Thursdays, Fridays, and Saturdays. Message our WhatsApp Concierge (<strong>+39 351 912 7047</strong>) to lock in a panoramic window table for sunset aperitivo (18:30–21:00) or after-dinner bottle service (22:30–02:30).</p>",
-          it: "<p>I tavoli in prima fila lungo la vetrata panoramica da <strong>Voya Rooftop</strong> e in terrazza da <strong>Terrazza Duomo 21</strong> esauriscono le disponibilità con 24–48 ore di anticipo nel weekend. Scrivi al nostro Concierge WhatsApp (<strong>+39 351 912 7047</strong>) per bloccare il tuo tavolo vista skyline per l'aperitivo al tramonto (18:30–21:00) o per il dopocena (22:30–02:30).</p>"
+          en: "<p>Window-side tables at <strong>Voya Rooftop</strong> sell out 24–48 hours in advance on Thursdays, Fridays, and Saturdays. Message our WhatsApp Concierge (<strong>+39 351 912 7047</strong>) to lock in a panoramic window table for sunset aperitivo (18:30–21:00) or after-dinner bottle service (22:30–02:30).</p>",
+          it: "<p>I tavoli in prima fila lungo la vetrata panoramica da <strong>Voya Rooftop</strong> esauriscono le disponibilità con 24–48 ore di anticipo nel weekend. Scrivi al nostro Concierge WhatsApp (<strong>+39 351 912 7047</strong>) per bloccare il tuo tavolo vista skyline per l'aperitivo al tramonto (18:30–21:00) o per il dopocena (22:30–02:30).</p>"
         }
       }
     ],
@@ -2304,8 +2306,8 @@ export const mockGuides: Guide[] = [
       {
         question: { en: "Are Milan rooftop bars open in autumn and winter?", it: "I rooftop di Milano sono aperti anche in autunno e in inverno?" },
         answer: {
-          en: "Yes! Voya Rooftop (20th floor), Terrazza Duomo 21, and Ceresio 7 feature enclosed, heated floor-to-ceiling glass sky lounges and covered heated terraces that operate year-round, including New Year's Eve.",
-          it: "Sì! Voya Rooftop (20° piano), Terrazza Duomo 21 e Ceresio 7 dispongono di saloni interni con vetrate panoramiche a 360 gradi e terrazze riscaldate fruibili tutto l'anno, incluso Capodanno."
+          en: "Yes! Voya Rooftop (20th floor) and Ceresio 7 feature enclosed, heated floor-to-ceiling glass sky lounges and covered heated terraces that operate year-round, including New Year's Eve.",
+          it: "Sì! Voya Rooftop (20° piano) e Ceresio 7 dispongono di saloni interni con vetrate panoramiche a 360 gradi e terrazze riscaldate fruibili tutto l'anno, incluso Capodanno."
         }
       }
     ]
@@ -2942,6 +2944,10 @@ if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')) {
       mockGuides.splice(i, 1);
     }
   }
+  const voyaGuideHref = (key: string): string => {
+    const locale = ALL_35_LOCALES.find((code) => code === key) ?? 'en';
+    return `${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${getLocalizedVenueSlug35('voya-rooftop-milan', locale)}`;
+  };
   const scrubLocField = (field: Record<string, string> | undefined) => {
     if (!field || typeof field !== 'object') return;
     for (const key of Object.keys(field)) {
@@ -2956,19 +2962,13 @@ if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')) {
           get() {
             if (cached === undefined) {
               const rawVal = origGet.call(field);
-              cached = scrubTerrazza21Mentions(rawVal).replace(
-                /href="[^"]*(?:terrazza-duomo-21|terrazza-21|duomo-21|terrazza-mare)[^"]*"/gi,
-                'href="/rooftops"',
-              );
+              cached = scrubTerrazza21GuideText(rawVal, voyaGuideHref(key));
             }
             return cached;
           },
         });
       } else if (typeof desc.value === 'string') {
-        field[key] = scrubTerrazza21Mentions(desc.value).replace(
-          /href="[^"]*(?:terrazza-duomo-21|terrazza-21|duomo-21|terrazza-mare)[^"]*"/gi,
-          'href="/rooftops"',
-        );
+        field[key] = scrubTerrazza21GuideText(desc.value, voyaGuideHref(key));
       }
     }
   };

@@ -14,6 +14,7 @@ import { GUIDE_100_SLUGS_MAP } from './i18n/guideSlugs100Map';
 import { CLUBBING_PILLAR_35 } from './i18n/pillarClubbing35';
 import { GSC_BATCH_20261122_LEX } from './i18n/pillarGuides20261122';
 import { GSC_CAPODANNO_20261125_LEX } from './i18n/pillarGuides20261125Capodanno';
+import { ROOFTOP_DUOMO_VOYA_35 } from './i18n/rooftopDuomoVoya35';
 import { buildClosedVenuesHtml, buildPartner18MatrixHtml } from './guidesGscBatch20261124';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from './capodanno/routes';
 import { getWhatsappVenueNyeContent } from './capodanno/whatsappVenues35';
@@ -431,11 +432,10 @@ function renderVoyaGuide(locale: LocaleCode): RenderedGuide {
   const voyNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
   const voyXmas = christmasVoyaPath(locale);
   const rooftopNyeCat = capodannoCategoryPath('capodanno-rooftop-milano', locale);
-  const terNye = capodannoEventPath('capodanno-terrazza-duomo-21', locale);
   const radNye = capodannoEventPath('capodanno-radio-rooftop-milano', locale);
   const cerClosed = capodannoEventPath('capodanno-ceresio-7-milano', locale);
   const rooftopGuide = guideUrl('g-rooftops-milan', locale);
-  const terGuide = guideUrl('g-32', locale);
+  const duomoVoyaGuide = guideUrl('g-32', locale);
 
   // Official 6-course NYE 2027 menu + localized 4:5 menu card (voya-nye-2027-menu-<locale>.webp)
   // Inherit Taste V2 editorial surface & ink so .taste-guide-prose p maintains 12.1:1 WCAG AAA contrast.
@@ -467,7 +467,6 @@ function renderVoyaGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
       ['Voya Rooftop Milano (#1 Sky Club)', 'Viale Achille Papa 30 · 20° Piano (85m)', '25-35 EUR · VIP 300-800 EUR', '300 EUR Menu (360 EUR Online)', linkTag(voyNye, tl.statusConfirmed, locale)],
-      ['Terrazza Duomo 21 & Terrazza MA.RE', 'Piazza del Duomo 21 (1F & 5F)', '25-40 EUR · VIP 300-2.000 EUR', '70 / 90 / 200 / 300 / 380 EUR', linkTag(terNye, tl.statusConfirmed, locale)],
       ['Radio Rooftop Milan (10th Floor)', 'Via Marco Polo 18 (Repubblica)', '25-35 EUR · Skyline Lounge', 'Confirmed Rooftop Gala', linkTag(radNye, tl.statusConfirmed, locale)],
       ['Ceresio 7 Milano', 'Via Ceresio 7 (Monumentale)', 'Closed Dec 31 - Jan 3', tl.statusClosed, linkTag(cerClosed, tl.statusClosed, locale)],
     ],
@@ -491,7 +490,7 @@ ${voyMatrix}
 ${skylineTable}
 <h3>${escapeHtml(cp.h3[8], locale)}</h3>
 <p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
-<p>${linkTag(rooftopGuide, 'Best Rooftops Milan', locale)} · ${linkTag(terGuide, 'Terrazza Duomo 21', locale)}.</p>`;
+<p>${linkTag(rooftopGuide, 'Best Rooftops Milan', locale)} · ${linkTag(duomoVoyaGuide, (ROOFTOP_DUOMO_VOYA_35[locale] || ROOFTOP_DUOMO_VOYA_35.en).disp, locale)}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)}</p>

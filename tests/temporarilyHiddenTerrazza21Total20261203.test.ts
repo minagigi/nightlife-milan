@@ -37,7 +37,7 @@ import {
   getWeeklyEventBySlug,
   weeklyEvents,
 } from '../lib/eventsConfig';
-import { GUIDE_100_SLUGS_MAP } from '../lib/i18n/guideSlugs100Map';
+import { TERRAZZA21_OLD_GUIDE_SLUGS_35 } from './fixtures/terrazza21OldGuideSlugs35';
 import { CENA_CANTATA_35_PACKS, CENA_CANTATA_VENUES } from '../lib/i18n/cenaCantataSeo35';
 import { resolveContextualSiloCards } from '../lib/i18n/contextualSilo35';
 import { getLocalizedDir35 } from '../lib/i18n/dirTokens35';
@@ -46,6 +46,7 @@ import { enabledLocaleCodes, localePrefix } from '../lib/i18n/locales';
 import {
   SLUG_TOKENS_35,
   VENUE_SLUGS_35,
+  getExistingGuideSlug35,
   isKnownActiveVenueSlug,
   localizeInternalHref,
 } from '../lib/i18n/localizedSlugs35';
@@ -70,6 +71,7 @@ import {
 import { buildTasteExplorerData } from '../lib/tasteExplorerData';
 import {
   TEMPORARILY_HIDDEN_VENUE_IDS,
+  getTemporarilyHiddenGuideRedirectId,
   isTemporarilyHiddenGuideId,
   isTemporarilyHiddenGuideSlug,
 } from '../lib/temporarilyHiddenVenues';
@@ -85,9 +87,11 @@ const mkBotReq = (pathnameWithSearch: string) =>
     },
   });
 
-test('Terrazza Duomo 21 (v-terrazza21, Capodanno & MA.RE, Guide g-32, weekly/dated/past events) is completely hidden with ZERO mentions across all 35 locales', async () => {
+test('Terrazza Duomo 21 (v-terrazza21, Capodanno & MA.RE, weekly/dated/past events) is completely hidden with ZERO mentions across all 35 locales', async () => {
   assert.equal(TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21'), true);
-  assert.equal(isTemporarilyHiddenGuideId('g-32'), true);
+  // g-32 is public again (4 Dec 2026) as the Voya guide: only its old Terrazza URLs stay hidden.
+  assert.equal(isTemporarilyHiddenGuideId('g-32'), false);
+  assert.equal(getTemporarilyHiddenGuideRedirectId('g-32'), 'g-32');
 
   // 1. Raw source records remain intact on disk
   assert.ok(allVenuesIncludingTemporarilyHidden.some((v) => v.id === 'v-terrazza21'));
@@ -119,7 +123,7 @@ test('Terrazza Duomo 21 (v-terrazza21, Capodanno & MA.RE, Guide g-32, weekly/dat
     CAPODANNO_EVENTS.some((e) => e.slug === 'capodanno-terrazza-gallia-excelsior-milano'),
   );
 
-  // 3. Public exports exclude v-terrazza21, its regular/dated events, its Capodanno, and guide g-32
+  // 3. Public exports exclude v-terrazza21, its regular/dated events and its Capodanno; g-32 answers only on its new slugs
   assert.equal(mockVenues.some((v) => v.id === 'v-terrazza21'), false);
   assert.equal(getVenueById('v-terrazza21'), undefined);
   assert.equal(getVenueBySlug('terrazza-21', 'it'), undefined);
@@ -141,8 +145,9 @@ test('Terrazza Duomo 21 (v-terrazza21, Capodanno & MA.RE, Guide g-32, weekly/dat
   const calEvents = await getAllCalendarEvents();
   assert.equal(calEvents.some((i) => i.event.venueId === 'v-terrazza21'), false);
 
-  assert.equal(mockGuides.length, 144);
-  assert.equal(mockGuides.some((g) => g.id === 'g-32'), false);
+  assert.equal(mockGuides.length, 145);
+  assert.equal(mockGuides.some((g) => g.id === 'g-32'), true);
+  assert.equal(getGuideBySlug(getExistingGuideSlug35('g-32', 'it'), 'it')?.id, 'g-32');
   assert.equal(getGuideBySlug('terrazza-duomo-21-milan-vip-tables-dress-code-guide', 'en'), undefined);
   assert.equal(getGuideBySlug('guida-terrazza-duomo-21-milano-tavoli-vip-dress-code', 'it'), undefined);
 
@@ -155,7 +160,7 @@ test('Terrazza Duomo 21 (v-terrazza21, Capodanno & MA.RE, Guide g-32, weekly/dat
   assert.equal(isCheckoutItemAllowed({ venueId: 'terrazza-duomo-21' }, 'venue').ok, false);
   assert.equal(isCheckoutItemAllowed({ venueId: 'terrazza-duomo-21' }, 'single-pass').ok, false);
 
-  // 5. ZERO mentions across all 35 locales in UI copy, Capodanno categories/events, zones, genres, hubs, silo, and ALL 144 guides!
+  // 5. ZERO mentions across all 35 locales in UI copy, Capodanno categories/events, zones, genres, hubs, silo, and ALL 145 guides!
   assert.equal(CENA_CANTATA_VENUES.some((v) => FORBIDDEN_TD21_RE.test(v.name)), false);
   for (const cat of CAPODANNO_CATEGORY_PAGES) {
     const catBlob = `${cat.titleIt} ${cat.titleEn} ${cat.subtitleIt} ${cat.subtitleEn} ${cat.quickAnswerIt} ${cat.quickAnswerEn}`;
@@ -211,7 +216,7 @@ test('Terrazza Duomo 21 (v-terrazza21, Capodanno & MA.RE, Guide g-32, weekly/dat
     const explorer = buildTasteExplorerData('clubbing', loc, `https://nightlifemilan.com/${loc}/guides/test`);
     assert.equal(explorer.items.some((i) => FORBIDDEN_TD21_RE.test(i.id + ' ' + i.name)), false);
 
-    // Check every single one of the 144 active guides in this locale (144 x 35 = 5,040 guide renders)
+    // Check every single one of the 145 active guides in this locale (145 x 35 = 5,075 guide renders)
     for (const g of mockGuides) {
       const title = g.title[loc] || g.title.en || '';
       const excerpt = g.excerpt[loc] || g.excerpt.en || '';
@@ -262,7 +267,7 @@ test('Terrazza Duomo 21 (v-terrazza21, Capodanno & MA.RE, Guide g-32, weekly/dat
   }
 });
 
-test('All Terrazza Duomo 21 club, regular/dated/past event, Capodanno 2027, and Guide g-32 URLs issue 1-hop HTTP 307 across all 35 locales', async () => {
+test('All Terrazza Duomo 21 club, regular/dated/past event, Capodanno 2027, and old Guide g-32 URLs issue 1-hop HTTP 307 across all 35 locales', async () => {
   const datedSlugs = [
     'duomo-sunset-lounge-terrazza-duomo-21-2026-12-03',
     'duomo-friday-club-terrazza-duomo-21-2026-12-04',
@@ -279,8 +284,6 @@ test('All Terrazza Duomo 21 club, regular/dated/past event, Capodanno 2027, and 
     'santo-stefano-skyline-terrazza-duomo-21-2026-12-26',
   ];
 
-  const g32SlugsMap = GUIDE_100_SLUGS_MAP['g-32'];
-
   for (const loc of enabledLocaleCodes) {
     const lp = localePrefix(loc);
     const clubsDir = getLocalizedDir35('clubs', loc);
@@ -290,7 +293,7 @@ test('All Terrazza Duomo 21 club, regular/dated/past event, Capodanno 2027, and 
 
     const expectedClubsHub = localizeInternalHref(loc === 'en' ? '/clubs' : `/${loc}/clubs`, loc);
     const expectedEventsHub = localizeInternalHref(loc === 'en' ? '/events' : `/${loc}/events`, loc);
-    const expectedGuidesHub = localizeInternalHref(loc === 'en' ? '/guides' : `/${loc}/guides`, loc);
+    const expectedVoyaGuide = `${lp}/${guidesDir}/${getExistingGuideSlug35('g-32', loc)}`;
     const expectedNyeHub = capodannoCategoryPath('capodanno-2027', loc);
 
     // 1. Club sheet & aliases -> 1-hop 307 to localized /clubs
@@ -324,8 +327,8 @@ test('All Terrazza Duomo 21 club, regular/dated/past event, Capodanno 2027, and 
       assert.equal(new URL(res.headers.get('location')!).pathname, expectedNyeHub);
     }
 
-    // 3. Guide g-32 localized slug & aliases -> 1-hop 307 to localized /guides
-    const locGuideSlug = g32SlugsMap[loc];
+    // 3. Old guide g-32 localized slug & aliases -> 1-hop 307 to the new localized g-32 (Voya) guide
+    const locGuideSlug = TERRAZZA21_OLD_GUIDE_SLUGS_35[loc];
     assert.equal(isTemporarilyHiddenGuideSlug(locGuideSlug), true);
     for (const guideUrl of [
       `${lp}/${guidesDir}/${locGuideSlug}`,
@@ -334,7 +337,7 @@ test('All Terrazza Duomo 21 club, regular/dated/past event, Capodanno 2027, and 
     ]) {
       const res = await middleware(mkBotReq(guideUrl));
       assert.equal(res.status, 307, `Expected 307 on ${guideUrl}`);
-      assert.equal(new URL(res.headers.get('location')!).pathname, expectedGuidesHub);
+      assert.equal(new URL(res.headers.get('location')!).pathname, expectedVoyaGuide);
     }
 
     // 4. Weekly, dated & past Terrazza 21 events -> 1-hop 307 to localized /events

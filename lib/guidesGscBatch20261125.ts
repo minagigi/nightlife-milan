@@ -1,5 +1,5 @@
 // GSC batch 2026-11-25: upgrade of 5 real Search Console opportunities across all 35 locales.
-// g-34 Apollo Club · g-60 Cena Cantata / Dinner Show · g-31 MIB Milano · g-19 55 Milano · g-32 Terrazza Duomo 21
+// g-34 Apollo Club · g-60 Cena Cantata / Dinner Show · g-31 MIB Milano · g-19 55 Milano · g-32 da Piazza Duomo al Voya Rooftop
 // All rates come from GUIDE_100_SEEDS venue specs and the official CAPODANNO_EVENTS cards (WhatsApp-verified Nov 2026).
 import { localePrefix, type LocaleCode } from './i18n/localeRegistry';
 import {
@@ -14,6 +14,7 @@ import { GUIDE_100_SLUGS_MAP } from './i18n/guideSlugs100Map';
 import { CLUBBING_PILLAR_35 } from './i18n/pillarClubbing35';
 import { GSC_BATCH_20261122_LEX } from './i18n/pillarGuides20261122';
 import { GSC_BATCH_20261125_LEX } from './i18n/pillarGuides20261125';
+import { ROOFTOP_DUOMO_VOYA_35 } from './i18n/rooftopDuomoVoya35';
 import { buildClosedVenuesHtml, buildPartner18MatrixHtml } from './guidesGscBatch20261124';
 import { capodannoEventPath, capodannoPath } from './capodanno/routes';
 import { MusicGenre, type FAQ, type Guide, type GuideSection, type LocalizedString } from './types';
@@ -91,7 +92,7 @@ export function getGsc20261125DisplayHeadline(guideId: string, locale: LocaleCod
   if (guideId === 'g-60') return sanitizeText(lx.cen_disp);
   if (guideId === 'g-31') return sanitizeText(`MIB ${lx.city}`);
   if (guideId === 'g-19') return sanitizeText(`55 ${lx.city}`);
-  if (guideId === 'g-32') return sanitizeText(lx.ter_disp);
+  if (guideId === 'g-32') return sanitizeText((ROOFTOP_DUOMO_VOYA_35[locale] || ROOFTOP_DUOMO_VOYA_35.en).disp, locale);
   return null;
 }
 
@@ -397,8 +398,6 @@ function renderMibGuide(locale: LocaleCode): RenderedGuide {
 
   const mibClub = clubUrl('mib-milan', locale);
   const mibNye = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
-  const terClub = clubUrl('terrazza-duomo-21-milan', locale);
-  const terNye = capodannoEventPath('capodanno-terrazza-duomo-21', locale);
   const armaniClub = clubUrl('armani-prive-milan', locale);
   const justMeClub = clubUrl('just-me-milano', locale);
   const justMeNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
@@ -426,11 +425,10 @@ function renderMibGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
       ['MIB Milano (Music In Business)', 'Via Gaetano Negri 10 (M1 Cordusio 200 m)', '15-25 EUR · VIP 250-1.500 EUR', '160 / 70 / 50 / 40 EUR · Tables 250-1.200 EUR', linkTag(mibNye, tl.statusConfirmed)],
-      ['Terrazza Duomo 21 & MA.RE', 'Piazza del Duomo 21 (Via Silvio Pellico 2)', '20-25 EUR · VIP 300-2.000 EUR', '70 / 90 / 200 / 300 / 380 EUR', linkTag(terNye, tl.statusConfirmed)],
+      ['Voya Rooftop Milano (20th Floor)', 'Viale Achille Papa 30 (Portello)', tl.voyaRates, tl.voyaRates, linkTag(voyaNye, tl.statusConfirmed)],
       ['Armani Privé Milano', 'Via Gastone Pisoni 1 (M3 Montenapoleone)', '25-40 EUR · VIP 500-5.000 EUR', tl.statusTba, linkTag(armaniClub, tl.statusTba)],
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 (Torre Branca)', tl.justMeRates, '80 / 300 EUR', linkTag(justMeNye, tl.statusConfirmed)],
       ['55 Milano (FiftyFive Sempione)', 'Via Piero della Francesca 55', tl.fiftyFiveRates, '160 / 100 / 30-50 EUR', linkTag(fifGuide, tl.statusConfirmed)],
-      ['Voya Rooftop Milano (20th Floor)', 'Viale Achille Papa 30 (Portello)', tl.voyaRates, tl.voyaRates, linkTag(voyaNye, tl.statusConfirmed)],
     ],
     true,
   );
@@ -452,7 +450,7 @@ ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
 ${affariTable}
 <h3>${escapeHtml(cp.h3[4])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.corsoComoLead)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead)}</p>
-<p>${linkTag(terClub, 'Terrazza Duomo 21')} · ${linkTag(armaniClub, 'Armani Privé')} · ${linkTag(voyaClub, 'Voya Rooftop')}.</p>`;
+<p>${linkTag(voyaClub, 'Voya Rooftop')} · ${linkTag(armaniClub, 'Armani Privé')}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[3])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead)}</p>
@@ -644,132 +642,152 @@ ${buildPartner18MatrixHtml(locale)}
   return out;
 }
 
-// ─── 5. g-32 (POTENZIA): TERRAZZA DUOMO 21 (PIAZZA DEL DUOMO 21) ───────────────
-function renderTerrazzaDuomo21Guide(locale: LocaleCode): RenderedGuide {
+// ─── 5. g-32: DA PIAZZA DUOMO AL VOYA ROOFTOP (VIALE ACHILLE PAPA 30, 20° PIANO) ──
+const stripLeadingNumber = (text: string): string => text.replace(/^\s*[\d٠-٩]+\s*[.、．)]\s*/u, '');
+const isRooftopGuideSafeText = (text: string): boolean =>
+  !/gattopardo/i.test(text) && !/(?:18|21|23|25)\s?\+/.test(text);
+// Shared tables and prose name a venue that is not public: this guide leaves it out.
+const withoutHiddenVenue = (html: string): string =>
+  html
+    .replace(/<tr\b[^>]*>\s*<td\b[^>]*>(?:(?!<\/td>)[\s\S])*Gattopardo(?:(?!<\/tr>)[\s\S])*<\/tr>/g, '')
+    .replace(/\s*[,，、،]\s*Il Gattopardo(?:\s*\([^)]*\))?/g, '')
+    .replace(/\bAz Il Gattopardo\s*,\s*/g, 'A ')
+    .replace(/Il Gattopardo(?:\s*[,，、،]\s*|\s+و)/g, '');
+
+function renderRooftopDuomoVoyaGuide(locale: LocaleCode): RenderedGuide {
   const ck = `g-32:${locale}`;
   const hit = BATCH_20261125_CACHE.get(ck);
   if (hit) return hit;
 
+  const vx = ROOFTOP_DUOMO_VOYA_35[locale] || ROOFTOP_DUOMO_VOYA_35.en;
   const lx = GSC_BATCH_20261125_LEX[locale] || GSC_BATCH_20261125_LEX.en;
-  const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
+  const [apeRow, dinnerRow, tableRow, priveRow, nyeRow, xmasRow] = vx.rows;
 
-  const terClub = clubUrl('terrazza-duomo-21-milan', locale);
-  const terNye = capodannoEventPath('capodanno-terrazza-duomo-21', locale);
   const voyaClub = clubUrl('voya-rooftop-milan', locale);
   const voyaNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
-  const ceresioClub = clubUrl('ceresio-7-milan', locale);
+  const radioGuide = guideUrl('g-129', locale);
   const ceresioNye = capodannoEventPath('capodanno-ceresio-7-milano', locale);
-  const mibClub = clubUrl('mib-milan', locale);
   const mibNye = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
   const armaniClub = clubUrl('armani-prive-milan', locale);
   const justMeClub = clubUrl('just-me-milano', locale);
+  const pinetaClub = clubUrl('pineta-club-milano', locale);
   const duomoZone = zoneUrl('duomo', locale);
-  const rooftopGuide = guideUrl('g-rooftops-milan', locale);
+  const rooftopGuide = guideUrl('g-18', locale);
   const mibGuide = guideUrl('g-31', locale);
 
-  const terFormulas = makeTable(
-    [tl.thFormula, tl.thDistrict, tl.thWeeklyRef, tl.thDressCode],
+  const voyaFormulas = makeTable(
+    [tl.thFormula, tl.thRates2027, tl.thDressCode],
     [
-      ['Terrazza Duomo 21 · Cathedral View Aperitivo (18:00 - 20:00)', 'Piazza del Duomo 21 · M1/M3 Duomo exit', '25 - 40 EUR', tl.dressSmartChic],
-      ['Terrazza Duomo 21 · Dinner with Duomo View (20:00 - 22:30)', 'Indoor Dining Rooms & Terrace', '70 - 110 EUR', tl.dressEveningElegance],
-      ['Terrazza Duomo 21 · Accredited Lounge Entry', 'Daily until 02:30 · 21+ Women / 23+ Men', '20 - 25 EUR', tl.dressEveningElegance],
-      ['Terrazza Duomo 21 · Indoor Lounge Table (6 - 8 pax)', 'Weekend DJ Set · 100% Bottle Credit', '300 - 400 EUR', tl.dressEveningElegance],
-      ['Terrazza Duomo 21 · Duomo View Terrace Table (8 - 10 pax)', 'Open-Air Terrace Privé · Hostess', '500 - 900 EUR', tl.dressBlackTie],
-      ['Terrazza Duomo 21 · Front-Row Cathedral Privé (10 - 15 pax)', 'First Row onto the Spires · Security', '1.000 - 2.000 EUR', tl.dressBlackTie],
-      [`Terrazza Duomo 21 · ${lx.nye} 1st Floor (Chef Valerio Braschi)`, 'Seated Gala 20:30 / Buffet 21:00 / Toast 23:00', '300 / 200 / 90 / 70 EUR', tl.dressBlackTie],
-      [`Terrazza MA.RE · ${lx.nye} 5th Floor (2 Michelin Stars)`, 'Chefs Mario & Remo Capitaneo Tasting Menu', '380 EUR · Terrace Table 600 EUR', tl.dressBlackTie],
+      [apeRow, `25-35 EUR ${vx.pp}`, tl.dressSmartChic],
+      [dinnerRow, `150 / 250 EUR ${vx.p2}`, tl.dressSmartChic],
+      [tableRow, `300+ EUR ${vx.pt}`, tl.dressSmartChic],
+      [priveRow, `500+ EUR ${vx.pt}`, tl.dressSmartChic],
+      [nyeRow, `300 EUR ${vx.pp} (360 EUR online)`, tl.dressBlackTie],
+      [xmasRow, `100 EUR ${vx.pp} (120 EUR online)`, tl.dressSmartChic],
     ],
   );
 
-  const duomoTable = makeTable(
-    [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
+  const compareTable = makeTable(
+    [tl.thVenue, tl.thDistrict, tl.thRates2027, tl.thStatus],
     [
-      ['Terrazza Duomo 21 & Terrazza MA.RE', 'Piazza del Duomo 21 (Via Silvio Pellico 2)', '20-25 EUR · VIP 300-2.000 EUR', '70 / 90 / 200 / 300 / 380 EUR · Tables 600-1.200 EUR', linkTag(terNye, tl.statusConfirmed)],
-      ['Voya Rooftop Milano (20th Floor)', 'Viale Achille Papa 30 (Portello / CityLife)', tl.voyaRates, tl.voyaRates, linkTag(voyaNye, tl.statusConfirmed)],
-      ['Ceresio 7 Milano', 'Via Ceresio 7 (Monumentale)', tl.statusClosed, tl.statusClosed, linkTag(ceresioNye, tl.statusClosed)],
-      ['MIB Milano (Piazza Affari)', 'Via Gaetano Negri 10 (M1 Cordusio)', '15-25 EUR · VIP 250-1.500 EUR', '160 / 70 / 50 / 40 EUR', linkTag(mibNye, tl.statusConfirmed)],
-      ['Armani Privé Milano', 'Via Gastone Pisoni 1 (Quadrilatero)', '25-40 EUR · VIP 500-5.000 EUR', tl.statusTba, linkTag(armaniClub, tl.statusTba)],
-      ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 (Torre Branca)', tl.justMeRates, '80 / 300 EUR', linkTag(justMeClub, tl.statusConfirmed)],
+      [`Voya Rooftop ${lx.city} (20F, 85 m)`, 'Viale Achille Papa 30 · M5 Portello', '25-35 EUR · 300-500+ EUR · NYE 300 EUR', linkTag(voyaNye, tl.statusConfirmed)],
+      [`Radio Rooftop ${lx.city}`, 'Via Marco Polo 18 · Porta Nuova', '22-35 EUR · NYE 200 EUR', linkTag(radioGuide, tl.statusConfirmed)],
+      [`MIB ${lx.city}`, 'Via Gaetano Negri 10 · M1 Cordusio', '15-25 EUR · VIP 250-1.500 EUR · NYE 40-160 EUR', linkTag(mibNye, tl.statusConfirmed)],
+      ['Armani Privé', 'Via Gastone Pisoni 1 · M3 Montenapoleone', '25-40 EUR · VIP 500-5.000 EUR', linkTag(armaniClub, tl.statusTba)],
+      ['Just Me (ex Just Cavalli)', 'Viale Luigi Camoens 2 · Torre Branca', 'VIP 320-5.000 EUR · NYE 80 / 300 EUR', linkTag(justMeClub, tl.statusConfirmed)],
+      ['Ceresio 7', 'Via Ceresio 7 · Monumentale', tl.statusClosed, linkTag(ceresioNye, tl.statusClosed)],
     ],
     true,
   );
 
-  const s1 = `<h3>Terrazza Duomo 21 ${escapeHtml(lx.city)} · Piazza del Duomo 21</h3>
-<p>${escapeHtml(lx.ter_lead)}</p>
-<p>${escapeHtml(cp.intro[0])} ${escapeHtml(cp.intro[1])}</p>
-<h3>${escapeHtml(cp.h3[0])}</h3>
-${terFormulas}
-<h3>${escapeHtml(cp.h3[1])}</h3>
-<ul class="list-disc pl-6 space-y-2 my-4">
-${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
-</ul>
-<p>${linkTag(terClub, 'Terrazza Duomo 21')} · ${linkTag(terNye, `Terrazza Duomo 21 ${lx.nye}`)} · ${linkTag(duomoZone, 'Duomo & Galleria')} · ${linkTag(rooftopGuide, 'Rooftop Guide')}.</p>`;
+  const listItems = (items: readonly string[]): string =>
+    items
+      .filter(isRooftopGuideSafeText)
+      .map((item) => `<li>${escapeHtml(item)}</li>`)
+      .join('\n');
 
-  const s2 = `<h3>Piazza Duomo, Galleria Vittorio Emanuele II &amp; Rooftop Partner Circuit</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail)} ${escapeHtml(lx22.winter_aria || '')}</p>
-<h3>${escapeHtml(cp.h3[9])}</h3>
-${duomoTable}
-<h3>${escapeHtml(cp.h3[4])}</h3>
-<p>${escapeHtml(cp.sempioneBreraComo.corsoComoLead)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead)}</p>
-<p>${linkTag(voyaClub, 'Voya Rooftop Milano')} · ${linkTag(mibClub, `MIB ${lx.city}`)} · ${linkTag(mibGuide, `MIB ${lx.city}`)} · ${linkTag(ceresioClub, 'Ceresio 7')}.</p>`;
+  const s1 = `<p>${escapeHtml(vx.lead)}</p>
+<h3>${escapeHtml(vx.rH)}</h3>
+<p>${escapeHtml(vx.route)}</p>
+<h3>${escapeHtml(vx.fH)}</h3>
+${voyaFormulas}
+<h3>${escapeHtml(apeRow)}</h3>
+<p>${escapeHtml(vx.deep)}</p>
+<h3>${escapeHtml(`Voya Rooftop · ${nyeRow}`)}</h3>
+<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail)}</p>
+<p>${linkTag(voyaClub, `Voya Rooftop ${lx.city}`)} · ${linkTag(voyaNye, `Voya Rooftop ${lx.nye}`)} · ${linkTag(duomoZone, 'Duomo & Galleria')}.</p>`;
+
+  const s2 = `<h3>Voya Rooftop · Radio Rooftop · MIB · Armani Privé · Just Me</h3>
+${compareTable}
+<h3>${escapeHtml(cp.h3[14])}</h3>
+<p>${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail)}</p>
+${withoutHiddenVenue(buildClosedVenuesHtml(locale))}
+<h3>${escapeHtml(cp.h3[0])}</h3>
+<p>${escapeHtml(cp.overview.tableLead)}</p>
+${withoutHiddenVenue(buildPartner18MatrixHtml(locale))}
+<p>${linkTag(rooftopGuide, vx.cmpH)} · ${linkTag(mibGuide, `MIB ${lx.city}`)}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[3])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead)}</p>
-<h3>${escapeHtml(cp.h3[6])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail)}</p>
+<h3>${escapeHtml(cp.h3[4])}</h3>
+<p>${escapeHtml(cp.sempioneBreraComo.pinetaClubLead)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead)}</p>
 <h3>${escapeHtml(cp.h3[5])}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n')}
+${listItems(cp.sempioneBreraComo.bullets)}
 </ul>
-<p>${linkTag(justMeClub, 'Just Me Milano (ex Just Cavalli)')} · ${linkTag(voyaNye, `Voya Rooftop ${lx.nye}`)}.</p>`;
+<p>${linkTag(justMeClub, 'Just Me Milano (ex Just Cavalli)')} · ${linkTag(pinetaClub, 'Pineta Milano')}.</p>`;
 
-  const s4 = `<h3>${escapeHtml(cp.h3[10])}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail)} ${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail)}</p>
-<h3>${escapeHtml(cp.h3[7])}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)}</p>
-<h3>${escapeHtml(cp.h3[11])}</h3>
+  const s4 = `<h3>${escapeHtml(cp.h3[9])}</h3>
+<p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail)}</p>
+<h3>${escapeHtml(cp.h3[10])}</h3>
+<p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail)}</p>
+<h3>House · Commercial · Live Music</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n')}
+${listItems(cp.reggaetonNavigliSanSiro.bullets)}
 </ul>
-<p>${linkTag(genreUrl('house', locale), 'Vocal House & Melodic')} · ${linkTag(genreUrl('commercial', locale), 'Commercial & Lounge')} · ${linkTag(genreUrl('live-music', locale), 'Live & Skyline Sets')}.</p>`;
+<p>${linkTag(genreUrl('house', locale), 'House')} · ${linkTag(genreUrl('commercial', locale), 'Commercial')} · ${linkTag(genreUrl('live-music', locale), 'Live Music')}.</p>`;
 
   const s5 = `<h3>${escapeHtml(cp.h3[12])}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.dressCodeDetail)}</p>
+<p>${escapeHtml(withoutHiddenVenue(cp.doorPolicyAndClosed.dressCodeDetail))}</p>
 <h3>${escapeHtml(cp.h3[13])}</h3>
 <p>${escapeHtml(cp.doorPolicyAndClosed.allMaleBottleDetail)}</p>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c)}</li>`).join('\n')}
-</ul>
-<h3>${escapeHtml(cp.h3[14])}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail)}</p>
-${buildClosedVenuesHtml(locale)}`;
+${listItems(cp.doorPolicyAndClosed.checklist)}
+</ul>`;
 
-  const s6 = `<h3>${escapeHtml(cp.h3[15])}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.conciergeDetail)}</p>
+  const s6 = `<h3>${escapeHtml(cp.conciergeAndTransit.whatsappCta)}</h3>
 <ol class="list-decimal pl-6 space-y-2 my-4">
 ${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st)}</li>`).join('\n')}
 </ol>
+<h3>${escapeHtml(cp.h3[1])}</h3>
+<p>${escapeHtml(withoutHiddenVenue(cp.overview.venueSpecsSummary))}</p>
+<ul class="list-disc pl-6 space-y-2 my-4">
+${listItems(cp.overview.highlights)}
+</ul>
 <h3>${escapeHtml(cp.h3[16])}</h3>
 <p>${escapeHtml(cp.conciergeAndTransit.metroParkingDetail)}</p>
 <h3>${escapeHtml(cp.h3[17])}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.termeCrossLink)} ${escapeHtml(cp.overview.tableLead)}</p>
-${buildPartner18MatrixHtml(locale)}
-<p>${linkTag(terClub, 'Terrazza Duomo 21')} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+<p>${escapeHtml(cp.conciergeAndTransit.termeCrossLink)}</p>
+<p>${linkTag(voyaClub, `Voya Rooftop ${lx.city}`)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
 
   const out: RenderedGuide = {
-    title: sanitizeText(lx.ter_title),
-    excerpt: sanitizeText(lx.ter_exc),
+    title: sanitizeText(vx.title, locale),
+    excerpt: sanitizeText(vx.exc, locale),
     sections: [
-      { heading: sanitizeText(`1. Terrazza Duomo 21 · Piazza del Duomo 21`), content: s1 },
-      { heading: sanitizeText(cp.h2[3]), content: s2 },
-      { heading: sanitizeText(cp.h2[1]), content: s3 },
-      { heading: sanitizeText(cp.h2[2]), content: s4 },
-      { heading: sanitizeText(cp.h2[4]), content: s5 },
-      { heading: sanitizeText(cp.h2[5]), content: s6 },
+      { heading: sanitizeText(vx.h2, locale), content: s1 },
+      { heading: sanitizeText(vx.cmpH, locale), content: s2 },
+      { heading: sanitizeText(stripLeadingNumber(cp.h2[1])), content: s3 },
+      { heading: sanitizeText(stripLeadingNumber(cp.h2[3])), content: s4 },
+      { heading: sanitizeText(stripLeadingNumber(cp.h2[4])), content: s5 },
+      { heading: sanitizeText(stripLeadingNumber(cp.h2[5]).replace('零佣金', '')), content: s6 },
     ],
-    faqs: composeFaqs(lx.ter_faq_q, lx.ter_faq_a, cp.faqs),
+    faqs: composeFaqs(
+      vx.q,
+      vx.a,
+      cp.faqs.filter(([question, answer]) => isRooftopGuideSafeText(`${question} ${answer}`)),
+    ),
   };
   BATCH_20261125_CACHE.set(ck, out);
   return out;
@@ -782,6 +800,7 @@ function buildLazyGuide(
   genres: MusicGenre[],
   heroImage: string,
   datePublished: string,
+  dateModified = '2026-11-25',
 ): Guide {
   const sections: GuideSection[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
     id: `${id}-sec-${idx + 1}`,
@@ -802,7 +821,7 @@ function buildLazyGuide(
     relatedGenres: genres,
     author: 'Nightlife Milan Editorial Desk',
     datePublished,
-    dateModified: '2026-11-25',
+    dateModified,
     image: heroImage,
   };
 }
@@ -813,6 +832,7 @@ export function applyGscGuidesBatch20261125(guidesList: Guide[]): void {
     renderer: (loc: LocaleCode) => RenderedGuide;
     genres: MusicGenre[];
     hero: string;
+    modified?: string;
   }> = [
     {
       id: 'g-34',
@@ -840,9 +860,10 @@ export function applyGscGuidesBatch20261125(guidesList: Guide[]): void {
     },
     {
       id: 'g-32',
-      renderer: renderTerrazzaDuomo21Guide,
+      renderer: renderRooftopDuomoVoyaGuide,
       genres: [MusicGenre.HOUSE, MusicGenre.COMMERCIAL, MusicGenre.LIVE_MUSIC],
-      hero: '/images/guides-editorial/terrazza-duomo-skyline.webp',
+      hero: '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01.webp',
+      modified: '2026-12-04',
     },
   ];
 
@@ -859,6 +880,7 @@ export function applyGscGuidesBatch20261125(guidesList: Guide[]): void {
         up.genres,
         up.hero,
         existing.datePublished || '2026-10-01',
+        up.modified,
       );
     }
   }

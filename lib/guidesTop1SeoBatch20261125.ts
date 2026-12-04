@@ -281,8 +281,6 @@ function renderPhilippsGuide(locale: LocaleCode): RenderedGuide {
   const jmNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
   const voyClub = clubUrl('voya-rooftop-milan', locale);
   const voyNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
-  const terClub = clubUrl('terrazza-21', locale);
-  const terNye = capodannoEventPath('capodanno-terrazza-duomo-21', locale);
   const mibClub = clubUrl('mib-milano', locale);
   const tcClub = clubUrl('the-club-milano', locale);
   const dinnerGuide = guideUrl('g-60', locale);
@@ -311,7 +309,6 @@ function renderPhilippsGuide(locale: LocaleCode): RenderedGuide {
       ["Philipp's Milano · The Plein Hotel", 'Via Daniele Manin 21 (Porta Nuova / Turati)', "Chefs Eduardo Moles & Alberto Perelli + Show", '70/100 EUR · Dinner 350 EUR · Gala 2p 1.000-2.500 · VIP 1.000-10.000', linkTag(phNye, tl.statusConfirmed, locale)],
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 (Torre Branca)', '7/7 Aperitivo & Dinner · VIP 320-1.000 EUR', 'Gala 300 EUR · Club 80 EUR · VIP 600-5.000', linkTag(jmNye, tl.statusConfirmed, locale)],
       ['Voya Rooftop Milano (20th Floor)', 'Viale Achille Papa 30 (CityLife / 85m)', 'Panoramic Dining & Skyline Lounge', '300 EUR 6-Course Menu (360 EUR Online)', linkTag(voyNye, tl.statusConfirmed, locale)],
-      ['Terrazza Duomo 21 Milano', 'Piazza del Duomo 21 (Cathedral Spires)', 'Skyline Aperitivo, Dinner & DJ Set', 'Chef Valerio Braschi & 2-Star MA.RE', linkTag(terNye, tl.statusConfirmed, locale)],
       ['MIB Milano · Cena Cantata', 'Via Gaetano Negri 10 (Piazza Affari)', 'Billions & Love Affair 50 EUR · VIP 250+', 'Cena Cantata & Club · WA Concierge', linkTag(mibClub, tl.statusConfirmed, locale)],
       ['The Club Milano (Brera)', 'Corso Garibaldi 97 (M2 Moscova)', 'One Two, Atlanta, First Class, Girls Republic', 'VIP 400 / 440 / 600 EUR (2 Bottles)', linkTag(tcGuide, tl.statusConfirmed, locale)],
     ],
@@ -325,7 +322,7 @@ function renderPhilippsGuide(locale: LocaleCode): RenderedGuide {
 <h3>${escapeHtml(cp.h3[0], locale)}</h3>
 ${philippsScheduleTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
-<p>${linkTag(phClub, `Philipp's ${lx.city}`, locale)} · ${linkTag(phNye, `Philipp's ${lx.nye}`, locale)} · ${linkTag(dinnerGuide, 'Cena Cantata & Dinner Show', locale)} · ${linkTag(dinnerNyeCat, lx.nye, locale)} · ${linkTag(jmClub, 'Just Me Milano', locale)} · ${linkTag(voyClub, 'Voya Rooftop', locale)} · ${linkTag(terClub, 'Terrazza Duomo 21', locale)} · ${linkTag(breraZone, 'Porta Nuova & Brera', locale)}.</p>`;
+<p>${linkTag(phClub, `Philipp's ${lx.city}`, locale)} · ${linkTag(phNye, `Philipp's ${lx.nye}`, locale)} · ${linkTag(dinnerGuide, 'Cena Cantata & Dinner Show', locale)} · ${linkTag(dinnerNyeCat, lx.nye, locale)} · ${linkTag(jmClub, 'Just Me Milano', locale)} · ${linkTag(voyClub, 'Voya Rooftop', locale)} · ${linkTag(breraZone, 'Porta Nuova & Brera', locale)}.</p>`;
 
   const s2 = `<h3>Porta Nuova, Quadrilatero &amp; Luxury Dinner Show Benchmark</h3>
 <p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>

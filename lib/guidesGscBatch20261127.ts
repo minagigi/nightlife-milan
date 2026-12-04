@@ -343,7 +343,7 @@ function renderCapodannoMilano2027Guide(locale: LocaleCode): RenderedGuide {
       ['Royal Standing Gala Buffet (20:30)', '40 - 100 EUR', 'Pineta (40) · JustMe Garda / MIB / Apollo / Grace / Super (70) · 55 Milano (100)', 'Garibaldi · Sempione · Navigli'],
       ['Family & Group All-Inclusive Dinner', '75 - 100 EUR', 'Carlsberg Øl Porta Nuova (75 EUR DOCG) · Villa Fenaroli Brescia (100 EUR / 50 Kids)', 'M2 Moscova / Garibaldi & Rezzato'],
       ['Seated Gala Dinner + Midnight Club', '120 - 200 EUR', 'Bobino (120) · Il Marchese (150) · Pineta / 55 / MIB / Dazi (160) · Radio 10F (200)', 'Centro · Sempione · Porta Nuova'],
-      ['5-Star Rooftop, Tower & Thermal Spa', '198 - 380 EUR', 'Sirmione Spa (198) · Just Me / Duomo 21 / Voya 20F (300) · MA.RE 2-Michelin (380)', 'Sempione · Duomo · CityLife · Garda'],
+      ['5-Star Rooftop, Tower & Thermal Spa', '198 - 300 EUR', 'Voya Rooftop 20F (300) · Just Me (300) · Sirmione Spa (198)', 'CityLife · Sempione · Garda'],
     ],
     locale,
   );
