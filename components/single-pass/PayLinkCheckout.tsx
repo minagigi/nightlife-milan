@@ -1,7 +1,7 @@
 'use client';
 
-import { useEffect, useRef, useState, type ReactNode } from 'react';
-import PayLinkEmbedded from './PayLinkEmbedded';
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { PAYMENT_APPEARANCE, paymentLocale } from './paymentAppearance';
 
 export type PayLinkDetails = {
   fullName: string;
@@ -23,11 +23,9 @@ export type PayLinkLabels = {
   retry: string;
   required: string;
   optional: string;
-  legend: string;
-  proceed: string;
+
   pay: string;
   processing: string;
-  edit: string;
   stepDetails: string;
   stepPayment: string;
 };
@@ -64,9 +62,6 @@ function loadSdk(): Promise<Sdk> {
   return sdkPromise;
 }
 
-const ELEMENT_LOCALES = new Set(
-  'ar bg cs da de el en es et fi fr hr hu it lt lv mt nl pl pt ro ru sk sl sv tr zh'.split(' '),
-);
 const INPUT = 'mt-2 w-full px-3.5 text-base text-[#050505] ';
 const BAD = 'border-2 border-[#991B1B] bg-[#FEF2F2]';
 const OK = 'border border-[#050505] bg-[#FFFFFF]';
@@ -76,57 +71,63 @@ const billing = (d: PayLinkDetails) => ({
   address: { country: d.country, line1: d.address, city: d.city, postal_code: d.postcode },
 });
 
-function CardStep({
-  publishableKey,
-  clientSecret,
+type Saved = { clientSecret?: string; url?: string; fields?: Field[]; error?: string };
+
+export default function PayLinkCheckout({
+  session,
   locale,
-  details,
+  clientSecret,
+  publishableKey,
+  initial,
+  countries,
   labels,
+  termsVersion,
+  termsLabel,
   totalText,
   returnPath,
+  children,
 }: {
-  publishableKey: string;
-  clientSecret: string;
+  session: string;
   locale: string;
-  details: PayLinkDetails;
+  /** Null only for links created before 4 December 2026. */
+  clientSecret: string | null;
+  publishableKey: string;
+  initial: PayLinkDetails;
+  countries: { code: string; name: string }[];
   labels: PayLinkLabels;
+  termsVersion: string;
+  termsLabel: ReactNode;
   totalText: string;
   returnPath: string;
+  /** Purchased service and amounts, rendered on the server. */
+  children: ReactNode;
 }) {
+  const [d, setD] = useState(initial);
+  const [accepted, setAccepted] = useState(false);
+  const [errors, setErrors] = useState<Partial<Record<Field | 'terms', string>>>({});
+  const [busy, setBusy] = useState(false);
+  const [failure, setFailure] = useState('');
+  const [ready, setReady] = useState(!clientSecret);
+  const [total, setTotal] = useState(totalText);
   const box = useRef<HTMLDivElement | null>(null);
   const currencyBox = useRef<HTMLDivElement | null>(null);
   const actions = useRef<Actions | null>(null);
   const lock = useRef(false);
-  const [ready, setReady] = useState(false);
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
-  const [total, setTotal] = useState(totalText);
+  const saved = useRef<{ key: string; job: Promise<Saved>; done: boolean } | null>(null);
 
   useEffect(() => {
+    if (!clientSecret) return;
     let dead = false;
     const mounted: Node[] = [];
+    // Deferred start: React strict mode mounts twice.
     const timer = setTimeout(async () => {
       try {
         const sdk = await loadSdk();
         if (dead || !box.current) return;
-        const checkout = sdk(publishableKey, {
-          locale: ELEMENT_LOCALES.has(locale) ? locale : 'auto',
-        }).initCheckout({
+        const checkout = sdk(publishableKey, { locale: paymentLocale(locale) }).initCheckout({
           clientSecret,
           adaptivePricing: { allowed: true },
-          elementsOptions: {
-            appearance: {
-              theme: 'flat',
-              variables: {
-                colorPrimary: '#0A0A0C',
-                colorBackground: '#FFFFFF',
-                colorText: '#0A0A0C',
-                colorDanger: '#B91C1C',
-                borderRadius: '0px',
-              },
-              rules: { '.Input': { border: '1px solid rgba(10, 10, 12, 0.28)', boxShadow: 'none' } },
-            },
-          },
+          elementsOptions: { appearance: PAYMENT_APPEARANCE },
         });
         checkout.on('change', (s) => {
           if (!dead && s.total?.total?.amount) setTotal(s.total.total.amount);
@@ -137,13 +138,10 @@ function CardStep({
         actions.current = loaded.actions;
         const amount = loaded.actions.getSession().total?.total?.amount;
         if (amount) setTotal(amount);
-        // Data already given in the site form is not asked again next to the card.
-        await loaded.actions.updateEmail(details.email);
-        await loaded.actions.updateBillingAddress(billing(details));
-        if (dead || !box.current) return;
         const card = checkout.createPaymentElement({
           layout: 'tabs',
           wallets: { link: 'never' },
+          // The site form already asks for these.
           fields: { billingDetails: { name: 'never', email: 'never', phone: 'never', address: 'never' } },
           terms: { card: 'never', applePay: 'never', googlePay: 'never' },
         });
@@ -160,7 +158,7 @@ function CardStep({
           // Local currency is optional: the price stays in euro.
         }
       } catch {
-        if (!dead) setError(labels.retry);
+        if (!dead) setFailure(labels.retry);
       }
     }, 0);
     return () => {
@@ -168,81 +166,49 @@ function CardStep({
       clearTimeout(timer);
       mounted.forEach((m) => m.destroy());
     };
-  }, [publishableKey, clientSecret, locale, details, labels.retry]);
+  }, [publishableKey, clientSecret, locale, labels.retry]);
 
-  const pay = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!actions.current || lock.current) return;
-    lock.current = true;
-    setBusy(true);
-    setError('');
-    try {
-      const r = await actions.current.confirm({
-        returnUrl: `${window.location.origin}${returnPath}`,
-      });
-      if (r.type === 'error') setError((r.error?.message || labels.retry).replace(/stripe/gi, 'payment'));
-    } catch {
-      setError(labels.retry);
-    } finally {
-      lock.current = false;
-      setBusy(false);
-    }
-  };
-
-  return (
-    <form onSubmit={pay} className="space-y-4" data-pay-link-card="true">
-      <div ref={currencyBox} />
-      <div ref={box} className="min-h-[220px] border border-[#050505]/25 bg-[#FFFFFF] p-4" />
-      {error && (
-        <p role="alert" className="border-2 border-[#991B1B] bg-[#FEF2F2] p-4 text-sm font-bold text-[#991B1B]">
-          {error}
-        </p>
-      )}
-      <button
-        type="submit"
-        disabled={!ready || busy}
-        className="min-h-[56px] w-full bg-[#25D366] px-6 text-sm font-extrabold uppercase tracking-wider text-[#050505] disabled:opacity-60"
-      >
-        {busy ? labels.processing : `${labels.pay} (${total})`}
-      </button>
-    </form>
+  /** Stores acceptance and details, then hands them to the card fields; one request per change. */
+  const save = useCallback(
+    (details: PayLinkDetails) => {
+      const key = JSON.stringify(details);
+      if (saved.current?.key === key) return saved.current;
+      const entry = { key, done: false, job: Promise.resolve({} as Saved) };
+      entry.job = (async () => {
+        const res = await fetch('/api/single-pass/pay-link', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ session, locale, acceptedTerms: 'yes', termsVersion, details }),
+        });
+        const j = ((await res.json().catch(() => null)) || { error: 'RETRY' }) as Saved;
+        if (j.clientSecret && actions.current) {
+          const a = await actions.current.updateEmail(details.email);
+          const b = await actions.current.updateBillingAddress(billing(details));
+          if ((a as { type?: string })?.type === 'error') return { fields: ['email'] as Field[] };
+          if ((b as { type?: string })?.type === 'error') return { error: 'RETRY' };
+          entry.done = true;
+        }
+        return j;
+      })()
+        .catch((): Saved => ({ error: 'RETRY' }))
+        .then((j) => {
+          if (!entry.done && saved.current === entry) saved.current = null;
+          return j;
+        });
+      saved.current = entry;
+      return entry;
+    },
+    [session, locale, termsVersion],
   );
-}
 
-export default function PayLinkCheckout({
-  session,
-  locale,
-  mode,
-  publishableKey,
-  initial,
-  countries,
-  labels,
-  termsVersion,
-  termsLabel,
-  totalText,
-  returnPath,
-  children,
-}: {
-  session: string;
-  locale: string;
-  mode: 'custom' | 'embedded' | 'hosted';
-  publishableKey: string;
-  initial: PayLinkDetails;
-  countries: { code: string; name: string }[];
-  labels: PayLinkLabels;
-  termsVersion: string;
-  termsLabel: ReactNode;
-  totalText: string;
-  returnPath: string;
-  /** Order summary, rendered on the server. */
-  children: ReactNode;
-}) {
-  const [d, setD] = useState(initial);
-  const [accepted, setAccepted] = useState(false);
-  const [errors, setErrors] = useState<Partial<Record<Field | 'terms', string>>>({});
-  const [busy, setBusy] = useState(false);
-  const [failed, setFailed] = useState(false);
-  const [secret, setSecret] = useState('');
+  // Saved ahead of the click, so Apple Pay and Google Pay open on the click itself.
+  useEffect(() => {
+    if (!accepted || !ready || !clientSecret) return;
+    const filled = [d.fullName, d.age, d.country, d.whatsapp, d.email, d.address, d.city].every((v) => v.trim());
+    if (!filled) return;
+    const timer = setTimeout(() => save(d), 700);
+    return () => clearTimeout(timer);
+  }, [accepted, ready, clientSecret, d, save]);
 
   const set = (k: Field) => (e: { target: { value: string } }) => {
     const { value } = e.target;
@@ -252,38 +218,31 @@ export default function PayLinkCheckout({
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (busy) return;
-    setFailed(false);
+    if (lock.current) return;
+    setFailure('');
     if (!accepted) return setErrors({ terms: labels.terms });
+    lock.current = true;
     setBusy(true);
     try {
-      const res = await fetch('/api/single-pass/pay-link', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ session, locale, acceptedTerms: 'yes', termsVersion, details: d }),
-      });
-      const j = (await res.json().catch(() => null)) as {
-        clientSecret?: string;
-        url?: string;
-        fields?: Field[];
-        error?: string;
-      } | null;
-      if (j?.fields?.length) {
-        setErrors(Object.fromEntries(j.fields.map((f) => [f, labels.errors[f] || labels.required])));
-        document.getElementById(`sp-${j.fields[0]}`)?.focus();
-      } else if (j?.url) {
-        window.location.assign(j.url);
-      } else if (j?.error === 'CLOSED') {
-        window.location.reload();
-      } else if (res.ok && j?.clientSecret) {
-        setSecret(j.clientSecret);
-        window.scrollTo({ top: 0 });
-      } else {
-        setFailed(true);
+      const entry = save(d);
+      if (!entry.done) {
+        const j = await entry.job;
+        if (j.fields?.length) {
+          setErrors(Object.fromEntries(j.fields.map((f) => [f, labels.errors[f] || labels.required])));
+          document.getElementById(`sp-${j.fields[0]}`)?.focus();
+          return;
+        }
+        if (j.url) return window.location.assign(j.url);
+        if (j.error === 'CLOSED') return window.location.reload();
+        if (!entry.done) return setFailure(labels.retry);
       }
+      if (!actions.current) return setFailure(labels.retry);
+      const r = await actions.current.confirm({ returnUrl: `${window.location.origin}${returnPath}` });
+      if (r.type === 'error') setFailure((r.error?.message || labels.retry).replace(/stripe/gi, 'payment'));
     } catch {
-      setFailed(true);
+      setFailure(labels.retry);
     } finally {
+      lock.current = false;
       setBusy(false);
     }
   };
@@ -319,104 +278,86 @@ export default function PayLinkCheckout({
   });
 
   return (
-    <div className="bg-[#F6F1E7] text-[#050505]">
-      <div className="border-b border-[#050505]/20 bg-[#EAE3D5] p-5 sm:p-7">{children}</div>
-      <div className="p-5 sm:p-7">
-        {secret ? (
-          <>
-            <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-              <h2 className="font-display text-xl font-bold">{labels.stepPayment}</h2>
-              <button
-                type="button"
-                onClick={() => setSecret('')}
-                className="min-h-[44px] border border-[#050505] bg-[#FFFFFF] px-3.5 text-xs font-bold"
-              >
-                {labels.edit}
-              </button>
-            </div>
-            <p className="mb-5 break-words text-sm leading-relaxed text-[#4A453E]">
-              {d.fullName} · {d.email} · {d.whatsapp}
-            </p>
-            {mode === 'embedded' ? (
-              <PayLinkEmbedded publishableKey={publishableKey} clientSecret={secret} errorText={labels.retry} />
-            ) : (
-              <CardStep
-                publishableKey={publishableKey}
-                clientSecret={secret}
-                locale={locale}
-                details={d}
-                labels={labels}
-                totalText={totalText}
-                returnPath={returnPath}
-              />
+    <form noValidate onSubmit={submit} data-pay-link-form="true">
+      {children}
+      <div className="bg-[#F6F1E7] py-10 text-[#050505]">
+        <div className="mx-auto max-w-4xl space-y-5 px-4 sm:px-6 lg:px-8">
+          <h2 className="border-b border-[#050505]/20 pb-4 font-display text-2xl font-bold uppercase sm:text-3xl">
+            {labels.stepDetails}
+          </h2>
+          {row('fullName', true, <input {...attrs('fullName')} type="text" autoComplete="name" />)}
+          <div className="grid grid-cols-[minmax(96px,30%)_1fr] items-start gap-3 sm:gap-5">
+            {row('age', true, <input {...attrs('age')} type="text" inputMode="numeric" maxLength={2} />)}
+            {row(
+              'country',
+              true,
+              <select {...attrs('country')} autoComplete="country">
+                <option value="" />
+                {countries.map((c) => (
+                  <option key={c.code} value={c.code}>
+                    {c.name}
+                  </option>
+                ))}
+              </select>,
             )}
-          </>
-        ) : (
-          <form noValidate onSubmit={submit} className="space-y-5" data-pay-link-form="true">
-            <div>
-              <h2 className="font-display text-xl font-bold">{labels.stepDetails}</h2>
-              <p className="mt-1 text-sm text-[#4A453E]">{labels.legend}</p>
-            </div>
-            {row('fullName', true, <input {...attrs('fullName')} type="text" autoComplete="name" />)}
-            <div className="grid grid-cols-[minmax(96px,30%)_1fr] items-start gap-3 sm:gap-5">
-              {row('age', true, <input {...attrs('age')} type="text" inputMode="numeric" maxLength={2} />)}
-              {row(
-                'country',
-                true,
-                <select {...attrs('country')} autoComplete="country">
-                  <option value="" />
-                  {countries.map((c) => (
-                    <option key={c.code} value={c.code}>
-                      {c.name}
-                    </option>
-                  ))}
-                </select>,
-              )}
-            </div>
-            {row('whatsapp', true, <input {...attrs('whatsapp')} type="tel" autoComplete="tel" dir="ltr" />)}
-            {row('email', true, <input {...attrs('email')} type="email" autoComplete="email" dir="ltr" />)}
-            {row('address', true, <input {...attrs('address')} type="text" autoComplete="street-address" />)}
-            <div className="grid grid-cols-[minmax(110px,34%)_1fr] items-start gap-3 sm:gap-5">
-              {row(
-                'postcode',
-                true,
-                <input {...attrs('postcode')} type="text" autoComplete="postal-code" dir="ltr" />,
-              )}
-              {row('city', true, <input {...attrs('city')} type="text" autoComplete="address-level2" />)}
-            </div>
-            {row('taxId', false, <input {...attrs('taxId')} type="text" autoComplete="off" />)}
-            {row('notes', false, <textarea {...attrs('notes')} rows={2} />)}
-
-            <div className="border border-[#050505] bg-[#FFFFFF] p-4 text-sm leading-relaxed" data-pay-link-terms="true">
-              <div className="flex items-center gap-3">
-                <input
-                  id="pay-terms"
-                  type="checkbox"
-                  checked={accepted}
-                  onChange={(e) => {
-                    setAccepted(e.target.checked);
-                    setErrors((p) => ({ ...p, terms: undefined }));
-                  }}
-                  className="h-6 w-6 shrink-0 cursor-pointer accent-[#050505]"
-                />
-                <div>{termsLabel}</div>
-              </div>
-            </div>
-            {(errors.terms || failed) && (
-              <p role="alert" className="border-2 border-[#991B1B] bg-[#FEF2F2] p-3 text-sm font-bold text-[#991B1B]">
-                {errors.terms || labels.retry}
-              </p>
+          </div>
+          {row('whatsapp', true, <input {...attrs('whatsapp')} type="tel" autoComplete="tel" dir="ltr" />)}
+          {row('email', true, <input {...attrs('email')} type="email" autoComplete="email" dir="ltr" />)}
+          {row('address', true, <input {...attrs('address')} type="text" autoComplete="street-address" />)}
+          <div className="grid grid-cols-[minmax(110px,34%)_1fr] items-start gap-3 sm:gap-5">
+            {row(
+              'postcode',
+              true,
+              <input {...attrs('postcode')} type="text" autoComplete="postal-code" dir="ltr" />,
             )}
-            <button
-              type="submit"
-              disabled={busy}
-              className="min-h-[56px] w-full bg-[#050505] px-6 text-base font-bold text-[#F6F1E7] disabled:opacity-60"
-            >
-              {labels.proceed}
-            </button>
-          </form>
-        )}
+            {row('city', true, <input {...attrs('city')} type="text" autoComplete="address-level2" />)}
+          </div>
+          {row('taxId', false, <input {...attrs('taxId')} type="text" autoComplete="off" />)}
+          {row('notes', false, <textarea {...attrs('notes')} rows={2} />)}
+        </div>
       </div>
-    </div>
+
+      <div className="border-t border-[#F6F1E7]/16 bg-[#050505] py-8 text-[#F6F1E7]">
+        <div className="mx-auto max-w-4xl space-y-5 px-4 sm:px-6 lg:px-8">
+          <h2 className="font-display text-2xl font-bold uppercase sm:text-3xl">{labels.stepPayment}</h2>
+          {clientSecret && (
+            <div className="border border-[#050505] bg-[#FFFFFF] p-4">
+              <div ref={currencyBox} />
+              <div ref={box} className="min-h-[200px]" />
+            </div>
+          )}
+          <div
+            className={`p-4 text-sm leading-relaxed text-[#050505] ${errors.terms ? BAD : OK}`}
+            data-pay-link-terms="true"
+          >
+            <div className="flex items-center gap-3">
+              <input
+                id="pay-terms"
+                type="checkbox"
+                checked={accepted}
+                onChange={(e) => {
+                  setAccepted(e.target.checked);
+                  setErrors((p) => ({ ...p, terms: undefined }));
+                }}
+                className="h-6 w-6 shrink-0 cursor-pointer accent-[#050505]"
+              />
+              <div>{termsLabel}</div>
+            </div>
+          </div>
+          {(errors.terms || failure) && (
+            <p role="alert" className="border-2 border-[#991B1B] bg-[#FEF2F2] p-4 text-sm font-bold text-[#991B1B]">
+              {errors.terms || failure}
+            </p>
+          )}
+          <button
+            type="submit"
+            disabled={busy || !ready}
+            className="min-h-[56px] w-full bg-[#25D366] px-6 text-sm font-extrabold uppercase tracking-[0.05em] text-[#050505] disabled:opacity-60"
+          >
+            {busy ? labels.processing : `${labels.pay} (${total})`}
+          </button>
+        </div>
+      </div>
+    </form>
   );
 }

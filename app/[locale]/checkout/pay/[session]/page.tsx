@@ -5,7 +5,7 @@ import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { CURRENT_TERMS_VERSION, getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import { PAY_LINK_ACCEPT_35, PAY_LINK_TAX_ID_35, payLinkAddressLabels } from '@/lib/single-pass/payLinkCopy35';
 import { getPayLinkSession } from '@/lib/single-pass/payLink';
-import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/stripe';
+import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/paymentPublicKey';
 import { countryFromPhone, listCountries } from '@/lib/single-pass/payLinkCountries';
 import PayLinkCheckout from '@/components/single-pass/PayLinkCheckout';
 
@@ -52,8 +52,8 @@ export default async function PayLinkPage({
   ].filter(Boolean);
 
   return (
-    <main className="min-h-screen bg-[#050505] px-4 pb-16 pt-24 text-[#F6F1E7]">
-      <div className="mx-auto w-full max-w-xl">
+    <main className="min-h-screen bg-[#050505] text-[#F6F1E7]">
+      <div className={s?.status === 'open' ? 'w-full' : 'mx-auto w-full max-w-xl px-4 pb-16 pt-12'}>
         {s?.status === 'complete' ? (
           <>
             <h1 className="font-display text-3xl font-bold">
@@ -77,7 +77,7 @@ export default async function PayLinkPage({
           <PayLinkCheckout
             session={s.id}
             locale={loc}
-            mode={s.mode}
+            clientSecret={s.clientSecret}
             publishableKey={PUBLIC_PAYMENT_PUBLISHABLE_KEY}
             returnPath={`${lp}/checkout/pay/${s.id}`}
             totalText={money(s.amountTotal)}
@@ -117,13 +117,10 @@ export default async function PayLinkPage({
               retry: ux.errPaymentSession,
               required: ux.requiredBadge,
               optional: ux.optionalBadge,
-              legend: ux.requiredLegend,
-              proceed: copy.proceedToPaymentCta,
               pay: copy.paySafelyCta,
               processing: copy.paymentProcessingLabel,
-              edit: copy.backToDetailsCta,
-              stepDetails: copy.stepDetailsLabel.replace(/ [&·] .*$/, ''),
-              stepPayment: copy.stepPaymentLabel,
+              stepDetails: copy.stepDetailsLabel.replace(/^1\.\s*/, '').replace(/ [&·] .*$/, ''),
+              stepPayment: copy.stepPaymentLabel.replace(/^2\.\s*/, ''),
             }}
             termsLabel={
               <>
@@ -139,28 +136,51 @@ export default async function PayLinkPage({
               </>
             }
           >
-            <h1 className="font-display text-2xl font-bold">{m.prodotto || 'Nightlife Milan'}</h1>
-            {booking.length > 0 && <p className="mt-2 text-sm font-semibold">{booking.join(' · ')}</p>}
-            <ul className="mt-5 space-y-4">
-              {s.lines.map((line, i) => (
-                <li key={i} className="border-b border-[#050505]/20 pb-4">
-                  <div className="flex justify-between gap-4">
-                    <span className="font-semibold">
-                      {line.quantity > 1 ? `${line.quantity} × ` : ''}
-                      {line.name}
-                    </span>
-                    <span className="shrink-0 tabular-nums">{money(line.amount)}</span>
-                  </div>
-                  {line.description && (
-                    <p className="mt-1 whitespace-pre-line text-sm text-[#4A453E]">{line.description}</p>
-                  )}
-                </li>
-              ))}
-            </ul>
-            <p className="mt-4 flex justify-between text-lg font-bold">
-              <span>{mandate.totalLabel}</span>
-              <span className="tabular-nums">{money(s.amountTotal)}</span>
-            </p>
+            <div className="bg-[#050505] text-[#F6F1E7]">
+              <div className="mx-auto max-w-4xl px-4 pb-10 pt-8 sm:px-6 lg:px-8">
+                <h1 className="border-b border-[#F6F1E7]/16 pb-6 font-display text-3xl font-extrabold uppercase tracking-tight sm:text-5xl">
+                  {copy.checkoutTitle}
+                </h1>
+                {booking.length > 0 && <p className="mt-6 font-semibold tabular-nums">{booking.join(' · ')}</p>}
+                <ul className="mt-4 space-y-3">
+                  {s.lines.map((line, i) => (
+                    <li key={i} className="border border-[#F6F1E7]/18 bg-[#141311] p-4 sm:p-5">
+                      <div className="flex items-baseline justify-between gap-4">
+                        <h2 className="font-display text-xl font-bold">
+                          {line.quantity > 1 ? `${line.quantity} × ` : ''}
+                          {i === 0 && m.prodotto && !line.name.includes(m.prodotto)
+                            ? `${m.prodotto} · ${line.name}`
+                            : line.name}
+                        </h2>
+                        <span className="shrink-0 font-display text-2xl font-extrabold tabular-nums">
+                          {money(line.amount)}
+                        </span>
+                      </div>
+                      {line.description && (
+                        <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-[#EAE3D5]">
+                          {line.description}
+                        </p>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+            <div className="border-y border-[#050505] bg-[#EAE3D5] py-8 text-[#050505]">
+              <dl className="mx-auto max-w-4xl space-y-2.5 px-4 text-sm tabular-nums sm:px-6 sm:text-base lg:px-8">
+                {s.lines.length > 1 &&
+                  s.lines.map((line, i) => (
+                    <div key={i} className="flex justify-between gap-4 text-[#4A453E]">
+                      <dt>{line.name}</dt>
+                      <dd className="shrink-0 font-semibold text-[#050505]">{money(line.amount)}</dd>
+                    </div>
+                  ))}
+                <div className="flex items-baseline justify-between gap-4">
+                  <dt className="text-base font-extrabold uppercase">{mandate.totalLabel}</dt>
+                  <dd className="font-display text-3xl font-extrabold sm:text-4xl">{money(s.amountTotal)}</dd>
+                </div>
+              </dl>
+            </div>
           </PayLinkCheckout>
         )}
       </div>

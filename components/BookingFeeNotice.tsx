@@ -1,10 +1,5 @@
-'use client';
-
-import { usePathname } from 'next/navigation';
-
-/** Shown on every public page; the pay-link page carries only the terms checkbox. */
+/** Shown on every public page; checkout pages carry only the terms checkbox. */
 export default function BookingFeeNotice({ title, text }: { title: string; text: string }) {
-  if (/\/checkout\/pay\//.test(usePathname() || '')) return null;
   return (
     <aside
       data-booking-fee-notice="true"

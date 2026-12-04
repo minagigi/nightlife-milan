@@ -1,5 +1,6 @@
 import Link from '@/components/LocalizedLink';
 import NewsletterHub from './NewsletterHub';
+import HideOnCheckout from './HideOnCheckout';
 import Logo from './Logo';
 import FooterWhatsAppContact from './FooterWhatsAppContact';
 import FooterLanguageLinks from './FooterLanguageLinks';
@@ -127,18 +128,20 @@ export default function Footer({ lang, editorialFields = {} }: FooterProps) {
 
   return (
     <div className="mt-auto w-full">
-      <NewsletterHub
-        lang={lang}
-        privacyHref={localizeInternalHref(links.privacy, lang)}
-        labels={{
-          heading: tr(lang, 'Join the Inner Circle', "Entra nell'Inner Circle"),
-          description: tr(lang, 'Get the best tables and secret guestlists every Thursday.', 'Ricevi i migliori tavoli e le liste segrete ogni giovedì.'),
-          welcome: tr(lang, 'Welcome to the club.', 'Benvenuto nel club.'),
-          emailPlaceholder: tr(lang, 'Your email address', 'La tua email'),
-          invalidEmail: tr(lang, 'Please enter a valid email address.', 'Inserisci un indirizzo email valido.'),
-          subscribe: tr(lang, 'Subscribe', 'Iscriviti'),
-        }}
-      />
+      <HideOnCheckout>
+        <NewsletterHub
+          lang={lang}
+          privacyHref={localizeInternalHref(links.privacy, lang)}
+          labels={{
+            heading: tr(lang, 'Join the Inner Circle', "Entra nell'Inner Circle"),
+            description: tr(lang, 'Get the best tables and secret guestlists every Thursday.', 'Ricevi i migliori tavoli e le liste segrete ogni giovedì.'),
+            welcome: tr(lang, 'Welcome to the club.', 'Benvenuto nel club.'),
+            emailPlaceholder: tr(lang, 'Your email address', 'La tua email'),
+            invalidEmail: tr(lang, 'Please enter a valid email address.', 'Inserisci un indirizzo email valido.'),
+            subscribe: tr(lang, 'Subscribe', 'Iscriviti'),
+          }}
+        />
+      </HideOnCheckout>
       <footer className="nlm-footer w-full bg-[#050505] border-t border-[#F6F1E7]/14">
         <div className="max-w-[1440px] mx-auto border-x border-[#F6F1E7]/14">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#F6F1E7]/14">

@@ -6,9 +6,8 @@ const SESSION_RE = /^cs_(?:live|test)_[A-Za-z0-9]{10,200}$/;
 export type PayLinkSession = {
   id: string;
   url: string | null;
-  /** Set for sessions paid inside the site; release it only after acceptance. */
+  /** Set for sessions paid inside the site; the page charges it only after acceptance is stored. */
   clientSecret: string | null;
-  mode: 'custom' | 'embedded' | 'hosted';
   paid: boolean;
   /** Booking and customer data the concierge already has. */
   metadata: Record<string, string>;
@@ -38,10 +37,9 @@ export async function getPayLinkSession(id: string): Promise<PayLinkSession | nu
     id: s.id,
     url: typeof s.url === 'string' ? s.url : null,
     clientSecret:
-      (s.ui_mode === 'custom' || s.ui_mode === 'embedded') && typeof s.client_secret === 'string'
+      s.ui_mode === 'custom' && typeof s.client_secret === 'string'
         ? s.client_secret
         : null,
-    mode: s.ui_mode === 'custom' || s.ui_mode === 'embedded' ? s.ui_mode : 'hosted',
     paid: s.payment_status === 'paid',
     metadata: s.metadata,
     status: s.status,

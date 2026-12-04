@@ -5,8 +5,6 @@ import {
   AlertCircle,
   AlertTriangle,
   ArrowRight,
-  Check,
-  ChevronDown,
   Info,
   Lock,
   Minus,
@@ -15,12 +13,12 @@ import {
   ShoppingBag,
   Trash2,
 } from 'lucide-react';
+import { useRouter } from 'next/navigation';
 import Link from '@/components/LocalizedLink';
 import { capodannoEventPath } from '@/lib/capodanno/routes';
 import { localePrefix } from '@/lib/i18n/locales';
 import {
   DINNER_DIETARY_OPTIONS,
-  SPOKEN_LANGUAGE_OPTIONS,
   STOREFRONT_VENUE_ID_SET,
   VENUE_BY_ID,
   computeSinglePassPrice,
@@ -52,6 +50,7 @@ import {
   writeCartFunnelSnapshot,
 } from '@/lib/analytics';
 import EmbeddedPaymentForm from './EmbeddedPaymentForm';
+import InlineCardFields, { type InlineCardHandle } from './InlineCardFields';
 import { cartRowKey, useSinglePassCart } from './SinglePassCartContext';
 
 type PaymentIntentSession = {
@@ -112,6 +111,7 @@ function isWhatsappValidClient(raw: string): boolean {
 
 export default function SinglePassCheckoutView({
   locale,
+  publishableKey,
   resumeOrderId,
   resumeToken,
   resumeCartId,
@@ -119,6 +119,7 @@ export default function SinglePassCheckoutView({
   cancelled,
 }: {
   locale: string;
+  publishableKey: string;
   resumeOrderId?: string;
   resumeToken?: string;
   resumeCartId?: string;
@@ -201,15 +202,11 @@ export default function SinglePassCheckoutView({
     });
   }, [mounted, items, grandTotalCents]);
 
-  const [isSignedIn, setIsSignedIn] = useState(false);
   const [fullName, setFullName] = useState('');
   const [ageRaw, setAgeRaw] = useState('');
   const [country, setCountry] = useState(isIt ? 'Italia' : '');
   const [whatsapp, setWhatsapp] = useState('');
   const [email, setEmail] = useState('');
-  const [createAccount, setCreateAccount] = useState(false);
-  const [extraOpen, setExtraOpen] = useState(false);
-  const [password, setPassword] = useState('');
   const [spokenLanguages, setSpokenLanguages] = useState<string[]>([
     locale === 'it' ? 'Italiano' : 'English',
   ]);
@@ -223,21 +220,17 @@ export default function SinglePassCheckoutView({
   const [submittedOnce, setSubmittedOnce] = useState(false);
   const [paymentSession, setPaymentSession] = useState<PaymentIntentSession | null>(null);
 
-  const activeFeeRate = paymentSession ? paymentSession.feeRate : effectiveFeeRate;
+  const router = useRouter();
+  const cardRef = useRef<InlineCardHandle | null>(null);
+  const openOrderRef = useRef<{ signature: string; session: PaymentIntentSession } | null>(null);
+  const [payError, setPayError] = useState('');
+  const uxPayment = copy.stepPaymentLabel.replace(/^2\.\s*/, '');
   const mandate = getMandateCopy35(locale);
-  const activeFeePct = Math.round(activeFeeRate * 100);
-  const headerFeeTag =
-    activeFeePct > 0
-      ? `CONCIERGE & TRANSACTION FEES ${activeFeePct}%`
-      : 'OFFICIAL PARTNER DIRECT';
-
   useEffect(() => {
     fetch('/api/single-pass/me', { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
         if (d?.ok && d?.member) {
-          setIsSignedIn(true);
-          setCreateAccount(false);
           setFullName((prev) => prev || d.member.fullName || '');
           setEmail((prev) => prev || d.member.email || '');
           setWhatsapp((prev) => prev || d.member.whatsapp || '');
@@ -440,27 +433,6 @@ export default function SinglePassCheckoutView({
     currency,
   ]);
 
-  const toggleLanguage = (langLabel: string) => {
-    setSpokenLanguages((prev) =>
-      prev.includes(langLabel) ? prev.filter((l) => l !== langLabel) : [...prev, langLabel],
-    );
-  };
-
-  const toggleAllergyChip = (chipLabel: string) => {
-    const clean = dietaryNotes.trim();
-    if (chipLabel === uxCopy.allergyChips[0]) {
-      setDietaryNotes(clean === chipLabel ? '' : chipLabel);
-      return;
-    }
-    const parts = clean
-      .split(',')
-      .map((s) => s.trim())
-      .filter((s) => Boolean(s) && s !== uxCopy.allergyChips[0] && s !== terrazzaUi.noAllergiesQuickFill);
-    const exists = parts.includes(chipLabel);
-    const next = exists ? parts.filter((s) => s !== chipLabel) : [...parts, chipLabel];
-    setDietaryNotes(next.join(', '));
-  };
-
   const mapApiCodeToMessage = (code?: SinglePassApiErrorCode | string): string => {
     switch (code) {
       case 'INVALID_FULL_NAME':
@@ -513,19 +485,6 @@ export default function SinglePassCheckoutView({
     if (field === 'general') {
       errorSummaryRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
       errorSummaryRef.current?.focus();
-      return;
-    }
-    if (field === 'password') {
-      setExtraOpen(true);
-      setTimeout(() => {
-        const pwEl = typeof document !== 'undefined' ? document.getElementById(FIELD_DOM_IDS.password) : null;
-        if (pwEl) {
-          pwEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          if (typeof (pwEl as HTMLElement).focus === 'function') {
-            (pwEl as HTMLElement).focus();
-          }
-        }
-      }, 30);
       return;
     }
     const targetId = FIELD_DOM_IDS[field];
@@ -597,14 +556,58 @@ export default function SinglePassCheckoutView({
     if (!isEmailValidClient(email)) {
       errors.email = uxCopy.errEmail;
     }
-    if (createAccount && !isSignedIn && password.trim().length < 8) {
-      errors.password = uxCopy.errPasswordShort;
-    }
     if (!acceptedTerms) {
       errors.acceptedTerms = uxCopy.errTermsRequired;
     }
 
     return { errors, venues };
+  };
+
+  /** Charges the order with the card already typed on this page. */
+  const payOrder = async (session: PaymentIntentSession) => {
+    if (!cardRef.current) return;
+    const { orderId } = session;
+    const { error, paymentIntent } = await cardRef.current.confirm({
+      clientSecret: session.clientSecret,
+      amountMinor: session.presentmentTotalMinor,
+      currency: session.presentmentCurrency,
+      returnUrl: `${window.location.origin}${lp}/thank-you?order=${encodeURIComponent(orderId)}`,
+      billing: { name: session.fullName, email: session.email, phone: session.phone },
+    });
+    if (error) {
+      const message = error.message || uxCopy.errPaymentSession;
+      if (error.type !== 'validation_error' || error.decline_code) {
+        fetch(`/api/single-pass/orders/${encodeURIComponent(orderId)}/payment-failed`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          keepalive: true,
+          body: JSON.stringify({
+            paymentIntentId: error.payment_intent?.id || session.clientSecret.split('_secret_')[0],
+            code: error.code,
+            declineCode: error.decline_code,
+            type: error.type,
+            message,
+          }),
+        }).catch(() => {});
+      }
+      setPayError(message);
+      return;
+    }
+    if (!paymentIntent?.id) return;
+    const verifyRes = await fetch('/api/single-pass/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ orderId, paymentIntentId: paymentIntent.id }),
+    });
+    if (!verifyRes.ok) {
+      const j = (await verifyRes.json().catch(() => null)) as { error?: string } | null;
+      setPayError(j?.error || uxCopy.errPaymentSession);
+      return;
+    }
+    clearCart({ converted: true });
+    router.push(
+      `${lp}/thank-you?order=${encodeURIComponent(orderId)}&payment_intent=${encodeURIComponent(paymentIntent.id)}`,
+    );
   };
 
   const handleInitPayment = async (e: React.FormEvent) => {
@@ -624,9 +627,6 @@ export default function SinglePassCheckoutView({
     setFieldErrors(errors);
     setSuggestedVenues(venues);
 
-    if (errors.password) {
-      setExtraOpen(true);
-    }
 
     if (Object.keys(errors).length > 0) {
       focusSummaryBanner();
@@ -635,8 +635,23 @@ export default function SinglePassCheckoutView({
 
     submittingRef.current = true;
     setSubmitting(true);
+    setPayError('');
 
     try {
+      // Card fields first: wallets need the click, and no order is created for an incomplete card.
+      const cardError = cardRef.current ? await cardRef.current.validate() : uxCopy.errPaymentSession;
+      if (cardError) {
+        setPayError(cardError);
+        return;
+      }
+      const signature = JSON.stringify([
+        items, currency, fullName, email, whatsapp, ageRaw, country, dietaryNotes,
+      ]);
+      const open = openOrderRef.current;
+      if (open?.signature === signature) {
+        await payOrder(open.session);
+        return;
+      }
       const attr = readClientAttribution();
       const res = await fetch('/api/single-pass/checkout', {
         method: 'POST',
@@ -651,7 +666,7 @@ export default function SinglePassCheckoutView({
           whatsapp: whatsapp.trim(),
           age: parsedAge,
           country: country.trim(),
-          password: createAccount && !isSignedIn ? password.trim() : '',
+          password: '',
           spokenLanguages,
           dietaryNotes: dietaryNotes.trim(),
           acceptedTerms,
@@ -697,9 +712,6 @@ export default function SinglePassCheckoutView({
           mappedErrors[data.details.field] = mapApiCodeToMessage(data.code);
         }
 
-        if (mappedErrors.password) {
-          setExtraOpen(true);
-        }
 
         if (Object.keys(mappedErrors).length > 0) {
           setFieldErrors(mappedErrors);
@@ -733,7 +745,7 @@ export default function SinglePassCheckoutView({
         purchased: false,
         abandonedSent: false,
       });
-      setPaymentSession({
+      const session: PaymentIntentSession = {
         orderId: data.orderId,
         publishableKey: data.publishableKey,
         clientSecret: data.clientSecret,
@@ -749,7 +761,9 @@ export default function SinglePassCheckoutView({
         email: email.trim(),
         phone: whatsapp.trim(),
         termsAccepted: true,
-      });
+      };
+      openOrderRef.current = { signature, session };
+      await payOrder(session);
     } catch {
       setGeneralError(uxCopy.errNetwork);
       focusSummaryBanner();
@@ -790,8 +804,6 @@ export default function SinglePassCheckoutView({
     return [];
   }, [suggestedVenues, liveAgeCheck]);
 
-  const isOptionalDrawerOpen = extraOpen || createAccount || Boolean(fieldErrors.password);
-
   if (!mounted && !resumeOrderId) {
     return (
       <section className="bg-[#050505] px-4 py-16 text-center text-base font-medium text-[#C2B9AA]">
@@ -806,38 +818,9 @@ export default function SinglePassCheckoutView({
       <div className="bg-[#050505] text-[#F6F1E7]">
         <div className="mx-auto max-w-4xl px-4 pb-8 pt-8 sm:px-6 lg:px-8">
           <div className="border-b border-[#F6F1E7]/16 pb-6">
-            <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
-              NIGHTLIFE MILAN · {headerFeeTag}
-            </p>
             <h1 className="mt-2 font-display text-3xl font-extrabold uppercase tracking-tight text-[#F6F1E7] sm:text-5xl">
               {copy.checkoutTitle}
             </h1>
-            <p className="mt-2 max-w-[54ch] text-sm leading-relaxed text-[#C2B9AA] sm:text-base">
-              {copy.checkoutSubtitle}
-            </p>
-
-            {/* 2-Step Progress Strip */}
-            <div className="mt-5 flex flex-wrap gap-2.5 text-xs sm:text-sm">
-              <span
-                className={`inline-flex min-h-[38px] items-center px-4 py-2 font-extrabold uppercase tracking-wider tabular-nums ${
-                  !paymentSession
-                    ? 'bg-[#25D366] text-[#050505]'
-                    : 'border border-[#F6F1E7]/25 bg-[#141311] text-[#C2B9AA]'
-                }`}
-              >
-                {copy.stepDetailsLabel}
-              </span>
-              <span
-                className={`inline-flex min-h-[38px] items-center px-4 py-2 font-extrabold uppercase tracking-wider tabular-nums ${
-                  paymentSession
-                    ? 'bg-[#25D366] text-[#050505]'
-                    : 'border border-[#F6F1E7]/25 bg-[#141311] text-[#C2B9AA]'
-                }`}
-              >
-                {copy.stepPaymentLabel}
-              </span>
-            </div>
-
             {(cancelled || resumeOrderId) && (
               <div className="mt-4 border border-[#EAE3D5]/35 bg-[#141311] p-4 text-sm font-medium text-[#F6F1E7]">
                 {cancelled
@@ -1014,32 +997,6 @@ export default function SinglePassCheckoutView({
           {/* CAPITOLO 01B — NOTTE #050505: Articoli & Valuta */}
           <div className="bg-[#050505] pb-10 text-[#F6F1E7]">
             <div className="mx-auto max-w-4xl space-y-4 px-4 sm:px-6 lg:px-8">
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <p className="font-mono text-xs font-bold uppercase tracking-[0.12em] text-[#EAE3D5]">
-                  01 · {isIt ? 'I TUOI PACCHETTI' : 'SELECTED PACKAGES'} ({totalGuests}{' '}
-                  {totalGuests === 1 ? uxCopy.guestUnitSingular : uxCopy.guestsUnit})
-                </p>
-                <div className="flex flex-wrap items-center gap-1.5">
-                  {supportedCurrencies.slice(0, 5).map((cur) => {
-                    const isCurActive = currency === cur;
-                    return (
-                      <button
-                        key={cur}
-                        type="button"
-                        onClick={() => setCurrency(cur as SupportedCurrency)}
-                        className={`min-h-[36px] px-2.5 py-1 font-mono text-xs font-bold tabular-nums transition ${
-                          isCurActive
-                            ? 'bg-[#EAE3D5] text-[#050505]'
-                            : 'border border-[#F6F1E7]/22 bg-[#141311] text-[#C2B9AA] hover:border-[#F6F1E7] hover:text-[#F6F1E7]'
-                        }`}
-                      >
-                        {cur}
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-
               <div
                 id="sp-cart-items"
                 data-no-lightbox="true"
@@ -1193,13 +1150,13 @@ export default function SinglePassCheckoutView({
           </div>
 
           {/* CAPITOLO 02 — CHAMPAGNE #EAE3D5: Conto Trasparente & Valuta */}
-          <div className="border-y border-[#050505] bg-[#EAE3D5] py-8 text-[#050505]">
+          <div
+            data-checkout-mandate-breakdown="true"
+            className="border-y border-[#050505] bg-[#EAE3D5] py-8 text-[#050505]"
+          >
             <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
               <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#050505]/20 pb-4">
                 <div>
-                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-                    02 · {isIt ? 'CONTO TRASPARENTE' : 'TRANSPARENT BREAKDOWN'}
-                  </p>
                   <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
                     {isIt ? 'Riepilogo Importi' : 'Order Breakdown'}
                   </h2>
@@ -1273,9 +1230,6 @@ export default function SinglePassCheckoutView({
             <div className="mx-auto max-w-4xl space-y-6 px-4 sm:px-6 lg:px-8">
               <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[#050505]/20 pb-4">
                 <div>
-                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-                    03 · {isIt ? 'COMPILAZIONE SU CARTA CALDA' : 'GUEST REGISTRATION'}
-                  </p>
                   <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
                     {isIt ? 'Dati Intestatario Pass' : 'Pass Holder Details'}
                   </h2>
@@ -1574,34 +1528,6 @@ export default function SinglePassCheckoutView({
                   {hasTerrazzaDuomo21 ? terrazzaUi.allergiesHint : uxCopy.allergiesOptionalNote}
                 </p>
 
-                <div className="mt-2.5 flex flex-wrap gap-2">
-                  {uxCopy.allergyChips.map((chip) => {
-                    const isChipActive =
-                      chip === uxCopy.allergyChips[0]
-                        ? dietaryNotes.trim() === chip ||
-                          dietaryNotes.trim() === terrazzaUi.noAllergiesQuickFill
-                        : dietaryNotes
-                            .split(',')
-                            .map((s) => s.trim())
-                            .includes(chip);
-                    return (
-                      <button
-                        key={chip}
-                        type="button"
-                        onClick={() => toggleAllergyChip(chip)}
-                        className={`nlm-pressable inline-flex min-h-[38px] items-center gap-1.5 border px-3 py-1.5 text-xs font-bold transition ${
-                          isChipActive
-                            ? 'border-[#050505] bg-[#050505] text-[#F6F1E7]'
-                            : 'border-[#050505]/40 bg-[#FFFFFF] text-[#050505] hover:border-[#050505]'
-                        }`}
-                      >
-                        {isChipActive && <Check className="h-3.5 w-3.5" aria-hidden="true" />}
-                        <span>{chip}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-
                 <textarea
                   id="sp-notes"
                   rows={2}
@@ -1612,130 +1538,6 @@ export default function SinglePassCheckoutView({
                   }
                   className="mt-2.5 w-full border border-[#050505] bg-[#FFFFFF] p-3 text-base text-[#050505] placeholder:text-[#4A453E]/65"
                 />
-              </div>
-
-              {/* Collapsible Optional Drawer: Spoken Languages & Member Password */}
-              <div className="border border-[#050505]/30 bg-[#EAE3D5]">
-                <button
-                  type="button"
-                  aria-expanded={isOptionalDrawerOpen}
-                  onClick={() => setExtraOpen((prev) => !prev)}
-                  className="flex min-h-[48px] w-full items-center justify-between gap-3 px-4 py-3 text-left text-sm font-bold text-[#050505]"
-                >
-                  <span>
-                    {isIt
-                      ? 'Opzioni facoltative: Lingue parlate e salvataggio Area Riservata'
-                      : 'Optional preferences: Spoken languages & Reserved Area account'}
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#4A453E]">
-                    <span>{uxCopy.optionalBadge}</span>
-                    <ChevronDown
-                      className={`h-4 w-4 transition-transform ${isOptionalDrawerOpen ? 'rotate-180' : ''}`}
-                      aria-hidden="true"
-                    />
-                  </span>
-                </button>
-
-                {isOptionalDrawerOpen && (
-                  <div className="space-y-5 border-t border-[#050505]/20 bg-[#F6F1E7] p-4 sm:p-5">
-                    <div>
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-sm font-bold text-[#050505]">{copy.formLanguages}</span>
-                        <span className="border border-[#050505]/30 bg-[#EAE3D5] px-2 py-0.5 text-xs font-bold text-[#050505]">
-                          {uxCopy.optionalBadge}
-                        </span>
-                      </div>
-                      <div className="mt-2.5 flex flex-wrap gap-2">
-                        {SPOKEN_LANGUAGE_OPTIONS.map((langOption) => {
-                          const active = spokenLanguages.includes(langOption);
-                          return (
-                            <button
-                              key={langOption}
-                              type="button"
-                              onClick={() => toggleLanguage(langOption)}
-                              className={`nlm-pressable min-h-[38px] border px-3 py-1.5 text-xs font-bold transition ${
-                                active
-                                  ? 'border-[#050505] bg-[#050505] text-[#F6F1E7]'
-                                  : 'border-[#050505]/40 bg-[#FFFFFF] text-[#050505] hover:border-[#050505]'
-                              }`}
-                            >
-                              {langOption}
-                            </button>
-                          );
-                        })}
-                      </div>
-                    </div>
-
-                    {!isSignedIn && (
-                      <div className="space-y-3 border border-[#050505]/25 bg-[#EAE3D5] p-4">
-                        <div className="flex items-center justify-between gap-2">
-                          <label className="flex cursor-pointer items-center gap-3 text-sm font-bold text-[#050505]">
-                            <input
-                              type="checkbox"
-                              checked={createAccount}
-                              onChange={(e) => {
-                                const nextChecked = e.target.checked;
-                                setCreateAccount(nextChecked);
-                                if (!nextChecked) {
-                                  clearFieldError('password');
-                                }
-                              }}
-                              className="h-5 w-5 shrink-0 accent-[#050505]"
-                            />
-                            <span>{copy.formCreateAccountToggle}</span>
-                          </label>
-                          <span className="bg-[#FFFFFF] px-2 py-0.5 text-xs font-bold text-[#050505]">
-                            {uxCopy.optionalBadge}
-                          </span>
-                        </div>
-                        <p className="text-xs text-[#4A453E]">{uxCopy.createAccountHint}</p>
-
-                        {(createAccount || Boolean(fieldErrors.password)) && (
-                          <div className="pt-1">
-                            <div className="flex items-center justify-between gap-2">
-                              <label htmlFor="sp-password" className="text-sm font-bold text-[#050505]">
-                                {copy.formPassword} *
-                              </label>
-                              <span className="shrink-0 whitespace-nowrap bg-[#050505] px-2 py-0.5 text-xs font-bold text-[#F6F1E7]">
-                                {uxCopy.conditionalBadge}
-                              </span>
-                            </div>
-                            <input
-                              id="sp-password"
-                              type="password"
-                              autoComplete="new-password"
-                              value={password}
-                              onChange={(e) => {
-                                setPassword(e.target.value);
-                                clearFieldError('password');
-                              }}
-                              aria-invalid={Boolean(fieldErrors.password)}
-                              aria-describedby={
-                                fieldErrors.password
-                                  ? 'sp-password-error sp-password-hint'
-                                  : 'sp-password-hint'
-                              }
-                              placeholder={uxCopy.passwordPlaceholder}
-                              className={`mt-2 h-12 w-full px-3.5 text-base text-[#050505] placeholder:text-[#4A453E]/65 ${
-                                fieldErrors.password
-                                  ? 'border-2 border-[#991B1B] bg-[#FEF2F2]'
-                                  : 'border border-[#050505] bg-[#FFFFFF]'
-                              }`}
-                            />
-                            <p id="sp-password-hint" className="mt-1 text-xs text-[#4A453E]">
-                              {uxCopy.existingAccountHint}
-                            </p>
-                            {fieldErrors.password && (
-                              <p id="sp-password-error" className="mt-1.5 text-sm font-bold text-[#991B1B]">
-                                {fieldErrors.password}
-                              </p>
-                            )}
-                          </div>
-                        )}
-                      </div>
-                    )}
-                  </div>
-                )}
               </div>
 
               {hasTerrazzaDuomo21 && (
@@ -1750,48 +1552,17 @@ export default function SinglePassCheckoutView({
           {/* CAPITOLO 04 — PLINTO NOTTE #050505: Riepilogo Separato, Mandato Obbligatorio & Pagamento #25D366 */}
           <div className="border-t border-[#F6F1E7]/16 bg-[#050505] py-8 text-[#F6F1E7]">
             <div className="mx-auto max-w-4xl space-y-5 px-4 sm:px-6 lg:px-8">
-              <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <div>
-                  <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#EAE3D5]">
-                    04 · {isIt ? 'CONFERMA & PAGAMENTO IMMEDIATO' : 'INSTANT SECURE PAYMENT'}
-                  </p>
-                  <p className="mt-1 text-xs text-[#C2B9AA]">
-                    {isIt
-                      ? 'Apple Pay · Google Pay · Carta di credito o debito · Pass QR istantaneo'
-                      : 'Apple Pay · Google Pay · Credit or Debit Card · Instant QR Pass'}
-                  </p>
-                </div>
-                <p className="font-display text-3xl font-extrabold tabular-nums text-[#F6F1E7]">
-                  {currency !== 'EUR'
-                    ? formatMinorCurrency(convertedTotalMinor, currency, locale)
-                    : formatEurFromCents(grandTotalCents, locale)}
-                </p>
-              </div>
-
-              {/* Pre-Payment Separate Breakdown: Prezzo del locale · Booking fee · Totale */}
-              <div
-                data-checkout-mandate-breakdown="true"
-                className="space-y-2 border border-[#F6F1E7]/22 bg-[#141311] p-4 text-sm tabular-nums text-[#EAE3D5]"
-              >
-                <div className="flex justify-between gap-3">
-                  <span className="text-[#C2B9AA]">{mandate.venuePriceLabel}</span>
-                  <span className="font-mono font-semibold text-[#F6F1E7]">
-                    {formatEurFromCents(subtotalBaseCents, locale)}
-                  </span>
-                </div>
-                <div className="flex justify-between gap-3">
-                  <span className="text-[#C2B9AA]">{mandate.bookingFeeLabel}</span>
-                  <span className="shrink-0 font-mono font-semibold text-[#F6F1E7]">
-                    +{formatEurFromCents(totalFeeCents, locale)}
-                  </span>
-                </div>
-                <div className="flex items-baseline justify-between border-t border-[#F6F1E7]/20 pt-2.5 text-base font-extrabold text-[#F6F1E7]">
-                  <span>{mandate.totalLabel} (EUR)</span>
-                  <span className="font-mono text-xl font-extrabold text-[#F6F1E7]">
-                    {formatEurFromCents(grandTotalCents, locale)}
-                  </span>
-                </div>
-              </div>
+              <h2 className="font-display text-2xl font-bold uppercase text-[#F6F1E7] sm:text-3xl">
+                {uxPayment}
+              </h2>
+              <InlineCardFields
+                ref={cardRef}
+                publishableKey={publishableKey}
+                amountMinor={currency !== 'EUR' ? convertedTotalMinor : grandTotalCents}
+                currency={currency}
+                locale={locale}
+                errorText={uxCopy.errPaymentSession}
+              />
 
               {/* Mandatory Non-Preselected Mandate & Terms Checkbox right next to Payment */}
               <div
@@ -1841,18 +1612,13 @@ export default function SinglePassCheckoutView({
                     {fieldErrors.acceptedTerms}
                   </p>
                 )}
-                <div className="flex flex-wrap gap-4 pl-8 text-xs font-bold text-[#050505]">
-                  <Link href={`${lp}/terms`} locale={locale} className="underline">
-                    {copy.termsPolicyLabel}
-                  </Link>
-                  <Link href={`${lp}/privacy`} locale={locale} className="underline">
-                    {copy.privacyPolicyLabel}
-                  </Link>
-                  <Link href={`${lp}/refund-policy`} locale={locale} className="underline">
-                    {copy.refundPolicyLabel}
-                  </Link>
-                </div>
               </div>
+
+              {payError && (
+                <p role="alert" className="border-2 border-[#991B1B] bg-[#FEF2F2] p-4 text-sm font-bold text-[#991B1B]">
+                  {payError}
+                </p>
+              )}
 
               {submittedOnce && summaryItems.length > 0 && (
                 <p className="border border-[#FCA5A5]/50 bg-[#7F1D1D] px-4 py-2.5 text-sm font-bold text-[#FEF2F2]">
@@ -1868,14 +1634,16 @@ export default function SinglePassCheckoutView({
                 className="nlm-pressable flex min-h-[56px] w-full items-center justify-center gap-2.5 bg-[#25D366] px-6 py-4 text-sm font-extrabold uppercase tracking-[0.05em] text-[#050505] transition hover:bg-[#2EE472] disabled:cursor-not-allowed disabled:opacity-60"
               >
                 <Lock className="h-4 w-4" aria-hidden="true" />
-                <span>{submitting ? copy.paymentProcessingLabel : copy.formPayNowCta}</span>
+                <span>{submitting
+                    ? copy.paymentProcessingLabel
+                    : `${copy.paySafelyCta} (${
+                        currency !== 'EUR'
+                          ? formatMinorCurrency(convertedTotalMinor, currency, locale)
+                          : formatEurFromCents(grandTotalCents, locale)
+                      })`}</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </button>
 
-              <p className="flex items-center justify-center gap-2 text-center text-xs text-[#C2B9AA]">
-                <ShieldCheck className="h-4 w-4 shrink-0 text-[#25D366]" aria-hidden="true" />
-                <span>{mandate.conciergeBadge}</span>
-              </p>
             </div>
           </div>
         </form>

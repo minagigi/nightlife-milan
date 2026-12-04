@@ -10,6 +10,7 @@ import { ENABLED_LOCALES, getLocaleDef, localePrefix, DEFAULT_LOCALE, type Local
 import Header from '@/components/Header';
 import BookingFeeNotice from '@/components/BookingFeeNotice';
 import { getBookingFeeCopy } from '@/lib/legal/bookingFee35';
+import HideOnCheckout from '@/components/HideOnCheckout';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
 import { getFavoritesCopy } from '@/components/favoritesCopy';
@@ -185,14 +186,18 @@ export default async function SiteShell({ locale, editorialFields, copyrightYear
           <a className="skip-link" href="#main-content">{getSkipToMainContent(locale)}</a>
           <Header publicPath={publicPath} currentLocale={locale} editorialFields={editorialFields} favoritesTitle={getFavoritesCopy(locale).title} resolvedNav={resolvedNav} />
           <MainContent>{children}</MainContent>
-          <GlobalPriorityRecommendations events={recommendedEvents} locale={locale} initialNow={initialNow.toISOString()}
-            priorityClubSlugs={priorityClubSlugs}
-            heading={getPriorityRecommendationsHeading(locale)} empty={calendarCopy.empty}
-            viewEvent={selectionCopy.shared.viewEvent} scrollLeft={calendarCopy.scrollLeft} scrollRight={calendarCopy.scrollRight} />
-          <BackToTop label={getBackToTopLabel(locale)} />
-          <BookingFeeNotice title={getBookingFeeCopy(locale).t} text={getBookingFeeCopy(locale).n} />
+          <HideOnCheckout>
+            <GlobalPriorityRecommendations events={recommendedEvents} locale={locale} initialNow={initialNow.toISOString()}
+              priorityClubSlugs={priorityClubSlugs}
+              heading={getPriorityRecommendationsHeading(locale)} empty={calendarCopy.empty}
+              viewEvent={selectionCopy.shared.viewEvent} scrollLeft={calendarCopy.scrollLeft} scrollRight={calendarCopy.scrollRight} />
+            <BackToTop label={getBackToTopLabel(locale)} />
+            <BookingFeeNotice title={getBookingFeeCopy(locale).t} text={getBookingFeeCopy(locale).n} />
+          </HideOnCheckout>
           <Footer lang={locale} editorialFields={editorialFields} copyrightYear={copyrightYear} />
-          <WhatsAppFloating locale={locale} capodannoCategorySlugs={capodannoCategorySlugs} />
+          <HideOnCheckout>
+            <WhatsAppFloating locale={locale} capodannoCategorySlugs={capodannoCategorySlugs} />
+          </HideOnCheckout>
         </Providers>
         <GoogleAnalytics />
         <AnalyticsTracker />

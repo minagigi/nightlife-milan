@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import SinglePassCheckoutView from '@/components/single-pass/SinglePassCheckoutView';
 import { DEFAULT_LOCALE, getLocaleDef, type LocaleCode } from '@/lib/i18n/locales';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
+import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/paymentPublicKey';
 
 export const dynamic = 'force-dynamic';
 
@@ -38,6 +39,7 @@ export default async function SinglePassCheckoutPage({
     <main className="min-h-screen bg-[#050505] text-[#F6F1E7]">
       <SinglePassCheckoutView
         locale={loc}
+        publishableKey={PUBLIC_PAYMENT_PUBLISHABLE_KEY}
         resumeOrderId={orderParam}
         resumeToken={resumeToken}
         resumeCartId={cartParam}
