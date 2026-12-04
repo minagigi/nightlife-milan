@@ -65,6 +65,9 @@ export async function getPayLinkSession(id: string): Promise<PayLinkSession | nu
 
 const clip = (v: unknown, max: number) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
+/** Countries where addresses usually have no postal code. */
+const NO_POSTCODE = new Set('AE AG AO AW BO BS BZ CW FJ GH HK IE JM KE KW MO PA QA SC UG'.split(' '));
+
 export type PayLinkCustomer = Record<
   'fullName' | 'age' | 'country' | 'whatsapp' | 'email' | 'address' | 'postcode' | 'city' | 'taxId' | 'notes',
   string
@@ -93,7 +96,7 @@ export function readPayLinkCustomer(raw: unknown): { customer: PayLinkCustomer; 
     whatsapp: digits < 7 || digits > 18,
     email: !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(customer.email),
     address: customer.address.length < 3,
-    postcode: customer.postcode.length < 2,
+    postcode: customer.postcode.length < 2 && !NO_POSTCODE.has(customer.country),
     city: customer.city.length < 2,
   };
   return { customer, invalid: Object.keys(bad).filter((k) => bad[k]) };
