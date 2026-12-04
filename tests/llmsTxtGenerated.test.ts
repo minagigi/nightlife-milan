@@ -115,3 +115,11 @@ test('misspelled llm.txt URLs redirect to the real files', () => {
   assert.match(cfg, /source: '\/llm\.txt', destination: '\/llms\.txt', permanent: true/);
   assert.match(cfg, /source: '\/llm-full\.txt', destination: '\/llms-full\.txt', permanent: true/);
 });
+
+test('no redirect source can match the real llms paths (Next redirects ignore case)', () => {
+  const cfg = fs.readFileSync(path.join(REPO_ROOT, 'next.config.ts'), 'utf8');
+  for (const m of cfg.matchAll(/source: '([^']+)'/g)) {
+    const src = m[1].toLowerCase();
+    assert.ok(src !== '/llms.txt' && src !== '/llms-full.txt', `redirect loop risk on ${m[1]}`);
+  }
+});

@@ -74,7 +74,6 @@ const nextConfig: NextConfig = {
       { source: '/llm.txt', destination: '/llms.txt', permanent: true },
       { source: '/llm-full.txt', destination: '/llms-full.txt', permanent: true },
       { source: '/llms_full.txt', destination: '/llms-full.txt', permanent: true },
-      { source: '/LLMS.txt', destination: '/llms.txt', permanent: true },
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'www.nightlifemilan.com' }],
