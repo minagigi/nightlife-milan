@@ -48,12 +48,35 @@ export default function SuperGListinoSection({
           </p>
         </header>
 
-        {groups.map((group) => (
-          <div key={group.key} className="space-y-4">
-            <h3 className="font-display text-xl font-bold uppercase tracking-tight text-[#D4AF6A] md:text-2xl">
-              {copy.groups[group.key]}
-            </h3>
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+        {/* Ogni gruppo si apre con un tocco: il listino completo (fino a ~260 voci) non spinge in fondo il resto
+            della pagina, e resta tutto nell'HTML per motori di ricerca e assistenti. */}
+        {groups.map((group) => {
+          const prices = group.categories.flatMap((c) => c.items.map((i) => i.price));
+          const count = prices.length;
+          const lo = Math.min(...prices);
+          const hi = Math.max(...prices);
+          return (
+          <details
+            key={group.key}
+            className="group border border-[#D4AF6A]/30 bg-[#0F0E0C] [&_summary::-webkit-details-marker]:hidden"
+          >
+            <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 px-4 py-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#D4AF6A]">
+              <span className="min-w-0">
+                <h3 className="font-display text-lg font-bold uppercase tracking-tight text-[#D4AF6A] md:text-2xl">
+                  {copy.groups[group.key]}
+                </h3>
+                <span className="mt-0.5 block font-mono text-xs text-[#C2B9AA]">
+                  {count} · {lo === hi ? money.format(lo) : `${money.format(lo)} – ${money.format(hi)}`}
+                </span>
+              </span>
+              <span
+                aria-hidden="true"
+                className="shrink-0 text-2xl leading-none text-[#D4AF6A] transition-transform duration-200 group-open:rotate-45"
+              >
+                +
+              </span>
+            </summary>
+            <div className="grid grid-cols-1 gap-4 px-4 pb-4 md:grid-cols-2">
               {group.categories.map((cat, ci) => (
                 <div key={`${group.key}-${ci}`} className="border border-[#F6F1E7]/14 bg-[#141311] p-4">
                   <h4 className="mb-2 text-xs font-bold uppercase tracking-wider text-[#C2B9AA]">
@@ -77,8 +100,9 @@ export default function SuperGListinoSection({
                 </div>
               ))}
             </div>
-          </div>
-        ))}
+          </details>
+          );
+        })}
 
         <footer className="flex flex-col gap-4 border-t border-[#F6F1E7]/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-[#C2B9AA]">{copy.sourceLabel}</p>
