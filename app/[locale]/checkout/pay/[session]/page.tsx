@@ -3,10 +3,11 @@ import { DEFAULT_LOCALE, getLocaleDef, localePrefix, type LocaleCode } from '@/l
 import { getCheckoutUxCopy } from '@/lib/single-pass/checkoutUx35';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { CURRENT_TERMS_VERSION, getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
-import { PAY_LINK_ACCEPT_35 } from '@/lib/single-pass/payLinkCopy35';
+import { PAY_LINK_ACCEPT_35, PAY_LINK_ADDRESS_35, PAY_LINK_TAX_ID_35 } from '@/lib/single-pass/payLinkCopy35';
 import { getPayLinkSession } from '@/lib/single-pass/payLink';
 import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/stripe';
-import PayLinkEmbedded from '@/components/single-pass/PayLinkEmbedded';
+import { countryFromPhone, listCountries } from '@/lib/single-pass/payLinkCountries';
+import PayLinkCheckout from '@/components/single-pass/PayLinkCheckout';
 
 export const dynamic = 'force-dynamic';
 
@@ -27,12 +28,10 @@ const CLOSED: Record<string, string> = {
 
 export default async function PayLinkPage({
   params,
-  searchParams,
 }: {
   params: Promise<{ locale: string; session: string }>;
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
-  const [{ locale, session }, sp] = await Promise.all([params, searchParams]);
+  const { locale, session } = await params;
   const loc = (getLocaleDef(locale)?.code || DEFAULT_LOCALE) as LocaleCode;
   const lp = localePrefix(loc);
   const copy = getSinglePassCopy(loc);
@@ -42,87 +41,125 @@ export default async function PayLinkPage({
   const money = (cents: number) =>
     new Intl.NumberFormat(loc, { style: 'currency', currency: s?.currency || 'EUR' }).format(cents / 100);
 
+  const m = s?.metadata || {};
+  const phone = m.telefono || (m.whatsapp ? `+${m.whatsapp.replace(/\D/g, '')}` : '');
+  const guests = Number.parseInt(m.persone || '', 10);
+  const booking = [
+    m.evento || m.locale,
+    m.data_evento,
+    m.orario,
+    guests > 0 ? `${guests} ${guests === 1 ? ux.guestUnitSingular : ux.guestsUnit}` : '',
+  ].filter(Boolean);
+
   return (
     <main className="min-h-screen bg-[#050505] px-4 pb-16 pt-24 text-[#F6F1E7]">
       <div className="mx-auto w-full max-w-xl">
-        <h1 className="sr-only">Nightlife Milan</h1>
-        {!s || s.status !== 'open' ? (
+        {s?.status === 'complete' ? (
+          <>
+            <h1 className="font-display text-3xl font-bold">
+              {s.paid ? copy.thankYouHeading : copy.paymentProcessingLabel}
+            </h1>
+            <p className="mt-6 text-base leading-relaxed">
+              WhatsApp{' '}
+              <a className="font-bold underline" href="https://wa.me/393519127047">
+                +39 351 912 7047
+              </a>
+            </p>
+          </>
+        ) : !s || s.status !== 'open' ? (
           <p className="mt-6 text-base leading-relaxed">
             {CLOSED[loc] || CLOSED.en}{' '}
             <a className="font-bold underline" href="https://wa.me/393519127047">
               +39 351 912 7047
             </a>
           </p>
-        ) : s.clientSecret && s.acceptedVersion === CURRENT_TERMS_VERSION ? (
-          <PayLinkEmbedded
-            publishableKey={PUBLIC_PAYMENT_PUBLISHABLE_KEY}
-            clientSecret={s.clientSecret}
-            errorText={ux.errPaymentSession}
-          />
         ) : (
-          <>
-            <ul className="mt-6 space-y-4">
+          <PayLinkCheckout
+            session={s.id}
+            locale={loc}
+            mode={s.mode}
+            publishableKey={PUBLIC_PAYMENT_PUBLISHABLE_KEY}
+            returnPath={`${lp}/checkout/pay/${s.id}`}
+            totalText={money(s.amountTotal)}
+            termsVersion={CURRENT_TERMS_VERSION}
+            countries={listCountries(loc)}
+            initial={{
+              fullName: m.cliente || '',
+              age: /^\d{2}$/.test(m.eta || '') ? m.eta : '',
+              country: m.paese || countryFromPhone(phone),
+              whatsapp: phone,
+              email: m.email || '',
+              address: m.indirizzo_fatturazione || '',
+              taxId: m.codice_fiscale || '',
+              notes: m.note || '',
+            }}
+            labels={{
+              fields: {
+                fullName: ux.fieldLabelFullName,
+                age: ux.fieldLabelAge,
+                country: ux.fieldLabelCountry,
+                whatsapp: ux.fieldLabelWhatsapp,
+                email: ux.fieldLabelEmail,
+                address: PAY_LINK_ADDRESS_35[loc],
+                taxId: PAY_LINK_TAX_ID_35[loc],
+                notes: copy.formDietary,
+              },
+              errors: {
+                fullName: ux.errFullName,
+                age: ux.errAgeInvalid,
+                country: ux.errCountry,
+                whatsapp: ux.errWhatsapp,
+                email: ux.errEmail,
+              },
+              terms: ux.errTermsRequired,
+              retry: ux.errPaymentSession,
+              required: ux.requiredBadge,
+              optional: ux.optionalBadge,
+              legend: ux.requiredLegend,
+              proceed: copy.proceedToPaymentCta,
+              pay: copy.paySafelyCta,
+              processing: copy.paymentProcessingLabel,
+              edit: copy.backToDetailsCta,
+              stepDetails: copy.stepDetailsLabel.replace(/ [&·] .*$/, ''),
+              stepPayment: copy.stepPaymentLabel,
+            }}
+            termsLabel={
+              <>
+                <label htmlFor="pay-terms" className="cursor-pointer">
+                  {PAY_LINK_ACCEPT_35[loc]}
+                </label>
+                <a href={`${lp}/terms`} target="_blank" rel="noopener" className="font-bold underline">
+                  {mandate.checkboxTermsLink}
+                </a>
+                <label htmlFor="pay-terms" className="cursor-pointer">
+                  {mandate.checkboxAfterLink}
+                </label>
+              </>
+            }
+          >
+            <h1 className="font-display text-2xl font-bold">{m.prodotto || 'Nightlife Milan'}</h1>
+            {booking.length > 0 && <p className="mt-2 text-sm font-semibold">{booking.join(' · ')}</p>}
+            <ul className="mt-5 space-y-4">
               {s.lines.map((line, i) => (
-                <li key={i} className="border-b border-[#3A352C] pb-4">
+                <li key={i} className="border-b border-[#050505]/20 pb-4">
                   <div className="flex justify-between gap-4">
                     <span className="font-semibold">
                       {line.quantity > 1 ? `${line.quantity} × ` : ''}
                       {line.name}
                     </span>
-                    <span className="shrink-0">{money(line.amount)}</span>
+                    <span className="shrink-0 tabular-nums">{money(line.amount)}</span>
                   </div>
                   {line.description && (
-                    <p className="mt-1 whitespace-pre-line text-sm text-[#C2B9AA]">{line.description}</p>
+                    <p className="mt-1 whitespace-pre-line text-sm text-[#4A453E]">{line.description}</p>
                   )}
                 </li>
               ))}
             </ul>
             <p className="mt-4 flex justify-between text-lg font-bold">
               <span>{mandate.totalLabel}</span>
-              <span>{money(s.amountTotal)}</span>
+              <span className="tabular-nums">{money(s.amountTotal)}</span>
             </p>
-
-            <form method="post" action="/api/single-pass/pay-link" className="mt-6">
-              <input type="hidden" name="session" value={s.id} />
-              <input type="hidden" name="locale" value={loc} />
-              <input type="hidden" name="termsVersion" value={CURRENT_TERMS_VERSION} />
-              <div className="bg-[#FFFFFF] p-4 text-sm leading-relaxed text-[#050505]" data-pay-link-terms="true">
-                <div className="flex items-center gap-3">
-                  <input
-                    id="pay-terms"
-                    name="acceptedTerms"
-                    value="yes"
-                    type="checkbox"
-                    required
-                    className="h-6 w-6 shrink-0 cursor-pointer accent-[#050505]"
-                  />
-                  <div>
-                    <label htmlFor="pay-terms" className="cursor-pointer">
-                      {PAY_LINK_ACCEPT_35[loc]}
-                    </label>
-                    <a href={`${lp}/terms`} target="_blank" rel="noopener" className="font-bold underline">
-                      {mandate.checkboxTermsLink}
-                    </a>
-                    <label htmlFor="pay-terms" className="cursor-pointer">
-                      {mandate.checkboxAfterLink}
-                    </label>
-                  </div>
-                </div>
-              </div>
-              {sp.e === 'terms' && (
-                <p role="alert" className="mt-3 bg-[#7F1D1D] p-3 text-sm font-bold">{ux.errTermsRequired}</p>
-              )}
-              {sp.e === 'retry' && (
-                <p role="alert" className="mt-3 bg-[#7F1D1D] p-3 text-sm font-bold">{ux.errPaymentSession}</p>
-              )}
-              <button
-                type="submit"
-                className="mt-5 min-h-[52px] w-full bg-[#F6F1E7] px-6 text-base font-bold text-[#050505]"
-              >
-                {copy.proceedToPaymentCta}
-              </button>
-            </form>
-          </>
+          </PayLinkCheckout>
         )}
       </div>
     </main>

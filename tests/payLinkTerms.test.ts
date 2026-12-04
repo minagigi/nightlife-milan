@@ -29,47 +29,62 @@ beforeEach(() => {
 });
 afterEach(() => { globalThis.fetch = realFetch; });
 
-const send = (f: Record<string, string>, origin = 'https://nightlifemilan.com') =>
+const details = {
+  fullName: 'Marco Rossi', age: '28', country: 'IT', whatsapp: '+39 340 1234567', email: 'marco@example.com',
+  address: 'Via Roma 1, 20100 Milano', taxId: '', notes: 'Senza glutine',
+};
+const send = (f: Record<string, unknown>, origin = 'https://nightlifemilan.com') =>
   POST(new Request('https://nightlifemilan.com/api/single-pass/pay-link', {
-    method: 'POST', headers: { origin, host: 'nightlifemilan.com' }, body: new URLSearchParams(f),
+    method: 'POST',
+    headers: { origin, host: 'nightlifemilan.com', 'content-type': 'application/json' },
+    body: JSON.stringify(f),
   }));
-const good = { session: ID, locale: 'it', acceptedTerms: 'yes', termsVersion: CURRENT_TERMS_VERSION };
-const loc = (r: Response) => r.headers.get('location') || '';
+const good = { session: ID, locale: 'it', acceptedTerms: 'yes', termsVersion: CURRENT_TERMS_VERSION, details };
+const site = () => { session = { ...session, url: null, ui_mode: 'custom', client_secret: 'cs_secret' }; };
 
-test('accepted terms are recorded, then Stripe opens', async () => {
+test('terms and customer data are recorded, then the site shows the card fields', async () => {
+  site();
   const r = await send(good);
-  assert.equal(r.status, 303);
-  assert.equal(loc(r), URL_OK);
+  assert.deepEqual(await r.json(), { clientSecret: 'cs_secret' });
   assert.equal(posts.length, 1);
-  assert.ok(decodeURIComponent(posts[0]).includes(`metadata[terms_version]=${CURRENT_TERMS_VERSION}`));
+  const p = new URLSearchParams(posts[0]);
+  assert.equal(p.get('metadata[terms_version]'), CURRENT_TERMS_VERSION);
+  assert.equal(p.get('metadata[cliente]'), 'Marco Rossi');
+  assert.equal(p.get('metadata[email]'), 'marco@example.com');
+  assert.equal(p.get('metadata[note]'), 'Senza glutine');
+  assert.equal(p.has('metadata[whatsapp]'), false);
 });
-test('sessions paid inside the site never leave it', async () => {
-  session = { ...session, url: null, ui_mode: 'embedded', client_secret: 'cs_secret' };
-  const r = await send(good);
-  assert.equal(r.status, 303);
-  assert.ok(loc(r).endsWith(`/it/checkout/pay/${ID}`));
-  assert.equal(posts.length, 1);
+test('links created before the site checkout still open', async () => {
+  assert.deepEqual(await (await send(good)).json(), { url: URL_OK });
+});
+test('missing or wrong customer data stop before the payment', async () => {
+  site();
+  const r = await send({ ...good, details: { ...details, email: 'x', age: '17', address: '' } });
+  assert.deepEqual((await r.json()).fields, ['age', 'email', 'address']);
+  assert.equal((await send({ ...good, details: undefined })).status, 400);
+  assert.equal(posts.length, 0);
 });
 for (const [name, f] of [
   ['without the checkbox', { ...good, acceptedTerms: '' }],
   ['with an old terms version', { ...good, termsVersion: '2020-01-01' }],
 ] as const) {
   test(`no payment ${name}`, async () => {
-    const r = await send(f);
-    assert.ok(loc(r).endsWith(`/it/checkout/pay/${ID}?e=terms`));
+    site();
+    assert.deepEqual(await (await send(f)).json(), { error: 'TERMS' });
     assert.equal(posts.length, 0);
   });
 }
 test('no payment when evidence cannot be stored', async () => {
+  site();
   saveOk = false;
-  assert.ok(loc(await send(good)).endsWith('?e=retry'));
+  assert.deepEqual(await (await send(good)).json(), { error: 'RETRY' });
 });
 test('no payment for closed, foreign or malformed sessions', async () => {
   session.status = 'expired';
-  assert.ok(loc(await send(good)).endsWith('?e=closed'));
+  assert.equal((await send(good)).status, 409);
   session.status = 'open';
   session.metadata = {};
-  assert.ok(loc(await send(good)).endsWith('?e=closed'));
+  assert.equal((await send(good)).status, 409);
   assert.equal((await send({ ...good, session: '../x' })).status, 400);
   assert.equal(posts.length, 0);
 });

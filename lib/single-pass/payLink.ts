@@ -8,7 +8,10 @@ export type PayLinkSession = {
   url: string | null;
   /** Set for sessions paid inside the site; release it only after acceptance. */
   clientSecret: string | null;
-  acceptedVersion: string | null;
+  mode: 'custom' | 'embedded' | 'hosted';
+  paid: boolean;
+  /** Booking and customer data the concierge already has. */
+  metadata: Record<string, string>;
   status: 'open' | 'complete' | 'expired';
   currency: string;
   amountTotal: number;
@@ -34,8 +37,13 @@ export async function getPayLinkSession(id: string): Promise<PayLinkSession | nu
   return {
     id: s.id,
     url: typeof s.url === 'string' ? s.url : null,
-    clientSecret: s.ui_mode === 'embedded' && typeof s.client_secret === 'string' ? s.client_secret : null,
-    acceptedVersion: s.metadata.terms_accepted_at ? s.metadata.terms_version || null : null,
+    clientSecret:
+      (s.ui_mode === 'custom' || s.ui_mode === 'embedded') && typeof s.client_secret === 'string'
+        ? s.client_secret
+        : null,
+    mode: s.ui_mode === 'custom' || s.ui_mode === 'embedded' ? s.ui_mode : 'hosted',
+    paid: s.payment_status === 'paid',
+    metadata: s.metadata,
     status: s.status,
     currency: String(s.currency || 'eur').toUpperCase(),
     amountTotal: Number(s.amount_total || 0),
@@ -55,10 +63,55 @@ export async function getPayLinkSession(id: string): Promise<PayLinkSession | nu
   };
 }
 
-/** Acceptance is stored on the Stripe session before its URL is released. */
+const clip = (v: unknown, max: number) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
+
+export type PayLinkCustomer = Record<
+  'fullName' | 'age' | 'country' | 'whatsapp' | 'email' | 'address' | 'taxId' | 'notes',
+  string
+>;
+
+export function readPayLinkCustomer(raw: unknown): { customer: PayLinkCustomer; invalid: string[] } {
+  const r = (raw && typeof raw === 'object' ? raw : {}) as Record<string, unknown>;
+  const customer: PayLinkCustomer = {
+    fullName: clip(r.fullName, 120),
+    age: clip(r.age, 3),
+    country: clip(r.country, 2).toUpperCase(),
+    whatsapp: clip(r.whatsapp, 30),
+    email: clip(r.email, 200),
+    address: clip(r.address, 300),
+    taxId: clip(r.taxId, 40),
+    notes: clip(r.notes, 450),
+  };
+  const age = Number(customer.age);
+  const digits = customer.whatsapp.replace(/\D/g, '').length;
+  const bad: Record<string, boolean> = {
+    fullName: customer.fullName.length < 2,
+    age: !/^\d{2}$/.test(customer.age) || age < 18,
+    country: !/^[A-Z]{2}$/.test(customer.country),
+    whatsapp: digits < 7 || digits > 18,
+    email: !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(customer.email),
+    address: customer.address.length < 5,
+  };
+  return { customer, invalid: Object.keys(bad).filter((k) => bad[k]) };
+}
+
+/** Metadata names shared with the WhatsApp concierge and the CRM; "whatsapp" stays the chat number. */
+const customerMetadata = (c: PayLinkCustomer): Record<string, string> => ({
+  cliente: c.fullName,
+  eta: c.age,
+  paese: c.country,
+  telefono: c.whatsapp,
+  email: c.email,
+  indirizzo_fatturazione: c.address,
+  codice_fiscale: c.taxId,
+  note: c.notes,
+});
+
+/** Acceptance is stored on the payment session before its URL or secret is released. */
 export async function recordPayLinkAcceptance(
   id: string,
   evidence: { at: string; version: string; locale: string },
+  customer?: PayLinkCustomer,
 ): Promise<boolean> {
   const creds = await resolveStripeCredentials();
   if (!creds || !isPayLinkSessionId(id)) return false;
@@ -67,6 +120,7 @@ export async function recordPayLinkAcceptance(
     'metadata[terms_version]': evidence.version,
     'metadata[terms_locale]': evidence.locale,
   });
+  for (const [k, v] of Object.entries(customer ? customerMetadata(customer) : {})) body.set(`metadata[${k}]`, v);
   const res = await fetch(`${API}/${id}`, {
     method: 'POST',
     headers: {
