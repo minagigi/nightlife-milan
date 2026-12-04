@@ -125,7 +125,8 @@ export type StripePaymentLinkLike = {
   line_items?: { data?: StripeLineItemLike[] } | null;
 };
 
-const FEE_LINE_RE = /concierg|transaction\s*fee|servizio\s+di\s+concierg|commission/i;
+// 4 dic 2026 (ordine Dazi NLM-CONC-20261202-E48BE7): la riga «Booking fee – Tavolo d'appoggio» finiva in «Prezzo del locale».
+const FEE_LINE_RE = /concierg|booking\s*fee|transaction\s*fee|servizio\s+di\s+concierg|commission/i;
 const LANGUAGE_CODE_RE = /^[a-z]{2}(?:-[a-z]{2})?$/i;
 
 const LANGUAGE_NAMES: Record<string, string> = {

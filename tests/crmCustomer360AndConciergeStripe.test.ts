@@ -105,6 +105,20 @@ test('Concierge Stripe session without order_id becomes a CRM order with what/ho
   assert.equal(buildExternalOrderFromStripe({ session: conciergeSession() })?.id, order.id);
 });
 
+test('a booking-fee-only concierge link is all concierge fee, never venue price (Dazi, 4 dic 2026)', () => {
+  const name = "DAZI · Booking fee – Tavolo d'appoggio Dazi Milano · domenica 06/12/2026";
+  const order = buildExternalOrderFromStripe({
+    session: conciergeSession({
+      amount_total: 3_000,
+      line_items: { data: [{ description: name, quantity: 1, amount_total: 3_000, price: { product: { name } } }] },
+    }),
+  });
+  assert.ok(order);
+  assert.equal(order.subtotalBaseCents, 0, 'niente «Prezzo del locale»');
+  assert.equal(order.feeCents, 3_000);
+  assert.equal(order.totalCents, 3_000);
+});
+
 test('site checkout sessions are left to the existing order flow', () => {
   const site = conciergeSession({ client_reference_id: 'NLM-SP-20261130-ABC123', metadata: { order_id: 'NLM-SP-20261130-ABC123' } });
   assert.equal(buildExternalOrderFromStripe({ session: site }), null);
