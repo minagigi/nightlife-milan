@@ -70,6 +70,11 @@ const nextConfig: NextConfig = {
     ];
 
     return [
+      // Varianti scritte male dei file per le IA (4 dic 2026: /llm.txt dava 404 vuoto).
+      { source: '/llm.txt', destination: '/llms.txt', permanent: true },
+      { source: '/llm-full.txt', destination: '/llms-full.txt', permanent: true },
+      { source: '/llms_full.txt', destination: '/llms-full.txt', permanent: true },
+      { source: '/LLMS.txt', destination: '/llms.txt', permanent: true },
       {
         source: '/:path*',
         has: [{ type: 'host', value: 'www.nightlifemilan.com' }],

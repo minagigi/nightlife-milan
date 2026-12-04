@@ -109,3 +109,9 @@ test('every refresh of the sitemaps also refreshes the llms files', () => {
     assert.match(fs.readFileSync(path.join(REPO_ROOT, f), 'utf8'), /export const revalidate = 3600/);
   }
 });
+
+test('misspelled llm.txt URLs redirect to the real files', () => {
+  const cfg = fs.readFileSync(path.join(REPO_ROOT, 'next.config.ts'), 'utf8');
+  assert.match(cfg, /source: '\/llm\.txt', destination: '\/llms\.txt', permanent: true/);
+  assert.match(cfg, /source: '\/llm-full\.txt', destination: '\/llms-full\.txt', permanent: true/);
+});
