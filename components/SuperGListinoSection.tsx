@@ -3,6 +3,7 @@ import { getLocaleDef } from '@/lib/i18n/locales';
 import {
   SUPER_G_LISTINI,
   getSuperGListinoCopy35,
+  superGCategoryName,
   superGListinoDetailLabel,
 } from '@/lib/superGListini';
 
@@ -86,7 +87,7 @@ export default function SuperGListinoSection({
               {group.categories.map((cat, ci) => (
                 <div key={`${group.key}-${ci}`} className="border border-[#F6F1E7]/14 bg-[#141311] p-4">
                   <h4 className="mb-2 text-xs font-bold uppercase tracking-wider text-[#C2B9AA]">
-                    <bdi>{cat.name}</bdi>
+                    <bdi>{superGCategoryName(cat.name, locale)}</bdi>
                   </h4>
                   <ul role="list" className="divide-y divide-white/10">
                     {cat.items.map((item, i) => (

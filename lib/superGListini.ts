@@ -7,6 +7,7 @@
  * Rigenerare con lo script del lavoro (scratchpad genera_listini.py): non modificare a mano lib/superg/listini.json.
  */
 import LISTINI_JSON from '@/lib/superg/listini.json';
+import CATEGORIE_35 from '@/lib/superg/categorie35.json';
 
 export const SUPER_G_LISTINO_CHECKED = '2026-12-04';
 
@@ -739,6 +740,15 @@ export function superGListinoDetailLabel(detail: ListinoDetail, copy: SuperGList
   }
 }
 
+/**
+ * Nome della categoria del listino nella lingua della pagina, con la parola che si cerca in quel paese
+ * (decisione dell'utente del 4 dic 2026: «i nomi cambiano per ogni lingua seo oriented»).
+ */
+export function superGCategoryName(name: string, locale: string): string {
+  const t = (CATEGORIE_35 as Record<string, Record<string, string>>)[name];
+  return t?.[locale] || t?.en || name;
+}
+
 /** Righe di testo per llms.txt / llms-full.txt (inglese, euro). */
 export function superGListinoPlainLines(venueId: string): string[] {
   const copy = getSuperGListinoCopy35('en');
@@ -749,7 +759,7 @@ export function superGListinoPlainLines(venueId: string): string[] {
       const items = c.items
         .map((i) => `${i.name}${i.detail ? ` (${superGListinoDetailLabel(i.detail, copy)})` : ''} €${String(i.price).replace('.', ',')}`)
         .join('; ');
-      lines.push(`  - ${c.name}: ${items}`);
+      lines.push(`  - ${superGCategoryName(c.name, 'en')}: ${items}`);
     }
   }
   return lines;

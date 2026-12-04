@@ -27,7 +27,7 @@ import { capodannoEventPath, capodannoCategoryPath } from '@/lib/capodanno/route
 import { getCapodannoLocalizedEventContent } from '@/lib/capodanno/i18n';
 import { getCapodannoPriorityRank } from '@/lib/capodanno/partnerPrioritySlugs';
 import { OCTOBER_EVENTS } from '@/lib/octoberEvents';
-import { SUPER_G_LISTINI, SUPER_G_VENUES, getSuperGListinoCopy35, superGListinoDetailLabel } from '@/lib/superGListini';
+import { SUPER_G_LISTINI, SUPER_G_VENUES, getSuperGListinoCopy35, superGCategoryName, superGListinoDetailLabel } from '@/lib/superGListini';
 import { BERGAMO_BRESCIA_ACTIVE_NIGHTS, bergamoBresciaNightPath } from '@/lib/bergamo-brescia/activeNights35';
 import { BG_BS_LISTINI, bgBsListinoSummary } from '@/lib/bergamo-brescia/listini';
 import { AXEL_GROUP_DATED_EVENTS, axelGroupEventPath } from '@/lib/axel-group-events/events35';
@@ -703,7 +703,7 @@ function superGBlocks(m: Model, l: string): string[] {
     // un blocco per gruppo del listino, così nessun blocco supera la pagina
     for (const g of groups) {
       blocks.push([`#### ${copy.heading.replace('{venue}', sv.name)} · ${copy.groups[g.key]}`, '',
-        ...g.categories.map((c) => `- ${c.name}: ${c.items.map((i) => `${i.name}${i.detail ? ` (${superGListinoDetailLabel(i.detail, copy)})` : ''} ${eur(i.price)}`).join('; ')}`),
+        ...g.categories.map((c) => `- ${superGCategoryName(c.name, l)}: ${c.items.map((i) => `${i.name}${i.detail ? ` (${superGListinoDetailLabel(i.detail, copy)})` : ''} ${eur(i.price)}`).join('; ')}`),
       ].join('\n'));
     }
   }
