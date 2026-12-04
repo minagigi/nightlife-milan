@@ -27,6 +27,7 @@ import { capodannoEventPath, capodannoCategoryPath } from '@/lib/capodanno/route
 import { getCapodannoLocalizedEventContent } from '@/lib/capodanno/i18n';
 import { getCapodannoPriorityRank } from '@/lib/capodanno/partnerPrioritySlugs';
 import { OCTOBER_EVENTS } from '@/lib/octoberEvents';
+import { SUPER_G_LISTINI, SUPER_G_VENUES, getSuperGListinoCopy35, superGListinoDetailLabel } from '@/lib/superGListini';
 import { BERGAMO_BRESCIA_ACTIVE_NIGHTS, bergamoBresciaNightPath } from '@/lib/bergamo-brescia/activeNights35';
 import { AXEL_GROUP_DATED_EVENTS, axelGroupEventPath } from '@/lib/axel-group-events/events35';
 import { buildEventsSitemapEntriesAsync } from '@/lib/sitemapBuilder';
@@ -89,12 +90,15 @@ const LANG_NAMES: Record<string, string> = {
   no: 'Norsk', is: 'Íslenska', uk: 'Українська', sq: 'Shqip', sr: 'Srpski', bs: 'Bosanski', mk: 'Македонски',
 };
 
-export type LlmsTopic = 'events' | 'capodanno' | 'weekly' | 'venues' | 'guides' | 'other' | 'mountain';
-export const LLMS_TOPICS: readonly LlmsTopic[] = ['capodanno', 'weekly', 'events', 'venues', 'other', 'mountain', 'guides'];
-const TOPIC_KEY: Record<LlmsTopic, LlmsKey> = {
+export type LlmsTopic = 'events' | 'capodanno' | 'weekly' | 'venues' | 'guides' | 'other' | 'mountain' | 'superg';
+export const LLMS_TOPICS: readonly LlmsTopic[] = ['capodanno', 'weekly', 'events', 'venues', 'superg', 'other', 'mountain', 'guides'];
+const TOPIC_KEY: Record<Exclude<LlmsTopic, 'superg'>, LlmsKey> = {
   events: 'topic_events', capodanno: 'topic_capodanno', weekly: 'topic_weekly', venues: 'topic_venues',
   guides: 'topic_guides', other: 'topic_other', mountain: 'topic_mountain',
 };
+/** Titolo del sotto-file: Super G usa i testi del listino già tradotti nelle 35 lingue. */
+const topicName = (l: string, topic: LlmsTopic) =>
+  topic === 'superg' ? `Super G · ${getSuperGListinoCopy35(l).eyebrow}` : llmsT(l, TOPIC_KEY[topic]);
 
 // ---------- url dei file ----------
 export const llmsMainPath = (l: string) => (l === 'en' ? '/llms.txt' : `/llms/${l}.txt`);
@@ -673,11 +677,38 @@ const otherList = (group: OtherVenue['group'] | 'city') =>
       || Number(b.type === 'resort-overview') - Number(a.type === 'resort-overview') || a.city.localeCompare(b.city) || a.name.localeCompare(b.name));
 const GROUP_ORDER: OtherVenue['group'][] = ['milano', 'lombardia', 'montagna'];
 
+// ---------- Super G: serate e listini per sede ----------
+function superGBlocks(m: Model, l: string): string[] {
+  const copy = getSuperGListinoCopy35(l);
+  const blocks: string[] = [[copy.variationNote, copy.feeNote, `WhatsApp: ${LLMS_WHATSAPP} (${LLMS_WHATSAPP_URL})`].join('\n')];
+  for (const sv of SUPER_G_VENUES) {
+    const evs = OCTOBER_EVENTS.filter((oe) => oe.venue.id === sv.id && !oe.programmeDateRange && !isTemporarilyHiddenEventRecord(oe)
+      && Date.parse(oe.endISO || oe.startISO) >= m.now.getTime() - 6 * 3600000)
+      .sort((a, b) => a.startISO.localeCompare(b.startISO));
+    const groups = SUPER_G_LISTINI[sv.id] || [];
+    if (!evs.length && !groups.length) continue;
+    const head = [`### ${sv.name} · ${sv.place}`, ''];
+    for (const oe of evs) {
+      const tickets = oe.offers.filter((o) => o.price != null)
+        .map((o) => `${oneLine(o.name)} ${eur(o.price)}${o.availability === 'sold_out' ? ' (sold out)' : ''}`).join('; ');
+      head.push(`- ${fmtDay(oe.startISO.slice(0, 10), l)} · **${oneLine(oe.officialName)}** · ${abs(octoberEventCanonical(oe, l as LocaleCode))}${tickets ? ` · ${tickets}` : ''}`);
+    }
+    blocks.push(head.join('\n'));
+    // un blocco per gruppo del listino, così nessun blocco supera la pagina
+    for (const g of groups) {
+      blocks.push([`#### ${copy.heading.replace('{venue}', sv.name)} · ${copy.groups[g.key]}`, '',
+        ...g.categories.map((c) => `- ${c.name}: ${c.items.map((i) => `${i.name}${i.detail ? ` (${superGListinoDetailLabel(i.detail, copy)})` : ''} €${String(i.price).replace('.', ',')}`).join('; ')}`),
+      ].join('\n'));
+    }
+  }
+  return blocks;
+}
+
 // ---------- file principale e completo ----------
 function filesSection(l: string, manifest: Array<{ topic: LlmsTopic; pages: number }>): string {
   const rows: string[] = [`- ${llmsT(l, 'f_full')}: ${fileUrl(llmsFullPath(l))}`];
   for (const { topic, pages } of manifest) {
-    for (let i = 1; i <= pages; i++) rows.push(`- ${llmsT(l, TOPIC_KEY[topic])}${pages > 1 ? ` (${i}/${pages})` : ''}: ${fileUrl(llmsTopicPath(l, topic, i, pages))}`);
+    for (let i = 1; i <= pages; i++) rows.push(`- ${topicName(l, topic)}${pages > 1 ? ` (${i}/${pages})` : ''}: ${fileUrl(llmsTopicPath(l, topic, i, pages))}`);
   }
   return [`## ${llmsT(l, 'h_files')}`, '', ...rows, ''].join('\n');
 }
@@ -863,6 +894,8 @@ function topicBlocks(m: Model, l: string, topic: LlmsTopic): string[] {
       return [llmsT(l, 'other_intro', { wa: `${LLMS_WHATSAPP} (${LLMS_WHATSAPP_URL})` }), ...otherList('city').map((o) => otherVenueLine(m, o, l, true))];
     case 'mountain':
       return [llmsT(l, 'mountain_intro'), ...otherList('montagna').map((o) => otherVenueLine(m, o, l, true))];
+    case 'superg':
+      return superGBlocks(m, l);
     default:
       return [];
   }
@@ -908,7 +941,7 @@ export async function buildLlmsTopic(l: string, topic: LlmsTopic, page: number, 
   const pages = await topicPages(l, topic, now);
   if (page < 1 || page > pages.length) return null;
   const m = await getLlmsModel(now);
-  const name = llmsT(l, TOPIC_KEY[topic]);
+  const name = topicName(l, topic);
   const head = headerLines(m, l, llmsT(l, 'title_topic', { name }), 'topic');
   if (pages.length > 1) head.push(llmsT(l, 'part', { i: page, total: pages.length }), '');
   return finish(m, [head.join('\n'), `## ${name}`, '', pages[page - 1].join('\n\n')]);

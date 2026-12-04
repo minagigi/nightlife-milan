@@ -155,3 +155,15 @@ test('no redirect source can match the real llms paths (Next redirects ignore ca
     assert.ok(src !== '/llms.txt' && src !== '/llms-full.txt', `redirect loop risk on ${m[1]}`);
   }
 });
+
+test('Super G file: every venue with a price list, its upcoming nights and the price lists, in every language', async () => {
+  const { SUPER_G_LISTINI, SUPER_G_VENUES } = await import('../lib/superGListini');
+  const all = await llmsAllPaths();
+  for (const l of LLMS_LOCALES) {
+    const paths = all.filter((p) => p.startsWith(`/llms/${l}/superg`));
+    assert.ok(paths.length, `${l}: no superg file`);
+    const text = (await Promise.all(paths.map((p) => buildLlmsByPath(p)))).map((r) => r!.text).join('\n');
+    for (const sv of SUPER_G_VENUES) if (SUPER_G_LISTINI[sv.id]?.length) assert.match(text, new RegExp(`### ${sv.name} `), `${l} ${sv.name}`);
+    assert.match(text, /€\d/, l);
+  }
+});
