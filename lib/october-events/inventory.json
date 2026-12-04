@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCheckedAt": "2026-12-04T05:00:19.000Z",
+  "sourceCheckedAt": "2026-12-04T16:18:56+01:00",
   "events": [
     {
       "id": "fabrique-fred-de-palma",
@@ -27652,7 +27652,7 @@
         "bytes": 155812,
         "sha256": "2d242eb1f8af2457979bcbbf6dbd2e6343c87419e3a4e92cabc546024aa55e88"
       },
-      "age": "21+",
+      "age": "22+",
       "dressCode": "Elegant",
       "genres": [
         "House",
@@ -27668,6 +27668,24 @@
         }
       ],
       "offers": [
+        {
+          "name": "Christmas Garden Aperitif + Branca Tower",
+          "price": 15,
+          "category": "guestlist",
+          "availability": "available",
+          "url": "https://wa.me/393519127047",
+          "admissionFrom": "20:30",
+          "admissionUntil": "21:30"
+        },
+        {
+          "name": "Christmas Garden Party + Branca Tower",
+          "price": 20,
+          "category": "guestlist",
+          "availability": "available",
+          "url": "https://wa.me/393519127047",
+          "admissionFrom": "21:30",
+          "admissionUntil": "01:00"
+        },
         {
           "name": "Dehor Table",
           "price": 320,
@@ -27713,7 +27731,7 @@
           "admissionUntil": "22:00"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-786/249247 · owned affiliate HTML SHA-256 fc2f150e646c58c67b944e788193d2896ba1f5699824530d7ae7554df55d6ff9 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-786/249247 · owned affiliate HTML SHA-256 fc2f150e646c58c67b944e788193d2896ba1f5699824530d7ae7554df55d6ff9 · checked 2026-12-04T05:00:19.000Z · Christmas Garden Parco Sempione (all December Saturdays) synced from official venue communication COMUNICATI & FLYER 2026-12-04: aperitif 20:30-21:30 ·15€, party from 21:30 · 20€, Branca Tower last climb 23:30, free list paid at the desk, list admission until 01:00, minimum age 22",
       "halloween": false,
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
@@ -27903,6 +27921,84 @@
       "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
       "shortName": "Kickstart Saturday",
       "dressCodeDetail": "men-long-trousers"
+    },
+    {
+      "id": "255329",
+      "sourceUrl": "https://xceed.me/en/milano/event/after-party-shiva/255329",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/after-party-shiva/255329/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "After Party Shiva",
+      "shortName": "After Party Shiva",
+      "startISO": "2026-12-05T19:30:00+01:00",
+      "endISO": "2026-12-06T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-pineta",
+        "name": "Pineta Club",
+        "address": "Via Messina, 38, 20154 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Messina, 38",
+          "addressLocality": "Milano",
+          "postalCode": "20154",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4856,
+        "longitude": 9.1726
+      },
+      "image": {
+        "src": "/images/events/october-2026/255329-shiva-after-party-05dic.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 231496,
+        "sha256": "d71e4e300ecef79ce7ce862d1040799485383b5d4829756166f0916da56a9aea"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "Commercial",
+        "House",
+        "Reggaeton"
+      ],
+      "performers": [
+        {
+          "name": "Shiva"
+        }
+      ],
+      "offers": [
+        {
+          "name": "Prepaid Reservation Entry",
+          "price": 80,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://wa.me/393519127047"
+        },
+        {
+          "name": "Table 6 Guests",
+          "price": 1000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://wa.me/393519127047"
+        },
+        {
+          "name": "Premium Table 6 Guests",
+          "price": 1500,
+          "category": "table",
+          "availability": "available",
+          "url": "https://wa.me/393519127047"
+        },
+        {
+          "name": "VIP Table 6 Guests",
+          "price": 2000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://wa.me/393519127047"
+        }
+      ],
+      "provenance": "Official venue communication (COMUNICATI & FLYER, 2026-12-04) · official flyer + prepaid entry 80€ and table pricing 1000/1500/2000 per 6 guests · nominal list only · affiliate https://xceed.me/en/milano/event/after-party-shiva/255329/channel/nightlifemilan-1",
+      "halloween": false
     },
     {
       "id": "dazi-20261205",
@@ -35817,7 +35913,7 @@
         "bytes": 181062,
         "sha256": "8e87b2e66b6bef98e4c1d90028ad2b9bdbeb5b0e98c17bb172b7f53720b3ea8d"
       },
-      "age": "21+",
+      "age": "22+",
       "dressCode": "Elegant",
       "genres": [
         "House",
@@ -35826,6 +35922,24 @@
       ],
       "performers": [],
       "offers": [
+        {
+          "name": "Christmas Garden Aperitif + Branca Tower",
+          "price": 15,
+          "category": "guestlist",
+          "availability": "available",
+          "url": "https://wa.me/393519127047",
+          "admissionFrom": "20:30",
+          "admissionUntil": "21:30"
+        },
+        {
+          "name": "Christmas Garden Party + Branca Tower",
+          "price": 20,
+          "category": "guestlist",
+          "availability": "available",
+          "url": "https://wa.me/393519127047",
+          "admissionFrom": "21:30",
+          "admissionUntil": "01:00"
+        },
         {
           "name": "Dehor Table",
           "price": 320,
@@ -35871,9 +35985,69 @@
           "admissionUntil": "22:00"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-788/250229 · owned affiliate HTML SHA-256 51b62257de5ad0f93de7ccc9d1e586b2a7e0ffee5e7398534c58c7e8a8d55240 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-788/250229 · owned affiliate HTML SHA-256 51b62257de5ad0f93de7ccc9d1e586b2a7e0ffee5e7398534c58c7e8a8d55240 · checked 2026-12-01T07:20:19.000Z · Christmas Garden Parco Sempione (all December Saturdays) synced from official venue communication COMUNICATI & FLYER 2026-12-04: aperitif 20:30-21:30 ·15€, party from 21:30 · 20€, Branca Tower last climb 23:30, free list paid at the desk, list admission until 01:00, minimum age 22",
       "halloween": false,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+    },
+    {
+      "id": "255183",
+      "sourceUrl": "https://xceed.me/en/milano/event/university-christmas-party-2/255183",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "UNIVERSITY CHRISTMAS PARTY",
+      "shortName": "UNIVERSITY CHRISTMAS PARTY",
+      "startISO": "2026-12-12T19:30:00+01:00",
+      "endISO": "2026-12-13T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-pineta",
+        "name": "Pineta Club",
+        "address": "Via Messina, 38, 20154 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Messina, 38",
+          "addressLocality": "Milano",
+          "postalCode": "20154",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4856,
+        "longitude": 9.1726
+      },
+      "image": {
+        "src": "/images/events/october-2026/255183-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 191070,
+        "sha256": "cf8264879e048801602c14cea54778d8e02d91b5a9ac895b53e531c7f91ca88d"
+      },
+      "age": "18+",
+      "dressCode": "Smart Casual",
+      "genres": [
+        "Commercial",
+        "House",
+        "Reggaeton"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Bottle Table",
+          "price": 250,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
     },
     {
       "id": "dazi-20261212",
@@ -41753,7 +41927,7 @@
         "bytes": 181062,
         "sha256": "8e87b2e66b6bef98e4c1d90028ad2b9bdbeb5b0e98c17bb172b7f53720b3ea8d"
       },
-      "age": "21+",
+      "age": "22+",
       "dressCode": "Elegant",
       "genres": [
         "House",
@@ -41762,6 +41936,24 @@
       ],
       "performers": [],
       "offers": [
+        {
+          "name": "Christmas Garden Aperitif + Branca Tower",
+          "price": 15,
+          "category": "guestlist",
+          "availability": "available",
+          "url": "https://wa.me/393519127047",
+          "admissionFrom": "20:30",
+          "admissionUntil": "21:30"
+        },
+        {
+          "name": "Christmas Garden Party + Branca Tower",
+          "price": 20,
+          "category": "guestlist",
+          "availability": "available",
+          "url": "https://wa.me/393519127047",
+          "admissionFrom": "21:30",
+          "admissionUntil": "01:00"
+        },
         {
           "name": "Dehor Table",
           "price": 320,
@@ -41805,7 +41997,7 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-789/251341/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-789/251341 · owned affiliate HTML SHA-256 46094e8783e9e828899a5849f23eadbdc3a2caacf3e094d3d57d6ba6d29ae527 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-789/251341 · owned affiliate HTML SHA-256 46094e8783e9e828899a5849f23eadbdc3a2caacf3e094d3d57d6ba6d29ae527 · checked 2026-12-01T07:20:19.000Z · Christmas Garden Parco Sempione (all December Saturdays) synced from official venue communication COMUNICATI & FLYER 2026-12-04: aperitif 20:30-21:30 ·15€, party from 21:30 · 20€, Branca Tower last climb 23:30, free list paid at the desk, list admission until 01:00, minimum age 22",
       "halloween": false,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
       "dressCodeDetail": "men-long-trousers"
@@ -47593,7 +47785,7 @@
         "bytes": 181062,
         "sha256": "8e87b2e66b6bef98e4c1d90028ad2b9bdbeb5b0e98c17bb172b7f53720b3ea8d"
       },
-      "age": "21+",
+      "age": "22+",
       "dressCode": "Elegant",
       "genres": [
         "House",
@@ -47602,6 +47794,24 @@
       ],
       "performers": [],
       "offers": [
+        {
+          "name": "Christmas Garden Aperitif + Branca Tower",
+          "price": 15,
+          "category": "guestlist",
+          "availability": "available",
+          "url": "https://wa.me/393519127047",
+          "admissionFrom": "20:30",
+          "admissionUntil": "21:30"
+        },
+        {
+          "name": "Christmas Garden Party + Branca Tower",
+          "price": 20,
+          "category": "guestlist",
+          "availability": "available",
+          "url": "https://wa.me/393519127047",
+          "admissionFrom": "21:30",
+          "admissionUntil": "01:00"
+        },
         {
           "name": "Dehor Table",
           "price": 320,
@@ -47645,7 +47855,7 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-791/251343/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-791/251343 · owned affiliate HTML SHA-256 c62564457c425f93d7e914febfa358007bb6169a22c078c8992a1267e9f3b36f · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-791/251343 · owned affiliate HTML SHA-256 c62564457c425f93d7e914febfa358007bb6169a22c078c8992a1267e9f3b36f · checked 2026-12-01T07:20:19.000Z · Christmas Garden Parco Sempione (all December Saturdays) synced from official venue communication COMUNICATI & FLYER 2026-12-04: aperitif 20:30-21:30 ·15€, party from 21:30 · 20€, Branca Tower last climb 23:30, free list paid at the desk, list admission until 01:00, minimum age 22",
       "halloween": false,
       "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
       "dressCodeDetail": "men-long-trousers"
@@ -56447,6 +56657,207 @@
         }
       ],
       "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-812/252758/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252759",
+      "sourceUrl": "https://xceed.me/en/milano/event/sunday-night-253/252759",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/sunday-night-253/252759/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Sunday Night",
+      "shortName": "Sunday Night",
+      "startISO": "2027-02-14T19:30:00+01:00",
+      "endISO": "2027-02-15T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252759-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 107552,
+        "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-253/252759/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-253/252759/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-253/252759/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-253/252759/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252760",
+      "sourceUrl": "https://xceed.me/en/milano/event/monday-night-309/252760",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/monday-night-309/252760/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Monday Night",
+      "shortName": "Monday Night",
+      "startISO": "2027-02-15T19:30:00+01:00",
+      "endISO": "2027-02-16T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252760-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 267874,
+        "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+      },
+      "age": "21+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-309/252760/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-309/252760/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-309/252760/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-309/252760/channel/nightlifemilan-1) · COMUNICATI & FLYER",
+      "halloween": false
+    },
+    {
+      "id": "252761",
+      "sourceUrl": "https://xceed.me/en/milano/event/university-party-83/252761",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": "https://xceed.me/en/milano/event/university-party-83/252761/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "University Party",
+      "shortName": "University Party",
+      "startISO": "2027-02-16T19:30:00+01:00",
+      "endISO": "2027-02-17T05:00:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "19:30",
+      "venue": {
+        "id": "v-justme",
+        "name": "Justme Milano",
+        "address": "Viale Luigi Camoens, 2, 20121 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Luigi Camoens, 2",
+          "addressLocality": "Milano",
+          "postalCode": "20121",
+          "addressCountry": "IT"
+        },
+        "latitude": 45.4729624,
+        "longitude": 9.1735598
+      },
+      "image": {
+        "src": "/images/events/october-2026/252761-partner-xceed.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 129608,
+        "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+      },
+      "age": "18+",
+      "dressCode": "Smart Casual",
+      "genres": [
+        "House",
+        "Commercial",
+        "Hits"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-83/252761/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Club Entry + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-83/252761/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Privé Table",
+          "price": 320,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-83/252761/channel/nightlifemilan-1"
+        }
+      ],
+      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-83/252761/channel/nightlifemilan-1) · COMUNICATI & FLYER",
       "halloween": false
     }
   ]

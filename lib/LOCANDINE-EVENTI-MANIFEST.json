@@ -1,6 +1,6 @@
 {
   "schema_version": "2026-11-29.v3",
-  "updated_at": "2026-12-01T19:47:57.130907+00:00",
+  "updated_at": "2026-12-04T16:40:00.000000+00:00",
   "entries": {
     "alessandro-winter-2026/super-g-campiglio-apres-ski-dicembre-2026.webp": {
       "source_kind": "official_flyer",
@@ -9931,6 +9931,36 @@
       "verified_official_source": "https://xceed.me/en/milano/event/saturday-night-812/252758/channel/nightlifemilan-1",
       "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
       "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/255183-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1",
+      "sha256": "cf8264879e048801602c14cea54778d8e02d91b5a9ac895b53e531c7f91ca88d",
+      "evaluated_sha256": "cf8264879e048801602c14cea54778d8e02d91b5a9ac895b53e531c7f91ca88d"
+    },
+    "october-2026/252759-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/sunday-night-253/252759/channel/nightlifemilan-1",
+      "sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1",
+      "evaluated_sha256": "65a8eee1bba0e89ad13af9b047dcce112d3011648c9dd07758a1a8afcbed2ba1"
+    },
+    "october-2026/252760-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/monday-night-309/252760/channel/nightlifemilan-1",
+      "sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa",
+      "evaluated_sha256": "a02248f30dbc5cfb3115011c4ab4cde201a789a6719c96530f7a0d6c53ab8aaa"
+    },
+    "october-2026/252761-partner-xceed.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://xceed.me/en/milano/event/university-party-83/252761/channel/nightlifemilan-1",
+      "sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed",
+      "evaluated_sha256": "a3171cc4f346b90c4ae229325b8ab43a88063ab2d934a861bc295301352d3fed"
+    },
+    "october-2026/255329-shiva-after-party-05dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "whatsapp:120363424620006482@g.us:27a58fed48bb30e33342a5ed9d541b609183ed55c0465ef41d56e47f40464bb8",
+      "sha256": "d71e4e300ecef79ce7ce862d1040799485383b5d4829756166f0916da56a9aea",
+      "evaluated_sha256": "d71e4e300ecef79ce7ce862d1040799485383b5d4829756166f0916da56a9aea"
     }
   }
 }

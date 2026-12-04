@@ -1,5 +1,10 @@
 // Auto-generated V4 4:5 (1080x1350) Couture Noir card poster map (zero cross-venue fallbacks).
 const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
+  "/images/events/october-2026/252759-partner-xceed.webp": "/images/events/cards-4x5/october-2026/252759-partner-xceed.webp",
+  "/images/events/october-2026/252760-partner-xceed.webp": "/images/events/cards-4x5/october-2026/252760-partner-xceed.webp",
+  "/images/events/october-2026/252761-partner-xceed.webp": "/images/events/cards-4x5/october-2026/252761-partner-xceed.webp",
+  "/images/events/october-2026/255183-partner-xceed.webp": "/images/events/cards-4x5/october-2026/255183-partner-xceed.webp",
+  "/images/events/october-2026/255329-shiva-after-party-05dic.webp": "/images/events/cards-4x5/october-2026/255329-shiva-after-party-05dic.webp",
   "/images/events/october-2026/249218-university-01dic.webp": "/images/events/cards-4x5/october-2026/249218-university-01dic.webp",
   "/images/events/october-2026/249243-gentlemen-show-02dic.webp": "/images/events/cards-4x5/october-2026/249243-gentlemen-show-02dic.webp",
   "/images/events/october-2026/249243-club-campanini-02dic.webp": "/images/events/cards-4x5/october-2026/249243-club-campanini-02dic.webp",
