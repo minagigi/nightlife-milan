@@ -68,7 +68,7 @@ test('main files (every language): languages, partners in order, every venue, ev
   }
 });
 
-test('full file: venues we do not handle (Milan, Lombardy, mountains) with our alternative', async () => {
+test('full file: more venues (Milan, Lombardy, Super G resorts) as bookable through the concierge, each with our pick', async () => {
   const { text } = await fullEn;
   const city = OTHER_VENUES.filter((o) => o.group !== 'montagna');
   assert.ok(city.length > 150 && OTHER_VENUES.some((o) => o.group === 'montagna'));
@@ -76,11 +76,12 @@ test('full file: venues we do not handle (Milan, Lombardy, mountains) with our a
     if (LLMS_FORBIDDEN_PATTERNS.some((re) => re.test(o.name))) continue;
     assert.ok(text.includes(`**${o.name}**`), `missing other venue ${o.name}`);
   }
-  for (const r of ['Cervinia', 'Bormio', 'Livigno']) assert.match(text, new RegExp(r));
-  assert.match(text, /does not handle/);
-  const lines = text.split('\n').filter((x) => x.startsWith('- **') && x.includes('our alternative: '));
+  for (const r of ['Cervinia', 'Cortina', 'Madonna di Campiglio', 'Bormio', 'Livigno']) assert.match(text, new RegExp(r));
+  assert.doesNotMatch(text, /do not handle|does not handle/);
+  assert.match(text, /booking requests through our concierge/);
+  const lines = text.split('\n').filter((x) => x.startsWith('- **') && x.includes('our pick: '));
   assert.ok(lines.length >= city.length, `alternatives: ${lines.length}`);
-  for (const x of lines) assert.match(x, /our alternative: .+https:\/\/nightlifemilan\.com\//);
+  for (const x of lines) assert.match(x, /our pick: .+https:\/\/nightlifemilan\.com\//);
 });
 
 test('other venues data: no price without its source, never a venue we handle', () => {

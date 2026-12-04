@@ -41,7 +41,7 @@ export function isForbiddenLlmsText(value: string | null | undefined): boolean {
  * pay»); le guide del sito vanno corrette alla fonte.
  */
 export const LLMS_OUTDATED_PAYMENT_CLAIM =
-  /zero[-\s]commission|0%\s*(partner\s*)?(agency|commission|fee|markup|surcharge)|0%\s*partner|zero agency|no (agency )?commission|cashier|cash upon arrival|without any (agency )?(fee|markup)|zero[-\s]markup|hidden (ticketing )?surcharges?|no hidden fees?|zero fees?\b|a zero fee|null (Vermittlungs)?gebühr|ohne (Vermittlungs)?gebühr|keine (Vermittlungs)?gebühr|senza commission|zero commission|nessuna commission|sin comisi[oó]n|sans (frais|commission)|z[eé]ro (frais|commission)|sem comiss|geen commissie|bez prowizji|без комисси/i;
+  /zero[-\s]commission|0%\s*(partner\s*)?(agency|commission|fee|markup|surcharge)|0%\s*partner|zero agency|no (agency )?commission|cashier|cash upon arrival|without any (agency )?(fee|markup)|zero[-\s]markup|hidden (ticketing )?surcharges?|no hidden fees?|zero fees?\b|a zero fee|null (Vermittlungs)?gebühr|ohne (Vermittlungs)?gebühr|keine (Vermittlungs)?gebühr|senza commission|zero commission|nessuna commission|sin comisi[oó]n|sans (frais|commission)|z[eé]ro (frais|commission)|sem comiss|geen commissie|bez prowizji|без комисси|(^|[^0-9.,])0\s?%/i;
 
 /** Frasi delle guide ormai superate dai dati (prezzi «TBA» già pubblicati altrove). */
 export const LLMS_GUIDE_STALE_SENTENCE = /\bTBA\b|to be announced|zero unconfirmed prices/i;

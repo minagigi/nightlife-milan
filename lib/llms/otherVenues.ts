@@ -14,7 +14,7 @@ export interface OtherVenue {
   city: string;
   province?: string;
   area?: string;
-  resort?: 'Cervinia' | 'Bormio' | 'Livigno';
+  resort?: 'Cervinia' | 'Bormio' | 'Livigno' | 'Cortina' | 'Madonna di Campiglio';
   type: string;
   address?: string | null;
   website?: string | null;

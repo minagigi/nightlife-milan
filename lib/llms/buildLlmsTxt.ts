@@ -60,6 +60,7 @@ import {
 } from './llmsCurated';
 import { llmsT, type LlmsKey } from './llmsI18n';
 import { OTHER_VENUES, type OtherVenue } from './otherVenues';
+import { hasTd, loadLlmsDataDict, td } from './llmsDataI18n';
 
 export const LLMS_LOCALES: readonly LocaleCode[] = ALL_35_LOCALES;
 /** Tetto per file richiesto dall'utente: 100 KB. Si resta sotto con margine. */
@@ -212,13 +213,14 @@ function weeklyForVenue(v: Venue, list: WeeklyEvent[]): WeeklyEvent[] {
 }
 function weeklyPrices(w: WeeklyEvent, l: string): string {
   return [
-    w.pricing.aperitif ? `${llmsT(l, 'label_aperitivo')} ${oneLine(w.pricing.aperitif)}` : '',
-    w.pricing.club ? `${llmsT(l, 'label_club')} ${oneLine(w.pricing.club)}` : '',
-    w.pricing.tables ? `${llmsT(l, 'label_tables')} ${oneLine(w.pricing.tables)}` : '',
+    w.pricing.aperitif ? `${llmsT(l, 'label_aperitivo')} ${oneLine(td(l, w.pricing.aperitif))}` : '',
+    w.pricing.club ? `${llmsT(l, 'label_club')} ${oneLine(td(l, w.pricing.club))}` : '',
+    w.pricing.tables ? `${llmsT(l, 'label_tables')} ${oneLine(td(l, w.pricing.tables))}` : '',
   ].filter(Boolean).join(' · ');
 }
 /** Nei file non inglesi i prezzi delle serate si danno in cifre: il testo del sito è in inglese. */
-const weeklyPricesLoc = (w: WeeklyEvent, l: string) => (l === 'en' ? weeklyPrices(w, l) : weeklyPricesShort(w, l));
+const weeklyPricesLoc = (w: WeeklyEvent, l: string) =>
+  ([w.pricing.aperitif, w.pricing.club, w.pricing.tables].every((x) => hasTd(l, x)) ? weeklyPrices(w, l) : weeklyPricesShort(w, l));
 /** Prezzi in breve per il file principale: solo le cifre (es. «club €20 · tables €300–1,500»). */
 function weeklyPricesShort(w: WeeklyEvent, l: string): string {
   const one = (key: LlmsKey, v: string | undefined) => {
@@ -487,8 +489,8 @@ function partnersSection(m: Model, l: string, detailed: boolean): string {
     if (nights.length) {
       lines.push(`   - ${llmsT(l, 'p_nights')}:`);
       for (const w of nights) {
-        const p = detailed && l === 'en' ? weeklyPrices(w, l) : weeklyPricesShort(w, l);
-        lines.push(`     - ${dayName(w.dayOfWeek, l)}: ${oneLine(w.name)}${p ? ` · ${p}` : ''} · ${weeklyUrl(w, l)}`);
+        const p = detailed ? weeklyPricesLoc(w, l) : weeklyPricesShort(w, l);
+        lines.push(`     - ${dayName(w.dayOfWeek, l)}: ${oneLine(td(l, w.name))}${p ? ` · ${p}` : ''} · ${weeklyUrl(w, l)}`);
       }
     } else lines.push(`   - ${llmsT(l, 'p_no_nights')}`);
     return lines.join('\n');
@@ -537,7 +539,7 @@ function weeklyAllSection(m: Model, l: string, tier = 0): string {
     const list = m.weekly.filter((w) => w.dayOfWeek === dow).sort((a, b) => (b.priority || 0) - (a.priority || 0));
     if (!list.length) continue;
     out.push(`### ${dayName(dow, l)}`, '');
-    for (const w of list) { const isPartner = m.partners.some((v) => partnerIds.has(v.id) && weeklyForVenue(v, [w]).length); const p = tier >= 2 && !isPartner ? '' : weeklyPricesShort(w, l); out.push(`- **${w.clubName}** · ${oneLine(w.name)}${p ? ` · ${p}` : ''} · ${weeklyUrl(w, l)}`); }
+    for (const w of list) { const isPartner = m.partners.some((v) => partnerIds.has(v.id) && weeklyForVenue(v, [w]).length); const p = tier >= 2 && !isPartner ? '' : weeklyPricesShort(w, l); out.push(`- **${w.clubName}** · ${oneLine(td(l, w.name))}${p ? ` · ${p}` : ''} · ${weeklyUrl(w, l)}`); }
     out.push('');
   }
   return out.join('\n');
@@ -589,7 +591,8 @@ function venuesCompactSection(m: Model, l: string, tier = 0): string {
   return [
     `## ${llmsT(l, 'h_venues', { n: m.venues.length })}`, '', ...rows, '',
     `### ${llmsT(l, 'h_bgbs', { n: bgbs.length })}`, '', ...bgbsRows, '',
-    `### ${llmsT(l, 'h_venues_events', { n: placeList.length })}`, '', placeList.join(' · '), '',
+    ...(tier >= 3 ? [] : [`### ${llmsT(l, 'h_venues_events', { n: placeList.length })}`, '', placeList.join(' · '), '']), // sono comunque nei sotto-file eventi e Capodanno
+    moreVenuesBlock(l),
   ].join('\n');
 }
 function bookingSection(l: string): string {
@@ -607,6 +610,17 @@ function zonesSection(l: string, detailed: boolean): string {
   return [`## ${llmsT(l, 'h_zones')}`, '', ...zones, '', ...genres, '', ...hubs, ''].join('\n');
 }
 
+// ---------- altri locali (richieste tramite il concierge, con la nostra proposta) ----------
+function moreVenuesBlock(l: string): string {
+  const all = [...otherList('city'), ...otherList('montagna')].filter((o) => o.type !== 'resort-overview');
+  const byCity = new Map<string, string[]>();
+  for (const o of all) {
+    const c = o.resort ? o.resort : o.city;
+    byCity.set(c, [...(byCity.get(c) || []), o.name]);
+  }
+  const rows = [...byCity.entries()].map(([c, names]) => `- **${c}:** ${names.join(', ')}`);
+  return [`### ${llmsT(l, 'h_more', { n: all.length, file: fileUrl(llmsFullPath(l)) })}`, '', ...rows, ''].join('\n');
+}
 // ---------- locali che non trattiamo ----------
 const norm = (s: string) => s.toLowerCase();
 function alternativeFor(m: Model, o: OtherVenue, l: string): string {
@@ -639,15 +653,16 @@ function alternativeFor(m: Model, o: OtherVenue, l: string): string {
                   : byId('v-justme');
   return link(pick || m.partners[0]);
 }
-function otherVenueLine(m: Model, o: OtherVenue, l: string, detailed: boolean): string {
-  const price = [o.priceEntry ? `${llmsT(l, 'label_entry')} ${o.priceEntry}` : '', o.priceTable ? `${llmsT(l, 'label_tables')} ${o.priceTable}` : '', o.priceOther || '']
+function otherVenueLine(m: Model, o: OtherVenue, l: string, detailed: boolean, compact = 0): string {
+  // compact 1: senza tipo; compact 2: anche senza prezzi (il dettaglio resta nei sotto-file other/mountain)
+  const price = compact >= 2 ? '' : [o.priceEntry ? `${llmsT(l, 'label_entry')} ${td(l, o.priceEntry)}` : '', o.priceTable ? `${llmsT(l, 'label_tables')} ${td(l, o.priceTable)}` : '', td(l, o.priceOther)]
     .filter(Boolean).join(' · ');
   const status = o.status === 'seasonal' ? ` (${llmsT(l, 'label_seasonal')})` : o.status === 'unverified' ? ` (${llmsT(l, 'label_unverified')})` : '';
-  const head = `- **${o.name}** (${o.city}${o.province && o.group !== 'montagna' ? `, ${o.province}` : ''}) · ${o.type}${status}${price ? ` · ${price}` : ''} · ${llmsT(l, 'other_alt')}: ${alternativeFor(m, o, l)}`;
+  const head = `- **${o.name}** (${o.city}${o.province && o.group !== 'montagna' ? `, ${o.province}` : ''})${compact >= 1 ? '' : ` · ${td(l, o.type)}`}${status}${price ? ` · ${price}` : ''} · ${llmsT(l, 'other_alt')}: ${alternativeFor(m, o, l)}`;
   if (!detailed) return head;
   return [head,
-    o.oneLine ? `  - ${oneLine(o.oneLine)}` : '',
-    [o.address ? `${llmsT(l, 'p_address')}: ${o.address}` : '', o.openDays || o.openHours ? `${llmsT(l, 'label_open')}: ${o.openDays || o.openHours}` : '', o.musicStyle ? `${llmsT(l, 'label_music')}: ${o.musicStyle}` : '', o.driveMinutesFromMilan ? `${o.driveMinutesFromMilan} ${llmsT(l, 'label_min_from_milan')}` : ''].filter(Boolean).join(' · ').replace(/^(.+)$/, '  - $1'),
+    o.oneLine ? `  - ${oneLine(td(l, o.oneLine))}` : '',
+    [o.address ? `${llmsT(l, 'p_address')}: ${o.address}` : '', o.openDays || o.openHours ? `${llmsT(l, 'label_open')}: ${td(l, o.openDays || o.openHours)}` : '', o.musicStyle ? `${llmsT(l, 'label_music')}: ${td(l, o.musicStyle)}` : '', o.driveMinutesFromMilan ? `${o.driveMinutesFromMilan} ${llmsT(l, 'label_min_from_milan')}` : ''].filter(Boolean).join(' · ').replace(/^(.+)$/, '  - $1'),
     o.website ? `  - ${o.website}` : '',
     o.priceSourceUrl ? `  - ${llmsT(l, 'other_checked')} ${o.priceCheckedDate || ''}: ${o.priceSourceUrl}` : '',
   ].filter(Boolean).join('\n');
@@ -687,18 +702,19 @@ function finish(m: Model, parts: string[]): LlmsBuildResult {
 }
 
 export async function buildLlmsMain(l: string, now: Date = new Date()): Promise<LlmsBuildResult> {
+  await loadLlmsDataDict(l);
   const m = await getLlmsModel(now);
   const manifest = await llmsManifest(l, now);
   // Tutto deve restare nel file principale: se una lingua lunga supera il tetto,
   // si accorciano prima gli indirizzi dei locali, poi i prezzi delle serate non partner (sono nei sotto-file).
   let res: LlmsBuildResult | null = null;
-  for (let tier = 0; tier <= 2; tier++) {
+  for (let tier = 0; tier <= 4; tier++) {
     res = finish(m, [
       headerLines(m, l, llmsT(l, 'title_main'), 'main').join('\n'),
       factsSection(l),
       partnersSection(m, l, false),
       pricesSection(m, l),
-      weekMatrixSection(m, l),
+      tier >= 4 ? '' : weekMatrixSection(m, l), // i giorni sono comunque nell'elenco completo delle serate
       capodannoCompactSection(m, l),
       specialsSection(l, false),
       weeklyAllSection(m, l, tier),
@@ -713,20 +729,22 @@ export async function buildLlmsMain(l: string, now: Date = new Date()): Promise<
 }
 
 export async function buildLlmsFull(l: string, now: Date = new Date()): Promise<LlmsBuildResult> {
+  await loadLlmsDataDict(l);
   const m = await getLlmsModel(now);
   const manifest = await llmsManifest(l, now);
   const city = otherList('city');
   const mountain = otherList('montagna');
-  const otherBlock = [
+  const otherBlock = (compact: number) => [
     `## ${llmsT(l, 'h_other', { n: city.length })}`, '', llmsT(l, 'other_intro', { wa: `${LLMS_WHATSAPP} (${LLMS_WHATSAPP_URL})` }), '',
-    ...city.map((o) => otherVenueLine(m, o, l, false)), '',
+    ...city.map((o) => otherVenueLine(m, o, l, false, compact)), '',
     `## ${llmsT(l, 'h_mountain')}`, '', llmsT(l, 'mountain_intro'), '',
-    ...mountain.map((o) => otherVenueLine(m, o, l, false)), '',
+    ...mountain.map((o) => otherVenueLine(m, o, l, false, compact)), '',
   ].join('\n');
-  // I locali non trattati stanno sempre nel file completo. Se una lingua lunga supera il tetto
-  // si accorciano, in ordine: schede delle zone, schede partner, speciali (il dettaglio resta nei sotto-file).
+  // Gli altri locali stanno sempre nel file completo. Se una lingua lunga supera il tetto
+  // si accorciano, in ordine: schede delle zone, schede partner, speciali, poi tipo e prezzi
+  // degli altri locali (il dettaglio resta nei sotto-file other/mountain).
   let res: LlmsBuildResult | null = null;
-  for (let tier = 0; tier <= 7; tier++) {
+  for (let tier = 0; tier <= 9; tier++) {
     res = finish(m, [
       headerLines(m, l, llmsT(l, 'title_full'), 'full', tier >= 4).join('\n'),
       factsSection(l),
@@ -737,7 +755,7 @@ export async function buildLlmsFull(l: string, now: Date = new Date()): Promise<
       tier >= 6 ? '' : specialsSection(l, tier < 3),
       zonesSection(l, tier < 1),
       bookingSection(l),
-      otherBlock,
+      otherBlock(tier >= 9 ? 2 : tier >= 8 ? 1 : 0),
       filesSection(l, manifest),
     ]);
     if (res.bytes <= LLMS_MAX_BYTES - 2000) break;
@@ -786,7 +804,7 @@ function topicBlocks(m: Model, l: string, topic: LlmsTopic): string[] {
       });
     case 'weekly':
       return DAY_ORDER.flatMap((dow) => m.weekly.filter((w) => w.dayOfWeek === dow).sort((a, b) => (b.priority || 0) - (a.priority || 0)).map((w) => [
-        `### ${dayName(dow, l)} · ${w.clubName} · ${oneLine(w.name)}`,
+        `### ${dayName(dow, l)} · ${w.clubName} · ${oneLine(td(l, w.name))}`,
         `- ${weeklyUrl(w, l)}`,
         weeklyPricesLoc(w, l) ? `- ${weeklyPricesLoc(w, l)}` : '',
         w.genres.length ? `- ${llmsT(l, 'label_music')}: ${w.genres.join(', ')}` : '',
@@ -807,7 +825,7 @@ function topicBlocks(m: Model, l: string, topic: LlmsTopic): string[] {
             v.localizedContent.insiderTip ? `- ${oneLine(loc(v.localizedContent.insiderTip, l))}` : '',
             v.ageRange ? `- ${llmsT(l, 'label_age')}: ${v.ageRange}` : '',
             v.priceRange ? `- ${llmsT(l, 't_range')}: ${v.priceRange}` : '',
-            ...nights.map((w) => `- ${dayName(w.dayOfWeek, l)}: ${oneLine(w.name)}${weeklyPricesLoc(w, l) ? ` · ${weeklyPricesLoc(w, l)}` : ''} · ${weeklyUrl(w, l)}`),
+            ...nights.map((w) => `- ${dayName(w.dayOfWeek, l)}: ${oneLine(td(l, w.name))}${weeklyPricesLoc(w, l) ? ` · ${weeklyPricesLoc(w, l)}` : ''} · ${weeklyUrl(w, l)}`),
           ].filter(Boolean).join('\n');
         }),
         ...BERGAMO_BRESCIA_ACTIVE_NIGHTS.filter((n) => n.kind === 'weekly').map((n) => [
@@ -870,7 +888,7 @@ function topicPages(l: string, topic: LlmsTopic, now: Date): Promise<string[][]>
   let p = pagesCache.get(key);
   if (!p) {
     if (pagesCache.size > 600) pagesCache.clear();
-    p = getLlmsModel(now).then((m) => paginate(topicBlocks(m, l, topic), PAGE_BUDGET - 3000));
+    p = loadLlmsDataDict(l).then(() => getLlmsModel(now)).then((m) => paginate(topicBlocks(m, l, topic), PAGE_BUDGET - 3000));
     pagesCache.set(key, p);
   }
   return p;
@@ -886,6 +904,7 @@ export async function llmsManifest(l: string, now: Date = new Date()): Promise<A
 }
 
 export async function buildLlmsTopic(l: string, topic: LlmsTopic, page: number, now: Date = new Date()): Promise<LlmsBuildResult | null> {
+  await loadLlmsDataDict(l);
   const pages = await topicPages(l, topic, now);
   if (page < 1 || page > pages.length) return null;
   const m = await getLlmsModel(now);
