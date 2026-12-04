@@ -5805,6 +5805,38 @@ export function isDirectCheckoutExcludedInventoryVenue(
   return DIRECT_CHECKOUT_EXCLUDED_VENUE_NAME_RE.test(event.venue.name || '');
 }
 
+/**
+ * Pineta, Just Me e Aria (regola di Luigi, 4 dic 2026): i biglietti normali
+ * (ingresso, guest list, ogni offerta che non è un tavolo) delle serate che non
+ * sono Capodanno si comprano SOLO dal link Xceed affiliato (channel
+ * nightlifemilan-1), mai dal checkout del sito. Tavoli e Capodanno (31/12 e
+ * Capodanno ortodosso) restano sul checkout del sito.
+ */
+export const XCEED_ONLY_TICKET_INVENTORY_VENUE_IDS = new Set<string>([
+  'v-justme',
+  'v-pineta',
+  'v-aria',
+]);
+
+const CAPODANNO_EVENT_NAME_RE = /capodanno|\bnye\b|new\s*year|silvester|r[ée]veillon|nochevieja/i;
+
+export function isCapodannoInventoryEvent(
+  event: Pick<OctoberEventRecord, 'startISO' | 'officialName'> & { id?: string },
+): boolean {
+  const day = (event.startISO || '').slice(5, 10);
+  if (day === '12-31') return true;
+  return CAPODANNO_EVENT_NAME_RE.test(`${event.officialName || ''} ${event.id || ''}`);
+}
+
+export function isXceedOnlyTicketOffer(
+  event: Pick<OctoberEventRecord, 'venue' | 'startISO' | 'officialName'> & { id?: string },
+  offer: Pick<OctoberEventOffer, 'category'>,
+): boolean {
+  if (offer.category === 'table') return false;
+  if (!XCEED_ONLY_TICKET_INVENTORY_VENUE_IDS.has(event.venue?.id || '')) return false;
+  return !isCapodannoInventoryEvent(event);
+}
+
 export function isSinglePassStorefrontPath(pathname?: string): boolean {
   if (!pathname) return false;
   const clean = pathname.split(/[?#]/)[0].trim();
@@ -6020,6 +6052,7 @@ export function getConfirmedSkusForInventoryEvent(
   event.offers.forEach((offer, idx) => {
     if (offer.availability !== 'available') return;
     if (isTerrazza21SingleTicket(event, offer)) return;
+    if (isXceedOnlyTicketOffer(event, offer)) return;
     if (typeof offer.price !== 'number' || offer.price <= 0) return;
 
     const cleanGroupLabel = offer.name.replace(/\s*[-–]\s*[A-Z]?\d+\s*$/i, '').trim() || offer.name;
@@ -6071,6 +6104,7 @@ export function resolveCatalogSku(skuId: string, nowMs = Date.now()): SinglePass
   const offer = event.offers[offerIndex];
   if (!offer || offer.availability !== 'available') return null;
   if (isTerrazza21SingleTicket(event, offer)) return null;
+  if (isXceedOnlyTicketOffer(event, offer)) return null;
   if (typeof offer.price !== 'number' || !Number.isFinite(offer.price) || offer.price <= 0) {
     return null;
   }
