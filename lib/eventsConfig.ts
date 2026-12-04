@@ -1445,7 +1445,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Premiere Friday at Zero Club Bergamo (Via Evaristo Baschenis 9): dual-room electronic Tech-House and Hip-Hop/Urban in central Bergamo.',
       it: 'Premiere Friday allo Zero Club di Bergamo Centro (Via Evaristo Baschenis 9): doppia sala Tech-House e Hip-Hop/Urban.'
     },
-    pricing: { club: 'Upon request via WhatsApp', tables: 'VIP Privé upon request via WhatsApp' },
+    pricing: { club: 'Guest list €15 incl. 1 drink · University list €10 incl. 1 drink', tables: 'Superprivé tables from €150 incl. 5 entries' },
     dressCode: { en: 'Smart Urban Clubwear (Club Card + ID).', it: 'Smart Urban Clubwear (Tessera Club + Documento).' },
     faqs: defaultFaqs('Zero Club Bergamo', 'Via Evaristo Baschenis 9, Bergamo', '18+ / 20+', 'Smart Urban Clubwear', 'Tech-House and Hip-Hop/Urban'),
     image: '/images/events/weekly-posters/zero-club-bergamo-friday.webp',
