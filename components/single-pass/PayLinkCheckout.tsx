@@ -10,6 +10,8 @@ export type PayLinkDetails = {
   whatsapp: string;
   email: string;
   address: string;
+  postcode: string;
+  city: string;
   taxId: string;
   notes: string;
 };
@@ -33,8 +35,8 @@ export type PayLinkLabels = {
 type Node = { mount: (n: HTMLElement) => void; destroy: () => void; on: (e: string, f: () => void) => void };
 type Actions = {
   confirm: (o: Record<string, unknown>) => Promise<{ type: string; error?: { message?: string } }>;
-  updateEmail?: (email: string) => Promise<unknown>;
-  updateBillingAddress?: (a: unknown) => Promise<unknown>;
+  updateEmail: (email: string) => Promise<unknown>;
+  updateBillingAddress: (a: unknown) => Promise<unknown>;
   getSession: () => { total?: { total?: { amount?: string } } };
 };
 type Checkout = {
@@ -69,7 +71,10 @@ const INPUT = 'mt-2 w-full px-3.5 text-base text-[#050505] ';
 const BAD = 'border-2 border-[#991B1B] bg-[#FEF2F2]';
 const OK = 'border border-[#050505] bg-[#FFFFFF]';
 
-const billing = (d: PayLinkDetails) => ({ name: d.fullName, address: { country: d.country } });
+const billing = (d: PayLinkDetails) => ({
+  name: d.fullName,
+  address: { country: d.country, line1: d.address, city: d.city, postal_code: d.postcode },
+});
 
 function CardStep({
   publishableKey,
@@ -133,12 +138,13 @@ function CardStep({
         const amount = loaded.actions.getSession().total?.total?.amount;
         if (amount) setTotal(amount);
         // Data already given in the site form is not asked again next to the card.
-        await loaded.actions.updateEmail?.(details.email);
-        await loaded.actions.updateBillingAddress?.(billing(details));
+        await loaded.actions.updateEmail(details.email);
+        await loaded.actions.updateBillingAddress(billing(details));
         if (dead || !box.current) return;
         const card = checkout.createPaymentElement({
           layout: 'tabs',
           wallets: { link: 'never' },
+          fields: { billingDetails: { name: 'never', email: 'never', phone: 'never', address: 'never' } },
           terms: { card: 'never', applePay: 'never', googlePay: 'never' },
         });
         card.on('ready', () => !dead && setReady(true));
@@ -172,8 +178,6 @@ function CardStep({
     setError('');
     try {
       const r = await actions.current.confirm({
-        email: details.email,
-        billingAddress: billing(details),
         returnUrl: `${window.location.origin}${returnPath}`,
       });
       if (r.type === 'error') setError((r.error?.message || labels.retry).replace(/stripe/gi, 'payment'));
@@ -372,6 +376,14 @@ export default function PayLinkCheckout({
             {row('whatsapp', true, <input {...attrs('whatsapp')} type="tel" autoComplete="tel" dir="ltr" />)}
             {row('email', true, <input {...attrs('email')} type="email" autoComplete="email" dir="ltr" />)}
             {row('address', true, <input {...attrs('address')} type="text" autoComplete="street-address" />)}
+            <div className="grid grid-cols-[minmax(110px,34%)_1fr] items-start gap-3 sm:gap-5">
+              {row(
+                'postcode',
+                true,
+                <input {...attrs('postcode')} type="text" autoComplete="postal-code" dir="ltr" />,
+              )}
+              {row('city', true, <input {...attrs('city')} type="text" autoComplete="address-level2" />)}
+            </div>
             {row('taxId', false, <input {...attrs('taxId')} type="text" autoComplete="off" />)}
             {row('notes', false, <textarea {...attrs('notes')} rows={2} />)}
 

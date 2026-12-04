@@ -3,7 +3,7 @@ import { DEFAULT_LOCALE, getLocaleDef, localePrefix, type LocaleCode } from '@/l
 import { getCheckoutUxCopy } from '@/lib/single-pass/checkoutUx35';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import { CURRENT_TERMS_VERSION, getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
-import { PAY_LINK_ACCEPT_35, PAY_LINK_ADDRESS_35, PAY_LINK_TAX_ID_35 } from '@/lib/single-pass/payLinkCopy35';
+import { PAY_LINK_ACCEPT_35, PAY_LINK_TAX_ID_35, payLinkAddressLabels } from '@/lib/single-pass/payLinkCopy35';
 import { getPayLinkSession } from '@/lib/single-pass/payLink';
 import { PUBLIC_PAYMENT_PUBLISHABLE_KEY } from '@/lib/single-pass/stripe';
 import { countryFromPhone, listCountries } from '@/lib/single-pass/payLinkCountries';
@@ -90,6 +90,8 @@ export default async function PayLinkPage({
               whatsapp: phone,
               email: m.email || '',
               address: m.indirizzo_fatturazione || '',
+              postcode: m.cap || '',
+              city: m.citta || '',
               taxId: m.codice_fiscale || '',
               notes: m.note || '',
             }}
@@ -100,7 +102,7 @@ export default async function PayLinkPage({
                 country: ux.fieldLabelCountry,
                 whatsapp: ux.fieldLabelWhatsapp,
                 email: ux.fieldLabelEmail,
-                address: PAY_LINK_ADDRESS_35[loc],
+                ...payLinkAddressLabels(loc),
                 taxId: PAY_LINK_TAX_ID_35[loc],
                 notes: copy.formDietary,
               },

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { afterEach, beforeEach, test } from 'node:test';
 import { POST } from '../app/api/single-pass/pay-link/route';
+import { PAY_LINK_ADDRESS_35, payLinkAddressLabels } from '../lib/single-pass/payLinkCopy35';
 import { CURRENT_TERMS_VERSION } from '../lib/single-pass/mandateCopy35';
 
 const ID = 'cs_test_a1B2c3D4e5F6g7H8';
@@ -31,7 +32,7 @@ afterEach(() => { globalThis.fetch = realFetch; });
 
 const details = {
   fullName: 'Marco Rossi', age: '28', country: 'IT', whatsapp: '+39 340 1234567', email: 'marco@example.com',
-  address: 'Via Roma 1, 20100 Milano', taxId: '', notes: 'Senza glutine',
+  address: 'Via Roma 1', postcode: '20100', city: 'Milano', taxId: '', notes: 'Senza glutine',
 };
 const send = (f: Record<string, unknown>, origin = 'https://nightlifemilan.com') =>
   POST(new Request('https://nightlifemilan.com/api/single-pass/pay-link', {
@@ -87,6 +88,13 @@ test('no payment for closed, foreign or malformed sessions', async () => {
   assert.equal((await send(good)).status, 409);
   assert.equal((await send({ ...good, session: '../x' })).status, 400);
   assert.equal(posts.length, 0);
+});
+test('address labels split cleanly in every language', () => {
+  for (const l of Object.keys(PAY_LINK_ADDRESS_35) as (keyof typeof PAY_LINK_ADDRESS_35)[]) {
+    const x = payLinkAddressLabels(l);
+    assert.ok(x.address.length > 4 && x.postcode && x.city, l);
+    assert.ok(!/[()]/.test(x.postcode + x.city), l);
+  }
 });
 test('cross-site posts are rejected', async () => {
   assert.equal((await send(good, 'https://evil.example')).status, 403);

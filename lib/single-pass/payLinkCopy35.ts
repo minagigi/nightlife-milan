@@ -114,3 +114,11 @@ export const PAY_LINK_TAX_ID_35: Readonly<Record<LocaleCode, string>> = {
   mk: 'Даночен број',
   is: 'Kennitala eða VSK-númer',
 };
+
+/** Splits "Billing address (street, postcode, city)" into the three field labels. */
+export function payLinkAddressLabels(locale: LocaleCode): { address: string; postcode: string; city: string } {
+  const [, base, parts] = /^(.*?)\s*[(（](.*)[)）]$/.exec(PAY_LINK_ADDRESS_35[locale]) || [];
+  const [street, postcode, city] = parts.split(/\s*[,،、]\s*/);
+  const cap = (s: string) => s.charAt(0).toLocaleUpperCase(locale) + s.slice(1);
+  return { address: `${base} (${street})`, postcode: cap(postcode), city: cap(city) };
+}

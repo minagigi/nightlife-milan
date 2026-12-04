@@ -66,7 +66,7 @@ export async function getPayLinkSession(id: string): Promise<PayLinkSession | nu
 const clip = (v: unknown, max: number) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
 export type PayLinkCustomer = Record<
-  'fullName' | 'age' | 'country' | 'whatsapp' | 'email' | 'address' | 'taxId' | 'notes',
+  'fullName' | 'age' | 'country' | 'whatsapp' | 'email' | 'address' | 'postcode' | 'city' | 'taxId' | 'notes',
   string
 >;
 
@@ -79,6 +79,8 @@ export function readPayLinkCustomer(raw: unknown): { customer: PayLinkCustomer; 
     whatsapp: clip(r.whatsapp, 30),
     email: clip(r.email, 200),
     address: clip(r.address, 300),
+    postcode: clip(r.postcode, 20),
+    city: clip(r.city, 100),
     taxId: clip(r.taxId, 40),
     notes: clip(r.notes, 450),
   };
@@ -90,7 +92,9 @@ export function readPayLinkCustomer(raw: unknown): { customer: PayLinkCustomer; 
     country: !/^[A-Z]{2}$/.test(customer.country),
     whatsapp: digits < 7 || digits > 18,
     email: !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(customer.email),
-    address: customer.address.length < 5,
+    address: customer.address.length < 3,
+    postcode: customer.postcode.length < 2,
+    city: customer.city.length < 2,
   };
   return { customer, invalid: Object.keys(bad).filter((k) => bad[k]) };
 }
@@ -103,6 +107,8 @@ const customerMetadata = (c: PayLinkCustomer): Record<string, string> => ({
   telefono: c.whatsapp,
   email: c.email,
   indirizzo_fatturazione: c.address,
+  cap: c.postcode,
+  citta: c.city,
   codice_fiscale: c.taxId,
   note: c.notes,
 });
