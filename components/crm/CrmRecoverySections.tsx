@@ -395,7 +395,7 @@ export function CrmRowRecoveryActions({
         <input type="hidden" name="locale" value={locale} />
         <button
           type="submit"
-          className="inline-flex h-7 items-center gap-1 border border-amber-300/45 bg-amber-950/30 px-2.5 text-[10px] font-semibold uppercase tracking-wider text-amber-200 hover:bg-amber-900/45"
+          className="inline-flex min-h-[44px] items-center gap-1 border border-amber-300/45 bg-amber-950/30 px-2.5 text-[10px] font-semibold uppercase tracking-wider text-amber-200 hover:bg-amber-900/45"
         >
           <RotateCcw className="h-3 w-3" aria-hidden="true" />
           Riporta in Recuperabili
@@ -413,7 +413,7 @@ export function CrmRowRecoveryActions({
         <input type="hidden" name="locale" value={locale} />
         <button
           type="submit"
-          className="inline-flex h-7 items-center gap-1 border border-white/25 bg-white/[0.06] px-2 text-[10px] font-semibold uppercase tracking-wider text-white/85 hover:bg-white/15"
+          className="inline-flex min-h-[44px] items-center gap-1 border border-white/25 bg-white/[0.06] px-2 text-[10px] font-semibold uppercase tracking-wider text-white/85 hover:bg-white/15"
         >
           {paused ? (
             <>
@@ -435,7 +435,7 @@ export function CrmRowRecoveryActions({
         <input type="hidden" name="locale" value={locale} />
         <button
           type="submit"
-          className="inline-flex h-7 items-center gap-1 border border-zinc-400/40 bg-zinc-900/60 px-2 text-[10px] font-semibold uppercase tracking-wider text-zinc-200 hover:bg-zinc-800"
+          className="inline-flex min-h-[44px] items-center gap-1 border border-zinc-400/40 bg-zinc-900/60 px-2 text-[10px] font-semibold uppercase tracking-wider text-zinc-200 hover:bg-zinc-800"
         >
           <Ban className="h-3 w-3" aria-hidden="true" />
           Non Recuperabile

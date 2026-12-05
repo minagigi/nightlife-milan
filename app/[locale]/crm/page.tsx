@@ -29,13 +29,30 @@ import {
 } from '@/lib/crmAbandonedRecovery';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
-import { buildCustomer360List, listCustomerIndex } from '@/lib/crmCustomer360';
+import { LEAD_STAGES, buildCustomer360List, listCustomerIndex, type Customer360 } from '@/lib/crmCustomer360';
 import {
   effectiveFulfillmentStatus,
   fulfillmentBadgeForOrder,
   isReservationOnlyOrder,
+  orderEventDate,
 } from '@/lib/crmFulfillment';
-import { customerIdForIdentity, customerIdForOrder } from '@/lib/crmIdentity';
+import { customerIdForIdentity, customerIdForOrder, normalizeCustomerEmail } from '@/lib/crmIdentity';
+import {
+  CRM_SORT_OPTIONS,
+  CRM_VIP_LABELS,
+  paginateRows,
+  parsePageParam,
+  parseSortParam,
+  parseVipFilter,
+  vipFilterMatches,
+  vipLevelFromTags,
+  type CrmPageSlice,
+  type CrmSortKey,
+  type CrmVipLevel,
+} from '@/lib/crmListParams';
+import { buildSearchIndex, matchesSearchIndex, parseSearchQuery } from '@/lib/crmSearch';
+import { normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
+import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
 import { formatOrderAmountForCustomer } from '@/lib/crmOperations';
 import CrmFulfillmentBoard, { parseCoda } from '@/components/crm/CrmFulfillmentBoard';
 import {
@@ -184,6 +201,7 @@ function buildTabHref(
     channel?: string;
     venue?: string;
     q?: string;
+    ord?: string;
   },
 ): string {
   const sp = new URLSearchParams();
@@ -192,9 +210,163 @@ function buildTabHref(
   if (next.channel && next.channel !== 'all') sp.set('channel', next.channel);
   if (next.venue && next.venue !== 'all') sp.set('venue', next.venue);
   if (next.q) sp.set('q', next.q);
+  if (next.ord && next.ord !== 'recenti') sp.set('ord', next.ord);
   const qs = sp.toString();
   return qs ? `${crmPath}?${qs}` : crmPath;
 }
+
+/** Parametri che descrivono un esito già mostrato: non vanno ripetuti nei link né nel ritorno alla lista. */
+const TRANSIENT_PARAMS = ['esito', 'sync', 'flowrun', 'upload'];
+
+/** La riga appartiene alla scheda (vista + sotto-filtro)? */
+function rowInVista(row: UnifiedEcommerceRow, vista: VistaTab, sub: SubBucket): boolean {
+  if (vista === 'contacts') return false;
+  if (vista === 'paid') return row.bucket === 'paid';
+  if (vista === 'failed') return row.bucket === 'failed';
+  if (vista === 'abandoned') {
+    if (sub === 'abandoned_checkout') return row.bucket === 'abandoned_checkout';
+    if (sub === 'abandoned_cart') return row.bucket === 'abandoned_cart';
+    return row.bucket === 'abandoned_checkout' || row.bucket === 'abandoned_cart';
+  }
+  if (vista === 'unrecoverable') {
+    if (row.bucket !== 'unrecoverable_checkout' && row.bucket !== 'unrecoverable_cart') return false;
+    if (sub === 'unrec_checkout') return row.bucket === 'unrecoverable_checkout';
+    if (sub === 'unrec_cart') return row.bucket === 'unrecoverable_cart';
+    if (sub.startsWith('reason_')) {
+      return row.recoveryEntry?.unrecoverableReason === (sub.slice('reason_'.length) as UnrecoverableReason);
+    }
+    return true;
+  }
+  if (sub === 'paid') return row.bucket === 'paid';
+  if (sub === 'refunded') return row.bucket === 'refunded';
+  if (sub === 'failed') return row.bucket === 'failed';
+  if (sub === 'abandoned_all') return row.bucket === 'abandoned_checkout' || row.bucket === 'abandoned_cart';
+  if (sub === 'abandoned_checkout') return row.bucket === 'abandoned_checkout';
+  if (sub === 'abandoned_cart') return row.bucket === 'abandoned_cart';
+  if (sub === 'unrecoverable_all') {
+    return row.bucket === 'unrecoverable_checkout' || row.bucket === 'unrecoverable_cart';
+  }
+  return true;
+}
+
+function rowSearchFields(row: UnifiedEcommerceRow): { fields: Array<string | null | undefined>; phones: string[] } {
+  if (row.kind === 'order') {
+    const o = row.order;
+    return {
+      fields: [
+        o.id,
+        o.customer.fullName,
+        o.customer.email,
+        o.fulfillment?.rejectionEmailTo,
+        ...o.items.map((i) => `${i.venueName} ${i.title} ${i.skuId} ${i.eventDateLabel || ''}`),
+        o.operational?.venueName,
+        o.operational?.eventName,
+        o.operational?.listOrTableName,
+        o.lastPaymentError?.code,
+        o.lastPaymentError?.declineCode,
+        o.lastPaymentError?.message,
+      ],
+      phones: [o.customer.whatsapp],
+    };
+  }
+  const c = row.cart;
+  return {
+    fields: [
+      c.cartSessionId,
+      `CART-${c.cartSessionId.slice(0, 8)}`,
+      c.customer?.fullName,
+      c.customer?.email,
+      ...c.items.map((i) => `${i.venueName} ${i.title} ${i.skuId} ${i.eventDateLabel || ''}`),
+      c.lastValidationError,
+    ],
+    phones: [c.customer?.whatsapp || ''],
+  };
+}
+
+function rowEventDate(row: UnifiedEcommerceRow): string | null {
+  if (row.kind === 'order') return orderEventDate(row.order);
+  return row.cart.items.find((i) => i.eventDate)?.eventDate || null;
+}
+
+function rowName(row: UnifiedEcommerceRow): string {
+  return (row.kind === 'order' ? row.order.customer.fullName : row.cart.customer?.fullName || '').trim();
+}
+
+function rowAmountCents(row: UnifiedEcommerceRow): number {
+  return row.kind === 'order' ? row.order.totalCents : row.cart.totalCents;
+}
+
+/** Ordinamento delle righe; per «evento» prima i prossimi (dal più vicino), poi i passati, poi senza data. */
+function sortEcommerceRows(rows: UnifiedEcommerceRow[], ord: CrmSortKey, todayIso: string): UnifiedEcommerceRow[] {
+  const out = [...rows];
+  if (ord === 'importo') {
+    out.sort((a, b) => rowAmountCents(b) - rowAmountCents(a) || b.sortIso.localeCompare(a.sortIso));
+  } else if (ord === 'nome') {
+    out.sort((a, b) => {
+      const na = rowName(a);
+      const nb = rowName(b);
+      if (!na !== !nb) return na ? -1 : 1;
+      return na.localeCompare(nb, 'it', { sensitivity: 'base' }) || b.sortIso.localeCompare(a.sortIso);
+    });
+  } else if (ord === 'evento') {
+    const group = (d: string | null) => (!d ? 2 : d >= todayIso ? 0 : 1);
+    out.sort((a, b) => {
+      const da = rowEventDate(a);
+      const db = rowEventDate(b);
+      const ga = group(da);
+      const gb = group(db);
+      if (ga !== gb) return ga - gb;
+      if (ga === 0) return da!.localeCompare(db!) || b.sortIso.localeCompare(a.sortIso);
+      if (ga === 1) return db!.localeCompare(da!) || b.sortIso.localeCompare(a.sortIso);
+      return b.sortIso.localeCompare(a.sortIso);
+    });
+  }
+  return out;
+}
+
+function CrmPager({
+  slice,
+  hrefForPage,
+  label,
+}: {
+  slice: CrmPageSlice<unknown>;
+  hrefForPage: (page: number) => string;
+  label: string;
+}) {
+  if (slice.total === 0) return null;
+  const btn =
+    'inline-flex min-h-[44px] items-center border border-white/20 px-4 text-xs font-semibold uppercase tracking-wider text-white/80 hover:border-white/50 hover:text-white';
+  return (
+    <nav
+      aria-label={`Pagine ${label}`}
+      className="flex flex-wrap items-center justify-between gap-2 text-xs text-white/60"
+    >
+      <span>
+        {label}: {slice.from}-{slice.to} di {slice.total}
+        {slice.pageCount > 1 ? ` · pagina ${slice.page} di ${slice.pageCount}` : ''}
+      </span>
+      {slice.pageCount > 1 && (
+        <span className="flex flex-wrap gap-2">
+          {slice.page > 1 ? (
+            <a className={btn} href={hrefForPage(slice.page - 1)} rel="prev">
+              ← Precedenti
+            </a>
+          ) : null}
+          {slice.page < slice.pageCount ? (
+            <a className={btn} href={hrefForPage(slice.page + 1)} rel="next">
+              Successivi →
+            </a>
+          ) : null}
+        </span>
+      )}
+    </nav>
+  );
+}
+
+const VIP_BADGE_CLASS: Record<Exclude<CrmVipLevel, 'none'>, string> = {
+  vip: 'border border-[#E8C068] bg-[#E8C068]/15 text-[#E8C068]',
+  vvip: 'bg-[#E8C068] text-[#050505]',
+};
 
 export default async function CrmPage({
   params,
@@ -222,12 +394,36 @@ export default async function CrmPage({
   const customers360 = buildCustomer360List(allOrders, allCartDrafts, customerIndex);
   const customerIdByOrder = new Map<string, string>();
   for (const c of customers360) for (const o of c.orders) customerIdByOrder.set(o.id, c.id);
+  // Identità per email E telefono: un contatto Eventbrite o un carrello apre la stessa scheda 360
+  // del gruppo che ha già quell'email o quel WhatsApp (lead senza ordini compresi).
+  const customerById = new Map<string, Customer360>();
+  const customerIdByEmail = new Map<string, string>();
+  const customerIdByPhone = new Map<string, string>();
+  const customerIdByCart = new Map<string, string>();
+  for (const c of customers360) {
+    customerById.set(c.id, c);
+    for (const em of c.emails) if (!customerIdByEmail.has(em)) customerIdByEmail.set(em, c.id);
+    for (const ph of c.phones) if (!customerIdByPhone.has(ph)) customerIdByPhone.set(ph, c.id);
+    for (const cart of c.carts) customerIdByCart.set(cart.cartSessionId, c.id);
+  }
+  const customerIdForContact = (email: string | null, phone: string | null, fallbackId: string): string => {
+    const em = normalizeCustomerEmail(email);
+    const ph = normalizeWhatsappDigits(phone);
+    return (
+      (em && customerIdByEmail.get(em)) ||
+      (ph && customerIdByPhone.get(ph)) ||
+      customerIdForIdentity(email, phone, fallbackId)
+    );
+  };
+  const vipLevelForCustomerId = (id: string): CrmVipLevel =>
+    vipLevelFromTags(customerById.get(id)?.profile?.tags);
   const coda = parseCoda(param(queryParams, 'coda'));
   const esito = param(queryParams, 'esito');
 
   if (coda !== 'tutti') {
     return (
       <main className="crm-shell c360 c360-page">
+        <CrmUrlCleaner keys={TRANSIENT_PARAMS} rememberList />
         <div className="c360-wrap">
           <header className="c360-row" style={{ justifyContent: 'space-between' }}>
             <h1 className="c360-display">CRM Nightlife Milan</h1>
@@ -271,7 +467,33 @@ export default async function CrmPage({
 
   const channelFilter = param(queryParams, 'channel', 'all');
   const ecomVenueFilter = param(queryParams, 'venue', 'all');
-  const query = param(queryParams, 'q');
+  const query = param(queryParams, 'q').trim();
+  const searchQuery = parseSearchQuery(query);
+  const hasQuery = Boolean(searchQuery.raw);
+  const ord = parseSortParam(param(queryParams, 'ord'));
+  const pageParam = parsePageParam(param(queryParams, 'p'));
+  const vipFilter = parseVipFilter(param(queryParams, 'vip'));
+  const todayIso = new Date().toISOString().slice(0, 10);
+
+  // Link che conservano ricerca, scheda e filtri correnti (senza gli esiti già mostrati).
+  const baseListParams = new URLSearchParams();
+  for (const [key, value] of Object.entries(queryParams)) {
+    if (typeof value === 'string' && value && key !== 'p' && !TRANSIENT_PARAMS.includes(key)) {
+      baseListParams.set(key, value);
+    }
+  }
+  const listHref = (overrides: Record<string, string | null>): string => {
+    const sp = new URLSearchParams(baseListParams);
+    for (const [key, value] of Object.entries(overrides)) {
+      if (value === null || value === '') sp.delete(key);
+      else sp.set(key, value);
+    }
+    const qs = sp.toString();
+    return qs ? `${crmPath}?${qs}` : crmPath;
+  };
+  const currentListHref = listHref({ p: pageParam > 1 ? String(pageParam) : null });
+  const customerHref = (id: string, hash?: string): string =>
+    `${crmPath}/customer/${id}?back=${encodeURIComponent(currentListHref)}${hash ? `#${hash}` : ''}`;
   const syncBannerRaw = param(queryParams, 'sync');
   const flowRunBannerRaw = param(queryParams, 'flowrun');
 
@@ -332,13 +554,34 @@ export default async function CrmPage({
     | 'repeat'
     | 'single'
     | 'checked_in';
-  const contacts = filterCrmContacts(database, {
+  const contactCustomerId = new Map<string, string>();
+  const customerIdOfContact = (contact: { id: string; email: string | null; phone: string | null }): string => {
+    let id = contactCustomerId.get(contact.id);
+    if (!id) {
+      id = customerIdForContact(contact.email, contact.phone, contact.id);
+      contactCustomerId.set(contact.id, id);
+    }
+    return id;
+  };
+  const contactsFiltered = filterCrmContacts(database, {
     query: vista === 'contacts' ? query : '',
     emailMarketing,
     venue: contactVenue,
     locale: eventLocale,
     segment,
-  });
+  }).filter((contact) => vipFilterMatches(vipFilter, vipLevelForCustomerId(customerIdOfContact(contact))));
+  const contacts =
+    ord === 'nome'
+      ? [...contactsFiltered].sort((a, b) => a.name.localeCompare(b.name, 'it', { sensitivity: 'base' }))
+      : ord === 'importo'
+        ? [...contactsFiltered].sort((a, b) => b.stats.tickets - a.stats.tickets || a.name.localeCompare(b.name))
+        : contactsFiltered;
+  const contactsPage = paginateRows(contacts, pageParam);
+  const contactsMatchingQueryCount = hasQuery
+    ? vista === 'contacts'
+      ? contacts.length
+      : filterCrmContacts(database, { query }).length
+    : 0;
   const options = crmFilterOptions(database);
   const allContacts = Object.values(database.contacts);
   const marketingReady = allContacts.filter(
@@ -393,92 +636,57 @@ export default async function CrmPage({
     }),
   ].sort((a, b) => b.sortIso.localeCompare(a.sortIso));
 
-  const qLower = vista !== 'contacts' ? query.trim().toLowerCase() : '';
-  const filteredEcommerceRows = unifiedRows.filter((row) => {
-    if (vista === 'paid' && row.bucket !== 'paid') return false;
-    if (vista === 'failed' && row.bucket !== 'failed') return false;
-    if (vista === 'abandoned') {
-      if (sub === 'abandoned_checkout' && row.bucket !== 'abandoned_checkout') return false;
-      if (sub === 'abandoned_cart' && row.bucket !== 'abandoned_cart') return false;
-      if (row.bucket !== 'abandoned_checkout' && row.bucket !== 'abandoned_cart') return false;
-    } else if (vista === 'unrecoverable') {
-      if (row.bucket !== 'unrecoverable_checkout' && row.bucket !== 'unrecoverable_cart') {
-        return false;
-      }
-      if (sub === 'unrec_checkout' && row.bucket !== 'unrecoverable_checkout') return false;
-      if (sub === 'unrec_cart' && row.bucket !== 'unrecoverable_cart') return false;
-      if (sub.startsWith('reason_')) {
-        const wantedReason = sub.slice('reason_'.length) as UnrecoverableReason;
-        if (row.recoveryEntry?.unrecoverableReason !== wantedReason) return false;
-      }
-    } else if (vista === 'ecommerce') {
-      if (sub === 'paid' && row.bucket !== 'paid') return false;
-      if (sub === 'refunded' && row.bucket !== 'refunded') return false;
-      if (sub === 'failed' && row.bucket !== 'failed') return false;
-      if (
-        sub === 'abandoned_all' &&
-        row.bucket !== 'abandoned_checkout' &&
-        row.bucket !== 'abandoned_cart'
-      ) {
-        return false;
-      }
-      if (sub === 'abandoned_checkout' && row.bucket !== 'abandoned_checkout') return false;
-      if (sub === 'abandoned_cart' && row.bucket !== 'abandoned_cart') return false;
-      if (
-        sub === 'unrecoverable_all' &&
-        row.bucket !== 'unrecoverable_checkout' &&
-        row.bucket !== 'unrecoverable_cart'
-      ) {
-        return false;
-      }
-    }
-
-    if (
-      channelFilter !== 'all' &&
-      !row.channels.includes(channelFilter as 'single-pass' | 'venue')
-    ) {
+  const rowPassesChannelVenue = (row: UnifiedEcommerceRow): boolean => {
+    if (channelFilter !== 'all' && !row.channels.includes(channelFilter as 'single-pass' | 'venue')) {
       return false;
     }
-
     if (ecomVenueFilter !== 'all') {
       const items = row.kind === 'order' ? row.order.items : row.cart.items;
       if (!items.some((i) => i.venueId === ecomVenueFilter)) return false;
     }
-
-    if (qLower) {
-      if (row.kind === 'order') {
-        const o = row.order;
-        const hay = [
-          o.id,
-          o.customer.fullName,
-          o.customer.email,
-          o.customer.whatsapp,
-          o.items.map((i) => `${i.venueName} ${i.title} ${i.skuId}`).join(' '),
-          o.lastPaymentError?.code || '',
-          o.lastPaymentError?.declineCode || '',
-          o.lastPaymentError?.message || '',
-        ]
-          .join(' ')
-          .toLowerCase();
-        if (!hay.includes(qLower)) return false;
-      } else {
-        const c = row.cart;
-        const hay = [
-          c.cartSessionId,
-          c.customer?.fullName || '',
-          c.customer?.email || '',
-          c.customer?.whatsapp || '',
-          c.items.map((i) => `${i.venueName} ${i.title} ${i.skuId}`).join(' '),
-          c.lastValidationError || '',
-        ]
-          .join(' ')
-          .toLowerCase();
-        if (!hay.includes(qLower)) return false;
-      }
-    }
-
     return true;
+  };
+  // Righe che soddisfano ricerca + canale + locale: base per la scheda attiva e per i conteggi delle altre.
+  const rowsMatchingSearch = unifiedRows.filter((row) => {
+    if (!rowPassesChannelVenue(row)) return false;
+    if (!hasQuery) return true;
+    const { fields, phones } = rowSearchFields(row);
+    return matchesSearchIndex(buildSearchIndex(fields, phones), searchQuery);
   });
+  const filteredEcommerceRows =
+    vista === 'contacts' ? [] : rowsMatchingSearch.filter((row) => rowInVista(row, vista, sub));
+  const sortedEcommerceRows = sortEcommerceRows(filteredEcommerceRows, ord, todayIso);
+  const ecomPage = paginateRows(sortedEcommerceRows, pageParam);
+  const searchCountByTab = (tab: VistaTab): number =>
+    tab === 'contacts'
+      ? contactsMatchingQueryCount
+      : rowsMatchingSearch.filter((row) => rowInVista(row, tab, 'all')).length;
+
+  // Ricerca globale: clienti e lead (anche WhatsApp senza ordini) dai profili 360.
+  const clientsFound = hasQuery
+    ? customers360
+        .filter((c) => {
+          if (!vipFilterMatches(vipFilter, vipLevelFromTags(c.profile?.tags))) return false;
+          return matchesSearchIndex(
+            buildSearchIndex(
+              [
+                c.fullName,
+                c.profile?.fullName,
+                ...c.emails,
+                ...(c.profile?.tags || []),
+                c.profile?.followUpReason,
+                ...c.orders.map((o) => `${o.id} ${o.operational?.eventName || ''} ${o.items.map((i) => `${i.venueName} ${i.title}`).join(' ')}`),
+                ...c.carts.map((cart) => cart.itemSummary),
+              ],
+              c.phones,
+            ),
+            searchQuery,
+          );
+        })
+        .sort((a, b) => (b.lastContactAt || '').localeCompare(a.lastContactAt || ''))
+    : [];
+  const ordersCapped = allOrders.length >= 1000;
+  const cartsCapped = allCartDrafts.length >= 500;
 
   // Distinct venues present across orders/carts + catalog
   const ecomVenueOptions = Array.from(
@@ -550,8 +758,13 @@ export default async function CrmPage({
     };
   }
 
+  const fulfillmentBoard = (
+    <CrmFulfillmentBoard orders={allOrders} customers={customers360} locale={locale} crmPath={crmPath} coda={coda} notice={esito} />
+  );
+
   return (
     <main className="crm-shell min-h-screen bg-[#0c0d0f] px-3 py-8 text-white sm:px-6">
+      <CrmUrlCleaner keys={TRANSIENT_PARAMS} rememberList />
       <div className="mx-auto max-w-[1540px] space-y-6">
         {/* Top Header */}
         <header className="flex flex-col gap-5 border-b border-white/15 pb-6 xl:flex-row xl:items-end xl:justify-between">
@@ -585,7 +798,7 @@ export default async function CrmPage({
               <input type="hidden" name="vista" value={vista} />
               <button
                 type="submit"
-                className="inline-flex h-10 shrink-0 items-center gap-1.5 border border-[#E8C068]/60 bg-[#E8C068] px-4 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-[#f2cf7e]"
+                className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 border border-[#E8C068]/60 bg-[#E8C068] px-4 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-[#f2cf7e]"
               >
                 <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
                 Sincronizza Pagamenti
@@ -594,7 +807,7 @@ export default async function CrmPage({
 
             <a
               href={ecomExportHref}
-              className="inline-flex h-10 shrink-0 items-center gap-1.5 border border-white/25 bg-white px-4 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-emerald-300"
+              className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 border border-white/25 bg-white px-4 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-emerald-300"
             >
               <Download className="h-3.5 w-3.5" aria-hidden="true" />
               Esporta CSV E-Commerce
@@ -602,14 +815,14 @@ export default async function CrmPage({
 
             <Link
               href={`${crmPath}/single-pass`}
-              className="inline-flex h-10 shrink-0 items-center border border-emerald-400/50 bg-emerald-950/40 px-3.5 text-xs font-bold uppercase tracking-wider text-emerald-200 hover:bg-emerald-900/50"
+              className="inline-flex min-h-[44px] shrink-0 items-center border border-emerald-400/50 bg-emerald-950/40 px-3.5 text-xs font-bold uppercase tracking-wider text-emerald-200 hover:bg-emerald-900/50"
             >
               Analisi &amp; Gateway →
             </Link>
 
             <a
               href={`${crmPath}/credentials`}
-              className="inline-flex h-10 shrink-0 items-center gap-1.5 border border-white/25 bg-white/10 px-3.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-white/20"
+              className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 border border-white/25 bg-white/10 px-3.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-white/20"
             >
               <KeyRound className="h-3.5 w-3.5" aria-hidden="true" />
               {authCopy.headerCredentialsBtn}
@@ -619,7 +832,7 @@ export default async function CrmPage({
               <input type="hidden" name="locale" value={locale} />
               <button
                 type="submit"
-                className="inline-flex h-10 shrink-0 items-center gap-1.5 border border-white/25 bg-transparent px-3.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-white/15"
+                className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 border border-white/25 bg-transparent px-3.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-white/15"
               >
                 <LogOut className="h-3.5 w-3.5" aria-hidden="true" />
                 {authCopy.headerLogoutBtn}
@@ -628,7 +841,8 @@ export default async function CrmPage({
           </div>
         </header>
 
-        <CrmFulfillmentBoard orders={allOrders} customers={customers360} locale={locale} crmPath={crmPath} coda={coda} notice={esito} />
+        {/* Con una ricerca attiva i risultati vengono prima del pannello lavorazioni. */}
+        {!hasQuery && fulfillmentBoard}
 
         {!crmStorageConfigured() && (
           <div className="border border-[#F6F1E7]/30 bg-[#0B0A09] px-4 py-3 text-sm text-[#EAE3D5]">
@@ -673,16 +887,99 @@ export default async function CrmPage({
           </div>
         )}
 
+        {(ordersCapped || cartsCapped) && (
+          <div
+            role="status"
+            className="flex items-start gap-2.5 border border-amber-300/50 bg-amber-950/40 px-4 py-3 text-sm text-amber-100"
+          >
+            <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-300" aria-hidden="true" />
+            <span>
+              Risultati parziali: il CRM carica al massimo{' '}
+              {ordersCapped ? '1000 ordini' : ''}
+              {ordersCapped && cartsCapped ? ' e ' : ''}
+              {cartsCapped ? '500 carrelli' : ''} più recenti. Conteggi, totali e ricerca non comprendono quelli
+              più vecchi; per lo storico completo usa l&apos;esportazione CSV o Analisi &amp; Gateway.
+            </span>
+          </div>
+        )}
+
+        {hasQuery && (
+          <section
+            aria-label="Clienti trovati"
+            className="border border-[#E8C068]/40 bg-[#E8C068]/[0.06] p-4"
+          >
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h2 className="text-base font-semibold text-white">
+                Clienti trovati per «{query}» ({clientsFound.length})
+              </h2>
+              <p className="text-xs text-white/60">
+                Cerca in clienti e lead WhatsApp (anche senza ordini) · {searchCountByTab('ecommerce')} vendite e
+                carrelli · {contactsMatchingQueryCount} contatti Eventbrite
+              </p>
+            </div>
+            {clientsFound.length === 0 ? (
+              <p className="mt-3 text-sm text-white/60">
+                Nessun cliente o lead con questo nome, email o telefono. Controlla le schede qui sotto per ordini e
+                contatti Eventbrite.
+              </p>
+            ) : (
+              <ul className="mt-3 grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
+                {clientsFound.slice(0, 12).map((c) => {
+                  const vip = vipLevelFromTags(c.profile?.tags);
+                  const stageLabel = LEAD_STAGES.find((st) => st.id === c.leadStage)?.label || '';
+                  return (
+                    <li key={c.id}>
+                      <a
+                        href={customerHref(c.id)}
+                        className="flex min-h-[44px] flex-col gap-1 border border-white/15 bg-black/30 p-3 text-sm text-white hover:border-[#E8C068]"
+                      >
+                        <span className="flex flex-wrap items-center gap-2 font-semibold">
+                          {c.fullName}
+                          {vip !== 'none' && (
+                            <span className={`px-1.5 py-0.5 text-[10px] font-semibold ${VIP_BADGE_CLASS[vip]}`}>
+                              {CRM_VIP_LABELS[vip]}
+                            </span>
+                          )}
+                        </span>
+                        <span className="text-xs text-white/65">
+                          {[c.phones[0] ? `+${c.phones[0]}` : '', c.emails[0] || ''].filter(Boolean).join(' · ') ||
+                            'Recapiti non salvati'}
+                        </span>
+                        <span className="text-xs text-white/55">
+                          {stageLabel}
+                          {' · '}
+                          {c.paidOrders.length
+                            ? `${c.paidOrders.length} ${c.paidOrders.length === 1 ? 'acquisto' : 'acquisti'} · ${formatEurFromCents(c.totalSpentCents, 'it')}`
+                            : c.orders.length
+                              ? `${c.orders.length} ordini non pagati`
+                              : 'Nessun ordine'}
+                        </span>
+                        <span className="text-xs font-semibold text-[#E8C068]">Apri scheda cliente 360 →</span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+            {clientsFound.length > 12 && (
+              <p className="mt-2 text-xs text-white/55">
+                Mostrati 12 clienti su {clientsFound.length}: aggiungi una parola o le cifre del telefono per
+                restringere.
+              </p>
+            )}
+          </section>
+        )}
+
         {/* 7 Executive KPI Cards */}
-        <section className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7">
+        <section className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4 xl:grid-cols-7">
           <Link
-            href={buildTabHref(crmPath, { vista: 'paid' })}
-            className="block border border-emerald-400/30 bg-emerald-950/20 p-4 transition hover:border-emerald-300"
+            href={buildTabHref(crmPath, { vista: 'paid', q: query })}
+            className="block border border-emerald-400/30 bg-emerald-950/20 p-3 sm:p-4 transition hover:border-emerald-300"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
               Ordini Pagati
             </p>
-            <p className="mt-1 font-mono text-2xl font-bold text-white">{paidOrders.length}</p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{paidOrders.length}</p>
             <p className="mt-1 font-mono text-xs text-emerald-200">
               {formatEurFromCents(paidGrossCents, 'it')} · {paidGuests} ospiti
             </p>
@@ -693,13 +990,13 @@ export default async function CrmPage({
           </Link>
 
           <Link
-            href={buildTabHref(crmPath, { vista: 'failed' })}
-            className="block border border-rose-400/35 bg-rose-950/20 p-4 transition hover:border-rose-300"
+            href={buildTabHref(crmPath, { vista: 'failed', q: query })}
+            className="block border border-rose-400/35 bg-rose-950/20 p-3 sm:p-4 transition hover:border-rose-300"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-rose-300">
               Pagamenti Falliti
             </p>
-            <p className="mt-1 font-mono text-2xl font-bold text-white">{failedOrders.length}</p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{failedOrders.length}</p>
             <p className="mt-1 font-mono text-xs text-rose-200">
               {formatEurFromCents(failedAmountCents, 'it')} rifiutati
             </p>
@@ -709,13 +1006,13 @@ export default async function CrmPage({
           </Link>
 
           <Link
-            href={buildTabHref(crmPath, { vista: 'abandoned' })}
-            className="block border border-amber-300/35 bg-amber-950/20 p-4 transition hover:border-amber-200"
+            href={buildTabHref(crmPath, { vista: 'abandoned', q: query })}
+            className="block border border-amber-300/35 bg-amber-950/20 p-3 sm:p-4 transition hover:border-amber-200"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
               Abbandonati Recuperabili
             </p>
-            <p className="mt-1 font-mono text-2xl font-bold text-white">{recoverableCount}</p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{recoverableCount}</p>
             <p className="mt-1 font-mono text-xs text-amber-200">
               {formatEurFromCents(recoverableCents, 'it')} entro 7gg
             </p>
@@ -726,13 +1023,13 @@ export default async function CrmPage({
           </Link>
 
           <Link
-            href={buildTabHref(crmPath, { vista: 'unrecoverable' })}
-            className="block border border-zinc-400/35 bg-zinc-900/45 p-4 transition hover:border-zinc-200"
+            href={buildTabHref(crmPath, { vista: 'unrecoverable', q: query })}
+            className="block border border-zinc-400/35 bg-zinc-900/45 p-3 sm:p-4 transition hover:border-zinc-200"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-zinc-300">
               Checkout Non Recuperabili
             </p>
-            <p className="mt-1 font-mono text-2xl font-bold text-white">{unrecoverableCount}</p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{unrecoverableCount}</p>
             <p className="mt-1 font-mono text-xs text-zinc-300">
               {formatEurFromCents(unrecoverableCents, 'it')} isolati
             </p>
@@ -742,11 +1039,11 @@ export default async function CrmPage({
             </p>
           </Link>
 
-          <div className="border border-white/12 bg-white/[0.025] p-4">
+          <div className="border border-white/12 bg-white/[0.025] p-3 sm:p-4">
             <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
               Scontrino &amp; Resa
             </p>
-            <p className="mt-1 font-mono text-2xl font-bold text-white">
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">
               {formatEurFromCents(avgPaidOrderCents, 'it')}
             </p>
             <p className="mt-1 font-mono text-xs text-white/75">
@@ -757,7 +1054,7 @@ export default async function CrmPage({
             </p>
           </div>
 
-          <div className="border border-white/12 bg-white/[0.025] p-4">
+          <div className="border border-white/12 bg-white/[0.025] p-3 sm:p-4">
             <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
               Canali E-Commerce
             </p>
@@ -769,13 +1066,13 @@ export default async function CrmPage({
           </div>
 
           <Link
-            href={buildTabHref(crmPath, { vista: 'contacts' })}
-            className="block border border-white/15 bg-white/[0.025] p-4 transition hover:border-white/40"
+            href={buildTabHref(crmPath, { vista: 'contacts', q: query })}
+            className="block border border-white/15 bg-white/[0.025] p-3 sm:p-4 transition hover:border-white/40"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
               Anagrafica Contatti
             </p>
-            <p className="mt-1 font-mono text-2xl font-bold text-white">{allContacts.length}</p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{allContacts.length}</p>
             <p className="mt-1 text-xs text-emerald-300">{marketingReady} marketing attivo</p>
             <p className="mt-0.5 text-[11px] text-white/45">
               {repeatGuests} abituali · {checkedIn} check-in
@@ -824,14 +1121,22 @@ export default async function CrmPage({
                   vista: tab.key,
                   channel: tab.key === 'contacts' ? undefined : channelFilter,
                   venue: tab.key === 'contacts' ? undefined : ecomVenueFilter,
+                  q: query,
+                  ord,
                 })}
-                className={`inline-flex h-10 items-center px-4 text-xs font-semibold uppercase tracking-wider transition ${
+                aria-current={active ? 'page' : undefined}
+                className={`inline-flex min-h-[44px] items-center px-4 text-xs font-semibold uppercase tracking-wider transition ${
                   active
                     ? 'bg-[#E8C068] text-[#050505]'
                     : 'border border-white/20 bg-white/[0.03] text-white/80 hover:border-white/45 hover:text-white'
                 }`}
               >
                 {tab.label}
+                {hasQuery && (
+                  <span className="ml-1.5 font-mono normal-case tracking-normal">
+                    · {searchCountByTab(tab.key)} trovati
+                  </span>
+                )}
               </Link>
             );
           })}
@@ -927,8 +1232,9 @@ export default async function CrmPage({
                         channel: channelFilter,
                         venue: ecomVenueFilter,
                         q: query,
+                        ord,
                       })}
-                      className={`inline-flex h-8 items-center px-3 text-xs font-bold transition ${
+                      className={`inline-flex min-h-[44px] items-center px-3 text-xs font-bold transition ${
                         activePill
                           ? 'bg-white text-[#050505]'
                           : 'border border-white/15 bg-white/[0.02] text-white/70 hover:border-white/35 hover:text-white'
@@ -945,7 +1251,7 @@ export default async function CrmPage({
             <section className="border border-white/12 bg-white/[0.02] p-4">
               <form
                 method="get"
-                className="grid gap-3 md:grid-cols-2 xl:grid-cols-[minmax(260px,1.6fr)_minmax(200px,1fr)_minmax(220px,1fr)_auto_auto]"
+                className="grid gap-3 md:grid-cols-2 xl:grid-cols-[minmax(260px,1.6fr)_minmax(180px,1fr)_minmax(200px,1fr)_minmax(170px,0.8fr)_auto_auto]"
               >
                 {vista !== 'ecommerce' && <input type="hidden" name="vista" value={vista} />}
                 {sub !== 'all' && <input type="hidden" name="sub" value={sub} />}
@@ -957,7 +1263,7 @@ export default async function CrmPage({
                     name="q"
                     defaultValue={query}
                     placeholder="Es. NLM-SP, Rossi, +39..., insufficient_funds, Just Me"
-                    className="mt-1 h-10 w-full border border-white/20 bg-black/40 px-3 text-sm text-white outline-none focus:border-[#E8C068]"
+                    className="mt-1 h-11 w-full border border-white/20 bg-black/40 px-3 text-sm text-white outline-none focus:border-[#E8C068]"
                   />
                 </label>
 
@@ -966,10 +1272,10 @@ export default async function CrmPage({
                   <select
                     name="channel"
                     defaultValue={channelFilter}
-                    className="mt-1 h-10 w-full border border-white/20 bg-[#17191c] px-3 text-sm text-white outline-none focus:border-[#E8C068]"
+                    className="mt-1 h-11 w-full border border-white/20 bg-[#17191c] px-3 text-sm text-white outline-none focus:border-[#E8C068]"
                   >
                     <option value="all">Tutto l&apos;e-commerce Nightlife Milan</option>
-                    <option value="single-pass">Storefront Single Pass (/single-pass)</option>
+                    <option value="single-pass">Negozio Single Pass (/single-pass)</option>
                     <option value="venue">Schede Evento, Capodanno &amp; Locali</option>
                   </select>
                 </label>
@@ -979,7 +1285,7 @@ export default async function CrmPage({
                   <select
                     name="venue"
                     defaultValue={ecomVenueFilter}
-                    className="mt-1 h-10 w-full border border-white/20 bg-[#17191c] px-3 text-sm text-white outline-none focus:border-[#E8C068]"
+                    className="mt-1 h-11 w-full border border-white/20 bg-[#17191c] px-3 text-sm text-white outline-none focus:border-[#E8C068]"
                   >
                     <option value="all">Tutti i locali e gli eventi</option>
                     {ecomVenueOptions.map(([vId, vName]) => (
@@ -990,9 +1296,24 @@ export default async function CrmPage({
                   </select>
                 </label>
 
+                <label className="text-xs text-white/60">
+                  Ordina per
+                  <select
+                    name="ord"
+                    defaultValue={ord}
+                    className="mt-1 h-11 w-full border border-white/20 bg-[#17191c] px-3 text-sm text-white outline-none focus:border-[#E8C068]"
+                  >
+                    {CRM_SORT_OPTIONS.map((o) => (
+                      <option key={o.id} value={o.id}>
+                        {o.label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+
                 <button
                   type="submit"
-                  className="mt-auto inline-flex h-10 items-center justify-center gap-2 bg-[#E8C068] px-5 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-[#f2cf7e]"
+                  className="mt-auto inline-flex min-h-[44px] items-center justify-center gap-2 bg-[#E8C068] px-5 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-[#f2cf7e]"
                 >
                   <Search className="h-4 w-4" aria-hidden="true" />
                   Filtra ({filteredEcommerceRows.length})
@@ -1000,16 +1321,22 @@ export default async function CrmPage({
 
                 <Link
                   href={buildTabHref(crmPath, { vista })}
-                  className="mt-auto inline-flex h-10 items-center justify-center border border-white/20 px-4 text-xs font-bold uppercase tracking-wider text-white/75 hover:border-white hover:text-white"
+                  className="mt-auto inline-flex min-h-[44px] items-center justify-center border border-white/20 px-4 text-xs font-bold uppercase tracking-wider text-white/75 hover:border-white hover:text-white"
                 >
                   Azzera
                 </Link>
               </form>
             </section>
 
+            <CrmPager
+              slice={ecomPage}
+              label="Righe"
+              hrefForPage={(page) => listHref({ p: page > 1 ? String(page) : null })}
+            />
+
             {/* Unified Operational E-Commerce Table */}
             <section className="overflow-x-auto border border-white/15">
-              <table className="w-full min-w-[1280px] text-left text-xs">
+              <table className="crm-stack w-full text-left text-xs md:min-w-[1280px]">
                 <thead className="bg-white/[0.04] text-[11px] uppercase tracking-wider text-white/55">
                   <tr>
                     <th className="p-3 font-semibold">Stato / Codice / Data</th>
@@ -1021,7 +1348,7 @@ export default async function CrmPage({
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-white/10">
-                  {filteredEcommerceRows.length === 0 ? (
+                  {ecomPage.rows.length === 0 ? (
                     <tr>
                       <td colSpan={6} className="p-12 text-center text-sm text-white/50">
                         Nessun ordine o carrello presente per i filtri selezionati. Non appena un
@@ -1030,7 +1357,7 @@ export default async function CrmPage({
                       </td>
                     </tr>
                   ) : (
-                    filteredEcommerceRows.map((row) => {
+                    ecomPage.rows.map((row) => {
                       if (row.kind === 'order') {
                         const o = row.order;
                         const guests = computeOrderGuests(o);
@@ -1098,7 +1425,7 @@ export default async function CrmPage({
                         return (
                           <tr key={`ord-${o.id}`} className="hover:bg-white/[0.025]">
                             {/* Col 1: Status & ID */}
-                            <td className="p-3 align-top">
+                            <td className="crm-cell-status p-3 align-top" data-label="Stato e codice">
                               <span
                                 className={`inline-block px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider ${badgeConfig.cls}`}
                               >
@@ -1144,15 +1471,15 @@ export default async function CrmPage({
                             </td>
 
                             {/* Col 2: Customer */}
-                            <td className="p-3 align-top">
+                            <td className="crm-cell-name p-3 align-top">
                               <p className="font-semibold text-white">
                                 {o.customer.fullName}
                                 {o.customer.age ? ` · ${o.customer.age} anni` : ''}
                               </p>
                               {custId && (
                                 <a
-                                  href={`${crmPath}/customer/${custId}#ordine-${o.id}`}
-                                  className="mt-1 inline-flex min-h-[32px] items-center border border-[#E8C068]/70 px-2 text-[12px] font-bold text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]"
+                                  href={customerHref(custId, `ordine-${o.id}`)}
+                                  className="mt-1 inline-flex min-h-[44px] items-center border border-[#E8C068]/70 px-2 text-[12px] font-bold text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]"
                                 >
                                   Scheda cliente 360 →
                                 </a>
@@ -1172,7 +1499,7 @@ export default async function CrmPage({
                             </td>
 
                             {/* Col 3: Channels & Items */}
-                            <td className="max-w-[290px] p-3 align-top">
+                            <td className="max-w-[290px] p-3 align-top" data-label="Canale e prodotti">
                               <div className="mb-1.5 flex flex-wrap gap-1">
                                 {row.channels.map((ch) => (
                                   <span
@@ -1206,7 +1533,7 @@ export default async function CrmPage({
                             </td>
 
                             {/* Col 4: Diagnostic / Attribution / Email Confirmation */}
-                            <td className="max-w-[300px] p-3 align-top space-y-2">
+                            <td className="max-w-[300px] p-3 align-top space-y-2" data-label="Dettaglio">
                               {row.bucket !== 'paid' && row.bucket !== 'refunded' && (
                                 <CrmRowRecoveryStatusBox entry={row.recoveryEntry} />
                               )}
@@ -1293,7 +1620,7 @@ export default async function CrmPage({
                             </td>
 
                             {/* Col 5: Money */}
-                            <td className="whitespace-nowrap p-3 text-right align-top font-mono">
+                            <td className="crm-cell-amount whitespace-nowrap p-3 text-right align-top font-mono" data-label="Importo">
                               <p className="text-sm font-bold text-white">
                                 {formatEurFromCents(o.totalCents, 'it')}
                               </p>
@@ -1309,14 +1636,14 @@ export default async function CrmPage({
                             </td>
 
                             {/* Col 6: Recovery & Admin Actions */}
-                            <td className="p-3 align-top space-y-2">
+                            <td className="crm-cell-actions p-3 align-top space-y-2" data-label="Azioni">
                               <div className="flex flex-wrap items-center gap-1.5">
                                 {waDigits && (
                                   <a
                                     href={`https://wa.me/${waDigits}?text=${encodeURIComponent(waText)}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex h-8 items-center gap-1.5 bg-[#25D366] px-3 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:brightness-105"
+                                    className="inline-flex min-h-[44px] items-center gap-1.5 bg-[#25D366] px-3 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:brightness-105"
                                   >
                                     <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                                     {row.bucket === 'paid' ? 'WhatsApp' : 'Recupera WA'}
@@ -1325,7 +1652,7 @@ export default async function CrmPage({
                                 {realOrderEmail && (
                                   <a
                                     href={`mailto:${realOrderEmail}?subject=${encodeURIComponent(`Ordine ${o.id} - Nightlife Milan`)}`}
-                                    className="inline-flex h-8 items-center gap-1 border border-white/25 bg-white/10 px-2.5 text-[11px] font-bold text-white hover:bg-white/20"
+                                    className="inline-flex min-h-[44px] items-center gap-1 border border-white/25 bg-white/10 px-2.5 text-[11px] font-bold text-white hover:bg-white/20"
                                   >
                                     <Mail className="h-3.5 w-3.5" aria-hidden="true" />
                                     Email
@@ -1351,7 +1678,7 @@ export default async function CrmPage({
                                     <input type="hidden" name="sub" value={sub} />
                                     <button
                                       type="submit"
-                                      className="inline-flex min-h-[34px] w-full items-center justify-center gap-1.5 bg-emerald-400 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-emerald-300"
+                                      className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 bg-emerald-400 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-emerald-300"
                                     >
                                       <CheckCircle2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                                       Conferma lavoro fatto
@@ -1361,7 +1688,7 @@ export default async function CrmPage({
                                     Nessuna notifica viene inviata al cliente finale.
                                   </p>
                                   <details className="border-t border-white/15 pt-1.5">
-                                    <summary className="cursor-pointer select-none text-[11px] font-semibold text-rose-300 hover:text-rose-200">
+                                    <summary className="flex min-h-[44px] cursor-pointer select-none items-center text-[11px] font-semibold text-rose-300 hover:text-rose-200">
                                       ✕ Location ha rifiutato · Rimborsa + Email
                                     </summary>
                                     <form
@@ -1384,18 +1711,18 @@ export default async function CrmPage({
                                         defaultValue={realOrderEmail}
                                         placeholder="Email cliente obbligatoria"
                                         aria-label={`Email cliente per ${o.id}`}
-                                        className="h-8 w-full border border-white/25 bg-black/60 px-2 text-xs text-white"
+                                        className="h-11 w-full border border-white/25 bg-black/60 px-2 text-xs text-white"
                                       />
                                       <input
                                         type="text"
                                         name="reasonNote"
                                         placeholder="Nota interna (facoltativa)"
                                         aria-label={`Nota interna rifiuto per ${o.id}`}
-                                        className="h-8 w-full border border-white/20 bg-black/40 px-2 text-xs text-white"
+                                        className="h-11 w-full border border-white/20 bg-black/40 px-2 text-xs text-white"
                                       />
                                       <button
                                         type="submit"
-                                        className="inline-flex min-h-[34px] w-full items-center justify-center bg-rose-400 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-rose-300"
+                                        className="inline-flex min-h-[44px] w-full items-center justify-center bg-rose-400 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-rose-300"
                                       >
                                         Conferma rifiuto e rimborsa
                                       </button>
@@ -1425,11 +1752,11 @@ export default async function CrmPage({
                                     defaultValue={realOrderEmail}
                                     placeholder="Email cliente"
                                     aria-label={`Email cliente reinvio per ${o.id}`}
-                                    className="h-8 w-full border border-white/25 bg-black/60 px-2 text-xs text-white"
+                                    className="h-11 w-full border border-white/25 bg-black/60 px-2 text-xs text-white"
                                   />
                                   <button
                                     type="submit"
-                                    className="inline-flex min-h-[32px] w-full items-center justify-center bg-rose-400 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-rose-300"
+                                    className="inline-flex min-h-[44px] w-full items-center justify-center bg-rose-400 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-rose-300"
                                   >
                                     Reinvia email rifiuto al cliente
                                   </button>
@@ -1447,7 +1774,7 @@ export default async function CrmPage({
                                     name="whatsappGroupStatus"
                                     defaultValue={o.whatsappGroupStatus}
                                     aria-label="Stato gruppo WhatsApp"
-                                    className="h-7 border border-white/20 bg-[#17191c] px-1.5 text-[11px] text-white"
+                                    className="h-11 border border-white/20 bg-[#17191c] px-1.5 text-[11px] text-white"
                                   >
                                     <option value="scheduled_dec_20">Gruppo 20/12</option>
                                     <option value="invited">Invitato</option>
@@ -1459,11 +1786,11 @@ export default async function CrmPage({
                                     defaultValue={o.whatsappGroupInviteUrl || ''}
                                     placeholder="https://chat.whatsapp.com/..."
                                     aria-label="Link invito gruppo WhatsApp"
-                                    className="h-7 w-32 border border-white/20 bg-black/40 px-2 text-[11px] text-white"
+                                    className="h-11 w-36 border border-white/20 bg-black/40 px-2 text-[11px] text-white"
                                   />
                                   <button
                                     type="submit"
-                                    className="inline-flex h-7 items-center gap-1 bg-white px-2 text-[10px] font-semibold uppercase text-[#050505] hover:bg-emerald-300"
+                                    className="inline-flex min-h-[44px] items-center gap-1 bg-white px-2 text-[10px] font-semibold uppercase text-[#050505] hover:bg-emerald-300"
                                   >
                                     <Users className="h-3 w-3" aria-hidden="true" />
                                     Salva
@@ -1477,7 +1804,7 @@ export default async function CrmPage({
                                   <input type="hidden" name="locale" value={locale} />
                                   <button
                                     type="submit"
-                                    className="inline-flex h-7 items-center gap-1 border border-rose-400/40 bg-rose-950/30 px-2.5 text-[10px] font-bold uppercase tracking-wider text-rose-200 hover:bg-rose-900/50"
+                                    className="inline-flex min-h-[44px] items-center gap-1 border border-rose-400/40 bg-rose-950/30 px-2.5 text-[10px] font-bold uppercase tracking-wider text-rose-200 hover:bg-rose-900/50"
                                   >
                                     <Trash2 className="h-3 w-3" aria-hidden="true" />
                                     Elimina
@@ -1485,7 +1812,7 @@ export default async function CrmPage({
                                 </form>
                               ) : (
                                 <details className="text-[10px] text-white/50">
-                                  <summary className="cursor-pointer select-none hover:text-rose-300">
+                                  <summary className="flex min-h-[44px] cursor-pointer select-none items-center hover:text-rose-300">
                                     Opzioni cancellazione
                                   </summary>
                                   <form
@@ -1499,11 +1826,11 @@ export default async function CrmPage({
                                       name="confirmPaid"
                                       placeholder="Scrivi ELIMINA"
                                       aria-label="Scrivi ELIMINA per confermare"
-                                      className="h-7 w-28 border border-rose-400/40 bg-black/50 px-2 text-[10px] text-white"
+                                      className="h-11 w-28 border border-rose-400/40 bg-black/50 px-2 text-[10px] text-white"
                                     />
                                     <button
                                       type="submit"
-                                      className="h-7 border border-rose-400/50 bg-rose-950/50 px-2 text-[10px] font-bold uppercase text-rose-200 hover:bg-rose-900"
+                                      className="min-h-[44px] border border-rose-400/50 bg-rose-950/50 px-2 text-[10px] font-bold uppercase text-rose-200 hover:bg-rose-900"
                                     >
                                       Conferma
                                     </button>
@@ -1530,10 +1857,15 @@ export default async function CrmPage({
                       const guestName = c.customer?.fullName || '';
                       const waCartText = `${guestName ? `Ciao ${guestName}, ` : 'Ciao, '}abbiamo visto il tuo carrello su Nightlife Milan per ${pkgSummaryShort}. Se hai bisogno di supporto o vuoi completare la prenotazione puoi riprendere da qui: ${cartCheckoutUrl}`;
                       const isUnrecCart = row.bucket === 'unrecoverable_cart';
+                      const cartCustId =
+                        customerIdByCart.get(c.cartSessionId) ||
+                        (c.customer?.email || c.customer?.whatsapp
+                          ? customerIdForContact(c.customer.email || null, c.customer.whatsapp || null, c.cartSessionId)
+                          : '');
 
                       return (
                         <tr key={`cart-${c.cartSessionId}`} className="hover:bg-white/[0.025]">
-                          <td className="p-3 align-top">
+                          <td className="crm-cell-status p-3 align-top" data-label="Stato e codice">
                             <span
                               className={`inline-block px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider ${
                                 isUnrecCart
@@ -1556,13 +1888,21 @@ export default async function CrmPage({
                             </p>
                           </td>
 
-                          <td className="p-3 align-top">
+                          <td className="crm-cell-name p-3 align-top">
                             {c.customer?.fullName || c.customer?.email || c.customer?.whatsapp ? (
                               <>
                                 <p className="font-semibold text-white">
                                   {c.customer.fullName || 'Nome non inserito'}
                                   {c.customer.age ? ` · ${c.customer.age} anni` : ''}
                                 </p>
+                                {cartCustId && (
+                                  <a
+                                    href={customerHref(cartCustId)}
+                                    className="mt-1 inline-flex min-h-[44px] items-center border border-[#E8C068]/70 px-2 text-[12px] font-bold text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]"
+                                  >
+                                    Scheda cliente 360 →
+                                  </a>
+                                )}
                                 {c.customer.whatsapp && (
                                   <p className="mt-0.5 font-mono text-emerald-300">
                                     {c.customer.whatsapp}
@@ -1587,7 +1927,7 @@ export default async function CrmPage({
                             </p>
                           </td>
 
-                          <td className="max-w-[290px] p-3 align-top">
+                          <td className="max-w-[290px] p-3 align-top" data-label="Canale e prodotti">
                             <div className="mb-1.5 flex flex-wrap gap-1">
                               {row.channels.map((ch) => (
                                 <span
@@ -1612,7 +1952,7 @@ export default async function CrmPage({
                             </ul>
                           </td>
 
-                          <td className="max-w-[300px] p-3 align-top space-y-2">
+                          <td className="max-w-[300px] p-3 align-top space-y-2" data-label="Dettaglio">
                             <CrmRowRecoveryStatusBox entry={row.recoveryEntry} />
                             <div className="border border-[#E8C068]/45 bg-[#E8C068]/10 p-2.5 text-amber-100">
                               <p className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase text-[#E8C068]">
@@ -1649,7 +1989,7 @@ export default async function CrmPage({
                             </div>
                           </td>
 
-                          <td className="whitespace-nowrap p-3 text-right align-top font-mono">
+                          <td className="crm-cell-amount whitespace-nowrap p-3 text-right align-top font-mono" data-label="Importo">
                             <p className="text-sm font-bold text-white">
                               {formatEurFromCents(c.totalCents, 'it')}
                             </p>
@@ -1664,14 +2004,14 @@ export default async function CrmPage({
                             )}
                           </td>
 
-                          <td className="p-3 align-top space-y-2">
+                          <td className="crm-cell-actions p-3 align-top space-y-2" data-label="Azioni">
                             <div className="flex flex-wrap items-center gap-1.5">
                               {waDigits ? (
                                 <a
                                   href={`https://wa.me/${waDigits}?text=${encodeURIComponent(waCartText)}`}
                                   target="_blank"
                                   rel="noopener noreferrer"
-                                  className="inline-flex h-8 items-center gap-1.5 bg-[#25D366] px-3 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:brightness-105"
+                                  className="inline-flex min-h-[44px] items-center gap-1.5 bg-[#25D366] px-3 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:brightness-105"
                                 >
                                   <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
                                   Recupera WA
@@ -1684,7 +2024,7 @@ export default async function CrmPage({
                               {c.customer?.email && !isBlockedEmailRecipient(c.customer.email) && (
                                 <a
                                   href={`mailto:${c.customer.email}?subject=${encodeURIComponent('La tua prenotazione su Nightlife Milan')}`}
-                                  className="inline-flex h-8 items-center gap-1 border border-white/25 bg-white/10 px-2.5 text-[11px] font-bold text-white hover:bg-white/20"
+                                  className="inline-flex min-h-[44px] items-center gap-1 border border-white/25 bg-white/10 px-2.5 text-[11px] font-bold text-white hover:bg-white/20"
                                 >
                                   <Mail className="h-3.5 w-3.5" aria-hidden="true" />
                                   Email
@@ -1703,7 +2043,7 @@ export default async function CrmPage({
                               <input type="hidden" name="locale" value={locale} />
                               <button
                                 type="submit"
-                                className="inline-flex h-7 items-center gap-1 border border-rose-400/40 bg-rose-950/30 px-2.5 text-[10px] font-bold uppercase tracking-wider text-rose-200 hover:bg-rose-900/50"
+                                className="inline-flex min-h-[44px] items-center gap-1 border border-rose-400/40 bg-rose-950/30 px-2.5 text-[10px] font-bold uppercase tracking-wider text-rose-200 hover:bg-rose-900/50"
                               >
                                 <Trash2 className="h-3 w-3" aria-hidden="true" />
                                 Elimina Bozza
@@ -1717,6 +2057,14 @@ export default async function CrmPage({
                 </tbody>
               </table>
             </section>
+
+            {ecomPage.pageCount > 1 && (
+              <CrmPager
+                slice={ecomPage}
+                label="Righe"
+                hrefForPage={(page) => listHref({ p: page > 1 ? String(page) : null })}
+              />
+            )}
           </>
         ) : (
           /* Existing Contacts Directory Tab (100% preserved) */
@@ -1724,7 +2072,7 @@ export default async function CrmPage({
             <section className="border border-white/12 bg-white/[0.02] p-4">
               <form
                 method="get"
-                className="grid gap-3 md:grid-cols-2 xl:grid-cols-[minmax(260px,1.5fr)_repeat(4,minmax(150px,1fr))_auto_auto]"
+                className="grid gap-3 md:grid-cols-2 xl:grid-cols-[minmax(240px,1.5fr)_repeat(6,minmax(130px,1fr))_auto_auto]"
               >
                 <input type="hidden" name="vista" value="contacts" />
                 <label className="text-xs text-white/55">
@@ -1733,8 +2081,8 @@ export default async function CrmPage({
                     type="search"
                     name="q"
                     defaultValue={query}
-                    placeholder="Nome, email, telefono, locale"
-                    className="mt-1 h-10 w-full border border-white/15 bg-black/30 px-3 text-sm text-white outline-none focus:border-emerald-300"
+                    placeholder="Nome, email, telefono, evento, ordine"
+                    className="mt-1 h-11 w-full border border-white/15 bg-black/30 px-3 text-sm text-white outline-none focus:border-emerald-300"
                   />
                 </label>
                 <label className="text-xs text-white/55">
@@ -1742,7 +2090,7 @@ export default async function CrmPage({
                   <select
                     name="marketing"
                     defaultValue={emailMarketing}
-                    className="mt-1 h-10 w-full border border-white/15 bg-[#17191c] px-3 text-sm outline-none focus:border-emerald-300"
+                    className="mt-1 h-11 w-full border border-white/15 bg-[#17191c] px-3 text-sm outline-none focus:border-emerald-300"
                   >
                     <option value="all">Tutti</option>
                     <option value="opted_in">Marketing consentito</option>
@@ -1755,7 +2103,7 @@ export default async function CrmPage({
                   <select
                     name="cvenue"
                     defaultValue={contactVenue}
-                    className="mt-1 h-10 w-full border border-white/15 bg-[#17191c] px-3 text-sm outline-none focus:border-emerald-300"
+                    className="mt-1 h-11 w-full border border-white/15 bg-[#17191c] px-3 text-sm outline-none focus:border-emerald-300"
                   >
                     <option value="all">Tutti i locali</option>
                     {options.venues.map((option) => (
@@ -1770,7 +2118,7 @@ export default async function CrmPage({
                   <select
                     name="language"
                     defaultValue={eventLocale}
-                    className="mt-1 h-10 w-full border border-white/15 bg-[#17191c] px-3 text-sm outline-none focus:border-emerald-300"
+                    className="mt-1 h-11 w-full border border-white/15 bg-[#17191c] px-3 text-sm outline-none focus:border-emerald-300"
                   >
                     <option value="all">Tutte le lingue</option>
                     {options.locales.map((option) => (
@@ -1785,7 +2133,7 @@ export default async function CrmPage({
                   <select
                     name="segment"
                     defaultValue={segment}
-                    className="mt-1 h-10 w-full border border-white/15 bg-[#17191c] px-3 text-sm outline-none focus:border-emerald-300"
+                    className="mt-1 h-11 w-full border border-white/15 bg-[#17191c] px-3 text-sm outline-none focus:border-emerald-300"
                   >
                     <option value="all">Tutti</option>
                     <option value="repeat">Clienti abituali</option>
@@ -1793,16 +2141,41 @@ export default async function CrmPage({
                     <option value="checked_in">Con check-in</option>
                   </select>
                 </label>
+                <label className="text-xs text-white/55">
+                  Livello VIP
+                  <select
+                    name="vip"
+                    defaultValue={vipFilter}
+                    className="mt-1 h-11 w-full border border-white/15 bg-[#17191c] px-3 text-sm outline-none focus:border-emerald-300"
+                  >
+                    <option value="all">Tutti</option>
+                    <option value="vip">VIP e VVIP</option>
+                    <option value="vvip">Solo VVIP</option>
+                    <option value="none">Non VIP</option>
+                  </select>
+                </label>
+                <label className="text-xs text-white/55">
+                  Ordina per
+                  <select
+                    name="ord"
+                    defaultValue={ord === 'evento' ? 'recenti' : ord}
+                    className="mt-1 h-11 w-full border border-white/15 bg-[#17191c] px-3 text-sm outline-none focus:border-emerald-300"
+                  >
+                    <option value="recenti">Ultimo evento</option>
+                    <option value="nome">Nome (A-Z)</option>
+                    <option value="importo">Più biglietti</option>
+                  </select>
+                </label>
                 <button
                   type="submit"
-                  className="mt-auto inline-flex h-10 items-center justify-center gap-2 border border-emerald-300/50 px-4 text-sm text-emerald-200 hover:bg-emerald-300/10"
+                  className="mt-auto inline-flex min-h-[44px] items-center justify-center gap-2 border border-emerald-300/50 px-4 text-sm text-emerald-200 hover:bg-emerald-300/10"
                 >
                   <Search className="h-4 w-4" aria-hidden="true" />
                   Filtra
                 </button>
                 <Link
                   href={`${crmPath}?vista=contacts`}
-                  className="mt-auto inline-flex h-10 items-center justify-center px-3 text-sm text-white/60 hover:text-white"
+                  className="mt-auto inline-flex min-h-[44px] items-center justify-center px-3 text-sm text-white/60 hover:text-white"
                 >
                   Azzera
                 </Link>
@@ -1811,14 +2184,14 @@ export default async function CrmPage({
 
             <div className="flex flex-col gap-3 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
               <span>
-                {contacts.length} contatti (ultima sincronizzazione Eventbrite:{' '}
-                {lastSync ? formatDate(lastSync.completedAt) : 'mai'})
+                {contacts.length} contatti{contactsPage.pageCount > 1 ? ` (mostrati ${contactsPage.from}-${contactsPage.to})` : ''} · ultima sincronizzazione Eventbrite:{' '}
+                {lastSync ? formatDate(lastSync.completedAt) : 'mai'}
               </span>
               <div className="flex flex-wrap items-center gap-4">
                 <span>I dati personali non vengono inclusi negli analytics pubblici.</span>
                 <a
                   href={contactsExportHref}
-                  className="inline-flex h-9 items-center gap-2 border border-white/20 px-3 text-white/80 hover:border-emerald-300/50 hover:text-emerald-200"
+                  className="inline-flex min-h-[44px] items-center gap-2 border border-white/20 px-3 text-white/80 hover:border-emerald-300/50 hover:text-emerald-200"
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />
                   Esporta contatti con consenso
@@ -1827,7 +2200,7 @@ export default async function CrmPage({
             </div>
 
             <section className="overflow-x-auto border-y border-white/10">
-              <table className="w-full min-w-[1120px] text-left text-sm">
+              <table className="crm-stack w-full text-left text-sm md:min-w-[1120px]">
                 <thead className="bg-white/[0.03] text-[11px] uppercase text-white/45">
                   <tr>
                     <th className="px-3 py-3 font-medium">Cliente</th>
@@ -1841,22 +2214,31 @@ export default async function CrmPage({
                   </tr>
                 </thead>
                 <tbody>
-                  {contacts.length === 0 ? (
+                  {contactsPage.rows.length === 0 ? (
                     <tr>
                       <td colSpan={8} className="px-3 py-12 text-center text-white/45">
                         Nessun contatto corrisponde ai filtri.
                       </td>
                     </tr>
                   ) : (
-                    contacts.map((contact) => {
+                    contactsPage.rows.map((contact) => {
                       const permission = permissionLabels[contact.emailMarketing.status];
+                      const contact360Id = customerIdOfContact(contact);
+                      const contactVip = vipLevelForCustomerId(contact360Id);
                       return (
                         <tr
                           key={contact.id}
                           className="border-t border-white/[0.06] hover:bg-white/[0.025]"
                         >
-                          <td className="px-3 py-3">
-                            <div className="font-medium text-white">{contact.name}</div>
+                          <td className="crm-cell-name px-3 py-3">
+                            <div className="flex flex-wrap items-center gap-2 font-medium text-white">
+                              {contact.name}
+                              {contactVip !== 'none' && (
+                                <span className={`px-1.5 py-0.5 text-[10px] font-semibold ${VIP_BADGE_CLASS[contactVip]}`}>
+                                  {CRM_VIP_LABELS[contactVip]}
+                                </span>
+                              )}
+                            </div>
                             <div className="mt-0.5 text-xs text-white/50">
                               {contact.email || 'Email non disponibile'}
                             </div>
@@ -1864,7 +2246,7 @@ export default async function CrmPage({
                               <div className="text-xs text-white/40">{contact.phone}</div>
                             )}
                           </td>
-                          <td className="px-3 py-3">
+                          <td className="crm-cell-status px-3 py-3" data-label="Contattabilità">
                             <span className="inline-flex items-center gap-2 text-xs text-white/75">
                               <span
                                 className={`h-2 w-2 ${permission.color}`}
@@ -1873,43 +2255,43 @@ export default async function CrmPage({
                               {permission.label}
                             </span>
                           </td>
-                          <td className="px-3 py-3 text-white/70">
+                          <td className="px-3 py-3 text-white/70" data-label="Ultimo evento">
                             {formatDate(contact.stats.lastEventAt)}
                           </td>
-                          <td className="px-3 py-3 text-right tabular-nums">
+                          <td className="px-3 py-3 text-right tabular-nums" data-label="Eventi">
                             {contact.stats.events}
                           </td>
-                          <td className="px-3 py-3 text-right tabular-nums">
+                          <td className="crm-cell-amount px-3 py-3 text-right tabular-nums" data-label="Biglietti">
                             {contact.stats.tickets}
                           </td>
-                          <td className="max-w-[240px] px-3 py-3 text-xs text-white/60">
+                          <td className="max-w-[240px] px-3 py-3 text-xs text-white/60" data-label="Locali">
                             {contact.stats.venues.join(', ') || '-'}
                           </td>
-                          <td className="px-3 py-3 text-xs uppercase text-white/60">
+                          <td className="px-3 py-3 text-xs uppercase text-white/60" data-label="Lingue">
                             {contact.stats.locales.join(', ') || '-'}
                           </td>
-                          <td className="px-3 py-3">
+                          <td className="crm-cell-actions px-3 py-3" data-label="Azioni">
                             <div className="flex justify-end gap-1">
                               {contact.email && contact.emailMarketing.status === 'opted_in' && (
                                 <a
                                   href={`mailto:${contact.email}`}
                                   title="Scrivi una email"
-                                  className="grid h-8 w-8 place-items-center border border-white/15 text-white/65 hover:border-emerald-300/50 hover:text-emerald-200"
+                                  className="grid h-11 w-11 place-items-center border border-white/15 text-white/65 hover:border-emerald-300/50 hover:text-emerald-200"
                                 >
                                   <Mail className="h-4 w-4" aria-hidden="true" />
                                 </a>
                               )}
                               <a
-                                href={`${crmPath}/customer/${customerIdForIdentity(contact.email, contact.phone, contact.id)}`}
+                                href={customerHref(contact360Id)}
                                 title="Apri scheda cliente 360"
-                                className="inline-flex h-8 items-center border border-[#E8C068]/70 px-2 text-[11px] font-bold text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]"
+                                className="inline-flex min-h-[44px] items-center border border-[#E8C068]/70 px-2 text-[11px] font-bold text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]"
                               >
                                 360°
                               </a>
                               <Link
-                                href={`${crmPath}/contact/${contact.id}`}
+                                href={`${crmPath}/contact/${contact.id}?back=${encodeURIComponent(currentListHref)}`}
                                 title="Storico Eventbrite"
-                                className="grid h-8 w-8 place-items-center border border-white/15 text-white/65 hover:border-white/35 hover:text-white"
+                                className="grid h-11 w-11 place-items-center border border-white/15 text-white/65 hover:border-white/35 hover:text-white"
                               >
                                 <Eye className="h-4 w-4" aria-hidden="true" />
                               </Link>
@@ -1922,8 +2304,16 @@ export default async function CrmPage({
                 </tbody>
               </table>
             </section>
+
+            <CrmPager
+              slice={contactsPage}
+              label="Contatti"
+              hrefForPage={(page) => listHref({ p: page > 1 ? String(page) : null })}
+            />
           </>
         )}
+
+        {hasQuery && fulfillmentBoard}
 
         <footer className="flex flex-col gap-2 border-t border-white/10 pt-5 text-xs text-white/45 md:flex-row md:items-center md:justify-between">
           <span className="inline-flex items-center gap-2">
