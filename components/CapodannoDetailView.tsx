@@ -34,6 +34,7 @@ import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import SuperGListinoSection from '@/components/SuperGListinoSection';
 import { localePrefix } from '@/lib/i18n/locales';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
+import { getCapodannoLastTables, getLastTablesNyeLabel35 } from '@/lib/capodanno/lastTablesNye35';
 import {
   CAPODANNO_EVENTS,
   getCapodannoEventBySlug,
@@ -117,6 +118,8 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const isClosedForNye = Boolean(event.closedForNye || localized.closedForNye);
   const isSoldOutForNye = Boolean(event.soldOutForNye || localized.soldOutForNye);
   const isUnavailableForNye = isClosedForNye || isSoldOutForNye;
+  const lastTablesForNye = isUnavailableForNye ? undefined : getCapodannoLastTables(event.slug);
+  const lastTablesLabel = lastTablesForNye ? getLastTablesNyeLabel35(locale, lastTablesForNye) : '';
   const multiOfferPrices = isPartyOnly ? partyOfferPrices : localized.offerPricesEur;
   const alternativeSlugList =
     localized.alternativeSlugs && localized.alternativeSlugs.length > 0
@@ -365,12 +368,21 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                   <span className="border border-[#F6F1E7]/30 bg-[#050505] px-3 py-1 text-xs font-semibold text-[#F6F1E7]">
                     {event.city} ({event.province})
                   </span>
-                  {!isPartyOnly && !isUnavailableForNye && event.priceFromEur > 0 && (
+                  {!isPartyOnly && !isUnavailableForNye && event.priceFromEur > 0 && !lastTablesForNye && (
                     <span
                       className="bg-[#25D366] px-3 py-1 text-xs font-extrabold uppercase text-[#050505]"
                       data-almost-sold-out-badge
                     >
                       {scarcity.almostSoldOutBadge}
+                    </span>
+                  )}
+                  {lastTablesForNye && (
+                    <span
+                      className="bg-[#25D366] px-3 py-1 text-xs font-extrabold uppercase text-[#050505]"
+                      data-almost-sold-out-badge
+                      data-last-tables-nye={lastTablesForNye}
+                    >
+                      {lastTablesLabel}
                     </span>
                   )}
                   {isUnavailableForNye && (
@@ -680,7 +692,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                     className="border-l-2 border-[#050505] bg-[#F6F1E7] py-1 pl-4 text-[#050505]"
                   >
                     <p className="text-sm font-extrabold uppercase tracking-wide text-[#050505]">
-                      {scarcity.urgencyAlertTitle}
+                      {lastTablesForNye ? lastTablesLabel : scarcity.urgencyAlertTitle}
                     </p>
                     <p className="mt-1 max-w-[60ch] text-sm leading-relaxed text-[#24201B]">
                       {scarcity.urgencyAlertBody}
