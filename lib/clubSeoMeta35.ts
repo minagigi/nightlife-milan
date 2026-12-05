@@ -408,6 +408,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-the-roof-milano': 'The Roof Milano',
   'v-terrazza-aperol-milano': 'Terrazza Aperol Milano',
   'v-terrazza-gallia-milano': 'Terrazza Gallia Milano',
+  'v-the-dome-milano': 'The Dome Milano',
   'v-ristorante-torre-milano': 'Ristorante Torre Milano',
   'v-innocenti-evasioni-terrazza-triennale': 'Terrazza Triennale Milano',
   'v-setai-bergamo': 'Setai Club Bergamo',
@@ -578,6 +579,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-terrazza-gallia-milano': {
     en: 'Terrazza Gallia Milan: 7th Floor Luxury Bar & Restaurant',
     it: 'Terrazza Gallia Milano: 7° Piano Cocktail Bar e Ristorante',
+  },
+  'v-the-dome-milano': {
+    en: 'The Dome Milan: 7th Floor Rooftop Facing the Duomo Spires',
+    it: 'The Dome Milano: Rooftop al 7° Piano Fronte Duomo',
   },
   'v-ristorante-torre-milano': {
     en: 'Ristorante Torre Milan: Fondazione Prada Panoramic Dining',

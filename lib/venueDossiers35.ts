@@ -1091,6 +1091,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-the-roof-milano': 'the-roof-milano',
   'v-terrazza-aperol-milano': 'terrazza-aperol-milano',
   'v-terrazza-gallia-milano': 'terrazza-gallia-milano',
+  'v-the-dome-milano': 'the-dome-milano',
   'v-ristorante-torre-milano': 'ristorante-torre-milano',
   'v-innocenti-evasioni-terrazza-triennale': 'innocenti-evasioni-terrazza-triennale',
   'v-philipps': 'philipps-milano',

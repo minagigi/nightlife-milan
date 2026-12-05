@@ -819,7 +819,7 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/terrazza-gallia-04.webp": "4e0e0c2c13737363",
   "/images/seo-events/master/terrazza-gallia-milano.webp": "0000072e0c0ceccc",
   "/images/seo-events/master/the-beach-milano.webp": "3c800e5810b7b727",
-  "/images/seo-events/master/the-dome-milano.webp": "e1e1e1e7c7c3c3c3",
+  "/images/seo-events/master/the-dome-milano.webp": "6064646c4f5f1d0b",
   "/images/seo-events/master/the-roof-milano.webp": "3c7979674c60a1e1",
   "/images/seo-events/master/tiky-01.webp": "0001153313575373",
   "/images/seo-events/master/tiky-02.webp": "3032242c06070f07",

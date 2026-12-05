@@ -10934,34 +10934,36 @@
     "mode": "wave0_verified_flow_4x5"
   },
   "the-dome-milano": {
-    "club": "gate",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\gate\\architecture-industrielle-et-colonnes-led-au-gate-milan.webp",
-    "raw_sha256": "9df750ff02d60791dbbbff2bbae9e21628c7c3dc32adbe633f0387532cabae20",
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_tende.jpg",
+    "raw_sha256": "2c741c4e19e538b543bbc43ed8922abc34999f451a9fe313a59b24af45b1e34e",
     "raw_size": [
-      1600,
-      1600
+      1800,
+      1200
     ],
     "centering": [
-      0.3,
+      0.62,
       0.5
     ],
-    "arch_sim": 0.981,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_tende.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/tende-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
   },
   "the-dome-milano.webp": {
-    "club": "gate",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\gate\\architecture-industrielle-et-colonnes-led-au-gate-milan.webp",
-    "raw_sha256": "9df750ff02d60791dbbbff2bbae9e21628c7c3dc32adbe633f0387532cabae20",
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_tende.jpg",
+    "raw_sha256": "2c741c4e19e538b543bbc43ed8922abc34999f451a9fe313a59b24af45b1e34e",
     "raw_size": [
-      1600,
-      1600
+      1800,
+      1200
     ],
     "centering": [
-      0.3,
+      0.62,
       0.5
     ],
-    "arch_sim": 0.981,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_tende.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/tende-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
   },
   "the-roof-milano": {
     "club": "gate",
@@ -15206,5 +15208,197 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-signorvino-foto-20261203\\pre\\signorvino-navigli-04.jpg",
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.806
+  },
+  "the-dome-milano-01": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_terrazza.jpg",
+    "raw_sha256": "0fa6e08a04d9afd039654a76dc17b3ed0ba2aaaf03e69a0c0c3a527ff33d3a9e",
+    "raw_size": [
+      1800,
+      1200
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_terrazza.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/terrazza-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-01.webp": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_terrazza.jpg",
+    "raw_sha256": "0fa6e08a04d9afd039654a76dc17b3ed0ba2aaaf03e69a0c0c3a527ff33d3a9e",
+    "raw_size": [
+      1800,
+      1200
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_terrazza.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/terrazza-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-02": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_cena-terrazza.jpg",
+    "raw_sha256": "bf35cf1df83e8022adb03df32ffb7bfd30f0495f1f2f51bc75b1c9642f2e9ec4",
+    "raw_size": [
+      1440,
+      960
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_cena-terrazza.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/cena-terrazza-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-02.webp": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_cena-terrazza.jpg",
+    "raw_sha256": "bf35cf1df83e8022adb03df32ffb7bfd30f0495f1f2f51bc75b1c9642f2e9ec4",
+    "raw_size": [
+      1440,
+      960
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_cena-terrazza.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/cena-terrazza-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-03": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_giardino.jpg",
+    "raw_sha256": "6d038762ca4c6830a93a0e8cc93dbc422d7bb9d27d4ce7bcc3fb6d26e26028ba",
+    "raw_size": [
+      1800,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_giardino.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/giardino-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-03.webp": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_giardino.jpg",
+    "raw_sha256": "6d038762ca4c6830a93a0e8cc93dbc422d7bb9d27d4ce7bcc3fb6d26e26028ba",
+    "raw_size": [
+      1800,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_giardino.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/giardino-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-04": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_bar-notte.jpg",
+    "raw_sha256": "4d58afe6de18c46f135c6815daccf4744d22d2cdf984edbd0f2beeaf9b9ad91f",
+    "raw_size": [
+      1800,
+      1200
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_bar-notte.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/bar-notte-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-04.webp": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_bar-notte.jpg",
+    "raw_sha256": "4d58afe6de18c46f135c6815daccf4744d22d2cdf984edbd0f2beeaf9b9ad91f",
+    "raw_size": [
+      1800,
+      1200
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_bar-notte.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/bar-notte-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-05": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_prive.jpg",
+    "raw_sha256": "a9ea345405ed66200a16548821030a6a3ae3376b6e8ae0772b067f26c330ea30",
+    "raw_size": [
+      1440,
+      960
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_prive.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/prive-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-05.webp": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_prive.jpg",
+    "raw_sha256": "a9ea345405ed66200a16548821030a6a3ae3376b6e8ae0772b067f26c330ea30",
+    "raw_size": [
+      1440,
+      960
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_prive.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/prive-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-card": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_tende.jpg",
+    "raw_sha256": "2c741c4e19e538b543bbc43ed8922abc34999f451a9fe313a59b24af45b1e34e",
+    "raw_size": [
+      1800,
+      1200
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_tende.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/tende-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
+  },
+  "the-dome-milano-card.webp": {
+    "club": "the-dome-milano",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\thedomemilano-com_tende.jpg",
+    "raw_sha256": "2c741c4e19e538b543bbc43ed8922abc34999f451a9fe313a59b24af45b1e34e",
+    "raw_size": [
+      1800,
+      1200
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-dome-milano\\preframes\\pre_tende.jpg",
+    "source_url": "https://www.thedomemilano.com/assets/img/tende-1800.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_official_photo_20261205"
   }
 }

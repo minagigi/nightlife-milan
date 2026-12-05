@@ -577,6 +577,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'beach-garden': ['beach-garden-01', 'beach-garden-02', 'beach-garden-03', 'beach-garden-04'],
   'mood-live': ['mood-live-garden-01', 'mood-live-garden-02', 'mood-live-garden-03', 'mood-live-garden-04'],
   'terrazza-gallia': ['terrazza-gallia-01', 'terrazza-gallia-02', 'terrazza-gallia-03', 'terrazza-gallia-04'],
+  'the-dome-milano': ['the-dome-milano-01', 'the-dome-milano-02', 'the-dome-milano-03', 'the-dome-milano-04'],
   'the-beach-milano': ['the-beach-milano-01', 'the-beach-milano-02', 'the-beach-milano-03', 'the-beach-milano-04'],
   'zelig-cabaret': ['zelig-cabaret-01', 'zelig-cabaret-02', 'zelig-cabaret-03', 'zelig-cabaret-04'],
   'philipps': ['philipps-milano-01', 'philipps-milano-02', 'philipps-milano-03', 'philipps-milano-04'],
@@ -722,6 +723,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('beach-garden') || s.includes('beach garden') || s.includes('le-jardin') || s.includes('le jardin')) return VENUE_MASTER_KEYS['beach-garden'];
   if (s.includes('mood-live') || s.includes('mood live') || s.includes('garden-club') || s.includes('garden club')) return VENUE_MASTER_KEYS['mood-live'];
   if (s.includes('terrazza-gallia') || s.includes('gallia')) return VENUE_MASTER_KEYS['terrazza-gallia'];
+  if (s.includes('the-dome') || s.includes('the dome')) return VENUE_MASTER_KEYS['the-dome-milano'];
   if (s.includes('the-beach') || s.includes('the beach')) return VENUE_MASTER_KEYS['the-beach-milano'];
   if (s.includes('zelig')) return VENUE_MASTER_KEYS['zelig-cabaret'];
   if (s.includes('fabrique')) return VENUE_MASTER_KEYS['fabrique'];
