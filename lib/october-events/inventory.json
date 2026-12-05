@@ -47690,7 +47690,7 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
       "affiliateStatus": "unavailable",
-      "officialName": "Christmas Day Rooftop Lunch · 5-Course Menu",
+      "officialName": "Christmas in the Sky · Christmas Day Rooftop Lunch",
       "shortName": "Christmas Day Lunch",
       "startISO": "2026-12-25T12:30:00+01:00",
       "startTimeKnown": true,
@@ -47713,7 +47713,7 @@
         "src": "/images/events/christmas-2026-posters/natale-voya-rooftop-milano-2026.webp",
         "width": 1080,
         "height": 1350,
-        "alt": "Christmas Day Rooftop Lunch · Voya Rooftop Milano · 25 December 2026",
+        "alt": "Christmas in the Sky · Christmas Day lunch at Voya Rooftop Milano · 25 December 2026",
         "bytes": 249456,
         "sha256": "4743c53f17ddde7500aa76d4201100ecef732044da659c6f9b6e17cd2ee1a22b"
       },
@@ -47725,16 +47725,16 @@
       "performers": [],
       "offers": [
         {
-          "name": "Christmas Day Lunch · 5-Course Menu (1 bottle of wine every 4 guests, water & coffee)",
+          "name": "Christmas in the Sky · Christmas Day Lunch · 5-Course Menu (1 bottle of wine every 4 guests, water & coffee)",
           "price": 100,
           "category": "ticket",
           "availability": "available",
           "url": null
         }
       ],
-      "provenance": "https://voyarooftop.com/ · official venue communication COMUNICATI & FLYER 2026-12-05: Christmas Day lunch at Voya Rooftop on 25 December 2026, lunch starts 12:30 (Europe/Rome), booking mandatory, official 5-course menu at 100€ per person (Mondeghili with parmesan sauce, pumpkin and porcini flan with pecorino fondue, Plin Voya with roast sauce and toasted hazelnuts, beef fillet with spinach and truffle potato cream, chocolate-pistachio-raspberry symphony) with 1 bottle of wine every 4 guests, water and coffee, Christmas decorations on the 20th floor (85m) · checked 2026-12-05T17:02:23.000Z",
+      "provenance": "https://voyarooftop.com/ · official venue communication COMUNICATI & FLYER 2026-12-05: Christmas Day lunch at Voya Rooftop on 25 December 2026, lunch starts 12:30 (Europe/Rome), booking mandatory, official 5-course menu at 100€ per person (Mondeghili with parmesan sauce, pumpkin and porcini flan with pecorino fondue, Plin Voya with roast sauce and toasted hazelnuts, beef fillet with spinach and truffle potato cream, chocolate-pistachio-raspberry symphony) with 1 bottle of wine every 4 guests, water and coffee, Christmas decorations on the 20th floor (85m) · checked 2026-12-05T17:12:36.000Z · official venue communication COMUNICATI & FLYER 2026-12-05T17:12:36Z: the Christmas Day format is officially named \"Christmas in the Sky\" (Voya Rooftop, 25 December, from 12:30 onwards)",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-05T17:02:23.000Z"
+      "commercialCheckedAt": "2026-12-05T17:12:36.000Z"
     },
     {
       "id": "bobino-20261225",

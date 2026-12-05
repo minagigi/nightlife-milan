@@ -136,6 +136,13 @@ export function resolveChristmasVoyaSlug(slug: string): boolean {
 }
 
 const VOYA_ADDR = 'Viale Achille Papa 30, Torre World Join Center (20° Piano · 85m), 20149 Milano';
+
+/**
+ * Nome ufficiale del format comunicato dal locale in COMUNICATI & FLYER (2026-12-05T17:12:36Z):
+ * «CHRISTMAS IN THE SKY — Voya Rooftop | Dalle ore 12:30» (25 dicembre 2026).
+ * Resta invariato in tutte le 35 lingue perché è un marchio del locale, non testo traducibile.
+ */
+const CHRISTMAS_FORMAT_NAME = 'Christmas in the Sky';
 const VOYA_NYE_PRICE_LINK = (loc: string) => capodannoEventPath('capodanno-voya-rooftop-milano', loc);
 
 type ShortChristmasPack = {
@@ -187,11 +194,11 @@ function getData35(): Record<LocaleCode, ShortChristmasPack> {
     metaDescription:
       'Festeggia il 25 Dicembre 2026 al Voya Rooftop Milano (20° piano, 85m): menu ufficiale di Natale 5 portate con vini, acqua e caffè a 100€. Prenota 24/7 su WhatsApp.',
     title: 'Natale 2026 al Voya Rooftop Milano: Menu Ufficiale a 100€ (25 Dicembre)',
-    subtitle: `Voya Rooftop Milano · ${VOYA_ADDR} · 25 Dicembre 2026 · Allestimento Natalizio`,
+    subtitle: `${CHRISTMAS_FORMAT_NAME} · Voya Rooftop Milano · ${VOYA_ADDR} · 25 Dicembre 2026 · Allestimento Natalizio`,
     dateBadge: '25 Dicembre 2026 · Natale',
     priceBadge: '100€ Menu Ufficiale Completo',
     description:
-      'Celebra il 25 Dicembre 2026 sul rooftop più alto di Milano, al 20° piano a 85 metri di altezza con vista panoramica sullo skyline. Voya Rooftop accoglie gli ospiti in un ambiente con allestimento natalizio dedicato: il pranzo di Natale inizia alle ore 12:30 (prenotazione obbligatoria) con un percorso gastronomico di 5 portate firmato dalla cucina Voya a 100€ a persona (1 bottiglia di vino ogni 4 ospiti, acqua e caffè inclusi).',
+      '«Christmas in the Sky» è il format ufficiale del pranzo di Natale del Voya Rooftop: il 25 Dicembre 2026 si festeggia sopra i tetti di Milano, al 20° piano a 85 metri di altezza con vista panoramica sullo skyline. Voya Rooftop accoglie gli ospiti in un ambiente con allestimento natalizio dedicato: si parte dalle ore 12:30 (prenotazione obbligatoria) con un percorso gastronomico di 5 portate della tradizione firmato dalla cucina Voya a 100€ a persona (1 bottiglia di vino ogni 4 ospiti, acqua e caffè inclusi).',
     scheduleLabel: 'Turni e Orari',
     scheduleValue: '25 Dicembre 2026 · Inizio pranzo ore 12:30 (Europe/Rome) · Prenotazione obbligatoria · Conferma immediata con il Concierge WhatsApp +39 351 912 7047 (risposta 24/24, 7 su 7)',
     dressCodeLabel: 'Atmosfera & Dress Code',
@@ -231,6 +238,10 @@ function getData35(): Record<LocaleCode, ShortChristmasPack> {
     faqHeading: 'Domande Frequenti · Natale 2026 Voya Rooftop Milano',
     faqs: [
       {
+        q: 'Come si chiama il format di Natale del Voya Rooftop Milano e cosa prevede?',
+        a: 'Il format ufficiale si chiama «Christmas in the Sky»: il pranzo di Natale del 25 dicembre 2026 al 20° piano del Voya Rooftop (85m), dalle ore 12:30, con menu ufficiale di 5 portate della tradizione a 100€ a persona, 1 bottiglia di vino ogni 4 ospiti, acqua e caffè inclusi. Prenotazione obbligatoria con il Concierge WhatsApp +39 351 912 7047.',
+      },
+      {
         q: 'A che ora inizia il pranzo di Natale del 25 dicembre 2026 al Voya Rooftop Milano?',
         a: 'Il pranzo di Natale inizia alle ore 12:30 (fuso Europe/Rome) di venerdì 25 dicembre 2026 al 20° piano del Voya Rooftop, in Viale Achille Papa 30. La prenotazione è obbligatoria e si conferma 24/24, 7 su 7 con il Concierge WhatsApp +39 351 912 7047.',
       },
@@ -253,11 +264,11 @@ function getData35(): Record<LocaleCode, ShortChristmasPack> {
     metaDescription:
       'Celebrate December 25, 2026 at Voya Rooftop Milan (20th floor, 85m): official 5-course Christmas menu with wine every 4 guests, water & coffee for €100. 24/7 WhatsApp booking.',
     title: 'Christmas 2026 at Voya Rooftop Milan: Official Menu €100 (December 25)',
-    subtitle: `Voya Rooftop Milan · ${VOYA_ADDR} · December 25, 2026 · Christmas Decorations`,
+    subtitle: `${CHRISTMAS_FORMAT_NAME} · Voya Rooftop Milan · ${VOYA_ADDR} · December 25, 2026 · Christmas Decorations`,
     dateBadge: 'December 25, 2026 · Christmas',
     priceBadge: '€100 Official Full Menu',
     description:
-      'Celebrate Christmas Day on December 25, 2026 at the highest rooftop in Milan (20th floor, 85m altitude) surrounded by full Christmas decorations and panoramic skyline views. Christmas lunch starts at 12:30 (booking mandatory) and Voya Rooftop presents its curated five-course Christmas Menu at €100 per person, including one bottle of wine per 4 guests, water, and coffee.',
+      '“Christmas in the Sky” is the official Christmas Day format of Voya Rooftop: on December 25, 2026 you celebrate above the rooftops of Milan, on the 20th floor at 85m, surrounded by full Christmas decorations and panoramic skyline views. Christmas lunch runs from 12:30 onwards (booking mandatory) and Voya Rooftop presents its curated five-course menu of Italian festive classics at €100 per person, including one bottle of wine per 4 guests, water, and coffee.',
     scheduleLabel: 'Seatings & Hours',
     scheduleValue: 'December 25, 2026 · Lunch starts at 12:30 (Europe/Rome) · Booking mandatory · Instant confirmation via 24/7 WhatsApp Concierge +39 351 912 7047',
     dressCodeLabel: 'Setting & Dress Code',
@@ -301,6 +312,10 @@ function getData35(): Record<LocaleCode, ShortChristmasPack> {
         a: 'The official confirmed price for December 25, 2026 is €100 per person, covering the complete 5-course festive menu plus one bottle of wine per 4 guests, water, and coffee.',
       },
       {
+        q: 'What is the name of the Christmas format at Voya Rooftop Milan and what does it include?',
+        a: 'The official format is called “Christmas in the Sky”: Christmas Day lunch on December 25, 2026 on the 20th floor of Voya Rooftop (85m), from 12:30 onwards, with the official five-course menu of Italian festive classics at €100 per person, one bottle of wine per 4 guests, water and coffee included. Booking is mandatory via the WhatsApp Concierge +39 351 912 7047.',
+      },
+      {
         q: 'What time does Christmas lunch start on December 25, 2026 at Voya Rooftop Milan?',
         a: 'Christmas lunch starts at 12:30 (Europe/Rome) on Friday, December 25, 2026 on the 20th floor of Voya Rooftop, Viale Achille Papa 30. Booking is mandatory and is confirmed 24/7 through the WhatsApp Concierge +39 351 912 7047.',
       },
@@ -319,7 +334,7 @@ function getData35(): Record<LocaleCode, ShortChristmasPack> {
     metaDescription:
       'Celebra el 25 de diciembre de 2026 en Voya Rooftop Milán (planta 20, 85m): menú oficial de Navidad de 5 platos con vino, agua y café por 100€. Reserva 24/7 por WhatsApp.',
     title: 'Navidad 2026 en Voya Rooftop Milán: Menú Oficial 100€ (25 Diciembre)',
-    subtitle: `Voya Rooftop Milán · ${VOYA_ADDR} · 25 de diciembre de 2026 · Decoración Navideña`,
+    subtitle: `${CHRISTMAS_FORMAT_NAME} · Voya Rooftop Milán · ${VOYA_ADDR} · 25 de diciembre de 2026 · Decoración Navideña`,
     dateBadge: '25 Diciembre 2026 · Navidad',
     priceBadge: '100€ Menú Oficial Completo',
     description:
@@ -370,7 +385,7 @@ function getData35(): Record<LocaleCode, ShortChristmasPack> {
     metaDescription:
       'Célébrez le 25 décembre 2026 au Voya Rooftop Milan (20e étage, 85m) : menu officiel de Noël 5 plats avec vin, eau et café à 100€. Réservation 24/7 par WhatsApp.',
     title: 'Noël 2026 au Voya Rooftop Milan : Menu Officiel 100€ (25 Décembre)',
-    subtitle: `Voya Rooftop Milan · ${VOYA_ADDR} · 25 Décembre 2026 · Décoration de Noël`,
+    subtitle: `${CHRISTMAS_FORMAT_NAME} · Voya Rooftop Milan · ${VOYA_ADDR} · 25 Décembre 2026 · Décoration de Noël`,
     dateBadge: '25 Décembre 2026 · Noël',
     priceBadge: '100€ Menu Officiel Complet',
     description:
@@ -421,7 +436,7 @@ function getData35(): Record<LocaleCode, ShortChristmasPack> {
     metaDescription:
       'Feiern Sie am 25. Dezember 2026 auf Mailands höchstem Rooftop (Voya Rooftop, 20. Etage): offizielles 5-Gänge-Weihnachtsmenü inkl. Wein, Wasser & Kaffee für 100€.',
     title: 'Weihnachten 2026 im Voya Rooftop Mailand: Offizielles Menü 100€',
-    subtitle: `Voya Rooftop Mailand · ${VOYA_ADDR} · 25. Dezember 2026 · Weihnachtsdekoration`,
+    subtitle: `${CHRISTMAS_FORMAT_NAME} · Voya Rooftop Mailand · ${VOYA_ADDR} · 25. Dezember 2026 · Weihnachtsdekoration`,
     dateBadge: '25. Dezember 2026 · Weihnachten',
     priceBadge: '100€ Komplettes Weihnachtsmenü',
     description:
@@ -472,7 +487,7 @@ function getData35(): Record<LocaleCode, ShortChristmasPack> {
     metaDescription:
       'Celebre o Natal a 25 de dezembro de 2026 no Voya Rooftop Milão (20º andar, 85m): menu oficial de 5 pratos com vinho, água e café por 100€. Reserva WhatsApp 24/7.',
     title: 'Natal 2026 no Voya Rooftop Milão: Menu Oficial 100€ (25 Dezembro)',
-    subtitle: `Voya Rooftop Milão · ${VOYA_ADDR} · 25 de dezembro de 2026 · Decoração de Natal`,
+    subtitle: `${CHRISTMAS_FORMAT_NAME} · Voya Rooftop Milão · ${VOYA_ADDR} · 25 de dezembro de 2026 · Decoração de Natal`,
     dateBadge: '25 Dezembro 2026 · Natal',
     priceBadge: '100€ Menu Oficial Completo',
     description:
@@ -1686,7 +1701,7 @@ function buildShortPack(
     metaTitle,
     metaDescription,
     title,
-    subtitle: `Voya Rooftop · ${venueAddrLocal} · 25/12/2026`,
+    subtitle: `${CHRISTMAS_FORMAT_NAME} · Voya Rooftop · ${venueAddrLocal} · 25/12/2026`,
     dateBadge,
     priceBadge,
     description,

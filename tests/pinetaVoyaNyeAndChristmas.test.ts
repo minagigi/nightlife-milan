@@ -103,6 +103,8 @@ test('Voya Christmas 2026 covers 35 unique slugs, €100 5-course menu, zero inv
     const coreCopy = [c.title, c.subtitle, c.description, c.scheduleValue, c.priceCardDetails].join(' ');
     assert.doesNotMatch(coreCopy, inventedHoursRe, `Invented clock hour found in Voya Christmas ${loc}`);
     assert.match(c.scheduleValue, /12[:.]30/, `Missing official 12:30 Christmas lunch start in ${loc}`);
+    // 5 dic 2026 · COMUNICATI & FLYER: il locale ha comunicato il nome ufficiale del format.
+    assert.match(c.subtitle, /Christmas in the Sky/, `Missing official "Christmas in the Sky" format name in ${loc}`);
 
     const withMeta = [coreCopy, c.priceBadge, c.priceCardAmount, c.highlights.join(' '), c.bookingSubtitle].join(' ');
     assert.match(withMeta, /100/, `Missing €100 price in Voya Christmas ${loc}`);
