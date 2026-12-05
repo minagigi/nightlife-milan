@@ -17,6 +17,7 @@ import {
   deleteCrmBlob,
   listCrmBlobPaths,
   readCrmBlobJson,
+  singlePassBlobConfigured,
   writeCrmBlobJson,
 } from '@/lib/single-pass/store';
 import type {
@@ -248,20 +249,45 @@ function toIndexEntry(p: CrmCustomerProfile): CrmCustomerIndexEntry {
   };
 }
 
+/**
+ * Il recupero dei profili fuori indice elenca fino a 2.000 file del Blob: era la parte più lenta di ogni
+ * chiamata del bot (5-6 s). Si fa al massimo ogni 5 minuti per istanza e i profili mancanti si leggono
+ * in parallelo; quelli già recuperati restano in memoria finché l'indice non li contiene.
+ */
+const PROFILE_SWEEP_INTERVAL_MS = 5 * 60_000;
+let lastProfileSweepAt = 0;
+const recoveredProfiles = new Map<string, CrmCustomerIndexEntry>();
+
 export async function listCustomerIndex(): Promise<CrmCustomerIndexEntry[]> {
   const doc = await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH);
   const byId = new Map((doc?.customers || []).map((c) => [c.id, c]));
-  // Recupero dei profili rimasti fuori dall'indice per scritture concorrenti.
-  const paths = await listCrmBlobPaths(PROFILES_PREFIX, 2000);
-  const missing = paths
-    .map((p) => p.slice(PROFILES_PREFIX.length, -5))
-    .filter((id) => isCustomerId(id) && !byId.has(id))
-    .slice(0, 100);
-  for (const id of missing) {
-    const p = await readCustomerProfile(id);
-    if (p) byId.set(id, toIndexEntry(p));
+  for (const [id, entry] of recoveredProfiles) {
+    if (byId.has(id)) recoveredProfiles.delete(id);
+    else byId.set(id, entry);
+  }
+  // In memoria (test e sviluppo) la scansione costa zero: si fa sempre.
+  if (!singlePassBlobConfigured() || Date.now() - lastProfileSweepAt > PROFILE_SWEEP_INTERVAL_MS) {
+    lastProfileSweepAt = Date.now();
+    // Recupero dei profili rimasti fuori dall'indice per scritture concorrenti.
+    const paths = await listCrmBlobPaths(PROFILES_PREFIX, 2000).catch(() => [] as string[]);
+    const missing = paths
+      .map((p) => p.slice(PROFILES_PREFIX.length, -5))
+      .filter((id) => isCustomerId(id) && !byId.has(id))
+      .slice(0, 100);
+    const read = await mapWithConcurrency(missing, 8, (id) => readCustomerProfile(id));
+    for (const p of read) {
+      if (!p) continue;
+      const entry = toIndexEntry(p);
+      byId.set(p.id, entry);
+      recoveredProfiles.set(p.id, entry);
+    }
   }
   return [...byId.values()];
+}
+
+export function resetCustomerIndexSweepForTests(): void {
+  lastProfileSweepAt = 0;
+  recoveredProfiles.clear();
 }
 
 export async function upsertIndexEntries(entries: CrmCustomerIndexEntry[]): Promise<void> {

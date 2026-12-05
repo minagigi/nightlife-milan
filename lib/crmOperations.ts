@@ -786,6 +786,7 @@ export type ConciergeLeadInput = {
 
 /** Lead e link inviati dal bot WhatsApp: crea o aggiorna il profilo, non invia mai nulla. */
 export async function applyConciergeLeads(leads: ConciergeLeadInput[]): Promise<{ upserted: number; skipped: number }> {
+  if (leads.length === 0) return { upserted: 0, skipped: 0 };
   const [summaries, profiles] = await Promise.all([readIndexedOrderSummariesOnly(), listCustomerIndex()]);
   const identities = summaries.map((s) => ({ id: s.id, email: s.email, whatsapp: s.whatsapp, createdAt: s.createdAt }));
   const resolveId = createIdentityResolver(identities, profiles);
