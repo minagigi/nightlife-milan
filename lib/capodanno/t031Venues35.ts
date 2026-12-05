@@ -533,7 +533,7 @@ const CLOSED_VENUE_META: Record<
     address: 'Alzaia Naviglio Grande 4 / Darsena, 20144 Milano',
     reasonIt: 'La navigazione turistica sui Navigli (Navigami) non organizza feste o cenoni di Capodanno a bordo la notte del 31 dicembre 2026: l’esperienza è pertanto dichiarata Sold Out.',
     reasonEn: 'Navigli boat tour operator Navigami does not host New Year’s Eve gala dinners or countdown cruises on December 31, 2026, so this option is marked Sold Out.',
-    alternatives: ['capodanno-tram-storico-milano-atmosfera', 'capodanno-bischeri-milano', 'capodanno-bobino-milano'],
+    alternatives: ['capodanno-bischeri-milano', 'capodanno-bobino-milano', 'capodanno-blue-note-milano-concerto-gospel-jazz'],
   },
   'capodanno-backdoor43-milano': {
     name: 'BackDoor43 Milano',
@@ -1069,111 +1069,63 @@ export function getT031OverrideContent(
   }
 
   if (slug === 'capodanno-tram-storico-milano-atmosfera') {
-    const schedule: CapodannoScheduleStep[] = isIt
-      ? [
-          { time: '19:00', label: 'Partenza 1° Turno Tram ATMosfera da Piazza Castello 2 (cenone itinerante fino alle 21:30, tariffa 130€)' },
-          { time: '22:45', label: 'Partenza 2° Turno di Mezzanotte da Piazza Castello 2 (cenone completo, tariffa 150€)' },
-          { time: '00:00', label: 'Brindisi di mezzanotte a bordo con cotechino, lenticchie e flûte di bollicine attraverso Milano' },
-          { time: '01:00', label: 'Rientro conclusivo al capolinea di Piazza Castello 2 nel centro storico' },
-        ]
-      : [
-          { time: '19:00', label: '1st Seating departure from Piazza Castello 2 aboard historic ATMosfera tram (€130, ends 21:30)' },
-          { time: '22:45', label: '2nd Midnight Seating departure from Piazza Castello 2 (€150 per guest)' },
-          { time: '00:00', label: 'Midnight sparkling toast with traditional cotechino & lentils cruising past Milan landmarks' },
-          { time: '01:00', label: 'Final drop-off back at Piazza Castello 2 in the historic center' },
-        ];
-
+    const soldOutTitle =
+      loc === 'it'
+        ? 'Tram Storico ATMosfera Milano · Capodanno 2027 Esaurito (Sold Out)'
+        : loc === 'es'
+          ? 'Tranvía Histórico ATMosfera Milán · Nochevieja 2027 Agotada (Sold Out)'
+          : loc === 'fr'
+            ? 'Tram Historique ATMosfera Milan · Nouvel An 2027 Complet (Sold Out)'
+            : loc === 'de'
+              ? 'Historische Tram ATMosfera Mailand · Silvester 2027 Ausgebucht (Sold Out)'
+              : 'ATMosfera Historic Tram Milan · NYE 2027 Sold Out';
     return {
-      title: isIt
-        ? 'Capodanno Tram Storico ATMosfera Milano 2027 · Cenone Itinerante'
-        : 'ATMosfera Historic Tram Restaurant Milan NYE 2027 · Rolling Gala Dinner',
+      title: soldOutTitle,
       subtitle: isIt
-        ? 'Piazza Castello 2, 20121 Milano · 1° Turno 19:00 (130€) · 2° Turno Mezzanotte 22:45 (150€) · Max 8 persone'
-        : 'Piazza Castello 2, 20121 Milan · 1st Seating 19:00 (€130) · 2nd Midnight Seating 22:45 (€150) · Max 8 guests',
+        ? 'Piazza Castello 2, 20121 Milano · Entrambi i turni del cenone (19:00 e 22:45) tutti esauriti · Alternative aperte: Bischeri, Bobino, Blue Note'
+        : 'Piazza Castello 2, 20121 Milan · Both NYE dinner seatings (19:00 and 22:45) are sold out · Open alternatives: Bischeri, Bobino, Blue Note',
       description: isIt
-        ? 'Festeggia il Capodanno 2027 a bordo dei tram storici ATMosfera 1 e 2 di ATM Milano attraverso il cuore illuminato della città, con partenza da Piazza Castello 2. Il listino ufficiale prevede due turni il 31 dicembre 2026: 1° Turno 19:00–21:30 a 130€ a persona oppure 2° Turno di Mezzanotte dalle 22:45 a 150€ a persona (prenotazioni fino a max 8 persone; scelta tra menù Carne, Pesce o Vegetariano comprensivo di entrée di benvenuto con calice di bollicine, antipasto, primo, secondo, dessert, 1 bottiglia di vino ogni 2 persone, acqua e caffè). La gestione della prenotazione sul portale ufficiale viene curata dal nostro Concierge dopo verifica disponibilità.'
-        : 'Celebrate New Year’s Eve 2027 aboard ATM Milano’s historic ATMosfera 1 and 2 dining trams departing from Piazza Castello 2. Official Dec 31, 2026 seatings: 1st Seating 19:00–21:30 (€130 per person) or 2nd Midnight Seating from 22:45 (€150 per person), up to 8 guests per booking. Choose Carne (Meat), Pesce (Fish), or Vegetarian 4-course menu including welcome entrée + sparkling flûte, wine (1 bottle per 2 guests), water & coffee. Official reservation managed by our Concierge.',
-      musicAndFormat: isIt
-        ? 'Cenone Gourmet Itinerante su Tram Storico anni ’20 ATMosfera 1 e 2 · Menù Carne, Pesce o Vegetariano'
-        : 'Rolling Gourmet Gala Dinner aboard 1920s Historic Trams ATMosfera 1 & 2 · Meat, Fish or Vegetarian Menu',
-      dressCode: isIt ? 'Smart Chic / Elegante di San Silvestro' : 'Smart Chic / Evening Elegant',
+        ? 'Avviso di disponibilità Capodanno 2027: il cenone di San Silvestro a bordo dei tram storici ATMosfera 1 e 2 di ATM Milano è tutto esaurito. Il 1° turno delle 19:00 e il 2° turno di mezzanotte delle 22:45 del 31 dicembre 2026 sono al completo e non si accettano altre prenotazioni. Per un cenone in centro restano aperti Bischeri in Viale Gorizia (Gran Cenone Servito 140€), Bobino Legends in Piazzale Stazione Genova (Cena Servita 120€) e il Blue Note con l’Harlem Gospel Choir (115€ con cocktail e brindisi).'
+        : 'NYE 2027 availability notice: the New Year’s Eve dinner aboard ATM Milano’s historic ATMosfera 1 and 2 trams is sold out. Both the 19:00 first seating and the 22:45 midnight seating on December 31, 2026 are fully booked and no further reservations are accepted. Open alternatives for a NYE dinner in central Milan: Bischeri on Viale Gorizia (€140 served Gala Dinner), Bobino Legends at Piazzale Stazione Genova (€120 served dinner) and Blue Note with the Harlem Gospel Choir (€115 with cocktail and midnight toast).',
+      musicAndFormat: isIt ? 'Evento Esaurito · Alternative Aperte per il Cenone in Centro a Milano' : 'Sold Out · Open NYE Dinner Alternatives in Central Milan',
+      dressCode: isIt ? 'Smart Chic / Elegante (Evento Sold Out)' : 'Smart Chic / Elegant (Sold Out)',
       priceSummary: isIt
-        ? '1° Turno (19:00–21:30) 130€ · 2° Turno Mezzanotte (22:45) 150€ · Max 8 ospiti per prenotazione'
-        : '1st Seating (19:00–21:30) €130 · 2nd Midnight Seating (22:45) €150 · Max 8 guests per booking',
-      tiers: isIt
-        ? [
-            {
-              label: '1° Turno Cenone San Silvestro ATMosfera (19:00 – 21:30)',
-              price: '130€',
-              details: 'Menù completo a scelta (Carne, Pesce o Vegetariano) con entrée + flûte, antipasto, primo, secondo, dessert, 1 bottiglia vino ogni 2, acqua e caffè (max 8 pax).',
-            },
-            {
-              label: '2° Turno Cenone di Mezzanotte ATMosfera (ore 22:45)',
-              price: '150€',
-              details: 'Cenone completo a bordo con brindisi di mezzanotte, cotechino e lenticchie tra Piazza Castello, Duomo e Brera (max 8 pax).',
-            },
-          ]
-        : [
-            {
-              label: '1st Seating NYE Rolling Dinner (19:00 – 21:30)',
-              price: '€130',
-              details: 'Complete Meat, Fish, or Vegetarian 4-course menu with welcome entrée + sparkling flûte, 1 wine bottle per 2, water & coffee (max 8 guests).',
-            },
-            {
-              label: '2nd Midnight Seating NYE Rolling Dinner (22:45)',
-              price: '€150',
-              details: 'Full rolling dinner with midnight toast, traditional cotechino & lentils through central Milan (max 8 guests).',
-            },
-          ],
+        ? 'Esaurito (Sold Out) · Alternative disponibili: Bischeri (140€), Bobino (120€) e Blue Note (115€)'
+        : 'Sold Out · Available alternatives: Bischeri (€140), Bobino (€120) & Blue Note (€115)',
+      tiers: [],
       highlights: isIt
         ? [
-            'Partenza esclusiva da Piazza Castello 2 a bordo dei tram storici restaurati ATMosfera 1 e 2',
-            'Due turni confermati: 19:00–21:30 (130€) e turno di mezzanotte dalle 22:45 (150€)',
-            'Menù stagionali a scelta: Carne, Pesce o Vegetariano + 1 bottiglia di vino ogni 2 ospiti',
-            'Massimo 8 persone per prenotazione · Gestione prenotazione curata dal Concierge Nightlife Milan',
+            'Capodanno 2027 sul Tram Storico ATMosfera tutto esaurito (non acquistabile)',
+            'Alternativa 1: Bischeri Milano · Gran Cenone Servito 140€ con Prosecco di mezzanotte',
+            'Alternativa 2: Bobino Legends · Cena Servita 120€ e After Dinner Party',
+            'Alternativa 3: Blue Note Milano · Harlem Gospel Choir 115€ con cocktail e brindisi',
           ]
         : [
-            'Exclusive departure from Piazza Castello 2 aboard restored vintage trams ATMosfera 1 & 2',
-            'Two official seatings: 19:00–21:30 (€130) and 22:45 midnight seating (€150)',
-            'Choice of Meat, Fish, or Vegetarian seasonal menus + 1 bottle of wine per 2 guests',
-            'Maximum 8 guests per booking · Reservation secured by Nightlife Milan Concierge',
+            'ATMosfera Historic Tram NYE 2027 is sold out (not bookable)',
+            'Alternative 1: Bischeri Milano · €140 served Gala Dinner with midnight Prosecco',
+            'Alternative 2: Bobino Legends · €120 served dinner and After Dinner Party',
+            'Alternative 3: Blue Note Milano · Harlem Gospel Choir €115 with cocktail and toast',
           ],
       sourceBasis: isIt
-        ? 'Tariffe e condizioni ufficiali ATM Milano per Tram Ristorante ATMosfera (1° turno 130€, 2° turno 150€, max 8 ospiti). La prenotazione viene gestita dal nostro Concierge sul portale ufficiale previa verifica disponibilità.'
-        : 'Official ATM Milano rate card for ATMosfera Dining Tram (1st seating €130, 2nd seating €150, max 8 guests). Booking managed on the official portal by Nightlife Milan Concierge upon availability check.',
-      scheduleHeading: isIt ? 'Turni & Percorso 31 Dicembre 2026 · ATMosfera' : 'Seatings & Route Dec 31, 2026 · ATMosfera',
-      schedule,
-      menusHeading: isIt ? 'Proposte Menù a Bordo (Carne, Pesce, Vegetariano)' : 'On-Board Menus (Meat, Fish, Vegetarian)',
-      menus: isIt
-        ? [
-            {
-              id: 'atmosfera-menu-overview',
-              title: 'ATMosfera Tram · Percorso Gastronomico di San Silvestro',
-              price: '130€ / 150€',
-              subtitle: 'Scelta obbligatoria al momento della prenotazione tra Menù di Carne, di Pesce o Vegetariano',
-              courses: [
-                { course: 'Benvenuto', dish: 'Entrée dello chef con calice di bollicine di benvenuto al posto riservato' },
-                { course: 'Antipasto, Primo & Secondo', dish: 'Tre proposte dedicate (Carne, Pesce oppure Vegetariano) preparate espressamente per i tram ATMosfera' },
-                { course: 'Dessert & Mezzanotte (2° Turno)', dish: 'Dessert di pasticceria, flûte di brindisi di mezzanotte e cotechino con lenticchie nel turno delle 22:45' },
-              ],
-              beverages: '1 bottiglia di vino ogni 2 persone, acqua naturale/frizzante e caffè inclusi nella tariffa.',
-            },
-          ]
-        : [
-            {
-              id: 'atmosfera-menu-overview',
-              title: 'ATMosfera Tram · NYE Rolling Gourmet Experience',
-              price: '€130 / €150',
-              subtitle: 'Advance choice required among Meat, Fish, or Vegetarian 4-course menu',
-              courses: [
-                { course: 'Welcome', dish: 'Chef’s welcome entrée paired with a complimentary sparkling flûte' },
-                { course: 'Starter, First & Main Course', dish: 'Dedicated Meat, Fish, or Vegetarian recipes freshly plated aboard ATMosfera 1 & 2' },
-                { course: 'Dessert & Midnight Ritual (2nd Seating)', dish: 'Artisanal dessert plus midnight sparkling toast with cotechino & lentils on the 22:45 run' },
-              ],
-              beverages: 'Includes 1 bottle of wine every 2 guests, still/sparkling water, and coffee.',
-            },
-          ],
-      offerPricesEur: [130, 150],
+        ? 'Aggiornamento disponibilità del 5 dicembre 2026: entrambi i turni del cenone di Capodanno sui tram ATMosfera sono al completo.'
+        : 'Availability update of December 5, 2026: both NYE dinner seatings aboard the ATMosfera trams are fully booked.',
+      soldOutForNye: true,
+      closureBannerTitle: isIt
+        ? 'CAPODANNO 2027 ESAURITO (SOLD OUT) · TRAM STORICO ATMOSFERA'
+        : 'NEW YEAR’S EVE 2027 SOLD OUT · ATMOSFERA HISTORIC TRAM',
+      closureBannerBody: isIt
+        ? 'Il cenone di Capodanno sul Tram Storico ATMosfera è tutto esaurito, in entrambi i turni. Prenota qui sotto un cenone in centro con disponibilità confermata: Bischeri (140€), Bobino (120€) oppure Blue Note (115€).'
+        : 'The NYE dinner aboard the ATMosfera Historic Tram is sold out for both seatings. Book a confirmed NYE dinner in central Milan below: Bischeri (€140), Bobino (€120) or Blue Note (€115).',
+      alternativesHeading: isIt
+        ? 'Cenoni di Capodanno 2027 Ancora Aperti in Centro a Milano'
+        : 'NYE 2027 Dinners Still Open in Central Milan',
+      alternativesSubheading: isIt
+        ? 'Alternative con listino confermato e prenotazione online:'
+        : 'Alternatives with confirmed rates and online booking:',
+      alternativeSlugs: ['capodanno-bischeri-milano', 'capodanno-bobino-milano', 'capodanno-blue-note-milano-concerto-gospel-jazz'],
+      shots: isIt
+        ? ['Tram Storico ATMosfera · Piazza Castello', 'Cenone a Bordo · Evento Sold Out', 'Milano Illuminata dal Finestrino', 'Alternative Aperte: Bischeri, Bobino, Blue Note']
+        : ['ATMosfera Historic Tram · Piazza Castello', 'On-Board NYE Dinner · Sold Out', 'Illuminated Milan from the Window', 'Open Alternatives: Bischeri, Bobino, Blue Note'],
     };
   }
 

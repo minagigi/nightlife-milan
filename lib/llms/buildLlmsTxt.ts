@@ -554,7 +554,7 @@ function capodannoCompactSection(m: Model, l: string): string {
   const closed = m.capodanno.filter((c) => c.closedForNye);
   const out = [`## ${llmsT(l, 'h_capodanno', { n: open.length })}`, '',
     `${llmsT(l, 'capodanno_hub')}: ${abs(capodannoCategoryPath('capodanno-2027', l))}`, ''];
-  open.forEach((c, i) => out.push(`${i + 1}. **${c.venueName}** (${c.city}) · ${c.soldOutForNye ? `${llmsT(l, 'sold_out')} · ` : ''}${c.priceFromEur > 0 ? `${llmsT(l, 'from')} ${eur(c.priceFromEur)}` : llmsT(l, 'on_request')} · ${capoUrl(c, l)}`));
+  open.forEach((c, i) => out.push(`${i + 1}. **${c.venueName}** (${c.city}) · ${c.soldOutForNye ? llmsT(l, 'sold_out') : c.priceFromEur > 0 ? `${llmsT(l, 'from')} ${eur(c.priceFromEur)}` : llmsT(l, 'on_request')} · ${capoUrl(c, l)}`));
   if (closed.length) {
     out.push('', `### ${llmsT(l, 'closed_nye', { n: closed.length })}`, '');
     closed.forEach((c) => out.push(`- ${c.venueName} (${c.city}) · ${capoUrl(c, l)}`));

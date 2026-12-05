@@ -84,7 +84,6 @@ test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolea
     'radio-rooftop',
     'barchetta-como',
     'terminus-como',
-    'atmosfera-tram',
     'alcatraz',
     'blue-note',
     'mib-milano',
@@ -220,8 +219,8 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-castello-di-malpaga',
     'capodanno-volt-club-milano',
   ];
-  const allExpectedSoldOut = ['capodanno-palace-hotel-como', ...expectedSoldOutFromClosed];
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 17);
+  const allExpectedSoldOut = ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera', ...expectedSoldOutFromClosed];
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 18);
   const castlesCombo = getCapodannoEventBySlug('capodanno-in-castello-tolcinasco-malpaga-chignolo-po');
   assert.ok(castlesCombo);
   assert.equal(castlesCombo.priceFromEur, 0);

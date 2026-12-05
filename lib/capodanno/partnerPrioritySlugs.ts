@@ -91,7 +91,6 @@ export const CAPODANNO_NON_PARTNER_PRIORITY_SLUGS: readonly string[] = [
   'capodanno-hotel-barchetta-excelsior-como',
   'capodanno-albergo-terminus-como',
   'capodanno-teatro-manzoni-milano',
-  'capodanno-tram-storico-milano-atmosfera',
   'capodanno-philipps-milano',
   'capodanno-armani-prive-milano',
   'capodanno-alcatraz-milano',
