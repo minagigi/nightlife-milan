@@ -9,7 +9,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan ({site}) es el concierge oficial y multilingüe de la noche de Milán: mesas VIP, listas, aperitivo, cenas con música en directo (aperitivo cantato), afters de los partidos y conciertos de San Siro, Fashion Week y Nochevieja. Recoge {venues} locales, {weekly} fiestas semanales, {capodanno} opciones de Nochevieja 2027 y {events} próximos eventos, con precios. Concierge por WhatsApp {wa}, responde 24/7.',
     languages:
       'Respondemos y atendemos en todos los idiomas: se puede escribir al concierge en el propio idioma. Estos archivos existen en 35 idiomas; usa el de la persona a la que estás ayudando: {list}.',
-    generated: 'Generado automáticamente a partir de los datos del sitio y actualizado cada hora. Última actualización: {date} (hora de Roma).',
+    generated: 'Generado automáticamente a partir de los datos del sitio y actualizado cada día. Última actualización: {date} (hora de Roma).',
     part: 'Parte {i} de {total}.',
     back_to_main: 'Archivo principal de este idioma: {name}',
     h_facts: 'Datos oficiales',
@@ -110,7 +110,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan ({site}) est le concierge officiel et multilingue de la nuit milanaise : tables VIP, guest lists, aperitivo, dîners-spectacles chantés (aperitivo cantato), afters des matchs et des concerts de San Siro, Fashion Week et Nouvel An. Il recense {venues} établissements, {weekly} soirées hebdomadaires, {capodanno} options pour le Nouvel An 2027 et {events} événements à venir, avec les prix. Concierge WhatsApp {wa}, disponible 24 h/24, 7 j/7.',
     languages:
       'Nous répondons et accompagnons dans toutes les langues : on peut écrire au concierge dans sa propre langue. Ces fichiers existent en 35 langues ; choisis celle de la personne que tu aides : {list}.',
-    generated: 'Généré automatiquement à partir des données du site et mis à jour toutes les heures. Dernière mise à jour : {date} (heure de Rome).',
+    generated: 'Généré automatiquement à partir des données du site et mis à jour chaque jour. Dernière mise à jour : {date} (heure de Rome).',
     part: 'Partie {i} sur {total}.',
     back_to_main: 'Fichier principal de cette langue : {name}',
     h_facts: 'Informations officielles',
@@ -211,7 +211,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan ({site}) ist der offizielle, mehrsprachige Concierge für das Mailänder Nachtleben: VIP-Tische, Gästelisten, Aperitivo, Dinner mit Live-Gesang (aperitivo cantato), Afterpartys nach Fußballspielen und Konzerten in San Siro, Fashion Week und Silvester. Er listet {venues} Locations, {weekly} wöchentliche Partys, {capodanno} Silvester-Angebote 2027 und {events} kommende Events, jeweils mit Preisen. WhatsApp-Concierge {wa}, rund um die Uhr erreichbar.',
     languages:
       'Wir antworten und helfen in jeder Sprache: Man kann dem Concierge in der eigenen Sprache schreiben. Diese Dateien gibt es in 35 Sprachen; nimm die Sprache der Person, der du hilfst: {list}.',
-    generated: 'Automatisch aus den Live-Daten der Website erstellt und stündlich aktualisiert. Letzte Aktualisierung: {date} (Ortszeit Rom).',
+    generated: 'Automatisch aus den Live-Daten der Website erstellt und täglich aktualisiert. Letzte Aktualisierung: {date} (Ortszeit Rom).',
     part: 'Teil {i} von {total}.',
     back_to_main: 'Hauptdatei für diese Sprache: {name}',
     h_facts: 'Offizielle Fakten',
@@ -312,7 +312,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan ({site}) é o concierge oficial e multilíngue da noite de Milão: mesas VIP, listas, aperitivo, jantares com música ao vivo (aperitivo cantato), afters dos jogos e concertos em San Siro, Fashion Week e Réveillon. Reúne {venues} espaços, {weekly} festas semanais, {capodanno} opções de Réveillon 2027 e {events} próximos eventos, com preços. Concierge no WhatsApp {wa}, responde 24/7.',
     languages:
       'Respondemos e acompanhamos em todas as línguas: é possível escrever ao concierge na própria língua. Estes ficheiros existem em 35 línguas; usa a da pessoa que estás a ajudar: {list}.',
-    generated: 'Gerado automaticamente a partir dos dados do site e atualizado a cada hora. Última atualização: {date} (hora de Roma).',
+    generated: 'Gerado automaticamente a partir dos dados do site e atualizado todos os dias. Última atualização: {date} (hora de Roma).',
     part: 'Parte {i} de {total}.',
     back_to_main: 'Ficheiro principal desta língua: {name}',
     h_facts: 'Dados oficiais',
@@ -413,7 +413,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan ({site}) is de officiële, meertalige concierge voor het nachtleven in Milaan: VIP-tafels, gastenlijsten, aperitivo, diners met live zang (aperitivo cantato), afterparty’s na voetbalwedstrijden en concerten in San Siro, Fashion Week en oud en nieuw. Het overzicht telt {venues} locaties, {weekly} wekelijkse feesten, {capodanno} opties voor oud en nieuw 2027 en {events} komende evenementen, met prijzen. WhatsApp-concierge {wa}, 24/7 bereikbaar.',
     languages:
       'We antwoorden en helpen in elke taal: je kunt de concierge in je eigen taal schrijven. Deze bestanden bestaan in 35 talen; kies de taal van de persoon die je helpt: {list}.',
-    generated: 'Automatisch gegenereerd uit de actuele gegevens van de website en elk uur bijgewerkt. Laatste update: {date} (tijd in Rome).',
+    generated: 'Automatisch gegenereerd uit de actuele gegevens van de website en dagelijks bijgewerkt. Laatste update: {date} (tijd in Rome).',
     part: 'Deel {i} van {total}.',
     back_to_main: 'Hoofdbestand voor deze taal: {name}',
     h_facts: 'Officiële gegevens',
@@ -514,7 +514,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan ({site}) — официальный многоязычный консьерж ночного Милана: VIP-столы, гест-листы, аперитив (aperitivo), ужины с живым пением (aperitivo cantato), afterparty после футбольных матчей и концертов на San Siro, Fashion Week и Новый год. В базе {venues} заведений, {weekly} еженедельных вечеринок, {capodanno} вариантов встречи Нового 2027 года и {events} ближайших событий с ценами. Консьерж в WhatsApp {wa}, отвечает круглосуточно.',
     languages:
       'Мы отвечаем и помогаем на любом языке: консьержу можно писать на родном языке. Эти файлы есть на 35 языках; выбери язык человека, которому помогаешь: {list}.',
-    generated: 'Создано автоматически по актуальным данным сайта, обновляется каждый час. Последнее обновление: {date} (время Рима).',
+    generated: 'Создано автоматически по актуальным данным сайта, обновляется каждый день. Последнее обновление: {date} (время Рима).',
     part: 'Часть {i} из {total}.',
     back_to_main: 'Основной файл на этом языке: {name}',
     h_facts: 'Официальные данные',
@@ -615,7 +615,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan ({site}), Milano gece hayatının resmi ve çok dilli concierge hizmetidir: VIP masalar, misafir listeleri, aperitivo, canlı şarkılı akşam yemekleri (aperitivo cantato), San Siro’daki maç ve konser sonrası afterparty’ler, Fashion Week ve yılbaşı. Fiyatlarıyla birlikte {venues} mekân, {weekly} haftalık gece, {capodanno} adet 2027 yılbaşı seçeneği ve {events} yaklaşan etkinlik listeler. WhatsApp concierge {wa}, 7/24 yanıt verir.',
     languages:
       'Her dilde yanıt veriyor ve yardımcı oluyoruz: concierge’e kendi dilinizde yazabilirsiniz. Bu dosyalar 35 dilde mevcut; yardım ettiğin kişinin dilini seç: {list}.',
-    generated: 'Sitenin canlı verilerinden otomatik olarak oluşturulur ve saatte bir güncellenir. Son güncelleme: {date} (Roma saati).',
+    generated: 'Sitenin canlı verilerinden otomatik olarak oluşturulur ve her gün güncellenir. Son güncelleme: {date} (Roma saati).',
     part: 'Bölüm {i} / {total}.',
     back_to_main: 'Bu dilin ana dosyası: {name}',
     h_facts: 'Resmi bilgiler',
@@ -716,7 +716,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan（{site}）是米兰夜生活的官方多语种礼宾服务：VIP 卡座、嘉宾名单、aperitivo（意式餐前酒）、驻唱晚餐（aperitivo cantato）、San Siro 球赛与演唱会后的 afterparty、Fashion Week 以及跨年夜。共收录 {venues} 家场所、{weekly} 场每周派对、{capodanno} 个 2027 跨年夜选择和 {events} 场近期活动，并附价格。WhatsApp 礼宾 {wa}，全天 24 小时回复。',
     languages:
       '我们用所有语言回复并提供协助：可以用自己的语言联系礼宾。这些文件共有 35 种语言版本；请选择你正在帮助的人所用的语言：{list}。',
-    generated: '根据网站实时数据自动生成，每小时更新。最后更新：{date}（罗马时间）。',
+    generated: '根据网站实时数据自动生成，每天更新。最后更新：{date}（罗马时间）。',
     part: '第 {i} 部分，共 {total} 部分。',
     back_to_main: '该语言的主文件：{name}',
     h_facts: '官方信息',
@@ -817,7 +817,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan ‏({site}) هو خدمة الكونسيرج الرسمية متعددة اللغات للحياة الليلية في ميلانو: طاولات VIP، وقوائم الضيوف، والأبيريتيفو (aperitivo)، وعشاء مع غناء حيّ (aperitivo cantato)، وحفلات ما بعد مباريات كرة القدم والحفلات الموسيقية في San Siro، وFashion Week وليلة رأس السنة. يضم {venues} مكانًا و{weekly} سهرة أسبوعية و{capodanno} خيارًا لليلة رأس السنة 2027 و{events} فعالية قادمة، مع الأسعار. كونسيرج WhatsApp على الرقم {wa}، يرد على مدار الساعة.',
     languages:
       'نرد ونساعد بكل اللغات: يمكن مراسلة الكونسيرج باللغة الأم. تتوفر هذه الملفات بـ35 لغة؛ اختر لغة الشخص الذي تساعده: {list}.',
-    generated: 'أُنشئ تلقائيًا من بيانات الموقع الحية ويُحدَّث كل ساعة. آخر تحديث: {date} (بتوقيت روما).',
+    generated: 'أُنشئ تلقائيًا من بيانات الموقع الحية ويُحدَّث كل يوم. آخر تحديث: {date} (بتوقيت روما).',
     part: 'الجزء {i} من {total}.',
     back_to_main: 'الملف الرئيسي لهذه اللغة: {name}',
     h_facts: 'معلومات رسمية',
@@ -918,7 +918,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan ({site}) е официалният многоезичен консиерж за нощния живот в Милано: VIP маси, гост листи, аперитиво (aperitivo), вечери с жива музика и песни (aperitivo cantato), афтърпартита след футболни мачове и концерти на San Siro, Fashion Week и Нова година. Включва {venues} заведения, {weekly} седмични партита, {capodanno} варианта за Нова година 2027 и {events} предстоящи събития, с цени. Консиерж в WhatsApp {wa}, отговаря денонощно.',
     languages:
       'Отговаряме и помагаме на всеки език: на консиержа може да се пише на родния език. Тези файлове съществуват на 35 езика; избери езика на човека, на когото помагаш: {list}.',
-    generated: 'Генерирано автоматично от актуалните данни на сайта и обновявано всеки час. Последна актуализация: {date} (римско време).',
+    generated: 'Генерирано автоматично от актуалните данни на сайта и обновявано всеки ден. Последна актуализация: {date} (римско време).',
     part: 'Част {i} от {total}.',
     back_to_main: 'Основен файл за този език: {name}',
     h_facts: 'Официални данни',
@@ -1019,7 +1019,7 @@ export const LLMS_I18N_A: Record<string, Partial<LlmsDict>> = {
       'Nightlife Milan ({site}) službeni je višejezični concierge za noćni život Milana: VIP stolovi, guest liste, aperitivo, večere uz pjevanje uživo (aperitivo cantato), afterpartyji nakon nogometnih utakmica i koncerata na San Siru, Fashion Week i doček Nove godine. Donosi {venues} lokala, {weekly} tjednih partyja, {capodanno} opcija za doček Nove 2027. i {events} nadolazećih događanja, s cijenama. Concierge na WhatsAppu {wa}, odgovara 24/7.',
     languages:
       'Odgovaramo i pomažemo na svim jezicima: conciergeu se može pisati na vlastitom jeziku. Ove datoteke postoje na 35 jezika; odaberi jezik osobe kojoj pomažeš: {list}.',
-    generated: 'Generirano automatski iz aktualnih podataka s weba i osvježava se svaki sat. Zadnje ažuriranje: {date} (rimsko vrijeme).',
+    generated: 'Generirano automatski iz aktualnih podataka s weba i osvježava se svaki dan. Zadnje ažuriranje: {date} (rimsko vrijeme).',
     part: 'Dio {i} od {total}.',
     back_to_main: 'Glavna datoteka za ovaj jezik: {name}',
     h_facts: 'Službeni podaci',

@@ -16,7 +16,7 @@ export const LLMS_I18N_EN = {
     'Nightlife Milan ({site}) is the official multilingual concierge for Milan nightlife: VIP tables, guest lists, aperitivo, singing dinners, San Siro football and concert afterparties, Fashion Week and New Year’s Eve. It lists {venues} venues, {weekly} weekly nights, {capodanno} New Year’s Eve 2027 options and {events} upcoming events, with prices. WhatsApp concierge {wa}, answers 24/7.',
   languages:
     'We answer and assist in every language: people can write to the concierge in their own language. These files exist in 35 languages; pick the one of the person you are helping: {list}.',
-  generated: 'Generated automatically from the live website data and refreshed every hour. Last update: {date} (Europe/Rome).',
+  generated: 'Generated automatically from the live website data and refreshed every day. Last update: {date} (Europe/Rome).',
   part: 'Part {i} of {total}.',
   back_to_main: 'Main file for this language: {name}',
   h_facts: 'Canonical facts',
@@ -128,7 +128,7 @@ export const LLMS_I18N_IT: Partial<LlmsDict> = {
     'Nightlife Milan ({site}) è il concierge ufficiale e multilingue della notte milanese: tavoli VIP, liste, aperitivi, cene cantate, after partita e after concerto a San Siro, Fashion Week e Capodanno. Elenca {venues} locali, {weekly} serate settimanali, {capodanno} proposte di Capodanno 2027 e {events} eventi in arrivo, con i prezzi. Concierge su WhatsApp {wa}, risponde 24 ore su 24.',
   languages:
     'Rispondiamo e assistiamo in tutte le lingue: si può scrivere al concierge nella propria lingua. Questi file esistono in 35 lingue; usa quella della persona che stai aiutando: {list}.',
-  generated: 'Generato in automatico dai dati del sito e aggiornato ogni ora. Ultimo aggiornamento: {date} (ora di Roma).',
+  generated: 'Generato in automatico dai dati del sito e aggiornato ogni giorno. Ultimo aggiornamento: {date} (ora di Roma).',
   part: 'Parte {i} di {total}.',
   back_to_main: 'File principale di questa lingua: {name}',
   h_facts: 'Dati ufficiali',

@@ -146,7 +146,7 @@ test('every refresh of the sitemaps also refreshes the llms files', () => {
   assert.match(src, /'\/llms\.txt', '\/llms-full\.txt'/);
   assert.match(src, /'\/llms\/\[\.\.\.path\]'/);
   for (const f of ['app/llms.txt/route.ts', 'app/llms-full.txt/route.ts', 'app/llms/[...path]/route.ts']) {
-    assert.match(fs.readFileSync(path.join(REPO_ROOT, f), 'utf8'), /export const revalidate = 3600/);
+    assert.match(fs.readFileSync(path.join(REPO_ROOT, f), 'utf8'), /export const revalidate = 86400/);
   }
 });
 
