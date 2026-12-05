@@ -3176,26 +3176,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · What's included",
           "price": "300 €",
           "subtitle": "Thursday, December 31, 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Special New Year's Eve Culinary Menu",
-              "dish": "Special New Year's Eve dinner menu served at your reserved mountain table"
+              "course": "Getting up the mountain",
+              "dish": "Arrival by car, parking available"
             },
             {
-              "course": "Live Music & Resident DJ Programming",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Dinner",
+              "dish": "Special New Year's Eve menu served at the table at Meraviglioso"
             },
             {
-              "course": "Midnight 2027 Champagne Toast",
-              "dish": "Glass of Champagne included for the midnight countdown toast"
+              "course": "Music",
+              "dish": "Live music by Rosario Rannisi and DJ set by Lori B, 20:30 to 01:30"
+            },
+            {
+              "course": "Midnight",
+              "dish": "Flute of Champagne to toast 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "From 01:30 Zangola Club (21+), separate ticket: entry with one drink €100, table for up to 10 guests €2,000. Zangola opens at 01:30"
+            },
+            {
+              "course": "Booking",
+              "dish": "Full prepayment by card or bank transfer. Seats are limited and confirmed until sold out. Cancelled bookings are not refunded."
             }
           ],
-          "beverages": "Midnight Champagne toast included; dinner beverages excluded.",
+          "beverages": "Champagne for the midnight toast included; drinks with dinner not included.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Official Menu Card, Program & Midnight Champagne"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Sample menu",
+          "price": "Included",
+          "subtitle": "Sample menu: the kitchen's final offering may vary in the number and type of courses.",
+          "courses": [
+            {
+              "course": "Chef's welcome",
+              "dish": "Trentino carne salada with Garda extra virgin olive oil and rocket"
+            },
+            {
+              "course": "Starter",
+              "dish": "Smoked Val Rendena trout with celery and apple cream"
+            },
+            {
+              "course": "First course",
+              "dish": "Strangolapreti with alpine butter and sage, shavings of Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "Main course",
+              "dish": "Herb-crusted beef fillet with mountain potato purée and Teroldego reduction"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Val di Non apple strudel with vanilla cream"
+            },
+            {
+              "course": "At midnight",
+              "dish": "Cotechino and lentils for good luck · Flute of Champagne to toast 2027"
+            }
+          ],
+          "beverages": "Champagne for the midnight toast included; drinks with dinner not included."
         }
       ],
       "conditionsHeading": "Booking Conditions, Payment Options & Mountain Logistics",
@@ -3219,6 +3264,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "What is included in the official published rate?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Midnight Champagne toast included; dinner beverages excluded."
+        },
+        {
+          "q": "What is served at the New Year's Eve dinner?",
+          "a": "Trentino carne salada with Garda extra virgin olive oil and rocket · Smoked Val Rendena trout with celery and apple cream · Strangolapreti with alpine butter and sage, shavings of Spressa delle Giudicarie PDO · Herb-crusted beef fillet with mountain potato purée and Teroldego reduction · Val di Non apple strudel with vanilla cream · Cotechino and lentils for good luck. Sample menu: the kitchen's final offering may vary in the number and type of courses."
         }
       ],
       "alternativeSlugs": [
@@ -3272,26 +3321,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Cosa è incluso",
           "price": "300 €",
           "subtitle": "Giovedì 31 Dicembre 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Percorso Gastronomico Speciale di San Silvestro",
-              "dish": "Menu speciale di Capodanno servito al tavolo secondo la tradizione alpina del locale"
+              "course": "Arrivo in quota",
+              "dish": "Arrivo in auto, parcheggio disponibile"
             },
             {
-              "course": "Intrattenimento Live & Selezione Musicale",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Cena",
+              "dish": "Menu speciale di Capodanno servito al tavolo al Meraviglioso"
             },
             {
-              "course": "Brindisi di Mezzanotte al 2027",
-              "dish": "Calice di Champagne incluso per il brindisi ufficiale di mezzanotte"
+              "course": "Musica",
+              "dish": "Live music di Rosario Rannisi e DJ set di Lori B, dalle 20:30 all'01:30"
+            },
+            {
+              "course": "Mezzanotte",
+              "dish": "Flûte di Champagne per il brindisi al 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Dalle 01:30 Zangola Club (21+), biglietto a parte: ingresso con un drink 100 €, tavolo fino a 10 persone 2.000 €. Lo Zangola apre all'01:30"
+            },
+            {
+              "course": "Prenotazione",
+              "dish": "Pagamento anticipato integrale con carta o bonifico. Posti limitati, confermati fino a esaurimento. In caso di cancellazione l'importo non viene rimborsato."
             }
           ],
           "beverages": "Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Scheda Ufficiale Menu, Esperienza & Calici di Mezzanotte"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Menu a titolo di esempio",
+          "price": "Incluso",
+          "subtitle": "Menu a titolo di esempio: la proposta definitiva della cucina potrà variare nel numero e nel tipo di portate.",
+          "courses": [
+            {
+              "course": "Benvenuto dello chef",
+              "dish": "Carne salada trentina con olio extravergine del Garda e rucola"
+            },
+            {
+              "course": "Antipasto",
+              "dish": "Trota affumicata della Val Rendena con crema di sedano e mela"
+            },
+            {
+              "course": "Primo",
+              "dish": "Strangolapreti al burro di malga e salvia con scaglie di Spressa delle Giudicarie DOP"
+            },
+            {
+              "course": "Secondo",
+              "dish": "Filetto di manzo in crosta di erbe con purè di patate di montagna e riduzione al Teroldego"
+            },
+            {
+              "course": "Dolce",
+              "dish": "Strudel di mele della Val di Non con crema alla vaniglia"
+            },
+            {
+              "course": "A mezzanotte",
+              "dish": "Cotechino e lenticchie di buon augurio · Flûte di Champagne per il brindisi al 2027"
+            }
+          ],
+          "beverages": "Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse."
         }
       ],
       "conditionsHeading": "Regole di Prenotazione, Modalità di Pagamento & Logistica",
@@ -3315,6 +3409,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Cosa è incluso nella quota ufficiale pubblicata?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse."
+        },
+        {
+          "q": "Che cosa si mangia alla cena di Capodanno?",
+          "a": "Carne salada trentina con olio extravergine del Garda e rucola · Trota affumicata della Val Rendena con crema di sedano e mela · Strangolapreti al burro di malga e salvia con scaglie di Spressa delle Giudicarie DOP · Filetto di manzo in crosta di erbe con purè di patate di montagna e riduzione al Teroldego · Strudel di mele della Val di Non con crema alla vaniglia · Cotechino e lenticchie di buon augurio. Menu a titolo di esempio: la proposta definitiva della cucina potrà variare nel numero e nel tipo di portate."
         }
       ],
       "alternativeSlugs": [
@@ -3368,26 +3466,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Qué incluye",
           "price": "300 €",
           "subtitle": "Jueves 31 de diciembre de 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Menú Especial de Gala de Nochevieja",
-              "dish": "Menú especial de Nochevieja servido en mesa reservada"
+              "course": "Subida a la montaña",
+              "dish": "Llegada en coche, aparcamiento disponible"
             },
             {
-              "course": "Música en Vivo y DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Cena",
+              "dish": "Menú especial de Nochevieja servido en la mesa en Meraviglioso"
             },
             {
-              "course": "Brindis de Medianoche con Champán",
-              "dish": "Copa de Champán incluida para recibir el 2027 a medianoche"
+              "course": "Música",
+              "dish": "Música en directo de Rosario Rannisi y DJ set de Lori B, de 20:30 a 01:30"
+            },
+            {
+              "course": "Medianoche",
+              "dish": "Copa de champán para el brindis por 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "A partir de las 01:30 Zangola Club (21+), entrada aparte: acceso con una copa 100 €, mesa hasta 10 personas 2.000 €. El Zangola abre a las 01:30"
+            },
+            {
+              "course": "Reserva",
+              "dish": "Pago anticipado íntegro con tarjeta o transferencia bancaria. Plazas limitadas, confirmadas hasta agotar existencias. En caso de cancelación, el importe no será reembolsado."
             }
           ],
-          "beverages": "Copa de Champán de medianoche incluida; bebidas de la cena no incluidas.",
+          "beverages": "Champán para el brindis de medianoche incluido; bebidas durante la cena no incluidas.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Ficha Oficial de Menú, Programa y Champán de Medianoche"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Menú de muestra",
+          "price": "Incluido",
+          "subtitle": "Menú orientativo: la propuesta definitiva de la cocina podrá variar en el número y el tipo de platos.",
+          "courses": [
+            {
+              "course": "Bienvenida del chef",
+              "dish": "Carne salada trentina con aceite de oliva virgen extra del Garda y rúcula"
+            },
+            {
+              "course": "Entrante",
+              "dish": "Trucha ahumada del Val Rendena con crema de apio y manzana"
+            },
+            {
+              "course": "Primer plato",
+              "dish": "Strangolapreti con mantequilla de alpe y salvia, con virutas de Spressa delle Giudicarie DOP"
+            },
+            {
+              "course": "Plato principal",
+              "dish": "Solomillo de ternera en costra de hierbas con puré de patata de montaña y reducción de Teroldego"
+            },
+            {
+              "course": "Postre",
+              "dish": "Strudel de manzana del Val di Non con crema de vainilla"
+            },
+            {
+              "course": "A medianoche",
+              "dish": "Cotechino con lentejas para atraer la buena suerte · Copa de champán para el brindis por 2027"
+            }
+          ],
+          "beverages": "Champán para el brindis de medianoche incluido; bebidas durante la cena no incluidas."
         }
       ],
       "conditionsHeading": "Condiciones de Reserva, Formas de Pago y Logística Alpina",
@@ -3411,6 +3554,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "¿Qué incluye exactamente la tarifa oficial publicada?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Copa de Champán de medianoche incluida; bebidas de la cena no incluidas."
+        },
+        {
+          "q": "¿Qué se sirve en la cena de Nochevieja?",
+          "a": "Carne salada trentina con aceite de oliva virgen extra del Garda y rúcula · Trucha ahumada del Val Rendena con crema de apio y manzana · Strangolapreti con mantequilla de alpe y salvia, con virutas de Spressa delle Giudicarie DOP · Solomillo de ternera en costra de hierbas con puré de patata de montaña y reducción de Teroldego · Strudel de manzana del Val di Non con crema de vainilla · Cotechino con lentejas para atraer la buena suerte. Menú orientativo: la propuesta definitiva de la cocina podrá variar en el número y el tipo de platos."
         }
       ],
       "alternativeSlugs": [
@@ -3464,26 +3611,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Ce qui est inclus",
           "price": "300 €",
           "subtitle": "Jeudi 31 décembre 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Menu Spécial du Réveillon de la Saint-Sylvestre",
-              "dish": "Menu spécial du Nouvel An servi à votre table réservée"
+              "course": "Montée en altitude",
+              "dish": "Arrivée en voiture, parking disponible"
             },
             {
-              "course": "Musique Live & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Dîner",
+              "dish": "Menu spécial Saint-Sylvestre servi à table au Meraviglioso"
             },
             {
-              "course": "Toast de Minuit au Champagne",
-              "dish": "Coupe de Champagne incluse pour le décompte de minuit"
+              "course": "Musique",
+              "dish": "Musique live de Rosario Rannisi et DJ set de Lori B, de 20:30 à 01:30"
+            },
+            {
+              "course": "Minuit",
+              "dish": "Flûte de champagne pour trinquer à 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Dès 01:30 Zangola Club (21+), billet à part : entrée avec un verre 100 €, table jusqu'à 10 personnes 2 000 €. Le Zangola ouvre à 01:30"
+            },
+            {
+              "course": "Réservation",
+              "dish": "Paiement intégral à l'avance par carte ou virement bancaire. Places limitées, confirmées dans l'ordre des réservations jusqu'à épuisement. En cas d'annulation, le montant n'est pas remboursé."
             }
           ],
-          "beverages": "Coupe de Champagne de minuit incluse ; boissons du dîner en supplément.",
+          "beverages": "Champagne pour le toast de minuit inclus ; boissons du dîner non comprises.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Carte Officielle du Réveillon, Programme & Champagne"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Menu à titre d'exemple",
+          "price": "Inclus",
+          "subtitle": "Menu proposé à titre d'exemple : la proposition définitive de la cuisine pourra varier dans le nombre et la nature des plats.",
+          "courses": [
+            {
+              "course": "Mise en bouche du chef",
+              "dish": "Carne salada trentine, huile d'olive vierge extra du lac de Garde et roquette"
+            },
+            {
+              "course": "Entrée",
+              "dish": "Truite fumée du Val Rendena, crème de céleri et pomme"
+            },
+            {
+              "course": "Premier plat",
+              "dish": "Strangolapreti au beurre d'alpage et à la sauge, copeaux de Spressa delle Giudicarie AOP"
+            },
+            {
+              "course": "Plat principal",
+              "dish": "Filet de bœuf en croûte d'herbes, purée de pommes de terre de montagne et réduction de Teroldego"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Strudel aux pommes du Val di Non et crème vanille"
+            },
+            {
+              "course": "À minuit",
+              "dish": "Cotechino et lentilles porte-bonheur · Flûte de champagne pour trinquer à 2027"
+            }
+          ],
+          "beverages": "Champagne pour le toast de minuit inclus ; boissons du dîner non comprises."
         }
       ],
       "conditionsHeading": "Conditions de Réservation, Règlement & Logistique Montagne",
@@ -3507,6 +3699,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Que comprend exactement le tarif officiel affiché ?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Coupe de Champagne de minuit incluse ; boissons du dîner en supplément."
+        },
+        {
+          "q": "Que sert-on au dîner de la Saint-Sylvestre ?",
+          "a": "Carne salada trentine, huile d'olive vierge extra du lac de Garde et roquette · Truite fumée du Val Rendena, crème de céleri et pomme · Strangolapreti au beurre d'alpage et à la sauge, copeaux de Spressa delle Giudicarie AOP · Filet de bœuf en croûte d'herbes, purée de pommes de terre de montagne et réduction de Teroldego · Strudel aux pommes du Val di Non et crème vanille · Cotechino et lentilles porte-bonheur. Menu proposé à titre d'exemple : la proposition définitive de la cuisine pourra varier dans le nombre et la nature des plats."
         }
       ],
       "alternativeSlugs": [
@@ -3560,26 +3756,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Das ist inklusive",
           "price": "300 €",
           "subtitle": "Donnerstag, 31. Dezember 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Exklusives Silvester-Spezialmenü",
-              "dish": "Spezielles Silvestermenü am reservierten Tisch serviert"
+              "course": "Auffahrt in die Berge",
+              "dish": "Anreise mit dem Auto, Parkplätze vorhanden"
             },
             {
-              "course": "Live-Musik & DJ-Programm",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Dinner",
+              "dish": "Besonderes Silvestermenü am Tisch im Meraviglioso serviert"
             },
             {
-              "course": "Champagner-Toast um Mitternacht",
-              "dish": "Ein Glas Champagner zum Neujahrstoast inklusive"
+              "course": "Musik",
+              "dish": "Livemusik von Rosario Rannisi und DJ-Set von Lori B, von 20:30 bis 01:30"
+            },
+            {
+              "course": "Mitternacht",
+              "dish": "Champagnerflöte zum Anstoßen auf 2027"
+            },
+            {
+              "course": "After-Party",
+              "dish": "Ab 01:30 Zangola Club (21+), Ticket separat: Eintritt mit einem Drink 100 €, Tisch für bis zu 10 Personen 2.000 €. Der Zangola öffnet um 01:30"
+            },
+            {
+              "course": "Reservierung",
+              "dish": "Vollständige Vorauszahlung per Karte oder Banküberweisung. Begrenzte Plätze, Bestätigung bis zur Ausbuchung. Bei Stornierung wird der Betrag nicht erstattet."
             }
           ],
-          "beverages": "Champagner zum Mitternachtstoast inklusive; Tischgetränke beim Dinner exklusive.",
+          "beverages": "Champagner zum Mitternachtstoast inklusive; Getränke zum Dinner nicht inbegriffen.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Offizielle Menükarte, Programm & Mitternachts-Champagner"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Beispielmenü",
+          "price": "Inklusive",
+          "subtitle": "Beispielmenü: Das endgültige Angebot der Küche kann in Anzahl und Art der Gänge abweichen.",
+          "courses": [
+            {
+              "course": "Gruß des Küchenchefs",
+              "dish": "Trentiner Carne salada mit extra vergine Olivenöl vom Gardasee und Rucola"
+            },
+            {
+              "course": "Vorspeise",
+              "dish": "Geräucherte Forelle aus dem Val Rendena mit Sellerie-Apfel-Creme"
+            },
+            {
+              "course": "Erster Gang",
+              "dish": "Strangolapreti mit Almbutter und Salbei, dazu Späne von Spressa delle Giudicarie g.U."
+            },
+            {
+              "course": "Hauptgang",
+              "dish": "Rinderfilet in Kräuterkruste mit Bergkartoffelpüree und Teroldego-Reduktion"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Apfelstrudel aus dem Val di Non mit Vanillecreme"
+            },
+            {
+              "course": "Um Mitternacht",
+              "dish": "Cotechino und Linsen als Glücksbringer · Champagnerflöte zum Anstoßen auf 2027"
+            }
+          ],
+          "beverages": "Champagner zum Mitternachtstoast inklusive; Getränke zum Dinner nicht inbegriffen."
         }
       ],
       "conditionsHeading": "Buchungsregeln, Zahlungsarten & Berglogistik",
@@ -3603,6 +3844,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Welche Leistungen sind im offiziellen Paketpreis enthalten?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Champagner zum Mitternachtstoast inklusive; Tischgetränke beim Dinner exklusive."
+        },
+        {
+          "q": "Was wird beim Silvesterdinner serviert?",
+          "a": "Trentiner Carne salada mit extra vergine Olivenöl vom Gardasee und Rucola · Geräucherte Forelle aus dem Val Rendena mit Sellerie-Apfel-Creme · Strangolapreti mit Almbutter und Salbei, dazu Späne von Spressa delle Giudicarie g.U. · Rinderfilet in Kräuterkruste mit Bergkartoffelpüree und Teroldego-Reduktion · Apfelstrudel aus dem Val di Non mit Vanillecreme · Cotechino und Linsen als Glücksbringer. Beispielmenü: Das endgültige Angebot der Küche kann in Anzahl und Art der Gänge abweichen."
         }
       ],
       "alternativeSlugs": [
@@ -3656,26 +3901,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · O que está incluído",
           "price": "300 €",
           "subtitle": "Quinta-feira, 31 de dezembro de 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Menu Especial de Ceia de Réveillon",
-              "dish": "Menu especial de Ano Novo servido na sua mesa reservada"
+              "course": "Subida à montanha",
+              "dish": "Chegada de carro, estacionamento disponível"
             },
             {
-              "course": "Música ao Vivo & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Jantar",
+              "dish": "Menu especial de Passagem de Ano servido à mesa no Meraviglioso"
             },
             {
-              "course": "Brinde de Meia-Noite com Champanhe",
-              "dish": "Taça de Champanhe incluída para a virada de 2027"
+              "course": "Música",
+              "dish": "Música ao vivo de Rosario Rannisi e DJ set de Lori B, das 20:30 à 01:30"
+            },
+            {
+              "course": "Meia-noite",
+              "dish": "Taça de champanhe para brindar a 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "A partir da 01:30 Zangola Club (21+), bilhete à parte: entrada com uma bebida 100 €, mesa até 10 pessoas 2.000 €. O Zangola abre à 01:30"
+            },
+            {
+              "course": "Reserva",
+              "dish": "Pagamento antecipado integral por cartão ou transferência bancária. Lugares limitados, confirmados até esgotarem. Em caso de cancelamento, o valor não é reembolsado."
             }
           ],
-          "beverages": "Taça de Champanhe da meia-noite incluída; bebidas do jantar à parte.",
+          "beverages": "Champanhe para o brinde da meia-noite incluído; bebidas ao jantar não incluídas.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Card Oficial de Menu, Programação e Champanhe"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Menu de exemplo",
+          "price": "Incluído",
+          "subtitle": "Menu a título de exemplo: a proposta final da cozinha poderá variar no número e no tipo de pratos.",
+          "courses": [
+            {
+              "course": "Boas-vindas do chef",
+              "dish": "Carne salada trentina com azeite virgem extra do Garda e rúcula"
+            },
+            {
+              "course": "Entrada",
+              "dish": "Truta fumada do Val Rendena com creme de aipo e maçã"
+            },
+            {
+              "course": "Primeiro prato",
+              "dish": "Strangolapreti com manteiga de montanha e salva, com lascas de Spressa delle Giudicarie DOP"
+            },
+            {
+              "course": "Prato principal",
+              "dish": "Lombo de vaca em crosta de ervas com puré de batata de montanha e redução de Teroldego"
+            },
+            {
+              "course": "Sobremesa",
+              "dish": "Strudel de maçã do Val di Non com creme de baunilha"
+            },
+            {
+              "course": "À meia-noite",
+              "dish": "Cotechino com lentilhas para dar sorte · Taça de champanhe para brindar a 2027"
+            }
+          ],
+          "beverages": "Champanhe para o brinde da meia-noite incluído; bebidas ao jantar não incluídas."
         }
       ],
       "conditionsHeading": "Regras de Reserva, Pagamento e Logística na Neve",
@@ -3699,6 +3989,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "O que está incluído no valor oficial publicado?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Taça de Champanhe da meia-noite incluída; bebidas do jantar à parte."
+        },
+        {
+          "q": "O que se serve no jantar de Passagem de Ano?",
+          "a": "Carne salada trentina com azeite virgem extra do Garda e rúcula · Truta fumada do Val Rendena com creme de aipo e maçã · Strangolapreti com manteiga de montanha e salva, com lascas de Spressa delle Giudicarie DOP · Lombo de vaca em crosta de ervas com puré de batata de montanha e redução de Teroldego · Strudel de maçã do Val di Non com creme de baunilha · Cotechino com lentilhas para dar sorte. Menu a título de exemplo: a proposta final da cozinha poderá variar no número e no tipo de pratos."
         }
       ],
       "alternativeSlugs": [
@@ -3752,26 +4046,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Wat is inbegrepen",
           "price": "300 €",
           "subtitle": "Donderdag 31 december 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Galadiner, Live Muziek & Champagne",
-              "dish": "Dine & Dance · Galadiner, Live Muziek & Champagne"
+              "course": "Naar de bergtop",
+              "dish": "Aankomst met de auto, parkeergelegenheid aanwezig"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Diner",
+              "dish": "Speciaal oudejaarsmenu aan tafel geserveerd in Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief."
+              "course": "Muziek",
+              "dish": "Live muziek van Rosario Rannisi en dj-set van Lori B, van 20:30 tot 01:30"
+            },
+            {
+              "course": "Middernacht",
+              "dish": "Glas champagne om op 2027 te proosten"
+            },
+            {
+              "course": "Afterparty",
+              "dish": "Vanaf 01:30 Zangola Club (21+), apart ticket: toegang met één drankje € 100, tafel tot 10 personen € 2.000. Zangola opent om 01:30"
+            },
+            {
+              "course": "Reservering",
+              "dish": "Volledige vooruitbetaling per kaart of bankoverschrijving. Beperkt aantal plaatsen, bevestigd zolang er plek is. Bij annulering wordt het bedrag niet terugbetaald."
             }
           ],
-          "beverages": "Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief.",
+          "beverages": "Champagne voor de middernachttoast inbegrepen; dranken bij het diner niet inbegrepen.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Officiële Menukaart & Middernacht-Champagne"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Voorbeeldmenu",
+          "price": "Inbegrepen",
+          "subtitle": "Voorbeeldmenu: het definitieve aanbod van de keuken kan qua aantal en soort gangen afwijken.",
+          "courses": [
+            {
+              "course": "Groet van de chef",
+              "dish": "Trentijnse carne salada met extra vergine olijfolie van het Gardameer en rucola"
+            },
+            {
+              "course": "Voorgerecht",
+              "dish": "Gerookte forel uit Val Rendena met selderijcrème en appel"
+            },
+            {
+              "course": "Eerste gang",
+              "dish": "Strangolapreti met alpenboter en salie, met schaafsel van Spressa delle Giudicarie BOB"
+            },
+            {
+              "course": "Hoofdgerecht",
+              "dish": "Runderhaas in kruidenkorst met bergaardappelpuree en Teroldego-reductie"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Appelstrudel uit Val di Non met vanillecrème"
+            },
+            {
+              "course": "Om middernacht",
+              "dish": "Cotechino en linzen voor geluk · Glas champagne om op 2027 te proosten"
+            }
+          ],
+          "beverages": "Champagne voor de middernachttoast inbegrepen; dranken bij het diner niet inbegrepen."
         }
       ],
       "conditionsHeading": "Boekingsvoorwaarden, Betaling & Berglogistiek",
@@ -3795,6 +4134,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Wat is inbegrepen in het officiële tarief?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief."
+        },
+        {
+          "q": "Wat wordt er geserveerd tijdens het oudejaarsdiner?",
+          "a": "Trentijnse carne salada met extra vergine olijfolie van het Gardameer en rucola · Gerookte forel uit Val Rendena met selderijcrème en appel · Strangolapreti met alpenboter en salie, met schaafsel van Spressa delle Giudicarie BOB · Runderhaas in kruidenkorst met bergaardappelpuree en Teroldego-reductie · Appelstrudel uit Val di Non met vanillecrème · Cotechino en linzen voor geluk. Voorbeeldmenu: het definitieve aanbod van de keuken kan qua aantal en soort gangen afwijken."
         }
       ],
       "alternativeSlugs": [
@@ -3848,26 +4191,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Что включено",
           "price": "300 €",
           "subtitle": "Четверг, 31 декабря 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Праздничный ужин, живая музыка и шампанское",
-              "dish": "Dine & Dance · Праздничный ужин, живая музыка и шампанское"
+              "course": "Подъём в горы",
+              "dish": "Приезд на автомобиле, есть парковка"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Ужин",
+              "dish": "Праздничное новогоднее меню с подачей за столом в Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно."
+              "course": "Музыка",
+              "dish": "Живая музыка Rosario Rannisi и DJ-сет Lori B с 20:30 до 01:30"
+            },
+            {
+              "course": "Полночь",
+              "dish": "Бокал шампанского, чтобы встретить 2027 год"
+            },
+            {
+              "course": "Афтепати",
+              "dish": "С 01:30 Zangola Club (21+), билет приобретается отдельно: вход с одним напитком 100 €, стол до 10 человек 2000 €. Zangola открывается в 01:30"
+            },
+            {
+              "course": "Бронирование",
+              "dish": "Полная предоплата картой или банковским переводом. Количество мест ограничено, бронь подтверждается до заполнения зала. При отмене сумма не возвращается."
             }
           ],
-          "beverages": "Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно.",
+          "beverages": "Шампанское для полуночного тоста включено; напитки к ужину не включены.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Официальная карта меню и шампанское в полночь"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Примерное меню",
+          "price": "Включено",
+          "subtitle": "Примерное меню: окончательное предложение кухни может отличаться по количеству и составу блюд.",
+          "courses": [
+            {
+              "course": "Приветствие от шефа",
+              "dish": "Трентинская carne salada с оливковым маслом extra virgin с озера Гарда и руколой"
+            },
+            {
+              "course": "Закуска",
+              "dish": "Копчёная форель из Val Rendena с кремом из сельдерея и яблока"
+            },
+            {
+              "course": "Первое горячее блюдо",
+              "dish": "Strangolapreti с горным маслом и шалфеем, стружка Spressa delle Giudicarie DOP"
+            },
+            {
+              "course": "Основное блюдо",
+              "dish": "Филе говядины в травяной корочке с картофельным пюре и редукцией из Teroldego"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Яблочный штрудель из Val di Non с ванильным кремом"
+            },
+            {
+              "course": "В полночь",
+              "dish": "Котекино с чечевицей на удачу · Бокал шампанского, чтобы встретить 2027 год"
+            }
+          ],
+          "beverages": "Шампанское для полуночного тоста включено; напитки к ужину не включены."
         }
       ],
       "conditionsHeading": "Условия бронирования, оплаты и логистика",
@@ -3891,6 +4279,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Что входит в официальную стоимость?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно."
+        },
+        {
+          "q": "Что подают на новогоднем ужине?",
+          "a": "Трентинская carne salada с оливковым маслом extra virgin с озера Гарда и руколой · Копчёная форель из Val Rendena с кремом из сельдерея и яблока · Strangolapreti с горным маслом и шалфеем, стружка Spressa delle Giudicarie DOP · Филе говядины в травяной корочке с картофельным пюре и редукцией из Teroldego · Яблочный штрудель из Val di Non с ванильным кремом · Котекино с чечевицей на удачу. Примерное меню: окончательное предложение кухни может отличаться по количеству и составу блюд."
         }
       ],
       "alternativeSlugs": [
@@ -3944,26 +4336,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Dahil olanlar",
           "price": "300 €",
           "subtitle": "31 Aralık 2026 Perşembe · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Özel Yılbaşı Menüsü, Canlı Müzik ve Şampanya",
-              "dish": "Dine & Dance · Özel Yılbaşı Menüsü, Canlı Müzik ve Şampanya"
+              "course": "Zirveye çıkış",
+              "dish": "Araçla varış, otopark mevcuttur"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Akşam yemeği",
+              "dish": "Meraviglioso'da masada servis edilen özel Yılbaşı menüsü"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir."
+              "course": "Müzik",
+              "dish": "Rosario Rannisi'den canlı müzik ve Lori B'den DJ seti, 20:30 ile 01:30 arası"
+            },
+            {
+              "course": "Gece yarısı",
+              "dish": "2027'ye kadeh kaldırmak için bir flüt şampanya"
+            },
+            {
+              "course": "After party",
+              "dish": "01:30'dan itibaren Zangola Club (21+), bilet ayrıdır: bir içecekli giriş 100 €, 10 kişiye kadar masa 2.000 €. Zangola 01:30'da açılır"
+            },
+            {
+              "course": "Rezervasyon",
+              "dish": "Ücretin tamamı kart veya banka havalesiyle peşin ödenir. Kontenjan sınırlıdır, yerler dolana kadar onaylanır. İptal halinde ücret iade edilmez."
             }
           ],
-          "beverages": "Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir.",
+          "beverages": "Gece yarısı kadehi için şampanya dahildir; akşam yemeğindeki içecekler dahil değildir.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Resmi Menü Kartı ve Gece Yarısı Şampanyası"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Örnek menü",
+          "price": "Dahil",
+          "subtitle": "Örnek menüdür: mutfağın nihai önerisi, servis edilen yemeklerin sayısı ve türü bakımından değişiklik gösterebilir.",
+          "courses": [
+            {
+              "course": "Şefin karşılama ikramı",
+              "dish": "Garda zeytinyağı ve roka ile Trentino carne salada"
+            },
+            {
+              "course": "Başlangıç",
+              "dish": "Kereviz ve elma kremalı Val Rendena füme alabalığı"
+            },
+            {
+              "course": "İlk yemek",
+              "dish": "Dağ tereyağı ve adaçayıyla strangolapreti, Spressa delle Giudicarie DOP talaşlarıyla"
+            },
+            {
+              "course": "Ana yemek",
+              "dish": "Otlu kabukta dana fileto, dağ patatesi püresi ve Teroldego redüksiyonu"
+            },
+            {
+              "course": "Tatlı",
+              "dish": "Val di Non elmalı strudel, vanilya kremasıyla"
+            },
+            {
+              "course": "Gece yarısı",
+              "dish": "Uğur getirsin diye cotechino ve mercimek · 2027'ye kadeh kaldırmak için bir flüt şampanya"
+            }
+          ],
+          "beverages": "Gece yarısı kadehi için şampanya dahildir; akşam yemeğindeki içecekler dahil değildir."
         }
       ],
       "conditionsHeading": "Rezervasyon, Ödeme ve Dağ Ulaşım Kuralları",
@@ -3987,6 +4424,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Resmi fiyata neler dahildir?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir."
+        },
+        {
+          "q": "Yılbaşı akşam yemeğinde neler servis edilir?",
+          "a": "Garda zeytinyağı ve roka ile Trentino carne salada · Kereviz ve elma kremalı Val Rendena füme alabalığı · Dağ tereyağı ve adaçayıyla strangolapreti, Spressa delle Giudicarie DOP talaşlarıyla · Otlu kabukta dana fileto, dağ patatesi püresi ve Teroldego redüksiyonu · Val di Non elmalı strudel, vanilya kremasıyla · Uğur getirsin diye cotechino ve mercimek. Örnek menüdür: mutfağın nihai önerisi, servis edilen yemeklerin sayısı ve türü bakımından değişiklik gösterebilir."
         }
       ],
       "alternativeSlugs": [
@@ -4040,26 +4481,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · 包含内容",
           "price": "300 €",
           "subtitle": "2026年12月31日 星期四 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · 跨年限定晚宴、现场演出与午夜香槟",
-              "dish": "Dine & Dance · 跨年限定晚宴、现场演出与午夜香槟"
+              "course": "上山方式",
+              "dish": "自驾前往，设有停车场"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "晚宴",
+              "dish": "新年特别菜单，于Meraviglioso餐厅餐桌服务"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "含午夜祝酒香槟；晚宴期间酒水饮品不含在内。"
+              "course": "音乐",
+              "dish": "Rosario Rannisi现场演出，Lori B DJ打碟，20:30至01:30"
+            },
+            {
+              "course": "午夜",
+              "dish": "一杯香槟，共迎2027年"
+            },
+            {
+              "course": "After party",
+              "dish": "01:30起Zangola Club（21+），门票另售：含一杯饮品入场100欧元，十人以内卡座2000欧元。Zangola于01:30开门"
+            },
+            {
+              "course": "预订",
+              "dish": "须通过银行卡或银行转账全额预付。名额有限，订满即止。取消预订恕不退款。"
             }
           ],
-          "beverages": "含午夜祝酒香槟；晚宴期间酒水饮品不含在内。",
+          "beverages": "含午夜庆典香槟敬酒；晚餐期间的饮品不包含在内。",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · 官方晚宴菜单卡与午夜香槟礼遇"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "示范菜单",
+          "price": "已包含",
+          "subtitle": "示范菜单：厨房的最终菜单在道数与菜式上或有调整。",
+          "courses": [
+            {
+              "course": "主厨迎宾小点",
+              "dish": "特伦蒂诺carne salada腌牛肉，配加尔达湖特级初榨橄榄油与芝麻菜"
+            },
+            {
+              "course": "前菜",
+              "dish": "伦丹纳谷（Val Rendena）烟熏鳟鱼，配芹菜苹果奶油"
+            },
+            {
+              "course": "意式首道",
+              "dish": "Strangolapreti，配山地黄油与鼠尾草，撒Spressa delle Giudicarie DOP奶酪刨片"
+            },
+            {
+              "course": "主菜",
+              "dish": "香草酥皮牛里脊，配山地土豆泥与Teroldego红酒浓缩汁"
+            },
+            {
+              "course": "甜点",
+              "dish": "农恩谷（Val di Non）苹果卷（strudel），配香草奶油"
+            },
+            {
+              "course": "午夜时分",
+              "dish": "Cotechino配扁豆，寓意好运 · 一杯香槟，共迎2027年"
+            }
+          ],
+          "beverages": "含午夜庆典香槟敬酒；晚餐期间的饮品不包含在内。"
         }
       ],
       "conditionsHeading": "预订规则、付款方式与高山交通说明",
@@ -4083,6 +4569,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "官方公布价格包含哪些项目？",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. 含午夜祝酒香槟；晚宴期间酒水饮品不含在内。"
+        },
+        {
+          "q": "新年前夜晚宴会供应哪些菜品？",
+          "a": "特伦蒂诺carne salada腌牛肉，配加尔达湖特级初榨橄榄油与芝麻菜 · 伦丹纳谷（Val Rendena）烟熏鳟鱼，配芹菜苹果奶油 · Strangolapreti，配山地黄油与鼠尾草，撒Spressa delle Giudicarie DOP奶酪刨片 · 香草酥皮牛里脊，配山地土豆泥与Teroldego红酒浓缩汁 · 农恩谷（Val di Non）苹果卷（strudel），配香草奶油 · Cotechino配扁豆，寓意好运. 示范菜单：厨房的最终菜单在道数与菜式上或有调整。"
         }
       ],
       "alternativeSlugs": [
@@ -4136,26 +4626,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · ما يشمله السعر",
           "price": "300 €",
           "subtitle": "الخميس 31 ديسمبر 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · عشاء غالا وعرض حي وشامبانيا منتصف الليل",
-              "dish": "Dine & Dance · عشاء غالا وعرض حي وشامبانيا منتصف الليل"
+              "course": "الصعود إلى الجبل",
+              "dish": "الوصول بالسيارة مع توفّر موقف للسيارات"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "العشاء",
+              "dish": "قائمة رأس السنة الخاصة تُقدَّم على الطاولة في Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة."
+              "course": "الموسيقى",
+              "dish": "موسيقى حيّة مع Rosario Rannisi وعرض DJ مع Lori B من الساعة 20:30 حتى 01:30"
+            },
+            {
+              "course": "منتصف الليل",
+              "dish": "كأس شمبانيا لنخب عام 2027"
+            },
+            {
+              "course": "الحفلة بعد العشاء",
+              "dish": "ابتداءً من الساعة 01:30 نادي Zangola Club (21+)، التذكرة منفصلة: الدخول مع مشروب واحد 100 يورو، طاولة حتى 10 أشخاص 2000 يورو. يفتح Zangola أبوابه عند الساعة 01:30"
+            },
+            {
+              "course": "الحجز",
+              "dish": "الدفع المسبق كاملاً بالبطاقة أو بالتحويل المصرفي. المقاعد محدودة ويُؤكَّد الحجز إلى حين نفادها. في حال الإلغاء لا يُسترد المبلغ."
             }
           ],
-          "beverages": "تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة.",
+          "beverages": "يشمل السعر الشمبانيا لنخب منتصف الليل؛ أما المشروبات أثناء العشاء فغير مشمولة.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · بطاقة القائمة الرسمية وشامبانيا منتصف الليل"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "قائمة طعام نموذجية",
+          "price": "مشمول",
+          "subtitle": "قائمة نموذجية: قد يختلف العرض النهائي للمطبخ في عدد الأطباق ونوعها.",
+          "courses": [
+            {
+              "course": "ترحيب الشيف",
+              "dish": "Carne salada التريمتينية مع زيت الزيتون البكر الممتاز من بحيرة غاردا والجرجير"
+            },
+            {
+              "course": "مقبلات",
+              "dish": "سمك السلمون المرقَّط المدخَّن من Val Rendena مع كريمة الكرفس والتفاح"
+            },
+            {
+              "course": "الطبق الأول",
+              "dish": "Strangolapreti بزبدة الجبال والمريمية مع رقائق Spressa delle Giudicarie DOP"
+            },
+            {
+              "course": "الطبق الرئيسي",
+              "dish": "فيليه البقر بقشرة الأعشاب مع هريس البطاطس الجبلية وتركيز Teroldego"
+            },
+            {
+              "course": "الحلوى",
+              "dish": "شتروديل التفاح من Val di Non مع كريمة الفانيليا"
+            },
+            {
+              "course": "عند منتصف الليل",
+              "dish": "كوتيكينو وعدس لجلب الحظ السعيد · كأس شمبانيا لنخب عام 2027"
+            }
+          ],
+          "beverages": "يشمل السعر الشمبانيا لنخب منتصف الليل؛ أما المشروبات أثناء العشاء فغير مشمولة."
         }
       ],
       "conditionsHeading": "شروط الحجز وخيارات الدفع والوصول الجبلي",
@@ -4179,6 +4714,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "ما الذي يتضمنه السعر الرسمي المعلن؟",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة."
+        },
+        {
+          "q": "ماذا يُقدَّم في عشاء ليلة رأس السنة؟",
+          "a": "Carne salada التريمتينية مع زيت الزيتون البكر الممتاز من بحيرة غاردا والجرجير · سمك السلمون المرقَّط المدخَّن من Val Rendena مع كريمة الكرفس والتفاح · Strangolapreti بزبدة الجبال والمريمية مع رقائق Spressa delle Giudicarie DOP · فيليه البقر بقشرة الأعشاب مع هريس البطاطس الجبلية وتركيز Teroldego · شتروديل التفاح من Val di Non مع كريمة الفانيليا · كوتيكينو وعدس لجلب الحظ السعيد. قائمة نموذجية: قد يختلف العرض النهائي للمطبخ في عدد الأطباق ونوعها."
         }
       ],
       "alternativeSlugs": [
@@ -4232,26 +4771,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Какво е включено",
           "price": "300 €",
           "subtitle": "Четвъртък, 31 декември 2026 г. · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Празнична вечеря, музика на живо и шампанско",
-              "dish": "Dine & Dance · Празнична вечеря, музика на живо и шампанско"
+              "course": "Изкачване в планината",
+              "dish": "Пристигане с кола, налично е паркиране"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Вечеря",
+              "dish": "Специално новогодишно меню, сервирано на масата в Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени."
+              "course": "Музика",
+              "dish": "Музика на живо от Rosario Rannisi и DJ сет на Lori B, от 20:30 до 01:30"
+            },
+            {
+              "course": "Полунощ",
+              "dish": "Чаша шампанско за наздравица за 2027 г."
+            },
+            {
+              "course": "After party",
+              "dish": "От 01:30 Zangola Club (21+), билетът се купува отделно: вход с една напитка 100 €, маса до 10 души 2000 €. Zangola отваря в 01:30"
+            },
+            {
+              "course": "Резервация",
+              "dish": "Пълно предплащане с карта или банков превод. Местата са ограничени и се потвърждават до изчерпването им. При отказ сумата не се възстановява."
             }
           ],
-          "beverages": "Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени.",
+          "beverages": "Шампанското за наздравицата в полунощ е включено; напитките по време на вечерята не са включени.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Официална карта с меню и полунощно шампанско"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Примерно меню",
+          "price": "Включено",
+          "subtitle": "Примерно меню: окончателното предложение на кухнята може да се различава по брой и вид на ястията.",
+          "courses": [
+            {
+              "course": "Поздрав от главния готвач",
+              "dish": "Трентинска carne salada със зехтин екстра върджин от Гарда и рукола"
+            },
+            {
+              "course": "Предястие",
+              "dish": "Пушена пъстърва от Val Rendena с крем от целина и ябълка"
+            },
+            {
+              "course": "Първо ястие",
+              "dish": "Strangolapreti с планинско масло и градински чай, с люспи от Spressa delle Giudicarie DOP"
+            },
+            {
+              "course": "Основно ястие",
+              "dish": "Телешко филе в билкова кора с пюре от планински картофи и редукция от Teroldego"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Ябълков щрудел от Val di Non с ванилов крем"
+            },
+            {
+              "course": "В полунощ",
+              "dish": "Котекино и леща за късмет · Чаша шампанско за наздравица за 2027 г."
+            }
+          ],
+          "beverages": "Шампанското за наздравицата в полунощ е включено; напитките по време на вечерята не са включени."
         }
       ],
       "conditionsHeading": "Условия за резервация, плащане и транспорт",
@@ -4275,6 +4859,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Какво включва официалната публикувана цена?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени."
+        },
+        {
+          "q": "Какво се сервира на новогодишната вечеря?",
+          "a": "Трентинска carne salada със зехтин екстра върджин от Гарда и рукола · Пушена пъстърва от Val Rendena с крем от целина и ябълка · Strangolapreti с планинско масло и градински чай, с люспи от Spressa delle Giudicarie DOP · Телешко филе в билкова кора с пюре от планински картофи и редукция от Teroldego · Ябълков щрудел от Val di Non с ванилов крем · Котекино и леща за късмет. Примерно меню: окончателното предложение на кухнята може да се различава по брой и вид на ястията."
         }
       ],
       "alternativeSlugs": [
@@ -4328,26 +4916,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Što je uključeno",
           "price": "300 €",
           "subtitle": "Četvrtak, 31. prosinca 2026. · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Svečana večera, glazba uživo i šampanjac",
-              "dish": "Dine & Dance · Svečana večera, glazba uživo i šampanjac"
+              "course": "Uspon na planinu",
+              "dish": "Dolazak automobilom, parking je dostupan"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Večera",
+              "dish": "Posebni novogodišnji meni poslužen za stolom u Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Ponoćni šampanjac uključen; pića uz večeru nisu uključena."
+              "course": "Glazba",
+              "dish": "Glazba uživo Rosarija Rannisija i DJ set Lori B, od 20:30 do 01:30"
+            },
+            {
+              "course": "Ponoć",
+              "dish": "Čaša šampanjca za zdravicu u 2027."
+            },
+            {
+              "course": "After party",
+              "dish": "Od 01:30 Zangola Club (21+), ulaznica se kupuje zasebno: ulaz s jednim pićem 100 €, stol do 10 osoba 2.000 €. Zangola se otvara u 01:30"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Potpuno plaćanje unaprijed karticom ili bankovnim prijenosom. Broj mjesta je ograničen, potvrđuju se do popunjenja. U slučaju otkazivanja iznos se ne vraća."
             }
           ],
-          "beverages": "Ponoćni šampanjac uključen; pića uz večeru nisu uključena.",
+          "beverages": "Šampanjac za ponoćnu zdravicu uključen; pića uz večeru nisu uključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Službena karta jelovnika i ponoćni šampanjac"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Primjer jelovnika",
+          "price": "Uključeno",
+          "subtitle": "Primjer jelovnika: konačna ponuda kuhinje može se razlikovati u broju i vrsti slijedova.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Trentinska carne salada s ekstra djevičanskim maslinovim uljem s Garde i rukolom"
+            },
+            {
+              "course": "Predjelo",
+              "dish": "Dimljena pastrva iz Val Rendene s kremom od celera i jabuke"
+            },
+            {
+              "course": "Prvo jelo",
+              "dish": "Strangolapreti s planinskim maslacem i kaduljom, uz ljuspice Spressa delle Giudicarie DOP"
+            },
+            {
+              "course": "Glavno jelo",
+              "dish": "Goveđi file u kori od bilja s pireom od planinskog krumpira i redukcijom od Teroldega"
+            },
+            {
+              "course": "Desert",
+              "dish": "Savijača od jabuka iz Val di Non s kremom od vanilije"
+            },
+            {
+              "course": "U ponoć",
+              "dish": "Cotechino i leća za sreću · Čaša šampanjca za zdravicu u 2027."
+            }
+          ],
+          "beverages": "Šampanjac za ponoćnu zdravicu uključen; pića uz večeru nisu uključena."
         }
       ],
       "conditionsHeading": "Uvjeti rezervacije, plaćanja i planinska logistika",
@@ -4371,6 +5004,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Što je uključeno u službenu cijenu?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Ponoćni šampanjac uključen; pića uz večeru nisu uključena."
+        },
+        {
+          "q": "Što se poslužuje na novogodišnjoj večeri?",
+          "a": "Trentinska carne salada s ekstra djevičanskim maslinovim uljem s Garde i rukolom · Dimljena pastrva iz Val Rendene s kremom od celera i jabuke · Strangolapreti s planinskim maslacem i kaduljom, uz ljuspice Spressa delle Giudicarie DOP · Goveđi file u kori od bilja s pireom od planinskog krumpira i redukcijom od Teroldega · Savijača od jabuka iz Val di Non s kremom od vanilije · Cotechino i leća za sreću. Primjer jelovnika: konačna ponuda kuhinje može se razlikovati u broju i vrsti slijedova."
         }
       ],
       "alternativeSlugs": [
@@ -4424,26 +5061,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Co je v ceně",
           "price": "300 €",
           "subtitle": "Čtvrtek 31. prosince 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Silvestrovská večeře, živá hudba a šampaňské",
-              "dish": "Dine & Dance · Silvestrovská večeře, živá hudba a šampaňské"
+              "course": "Výjezd na horu",
+              "dish": "Příjezd autem, parkování k dispozici"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Večeře",
+              "dish": "Speciální silvestrovské menu servírované u stolu v Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty."
+              "course": "Hudba",
+              "dish": "Živá hudba: Rosario Rannisi a DJ set Lori B, od 20:30 do 01:30"
+            },
+            {
+              "course": "Půlnoc",
+              "dish": "Sklenka šampaňského na přípitek na rok 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Od 01:30 Zangola Club (21+), vstupenka zvlášť: vstup s jedním drinkem 100 €, stůl až pro 10 osob 2 000 €. Zangola se otevírá v 01:30"
+            },
+            {
+              "course": "Rezervace",
+              "dish": "Plná platba předem kartou nebo bankovním převodem. Počet míst je omezený a potvrzujeme je do vyprodání. Zrušená rezervace se nevrací."
             }
           ],
-          "beverages": "Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty.",
+          "beverages": "Šampaňské k půlnočnímu přípitku je v ceně; nápoje k večeři nejsou zahrnuty.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Oficiální karta menu a půlnoční šampaňské"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Ukázkové menu",
+          "price": "V ceně",
+          "subtitle": "Ukázkové menu: konečná nabídka kuchyně se může lišit počtem i druhem chodů.",
+          "courses": [
+            {
+              "course": "Přivítání od šéfkuchaře",
+              "dish": "Trentinská carne salada s extra panenským olivovým olejem z Lago di Garda a rukolou"
+            },
+            {
+              "course": "Předkrm",
+              "dish": "Uzený pstruh z Val Rendena s krémem z celeru a jablek"
+            },
+            {
+              "course": "První chod",
+              "dish": "Strangolapreti s horským máslem a šalvějí, hoblinky Spressa delle Giudicarie CHOP"
+            },
+            {
+              "course": "Hlavní chod",
+              "dish": "Hovězí svíčková v bylinkové krustě s pyré z horských brambor a redukcí z Teroldego"
+            },
+            {
+              "course": "Dezert",
+              "dish": "Jablečný závin z Val di Non s vanilkovým krémem"
+            },
+            {
+              "course": "O půlnoci",
+              "dish": "Cotechino a čočka pro štěstí · Sklenka šampaňského na přípitek na rok 2027"
+            }
+          ],
+          "beverages": "Šampaňské k půlnočnímu přípitku je v ceně; nápoje k večeři nejsou zahrnuty."
         }
       ],
       "conditionsHeading": "Podmínky rezervace, platby a horská doprava",
@@ -4467,6 +5149,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Co vše zahrnuje uvedená oficiální cena?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty."
+        },
+        {
+          "q": "Co se podává na silvestrovské večeři?",
+          "a": "Trentinská carne salada s extra panenským olivovým olejem z Lago di Garda a rukolou · Uzený pstruh z Val Rendena s krémem z celeru a jablek · Strangolapreti s horským máslem a šalvějí, hoblinky Spressa delle Giudicarie CHOP · Hovězí svíčková v bylinkové krustě s pyré z horských brambor a redukcí z Teroldego · Jablečný závin z Val di Non s vanilkovým krémem · Cotechino a čočka pro štěstí. Ukázkové menu: konečná nabídka kuchyně se může lišit počtem i druhem chodů."
         }
       ],
       "alternativeSlugs": [
@@ -4520,26 +5206,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Hvad er inkluderet",
           "price": "300 €",
           "subtitle": "Torsdag den 31. december 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Nytårsmiddag, livemusik & champagne",
-              "dish": "Dine & Dance · Nytårsmiddag, livemusik & champagne"
+              "course": "Op i bjergene",
+              "dish": "Ankomst i bil, parkering til rådighed"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Middag",
+              "dish": "Særligt nytårsmenu serveret ved bordet på Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Midnatschampagne inkluderet; drikkevarer under middagen eksklusive."
+              "course": "Musik",
+              "dish": "Livemusik med Rosario Rannisi og DJ-set af Lori B, fra 20:30 til 01:30"
+            },
+            {
+              "course": "Midnat",
+              "dish": "Et glas champagne til skålen for 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Fra 01:30 Zangola Club (21+), billet købes separat: adgang med én drink 100 €, bord til op til 10 personer 2.000 €. Zangola åbner kl. 01:30"
+            },
+            {
+              "course": "Booking",
+              "dish": "Fuld forudbetaling med kort eller bankoverførsel. Pladserne er begrænsede og bekræftes, indtil der er udsolgt. Ved afbestilling refunderes beløbet ikke."
             }
           ],
-          "beverages": "Midnatschampagne inkluderet; drikkevarer under middagen eksklusive.",
+          "beverages": "Champagne til midnatsskålen er inkluderet; drikkevarer til middagen er ikke inkluderet.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Officielt menukort & midnatschampagne"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Eksempelmenu",
+          "price": "Inkluderet",
+          "subtitle": "Eksempelmenu: køkkenets endelige menu kan afvige i antal og type af retter.",
+          "courses": [
+            {
+              "course": "Kokkens velkomst",
+              "dish": "Trentino carne salada med ekstra jomfruolivenolie fra Gardasøen og rucola"
+            },
+            {
+              "course": "Forret",
+              "dish": "Røget ørred fra Val Rendena med selleri- og æblecreme"
+            },
+            {
+              "course": "Mellemret",
+              "dish": "Strangolapreti med bjergsmør og salvie, høvlede spåner af Spressa delle Giudicarie BOB"
+            },
+            {
+              "course": "Hovedret",
+              "dish": "Oksefilet i urtekant med bjergkartoffelpuré og Teroldego-reduktion"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Æblestrudel fra Val di Non med vaniljecreme"
+            },
+            {
+              "course": "Ved midnat",
+              "dish": "Cotechino og linser for held · Et glas champagne til skålen for 2027"
+            }
+          ],
+          "beverages": "Champagne til midnatsskålen er inkluderet; drikkevarer til middagen er ikke inkluderet."
         }
       ],
       "conditionsHeading": "Bookingvilkår, betaling & bjerglogistik",
@@ -4563,6 +5294,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Hvad er inkluderet i den officielle pris?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Midnatschampagne inkluderet; drikkevarer under middagen eksklusive."
+        },
+        {
+          "q": "Hvad serveres der til nytårsmiddagen?",
+          "a": "Trentino carne salada med ekstra jomfruolivenolie fra Gardasøen og rucola · Røget ørred fra Val Rendena med selleri- og æblecreme · Strangolapreti med bjergsmør og salvie, høvlede spåner af Spressa delle Giudicarie BOB · Oksefilet i urtekant med bjergkartoffelpuré og Teroldego-reduktion · Æblestrudel fra Val di Non med vaniljecreme · Cotechino og linser for held. Eksempelmenu: køkkenets endelige menu kan afvige i antal og type af retter."
         }
       ],
       "alternativeSlugs": [
@@ -4616,26 +5351,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Mis sisaldub",
           "price": "300 €",
           "subtitle": "Neljapäev, 31. detsember 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Pidulik õhtusöök, elav muusika ja šampanja",
-              "dish": "Dine & Dance · Pidulik õhtusöök, elav muusika ja šampanja"
+              "course": "Teekond mäele",
+              "dish": "Saabumine autoga, parkimine on olemas"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Õhtusöök",
+              "dish": "Erilise vana-aasta menüü serveeritakse lauas restoranis Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas."
+              "course": "Muusika",
+              "dish": "Elav muusika: Rosario Rannisi ja Lori B DJ-set, 20:30 kuni 01:30"
+            },
+            {
+              "course": "Kesköö",
+              "dish": "Klaas šampanjat 2027. aasta tervitamiseks"
+            },
+            {
+              "course": "After party",
+              "dish": "Alates 01:30 Zangola Club (21+), eraldi pilet: sissepääs ühe joogiga 100 €, laud kuni 10 inimesele 2 000 €. Zangola avatakse kell 01:30"
+            },
+            {
+              "course": "Broneerimine",
+              "dish": "Täielik ettemaks kaardi või pangaülekandega. Kohti on piiratud arv ja neid kinnitatakse kuni välja müümiseni. Tühistamise korral summat ei tagastata."
             }
           ],
-          "beverages": "Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas.",
+          "beverages": "Keskööks mõeldud šampanja sisaldub hinnas; õhtusöögi joogid ei sisaldu.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Ametlik menüükaart ja südaöine šampanja"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Näidismenüü",
+          "price": "Sisaldub",
+          "subtitle": "Näidismenüü: köögi lõplik pakkumine võib roogade arvult ja liigilt erineda.",
+          "courses": [
+            {
+              "course": "Peakoka tervitus",
+              "dish": "Trentino carne salada Garda ekstra neitsioliiviõli ja rukolaga"
+            },
+            {
+              "course": "Eelroog",
+              "dish": "Suitsutatud Val Rendena forell sellerikreemi ja õunaga"
+            },
+            {
+              "course": "Esimene käik",
+              "dish": "Strangolapreti mägikarjamaa või ja salveiga, Spressa delle Giudicarie KPN helbed"
+            },
+            {
+              "course": "Põhiroog",
+              "dish": "Ürdikoorikus veisefilee mägikartulipüree ja Teroldego reduktsiooniga"
+            },
+            {
+              "course": "Magustoit",
+              "dish": "Val di Non õunastruudel vaniljekreemiga"
+            },
+            {
+              "course": "Keskööl",
+              "dish": "Cotechino ja läätsed õnne toomiseks · Klaas šampanjat 2027. aasta tervitamiseks"
+            }
+          ],
+          "beverages": "Keskööks mõeldud šampanja sisaldub hinnas; õhtusöögi joogid ei sisaldu."
         }
       ],
       "conditionsHeading": "Broneerimis-, makse- ja transporditingimused",
@@ -4659,6 +5439,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Mis sisaldub ametlikus hinnas?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas."
+        },
+        {
+          "q": "Mida pakutakse vana-aasta õhtusöögil?",
+          "a": "Trentino carne salada Garda ekstra neitsioliiviõli ja rukolaga · Suitsutatud Val Rendena forell sellerikreemi ja õunaga · Strangolapreti mägikarjamaa või ja salveiga, Spressa delle Giudicarie KPN helbed · Ürdikoorikus veisefilee mägikartulipüree ja Teroldego reduktsiooniga · Val di Non õunastruudel vaniljekreemiga · Cotechino ja läätsed õnne toomiseks. Näidismenüü: köögi lõplik pakkumine võib roogade arvult ja liigilt erineda."
         }
       ],
       "alternativeSlugs": [
@@ -4712,26 +5496,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Mitä hintaan sisältyy",
           "price": "300 €",
           "subtitle": "Torstai 31. joulukuuta 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Juhlaillallinen, livemusiikki ja samppanja",
-              "dish": "Dine & Dance · Juhlaillallinen, livemusiikki ja samppanja"
+              "course": "Matka vuorille",
+              "dish": "Saapuminen autolla, pysäköintipaikkoja saatavilla"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Illallinen",
+              "dish": "Erityinen uudenvuodenmenu tarjoillaan pöytään Meravigliosossa"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan."
+              "course": "Musiikki",
+              "dish": "Live-musiikkia: Rosario Rannisi, ja DJ-setti: Lori B, klo 20:30 alkaen 01:30 asti"
+            },
+            {
+              "course": "Keskiyö",
+              "dish": "Lasillinen samppanjaa vuoden 2027 maljaksi"
+            },
+            {
+              "course": "After party",
+              "dish": "Klo 01:30 alkaen Zangola Club (21+), erillinen pääsylippu: sisäänpääsy ja yksi drinkki 100 €, pöytä enintään 10 hengelle 2 000 €. Zangola avautuu klo 01:30"
+            },
+            {
+              "course": "Varaus",
+              "dish": "Koko summa maksetaan etukäteen kortilla tai pankkisiirrolla. Paikkoja on rajoitetusti, ja ne vahvistetaan loppuunmyyntiin asti. Peruutetuista varauksista ei makseta hyvitystä."
             }
           ],
-          "beverages": "Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan.",
+          "beverages": "Keskiyön maljan samppanja sisältyy hintaan; illallisjuomat eivät sisälly.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Virallinen menukortti ja keskiyön samppanja"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Esimerkkimenu",
+          "price": "Sisältyy",
+          "subtitle": "Esimerkkimenu: keittiön lopullinen tarjonta voi vaihdella ruokalajien määrän ja laadun osalta.",
+          "courses": [
+            {
+              "course": "Kokin tervehdys",
+              "dish": "Trentinolaista carne saladaa, Gardajärven extra-neitsytoliiviöljyä ja rucolaa"
+            },
+            {
+              "course": "Alkuruoka",
+              "dish": "Savustettua Val Rendenan taimenta, selleri-omenakreemiä"
+            },
+            {
+              "course": "Ensimmäinen ruokalaji",
+              "dish": "Strangolapreti vuoristokarjatilan voilla ja salvialla, Spressa delle Giudicarie SAN -juustohiutaleita"
+            },
+            {
+              "course": "Pääruoka",
+              "dish": "Yrttikuorrutettu naudanfilee, vuoristoperunapyree ja Teroldego-reduktio"
+            },
+            {
+              "course": "Jälkiruoka",
+              "dish": "Val di Nonin omenastrudel ja vaniljakreemi"
+            },
+            {
+              "course": "Keskiyöllä",
+              "dish": "Cotechino ja linssit onnen tuojiksi · Lasillinen samppanjaa vuoden 2027 maljaksi"
+            }
+          ],
+          "beverages": "Keskiyön maljan samppanja sisältyy hintaan; illallisjuomat eivät sisälly."
         }
       ],
       "conditionsHeading": "Varaus-, maksu- ja saapumisohjeet",
@@ -4755,6 +5584,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Mitä viralliseen hintaan sisältyy?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan."
+        },
+        {
+          "q": "Mitä uudenvuodenillallisella tarjoillaan?",
+          "a": "Trentinolaista carne saladaa, Gardajärven extra-neitsytoliiviöljyä ja rucolaa · Savustettua Val Rendenan taimenta, selleri-omenakreemiä · Strangolapreti vuoristokarjatilan voilla ja salvialla, Spressa delle Giudicarie SAN -juustohiutaleita · Yrttikuorrutettu naudanfilee, vuoristoperunapyree ja Teroldego-reduktio · Val di Nonin omenastrudel ja vaniljakreemi · Cotechino ja linssit onnen tuojiksi. Esimerkkimenu: keittiön lopullinen tarjonta voi vaihdella ruokalajien määrän ja laadun osalta."
         }
       ],
       "alternativeSlugs": [
@@ -4808,26 +5641,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Τι περιλαμβάνεται",
           "price": "300 €",
           "subtitle": "Πέμπτη 31 Δεκεμβρίου 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Εορταστικό Δείπνο, Live Μουσική & Σαμπάνια",
-              "dish": "Dine & Dance · Εορταστικό Δείπνο, Live Μουσική & Σαμπάνια"
+              "course": "Η ανάβαση στο βουνό",
+              "dish": "Άφιξη με αυτοκίνητο, διαθέσιμο πάρκινγκ"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Δείπνο",
+              "dish": "Ειδικό μενού παραμονής Πρωτοχρονιάς, σερβιρισμένο στο τραπέζι στο Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται."
+              "course": "Μουσική",
+              "dish": "Ζωντανή μουσική με τον Rosario Rannisi και DJ set από τη Lori B, από τις 20:30 έως τη 01:30"
+            },
+            {
+              "course": "Μεσάνυχτα",
+              "dish": "Ένα ποτήρι σαμπάνια για την πρόποση του 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Από τη 01:30 Zangola Club (21+), ξεχωριστό εισιτήριο: είσοδος με ένα ποτό 100 €, τραπέζι έως 10 άτομα 2.000 €. Το Zangola ανοίγει στη 01:30"
+            },
+            {
+              "course": "Κράτηση",
+              "dish": "Πλήρης προπληρωμή με κάρτα ή τραπεζική μεταφορά. Οι θέσεις είναι περιορισμένες και επιβεβαιώνονται μέχρι εξαντλήσεως. Σε περίπτωση ακύρωσης, το ποσό δεν επιστρέφεται."
             }
           ],
-          "beverages": "Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται.",
+          "beverages": "Περιλαμβάνεται σαμπάνια για την πρόποση των μεσάνυχτων· τα ποτά του δείπνου δεν περιλαμβάνονται.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Επίσημη Κάρτα Μενού & Σαμπάνια Μεσονυχτίου"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Ενδεικτικό μενού",
+          "price": "Περιλαμβάνεται",
+          "subtitle": "Ενδεικτικό μενού: η τελική πρόταση της κουζίνας ενδέχεται να διαφέρει ως προς τον αριθμό και το είδος των πιάτων.",
+          "courses": [
+            {
+              "course": "Καλωσόρισμα του σεφ",
+              "dish": "Carne salada του Τρεντίνο με εξαιρετικό παρθένο ελαιόλαδο της Garda και ρόκα"
+            },
+            {
+              "course": "Ορεκτικό",
+              "dish": "Καπνιστή πέστροφα της Val Rendena με κρέμα σέλινου και μήλου"
+            },
+            {
+              "course": "Πρώτο πιάτο",
+              "dish": "Strangolapreti με βούτυρο βουνού και φασκόμηλο, με νιφάδες Spressa delle Giudicarie ΠΟΠ"
+            },
+            {
+              "course": "Κυρίως πιάτο",
+              "dish": "Φιλέτο μοσχαριού σε κρούστα βοτάνων με πουρέ ορεινής πατάτας και αναγωγή Teroldego"
+            },
+            {
+              "course": "Επιδόρπιο",
+              "dish": "Strudel μήλου της Val di Non με κρέμα βανίλιας"
+            },
+            {
+              "course": "Τα μεσάνυχτα",
+              "dish": "Cotechino και φακές για καλή τύχη · Ένα ποτήρι σαμπάνια για την πρόποση του 2027"
+            }
+          ],
+          "beverages": "Περιλαμβάνεται σαμπάνια για την πρόποση των μεσάνυχτων· τα ποτά του δείπνου δεν περιλαμβάνονται."
         }
       ],
       "conditionsHeading": "Όροι Κράτησης, Πληρωμής & Ορεινής Πρόσβασης",
@@ -4851,6 +5729,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Τι περιλαμβάνεται στην επίσημη τιμή;",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται."
+        },
+        {
+          "q": "Τι σερβίρεται στο δείπνο της παραμονής Πρωτοχρονιάς;",
+          "a": "Carne salada του Τρεντίνο με εξαιρετικό παρθένο ελαιόλαδο της Garda και ρόκα · Καπνιστή πέστροφα της Val Rendena με κρέμα σέλινου και μήλου · Strangolapreti με βούτυρο βουνού και φασκόμηλο, με νιφάδες Spressa delle Giudicarie ΠΟΠ · Φιλέτο μοσχαριού σε κρούστα βοτάνων με πουρέ ορεινής πατάτας και αναγωγή Teroldego · Strudel μήλου της Val di Non με κρέμα βανίλιας · Cotechino και φακές για καλή τύχη. Ενδεικτικό μενού: η τελική πρόταση της κουζίνας ενδέχεται να διαφέρει ως προς τον αριθμό και το είδος των πιάτων."
         }
       ],
       "alternativeSlugs": [
@@ -4904,26 +5786,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Az árban foglaltak",
           "price": "300 €",
           "subtitle": "2026. december 31., csütörtök · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Szilveszteri gálavacsora, élőzene és pezsgő",
-              "dish": "Dine & Dance · Szilveszteri gálavacsora, élőzene és pezsgő"
+              "course": "Feljutás a hegyre",
+              "dish": "Érkezés autóval, parkolási lehetőséggel"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Vacsora",
+              "dish": "Különleges szilveszteri menü, asztalnál felszolgálva a Meraviglioso-ban"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők."
+              "course": "Zene",
+              "dish": "Élő zene Rosario Rannisivel és DJ-szett Lori B-től, 20:30-tól 01:30-ig"
+            },
+            {
+              "course": "Éjfél",
+              "dish": "Egy pohár Champagne a 2027-es évre való koccintáshoz"
+            },
+            {
+              "course": "After party",
+              "dish": "01:30-tól Zangola Club (21+), külön jegy: belépés egy itallal 100 €, asztal legfeljebb 10 főre 2 000 €. A Zangola 01:30-kor nyit"
+            },
+            {
+              "course": "Foglalás",
+              "dish": "A teljes összeget előre kell fizetni, kártyával vagy banki átutalással. A helyek száma korlátozott, a foglalásokat a készlet erejéig igazoljuk vissza. Lemondás esetén az összeg nem téríthető vissza."
             }
           ],
-          "beverages": "Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők.",
+          "beverages": "Az éjféli koccintáshoz tartozó Champagne az árban van; a vacsora közbeni italok nem tartoznak bele.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Hivatalos menükártya és éjféli pezsgő"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Mintamenü",
+          "price": "Az árban",
+          "subtitle": "Mintamenü: a konyha végleges ajánlata a fogások számában és fajtájában eltérhet.",
+          "courses": [
+            {
+              "course": "A séf üdvözlete",
+              "dish": "Trentinói carne salada Garda-tavi extra szűz olívaolajjal és rukkolával"
+            },
+            {
+              "course": "Előétel",
+              "dish": "Füstölt pisztráng a Val Rendenából zeller- és almakrémmel"
+            },
+            {
+              "course": "Első fogás",
+              "dish": "Strangolapreti hegyi vajjal és zsályával, Spressa delle Giudicarie OEM forgácsokkal"
+            },
+            {
+              "course": "Főfogás",
+              "dish": "Fűszernövény-kéregben sült marhafilé hegyi burgonyapürével és Teroldego-redukcióval"
+            },
+            {
+              "course": "Desszert",
+              "dish": "Val di Non-i almás rétes vaníliakrémmel"
+            },
+            {
+              "course": "Éjfélkor",
+              "dish": "Cotechino és lencse a szerencséért · Egy pohár Champagne a 2027-es évre való koccintáshoz"
+            }
+          ],
+          "beverages": "Az éjféli koccintáshoz tartozó Champagne az árban van; a vacsora közbeni italok nem tartoznak bele."
         }
       ],
       "conditionsHeading": "Foglalási, fizetési és utazási feltételek",
@@ -4947,6 +5874,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Mit tartalmaz a hivatalos csomagár?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők."
+        },
+        {
+          "q": "Mit szolgálnak fel a szilveszteri vacsorán?",
+          "a": "Trentinói carne salada Garda-tavi extra szűz olívaolajjal és rukkolával · Füstölt pisztráng a Val Rendenából zeller- és almakrémmel · Strangolapreti hegyi vajjal és zsályával, Spressa delle Giudicarie OEM forgácsokkal · Fűszernövény-kéregben sült marhafilé hegyi burgonyapürével és Teroldego-redukcióval · Val di Non-i almás rétes vaníliakrémmel · Cotechino és lencse a szerencséért. Mintamenü: a konyha végleges ajánlata a fogások számában és fajtájában eltérhet."
         }
       ],
       "alternativeSlugs": [
@@ -5000,26 +5931,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Cad atá san áireamh",
           "price": "300 €",
           "subtitle": "Déardaoin, 31 Nollaig 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Dinnéar Mór, Ceol Beo & Seaimpéin",
-              "dish": "Dine & Dance · Dinnéar Mór, Ceol Beo & Seaimpéin"
+              "course": "An t-ardú sléibhe",
+              "dish": "Teacht sa charr, páirceáil ar fáil"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Dinnéar",
+              "dish": "Biachlár speisialta Oíche Chinn Bhliana á sheirbheáil ag an mbord ag Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata."
+              "course": "Ceol",
+              "dish": "Ceol beo le Rosario Rannisi agus seit DJ le Lori B, ó 20:30 go 01:30"
+            },
+            {
+              "course": "Meán oíche",
+              "dish": "Fliúit seampáin chun fáilte a chur roimh 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Ó 01:30 Zangola Club (21+), ticéad ar leith: isteach le deoch amháin €100, bord do suas le 10 gcuairteoir €2,000. Osclaíonn Zangola ag 01:30"
+            },
+            {
+              "course": "Áirithint",
+              "dish": "Íocaíocht iomlán roimh ré le cárta nó le haistriú bainc. Tá líon teoranta suíochán ann agus deimhnítear iad go dtí go mbíonn siad díolta. Ní aisíoctar áirithintí a chuirtear ar ceal."
             }
           ],
-          "beverages": "Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata.",
+          "beverages": "Tá seampáin don tósta meán oíche san áireamh; níl deochanna le linn an dinnéir san áireamh.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Cárta Biachláir Oifigiúil & Seaimpéin"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Biachlár samplach",
+          "price": "San áireamh",
+          "subtitle": "Biachlár samplach: d'fhéadfadh líon agus cineál na gcúrsaí sa tairiscint dheiridh ón gcistin a bheith éagsúil.",
+          "courses": [
+            {
+              "course": "Fáilte an chócaire",
+              "dish": "Carne salada Trentino le ola olóige breise-maighdean ó Garda agus rocaed"
+            },
+            {
+              "course": "Tosaitheoir",
+              "dish": "Breac deataithe ó Val Rendena le uachtar soilire agus úll"
+            },
+            {
+              "course": "An chéad chúrsa",
+              "dish": "Strangolapreti le im alpach agus sáiste, le slisíní de Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "An príomhchúrsa",
+              "dish": "Filléad mairteola i screamh luibheanna le purée prátaí sléibhe agus laghdú Teroldego"
+            },
+            {
+              "course": "Milseog",
+              "dish": "Strudel úll ó Val di Non le uachtar fanaile"
+            },
+            {
+              "course": "Ag meán oíche",
+              "dish": "Cotechino agus lintilí le haghaidh an áidh · Fliúit seampáin chun fáilte a chur roimh 2027"
+            }
+          ],
+          "beverages": "Tá seampáin don tósta meán oíche san áireamh; níl deochanna le linn an dinnéir san áireamh."
         }
       ],
       "conditionsHeading": "Rialacha Áirithinte, Íocaíochta & Taistil",
@@ -5043,6 +6019,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Cad atá san áireamh sa ráta oifigiúil?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata."
+        },
+        {
+          "q": "Cad a sheirbheáiltear ag dinnéar Oíche Chinn Bhliana?",
+          "a": "Carne salada Trentino le ola olóige breise-maighdean ó Garda agus rocaed · Breac deataithe ó Val Rendena le uachtar soilire agus úll · Strangolapreti le im alpach agus sáiste, le slisíní de Spressa delle Giudicarie PDO · Filléad mairteola i screamh luibheanna le purée prátaí sléibhe agus laghdú Teroldego · Strudel úll ó Val di Non le uachtar fanaile · Cotechino agus lintilí le haghaidh an áidh. Biachlár samplach: d'fhéadfadh líon agus cineál na gcúrsaí sa tairiscint dheiridh ón gcistin a bheith éagsúil."
         }
       ],
       "alternativeSlugs": [
@@ -5096,26 +6076,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Kas iekļauts",
           "price": "300 €",
           "subtitle": "Ceturtdiena, 2026. gada 31. decembris · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Svētku vakariņas, dzīvā mūzika un šampanietis",
-              "dish": "Dine & Dance · Svētku vakariņas, dzīvā mūzika un šampanietis"
+              "course": "Ceļš kalnā",
+              "dish": "Ierašanās ar automašīnu, pieejama autostāvvieta"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Vakariņas",
+              "dish": "Īpašā Vecgada vakara ēdienkarte, ko pasniedz pie galda Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti."
+              "course": "Mūzika",
+              "dish": "Dzīvā mūzika: Rosario Rannisi un Lori B DJ sets, no 20:30 līdz 01:30"
+            },
+            {
+              "course": "Pusnakts",
+              "dish": "Šampanieša glāze tostam par godu 2027. gadam"
+            },
+            {
+              "course": "After party",
+              "dish": "No 01:30 Zangola Club (21+), biļete atsevišķi: ieeja ar vienu dzērienu 100 €, galds līdz 10 personām 2 000 €. Zangola atveras 01:30"
+            },
+            {
+              "course": "Rezervācija",
+              "dish": "Pilns avansa maksājums ar karti vai bankas pārskaitījumu. Vietu skaits ir ierobežots, un tās tiek apstiprinātas, kamēr vien ir pieejamas. Atcelšanas gadījumā summa netiek atmaksāta."
             }
           ],
-          "beverages": "Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti.",
+          "beverages": "Šampanietis pusnakts tostam ir iekļauts; dzērieni vakariņu laikā nav iekļauti.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Oficiālā ēdienkarte un pusnakts šampanietis"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Parauga ēdienkarte",
+          "price": "Iekļauts",
+          "subtitle": "Parauga ēdienkarte: virtuves galīgais piedāvājums var atšķirties pēc ēdienu skaita un veida.",
+          "courses": [
+            {
+              "course": "Šefpavāra sveiciens",
+              "dish": "Trentino carne salada ar Gardas ezera ekstra jauno olīveļļu un rukolu"
+            },
+            {
+              "course": "Uzkoda",
+              "dish": "Kūpināta forele no Val Rendena ar selerijas un ābolu krēmu"
+            },
+            {
+              "course": "Pirmais ēdiens",
+              "dish": "Strangolapreti ar kalnu sviestu un salviju, Spressa delle Giudicarie ACVN skaidiņas"
+            },
+            {
+              "course": "Pamatēdiens",
+              "dish": "Liellopa fileja garšaugu garozā ar kalnu kartupeļu biezeni un Teroldego redukciju"
+            },
+            {
+              "course": "Deserts",
+              "dish": "Val di Non ābolu štrūdelis ar vaniļas krēmu"
+            },
+            {
+              "course": "Pusnaktī",
+              "dish": "Cotechino un lēcas veiksmei · Šampanieša glāze tostam par godu 2027. gadam"
+            }
+          ],
+          "beverages": "Šampanietis pusnakts tostam ir iekļauts; dzērieni vakariņu laikā nav iekļauti."
         }
       ],
       "conditionsHeading": "Rezervācijas, apmaksas un loģistikas noteikumi",
@@ -5139,6 +6164,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Kas ir iekļauts oficiālajā cenā?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti."
+        },
+        {
+          "q": "Ko pasniedz Vecgada vakara vakariņās?",
+          "a": "Trentino carne salada ar Gardas ezera ekstra jauno olīveļļu un rukolu · Kūpināta forele no Val Rendena ar selerijas un ābolu krēmu · Strangolapreti ar kalnu sviestu un salviju, Spressa delle Giudicarie ACVN skaidiņas · Liellopa fileja garšaugu garozā ar kalnu kartupeļu biezeni un Teroldego redukciju · Val di Non ābolu štrūdelis ar vaniļas krēmu · Cotechino un lēcas veiksmei. Parauga ēdienkarte: virtuves galīgais piedāvājums var atšķirties pēc ēdienu skaita un veida."
         }
       ],
       "alternativeSlugs": [
@@ -5192,26 +6221,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Kas įskaičiuota",
           "price": "300 €",
           "subtitle": "Ketvirtadienis, 2026 m. gruodžio 31 d. · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Šventinė vakarienė, gyva muzika ir šampanas",
-              "dish": "Dine & Dance · Šventinė vakarienė, gyva muzika ir šampanas"
+              "course": "Kelionė į kalnus",
+              "dish": "Atvykimas automobiliu, yra automobilių stovėjimo aikštelė"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Vakarienė",
+              "dish": "Ypatingas Naujųjų metų vakaro meniu, patiekiamas prie stalo Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti."
+              "course": "Muzika",
+              "dish": "Gyva muzika: Rosario Rannisi ir Lori B DJ setas, nuo 20:30 iki 01:30"
+            },
+            {
+              "course": "Vidurnaktis",
+              "dish": "Taurė šampano 2027-ųjų tostui"
+            },
+            {
+              "course": "After party",
+              "dish": "Nuo 01:30 Zangola Club (21+), bilietas įsigyjamas atskirai: įėjimas su vienu gėrimu 100 €, staliukas iki 10 asmenų 2 000 €. Zangola atsidaro 01:30"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Visa suma apmokama iš anksto kortele arba banko pavedimu. Vietų skaičius ribotas, jos patvirtinamos, kol bus išparduotos. Atšaukus rezervaciją, suma negrąžinama."
             }
           ],
-          "beverages": "Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti.",
+          "beverages": "Šampanas vidurnakčio tostui įskaičiuotas į kainą; gėrimai vakarienės metu neįskaičiuoti.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Oficiali meniu kortelė ir vidurnakčio šampanas"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Pavyzdinis meniu",
+          "price": "Įskaičiuota",
+          "subtitle": "Pavyzdinis meniu: galutinis virtuvės pasiūlymas gali skirtis patiekalų skaičiumi ir rūšimis.",
+          "courses": [
+            {
+              "course": "Šefo sveikinimas",
+              "dish": "Trentino carne salada su Gardos ežero ypač tyru alyvuogių aliejumi ir rukola"
+            },
+            {
+              "course": "Užkandis",
+              "dish": "Rūkytas upėtakis iš Val Rendena su salierų ir obuolių kremu"
+            },
+            {
+              "course": "Pirmasis patiekalas",
+              "dish": "Strangolapreti su kalnų sviestu ir šalavijais, Spressa delle Giudicarie SKVN drožlėmis"
+            },
+            {
+              "course": "Pagrindinis patiekalas",
+              "dish": "Žolelių luoboje keptos jautienos filė su kalnų bulvių tyre ir Teroldego redukcija"
+            },
+            {
+              "course": "Desertas",
+              "dish": "Val di Non obuolių štrudelis su vanilės kremu"
+            },
+            {
+              "course": "Vidurnaktį",
+              "dish": "Cotechino ir lęšiai sėkmei · Taurė šampano 2027-ųjų tostui"
+            }
+          ],
+          "beverages": "Šampanas vidurnakčio tostui įskaičiuotas į kainą; gėrimai vakarienės metu neįskaičiuoti."
         }
       ],
       "conditionsHeading": "Rezervavimo, apmokėjimo ir atvykimo taisyklės",
@@ -5235,6 +6309,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Kas įskaičiuota į oficialią kainą?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti."
+        },
+        {
+          "q": "Kas patiekiama Naujųjų metų vakarienės metu?",
+          "a": "Trentino carne salada su Gardos ežero ypač tyru alyvuogių aliejumi ir rukola · Rūkytas upėtakis iš Val Rendena su salierų ir obuolių kremu · Strangolapreti su kalnų sviestu ir šalavijais, Spressa delle Giudicarie SKVN drožlėmis · Žolelių luoboje keptos jautienos filė su kalnų bulvių tyre ir Teroldego redukcija · Val di Non obuolių štrudelis su vanilės kremu · Cotechino ir lęšiai sėkmei. Pavyzdinis meniu: galutinis virtuvės pasiūlymas gali skirtis patiekalų skaičiumi ir rūšimis."
         }
       ],
       "alternativeSlugs": [
@@ -5288,26 +6366,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · X'hemm inkluż",
           "price": "300 €",
           "subtitle": "Il-Ħamis, 31 ta' Diċembru 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Ikla Gala, Mużika Live u Xampanja",
-              "dish": "Dine & Dance · Ikla Gala, Mużika Live u Xampanja"
+              "course": "It-tlugħ fil-muntanja",
+              "dish": "Wasla bil-karozza, parkeġġ disponibbli"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Ikla",
+              "dish": "Menu speċjali ta' Lejlet is-Sena l-Ġdida servut mal-mejda f'Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż."
+              "course": "Mużika",
+              "dish": "Mużika ħajja minn Rosario Rannisi u DJ set minn Lori B, minn 20:30 sa 01:30"
+            },
+            {
+              "course": "Nofsillejl",
+              "dish": "Flute Champagne għat-tosta tal-2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Minn 01:30 Zangola Club (21+), tiket separat: dħul b'xarba waħda €100, mejda għal sa 10 persuni €2,000. Zangola jinfetaħ fis-01:30"
+            },
+            {
+              "course": "Prenotazzjoni",
+              "dish": "Ħlas sħiħ bil-quddiem b'karta jew b'trasferiment bankarju. Il-postijiet huma limitati u jiġu kkonfermati sakemm jinbigħu. Prenotazzjonijiet ikkanċellati ma jiġux rimborsati."
             }
           ],
-          "beverages": "Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż.",
+          "beverages": "Il-Champagne għat-tosta ta' nofsillejl huwa inkluż; ix-xorb matul l-ikla ma huwiex inkluż.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Karta Uffiċjali tal-Menu u Xampanja"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Menu ta' kampjun",
+          "price": "Inkluż",
+          "subtitle": "Menu ta' kampjun: l-offerta finali tal-kċina tista' tvarja fl-għadd u fit-tip ta' platti.",
+          "courses": [
+            {
+              "course": "Merħba mill-kok",
+              "dish": "Carne salada tat-Trentino b'żejt taz-zebbuġa extra verġni ta' Garda u rocket"
+            },
+            {
+              "course": "Antipast",
+              "dish": "Trota affumikata ta' Val Rendena b'krema tal-karfus u tat-tuffieħ"
+            },
+            {
+              "course": "L-ewwel platt",
+              "dish": "Strangolapreti bi butir tal-għalqa u salvja, b'qxur ta' Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "Platt prinċipali",
+              "dish": "Filett tal-baqar f'qoxra tal-ħxejjex bil-purè tal-patata tal-muntanja u tnaqqis tat-Teroldego"
+            },
+            {
+              "course": "Deżerta",
+              "dish": "Strudel tat-tuffieħ ta' Val di Non bi krema tal-vanilja"
+            },
+            {
+              "course": "F'nofsillejl",
+              "dish": "Cotechino u għads għall-fortuna · Flute Champagne għat-tosta tal-2027"
+            }
+          ],
+          "beverages": "Il-Champagne għat-tosta ta' nofsillejl huwa inkluż; ix-xorb matul l-ikla ma huwiex inkluż."
         }
       ],
       "conditionsHeading": "Regoli ta' Booking, Ħlas u Loġistika",
@@ -5331,6 +6454,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "X'inhu inkluż fir-rata uffiċjali?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż."
+        },
+        {
+          "q": "X'jiġi servut fl-ikla ta' Lejlet is-Sena l-Ġdida?",
+          "a": "Carne salada tat-Trentino b'żejt taz-zebbuġa extra verġni ta' Garda u rocket · Trota affumikata ta' Val Rendena b'krema tal-karfus u tat-tuffieħ · Strangolapreti bi butir tal-għalqa u salvja, b'qxur ta' Spressa delle Giudicarie PDO · Filett tal-baqar f'qoxra tal-ħxejjex bil-purè tal-patata tal-muntanja u tnaqqis tat-Teroldego · Strudel tat-tuffieħ ta' Val di Non bi krema tal-vanilja · Cotechino u għads għall-fortuna. Menu ta' kampjun: l-offerta finali tal-kċina tista' tvarja fl-għadd u fit-tip ta' platti."
         }
       ],
       "alternativeSlugs": [
@@ -5384,26 +6511,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Co obejmuje cena",
           "price": "300 €",
           "subtitle": "Czwartek, 31 grudnia 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Kolacja sylwestrowa, muzyka na żywo i szampan",
-              "dish": "Dine & Dance · Kolacja sylwestrowa, muzyka na żywo i szampan"
+              "course": "Wjazd w góry",
+              "dish": "Dojazd samochodem, parking na miejscu"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Kolacja",
+              "dish": "Specjalne menu sylwestrowe serwowane przy stole w Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo."
+              "course": "Muzyka",
+              "dish": "Muzyka na żywo: Rosario Rannisi i set DJ-a Lori B, od 20:30 do 01:30"
+            },
+            {
+              "course": "Północ",
+              "dish": "Kieliszek szampana na toast za rok 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Od 01:30 Zangola Club (21+), bilet osobno: wejście z jednym drinkiem 100 €, stolik do 10 osób 2 000 €. Zangola otwiera się o 01:30"
+            },
+            {
+              "course": "Rezerwacja",
+              "dish": "Pełna przedpłata kartą lub przelewem. Liczba miejsc jest ograniczona, potwierdzamy je do wyczerpania puli. W razie rezygnacji kwota nie podlega zwrotowi."
             }
           ],
-          "beverages": "Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo.",
+          "beverages": "Szampan do północnego toastu w cenie; napoje do kolacji nie są wliczone.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Oficjalna karta menu i szampan o północy"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Przykładowe menu",
+          "price": "W cenie",
+          "subtitle": "Przykładowe menu: ostateczna propozycja kuchni może się różnić liczbą i rodzajem dań.",
+          "courses": [
+            {
+              "course": "Powitanie szefa kuchni",
+              "dish": "Trentińska carne salada z oliwą extra virgin znad Garda i rukolą"
+            },
+            {
+              "course": "Przystawka",
+              "dish": "Wędzony pstrąg z Val Rendena z kremem selerowo-jabłkowym"
+            },
+            {
+              "course": "Pierwsze danie",
+              "dish": "Strangolapreti z masłem górskim i szałwią, płatki Spressa delle Giudicarie ChNP"
+            },
+            {
+              "course": "Danie główne",
+              "dish": "Polędwica wołowa w ziołowej skorupce z puree z górskich ziemniaków i redukcją Teroldego"
+            },
+            {
+              "course": "Deser",
+              "dish": "Strudel jabłkowy z Val di Non z kremem waniliowym"
+            },
+            {
+              "course": "O północy",
+              "dish": "Cotechino i soczewica na szczęście · Kieliszek szampana na toast za rok 2027"
+            }
+          ],
+          "beverages": "Szampan do północnego toastu w cenie; napoje do kolacji nie są wliczone."
         }
       ],
       "conditionsHeading": "Warunki rezerwacji, płatności i dojazdu",
@@ -5427,6 +6599,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Co obejmuje oficjalna cena pakietu?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo."
+        },
+        {
+          "q": "Co serwuje się na kolacji sylwestrowej?",
+          "a": "Trentińska carne salada z oliwą extra virgin znad Garda i rukolą · Wędzony pstrąg z Val Rendena z kremem selerowo-jabłkowym · Strangolapreti z masłem górskim i szałwią, płatki Spressa delle Giudicarie ChNP · Polędwica wołowa w ziołowej skorupce z puree z górskich ziemniaków i redukcją Teroldego · Strudel jabłkowy z Val di Non z kremem waniliowym · Cotechino i soczewica na szczęście. Przykładowe menu: ostateczna propozycja kuchni może się różnić liczbą i rodzajem dań."
         }
       ],
       "alternativeSlugs": [
@@ -5480,26 +6656,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Ce este inclus",
           "price": "300 €",
           "subtitle": "Joi, 31 decembrie 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Cină Festivă, Muzică Live și Șampanie",
-              "dish": "Dine & Dance · Cină Festivă, Muzică Live și Șampanie"
+              "course": "Urcarea la altitudine",
+              "dish": "Sosire cu mașina, parcare disponibilă"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Cină",
+              "dish": "Meniu special de Revelion servit la masă la Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse."
+              "course": "Muzică",
+              "dish": "Muzică live cu Rosario Rannisi și set DJ cu Lori B, între 20:30 și 01:30"
+            },
+            {
+              "course": "Miezul nopții",
+              "dish": "Un pahar de șampanie pentru toastul din 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "De la 01:30 Zangola Club (21+), bilet separat: intrare cu o băutură 100 €, masă până la 10 persoane 2.000 €. Zangola se deschide la 01:30"
+            },
+            {
+              "course": "Rezervare",
+              "dish": "Plată integrală în avans cu cardul sau prin transfer bancar. Locurile sunt limitate și se confirmă până la epuizare. În caz de anulare, suma nu se rambursează."
             }
           ],
-          "beverages": "Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse.",
+          "beverages": "Șampania pentru toastul de la miezul nopții este inclusă; băuturile de la cină nu sunt incluse.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Fișa Oficială de Meniu și Șampanie la Miezul Nopții"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Meniu orientativ",
+          "price": "Inclus",
+          "subtitle": "Meniu orientativ: propunerea finală a bucătăriei poate varia ca număr și tip de preparate.",
+          "courses": [
+            {
+              "course": "Salutul bucătarului",
+              "dish": "Carne salada trentină cu ulei de măsline extravirgin din Garda și rucola"
+            },
+            {
+              "course": "Aperitiv",
+              "dish": "Păstrăv afumat din Val Rendena cu cremă de țelină și măr"
+            },
+            {
+              "course": "Felul întâi",
+              "dish": "Strangolapreti cu unt de alpaj și salvie, cu așchii de Spressa delle Giudicarie DOP"
+            },
+            {
+              "course": "Felul principal",
+              "dish": "File de vită în crustă de ierburi, cu piure de cartofi de munte și reducție de Teroldego"
+            },
+            {
+              "course": "Desert",
+              "dish": "Strudel de mere din Val di Non cu cremă de vanilie"
+            },
+            {
+              "course": "La miezul nopții",
+              "dish": "Cotechino cu linte, pentru noroc · Un pahar de șampanie pentru toastul din 2027"
+            }
+          ],
+          "beverages": "Șampania pentru toastul de la miezul nopții este inclusă; băuturile de la cină nu sunt incluse."
         }
       ],
       "conditionsHeading": "Condiții de Rezervare, Plată și Logistică Montană",
@@ -5523,6 +6744,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Ce este inclus în tariful oficial afișat?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse."
+        },
+        {
+          "q": "Ce se servește la cina de Revelion?",
+          "a": "Carne salada trentină cu ulei de măsline extravirgin din Garda și rucola · Păstrăv afumat din Val Rendena cu cremă de țelină și măr · Strangolapreti cu unt de alpaj și salvie, cu așchii de Spressa delle Giudicarie DOP · File de vită în crustă de ierburi, cu piure de cartofi de munte și reducție de Teroldego · Strudel de mere din Val di Non cu cremă de vanilie · Cotechino cu linte, pentru noroc. Meniu orientativ: propunerea finală a bucătăriei poate varia ca număr și tip de preparate."
         }
       ],
       "alternativeSlugs": [
@@ -5576,26 +6801,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Čo je zahrnuté",
           "price": "300 €",
           "subtitle": "Štvrtok 31. decembra 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Silvestrovská večera, živá hudba a šampanské",
-              "dish": "Dine & Dance · Silvestrovská večera, živá hudba a šampanské"
+              "course": "Cesta na horu",
+              "dish": "Príchod autom, parkovanie k dispozícii"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Večera",
+              "dish": "Špeciálne silvestrovské menu podávané pri stole v Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté."
+              "course": "Hudba",
+              "dish": "Živá hudba: Rosario Rannisi, DJ set: Lori B, od 20:30 do 01:30"
+            },
+            {
+              "course": "Polnoc",
+              "dish": "Pohár šampanského na prípitok do roku 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Od 01:30 Zangola Club (21+), lístok zvlášť: vstup s jedným drinkom 100 €, stôl až pre 10 osôb 2 000 €. Zangola sa otvára o 01:30"
+            },
+            {
+              "course": "Rezervácia",
+              "dish": "Plná platba vopred kartou alebo bankovým prevodom. Počet miest je obmedzený a potvrdzujeme ich do vypredania. Pri zrušení sa suma nevracia."
             }
           ],
-          "beverages": "Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté.",
+          "beverages": "Šampanské na polnočný prípitok je v cene; nápoje k večeri nie sú zahrnuté.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Oficiálna karta menu a polnočné šampanské"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Ukážkové menu",
+          "price": "Zahrnuté",
+          "subtitle": "Ukážkové menu: konečná ponuka kuchyne sa môže líšiť v počte aj druhu chodov.",
+          "courses": [
+            {
+              "course": "Privítanie od šéfkuchára",
+              "dish": "Trentínska carne salada s extra panenským olivovým olejom z Garda a rukolou"
+            },
+            {
+              "course": "Predjedlo",
+              "dish": "Údený pstruh z Val Rendena s krémom zo zeleru a jablka"
+            },
+            {
+              "course": "Prvý chod",
+              "dish": "Strangolapreti s alpským maslom a šalviou, hobliny zo Spressa delle Giudicarie CHOP"
+            },
+            {
+              "course": "Hlavný chod",
+              "dish": "Hovädzia sviečkovica v bylinkovej kôrke s pyré z horských zemiakov a redukciou z vína Teroldego"
+            },
+            {
+              "course": "Dezert",
+              "dish": "Jablkový štrúdľ z Val di Non s vanilkovým krémom"
+            },
+            {
+              "course": "O polnoci",
+              "dish": "Cotechino so šošovicou pre šťastie · Pohár šampanského na prípitok do roku 2027"
+            }
+          ],
+          "beverages": "Šampanské na polnočný prípitok je v cene; nápoje k večeri nie sú zahrnuté."
         }
       ],
       "conditionsHeading": "Podmienky rezervácie, platby a dopravy",
@@ -5619,6 +6889,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Čo zahŕňa oficiálna cena?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté."
+        },
+        {
+          "q": "Čo sa podáva na silvestrovskej večeri?",
+          "a": "Trentínska carne salada s extra panenským olivovým olejom z Garda a rukolou · Údený pstruh z Val Rendena s krémom zo zeleru a jablka · Strangolapreti s alpským maslom a šalviou, hobliny zo Spressa delle Giudicarie CHOP · Hovädzia sviečkovica v bylinkovej kôrke s pyré z horských zemiakov a redukciou z vína Teroldego · Jablkový štrúdľ z Val di Non s vanilkovým krémom · Cotechino so šošovicou pre šťastie. Ukážkové menu: konečná ponuka kuchyne sa môže líšiť v počte aj druhu chodov."
         }
       ],
       "alternativeSlugs": [
@@ -5672,26 +6946,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Kaj je vključeno",
           "price": "300 €",
           "subtitle": "Četrtek, 31. december 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Silvestrska večerja, glasba v živo in šampanjec",
-              "dish": "Dine & Dance · Silvestrska večerja, glasba v živo in šampanjec"
+              "course": "Vzpon v višave",
+              "dish": "Prihod z avtomobilom, parkirišče na voljo"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Večerja",
+              "dish": "Poseben silvestrski jedilnik, postrežen za mizo v Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Polnočni šampanjec vključen; pijača ob večerji ni vključena."
+              "course": "Glasba",
+              "dish": "Glasba v živo: Rosario Rannisi, DJ set: Lori B, od 20:30 do 01:30"
+            },
+            {
+              "course": "Polnoč",
+              "dish": "Kozarec šampanjca za nazdravitev v leto 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Od 01:30 Zangola Club (21+), vstopnica posebej: vstop s pijačo 100 €, miza do 10 oseb 2.000 €. Zangola odpre ob 01:30"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Celotno plačilo vnaprej s kartico ali bančnim nakazilom. Mesta so omejena in se potrjujejo do razprodaje. Ob odpovedi se znesek ne povrne."
             }
           ],
-          "beverages": "Polnočni šampanjec vključen; pijača ob večerji ni vključena.",
+          "beverages": "Šampanjec za polnočno nazdravitev je vključen; pijača k večerji ni vključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Uradna karta menija in polnočni šampanjec"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Vzorčni jedilnik",
+          "price": "Vključeno",
+          "subtitle": "Vzorčni jedilnik: končna ponudba kuhinje se lahko razlikuje po številu in vrsti hodov.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Tridentinska carne salada z ekstra deviškim oljčnim oljem z Gardskega jezera in rukolo"
+            },
+            {
+              "course": "Predjed",
+              "dish": "Dimljena postrv iz Val Rendena s kremo iz gomoljne zelene in jabolka"
+            },
+            {
+              "course": "Prva jed",
+              "dish": "Strangolapreti z gorskim maslom in žajbljem, lističi sira Spressa delle Giudicarie ZOP"
+            },
+            {
+              "course": "Glavna jed",
+              "dish": "Goveji file v zeliščni skorji s pirejem iz gorskega krompirja in redukcijo Teroldego"
+            },
+            {
+              "course": "Sladica",
+              "dish": "Jabolčni zavitek iz Val di Non z vaniljevo kremo"
+            },
+            {
+              "course": "Opolnoči",
+              "dish": "Cotechino in leča za srečo · Kozarec šampanjca za nazdravitev v leto 2027"
+            }
+          ],
+          "beverages": "Šampanjec za polnočno nazdravitev je vključen; pijača k večerji ni vključena."
         }
       ],
       "conditionsHeading": "Pogoji rezervacije, plačila in gorske logistike",
@@ -5715,6 +7034,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Kaj vključuje uradna objavljena cena?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Polnočni šampanjec vključen; pijača ob večerji ni vključena."
+        },
+        {
+          "q": "Kaj se streže na silvestrski večerji?",
+          "a": "Tridentinska carne salada z ekstra deviškim oljčnim oljem z Gardskega jezera in rukolo · Dimljena postrv iz Val Rendena s kremo iz gomoljne zelene in jabolka · Strangolapreti z gorskim maslom in žajbljem, lističi sira Spressa delle Giudicarie ZOP · Goveji file v zeliščni skorji s pirejem iz gorskega krompirja in redukcijo Teroldego · Jabolčni zavitek iz Val di Non z vaniljevo kremo · Cotechino in leča za srečo. Vzorčni jedilnik: končna ponudba kuhinje se lahko razlikuje po številu in vrsti hodov."
         }
       ],
       "alternativeSlugs": [
@@ -5768,26 +7091,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Vad som ingår",
           "price": "300 €",
           "subtitle": "Torsdag 31 december 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Nyårsmiddag, livemusik & champagne",
-              "dish": "Dine & Dance · Nyårsmiddag, livemusik & champagne"
+              "course": "Upp på berget",
+              "dish": "Ankomst med bil, parkering finns"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Middag",
+              "dish": "Särskild nyårsmeny serverad vid bordet på Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Champagne vid tolvslaget ingår; måltidsdrycker ingår ej."
+              "course": "Musik",
+              "dish": "Livemusik av Rosario Rannisi och DJ-set av Lori B, 20:30 till 01:30"
+            },
+            {
+              "course": "Midnatt",
+              "dish": "Ett glas champagne för skålen in i 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Från 01:30 Zangola Club (21+), separat biljett: inträde med en drink 100 €, bord för upp till 10 personer 2 000 €. Zangola öppnar 01:30"
+            },
+            {
+              "course": "Bokning",
+              "dish": "Full förskottsbetalning med kort eller banköverföring. Platserna är begränsade och bekräftas tills de tar slut. Vid avbokning återbetalas inte beloppet."
             }
           ],
-          "beverages": "Champagne vid tolvslaget ingår; måltidsdrycker ingår ej.",
+          "beverages": "Champagne till midnattsskålen ingår; drycker till middagen ingår inte.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Officiellt menykort & midnattschampagne"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Exempelmeny",
+          "price": "Ingår",
+          "subtitle": "Exempelmeny: köksets slutgiltiga förslag kan variera i antal och typ av rätter.",
+          "courses": [
+            {
+              "course": "Kökschefens välkomsthälsning",
+              "dish": "Carne salada från Trentino med extra jungfruolivolja från Gardasjön och ruccola"
+            },
+            {
+              "course": "Förrätt",
+              "dish": "Rökt forell från Val Rendena med selleri- och äppelkräm"
+            },
+            {
+              "course": "Mellanrätt",
+              "dish": "Strangolapreti med sätersmör och salvia, flagor av Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "Varmrätt",
+              "dish": "Oxfilé med örtskorpa, bergspotatispuré och Teroldego-reduktion"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Äppelstrudel från Val di Non med vaniljkräm"
+            },
+            {
+              "course": "Vid midnatt",
+              "dish": "Cotechino och linser för lycka · Ett glas champagne för skålen in i 2027"
+            }
+          ],
+          "beverages": "Champagne till midnattsskålen ingår; drycker till middagen ingår inte."
         }
       ],
       "conditionsHeading": "Bokningsvillkor, betalning & alplogistik",
@@ -5811,6 +7179,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Vad ingår i det officiella priset?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Champagne vid tolvslaget ingår; måltidsdrycker ingår ej."
+        },
+        {
+          "q": "Vad serveras på nyårsmiddagen?",
+          "a": "Carne salada från Trentino med extra jungfruolivolja från Gardasjön och ruccola · Rökt forell från Val Rendena med selleri- och äppelkräm · Strangolapreti med sätersmör och salvia, flagor av Spressa delle Giudicarie PDO · Oxfilé med örtskorpa, bergspotatispuré och Teroldego-reduktion · Äppelstrudel från Val di Non med vaniljkräm · Cotechino och linser för lycka. Exempelmeny: köksets slutgiltiga förslag kan variera i antal och typ av rätter."
         }
       ],
       "alternativeSlugs": [
@@ -5864,26 +7236,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Hva som er inkludert",
           "price": "300 €",
           "subtitle": "Torsdag 31. desember 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Nyttårsmiddag, livemusikk & champagne",
-              "dish": "Dine & Dance · Nyttårsmiddag, livemusikk & champagne"
+              "course": "Opp til fjells",
+              "dish": "Ankomst med bil, parkering tilgjengelig"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Middag",
+              "dish": "Spesiell nyttårsmeny servert ved bordet på Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Midnattschampagne inkludert; drikke til middagen er ikke inkludert."
+              "course": "Musikk",
+              "dish": "Livemusikk av Rosario Rannisi og DJ-sett av Lori B, 20:30 til 01:30"
+            },
+            {
+              "course": "Midnatt",
+              "dish": "Et glass champagne for skålen inn i 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Fra 01:30 Zangola Club (21+), egen billett: inngang med én drink 100 €, bord for opptil 10 personer 2 000 €. Zangola åpner 01:30"
+            },
+            {
+              "course": "Bestilling",
+              "dish": "Full forhåndsbetaling med kort eller bankoverføring. Plassene er begrenset og bekreftes til de er utsolgt. Ved avbestilling refunderes ikke beløpet."
             }
           ],
-          "beverages": "Midnattschampagne inkludert; drikke til middagen er ikke inkludert.",
+          "beverages": "Champagne til midnattsskålen er inkludert; drikke til middagen er ikke inkludert.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Offisielt menykort & midnattschampagne"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Eksempelmeny",
+          "price": "Inkludert",
+          "subtitle": "Eksempelmeny: kjøkkenets endelige tilbud kan variere i antall og type retter.",
+          "courses": [
+            {
+              "course": "Kokkens velkomst",
+              "dish": "Carne salada fra Trentino med ekstra virgin olivenolje fra Gardasjøen og ruccola"
+            },
+            {
+              "course": "Forrett",
+              "dish": "Røkt ørret fra Val Rendena med selleri- og eplekrem"
+            },
+            {
+              "course": "Mellomrett",
+              "dish": "Strangolapreti med seterbutter og salvie, spon av Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "Hovedrett",
+              "dish": "Indrefilet av okse i urteskorpe med fjellpotetpuré og Teroldego-reduksjon"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Eplestrudel fra Val di Non med vaniljekrem"
+            },
+            {
+              "course": "Ved midnatt",
+              "dish": "Cotechino og linser for hell · Et glass champagne for skålen inn i 2027"
+            }
+          ],
+          "beverages": "Champagne til midnattsskålen er inkludert; drikke til middagen er ikke inkludert."
         }
       ],
       "conditionsHeading": "Bestillingsvilkår, betaling & fjelltransport",
@@ -5907,6 +7324,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Hva er inkludert i den offisielle prisen?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Midnattschampagne inkludert; drikke til middagen er ikke inkludert."
+        },
+        {
+          "q": "Hva serveres på nyttårsmiddagen?",
+          "a": "Carne salada fra Trentino med ekstra virgin olivenolje fra Gardasjøen og ruccola · Røkt ørret fra Val Rendena med selleri- og eplekrem · Strangolapreti med seterbutter og salvie, spon av Spressa delle Giudicarie PDO · Indrefilet av okse i urteskorpe med fjellpotetpuré og Teroldego-reduksjon · Eplestrudel fra Val di Non med vaniljekrem · Cotechino og linser for hell. Eksempelmeny: kjøkkenets endelige tilbud kan variere i antall og type retter."
         }
       ],
       "alternativeSlugs": [
@@ -5960,26 +7381,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Hvað er innifalið",
           "price": "300 €",
           "subtitle": "Fimmtudagur 31. desember 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Hátíðarkvöldverður, lifandi tónlist & kampavín",
-              "dish": "Dine & Dance · Hátíðarkvöldverður, lifandi tónlist & kampavín"
+              "course": "Upp á fjallið",
+              "dish": "Komið á bíl, bílastæði í boði"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Kvöldverður",
+              "dish": "Sérstakur gamlárskvöldsmatseðill borinn fram við borðið á Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir."
+              "course": "Tónlist",
+              "dish": "Lifandi tónlist með Rosario Rannisi og DJ-sett frá Lori B, frá 20:30 til 01:30"
+            },
+            {
+              "course": "Miðnætti",
+              "dish": "Glas af kampavíni fyrir skálina inn í árið 2027"
+            },
+            {
+              "course": "Eftirpartí",
+              "dish": "Frá 01:30 Zangola Club (21+), miði seldur sér: aðgangur með einum drykk 100 €, borð fyrir allt að 10 manns 2.000 €. Zangola opnar kl. 01:30"
+            },
+            {
+              "course": "Bókun",
+              "dish": "Full fyrirframgreiðsla með korti eða millifærslu. Sætafjöldi er takmarkaður og sæti eru staðfest þar til uppselt er. Ef bókun er afpöntuð fæst upphæðin ekki endurgreidd."
             }
           ],
-          "beverages": "Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir.",
+          "beverages": "Kampavín fyrir miðnæturskálina er innifalið; drykkir með kvöldverði eru ekki innifaldir.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Opinbert matseðilskort & miðnæturkampavín"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Sýnishorn af matseðli",
+          "price": "Innifalið",
+          "subtitle": "Sýnishorn af matseðli: endanlegt tilboð eldhússins getur verið breytilegt að fjölda og gerð rétta.",
+          "courses": [
+            {
+              "course": "Kveðja frá matreiðslumeistaranum",
+              "dish": "Carne salada frá Trentino með extra virgin ólífuolíu frá Gardavatni og klettasalati"
+            },
+            {
+              "course": "Forréttur",
+              "dish": "Reyktur silungur frá Val Rendena með sellerí- og eplakremi"
+            },
+            {
+              "course": "Fyrsti réttur",
+              "dish": "Strangolapreti með fjallasmjöri og salvíu, flögur af Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "Aðalréttur",
+              "dish": "Nautalund í kryddjurtaskorpu með fjallakartöflumauki og Teroldego-sósu"
+            },
+            {
+              "course": "Eftirréttur",
+              "dish": "Eplastrudel frá Val di Non með vanillukremi"
+            },
+            {
+              "course": "Á miðnætti",
+              "dish": "Cotechino og linsubaunir til heilla · Glas af kampavíni fyrir skálina inn í árið 2027"
+            }
+          ],
+          "beverages": "Kampavín fyrir miðnæturskálina er innifalið; drykkir með kvöldverði eru ekki innifaldir."
         }
       ],
       "conditionsHeading": "Bókunar-, greiðslu- og ferðaskilmálar",
@@ -6003,6 +7469,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Hvað er innifalið í opinbera verðinu?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir."
+        },
+        {
+          "q": "Hvað er borið fram á gamlárskvöldverðinum?",
+          "a": "Carne salada frá Trentino með extra virgin ólífuolíu frá Gardavatni og klettasalati · Reyktur silungur frá Val Rendena með sellerí- og eplakremi · Strangolapreti með fjallasmjöri og salvíu, flögur af Spressa delle Giudicarie PDO · Nautalund í kryddjurtaskorpu með fjallakartöflumauki og Teroldego-sósu · Eplastrudel frá Val di Non með vanillukremi · Cotechino og linsubaunir til heilla. Sýnishorn af matseðli: endanlegt tilboð eldhússins getur verið breytilegt að fjölda og gerð rétta."
         }
       ],
       "alternativeSlugs": [
@@ -6056,26 +7526,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Що включено",
           "price": "300 €",
           "subtitle": "Четвер, 31 грудня 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Святкова вечеря, жива музика та шампанське",
-              "dish": "Dine & Dance · Святкова вечеря, жива музика та шампанське"
+              "course": "Підйом у гори",
+              "dish": "Приїзд на авто, парковка доступна"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Вечеря",
+              "dish": "Особливе новорічне меню, подане за столом у Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Келих шампанського опівночі включено; напої під час вечері оплачуються окремо."
+              "course": "Музика",
+              "dish": "Жива музика: Rosario Rannisi, DJ-сет: Lori B, з 20:30 до 01:30"
+            },
+            {
+              "course": "Опівніч",
+              "dish": "Келих шампанського для тосту на честь 2027 року"
+            },
+            {
+              "course": "After party",
+              "dish": "З 01:30 Zangola Club (21+), окремий квиток: вхід з одним напоєм 100 €, стіл до 10 осіб 2 000 €. Zangola відкривається о 01:30"
+            },
+            {
+              "course": "Бронювання",
+              "dish": "Повна передоплата карткою або банківським переказом. Кількість місць обмежена, підтвердження до заповнення. У разі скасування сума не повертається."
             }
           ],
-          "beverages": "Келих шампанського опівночі включено; напої під час вечері оплачуються окремо.",
+          "beverages": "Шампанське для опівнічного тосту включено; напої до вечері не включено.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Офіційна картка меню та шампанське опівночі"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Орієнтовне меню",
+          "price": "Включено",
+          "subtitle": "Орієнтовне меню: остаточна пропозиція кухні може відрізнятися за кількістю та видами страв.",
+          "courses": [
+            {
+              "course": "Привітання від шефа",
+              "dish": "Трентинська carne salada з оливковою олією extra virgin з Гарди та рукколою"
+            },
+            {
+              "course": "Закуска",
+              "dish": "Копчена форель з Val Rendena з кремом із селери та яблука"
+            },
+            {
+              "course": "Перша страва",
+              "dish": "Strangolapreti з гірським маслом і шавлією, стружка Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "Основна страва",
+              "dish": "Яловиче філе в трав'яній кірочці з пюре з гірської картоплі та редукцією Teroldego"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Яблучний штрудель з Val di Non з ванільним кремом"
+            },
+            {
+              "course": "Опівночі",
+              "dish": "Cotechino з сочевицею на щастя · Келих шампанського для тосту на честь 2027 року"
+            }
+          ],
+          "beverages": "Шампанське для опівнічного тосту включено; напої до вечері не включено."
         }
       ],
       "conditionsHeading": "Умови бронювання, оплати та гірської логістики",
@@ -6099,6 +7614,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Що входить в офіційну вартість?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Келих шампанського опівночі включено; напої під час вечері оплачуються окремо."
+        },
+        {
+          "q": "Що подають на новорічній вечері?",
+          "a": "Трентинська carne salada з оливковою олією extra virgin з Гарди та рукколою · Копчена форель з Val Rendena з кремом із селери та яблука · Strangolapreti з гірським маслом і шавлією, стружка Spressa delle Giudicarie PDO · Яловиче філе в трав'яній кірочці з пюре з гірської картоплі та редукцією Teroldego · Яблучний штрудель з Val di Non з ванільним кремом · Cotechino з сочевицею на щастя. Орієнтовне меню: остаточна пропозиція кухні може відрізнятися за кількістю та видами страв."
         }
       ],
       "alternativeSlugs": [
@@ -6152,26 +7671,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Çfarë përfshihet",
           "price": "300 €",
           "subtitle": "E enjte, 31 Dhjetor 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Darkë Gala, Muzikë Live & Shampanjë",
-              "dish": "Dine & Dance · Darkë Gala, Muzikë Live & Shampanjë"
+              "course": "Ngjitja në mal",
+              "dish": "Mbërritje me makinë, parkim i disponueshëm"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Darka",
+              "dish": "Menu e veçantë e Vitit të Ri, e shërbyer në tavolinë te Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen."
+              "course": "Muzika",
+              "dish": "Muzikë live nga Rosario Rannisi dhe DJ set nga Lori B, nga 20:30 deri në 01:30"
+            },
+            {
+              "course": "Mesnata",
+              "dish": "Një gotë shampanjë për dolli në 2027"
+            },
+            {
+              "course": "After party",
+              "dish": "Nga ora 01:30 Zangola Club (21+), biletë më vete: hyrje me një pije 100 €, tavolinë deri në 10 persona 2.000 €. Zangola hapet në 01:30"
+            },
+            {
+              "course": "Rezervimi",
+              "dish": "Pagesë e plotë paraprake me kartë ose transfertë bankare. Vendet janë të kufizuara dhe konfirmohen deri në shterim. Në rast anulimi, shuma nuk rimbursohet."
             }
           ],
-          "beverages": "Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen.",
+          "beverages": "Shampanja për dolli në mesnatë është e përfshirë; pijet gjatë darkës nuk përfshihen.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Karta Zyrtare e Menusë & Shampanja e Mesnatës"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Menu shembull",
+          "price": "Përfshirë",
+          "subtitle": "Menu shembull: propozimi përfundimtar i kuzhinës mund të ndryshojë në numrin dhe llojin e pjatave.",
+          "courses": [
+            {
+              "course": "Mirëseardhja e kuzhinierit",
+              "dish": "Carne salada e Trentinos me vaj ulliri ekstra të virgjër nga Garda dhe rukola"
+            },
+            {
+              "course": "Pjatë nisjeje",
+              "dish": "Troftë e tymosur nga Val Rendena me krem selino dhe mollë"
+            },
+            {
+              "course": "Pjata e parë",
+              "dish": "Strangolapreti me gjalpë malor dhe sherebelë, thekon Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "Pjata kryesore",
+              "dish": "Fileto viçi në kore barishtesh me pure patatesh malore dhe reduksion Teroldego"
+            },
+            {
+              "course": "Ëmbëlsira",
+              "dish": "Strudel molle nga Val di Non me krem vanilje"
+            },
+            {
+              "course": "Në mesnatë",
+              "dish": "Cotechino me thjerrëza për fat të mirë · Një gotë shampanjë për dolli në 2027"
+            }
+          ],
+          "beverages": "Shampanja për dolli në mesnatë është e përfshirë; pijet gjatë darkës nuk përfshihen."
         }
       ],
       "conditionsHeading": "Kushtet e Rezervimit, Pagesës & Logjistikës Malore",
@@ -6195,6 +7759,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Çfarë përfshihet në çmimin zyrtar?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen."
+        },
+        {
+          "q": "Çfarë shërbehet në darkën e Vitit të Ri?",
+          "a": "Carne salada e Trentinos me vaj ulliri ekstra të virgjër nga Garda dhe rukola · Troftë e tymosur nga Val Rendena me krem selino dhe mollë · Strangolapreti me gjalpë malor dhe sherebelë, thekon Spressa delle Giudicarie PDO · Fileto viçi në kore barishtesh me pure patatesh malore dhe reduksion Teroldego · Strudel molle nga Val di Non me krem vanilje · Cotechino me thjerrëza për fat të mirë. Menu shembull: propozimi përfundimtar i kuzhinës mund të ndryshojë në numrin dhe llojin e pjatave."
         }
       ],
       "alternativeSlugs": [
@@ -6248,26 +7816,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Šta je uključeno",
           "price": "300 €",
           "subtitle": "Četvrtak, 31. decembar 2026. · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Svečana večera, muzika uživo i šampanjac",
-              "dish": "Dine & Dance · Svečana večera, muzika uživo i šampanjac"
+              "course": "Uspon na planinu",
+              "dish": "Dolazak automobilom, parking je dostupan"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Večera",
+              "dish": "Poseban novogodišnji meni, služen za stolom u Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+              "course": "Muzika",
+              "dish": "Muzika uživo: Rosario Rannisi, DJ set: Lori B, od 20:30 do 01:30"
+            },
+            {
+              "course": "Ponoć",
+              "dish": "Čaša šampanjca za tost u 2027. godinu"
+            },
+            {
+              "course": "After party",
+              "dish": "Od 01:30 Zangola Club (21+), posebna ulaznica: ulaz sa jednim pićem 100 €, sto do 10 osoba 2.000 €. Zangola se otvara u 01:30"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Potpuno plaćanje unapred karticom ili bankovnim prenosom. Mesta su ograničena i potvrđuju se do popunjenosti. U slučaju otkazivanja iznos se ne vraća."
             }
           ],
-          "beverages": "Ponoćni šampanjac uključen; piće tokom večere nije uključeno.",
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Zvanična karta menija i ponoćni šampanjac"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Primer menija",
+          "price": "Uključeno",
+          "subtitle": "Primer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Trentinska carne salada sa ekstra devičanskim maslinovim uljem sa Gardskog jezera i rukolom"
+            },
+            {
+              "course": "Predjelo",
+              "dish": "Dimljena pastrmka iz Val Rendena sa kremom od celera i jabuke"
+            },
+            {
+              "course": "Prvo jelo",
+              "dish": "Strangolapreti sa planinskim puterom i žalfijom, listići Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "Glavno jelo",
+              "dish": "Goveđi file u korici od začinskog bilja sa pireom od planinskog krompira i redukcijom od Teroldega"
+            },
+            {
+              "course": "Desert",
+              "dish": "Štrudla sa jabukama iz Val di Non sa kremom od vanile"
+            },
+            {
+              "course": "U ponoć",
+              "dish": "Cotechino i sočivo za sreću · Čaša šampanjca za tost u 2027. godinu"
+            }
+          ],
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena."
         }
       ],
       "conditionsHeading": "Uslovi rezervacije, plaćanja i planinska logistika",
@@ -6291,6 +7904,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Šta je uključeno u zvaničnu cenu?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+        },
+        {
+          "q": "Šta se služi na novogodišnjoj večeri?",
+          "a": "Trentinska carne salada sa ekstra devičanskim maslinovim uljem sa Gardskog jezera i rukolom · Dimljena pastrmka iz Val Rendena sa kremom od celera i jabuke · Strangolapreti sa planinskim puterom i žalfijom, listići Spressa delle Giudicarie PDO · Goveđi file u korici od začinskog bilja sa pireom od planinskog krompira i redukcijom od Teroldega · Štrudla sa jabukama iz Val di Non sa kremom od vanile · Cotechino i sočivo za sreću. Primer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela."
         }
       ],
       "alternativeSlugs": [
@@ -6344,26 +7961,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Šta je uključeno",
           "price": "300 €",
           "subtitle": "Četvrtak, 31. decembar 2026. · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Svečana večera, muzika uživo i šampanjac",
-              "dish": "Dine & Dance · Svečana večera, muzika uživo i šampanjac"
+              "course": "Uspon na planinu",
+              "dish": "Dolazak automobilom, parking je dostupan"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Večera",
+              "dish": "Poseban novogodišnji meni, služen za stolom u Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+              "course": "Muzika",
+              "dish": "Muzika uživo: Rosario Rannisi, DJ set: Lori B, od 20:30 do 01:30"
+            },
+            {
+              "course": "Ponoć",
+              "dish": "Čaša šampanjca za tost u 2027. godinu"
+            },
+            {
+              "course": "After party",
+              "dish": "Od 01:30 Zangola Club (21+), posebna ulaznica: ulaz sa jednim pićem 100 €, sto do 10 osoba 2.000 €. Zangola se otvara u 01:30"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Potpuno plaćanje unaprijed karticom ili bankovnim transferom. Mjesta su ograničena i potvrđuju se do popunjenosti. U slučaju otkazivanja iznos se ne vraća."
             }
           ],
-          "beverages": "Ponoćni šampanjac uključen; piće tokom večere nije uključeno.",
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Zvanična karta menija i ponoćni šampanjac"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Primjer menija",
+          "price": "Uključeno",
+          "subtitle": "Primjer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Trentinska carne salada sa ekstra djevičanskim maslinovim uljem sa Gardskog jezera i rukolom"
+            },
+            {
+              "course": "Predjelo",
+              "dish": "Dimljena pastrmka iz Val Rendena sa kremom od celera i jabuke"
+            },
+            {
+              "course": "Prvo jelo",
+              "dish": "Strangolapreti sa planinskim maslacem i žalfijom, listići Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "Glavno jelo",
+              "dish": "Goveđi file u korici od začinskog bilja sa pireom od planinskog krompira i redukcijom od Teroldega"
+            },
+            {
+              "course": "Desert",
+              "dish": "Štrudla sa jabukama iz Val di Non sa kremom od vanilije"
+            },
+            {
+              "course": "U ponoć",
+              "dish": "Cotechino i sočivo za sreću · Čaša šampanjca za tost u 2027. godinu"
+            }
+          ],
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena."
         }
       ],
       "conditionsHeading": "Uslovi rezervacije, plaćanja i planinska logistika",
@@ -6387,6 +8049,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Šta je uključeno u zvaničnu cijenu?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+        },
+        {
+          "q": "Šta se služi na novogodišnjoj večeri?",
+          "a": "Trentinska carne salada sa ekstra djevičanskim maslinovim uljem sa Gardskog jezera i rukolom · Dimljena pastrmka iz Val Rendena sa kremom od celera i jabuke · Strangolapreti sa planinskim maslacem i žalfijom, listići Spressa delle Giudicarie PDO · Goveđi file u korici od začinskog bilja sa pireom od planinskog krompira i redukcijom od Teroldega · Štrudla sa jabukama iz Val di Non sa kremom od vanilije · Cotechino i sočivo za sreću. Primjer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela."
         }
       ],
       "alternativeSlugs": [
@@ -6440,26 +8106,71 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-campiglio-nye-2027",
-          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio",
+          "title": "Dine & Dance · Meraviglioso Madonna di Campiglio · Што е вклучено",
           "price": "300 €",
           "subtitle": "Четврток, 31 декември 2026 · 20:30 – 01:30",
           "courses": [
             {
-              "course": "Dine & Dance · Свечена вечера, музика во живо и шампањ",
-              "dish": "Dine & Dance · Свечена вечера, музика во живо и шампањ"
+              "course": "Искачување на планината",
+              "dish": "Пристигнување со автомобил, достапен е паркинг"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Rosario Rannisi & DJ Set Lori B"
+              "course": "Вечера",
+              "dish": "Посебно новогодишно мени, послужено на маса во Meraviglioso"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени."
+              "course": "Музика",
+              "dish": "Музика во живо: Rosario Rannisi, DJ сет: Lori B, од 20:30 до 01:30"
+            },
+            {
+              "course": "Полноќ",
+              "dish": "Чаша шампањ за здравица во 2027 година"
+            },
+            {
+              "course": "After party",
+              "dish": "Од 01:30 Zangola Club (21+), посебна влезница: влез со еден пијалок 100 €, маса до 10 лица 2.000 €. Zangola отвора во 01:30"
+            },
+            {
+              "course": "Резервација",
+              "dish": "Целосно плаќање однапред со картичка или банкарски превод. Местата се ограничени и се потврдуваат до пополнување. При откажување, износот не се враќа."
             }
           ],
-          "beverages": "Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени.",
+          "beverages": "Шампањот за полноќната здравица е вклучен; пијалоците при вечерата не се вклучени.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-madonna-di-campiglio-retro.webp",
           "imageAlt": "Super G · Meraviglioso Madonna di Campiglio · Официјална картичка со мени и полноќен шампањ"
+        },
+        {
+          "id": "super-g-campiglio-menu-esempio-2027",
+          "title": "Примерно мени",
+          "price": "Вклучено",
+          "subtitle": "Примерно мени: конечната понуда на кујната може да се разликува по бројот и видот на јадењата.",
+          "courses": [
+            {
+              "course": "Поздрав од шефот на кујната",
+              "dish": "Трентинска carne salada со екстра девствено маслиново масло од Гарда и рукола"
+            },
+            {
+              "course": "Предјадење",
+              "dish": "Димена пастрмка од Val Rendena со крем од целер и јаболко"
+            },
+            {
+              "course": "Прво јадење",
+              "dish": "Strangolapreti со планински путер и жалфија, стружки од Spressa delle Giudicarie PDO"
+            },
+            {
+              "course": "Главно јадење",
+              "dish": "Говедско филе во кора од билки со пире од планински компири и редукција од Teroldego"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Штрудла со јаболка од Val di Non со крем од ванила"
+            },
+            {
+              "course": "Во полноќ",
+              "dish": "Cotechino и леќа за среќа · Чаша шампањ за здравица во 2027 година"
+            }
+          ],
+          "beverages": "Шампањот за полноќната здравица е вклучен; пијалоците при вечерата не се вклучени."
         }
       ],
       "conditionsHeading": "Услови за резервација, плаќање и планински пристап",
@@ -6483,6 +8194,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Што е вклучено во официјалната цена?",
           "a": "Dine & Dance 300 € (20:30–01:30): Rosario Rannisi, DJ Lori B, Champagne 00:00. Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени."
+        },
+        {
+          "q": "Што се служи на новогодишната вечера?",
+          "a": "Трентинска carne salada со екстра девствено маслиново масло од Гарда и рукола · Димена пастрмка од Val Rendena со крем од целер и јаболко · Strangolapreti со планински путер и жалфија, стружки од Spressa delle Giudicarie PDO · Говедско филе во кора од билки со пире од планински компири и редукција од Teroldego · Штрудла со јаболка од Val di Non со крем од ванила · Cotechino и леќа за среќа. Примерно мени: конечната понуда на кујната може да се разликува по бројот и видот на јадењата."
         }
       ],
       "alternativeSlugs": [
@@ -8920,26 +10635,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · What's included",
           "price": "250 €",
           "subtitle": "Thursday, December 31, 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Snowcat Experience ride included departing from Cretaz cableway"
+              "course": "Getting up the mountain",
+              "dish": "Snowcat ride up included, departing from the Cretaz cable car from 19:30"
             },
             {
-              "course": "Special New Year's Eve Culinary Menu",
-              "dish": "Special New Year's Eve dinner menu served at your reserved mountain table"
+              "course": "Dinner",
+              "dish": "Special New Year's Eve menu served at the table"
             },
             {
-              "course": "Midnight 2027 Champagne Toast",
-              "dish": "DJ Set + Glass of Champagne included for the midnight countdown toast"
+              "course": "Music",
+              "dish": "DJ set all night"
+            },
+            {
+              "course": "Midnight",
+              "dish": "Flute of Champagne to toast 2027"
+            },
+            {
+              "course": "Booking",
+              "dish": "Full prepayment by card or bank transfer. Seats are limited and confirmed until sold out. Cancelled bookings are not refunded."
             }
           ],
-          "beverages": "Midnight Champagne toast included; dinner beverages excluded.",
+          "beverages": "Champagne for the midnight toast included; drinks with dinner not included.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Official Menu Card, Program & Midnight Champagne"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Sample menu",
+          "price": "Included",
+          "subtitle": "Sample menu: the kitchen's final offering may vary in the number and type of courses.",
+          "courses": [
+            {
+              "course": "Chef's welcome",
+              "dish": "Lardo d'Arnad PDO on warm crostone with chestnut honey"
+            },
+            {
+              "course": "Starter",
+              "dish": "Beef tartare with light Fontina PDO fondue and toasted hazelnuts"
+            },
+            {
+              "course": "First course",
+              "dish": "Carnaroli risotto with Fontina PDO and black truffle"
+            },
+            {
+              "course": "Main course",
+              "dish": "Venison fillet in an alpine herb crust, chestnut purée and berries"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Génépy semifreddo with Aosta Valley tegole biscuits"
+            },
+            {
+              "course": "At midnight",
+              "dish": "Cotechino and lentils for good luck · Flute of Champagne to toast 2027"
+            }
+          ],
+          "beverages": "Champagne for the midnight toast included; drinks with dinner not included."
         }
       ],
       "conditionsHeading": "Booking Conditions, Payment Options & Mountain Logistics",
@@ -8963,6 +10719,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "What is included in the official published rate?",
           "a": "250 €: Snowcat Experience ride included departing from Cretaz cableway, Special New Year's Eve Culinary Menu, DJ Set, Champagne 00:00. Midnight Champagne toast included; dinner beverages excluded."
+        },
+        {
+          "q": "What is served at the New Year's Eve dinner?",
+          "a": "Lardo d'Arnad PDO on warm crostone with chestnut honey · Beef tartare with light Fontina PDO fondue and toasted hazelnuts · Carnaroli risotto with Fontina PDO and black truffle · Venison fillet in an alpine herb crust, chestnut purée and berries · Génépy semifreddo with Aosta Valley tegole biscuits · Cotechino and lentils for good luck. Sample menu: the kitchen's final offering may vary in the number and type of courses."
         }
       ],
       "alternativeSlugs": [
@@ -9016,26 +10776,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Cosa è incluso",
           "price": "250 €",
           "subtitle": "Giovedì 31 Dicembre 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Trasferimento in gatto delle nevi (Snowcat Experience) incluso da Funivia Cretaz"
+              "course": "Arrivo in quota",
+              "dish": "Salita in gatto delle nevi (Snowcat Experience) inclusa, con partenza dalla funivia Cretaz dalle 19:30"
             },
             {
-              "course": "Percorso Gastronomico Speciale di San Silvestro",
-              "dish": "Menu speciale di Capodanno servito al tavolo secondo la tradizione alpina del locale"
+              "course": "Cena",
+              "dish": "Menu speciale di Capodanno servito al tavolo"
             },
             {
-              "course": "Brindisi di Mezzanotte al 2027",
-              "dish": "DJ Set + Calice di Champagne incluso per il brindisi ufficiale di mezzanotte"
+              "course": "Musica",
+              "dish": "DJ set per tutta la serata"
+            },
+            {
+              "course": "Mezzanotte",
+              "dish": "Flûte di Champagne per il brindisi al 2027"
+            },
+            {
+              "course": "Prenotazione",
+              "dish": "Pagamento anticipato integrale con carta o bonifico. Posti limitati, confermati fino a esaurimento. In caso di cancellazione l'importo non viene rimborsato."
             }
           ],
           "beverages": "Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Scheda Ufficiale Menu, Esperienza & Calici di Mezzanotte"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Menu a titolo di esempio",
+          "price": "Incluso",
+          "subtitle": "Menu a titolo di esempio: la proposta definitiva della cucina potrà variare nel numero e nel tipo di portate.",
+          "courses": [
+            {
+              "course": "Benvenuto dello chef",
+              "dish": "Lardo d'Arnad DOP su crostone caldo con miele di castagno"
+            },
+            {
+              "course": "Antipasto",
+              "dish": "Tartare di manzo con fonduta leggera di Fontina DOP e nocciole tostate"
+            },
+            {
+              "course": "Primo",
+              "dish": "Risotto Carnaroli alla Fontina DOP e tartufo nero"
+            },
+            {
+              "course": "Secondo",
+              "dish": "Filetto di cervo in crosta di erbe alpine, purè di castagne e frutti di bosco"
+            },
+            {
+              "course": "Dolce",
+              "dish": "Semifreddo al genepì con tegole valdostane"
+            },
+            {
+              "course": "A mezzanotte",
+              "dish": "Cotechino e lenticchie di buon augurio · Flûte di Champagne per il brindisi al 2027"
+            }
+          ],
+          "beverages": "Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse."
         }
       ],
       "conditionsHeading": "Regole di Prenotazione, Modalità di Pagamento & Logistica",
@@ -9059,6 +10860,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Cosa è incluso nella quota ufficiale pubblicata?",
           "a": "250 €: Trasferimento in gatto delle nevi (Snowcat Experience) incluso da Funivia Cretaz, Percorso Gastronomico Speciale di San Silvestro, DJ Set, Champagne 00:00. Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse."
+        },
+        {
+          "q": "Che cosa si mangia alla cena di Capodanno?",
+          "a": "Lardo d'Arnad DOP su crostone caldo con miele di castagno · Tartare di manzo con fonduta leggera di Fontina DOP e nocciole tostate · Risotto Carnaroli alla Fontina DOP e tartufo nero · Filetto di cervo in crosta di erbe alpine, purè di castagne e frutti di bosco · Semifreddo al genepì con tegole valdostane · Cotechino e lenticchie di buon augurio. Menu a titolo di esempio: la proposta definitiva della cucina potrà variare nel numero e nel tipo di portate."
         }
       ],
       "alternativeSlugs": [
@@ -9112,26 +10917,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Qué incluye",
           "price": "250 €",
           "subtitle": "Jueves 31 de diciembre de 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Subida en máquina pisanieves (Snowcat Experience) incluida desde el teleférico Cretaz"
+              "course": "Subida a la montaña",
+              "dish": "Subida en vehículo oruga (Snowcat Experience) incluida, con salida desde el teleférico de Cretaz a partir de las 19:30"
             },
             {
-              "course": "Menú Especial de Gala de Nochevieja",
-              "dish": "Menú especial de Nochevieja servido en mesa reservada"
+              "course": "Cena",
+              "dish": "Menú especial de Nochevieja servido en la mesa"
             },
             {
-              "course": "Brindis de Medianoche con Champán",
-              "dish": "DJ Set + Copa de Champán incluida para recibir el 2027 a medianoche"
+              "course": "Música",
+              "dish": "DJ set durante toda la noche"
+            },
+            {
+              "course": "Medianoche",
+              "dish": "Copa de champán para el brindis por 2027"
+            },
+            {
+              "course": "Reserva",
+              "dish": "Pago anticipado íntegro con tarjeta o transferencia bancaria. Plazas limitadas, confirmadas hasta agotar existencias. En caso de cancelación, el importe no será reembolsado."
             }
           ],
-          "beverages": "Copa de Champán de medianoche incluida; bebidas de la cena no incluidas.",
+          "beverages": "Champán para el brindis de medianoche incluido; bebidas durante la cena no incluidas.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Ficha Oficial de Menú, Programa y Champán de Medianoche"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Menú de muestra",
+          "price": "Incluido",
+          "subtitle": "Menú orientativo: la propuesta definitiva de la cocina podrá variar en el número y el tipo de platos.",
+          "courses": [
+            {
+              "course": "Bienvenida del chef",
+              "dish": "Lardo d'Arnad DOP sobre crostone caliente con miel de castaño"
+            },
+            {
+              "course": "Entrante",
+              "dish": "Tartar de ternera con fondue ligera de Fontina DOP y avellanas tostadas"
+            },
+            {
+              "course": "Primer plato",
+              "dish": "Risotto Carnaroli con Fontina DOP y trufa negra"
+            },
+            {
+              "course": "Plato principal",
+              "dish": "Solomillo de ciervo en costra de hierbas alpinas, puré de castañas y frutos del bosque"
+            },
+            {
+              "course": "Postre",
+              "dish": "Semifreddo de Génépy con tegole del Valle de Aosta"
+            },
+            {
+              "course": "A medianoche",
+              "dish": "Cotechino con lentejas para atraer la buena suerte · Copa de champán para el brindis por 2027"
+            }
+          ],
+          "beverages": "Champán para el brindis de medianoche incluido; bebidas durante la cena no incluidas."
         }
       ],
       "conditionsHeading": "Condiciones de Reserva, Formas de Pago y Logística Alpina",
@@ -9155,6 +11001,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "¿Qué incluye exactamente la tarifa oficial publicada?",
           "a": "250 €: Subida en máquina pisanieves (Snowcat Experience) incluida desde el teleférico Cretaz, Menú Especial de Gala de Nochevieja, DJ Set, Champagne 00:00. Copa de Champán de medianoche incluida; bebidas de la cena no incluidas."
+        },
+        {
+          "q": "¿Qué se sirve en la cena de Nochevieja?",
+          "a": "Lardo d'Arnad DOP sobre crostone caliente con miel de castaño · Tartar de ternera con fondue ligera de Fontina DOP y avellanas tostadas · Risotto Carnaroli con Fontina DOP y trufa negra · Solomillo de ciervo en costra de hierbas alpinas, puré de castañas y frutos del bosque · Semifreddo de Génépy con tegole del Valle de Aosta · Cotechino con lentejas para atraer la buena suerte. Menú orientativo: la propuesta definitiva de la cocina podrá variar en el número y el tipo de platos."
         }
       ],
       "alternativeSlugs": [
@@ -9208,26 +11058,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Ce qui est inclus",
           "price": "250 €",
           "subtitle": "Jeudi 31 décembre 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Montée en dameuse (Snowcat Experience) incluse au départ du téléphérique Cretaz"
+              "course": "Montée en altitude",
+              "dish": "Montée en dameuse (Snowcat Experience) incluse, départ du téléphérique de Cretaz à partir de 19:30"
             },
             {
-              "course": "Menu Spécial du Réveillon de la Saint-Sylvestre",
-              "dish": "Menu spécial du Nouvel An servi à votre table réservée"
+              "course": "Dîner",
+              "dish": "Menu spécial Saint-Sylvestre servi à table"
             },
             {
-              "course": "Toast de Minuit au Champagne",
-              "dish": "DJ Set + Coupe de Champagne incluse pour le décompte de minuit"
+              "course": "Musique",
+              "dish": "DJ set toute la soirée"
+            },
+            {
+              "course": "Minuit",
+              "dish": "Flûte de champagne pour trinquer à 2027"
+            },
+            {
+              "course": "Réservation",
+              "dish": "Paiement intégral à l'avance par carte ou virement bancaire. Places limitées, confirmées dans l'ordre des réservations jusqu'à épuisement. En cas d'annulation, le montant n'est pas remboursé."
             }
           ],
-          "beverages": "Coupe de Champagne de minuit incluse ; boissons du dîner en supplément.",
+          "beverages": "Champagne pour le toast de minuit inclus ; boissons du dîner non comprises.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Carte Officielle du Réveillon, Programme & Champagne"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Menu à titre d'exemple",
+          "price": "Inclus",
+          "subtitle": "Menu proposé à titre d'exemple : la proposition définitive de la cuisine pourra varier dans le nombre et la nature des plats.",
+          "courses": [
+            {
+              "course": "Mise en bouche du chef",
+              "dish": "Lardo d'Arnad AOP sur crostone chaud et miel de châtaignier"
+            },
+            {
+              "course": "Entrée",
+              "dish": "Tartare de bœuf, fondue légère de Fontina AOP et noisettes torréfiées"
+            },
+            {
+              "course": "Premier plat",
+              "dish": "Risotto Carnaroli à la Fontina AOP et à la truffe noire"
+            },
+            {
+              "course": "Plat principal",
+              "dish": "Filet de cerf en croûte d'herbes alpines, purée de châtaignes et fruits rouges"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Semifreddo au Génépy et tegole valdôtaines"
+            },
+            {
+              "course": "À minuit",
+              "dish": "Cotechino et lentilles porte-bonheur · Flûte de champagne pour trinquer à 2027"
+            }
+          ],
+          "beverages": "Champagne pour le toast de minuit inclus ; boissons du dîner non comprises."
         }
       ],
       "conditionsHeading": "Conditions de Réservation, Règlement & Logistique Montagne",
@@ -9251,6 +11142,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Que comprend exactement le tarif officiel affiché ?",
           "a": "250 €: Montée en dameuse (Snowcat Experience) incluse au départ du téléphérique Cretaz, Menu Spécial du Réveillon de la Saint-Sylvestre, DJ Set, Champagne 00:00. Coupe de Champagne de minuit incluse ; boissons du dîner en supplément."
+        },
+        {
+          "q": "Que sert-on au dîner de la Saint-Sylvestre ?",
+          "a": "Lardo d'Arnad AOP sur crostone chaud et miel de châtaignier · Tartare de bœuf, fondue légère de Fontina AOP et noisettes torréfiées · Risotto Carnaroli à la Fontina AOP et à la truffe noire · Filet de cerf en croûte d'herbes alpines, purée de châtaignes et fruits rouges · Semifreddo au Génépy et tegole valdôtaines · Cotechino et lentilles porte-bonheur. Menu proposé à titre d'exemple : la proposition définitive de la cuisine pourra varier dans le nombre et la nature des plats."
         }
       ],
       "alternativeSlugs": [
@@ -9304,26 +11199,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Das ist inklusive",
           "price": "250 €",
           "subtitle": "Donnerstag, 31. Dezember 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Auffahrt mit der Pistenraupe (Snowcat Experience) ab Seilbahn Cretaz inklusive"
+              "course": "Auffahrt in die Berge",
+              "dish": "Fahrt im Pistenbully (Snowcat Experience) inklusive, Abfahrt an der Cretaz-Seilbahn ab 19:30"
             },
             {
-              "course": "Exklusives Silvester-Spezialmenü",
-              "dish": "Spezielles Silvestermenü am reservierten Tisch serviert"
+              "course": "Dinner",
+              "dish": "Besonderes Silvestermenü am Tisch serviert"
             },
             {
-              "course": "Champagner-Toast um Mitternacht",
-              "dish": "DJ Set + Ein Glas Champagner zum Neujahrstoast inklusive"
+              "course": "Musik",
+              "dish": "DJ-Set den ganzen Abend"
+            },
+            {
+              "course": "Mitternacht",
+              "dish": "Champagnerflöte zum Anstoßen auf 2027"
+            },
+            {
+              "course": "Reservierung",
+              "dish": "Vollständige Vorauszahlung per Karte oder Banküberweisung. Begrenzte Plätze, Bestätigung bis zur Ausbuchung. Bei Stornierung wird der Betrag nicht erstattet."
             }
           ],
-          "beverages": "Champagner zum Mitternachtstoast inklusive; Tischgetränke beim Dinner exklusive.",
+          "beverages": "Champagner zum Mitternachtstoast inklusive; Getränke zum Dinner nicht inbegriffen.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Offizielle Menükarte, Programm & Mitternachts-Champagner"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Beispielmenü",
+          "price": "Inklusive",
+          "subtitle": "Beispielmenü: Das endgültige Angebot der Küche kann in Anzahl und Art der Gänge abweichen.",
+          "courses": [
+            {
+              "course": "Gruß des Küchenchefs",
+              "dish": "Lardo d'Arnad g.U. auf warmem Crostone mit Kastanienhonig"
+            },
+            {
+              "course": "Vorspeise",
+              "dish": "Rindertatar mit leichter Fontina-g.U.-Fonduta und gerösteten Haselnüssen"
+            },
+            {
+              "course": "Erster Gang",
+              "dish": "Carnaroli-Risotto mit Fontina g.U. und schwarzem Trüffel"
+            },
+            {
+              "course": "Hauptgang",
+              "dish": "Hirschfilet in Alpenkräuterkruste, Maronenpüree und Waldbeeren"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Génépy-Semifreddo mit Tegole aus dem Aostatal"
+            },
+            {
+              "course": "Um Mitternacht",
+              "dish": "Cotechino und Linsen als Glücksbringer · Champagnerflöte zum Anstoßen auf 2027"
+            }
+          ],
+          "beverages": "Champagner zum Mitternachtstoast inklusive; Getränke zum Dinner nicht inbegriffen."
         }
       ],
       "conditionsHeading": "Buchungsregeln, Zahlungsarten & Berglogistik",
@@ -9347,6 +11283,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Welche Leistungen sind im offiziellen Paketpreis enthalten?",
           "a": "250 €: Auffahrt mit der Pistenraupe (Snowcat Experience) ab Seilbahn Cretaz inklusive, Exklusives Silvester-Spezialmenü, DJ Set, Champagne 00:00. Champagner zum Mitternachtstoast inklusive; Tischgetränke beim Dinner exklusive."
+        },
+        {
+          "q": "Was wird beim Silvesterdinner serviert?",
+          "a": "Lardo d'Arnad g.U. auf warmem Crostone mit Kastanienhonig · Rindertatar mit leichter Fontina-g.U.-Fonduta und gerösteten Haselnüssen · Carnaroli-Risotto mit Fontina g.U. und schwarzem Trüffel · Hirschfilet in Alpenkräuterkruste, Maronenpüree und Waldbeeren · Génépy-Semifreddo mit Tegole aus dem Aostatal · Cotechino und Linsen als Glücksbringer. Beispielmenü: Das endgültige Angebot der Küche kann in Anzahl und Art der Gänge abweichen."
         }
       ],
       "alternativeSlugs": [
@@ -9400,26 +11340,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · O que está incluído",
           "price": "250 €",
           "subtitle": "Quinta-feira, 31 de dezembro de 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Subida em gato das neves (Snowcat Experience) incluída a partir do teleférico Cretaz"
+              "course": "Subida à montanha",
+              "dish": "Subida em veículo de neve (Snowcat Experience) incluída, com partida do teleférico de Cretaz a partir das 19:30"
             },
             {
-              "course": "Menu Especial de Ceia de Réveillon",
-              "dish": "Menu especial de Ano Novo servido na sua mesa reservada"
+              "course": "Jantar",
+              "dish": "Menu especial de Passagem de Ano servido à mesa"
             },
             {
-              "course": "Brinde de Meia-Noite com Champanhe",
-              "dish": "DJ Set + Taça de Champanhe incluída para a virada de 2027"
+              "course": "Música",
+              "dish": "DJ set durante toda a noite"
+            },
+            {
+              "course": "Meia-noite",
+              "dish": "Taça de champanhe para brindar a 2027"
+            },
+            {
+              "course": "Reserva",
+              "dish": "Pagamento antecipado integral por cartão ou transferência bancária. Lugares limitados, confirmados até esgotarem. Em caso de cancelamento, o valor não é reembolsado."
             }
           ],
-          "beverages": "Taça de Champanhe da meia-noite incluída; bebidas do jantar à parte.",
+          "beverages": "Champanhe para o brinde da meia-noite incluído; bebidas ao jantar não incluídas.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Card Oficial de Menu, Programação e Champanhe"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Menu de exemplo",
+          "price": "Incluído",
+          "subtitle": "Menu a título de exemplo: a proposta final da cozinha poderá variar no número e no tipo de pratos.",
+          "courses": [
+            {
+              "course": "Boas-vindas do chef",
+              "dish": "Lardo d'Arnad DOP sobre crostone quente com mel de castanheiro"
+            },
+            {
+              "course": "Entrada",
+              "dish": "Tartare de vaca com fondue leve de Fontina DOP e avelãs torradas"
+            },
+            {
+              "course": "Primeiro prato",
+              "dish": "Risotto Carnaroli com Fontina DOP e trufa negra"
+            },
+            {
+              "course": "Prato principal",
+              "dish": "Lombo de veado em crosta de ervas alpinas, puré de castanhas e frutos silvestres"
+            },
+            {
+              "course": "Sobremesa",
+              "dish": "Semifreddo de Génépy com tegole do Vale de Aosta"
+            },
+            {
+              "course": "À meia-noite",
+              "dish": "Cotechino com lentilhas para dar sorte · Taça de champanhe para brindar a 2027"
+            }
+          ],
+          "beverages": "Champanhe para o brinde da meia-noite incluído; bebidas ao jantar não incluídas."
         }
       ],
       "conditionsHeading": "Regras de Reserva, Pagamento e Logística na Neve",
@@ -9443,6 +11424,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "O que está incluído no valor oficial publicado?",
           "a": "250 €: Subida em gato das neves (Snowcat Experience) incluída a partir do teleférico Cretaz, Menu Especial de Ceia de Réveillon, DJ Set, Champagne 00:00. Taça de Champanhe da meia-noite incluída; bebidas do jantar à parte."
+        },
+        {
+          "q": "O que se serve no jantar de Passagem de Ano?",
+          "a": "Lardo d'Arnad DOP sobre crostone quente com mel de castanheiro · Tartare de vaca com fondue leve de Fontina DOP e avelãs torradas · Risotto Carnaroli com Fontina DOP e trufa negra · Lombo de veado em crosta de ervas alpinas, puré de castanhas e frutos silvestres · Semifreddo de Génépy com tegole do Vale de Aosta · Cotechino com lentilhas para dar sorte. Menu a título de exemplo: a proposta final da cozinha poderá variar no número e no tipo de pratos."
         }
       ],
       "alternativeSlugs": [
@@ -9496,26 +11481,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Wat is inbegrepen",
           "price": "250 €",
           "subtitle": "Donderdag 31 december 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Sneeuwkat-transfer (Snowcat Experience) vanaf Cretaz-kabelbaan inbegrepen"
+              "course": "Naar de bergtop",
+              "dish": "Rit omhoog in de sneeuwkat (Snowcat Experience) inbegrepen, vertrek bij de Cretaz-kabelbaan vanaf 19:30"
             },
             {
-              "course": "Dine & Dance · Galadiner, Live Muziek & Champagne",
-              "dish": "Dine & Dance · Galadiner, Live Muziek & Champagne"
+              "course": "Diner",
+              "dish": "Speciaal oudejaarsmenu aan tafel geserveerd"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief."
+              "course": "Muziek",
+              "dish": "DJ-set de hele avond"
+            },
+            {
+              "course": "Middernacht",
+              "dish": "Glas champagne om op 2027 te proosten"
+            },
+            {
+              "course": "Reservering",
+              "dish": "Volledige vooruitbetaling per kaart of bankoverschrijving. Beperkt aantal plaatsen, bevestigd zolang er plek is. Bij annulering wordt het bedrag niet terugbetaald."
             }
           ],
-          "beverages": "Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief.",
+          "beverages": "Champagne voor de middernachttoast inbegrepen; dranken bij het diner niet inbegrepen.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Officiële Menukaart & Middernacht-Champagne"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Voorbeeldmenu",
+          "price": "Inbegrepen",
+          "subtitle": "Voorbeeldmenu: het definitieve aanbod van de keuken kan qua aantal en soort gangen afwijken.",
+          "courses": [
+            {
+              "course": "Groet van de chef",
+              "dish": "Lardo d'Arnad BOB op warme crostone met kastanjehoning"
+            },
+            {
+              "course": "Voorgerecht",
+              "dish": "Rundertartaar met lichte fondue van Fontina BOB en geroosterde hazelnoten"
+            },
+            {
+              "course": "Eerste gang",
+              "dish": "Carnaroli-risotto met Fontina BOB en zwarte truffel"
+            },
+            {
+              "course": "Hoofdgerecht",
+              "dish": "Hertenfilet in een korst van alpenkruiden, kastanjepuree en bosvruchten"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Génépy-semifreddo met tegole uit Valle d'Aosta"
+            },
+            {
+              "course": "Om middernacht",
+              "dish": "Cotechino en linzen voor geluk · Glas champagne om op 2027 te proosten"
+            }
+          ],
+          "beverages": "Champagne voor de middernachttoast inbegrepen; dranken bij het diner niet inbegrepen."
         }
       ],
       "conditionsHeading": "Boekingsvoorwaarden, Betaling & Berglogistiek",
@@ -9539,6 +11565,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Wat is inbegrepen in het officiële tarief?",
           "a": "250 €: Sneeuwkat-transfer (Snowcat Experience) vanaf Cretaz-kabelbaan inbegrepen, Dine & Dance · Galadiner, Live Muziek & Champagne, DJ Set, Champagne 00:00. Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief."
+        },
+        {
+          "q": "Wat wordt er geserveerd tijdens het oudejaarsdiner?",
+          "a": "Lardo d'Arnad BOB op warme crostone met kastanjehoning · Rundertartaar met lichte fondue van Fontina BOB en geroosterde hazelnoten · Carnaroli-risotto met Fontina BOB en zwarte truffel · Hertenfilet in een korst van alpenkruiden, kastanjepuree en bosvruchten · Génépy-semifreddo met tegole uit Valle d'Aosta · Cotechino en linzen voor geluk. Voorbeeldmenu: het definitieve aanbod van de keuken kan qua aantal en soort gangen afwijken."
         }
       ],
       "alternativeSlugs": [
@@ -9592,26 +11622,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Что включено",
           "price": "250 €",
           "subtitle": "Четверг, 31 декабря 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Подъем на ратраке (Snowcat Experience) от канатной дороги Cretaz включен"
+              "course": "Подъём в горы",
+              "dish": "Подъём на снегоходе-ратраке (Snowcat Experience) включён, отправление от канатной дороги Cretaz с 19:30"
             },
             {
-              "course": "Dine & Dance · Праздничный ужин, живая музыка и шампанское",
-              "dish": "Dine & Dance · Праздничный ужин, живая музыка и шампанское"
+              "course": "Ужин",
+              "dish": "Праздничное новогоднее меню с подачей за столом"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно."
+              "course": "Музыка",
+              "dish": "DJ-сет весь вечер"
+            },
+            {
+              "course": "Полночь",
+              "dish": "Бокал шампанского, чтобы встретить 2027 год"
+            },
+            {
+              "course": "Бронирование",
+              "dish": "Полная предоплата картой или банковским переводом. Количество мест ограничено, бронь подтверждается до заполнения зала. При отмене сумма не возвращается."
             }
           ],
-          "beverages": "Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно.",
+          "beverages": "Шампанское для полуночного тоста включено; напитки к ужину не включены.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Официальная карта меню и шампанское в полночь"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Примерное меню",
+          "price": "Включено",
+          "subtitle": "Примерное меню: окончательное предложение кухни может отличаться по количеству и составу блюд.",
+          "courses": [
+            {
+              "course": "Приветствие от шефа",
+              "dish": "Lardo d'Arnad DOP на тёплом кростоне с каштановым мёдом"
+            },
+            {
+              "course": "Закуска",
+              "dish": "Тартар из говядины с лёгкой фондютой из Fontina DOP и обжаренным фундуком"
+            },
+            {
+              "course": "Первое горячее блюдо",
+              "dish": "Ризотто Carnaroli с Fontina DOP и чёрным трюфелем"
+            },
+            {
+              "course": "Основное блюдо",
+              "dish": "Филе оленя в корочке из альпийских трав, каштановое пюре и лесные ягоды"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Семифреддо с Génépy и валь-д'аостскими tegole"
+            },
+            {
+              "course": "В полночь",
+              "dish": "Котекино с чечевицей на удачу · Бокал шампанского, чтобы встретить 2027 год"
+            }
+          ],
+          "beverages": "Шампанское для полуночного тоста включено; напитки к ужину не включены."
         }
       ],
       "conditionsHeading": "Условия бронирования, оплаты и логистика",
@@ -9635,6 +11706,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Что входит в официальную стоимость?",
           "a": "250 €: Подъем на ратраке (Snowcat Experience) от канатной дороги Cretaz включен, Dine & Dance · Праздничный ужин, живая музыка и шампанское, DJ Set, Champagne 00:00. Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно."
+        },
+        {
+          "q": "Что подают на новогоднем ужине?",
+          "a": "Lardo d'Arnad DOP на тёплом кростоне с каштановым мёдом · Тартар из говядины с лёгкой фондютой из Fontina DOP и обжаренным фундуком · Ризотто Carnaroli с Fontina DOP и чёрным трюфелем · Филе оленя в корочке из альпийских трав, каштановое пюре и лесные ягоды · Семифреддо с Génépy и валь-д'аостскими tegole · Котекино с чечевицей на удачу. Примерное меню: окончательное предложение кухни может отличаться по количеству и составу блюд."
         }
       ],
       "alternativeSlugs": [
@@ -9688,26 +11763,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Dahil olanlar",
           "price": "250 €",
           "subtitle": "31 Aralık 2026 Perşembe · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Cretaz teleferiğinden kar aracı (Snowcat Experience) transferi dahildir"
+              "course": "Zirveye çıkış",
+              "dish": "Paletli kar aracıyla (Snowcat Experience) çıkış dahildir, 19:30'dan itibaren Cretaz teleferiği istasyonundan hareket"
             },
             {
-              "course": "Dine & Dance · Özel Yılbaşı Menüsü, Canlı Müzik ve Şampanya",
-              "dish": "Dine & Dance · Özel Yılbaşı Menüsü, Canlı Müzik ve Şampanya"
+              "course": "Akşam yemeği",
+              "dish": "Masada servis edilen özel Yılbaşı menüsü"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir."
+              "course": "Müzik",
+              "dish": "Gece boyunca DJ seti"
+            },
+            {
+              "course": "Gece yarısı",
+              "dish": "2027'ye kadeh kaldırmak için bir flüt şampanya"
+            },
+            {
+              "course": "Rezervasyon",
+              "dish": "Ücretin tamamı kart veya banka havalesiyle peşin ödenir. Kontenjan sınırlıdır, yerler dolana kadar onaylanır. İptal halinde ücret iade edilmez."
             }
           ],
-          "beverages": "Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir.",
+          "beverages": "Gece yarısı kadehi için şampanya dahildir; akşam yemeğindeki içecekler dahil değildir.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Resmi Menü Kartı ve Gece Yarısı Şampanyası"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Örnek menü",
+          "price": "Dahil",
+          "subtitle": "Örnek menüdür: mutfağın nihai önerisi, servis edilen yemeklerin sayısı ve türü bakımından değişiklik gösterebilir.",
+          "courses": [
+            {
+              "course": "Şefin karşılama ikramı",
+              "dish": "Sıcak crostone üzerinde kestane balıyla Lardo d'Arnad DOP"
+            },
+            {
+              "course": "Başlangıç",
+              "dish": "Hafif Fontina DOP fondüsü ve kavrulmuş fındıkla dana tartar"
+            },
+            {
+              "course": "İlk yemek",
+              "dish": "Fontina DOP ve siyah trüflü Carnaroli risotto"
+            },
+            {
+              "course": "Ana yemek",
+              "dish": "Alpin otlardan kabuğa sarılı geyik filetosu, kestane püresi ve orman meyveleri"
+            },
+            {
+              "course": "Tatlı",
+              "dish": "Génépy semifreddo, Aosta Vadisi tegole bisküvileriyle"
+            },
+            {
+              "course": "Gece yarısı",
+              "dish": "Uğur getirsin diye cotechino ve mercimek · 2027'ye kadeh kaldırmak için bir flüt şampanya"
+            }
+          ],
+          "beverages": "Gece yarısı kadehi için şampanya dahildir; akşam yemeğindeki içecekler dahil değildir."
         }
       ],
       "conditionsHeading": "Rezervasyon, Ödeme ve Dağ Ulaşım Kuralları",
@@ -9731,6 +11847,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Resmi fiyata neler dahildir?",
           "a": "250 €: Cretaz teleferiğinden kar aracı (Snowcat Experience) transferi dahildir, Dine & Dance · Özel Yılbaşı Menüsü, Canlı Müzik ve Şampanya, DJ Set, Champagne 00:00. Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir."
+        },
+        {
+          "q": "Yılbaşı akşam yemeğinde neler servis edilir?",
+          "a": "Sıcak crostone üzerinde kestane balıyla Lardo d'Arnad DOP · Hafif Fontina DOP fondüsü ve kavrulmuş fındıkla dana tartar · Fontina DOP ve siyah trüflü Carnaroli risotto · Alpin otlardan kabuğa sarılı geyik filetosu, kestane püresi ve orman meyveleri · Génépy semifreddo, Aosta Vadisi tegole bisküvileriyle · Uğur getirsin diye cotechino ve mercimek. Örnek menüdür: mutfağın nihai önerisi, servis edilen yemeklerin sayısı ve türü bakımından değişiklik gösterebilir."
         }
       ],
       "alternativeSlugs": [
@@ -9784,26 +11904,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · 包含内容",
           "price": "250 €",
           "subtitle": "2026年12月31日 星期四 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "含从 Cretaz 缆车站出发的雪地履带车（Snowcat Experience）接送"
+              "course": "上山方式",
+              "dish": "含雪地车（Snowcat Experience）上山，19:30起从克雷塔兹（Cretaz）缆车站出发"
             },
             {
-              "course": "Dine & Dance · 跨年限定晚宴、现场演出与午夜香槟",
-              "dish": "Dine & Dance · 跨年限定晚宴、现场演出与午夜香槟"
+              "course": "晚宴",
+              "dish": "新年特别菜单，餐桌服务"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + 含午夜祝酒香槟；晚宴期间酒水饮品不含在内。"
+              "course": "音乐",
+              "dish": "全晚DJ打碟"
+            },
+            {
+              "course": "午夜",
+              "dish": "一杯香槟，共迎2027年"
+            },
+            {
+              "course": "预订",
+              "dish": "须通过银行卡或银行转账全额预付。名额有限，订满即止。取消预订恕不退款。"
             }
           ],
-          "beverages": "含午夜祝酒香槟；晚宴期间酒水饮品不含在内。",
+          "beverages": "含午夜庆典香槟敬酒；晚餐期间的饮品不包含在内。",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · 官方晚宴菜单卡与午夜香槟礼遇"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "示范菜单",
+          "price": "已包含",
+          "subtitle": "示范菜单：厨房的最终菜单在道数与菜式上或有调整。",
+          "courses": [
+            {
+              "course": "主厨迎宾小点",
+              "dish": "阿尔纳（Lardo d'Arnad）DOP猪背脂，铺于热crostone，配栗子蜜"
+            },
+            {
+              "course": "前菜",
+              "dish": "牛肉塔塔，配清淡Fontina DOP奶酪火锅酱与烤榛子"
+            },
+            {
+              "course": "意式首道",
+              "dish": "Carnaroli米烩饭，配Fontina DOP奶酪与黑松露"
+            },
+            {
+              "course": "主菜",
+              "dish": "阿尔卑斯香草酥皮鹿里脊，配栗子泥与森林莓果"
+            },
+            {
+              "course": "甜点",
+              "dish": "杜松子利口酒Génépy半冷冻甜点，配奥斯塔山谷tegole薄脆饼"
+            },
+            {
+              "course": "午夜时分",
+              "dish": "Cotechino配扁豆，寓意好运 · 一杯香槟，共迎2027年"
+            }
+          ],
+          "beverages": "含午夜庆典香槟敬酒；晚餐期间的饮品不包含在内。"
         }
       ],
       "conditionsHeading": "预订规则、付款方式与高山交通说明",
@@ -9827,6 +11988,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "官方公布价格包含哪些项目？",
           "a": "250 €: 含从 Cretaz 缆车站出发的雪地履带车（Snowcat Experience）接送, Dine & Dance · 跨年限定晚宴、现场演出与午夜香槟, DJ Set, Champagne 00:00. 含午夜祝酒香槟；晚宴期间酒水饮品不含在内。"
+        },
+        {
+          "q": "新年前夜晚宴会供应哪些菜品？",
+          "a": "阿尔纳（Lardo d'Arnad）DOP猪背脂，铺于热crostone，配栗子蜜 · 牛肉塔塔，配清淡Fontina DOP奶酪火锅酱与烤榛子 · Carnaroli米烩饭，配Fontina DOP奶酪与黑松露 · 阿尔卑斯香草酥皮鹿里脊，配栗子泥与森林莓果 · 杜松子利口酒Génépy半冷冻甜点，配奥斯塔山谷tegole薄脆饼 · Cotechino配扁豆，寓意好运. 示范菜单：厨房的最终菜单在道数与菜式上或有调整。"
         }
       ],
       "alternativeSlugs": [
@@ -9880,26 +12045,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · ما يشمله السعر",
           "price": "250 €",
           "subtitle": "الخميس 31 ديسمبر 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "تشمل تجربة الصعود بعربة الثلج (Snowcat Experience) من محطة تلفريك Cretaz"
+              "course": "الصعود إلى الجبل",
+              "dish": "الصعود بمركبة الثلج (Snowcat Experience) مشمول، والانطلاق من تلفريك Cretaz ابتداءً من الساعة 19:30"
             },
             {
-              "course": "Dine & Dance · عشاء غالا وعرض حي وشامبانيا منتصف الليل",
-              "dish": "Dine & Dance · عشاء غالا وعرض حي وشامبانيا منتصف الليل"
+              "course": "العشاء",
+              "dish": "قائمة رأس السنة الخاصة تُقدَّم على الطاولة"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة."
+              "course": "الموسيقى",
+              "dish": "عرض DJ طوال السهرة"
+            },
+            {
+              "course": "منتصف الليل",
+              "dish": "كأس شمبانيا لنخب عام 2027"
+            },
+            {
+              "course": "الحجز",
+              "dish": "الدفع المسبق كاملاً بالبطاقة أو بالتحويل المصرفي. المقاعد محدودة ويُؤكَّد الحجز إلى حين نفادها. في حال الإلغاء لا يُسترد المبلغ."
             }
           ],
-          "beverages": "تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة.",
+          "beverages": "يشمل السعر الشمبانيا لنخب منتصف الليل؛ أما المشروبات أثناء العشاء فغير مشمولة.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · بطاقة القائمة الرسمية وشامبانيا منتصف الليل"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "قائمة طعام نموذجية",
+          "price": "مشمول",
+          "subtitle": "قائمة نموذجية: قد يختلف العرض النهائي للمطبخ في عدد الأطباق ونوعها.",
+          "courses": [
+            {
+              "course": "ترحيب الشيف",
+              "dish": "Lardo d'Arnad بتسمية المنشأ المحمية (DOP) على كروستوني ساخن مع عسل الكستناء"
+            },
+            {
+              "course": "مقبلات",
+              "dish": "تارتار لحم البقر مع فوندو خفيفة من جبن Fontina DOP والبندق المحمَّص"
+            },
+            {
+              "course": "الطبق الأول",
+              "dish": "ريزوتو Carnaroli بجبن Fontina DOP والكمأة السوداء"
+            },
+            {
+              "course": "الطبق الرئيسي",
+              "dish": "فيليه الأيل بقشرة الأعشاب الألبية مع هريس الكستناء والتوت البري"
+            },
+            {
+              "course": "الحلوى",
+              "dish": "سيميفريدو Génépy مع بسكويت tegole من وادي أوستا"
+            },
+            {
+              "course": "عند منتصف الليل",
+              "dish": "كوتيكينو وعدس لجلب الحظ السعيد · كأس شمبانيا لنخب عام 2027"
+            }
+          ],
+          "beverages": "يشمل السعر الشمبانيا لنخب منتصف الليل؛ أما المشروبات أثناء العشاء فغير مشمولة."
         }
       ],
       "conditionsHeading": "شروط الحجز وخيارات الدفع والوصول الجبلي",
@@ -9923,6 +12129,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "ما الذي يتضمنه السعر الرسمي المعلن؟",
           "a": "250 €: تشمل تجربة الصعود بعربة الثلج (Snowcat Experience) من محطة تلفريك Cretaz, Dine & Dance · عشاء غالا وعرض حي وشامبانيا منتصف الليل, DJ Set, Champagne 00:00. تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة."
+        },
+        {
+          "q": "ماذا يُقدَّم في عشاء ليلة رأس السنة؟",
+          "a": "Lardo d'Arnad بتسمية المنشأ المحمية (DOP) على كروستوني ساخن مع عسل الكستناء · تارتار لحم البقر مع فوندو خفيفة من جبن Fontina DOP والبندق المحمَّص · ريزوتو Carnaroli بجبن Fontina DOP والكمأة السوداء · فيليه الأيل بقشرة الأعشاب الألبية مع هريس الكستناء والتوت البري · سيميفريدو Génépy مع بسكويت tegole من وادي أوستا · كوتيكينو وعدس لجلب الحظ السعيد. قائمة نموذجية: قد يختلف العرض النهائي للمطبخ في عدد الأطباق ونوعها."
         }
       ],
       "alternativeSlugs": [
@@ -9976,26 +12186,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Какво е включено",
           "price": "250 €",
           "subtitle": "Четвъртък, 31 декември 2026 г. · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Включено изкачване с ратрак (Snowcat Experience) от кабинковия лифт Cretaz"
+              "course": "Изкачване в планината",
+              "dish": "Изкачване със снежна машина (Snowcat Experience) е включено, тръгване от лифта Cretaz от 19:30"
             },
             {
-              "course": "Dine & Dance · Празнична вечеря, музика на живо и шампанско",
-              "dish": "Dine & Dance · Празнична вечеря, музика на живо и шампанско"
+              "course": "Вечеря",
+              "dish": "Специално новогодишно меню, сервирано на масата"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени."
+              "course": "Музика",
+              "dish": "DJ сет през цялата вечер"
+            },
+            {
+              "course": "Полунощ",
+              "dish": "Чаша шампанско за наздравица за 2027 г."
+            },
+            {
+              "course": "Резервация",
+              "dish": "Пълно предплащане с карта или банков превод. Местата са ограничени и се потвърждават до изчерпването им. При отказ сумата не се възстановява."
             }
           ],
-          "beverages": "Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени.",
+          "beverages": "Шампанското за наздравицата в полунощ е включено; напитките по време на вечерята не са включени.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Официална карта с меню и полунощно шампанско"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Примерно меню",
+          "price": "Включено",
+          "subtitle": "Примерно меню: окончателното предложение на кухнята може да се различава по брой и вид на ястията.",
+          "courses": [
+            {
+              "course": "Поздрав от главния готвач",
+              "dish": "Lardo d'Arnad DOP върху топло кростоне с кестенов мед"
+            },
+            {
+              "course": "Предястие",
+              "dish": "Телешки тартар с лека фондю от Fontina DOP и препечени лешници"
+            },
+            {
+              "course": "Първо ястие",
+              "dish": "Ризото Carnaroli с Fontina DOP и черен трюфел"
+            },
+            {
+              "course": "Основно ястие",
+              "dish": "Еленско филе в кора от алпийски билки, кестеново пюре и горски плодове"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Семифредо с Génépy и теголе от долината Аоста"
+            },
+            {
+              "course": "В полунощ",
+              "dish": "Котекино и леща за късмет · Чаша шампанско за наздравица за 2027 г."
+            }
+          ],
+          "beverages": "Шампанското за наздравицата в полунощ е включено; напитките по време на вечерята не са включени."
         }
       ],
       "conditionsHeading": "Условия за резервация, плащане и транспорт",
@@ -10019,6 +12270,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Какво включва официалната публикувана цена?",
           "a": "250 €: Включено изкачване с ратрак (Snowcat Experience) от кабинковия лифт Cretaz, Dine & Dance · Празнична вечеря, музика на живо и шампанско, DJ Set, Champagne 00:00. Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени."
+        },
+        {
+          "q": "Какво се сервира на новогодишната вечеря?",
+          "a": "Lardo d'Arnad DOP върху топло кростоне с кестенов мед · Телешки тартар с лека фондю от Fontina DOP и препечени лешници · Ризото Carnaroli с Fontina DOP и черен трюфел · Еленско филе в кора от алпийски билки, кестеново пюре и горски плодове · Семифредо с Génépy и теголе от долината Аоста · Котекино и леща за късмет. Примерно меню: окончателното предложение на кухнята може да се различава по брой и вид на ястията."
         }
       ],
       "alternativeSlugs": [
@@ -10072,26 +12327,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Što je uključeno",
           "price": "250 €",
           "subtitle": "Četvrtak, 31. prosinca 2026. · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Uključena vožnja ratrakom (Snowcat Experience) od žičare Cretaz"
+              "course": "Uspon na planinu",
+              "dish": "Uspon snježnom mačkom (Snowcat Experience) uključen je, polazak od žičare Cretaz od 19:30"
             },
             {
-              "course": "Dine & Dance · Svečana večera, glazba uživo i šampanjac",
-              "dish": "Dine & Dance · Svečana večera, glazba uživo i šampanjac"
+              "course": "Večera",
+              "dish": "Posebni novogodišnji meni poslužen za stolom"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Ponoćni šampanjac uključen; pića uz večeru nisu uključena."
+              "course": "Glazba",
+              "dish": "DJ set cijelu večer"
+            },
+            {
+              "course": "Ponoć",
+              "dish": "Čaša šampanjca za zdravicu u 2027."
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Potpuno plaćanje unaprijed karticom ili bankovnim prijenosom. Broj mjesta je ograničen, potvrđuju se do popunjenja. U slučaju otkazivanja iznos se ne vraća."
             }
           ],
-          "beverages": "Ponoćni šampanjac uključen; pića uz večeru nisu uključena.",
+          "beverages": "Šampanjac za ponoćnu zdravicu uključen; pića uz večeru nisu uključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Službena karta jelovnika i ponoćni šampanjac"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Primjer jelovnika",
+          "price": "Uključeno",
+          "subtitle": "Primjer jelovnika: konačna ponuda kuhinje može se razlikovati u broju i vrsti slijedova.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Lardo d'Arnad DOP na toplom crostoneu s medom od kestena"
+            },
+            {
+              "course": "Predjelo",
+              "dish": "Goveđi tartar s laganom fonduom od Fontine DOP i prženim lješnjacima"
+            },
+            {
+              "course": "Prvo jelo",
+              "dish": "Risotto Carnaroli s Fontinom DOP i crnim tartufom"
+            },
+            {
+              "course": "Glavno jelo",
+              "dish": "Jelenji file u kori od alpskih trava, pire od kestena i šumsko voće"
+            },
+            {
+              "course": "Desert",
+              "dish": "Semifreddo od Génépyja s tegole kolačićima iz doline Aoste"
+            },
+            {
+              "course": "U ponoć",
+              "dish": "Cotechino i leća za sreću · Čaša šampanjca za zdravicu u 2027."
+            }
+          ],
+          "beverages": "Šampanjac za ponoćnu zdravicu uključen; pića uz večeru nisu uključena."
         }
       ],
       "conditionsHeading": "Uvjeti rezervacije, plaćanja i planinska logistika",
@@ -10115,6 +12411,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Što je uključeno u službenu cijenu?",
           "a": "250 €: Uključena vožnja ratrakom (Snowcat Experience) od žičare Cretaz, Dine & Dance · Svečana večera, glazba uživo i šampanjac, DJ Set, Champagne 00:00. Ponoćni šampanjac uključen; pića uz večeru nisu uključena."
+        },
+        {
+          "q": "Što se poslužuje na novogodišnjoj večeri?",
+          "a": "Lardo d'Arnad DOP na toplom crostoneu s medom od kestena · Goveđi tartar s laganom fonduom od Fontine DOP i prženim lješnjacima · Risotto Carnaroli s Fontinom DOP i crnim tartufom · Jelenji file u kori od alpskih trava, pire od kestena i šumsko voće · Semifreddo od Génépyja s tegole kolačićima iz doline Aoste · Cotechino i leća za sreću. Primjer jelovnika: konačna ponuda kuhinje može se razlikovati u broju i vrsti slijedova."
         }
       ],
       "alternativeSlugs": [
@@ -10168,26 +12468,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Co je v ceně",
           "price": "250 €",
           "subtitle": "Čtvrtek 31. prosince 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Jízda rolbou (Snowcat Experience) od lanovky Cretaz v ceně"
+              "course": "Výjezd na horu",
+              "dish": "Výjezd rolbou (Snowcat Experience) je v ceně, odjezd od lanovky Cretaz od 19:30"
             },
             {
-              "course": "Dine & Dance · Silvestrovská večeře, živá hudba a šampaňské",
-              "dish": "Dine & Dance · Silvestrovská večeře, živá hudba a šampaňské"
+              "course": "Večeře",
+              "dish": "Speciální silvestrovské menu servírované u stolu"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty."
+              "course": "Hudba",
+              "dish": "DJ set po celý večer"
+            },
+            {
+              "course": "Půlnoc",
+              "dish": "Sklenka šampaňského na přípitek na rok 2027"
+            },
+            {
+              "course": "Rezervace",
+              "dish": "Plná platba předem kartou nebo bankovním převodem. Počet míst je omezený a potvrzujeme je do vyprodání. Zrušená rezervace se nevrací."
             }
           ],
-          "beverages": "Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty.",
+          "beverages": "Šampaňské k půlnočnímu přípitku je v ceně; nápoje k večeři nejsou zahrnuty.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Oficiální karta menu a půlnoční šampaňské"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Ukázkové menu",
+          "price": "V ceně",
+          "subtitle": "Ukázkové menu: konečná nabídka kuchyně se může lišit počtem i druhem chodů.",
+          "courses": [
+            {
+              "course": "Přivítání od šéfkuchaře",
+              "dish": "Lardo d'Arnad CHOP na teplém krutonu s kaštanovým medem"
+            },
+            {
+              "course": "Předkrm",
+              "dish": "Hovězí tatarák s lehkou fondue z Fontiny CHOP a opraženými lískovými ořechy"
+            },
+            {
+              "course": "První chod",
+              "dish": "Rizoto Carnaroli s Fontinou CHOP a černým lanýžem"
+            },
+            {
+              "course": "Hlavní chod",
+              "dish": "Jelení filet v krustě z alpských bylin, kaštanové pyré a lesní plody"
+            },
+            {
+              "course": "Dezert",
+              "dish": "Semifreddo s Génépy a tegole z údolí Aosta"
+            },
+            {
+              "course": "O půlnoci",
+              "dish": "Cotechino a čočka pro štěstí · Sklenka šampaňského na přípitek na rok 2027"
+            }
+          ],
+          "beverages": "Šampaňské k půlnočnímu přípitku je v ceně; nápoje k večeři nejsou zahrnuty."
         }
       ],
       "conditionsHeading": "Podmínky rezervace, platby a horská doprava",
@@ -10211,6 +12552,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Co vše zahrnuje uvedená oficiální cena?",
           "a": "250 €: Jízda rolbou (Snowcat Experience) od lanovky Cretaz v ceně, Dine & Dance · Silvestrovská večeře, živá hudba a šampaňské, DJ Set, Champagne 00:00. Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty."
+        },
+        {
+          "q": "Co se podává na silvestrovské večeři?",
+          "a": "Lardo d'Arnad CHOP na teplém krutonu s kaštanovým medem · Hovězí tatarák s lehkou fondue z Fontiny CHOP a opraženými lískovými ořechy · Rizoto Carnaroli s Fontinou CHOP a černým lanýžem · Jelení filet v krustě z alpských bylin, kaštanové pyré a lesní plody · Semifreddo s Génépy a tegole z údolí Aosta · Cotechino a čočka pro štěstí. Ukázkové menu: konečná nabídka kuchyně se může lišit počtem i druhem chodů."
         }
       ],
       "alternativeSlugs": [
@@ -10264,26 +12609,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Hvad er inkluderet",
           "price": "250 €",
           "subtitle": "Torsdag den 31. december 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Kørsel med pistemaskine (Snowcat Experience) fra Cretaz-liften inkluderet"
+              "course": "Op i bjergene",
+              "dish": "Tur op med pistemaskine (Snowcat Experience) er inkluderet, afgang fra Cretaz-kabinebanen fra 19:30"
             },
             {
-              "course": "Dine & Dance · Nytårsmiddag, livemusik & champagne",
-              "dish": "Dine & Dance · Nytårsmiddag, livemusik & champagne"
+              "course": "Middag",
+              "dish": "Særligt nytårsmenu serveret ved bordet"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Midnatschampagne inkluderet; drikkevarer under middagen eksklusive."
+              "course": "Musik",
+              "dish": "DJ-set hele aftenen"
+            },
+            {
+              "course": "Midnat",
+              "dish": "Et glas champagne til skålen for 2027"
+            },
+            {
+              "course": "Booking",
+              "dish": "Fuld forudbetaling med kort eller bankoverførsel. Pladserne er begrænsede og bekræftes, indtil der er udsolgt. Ved afbestilling refunderes beløbet ikke."
             }
           ],
-          "beverages": "Midnatschampagne inkluderet; drikkevarer under middagen eksklusive.",
+          "beverages": "Champagne til midnatsskålen er inkluderet; drikkevarer til middagen er ikke inkluderet.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Officielt menukort & midnatschampagne"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Eksempelmenu",
+          "price": "Inkluderet",
+          "subtitle": "Eksempelmenu: køkkenets endelige menu kan afvige i antal og type af retter.",
+          "courses": [
+            {
+              "course": "Kokkens velkomst",
+              "dish": "Lardo d'Arnad BOB på varm crostone med kastanjehonning"
+            },
+            {
+              "course": "Forret",
+              "dish": "Oksetartar med let fondue af Fontina BOB og ristede hasselnødder"
+            },
+            {
+              "course": "Mellemret",
+              "dish": "Carnaroli-risotto med Fontina BOB og sort trøffel"
+            },
+            {
+              "course": "Hovedret",
+              "dish": "Hjortefilet i krydderurtekant af alpeurter, kastanjepuré og skovbær"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Génépy-semifreddo med tegole fra Aostadalen"
+            },
+            {
+              "course": "Ved midnat",
+              "dish": "Cotechino og linser for held · Et glas champagne til skålen for 2027"
+            }
+          ],
+          "beverages": "Champagne til midnatsskålen er inkluderet; drikkevarer til middagen er ikke inkluderet."
         }
       ],
       "conditionsHeading": "Bookingvilkår, betaling & bjerglogistik",
@@ -10307,6 +12693,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Hvad er inkluderet i den officielle pris?",
           "a": "250 €: Kørsel med pistemaskine (Snowcat Experience) fra Cretaz-liften inkluderet, Dine & Dance · Nytårsmiddag, livemusik & champagne, DJ Set, Champagne 00:00. Midnatschampagne inkluderet; drikkevarer under middagen eksklusive."
+        },
+        {
+          "q": "Hvad serveres der til nytårsmiddagen?",
+          "a": "Lardo d'Arnad BOB på varm crostone med kastanjehonning · Oksetartar med let fondue af Fontina BOB og ristede hasselnødder · Carnaroli-risotto med Fontina BOB og sort trøffel · Hjortefilet i krydderurtekant af alpeurter, kastanjepuré og skovbær · Génépy-semifreddo med tegole fra Aostadalen · Cotechino og linser for held. Eksempelmenu: køkkenets endelige menu kan afvige i antal og type af retter."
         }
       ],
       "alternativeSlugs": [
@@ -10360,26 +12750,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Mis sisaldub",
           "price": "250 €",
           "subtitle": "Neljapäev, 31. detsember 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Lumetraktori sõit (Snowcat Experience) Cretazi tõstukist hinna sees"
+              "course": "Teekond mäele",
+              "dish": "Lumekassiga ülesõit (Snowcat Experience) sisaldub hinnas, väljumine Cretaz gondlilifti juurest alates 19:30"
             },
             {
-              "course": "Dine & Dance · Pidulik õhtusöök, elav muusika ja šampanja",
-              "dish": "Dine & Dance · Pidulik õhtusöök, elav muusika ja šampanja"
+              "course": "Õhtusöök",
+              "dish": "Erilise vana-aasta menüü serveeritakse lauas"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas."
+              "course": "Muusika",
+              "dish": "DJ-set kogu õhtu"
+            },
+            {
+              "course": "Kesköö",
+              "dish": "Klaas šampanjat 2027. aasta tervitamiseks"
+            },
+            {
+              "course": "Broneerimine",
+              "dish": "Täielik ettemaks kaardi või pangaülekandega. Kohti on piiratud arv ja neid kinnitatakse kuni välja müümiseni. Tühistamise korral summat ei tagastata."
             }
           ],
-          "beverages": "Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas.",
+          "beverages": "Keskööks mõeldud šampanja sisaldub hinnas; õhtusöögi joogid ei sisaldu.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Ametlik menüükaart ja südaöine šampanja"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Näidismenüü",
+          "price": "Sisaldub",
+          "subtitle": "Näidismenüü: köögi lõplik pakkumine võib roogade arvult ja liigilt erineda.",
+          "courses": [
+            {
+              "course": "Peakoka tervitus",
+              "dish": "Lardo d'Arnad KPN soojal crostonel kastanimeega"
+            },
+            {
+              "course": "Eelroog",
+              "dish": "Veisetartar kerge Fontina KPN fondüü ja röstitud sarapuupähklitega"
+            },
+            {
+              "course": "Esimene käik",
+              "dish": "Carnaroli risoto Fontina KPN ja musta trühvliga"
+            },
+            {
+              "course": "Põhiroog",
+              "dish": "Hirvefilee alpi ürtide koorikus, kastanipüree ja metsamarjad"
+            },
+            {
+              "course": "Magustoit",
+              "dish": "Génépy semifreddo Aosta oru tegole'dega"
+            },
+            {
+              "course": "Keskööl",
+              "dish": "Cotechino ja läätsed õnne toomiseks · Klaas šampanjat 2027. aasta tervitamiseks"
+            }
+          ],
+          "beverages": "Keskööks mõeldud šampanja sisaldub hinnas; õhtusöögi joogid ei sisaldu."
         }
       ],
       "conditionsHeading": "Broneerimis-, makse- ja transporditingimused",
@@ -10403,6 +12834,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Mis sisaldub ametlikus hinnas?",
           "a": "250 €: Lumetraktori sõit (Snowcat Experience) Cretazi tõstukist hinna sees, Dine & Dance · Pidulik õhtusöök, elav muusika ja šampanja, DJ Set, Champagne 00:00. Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas."
+        },
+        {
+          "q": "Mida pakutakse vana-aasta õhtusöögil?",
+          "a": "Lardo d'Arnad KPN soojal crostonel kastanimeega · Veisetartar kerge Fontina KPN fondüü ja röstitud sarapuupähklitega · Carnaroli risoto Fontina KPN ja musta trühvliga · Hirvefilee alpi ürtide koorikus, kastanipüree ja metsamarjad · Génépy semifreddo Aosta oru tegole'dega · Cotechino ja läätsed õnne toomiseks. Näidismenüü: köögi lõplik pakkumine võib roogade arvult ja liigilt erineda."
         }
       ],
       "alternativeSlugs": [
@@ -10456,26 +12891,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Mitä hintaan sisältyy",
           "price": "250 €",
           "subtitle": "Torstai 31. joulukuuta 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Lumikissakyyti (Snowcat Experience) Cretazin hissiltä sisältyy hintaan"
+              "course": "Matka vuorille",
+              "dish": "Ylösajo lumikissalla (Snowcat Experience) sisältyy hintaan, lähtö Cretaz-gondolihissiltä klo 19:30 alkaen"
             },
             {
-              "course": "Dine & Dance · Juhlaillallinen, livemusiikki ja samppanja",
-              "dish": "Dine & Dance · Juhlaillallinen, livemusiikki ja samppanja"
+              "course": "Illallinen",
+              "dish": "Erityinen uudenvuodenmenu tarjoillaan pöytään"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan."
+              "course": "Musiikki",
+              "dish": "DJ-setti koko illan"
+            },
+            {
+              "course": "Keskiyö",
+              "dish": "Lasillinen samppanjaa vuoden 2027 maljaksi"
+            },
+            {
+              "course": "Varaus",
+              "dish": "Koko summa maksetaan etukäteen kortilla tai pankkisiirrolla. Paikkoja on rajoitetusti, ja ne vahvistetaan loppuunmyyntiin asti. Peruutetuista varauksista ei makseta hyvitystä."
             }
           ],
-          "beverages": "Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan.",
+          "beverages": "Keskiyön maljan samppanja sisältyy hintaan; illallisjuomat eivät sisälly.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Virallinen menukortti ja keskiyön samppanja"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Esimerkkimenu",
+          "price": "Sisältyy",
+          "subtitle": "Esimerkkimenu: keittiön lopullinen tarjonta voi vaihdella ruokalajien määrän ja laadun osalta.",
+          "courses": [
+            {
+              "course": "Kokin tervehdys",
+              "dish": "Lardo d'Arnad SAN lämpimällä crostonella ja kastanjahunajaa"
+            },
+            {
+              "course": "Alkuruoka",
+              "dish": "Naudantartaria, kevyttä Fontina SAN -fonduea ja paahdettuja hasselpähkinöitä"
+            },
+            {
+              "course": "Ensimmäinen ruokalaji",
+              "dish": "Carnaroli-risotto, Fontina SAN ja musta tryffeli"
+            },
+            {
+              "course": "Pääruoka",
+              "dish": "Peuranfilee alppiyrttikuorrutteella, kastanjapyree ja metsämarjoja"
+            },
+            {
+              "course": "Jälkiruoka",
+              "dish": "Génépy-semifreddo ja Aostan laakson tegole-keksit"
+            },
+            {
+              "course": "Keskiyöllä",
+              "dish": "Cotechino ja linssit onnen tuojiksi · Lasillinen samppanjaa vuoden 2027 maljaksi"
+            }
+          ],
+          "beverages": "Keskiyön maljan samppanja sisältyy hintaan; illallisjuomat eivät sisälly."
         }
       ],
       "conditionsHeading": "Varaus-, maksu- ja saapumisohjeet",
@@ -10499,6 +12975,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Mitä viralliseen hintaan sisältyy?",
           "a": "250 €: Lumikissakyyti (Snowcat Experience) Cretazin hissiltä sisältyy hintaan, Dine & Dance · Juhlaillallinen, livemusiikki ja samppanja, DJ Set, Champagne 00:00. Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan."
+        },
+        {
+          "q": "Mitä uudenvuodenillallisella tarjoillaan?",
+          "a": "Lardo d'Arnad SAN lämpimällä crostonella ja kastanjahunajaa · Naudantartaria, kevyttä Fontina SAN -fonduea ja paahdettuja hasselpähkinöitä · Carnaroli-risotto, Fontina SAN ja musta tryffeli · Peuranfilee alppiyrttikuorrutteella, kastanjapyree ja metsämarjoja · Génépy-semifreddo ja Aostan laakson tegole-keksit · Cotechino ja linssit onnen tuojiksi. Esimerkkimenu: keittiön lopullinen tarjonta voi vaihdella ruokalajien määrän ja laadun osalta."
         }
       ],
       "alternativeSlugs": [
@@ -10552,26 +13032,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Τι περιλαμβάνεται",
           "price": "250 €",
           "subtitle": "Πέμπτη 31 Δεκεμβρίου 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Περιλαμβάνεται ανάβαση με ερπυστριοφόρο χιονιού (Snowcat Experience) από το τελεφερίκ Cretaz"
+              "course": "Η ανάβαση στο βουνό",
+              "dish": "Η ανάβαση με αρκτικό όχημα Snowcat (Snowcat Experience) περιλαμβάνεται, με αναχώρηση από το τελεφερίκ Cretaz από τις 19:30"
             },
             {
-              "course": "Dine & Dance · Εορταστικό Δείπνο, Live Μουσική & Σαμπάνια",
-              "dish": "Dine & Dance · Εορταστικό Δείπνο, Live Μουσική & Σαμπάνια"
+              "course": "Δείπνο",
+              "dish": "Ειδικό μενού παραμονής Πρωτοχρονιάς, σερβιρισμένο στο τραπέζι"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται."
+              "course": "Μουσική",
+              "dish": "DJ set όλη τη βραδιά"
+            },
+            {
+              "course": "Μεσάνυχτα",
+              "dish": "Ένα ποτήρι σαμπάνια για την πρόποση του 2027"
+            },
+            {
+              "course": "Κράτηση",
+              "dish": "Πλήρης προπληρωμή με κάρτα ή τραπεζική μεταφορά. Οι θέσεις είναι περιορισμένες και επιβεβαιώνονται μέχρι εξαντλήσεως. Σε περίπτωση ακύρωσης, το ποσό δεν επιστρέφεται."
             }
           ],
-          "beverages": "Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται.",
+          "beverages": "Περιλαμβάνεται σαμπάνια για την πρόποση των μεσάνυχτων· τα ποτά του δείπνου δεν περιλαμβάνονται.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Επίσημη Κάρτα Μενού & Σαμπάνια Μεσονυχτίου"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Ενδεικτικό μενού",
+          "price": "Περιλαμβάνεται",
+          "subtitle": "Ενδεικτικό μενού: η τελική πρόταση της κουζίνας ενδέχεται να διαφέρει ως προς τον αριθμό και το είδος των πιάτων.",
+          "courses": [
+            {
+              "course": "Καλωσόρισμα του σεφ",
+              "dish": "Lardo d'Arnad ΠΟΠ σε ζεστό ψωμί με μέλι κάστανου"
+            },
+            {
+              "course": "Ορεκτικό",
+              "dish": "Ταρτάρ μοσχαριού με ελαφριά φοντί Fontina ΠΟΠ και καβουρδισμένα φουντούκια"
+            },
+            {
+              "course": "Πρώτο πιάτο",
+              "dish": "Ριζότο Carnaroli με Fontina ΠΟΠ και μαύρη τρούφα"
+            },
+            {
+              "course": "Κυρίως πιάτο",
+              "dish": "Φιλέτο ελαφιού σε κρούστα από αλπικά βότανα, πουρές κάστανου και μούρα του δάσους"
+            },
+            {
+              "course": "Επιδόρπιο",
+              "dish": "Semifreddo με Génépy και tegole της κοιλάδας της Αόστα"
+            },
+            {
+              "course": "Τα μεσάνυχτα",
+              "dish": "Cotechino και φακές για καλή τύχη · Ένα ποτήρι σαμπάνια για την πρόποση του 2027"
+            }
+          ],
+          "beverages": "Περιλαμβάνεται σαμπάνια για την πρόποση των μεσάνυχτων· τα ποτά του δείπνου δεν περιλαμβάνονται."
         }
       ],
       "conditionsHeading": "Όροι Κράτησης, Πληρωμής & Ορεινής Πρόσβασης",
@@ -10595,6 +13116,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Τι περιλαμβάνεται στην επίσημη τιμή;",
           "a": "250 €: Περιλαμβάνεται ανάβαση με ερπυστριοφόρο χιονιού (Snowcat Experience) από το τελεφερίκ Cretaz, Dine & Dance · Εορταστικό Δείπνο, Live Μουσική & Σαμπάνια, DJ Set, Champagne 00:00. Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται."
+        },
+        {
+          "q": "Τι σερβίρεται στο δείπνο της παραμονής Πρωτοχρονιάς;",
+          "a": "Lardo d'Arnad ΠΟΠ σε ζεστό ψωμί με μέλι κάστανου · Ταρτάρ μοσχαριού με ελαφριά φοντί Fontina ΠΟΠ και καβουρδισμένα φουντούκια · Ριζότο Carnaroli με Fontina ΠΟΠ και μαύρη τρούφα · Φιλέτο ελαφιού σε κρούστα από αλπικά βότανα, πουρές κάστανου και μούρα του δάσους · Semifreddo με Génépy και tegole της κοιλάδας της Αόστα · Cotechino και φακές για καλή τύχη. Ενδεικτικό μενού: η τελική πρόταση της κουζίνας ενδέχεται να διαφέρει ως προς τον αριθμό και το είδος των πιάτων."
         }
       ],
       "alternativeSlugs": [
@@ -10648,26 +13173,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Az árban foglaltak",
           "price": "250 €",
           "subtitle": "2026. december 31., csütörtök · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Hómacska-transzfer (Snowcat Experience) a Cretaz felvonótól az árban"
+              "course": "Feljutás a hegyre",
+              "dish": "A hótaposóval (Snowcat Experience) való feljutás az árban van, indulás a Cretaz felvonótól 19:30-tól"
             },
             {
-              "course": "Dine & Dance · Szilveszteri gálavacsora, élőzene és pezsgő",
-              "dish": "Dine & Dance · Szilveszteri gálavacsora, élőzene és pezsgő"
+              "course": "Vacsora",
+              "dish": "Különleges szilveszteri menü, asztalnál felszolgálva"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők."
+              "course": "Zene",
+              "dish": "DJ-szett egész este"
+            },
+            {
+              "course": "Éjfél",
+              "dish": "Egy pohár Champagne a 2027-es évre való koccintáshoz"
+            },
+            {
+              "course": "Foglalás",
+              "dish": "A teljes összeget előre kell fizetni, kártyával vagy banki átutalással. A helyek száma korlátozott, a foglalásokat a készlet erejéig igazoljuk vissza. Lemondás esetén az összeg nem téríthető vissza."
             }
           ],
-          "beverages": "Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők.",
+          "beverages": "Az éjféli koccintáshoz tartozó Champagne az árban van; a vacsora közbeni italok nem tartoznak bele.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Hivatalos menükártya és éjféli pezsgő"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Mintamenü",
+          "price": "Az árban",
+          "subtitle": "Mintamenü: a konyha végleges ajánlata a fogások számában és fajtájában eltérhet.",
+          "courses": [
+            {
+              "course": "A séf üdvözlete",
+              "dish": "Lardo d'Arnad OEM meleg crostonén, gesztenyemézzel"
+            },
+            {
+              "course": "Előétel",
+              "dish": "Marhatatár könnyű Fontina OEM fondüvel és pirított mogyoróval"
+            },
+            {
+              "course": "Első fogás",
+              "dish": "Carnaroli rizottó Fontina OEM sajttal és fekete szarvasgombával"
+            },
+            {
+              "course": "Főfogás",
+              "dish": "Szarvasfilé alpesi fűszernövény-kéregben, gesztenyepürével és erdei gyümölcsökkel"
+            },
+            {
+              "course": "Desszert",
+              "dish": "Génépy semifreddo aostai tegole ropogóssal"
+            },
+            {
+              "course": "Éjfélkor",
+              "dish": "Cotechino és lencse a szerencséért · Egy pohár Champagne a 2027-es évre való koccintáshoz"
+            }
+          ],
+          "beverages": "Az éjféli koccintáshoz tartozó Champagne az árban van; a vacsora közbeni italok nem tartoznak bele."
         }
       ],
       "conditionsHeading": "Foglalási, fizetési és utazási feltételek",
@@ -10691,6 +13257,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Mit tartalmaz a hivatalos csomagár?",
           "a": "250 €: Hómacska-transzfer (Snowcat Experience) a Cretaz felvonótól az árban, Dine & Dance · Szilveszteri gálavacsora, élőzene és pezsgő, DJ Set, Champagne 00:00. Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők."
+        },
+        {
+          "q": "Mit szolgálnak fel a szilveszteri vacsorán?",
+          "a": "Lardo d'Arnad OEM meleg crostonén, gesztenyemézzel · Marhatatár könnyű Fontina OEM fondüvel és pirított mogyoróval · Carnaroli rizottó Fontina OEM sajttal és fekete szarvasgombával · Szarvasfilé alpesi fűszernövény-kéregben, gesztenyepürével és erdei gyümölcsökkel · Génépy semifreddo aostai tegole ropogóssal · Cotechino és lencse a szerencséért. Mintamenü: a konyha végleges ajánlata a fogások számában és fajtájában eltérhet."
         }
       ],
       "alternativeSlugs": [
@@ -10744,26 +13314,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Cad atá san áireamh",
           "price": "250 €",
           "subtitle": "Déardaoin, 31 Nollaig 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Turas feithicle sneachta (Snowcat Experience) ó chábla-bhealach Cretaz san áireamh"
+              "course": "An t-ardú sléibhe",
+              "dish": "Tá turas suas le Snowcat san áireamh, ag imeacht ó chábla-charr Cretaz ó 19:30"
             },
             {
-              "course": "Dine & Dance · Dinnéar Mór, Ceol Beo & Seaimpéin",
-              "dish": "Dine & Dance · Dinnéar Mór, Ceol Beo & Seaimpéin"
+              "course": "Dinnéar",
+              "dish": "Biachlár speisialta Oíche Chinn Bhliana á sheirbheáil ag an mbord"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata."
+              "course": "Ceol",
+              "dish": "Seit DJ ar feadh na hoíche ar fad"
+            },
+            {
+              "course": "Meán oíche",
+              "dish": "Fliúit seampáin chun fáilte a chur roimh 2027"
+            },
+            {
+              "course": "Áirithint",
+              "dish": "Íocaíocht iomlán roimh ré le cárta nó le haistriú bainc. Tá líon teoranta suíochán ann agus deimhnítear iad go dtí go mbíonn siad díolta. Ní aisíoctar áirithintí a chuirtear ar ceal."
             }
           ],
-          "beverages": "Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata.",
+          "beverages": "Tá seampáin don tósta meán oíche san áireamh; níl deochanna le linn an dinnéir san áireamh.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Cárta Biachláir Oifigiúil & Seaimpéin"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Biachlár samplach",
+          "price": "San áireamh",
+          "subtitle": "Biachlár samplach: d'fhéadfadh líon agus cineál na gcúrsaí sa tairiscint dheiridh ón gcistin a bheith éagsúil.",
+          "courses": [
+            {
+              "course": "Fáilte an chócaire",
+              "dish": "Lardo d'Arnad PDO ar crostone te le mil castáin"
+            },
+            {
+              "course": "Tosaitheoir",
+              "dish": "Tartare mairteola le fondue éadrom Fontina PDO agus cnónna coill rósta"
+            },
+            {
+              "course": "An chéad chúrsa",
+              "dish": "Risotto Carnaroli le Fontina PDO agus trufa dhubh"
+            },
+            {
+              "course": "An príomhchúrsa",
+              "dish": "Filléad fianna i screamh luibheanna alpacha, purée castáin agus caora coille"
+            },
+            {
+              "course": "Milseog",
+              "dish": "Semifreddo Génépy le tegole ó Ghleann Aosta"
+            },
+            {
+              "course": "Ag meán oíche",
+              "dish": "Cotechino agus lintilí le haghaidh an áidh · Fliúit seampáin chun fáilte a chur roimh 2027"
+            }
+          ],
+          "beverages": "Tá seampáin don tósta meán oíche san áireamh; níl deochanna le linn an dinnéir san áireamh."
         }
       ],
       "conditionsHeading": "Rialacha Áirithinte, Íocaíochta & Taistil",
@@ -10787,6 +13398,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Cad atá san áireamh sa ráta oifigiúil?",
           "a": "250 €: Turas feithicle sneachta (Snowcat Experience) ó chábla-bhealach Cretaz san áireamh, Dine & Dance · Dinnéar Mór, Ceol Beo & Seaimpéin, DJ Set, Champagne 00:00. Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata."
+        },
+        {
+          "q": "Cad a sheirbheáiltear ag dinnéar Oíche Chinn Bhliana?",
+          "a": "Lardo d'Arnad PDO ar crostone te le mil castáin · Tartare mairteola le fondue éadrom Fontina PDO agus cnónna coill rósta · Risotto Carnaroli le Fontina PDO agus trufa dhubh · Filléad fianna i screamh luibheanna alpacha, purée castáin agus caora coille · Semifreddo Génépy le tegole ó Ghleann Aosta · Cotechino agus lintilí le haghaidh an áidh. Biachlár samplach: d'fhéadfadh líon agus cineál na gcúrsaí sa tairiscint dheiridh ón gcistin a bheith éagsúil."
         }
       ],
       "alternativeSlugs": [
@@ -10840,26 +13455,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Kas iekļauts",
           "price": "250 €",
           "subtitle": "Ceturtdiena, 2026. gada 31. decembris · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Brauciens ar sniega traktoru (Snowcat Experience) no Cretaz pacēlāja iekļauts cenā"
+              "course": "Ceļš kalnā",
+              "dish": "Brauciens augšup ar sniega kaķi (Snowcat Experience) ir iekļauts, izbraukšana no Cretaz gaisa trošu ceļa no 19:30"
             },
             {
-              "course": "Dine & Dance · Svētku vakariņas, dzīvā mūzika un šampanietis",
-              "dish": "Dine & Dance · Svētku vakariņas, dzīvā mūzika un šampanietis"
+              "course": "Vakariņas",
+              "dish": "Īpašā Vecgada vakara ēdienkarte, ko pasniedz pie galda"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti."
+              "course": "Mūzika",
+              "dish": "DJ sets visu vakaru"
+            },
+            {
+              "course": "Pusnakts",
+              "dish": "Šampanieša glāze tostam par godu 2027. gadam"
+            },
+            {
+              "course": "Rezervācija",
+              "dish": "Pilns avansa maksājums ar karti vai bankas pārskaitījumu. Vietu skaits ir ierobežots, un tās tiek apstiprinātas, kamēr vien ir pieejamas. Atcelšanas gadījumā summa netiek atmaksāta."
             }
           ],
-          "beverages": "Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti.",
+          "beverages": "Šampanietis pusnakts tostam ir iekļauts; dzērieni vakariņu laikā nav iekļauti.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Oficiālā ēdienkarte un pusnakts šampanietis"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Parauga ēdienkarte",
+          "price": "Iekļauts",
+          "subtitle": "Parauga ēdienkarte: virtuves galīgais piedāvājums var atšķirties pēc ēdienu skaita un veida.",
+          "courses": [
+            {
+              "course": "Šefpavāra sveiciens",
+              "dish": "Lardo d'Arnad ACVN uz silta crostone ar kastaņu medu"
+            },
+            {
+              "course": "Uzkoda",
+              "dish": "Liellopa gaļas tartars ar vieglu Fontina ACVN fondī un grauzdētiem lazdu riekstiem"
+            },
+            {
+              "course": "Pirmais ēdiens",
+              "dish": "Carnaroli rīsu rizoto ar Fontina ACVN un melno trifeli"
+            },
+            {
+              "course": "Pamatēdiens",
+              "dish": "Brieža fileja alpu garšaugu garozā ar kastaņu biezeni un meža ogām"
+            },
+            {
+              "course": "Deserts",
+              "dish": "Génépy semifreddo ar Aostas ielejas tegole cepumiem"
+            },
+            {
+              "course": "Pusnaktī",
+              "dish": "Cotechino un lēcas veiksmei · Šampanieša glāze tostam par godu 2027. gadam"
+            }
+          ],
+          "beverages": "Šampanietis pusnakts tostam ir iekļauts; dzērieni vakariņu laikā nav iekļauti."
         }
       ],
       "conditionsHeading": "Rezervācijas, apmaksas un loģistikas noteikumi",
@@ -10883,6 +13539,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Kas ir iekļauts oficiālajā cenā?",
           "a": "250 €: Brauciens ar sniega traktoru (Snowcat Experience) no Cretaz pacēlāja iekļauts cenā, Dine & Dance · Svētku vakariņas, dzīvā mūzika un šampanietis, DJ Set, Champagne 00:00. Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti."
+        },
+        {
+          "q": "Ko pasniedz Vecgada vakara vakariņās?",
+          "a": "Lardo d'Arnad ACVN uz silta crostone ar kastaņu medu · Liellopa gaļas tartars ar vieglu Fontina ACVN fondī un grauzdētiem lazdu riekstiem · Carnaroli rīsu rizoto ar Fontina ACVN un melno trifeli · Brieža fileja alpu garšaugu garozā ar kastaņu biezeni un meža ogām · Génépy semifreddo ar Aostas ielejas tegole cepumiem · Cotechino un lēcas veiksmei. Parauga ēdienkarte: virtuves galīgais piedāvājums var atšķirties pēc ēdienu skaita un veida."
         }
       ],
       "alternativeSlugs": [
@@ -10936,26 +13596,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Kas įskaičiuota",
           "price": "250 €",
           "subtitle": "Ketvirtadienis, 2026 m. gruodžio 31 d. · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Kilimas sniego retraku (Snowcat Experience) nuo Cretaz keltuvo įskaičiuotas"
+              "course": "Kelionė į kalnus",
+              "dish": "Kelionė į viršų sniego ratiniu (Snowcat Experience) įskaičiuota, išvykimas nuo Cretaz keltuvo nuo 19:30"
             },
             {
-              "course": "Dine & Dance · Šventinė vakarienė, gyva muzika ir šampanas",
-              "dish": "Dine & Dance · Šventinė vakarienė, gyva muzika ir šampanas"
+              "course": "Vakarienė",
+              "dish": "Ypatingas Naujųjų metų vakaro meniu, patiekiamas prie stalo"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti."
+              "course": "Muzika",
+              "dish": "DJ setas visą vakarą"
+            },
+            {
+              "course": "Vidurnaktis",
+              "dish": "Taurė šampano 2027-ųjų tostui"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Visa suma apmokama iš anksto kortele arba banko pavedimu. Vietų skaičius ribotas, jos patvirtinamos, kol bus išparduotos. Atšaukus rezervaciją, suma negrąžinama."
             }
           ],
-          "beverages": "Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti.",
+          "beverages": "Šampanas vidurnakčio tostui įskaičiuotas į kainą; gėrimai vakarienės metu neįskaičiuoti.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Oficiali meniu kortelė ir vidurnakčio šampanas"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Pavyzdinis meniu",
+          "price": "Įskaičiuota",
+          "subtitle": "Pavyzdinis meniu: galutinis virtuvės pasiūlymas gali skirtis patiekalų skaičiumi ir rūšimis.",
+          "courses": [
+            {
+              "course": "Šefo sveikinimas",
+              "dish": "Lardo d'Arnad SKVN ant šilto crostone su kaštonų medumi"
+            },
+            {
+              "course": "Užkandis",
+              "dish": "Jautienos tartaras su lengva Fontina SKVN fondiu ir skrudintais lazdyno riešutais"
+            },
+            {
+              "course": "Pirmasis patiekalas",
+              "dish": "Carnaroli rizotas su Fontina SKVN ir juoduoju triufeliu"
+            },
+            {
+              "course": "Pagrindinis patiekalas",
+              "dish": "Elnienos filė alpinių žolelių luoboje su kaštonų tyre ir miško uogomis"
+            },
+            {
+              "course": "Desertas",
+              "dish": "Génépy semifreddo su Aostos slėnio tegole sausainiais"
+            },
+            {
+              "course": "Vidurnaktį",
+              "dish": "Cotechino ir lęšiai sėkmei · Taurė šampano 2027-ųjų tostui"
+            }
+          ],
+          "beverages": "Šampanas vidurnakčio tostui įskaičiuotas į kainą; gėrimai vakarienės metu neįskaičiuoti."
         }
       ],
       "conditionsHeading": "Rezervavimo, apmokėjimo ir atvykimo taisyklės",
@@ -10979,6 +13680,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Kas įskaičiuota į oficialią kainą?",
           "a": "250 €: Kilimas sniego retraku (Snowcat Experience) nuo Cretaz keltuvo įskaičiuotas, Dine & Dance · Šventinė vakarienė, gyva muzika ir šampanas, DJ Set, Champagne 00:00. Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti."
+        },
+        {
+          "q": "Kas patiekiama Naujųjų metų vakarienės metu?",
+          "a": "Lardo d'Arnad SKVN ant šilto crostone su kaštonų medumi · Jautienos tartaras su lengva Fontina SKVN fondiu ir skrudintais lazdyno riešutais · Carnaroli rizotas su Fontina SKVN ir juoduoju triufeliu · Elnienos filė alpinių žolelių luoboje su kaštonų tyre ir miško uogomis · Génépy semifreddo su Aostos slėnio tegole sausainiais · Cotechino ir lęšiai sėkmei. Pavyzdinis meniu: galutinis virtuvės pasiūlymas gali skirtis patiekalų skaičiumi ir rūšimis."
         }
       ],
       "alternativeSlugs": [
@@ -11032,26 +13737,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · X'hemm inkluż",
           "price": "250 €",
           "subtitle": "Il-Ħamis, 31 ta' Diċembru 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Vjaġġ bis-Snowcat mill-cableway ta' Cretaz inkluż"
+              "course": "It-tlugħ fil-muntanja",
+              "dish": "It-tlugħ bis-Snowcat huwa inkluż, bi tluq mill-funikulari ta' Cretaz minn 19:30"
             },
             {
-              "course": "Dine & Dance · Ikla Gala, Mużika Live u Xampanja",
-              "dish": "Dine & Dance · Ikla Gala, Mużika Live u Xampanja"
+              "course": "Ikla",
+              "dish": "Menu speċjali ta' Lejlet is-Sena l-Ġdida servut mal-mejda"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż."
+              "course": "Mużika",
+              "dish": "DJ set matul il-lejl kollu"
+            },
+            {
+              "course": "Nofsillejl",
+              "dish": "Flute Champagne għat-tosta tal-2027"
+            },
+            {
+              "course": "Prenotazzjoni",
+              "dish": "Ħlas sħiħ bil-quddiem b'karta jew b'trasferiment bankarju. Il-postijiet huma limitati u jiġu kkonfermati sakemm jinbigħu. Prenotazzjonijiet ikkanċellati ma jiġux rimborsati."
             }
           ],
-          "beverages": "Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż.",
+          "beverages": "Il-Champagne għat-tosta ta' nofsillejl huwa inkluż; ix-xorb matul l-ikla ma huwiex inkluż.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Karta Uffiċjali tal-Menu u Xampanja"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Menu ta' kampjun",
+          "price": "Inkluż",
+          "subtitle": "Menu ta' kampjun: l-offerta finali tal-kċina tista' tvarja fl-għadd u fit-tip ta' platti.",
+          "courses": [
+            {
+              "course": "Merħba mill-kok",
+              "dish": "Lardo d'Arnad PDO fuq crostone sħun b'għasel tal-qastan"
+            },
+            {
+              "course": "Antipast",
+              "dish": "Tartare tal-baqar b'fondue ħafifa ta' Fontina PDO u bunduq inkaljat"
+            },
+            {
+              "course": "L-ewwel platt",
+              "dish": "Risotto Carnaroli bil-Fontina PDO u tartuf iswed"
+            },
+            {
+              "course": "Platt prinċipali",
+              "dish": "Filett taċ-ċervu f'qoxra ta' ħxejjex tal-Alpi, purè tal-qastan u frott tal-foresta"
+            },
+            {
+              "course": "Deżerta",
+              "dish": "Semifreddo tal-Génépy bit-tegole tal-Wied t'Aosta"
+            },
+            {
+              "course": "F'nofsillejl",
+              "dish": "Cotechino u għads għall-fortuna · Flute Champagne għat-tosta tal-2027"
+            }
+          ],
+          "beverages": "Il-Champagne għat-tosta ta' nofsillejl huwa inkluż; ix-xorb matul l-ikla ma huwiex inkluż."
         }
       ],
       "conditionsHeading": "Regoli ta' Booking, Ħlas u Loġistika",
@@ -11075,6 +13821,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "X'inhu inkluż fir-rata uffiċjali?",
           "a": "250 €: Vjaġġ bis-Snowcat mill-cableway ta' Cretaz inkluż, Dine & Dance · Ikla Gala, Mużika Live u Xampanja, DJ Set, Champagne 00:00. Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż."
+        },
+        {
+          "q": "X'jiġi servut fl-ikla ta' Lejlet is-Sena l-Ġdida?",
+          "a": "Lardo d'Arnad PDO fuq crostone sħun b'għasel tal-qastan · Tartare tal-baqar b'fondue ħafifa ta' Fontina PDO u bunduq inkaljat · Risotto Carnaroli bil-Fontina PDO u tartuf iswed · Filett taċ-ċervu f'qoxra ta' ħxejjex tal-Alpi, purè tal-qastan u frott tal-foresta · Semifreddo tal-Génépy bit-tegole tal-Wied t'Aosta · Cotechino u għads għall-fortuna. Menu ta' kampjun: l-offerta finali tal-kċina tista' tvarja fl-għadd u fit-tip ta' platti."
         }
       ],
       "alternativeSlugs": [
@@ -11128,26 +13878,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Co obejmuje cena",
           "price": "250 €",
           "subtitle": "Czwartek, 31 grudnia 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Wjazd ratrakiem (Snowcat Experience) od kolejki Cretaz w cenie"
+              "course": "Wjazd w góry",
+              "dish": "Wjazd ratrakiem (Snowcat Experience) w cenie, odjazd spod kolejki Cretaz od 19:30"
             },
             {
-              "course": "Dine & Dance · Kolacja sylwestrowa, muzyka na żywo i szampan",
-              "dish": "Dine & Dance · Kolacja sylwestrowa, muzyka na żywo i szampan"
+              "course": "Kolacja",
+              "dish": "Specjalne menu sylwestrowe serwowane przy stole"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo."
+              "course": "Muzyka",
+              "dish": "Set DJ-a przez cały wieczór"
+            },
+            {
+              "course": "Północ",
+              "dish": "Kieliszek szampana na toast za rok 2027"
+            },
+            {
+              "course": "Rezerwacja",
+              "dish": "Pełna przedpłata kartą lub przelewem. Liczba miejsc jest ograniczona, potwierdzamy je do wyczerpania puli. W razie rezygnacji kwota nie podlega zwrotowi."
             }
           ],
-          "beverages": "Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo.",
+          "beverages": "Szampan do północnego toastu w cenie; napoje do kolacji nie są wliczone.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Oficjalna karta menu i szampan o północy"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Przykładowe menu",
+          "price": "W cenie",
+          "subtitle": "Przykładowe menu: ostateczna propozycja kuchni może się różnić liczbą i rodzajem dań.",
+          "courses": [
+            {
+              "course": "Powitanie szefa kuchni",
+              "dish": "Lardo d'Arnad ChNP na ciepłym crostone z miodem kasztanowym"
+            },
+            {
+              "course": "Przystawka",
+              "dish": "Tatar wołowy z lekkim fondue z Fontiny ChNP i prażonymi orzechami laskowymi"
+            },
+            {
+              "course": "Pierwsze danie",
+              "dish": "Risotto Carnaroli z Fontiną ChNP i czarną truflą"
+            },
+            {
+              "course": "Danie główne",
+              "dish": "Polędwica z jelenia w skorupce z alpejskich ziół, puree z kasztanów i owoce leśne"
+            },
+            {
+              "course": "Deser",
+              "dish": "Semifreddo z Génépy z tegole z Doliny Aosty"
+            },
+            {
+              "course": "O północy",
+              "dish": "Cotechino i soczewica na szczęście · Kieliszek szampana na toast za rok 2027"
+            }
+          ],
+          "beverages": "Szampan do północnego toastu w cenie; napoje do kolacji nie są wliczone."
         }
       ],
       "conditionsHeading": "Warunki rezerwacji, płatności i dojazdu",
@@ -11171,6 +13962,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Co obejmuje oficjalna cena pakietu?",
           "a": "250 €: Wjazd ratrakiem (Snowcat Experience) od kolejki Cretaz w cenie, Dine & Dance · Kolacja sylwestrowa, muzyka na żywo i szampan, DJ Set, Champagne 00:00. Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo."
+        },
+        {
+          "q": "Co serwuje się na kolacji sylwestrowej?",
+          "a": "Lardo d'Arnad ChNP na ciepłym crostone z miodem kasztanowym · Tatar wołowy z lekkim fondue z Fontiny ChNP i prażonymi orzechami laskowymi · Risotto Carnaroli z Fontiną ChNP i czarną truflą · Polędwica z jelenia w skorupce z alpejskich ziół, puree z kasztanów i owoce leśne · Semifreddo z Génépy z tegole z Doliny Aosty · Cotechino i soczewica na szczęście. Przykładowe menu: ostateczna propozycja kuchni może się różnić liczbą i rodzajem dań."
         }
       ],
       "alternativeSlugs": [
@@ -11224,26 +14019,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Ce este inclus",
           "price": "250 €",
           "subtitle": "Joi, 31 decembrie 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Urcare cu snowcat-ul (Snowcat Experience) de la telecabina Cretaz inclusă"
+              "course": "Urcarea la altitudine",
+              "dish": "Urcare cu snowcat (Snowcat Experience) inclusă, cu plecare de la telecabina Cretaz de la 19:30"
             },
             {
-              "course": "Dine & Dance · Cină Festivă, Muzică Live și Șampanie",
-              "dish": "Dine & Dance · Cină Festivă, Muzică Live și Șampanie"
+              "course": "Cină",
+              "dish": "Meniu special de Revelion servit la masă"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse."
+              "course": "Muzică",
+              "dish": "Set DJ toată seara"
+            },
+            {
+              "course": "Miezul nopții",
+              "dish": "Un pahar de șampanie pentru toastul din 2027"
+            },
+            {
+              "course": "Rezervare",
+              "dish": "Plată integrală în avans cu cardul sau prin transfer bancar. Locurile sunt limitate și se confirmă până la epuizare. În caz de anulare, suma nu se rambursează."
             }
           ],
-          "beverages": "Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse.",
+          "beverages": "Șampania pentru toastul de la miezul nopții este inclusă; băuturile de la cină nu sunt incluse.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Fișa Oficială de Meniu și Șampanie la Miezul Nopții"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Meniu orientativ",
+          "price": "Inclus",
+          "subtitle": "Meniu orientativ: propunerea finală a bucătăriei poate varia ca număr și tip de preparate.",
+          "courses": [
+            {
+              "course": "Salutul bucătarului",
+              "dish": "Lardo d'Arnad DOP pe crostone cald cu miere de castan"
+            },
+            {
+              "course": "Aperitiv",
+              "dish": "Tartar de vită cu fondue ușoară de Fontina DOP și alune de pădure prăjite"
+            },
+            {
+              "course": "Felul întâi",
+              "dish": "Risotto Carnaroli cu Fontina DOP și trufă neagră"
+            },
+            {
+              "course": "Felul principal",
+              "dish": "File de cerb în crustă de ierburi alpine, piure de castane și fructe de pădure"
+            },
+            {
+              "course": "Desert",
+              "dish": "Semifreddo de Génépy cu tegole valdostane"
+            },
+            {
+              "course": "La miezul nopții",
+              "dish": "Cotechino cu linte, pentru noroc · Un pahar de șampanie pentru toastul din 2027"
+            }
+          ],
+          "beverages": "Șampania pentru toastul de la miezul nopții este inclusă; băuturile de la cină nu sunt incluse."
         }
       ],
       "conditionsHeading": "Condiții de Rezervare, Plată și Logistică Montană",
@@ -11267,6 +14103,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Ce este inclus în tariful oficial afișat?",
           "a": "250 €: Urcare cu snowcat-ul (Snowcat Experience) de la telecabina Cretaz inclusă, Dine & Dance · Cină Festivă, Muzică Live și Șampanie, DJ Set, Champagne 00:00. Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse."
+        },
+        {
+          "q": "Ce se servește la cina de Revelion?",
+          "a": "Lardo d'Arnad DOP pe crostone cald cu miere de castan · Tartar de vită cu fondue ușoară de Fontina DOP și alune de pădure prăjite · Risotto Carnaroli cu Fontina DOP și trufă neagră · File de cerb în crustă de ierburi alpine, piure de castane și fructe de pădure · Semifreddo de Génépy cu tegole valdostane · Cotechino cu linte, pentru noroc. Meniu orientativ: propunerea finală a bucătăriei poate varia ca număr și tip de preparate."
         }
       ],
       "alternativeSlugs": [
@@ -11320,26 +14160,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Čo je zahrnuté",
           "price": "250 €",
           "subtitle": "Štvrtok 31. decembra 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Jazda ratrakom (Snowcat Experience) od lanovky Cretaz v cene"
+              "course": "Cesta na horu",
+              "dish": "Výjazd snežnou rolbou (Snowcat Experience) v cene, odchod od lanovky Cretaz od 19:30"
             },
             {
-              "course": "Dine & Dance · Silvestrovská večera, živá hudba a šampanské",
-              "dish": "Dine & Dance · Silvestrovská večera, živá hudba a šampanské"
+              "course": "Večera",
+              "dish": "Špeciálne silvestrovské menu podávané pri stole"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté."
+              "course": "Hudba",
+              "dish": "DJ set počas celého večera"
+            },
+            {
+              "course": "Polnoc",
+              "dish": "Pohár šampanského na prípitok do roku 2027"
+            },
+            {
+              "course": "Rezervácia",
+              "dish": "Plná platba vopred kartou alebo bankovým prevodom. Počet miest je obmedzený a potvrdzujeme ich do vypredania. Pri zrušení sa suma nevracia."
             }
           ],
-          "beverages": "Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté.",
+          "beverages": "Šampanské na polnočný prípitok je v cene; nápoje k večeri nie sú zahrnuté.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Oficiálna karta menu a polnočné šampanské"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Ukážkové menu",
+          "price": "Zahrnuté",
+          "subtitle": "Ukážkové menu: konečná ponuka kuchyne sa môže líšiť v počte aj druhu chodov.",
+          "courses": [
+            {
+              "course": "Privítanie od šéfkuchára",
+              "dish": "Lardo d'Arnad CHOP na teplom crostone s gaštanovým medom"
+            },
+            {
+              "course": "Predjedlo",
+              "dish": "Hovädzí tatársky biftek s ľahkou fondue z Fontiny CHOP a pražené lieskovce"
+            },
+            {
+              "course": "Prvý chod",
+              "dish": "Risotto Carnaroli s Fontinou CHOP a čiernou hľuzovkou"
+            },
+            {
+              "course": "Hlavný chod",
+              "dish": "Jelenia sviečkovica v kôrke z alpských bylín, gaštanové pyré a lesné plody"
+            },
+            {
+              "course": "Dezert",
+              "dish": "Semifreddo s Génépy a valdostánske tegole"
+            },
+            {
+              "course": "O polnoci",
+              "dish": "Cotechino so šošovicou pre šťastie · Pohár šampanského na prípitok do roku 2027"
+            }
+          ],
+          "beverages": "Šampanské na polnočný prípitok je v cene; nápoje k večeri nie sú zahrnuté."
         }
       ],
       "conditionsHeading": "Podmienky rezervácie, platby a dopravy",
@@ -11363,6 +14244,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Čo zahŕňa oficiálna cena?",
           "a": "250 €: Jazda ratrakom (Snowcat Experience) od lanovky Cretaz v cene, Dine & Dance · Silvestrovská večera, živá hudba a šampanské, DJ Set, Champagne 00:00. Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté."
+        },
+        {
+          "q": "Čo sa podáva na silvestrovskej večeri?",
+          "a": "Lardo d'Arnad CHOP na teplom crostone s gaštanovým medom · Hovädzí tatársky biftek s ľahkou fondue z Fontiny CHOP a pražené lieskovce · Risotto Carnaroli s Fontinou CHOP a čiernou hľuzovkou · Jelenia sviečkovica v kôrke z alpských bylín, gaštanové pyré a lesné plody · Semifreddo s Génépy a valdostánske tegole · Cotechino so šošovicou pre šťastie. Ukážkové menu: konečná ponuka kuchyne sa môže líšiť v počte aj druhu chodov."
         }
       ],
       "alternativeSlugs": [
@@ -11416,26 +14301,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Kaj je vključeno",
           "price": "250 €",
           "subtitle": "Četrtek, 31. december 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Vožnja s teptalcem snega (Snowcat Experience) od žičnice Cretaz vključena"
+              "course": "Vzpon v višave",
+              "dish": "Vzpon s snežno mačko (Snowcat Experience) je vključen, odhod z žičnice Cretaz od 19:30"
             },
             {
-              "course": "Dine & Dance · Silvestrska večerja, glasba v živo in šampanjec",
-              "dish": "Dine & Dance · Silvestrska večerja, glasba v živo in šampanjec"
+              "course": "Večerja",
+              "dish": "Poseben silvestrski jedilnik, postrežen za mizo"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Polnočni šampanjec vključen; pijača ob večerji ni vključena."
+              "course": "Glasba",
+              "dish": "DJ set vso noč"
+            },
+            {
+              "course": "Polnoč",
+              "dish": "Kozarec šampanjca za nazdravitev v leto 2027"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Celotno plačilo vnaprej s kartico ali bančnim nakazilom. Mesta so omejena in se potrjujejo do razprodaje. Ob odpovedi se znesek ne povrne."
             }
           ],
-          "beverages": "Polnočni šampanjec vključen; pijača ob večerji ni vključena.",
+          "beverages": "Šampanjec za polnočno nazdravitev je vključen; pijača k večerji ni vključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Uradna karta menija in polnočni šampanjec"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Vzorčni jedilnik",
+          "price": "Vključeno",
+          "subtitle": "Vzorčni jedilnik: končna ponudba kuhinje se lahko razlikuje po številu in vrsti hodov.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Lardo d'Arnad ZOP na toplem crostonu s kostanjevim medom"
+            },
+            {
+              "course": "Predjed",
+              "dish": "Goveji tartar z lahko fondujem iz sira Fontina ZOP in praženimi lešniki"
+            },
+            {
+              "course": "Prva jed",
+              "dish": "Rižota Carnaroli s sirom Fontina ZOP in črnim tartufom"
+            },
+            {
+              "course": "Glavna jed",
+              "dish": "Jelenov file v skorjici iz alpskih zelišč, kostanjev pire in gozdni sadeži"
+            },
+            {
+              "course": "Sladica",
+              "dish": "Semifreddo z génépyjem in tegole iz Valle d'Aoste"
+            },
+            {
+              "course": "Opolnoči",
+              "dish": "Cotechino in leča za srečo · Kozarec šampanjca za nazdravitev v leto 2027"
+            }
+          ],
+          "beverages": "Šampanjec za polnočno nazdravitev je vključen; pijača k večerji ni vključena."
         }
       ],
       "conditionsHeading": "Pogoji rezervacije, plačila in gorske logistike",
@@ -11459,6 +14385,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Kaj vključuje uradna objavljena cena?",
           "a": "250 €: Vožnja s teptalcem snega (Snowcat Experience) od žičnice Cretaz vključena, Dine & Dance · Silvestrska večerja, glasba v živo in šampanjec, DJ Set, Champagne 00:00. Polnočni šampanjec vključen; pijača ob večerji ni vključena."
+        },
+        {
+          "q": "Kaj se streže na silvestrski večerji?",
+          "a": "Lardo d'Arnad ZOP na toplem crostonu s kostanjevim medom · Goveji tartar z lahko fondujem iz sira Fontina ZOP in praženimi lešniki · Rižota Carnaroli s sirom Fontina ZOP in črnim tartufom · Jelenov file v skorjici iz alpskih zelišč, kostanjev pire in gozdni sadeži · Semifreddo z génépyjem in tegole iz Valle d'Aoste · Cotechino in leča za srečo. Vzorčni jedilnik: končna ponudba kuhinje se lahko razlikuje po številu in vrsti hodov."
         }
       ],
       "alternativeSlugs": [
@@ -11512,26 +14442,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Vad som ingår",
           "price": "250 €",
           "subtitle": "Torsdag 31 december 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Pistmaskinstransfer (Snowcat Experience) från Cretaz-liften ingår"
+              "course": "Upp på berget",
+              "dish": "Snowcat-resa uppför ingår, avgång från Cretaz-linbanan från 19:30"
             },
             {
-              "course": "Dine & Dance · Nyårsmiddag, livemusik & champagne",
-              "dish": "Dine & Dance · Nyårsmiddag, livemusik & champagne"
+              "course": "Middag",
+              "dish": "Särskild nyårsmeny serverad vid bordet"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Champagne vid tolvslaget ingår; måltidsdrycker ingår ej."
+              "course": "Musik",
+              "dish": "DJ-set hela kvällen"
+            },
+            {
+              "course": "Midnatt",
+              "dish": "Ett glas champagne för skålen in i 2027"
+            },
+            {
+              "course": "Bokning",
+              "dish": "Full förskottsbetalning med kort eller banköverföring. Platserna är begränsade och bekräftas tills de tar slut. Vid avbokning återbetalas inte beloppet."
             }
           ],
-          "beverages": "Champagne vid tolvslaget ingår; måltidsdrycker ingår ej.",
+          "beverages": "Champagne till midnattsskålen ingår; drycker till middagen ingår inte.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Officiellt menykort & midnattschampagne"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Exempelmeny",
+          "price": "Ingår",
+          "subtitle": "Exempelmeny: köksets slutgiltiga förslag kan variera i antal och typ av rätter.",
+          "courses": [
+            {
+              "course": "Kökschefens välkomsthälsning",
+              "dish": "Lardo d'Arnad PDO på varm crostone med kastanjhonung"
+            },
+            {
+              "course": "Förrätt",
+              "dish": "Oxtartar med lätt Fontina PDO-fondue och rostade hasselnötter"
+            },
+            {
+              "course": "Mellanrätt",
+              "dish": "Carnaroli-risotto med Fontina PDO och svart tryffel"
+            },
+            {
+              "course": "Varmrätt",
+              "dish": "Hjortfilé med alpin örtskorpa, kastanjepuré och skogsbär"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Génépy-semifreddo med tegole från Aostadalen"
+            },
+            {
+              "course": "Vid midnatt",
+              "dish": "Cotechino och linser för lycka · Ett glas champagne för skålen in i 2027"
+            }
+          ],
+          "beverages": "Champagne till midnattsskålen ingår; drycker till middagen ingår inte."
         }
       ],
       "conditionsHeading": "Bokningsvillkor, betalning & alplogistik",
@@ -11555,6 +14526,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Vad ingår i det officiella priset?",
           "a": "250 €: Pistmaskinstransfer (Snowcat Experience) från Cretaz-liften ingår, Dine & Dance · Nyårsmiddag, livemusik & champagne, DJ Set, Champagne 00:00. Champagne vid tolvslaget ingår; måltidsdrycker ingår ej."
+        },
+        {
+          "q": "Vad serveras på nyårsmiddagen?",
+          "a": "Lardo d'Arnad PDO på varm crostone med kastanjhonung · Oxtartar med lätt Fontina PDO-fondue och rostade hasselnötter · Carnaroli-risotto med Fontina PDO och svart tryffel · Hjortfilé med alpin örtskorpa, kastanjepuré och skogsbär · Génépy-semifreddo med tegole från Aostadalen · Cotechino och linser för lycka. Exempelmeny: köksets slutgiltiga förslag kan variera i antal och typ av rätter."
         }
       ],
       "alternativeSlugs": [
@@ -11608,26 +14583,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Hva som er inkludert",
           "price": "250 €",
           "subtitle": "Torsdag 31. desember 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Transport med tråkkemaskin (Snowcat Experience) fra Cretaz-heisen inkludert"
+              "course": "Opp til fjells",
+              "dish": "Snowcat-tur opp er inkludert, avgang fra Cretaz-gondolen fra 19:30"
             },
             {
-              "course": "Dine & Dance · Nyttårsmiddag, livemusikk & champagne",
-              "dish": "Dine & Dance · Nyttårsmiddag, livemusikk & champagne"
+              "course": "Middag",
+              "dish": "Spesiell nyttårsmeny servert ved bordet"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Midnattschampagne inkludert; drikke til middagen er ikke inkludert."
+              "course": "Musikk",
+              "dish": "DJ-sett hele kvelden"
+            },
+            {
+              "course": "Midnatt",
+              "dish": "Et glass champagne for skålen inn i 2027"
+            },
+            {
+              "course": "Bestilling",
+              "dish": "Full forhåndsbetaling med kort eller bankoverføring. Plassene er begrenset og bekreftes til de er utsolgt. Ved avbestilling refunderes ikke beløpet."
             }
           ],
-          "beverages": "Midnattschampagne inkludert; drikke til middagen er ikke inkludert.",
+          "beverages": "Champagne til midnattsskålen er inkludert; drikke til middagen er ikke inkludert.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Offisielt menykort & midnattschampagne"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Eksempelmeny",
+          "price": "Inkludert",
+          "subtitle": "Eksempelmeny: kjøkkenets endelige tilbud kan variere i antall og type retter.",
+          "courses": [
+            {
+              "course": "Kokkens velkomst",
+              "dish": "Lardo d'Arnad PDO på varm crostone med kastanjehonning"
+            },
+            {
+              "course": "Forrett",
+              "dish": "Oksetartar med lett Fontina PDO-fondue og ristede hasselnøtter"
+            },
+            {
+              "course": "Mellomrett",
+              "dish": "Carnaroli-risotto med Fontina PDO og svart trøffel"
+            },
+            {
+              "course": "Hovedrett",
+              "dish": "Hjortefilet i skorpe av alpeurter, kastanjepuré og skogsbær"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Génépy-semifreddo med tegole fra Aostadalen"
+            },
+            {
+              "course": "Ved midnatt",
+              "dish": "Cotechino og linser for hell · Et glass champagne for skålen inn i 2027"
+            }
+          ],
+          "beverages": "Champagne til midnattsskålen er inkludert; drikke til middagen er ikke inkludert."
         }
       ],
       "conditionsHeading": "Bestillingsvilkår, betaling & fjelltransport",
@@ -11651,6 +14667,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Hva er inkludert i den offisielle prisen?",
           "a": "250 €: Transport med tråkkemaskin (Snowcat Experience) fra Cretaz-heisen inkludert, Dine & Dance · Nyttårsmiddag, livemusikk & champagne, DJ Set, Champagne 00:00. Midnattschampagne inkludert; drikke til middagen er ikke inkludert."
+        },
+        {
+          "q": "Hva serveres på nyttårsmiddagen?",
+          "a": "Lardo d'Arnad PDO på varm crostone med kastanjehonning · Oksetartar med lett Fontina PDO-fondue og ristede hasselnøtter · Carnaroli-risotto med Fontina PDO og svart trøffel · Hjortefilet i skorpe av alpeurter, kastanjepuré og skogsbær · Génépy-semifreddo med tegole fra Aostadalen · Cotechino og linser for hell. Eksempelmeny: kjøkkenets endelige tilbud kan variere i antall og type retter."
         }
       ],
       "alternativeSlugs": [
@@ -11704,26 +14724,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Hvað er innifalið",
           "price": "250 €",
           "subtitle": "Fimmtudagur 31. desember 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Ferð með snjótroðara (Snowcat Experience) frá Cretaz-kláfferju innifalin"
+              "course": "Upp á fjallið",
+              "dish": "Ferð upp með snjóbíl (Snowcat Experience) er innifalin, brottför frá Cretaz-kláfnum frá 19:30"
             },
             {
-              "course": "Dine & Dance · Hátíðarkvöldverður, lifandi tónlist & kampavín",
-              "dish": "Dine & Dance · Hátíðarkvöldverður, lifandi tónlist & kampavín"
+              "course": "Kvöldverður",
+              "dish": "Sérstakur gamlárskvöldsmatseðill borinn fram við borðið"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir."
+              "course": "Tónlist",
+              "dish": "DJ-sett allt kvöldið"
+            },
+            {
+              "course": "Miðnætti",
+              "dish": "Glas af kampavíni fyrir skálina inn í árið 2027"
+            },
+            {
+              "course": "Bókun",
+              "dish": "Full fyrirframgreiðsla með korti eða millifærslu. Sætafjöldi er takmarkaður og sæti eru staðfest þar til uppselt er. Ef bókun er afpöntuð fæst upphæðin ekki endurgreidd."
             }
           ],
-          "beverages": "Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir.",
+          "beverages": "Kampavín fyrir miðnæturskálina er innifalið; drykkir með kvöldverði eru ekki innifaldir.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Opinbert matseðilskort & miðnæturkampavín"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Sýnishorn af matseðli",
+          "price": "Innifalið",
+          "subtitle": "Sýnishorn af matseðli: endanlegt tilboð eldhússins getur verið breytilegt að fjölda og gerð rétta.",
+          "courses": [
+            {
+              "course": "Kveðja frá matreiðslumeistaranum",
+              "dish": "Lardo d'Arnad PDO á heitu crostone með kastaníuhunangi"
+            },
+            {
+              "course": "Forréttur",
+              "dish": "Nautatartar með léttri Fontina PDO-fondú og ristuðum heslihnetum"
+            },
+            {
+              "course": "Fyrsti réttur",
+              "dish": "Carnaroli-risotto með Fontina PDO og svörtum trufflum"
+            },
+            {
+              "course": "Aðalréttur",
+              "dish": "Hjartarfilé í skorpu úr alpajurtum, kastaníumauk og ber"
+            },
+            {
+              "course": "Eftirréttur",
+              "dish": "Génépy-semifreddo með tegole frá Aosta-dalnum"
+            },
+            {
+              "course": "Á miðnætti",
+              "dish": "Cotechino og linsubaunir til heilla · Glas af kampavíni fyrir skálina inn í árið 2027"
+            }
+          ],
+          "beverages": "Kampavín fyrir miðnæturskálina er innifalið; drykkir með kvöldverði eru ekki innifaldir."
         }
       ],
       "conditionsHeading": "Bókunar-, greiðslu- og ferðaskilmálar",
@@ -11747,6 +14808,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Hvað er innifalið í opinbera verðinu?",
           "a": "250 €: Ferð með snjótroðara (Snowcat Experience) frá Cretaz-kláfferju innifalin, Dine & Dance · Hátíðarkvöldverður, lifandi tónlist & kampavín, DJ Set, Champagne 00:00. Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir."
+        },
+        {
+          "q": "Hvað er borið fram á gamlárskvöldverðinum?",
+          "a": "Lardo d'Arnad PDO á heitu crostone með kastaníuhunangi · Nautatartar með léttri Fontina PDO-fondú og ristuðum heslihnetum · Carnaroli-risotto með Fontina PDO og svörtum trufflum · Hjartarfilé í skorpu úr alpajurtum, kastaníumauk og ber · Génépy-semifreddo með tegole frá Aosta-dalnum · Cotechino og linsubaunir til heilla. Sýnishorn af matseðli: endanlegt tilboð eldhússins getur verið breytilegt að fjölda og gerð rétta."
         }
       ],
       "alternativeSlugs": [
@@ -11800,26 +14865,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Що включено",
           "price": "250 €",
           "subtitle": "Четвер, 31 грудня 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Підйом на ратраку (Snowcat Experience) від канатної дороги Cretaz включено"
+              "course": "Підйом у гори",
+              "dish": "Підйом на ратраку (Snowcat Experience) включено, відправлення від канатної дороги Cretaz з 19:30"
             },
             {
-              "course": "Dine & Dance · Святкова вечеря, жива музика та шампанське",
-              "dish": "Dine & Dance · Святкова вечеря, жива музика та шампанське"
+              "course": "Вечеря",
+              "dish": "Особливе новорічне меню, подане за столом"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Келих шампанського опівночі включено; напої під час вечері оплачуються окремо."
+              "course": "Музика",
+              "dish": "DJ-сет упродовж усього вечора"
+            },
+            {
+              "course": "Опівніч",
+              "dish": "Келих шампанського для тосту на честь 2027 року"
+            },
+            {
+              "course": "Бронювання",
+              "dish": "Повна передоплата карткою або банківським переказом. Кількість місць обмежена, підтвердження до заповнення. У разі скасування сума не повертається."
             }
           ],
-          "beverages": "Келих шампанського опівночі включено; напої під час вечері оплачуються окремо.",
+          "beverages": "Шампанське для опівнічного тосту включено; напої до вечері не включено.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Офіційна картка меню та шампанське опівночі"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Орієнтовне меню",
+          "price": "Включено",
+          "subtitle": "Орієнтовне меню: остаточна пропозиція кухні може відрізнятися за кількістю та видами страв.",
+          "courses": [
+            {
+              "course": "Привітання від шефа",
+              "dish": "Lardo d'Arnad PDO на теплому crostone з каштановим медом"
+            },
+            {
+              "course": "Закуска",
+              "dish": "Тартар з яловичини з легким фондю з Fontina PDO та підсмаженим фундуком"
+            },
+            {
+              "course": "Перша страва",
+              "dish": "Різото Carnaroli з Fontina PDO та чорним трюфелем"
+            },
+            {
+              "course": "Основна страва",
+              "dish": "Філе оленини в кірочці з альпійських трав, пюре з каштанів і лісові ягоди"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Семіфреддо з Génépy та tegole з Валле-д'Аости"
+            },
+            {
+              "course": "Опівночі",
+              "dish": "Cotechino з сочевицею на щастя · Келих шампанського для тосту на честь 2027 року"
+            }
+          ],
+          "beverages": "Шампанське для опівнічного тосту включено; напої до вечері не включено."
         }
       ],
       "conditionsHeading": "Умови бронювання, оплати та гірської логістики",
@@ -11843,6 +14949,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Що входить в офіційну вартість?",
           "a": "250 €: Підйом на ратраку (Snowcat Experience) від канатної дороги Cretaz включено, Dine & Dance · Святкова вечеря, жива музика та шампанське, DJ Set, Champagne 00:00. Келих шампанського опівночі включено; напої під час вечері оплачуються окремо."
+        },
+        {
+          "q": "Що подають на новорічній вечері?",
+          "a": "Lardo d'Arnad PDO на теплому crostone з каштановим медом · Тартар з яловичини з легким фондю з Fontina PDO та підсмаженим фундуком · Різото Carnaroli з Fontina PDO та чорним трюфелем · Філе оленини в кірочці з альпійських трав, пюре з каштанів і лісові ягоди · Семіфреддо з Génépy та tegole з Валле-д'Аости · Cotechino з сочевицею на щастя. Орієнтовне меню: остаточна пропозиція кухні може відрізнятися за кількістю та видами страв."
         }
       ],
       "alternativeSlugs": [
@@ -11896,26 +15006,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Çfarë përfshihet",
           "price": "250 €",
           "subtitle": "E enjte, 31 Dhjetor 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Ngjitja me mjet bore (Snowcat Experience) nga teleferiku Cretaz e përfshirë"
+              "course": "Ngjitja në mal",
+              "dish": "Ngjitja me snowcat (Snowcat Experience) është e përfshirë, me nisje nga teleferiku Cretaz nga ora 19:30"
             },
             {
-              "course": "Dine & Dance · Darkë Gala, Muzikë Live & Shampanjë",
-              "dish": "Dine & Dance · Darkë Gala, Muzikë Live & Shampanjë"
+              "course": "Darka",
+              "dish": "Menu e veçantë e Vitit të Ri, e shërbyer në tavolinë"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen."
+              "course": "Muzika",
+              "dish": "DJ set gjatë gjithë mbrëmjes"
+            },
+            {
+              "course": "Mesnata",
+              "dish": "Një gotë shampanjë për dolli në 2027"
+            },
+            {
+              "course": "Rezervimi",
+              "dish": "Pagesë e plotë paraprake me kartë ose transfertë bankare. Vendet janë të kufizuara dhe konfirmohen deri në shterim. Në rast anulimi, shuma nuk rimbursohet."
             }
           ],
-          "beverages": "Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen.",
+          "beverages": "Shampanja për dolli në mesnatë është e përfshirë; pijet gjatë darkës nuk përfshihen.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Karta Zyrtare e Menusë & Shampanja e Mesnatës"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Menu shembull",
+          "price": "Përfshirë",
+          "subtitle": "Menu shembull: propozimi përfundimtar i kuzhinës mund të ndryshojë në numrin dhe llojin e pjatave.",
+          "courses": [
+            {
+              "course": "Mirëseardhja e kuzhinierit",
+              "dish": "Lardo d'Arnad PDO mbi crostone të ngrohtë me mjaltë gështenje"
+            },
+            {
+              "course": "Pjatë nisjeje",
+              "dish": "Tartar viçi me fondue të lehtë Fontina PDO dhe lajthi të pjekura"
+            },
+            {
+              "course": "Pjata e parë",
+              "dish": "Rizoto Carnaroli me Fontina PDO dhe tartuf të zi"
+            },
+            {
+              "course": "Pjata kryesore",
+              "dish": "Fileto dreri në kore barishtesh alpine, pure gështenjash dhe fruta të egra"
+            },
+            {
+              "course": "Ëmbëlsira",
+              "dish": "Semifreddo me Génépy dhe tegole të Luginës së Aostës"
+            },
+            {
+              "course": "Në mesnatë",
+              "dish": "Cotechino me thjerrëza për fat të mirë · Një gotë shampanjë për dolli në 2027"
+            }
+          ],
+          "beverages": "Shampanja për dolli në mesnatë është e përfshirë; pijet gjatë darkës nuk përfshihen."
         }
       ],
       "conditionsHeading": "Kushtet e Rezervimit, Pagesës & Logjistikës Malore",
@@ -11939,6 +15090,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Çfarë përfshihet në çmimin zyrtar?",
           "a": "250 €: Ngjitja me mjet bore (Snowcat Experience) nga teleferiku Cretaz e përfshirë, Dine & Dance · Darkë Gala, Muzikë Live & Shampanjë, DJ Set, Champagne 00:00. Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen."
+        },
+        {
+          "q": "Çfarë shërbehet në darkën e Vitit të Ri?",
+          "a": "Lardo d'Arnad PDO mbi crostone të ngrohtë me mjaltë gështenje · Tartar viçi me fondue të lehtë Fontina PDO dhe lajthi të pjekura · Rizoto Carnaroli me Fontina PDO dhe tartuf të zi · Fileto dreri në kore barishtesh alpine, pure gështenjash dhe fruta të egra · Semifreddo me Génépy dhe tegole të Luginës së Aostës · Cotechino me thjerrëza për fat të mirë. Menu shembull: propozimi përfundimtar i kuzhinës mund të ndryshojë në numrin dhe llojin e pjatave."
         }
       ],
       "alternativeSlugs": [
@@ -11992,26 +15147,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Šta je uključeno",
           "price": "250 €",
           "subtitle": "Četvrtak, 31. decembar 2026. · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Vožnja ratrakom (Snowcat Experience) od žičare Cretaz uključena u cenu"
+              "course": "Uspon na planinu",
+              "dish": "Uspon snežnom mačkom (Snowcat Experience) je uključen, polazak sa žičare Cretaz od 19:30"
             },
             {
-              "course": "Dine & Dance · Svečana večera, muzika uživo i šampanjac",
-              "dish": "Dine & Dance · Svečana večera, muzika uživo i šampanjac"
+              "course": "Večera",
+              "dish": "Poseban novogodišnji meni, služen za stolom"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+              "course": "Muzika",
+              "dish": "DJ set tokom cele večeri"
+            },
+            {
+              "course": "Ponoć",
+              "dish": "Čaša šampanjca za tost u 2027. godinu"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Potpuno plaćanje unapred karticom ili bankovnim prenosom. Mesta su ograničena i potvrđuju se do popunjenosti. U slučaju otkazivanja iznos se ne vraća."
             }
           ],
-          "beverages": "Ponoćni šampanjac uključen; piće tokom večere nije uključeno.",
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Zvanična karta menija i ponoćni šampanjac"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Primer menija",
+          "price": "Uključeno",
+          "subtitle": "Primer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Lardo d'Arnad PDO na toplom crostone uz med od kestena"
+            },
+            {
+              "course": "Predjelo",
+              "dish": "Goveđi tartar sa laganom fondijom od Fontine PDO i prženim lešnicima"
+            },
+            {
+              "course": "Prvo jelo",
+              "dish": "Rižoto Carnaroli sa Fontinom PDO i crnim tartufom"
+            },
+            {
+              "course": "Glavno jelo",
+              "dish": "Filet od jelena u korici od alpskih trava, pire od kestena i šumsko voće"
+            },
+            {
+              "course": "Desert",
+              "dish": "Semifreddo sa Génépyjem i tegole iz Doline Aoste"
+            },
+            {
+              "course": "U ponoć",
+              "dish": "Cotechino i sočivo za sreću · Čaša šampanjca za tost u 2027. godinu"
+            }
+          ],
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena."
         }
       ],
       "conditionsHeading": "Uslovi rezervacije, plaćanja i planinska logistika",
@@ -12035,6 +15231,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Šta je uključeno u zvaničnu cenu?",
           "a": "250 €: Vožnja ratrakom (Snowcat Experience) od žičare Cretaz uključena u cenu, Dine & Dance · Svečana večera, muzika uživo i šampanjac, DJ Set, Champagne 00:00. Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+        },
+        {
+          "q": "Šta se služi na novogodišnjoj večeri?",
+          "a": "Lardo d'Arnad PDO na toplom crostone uz med od kestena · Goveđi tartar sa laganom fondijom od Fontine PDO i prženim lešnicima · Rižoto Carnaroli sa Fontinom PDO i crnim tartufom · Filet od jelena u korici od alpskih trava, pire od kestena i šumsko voće · Semifreddo sa Génépyjem i tegole iz Doline Aoste · Cotechino i sočivo za sreću. Primer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela."
         }
       ],
       "alternativeSlugs": [
@@ -12088,26 +15288,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Šta je uključeno",
           "price": "250 €",
           "subtitle": "Četvrtak, 31. decembar 2026. · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Vožnja ratrakom (Snowcat Experience) od žičare Cretaz uključena u cijenu"
+              "course": "Uspon na planinu",
+              "dish": "Uspon snježnom mačkom (Snowcat Experience) je uključen, polazak sa žičare Cretaz od 19:30"
             },
             {
-              "course": "Dine & Dance · Svečana večera, muzika uživo i šampanjac",
-              "dish": "Dine & Dance · Svečana večera, muzika uživo i šampanjac"
+              "course": "Večera",
+              "dish": "Poseban novogodišnji meni, služen za stolom"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+              "course": "Muzika",
+              "dish": "DJ set tokom cijele večeri"
+            },
+            {
+              "course": "Ponoć",
+              "dish": "Čaša šampanjca za tost u 2027. godinu"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Potpuno plaćanje unaprijed karticom ili bankovnim transferom. Mjesta su ograničena i potvrđuju se do popunjenosti. U slučaju otkazivanja iznos se ne vraća."
             }
           ],
-          "beverages": "Ponoćni šampanjac uključen; piće tokom večere nije uključeno.",
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Zvanična karta menija i ponoćni šampanjac"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Primjer menija",
+          "price": "Uključeno",
+          "subtitle": "Primjer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Lardo d'Arnad PDO na toplom crostone uz med od kestena"
+            },
+            {
+              "course": "Predjelo",
+              "dish": "Goveđi tartar sa laganom fondijom od Fontine PDO i prženim lješnicima"
+            },
+            {
+              "course": "Prvo jelo",
+              "dish": "Rižoto Carnaroli sa Fontinom PDO i crnim tartufom"
+            },
+            {
+              "course": "Glavno jelo",
+              "dish": "Filet od jelena u korici od alpskih trava, pire od kestena i šumsko voće"
+            },
+            {
+              "course": "Desert",
+              "dish": "Semifreddo sa Génépyjem i tegole iz Doline Aoste"
+            },
+            {
+              "course": "U ponoć",
+              "dish": "Cotechino i sočivo za sreću · Čaša šampanjca za tost u 2027. godinu"
+            }
+          ],
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena."
         }
       ],
       "conditionsHeading": "Uslovi rezervacije, plaćanja i planinska logistika",
@@ -12131,6 +15372,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Šta je uključeno u zvaničnu cijenu?",
           "a": "250 €: Vožnja ratrakom (Snowcat Experience) od žičare Cretaz uključena u cijenu, Dine & Dance · Svečana večera, muzika uživo i šampanjac, DJ Set, Champagne 00:00. Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+        },
+        {
+          "q": "Šta se služi na novogodišnjoj večeri?",
+          "a": "Lardo d'Arnad PDO na toplom crostone uz med od kestena · Goveđi tartar sa laganom fondijom od Fontine PDO i prženim lješnicima · Rižoto Carnaroli sa Fontinom PDO i crnim tartufom · Filet od jelena u korici od alpskih trava, pire od kestena i šumsko voće · Semifreddo sa Génépyjem i tegole iz Doline Aoste · Cotechino i sočivo za sreću. Primjer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela."
         }
       ],
       "alternativeSlugs": [
@@ -12184,26 +15429,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cervinia-nye-2027",
-          "title": "Dinner & Party + Snowcat Experience · Cervinia",
+          "title": "Dinner & Party + Snowcat Experience · Cervinia · Што е вклучено",
           "price": "250 €",
           "subtitle": "Четврток, 31 декември 2026 · 19:30 – 02:00 · Cretaz",
           "courses": [
             {
-              "course": "Snowcat Experience",
-              "dish": "Вклучено искачување со ратрак (Snowcat Experience) од жичарницата Cretaz"
+              "course": "Искачување на планината",
+              "dish": "Искачување со снежна мачка (Snowcat Experience) е вклучено, поаѓање од жичарата Cretaz од 19:30"
             },
             {
-              "course": "Dine & Dance · Свечена вечера, музика во живо и шампањ",
-              "dish": "Dine & Dance · Свечена вечера, музика во живо и шампањ"
+              "course": "Вечера",
+              "dish": "Посебно новогодишно мени, послужено на маса"
             },
             {
-              "course": "Champagne 00:00",
-              "dish": "DJ Set + Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени."
+              "course": "Музика",
+              "dish": "DJ сет во текот на целата вечер"
+            },
+            {
+              "course": "Полноќ",
+              "dish": "Чаша шампањ за здравица во 2027 година"
+            },
+            {
+              "course": "Резервација",
+              "dish": "Целосно плаќање однапред со картичка или банкарски превод. Местата се ограничени и се потврдуваат до пополнување. При откажување, износот не се враќа."
             }
           ],
-          "beverages": "Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени.",
+          "beverages": "Шампањот за полноќната здравица е вклучен; пијалоците при вечерата не се вклучени.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cervinia-retro.webp",
           "imageAlt": "Super G · Meraviglioso Cervinia · Официјална картичка со мени и полноќен шампањ"
+        },
+        {
+          "id": "super-g-cervinia-menu-esempio-2027",
+          "title": "Примерно мени",
+          "price": "Вклучено",
+          "subtitle": "Примерно мени: конечната понуда на кујната може да се разликува по бројот и видот на јадењата.",
+          "courses": [
+            {
+              "course": "Поздрав од шефот на кујната",
+              "dish": "Lardo d'Arnad PDO на топол crostone со мед од костен"
+            },
+            {
+              "course": "Предјадење",
+              "dish": "Говедски тартар со лесно фонди од Fontina PDO и пржени лешници"
+            },
+            {
+              "course": "Прво јадење",
+              "dish": "Ризото Carnaroli со Fontina PDO и црн тартуф"
+            },
+            {
+              "course": "Главно јадење",
+              "dish": "Филе од елен во кора од алпски билки, пире од костен и шумско овошје"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Semifreddo со Génépy и tegole од Долината Аоста"
+            },
+            {
+              "course": "Во полноќ",
+              "dish": "Cotechino и леќа за среќа · Чаша шампањ за здравица во 2027 година"
+            }
+          ],
+          "beverages": "Шампањот за полноќната здравица е вклучен; пијалоците при вечерата не се вклучени."
         }
       ],
       "conditionsHeading": "Услови за резервација, плаќање и планински пристап",
@@ -12227,6 +15513,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Што е вклучено во официјалната цена?",
           "a": "250 €: Вклучено искачување со ратрак (Snowcat Experience) од жичарницата Cretaz, Dine & Dance · Свечена вечера, музика во живо и шампањ, DJ Set, Champagne 00:00. Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени."
+        },
+        {
+          "q": "Што се служи на новогодишната вечера?",
+          "a": "Lardo d'Arnad PDO на топол crostone со мед од костен · Говедски тартар со лесно фонди од Fontina PDO и пржени лешници · Ризото Carnaroli со Fontina PDO и црн тартуф · Филе од елен во кора од алпски билки, пире од костен и шумско овошје · Semifreddo со Génépy и tegole од Долината Аоста · Cotechino и леќа за среќа. Примерно мени: конечната понуда на кујната може да се разликува по бројот и видот на јадењата."
         }
       ],
       "alternativeSlugs": [
@@ -12282,26 +15572,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · What's included",
           "price": "300 €",
           "subtitle": "Thursday, December 31, 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Round-trip cableway ticket included in the package"
+              "course": "Getting up the mountain",
+              "dish": "Return Faloria cable car ticket included: up from 20:30, down at the end of the night"
             },
             {
-              "course": "Special New Year's Eve Culinary Menu",
-              "dish": "Special New Year's Eve dinner menu served at your reserved mountain table"
+              "course": "Dinner",
+              "dish": "Special New Year's Eve menu served at the table"
             },
             {
-              "course": "Live Music & Resident DJ Programming",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Glass of Champagne included for the midnight countdown toast"
+              "course": "Music",
+              "dish": "Live music by Lorenzo Zambianchi and DJ set until 02:00"
+            },
+            {
+              "course": "Midnight",
+              "dish": "Flute of Champagne to toast 2027"
+            },
+            {
+              "course": "Booking",
+              "dish": "Full prepayment by card or bank transfer. Seats are limited and confirmed until sold out. Cancelled bookings are not refunded."
             }
           ],
-          "beverages": "Midnight Champagne toast included; dinner beverages excluded.",
+          "beverages": "Champagne for the midnight toast included; drinks with dinner not included.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Official Menu Card, Program & Midnight Champagne"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Sample menu",
+          "price": "Included",
+          "subtitle": "Sample menu: the kitchen's final offering may vary in the number and type of courses.",
+          "courses": [
+            {
+              "course": "Chef's welcome",
+              "dish": "Rye bread crostino with speck and fresh horseradish"
+            },
+            {
+              "course": "Starter",
+              "dish": "Citrus-cured char, beetroot and chive sour cream"
+            },
+            {
+              "course": "First course",
+              "dish": "Ampezzo-style casunziei with red beet, browned butter, poppy seeds and Grana"
+            },
+            {
+              "course": "Main course",
+              "dish": "Beef cheek braised in Lagrein with soft polenta"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Panettone semifreddo with zabaione sauce"
+            },
+            {
+              "course": "At midnight",
+              "dish": "Cotechino and lentils for good luck · Flute of Champagne to toast 2027"
+            }
+          ],
+          "beverages": "Champagne for the midnight toast included; drinks with dinner not included."
         }
       ],
       "conditionsHeading": "Booking Conditions, Payment Options & Mountain Logistics",
@@ -12325,6 +15656,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "What is included in the official published rate?",
           "a": "300 €: Round-trip cableway ticket included in the package, Special New Year's Eve Culinary Menu, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Midnight Champagne toast included; dinner beverages excluded."
+        },
+        {
+          "q": "What is served at the New Year's Eve dinner?",
+          "a": "Rye bread crostino with speck and fresh horseradish · Citrus-cured char, beetroot and chive sour cream · Ampezzo-style casunziei with red beet, browned butter, poppy seeds and Grana · Beef cheek braised in Lagrein with soft polenta · Panettone semifreddo with zabaione sauce · Cotechino and lentils for good luck. Sample menu: the kitchen's final offering may vary in the number and type of courses."
         }
       ],
       "alternativeSlugs": [
@@ -12378,26 +15713,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Cosa è incluso",
           "price": "300 €",
           "subtitle": "Giovedì 31 Dicembre 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Biglietto funivia A/R incluso nel prezzo"
+              "course": "Arrivo in quota",
+              "dish": "Funivia Faloria andata e ritorno inclusa nel prezzo: salita dalle 20:30, discesa a fine serata"
             },
             {
-              "course": "Percorso Gastronomico Speciale di San Silvestro",
-              "dish": "Menu speciale di Capodanno servito al tavolo secondo la tradizione alpina del locale"
+              "course": "Cena",
+              "dish": "Menu speciale di Capodanno servito al tavolo"
             },
             {
-              "course": "Intrattenimento Live & Selezione Musicale",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Calice di Champagne incluso per il brindisi ufficiale di mezzanotte"
+              "course": "Musica",
+              "dish": "Live music di Lorenzo Zambianchi e DJ set fino alle 02:00"
+            },
+            {
+              "course": "Mezzanotte",
+              "dish": "Flûte di Champagne per il brindisi al 2027"
+            },
+            {
+              "course": "Prenotazione",
+              "dish": "Pagamento anticipato integrale con carta o bonifico. Posti limitati, confermati fino a esaurimento. In caso di cancellazione l'importo non viene rimborsato."
             }
           ],
           "beverages": "Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Scheda Ufficiale Menu, Esperienza & Calici di Mezzanotte"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Menu a titolo di esempio",
+          "price": "Incluso",
+          "subtitle": "Menu a titolo di esempio: la proposta definitiva della cucina potrà variare nel numero e nel tipo di portate.",
+          "courses": [
+            {
+              "course": "Benvenuto dello chef",
+              "dish": "Crostino di pane di segale con speck e rafano fresco"
+            },
+            {
+              "course": "Antipasto",
+              "dish": "Salmerino marinato agli agrumi, barbabietola e panna acida all'erba cipollina"
+            },
+            {
+              "course": "Primo",
+              "dish": "Casunziei ampezzani alla rapa rossa con burro fuso, semi di papavero e Grana"
+            },
+            {
+              "course": "Secondo",
+              "dish": "Guancia di manzo brasata al Lagrein con polenta morbida"
+            },
+            {
+              "course": "Dolce",
+              "dish": "Semifreddo al panettone con salsa allo zabaione"
+            },
+            {
+              "course": "A mezzanotte",
+              "dish": "Cotechino e lenticchie di buon augurio · Flûte di Champagne per il brindisi al 2027"
+            }
+          ],
+          "beverages": "Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse."
         }
       ],
       "conditionsHeading": "Regole di Prenotazione, Modalità di Pagamento & Logistica",
@@ -12421,6 +15797,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Cosa è incluso nella quota ufficiale pubblicata?",
           "a": "300 €: Biglietto funivia A/R incluso nel prezzo, Percorso Gastronomico Speciale di San Silvestro, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Champagne per il brindisi di mezzanotte incluso; bevande a cena escluse."
+        },
+        {
+          "q": "Che cosa si mangia alla cena di Capodanno?",
+          "a": "Crostino di pane di segale con speck e rafano fresco · Salmerino marinato agli agrumi, barbabietola e panna acida all'erba cipollina · Casunziei ampezzani alla rapa rossa con burro fuso, semi di papavero e Grana · Guancia di manzo brasata al Lagrein con polenta morbida · Semifreddo al panettone con salsa allo zabaione · Cotechino e lenticchie di buon augurio. Menu a titolo di esempio: la proposta definitiva della cucina potrà variare nel numero e nel tipo di portate."
         }
       ],
       "alternativeSlugs": [
@@ -12474,26 +15854,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Qué incluye",
           "price": "300 €",
           "subtitle": "Jueves 31 de diciembre de 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Billete de teleférico ida y vuelta incluido en la tarifa"
+              "course": "Subida a la montaña",
+              "dish": "Telecabina de Faloria de ida y vuelta incluida en el precio: subida desde las 20:30, bajada al final de la velada"
             },
             {
-              "course": "Menú Especial de Gala de Nochevieja",
-              "dish": "Menú especial de Nochevieja servido en mesa reservada"
+              "course": "Cena",
+              "dish": "Menú especial de Nochevieja servido en la mesa"
             },
             {
-              "course": "Música en Vivo y DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Copa de Champán incluida para recibir el 2027 a medianoche"
+              "course": "Música",
+              "dish": "Música en directo de Lorenzo Zambianchi y DJ set hasta las 02:00"
+            },
+            {
+              "course": "Medianoche",
+              "dish": "Copa de champán para el brindis por 2027"
+            },
+            {
+              "course": "Reserva",
+              "dish": "Pago anticipado íntegro con tarjeta o transferencia bancaria. Plazas limitadas, confirmadas hasta agotar existencias. En caso de cancelación, el importe no será reembolsado."
             }
           ],
-          "beverages": "Copa de Champán de medianoche incluida; bebidas de la cena no incluidas.",
+          "beverages": "Champán para el brindis de medianoche incluido; bebidas durante la cena no incluidas.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Ficha Oficial de Menú, Programa y Champán de Medianoche"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Menú de muestra",
+          "price": "Incluido",
+          "subtitle": "Menú orientativo: la propuesta definitiva de la cocina podrá variar en el número y el tipo de platos.",
+          "courses": [
+            {
+              "course": "Bienvenida del chef",
+              "dish": "Crostino de pan de centeno con speck y rábano picante fresco"
+            },
+            {
+              "course": "Entrante",
+              "dish": "Salvelino marinado en cítricos, remolacha y crema agria con cebollino"
+            },
+            {
+              "course": "Primer plato",
+              "dish": "Casunziei ampezzani de remolacha con mantequilla avellanada, semillas de amapola y Grana"
+            },
+            {
+              "course": "Plato principal",
+              "dish": "Carrillera de ternera estofada al Lagrein con polenta cremosa"
+            },
+            {
+              "course": "Postre",
+              "dish": "Semifreddo de panettone con salsa de zabaione"
+            },
+            {
+              "course": "A medianoche",
+              "dish": "Cotechino con lentejas para atraer la buena suerte · Copa de champán para el brindis por 2027"
+            }
+          ],
+          "beverages": "Champán para el brindis de medianoche incluido; bebidas durante la cena no incluidas."
         }
       ],
       "conditionsHeading": "Condiciones de Reserva, Formas de Pago y Logística Alpina",
@@ -12517,6 +15938,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "¿Qué incluye exactamente la tarifa oficial publicada?",
           "a": "300 €: Billete de teleférico ida y vuelta incluido en la tarifa, Menú Especial de Gala de Nochevieja, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Copa de Champán de medianoche incluida; bebidas de la cena no incluidas."
+        },
+        {
+          "q": "¿Qué se sirve en la cena de Nochevieja?",
+          "a": "Crostino de pan de centeno con speck y rábano picante fresco · Salvelino marinado en cítricos, remolacha y crema agria con cebollino · Casunziei ampezzani de remolacha con mantequilla avellanada, semillas de amapola y Grana · Carrillera de ternera estofada al Lagrein con polenta cremosa · Semifreddo de panettone con salsa de zabaione · Cotechino con lentejas para atraer la buena suerte. Menú orientativo: la propuesta definitiva de la cocina podrá variar en el número y el tipo de platos."
         }
       ],
       "alternativeSlugs": [
@@ -12570,26 +15995,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Ce qui est inclus",
           "price": "300 €",
           "subtitle": "Jeudi 31 décembre 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Billet aller-retour en téléphérique inclus dans le tarif"
+              "course": "Montée en altitude",
+              "dish": "Aller-retour en télécabine du Faloria inclus dans le prix : montée dès 20:30, descente en fin de soirée"
             },
             {
-              "course": "Menu Spécial du Réveillon de la Saint-Sylvestre",
-              "dish": "Menu spécial du Nouvel An servi à votre table réservée"
+              "course": "Dîner",
+              "dish": "Menu spécial Saint-Sylvestre servi à table"
             },
             {
-              "course": "Musique Live & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Coupe de Champagne incluse pour le décompte de minuit"
+              "course": "Musique",
+              "dish": "Musique live de Lorenzo Zambianchi et DJ set jusqu'à 02:00"
+            },
+            {
+              "course": "Minuit",
+              "dish": "Flûte de champagne pour trinquer à 2027"
+            },
+            {
+              "course": "Réservation",
+              "dish": "Paiement intégral à l'avance par carte ou virement bancaire. Places limitées, confirmées dans l'ordre des réservations jusqu'à épuisement. En cas d'annulation, le montant n'est pas remboursé."
             }
           ],
-          "beverages": "Coupe de Champagne de minuit incluse ; boissons du dîner en supplément.",
+          "beverages": "Champagne pour le toast de minuit inclus ; boissons du dîner non comprises.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Carte Officielle du Réveillon, Programme & Champagne"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Menu à titre d'exemple",
+          "price": "Inclus",
+          "subtitle": "Menu proposé à titre d'exemple : la proposition définitive de la cuisine pourra varier dans le nombre et la nature des plats.",
+          "courses": [
+            {
+              "course": "Mise en bouche du chef",
+              "dish": "Crostino de pain de seigle au speck et raifort frais"
+            },
+            {
+              "course": "Entrée",
+              "dish": "Omble chevalier mariné aux agrumes, betterave et crème aigre à la ciboulette"
+            },
+            {
+              "course": "Premier plat",
+              "dish": "Casunziei ampezzani à la betterave, beurre noisette, graines de pavot et Grana"
+            },
+            {
+              "course": "Plat principal",
+              "dish": "Joue de bœuf braisée au Lagrein, polenta onctueuse"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Semifreddo au panettone et sauce zabaione"
+            },
+            {
+              "course": "À minuit",
+              "dish": "Cotechino et lentilles porte-bonheur · Flûte de champagne pour trinquer à 2027"
+            }
+          ],
+          "beverages": "Champagne pour le toast de minuit inclus ; boissons du dîner non comprises."
         }
       ],
       "conditionsHeading": "Conditions de Réservation, Règlement & Logistique Montagne",
@@ -12613,6 +16079,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Que comprend exactement le tarif officiel affiché ?",
           "a": "300 €: Billet aller-retour en téléphérique inclus dans le tarif, Menu Spécial du Réveillon de la Saint-Sylvestre, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Coupe de Champagne de minuit incluse ; boissons du dîner en supplément."
+        },
+        {
+          "q": "Que sert-on au dîner de la Saint-Sylvestre ?",
+          "a": "Crostino de pain de seigle au speck et raifort frais · Omble chevalier mariné aux agrumes, betterave et crème aigre à la ciboulette · Casunziei ampezzani à la betterave, beurre noisette, graines de pavot et Grana · Joue de bœuf braisée au Lagrein, polenta onctueuse · Semifreddo au panettone et sauce zabaione · Cotechino et lentilles porte-bonheur. Menu proposé à titre d'exemple : la proposition définitive de la cuisine pourra varier dans le nombre et la nature des plats."
         }
       ],
       "alternativeSlugs": [
@@ -12666,26 +16136,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Das ist inklusive",
           "price": "300 €",
           "subtitle": "Donnerstag, 31. Dezember 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Hin- und Rückfahrkarte der Bergbahn im Preis inbegriffen"
+              "course": "Auffahrt in die Berge",
+              "dish": "Berg- und Talfahrt mit der Faloria-Seilbahn im Preis inbegriffen: Auffahrt ab 20:30, Talfahrt zum Ende des Abends"
             },
             {
-              "course": "Exklusives Silvester-Spezialmenü",
-              "dish": "Spezielles Silvestermenü am reservierten Tisch serviert"
+              "course": "Dinner",
+              "dish": "Besonderes Silvestermenü am Tisch serviert"
             },
             {
-              "course": "Live-Musik & DJ-Programm",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Ein Glas Champagner zum Neujahrstoast inklusive"
+              "course": "Musik",
+              "dish": "Livemusik von Lorenzo Zambianchi und DJ-Set bis 02:00"
+            },
+            {
+              "course": "Mitternacht",
+              "dish": "Champagnerflöte zum Anstoßen auf 2027"
+            },
+            {
+              "course": "Reservierung",
+              "dish": "Vollständige Vorauszahlung per Karte oder Banküberweisung. Begrenzte Plätze, Bestätigung bis zur Ausbuchung. Bei Stornierung wird der Betrag nicht erstattet."
             }
           ],
-          "beverages": "Champagner zum Mitternachtstoast inklusive; Tischgetränke beim Dinner exklusive.",
+          "beverages": "Champagner zum Mitternachtstoast inklusive; Getränke zum Dinner nicht inbegriffen.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Offizielle Menükarte, Programm & Mitternachts-Champagner"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Beispielmenü",
+          "price": "Inklusive",
+          "subtitle": "Beispielmenü: Das endgültige Angebot der Küche kann in Anzahl und Art der Gänge abweichen.",
+          "courses": [
+            {
+              "course": "Gruß des Küchenchefs",
+              "dish": "Roggenbrot-Crostino mit Speck und frischem Meerrettich"
+            },
+            {
+              "course": "Vorspeise",
+              "dish": "Zitrus-marinierter Saibling, Rote Bete und Sauerrahm mit Schnittlauch"
+            },
+            {
+              "course": "Erster Gang",
+              "dish": "Casunziei nach Ampezzaner Art mit Roter Bete, brauner Butter, Mohn und Grana"
+            },
+            {
+              "course": "Hauptgang",
+              "dish": "Rinderbäckchen, in Lagrein geschmort, mit cremiger Polenta"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Panettone-Semifreddo mit Zabaione-Sauce"
+            },
+            {
+              "course": "Um Mitternacht",
+              "dish": "Cotechino und Linsen als Glücksbringer · Champagnerflöte zum Anstoßen auf 2027"
+            }
+          ],
+          "beverages": "Champagner zum Mitternachtstoast inklusive; Getränke zum Dinner nicht inbegriffen."
         }
       ],
       "conditionsHeading": "Buchungsregeln, Zahlungsarten & Berglogistik",
@@ -12709,6 +16220,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Welche Leistungen sind im offiziellen Paketpreis enthalten?",
           "a": "300 €: Hin- und Rückfahrkarte der Bergbahn im Preis inbegriffen, Exklusives Silvester-Spezialmenü, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Champagner zum Mitternachtstoast inklusive; Tischgetränke beim Dinner exklusive."
+        },
+        {
+          "q": "Was wird beim Silvesterdinner serviert?",
+          "a": "Roggenbrot-Crostino mit Speck und frischem Meerrettich · Zitrus-marinierter Saibling, Rote Bete und Sauerrahm mit Schnittlauch · Casunziei nach Ampezzaner Art mit Roter Bete, brauner Butter, Mohn und Grana · Rinderbäckchen, in Lagrein geschmort, mit cremiger Polenta · Panettone-Semifreddo mit Zabaione-Sauce · Cotechino und Linsen als Glücksbringer. Beispielmenü: Das endgültige Angebot der Küche kann in Anzahl und Art der Gänge abweichen."
         }
       ],
       "alternativeSlugs": [
@@ -12762,26 +16277,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · O que está incluído",
           "price": "300 €",
           "subtitle": "Quinta-feira, 31 de dezembro de 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Bilhete de teleférico ida e volta incluído no valor"
+              "course": "Subida à montanha",
+              "dish": "Teleférico do Faloria, ida e volta, incluído no preço: subida a partir das 20:30, descida no final da noite"
             },
             {
-              "course": "Menu Especial de Ceia de Réveillon",
-              "dish": "Menu especial de Ano Novo servido na sua mesa reservada"
+              "course": "Jantar",
+              "dish": "Menu especial de Passagem de Ano servido à mesa"
             },
             {
-              "course": "Música ao Vivo & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Taça de Champanhe incluída para a virada de 2027"
+              "course": "Música",
+              "dish": "Música ao vivo de Lorenzo Zambianchi e DJ set até às 02:00"
+            },
+            {
+              "course": "Meia-noite",
+              "dish": "Taça de champanhe para brindar a 2027"
+            },
+            {
+              "course": "Reserva",
+              "dish": "Pagamento antecipado integral por cartão ou transferência bancária. Lugares limitados, confirmados até esgotarem. Em caso de cancelamento, o valor não é reembolsado."
             }
           ],
-          "beverages": "Taça de Champanhe da meia-noite incluída; bebidas do jantar à parte.",
+          "beverages": "Champanhe para o brinde da meia-noite incluído; bebidas ao jantar não incluídas.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Card Oficial de Menu, Programação e Champanhe"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Menu de exemplo",
+          "price": "Incluído",
+          "subtitle": "Menu a título de exemplo: a proposta final da cozinha poderá variar no número e no tipo de pratos.",
+          "courses": [
+            {
+              "course": "Boas-vindas do chef",
+              "dish": "Crostino de pão de centeio com speck e raiz-forte fresca"
+            },
+            {
+              "course": "Entrada",
+              "dish": "Truta-alpina marinada em citrinos, beterraba e natas azedas com cebolinho"
+            },
+            {
+              "course": "Primeiro prato",
+              "dish": "Casunziei à moda de Ampezzo com beterraba, manteiga alourada, sementes de papoila e Grana"
+            },
+            {
+              "course": "Prato principal",
+              "dish": "Bochecha de vaca estufada em Lagrein com polenta cremosa"
+            },
+            {
+              "course": "Sobremesa",
+              "dish": "Semifreddo de panettone com molho de zabaione"
+            },
+            {
+              "course": "À meia-noite",
+              "dish": "Cotechino com lentilhas para dar sorte · Taça de champanhe para brindar a 2027"
+            }
+          ],
+          "beverages": "Champanhe para o brinde da meia-noite incluído; bebidas ao jantar não incluídas."
         }
       ],
       "conditionsHeading": "Regras de Reserva, Pagamento e Logística na Neve",
@@ -12805,6 +16361,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "O que está incluído no valor oficial publicado?",
           "a": "300 €: Bilhete de teleférico ida e volta incluído no valor, Menu Especial de Ceia de Réveillon, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Taça de Champanhe da meia-noite incluída; bebidas do jantar à parte."
+        },
+        {
+          "q": "O que se serve no jantar de Passagem de Ano?",
+          "a": "Crostino de pão de centeio com speck e raiz-forte fresca · Truta-alpina marinada em citrinos, beterraba e natas azedas com cebolinho · Casunziei à moda de Ampezzo com beterraba, manteiga alourada, sementes de papoila e Grana · Bochecha de vaca estufada em Lagrein com polenta cremosa · Semifreddo de panettone com molho de zabaione · Cotechino com lentilhas para dar sorte. Menu a título de exemplo: a proposta final da cozinha poderá variar no número e no tipo de pratos."
         }
       ],
       "alternativeSlugs": [
@@ -12858,26 +16418,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Wat is inbegrepen",
           "price": "300 €",
           "subtitle": "Donderdag 31 december 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Retourtickets kabelbaan inbegrepen"
+              "course": "Naar de bergtop",
+              "dish": "Retour met de Faloria-kabelbaan inbegrepen: omhoog vanaf 20:30, naar beneden aan het einde van de avond"
             },
             {
-              "course": "Dine & Dance · Galadiner, Live Muziek & Champagne",
-              "dish": "Dine & Dance · Galadiner, Live Muziek & Champagne"
+              "course": "Diner",
+              "dish": "Speciaal oudejaarsmenu aan tafel geserveerd"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief."
+              "course": "Muziek",
+              "dish": "Live muziek van Lorenzo Zambianchi en dj-set tot 02:00"
+            },
+            {
+              "course": "Middernacht",
+              "dish": "Glas champagne om op 2027 te proosten"
+            },
+            {
+              "course": "Reservering",
+              "dish": "Volledige vooruitbetaling per kaart of bankoverschrijving. Beperkt aantal plaatsen, bevestigd zolang er plek is. Bij annulering wordt het bedrag niet terugbetaald."
             }
           ],
-          "beverages": "Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief.",
+          "beverages": "Champagne voor de middernachttoast inbegrepen; dranken bij het diner niet inbegrepen.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Officiële Menukaart & Middernacht-Champagne"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Voorbeeldmenu",
+          "price": "Inbegrepen",
+          "subtitle": "Voorbeeldmenu: het definitieve aanbod van de keuken kan qua aantal en soort gangen afwijken.",
+          "courses": [
+            {
+              "course": "Groet van de chef",
+              "dish": "Crostino van roggebrood met speck en verse mierikswortel"
+            },
+            {
+              "course": "Voorgerecht",
+              "dish": "Met citrus gemarineerde zalmforel, rode biet en zure room met bieslook"
+            },
+            {
+              "course": "Eerste gang",
+              "dish": "Casunziei op Ampezzaanse wijze met rode biet, bruine boter, maanzaad en Grana"
+            },
+            {
+              "course": "Hoofdgerecht",
+              "dish": "Runderwang gestoofd in Lagrein met zachte polenta"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Panettone-semifreddo met zabaionesaus"
+            },
+            {
+              "course": "Om middernacht",
+              "dish": "Cotechino en linzen voor geluk · Glas champagne om op 2027 te proosten"
+            }
+          ],
+          "beverages": "Champagne voor de middernachttoast inbegrepen; dranken bij het diner niet inbegrepen."
         }
       ],
       "conditionsHeading": "Boekingsvoorwaarden, Betaling & Berglogistiek",
@@ -12901,6 +16502,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Wat is inbegrepen in het officiële tarief?",
           "a": "300 €: Retourtickets kabelbaan inbegrepen, Dine & Dance · Galadiner, Live Muziek & Champagne, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Champagne voor middernachttoost inbegrepen; dranken tijdens het diner exclusief."
+        },
+        {
+          "q": "Wat wordt er geserveerd tijdens het oudejaarsdiner?",
+          "a": "Crostino van roggebrood met speck en verse mierikswortel · Met citrus gemarineerde zalmforel, rode biet en zure room met bieslook · Casunziei op Ampezzaanse wijze met rode biet, bruine boter, maanzaad en Grana · Runderwang gestoofd in Lagrein met zachte polenta · Panettone-semifreddo met zabaionesaus · Cotechino en linzen voor geluk. Voorbeeldmenu: het definitieve aanbod van de keuken kan qua aantal en soort gangen afwijken."
         }
       ],
       "alternativeSlugs": [
@@ -12954,26 +16559,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Что включено",
           "price": "300 €",
           "subtitle": "Четверг, 31 декабря 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Билет на канатную дорогу туда-обратно включен"
+              "course": "Подъём в горы",
+              "dish": "Подъём и спуск на канатной дороге Фалория входят в стоимость: подъём с 20:30, спуск по окончании вечера"
             },
             {
-              "course": "Dine & Dance · Праздничный ужин, живая музыка и шампанское",
-              "dish": "Dine & Dance · Праздничный ужин, живая музыка и шампанское"
+              "course": "Ужин",
+              "dish": "Праздничное новогоднее меню с подачей за столом"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно."
+              "course": "Музыка",
+              "dish": "Живая музыка Lorenzo Zambianchi и DJ-сет до 02:00"
+            },
+            {
+              "course": "Полночь",
+              "dish": "Бокал шампанского, чтобы встретить 2027 год"
+            },
+            {
+              "course": "Бронирование",
+              "dish": "Полная предоплата картой или банковским переводом. Количество мест ограничено, бронь подтверждается до заполнения зала. При отмене сумма не возвращается."
             }
           ],
-          "beverages": "Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно.",
+          "beverages": "Шампанское для полуночного тоста включено; напитки к ужину не включены.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Официальная карта меню и шампанское в полночь"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Примерное меню",
+          "price": "Включено",
+          "subtitle": "Примерное меню: окончательное предложение кухни может отличаться по количеству и составу блюд.",
+          "courses": [
+            {
+              "course": "Приветствие от шефа",
+              "dish": "Кростино из ржаного хлеба со шпеком и свежим хреном"
+            },
+            {
+              "course": "Закуска",
+              "dish": "Голец, маринованный в цитрусовых, со свёклой и сметаной с шнитт-луком"
+            },
+            {
+              "course": "Первое горячее блюдо",
+              "dish": "Казунцьеи по-ампеццански со свёклой, топлёным маслом, маком и Grana"
+            },
+            {
+              "course": "Основное блюдо",
+              "dish": "Говяжья щёчка, томлёная в Lagrein, с нежной полентой"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Семифреддо с панеттоне и соусом сабайон"
+            },
+            {
+              "course": "В полночь",
+              "dish": "Котекино с чечевицей на удачу · Бокал шампанского, чтобы встретить 2027 год"
+            }
+          ],
+          "beverages": "Шампанское для полуночного тоста включено; напитки к ужину не включены."
         }
       ],
       "conditionsHeading": "Условия бронирования, оплаты и логистика",
@@ -12997,6 +16643,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Что входит в официальную стоимость?",
           "a": "300 €: Билет на канатную дорогу туда-обратно включен, Dine & Dance · Праздничный ужин, живая музыка и шампанское, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Бокал шампанского в полночь включен; напитки за ужином оплачиваются отдельно."
+        },
+        {
+          "q": "Что подают на новогоднем ужине?",
+          "a": "Кростино из ржаного хлеба со шпеком и свежим хреном · Голец, маринованный в цитрусовых, со свёклой и сметаной с шнитт-луком · Казунцьеи по-ампеццански со свёклой, топлёным маслом, маком и Grana · Говяжья щёчка, томлёная в Lagrein, с нежной полентой · Семифреддо с панеттоне и соусом сабайон · Котекино с чечевицей на удачу. Примерное меню: окончательное предложение кухни может отличаться по количеству и составу блюд."
         }
       ],
       "alternativeSlugs": [
@@ -13050,26 +16700,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Dahil olanlar",
           "price": "300 €",
           "subtitle": "31 Aralık 2026 Perşembe · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Gidiş-dönüş teleferik bileti fiyata dahildir"
+              "course": "Zirveye çıkış",
+              "dish": "Faloria teleferiğinin gidiş dönüş bileti fiyata dahildir: yukarı çıkış 20:30'dan itibaren, iniş gecenin sonunda"
             },
             {
-              "course": "Dine & Dance · Özel Yılbaşı Menüsü, Canlı Müzik ve Şampanya",
-              "dish": "Dine & Dance · Özel Yılbaşı Menüsü, Canlı Müzik ve Şampanya"
+              "course": "Akşam yemeği",
+              "dish": "Masada servis edilen özel Yılbaşı menüsü"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir."
+              "course": "Müzik",
+              "dish": "Lorenzo Zambianchi'den canlı müzik ve 02:00'ye kadar DJ seti"
+            },
+            {
+              "course": "Gece yarısı",
+              "dish": "2027'ye kadeh kaldırmak için bir flüt şampanya"
+            },
+            {
+              "course": "Rezervasyon",
+              "dish": "Ücretin tamamı kart veya banka havalesiyle peşin ödenir. Kontenjan sınırlıdır, yerler dolana kadar onaylanır. İptal halinde ücret iade edilmez."
             }
           ],
-          "beverages": "Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir.",
+          "beverages": "Gece yarısı kadehi için şampanya dahildir; akşam yemeğindeki içecekler dahil değildir.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Resmi Menü Kartı ve Gece Yarısı Şampanyası"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Örnek menü",
+          "price": "Dahil",
+          "subtitle": "Örnek menüdür: mutfağın nihai önerisi, servis edilen yemeklerin sayısı ve türü bakımından değişiklik gösterebilir.",
+          "courses": [
+            {
+              "course": "Şefin karşılama ikramı",
+              "dish": "Çavdar ekmeği crostino üzerinde speck ve taze yaban turpu"
+            },
+            {
+              "course": "Başlangıç",
+              "dish": "Narenciyeyle marine edilmiş alabalık, pancar ve frenk soğanlı ekşi krema"
+            },
+            {
+              "course": "İlk yemek",
+              "dish": "Ampezzo usulü pancarlı casunziei, kızarmış tereyağı, haşhaş tohumu ve Grana"
+            },
+            {
+              "course": "Ana yemek",
+              "dish": "Lagrein şarabında pişmiş dana yanak, yumuşak polenta ile"
+            },
+            {
+              "course": "Tatlı",
+              "dish": "Panettone semifreddo, zabaione sosuyla"
+            },
+            {
+              "course": "Gece yarısı",
+              "dish": "Uğur getirsin diye cotechino ve mercimek · 2027'ye kadeh kaldırmak için bir flüt şampanya"
+            }
+          ],
+          "beverages": "Gece yarısı kadehi için şampanya dahildir; akşam yemeğindeki içecekler dahil değildir."
         }
       ],
       "conditionsHeading": "Rezervasyon, Ödeme ve Dağ Ulaşım Kuralları",
@@ -13093,6 +16784,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Resmi fiyata neler dahildir?",
           "a": "300 €: Gidiş-dönüş teleferik bileti fiyata dahildir, Dine & Dance · Özel Yılbaşı Menüsü, Canlı Müzik ve Şampanya, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Gece yarısı şampanya ikramı dahildir; yemek sırasındaki içecekler hariçtir."
+        },
+        {
+          "q": "Yılbaşı akşam yemeğinde neler servis edilir?",
+          "a": "Çavdar ekmeği crostino üzerinde speck ve taze yaban turpu · Narenciyeyle marine edilmiş alabalık, pancar ve frenk soğanlı ekşi krema · Ampezzo usulü pancarlı casunziei, kızarmış tereyağı, haşhaş tohumu ve Grana · Lagrein şarabında pişmiş dana yanak, yumuşak polenta ile · Panettone semifreddo, zabaione sosuyla · Uğur getirsin diye cotechino ve mercimek. Örnek menüdür: mutfağın nihai önerisi, servis edilen yemeklerin sayısı ve türü bakımından değişiklik gösterebilir."
         }
       ],
       "alternativeSlugs": [
@@ -13146,26 +16841,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · 包含内容",
           "price": "300 €",
           "subtitle": "2026年12月31日 星期四 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "票价已含往返缆车票"
+              "course": "上山方式",
+              "dish": "法洛里亚（Faloria）缆车往返票已含在价格内：20:30起上山，活动结束后下山"
             },
             {
-              "course": "Dine & Dance · 跨年限定晚宴、现场演出与午夜香槟",
-              "dish": "Dine & Dance · 跨年限定晚宴、现场演出与午夜香槟"
+              "course": "晚宴",
+              "dish": "新年特别菜单，餐桌服务"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + 含午夜祝酒香槟；晚宴期间酒水饮品不含在内。"
+              "course": "音乐",
+              "dish": "Lorenzo Zambianchi现场演出及DJ打碟，持续至02:00"
+            },
+            {
+              "course": "午夜",
+              "dish": "一杯香槟，共迎2027年"
+            },
+            {
+              "course": "预订",
+              "dish": "须通过银行卡或银行转账全额预付。名额有限，订满即止。取消预订恕不退款。"
             }
           ],
-          "beverages": "含午夜祝酒香槟；晚宴期间酒水饮品不含在内。",
+          "beverages": "含午夜庆典香槟敬酒；晚餐期间的饮品不包含在内。",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · 官方晚宴菜单卡与午夜香槟礼遇"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "示范菜单",
+          "price": "已包含",
+          "subtitle": "示范菜单：厨房的最终菜单在道数与菜式上或有调整。",
+          "courses": [
+            {
+              "course": "主厨迎宾小点",
+              "dish": "黑麦面包crostino配烟熏火腿（speck）与新鲜辣根"
+            },
+            {
+              "course": "前菜",
+              "dish": "柑橘腌渍红点鲑，甜菜根与香葱酸奶油"
+            },
+            {
+              "course": "意式首道",
+              "dish": "安佩佐风味casunziei，甜菜根馅，配焦化黄油、罂粟籽与Grana奶酪"
+            },
+            {
+              "course": "主菜",
+              "dish": "拉格莱因（Lagrein）红酒炖牛脸颊，配绵滑polenta"
+            },
+            {
+              "course": "甜点",
+              "dish": "潘妮托尼（panettone）半冷冻甜点，配萨芭雍（zabaione）酱"
+            },
+            {
+              "course": "午夜时分",
+              "dish": "Cotechino配扁豆，寓意好运 · 一杯香槟，共迎2027年"
+            }
+          ],
+          "beverages": "含午夜庆典香槟敬酒；晚餐期间的饮品不包含在内。"
         }
       ],
       "conditionsHeading": "预订规则、付款方式与高山交通说明",
@@ -13189,6 +16925,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "官方公布价格包含哪些项目？",
           "a": "300 €: 票价已含往返缆车票, Dine & Dance · 跨年限定晚宴、现场演出与午夜香槟, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. 含午夜祝酒香槟；晚宴期间酒水饮品不含在内。"
+        },
+        {
+          "q": "新年前夜晚宴会供应哪些菜品？",
+          "a": "黑麦面包crostino配烟熏火腿（speck）与新鲜辣根 · 柑橘腌渍红点鲑，甜菜根与香葱酸奶油 · 安佩佐风味casunziei，甜菜根馅，配焦化黄油、罂粟籽与Grana奶酪 · 拉格莱因（Lagrein）红酒炖牛脸颊，配绵滑polenta · 潘妮托尼（panettone）半冷冻甜点，配萨芭雍（zabaione）酱 · Cotechino配扁豆，寓意好运. 示范菜单：厨房的最终菜单在道数与菜式上或有调整。"
         }
       ],
       "alternativeSlugs": [
@@ -13242,26 +16982,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · ما يشمله السعر",
           "price": "300 €",
           "subtitle": "الخميس 31 ديسمبر 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "تشمل تذكرة التلفريك ذهاباً وإياباً"
+              "course": "الصعود إلى الجبل",
+              "dish": "تذكرة التلفريك إلى فالوريا ذهاباً وإياباً مشمولة في السعر: الصعود من الساعة 20:30 والنزول في نهاية السهرة"
             },
             {
-              "course": "Dine & Dance · عشاء غالا وعرض حي وشامبانيا منتصف الليل",
-              "dish": "Dine & Dance · عشاء غالا وعرض حي وشامبانيا منتصف الليل"
+              "course": "العشاء",
+              "dish": "قائمة رأس السنة الخاصة تُقدَّم على الطاولة"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة."
+              "course": "الموسيقى",
+              "dish": "موسيقى حيّة مع Lorenzo Zambianchi وعرض DJ حتى الساعة 02:00"
+            },
+            {
+              "course": "منتصف الليل",
+              "dish": "كأس شمبانيا لنخب عام 2027"
+            },
+            {
+              "course": "الحجز",
+              "dish": "الدفع المسبق كاملاً بالبطاقة أو بالتحويل المصرفي. المقاعد محدودة ويُؤكَّد الحجز إلى حين نفادها. في حال الإلغاء لا يُسترد المبلغ."
             }
           ],
-          "beverages": "تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة.",
+          "beverages": "يشمل السعر الشمبانيا لنخب منتصف الليل؛ أما المشروبات أثناء العشاء فغير مشمولة.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · بطاقة القائمة الرسمية وشامبانيا منتصف الليل"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "قائمة طعام نموذجية",
+          "price": "مشمول",
+          "subtitle": "قائمة نموذجية: قد يختلف العرض النهائي للمطبخ في عدد الأطباق ونوعها.",
+          "courses": [
+            {
+              "course": "ترحيب الشيف",
+              "dish": "كروستيني بخبز الجاودار مع لحم السبيك والفجل الحار الطازج"
+            },
+            {
+              "course": "مقبلات",
+              "dish": "سمك الشار المتبَّل بالحمضيات مع الشمندر وقشدة حامضة بالثوم المعمَّر"
+            },
+            {
+              "course": "الطبق الأول",
+              "dish": "كازونتسيي على طريقة أمبيتسو بالشمندر والزبدة المحمَّرة وبذور الخشخاش وجبن Grana"
+            },
+            {
+              "course": "الطبق الرئيسي",
+              "dish": "خدّ البقر المطهو ببطء في نبيذ Lagrein مع بولينتا ناعمة"
+            },
+            {
+              "course": "الحلوى",
+              "dish": "سيميفريدو البانيتوني مع صلصة الزابايوني"
+            },
+            {
+              "course": "عند منتصف الليل",
+              "dish": "كوتيكينو وعدس لجلب الحظ السعيد · كأس شمبانيا لنخب عام 2027"
+            }
+          ],
+          "beverages": "يشمل السعر الشمبانيا لنخب منتصف الليل؛ أما المشروبات أثناء العشاء فغير مشمولة."
         }
       ],
       "conditionsHeading": "شروط الحجز وخيارات الدفع والوصول الجبلي",
@@ -13285,6 +17066,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "ما الذي يتضمنه السعر الرسمي المعلن؟",
           "a": "300 €: تشمل تذكرة التلفريك ذهاباً وإياباً, Dine & Dance · عشاء غالا وعرض حي وشامبانيا منتصف الليل, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. تشمل كأس شامبانيا لمنتصف الليل؛ مشروبات العشاء غير مشمولة."
+        },
+        {
+          "q": "ماذا يُقدَّم في عشاء ليلة رأس السنة؟",
+          "a": "كروستيني بخبز الجاودار مع لحم السبيك والفجل الحار الطازج · سمك الشار المتبَّل بالحمضيات مع الشمندر وقشدة حامضة بالثوم المعمَّر · كازونتسيي على طريقة أمبيتسو بالشمندر والزبدة المحمَّرة وبذور الخشخاش وجبن Grana · خدّ البقر المطهو ببطء في نبيذ Lagrein مع بولينتا ناعمة · سيميفريدو البانيتوني مع صلصة الزابايوني · كوتيكينو وعدس لجلب الحظ السعيد. قائمة نموذجية: قد يختلف العرض النهائي للمطبخ في عدد الأطباق ونوعها."
         }
       ],
       "alternativeSlugs": [
@@ -13338,26 +17123,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Какво е включено",
           "price": "300 €",
           "subtitle": "Четвъртък, 31 декември 2026 г. · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Двупосочен билет за лифт, включен в цената"
+              "course": "Изкачване в планината",
+              "dish": "Лифтът до Faloria в двете посоки е включен в цената: изкачване от 20:30, слизане в края на вечерта"
             },
             {
-              "course": "Dine & Dance · Празнична вечеря, музика на живо и шампанско",
-              "dish": "Dine & Dance · Празнична вечеря, музика на живо и шампанско"
+              "course": "Вечеря",
+              "dish": "Специално новогодишно меню, сервирано на масата"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени."
+              "course": "Музика",
+              "dish": "Музика на живо от Lorenzo Zambianchi и DJ сет до 02:00"
+            },
+            {
+              "course": "Полунощ",
+              "dish": "Чаша шампанско за наздравица за 2027 г."
+            },
+            {
+              "course": "Резервация",
+              "dish": "Пълно предплащане с карта или банков превод. Местата са ограничени и се потвърждават до изчерпването им. При отказ сумата не се възстановява."
             }
           ],
-          "beverages": "Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени.",
+          "beverages": "Шампанското за наздравицата в полунощ е включено; напитките по време на вечерята не са включени.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Официална карта с меню и полунощно шампанско"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Примерно меню",
+          "price": "Включено",
+          "subtitle": "Примерно меню: окончателното предложение на кухнята може да се различава по брой и вид на ястията.",
+          "courses": [
+            {
+              "course": "Поздрав от главния готвач",
+              "dish": "Крустино от ръжен хляб със спек и пресен хрян"
+            },
+            {
+              "course": "Предястие",
+              "dish": "Пъстърва, маринована в цитруси, цвекло и кисела сметана с лук"
+            },
+            {
+              "course": "Първо ястие",
+              "dish": "Казунцьеи по ампецански с цвекло, препечено масло, мак и Grana"
+            },
+            {
+              "course": "Основно ястие",
+              "dish": "Телешка буза, задушена в Lagrein, с кадифена полента"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Семифредо от панетоне със сос дзабайоне"
+            },
+            {
+              "course": "В полунощ",
+              "dish": "Котекино и леща за късмет · Чаша шампанско за наздравица за 2027 г."
+            }
+          ],
+          "beverages": "Шампанското за наздравицата в полунощ е включено; напитките по време на вечерята не са включени."
         }
       ],
       "conditionsHeading": "Условия за резервация, плащане и транспорт",
@@ -13381,6 +17207,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Какво включва официалната публикувана цена?",
           "a": "300 €: Двупосочен билет за лифт, включен в цената, Dine & Dance · Празнична вечеря, музика на живо и шампанско, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Включено шампанско за новогодишната наздравица; напитките по време на вечерята не са включени."
+        },
+        {
+          "q": "Какво се сервира на новогодишната вечеря?",
+          "a": "Крустино от ръжен хляб със спек и пресен хрян · Пъстърва, маринована в цитруси, цвекло и кисела сметана с лук · Казунцьеи по ампецански с цвекло, препечено масло, мак и Grana · Телешка буза, задушена в Lagrein, с кадифена полента · Семифредо от панетоне със сос дзабайоне · Котекино и леща за късмет. Примерно меню: окончателното предложение на кухнята може да се различава по брой и вид на ястията."
         }
       ],
       "alternativeSlugs": [
@@ -13434,26 +17264,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Što je uključeno",
           "price": "300 €",
           "subtitle": "Četvrtak, 31. prosinca 2026. · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Povratna karta za žičaru uključena u cijenu"
+              "course": "Uspon na planinu",
+              "dish": "Žičara Faloria za uspon i spuštanje uključena je u cijenu: uspon od 20:30, spuštanje na kraju večeri"
             },
             {
-              "course": "Dine & Dance · Svečana večera, glazba uživo i šampanjac",
-              "dish": "Dine & Dance · Svečana večera, glazba uživo i šampanjac"
+              "course": "Večera",
+              "dish": "Posebni novogodišnji meni poslužen za stolom"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Ponoćni šampanjac uključen; pića uz večeru nisu uključena."
+              "course": "Glazba",
+              "dish": "Glazba uživo Lorenza Zambianchija i DJ set do 02:00"
+            },
+            {
+              "course": "Ponoć",
+              "dish": "Čaša šampanjca za zdravicu u 2027."
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Potpuno plaćanje unaprijed karticom ili bankovnim prijenosom. Broj mjesta je ograničen, potvrđuju se do popunjenja. U slučaju otkazivanja iznos se ne vraća."
             }
           ],
-          "beverages": "Ponoćni šampanjac uključen; pića uz večeru nisu uključena.",
+          "beverages": "Šampanjac za ponoćnu zdravicu uključen; pića uz večeru nisu uključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Službena karta jelovnika i ponoćni šampanjac"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Primjer jelovnika",
+          "price": "Uključeno",
+          "subtitle": "Primjer jelovnika: konačna ponuda kuhinje može se razlikovati u broju i vrsti slijedova.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Crostino od raženog kruha sa spekom i svježim hrenom"
+            },
+            {
+              "course": "Predjelo",
+              "dish": "Pastrva marinirana u citrusima, cikla i kiselo vrhnje s vlascem"
+            },
+            {
+              "course": "Prvo jelo",
+              "dish": "Casunziei po ampeckom receptu s ciklom, prepečenim maslacem, makom i Granom"
+            },
+            {
+              "course": "Glavno jelo",
+              "dish": "Goveđi obraz pirjan u Lagreinu s mekom polentom"
+            },
+            {
+              "course": "Desert",
+              "dish": "Semifreddo od panettonea sa zabaglione umakom"
+            },
+            {
+              "course": "U ponoć",
+              "dish": "Cotechino i leća za sreću · Čaša šampanjca za zdravicu u 2027."
+            }
+          ],
+          "beverages": "Šampanjac za ponoćnu zdravicu uključen; pića uz večeru nisu uključena."
         }
       ],
       "conditionsHeading": "Uvjeti rezervacije, plaćanja i planinska logistika",
@@ -13477,6 +17348,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Što je uključeno u službenu cijenu?",
           "a": "300 €: Povratna karta za žičaru uključena u cijenu, Dine & Dance · Svečana večera, glazba uživo i šampanjac, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Ponoćni šampanjac uključen; pića uz večeru nisu uključena."
+        },
+        {
+          "q": "Što se poslužuje na novogodišnjoj večeri?",
+          "a": "Crostino od raženog kruha sa spekom i svježim hrenom · Pastrva marinirana u citrusima, cikla i kiselo vrhnje s vlascem · Casunziei po ampeckom receptu s ciklom, prepečenim maslacem, makom i Granom · Goveđi obraz pirjan u Lagreinu s mekom polentom · Semifreddo od panettonea sa zabaglione umakom · Cotechino i leća za sreću. Primjer jelovnika: konačna ponuda kuhinje može se razlikovati u broju i vrsti slijedova."
         }
       ],
       "alternativeSlugs": [
@@ -13530,26 +17405,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Co je v ceně",
           "price": "300 €",
           "subtitle": "Čtvrtek 31. prosince 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Zpáteční jízdenka lanovkou v ceně"
+              "course": "Výjezd na horu",
+              "dish": "Zpáteční jízdenka na lanovku Faloria je v ceně: nahoru od 20:30, dolů na konci večera"
             },
             {
-              "course": "Dine & Dance · Silvestrovská večeře, živá hudba a šampaňské",
-              "dish": "Dine & Dance · Silvestrovská večeře, živá hudba a šampaňské"
+              "course": "Večeře",
+              "dish": "Speciální silvestrovské menu servírované u stolu"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty."
+              "course": "Hudba",
+              "dish": "Živá hudba: Lorenzo Zambianchi a DJ set do 02:00"
+            },
+            {
+              "course": "Půlnoc",
+              "dish": "Sklenka šampaňského na přípitek na rok 2027"
+            },
+            {
+              "course": "Rezervace",
+              "dish": "Plná platba předem kartou nebo bankovním převodem. Počet míst je omezený a potvrzujeme je do vyprodání. Zrušená rezervace se nevrací."
             }
           ],
-          "beverages": "Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty.",
+          "beverages": "Šampaňské k půlnočnímu přípitku je v ceně; nápoje k večeři nejsou zahrnuty.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Oficiální karta menu a půlnoční šampaňské"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Ukázkové menu",
+          "price": "V ceně",
+          "subtitle": "Ukázkové menu: konečná nabídka kuchyně se může lišit počtem i druhem chodů.",
+          "courses": [
+            {
+              "course": "Přivítání od šéfkuchaře",
+              "dish": "Žitný krutón se slaninou speck a čerstvým křenem"
+            },
+            {
+              "course": "Předkrm",
+              "dish": "Siven marinovaný v citrusech, červená řepa a zakysaná smetana s pažitkou"
+            },
+            {
+              "course": "První chod",
+              "dish": "Casunziei po ampezzansku s červenou řepou, osmaženým máslem, mákem a Grana"
+            },
+            {
+              "course": "Hlavní chod",
+              "dish": "Hovězí líčka dušená v Lagrein s jemnou polentou"
+            },
+            {
+              "course": "Dezert",
+              "dish": "Semifreddo z panettone s omáčkou zabaione"
+            },
+            {
+              "course": "O půlnoci",
+              "dish": "Cotechino a čočka pro štěstí · Sklenka šampaňského na přípitek na rok 2027"
+            }
+          ],
+          "beverages": "Šampaňské k půlnočnímu přípitku je v ceně; nápoje k večeři nejsou zahrnuty."
         }
       ],
       "conditionsHeading": "Podmínky rezervace, platby a horská doprava",
@@ -13573,6 +17489,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Co vše zahrnuje uvedená oficiální cena?",
           "a": "300 €: Zpáteční jízdenka lanovkou v ceně, Dine & Dance · Silvestrovská večeře, živá hudba a šampaňské, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Půlnoční přípitek šampaňským v ceně; nápoje k večeři nejsou zahrnuty."
+        },
+        {
+          "q": "Co se podává na silvestrovské večeři?",
+          "a": "Žitný krutón se slaninou speck a čerstvým křenem · Siven marinovaný v citrusech, červená řepa a zakysaná smetana s pažitkou · Casunziei po ampezzansku s červenou řepou, osmaženým máslem, mákem a Grana · Hovězí líčka dušená v Lagrein s jemnou polentou · Semifreddo z panettone s omáčkou zabaione · Cotechino a čočka pro štěstí. Ukázkové menu: konečná nabídka kuchyně se může lišit počtem i druhem chodů."
         }
       ],
       "alternativeSlugs": [
@@ -13626,26 +17546,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Hvad er inkluderet",
           "price": "300 €",
           "subtitle": "Torsdag den 31. december 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Returbillet til svævebane inkluderet i prisen"
+              "course": "Op i bjergene",
+              "dish": "Returbillet med Faloria-kabinebanen er inkluderet: op fra 20:30, ned ved aftenens afslutning"
             },
             {
-              "course": "Dine & Dance · Nytårsmiddag, livemusik & champagne",
-              "dish": "Dine & Dance · Nytårsmiddag, livemusik & champagne"
+              "course": "Middag",
+              "dish": "Særligt nytårsmenu serveret ved bordet"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Midnatschampagne inkluderet; drikkevarer under middagen eksklusive."
+              "course": "Musik",
+              "dish": "Livemusik med Lorenzo Zambianchi og DJ-set til 02:00"
+            },
+            {
+              "course": "Midnat",
+              "dish": "Et glas champagne til skålen for 2027"
+            },
+            {
+              "course": "Booking",
+              "dish": "Fuld forudbetaling med kort eller bankoverførsel. Pladserne er begrænsede og bekræftes, indtil der er udsolgt. Ved afbestilling refunderes beløbet ikke."
             }
           ],
-          "beverages": "Midnatschampagne inkluderet; drikkevarer under middagen eksklusive.",
+          "beverages": "Champagne til midnatsskålen er inkluderet; drikkevarer til middagen er ikke inkluderet.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Officielt menukort & midnatschampagne"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Eksempelmenu",
+          "price": "Inkluderet",
+          "subtitle": "Eksempelmenu: køkkenets endelige menu kan afvige i antal og type af retter.",
+          "courses": [
+            {
+              "course": "Kokkens velkomst",
+              "dish": "Rugbrødscrostino med speck og friskrevet peberrod"
+            },
+            {
+              "course": "Forret",
+              "dish": "Fjeldørred marineret i citrus, rødbede og cremefraiche med purløg"
+            },
+            {
+              "course": "Mellemret",
+              "dish": "Casunziei fra Ampezzo med rødbede, brunet smør, valmuefrø og Grana"
+            },
+            {
+              "course": "Hovedret",
+              "dish": "Oksekæber braiseret i Lagrein med blød polenta"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Panettone-semifreddo med zabaionesauce"
+            },
+            {
+              "course": "Ved midnat",
+              "dish": "Cotechino og linser for held · Et glas champagne til skålen for 2027"
+            }
+          ],
+          "beverages": "Champagne til midnatsskålen er inkluderet; drikkevarer til middagen er ikke inkluderet."
         }
       ],
       "conditionsHeading": "Bookingvilkår, betaling & bjerglogistik",
@@ -13669,6 +17630,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Hvad er inkluderet i den officielle pris?",
           "a": "300 €: Returbillet til svævebane inkluderet i prisen, Dine & Dance · Nytårsmiddag, livemusik & champagne, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Midnatschampagne inkluderet; drikkevarer under middagen eksklusive."
+        },
+        {
+          "q": "Hvad serveres der til nytårsmiddagen?",
+          "a": "Rugbrødscrostino med speck og friskrevet peberrod · Fjeldørred marineret i citrus, rødbede og cremefraiche med purløg · Casunziei fra Ampezzo med rødbede, brunet smør, valmuefrø og Grana · Oksekæber braiseret i Lagrein med blød polenta · Panettone-semifreddo med zabaionesauce · Cotechino og linser for held. Eksempelmenu: køkkenets endelige menu kan afvige i antal og type af retter."
         }
       ],
       "alternativeSlugs": [
@@ -13722,26 +17687,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Mis sisaldub",
           "price": "300 €",
           "subtitle": "Neljapäev, 31. detsember 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Edasi-tagasi köisraudtee pilet hinna sees"
+              "course": "Teekond mäele",
+              "dish": "Faloria gondlilifti edasi-tagasi pilet sisaldub hinnas: üles alates 20:30, alla õhtu lõpus"
             },
             {
-              "course": "Dine & Dance · Pidulik õhtusöök, elav muusika ja šampanja",
-              "dish": "Dine & Dance · Pidulik õhtusöök, elav muusika ja šampanja"
+              "course": "Õhtusöök",
+              "dish": "Erilise vana-aasta menüü serveeritakse lauas"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas."
+              "course": "Muusika",
+              "dish": "Elav muusika: Lorenzo Zambianchi ja DJ-set kuni 02:00"
+            },
+            {
+              "course": "Kesköö",
+              "dish": "Klaas šampanjat 2027. aasta tervitamiseks"
+            },
+            {
+              "course": "Broneerimine",
+              "dish": "Täielik ettemaks kaardi või pangaülekandega. Kohti on piiratud arv ja neid kinnitatakse kuni välja müümiseni. Tühistamise korral summat ei tagastata."
             }
           ],
-          "beverages": "Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas.",
+          "beverages": "Keskööks mõeldud šampanja sisaldub hinnas; õhtusöögi joogid ei sisaldu.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Ametlik menüükaart ja südaöine šampanja"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Näidismenüü",
+          "price": "Sisaldub",
+          "subtitle": "Näidismenüü: köögi lõplik pakkumine võib roogade arvult ja liigilt erineda.",
+          "courses": [
+            {
+              "course": "Peakoka tervitus",
+              "dish": "Rukkileiva crostino speck'i ja värske mädarõigaga"
+            },
+            {
+              "course": "Eelroog",
+              "dish": "Tsitrusemarinaadis paalia, peet ja murulauguga hapukoor"
+            },
+            {
+              "course": "Esimene käik",
+              "dish": "Ampezzo casunziei punapeedi, pruunistatud või, moonipõhkude ja Granaga"
+            },
+            {
+              "course": "Põhiroog",
+              "dish": "Lagrein'is hautatud veiseposk pehme polentaga"
+            },
+            {
+              "course": "Magustoit",
+              "dish": "Panettone semifreddo zabaione kastmega"
+            },
+            {
+              "course": "Keskööl",
+              "dish": "Cotechino ja läätsed õnne toomiseks · Klaas šampanjat 2027. aasta tervitamiseks"
+            }
+          ],
+          "beverages": "Keskööks mõeldud šampanja sisaldub hinnas; õhtusöögi joogid ei sisaldu."
         }
       ],
       "conditionsHeading": "Broneerimis-, makse- ja transporditingimused",
@@ -13765,6 +17771,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Mis sisaldub ametlikus hinnas?",
           "a": "300 €: Edasi-tagasi köisraudtee pilet hinna sees, Dine & Dance · Pidulik õhtusöök, elav muusika ja šampanja, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Südaöine šampanja hinna sees; õhtusöögi joogid ei sisaldu hinnas."
+        },
+        {
+          "q": "Mida pakutakse vana-aasta õhtusöögil?",
+          "a": "Rukkileiva crostino speck'i ja värske mädarõigaga · Tsitrusemarinaadis paalia, peet ja murulauguga hapukoor · Ampezzo casunziei punapeedi, pruunistatud või, moonipõhkude ja Granaga · Lagrein'is hautatud veiseposk pehme polentaga · Panettone semifreddo zabaione kastmega · Cotechino ja läätsed õnne toomiseks. Näidismenüü: köögi lõplik pakkumine võib roogade arvult ja liigilt erineda."
         }
       ],
       "alternativeSlugs": [
@@ -13818,26 +17828,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Mitä hintaan sisältyy",
           "price": "300 €",
           "subtitle": "Torstai 31. joulukuuta 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Edestakainen köysiratalippu sisältyy hintaan"
+              "course": "Matka vuorille",
+              "dish": "Faloria-gondolihissin meno-paluulippu sisältyy hintaan: ylös klo 20:30 alkaen, alas illan päätteeksi"
             },
             {
-              "course": "Dine & Dance · Juhlaillallinen, livemusiikki ja samppanja",
-              "dish": "Dine & Dance · Juhlaillallinen, livemusiikki ja samppanja"
+              "course": "Illallinen",
+              "dish": "Erityinen uudenvuodenmenu tarjoillaan pöytään"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan."
+              "course": "Musiikki",
+              "dish": "Live-musiikkia: Lorenzo Zambianchi, ja DJ-setti klo 02:00 asti"
+            },
+            {
+              "course": "Keskiyö",
+              "dish": "Lasillinen samppanjaa vuoden 2027 maljaksi"
+            },
+            {
+              "course": "Varaus",
+              "dish": "Koko summa maksetaan etukäteen kortilla tai pankkisiirrolla. Paikkoja on rajoitetusti, ja ne vahvistetaan loppuunmyyntiin asti. Peruutetuista varauksista ei makseta hyvitystä."
             }
           ],
-          "beverages": "Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan.",
+          "beverages": "Keskiyön maljan samppanja sisältyy hintaan; illallisjuomat eivät sisälly.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Virallinen menukortti ja keskiyön samppanja"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Esimerkkimenu",
+          "price": "Sisältyy",
+          "subtitle": "Esimerkkimenu: keittiön lopullinen tarjonta voi vaihdella ruokalajien määrän ja laadun osalta.",
+          "courses": [
+            {
+              "course": "Kokin tervehdys",
+              "dish": "Ruisleipä-crostini, speck ja tuore piparjuuri"
+            },
+            {
+              "course": "Alkuruoka",
+              "dish": "Sitrusmarinoitua nieriää, punajuurta ja ruohosipulihapankermaa"
+            },
+            {
+              "course": "Ensimmäinen ruokalaji",
+              "dish": "Ampezzon casunziei punajuurella, ruskistettua voita, unikonsiemeniä ja Grana"
+            },
+            {
+              "course": "Pääruoka",
+              "dish": "Lagreinissa haudutettua häränposkea ja pehmeää polentaa"
+            },
+            {
+              "course": "Jälkiruoka",
+              "dish": "Panettone-semifreddo ja zabaione-kastiketta"
+            },
+            {
+              "course": "Keskiyöllä",
+              "dish": "Cotechino ja linssit onnen tuojiksi · Lasillinen samppanjaa vuoden 2027 maljaksi"
+            }
+          ],
+          "beverages": "Keskiyön maljan samppanja sisältyy hintaan; illallisjuomat eivät sisälly."
         }
       ],
       "conditionsHeading": "Varaus-, maksu- ja saapumisohjeet",
@@ -13861,6 +17912,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Mitä viralliseen hintaan sisältyy?",
           "a": "300 €: Edestakainen köysiratalippu sisältyy hintaan, Dine & Dance · Juhlaillallinen, livemusiikki ja samppanja, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Keskiyön samppanjamalja sisältyy; illallisjuomat eivät sisälly hintaan."
+        },
+        {
+          "q": "Mitä uudenvuodenillallisella tarjoillaan?",
+          "a": "Ruisleipä-crostini, speck ja tuore piparjuuri · Sitrusmarinoitua nieriää, punajuurta ja ruohosipulihapankermaa · Ampezzon casunziei punajuurella, ruskistettua voita, unikonsiemeniä ja Grana · Lagreinissa haudutettua häränposkea ja pehmeää polentaa · Panettone-semifreddo ja zabaione-kastiketta · Cotechino ja linssit onnen tuojiksi. Esimerkkimenu: keittiön lopullinen tarjonta voi vaihdella ruokalajien määrän ja laadun osalta."
         }
       ],
       "alternativeSlugs": [
@@ -13914,26 +17969,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Τι περιλαμβάνεται",
           "price": "300 €",
           "subtitle": "Πέμπτη 31 Δεκεμβρίου 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Περιλαμβάνεται εισιτήριο τελεφερίκ μετ' επιστροφής"
+              "course": "Η ανάβαση στο βουνό",
+              "dish": "Το εισιτήριο μετ' επιστροφής με το τελεφερίκ της Faloria περιλαμβάνεται: ανάβαση από τις 20:30, κατάβαση στο τέλος της βραδιάς"
             },
             {
-              "course": "Dine & Dance · Εορταστικό Δείπνο, Live Μουσική & Σαμπάνια",
-              "dish": "Dine & Dance · Εορταστικό Δείπνο, Live Μουσική & Σαμπάνια"
+              "course": "Δείπνο",
+              "dish": "Ειδικό μενού παραμονής Πρωτοχρονιάς, σερβιρισμένο στο τραπέζι"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται."
+              "course": "Μουσική",
+              "dish": "Ζωντανή μουσική με τον Lorenzo Zambianchi και DJ set έως τις 02:00"
+            },
+            {
+              "course": "Μεσάνυχτα",
+              "dish": "Ένα ποτήρι σαμπάνια για την πρόποση του 2027"
+            },
+            {
+              "course": "Κράτηση",
+              "dish": "Πλήρης προπληρωμή με κάρτα ή τραπεζική μεταφορά. Οι θέσεις είναι περιορισμένες και επιβεβαιώνονται μέχρι εξαντλήσεως. Σε περίπτωση ακύρωσης, το ποσό δεν επιστρέφεται."
             }
           ],
-          "beverages": "Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται.",
+          "beverages": "Περιλαμβάνεται σαμπάνια για την πρόποση των μεσάνυχτων· τα ποτά του δείπνου δεν περιλαμβάνονται.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Επίσημη Κάρτα Μενού & Σαμπάνια Μεσονυχτίου"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Ενδεικτικό μενού",
+          "price": "Περιλαμβάνεται",
+          "subtitle": "Ενδεικτικό μενού: η τελική πρόταση της κουζίνας ενδέχεται να διαφέρει ως προς τον αριθμό και το είδος των πιάτων.",
+          "courses": [
+            {
+              "course": "Καλωσόρισμα του σεφ",
+              "dish": "Κρουτόν από ψωμί σίκαλης με speck και φρέσκο χρένο"
+            },
+            {
+              "course": "Ορεκτικό",
+              "dish": "Αρκτικός σάλμονας (salmerino) μαριναρισμένος σε εσπεριδοειδή, παντζάρι και ξινή κρέμα με σχοινόπρασο"
+            },
+            {
+              "course": "Πρώτο πιάτο",
+              "dish": "Casunziei Ampezzo με παντζάρι, καβουρδισμένο βούτυρο, σπόρους παπαρούνας και Grana"
+            },
+            {
+              "course": "Κυρίως πιάτο",
+              "dish": "Μάγουλο μοσχαριού μαγειρεμένο σε κρασί Lagrein με απαλή polenta"
+            },
+            {
+              "course": "Επιδόρπιο",
+              "dish": "Semifreddo panettone με σάλτσα zabaione"
+            },
+            {
+              "course": "Τα μεσάνυχτα",
+              "dish": "Cotechino και φακές για καλή τύχη · Ένα ποτήρι σαμπάνια για την πρόποση του 2027"
+            }
+          ],
+          "beverages": "Περιλαμβάνεται σαμπάνια για την πρόποση των μεσάνυχτων· τα ποτά του δείπνου δεν περιλαμβάνονται."
         }
       ],
       "conditionsHeading": "Όροι Κράτησης, Πληρωμής & Ορεινής Πρόσβασης",
@@ -13957,6 +18053,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Τι περιλαμβάνεται στην επίσημη τιμή;",
           "a": "300 €: Περιλαμβάνεται εισιτήριο τελεφερίκ μετ' επιστροφής, Dine & Dance · Εορταστικό Δείπνο, Live Μουσική & Σαμπάνια, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Περιλαμβάνεται σαμπάνια για την πρόποση τα μεσάνυχτα· τα ποτά του δείπνου δεν περιλαμβάνονται."
+        },
+        {
+          "q": "Τι σερβίρεται στο δείπνο της παραμονής Πρωτοχρονιάς;",
+          "a": "Κρουτόν από ψωμί σίκαλης με speck και φρέσκο χρένο · Αρκτικός σάλμονας (salmerino) μαριναρισμένος σε εσπεριδοειδή, παντζάρι και ξινή κρέμα με σχοινόπρασο · Casunziei Ampezzo με παντζάρι, καβουρδισμένο βούτυρο, σπόρους παπαρούνας και Grana · Μάγουλο μοσχαριού μαγειρεμένο σε κρασί Lagrein με απαλή polenta · Semifreddo panettone με σάλτσα zabaione · Cotechino και φακές για καλή τύχη. Ενδεικτικό μενού: η τελική πρόταση της κουζίνας ενδέχεται να διαφέρει ως προς τον αριθμό και το είδος των πιάτων."
         }
       ],
       "alternativeSlugs": [
@@ -14010,26 +18110,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Az árban foglaltak",
           "price": "300 €",
           "subtitle": "2026. december 31., csütörtök · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Oda-vissza felvonójegy az árban"
+              "course": "Feljutás a hegyre",
+              "dish": "A Faloria felvonó oda-vissza jegye az árban van: felfelé 20:30-tól, lefelé az este végén"
             },
             {
-              "course": "Dine & Dance · Szilveszteri gálavacsora, élőzene és pezsgő",
-              "dish": "Dine & Dance · Szilveszteri gálavacsora, élőzene és pezsgő"
+              "course": "Vacsora",
+              "dish": "Különleges szilveszteri menü, asztalnál felszolgálva"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők."
+              "course": "Zene",
+              "dish": "Élő zene Lorenzo Zambianchivel, DJ-szett 02:00-ig"
+            },
+            {
+              "course": "Éjfél",
+              "dish": "Egy pohár Champagne a 2027-es évre való koccintáshoz"
+            },
+            {
+              "course": "Foglalás",
+              "dish": "A teljes összeget előre kell fizetni, kártyával vagy banki átutalással. A helyek száma korlátozott, a foglalásokat a készlet erejéig igazoljuk vissza. Lemondás esetén az összeg nem téríthető vissza."
             }
           ],
-          "beverages": "Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők.",
+          "beverages": "Az éjféli koccintáshoz tartozó Champagne az árban van; a vacsora közbeni italok nem tartoznak bele.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Hivatalos menükártya és éjféli pezsgő"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Mintamenü",
+          "price": "Az árban",
+          "subtitle": "Mintamenü: a konyha végleges ajánlata a fogások számában és fajtájában eltérhet.",
+          "courses": [
+            {
+              "course": "A séf üdvözlete",
+              "dish": "Rozskenyér crostino speckkel és friss tormával"
+            },
+            {
+              "course": "Előétel",
+              "dish": "Citrusokkal pácolt szaibling, céklával és snidlinges tejföllel"
+            },
+            {
+              "course": "Első fogás",
+              "dish": "Ampezzói casunziei céklával, barnított vajjal, mákkal és Granával"
+            },
+            {
+              "course": "Főfogás",
+              "dish": "Lagreinben párolt marhaarc lágy polentával"
+            },
+            {
+              "course": "Desszert",
+              "dish": "Panettone semifreddo zabaione szósszal"
+            },
+            {
+              "course": "Éjfélkor",
+              "dish": "Cotechino és lencse a szerencséért · Egy pohár Champagne a 2027-es évre való koccintáshoz"
+            }
+          ],
+          "beverages": "Az éjféli koccintáshoz tartozó Champagne az árban van; a vacsora közbeni italok nem tartoznak bele."
         }
       ],
       "conditionsHeading": "Foglalási, fizetési és utazási feltételek",
@@ -14053,6 +18194,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Mit tartalmaz a hivatalos csomagár?",
           "a": "300 €: Oda-vissza felvonójegy az árban, Dine & Dance · Szilveszteri gálavacsora, élőzene és pezsgő, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Az éjféli pezsgős koccintás benne van az árban; a vacsora alatti italok külön fizetendők."
+        },
+        {
+          "q": "Mit szolgálnak fel a szilveszteri vacsorán?",
+          "a": "Rozskenyér crostino speckkel és friss tormával · Citrusokkal pácolt szaibling, céklával és snidlinges tejföllel · Ampezzói casunziei céklával, barnított vajjal, mákkal és Granával · Lagreinben párolt marhaarc lágy polentával · Panettone semifreddo zabaione szósszal · Cotechino és lencse a szerencséért. Mintamenü: a konyha végleges ajánlata a fogások számában és fajtájában eltérhet."
         }
       ],
       "alternativeSlugs": [
@@ -14106,26 +18251,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Cad atá san áireamh",
           "price": "300 €",
           "subtitle": "Déardaoin, 31 Nollaig 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Ticéad fillte cábla-bhealaigh san áireamh"
+              "course": "An t-ardú sléibhe",
+              "dish": "Tá ticéad ar ais ar chábla-charr Faloria san áireamh: suas ó 20:30, anuas ag deireadh na hoíche"
             },
             {
-              "course": "Dine & Dance · Dinnéar Mór, Ceol Beo & Seaimpéin",
-              "dish": "Dine & Dance · Dinnéar Mór, Ceol Beo & Seaimpéin"
+              "course": "Dinnéar",
+              "dish": "Biachlár speisialta Oíche Chinn Bhliana á sheirbheáil ag an mbord"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata."
+              "course": "Ceol",
+              "dish": "Ceol beo le Lorenzo Zambianchi agus seit DJ go dtí 02:00"
+            },
+            {
+              "course": "Meán oíche",
+              "dish": "Fliúit seampáin chun fáilte a chur roimh 2027"
+            },
+            {
+              "course": "Áirithint",
+              "dish": "Íocaíocht iomlán roimh ré le cárta nó le haistriú bainc. Tá líon teoranta suíochán ann agus deimhnítear iad go dtí go mbíonn siad díolta. Ní aisíoctar áirithintí a chuirtear ar ceal."
             }
           ],
-          "beverages": "Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata.",
+          "beverages": "Tá seampáin don tósta meán oíche san áireamh; níl deochanna le linn an dinnéir san áireamh.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Cárta Biachláir Oifigiúil & Seaimpéin"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Biachlár samplach",
+          "price": "San áireamh",
+          "subtitle": "Biachlár samplach: d'fhéadfadh líon agus cineál na gcúrsaí sa tairiscint dheiridh ón gcistin a bheith éagsúil.",
+          "courses": [
+            {
+              "course": "Fáilte an chócaire",
+              "dish": "Crostino aráin seagail le speck agus meacan ragaim úr"
+            },
+            {
+              "course": "Tosaitheoir",
+              "dish": "Ruabhreac maraithe i gcitris, biatas agus uachtar géar le cainneann"
+            },
+            {
+              "course": "An chéad chúrsa",
+              "dish": "Casunziei ó Ampezzo le biatas dearg, im donn, síolta poipín agus Grana"
+            },
+            {
+              "course": "An príomhchúrsa",
+              "dish": "Grua mairteola braiseáilte i Lagrein le polenta mín"
+            },
+            {
+              "course": "Milseog",
+              "dish": "Semifreddo panettone le anlann zabaione"
+            },
+            {
+              "course": "Ag meán oíche",
+              "dish": "Cotechino agus lintilí le haghaidh an áidh · Fliúit seampáin chun fáilte a chur roimh 2027"
+            }
+          ],
+          "beverages": "Tá seampáin don tósta meán oíche san áireamh; níl deochanna le linn an dinnéir san áireamh."
         }
       ],
       "conditionsHeading": "Rialacha Áirithinte, Íocaíochta & Taistil",
@@ -14149,6 +18335,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Cad atá san áireamh sa ráta oifigiúil?",
           "a": "300 €: Ticéad fillte cábla-bhealaigh san áireamh, Dine & Dance · Dinnéar Mór, Ceol Beo & Seaimpéin, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Seaimpéin meán oíche san áireamh; deochanna dinnéir eisiata."
+        },
+        {
+          "q": "Cad a sheirbheáiltear ag dinnéar Oíche Chinn Bhliana?",
+          "a": "Crostino aráin seagail le speck agus meacan ragaim úr · Ruabhreac maraithe i gcitris, biatas agus uachtar géar le cainneann · Casunziei ó Ampezzo le biatas dearg, im donn, síolta poipín agus Grana · Grua mairteola braiseáilte i Lagrein le polenta mín · Semifreddo panettone le anlann zabaione · Cotechino agus lintilí le haghaidh an áidh. Biachlár samplach: d'fhéadfadh líon agus cineál na gcúrsaí sa tairiscint dheiridh ón gcistin a bheith éagsúil."
         }
       ],
       "alternativeSlugs": [
@@ -14202,26 +18392,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Kas iekļauts",
           "price": "300 €",
           "subtitle": "Ceturtdiena, 2026. gada 31. decembris · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Turp-atpakaļ trošu vagoniņa biļete iekļauta cenā"
+              "course": "Ceļš kalnā",
+              "dish": "Faloria gaisa trošu ceļa biļete turp un atpakaļ ir iekļauta cenā: augšup no 20:30, lejup vakara beigās"
             },
             {
-              "course": "Dine & Dance · Svētku vakariņas, dzīvā mūzika un šampanietis",
-              "dish": "Dine & Dance · Svētku vakariņas, dzīvā mūzika un šampanietis"
+              "course": "Vakariņas",
+              "dish": "Īpašā Vecgada vakara ēdienkarte, ko pasniedz pie galda"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti."
+              "course": "Mūzika",
+              "dish": "Dzīvā mūzika: Lorenzo Zambianchi un DJ sets līdz 02:00"
+            },
+            {
+              "course": "Pusnakts",
+              "dish": "Šampanieša glāze tostam par godu 2027. gadam"
+            },
+            {
+              "course": "Rezervācija",
+              "dish": "Pilns avansa maksājums ar karti vai bankas pārskaitījumu. Vietu skaits ir ierobežots, un tās tiek apstiprinātas, kamēr vien ir pieejamas. Atcelšanas gadījumā summa netiek atmaksāta."
             }
           ],
-          "beverages": "Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti.",
+          "beverages": "Šampanietis pusnakts tostam ir iekļauts; dzērieni vakariņu laikā nav iekļauti.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Oficiālā ēdienkarte un pusnakts šampanietis"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Parauga ēdienkarte",
+          "price": "Iekļauts",
+          "subtitle": "Parauga ēdienkarte: virtuves galīgais piedāvājums var atšķirties pēc ēdienu skaita un veida.",
+          "courses": [
+            {
+              "course": "Šefpavāra sveiciens",
+              "dish": "Rudzu maizes crostino ar speck un svaigiem mārrutkiem"
+            },
+            {
+              "course": "Uzkoda",
+              "dish": "Citrusaugļos marinēta palija, bietes un skābais krējums ar maurlokiem"
+            },
+            {
+              "course": "Pirmais ēdiens",
+              "dish": "Ampezzo casunziei ar sarkanajām bietēm, brūninātu sviestu, magoņu sēklām un Grana"
+            },
+            {
+              "course": "Pamatēdiens",
+              "dish": "Lagrein vīnā sutināts vēršu vaigs ar maigu polentu"
+            },
+            {
+              "course": "Deserts",
+              "dish": "Panettone semifreddo ar zabaione mērci"
+            },
+            {
+              "course": "Pusnaktī",
+              "dish": "Cotechino un lēcas veiksmei · Šampanieša glāze tostam par godu 2027. gadam"
+            }
+          ],
+          "beverages": "Šampanietis pusnakts tostam ir iekļauts; dzērieni vakariņu laikā nav iekļauti."
         }
       ],
       "conditionsHeading": "Rezervācijas, apmaksas un loģistikas noteikumi",
@@ -14245,6 +18476,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Kas ir iekļauts oficiālajā cenā?",
           "a": "300 €: Turp-atpakaļ trošu vagoniņa biļete iekļauta cenā, Dine & Dance · Svētku vakariņas, dzīvā mūzika un šampanietis, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Pusnakts šampanietis iekļauts; vakariņu dzērieni nav iekļauti."
+        },
+        {
+          "q": "Ko pasniedz Vecgada vakara vakariņās?",
+          "a": "Rudzu maizes crostino ar speck un svaigiem mārrutkiem · Citrusaugļos marinēta palija, bietes un skābais krējums ar maurlokiem · Ampezzo casunziei ar sarkanajām bietēm, brūninātu sviestu, magoņu sēklām un Grana · Lagrein vīnā sutināts vēršu vaigs ar maigu polentu · Panettone semifreddo ar zabaione mērci · Cotechino un lēcas veiksmei. Parauga ēdienkarte: virtuves galīgais piedāvājums var atšķirties pēc ēdienu skaita un veida."
         }
       ],
       "alternativeSlugs": [
@@ -14298,26 +18533,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Kas įskaičiuota",
           "price": "300 €",
           "subtitle": "Ketvirtadienis, 2026 m. gruodžio 31 d. · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Keltuvo bilietas pirmyn ir atgal įskaičiuotas į kainą"
+              "course": "Kelionė į kalnus",
+              "dish": "Faloria keltuvo bilietas į abi puses įskaičiuotas: į viršų nuo 20:30, žemyn vakaro pabaigoje"
             },
             {
-              "course": "Dine & Dance · Šventinė vakarienė, gyva muzika ir šampanas",
-              "dish": "Dine & Dance · Šventinė vakarienė, gyva muzika ir šampanas"
+              "course": "Vakarienė",
+              "dish": "Ypatingas Naujųjų metų vakaro meniu, patiekiamas prie stalo"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti."
+              "course": "Muzika",
+              "dish": "Gyva muzika: Lorenzo Zambianchi ir DJ setas iki 02:00"
+            },
+            {
+              "course": "Vidurnaktis",
+              "dish": "Taurė šampano 2027-ųjų tostui"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Visa suma apmokama iš anksto kortele arba banko pavedimu. Vietų skaičius ribotas, jos patvirtinamos, kol bus išparduotos. Atšaukus rezervaciją, suma negrąžinama."
             }
           ],
-          "beverages": "Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti.",
+          "beverages": "Šampanas vidurnakčio tostui įskaičiuotas į kainą; gėrimai vakarienės metu neįskaičiuoti.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Oficiali meniu kortelė ir vidurnakčio šampanas"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Pavyzdinis meniu",
+          "price": "Įskaičiuota",
+          "subtitle": "Pavyzdinis meniu: galutinis virtuvės pasiūlymas gali skirtis patiekalų skaičiumi ir rūšimis.",
+          "courses": [
+            {
+              "course": "Šefo sveikinimas",
+              "dish": "Ruginės duonos crostino su speck ir šviežiais krienais"
+            },
+            {
+              "course": "Užkandis",
+              "dish": "Citrusiniuose vaisiuose marinuota palija, burokėliai ir grietinė su laiškiniais česnakais"
+            },
+            {
+              "course": "Pirmasis patiekalas",
+              "dish": "Ampezzo casunziei su burokėliais, paruduotu sviestu, aguonomis ir Grana"
+            },
+            {
+              "course": "Pagrindinis patiekalas",
+              "dish": "Lagrein vyne troškinti jautienos skruostai su švelnia polenta"
+            },
+            {
+              "course": "Desertas",
+              "dish": "Panettone semifreddo su zabaione padažu"
+            },
+            {
+              "course": "Vidurnaktį",
+              "dish": "Cotechino ir lęšiai sėkmei · Taurė šampano 2027-ųjų tostui"
+            }
+          ],
+          "beverages": "Šampanas vidurnakčio tostui įskaičiuotas į kainą; gėrimai vakarienės metu neįskaičiuoti."
         }
       ],
       "conditionsHeading": "Rezervavimo, apmokėjimo ir atvykimo taisyklės",
@@ -14341,6 +18617,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Kas įskaičiuota į oficialią kainą?",
           "a": "300 €: Keltuvo bilietas pirmyn ir atgal įskaičiuotas į kainą, Dine & Dance · Šventinė vakarienė, gyva muzika ir šampanas, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Vidurnakčio šampano taurė įskaičiuota; vakarienės gėrimai neįskaičiuoti."
+        },
+        {
+          "q": "Kas patiekiama Naujųjų metų vakarienės metu?",
+          "a": "Ruginės duonos crostino su speck ir šviežiais krienais · Citrusiniuose vaisiuose marinuota palija, burokėliai ir grietinė su laiškiniais česnakais · Ampezzo casunziei su burokėliais, paruduotu sviestu, aguonomis ir Grana · Lagrein vyne troškinti jautienos skruostai su švelnia polenta · Panettone semifreddo su zabaione padažu · Cotechino ir lęšiai sėkmei. Pavyzdinis meniu: galutinis virtuvės pasiūlymas gali skirtis patiekalų skaičiumi ir rūšimis."
         }
       ],
       "alternativeSlugs": [
@@ -14394,26 +18674,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · X'hemm inkluż",
           "price": "300 €",
           "subtitle": "Il-Ħamis, 31 ta' Diċembru 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Biljett bir-ritorn tal-cableway inkluż fil-prezz"
+              "course": "It-tlugħ fil-muntanja",
+              "dish": "It-tiket tal-funikulari ta' Faloria 'l fuq u 'l isfel huwa inkluż: tlugħ minn 20:30, nżul fl-aħħar tal-lejl"
             },
             {
-              "course": "Dine & Dance · Ikla Gala, Mużika Live u Xampanja",
-              "dish": "Dine & Dance · Ikla Gala, Mużika Live u Xampanja"
+              "course": "Ikla",
+              "dish": "Menu speċjali ta' Lejlet is-Sena l-Ġdida servut mal-mejda"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż."
+              "course": "Mużika",
+              "dish": "Mużika ħajja minn Lorenzo Zambianchi u DJ set sa 02:00"
+            },
+            {
+              "course": "Nofsillejl",
+              "dish": "Flute Champagne għat-tosta tal-2027"
+            },
+            {
+              "course": "Prenotazzjoni",
+              "dish": "Ħlas sħiħ bil-quddiem b'karta jew b'trasferiment bankarju. Il-postijiet huma limitati u jiġu kkonfermati sakemm jinbigħu. Prenotazzjonijiet ikkanċellati ma jiġux rimborsati."
             }
           ],
-          "beverages": "Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż.",
+          "beverages": "Il-Champagne għat-tosta ta' nofsillejl huwa inkluż; ix-xorb matul l-ikla ma huwiex inkluż.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Karta Uffiċjali tal-Menu u Xampanja"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Menu ta' kampjun",
+          "price": "Inkluż",
+          "subtitle": "Menu ta' kampjun: l-offerta finali tal-kċina tista' tvarja fl-għadd u fit-tip ta' platti.",
+          "courses": [
+            {
+              "course": "Merħba mill-kok",
+              "dish": "Crostino tal-ħobż tas-segala bi speck u rafanu frisk"
+            },
+            {
+              "course": "Antipast",
+              "dish": "Salmerino immarinat fiċ-ċitru, pitravi u krema qarsa bil-ċiboll"
+            },
+            {
+              "course": "L-ewwel platt",
+              "dish": "Casunziei ta' Ampezzo bil-pitravi, butir imdawwar, żerriegħa tal-peprin u Grana"
+            },
+            {
+              "course": "Platt prinċipali",
+              "dish": "Ħaddejn tal-baqar brejżjat fil-Lagrein b'polenta ratba"
+            },
+            {
+              "course": "Deżerta",
+              "dish": "Semifreddo tal-panettone b'zabaione"
+            },
+            {
+              "course": "F'nofsillejl",
+              "dish": "Cotechino u għads għall-fortuna · Flute Champagne għat-tosta tal-2027"
+            }
+          ],
+          "beverages": "Il-Champagne għat-tosta ta' nofsillejl huwa inkluż; ix-xorb matul l-ikla ma huwiex inkluż."
         }
       ],
       "conditionsHeading": "Regoli ta' Booking, Ħlas u Loġistika",
@@ -14437,6 +18758,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "X'inhu inkluż fir-rata uffiċjali?",
           "a": "300 €: Biljett bir-ritorn tal-cableway inkluż fil-prezz, Dine & Dance · Ikla Gala, Mużika Live u Xampanja, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Xampanja ta' nofsillejl inkluża; xorb tal-ikla eskluż."
+        },
+        {
+          "q": "X'jiġi servut fl-ikla ta' Lejlet is-Sena l-Ġdida?",
+          "a": "Crostino tal-ħobż tas-segala bi speck u rafanu frisk · Salmerino immarinat fiċ-ċitru, pitravi u krema qarsa bil-ċiboll · Casunziei ta' Ampezzo bil-pitravi, butir imdawwar, żerriegħa tal-peprin u Grana · Ħaddejn tal-baqar brejżjat fil-Lagrein b'polenta ratba · Semifreddo tal-panettone b'zabaione · Cotechino u għads għall-fortuna. Menu ta' kampjun: l-offerta finali tal-kċina tista' tvarja fl-għadd u fit-tip ta' platti."
         }
       ],
       "alternativeSlugs": [
@@ -14490,26 +18815,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Co obejmuje cena",
           "price": "300 €",
           "subtitle": "Czwartek, 31 grudnia 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Bilet na kolejkę linową w obie strony w cenie"
+              "course": "Wjazd w góry",
+              "dish": "Bilet w obie strony na kolejkę Faloria w cenie: w górę od 20:30, w dół na koniec wieczoru"
             },
             {
-              "course": "Dine & Dance · Kolacja sylwestrowa, muzyka na żywo i szampan",
-              "dish": "Dine & Dance · Kolacja sylwestrowa, muzyka na żywo i szampan"
+              "course": "Kolacja",
+              "dish": "Specjalne menu sylwestrowe serwowane przy stole"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo."
+              "course": "Muzyka",
+              "dish": "Muzyka na żywo w wykonaniu Lorenzo Zambianchi i set DJ-a do 02:00"
+            },
+            {
+              "course": "Północ",
+              "dish": "Kieliszek szampana na toast za rok 2027"
+            },
+            {
+              "course": "Rezerwacja",
+              "dish": "Pełna przedpłata kartą lub przelewem. Liczba miejsc jest ograniczona, potwierdzamy je do wyczerpania puli. W razie rezygnacji kwota nie podlega zwrotowi."
             }
           ],
-          "beverages": "Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo.",
+          "beverages": "Szampan do północnego toastu w cenie; napoje do kolacji nie są wliczone.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Oficjalna karta menu i szampan o północy"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Przykładowe menu",
+          "price": "W cenie",
+          "subtitle": "Przykładowe menu: ostateczna propozycja kuchni może się różnić liczbą i rodzajem dań.",
+          "courses": [
+            {
+              "course": "Powitanie szefa kuchni",
+              "dish": "Crostino z chleba żytniego ze speckiem i świeżym chrzanem"
+            },
+            {
+              "course": "Przystawka",
+              "dish": "Golec marynowany w cytrusach, burak i kwaśna śmietana ze szczypiorkiem"
+            },
+            {
+              "course": "Pierwsze danie",
+              "dish": "Casunziei po ampezzańsku z burakiem, brązowym masłem, makiem i Grana"
+            },
+            {
+              "course": "Danie główne",
+              "dish": "Policzek wołowy duszony w Lagrein z kremową polentą"
+            },
+            {
+              "course": "Deser",
+              "dish": "Semifreddo z panettone z sosem zabaione"
+            },
+            {
+              "course": "O północy",
+              "dish": "Cotechino i soczewica na szczęście · Kieliszek szampana na toast za rok 2027"
+            }
+          ],
+          "beverages": "Szampan do północnego toastu w cenie; napoje do kolacji nie są wliczone."
         }
       ],
       "conditionsHeading": "Warunki rezerwacji, płatności i dojazdu",
@@ -14533,6 +18899,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Co obejmuje oficjalna cena pakietu?",
           "a": "300 €: Bilet na kolejkę linową w obie strony w cenie, Dine & Dance · Kolacja sylwestrowa, muzyka na żywo i szampan, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Toast szampanem o północy w cenie; napoje do kolacji płatne dodatkowo."
+        },
+        {
+          "q": "Co serwuje się na kolacji sylwestrowej?",
+          "a": "Crostino z chleba żytniego ze speckiem i świeżym chrzanem · Golec marynowany w cytrusach, burak i kwaśna śmietana ze szczypiorkiem · Casunziei po ampezzańsku z burakiem, brązowym masłem, makiem i Grana · Policzek wołowy duszony w Lagrein z kremową polentą · Semifreddo z panettone z sosem zabaione · Cotechino i soczewica na szczęście. Przykładowe menu: ostateczna propozycja kuchni może się różnić liczbą i rodzajem dań."
         }
       ],
       "alternativeSlugs": [
@@ -14586,26 +18956,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Ce este inclus",
           "price": "300 €",
           "subtitle": "Joi, 31 decembrie 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Bilet telecabină dus-întors inclus în tarif"
+              "course": "Urcarea la altitudine",
+              "dish": "Telecabina Faloria dus-întors inclusă în preț: urcare de la 20:30, coborâre la sfârșitul serii"
             },
             {
-              "course": "Dine & Dance · Cină Festivă, Muzică Live și Șampanie",
-              "dish": "Dine & Dance · Cină Festivă, Muzică Live și Șampanie"
+              "course": "Cină",
+              "dish": "Meniu special de Revelion servit la masă"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse."
+              "course": "Muzică",
+              "dish": "Muzică live cu Lorenzo Zambianchi și set DJ până la 02:00"
+            },
+            {
+              "course": "Miezul nopții",
+              "dish": "Un pahar de șampanie pentru toastul din 2027"
+            },
+            {
+              "course": "Rezervare",
+              "dish": "Plată integrală în avans cu cardul sau prin transfer bancar. Locurile sunt limitate și se confirmă până la epuizare. În caz de anulare, suma nu se rambursează."
             }
           ],
-          "beverages": "Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse.",
+          "beverages": "Șampania pentru toastul de la miezul nopții este inclusă; băuturile de la cină nu sunt incluse.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Fișa Oficială de Meniu și Șampanie la Miezul Nopții"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Meniu orientativ",
+          "price": "Inclus",
+          "subtitle": "Meniu orientativ: propunerea finală a bucătăriei poate varia ca număr și tip de preparate.",
+          "courses": [
+            {
+              "course": "Salutul bucătarului",
+              "dish": "Crostino cu pâine de secară, speck și hrean proaspăt"
+            },
+            {
+              "course": "Aperitiv",
+              "dish": "Păstrăv de lac marinat în citrice, sfeclă roșie și smântână acră cu arpagic"
+            },
+            {
+              "course": "Felul întâi",
+              "dish": "Casunziei ampezzani cu sfeclă roșie, unt rumenit, semințe de mac și Grana"
+            },
+            {
+              "course": "Felul principal",
+              "dish": "Obraz de vită înăbușit în Lagrein, cu polenta cremoasă"
+            },
+            {
+              "course": "Desert",
+              "dish": "Semifreddo de panettone cu sos de zabaione"
+            },
+            {
+              "course": "La miezul nopții",
+              "dish": "Cotechino cu linte, pentru noroc · Un pahar de șampanie pentru toastul din 2027"
+            }
+          ],
+          "beverages": "Șampania pentru toastul de la miezul nopții este inclusă; băuturile de la cină nu sunt incluse."
         }
       ],
       "conditionsHeading": "Condiții de Rezervare, Plată și Logistică Montană",
@@ -14629,6 +19040,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Ce este inclus în tariful oficial afișat?",
           "a": "300 €: Bilet telecabină dus-întors inclus în tarif, Dine & Dance · Cină Festivă, Muzică Live și Șampanie, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Cupa de șampanie la miezul nopții este inclusă; băuturile de la cină sunt excluse."
+        },
+        {
+          "q": "Ce se servește la cina de Revelion?",
+          "a": "Crostino cu pâine de secară, speck și hrean proaspăt · Păstrăv de lac marinat în citrice, sfeclă roșie și smântână acră cu arpagic · Casunziei ampezzani cu sfeclă roșie, unt rumenit, semințe de mac și Grana · Obraz de vită înăbușit în Lagrein, cu polenta cremoasă · Semifreddo de panettone cu sos de zabaione · Cotechino cu linte, pentru noroc. Meniu orientativ: propunerea finală a bucătăriei poate varia ca număr și tip de preparate."
         }
       ],
       "alternativeSlugs": [
@@ -14682,26 +19097,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Čo je zahrnuté",
           "price": "300 €",
           "subtitle": "Štvrtok 31. decembra 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Obojsmerný lístok na lanovku v cene"
+              "course": "Cesta na horu",
+              "dish": "Lanovka Faloria tam a späť v cene: nahor od 20:30, dolu na konci večera"
             },
             {
-              "course": "Dine & Dance · Silvestrovská večera, živá hudba a šampanské",
-              "dish": "Dine & Dance · Silvestrovská večera, živá hudba a šampanské"
+              "course": "Večera",
+              "dish": "Špeciálne silvestrovské menu podávané pri stole"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté."
+              "course": "Hudba",
+              "dish": "Živá hudba: Lorenzo Zambianchi, potom DJ set do 02:00"
+            },
+            {
+              "course": "Polnoc",
+              "dish": "Pohár šampanského na prípitok do roku 2027"
+            },
+            {
+              "course": "Rezervácia",
+              "dish": "Plná platba vopred kartou alebo bankovým prevodom. Počet miest je obmedzený a potvrdzujeme ich do vypredania. Pri zrušení sa suma nevracia."
             }
           ],
-          "beverages": "Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté.",
+          "beverages": "Šampanské na polnočný prípitok je v cene; nápoje k večeri nie sú zahrnuté.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Oficiálna karta menu a polnočné šampanské"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Ukážkové menu",
+          "price": "Zahrnuté",
+          "subtitle": "Ukážkové menu: konečná ponuka kuchyne sa môže líšiť v počte aj druhu chodov.",
+          "courses": [
+            {
+              "course": "Privítanie od šéfkuchára",
+              "dish": "Crostino zo žitného chleba so speckom a čerstvým chrenom"
+            },
+            {
+              "course": "Predjedlo",
+              "dish": "Marinovaný sivoň v citrusoch, cvikla a kyslá smotana s pažítkou"
+            },
+            {
+              "course": "Prvý chod",
+              "dish": "Casunziei po ampezzsky s cviklou, zhnedým maslom, makom a Grana"
+            },
+            {
+              "course": "Hlavný chod",
+              "dish": "Hovädzie líčka dusené v Lagreine s jemnou polentou"
+            },
+            {
+              "course": "Dezert",
+              "dish": "Semifreddo z panettone so zabaione omáčkou"
+            },
+            {
+              "course": "O polnoci",
+              "dish": "Cotechino so šošovicou pre šťastie · Pohár šampanského na prípitok do roku 2027"
+            }
+          ],
+          "beverages": "Šampanské na polnočný prípitok je v cene; nápoje k večeri nie sú zahrnuté."
         }
       ],
       "conditionsHeading": "Podmienky rezervácie, platby a dopravy",
@@ -14725,6 +19181,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Čo zahŕňa oficiálna cena?",
           "a": "300 €: Obojsmerný lístok na lanovku v cene, Dine & Dance · Silvestrovská večera, živá hudba a šampanské, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Polnočný prípitok šampanským v cene; nápoje k večeri nie sú zahrnuté."
+        },
+        {
+          "q": "Čo sa podáva na silvestrovskej večeri?",
+          "a": "Crostino zo žitného chleba so speckom a čerstvým chrenom · Marinovaný sivoň v citrusoch, cvikla a kyslá smotana s pažítkou · Casunziei po ampezzsky s cviklou, zhnedým maslom, makom a Grana · Hovädzie líčka dusené v Lagreine s jemnou polentou · Semifreddo z panettone so zabaione omáčkou · Cotechino so šošovicou pre šťastie. Ukážkové menu: konečná ponuka kuchyne sa môže líšiť v počte aj druhu chodov."
         }
       ],
       "alternativeSlugs": [
@@ -14778,26 +19238,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Kaj je vključeno",
           "price": "300 €",
           "subtitle": "Četrtek, 31. december 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Povratna vozovnica za nihalko vključena v ceno"
+              "course": "Vzpon v višave",
+              "dish": "Žičnica Faloria tja in nazaj je všteta v ceno: vzpon od 20:30, spust ob koncu večera"
             },
             {
-              "course": "Dine & Dance · Silvestrska večerja, glasba v živo in šampanjec",
-              "dish": "Dine & Dance · Silvestrska večerja, glasba v živo in šampanjec"
+              "course": "Večerja",
+              "dish": "Poseben silvestrski jedilnik, postrežen za mizo"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Polnočni šampanjec vključen; pijača ob večerji ni vključena."
+              "course": "Glasba",
+              "dish": "Glasba v živo: Lorenzo Zambianchi, nato DJ set do 02:00"
+            },
+            {
+              "course": "Polnoč",
+              "dish": "Kozarec šampanjca za nazdravitev v leto 2027"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Celotno plačilo vnaprej s kartico ali bančnim nakazilom. Mesta so omejena in se potrjujejo do razprodaje. Ob odpovedi se znesek ne povrne."
             }
           ],
-          "beverages": "Polnočni šampanjec vključen; pijača ob večerji ni vključena.",
+          "beverages": "Šampanjec za polnočno nazdravitev je vključen; pijača k večerji ni vključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Uradna karta menija in polnočni šampanjec"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Vzorčni jedilnik",
+          "price": "Vključeno",
+          "subtitle": "Vzorčni jedilnik: končna ponudba kuhinje se lahko razlikuje po številu in vrsti hodov.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Crostino iz rženega kruha s speckom in svežim hrenom"
+            },
+            {
+              "course": "Predjed",
+              "dish": "Alpska zlatovčica, marinirana v citrusih, rdeča pesa in kisla smetana z drobnjakom"
+            },
+            {
+              "course": "Prva jed",
+              "dish": "Casunziei po ampezzansko z rdečo peso, zapečenim maslom, makovimi semeni in sirom Grana"
+            },
+            {
+              "course": "Glavna jed",
+              "dish": "Goveji ličnici, dušeni v Lagreinu, z mehko polento"
+            },
+            {
+              "course": "Sladica",
+              "dish": "Semifreddo s panettonom in omaka zabaione"
+            },
+            {
+              "course": "Opolnoči",
+              "dish": "Cotechino in leča za srečo · Kozarec šampanjca za nazdravitev v leto 2027"
+            }
+          ],
+          "beverages": "Šampanjec za polnočno nazdravitev je vključen; pijača k večerji ni vključena."
         }
       ],
       "conditionsHeading": "Pogoji rezervacije, plačila in gorske logistike",
@@ -14821,6 +19322,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Kaj vključuje uradna objavljena cena?",
           "a": "300 €: Povratna vozovnica za nihalko vključena v ceno, Dine & Dance · Silvestrska večerja, glasba v živo in šampanjec, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Polnočni šampanjec vključen; pijača ob večerji ni vključena."
+        },
+        {
+          "q": "Kaj se streže na silvestrski večerji?",
+          "a": "Crostino iz rženega kruha s speckom in svežim hrenom · Alpska zlatovčica, marinirana v citrusih, rdeča pesa in kisla smetana z drobnjakom · Casunziei po ampezzansko z rdečo peso, zapečenim maslom, makovimi semeni in sirom Grana · Goveji ličnici, dušeni v Lagreinu, z mehko polento · Semifreddo s panettonom in omaka zabaione · Cotechino in leča za srečo. Vzorčni jedilnik: končna ponudba kuhinje se lahko razlikuje po številu in vrsti hodov."
         }
       ],
       "alternativeSlugs": [
@@ -14874,26 +19379,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Vad som ingår",
           "price": "300 €",
           "subtitle": "Torsdag 31 december 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Tur-och-retur-biljett till kabinbanan ingår"
+              "course": "Upp på berget",
+              "dish": "Faloria-linbanan tur och retur ingår i priset: upp från 20:30, ner i slutet av kvällen"
             },
             {
-              "course": "Dine & Dance · Nyårsmiddag, livemusik & champagne",
-              "dish": "Dine & Dance · Nyårsmiddag, livemusik & champagne"
+              "course": "Middag",
+              "dish": "Särskild nyårsmeny serverad vid bordet"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Champagne vid tolvslaget ingår; måltidsdrycker ingår ej."
+              "course": "Musik",
+              "dish": "Livemusik av Lorenzo Zambianchi och DJ-set till 02:00"
+            },
+            {
+              "course": "Midnatt",
+              "dish": "Ett glas champagne för skålen in i 2027"
+            },
+            {
+              "course": "Bokning",
+              "dish": "Full förskottsbetalning med kort eller banköverföring. Platserna är begränsade och bekräftas tills de tar slut. Vid avbokning återbetalas inte beloppet."
             }
           ],
-          "beverages": "Champagne vid tolvslaget ingår; måltidsdrycker ingår ej.",
+          "beverages": "Champagne till midnattsskålen ingår; drycker till middagen ingår inte.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Officiellt menykort & midnattschampagne"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Exempelmeny",
+          "price": "Ingår",
+          "subtitle": "Exempelmeny: köksets slutgiltiga förslag kan variera i antal och typ av rätter.",
+          "courses": [
+            {
+              "course": "Kökschefens välkomsthälsning",
+              "dish": "Crostino på rågbröd med speck och färsk pepparrot"
+            },
+            {
+              "course": "Förrätt",
+              "dish": "Citrusmarinerad röding med rödbeta och gräddfil med gräslök"
+            },
+            {
+              "course": "Mellanrätt",
+              "dish": "Casunziei på ampezzovis med rödbeta, brynt smör, vallmofrön och Grana"
+            },
+            {
+              "course": "Varmrätt",
+              "dish": "Oxkind braiserad i Lagrein med len polenta"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Panettone-semifreddo med zabaionesås"
+            },
+            {
+              "course": "Vid midnatt",
+              "dish": "Cotechino och linser för lycka · Ett glas champagne för skålen in i 2027"
+            }
+          ],
+          "beverages": "Champagne till midnattsskålen ingår; drycker till middagen ingår inte."
         }
       ],
       "conditionsHeading": "Bokningsvillkor, betalning & alplogistik",
@@ -14917,6 +19463,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Vad ingår i det officiella priset?",
           "a": "300 €: Tur-och-retur-biljett till kabinbanan ingår, Dine & Dance · Nyårsmiddag, livemusik & champagne, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Champagne vid tolvslaget ingår; måltidsdrycker ingår ej."
+        },
+        {
+          "q": "Vad serveras på nyårsmiddagen?",
+          "a": "Crostino på rågbröd med speck och färsk pepparrot · Citrusmarinerad röding med rödbeta och gräddfil med gräslök · Casunziei på ampezzovis med rödbeta, brynt smör, vallmofrön och Grana · Oxkind braiserad i Lagrein med len polenta · Panettone-semifreddo med zabaionesås · Cotechino och linser för lycka. Exempelmeny: köksets slutgiltiga förslag kan variera i antal och typ av rätter."
         }
       ],
       "alternativeSlugs": [
@@ -14970,26 +19520,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Hva som er inkludert",
           "price": "300 €",
           "subtitle": "Torsdag 31. desember 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Tur-retur-billett til gondolbane inkludert"
+              "course": "Opp til fjells",
+              "dish": "Faloria-gondolen tur-retur er inkludert i prisen: opp fra 20:30, ned ved slutten av kvelden"
             },
             {
-              "course": "Dine & Dance · Nyttårsmiddag, livemusikk & champagne",
-              "dish": "Dine & Dance · Nyttårsmiddag, livemusikk & champagne"
+              "course": "Middag",
+              "dish": "Spesiell nyttårsmeny servert ved bordet"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Midnattschampagne inkludert; drikke til middagen er ikke inkludert."
+              "course": "Musikk",
+              "dish": "Livemusikk av Lorenzo Zambianchi og DJ-sett til 02:00"
+            },
+            {
+              "course": "Midnatt",
+              "dish": "Et glass champagne for skålen inn i 2027"
+            },
+            {
+              "course": "Bestilling",
+              "dish": "Full forhåndsbetaling med kort eller bankoverføring. Plassene er begrenset og bekreftes til de er utsolgt. Ved avbestilling refunderes ikke beløpet."
             }
           ],
-          "beverages": "Midnattschampagne inkludert; drikke til middagen er ikke inkludert.",
+          "beverages": "Champagne til midnattsskålen er inkludert; drikke til middagen er ikke inkludert.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Offisielt menykort & midnattschampagne"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Eksempelmeny",
+          "price": "Inkludert",
+          "subtitle": "Eksempelmeny: kjøkkenets endelige tilbud kan variere i antall og type retter.",
+          "courses": [
+            {
+              "course": "Kokkens velkomst",
+              "dish": "Crostino med rugbrød, speck og fersk pepperrot"
+            },
+            {
+              "course": "Forrett",
+              "dish": "Sitrusmarinert røye med rødbeter og rømme med gressløk"
+            },
+            {
+              "course": "Mellomrett",
+              "dish": "Casunziei på ampezzo-vis med rødbeter, brunet smør, valmuefrø og Grana"
+            },
+            {
+              "course": "Hovedrett",
+              "dish": "Oksekinn braisert i Lagrein med myk polenta"
+            },
+            {
+              "course": "Dessert",
+              "dish": "Panettone-semifreddo med zabaionesaus"
+            },
+            {
+              "course": "Ved midnatt",
+              "dish": "Cotechino og linser for hell · Et glass champagne for skålen inn i 2027"
+            }
+          ],
+          "beverages": "Champagne til midnattsskålen er inkludert; drikke til middagen er ikke inkludert."
         }
       ],
       "conditionsHeading": "Bestillingsvilkår, betaling & fjelltransport",
@@ -15013,6 +19604,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Hva er inkludert i den offisielle prisen?",
           "a": "300 €: Tur-retur-billett til gondolbane inkludert, Dine & Dance · Nyttårsmiddag, livemusikk & champagne, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Midnattschampagne inkludert; drikke til middagen er ikke inkludert."
+        },
+        {
+          "q": "Hva serveres på nyttårsmiddagen?",
+          "a": "Crostino med rugbrød, speck og fersk pepperrot · Sitrusmarinert røye med rødbeter og rømme med gressløk · Casunziei på ampezzo-vis med rødbeter, brunet smør, valmuefrø og Grana · Oksekinn braisert i Lagrein med myk polenta · Panettone-semifreddo med zabaionesaus · Cotechino og linser for hell. Eksempelmeny: kjøkkenets endelige tilbud kan variere i antall og type retter."
         }
       ],
       "alternativeSlugs": [
@@ -15066,26 +19661,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Hvað er innifalið",
           "price": "300 €",
           "subtitle": "Fimmtudagur 31. desember 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Kláfferjumiði fram og til baka innifalinn"
+              "course": "Upp á fjallið",
+              "dish": "Ferð með Faloria-kláfnum fram og til baka er innifalin í verðinu: upp frá 20:30, niður í lok kvölds"
             },
             {
-              "course": "Dine & Dance · Hátíðarkvöldverður, lifandi tónlist & kampavín",
-              "dish": "Dine & Dance · Hátíðarkvöldverður, lifandi tónlist & kampavín"
+              "course": "Kvöldverður",
+              "dish": "Sérstakur gamlárskvöldsmatseðill borinn fram við borðið"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir."
+              "course": "Tónlist",
+              "dish": "Lifandi tónlist með Lorenzo Zambianchi og DJ-sett til 02:00"
+            },
+            {
+              "course": "Miðnætti",
+              "dish": "Glas af kampavíni fyrir skálina inn í árið 2027"
+            },
+            {
+              "course": "Bókun",
+              "dish": "Full fyrirframgreiðsla með korti eða millifærslu. Sætafjöldi er takmarkaður og sæti eru staðfest þar til uppselt er. Ef bókun er afpöntuð fæst upphæðin ekki endurgreidd."
             }
           ],
-          "beverages": "Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir.",
+          "beverages": "Kampavín fyrir miðnæturskálina er innifalið; drykkir með kvöldverði eru ekki innifaldir.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Opinbert matseðilskort & miðnæturkampavín"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Sýnishorn af matseðli",
+          "price": "Innifalið",
+          "subtitle": "Sýnishorn af matseðli: endanlegt tilboð eldhússins getur verið breytilegt að fjölda og gerð rétta.",
+          "courses": [
+            {
+              "course": "Kveðja frá matreiðslumeistaranum",
+              "dish": "Crostino með rúgbrauði, speck og ferskri piparrót"
+            },
+            {
+              "course": "Forréttur",
+              "dish": "Sítrusmarineruð bleikja með rauðrófum og sýrðum rjóma með graslauk"
+            },
+            {
+              "course": "Fyrsti réttur",
+              "dish": "Casunziei að hætti Ampezzo með rauðrófum, brúnuðu smjöri, valmúafræjum og Grana"
+            },
+            {
+              "course": "Aðalréttur",
+              "dish": "Nautakinnar, braisaðar í Lagrein, með mjúkri polentu"
+            },
+            {
+              "course": "Eftirréttur",
+              "dish": "Panettone-semifreddo með zabaione-sósu"
+            },
+            {
+              "course": "Á miðnætti",
+              "dish": "Cotechino og linsubaunir til heilla · Glas af kampavíni fyrir skálina inn í árið 2027"
+            }
+          ],
+          "beverages": "Kampavín fyrir miðnæturskálina er innifalið; drykkir með kvöldverði eru ekki innifaldir."
         }
       ],
       "conditionsHeading": "Bókunar-, greiðslu- og ferðaskilmálar",
@@ -15109,6 +19745,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Hvað er innifalið í opinbera verðinu?",
           "a": "300 €: Kláfferjumiði fram og til baka innifalinn, Dine & Dance · Hátíðarkvöldverður, lifandi tónlist & kampavín, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Kampavín á miðnætti innifalið; drykkir með kvöldverði eru ekki innifaldir."
+        },
+        {
+          "q": "Hvað er borið fram á gamlárskvöldverðinum?",
+          "a": "Crostino með rúgbrauði, speck og ferskri piparrót · Sítrusmarineruð bleikja með rauðrófum og sýrðum rjóma með graslauk · Casunziei að hætti Ampezzo með rauðrófum, brúnuðu smjöri, valmúafræjum og Grana · Nautakinnar, braisaðar í Lagrein, með mjúkri polentu · Panettone-semifreddo með zabaione-sósu · Cotechino og linsubaunir til heilla. Sýnishorn af matseðli: endanlegt tilboð eldhússins getur verið breytilegt að fjölda og gerð rétta."
         }
       ],
       "alternativeSlugs": [
@@ -15162,26 +19802,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Що включено",
           "price": "300 €",
           "subtitle": "Четвер, 31 грудня 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Квиток на канатну дорогу в обидва боки включено"
+              "course": "Підйом у гори",
+              "dish": "Квиток на канатну дорогу Faloria туди й назад входить у вартість: підйом з 20:30, спуск наприкінці вечора"
             },
             {
-              "course": "Dine & Dance · Святкова вечеря, жива музика та шампанське",
-              "dish": "Dine & Dance · Святкова вечеря, жива музика та шампанське"
+              "course": "Вечеря",
+              "dish": "Особливе новорічне меню, подане за столом"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Келих шампанського опівночі включено; напої під час вечері оплачуються окремо."
+              "course": "Музика",
+              "dish": "Жива музика: Lorenzo Zambianchi, далі DJ-сет до 02:00"
+            },
+            {
+              "course": "Опівніч",
+              "dish": "Келих шампанського для тосту на честь 2027 року"
+            },
+            {
+              "course": "Бронювання",
+              "dish": "Повна передоплата карткою або банківським переказом. Кількість місць обмежена, підтвердження до заповнення. У разі скасування сума не повертається."
             }
           ],
-          "beverages": "Келих шампанського опівночі включено; напої під час вечері оплачуються окремо.",
+          "beverages": "Шампанське для опівнічного тосту включено; напої до вечері не включено.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Офіційна картка меню та шампанське опівночі"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Орієнтовне меню",
+          "price": "Включено",
+          "subtitle": "Орієнтовне меню: остаточна пропозиція кухні може відрізнятися за кількістю та видами страв.",
+          "courses": [
+            {
+              "course": "Привітання від шефа",
+              "dish": "Кростіні з житнього хліба зі шпеком і свіжим хроном"
+            },
+            {
+              "course": "Закуска",
+              "dish": "Голець, маринований у цитрусових, буряк і сметана з шніт-цибулею"
+            },
+            {
+              "course": "Перша страва",
+              "dish": "Casunziei по-ампеццьки з червоним буряком, підрум'яненим маслом, маком і Grana"
+            },
+            {
+              "course": "Основна страва",
+              "dish": "Яловичі щічки, томлені в Lagrein, з ніжною polenta"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Семіфреддо з panettone та соус zabaione"
+            },
+            {
+              "course": "Опівночі",
+              "dish": "Cotechino з сочевицею на щастя · Келих шампанського для тосту на честь 2027 року"
+            }
+          ],
+          "beverages": "Шампанське для опівнічного тосту включено; напої до вечері не включено."
         }
       ],
       "conditionsHeading": "Умови бронювання, оплати та гірської логістики",
@@ -15205,6 +19886,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Що входить в офіційну вартість?",
           "a": "300 €: Квиток на канатну дорогу в обидва боки включено, Dine & Dance · Святкова вечеря, жива музика та шампанське, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Келих шампанського опівночі включено; напої під час вечері оплачуються окремо."
+        },
+        {
+          "q": "Що подають на новорічній вечері?",
+          "a": "Кростіні з житнього хліба зі шпеком і свіжим хроном · Голець, маринований у цитрусових, буряк і сметана з шніт-цибулею · Casunziei по-ампеццьки з червоним буряком, підрум'яненим маслом, маком і Grana · Яловичі щічки, томлені в Lagrein, з ніжною polenta · Семіфреддо з panettone та соус zabaione · Cotechino з сочевицею на щастя. Орієнтовне меню: остаточна пропозиція кухні може відрізнятися за кількістю та видами страв."
         }
       ],
       "alternativeSlugs": [
@@ -15258,26 +19943,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Çfarë përfshihet",
           "price": "300 €",
           "subtitle": "E enjte, 31 Dhjetor 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Bileta vajtje-ardhje e teleferikut e përfshirë në çmim"
+              "course": "Ngjitja në mal",
+              "dish": "Teleferiku Faloria vajtje-ardhje përfshihet në çmim: ngjitja nga ora 20:30, zbritja në fund të mbrëmjes"
             },
             {
-              "course": "Dine & Dance · Darkë Gala, Muzikë Live & Shampanjë",
-              "dish": "Dine & Dance · Darkë Gala, Muzikë Live & Shampanjë"
+              "course": "Darka",
+              "dish": "Menu e veçantë e Vitit të Ri, e shërbyer në tavolinë"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen."
+              "course": "Muzika",
+              "dish": "Muzikë live nga Lorenzo Zambianchi dhe DJ set deri në 02:00"
+            },
+            {
+              "course": "Mesnata",
+              "dish": "Një gotë shampanjë për dolli në 2027"
+            },
+            {
+              "course": "Rezervimi",
+              "dish": "Pagesë e plotë paraprake me kartë ose transfertë bankare. Vendet janë të kufizuara dhe konfirmohen deri në shterim. Në rast anulimi, shuma nuk rimbursohet."
             }
           ],
-          "beverages": "Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen.",
+          "beverages": "Shampanja për dolli në mesnatë është e përfshirë; pijet gjatë darkës nuk përfshihen.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Karta Zyrtare e Menusë & Shampanja e Mesnatës"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Menu shembull",
+          "price": "Përfshirë",
+          "subtitle": "Menu shembull: propozimi përfundimtar i kuzhinës mund të ndryshojë në numrin dhe llojin e pjatave.",
+          "courses": [
+            {
+              "course": "Mirëseardhja e kuzhinierit",
+              "dish": "Crostino me bukë thekre, speck dhe kren të freskët"
+            },
+            {
+              "course": "Pjatë nisjeje",
+              "dish": "Troftë e marinuar me agrume, panxhar dhe ajkë e thartë me qepujka"
+            },
+            {
+              "course": "Pjata e parë",
+              "dish": "Casunziei sipas stilit të Ampezzos me panxhar të kuq, gjalpë të skuqur lehtë, fara lulekuqeje dhe Grana"
+            },
+            {
+              "course": "Pjata kryesore",
+              "dish": "Faqe viçi e zierë ngadalë në Lagrein, me polenta të butë"
+            },
+            {
+              "course": "Ëmbëlsira",
+              "dish": "Semifreddo me panettone dhe salcë zabaione"
+            },
+            {
+              "course": "Në mesnatë",
+              "dish": "Cotechino me thjerrëza për fat të mirë · Një gotë shampanjë për dolli në 2027"
+            }
+          ],
+          "beverages": "Shampanja për dolli në mesnatë është e përfshirë; pijet gjatë darkës nuk përfshihen."
         }
       ],
       "conditionsHeading": "Kushtet e Rezervimit, Pagesës & Logjistikës Malore",
@@ -15301,6 +20027,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Çfarë përfshihet në çmimin zyrtar?",
           "a": "300 €: Bileta vajtje-ardhje e teleferikut e përfshirë në çmim, Dine & Dance · Darkë Gala, Muzikë Live & Shampanjë, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Shampanja e mesnatës e përfshirë; pijet e darkës nuk përfshihen."
+        },
+        {
+          "q": "Çfarë shërbehet në darkën e Vitit të Ri?",
+          "a": "Crostino me bukë thekre, speck dhe kren të freskët · Troftë e marinuar me agrume, panxhar dhe ajkë e thartë me qepujka · Casunziei sipas stilit të Ampezzos me panxhar të kuq, gjalpë të skuqur lehtë, fara lulekuqeje dhe Grana · Faqe viçi e zierë ngadalë në Lagrein, me polenta të butë · Semifreddo me panettone dhe salcë zabaione · Cotechino me thjerrëza për fat të mirë. Menu shembull: propozimi përfundimtar i kuzhinës mund të ndryshojë në numrin dhe llojin e pjatave."
         }
       ],
       "alternativeSlugs": [
@@ -15354,26 +20084,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Šta je uključeno",
           "price": "300 €",
           "subtitle": "Četvrtak, 31. decembar 2026. · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Povratna karta za žičaru uključena u cenu"
+              "course": "Uspon na planinu",
+              "dish": "Žičara Faloria u oba smera uključena je u cenu: uspon od 20:30, spuštanje na kraju večeri"
             },
             {
-              "course": "Dine & Dance · Svečana večera, muzika uživo i šampanjac",
-              "dish": "Dine & Dance · Svečana večera, muzika uživo i šampanjac"
+              "course": "Večera",
+              "dish": "Poseban novogodišnji meni, služen za stolom"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+              "course": "Muzika",
+              "dish": "Muzika uživo: Lorenzo Zambianchi, zatim DJ set do 02:00"
+            },
+            {
+              "course": "Ponoć",
+              "dish": "Čaša šampanjca za tost u 2027. godinu"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Potpuno plaćanje unapred karticom ili bankovnim prenosom. Mesta su ograničena i potvrđuju se do popunjenosti. U slučaju otkazivanja iznos se ne vraća."
             }
           ],
-          "beverages": "Ponoćni šampanjac uključen; piće tokom večere nije uključeno.",
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Zvanična karta menija i ponoćni šampanjac"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Primer menija",
+          "price": "Uključeno",
+          "subtitle": "Primer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Crostino od raženog hleba sa špekom i svežim renom"
+            },
+            {
+              "course": "Predjelo",
+              "dish": "Saibling mariniran u citrusima, cvekla i kisela pavlaka sa vlascem"
+            },
+            {
+              "course": "Prvo jelo",
+              "dish": "Casunziei na ampecanski način sa cveklom, prepečenim puterom, makom i Grana"
+            },
+            {
+              "course": "Glavno jelo",
+              "dish": "Goveđi obrazi dinstani u Lagreinu sa mekom polentom"
+            },
+            {
+              "course": "Desert",
+              "dish": "Semifreddo od panettonea sa zabaione sosom"
+            },
+            {
+              "course": "U ponoć",
+              "dish": "Cotechino i sočivo za sreću · Čaša šampanjca za tost u 2027. godinu"
+            }
+          ],
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena."
         }
       ],
       "conditionsHeading": "Uslovi rezervacije, plaćanja i planinska logistika",
@@ -15397,6 +20168,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Šta je uključeno u zvaničnu cenu?",
           "a": "300 €: Povratna karta za žičaru uključena u cenu, Dine & Dance · Svečana večera, muzika uživo i šampanjac, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+        },
+        {
+          "q": "Šta se služi na novogodišnjoj večeri?",
+          "a": "Crostino od raženog hleba sa špekom i svežim renom · Saibling mariniran u citrusima, cvekla i kisela pavlaka sa vlascem · Casunziei na ampecanski način sa cveklom, prepečenim puterom, makom i Grana · Goveđi obrazi dinstani u Lagreinu sa mekom polentom · Semifreddo od panettonea sa zabaione sosom · Cotechino i sočivo za sreću. Primer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela."
         }
       ],
       "alternativeSlugs": [
@@ -15450,26 +20225,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Šta je uključeno",
           "price": "300 €",
           "subtitle": "Četvrtak, 31. decembar 2026. · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Povratna karta za žičaru uključena u cijenu"
+              "course": "Uspon na planinu",
+              "dish": "Žičara Faloria u oba smjera uključena je u cijenu: uspon od 20:30, spuštanje na kraju večeri"
             },
             {
-              "course": "Dine & Dance · Svečana večera, muzika uživo i šampanjac",
-              "dish": "Dine & Dance · Svečana večera, muzika uživo i šampanjac"
+              "course": "Večera",
+              "dish": "Poseban novogodišnji meni, služen za stolom"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+              "course": "Muzika",
+              "dish": "Muzika uživo: Lorenzo Zambianchi, zatim DJ set do 02:00"
+            },
+            {
+              "course": "Ponoć",
+              "dish": "Čaša šampanjca za tost u 2027. godinu"
+            },
+            {
+              "course": "Rezervacija",
+              "dish": "Potpuno plaćanje unaprijed karticom ili bankovnim transferom. Mjesta su ograničena i potvrđuju se do popunjenosti. U slučaju otkazivanja iznos se ne vraća."
             }
           ],
-          "beverages": "Ponoćni šampanjac uključen; piće tokom večere nije uključeno.",
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Zvanična karta menija i ponoćni šampanjac"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Primjer menija",
+          "price": "Uključeno",
+          "subtitle": "Primjer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela.",
+          "courses": [
+            {
+              "course": "Pozdrav šefa kuhinje",
+              "dish": "Crostino od raženog hljeba sa špekom i svježim renom"
+            },
+            {
+              "course": "Predjelo",
+              "dish": "Saibling mariniran u citrusima, cikla i kisela pavlaka sa vlascem"
+            },
+            {
+              "course": "Prvo jelo",
+              "dish": "Casunziei na ampecanski način sa ciklom, prepečenim maslacem, makom i Grana"
+            },
+            {
+              "course": "Glavno jelo",
+              "dish": "Goveđi obrazi dinstani u Lagreinu sa mekom polentom"
+            },
+            {
+              "course": "Desert",
+              "dish": "Semifreddo od panettonea sa zabaione umakom"
+            },
+            {
+              "course": "U ponoć",
+              "dish": "Cotechino i sočivo za sreću · Čaša šampanjca za tost u 2027. godinu"
+            }
+          ],
+          "beverages": "Šampanjac za ponoćni tost je uključen; pića uz večeru nisu uključena."
         }
       ],
       "conditionsHeading": "Uslovi rezervacije, plaćanja i planinska logistika",
@@ -15493,6 +20309,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Šta je uključeno u zvaničnu cijenu?",
           "a": "300 €: Povratna karta za žičaru uključena u cijenu, Dine & Dance · Svečana večera, muzika uživo i šampanjac, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Ponoćni šampanjac uključen; piće tokom večere nije uključeno."
+        },
+        {
+          "q": "Šta se služi na novogodišnjoj večeri?",
+          "a": "Crostino od raženog hljeba sa špekom i svježim renom · Saibling mariniran u citrusima, cikla i kisela pavlaka sa vlascem · Casunziei na ampecanski način sa ciklom, prepečenim maslacem, makom i Grana · Goveđi obrazi dinstani u Lagreinu sa mekom polentom · Semifreddo od panettonea sa zabaione umakom · Cotechino i sočivo za sreću. Primjer menija: konačna ponuda kuhinje može se razlikovati po broju i vrsti jela."
         }
       ],
       "alternativeSlugs": [
@@ -15546,26 +20366,67 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
       "menus": [
         {
           "id": "super-g-cortina-nye-2027",
-          "title": "Dinner & Party · Super G Faloria Cortina",
+          "title": "Dinner & Party · Super G Faloria Cortina · Што е вклучено",
           "price": "300 €",
           "subtitle": "Четврток, 31 декември 2026 · 20:30 – 02:00",
           "courses": [
             {
-              "course": "Funivia Faloria",
-              "dish": "Повратен билет за жичарница вклучен во цената"
+              "course": "Искачување на планината",
+              "dish": "Жичарата Faloria во двете насоки е вклучена во цената: искачување од 20:30, симнување на крајот на вечерта"
             },
             {
-              "course": "Dine & Dance · Свечена вечера, музика во живо и шампањ",
-              "dish": "Dine & Dance · Свечена вечера, музика во живо и шампањ"
+              "course": "Вечера",
+              "dish": "Посебно новогодишно мени, послужено на маса"
             },
             {
-              "course": "Live Music & DJ Set",
-              "dish": "Live Music Lorenzo Zambianchi & DJ Set + Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени."
+              "course": "Музика",
+              "dish": "Музика во живо: Lorenzo Zambianchi, потоа DJ сет до 02:00"
+            },
+            {
+              "course": "Полноќ",
+              "dish": "Чаша шампањ за здравица во 2027 година"
+            },
+            {
+              "course": "Резервација",
+              "dish": "Целосно плаќање однапред со картичка или банкарски превод. Местата се ограничени и се потврдуваат до пополнување. При откажување, износот не се враќа."
             }
           ],
-          "beverages": "Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени.",
+          "beverages": "Шампањот за полноќната здравица е вклучен; пијалоците при вечерата не се вклучени.",
           "imageSrc": "/images/events/capodanno-2027-menus/super-g-cortina-retro.webp",
           "imageAlt": "Super G · Faloria Cortina d'Ampezzo · Официјална картичка со мени и полноќен шампањ"
+        },
+        {
+          "id": "super-g-cortina-menu-esempio-2027",
+          "title": "Примерно мени",
+          "price": "Вклучено",
+          "subtitle": "Примерно мени: конечната понуда на кујната може да се разликува по бројот и видот на јадењата.",
+          "courses": [
+            {
+              "course": "Поздрав од шефот на кујната",
+              "dish": "Crostino од ражен леб со шпек и свеж рен"
+            },
+            {
+              "course": "Предјадење",
+              "dish": "Пастрмка маринирана во цитруси, цвекло и кисела павлака со власец"
+            },
+            {
+              "course": "Прво јадење",
+              "dish": "Casunziei по ампецански со цвекло, препечен путер, афион и Grana"
+            },
+            {
+              "course": "Главно јадење",
+              "dish": "Говедски образи динстани во Lagrein со мека polenta"
+            },
+            {
+              "course": "Десерт",
+              "dish": "Semifreddo од panettone со сос zabaione"
+            },
+            {
+              "course": "Во полноќ",
+              "dish": "Cotechino и леќа за среќа · Чаша шампањ за здравица во 2027 година"
+            }
+          ],
+          "beverages": "Шампањот за полноќната здравица е вклучен; пијалоците при вечерата не се вклучени."
         }
       ],
       "conditionsHeading": "Услови за резервација, плаќање и планински пристап",
@@ -15589,6 +20450,10 @@ const ALESSANDRO_MOUNTAIN_NYE_35: Readonly<Record<AlessandroMountainNyeSlug, Rea
         {
           "q": "Што е вклучено во официјалната цена?",
           "a": "300 €: Повратен билет за жичарница вклучен во цената, Dine & Dance · Свечена вечера, музика во живо и шампањ, Lorenzo Zambianchi Live, DJ Set, Champagne 00:00. Полноќниот шампањ е вклучен; пијалоците за време на вечерата не се вклучени."
+        },
+        {
+          "q": "Што се служи на новогодишната вечера?",
+          "a": "Crostino од ражен леб со шпек и свеж рен · Пастрмка маринирана во цитруси, цвекло и кисела павлака со власец · Casunziei по ампецански со цвекло, препечен путер, афион и Grana · Говедски образи динстани во Lagrein со мека polenta · Semifreddo од panettone со сос zabaione · Cotechino и леќа за среќа. Примерно мени: конечната понуда на кујната може да се разликува по бројот и видот на јадењата."
         }
       ],
       "alternativeSlugs": [
