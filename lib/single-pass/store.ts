@@ -79,6 +79,8 @@ export function singlePassBlobConfigured(): boolean {
 export function clearMemoryStoreForTests(): void {
   memoryBlobs.clear();
   memoryBinaryBlobs.clear();
+  orderCache.clear();
+  lastOrdersSweepAt = 0;
 }
 
 export function normalizeEmail(email: string): string {
@@ -269,6 +271,7 @@ export function toOrderSummary(order: SinglePassOrder): SinglePassOrderSummary {
     whatsappGroupStatus: order.whatsappGroupStatus,
     whatsappGroupInviteUrl: order.whatsappGroupInviteUrl,
     createdAt: order.createdAt,
+    ...(order.updatedAt ? { updatedAt: order.updatedAt } : {}),
     paidAt: order.paidAt,
     ...(order.failedAt ? { failedAt: order.failedAt } : {}),
     ...(typeof order.paymentAttempts === 'number' ? { paymentAttempts: order.paymentAttempts } : {}),
@@ -319,6 +322,7 @@ export async function saveOrder(
     }
   }
   await writePrivateJson(orderStorageKey(order.id), order);
+  rememberOrder(order);
   await upsertOrderIndex(order);
   return order;
 }
@@ -444,6 +448,7 @@ export async function deleteOrderById(orderId: string): Promise<boolean> {
 
   const existingOrder = await getOrderById(cleanId);
   await deletePrivateBlob(orderStorageKey(cleanId));
+  orderCache.delete(cleanId);
 
   const current = await readPrivateJson<OrdersIndexDoc>(ORDERS_INDEX_PATH);
   if (current) {
@@ -518,6 +523,10 @@ export async function listExistingOrderIds(): Promise<Set<string>> {
   return ids;
 }
 
+/** Il giro di controllo "ordini fuori indice" (fino a 5 list() del Blob) si fa al massimo ogni 5 minuti. */
+const ORDERS_SWEEP_INTERVAL_MS = 5 * 60_000;
+let lastOrdersSweepAt = 0;
+
 export async function listAllOrderSummaries(): Promise<SinglePassOrderSummary[]> {
   const byId = new Map<string, SinglePassOrderSummary>();
   try {
@@ -545,7 +554,8 @@ export async function listAllOrderSummaries(): Promise<SinglePassOrderSummary[]>
         } catch {}
       }
     }
-  } else {
+  } else if (Date.now() - lastOrdersSweepAt > ORDERS_SWEEP_INTERVAL_MS || byId.size === 0) {
+    lastOrdersSweepAt = Date.now();
     try {
       const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
       const missingPaths: string[] = [];
@@ -583,12 +593,47 @@ export async function listAllOrderSummaries(): Promise<SinglePassOrderSummary[]>
   return Array.from(byId.values()).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
 
+// Copia in memoria degli ordini già letti (per istanza del server). Il CRM rileggeva fino a 1.000 ordini
+// uno per uno a ogni pagina e a ogni chiamata del bot (5-6 s): ora rilegge solo quelli cambiati,
+// riconosciuti dall'updatedAt nell'indice. Scadenza di sicurezza 60 s per le scritture concorrenti.
+const ORDER_CACHE_TTL_MS = 60_000;
+const ORDER_CACHE_MAX = 3000;
+const orderCache = new Map<string, { order: SinglePassOrder; at: number }>();
+
+function rememberOrder(order: SinglePassOrder): void {
+  if (orderCache.size >= ORDER_CACHE_MAX) {
+    const oldest = orderCache.keys().next().value;
+    if (oldest) orderCache.delete(oldest);
+  }
+  orderCache.set(order.id, { order, at: Date.now() });
+}
+
+export function clearOrderCacheForTests(): void {
+  orderCache.clear();
+}
+
+async function readOrderForList(summary: SinglePassOrderSummary): Promise<SinglePassOrder | null> {
+  const hit = orderCache.get(summary.id);
+  if (
+    hit &&
+    summary.updatedAt &&
+    hit.order.updatedAt === summary.updatedAt &&
+    Date.now() - hit.at < ORDER_CACHE_TTL_MS
+  ) {
+    return hit.order;
+  }
+  const order = await getOrderById(summary.id);
+  if (order) rememberOrder(order);
+  else orderCache.delete(summary.id);
+  return order;
+}
+
 export async function listAllOrders(limit = 500): Promise<SinglePassOrder[]> {
   const summaries = await listAllOrderSummaries();
   const orders = await mapWithConcurrency(
     summaries.slice(0, limit),
-    8,
-    (s) => getOrderById(s.id),
+    16,
+    (s) => readOrderForList(s),
   );
   return orders
     .filter((o): o is SinglePassOrder => o !== null && !isExcludedPreNov1Order(o))

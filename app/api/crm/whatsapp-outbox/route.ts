@@ -1,14 +1,30 @@
-import { recordAbandonedRecoveryWhatsappOutcome } from '@/lib/crmAbandonedRecovery';
+import {
+  createRecoveryOutboxSkipCheck,
+  recordAbandonedRecoveryWhatsappOutcome,
+} from '@/lib/crmAbandonedRecovery';
 import { privateJson, requireCrmApiAccess } from '@/lib/crmApiAuth';
 import { recordWhatsappOutcome } from '@/lib/crmOperations';
 import {
   completeWhatsappOutboxItem,
   deferWhatsappOutboxItem,
   leaseWhatsappOutbox,
+  normalizeOutboxOutcome,
+  type WhatsappOutboxItem,
+  type WhatsappOutboxOutcome,
 } from '@/lib/crmWhatsappOutbox';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
+
+/** Riporta l'esito sulla scheda cliente e sul flusso di recupero (mai più "in coda" per sempre). */
+async function recordOutcome(item: WhatsappOutboxItem, outcome: WhatsappOutboxOutcome, error: string | null) {
+  await recordWhatsappOutcome(item.customerId, item.communicationId, outcome, error).catch(() => {});
+  if (item.kind === 'abandoned_recovery' && item.recoveryTargetKey && item.recoveryStepId) {
+    await recordAbandonedRecoveryWhatsappOutcome(item.recoveryTargetKey, item.recoveryStepId, outcome, error).catch(
+      () => {},
+    );
+  }
+}
 
 /** crm_sync.py prende in carico i messaggi da consegnare con gowa (lease di 120 secondi). */
 export async function GET(request: Request) {
@@ -17,11 +33,20 @@ export async function GET(request: Request) {
   const sp = new URL(request.url).searchParams;
   const limit = Math.max(1, Math.min(20, Number(sp.get('limit')) || 10));
   const includeAbandoned = sp.get('includeAbandoned') !== '0';
-  const items = await leaseWhatsappOutbox(limit, new Date(), { includeAbandoned });
+  const items = await leaseWhatsappOutbox(limit, new Date(), {
+    includeAbandoned,
+    skipCheck: createRecoveryOutboxSkipCheck(),
+    onFinalized: (done) =>
+      recordOutcome(done, done.status === 'sent' ? 'sent' : done.status === 'skipped' ? 'skipped' : 'failed', done.error || null),
+  });
   return privateJson({ ok: true, items }, 200);
 }
 
-/** Esiti degli invii: { results: [{ id, outcome: 'sent'|'failed'|'deferred', providerMessageIds, error }] }. */
+/**
+ * Esiti degli invii: { results: [{ id, outcome: 'sent'|'failed'|'skipped'|'deferred', providerMessageIds, error }] }.
+ * `skipped` = il bot non ha inviato di proposito (senza solleciti, escluso, chat recente): non è un errore
+ * e il recupero non lo rimanda. Un `failed` con errore che inizia per "skipped" viene letto come `skipped`.
+ */
 export async function POST(request: Request) {
   const denied = await requireCrmApiAccess(request, { allowMachine: true, mutating: true });
   if (denied) return denied;
@@ -33,6 +58,7 @@ export async function POST(request: Request) {
   }
   let completed = 0;
   let deferred = 0;
+  let skipped = 0;
   for (const r of (body.results || []).slice(0, 50)) {
     if (!r?.id) continue;
     if (r.outcome === 'deferred') {
@@ -40,19 +66,13 @@ export async function POST(request: Request) {
       if (defItem) deferred += 1;
       continue;
     }
-    if (r.outcome !== 'sent' && r.outcome !== 'failed') continue;
-    const item = await completeWhatsappOutboxItem(r.id, r.outcome, r.providerMessageIds || [], r.error || null);
+    const outcome = normalizeOutboxOutcome(r.outcome, r.error);
+    if (!outcome) continue;
+    const item = await completeWhatsappOutboxItem(r.id, outcome, r.providerMessageIds || [], r.error || null);
     if (!item) continue;
     completed += 1;
-    await recordWhatsappOutcome(item.customerId, item.communicationId, r.outcome, r.error || null);
-    if (item.kind === 'abandoned_recovery' && item.recoveryTargetKey && item.recoveryStepId) {
-      await recordAbandonedRecoveryWhatsappOutcome(
-        item.recoveryTargetKey,
-        item.recoveryStepId,
-        r.outcome,
-        r.error || null,
-      ).catch(() => {});
-    }
+    if (outcome === 'skipped') skipped += 1;
+    await recordOutcome(item, outcome, r.error || null);
   }
-  return privateJson({ ok: true, completed, deferred }, 200);
+  return privateJson({ ok: true, completed, deferred, skipped }, 200);
 }

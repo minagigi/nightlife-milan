@@ -1,10 +1,13 @@
 // Operazioni del CRM 360 usate da Server Action e rotte API: carico dati, stato biglietto, campi
 // operativi, documenti, invii al cliente e sincronizzazione dei lead del Concierge WhatsApp.
 import crypto from 'node:crypto';
+import { mapWithConcurrency } from '@/lib/blobPrivateRead';
 import {
   buildCustomer360List,
   findCustomer360,
+  createIdentityResolver,
   isLeadStage,
+  LEAD_STAGE_RANK,
   listCustomerIndex,
   profileIndexEntry,
   readCustomerProfile,
@@ -14,6 +17,7 @@ import {
   type CrmCommunication,
   type Customer360,
   type CrmCustomerIndexEntry,
+  type LeadStage,
 } from '@/lib/crmCustomer360';
 import {
   MAX_EMAIL_ATTACHMENT_BYTES,
@@ -22,6 +26,7 @@ import {
 } from '@/lib/crmDocuments';
 import {
   effectiveFulfillmentStatus,
+  onOrderPaid,
   orderEventDate,
   orderHeadline,
 } from '@/lib/crmFulfillment';
@@ -105,6 +110,12 @@ export async function loadCustomer360(id: string): Promise<{ workspace: CrmWorks
   const resolvedId = customerIdForIdentity(match.email, match.phone, match.id);
   const em = normalizeCustomerEmail(match.email);
   const ph = normalizeWhatsappDigits(match.phone);
+  // Il contatto Eventbrite può essere la stessa persona di un cliente con ordini salvato col telefono:
+  // prima si apriva una scheda vuota ("0 acquisti") anche se gli acquisti c'erano.
+  const sameperson = workspace.customers.find(
+    (c) => (em && c.emails.includes(em)) || (ph && c.phones.includes(ph)),
+  );
+  if (sameperson) return { workspace, customer: sameperson };
   return {
     workspace,
     customer: {
@@ -121,7 +132,8 @@ export async function loadCustomer360(id: string): Promise<{ workspace: CrmWorks
       paidOrders: [],
       totalSpentCents: 0,
       lastContactAt: match.lastSeenAt || match.firstSeenAt || null,
-      leadStage: 'in_contatto',
+      // Nessun profilo né ordine: è un partecipante di eventi passati, non un lead "in contatto".
+      leadStage: match.stats.checkIns > 0 || match.stats.events > 0 ? 'evento_concluso' : 'nuovo_lead',
       nextEventDate: null,
     },
   };
@@ -695,7 +707,7 @@ export async function sendCustomerCommunication(
 export async function recordWhatsappOutcome(
   customerId: string | null | undefined,
   communicationId: string | null | undefined,
-  outcome: 'sent' | 'failed',
+  outcome: 'sent' | 'failed' | 'skipped',
   error: string | null,
 ): Promise<void> {
   if (!customerId || !communicationId) return;
@@ -706,6 +718,59 @@ export async function recordWhatsappOutcome(
       c.error = error;
     }
   });
+}
+
+/**
+ * Registra un bonifico ricevuto (acconto o saldo). L'ordine passa a pagato: esce dal recupero carrelli,
+ * il bot non manda più solleciti e la lavorazione si apre come per un pagamento Stripe, ma senza
+ * avvisi automatici (li ha già registrati lo staff).
+ */
+export async function recordBankTransferPayment(input: {
+  customerId: string;
+  orderId: string;
+  kind: 'acconto' | 'saldo';
+  amountCents: number;
+  receivedAt?: string | null;
+  note?: string | null;
+  now?: Date;
+}): Promise<{ ok: true; order: SinglePassOrder } | { ok: false; error: string }> {
+  const order = await getOrderById(input.orderId);
+  if (!order) return { ok: false, error: 'Ordine non trovato' };
+  if (order.status === 'cancelled') return { ok: false, error: 'Ordine annullato: riaprilo prima di registrare un bonifico' };
+  const amountCents = Math.round(input.amountCents);
+  if (!Number.isFinite(amountCents) || amountCents <= 0) return { ok: false, error: 'Importo non valido' };
+  const now = input.now || new Date();
+  const nowIso = now.toISOString();
+  const receivedMs = Date.parse(input.receivedAt || '');
+  const receivedAt = Number.isFinite(receivedMs) ? new Date(receivedMs).toISOString() : nowIso;
+  const prev = order.bankTransfer;
+  const totalReceivedCents = (prev?.totalReceivedCents || 0) + amountCents;
+  const balanceDueCents = input.kind === 'saldo' ? 0 : Math.max(0, order.totalCents - totalReceivedCents);
+  const entry = { kind: input.kind, amountCents, receivedAt, recordedAt: nowIso, note: input.note?.slice(0, 300) || null };
+  const paidOrder: SinglePassOrder = {
+    ...order,
+    status: 'paid',
+    paidAt: order.paidAt || receivedAt,
+    bankTransfer: {
+      ...entry,
+      totalReceivedCents,
+      balanceDueCents,
+      history: [...(prev?.history || []), entry].slice(-20),
+    },
+    updatedAt: nowIso,
+  };
+  const saved = await saveOrder(paidOrder);
+  const withFulfillment = await onOrderPaid(saved, { silentBackfill: true, now });
+  const effectiveCustomerId = isCustomerId(input.customerId) ? input.customerId : customerIdForOrder(order);
+  const euro = (c: number) => `${(c / 100).toFixed(2).replace('.', ',')} €`;
+  await logActivity(
+    effectiveCustomerId,
+    'pagamento',
+    `Ordine ${order.id}: bonifico ${input.kind} di ${euro(amountCents)} ricevuto il ${receivedAt.slice(0, 10)}` +
+      (balanceDueCents > 0 ? ` · resta da incassare ${euro(balanceDueCents)}` : ' · saldato'),
+    order.id,
+  );
+  return { ok: true, order: withFulfillment };
 }
 
 export type ConciergeLeadInput = {
@@ -723,15 +788,31 @@ export type ConciergeLeadInput = {
 export async function applyConciergeLeads(leads: ConciergeLeadInput[]): Promise<{ upserted: number; skipped: number }> {
   const [summaries, profiles] = await Promise.all([readIndexedOrderSummariesOnly(), listCustomerIndex()]);
   const identities = summaries.map((s) => ({ id: s.id, email: s.email, whatsapp: s.whatsapp, createdAt: s.createdAt }));
+  const resolveId = createIdentityResolver(identities, profiles);
   const entries: CrmCustomerIndexEntry[] = [];
   let skipped = 0;
+  // Un profilo per persona: i lead dello stesso cliente si applicano in fila, persone diverse in parallelo.
+  const byId = new Map<string, Array<{ lead: ConciergeLeadInput; digits: string }>>();
   for (const lead of leads.slice(0, 500)) {
     const digits = normalizeWhatsappDigits(lead.whatsapp);
     if (isBlockedWhatsappRecipient(digits)) {
       skipped += 1;
       continue;
     }
-    const id = resolveCustomerIdForIdentity({ phone: digits }, identities, [...profiles, ...entries]);
+    const id = resolveId({ phone: digits });
+    byId.set(id, [...(byId.get(id) || []), { lead, digits }]);
+  }
+  await mapWithConcurrency([...byId.entries()], 6, async ([id, rows]) => {
+    for (const { lead, digits } of rows) {
+      entries.push(await applyOneConciergeLead(id, lead, digits));
+    }
+  });
+  await upsertIndexEntries(entries);
+  return { upserted: entries.length, skipped };
+}
+
+async function applyOneConciergeLead(id: string, lead: ConciergeLeadInput, digits: string): Promise<CrmCustomerIndexEntry> {
+  {
     const profile = await updateCustomerProfile(
       id,
       (p) => {
@@ -752,14 +833,28 @@ export async function applyConciergeLeads(leads: ConciergeLeadInput[]): Promise<
           request: (lead.request || prev.request || '').slice(0, 1000),
           stripeLinks: [...links.values()].slice(-30),
         };
-        if (!p.leadStage) p.leadStage = links.size ? 'link_stripe_inviato' : 'in_contatto';
+        // Fase dal bot: link inviato e, se il bot ha visto il pagamento (paidAt), pagato.
+        // Non si torna mai indietro e una scelta manuale più recente del pagamento resta.
+        const allLinks = [...links.values()];
+        const lastPaidAt = allLinks.map((l) => l.paidAt || '').filter(Boolean).sort().pop() || '';
+        const target: LeadStage = lastPaidAt ? 'pagato_da_acquistare' : links.size ? 'link_stripe_inviato' : 'in_contatto';
+        const current = p.leadStage;
+        const manualIsNewer = Boolean(p.leadStageManual && (p.leadStageUpdatedAt || '') >= (lastPaidAt || '9999'));
+        if (!current) {
+          p.leadStage = target;
+        } else if (!manualIsNewer && current !== 'perso' && LEAD_STAGE_RANK[target] > LEAD_STAGE_RANK[current]) {
+          p.leadStage = target;
+          p.leadStageManual = false;
+          p.leadStageUpdatedAt = lastPaidAt || new Date().toISOString();
+          if (lastPaidAt) {
+            p.activity.unshift({ at: lastPaidAt, kind: 'pagamento', text: 'Il Concierge WhatsApp ha visto il pagamento del link' });
+          }
+        }
       },
       { skipIndex: true },
     );
-    entries.push(profileIndexEntry(profile));
+    return profileIndexEntry(profile);
   }
-  await upsertIndexEntries(entries);
-  return { upserted: entries.length, skipped };
 }
 
 export async function updateCustomerPipeline(

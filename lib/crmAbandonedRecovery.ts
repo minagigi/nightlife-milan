@@ -7,7 +7,13 @@ import {
   renderRecoveryMessages,
   type RecoveryStepId,
 } from '@/lib/crmAbandonedRecoveryCopy';
-import { listCustomerIndex, readCustomerProfile, updateCustomerProfile } from '@/lib/crmCustomer360';
+import {
+  listCustomerIndex,
+  readCustomerProfile,
+  resolveCustomerIdForIdentity,
+  updateCustomerProfile,
+  type CrmCustomerIndexEntry,
+} from '@/lib/crmCustomer360';
 import { customerIdForIdentity, normalizeCustomerEmail } from '@/lib/crmIdentity';
 import type { CrmDatabase } from '@/lib/crmModel';
 import { resolveCustomerRecoveryLocale } from '@/lib/crmRecoveryLocale';
@@ -16,6 +22,8 @@ import {
   enqueueWhatsappOutboxItem,
   isBlockedWhatsappRecipient,
   normalizeWhatsappDigits,
+  type WhatsappOutboxItem,
+  type WhatsappOutboxOutcome,
 } from '@/lib/crmWhatsappOutbox';
 import { isBlockedEmailRecipient, sendAttendeeEmail } from '@/lib/emailTransport';
 import { parseEventDateToIso, todayInRome } from '@/lib/eventDateParse';
@@ -24,9 +32,14 @@ import { createCartResumeToken, createOrderResumeToken } from '@/lib/single-pass
 import { formatEurFromCents, resolveCatalogSku } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import {
+  createCrmBlobJsonIfAbsent,
+  deleteCrmBlob,
+  getOrderById,
   listAllCartDrafts,
   listAllOrders,
+  listCrmBlobPaths,
   readCrmBlobJson,
+  readIndexedOrderSummariesOnly,
   writeCrmBlobJson,
 } from '@/lib/single-pass/store';
 import type { AbandonedCartRecord, SinglePassOrder } from '@/lib/single-pass/types';
@@ -35,13 +48,18 @@ export type { RecoveryStepId };
 
 export const RECOVERY_STATE_BLOB_PATH = 'crm/v1/abandoned-recovery-state.json';
 export const RECOVERY_LOCK_BLOB_PATH = 'crm/v1/abandoned-recovery-lock.json';
+/** Esiti WhatsApp riportati dal bot: un file per messaggio, così nessuna scrittura concorrente li cancella. */
+export const RECOVERY_WA_OUTCOME_PREFIX = 'crm/v1/abandoned-recovery-wa-outcomes/';
+/** Dopo 2 nuovi tentativi un canale fallito si considera chiuso (failed_final): niente invii all'infinito. */
+export const RECOVERY_MAX_CHANNEL_RETRIES = 2;
 
 /** Durata massima tassativa del flow di recupero: 7 giorni (168 ore). */
 export const RECOVERY_MAX_DAYS = 7;
 export const RECOVERY_MAX_WINDOW_MS = RECOVERY_MAX_DAYS * 24 * 60 * 60 * 1000;
 /** Distanza minima tra due step inviati allo stesso contatto (20 ore). */
 export const RECOVERY_MIN_COOLDOWN_MS = 20 * 60 * 60 * 1000;
-const RECOVERY_LOCK_TTL_MS = 90_000;
+/** Un giro con 8-10 email SMTP può superare i 90 s: il blocco dura 5 minuti e si rilascia a fine giro. */
+const RECOVERY_LOCK_TTL_MS = 5 * 60_000;
 
 export type RecoveryStepSpec = {
   id: RecoveryStepId;
@@ -153,7 +171,11 @@ export type RecoveryChannelOutcome =
   | 'skipped_opted_out'
   | 'skipped_concierge_15m'
   | 'skipped_window'
-  | 'skipped_catchup';
+  | 'skipped_catchup'
+  /** Il bot non ha inviato di proposito (senza solleciti, escluso, chat recente, già pagato, scaduto). */
+  | 'skipped_by_bot'
+  /** Fallito anche dopo i tentativi ammessi: lo step non viene più ripetuto su questo canale. */
+  | 'failed_final';
 
 export type RecoveryStepExecution = {
   stepId: RecoveryStepId;
@@ -165,6 +187,8 @@ export type RecoveryStepExecution = {
   whatsappTo?: string;
   whatsappOutboxId?: string | null;
   whatsappError?: string | null;
+  /** Quante volte lo step è stato ripetuto per un canale fallito. */
+  retries?: number;
 };
 
 export type RecoveryRecordState = {
@@ -431,23 +455,45 @@ export function isWithinWhatsappSendWindow(now: Date = new Date()): boolean {
   return totalMin >= 10 * 60 && totalMin <= 19 * 60 + 30;
 }
 
+const EMAIL_DONE_OUTCOMES = new Set<RecoveryChannelOutcome>([
+  'sent',
+  'dry_run',
+  'skipped_no_channel',
+  'skipped_opted_out',
+  'skipped_catchup',
+  'skipped_by_bot',
+  'failed_final',
+]);
+const WHATSAPP_DONE_OUTCOMES = new Set<RecoveryChannelOutcome>([
+  'sent',
+  'queued',
+  'dry_run',
+  'skipped_no_channel',
+  'skipped_opted_out',
+  'skipped_concierge_15m',
+  'skipped_catchup',
+  'skipped_by_bot',
+  'failed_final',
+]);
+
+/** Il canale email di questo step è chiuso (inviato, saltato di proposito o fallito in modo definitivo). */
+export function recoveryEmailChannelDone(exec: RecoveryStepExecution | undefined): boolean {
+  return Boolean(exec && EMAIL_DONE_OUTCOMES.has(exec.emailOutcome));
+}
+
+/** Il canale WhatsApp di questo step è chiuso (in coda conta come chiuso: l'esito arriva dal bot). */
+export function recoveryWhatsappChannelDone(exec: RecoveryStepExecution | undefined): boolean {
+  return Boolean(exec && WHATSAPP_DONE_OUTCOMES.has(exec.whatsappOutcome));
+}
+
 function stepWasDeliveredOrHandled(exec: RecoveryStepExecution | undefined): boolean {
   if (!exec) return false;
-  const emailDone =
-    exec.emailOutcome === 'sent' ||
-    exec.emailOutcome === 'dry_run' ||
-    exec.emailOutcome === 'skipped_no_channel' ||
-    exec.emailOutcome === 'skipped_opted_out' ||
-    exec.emailOutcome === 'skipped_catchup';
-  const waDone =
-    exec.whatsappOutcome === 'sent' ||
-    exec.whatsappOutcome === 'queued' ||
-    exec.whatsappOutcome === 'dry_run' ||
-    exec.whatsappOutcome === 'skipped_no_channel' ||
-    exec.whatsappOutcome === 'skipped_opted_out' ||
-    exec.whatsappOutcome === 'skipped_concierge_15m' ||
-    exec.whatsappOutcome === 'skipped_catchup';
-  return emailDone && waDone && (exec.emailOutcome !== 'skipped_catchup' || exec.whatsappOutcome !== 'skipped_catchup');
+  if ((exec.retries || 0) >= RECOVERY_MAX_CHANNEL_RETRIES) return true;
+  return (
+    recoveryEmailChannelDone(exec) &&
+    recoveryWhatsappChannelDone(exec) &&
+    (exec.emailOutcome !== 'skipped_catchup' || exec.whatsappOutcome !== 'skipped_catchup')
+  );
 }
 
 function stepWasProcessed(exec: RecoveryStepExecution | undefined): boolean {
@@ -950,41 +996,177 @@ async function readChatLanguage(
   return '';
 }
 
-async function acquireRecoveryLock(now: Date): Promise<boolean> {
-  const existing = await readCrmBlobJson<{ expiresAt?: string }>(RECOVERY_LOCK_BLOB_PATH);
-  if (existing?.expiresAt && Date.parse(existing.expiresAt) > now.getTime()) {
-    return false;
-  }
-  await writeCrmBlobJson(RECOVERY_LOCK_BLOB_PATH, {
+type RecoveryLockDoc = { token?: string; lockedAt?: string | null; expiresAt?: string };
+
+/**
+ * Blocco atomico del giro di recupero. Prima era un "leggi e poi scrivi": due giri partiti insieme
+ * (bot ogni 30 min, cron Vercel, pulsante manuale) passavano entrambi e mandavano doppioni.
+ * Ora il blocco si crea solo se assente; un blocco scaduto si riprende con un secondo marker
+ * atomico legato a quella scadenza, così solo un giro vince anche la ripresa.
+ */
+export async function acquireRecoveryLock(now: Date): Promise<string | null> {
+  const token = crypto.randomBytes(8).toString('hex');
+  const doc: RecoveryLockDoc = {
+    token,
     lockedAt: now.toISOString(),
     expiresAt: new Date(now.getTime() + RECOVERY_LOCK_TTL_MS).toISOString(),
-  });
+  };
+  if (await createCrmBlobJsonIfAbsent(RECOVERY_LOCK_BLOB_PATH, doc)) return token;
+  const existing = await readCrmBlobJson<RecoveryLockDoc>(RECOVERY_LOCK_BLOB_PATH);
+  if (existing?.expiresAt && Date.parse(existing.expiresAt) > now.getTime()) return null;
+  const takeoverKey = `${RECOVERY_LOCK_BLOB_PATH.replace(/\.json$/, '')}-takeover-${(existing?.token || existing?.expiresAt || 'vuoto').replace(/[^a-zA-Z0-9]/g, '')}.json`;
+  if (!(await createCrmBlobJsonIfAbsent(takeoverKey, { at: now.toISOString(), token }))) return null;
+  await writeCrmBlobJson(RECOVERY_LOCK_BLOB_PATH, doc);
+  return token;
+}
+
+export async function releaseRecoveryLock(token: string): Promise<void> {
+  const existing = await readCrmBlobJson<RecoveryLockDoc>(RECOVERY_LOCK_BLOB_PATH);
+  if (existing?.token && existing.token !== token) return;
+  await deleteCrmBlob(RECOVERY_LOCK_BLOB_PATH);
+}
+
+type RecoveryWaOutcomeMarker = {
+  targetKey: string;
+  stepId: RecoveryStepId;
+  outcome: RecoveryChannelOutcome;
+  error: string | null;
+  at: string;
+};
+
+function outboxOutcomeToRecovery(outcome: WhatsappOutboxOutcome): RecoveryChannelOutcome {
+  if (outcome === 'skipped') return 'skipped_by_bot';
+  return outcome;
+}
+
+function applyWaOutcome(doc: AbandonedRecoveryStateDoc, m: RecoveryWaOutcomeMarker): boolean {
+  const ex = doc.records[m.targetKey]?.steps?.[m.stepId];
+  if (!ex) return false;
+  // Un esito già definitivo non torna indietro (es. un vecchio "failed" non cancella un "sent").
+  if (ex.whatsappOutcome === 'sent' && m.outcome !== 'sent') return true;
+  ex.whatsappOutcome = m.outcome;
+  ex.whatsappError = m.error;
   return true;
 }
 
-async function releaseRecoveryLock(): Promise<void> {
-  await writeCrmBlobJson(RECOVERY_LOCK_BLOB_PATH, {
-    lockedAt: null,
-    expiresAt: new Date(0).toISOString(),
-  });
+/** Applica allo stato gli esiti WhatsApp arrivati dal bot e restituisce i marker applicati. */
+async function applyPendingWaOutcomes(doc: AbandonedRecoveryStateDoc): Promise<string[]> {
+  const paths = (await listCrmBlobPaths(RECOVERY_WA_OUTCOME_PREFIX, 500).catch(() => [] as string[])).filter((p) =>
+    p.endsWith('.json'),
+  );
+  const applied: string[] = [];
+  const markers = await Promise.all(
+    paths.map(async (path) => ({ path, m: await readCrmBlobJson<RecoveryWaOutcomeMarker>(path).catch(() => null) })),
+  );
+  for (const { path, m } of markers.sort((a, b) => (a.m?.at || '').localeCompare(b.m?.at || ''))) {
+    if (!m) continue;
+    if (applyWaOutcome(doc, m) || !doc.records[m.targetKey]) applied.push(path);
+  }
+  return applied;
 }
 
-/** Aggiornato da POST /api/crm/whatsapp-outbox quando crm_sync.py consegna o salta un messaggio. */
+/** Aggiornato da POST /api/crm/whatsapp-outbox quando crm_sync.py consegna, salta o non riesce a inviare. */
 export async function recordAbandonedRecoveryWhatsappOutcome(
   targetKey: string | null | undefined,
   stepId: string | null | undefined,
-  outcome: 'sent' | 'failed',
+  outcome: WhatsappOutboxOutcome,
   error: string | null = null,
 ): Promise<void> {
   if (!targetKey || !stepId) return;
+  const marker: RecoveryWaOutcomeMarker = {
+    targetKey,
+    stepId: stepId as RecoveryStepId,
+    outcome: outboxOutcomeToRecovery(outcome),
+    error: error ? String(error).slice(0, 260) : null,
+    at: new Date().toISOString(),
+  };
+  // 1) marker su file proprio: nessun giro concorrente può sovrascriverlo;
+  const safeKey = `${targetKey}-${stepId}`.replace(/[^a-zA-Z0-9_-]/g, '-');
+  await writeCrmBlobJson(`${RECOVERY_WA_OUTCOME_PREFIX}${safeKey}-${Date.now()}-${crypto.randomBytes(3).toString('hex')}.json`, marker);
+  // 2) aggiornamento immediato dello stato per la pagina del CRM (se un giro lo riscrive, il marker resta).
   const doc = await readAbandonedRecoveryState();
-  const rec = doc.records[targetKey];
-  if (!rec) return;
-  const ex = rec.steps?.[stepId as RecoveryStepId];
-  if (!ex) return;
-  ex.whatsappOutcome = outcome;
-  ex.whatsappError = error ? String(error).slice(0, 260) : null;
-  await writeAbandonedRecoveryState(doc);
+  if (applyWaOutcome(doc, marker)) await writeAbandonedRecoveryState(doc);
+}
+
+/**
+ * Fonde lo stato calcolato dal giro con l'ultimo salvato: i record toccati dal giro vincono solo per
+ * gli step scritti in questo giro; il resto (esiti del bot, pause e segnalazioni manuali arrivate
+ * nel frattempo) resta quello più recente.
+ */
+export function mergeRecoveryStateForSave(
+  latest: AbandonedRecoveryStateDoc,
+  ours: AbandonedRecoveryStateDoc,
+  touched: Map<string, Set<RecoveryStepId>>,
+): AbandonedRecoveryStateDoc {
+  const out: AbandonedRecoveryStateDoc = {
+    ...latest,
+    records: { ...latest.records },
+    optedOutEmails: { ...latest.optedOutEmails, ...ours.optedOutEmails },
+    optedOutPhones: { ...latest.optedOutPhones, ...ours.optedOutPhones },
+    lastRunAt: ours.lastRunAt ?? latest.lastRunAt,
+    lastRunSummary: ours.lastRunSummary ?? latest.lastRunSummary,
+  };
+  for (const [key, stepIds] of touched) {
+    const mine = ours.records[key];
+    if (!mine) continue;
+    const theirs = latest.records[key];
+    if (!theirs) {
+      out.records[key] = mine;
+      continue;
+    }
+    const steps = { ...theirs.steps };
+    for (const id of stepIds) {
+      if (mine.steps[id]) steps[id] = mine.steps[id];
+    }
+    out.records[key] = {
+      ...theirs,
+      steps,
+      customerKey: theirs.customerKey || mine.customerKey,
+      recoveredOrderId: theirs.recoveredOrderId || mine.recoveredOrderId || null,
+      recoveredAt: theirs.recoveredAt || mine.recoveredAt || null,
+      completedAt: mine.completedAt || theirs.completedAt || null,
+      lastStepSentAt:
+        [mine.lastStepSentAt, theirs.lastStepSentAt].filter(Boolean).sort().pop() || null,
+      lastEvaluatedAt: mine.lastEvaluatedAt || theirs.lastEvaluatedAt || null,
+    };
+  }
+  return out;
+}
+
+/**
+ * Prima di consegnare un sollecito al bot si ricontrolla che serva ancora: tra l'accodamento e l'invio
+ * il cliente può aver pagato (anche con un altro ordine o con bonifico), aver chiesto lo stop
+ * o lo staff può aver messo in pausa il flusso.
+ */
+export function createRecoveryOutboxSkipCheck(): (item: WhatsappOutboxItem) => Promise<string | null> {
+  let statePromise: Promise<AbandonedRecoveryStateDoc> | null = null;
+  let paidPhonesPromise: Promise<Set<string>> | null = null;
+  const state = () => (statePromise ||= readAbandonedRecoveryState());
+  const paidPhones = () =>
+    (paidPhonesPromise ||= readIndexedOrderSummariesOnly().then(
+      (rows) =>
+        new Set(
+          rows
+            .filter((r) => r.status === 'paid')
+            .map((r) => normalizeWhatsappDigits(r.whatsapp))
+            .filter(Boolean),
+        ),
+    ));
+  return async (item) => {
+    if (item.kind !== 'abandoned_recovery') return null;
+    const doc = await state();
+    const rec = item.recoveryTargetKey ? doc.records[item.recoveryTargetKey] : undefined;
+    if (rec?.recoveredOrderId) return 'skipped_already_paid';
+    if (rec?.paused) return 'skipped_flow_paused';
+    if (rec?.markedUnrecoverable) return 'skipped_marked_unrecoverable';
+    if (doc.optedOutPhones[item.toDigits]) return 'skipped_opted_out';
+    if (item.orderId) {
+      const order = await getOrderById(item.orderId).catch(() => null);
+      if (order?.status === 'paid' || order?.status === 'cancelled') return 'skipped_already_paid';
+    }
+    if ((await paidPhones()).has(item.toDigits)) return 'skipped_already_paid';
+    return null;
+  };
 }
 
 export async function setRecoveryFlowPaused(targetKey: string, paused: boolean): Promise<void> {
@@ -1038,9 +1220,10 @@ export async function runAbandonedRecoveryCycle(options?: {
   const maxSendPerRun = Math.max(1, Math.min(25, options?.maxSendPerRun ?? 8));
   const siteOrigin = (options?.siteOrigin || process.env.APP_URL || 'https://nightlifemilan.com').replace(/\/+$/, '');
 
+  let lockToken: string | null = null;
   if (!dryRun) {
-    const acquired = await acquireRecoveryLock(now);
-    if (!acquired) {
+    lockToken = await acquireRecoveryLock(now);
+    if (!lockToken) {
       return {
         ok: true,
         locked: true,
@@ -1068,6 +1251,14 @@ export async function runAbandonedRecoveryCycle(options?: {
       readCrmDatabase().catch(() => null),
       readAbandonedRecoveryState(),
     ]);
+    // Esiti del bot arrivati dopo l'ultimo giro: entrano prima di decidere cosa rimandare.
+    const appliedOutcomeMarkers = dryRun ? [] : await applyPendingWaOutcomes(stateDoc);
+    const touched = new Map<string, Set<RecoveryStepId>>();
+    const touch = (key: string, stepId?: RecoveryStepId) => {
+      const set = touched.get(key) || new Set<RecoveryStepId>();
+      if (stepId) set.add(stepId);
+      touched.set(key, set);
+    };
 
     const cls = classifyEcommerceRecovery({
       orders,
@@ -1087,6 +1278,7 @@ export async function runAbandonedRecoveryCycle(options?: {
         rec.recoveredOrderId = rec.targetId;
         rec.recoveredAt = paidById.get(rec.targetId)?.paidAt || nowIso;
         newlyRecovered += 1;
+        touch(rec.targetKey);
         continue;
       }
       const clsEntry = cls.byTargetKey.get(rec.targetKey);
@@ -1094,6 +1286,7 @@ export async function runAbandonedRecoveryCycle(options?: {
         rec.recoveredOrderId = clsEntry.convertedByOrderId;
         rec.recoveredAt = paidById.get(clsEntry.convertedByOrderId)?.paidAt || nowIso;
         newlyRecovered += 1;
+        touch(rec.targetKey);
       }
     }
 
@@ -1101,8 +1294,28 @@ export async function runAbandonedRecoveryCycle(options?: {
     const waWindowOpen = Boolean(options?.forceOutsideHours) || isWithinWhatsappSendWindow(now);
 
     const phoneToProfileId = new Map<string, string>();
+    let profilesIndex: CrmCustomerIndexEntry[] = [];
+    const orderIdentities = orders.map((o) => ({
+      id: o.id,
+      email: o.customer.email,
+      whatsapp: o.customer.whatsapp,
+      createdAt: o.createdAt,
+    }));
+    // Invii e note vanno sul cliente unico (gruppo email+telefono), non su un profilo parallelo.
+    const groupIdFor = (entry: ClassifiedAbandonedEntry): string => {
+      try {
+        return resolveCustomerIdForIdentity(
+          { email: entry.validEmail, phone: entry.validPhoneDigits },
+          orderIdentities,
+          profilesIndex,
+        );
+      } catch {
+        return entry.customerIdentityKey;
+      }
+    };
     try {
-      for (const p of await listCustomerIndex()) {
+      profilesIndex = await listCustomerIndex();
+      for (const p of profilesIndex) {
         for (const ph of p.phones) {
           const digits = normalizeWhatsappDigits(ph);
           if (digits) phoneToProfileId.set(digits, p.id);
@@ -1129,12 +1342,16 @@ export async function runAbandonedRecoveryCycle(options?: {
         continue;
       }
 
-      const wantEmail = entry.canSendEmail;
+      // Se lo step è già stato eseguito e un solo canale è fallito, si ripete SOLO quel canale:
+      // prima un WhatsApp saltato di proposito faceva ripartire anche l'email (e viceversa).
+      const prevExec = entry.flowState?.steps?.[entry.nextStepSpec.id];
       const isConciergeStep1 =
         entry.kind === 'order' &&
         entry.order.salesSource === 'whatsapp_concierge_stripe' &&
         entry.nextStepSpec.id === 'step_1_1h';
-      const wantWa = entry.canSendWhatsapp && !isConciergeStep1;
+      const wantEmail = entry.canSendEmail && !recoveryEmailChannelDone(prevExec);
+      const wantWa = entry.canSendWhatsapp && !isConciergeStep1 && !recoveryWhatsappChannelDone(prevExec);
+      if (prevExec && !wantEmail && !wantWa) continue;
 
       // Wait until every active channel for this step is inside its permitted daytime window
       // so we don't split a single step across night/day or drop the WhatsApp half!
@@ -1207,23 +1424,31 @@ export async function runAbandonedRecoveryCycle(options?: {
         isPaymentFailed: entry.isPaymentFailedOrder,
       });
 
-      let emailOutcome: RecoveryChannelOutcome = entry.validEmail
-        ? entry.emailOptedOut
-          ? 'skipped_opted_out'
-          : 'skipped_no_channel'
-        : 'skipped_no_channel';
-      let emailError: string | null = null;
+      let emailOutcome: RecoveryChannelOutcome =
+        prevExec && recoveryEmailChannelDone(prevExec)
+          ? prevExec.emailOutcome
+          : entry.validEmail
+            ? entry.emailOptedOut
+              ? 'skipped_opted_out'
+              : 'skipped_no_channel'
+            : 'skipped_no_channel';
+      let emailError: string | null = prevExec && !wantEmail ? prevExec.emailError || null : null;
 
-      let whatsappOutcome: RecoveryChannelOutcome = isConciergeStep1
-        ? 'skipped_concierge_15m'
-        : entry.validPhoneDigits
-          ? entry.phoneOptedOut
-            ? 'skipped_opted_out'
-            : 'skipped_no_channel'
-          : 'skipped_no_channel';
-      let whatsappOutboxId: string | null = null;
-      let whatsappError: string | null = null;
+      let whatsappOutcome: RecoveryChannelOutcome =
+        prevExec && recoveryWhatsappChannelDone(prevExec)
+          ? prevExec.whatsappOutcome
+          : isConciergeStep1
+            ? 'skipped_concierge_15m'
+            : entry.validPhoneDigits
+              ? entry.phoneOptedOut
+                ? 'skipped_opted_out'
+                : 'skipped_no_channel'
+              : 'skipped_no_channel';
+      let whatsappOutboxId: string | null = prevExec && !wantWa ? prevExec.whatsappOutboxId || null : null;
+      let whatsappError: string | null = prevExec && !wantWa ? prevExec.whatsappError || null : null;
+      const retries = prevExec ? (prevExec.retries || 0) + 1 : 0;
 
+      const groupCustomerId = dryRun ? entry.customerIdentityKey : groupIdFor(entry);
       const emailCommId = `abne_${crypto.randomBytes(7).toString('hex')}`;
       const waCommId = `abnw_${crypto.randomBytes(7).toString('hex')}`;
 
@@ -1247,7 +1472,7 @@ export async function runAbandonedRecoveryCycle(options?: {
             emailOutcome = 'dry_run';
             emailsDryRun += 1;
           } else {
-            emailOutcome = 'failed';
+            emailOutcome = retries >= RECOVERY_MAX_CHANNEL_RETRIES ? 'failed_final' : 'failed';
             emailError = emailRes.error || 'Email send failed';
             errors += 1;
           }
@@ -1263,7 +1488,7 @@ export async function runAbandonedRecoveryCycle(options?: {
             toDigits: entry.validPhoneDigits,
             device: 'secondo',
             text: rendered.whatsappText,
-            customerId: entry.customerIdentityKey,
+            customerId: groupCustomerId,
             orderId: entry.kind === 'order' ? entry.order.id : null,
             communicationId: waCommId,
             recoveryTargetKey: entry.targetKey,
@@ -1274,7 +1499,7 @@ export async function runAbandonedRecoveryCycle(options?: {
             whatsappOutboxId = waRes.item.id;
             whatsappQueued += 1;
           } else {
-            whatsappOutcome = 'failed';
+            whatsappOutcome = retries >= RECOVERY_MAX_CHANNEL_RETRIES ? 'failed_final' : 'failed';
             whatsappError = waRes.error;
             errors += 1;
           }
@@ -1312,7 +1537,11 @@ export async function runAbandonedRecoveryCycle(options?: {
           ...(entry.validPhoneDigits ? { whatsappTo: entry.validPhoneDigits } : {}),
           whatsappOutboxId,
           whatsappError,
+          ...(retries > 0 ? { retries } : {}),
         };
+        for (const earlier of RECOVERY_STEPS) {
+          if (earlier.index <= stepSpec.index) touch(entry.targetKey, earlier.id);
+        }
         rec.lastStepSentAt = nowIso;
         rec.lastEvaluatedAt = nowIso;
         if (stepSpec.id === 'step_4_144h') {
@@ -1321,13 +1550,19 @@ export async function runAbandonedRecoveryCycle(options?: {
         stateDoc.records[entry.targetKey] = rec;
 
         // Also log into Customer 360 profile timeline
-        await updateCustomerProfile(entry.customerIdentityKey, (p) => {
+        await updateCustomerProfile(groupCustomerId, (p) => {
           if (entry.validEmail && !p.emails.includes(entry.validEmail)) p.emails.push(entry.validEmail);
           if (entry.validPhoneDigits && !p.phones.includes(entry.validPhoneDigits)) {
             p.phones.push(entry.validPhoneDigits);
           }
           if (fullName && !p.fullName) p.fullName = fullName;
-          if (wantEmail && (emailOutcome === 'sent' || emailOutcome === 'dry_run' || emailOutcome === 'failed')) {
+          if (
+            wantEmail &&
+            (emailOutcome === 'sent' ||
+              emailOutcome === 'dry_run' ||
+              emailOutcome === 'failed' ||
+              emailOutcome === 'failed_final')
+          ) {
             p.communications.unshift({
               id: emailCommId,
               at: nowIso,
@@ -1338,11 +1573,11 @@ export async function runAbandonedRecoveryCycle(options?: {
               text: rendered.emailText.slice(0, 1500),
               orderId: entry.kind === 'order' ? entry.order.id : null,
               documentIds: [],
-              outcome: emailOutcome,
+              outcome: emailOutcome === 'failed_final' ? 'failed' : emailOutcome,
               error: emailError,
             });
           }
-          if (wantWa && (whatsappOutcome === 'queued' || whatsappOutcome === 'failed')) {
+          if (wantWa && (whatsappOutcome === 'queued' || whatsappOutcome === 'failed' || whatsappOutcome === 'failed_final')) {
             p.communications.unshift({
               id: waCommId,
               at: nowIso,
@@ -1352,7 +1587,7 @@ export async function runAbandonedRecoveryCycle(options?: {
               text: rendered.whatsappText,
               orderId: entry.kind === 'order' ? entry.order.id : null,
               documentIds: [],
-              outcome: whatsappOutcome,
+              outcome: whatsappOutcome === 'failed_final' ? 'failed' : whatsappOutcome,
               error: whatsappError,
             });
           }
@@ -1379,13 +1614,18 @@ export async function runAbandonedRecoveryCycle(options?: {
     if (!dryRun) {
       stateDoc.lastRunAt = nowIso;
       stateDoc.lastRunSummary = summary;
-      await writeAbandonedRecoveryState(stateDoc);
+      // Rilettura subito prima di salvare: esiti del bot, pause e segnalazioni arrivati durante il giro
+      // restano (prima lo stato letto all'inizio sovrascriveva tutto).
+      const latest = await readAbandonedRecoveryState();
+      for (const path of await applyPendingWaOutcomes(latest)) appliedOutcomeMarkers.push(path);
+      await writeAbandonedRecoveryState(mergeRecoveryStateForSave(latest, stateDoc, touched));
+      await Promise.all([...new Set(appliedOutcomeMarkers)].map((path) => deleteCrmBlob(path).catch(() => {})));
     }
 
     return { ok: true, summary };
   } finally {
-    if (!dryRun) {
-      await releaseRecoveryLock().catch(() => {});
+    if (lockToken) {
+      await releaseRecoveryLock(lockToken).catch(() => {});
     }
   }
 }

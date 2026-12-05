@@ -1,7 +1,9 @@
 // Coda WhatsApp del CRM su Blob privato: il sito accoda, crm_sync.py (sul PC con gowa) prende in
 // carico con un lease, invia e riporta l'esito. Nessun invio parte dal server Vercel.
 import crypto from 'node:crypto';
+import { mapWithConcurrency } from '@/lib/blobPrivateRead';
 import {
+  createCrmBlobJsonIfAbsent,
   deleteCrmBlob,
   listCrmBlobPaths,
   readCrmBlobJson,
@@ -10,8 +12,28 @@ import {
 
 export const OUTBOX_PREFIX = 'crm/v1/whatsapp-outbox/';
 export const OUTBOX_DONE_PREFIX = 'crm/v1/whatsapp-outbox-done/';
+/** Marker atomici: un solo GET può prendere in carico un messaggio per ogni tentativo. */
+export const OUTBOX_LEASE_PREFIX = 'crm/v1/whatsapp-outbox-lease/';
 const LEASE_MS = 120_000;
 const MAX_ATTEMPTS = 3;
+/** Un sollecito di recupero più vecchio di 12 ore non parte più: il contesto è cambiato. */
+export const RECOVERY_OUTBOX_MAX_AGE_MS = 12 * 60 * 60 * 1000;
+
+export type WhatsappOutboxOutcome = 'sent' | 'failed' | 'skipped';
+
+/**
+ * Il bot (crm_sync.py) fino al 6 dic 2026 riportava come `failed` anche i salti voluti
+ * (`skipped_senza_solleciti`, `skipped_recent_whatsapp_activity`, locale vietato...).
+ * Un salto non è un errore: va registrato come `skipped`, così il recupero non lo rimanda.
+ */
+export function normalizeOutboxOutcome(
+  outcome: string | null | undefined,
+  error: string | null | undefined,
+): WhatsappOutboxOutcome | null {
+  if (outcome === 'sent' || outcome === 'skipped') return outcome;
+  if (outcome === 'failed') return /^skipped/i.test(String(error || '').trim()) ? 'skipped' : 'failed';
+  return null;
+}
 /** Numeri che non devono mai ricevere messaggi automatici (stessa lista di risponditore.py). */
 export const NUMERI_MAI = new Set(['38640776644']);
 
@@ -28,9 +50,11 @@ export type WhatsappOutboxItem = {
   communicationId?: string | null;
   recoveryTargetKey?: string | null;
   recoveryStepId?: string | null;
-  status: 'queued' | 'processing' | 'sent' | 'failed';
+  status: 'queued' | 'processing' | 'sent' | 'failed' | 'skipped';
   attempts: number;
   leaseExpiresAt?: string | null;
+  /** Quante volte il bot l'ha rimandato (fascia oraria, tetto per giro). */
+  deferrals?: number;
   providerMessageIds?: string[];
   error?: string | null;
   createdAt: string;
@@ -86,34 +110,75 @@ export async function enqueueWhatsappOutboxItem(input: {
   return { ok: true, item };
 }
 
-/** Prende in carico fino a `limit` messaggi in coda (o con lease scaduto). */
+/**
+ * Prende in carico fino a `limit` messaggi in coda (o con lease scaduto).
+ * - letture in parallelo (prima erano fino a 200 letture una dopo l'altra);
+ * - presa in carico atomica con marker `createCrmBlobJsonIfAbsent`: due GET insieme non
+ *   possono più consegnare lo stesso messaggio al bot;
+ * - `skipCheck` permette al chiamante di scartare un messaggio diventato inutile
+ *   (es. il cliente ha pagato dopo l'accodamento): viene chiuso come `skipped`;
+ * - i solleciti di recupero più vecchi di 12 ore vengono chiusi come `skipped`;
+ * - ogni messaggio chiuso qui (scaduto, saltato, troppi tentativi) passa a `onFinalized`
+ *   così la scheda cliente e il recupero registrano l'esito invece di restare "in coda".
+ */
 export async function leaseWhatsappOutbox(
   limit = 10,
   now: Date = new Date(),
-  options?: { includeAbandoned?: boolean },
+  options?: {
+    includeAbandoned?: boolean;
+    skipCheck?: (item: WhatsappOutboxItem) => Promise<string | null>;
+    onFinalized?: (item: WhatsappOutboxItem) => Promise<void>;
+  },
 ): Promise<WhatsappOutboxItem[]> {
   const includeAbandoned = options?.includeAbandoned ?? true;
   const paths = (await listCrmBlobPaths(OUTBOX_PREFIX, 200)).filter((p) => p.endsWith('.json')).sort();
+  const items = await mapWithConcurrency(paths, 8, async (path) => ({
+    path,
+    item: await readCrmBlobJson<WhatsappOutboxItem>(path),
+  }));
   const leased: WhatsappOutboxItem[] = [];
-  for (const path of paths) {
+  const finalize = async (item: WhatsappOutboxItem, outcome: 'failed' | 'skipped', reason: string) => {
+    const done = await completeWhatsappOutboxItem(item.id, outcome, [], reason);
+    if (done && options?.onFinalized) await options.onFinalized(done).catch(() => {});
+  };
+  for (const entry of items) {
     if (leased.length >= limit) break;
-    const item = await readCrmBlobJson<WhatsappOutboxItem>(path);
-    if (!item) continue;
+    const item = entry?.item;
+    if (!entry || !item) continue;
     if (!includeAbandoned && item.kind === 'abandoned_recovery') continue;
     const leaseExpired = item.status === 'processing' && Date.parse(item.leaseExpiresAt || '') < now.getTime();
     if (item.status !== 'queued' && !leaseExpired) continue;
     if (item.attempts >= MAX_ATTEMPTS) {
-      await completeWhatsappOutboxItem(item.id, 'failed', [], 'Troppi tentativi senza esito');
+      await finalize(item, 'failed', 'Troppi tentativi senza esito');
       continue;
     }
+    if (
+      item.kind === 'abandoned_recovery' &&
+      now.getTime() - (Date.parse(item.createdAt) || now.getTime()) > RECOVERY_OUTBOX_MAX_AGE_MS
+    ) {
+      await finalize(item, 'skipped', 'skipped_expired_12h');
+      continue;
+    }
+    if (options?.skipCheck) {
+      const reason = await options.skipCheck(item).catch(() => null);
+      if (reason) {
+        await finalize(item, 'skipped', reason);
+        continue;
+      }
+    }
+    const attempt = item.attempts + 1;
+    const claimed = await createCrmBlobJsonIfAbsent(`${OUTBOX_LEASE_PREFIX}${item.id}-${attempt}-${item.deferrals || 0}.json`, {
+      at: now.toISOString(),
+    });
+    if (!claimed) continue;
     const next: WhatsappOutboxItem = {
       ...item,
       status: 'processing',
-      attempts: item.attempts + 1,
+      attempts: attempt,
       leaseExpiresAt: new Date(now.getTime() + LEASE_MS).toISOString(),
       updatedAt: now.toISOString(),
     };
-    await writeCrmBlobJson(path, next);
+    await writeCrmBlobJson(entry.path, next);
     leased.push(next);
   }
   return leased;
@@ -128,7 +193,10 @@ export async function deferWhatsappOutboxItem(id: string): Promise<WhatsappOutbo
   const next: WhatsappOutboxItem = {
     ...item,
     status: 'queued',
+    // Il tentativo non è stato bruciato, ma il marker di quel numero esiste già: si tiene il
+    // contatore e si conta a parte i rinvii, così la prossima presa in carico usa un marker nuovo.
     attempts: Math.max(0, item.attempts - 1),
+    deferrals: (item.deferrals || 0) + 1,
     leaseExpiresAt: null,
     updatedAt: new Date().toISOString(),
   };
@@ -139,7 +207,7 @@ export async function deferWhatsappOutboxItem(id: string): Promise<WhatsappOutbo
 /** Registra l'esito e sposta il messaggio nello storico. */
 export async function completeWhatsappOutboxItem(
   id: string,
-  outcome: 'sent' | 'failed',
+  outcome: WhatsappOutboxOutcome,
   providerMessageIds: string[] = [],
   error: string | null = null,
 ): Promise<WhatsappOutboxItem | null> {

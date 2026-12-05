@@ -383,6 +383,23 @@ export type SinglePassOrder = {
   termsAcceptedAt?: string | null;
   /** Versione dei Termini e Condizioni accettati dal cliente (es. '2026-12-02'). */
   termsVersion?: string | null;
+  /** Pagamento registrato a mano dallo staff (bonifico): l'ordine è pagato anche senza Stripe. */
+  bankTransfer?: OrderBankTransfer | null;
+};
+
+export type OrderBankTransfer = {
+  /** acconto = incassata solo una parte (es. 50% tavolo), saldo = incassato tutto. */
+  kind: 'acconto' | 'saldo';
+  /** Importo incassato con questo bonifico (centesimi di euro). */
+  amountCents: number;
+  /** Totale incassato con bonifici fino a ora (centesimi). */
+  totalReceivedCents: number;
+  /** Quanto resta da incassare (0 quando è saldato). */
+  balanceDueCents: number;
+  receivedAt: string;
+  recordedAt: string;
+  note?: string | null;
+  history?: Array<{ kind: 'acconto' | 'saldo'; amountCents: number; receivedAt: string; recordedAt: string; note?: string | null }>;
 };
 
 export type SinglePassMember = {
@@ -440,6 +457,8 @@ export type SinglePassOrderSummary = {
   fulfillmentStatus?: OrderFulfillmentStatus;
   termsAcceptedAt?: string | null;
   termsVersion?: string | null;
+  /** Ultima modifica dell'ordine: permette di riusare la copia in memoria se non è cambiato. */
+  updatedAt?: string;
 };
 
 export type CartDraftCustomer = {

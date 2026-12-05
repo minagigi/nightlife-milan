@@ -10,6 +10,7 @@ import { isCustomerId } from '@/lib/crmIdentity';
 import {
   confirmReservationDoneOrder,
   createManualCustomer,
+  recordBankTransferPayment,
   rejectReservationAndRefundOrder,
   sendCustomerCommunication,
   setOrderWorkMode,
@@ -108,6 +109,28 @@ export async function confirmReservationDoneAction(form: FormData): Promise<void
   const notice = res.ok
     ? `Prenotazione confermata per l'ordine ${orderId}. Nessuna notifica è stata inviata al cliente.`
     : `Conferma non riuscita: ${res.error || 'errore'}`;
+  finishOrderAction(form, id, orderId, notice);
+}
+
+/** Bonifico ricevuto (acconto o saldo): l'ordine passa a pagato e i solleciti si fermano. */
+export async function recordBankTransferAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const { id } = customerPath(form);
+  const orderId = field(form, 'orderId');
+  const kind = field(form, 'kind') === 'acconto' ? 'acconto' : 'saldo';
+  const rawAmount = field(form, 'amount').replace(/[€\s]/g, '').replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.');
+  const amountCents = Math.round(Number(rawAmount) * 100);
+  const res = await recordBankTransferPayment({
+    customerId: id,
+    orderId,
+    kind,
+    amountCents,
+    receivedAt: field(form, 'receivedAt') ? `${field(form, 'receivedAt')}T12:00:00.000Z` : null,
+    note: field(form, 'note') || null,
+  });
+  const notice = res.ok
+    ? `Bonifico (${kind}) registrato sull'ordine ${orderId}: ordine pagato, solleciti fermati.`
+    : `Bonifico non registrato: ${res.error}`;
   finishOrderAction(form, id, orderId, notice);
 }
 

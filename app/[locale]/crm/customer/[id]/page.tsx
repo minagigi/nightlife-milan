@@ -1,3 +1,4 @@
+import { CrmBankTransferBox } from '@/components/crm/CrmBankTransferBox';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import type { ReactNode } from 'react';
@@ -6,7 +7,7 @@ import { requireCrmServerSession } from '@/lib/crmAuthVault';
 import {
   LEAD_STAGES,
   buildCustomerTimeline,
-  readCustomerProfile,
+  readMergedCustomerProfile,
   type CrmCustomerProfile,
   type Customer360,
 } from '@/lib/crmCustomer360';
@@ -253,6 +254,8 @@ function OrderCard({
           </p>
         </section>
       </div>
+
+      <CrmBankTransferBox order={order} customerId={customer.id} locale={locale} />
 
       {order.status === 'paid' || order.paidAt ? (
         <section className="c360-card" style={{ background: '#f7f5f0', display: 'grid', gap: 14 }}>
@@ -618,7 +621,10 @@ export default async function Customer360Page({
   const { customer } = await loadCustomer360(id);
   if (!customer) notFound();
 
-  const profile: CrmCustomerProfile | null = await readCustomerProfile(customer.profile?.id || customer.id);
+  const profile: CrmCustomerProfile | null = await readMergedCustomerProfile(
+    customer.profile?.id || customer.id,
+    [customer.id, ...(customer.profileIds || []), ...customer.aliasIds],
+  );
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
   const langParam = typeof query.lingua === 'string' ? query.lingua : '';
   const lang: CrmTemplateLang = isTemplateLang(langParam) ? langParam : templateLangForLocale(customer.orders[0]?.locale || profile?.language);
@@ -859,9 +865,19 @@ export default async function Customer360Page({
                 {(profile?.communications || []).map((c) => (
                   <li key={c.id} style={{ borderBottom: '1px solid #e7e5e4', paddingBottom: 8 }}>
                     <div className="c360-row">
-                      <Badge tone={c.outcome === 'sent' || c.outcome === 'opened' ? 'ok' : c.outcome === 'queued' ? 'warn' : 'urgent'}>
+                      <Badge tone={c.outcome === 'sent' ? 'ok' : c.outcome === 'queued' || c.outcome === 'opened' || c.outcome === 'skipped' ? 'warn' : 'urgent'}>
                         {c.channel === 'email' ? 'Email' : c.channel === 'whatsapp' ? 'WhatsApp Concierge' : 'WhatsApp aperto'} ·{' '}
-                        {c.outcome === 'sent' ? 'consegnato' : c.outcome === 'queued' ? 'in coda' : c.outcome === 'opened' ? 'aperto' : c.outcome === 'dry_run' ? 'non inviato' : 'non riuscito'}
+                        {c.outcome === 'sent'
+                          ? 'inviato'
+                          : c.outcome === 'queued'
+                            ? 'in coda'
+                            : c.outcome === 'opened'
+                              ? 'chat aperta, invio a mano'
+                              : c.outcome === 'skipped'
+                                ? 'non inviato di proposito'
+                                : c.outcome === 'dry_run'
+                                  ? 'non inviato'
+                                  : 'non riuscito'}
                       </Badge>
                       <span className="c360-muted">{dateTime(c.at)}</span>
                     </div>

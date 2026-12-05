@@ -1,6 +1,7 @@
 // Scheda Cliente 360: un cliente = tutte le sue vendite (sito, Concierge Stripe, link), carrelli,
 // lead WhatsApp, note, invii e documenti. Identità unita per email normalizzata e WhatsApp in cifre.
 import { mapWithConcurrency } from '@/lib/blobPrivateRead';
+import { daysUntilEvent } from '@/lib/eventDateParse';
 import {
   effectiveFulfillmentStatus,
   orderEventDate,
@@ -33,9 +34,11 @@ export type LeadStage =
   | 'in_contatto'
   | 'preventivo_inviato'
   | 'link_stripe_inviato'
+  | 'acconto_versato'
   | 'pagato_da_acquistare'
   | 'biglietto_acquistato'
   | 'confermato_evaso'
+  | 'evento_concluso'
   | 'ricontattare'
   | 'perso';
 
@@ -44,13 +47,29 @@ export const LEAD_STAGES: Array<{ id: LeadStage; label: string }> = [
   { id: 'in_contatto', label: 'In contatto' },
   { id: 'preventivo_inviato', label: 'Preventivo inviato' },
   { id: 'link_stripe_inviato', label: 'Link di pagamento inviato' },
+  { id: 'acconto_versato', label: 'Acconto versato, saldo da incassare' },
   { id: 'pagato_da_acquistare', label: 'Pagato, biglietto da acquistare' },
   { id: 'biglietto_acquistato', label: 'Biglietto acquistato' },
   { id: 'confermato_evaso', label: 'Confermato ed evaso' },
+  { id: 'evento_concluso', label: 'Evento concluso (da ricontattare per la prossima)' },
   { id: 'ricontattare', label: 'Da ricontattare' },
   { id: 'perso', label: 'Perso' },
 ];
 const LEAD_STAGE_SET = new Set(LEAD_STAGES.map((s) => s.id));
+/** Ordine di avanzamento: una fase calcolata in automatico non fa mai tornare indietro il cliente. */
+export const LEAD_STAGE_RANK: Record<LeadStage, number> = {
+  nuovo_lead: 0,
+  in_contatto: 1,
+  preventivo_inviato: 2,
+  link_stripe_inviato: 3,
+  acconto_versato: 4,
+  pagato_da_acquistare: 5,
+  biglietto_acquistato: 6,
+  confermato_evaso: 7,
+  evento_concluso: 8,
+  ricontattare: 1,
+  perso: 0,
+};
 
 export function isLeadStage(value: string): value is LeadStage {
   return LEAD_STAGE_SET.has(value as LeadStage);
@@ -66,7 +85,11 @@ export type CrmCommunication = {
   text: string;
   orderId?: string | null;
   documentIds: string[];
-  outcome: 'sent' | 'queued' | 'opened' | 'failed' | 'dry_run';
+  /**
+   * sent = accettato dal server di posta o da gowa (non è una conferma di lettura);
+   * opened = chat aperta su wa.me dallo staff, invio da fare a mano; skipped = non inviato di proposito.
+   */
+  outcome: 'sent' | 'queued' | 'opened' | 'failed' | 'dry_run' | 'skipped';
   error?: string | null;
 };
 
@@ -150,6 +173,58 @@ export function emptyProfile(id: string, nowIso = new Date().toISOString()): Crm
 export async function readCustomerProfile(id: string): Promise<CrmCustomerProfile | null> {
   if (!isCustomerId(id)) return null;
   return readCrmBlobJson<CrmCustomerProfile>(profilePath(id));
+}
+
+function uniqBy<T>(rows: T[], key: (r: T) => string): T[] {
+  const seen = new Set<string>();
+  return rows.filter((r) => {
+    const k = key(r);
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+}
+
+/**
+ * Una persona può avere più profili salvati (creati da recupero carrelli, coda WhatsApp, lead del bot
+ * con chiavi diverse). Prima la scheda leggeva solo il primo e note, invii ed esiti degli altri
+ * sparivano. Qui si leggono tutti e si fondono: il profilo principale resta quello su cui si scrive.
+ */
+export async function readMergedCustomerProfile(
+  primaryId: string,
+  otherIds: string[] = [],
+): Promise<CrmCustomerProfile | null> {
+  const ids = [...new Set([primaryId, ...otherIds].filter((id) => isCustomerId(id)))];
+  const profiles = (await Promise.all(ids.map((id) => readCustomerProfile(id).catch(() => null)))).filter(
+    (p): p is CrmCustomerProfile => Boolean(p),
+  );
+  if (profiles.length === 0) return null;
+  const primary = profiles.find((p) => p.id === primaryId) || profiles[0];
+  if (profiles.length === 1) return primary;
+  const others = profiles.filter((p) => p !== primary);
+  const byDateDesc = <T extends { at: string }>(rows: T[]) => rows.sort((a, b) => b.at.localeCompare(a.at));
+  const leads = profiles.map((p) => p.conciergeLead).filter(Boolean) as CrmConciergeLead[];
+  const latestLead = leads.sort((a, b) => (b.lastContactAt || '').localeCompare(a.lastContactAt || ''))[0];
+  return {
+    ...primary,
+    fullName: primary.fullName || others.find((p) => p.fullName)?.fullName,
+    emails: [...new Set(profiles.flatMap((p) => p.emails))],
+    phones: [...new Set(profiles.flatMap((p) => p.phones))],
+    country: primary.country || others.find((p) => p.country)?.country,
+    language: primary.language || others.find((p) => p.language)?.language,
+    tags: [...new Set(profiles.flatMap((p) => p.tags))],
+    pinnedNotes: [...new Set(profiles.map((p) => p.pinnedNotes?.trim()).filter(Boolean))].join(String.fromCharCode(10, 10)),
+    notes: byDateDesc(uniqBy(profiles.flatMap((p) => p.notes), (n) => n.id)),
+    communications: byDateDesc(uniqBy(profiles.flatMap((p) => p.communications), (c) => c.id)),
+    activity: byDateDesc(uniqBy(profiles.flatMap((p) => p.activity), (a) => `${a.at}|${a.text}`)),
+    conciergeLead: latestLead
+      ? {
+          ...latestLead,
+          firstContactAt: leads.map((l) => l.firstContactAt).filter(Boolean).sort()[0] || latestLead.firstContactAt,
+          stripeLinks: uniqBy(leads.flatMap((l) => l.stripeLinks || []), (l) => l.id),
+        }
+      : undefined,
+  };
 }
 
 function toIndexEntry(p: CrmCustomerProfile): CrmCustomerIndexEntry {
@@ -462,6 +537,8 @@ export function groupCustomerIdentities(
 export type Customer360 = {
   id: string;
   aliasIds: string[];
+  /** Tutti i profili salvati che appartengono a questa persona (stesso telefono o email). */
+  profileIds?: string[];
   fullName: string;
   emails: string[];
   phones: string[];
@@ -495,6 +572,7 @@ export function effectiveLeadStage(
     return profile.leadStage;
   }
   const statuses = orders.map((o) => effectiveFulfillmentStatus(o, now)).filter(Boolean) as OrderFulfillmentStatus[];
+  if (orders.some((o) => o.status === 'paid' && (o.bankTransfer?.balanceDueCents || 0) > 0)) return 'acconto_versato';
   if (statuses.includes('da_acquistare')) return 'pagato_da_acquistare';
   if (statuses.includes('acquistato_da_inviare')) return 'biglietto_acquistato';
   if (
@@ -506,7 +584,14 @@ export function effectiveLeadStage(
         s === 'non_richiesto',
     )
   ) {
-    return 'confermato_evaso';
+    const paid = orders.filter((o) => o.status === 'paid');
+    const allPast =
+      paid.length > 0 &&
+      paid.every((o) => {
+        const d = daysUntilEvent(orderEventDate(o), now);
+        return d !== null && d < 0;
+      });
+    return allPast ? 'evento_concluso' : 'confermato_evaso';
   }
   if (orders.some((o) => o.status === 'awaiting_payment' || o.status === 'payment_failed')) return 'link_stripe_inviato';
   if (statuses.length && statuses.every((s) => s === 'annullato' || s === 'rifiutata_location')) return 'perso';
@@ -546,6 +631,7 @@ export function buildCustomer360List(
     return {
       id: g.id,
       aliasIds: g.aliasIds,
+      profileIds: g.profileIds,
       fullName: profile?.fullName || named?.customer.fullName || gCarts[0]?.customer?.fullName || gOrders[0]?.customer.fullName || 'Cliente senza nome',
       emails: g.emails,
       phones: g.phones,
@@ -579,6 +665,32 @@ export function resolveCustomerIdForIdentity(
   const g = groups.find((x) => x.orderIds.includes('__probe__'));
   // Il probe è il più recente: se il gruppo ha profili o altri ordini, il suo ID è quello già in uso.
   return g && (g.profileIds.length > 0 || g.orderIds.length > 1) ? g.id : fallback;
+}
+
+/**
+ * Come resolveCustomerIdForIdentity ma costruisce i gruppi una volta sola per un intero lotto.
+ * applyConciergeLeads li ricostruiva per ogni lead (lead × ordini): era una delle cause dei 5-6 s
+ * per chiamata misurati dal bot.
+ */
+export function createIdentityResolver(
+  orders: OrderIdentity[],
+  profiles: CrmCustomerIndexEntry[],
+): (identity: { email?: string; phone?: string }) => string {
+  const groups = groupCustomerIdentities(orders, [], profiles);
+  const byToken = new Map<string, string>();
+  for (const g of groups) {
+    for (const em of g.emails) if (em) byToken.set(`e:${em}`, g.id);
+    for (const ph of g.phones) if (ph) byToken.set(`p:${ph}`, g.id);
+  }
+  return (identity) => {
+    const em = normalizeCustomerEmail(identity.email || '');
+    const ph = normalizeWhatsappDigits(identity.phone || '');
+    return (
+      (ph && byToken.get(`p:${ph}`)) ||
+      (em && byToken.get(`e:${em}`)) ||
+      customerIdForIdentity(identity.email, identity.phone, `${identity.email}|${identity.phone}`)
+    );
+  };
 }
 
 // ---------- Timeline ----------

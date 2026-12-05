@@ -547,6 +547,7 @@ export function mergeExternalOrder(existing: SinglePassOrder | null, fresh: Sing
     fulfillment: existing.fulfillment,
     operational: existing.operational || fresh.operational,
     documents: existing.documents,
+    bankTransfer: existing.bankTransfer,
     opsAlertAt: existing.opsAlertAt,
     whatsappGroupStatus: existing.whatsappGroupStatus,
     whatsappGroupInviteUrl: existing.whatsappGroupInviteUrl,

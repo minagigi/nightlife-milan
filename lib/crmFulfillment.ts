@@ -130,7 +130,14 @@ export function effectiveFulfillmentStatus(
     return order.fulfillment?.status === 'rifiutata_location' ? 'rifiutata_location' : 'annullato';
   }
   if (order.status !== 'paid') return null;
-  if (order.fulfillment?.status) return order.fulfillment.status;
+  if (order.fulfillment?.status) {
+    // Un "da acquistare" rimasto aperto dopo la serata non è più urgente: la serata è passata.
+    if (order.fulfillment.status === 'da_acquistare') {
+      const past = daysUntilEvent(orderEventDate(order), now);
+      if (past !== null && past < -1) return 'completato_storico';
+    }
+    return order.fulfillment.status;
+  }
   const days = daysUntilEvent(orderEventDate(order), now);
   if (days !== null) return days < 0 ? 'completato_storico' : 'da_acquistare';
   const paidMs = Date.parse(order.paidAt || order.createdAt) || now.getTime();
