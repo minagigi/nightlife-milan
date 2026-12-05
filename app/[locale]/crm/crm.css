@@ -214,3 +214,57 @@ body:has(.crm-shell) > div.fixed {
 .c360-pipeline-col { background: #f7f5f0; border: 1px solid var(--c360-line); padding: 12px; display: grid; gap: 8px; align-content: start; }
 .c360-pipeline-card { display: block; background: #ffffff; border: 1px solid var(--c360-line); padding: 10px 12px; color: var(--c360-ink); text-decoration: none; }
 .c360-pipeline-card:hover { border-color: var(--c360-ink); }
+
+/* Percorso lead: si scorre di lato; ombre ai bordi e barra visibile indicano che c'è altro. */
+.c360-pipeline {
+  scrollbar-width: thin;
+  scrollbar-color: #1c1917 #ece8df;
+  background:
+    linear-gradient(to right, var(--c360-paper) 30%, rgba(237, 235, 230, 0)) left center / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--c360-paper) 30%, rgba(237, 235, 230, 0)) right center / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0)) left center / 16px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0)) right center / 16px 100% no-repeat scroll;
+}
+.c360-pipeline::-webkit-scrollbar { height: 10px; }
+.c360-pipeline::-webkit-scrollbar-track { background: #ece8df; }
+.c360-pipeline::-webkit-scrollbar-thumb { background: #1c1917; }
+.c360-pipeline:focus-visible { outline: 3px solid #e8c068; outline-offset: 2px; }
+.c360-scroll-hint { margin: 0; font-size: 14px; font-weight: 600; color: #57534e; }
+@media (min-width: 1400px) { .c360-scroll-hint { display: none; } }
+
+/* Tabelle CRM: sotto 768px ogni riga diventa una scheda; nome, stato, importo e azioni in alto. */
+@media (max-width: 767.98px) {
+  .crm-stack, .crm-stack tbody { display: block; width: 100%; min-width: 0 !important; }
+  .crm-stack thead { display: none; }
+  .crm-stack tr {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 6px 0 10px;
+  }
+  .crm-stack tr:first-child { border-top: 0; }
+  .crm-stack td {
+    display: block;
+    width: 100%;
+    max-width: none !important;
+    text-align: left !important;
+    white-space: normal !important;
+    padding: 6px 12px !important;
+    order: 5;
+  }
+  .crm-stack td[data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 2px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.5;
+  }
+  .crm-stack td.crm-cell-name { order: 1; }
+  .crm-stack td.crm-cell-status { order: 2; }
+  .crm-stack td.crm-cell-amount { order: 3; }
+  .crm-stack td.crm-cell-actions { order: 4; }
+  .crm-stack td.crm-cell-actions > div { justify-content: flex-start !important; }
+}

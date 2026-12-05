@@ -49,7 +49,7 @@ function sortKey(order: SinglePassOrder): number {
 
 function channelLabel(order: SinglePassOrder): string {
   if (order.salesSource === 'whatsapp_concierge_stripe') return 'Concierge WhatsApp';
-  if (order.salesSource === 'stripe_payment_link') return 'Payment Link';
+  if (order.salesSource === 'stripe_payment_link') return 'Link di pagamento';
   if (order.salesSource === 'stripe_other') return 'Stripe';
   return 'Sito';
 }
@@ -111,7 +111,7 @@ export default function CrmFulfillmentBoard({
     },
     { id: 'da_inviare', label: `Acquistati da inviare (${toSend.length})` },
     { id: 'completati', label: 'Inviati e completati' },
-    { id: 'pipeline', label: `Pipeline lead (${customers.length})` },
+    { id: 'pipeline', label: `Percorso lead (${customers.length})` },
   ];
 
   const queue = coda === 'da_acquistare' ? toBuy : coda === 'da_inviare' ? toSend : coda === 'completati' ? completed : [];
@@ -239,7 +239,12 @@ export default function CrmFulfillmentBoard({
       </details>
 
       {coda === 'pipeline' && (
-        <div className="c360-pipeline" aria-label="Pipeline dei lead">
+        <p className="c360-scroll-hint" aria-hidden="true">
+          Scorri di lato per vedere tutte le fasi →
+        </p>
+      )}
+      {coda === 'pipeline' && (
+        <div className="c360-pipeline" aria-label="Percorso dei lead" tabIndex={0}>
           {LEAD_STAGES.map((stage) => {
             const inStage = customers
               .filter((c) => c.leadStage === stage.id)

@@ -184,7 +184,7 @@ export function buildOpsAlertEmail(order: SinglePassOrder, customerUrl: string):
     order.salesSource === 'whatsapp_concierge_stripe'
       ? 'Link Stripe del Concierge WhatsApp'
       : order.salesSource === 'stripe_payment_link'
-        ? 'Payment Link Stripe'
+        ? 'Link di pagamento Stripe'
         : order.salesSource === 'stripe_other'
           ? 'Pagamento Stripe'
           : 'Checkout del sito';

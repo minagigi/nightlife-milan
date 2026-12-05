@@ -3,6 +3,8 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import type { ReactNode } from 'react';
 import '../../crm.css';
+import CrmBackLink from '@/components/crm/CrmBackLink';
+import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
 import {
   LEAD_STAGES,
@@ -30,6 +32,7 @@ import {
   type CrmTemplateLang,
 } from '@/lib/crmMessageTemplates';
 import { formatOrderAmountForCustomer, loadCustomer360, templateValuesForOrder } from '@/lib/crmOperations';
+import { safeCrmBackHref } from '@/lib/crmListParams';
 import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
@@ -47,6 +50,7 @@ import {
   sendCommunicationAction,
   setOrderWorkModeAction,
 } from '../actions';
+import CustomerExtraSections from './CustomerExtraSections';
 
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
@@ -91,7 +95,7 @@ function channelText(order: SinglePassOrder): string {
     case 'whatsapp_concierge_stripe':
       return 'link di pagamento Stripe mandato dal Concierge su WhatsApp';
     case 'stripe_payment_link':
-      return 'Payment Link Stripe';
+      return 'link di pagamento Stripe';
     case 'stripe_other':
       return 'pagamento Stripe diretto';
     default:
@@ -217,7 +221,7 @@ function OrderCard({
                 <td>{eur(order.subtotalBaseCents)}</td>
               </tr>
               <tr>
-                <td>Servizio di Conciergerie &amp; Transaction Fees{feePct ? ` (${feePct}%)` : ''}</td>
+                <td>Servizio di Conciergerie e commissioni{feePct ? ` (${feePct}%)` : ''}</td>
                 <td>{order.feeCents ? eur(order.feeCents) : order.feeIncludedInLineItems ? 'incluso nel prezzo' : eur(0)}</td>
               </tr>
               <tr className="c360-total">
@@ -633,16 +637,16 @@ export default async function Customer360Page({
   const timeline = buildCustomerTimeline(customer, profile);
   const primaryPhone = customer.phones[0] || '';
   const primaryEmail = customer.emails[0] || '';
+  const back = safeCrmBackHref(query.back, crmPath);
 
   return (
     <main className="crm-shell c360 c360-page">
       <div className="c360-wrap">
+        <CrmUrlCleaner keys={['esito', 'upload']} />
         <nav className="c360-row" aria-label="Navigazione CRM">
-          <a className="c360-btn c360-btn--ghost" href={crmPath}>
-            ← Torna al CRM
-          </a>
+          <CrmBackLink className="c360-btn c360-btn--ghost" crmPath={crmPath} back={back} />
           <a className="c360-btn c360-btn--ghost" href={`${crmPath}?coda=pipeline`}>
-            Pipeline lead
+            Percorso lead
           </a>
         </nav>
 
@@ -707,6 +711,8 @@ export default async function Customer360Page({
             <dd style={{ fontSize: 18 }}>{profile?.followUpAt ? eventDay(profile.followUpAt) : 'non fissato'}</dd>
           </div>
         </dl>
+
+        <CustomerExtraSections customer={customer} profile={profile} locale={locale} back={back} />
 
         <section className="c360-card c360-card--pinned">
           <h2 className="c360-display">Note personali fisse</h2>
@@ -811,7 +817,7 @@ export default async function Customer360Page({
             <div className="c360-row" aria-label="Lingua dei messaggi">
               <span className="c360-muted">Lingua dei messaggi:</span>
               {TEMPLATE_LANGS.map((l) => (
-                <a key={l.id} className="c360-tab" aria-current={l.id === lang ? 'page' : undefined} href={`?lingua=${l.id}`}>
+                <a key={l.id} className="c360-tab" aria-current={l.id === lang ? 'page' : undefined} href={`?${new URLSearchParams(back ? { lingua: l.id, back } : { lingua: l.id }).toString()}`}>
                   {l.label}
                 </a>
               ))}

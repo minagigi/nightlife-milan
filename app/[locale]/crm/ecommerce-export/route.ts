@@ -10,6 +10,7 @@ import {
 } from '@/lib/crmAbandonedRecovery';
 import { verifyActiveNodeCrmSession } from '@/lib/crmAuthVault';
 import { CRM_SESSION_COOKIE } from '@/lib/crmSession';
+import { buildSearchIndex, matchesSearchIndex, parseSearchQuery } from '@/lib/crmSearch';
 import { readCrmDatabase } from '@/lib/crmStore';
 import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { resolveOrderChannels } from '@/lib/single-pass/catalog';
@@ -113,7 +114,9 @@ export async function GET(request: Request) {
   const sub = (url.searchParams.get('sub') || 'all').trim();
   const channelFilter = (url.searchParams.get('channel') || 'all').trim();
   const venueFilter = (url.searchParams.get('venue') || 'all').trim();
-  const q = (url.searchParams.get('q') || '').trim().toLowerCase();
+  // Stessa ricerca della pagina CRM: accenti, parole in qualsiasi ordine, telefoni per cifre.
+  const searchQuery = parseSearchQuery(url.searchParams.get('q'));
+  const q = searchQuery.raw;
 
   const [orders, carts, crmDb, recoveryState] = await Promise.all([
     listAllOrders(1000),
@@ -197,21 +200,22 @@ export async function GET(request: Request) {
       .join(' | ');
     const displayEmail = isBlockedEmailRecipient(o.customer.email) ? '' : o.customer.email;
     if (q) {
-      const hay = [
-        o.id,
-        o.customer.fullName,
-        displayEmail,
-        o.customer.whatsapp,
-        venues,
-        pkgs,
-        clsEntry?.unrecoverableReason || '',
-        o.lastPaymentError?.code || '',
-        o.lastPaymentError?.declineCode || '',
-        o.lastPaymentError?.message || '',
-      ]
-        .join(' ')
-        .toLowerCase();
-      if (!hay.includes(q)) continue;
+      const index = buildSearchIndex(
+        [
+          o.id,
+          o.customer.fullName,
+          displayEmail,
+          venues,
+          pkgs,
+          o.operational?.eventName,
+          clsEntry?.unrecoverableReason || '',
+          o.lastPaymentError?.code || '',
+          o.lastPaymentError?.declineCode || '',
+          o.lastPaymentError?.message || '',
+        ],
+        [o.customer.whatsapp],
+      );
+      if (!matchesSearchIndex(index, searchQuery)) continue;
     }
 
     const headcount =
@@ -306,19 +310,19 @@ export async function GET(request: Request) {
       )
       .join(' | ');
     if (q) {
-      const hay = [
-        c.cartSessionId,
-        c.customer?.fullName || '',
-        c.customer?.email || '',
-        c.customer?.whatsapp || '',
-        venues,
-        pkgs,
-        clsEntry?.unrecoverableReason || '',
-        c.lastValidationError || '',
-      ]
-        .join(' ')
-        .toLowerCase();
-      if (!hay.includes(q)) continue;
+      const index = buildSearchIndex(
+        [
+          c.cartSessionId,
+          c.customer?.fullName || '',
+          c.customer?.email || '',
+          venues,
+          pkgs,
+          clsEntry?.unrecoverableReason || '',
+          c.lastValidationError || '',
+        ],
+        [c.customer?.whatsapp || ''],
+      );
+      if (!matchesSearchIndex(index, searchQuery)) continue;
     }
     const cur = (c.presentmentCurrency || 'EUR').toUpperCase();
     const presStr = formatMinorCurrency(c.presentmentTotalMinor ?? c.totalCents, cur, 'en');

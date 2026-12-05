@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { buildSearchIndex, matchesSearchIndex, parseSearchQuery } from './crmSearch';
 
 export type CrmPermissionStatus = 'opted_in' | 'not_opted_in' | 'opted_out';
 export type CrmPermissionSource = 'eventbrite' | 'manual' | 'none';
@@ -266,7 +267,16 @@ export function mergeCrmAttendances(
 }
 
 export function filterCrmContacts(database: CrmDatabase, filters: CrmContactFilters): CrmContact[] {
-  const query = filters.query?.trim().toLowerCase() || '';
+  const query = parseSearchQuery(filters.query);
+  // Nomi evento, locali e ID ordine Eventbrite delle presenze: si cerca anche lì.
+  const attendanceText = new Map<string, string[]>();
+  if (query.raw) {
+    for (const attendance of Object.values(database.attendances)) {
+      const list = attendanceText.get(attendance.contactId) || [];
+      list.push(attendance.eventName, attendance.orderId || '', attendance.venueName || '', attendance.ticketClassName || '');
+      attendanceText.set(attendance.contactId, list);
+    }
+  }
   return Object.values(database.contacts)
     .filter((contact) => {
       if (filters.emailMarketing && filters.emailMarketing !== 'all' && contact.emailMarketing.status !== filters.emailMarketing) {
@@ -277,18 +287,22 @@ export function filterCrmContacts(database: CrmDatabase, filters: CrmContactFilt
       if (filters.segment === 'repeat' && contact.stats.events < 2) return false;
       if (filters.segment === 'single' && contact.stats.events !== 1) return false;
       if (filters.segment === 'checked_in' && contact.stats.checkIns < 1) return false;
-      if (!query) return true;
-      const haystack = [
-        contact.name,
-        contact.email,
-        contact.phone,
-        contact.tags.join(' '),
-        contact.stats.venues.join(' '),
-      ]
-        .filter(Boolean)
-        .join(' ')
-        .toLowerCase();
-      return haystack.includes(query);
+      if (!query.raw) return true;
+      return matchesSearchIndex(
+        buildSearchIndex(
+          [
+            contact.name,
+            contact.firstName,
+            contact.lastName,
+            contact.email,
+            contact.tags.join(' '),
+            contact.stats.venues.join(' '),
+            ...(attendanceText.get(contact.id) || []),
+          ],
+          [contact.phone],
+        ),
+        query,
+      );
     })
     .sort((a, b) => {
       const date = (b.stats.lastEventAt || b.lastSeenAt).localeCompare(a.stats.lastEventAt || a.lastSeenAt);
