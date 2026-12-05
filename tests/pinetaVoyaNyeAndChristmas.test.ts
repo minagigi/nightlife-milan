@@ -93,13 +93,16 @@ test('Voya Christmas 2026 covers 35 unique slugs, €100 5-course menu, zero inv
   const paths35 = enabledLocaleCodes.map((loc) => christmasVoyaPath(loc));
   assert.equal(new Set(paths35).size, 35, 'Expected 35 unique localized Voya Christmas paths');
 
-  const inventedHoursRe = /\b(?:12|13|14|15|19|20|21|22)[:.][03]0\b/;
+  // 5 dic 2026 · COMUNICATI & FLYER: il locale ha confermato ufficialmente l'inizio del pranzo alle 12:30
+  // (prenotazione obbligatoria). Ogni altro orario resta non confermato e quindi vietato.
+  const inventedHoursRe = /\b(?:13|14|15|19|20|21|22)[:.][03]0\b|\b12[:.]00\b/;
 
   for (const loc of enabledLocaleCodes) {
     const c = getChristmasVoyaContent(loc);
     assert.equal(c.courses.length, 5, `Expected 5 Christmas courses in ${loc}`);
     const coreCopy = [c.title, c.subtitle, c.description, c.scheduleValue, c.priceCardDetails].join(' ');
     assert.doesNotMatch(coreCopy, inventedHoursRe, `Invented clock hour found in Voya Christmas ${loc}`);
+    assert.match(c.scheduleValue, /12[:.]30/, `Missing official 12:30 Christmas lunch start in ${loc}`);
 
     const withMeta = [coreCopy, c.priceBadge, c.priceCardAmount, c.highlights.join(' '), c.bookingSubtitle].join(' ');
     assert.match(withMeta, /100/, `Missing €100 price in Voya Christmas ${loc}`);

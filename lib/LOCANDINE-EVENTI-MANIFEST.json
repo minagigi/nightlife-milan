@@ -5301,6 +5301,11 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false
     },
+    "christmas-2026-posters/natale-voya-rooftop-milano-2026.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://voyarooftop.com/",
+      "sha256": "4743c53f17ddde7500aa76d4201100ecef732044da659c6f9b6e17cd2ee1a22b"
+    },
     "flagship-weekly/55milano-weekly.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [

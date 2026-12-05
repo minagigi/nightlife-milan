@@ -47685,6 +47685,58 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
+      "id": "voya-20261225",
+      "sourceUrl": "https://voyarooftop.com/",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Christmas Day Rooftop Lunch · 5-Course Menu",
+      "shortName": "Christmas Day Lunch",
+      "startISO": "2026-12-25T12:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "start",
+      "endISO": null,
+      "venue": {
+        "id": "v-voya",
+        "name": "Voya Rooftop",
+        "address": "Viale Achille Papa, 30, 20149 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Viale Achille Papa, 30",
+          "addressLocality": "Milano",
+          "addressCountry": "IT",
+          "postalCode": "20149"
+        },
+        "latitude": 45.4893,
+        "longitude": 9.1489
+      },
+      "image": {
+        "src": "/images/events/christmas-2026-posters/natale-voya-rooftop-milano-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Christmas Day Rooftop Lunch · Voya Rooftop Milano · 25 December 2026",
+        "bytes": 249456,
+        "sha256": "4743c53f17ddde7500aa76d4201100ecef732044da659c6f9b6e17cd2ee1a22b"
+      },
+      "age": "Open",
+      "dressCode": "Smart Elegant",
+      "genres": [
+        "Lounge"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Christmas Day Lunch · 5-Course Menu (1 bottle of wine every 4 guests, water & coffee)",
+          "price": 100,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "https://voyarooftop.com/ · official venue communication COMUNICATI & FLYER 2026-12-05: Christmas Day lunch at Voya Rooftop on 25 December 2026, lunch starts 12:30 (Europe/Rome), booking mandatory, official 5-course menu at 100€ per person (Mondeghili with parmesan sauce, pumpkin and porcini flan with pecorino fondue, Plin Voya with roast sauce and toasted hazelnuts, beef fillet with spinach and truffle potato cream, chocolate-pistachio-raspberry symphony) with 1 bottle of wine every 4 guests, water and coffee, Christmas decorations on the 20th floor (85m) · checked 2026-12-05T17:02:23.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-05T17:02:23.000Z"
+    },
+    {
       "id": "bobino-20261225",
       "sourceUrl": "https://bobino.it/eventi/",
       "sourceScope": "dated-calendar",
