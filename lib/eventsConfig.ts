@@ -202,7 +202,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant', 'House and Electronic'),
     image: '/images/events/october-2026/249246-friday-gallucci-04dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/friday-night-728/249246/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/friday-night-729/250228/channel/nightlifemilan-1',
     priority: 100
   },
   {
@@ -300,7 +300,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Pineta Club', 'Via Messina 38, Milan', '25+', 'Elegant and Chic', 'Live Music and Commercial'),
     image: '/images/events/october-2026/249130-pineta-fri-dec.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/friday-night-702/249130/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/friday-night-714/249132/channel/nightlifemilan-1',
     priority: 95
   },
   {

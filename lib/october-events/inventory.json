@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCheckedAt": "2026-12-04T16:18:56+01:00",
+  "sourceCheckedAt": "2026-12-05T05:00:16.000Z",
   "events": [
     {
       "id": "fabrique-fred-de-palma",
@@ -27821,10 +27821,10 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-767/249139/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-767/249139 · owned affiliate HTML SHA-256 1edc8bb3403979fef19630dbbd4ed855986feb2571e0ce23f4ba62321ef44d9f · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-767/249139 · owned affiliate HTML SHA-256 57715aeef8290e7d88dcdfc835dc9a7a2d4c04dd4581bba3b414e42260f06962 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -27855,7 +27855,7 @@
         "bytes": 155812,
         "sha256": "2d242eb1f8af2457979bcbbf6dbd2e6343c87419e3a4e92cabc546024aa55e88"
       },
-      "age": "22+",
+      "age": "21+",
       "dressCode": "Elegant",
       "genres": [
         "House",
@@ -27871,24 +27871,6 @@
         }
       ],
       "offers": [
-        {
-          "name": "Christmas Garden Aperitif + Branca Tower",
-          "price": 15,
-          "category": "guestlist",
-          "availability": "available",
-          "url": "https://wa.me/393519127047",
-          "admissionFrom": "20:30",
-          "admissionUntil": "21:30"
-        },
-        {
-          "name": "Christmas Garden Party + Branca Tower",
-          "price": 20,
-          "category": "guestlist",
-          "availability": "available",
-          "url": "https://wa.me/393519127047",
-          "admissionFrom": "21:30",
-          "admissionUntil": "01:00"
-        },
         {
           "name": "Dehor Table",
           "price": 320,
@@ -27932,12 +27914,20 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-786/249247/channel/nightlifemilan-1",
           "admissionFrom": "19:30",
           "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-786/249247/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-786/249247 · owned affiliate HTML SHA-256 fc2f150e646c58c67b944e788193d2896ba1f5699824530d7ae7554df55d6ff9 · checked 2026-12-04T05:00:19.000Z · Christmas Garden Parco Sempione (all December Saturdays) synced from official venue communication COMUNICATI & FLYER 2026-12-04: aperitif 20:30-21:30 ·15€, party from 21:30 · 20€, Branca Tower last climb 23:30, free list paid at the desk, list admission until 01:00, minimum age 22",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-786/249247 · owned affiliate HTML SHA-256 44da6b4dc9d75028fad759b8a575205807e44127756b9b18d6aff66584973b16 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "dressCodeDetail": "men-long-trousers",
       "shortName": "Saturday Night"
     },
@@ -28021,10 +28011,10 @@
           "admissionUntil": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/mpdc-mucho-fernet/251833 · owned affiliate HTML SHA-256 e71d3952f9e86cc851f9130e73ee85c1fed84c39beb0a9ccfc02ec163c9b7e7b · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/mpdc-mucho-fernet/251833 · owned affiliate HTML SHA-256 1c308f7a37de9f588c082376a8990fccdfb76be909c024f7e01fca08646b7895 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -28119,9 +28109,9 @@
           "admissionUntil": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/kickstart-saturday-5/254285 · owned affiliate HTML SHA-256 a146e322d760fcc3d530f196cfe976468059b153e620a55e4bece0482821e982 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/kickstart-saturday-5/254285 · owned affiliate HTML SHA-256 87d14435b5ee2abb186a285a016791dad60a19a248eef73521ae88d555e347c1 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "shortName": "Kickstart Saturday",
       "dressCodeDetail": "men-long-trousers"
     },
@@ -28158,7 +28148,7 @@
         "bytes": 231496,
         "sha256": "d71e4e300ecef79ce7ce862d1040799485383b5d4829756166f0916da56a9aea"
       },
-      "age": "21+",
+      "age": "18+",
       "dressCode": "Elegant",
       "genres": [
         "Commercial",
@@ -28172,36 +28162,23 @@
       ],
       "offers": [
         {
-          "name": "Prepaid Reservation Entry",
-          "price": 80,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://wa.me/393519127047"
-        },
-        {
-          "name": "Table 6 Guests",
+          "name": "Sala Prive",
           "price": 1000,
           "category": "table",
           "availability": "available",
-          "url": "https://wa.me/393519127047"
+          "url": "https://xceed.me/en/milano/event/after-party-shiva/255329/channel/nightlifemilan-1"
         },
         {
-          "name": "Premium Table 6 Guests",
+          "name": "Sala Super Prive",
           "price": 1500,
           "category": "table",
           "availability": "available",
-          "url": "https://wa.me/393519127047"
-        },
-        {
-          "name": "VIP Table 6 Guests",
-          "price": 2000,
-          "category": "table",
-          "availability": "available",
-          "url": "https://wa.me/393519127047"
+          "url": "https://xceed.me/en/milano/event/after-party-shiva/255329/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "Official venue communication (COMUNICATI & FLYER, 2026-12-04) · official flyer + prepaid entry 80€ and table pricing 1000/1500/2000 per 6 guests · nominal list only · affiliate https://xceed.me/en/milano/event/after-party-shiva/255329/channel/nightlifemilan-1",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/after-party-shiva/255329 · owned affiliate HTML SHA-256 e45ac6391e37fe7880feb041226625072fce8de1c857605b8c26845e369af534 · checked 2026-12-05T05:00:16.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
     },
     {
       "id": "dazi-20261205",
@@ -29131,10 +29108,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-24/240989"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-24/240989 · public HTML SHA-256 08706bd76a00443fc05ab41b9b94f0ec41b5012d7c8a3306c06d9a19ea0c69f8 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-24/240989 · public HTML SHA-256 0be029ff221aea20ef4dccb6524046ece67eccda38c782dbfaf9bb7ee17dc216 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z"
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
     },
     {
       "id": "250989",
@@ -29217,9 +29194,9 @@
           "url": "https://xceed.me/en/milano/event/doctor-mucke-all-night-long-w-resa-utopica-smvgglers/250989"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/doctor-mucke-all-night-long-w-resa-utopica-smvgglers/250989 · public HTML SHA-256 51d479083078253a3513e4b00a5cc5d9423fec47e1b21050a995159fe67e68f3 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/doctor-mucke-all-night-long-w-resa-utopica-smvgglers/250989 · public HTML SHA-256 9c0f40a788f37896a73de19e725dc1a10ac6ceef2a06bbe34d233a9fd0b42a22 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "shortName": "Doctor Mücke"
     },
     {
@@ -30335,10 +30312,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-213/249249 · owned affiliate HTML SHA-256 aaae748d3f5d43031fb760bb6af38ef9637f4e309760ab0d0d4f73f1979b20a1 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-213/249249 · owned affiliate HTML SHA-256 aaae748d3f5d43031fb760bb6af38ef9637f4e309760ab0d0d4f73f1979b20a1 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "dressCodeDetail": "men-long-trousers",
       "shortName": "Sunday Night"
     },
@@ -30598,14 +30575,14 @@
           "name": "Dance Floor Table",
           "price": 250,
           "category": "table",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/san-ambroues/250300/channel/nightlifemilan-1"
         },
         {
           "name": "Prive Dance Floor Table",
           "price": 300,
           "category": "table",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/san-ambroues/250300/channel/nightlifemilan-1"
         },
         {
@@ -30619,14 +30596,21 @@
           "name": "Ticket + 2 Drinks",
           "price": 20,
           "category": "ticket",
+          "availability": "sold_out",
+          "url": "https://xceed.me/en/milano/event/san-ambroues/250300/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Ticket + 2 Drinks",
+          "price": 25,
+          "category": "ticket",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/san-ambroues/250300/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/san-ambroues/250300 · owned affiliate HTML SHA-256 8f29a4a31327fa9a9c54b06960e727dd43abd8630cfe84cf15b83a892dc52cc9 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/san-ambroues/250300 · owned affiliate HTML SHA-256 c2d66ed65a922e34101cd71154b2125a38a82a2ddc4b67459547ff13358e287c · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -31647,10 +31631,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/monday-night-286/250223 · owned affiliate HTML SHA-256 ace54ebf5ac00e4b9d866ec08fec82c6c3c29460b582598b7964eaaa7396ce95 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/monday-night-286/250223 · owned affiliate HTML SHA-256 f0107bf7386fefee5f5fdae087ad563afc3feef55870d532734c6121c35e82be · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -32297,9 +32281,9 @@
           "url": "https://xceed.me/en/milano/event/plasma-clara-cuve-william-luck-1/248722"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/plasma-clara-cuve-william-luck-1/248722 · public HTML SHA-256 3a4fc79f436ae3965d3be8ae4863a879e60c587303fd6cce6b834898eecec1a2 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/plasma-clara-cuve-william-luck-1/248722 · public HTML SHA-256 4f191f4b308a8081ed3ea3ab59ef93caf36d8b4d388868aeee03a40ee00bd71a · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "shortName": "Plasma · Clara Cuvé"
     },
     {
@@ -32389,10 +32373,10 @@
           "url": "https://xceed.me/en/milano/event/arkore-5/251155"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/arkore-5/251155 · public HTML SHA-256 011d2df65478af0ac028dfcb013cea924a12193752e5ca78074defc002829090 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/arkore-5/251155 · public HTML SHA-256 8f1ce18ca1b46127c923c25b8115c281599f6466242d81a0b28beaebe11fdedc · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z"
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
     },
     {
       "id": "alcatraz-20261207-party",
@@ -33180,10 +33164,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-party-59/250224 · owned affiliate HTML SHA-256 54b13a0942e1a4a525f2d06155531d7628978cc201876b9c7c0a8d20b68f719a · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-party-59/250224 · owned affiliate HTML SHA-256 d4a9c5a29fdf979512dc28480e56a79ac319664e6a9aa35226ad8aac509238dd · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -33848,9 +33832,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/wednesday-night-230/250225 · owned affiliate HTML SHA-256 a6697fc9b9d5e6405a8f803333ad23f27abfe7b9fda49f83c303c8f64ffa0823 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-230/250225 · owned affiliate HTML SHA-256 a6697fc9b9d5e6405a8f803333ad23f27abfe7b9fda49f83c303c8f64ffa0823 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z"
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
     },
     {
       "id": "hollywood-20261209",
@@ -34693,9 +34677,106 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/thursday-night-350/250227 · owned affiliate HTML SHA-256 7751960ccc71b52be0ad1dd892e68f3bed9a1692e96037e802578475b7f159ba · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-350/250227 · owned affiliate HTML SHA-256 7751960ccc71b52be0ad1dd892e68f3bed9a1692e96037e802578475b7f159ba · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z"
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
+    },
+    {
+      "id": "255375",
+      "sourceUrl": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375",
+      "affiliateUrl": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375/channel/nightlifemilan-1",
+      "affiliateStatus": "verified",
+      "officialName": "Tr3ndy Society - Thursday Night",
+      "startISO": "2026-12-10T23:30:00+01:00",
+      "endISO": "2026-12-11T05:00:00+01:00",
+      "venue": {
+        "id": "v-pineta",
+        "name": "Pineta Milano",
+        "address": "Via Messina, 38, 20154 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Messina, 38",
+          "addressLocality": "Milano",
+          "addressCountry": "IT",
+          "postalCode": "20154"
+        },
+        "latitude": null,
+        "longitude": null
+      },
+      "image": {
+        "src": "/images/events/october-2026/249142-e33432d48dd4.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 164842,
+        "sha256": "fba4ceb6fd1cbecb397d0e1ed7122c9de2f591b6bee1c49ebeebb1bb2dbc5a22"
+      },
+      "age": "18+",
+      "dressCode": "Elegant",
+      "genres": [
+        "House",
+        "Hip-hop",
+        "Reggaeton"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "Dance Floor Table",
+          "price": 250,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Prive Dance Floor Table",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Prive Balcony Table",
+          "price": 750,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Prive Table",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:30"
+        },
+        {
+          "name": "Ticket + 2 Drinks",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + Open Wine",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:30"
+        }
+      ],
+      "provenance": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375 · owned affiliate HTML SHA-256 72ce20897d3d49c7aa77339ceafabc919539ec6eca564b218d0a7daae299927f · checked 2026-12-05T05:00:16.000Z",
+      "halloween": false,
+      "startTimeKnown": true,
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
+      "dressCodeDetail": "men-long-trousers"
     },
     {
       "id": "hollywood-20261210",
@@ -35202,10 +35283,10 @@
           "url": "https://xceed.me/en/milano/event/friday-night-714/249132/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-714/249132 · owned affiliate HTML SHA-256 2bb90369148e77818426d61587f00f28a2475824423f5374c7859675e55a1ed4 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-714/249132 · owned affiliate HTML SHA-256 2bb90369148e77818426d61587f00f28a2475824423f5374c7859675e55a1ed4 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -35293,11 +35374,19 @@
           "url": "https://xceed.me/en/milano/event/friday-night-729/250228/channel/nightlifemilan-1",
           "admissionFrom": "19:30",
           "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-729/250228/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-729/250228 · owned affiliate HTML SHA-256 2f97abe815d6ee04b448b2f5d1b1c8eee296829710ed0f23483df538f36f475b · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-729/250228 · owned affiliate HTML SHA-256 d9dbd4f01f03c619ee6c41cb4a391c99c8d040320b32d98f86c7762bf94b9aed · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z"
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
     },
     {
       "id": "dazi-20261211",
@@ -35967,9 +36056,9 @@
           "url": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328 · public HTML SHA-256 68ec214bc4b8986ac22a828723955db7b9c7e72be604c289c4a7e0e5ddf7a367 · checked 2026-12-04T05:00:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328 · public HTML SHA-256 417eca4f94ef4989289f5287bd1c5e965aa7bfb736a967cb3bc90e5a685e3db2 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-04T05:00:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "shortName": "BCCO · Blawan"
     },
     {
@@ -36523,71 +36612,6 @@
       "sourceUrl": "https://nightlifemilan.com/events/apres-ski-dicembre-super-g-campiglio-2026-12-12"
     },
     {
-      "id": "superg-xceed-251133",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Tonicx presents Mazay",
-      "shortName": "Mazay",
-      "startISO": "2026-12-12T15:30:00+01:00",
-      "startTimeKnown": true,
-      "timeKind": "doors",
-      "doorTime": "15:30",
-      "endISO": "2026-12-12T18:30:00+01:00",
-      "venue": {
-        "id": "v-super-g-courmayeur",
-        "name": "Super G Courmayeur",
-        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
-        "structuredAddress": {
-          "streetAddress": "Plan Checrouit, 9",
-          "addressLocality": "Courmayeur",
-          "addressCountry": "IT",
-          "postalCode": "11013"
-        },
-        "latitude": 45.7896,
-        "longitude": 6.9505
-      },
-      "image": {
-        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-mazay-12-dicembre-2026.webp",
-        "width": 1080,
-        "height": 1350,
-        "alt": "Tonicx presents Mazay · Super G Courmayeur · 12/12/2026",
-        "bytes": 158952,
-        "sha256": "0d40d705b062d966ed647d7fa6577a781d318fecd0a867362bc4177321ec70f7"
-      },
-      "age": "18+",
-      "dressCode": "Come as you are",
-      "genres": [
-        "House",
-        "Commercial"
-      ],
-      "performers": [
-        {
-          "name": "Mazay"
-        }
-      ],
-      "offers": [
-        {
-          "name": "1ST RELEASE | Super G - Après-ski",
-          "price": 10,
-          "category": "ticket",
-          "availability": "sold_out",
-          "url": null
-        },
-        {
-          "name": "2ND RELEASE | Super G Après-ski",
-          "price": 30,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
-      "xceedEventId": 251133,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
-      "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-courmayeur-2026-12-12"
-    },
-    {
       "id": "superg-xceed-241480",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -36651,6 +36675,71 @@
       "xceedEventId": 241480,
       "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/twish-super-g-campiglio-2026-12-12"
+    },
+    {
+      "id": "superg-xceed-251133",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Tonicx presents Mazay",
+      "shortName": "Mazay",
+      "startISO": "2026-12-12T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2026-12-12T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-courmayeur",
+        "name": "Super G Courmayeur",
+        "address": "Plan Checrouit, 9, 11013 Courmayeur AO, IT",
+        "structuredAddress": {
+          "streetAddress": "Plan Checrouit, 9",
+          "addressLocality": "Courmayeur",
+          "addressCountry": "IT",
+          "postalCode": "11013"
+        },
+        "latitude": 45.7896,
+        "longitude": 6.9505
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-courmayeur-mazay-12-dicembre-2026.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Tonicx presents Mazay · Super G Courmayeur · 12/12/2026",
+        "bytes": 158952,
+        "sha256": "0d40d705b062d966ed647d7fa6577a781d318fecd0a867362bc4177321ec70f7"
+      },
+      "age": "18+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Mazay"
+        }
+      ],
+      "offers": [
+        {
+          "name": "1ST RELEASE | Super G - Après-ski",
+          "price": 10,
+          "category": "ticket",
+          "availability": "sold_out",
+          "url": null
+        },
+        {
+          "name": "2ND RELEASE | Super G Après-ski",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251133,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/mazay-super-g-courmayeur-2026-12-12"
     },
     {
       "id": "bobino-20261212",
@@ -36909,10 +36998,10 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-782/249144/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-782/249144 · owned affiliate HTML SHA-256 d66fb0b97f9588316dae6647ed5b2dc235ca2d30ec9e6f1904c58af6c98e329d · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-782/249144 · owned affiliate HTML SHA-256 244a3632d541563a25662e761bef14532e4b7d2effac6111cbb51d868fa5eb87 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -36948,7 +37037,7 @@
         "bytes": 181062,
         "sha256": "8e87b2e66b6bef98e4c1d90028ad2b9bdbeb5b0e98c17bb172b7f53720b3ea8d"
       },
-      "age": "22+",
+      "age": "21+",
       "dressCode": "Elegant",
       "genres": [
         "House",
@@ -36957,24 +37046,6 @@
       ],
       "performers": [],
       "offers": [
-        {
-          "name": "Christmas Garden Aperitif + Branca Tower",
-          "price": 15,
-          "category": "guestlist",
-          "availability": "available",
-          "url": "https://wa.me/393519127047",
-          "admissionFrom": "20:30",
-          "admissionUntil": "21:30"
-        },
-        {
-          "name": "Christmas Garden Party + Branca Tower",
-          "price": 20,
-          "category": "guestlist",
-          "availability": "available",
-          "url": "https://wa.me/393519127047",
-          "admissionFrom": "21:30",
-          "admissionUntil": "01:00"
-        },
         {
           "name": "Dehor Table",
           "price": 320,
@@ -37018,11 +37089,19 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-788/250229/channel/nightlifemilan-1",
           "admissionFrom": "19:30",
           "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-788/250229/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-788/250229 · owned affiliate HTML SHA-256 51b62257de5ad0f93de7ccc9d1e586b2a7e0ffee5e7398534c58c7e8a8d55240 · checked 2026-12-01T07:20:19.000Z · Christmas Garden Parco Sempione (all December Saturdays) synced from official venue communication COMUNICATI & FLYER 2026-12-04: aperitif 20:30-21:30 ·15€, party from 21:30 · 20€, Branca Tower last climb 23:30, free list paid at the desk, list admission until 01:00, minimum age 22",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-788/250229 · owned affiliate HTML SHA-256 214fb2e7741b7d52e154b19b124d142720bb9e4fc7209b359324d89ced8b19b5 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
     },
     {
       "id": "255183",
@@ -37067,22 +37146,62 @@
       "performers": [],
       "offers": [
         {
-          "name": "Entry + 1 Drink",
+          "name": "Dance Floor Table",
+          "price": 250,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Prive Dance Floor Table",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Prive Balcony Table",
+          "price": 750,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Prive Table",
+          "price": 1200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Ticket + 2 Drinks",
           "price": 15,
           "category": "ticket",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
         },
         {
-          "name": "VIP Bottle Table",
-          "price": 250,
-          "category": "table",
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
           "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
+          "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:30"
+        },
+        {
+          "name": "Aperitif + open wine",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/university-christmas-party-2/255183 · owned affiliate HTML SHA-256 2c61649f92809004532079148ee9c56d8799150a5c1613656b9a32986ef84edb · checked 2026-12-05T05:00:16.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
     },
     {
       "id": "dazi-20261212",
@@ -37914,10 +38033,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-25/240990"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-25/240990 · public HTML SHA-256 a617ec1828f691ddd17c98599d774e345b6260f9c330bd0fdbe0d8913da370f7 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-25/240990 · public HTML SHA-256 0a1a347f38692c59bf54ac12cf97bcd233e9f8cea82f6b45c3cb0bc82732dd43 · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
     },
     {
       "id": "242145",
@@ -38018,10 +38137,10 @@
           "url": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145 · public HTML SHA-256 febb071b5d50ce3655162273e79f02dd9d9cb87e6efb49214d5734de6912a447 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145 · public HTML SHA-256 5bdf73001ef9cd211eeefc1ab5cc5bc5a9548fbe90c204e983bdb8f2f914b66a · checked 2026-12-05T05:00:16.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
     },
     {
       "id": "alcatraz-20261212-party",
@@ -56186,64 +56305,6 @@
       "sourceUrl": "https://nightlifemilan.com/events/il-pagante-super-g-courmayeur-2027-01-04"
     },
     {
-      "id": "superg-xceed-251330",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Tonicx presents Gemelli Diversi & Voglio Tornare Negli Anni '90",
-      "shortName": "Gemelli Diversi & Anni '90",
-      "startISO": "2027-01-04T15:30:00+01:00",
-      "startTimeKnown": true,
-      "timeKind": "doors",
-      "doorTime": "15:30",
-      "endISO": "2027-01-04T18:30:00+01:00",
-      "venue": {
-        "id": "v-super-g-campiglio",
-        "name": "Super G Campiglio",
-        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
-        "structuredAddress": {
-          "streetAddress": "Via Vallesinella",
-          "addressLocality": "Madonna di Campiglio",
-          "addressCountry": "IT",
-          "postalCode": "38086"
-        },
-        "latitude": 46.2245,
-        "longitude": 10.8269
-      },
-      "image": {
-        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-gemelli-diversi-anni-90-04-gennaio-2027.webp",
-        "width": 1080,
-        "height": 1350,
-        "alt": "Tonicx presents Gemelli Diversi & Voglio Tornare Negli Anni '90 · Super G Campiglio · 04/01/2027",
-        "bytes": 168036,
-        "sha256": "a8a25fc9d19eda751f1ae212686e5f74ef75ce7c70b91597df0ec1c73583eee6"
-      },
-      "age": "18+",
-      "dressCode": "Come as you are",
-      "genres": [
-        "House",
-        "Commercial"
-      ],
-      "performers": [
-        {
-          "name": "Gemelli Diversi & Anni '90"
-        }
-      ],
-      "offers": [
-        {
-          "name": "FREE ENTRY || Après-ski @Super G",
-          "price": 0,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
-      "xceedEventId": 251330,
-      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
-      "sourceUrl": "https://nightlifemilan.com/events/gemelli-diversi-anni-90-super-g-campiglio-2027-01-04"
-    },
-    {
       "id": "superg-xceed-251227",
       "sourceScope": "dated-calendar",
       "affiliateUrl": null,
@@ -56300,6 +56361,64 @@
       "xceedEventId": 251227,
       "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
       "sourceUrl": "https://nightlifemilan.com/events/a-clark-vinny-super-g-cortina-2027-01-04"
+    },
+    {
+      "id": "superg-xceed-251330",
+      "sourceScope": "dated-calendar",
+      "affiliateUrl": null,
+      "affiliateStatus": "unavailable",
+      "officialName": "Tonicx presents Gemelli Diversi & Voglio Tornare Negli Anni '90",
+      "shortName": "Gemelli Diversi & Anni '90",
+      "startISO": "2027-01-04T15:30:00+01:00",
+      "startTimeKnown": true,
+      "timeKind": "doors",
+      "doorTime": "15:30",
+      "endISO": "2027-01-04T18:30:00+01:00",
+      "venue": {
+        "id": "v-super-g-campiglio",
+        "name": "Super G Campiglio",
+        "address": "Pista Miramonti / Via Vallesinella, 38086 Madonna di Campiglio TN, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Vallesinella",
+          "addressLocality": "Madonna di Campiglio",
+          "addressCountry": "IT",
+          "postalCode": "38086"
+        },
+        "latitude": 46.2245,
+        "longitude": 10.8269
+      },
+      "image": {
+        "src": "/images/events/alessandro-winter-2026/super-g-campiglio-gemelli-diversi-anni-90-04-gennaio-2027.webp",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Tonicx presents Gemelli Diversi & Voglio Tornare Negli Anni '90 · Super G Campiglio · 04/01/2027",
+        "bytes": 168036,
+        "sha256": "a8a25fc9d19eda751f1ae212686e5f74ef75ce7c70b91597df0ec1c73583eee6"
+      },
+      "age": "18+",
+      "dressCode": "Come as you are",
+      "genres": [
+        "House",
+        "Commercial"
+      ],
+      "performers": [
+        {
+          "name": "Gemelli Diversi & Anni '90"
+        }
+      ],
+      "offers": [
+        {
+          "name": "FREE ENTRY || Après-ski @Super G",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": null
+        }
+      ],
+      "provenance": "Official Super G Winter 2026/2027 line-up (Xceed event page)",
+      "xceedEventId": 251330,
+      "commercialCheckedAt": "2026-12-04T18:00:00+01:00",
+      "sourceUrl": "https://nightlifemilan.com/events/gemelli-diversi-anni-90-super-g-campiglio-2027-01-04"
     },
     {
       "id": "252703",
