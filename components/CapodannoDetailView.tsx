@@ -1,3 +1,4 @@
+import { getLottoALocationGallery } from '@/lib/capodanno/locationGalleryLottoA';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 
@@ -175,6 +176,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
     dressCode: dress,
     posterSrc: officialPosterSrc,
     shotLabels: partyCopy?.shots || localized.shots,
+    ...getLottoALocationGallery(event.slug),
   });
 
   const related = CAPODANNO_EVENTS.filter(

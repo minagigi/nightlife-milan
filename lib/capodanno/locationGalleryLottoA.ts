@@ -1,0 +1,66 @@
+/**
+ * Capodanno 2027, produzione A (6 dic 2026): gallerie delle location del lotto A.
+ *
+ * Regola dell'utente (6 dic 2026): ogni immagine di una location parte da una foto reale di quell'ambiente,
+ * ricreata fedele e abbellita, e passa dal revisore dedicato. Qui:
+ * - `LOTTO_A_LOCATION_ASSET_KEYS`: chiavi master delle immagini approvate (OK del revisore) per evento;
+ * - `LOTTO_A_GALLERY_HIDDEN`: eventi la cui galleria attuale mostra foto di altri locali (TOGLIERE del revisore):
+ *   meglio nessuna galleria, solo la locandina, finché non arrivano le immagini vere approvate.
+ * Le chiavi sono gli slug evento senza il suffisso -2027.
+ */
+type AssetKeys = [string, string, string, string];
+
+export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = {
+};
+
+export const LOTTO_A_GALLERY_HIDDEN: ReadonlySet<string> = new Set<string>([
+  'capodanno-ahynama-club-latino-milano',
+  'capodanno-apophis-club-milano',
+  'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
+  'capodanno-battello-navigli-darsena-milano',
+  'capodanno-bergamo-bolgia-osio-sopra',
+  'capodanno-bergamo-setai-club-bobadilla',
+  'capodanno-biko-milano',
+  'capodanno-black-hole-milano',
+  'capodanno-bloom-mezzago-brianza',
+  'capodanno-bormio-residence-le-orchidee',
+  'capodanno-brescia-art-club-desenzano-circus-beatclub',
+  'capodanno-capogiro-curno-bergamo',
+  'capodanno-carlsberg-ol-milano',
+  'capodanno-carroponte-sesto-san-giovanni',
+  'capodanno-castello-di-malpaga',
+  'capodanno-castello-sforzesco-parco-sempione-milano',
+  'capodanno-chiesa-valmalenco-baita-campanacci',
+  'capodanno-ciq-milano-corvetto',
+  'capodanno-como-made-club-villa-erba-palace-hotel',
+  'capodanno-cost-22-milano-corso-como',
+  'capodanno-cremona-lodi-juliette-magika-castello-chignolo',
+  'capodanno-crociera-lago-di-como-garda-maggiore',
+  'capodanno-darsena-navigli-milano',
+  'capodanno-encanto-club-latino-milano',
+  'capodanno-fiaccolata-maestri-di-sci-livigno-bormio-ponte-di-legno',
+  'capodanno-franciacorta-number-one-villa-fenaroli',
+  'capodanno-grace-club-milano',
+  'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
+  'capodanno-hotel-principe-di-savoia-milano',
+  'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale',
+  'capodanno-in-castello-tolcinasco-malpaga-chignolo-po',
+  'capodanno-in-villa-borromeo-fenaroli-reale',
+  'capodanno-jazz-cafe-milano',
+  'capodanno-la-cripta-club-milano',
+  'capodanno-lago-di-garda-sesto-senso-coco-beach',
+  'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+  'capodanno-legend-club-milano',
+  'capodanno-lime-milano',
+  'capodanno-live-club-trezzo-milano',
+  'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
+  'capodanno-loolapaloosa-milano',
+]);
+
+export function getLottoALocationGallery(eventSlug: string): { customAssetKeys?: AssetKeys; hideGallery?: boolean } {
+  const slug = (eventSlug || '').replace(/-2027$/, '');
+  const keys = LOTTO_A_LOCATION_ASSET_KEYS[slug];
+  if (keys) return { customAssetKeys: keys };
+  if (LOTTO_A_GALLERY_HIDDEN.has(slug)) return { hideGallery: true };
+  return {};
+}
