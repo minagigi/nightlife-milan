@@ -584,7 +584,9 @@ function sanSiroSection(m: Model, l: string): string {
 }
 function venuesCompactSection(m: Model, l: string, tier = 0): string {
   const partners = new Set(m.partners.map((v) => v.id));
-  const rows = m.venues.filter((v) => !partners.has(v.id))
+  const others = m.venues.filter((v) => !partners.has(v.id));
+  // ultimo livello: solo i link (il nome è nello slug); nomi, indirizzi e categorie restano nel sotto-file dei locali
+  const rows = tier >= 6 ? others.map((v) => venueUrl(v, l)) : others
     .map((v) => `- [${en(v.localizedContent.name)}](${venueUrl(v, l)})${tier >= 1 ? '' : ` · ${venueAddress(v)}`}${tier >= 5 ? '' : ` · ${v.category.toLowerCase()}`}`); // categoria: è nelle schede e nei sotto-file
   const bgbs = BERGAMO_BRESCIA_ACTIVE_NIGHTS.filter((n) => n.kind === 'weekly');
   const bgbsRows = bgbs.map((n) => `- **${n.venueName}** (${n.city}, ${n.province}) · ${llmsT(l, 'every')} ${dayName(n.dayOfWeek ?? 0, l)} · ${oneLine(n.titleEn.split(' · ')[0])} · ${abs(bergamoBresciaNightPath(n.id, l))}`);
@@ -745,7 +747,7 @@ export async function buildLlmsMain(l: string, now: Date = new Date()): Promise<
   // Tutto deve restare nel file principale: se una lingua lunga supera il tetto,
   // si accorciano prima gli indirizzi dei locali, poi i prezzi delle serate non partner (sono nei sotto-file).
   let res: LlmsBuildResult | null = null;
-  for (let tier = 0; tier <= 5; tier++) {
+  for (let tier = 0; tier <= 6; tier++) {
     res = finish(m, [
       headerLines(m, l, llmsT(l, 'title_main'), 'main').join('\n'),
       factsSection(l),

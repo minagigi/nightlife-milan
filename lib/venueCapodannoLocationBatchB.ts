@@ -39,6 +39,7 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/teatro-alla-scala-milano-card.webp',
     gallery: [
+      '/images/seo-events/master/teatro-alla-scala-01.webp',
       '/images/seo-events/master/teatro-alla-scala-02.webp',
       '/images/seo-events/master/teatro-alla-scala-03.webp',
       '/images/seo-events/master/teatro-alla-scala-04.webp',
@@ -119,6 +120,8 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/teatro-carcano-milano-card.webp',
     gallery: [
+      '/images/seo-events/master/teatro-carcano-01.webp',
+      '/images/seo-events/master/teatro-carcano-03.webp',
     ],
     isManaged: false,
     isPriority: false,
@@ -156,7 +159,9 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/zelig-cabaret-milano-card.webp',
-    gallery: master('zelig-cabaret', 4),
+    gallery: [
+      '/images/seo-events/master/zelig-cabaret-03.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -197,6 +202,7 @@ const ALL_B: Venue[] = [
       '/images/seo-events/master/qc-terme-milano-01.webp',
       '/images/seo-events/master/qc-terme-milano-02.webp',
       '/images/seo-events/master/qc-terme-milano-03.webp',
+      '/images/seo-events/master/qc-terme-milano-04.webp',
     ],
     isManaged: false,
     isPriority: false,
@@ -235,6 +241,8 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/the-beach-milano-card.webp',
     gallery: [
+      '/images/seo-events/master/the-beach-milano-02.webp',
+      '/images/seo-events/master/the-beach-milano-03.webp',
     ],
     isManaged: false,
     isPriority: false,
@@ -272,7 +280,10 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/stk-milan-card.webp',
-    gallery: master('stk-milan', 5),
+    gallery: [
+      '/images/seo-events/master/stk-milan-02.webp',
+      '/images/seo-events/master/stk-milan-03.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -346,7 +357,10 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/camparino-in-galleria-milano-card.webp',
-    gallery: master('camparino-galleria', 4),
+    gallery: [
+      '/images/seo-events/master/camparino-galleria-01.webp',
+      '/images/seo-events/master/camparino-galleria-02.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -927,6 +941,9 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-zelig-cabaret-milano',
+  'v-stk-milan',
+  'v-camparino-in-galleria-milano',
   'v-palace-grand-hotel-varese',
   'v-super-g-cortina',
   'v-the-beach-milano',

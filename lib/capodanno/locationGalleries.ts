@@ -9,16 +9,19 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-zelig-cabaret-milano': ['zelig-cabaret-03'],
+  'capodanno-teatro-manzoni-carcano-milano': ['teatro-carcano-01', 'teatro-carcano-03'],
+  'capodanno-stk-milan': ['stk-milan-02', 'stk-milan-03'],
+  'capodanno-the-beach-milano': ['the-beach-milano-02', 'the-beach-milano-03'],
+  'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02'],
+  'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03', 'qc-terme-milano-04'],
+  'capodanno-teatro-alla-scala-milano': ['teatro-alla-scala-01', 'teatro-alla-scala-02', 'teatro-alla-scala-03', 'teatro-alla-scala-04'],
   'capodanno-varese-shed-club-palace-grand-hotel': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03'],
   'capodanno-palace-grand-hotel-varese': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03'],
   'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03'],
-  'capodanno-the-beach-milano': [],
-  'capodanno-teatro-manzoni-carcano-milano': [],
   'capodanno-palace-hotel-como': ['palace-hotel-como-01'],
   'capodanno-serendepico-milano': ['serendepico-milano-03'],
   'capodanno-teatro-manzoni-milano': ['teatro-manzoni-03'],
-  'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03'],
-  'capodanno-teatro-alla-scala-milano': ['teatro-alla-scala-02', 'teatro-alla-scala-03', 'teatro-alla-scala-04'],
 };
 
 /** Eventi senza foto vere della location ancora approvate: niente galleria, solo locandina. */
@@ -47,7 +50,6 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-sali-milano',
   'capodanno-santeria-toscana-31',
   'capodanno-sio-cafe-milano-bicocca',
-  'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino',
   'capodanno-super-g-cervinia',
   'capodanno-super-g-madonna-di-campiglio',
   'capodanno-tambourine-seregno-brianza',

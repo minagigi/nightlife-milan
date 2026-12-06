@@ -10559,67 +10559,67 @@
   },
   "the-beach-milano-02": {
     "club": "the-beach-milano",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\the-beach-milano\\thebeach_raw_01.jpg",
-    "raw_sha256": "12cba33658723989a01306319d7818069d8186107d74e80d7a59c7a71a2a5f12",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\02-mainroom-prive-divani.jpg",
+    "raw_sha256": "fecc5acd17aa49cc3a84239986a55213b5bea02f8945700305d78398ae40b506",
     "raw_size": [
-      1080,
-      1350
+      2578,
+      1054
     ],
     "centering": [
-      0.5,
-      0.48
+      0.72,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.992
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\prive-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-beach-milano-02.webp": {
     "club": "the-beach-milano",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\the-beach-milano\\thebeach_raw_01.jpg",
-    "raw_sha256": "12cba33658723989a01306319d7818069d8186107d74e80d7a59c7a71a2a5f12",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\02-mainroom-prive-divani.jpg",
+    "raw_sha256": "fecc5acd17aa49cc3a84239986a55213b5bea02f8945700305d78398ae40b506",
     "raw_size": [
-      1080,
-      1350
+      2578,
+      1054
     ],
     "centering": [
-      0.5,
-      0.48
+      0.72,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.992
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\prive-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-beach-milano-03": {
     "club": "the-beach-milano",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\the-beach-milano\\thebeach_raw_02.jpg",
-    "raw_sha256": "b636a02b0ff0164402f5f8b271d37484d08b0bde22e502b1164433c7921d5175",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\03-bar-postazione.jpg",
+    "raw_sha256": "efe81833e723d17fdbb7db4c343caf85e3b477751c2c9cea3ef79bd55d25b2c6",
     "raw_size": [
-      1080,
-      1350
+      2578,
+      1054
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.458
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\bar-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-beach-milano-03.webp": {
     "club": "the-beach-milano",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\the-beach-milano\\thebeach_raw_02.jpg",
-    "raw_sha256": "b636a02b0ff0164402f5f8b271d37484d08b0bde22e502b1164433c7921d5175",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\03-bar-postazione.jpg",
+    "raw_sha256": "efe81833e723d17fdbb7db4c343caf85e3b477751c2c9cea3ef79bd55d25b2c6",
     "raw_size": [
-      1080,
-      1350
+      2578,
+      1054
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.458
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\bar-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-beach-milano-04": {
     "club": "the-beach-milano",
@@ -10667,8 +10667,7 @@
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB",
-    "arch_sim": 0.7
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-beach-milano.webp": {
     "club": "the-beach-milano",
@@ -10684,8 +10683,7 @@
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB",
-    "arch_sim": 0.7
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-club-milano-interior-01": {
     "club": "the-club",
@@ -12097,35 +12095,35 @@
   },
   "zelig-cabaret-01": {
     "club": "zelig-cabaret",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\zelig-cabaret\\zelig_raw_01.jpg",
-    "raw_sha256": "981b0830602b98421b49979d5487cfac37294f38f4ccc021cccbe392cdd6a715",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zelig-cabaret\\03-sala-frontale-palco.jpg",
+    "raw_sha256": "99cdbb2be5fbb79093bf31b360aed074219b6ce0e4c68aa6c70c607449a6feaa",
     "raw_size": [
-      1080,
-      1350
+      1920,
+      1211
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\zelig-cabaret-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.973
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zelig-cabaret\\frontale-gala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "zelig-cabaret-01.webp": {
     "club": "zelig-cabaret",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\zelig-cabaret\\zelig_raw_01.jpg",
-    "raw_sha256": "981b0830602b98421b49979d5487cfac37294f38f4ccc021cccbe392cdd6a715",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zelig-cabaret\\03-sala-frontale-palco.jpg",
+    "raw_sha256": "99cdbb2be5fbb79093bf31b360aed074219b6ce0e4c68aa6c70c607449a6feaa",
     "raw_size": [
-      1080,
-      1350
+      1920,
+      1211
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\zelig-cabaret-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.973
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zelig-cabaret\\frontale-gala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "zelig-cabaret-02": {
     "club": "zelig-cabaret",
@@ -12161,35 +12159,35 @@
   },
   "zelig-cabaret-03": {
     "club": "zelig-cabaret",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\zelig-cabaret\\zelig-cabaret_real_02.jpg",
-    "raw_sha256": "db38fbb6adab674d1f72d1ae3818844bd4539fcd21f9110c2565233aec636748",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zelig-cabaret\\06-zona-bar.jpg",
+    "raw_sha256": "4adc6fc1c499d2f90e5c8d5b79d2556883b216c5a7474501a34b449e83e4fecd",
     "raw_size": [
-      1280,
-      702
+      1600,
+      1200
     ],
     "centering": [
-      0.5,
-      0.48
+      0.45,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\zelig-cabaret-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.983
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zelig-cabaret\\bar-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "zelig-cabaret-03.webp": {
     "club": "zelig-cabaret",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\zelig-cabaret\\zelig-cabaret_real_02.jpg",
-    "raw_sha256": "db38fbb6adab674d1f72d1ae3818844bd4539fcd21f9110c2565233aec636748",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zelig-cabaret\\06-zona-bar.jpg",
+    "raw_sha256": "4adc6fc1c499d2f90e5c8d5b79d2556883b216c5a7474501a34b449e83e4fecd",
     "raw_size": [
-      1280,
-      702
+      1600,
+      1200
     ],
     "centering": [
-      0.5,
-      0.48
+      0.45,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\zelig-cabaret-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.983
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zelig-cabaret\\bar-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "zelig-cabaret-04": {
     "club": "zelig-cabaret",
@@ -17742,5 +17740,517 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\il-fortino-milano\\pre_coverb.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "teatro-alla-scala-01": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\06-sala-panorama.jpg",
+    "raw_sha256": "b288bf382ed76fb205a89b47d5cd18c3475bc5ba19ddaf44108f1893374c2f6e",
+    "raw_size": [
+      3840,
+      1624
+    ],
+    "centering": [
+      0.1,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\sala-sipario.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-01.webp": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\06-sala-panorama.jpg",
+    "raw_sha256": "b288bf382ed76fb205a89b47d5cd18c3475bc5ba19ddaf44108f1893374c2f6e",
+    "raw_size": [
+      3840,
+      1624
+    ],
+    "centering": [
+      0.1,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\sala-sipario.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-04": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\09-sala-dei-nidi-bosco-incantato.jpg",
+    "raw_sha256": "a3f2f9c93d8a922a28264bf10efa6425197a470ea9c04dd57f78e69225a121fd",
+    "raw_size": [
+      1600,
+      1066
+    ],
+    "centering": [
+      0.72,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\nidi-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-04.webp": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\09-sala-dei-nidi-bosco-incantato.jpg",
+    "raw_sha256": "a3f2f9c93d8a922a28264bf10efa6425197a470ea9c04dd57f78e69225a121fd",
+    "raw_size": [
+      1600,
+      1066
+    ],
+    "centering": [
+      0.72,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\nidi-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "camparino-galleria-01": {
+    "club": "camparino-galleria",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\camparino-galleria\\01-bancone-liberty-storico.jpg",
+    "raw_sha256": "3aa1a784bc0e65729ad869c87bad530098d8a19b6f7eec49061e8d1af15b442a",
+    "raw_size": [
+      953,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\bancone-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "camparino-galleria-01.webp": {
+    "club": "camparino-galleria",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\camparino-galleria\\01-bancone-liberty-storico.jpg",
+    "raw_sha256": "3aa1a784bc0e65729ad869c87bad530098d8a19b6f7eec49061e8d1af15b442a",
+    "raw_size": [
+      953,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\bancone-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "camparino-galleria-02": {
+    "club": "camparino-galleria",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\camparino-galleria\\02-sala-moderna-bancone-bottiglie.jpg",
+    "raw_sha256": "c182ee6d31d9526d05be9171a654c5d43a01f5dc44d9aaec50f979511d9216ce",
+    "raw_size": [
+      953,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\sala-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "camparino-galleria-02.webp": {
+    "club": "camparino-galleria",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\camparino-galleria\\02-sala-moderna-bancone-bottiglie.jpg",
+    "raw_sha256": "c182ee6d31d9526d05be9171a654c5d43a01f5dc44d9aaec50f979511d9216ce",
+    "raw_size": [
+      953,
+      1024
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\sala-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "camparino-galleria-04": {
+    "club": "camparino-galleria",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\camparino-galleria\\04-vetrata-riflesso-duomo.jpg",
+    "raw_sha256": "52215e7285a170b965d8ebfa5ba96f19a5891e74e105d90adde92010326b0474",
+    "raw_size": [
+      1920,
+      1439
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "camparino-galleria-04.webp": {
+    "club": "camparino-galleria",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\camparino-galleria\\04-vetrata-riflesso-duomo.jpg",
+    "raw_sha256": "52215e7285a170b965d8ebfa5ba96f19a5891e74e105d90adde92010326b0474",
+    "raw_size": [
+      1920,
+      1439
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "camparino-in-galleria-milano": {
+    "club": "camparino-galleria",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\camparino-galleria\\04-vetrata-riflesso-duomo.jpg",
+    "raw_sha256": "52215e7285a170b965d8ebfa5ba96f19a5891e74e105d90adde92010326b0474",
+    "raw_size": [
+      1920,
+      1439
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "camparino-in-galleria-milano.webp": {
+    "club": "camparino-galleria",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\camparino-galleria\\04-vetrata-riflesso-duomo.jpg",
+    "raw_sha256": "52215e7285a170b965d8ebfa5ba96f19a5891e74e105d90adde92010326b0474",
+    "raw_size": [
+      1920,
+      1439
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "camparino-in-galleria-milano-card": {
+    "club": "camparino-galleria",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\camparino-galleria\\04-vetrata-riflesso-duomo.jpg",
+    "raw_sha256": "52215e7285a170b965d8ebfa5ba96f19a5891e74e105d90adde92010326b0474",
+    "raw_size": [
+      1920,
+      1439
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "camparino-in-galleria-milano-card.webp": {
+    "club": "camparino-galleria",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\camparino-galleria\\04-vetrata-riflesso-duomo.jpg",
+    "raw_sha256": "52215e7285a170b965d8ebfa5ba96f19a5891e74e105d90adde92010326b0474",
+    "raw_size": [
+      1920,
+      1439
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-b.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan-02": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\05-tavolo-privato.jpg",
+    "raw_sha256": "ac8edb7ccfd3398a22769b703c21d59736361a39669109407a1beee64c31df48",
+    "raw_size": [
+      2000,
+      1334
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\privato-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan-02.webp": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\05-tavolo-privato.jpg",
+    "raw_sha256": "ac8edb7ccfd3398a22769b703c21d59736361a39669109407a1beee64c31df48",
+    "raw_size": [
+      2000,
+      1334
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\privato-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan-03": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\03-sala-privata-vetrata.jpg",
+    "raw_sha256": "a92147260a4c94740d94b1815e5cab113e90d4971b8d6a8dd7546dc6932c115a",
+    "raw_size": [
+      2000,
+      1718
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\vetrata-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan-03.webp": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\03-sala-privata-vetrata.jpg",
+    "raw_sha256": "a92147260a4c94740d94b1815e5cab113e90d4971b8d6a8dd7546dc6932c115a",
+    "raw_size": [
+      2000,
+      1718
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\vetrata-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan-01": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\02-sala-principale-divanetti.jpg",
+    "raw_sha256": "30cd396bcd5e4c6e18e1dc4044d837b470a27ddec2ecff3bdff41fe3ac9fc11c",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan-01.webp": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\02-sala-principale-divanetti.jpg",
+    "raw_sha256": "30cd396bcd5e4c6e18e1dc4044d837b470a27ddec2ecff3bdff41fe3ac9fc11c",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\02-sala-principale-divanetti.jpg",
+    "raw_sha256": "30cd396bcd5e4c6e18e1dc4044d837b470a27ddec2ecff3bdff41fe3ac9fc11c",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan.webp": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\02-sala-principale-divanetti.jpg",
+    "raw_sha256": "30cd396bcd5e4c6e18e1dc4044d837b470a27ddec2ecff3bdff41fe3ac9fc11c",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan-card": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\02-sala-principale-divanetti.jpg",
+    "raw_sha256": "30cd396bcd5e4c6e18e1dc4044d837b470a27ddec2ecff3bdff41fe3ac9fc11c",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan-card.webp": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\02-sala-principale-divanetti.jpg",
+    "raw_sha256": "30cd396bcd5e4c6e18e1dc4044d837b470a27ddec2ecff3bdff41fe3ac9fc11c",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-carcano-01": {
+    "club": "teatro-carcano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-carcano\\08-palcoscenico-wikimedia.jpg",
+    "raw_sha256": "b0637454207c7605080a42fdf50fd7f0e5b45e45db847e78ba43e4c4e81a6623",
+    "raw_size": [
+      1500,
+      994
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-carcano\\palco-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-carcano-01.webp": {
+    "club": "teatro-carcano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-carcano\\08-palcoscenico-wikimedia.jpg",
+    "raw_sha256": "b0637454207c7605080a42fdf50fd7f0e5b45e45db847e78ba43e4c4e81a6623",
+    "raw_size": [
+      1500,
+      994
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-carcano\\palco-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-carcano-03": {
+    "club": "teatro-carcano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-carcano\\05-affitta-8-1780929175.jpg",
+    "raw_sha256": "1cb62f74a0a14be26106564ff1e9ec629ae73d6433aafdcad5a132054130b964",
+    "raw_size": [
+      1000,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-carcano\\atrio-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-carcano-03.webp": {
+    "club": "teatro-carcano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-carcano\\05-affitta-8-1780929175.jpg",
+    "raw_sha256": "1cb62f74a0a14be26106564ff1e9ec629ae73d6433aafdcad5a132054130b964",
+    "raw_size": [
+      1000,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-carcano\\atrio-festa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "zelig-cabaret-milano": {
+    "club": "zelig-cabaret",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zelig-cabaret\\03-sala-frontale-palco.jpg",
+    "raw_sha256": "99cdbb2be5fbb79093bf31b360aed074219b6ce0e4c68aa6c70c607449a6feaa",
+    "raw_size": [
+      1920,
+      1211
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zelig-cabaret\\frontale-gala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "zelig-cabaret-milano.webp": {
+    "club": "zelig-cabaret",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zelig-cabaret\\03-sala-frontale-palco.jpg",
+    "raw_sha256": "99cdbb2be5fbb79093bf31b360aed074219b6ce0e4c68aa6c70c607449a6feaa",
+    "raw_size": [
+      1920,
+      1211
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zelig-cabaret\\frontale-gala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "zelig-cabaret-milano-card": {
+    "club": "zelig-cabaret",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zelig-cabaret\\03-sala-frontale-palco.jpg",
+    "raw_sha256": "99cdbb2be5fbb79093bf31b360aed074219b6ce0e4c68aa6c70c607449a6feaa",
+    "raw_size": [
+      1920,
+      1211
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zelig-cabaret\\frontale-gala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "zelig-cabaret-milano-card.webp": {
+    "club": "zelig-cabaret",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zelig-cabaret\\03-sala-frontale-palco.jpg",
+    "raw_sha256": "99cdbb2be5fbb79093bf31b360aed074219b6ce0e4c68aa6c70c607449a6feaa",
+    "raw_size": [
+      1920,
+      1211
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zelig-cabaret\\frontale-gala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }
