@@ -441,6 +441,32 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-terme-di-sirmione': 'Terme di Sirmione',
   'v-nidaba-theatre-milano': 'Nidaba Theatre',
   'v-zoo-club-cinisello-balsamo': 'Zoo Club Cinisello Balsamo',
+  'v-1930-milano': '1930 Cocktail Bar Milano',
+  'v-charlie-disco-club-aprica': 'Charlie Disco Club Aprica',
+  'v-mood-live-segrate': 'Mood Live Segrate',
+  'v-le-rotonde-garlasco': 'Le Rotonde Garlasco',
+  'v-masada-milano': 'Masada Milano',
+  'v-mascara-mantova': 'Mascara Mantova',
+  'v-molto-club-carate-brianza': 'Molto Club Carate Brianza',
+  'v-movie-club-desio': 'Movie Club Desio',
+  'v-nepentha-milano': 'Nepentha Club Milano',
+  'v-noir-club-lissone': 'Noir Club Lissone',
+  'v-old-fashion-milano': 'Old Fashion Milano',
+  'v-oneway-club-sesto-san-giovanni': 'Oneway Club Sesto San Giovanni',
+  'v-piperita-milano': 'Piperita Milano',
+  'v-q-club-milano': 'Q Club Milano',
+  'v-qc-terme-bormio-bagni-nuovi': 'QC Terme Bormio Bagni Nuovi',
+  'v-qc-terme-bormio-bagni-vecchi': 'QC Terme Bormio Bagni Vecchi',
+  'v-rotonda-della-besana-milano': 'Rotonda della Besana',
+  'v-spirit-de-milan': 'Spirit de Milan',
+  'v-tambourine-seregno': 'Tambourine Seregno',
+  'v-tempio-del-futuro-perduto-milano': 'Tempio del Futuro Perduto',
+  'v-the-box-courmayeur': 'The Box Courmayeur',
+  'v-tunnel-club-milano': 'Tunnel Club Milano',
+  'v-new-york-lounge-milano': 'New York Lounge Milano',
+  'v-sali-milano': 'SALI Rooftop Milano',
+  'v-sio-cafe-milano': 'Sio Cafe Milano',
+  'v-the-sanctuary-milano': 'The Sanctuary Milano',
   'v-ristorante-torre-milano': 'Ristorante Torre Milano',
   'v-innocenti-evasioni-terrazza-triennale': 'Terrazza Triennale Milano',
   'v-setai-bergamo': 'Setai Club Bergamo',
@@ -737,6 +763,110 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-zoo-club-cinisello-balsamo': {
     en: 'Zoo Club Cinisello Balsamo: Latin Dance Club',
     it: 'Zoo Club Cinisello Balsamo: Discoteca di Balli Latini',
+  },
+  'v-1930-milano': {
+    en: '1930 Milan: Members-Only Speakeasy of the Farmily Group',
+    it: '1930 Milano: Speakeasy per Soci del Gruppo Farmily',
+  },
+  'v-charlie-disco-club-aprica': {
+    en: 'Charlie Disco Club Aprica: The Resort’s Only Nightclub',
+    it: 'Charlie Disco Club Aprica: l’Unica Discoteca di Aprica',
+  },
+  'v-mood-live-segrate': {
+    en: 'Mood Live Segrate: Live Music and Club on the Idroscalo',
+    it: 'Mood Live Segrate: Musica Live e Club sull’Idroscalo',
+  },
+  'v-le-rotonde-garlasco': {
+    en: 'Le Rotonde Garlasco: Club Complex with Pools and Fountains',
+    it: 'Le Rotonde Garlasco: Discoteca con Piscine e Fontane',
+  },
+  'v-masada-milano': {
+    en: 'Masada Milan: Members’ Club in Viale Espinasse',
+    it: 'Masada Milano: Circolo per Soci in Viale Espinasse',
+  },
+  'v-mascara-mantova': {
+    en: 'Mascara Mantova: Multi-Room Club with Restaurant',
+    it: 'Mascara Mantova: Discoteca Multisala con Ristorante',
+  },
+  'v-molto-club-carate-brianza': {
+    en: 'Molto Club Carate Brianza: Summer Club and Restaurant',
+    it: 'Molto Club Carate Brianza: Club Estivo e Ristorante',
+  },
+  'v-movie-club-desio': {
+    en: 'Movie Club Desio: Two-Floor Club with Privé',
+    it: 'Movie Club Desio: Discoteca su Due Piani con Privé',
+  },
+  'v-nepentha-milano': {
+    en: 'Nepentha Milan: Dinner Club near the Duomo since 1969',
+    it: 'Nepentha Milano: Dinner Club vicino al Duomo dal 1969',
+  },
+  'v-noir-club-lissone': {
+    en: 'Noir Club Lissone: Club and Restaurant in Brianza',
+    it: 'Noir Club Lissone: Discoteca e Ristorante in Brianza',
+  },
+  'v-old-fashion-milano': {
+    en: 'Old Fashion Milan: Historic Club of Parco Sempione',
+    it: 'Old Fashion Milano: lo Storico Club del Parco Sempione',
+  },
+  'v-oneway-club-sesto-san-giovanni': {
+    en: 'Oneway Club Sesto San Giovanni: Gay Disco since 1980',
+    it: 'Oneway Club Sesto San Giovanni: Discoteca Gay dal 1980',
+  },
+  'v-piperita-milano': {
+    en: 'Piperita Milan: 1970s Restaurant and Cocktail Bar',
+    it: 'Piperita Milano: Ristorante e Cocktail Bar Anni ’70',
+  },
+  'v-q-club-milano': {
+    en: 'Q Club Milan: Event Nights in Via Padova, NoLo',
+    it: 'Q Club Milano: Serate Evento in Via Padova a NoLo',
+  },
+  'v-qc-terme-bormio-bagni-nuovi': {
+    en: 'QC Terme Bagni Nuovi: Art Nouveau Spa near Bormio',
+    it: 'QC Terme Bagni Nuovi: Spa Liberty vicino a Bormio',
+  },
+  'v-qc-terme-bormio-bagni-vecchi': {
+    en: 'QC Terme Bagni Vecchi: Baths in the Rock above Bormio',
+    it: 'QC Terme Bagni Vecchi: Terme nella Roccia sopra Bormio',
+  },
+  'v-rotonda-della-besana-milano': {
+    en: 'Rotonda della Besana Milan: Bistro inside the Church',
+    it: 'Rotonda della Besana Milano: Bistrot nella Chiesa',
+  },
+  'v-spirit-de-milan': {
+    en: 'Spirit de Milan: Swing and Jazz under a Circus Tent',
+    it: 'Spirit de Milan: Swing e Jazz sotto un Tendone da Circo',
+  },
+  'v-tambourine-seregno': {
+    en: 'Tambourine Seregno: ARCI Live Music Club since 2007',
+    it: 'Tambourine Seregno: Circolo ARCI di Musica Live dal 2007',
+  },
+  'v-tempio-del-futuro-perduto-milano': {
+    en: 'Tempio del Futuro Perduto Milan: Club and Culture',
+    it: 'Tempio del Futuro Perduto Milano: Club e Cultura',
+  },
+  'v-the-box-courmayeur': {
+    en: 'The Box Courmayeur: Nightclub in the Centre of Courmayeur',
+    it: 'The Box Courmayeur: Discoteca in Centro a Courmayeur',
+  },
+  'v-tunnel-club-milano': {
+    en: 'Tunnel Club Milan: Techno under the Central Station',
+    it: 'Tunnel Club Milano: Techno sotto i Binari della Centrale',
+  },
+  'v-new-york-lounge-milano': {
+    en: 'New York Lounge Milan: Lounge Bar since 1976',
+    it: 'New York Lounge Milano: Lounge Bar dal 1976',
+  },
+  'v-sali-milano': {
+    en: 'SALI Milan: Izakaya Rooftop at the Radisson Santa Sofia',
+    it: 'SALI Milano: Rooftop Izakaya al Radisson Santa Sofia',
+  },
+  'v-sio-cafe-milano': {
+    en: 'Sio Cafe Milan: Latin, House and Hip-Hop in Bicocca',
+    it: 'Sio Cafe Milano: Latin, House e Hip-Hop in Bicocca',
+  },
+  'v-the-sanctuary-milano': {
+    en: 'The Sanctuary Milan: Lounge and Pool Bar at Porta Genova',
+    it: 'The Sanctuary Milano: Lounge a Bordo Piscina a Porta Genova',
   },
   'v-ristorante-torre-milano': {
     en: 'Ristorante Torre Milan: Fondazione Prada Panoramic Dining',

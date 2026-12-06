@@ -35,6 +35,7 @@ import {
 } from '@/lib/temporarilyHiddenVenues';
 import { UNIVERSITY_PARTY_CANONICAL_SLUG } from '@/lib/universityPartyPt';
 import routeSlugsJson from '@/lib/october-events/routeSlugs.json';
+import { CAPODANNO_LOCATION_B_HIDDEN_SLUGS } from '@/lib/capodannoLocationBHiddenSlugs';
 
 export const ALL_35_LOCALES: readonly LocaleCode[] = [
   'en', 'it', 'es', 'fr', 'de', 'pt', 'nl', 'ru', 'tr', 'zh', 'ar',
@@ -586,6 +587,152 @@ const CANONICAL_VENUE_BASES: Array<{
     },
     aliases: ['zoo-club', 'zoo-club-cinisello', 'zoolatino', 'zoo-latino', 'zoo-club-milano'],
   },
+  { canonicalSlug: '1930-milano', id: 'v-1930-milano', brandSlug: '1930-cocktail-bar', aliases: ['1930-cocktail-bar', '1930-cocktail-bar-milano', '1930-speakeasy-milano'] },
+  {
+    canonicalSlug: 'charlie-disco-club-aprica',
+    id: 'v-charlie-disco-club-aprica',
+    brandSlug: 'charlie-disco-club-aprica',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'charlie-disco-club-aprica';
+      if (locale === 'it') return 'charlie-disco-club-aprica-tavoli-vip';
+      return `charlie-disco-club-aprica-${tk.vipTables}`;
+    },
+    aliases: ['charlie-disco-club', 'charlie-aprica', 'charlie-club-aprica', 'world-winter-week-aprica'],
+  },
+  {
+    canonicalSlug: 'mood-live-segrate',
+    id: 'v-mood-live-segrate',
+    brandSlug: 'mood-live-segrate',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'mood-live-segrate';
+      if (locale === 'it') return 'mood-live-segrate-tavoli-vip';
+      return `mood-live-segrate-${tk.vipTables}`;
+    },
+    aliases: ['mood-live', 'mood-live-milano', 'mood-live-idroscalo', 'beach-garden-segrate'],
+  },
+  {
+    canonicalSlug: 'le-rotonde-garlasco',
+    id: 'v-le-rotonde-garlasco',
+    brandSlug: 'le-rotonde-garlasco',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'le-rotonde-garlasco';
+      if (locale === 'it') return 'le-rotonde-garlasco-tavoli-vip';
+      return `le-rotonde-garlasco-${tk.vipTables}`;
+    },
+    aliases: ['le-rotonde', 'discoteca-le-rotonde', 'le-rotonde-di-garlasco'],
+  },
+  { canonicalSlug: 'masada-milano', id: 'v-masada-milano', brandSlug: 'masada', aliases: ['masada', 'circolo-masada', 'circolo-masada-milano'] },
+  {
+    canonicalSlug: 'mascara-mantova',
+    id: 'v-mascara-mantova',
+    brandSlug: 'mascara-mantova',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'mascara-mantova';
+      if (locale === 'it') return 'mascara-mantova-tavoli-vip';
+      return `mascara-mantova-${tk.vipTables}`;
+    },
+    aliases: ['mascara', 'mascara-all-music', 'mascara-discoteca-mantova'],
+  },
+  {
+    canonicalSlug: 'molto-club-carate-brianza',
+    id: 'v-molto-club-carate-brianza',
+    brandSlug: 'molto-club',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'molto-club-carate-brianza';
+      if (locale === 'it') return 'molto-club-carate-brianza-tavoli-vip';
+      return `molto-club-carate-brianza-${tk.vipTables}`;
+    },
+    aliases: ['molto-club', 'molto-carate-brianza', 'molto-club-milano', 'molto-club-restaurant'],
+  },
+  {
+    canonicalSlug: 'movie-club-desio',
+    id: 'v-movie-club-desio',
+    brandSlug: 'movie-club-desio',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'movie-club-desio';
+      if (locale === 'it') return 'movie-club-desio-tavoli-vip';
+      return `movie-club-desio-${tk.vipTables}`;
+    },
+    aliases: ['movie-club', 'movie-club-milano', 'movie-disco-club-desio'],
+  },
+  { canonicalSlug: 'nepentha-milano', id: 'v-nepentha-milano', brandSlug: 'nepentha', aliases: ['nepentha', 'nepentha-club', 'nepentha-milan', 'nepentha-club-milano'] },
+  {
+    canonicalSlug: 'noir-club-lissone',
+    id: 'v-noir-club-lissone',
+    brandSlug: 'noir-club-lissone',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'noir-club-lissone';
+      if (locale === 'it') return 'noir-club-lissone-tavoli-vip';
+      return `noir-club-lissone-${tk.vipTables}`;
+    },
+    aliases: ['noir-club', 'noir-lissone', 'noir-club-monza', 'noir-club-restaurant'],
+  },
+  { canonicalSlug: 'old-fashion-milano', id: 'v-old-fashion-milano', brandSlug: 'old-fashion', aliases: ['old-fashion', 'old-fashion-milan', 'old-fashion-triennale', 'old-fashion-club-milano'] },
+  {
+    canonicalSlug: 'oneway-club-sesto-san-giovanni',
+    id: 'v-oneway-club-sesto-san-giovanni',
+    brandSlug: 'oneway-club',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'oneway-club-sesto-san-giovanni';
+      if (locale === 'it') return 'oneway-club-sesto-san-giovanni-tavoli-vip';
+      return `oneway-club-sesto-san-giovanni-${tk.vipTables}`;
+    },
+    aliases: ['oneway', 'oneway-sesto', 'oneway-club', 'oneway-club-milano', 'one-way-club'],
+  },
+  { canonicalSlug: 'piperita-milano', id: 'v-piperita-milano', brandSlug: 'piperita', aliases: ['piperita', 'piperita-gruppo-tavola'] },
+  { canonicalSlug: 'q-club-milano', id: 'v-q-club-milano', brandSlug: 'q-club', aliases: ['q-club', 'q-club-nolo'] },
+  {
+    canonicalSlug: 'qc-terme-bormio-bagni-nuovi',
+    id: 'v-qc-terme-bormio-bagni-nuovi',
+    brandSlug: 'qc-terme-bormio-bagni-nuovi',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'qc-terme-bormio-bagni-nuovi';
+      if (locale === 'it') return 'qc-terme-bormio-bagni-nuovi-tavoli-vip';
+      return `qc-terme-bormio-bagni-nuovi-${tk.vipTables}`;
+    },
+    aliases: ['qc-bagni-nuovi', 'bagni-nuovi-bormio', 'grand-hotel-bagni-nuovi'],
+  },
+  {
+    canonicalSlug: 'qc-terme-bormio-bagni-vecchi',
+    id: 'v-qc-terme-bormio-bagni-vecchi',
+    brandSlug: 'qc-terme-bormio-bagni-vecchi',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'qc-terme-bormio-bagni-vecchi';
+      if (locale === 'it') return 'qc-terme-bormio-bagni-vecchi-tavoli-vip';
+      return `qc-terme-bormio-bagni-vecchi-${tk.vipTables}`;
+    },
+    aliases: ['qc-bagni-vecchi', 'bagni-vecchi-bormio'],
+  },
+  { canonicalSlug: 'rotonda-della-besana-milano', id: 'v-rotonda-della-besana-milano', brandSlug: 'rotonda-della-besana', aliases: ['rotonda-della-besana', 'rotonda-bistro', 'rotonda-bistro-milano', 'besana-bistrot'] },
+  { canonicalSlug: 'spirit-de-milan', id: 'v-spirit-de-milan', brandSlug: 'spirit-de-milan', aliases: ['spirit-de-milan-milano', 'spirit-in-gir', 'spirit-in-gir-ex-macello'] },
+  {
+    canonicalSlug: 'tambourine-seregno',
+    id: 'v-tambourine-seregno',
+    brandSlug: 'tambourine-seregno',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'tambourine-seregno';
+      if (locale === 'it') return 'tambourine-seregno-tavoli-vip';
+      return `tambourine-seregno-${tk.vipTables}`;
+    },
+    aliases: ['tambourine', 'tambourine-seregno-brianza', 'arci-tambourine', 'circolo-arci-tambourine'],
+  },
+  { canonicalSlug: 'tempio-del-futuro-perduto-milano', id: 'v-tempio-del-futuro-perduto-milano', brandSlug: 'tempio-del-futuro-perduto', aliases: ['tempio-del-futuro-perduto', 'tempio-futuro-perduto-milano', 'tdfp-milano'] },
+  {
+    canonicalSlug: 'the-box-courmayeur',
+    id: 'v-the-box-courmayeur',
+    brandSlug: 'the-box-courmayeur',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'the-box-courmayeur';
+      if (locale === 'it') return 'the-box-courmayeur-tavoli-vip';
+      return `the-box-courmayeur-${tk.vipTables}`;
+    },
+    aliases: ['the-box-club-courmayeur', 'thebox-courmayeur'],
+  },
+  { canonicalSlug: 'tunnel-club-milano', id: 'v-tunnel-club-milano', brandSlug: 'tunnel-club', aliases: ['tunnel', 'tunnel-club', 'tunnel-milano', 'tunnel-milan'] },
+  { canonicalSlug: 'new-york-lounge-milano', id: 'v-new-york-lounge-milano', brandSlug: 'new-york-lounge', aliases: ['new-york-lounge', 'newyork-lounge-milano'] },
+  { canonicalSlug: 'sali-milano', id: 'v-sali-milano', brandSlug: 'sali-rooftop', aliases: ['sali-rooftop-milano', 'sali-santa-sofia'] },
+  { canonicalSlug: 'sio-cafe-milano', id: 'v-sio-cafe-milano', brandSlug: 'sio-cafe', aliases: ['sio-cafe', 'sio-cafe-milano-bicocca'] },
+  { canonicalSlug: 'the-sanctuary-milano', id: 'v-the-sanctuary-milano', brandSlug: 'the-sanctuary', aliases: ['the-sanctuary', 'the-sanctuary-milan', 'sanctuary-milano'] },
   { canonicalSlug: 'ristorante-torre-milano', id: 'v-ristorante-torre-milano', brandSlug: 'ristorante-torre', aliases: ['ristorante-torre'] },
   { canonicalSlug: 'innocenti-evasioni-terrazza-triennale', id: 'v-innocenti-evasioni-terrazza-triennale', brandSlug: 'terrazza-triennale', aliases: ['terrazza-triennale'] },
   { canonicalSlug: 'super-club-milano', id: 'v-super-club-milano', brandSlug: 'super-club', aliases: ['super-club', 'superclub', 'superclub-milano', 'superclub-milano-tortona'] },
@@ -733,14 +880,11 @@ const VENUE_SUFFIXES: readonly string[] = (() => {
 
 const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   // Removed catalog entries + brandSlugs + historical aliases (excluding active 41 venues)
-  'old-fashion', 'old-fashion-milano', 'old-fashion-milan', 'old-fashion-triennale',
   'grace-club', 'grace-milano', 'grace-club-milano', 'grace-club-milan', 'the-grace-club', 'the-grace-club-milano',
   'lime', 'lime-club', 'lime-milano', 'lime-milan', 'lime-club-milano',
-  'the-sanctuary', 'the-sanctuary-milano', 'the-sanctuary-milan', 'sanctuary', 'sanctuary-milano', 'sanctuary-eco-retreat',
+  'sanctuary', 'sanctuary-eco-retreat',
   'apophis', 'apophis-club', 'apophis-milano', 'apophis-milan', 'apophis-club-milano',
-  'tunnel', 'tunnel-club', 'tunnel-milano', 'tunnel-milan', 'tunnel-club-milano',
   'plastic', 'plastic-club', 'plastic-milano', 'plastic-milan', 'plastic-club-milano',
-  'nepentha', 'nepentha-club', 'nepentha-milano', 'nepentha-milan',
   'twiga', 'twiga-club', 'twiga-milano', 'twiga-milan',
   'vibe-room', 'vibe-room-milano', 'vibe-room-milan', 'viberoom', 'viberoom-milano',
   'hotel-costez', 'hotel-costez-milano', 'costez', 'costez-milano',
@@ -752,34 +896,24 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'duro', 'duro-club', 'duro-milano', 'duro-club-milano',
   'encanto', 'encanto-club', 'encanto-club-latino', 'encanto-club-latino-milano', 'encanto-milano',
   'live-club', 'live-club-trezzo', 'live-club-trezzo-milano', 'live-music-club-trezzo',
-  'noir-club', 'noir-club-lissone', 'noir-lissone', 'noir-club-monza',
   'rock-n-roll', 'rock-n-roll-milano', 'rocknroll-milano',
   'legend-club', 'legend-club-milano',
   'biko', 'biko-club', 'biko-milano',
   'santeria', 'santeria-paladini-8', 'santeria-milano',
   'la-cripta', 'la-cripta-club', 'la-cripta-club-milano',
   'kozel-carroponte', 'carroponte', 'carroponte-sesto-san-giovanni', 'carroponte-milano',
-  'molto-club', 'molto-carate-brianza', 'molto-club-milano',
   'circolo-magnolia', 'magnolia-milano', 'circolo-magnolia-idroscalo',
   'blue-note', 'blue-note-milano',
-  'movie-club', 'movie-club-desio', 'movie-club-milano',
   'arci-bellezza', 'arci-bellezza-milano',
-  'oneway', 'oneway-sesto', 'oneway-club', 'oneway-club-milano',
-  'sali-milano', 'sali-e-tabacchi-milano',
+  'sali-e-tabacchi-milano',
   'balera-dell-ortica', 'balera-ortica-milano',
-  'mood-live', 'mood-live-milano',
-  'spirit-de-milan', 'spirit-de-milan-milano',
   'department-184', 'department-184-milano',
   'ahynama', 'ahynama-club', 'ahynama-club-latino', 'ahynama-club-latino-milano',
   'ciq', 'ciq-milano', 'ciq-milano-corvetto',
-  'tambourine', 'tambourine-seregno', 'tambourine-seregno-brianza',
   'bloom', 'bloom-mezzago', 'bloom-mezzago-brianza',
-  'q-club', 'q-club-milano',
-  'sio-cafe', 'sio-cafe-milano', 'sio-cafe-milano-bicocca',
   'le-jardin', 'le-jardin-milano', 'le-jardin-au-bord-du-lac',
-  'tempio-del-futuro-perduto', 'tempio-futuro-perduto-milano',
   'jazz-cafe', 'jazz-cafe-milano',
-  'masada', 'masada-milano', 'circolo-amelia', 'amelia-milano',
+  'circolo-amelia', 'amelia-milano',
   'divina-milano', 'divina-club-milano', 'karma-milano', 'karma-borgo-milano',
   'fura-desenzano', 'sesto-senso-desenzano', 'bolgia-bergamo',
 ]);
@@ -803,6 +937,8 @@ export function isKnownActiveVenueSlug(slug: string): boolean {
   if (isTemporarilyHiddenClubSlug(resolved) || isTemporarilyHiddenClubSlug(slug)) {
     return false;
   }
+  // schede Capodanno del lotto B non ancora pubblicate: non sono locali attivi (i vecchi URL restano redirect)
+  if (CAPODANNO_LOCATION_B_HIDDEN_SLUGS.has(resolved)) return false;
   return Boolean(VENUE_SLUGS_35[resolved]);
 }
 
@@ -811,6 +947,7 @@ export function isLegacyUnlistedClubSlug(slug: string): boolean {
   const clean = sanitizeAsciiSlug(slug);
   if (!clean) return false;
   if (LEGACY_UNLISTED_CLUB_SET.has(clean)) return true;
+  if (CAPODANNO_LOCATION_B_HIDDEN_SLUGS.has(resolveVenueSlug(clean))) return true;
   for (const suffix of VENUE_SUFFIXES) {
     if (clean.endsWith(suffix) && clean.length > suffix.length) {
       const base = clean.slice(0, -suffix.length);
