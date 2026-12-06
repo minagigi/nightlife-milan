@@ -847,6 +847,18 @@ export function getVenueTargetProfile(venue: Venue, locale: string): VenueTarget
   const vName = venueDisplayName(venue, locale);
   const vAddr = venueStreet(venue);
   const preset = VENUE_TARGET_IT[venue.id];
+  // Venues outside Milan (Como, Bergamo area...): never show a Milan zone or the ATM metro.
+  const vLoc = venue.address?.addressLocality || '';
+  const outsideMilan = !!vLoc && !/^mil/i.test(vLoc);
+  if (outsideMilan) {
+    const base = isIt
+      ? { crowdVibe: `${vName} a ${vLoc} (${vAddr})`, metroAndParking: `${vLoc} (${vAddr}), fuori Milano: si arriva in auto o in taxi` }
+      : { crowdVibe: `${vName} in ${vLoc} (${vAddr})`, metroAndParking: `${vLoc} (${vAddr}), outside Milan: reach it by car or taxi` };
+    const gen = isIt
+      ? { ageRange: '21–45 anni', dressCode: 'Smart Elegant / Casual Chic curato (selezione all’ingresso)', openingSchedule: 'Orari della serata nella pagina dell’evento', priceSummary: `Fascia prezzo ${venue.priceRange || '$$'}` }
+      : { ageRange: '21–45 years', dressCode: 'Smart Elegant / Cocktail Chic (door selection applies)', openingSchedule: 'Times of the night on the event page', priceSummary: `Price tier ${venue.priceRange || '$$'}` };
+    return { ...gen, musicStyle: (venue.tags || ['House', 'Commercial', 'Open Format']).join(' · '), ...(preset && isIt ? preset : {}), ...base };
+  }
   if (preset && isIt) return preset;
   if (preset && !isIt) {
     return {
@@ -1056,6 +1068,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-albergo-terminus-como': 'albergo-terminus-como',
   'v-base-milano': 'base-milano',
   'v-black-hole-milano': 'black-hole-milano',
+  'v-bolgia-osio-sopra': 'bolgia-osio-sopra',
   'v-caciara-milano': 'caciara-milano',
   'v-castello-sforzesco-milano': 'castello-sforzesco-milano',
   'v-principe-di-savoia-milano': 'principe-di-savoia-milano',

@@ -1932,6 +1932,9 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'bar-delle-terme-como': 'capodanno-albergo-terminus-como',
 
   'blackhole-milano': 'capodanno-black-hole-milano',
+  'bolgia-osio-sopra': 'capodanno-bergamo-bolgia-osio-sopra',
+  'bolgia': 'capodanno-bergamo-bolgia-osio-sopra',
+  'bolgia-bergamo': 'capodanno-bergamo-bolgia-osio-sopra',
   'caciara': 'capodanno-caciara-milano',
   'castello-sforzesco-milano': 'capodanno-castello-sforzesco-parco-sempione-milano',
   'castello-sforzesco-parco-sempione': 'capodanno-castello-sforzesco-parco-sempione-milano',

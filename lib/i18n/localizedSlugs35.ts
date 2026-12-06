@@ -455,6 +455,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'albergo-terminus-como', id: 'v-albergo-terminus-como', brandSlug: 'albergo-terminus', aliases: ["albergo-terminus", "bar-delle-terme-como"], customSlugBuilder: (locale, tk) => locale === 'en' ? 'albergo-terminus-como' : locale === 'it' ? 'albergo-terminus-como-tavoli-vip' : `albergo-terminus-como-${tk.vipTables}` },
   { canonicalSlug: 'base-milano', id: 'v-base-milano', brandSlug: 'base', aliases: ["base-milano-tortona", "base-milano-milano-tavoli-vip", "base-milano-milan-vip-tables"] },
   { canonicalSlug: 'black-hole-milano', id: 'v-black-hole-milano', brandSlug: 'black-hole', aliases: ["black-hole", "blackhole-milano"] },
+  { canonicalSlug: 'bolgia-osio-sopra', id: 'v-bolgia-osio-sopra', brandSlug: 'bolgia', aliases: ["bolgia", "bolgia-bergamo"], customSlugBuilder: (locale, tk) => locale === 'en' ? 'bolgia-osio-sopra' : locale === 'it' ? 'bolgia-osio-sopra-tavoli-vip' : `bolgia-osio-sopra-${tk.vipTables}` },
   { canonicalSlug: 'caciara-milano', id: 'v-caciara-milano', brandSlug: 'caciara', aliases: ["caciara"] },
   { canonicalSlug: 'castello-sforzesco-milano', id: 'v-castello-sforzesco-milano', brandSlug: 'castello-sforzesco', aliases: ["castello-sforzesco-parco-sempione"], publicPlace: true },
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
@@ -1030,7 +1031,7 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'jazz-cafe', 'jazz-cafe-milano',
   'circolo-amelia', 'amelia-milano',
   'divina-milano', 'divina-club-milano', 'karma-milano', 'karma-borgo-milano',
-  'fura-desenzano', 'sesto-senso-desenzano', 'bolgia-bergamo',
+  'fura-desenzano', 'sesto-senso-desenzano',
 ]);
 
 export function resolveVenueSlug(slug: string): string {

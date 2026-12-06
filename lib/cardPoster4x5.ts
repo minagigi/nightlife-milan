@@ -789,6 +789,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/albergo-terminus-como-card.webp": "/images/events/cards-4x5/partner-clubs/albergo-terminus-como.webp",
   "/images/venues/editorial/base-milano-card.webp": "/images/events/cards-4x5/partner-clubs/base-milano.webp",
   "/images/venues/editorial/black-hole-milano-card.webp": "/images/events/cards-4x5/partner-clubs/black-hole-milano.webp",
+  "/images/venues/editorial/bolgia-osio-sopra-card.webp": "/images/events/cards-4x5/partner-clubs/bolgia-osio-sopra.webp",
   "/images/venues/editorial/caciara-milano-card.webp": "/images/events/cards-4x5/partner-clubs/caciara-milano.webp",
   "/images/venues/editorial/castello-sforzesco-milano-card.webp": "/images/events/cards-4x5/partner-clubs/castello-sforzesco-milano.webp",
   "/images/venues/editorial/principe-di-savoia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp",

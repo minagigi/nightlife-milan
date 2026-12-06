@@ -413,6 +413,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-albergo-terminus-como': 'Albergo Terminus Como',
   'v-base-milano': 'BASE Milano Tortona',
   'v-black-hole-milano': 'Black Hole Milano',
+  'v-bolgia-osio-sopra': 'Bolgia Osio Sopra Bergamo',
   'v-caciara-milano': 'Caciara Milano',
   'v-castello-sforzesco-milano': 'Castello Sforzesco Milano',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
@@ -667,6 +668,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-black-hole-milano': {
     en: 'Black Hole Milano: Seven Rooms and a Garden in Viale Umbria | Nightlife Milan',
     it: 'Black Hole Milano: sette sale e un giardino in Viale Umbria | Nightlife Milan',
+  },
+  'v-bolgia-osio-sopra': {
+    en: 'Bolgia Osio Sopra: Techno and House Club near Bergamo | Nightlife Milan',
+    it: 'Bolgia Osio Sopra: club techno e house vicino a Bergamo | Nightlife Milan',
   },
   'v-caciara-milano': {
     en: 'Caciara Milano: Restaurant with Karaoke in Via Tadino | Nightlife Milan',
