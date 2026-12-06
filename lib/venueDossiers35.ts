@@ -1160,7 +1160,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-the-box-courmayeur': 'the-box-courmayeur',
   'v-tunnel-club-milano': 'tunnel-club-milano',
   'v-new-york-lounge-milano': 'new-york-lounge-milano',
-  'v-sali-milano': 'sali-milano',
+  'v-sali-milano': 'attico-tobago-milano',
   'v-sio-cafe-milano': 'sio-cafe-milano',
   'v-the-sanctuary-milano': 'the-sanctuary-milano',
   'v-ristorante-torre-milano': 'ristorante-torre-milano',

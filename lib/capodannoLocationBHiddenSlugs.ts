@@ -3,6 +3,7 @@
 export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<string>([
   '1930-milano',
   'atmosfera-tram-ristorante-milano',
+  'attico-tobago-milano',
   'charlie-disco-club-aprica',
   'le-rotonde-garlasco',
   'masada-milano',
@@ -34,7 +35,6 @@ export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<st
   'qc-terme-san-pellegrino',
   'rocket-club-milano',
   'rotonda-della-besana-milano',
-  'sali-milano',
   'santeria-toscana-31-milano',
   'shed-club-busto-arsizio',
   'sio-cafe-milano',

@@ -476,7 +476,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-the-box-courmayeur': 'The Box Courmayeur',
   'v-tunnel-club-milano': 'Tunnel Club Milano',
   'v-new-york-lounge-milano': 'New York Lounge Milano',
-  'v-sali-milano': 'SALI Rooftop Milano',
+  'v-sali-milano': 'Attico Tobago Milano',
   'v-sio-cafe-milano': 'Sio Cafe Milano',
   'v-the-sanctuary-milano': 'The Sanctuary Milano',
   'v-ristorante-torre-milano': 'Ristorante Torre Milano',
@@ -917,8 +917,8 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     it: 'New York Lounge Milano: Lounge Bar dal 1976',
   },
   'v-sali-milano': {
-    en: 'SALI Milan: Izakaya Rooftop at the Radisson Santa Sofia',
-    it: 'SALI Milano: Rooftop Izakaya al Radisson Santa Sofia',
+    en: 'Attico Tobago Milan (ex SALI): Rooftop at Radisson Santa Sofia',
+    it: 'Attico Tobago Milano (ex SALI): Rooftop al Radisson Santa Sofia',
   },
   'v-sio-cafe-milano': {
     en: 'Sio Cafe Milan: Latin, House and Hip-Hop in Bicocca',

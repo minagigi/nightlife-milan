@@ -818,7 +818,7 @@ const CANONICAL_VENUE_BASES: Array<{
   },
   { canonicalSlug: 'tunnel-club-milano', id: 'v-tunnel-club-milano', brandSlug: 'tunnel-club', aliases: ['tunnel', 'tunnel-club', 'tunnel-milano', 'tunnel-milan'] },
   { canonicalSlug: 'new-york-lounge-milano', id: 'v-new-york-lounge-milano', brandSlug: 'new-york-lounge', aliases: ['new-york-lounge', 'newyork-lounge-milano'] },
-  { canonicalSlug: 'sali-milano', id: 'v-sali-milano', brandSlug: 'sali-rooftop', aliases: ['sali-rooftop-milano', 'sali-santa-sofia'] },
+  { canonicalSlug: 'attico-tobago-milano', id: 'v-sali-milano', brandSlug: 'attico-tobago', aliases: ['sali-milano', 'sali-rooftop', 'sali-rooftop-milano', 'sali-santa-sofia', 'attico-tobago-santa-sofia'] },
   { canonicalSlug: 'sio-cafe-milano', id: 'v-sio-cafe-milano', brandSlug: 'sio-cafe', aliases: ['sio-cafe', 'sio-cafe-milano-bicocca'] },
   { canonicalSlug: 'the-sanctuary-milano', id: 'v-the-sanctuary-milano', brandSlug: 'the-sanctuary', aliases: ['the-sanctuary', 'the-sanctuary-milan', 'sanctuary-milano'] },
   { canonicalSlug: 'ristorante-torre-milano', id: 'v-ristorante-torre-milano', brandSlug: 'ristorante-torre', aliases: ['ristorante-torre'] },

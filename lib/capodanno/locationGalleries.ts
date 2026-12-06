@@ -47,7 +47,7 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-qc-terme-bormio-bagni-nuovi-vecchi',
   'capodanno-qc-terme-san-pellegrino',
   'capodanno-rocket-club-milano-navigli',
-  'capodanno-sali-milano',
+  'capodanno-attico-tobago-milano',
   'capodanno-santeria-toscana-31',
   'capodanno-sio-cafe-milano-bicocca',
   'capodanno-super-g-cervinia',

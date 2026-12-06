@@ -1787,29 +1787,29 @@ const ALL_B: Venue[] = [
   },
   {
     id: 'v-sali-milano',
-    slugs: { en: 'sali-milano', it: 'sali-milano' },
+    slugs: { en: 'attico-tobago-milano', it: 'attico-tobago-milano' },
     address: { streetAddress: 'Via Santa Sofia, 37', addressLocality: 'Milano', addressRegion: 'MI', postalCode: '20122', addressCountry: 'IT' },
     category: VenueCategory.ROOFTOP,
     coordinates: { latitude: 45.4559, longitude: 9.18769 },
     zone: MilanZone.PORTA_ROMANA,
-    sameAs: ['https://www.radissonhotels.com/it-it/hotel/radisson-collection-santa-sofia-milan/ristoranti-e-bar/sali'],
+    sameAs: ['https://www.radissonhotels.com/en-us/hotels/radisson-collection-santa-sofia-milan/restaurants-and-bars/attico-tobago'],
     localizedContent: {
-      name: { en: 'SALI', it: 'SALI' },
+      name: { en: 'Attico Tobago', it: 'Attico Tobago' },
       description: {
-        en: 'SALI is the izakaya-style cocktail bar and restaurant on the seventh floor of the Radisson Collection Hotel Santa Sofia, with its own entrance. From the rooftop the view opens over the roofs of Milan, and there are seven private balconies.',
-        it: 'SALI è il cocktail bar e ristorante in stile izakaya al settimo piano del Radisson Collection Hotel Santa Sofia, con un ingresso tutto suo. Dal rooftop la vista si apre sui tetti di Milano, e ci sono sette balconi privati.',
+        en: 'Attico Tobago is the rooftop of the Radisson Collection Hotel Santa Sofia, on the seventh floor, with its own entrance. Until July 2026 it was called SALI; it reopened in autumn 2026 with a New York penthouse look and a rock touch, and a DJ on Friday and Saturday. From the rooftop the view opens over the roofs of Milan.',
+        it: 'Attico Tobago è il rooftop del Radisson Collection Hotel Santa Sofia, al settimo piano, con un ingresso tutto suo. Fino a luglio 2026 si chiamava SALI; ha riaperto in autunno 2026 con l’aria di un attico newyorkese e un tocco rock, e il DJ il venerdì e il sabato. Dal rooftop la vista si apre sui tetti di Milano.',
       },
       dressCode: {
         en: 'Smart; elegant for New Year’s Eve.',
         it: 'Curato; elegante per Capodanno.',
       },
       altTextImg: {
-        en: 'SALI in Milan, rooftop on the seventh floor.',
-        it: 'SALI a Milano, rooftop al settimo piano.',
+        en: 'Attico Tobago in Milan, the former SALI rooftop on the seventh floor.',
+        it: 'Attico Tobago a Milano, l’ex rooftop SALI al settimo piano.',
       },
       insiderTip: {
-        en: 'SALI has an entrance separate from the hotel; some sources give the address as Corso Italia 29.',
-        it: 'SALI ha un ingresso separato da quello dell’hotel; alcune fonti danno come indirizzo Corso Italia 29.',
+        en: 'Older listings still use the name SALI: it is the same rooftop. Open Tuesday to Saturday from 18:00 or 19:00 to 01:00.',
+        it: 'Nei vecchi elenchi si trova ancora il nome SALI: è lo stesso rooftop. Aperto dal martedì al sabato dalle 18 o dalle 19 all’1.',
       },
     },
     image: '/images/venues/editorial/sali-milano-card.webp',
@@ -1820,7 +1820,7 @@ const ALL_B: Venue[] = [
     priorityScore: 10,
     ageRange: '25-55',
     priceRange: '$$$',
-    tags: ['Rooftop', 'Cocktail Bar', 'Izakaya'],
+    tags: ['Rooftop', 'Cocktail Bar', 'DJ Set'],
   },
   {
     id: 'v-sio-cafe-milano',
