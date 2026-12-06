@@ -7540,36 +7540,36 @@
     "arch_sim": 0.98
   },
   "pelledoca-milano": {
-    "club": "pelledoca",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\pelledoca-milano.jpg",
-    "raw_sha256": "2a17bf410212a790a742e169efe2abd67434555fea100babb380ef0dee77b666",
+    "club": "pelledoca-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\pelledoca-milano\\fv-pelledoca-milano-01.jpg",
+    "raw_sha256": "5e61789377c1081f3a60c6ae91ccc3ca9c56b743539c15aefab10958ba23f1c6",
     "raw_size": [
-      1600,
-      1067
+      1024,
+      565
     ],
     "centering": [
-      0.5,
-      0.48
+      0.46,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\pelledoca-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.988
+    "preframed_4x5": "sorgenti\\pelledoca-milano\\fv-pelledoca-milano-01.preframe.jpg",
+    "source_url": "https://www.pelledoca.org/wp-content/uploads/2023/04/af05c9f1-bd47-44aa-ac13-c95dfeb0831e.jpg",
+    "mode": "ritaglio_fedele_foto_ufficiale_solo_taglio_grading_20261206_lottoB_ok_revisore"
   },
   "pelledoca-milano.webp": {
-    "club": "pelledoca",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\pelledoca-milano.jpg",
-    "raw_sha256": "2a17bf410212a790a742e169efe2abd67434555fea100babb380ef0dee77b666",
+    "club": "pelledoca-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\pelledoca-milano\\fv-pelledoca-milano-01.jpg",
+    "raw_sha256": "5e61789377c1081f3a60c6ae91ccc3ca9c56b743539c15aefab10958ba23f1c6",
     "raw_size": [
-      1600,
-      1067
+      1024,
+      565
     ],
     "centering": [
-      0.5,
-      0.48
+      0.46,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\pelledoca-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.988
+    "preframed_4x5": "sorgenti\\pelledoca-milano\\fv-pelledoca-milano-01.preframe.jpg",
+    "source_url": "https://www.pelledoca.org/wp-content/uploads/2023/04/af05c9f1-bd47-44aa-ac13-c95dfeb0831e.jpg",
+    "mode": "ritaglio_fedele_foto_ufficiale_solo_taglio_grading_20261206_lottoB_ok_revisore"
   },
   "philipps-club-milano": {
     "club": "philipps",
@@ -8354,36 +8354,36 @@
     "arch_sim": 0.989
   },
   "qiclubbing-01": {
-    "club": "qiclubbing",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\qiclubbing\\qiclubbing_real_01.jpg",
-    "raw_sha256": "e43eb9d53ff722a8a6b30a1fca38d64ca743626b60905f18f7fb5d56559414e0",
+    "club": "qi-clubbing-erbusco",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qi-clubbing-erbusco\\fv-qi-clubbing-erbusco-01.png",
+    "raw_sha256": "b07611f70a3e851040ac913f8381b753f4625a0ea91c757dcd7e16b41c261767",
     "raw_size": [
-      683,
-      1024
+      2048,
+      1365
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\qiclubbing-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.931
+    "preframed_4x5": "generati\\qi-clubbing-erbusco-ritaglio-grading.preframe.jpg",
+    "source_url": "https://qiclubbing.it/wp-content/uploads/2024/09/qi-clubbing-foto-08.png",
+    "mode": "ritaglio_fedele_foto_ufficiale_solo_taglio_grading_20261206_lottoB_ok_revisore"
   },
   "qiclubbing-01.webp": {
-    "club": "qiclubbing",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\qiclubbing\\qiclubbing_real_01.jpg",
-    "raw_sha256": "e43eb9d53ff722a8a6b30a1fca38d64ca743626b60905f18f7fb5d56559414e0",
+    "club": "qi-clubbing-erbusco",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qi-clubbing-erbusco\\fv-qi-clubbing-erbusco-01.png",
+    "raw_sha256": "b07611f70a3e851040ac913f8381b753f4625a0ea91c757dcd7e16b41c261767",
     "raw_size": [
-      683,
-      1024
+      2048,
+      1365
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\qiclubbing-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.931
+    "preframed_4x5": "generati\\qi-clubbing-erbusco-ritaglio-grading.preframe.jpg",
+    "source_url": "https://qiclubbing.it/wp-content/uploads/2024/09/qi-clubbing-foto-08.png",
+    "mode": "ritaglio_fedele_foto_ufficiale_solo_taglio_grading_20261206_lottoB_ok_revisore"
   },
   "qiclubbing-02": {
     "club": "qiclubbing",
