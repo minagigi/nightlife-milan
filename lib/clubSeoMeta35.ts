@@ -433,6 +433,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-coco-beach-lonato': 'Coco Beach Club Lonato del Garda',
   'v-cost-milano': 'Cost Disco Restaurant Milano',
   'v-darsena-navigli-milano': 'Darsena Navigli Milano',
+  'v-frezza-milano': 'Frezza Milano Cucina Romana',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   'v-il-fortino-milano': 'Il Fortino Milano',
   'v-il-marchese-milano': 'Il Marchese Milano Osteria e Amaro Bar',
@@ -769,6 +770,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-darsena-navigli-milano': {
     en: 'Darsena and Navigli Milan: the Old Port and the Canals | Nightlife Milan',
     it: 'Darsena e Navigli Milano: la vecchia darsena e i canali | Nightlife Milan',
+  },
+  'v-frezza-milano': {
+    en: 'Frezza Milano: Roman Trattoria in Via Sirtori | Nightlife Milan',
+    it: 'Frezza Milano: trattoria romana in Via Sirtori | Nightlife Milan',
   },
   'v-principe-di-savoia-milano': {
     en: 'Hotel Principe di Savoia Milan: Acanto, Principe Bar & Club 10 | Nightlife Milan',

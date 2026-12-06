@@ -475,6 +475,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'coco-beach-lonato', id: 'v-coco-beach-lonato', brandSlug: 'coco-beach', aliases: ["coco-beach-club", "coco-beach-club-lonato", "coco-beach-garda"] },
   { canonicalSlug: 'cost-milano', id: 'v-cost-milano', brandSlug: 'cost-22', aliases: ["cost-22-milano", "cost-22", "cost-milan", "cost-dining-club", "cost-dining-club-milano"] },
   { canonicalSlug: 'darsena-navigli-milano', id: 'v-darsena-navigli-milano', brandSlug: 'darsena-navigli', aliases: ["darsena-milano"], publicPlace: true },
+  { canonicalSlug: 'frezza-milano', id: 'v-frezza-milano', brandSlug: 'frezza', aliases: ["frezza-cascina-romana", "frezza-milano-cascina-romana", "frezza"] },
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
   { canonicalSlug: 'il-fortino-milano', id: 'v-il-fortino-milano', brandSlug: 'il-fortino', aliases: ["fortino-milano", "il-fortino-bistrot"] },
   { canonicalSlug: 'il-marchese-milano', id: 'v-il-marchese-milano', brandSlug: 'il-marchese', aliases: ["il-marchese"] },

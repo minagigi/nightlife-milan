@@ -1088,6 +1088,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-coco-beach-lonato': 'coco-beach-lonato',
   'v-cost-milano': 'cost-milano',
   'v-darsena-navigli-milano': 'darsena-navigli-milano',
+  'v-frezza-milano': 'frezza-milano',
   'v-principe-di-savoia-milano': 'principe-di-savoia-milano',
   'v-il-fortino-milano': 'il-fortino-milano',
   'v-il-marchese-milano': 'il-marchese-milano',

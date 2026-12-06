@@ -25707,5 +25707,165 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "frezza-milano-reale-01": {
+    "club": "frezza-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\frezza-cascina-romana-milano\\02-sala-travi-tavoli.jpg",
+    "raw_sha256": "ceb321bfb92dc4c677b7e933f921d8619f2a687859ddfc34bc1b021428ef3be3",
+    "raw_size": [
+      2032,
+      2528
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\frezza-cascina-romana-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "frezza-milano-reale-01.webp": {
+    "club": "frezza-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\frezza-cascina-romana-milano\\02-sala-travi-tavoli.jpg",
+    "raw_sha256": "ceb321bfb92dc4c677b7e933f921d8619f2a687859ddfc34bc1b021428ef3be3",
+    "raw_size": [
+      2032,
+      2528
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\frezza-cascina-romana-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "frezza-milano-reale-02": {
+    "club": "frezza-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\frezza-cascina-romana-milano\\04-bancone-vini.jpg",
+    "raw_sha256": "55343dbebf7ab418ac4678166c0121bf23f2199aad41d981d261fb863162b9ed",
+    "raw_size": [
+      1064,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "frezza-milano-reale-02.webp": {
+    "club": "frezza-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\frezza-cascina-romana-milano\\04-bancone-vini.jpg",
+    "raw_sha256": "55343dbebf7ab418ac4678166c0121bf23f2199aad41d981d261fb863162b9ed",
+    "raw_size": [
+      1064,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "frezza-milano-reale-03": {
+    "club": "frezza-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\frezza-cascina-romana-milano\\03-insegna-piatto.jpg",
+    "raw_sha256": "faa640f122bf0ac4d6e17db79e79b5620dc3fdcde0418548c64d730c3e938b66",
+    "raw_size": [
+      1217,
+      2160
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "frezza-milano-reale-03.webp": {
+    "club": "frezza-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\frezza-cascina-romana-milano\\03-insegna-piatto.jpg",
+    "raw_sha256": "faa640f122bf0ac4d6e17db79e79b5620dc3fdcde0418548c64d730c3e938b66",
+    "raw_size": [
+      1217,
+      2160
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "frezza-milano-card": {
+    "club": "frezza-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\frezza-cascina-romana-milano\\01-sala-banco-vino.jpg",
+    "raw_sha256": "7a90bd0fb70573be89da8c5d40439ff234d42922b9202af0ae0781b0cc0cca50",
+    "raw_size": [
+      2352,
+      2928
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\frezza-cascina-romana-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "frezza-milano-card.webp": {
+    "club": "frezza-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\frezza-cascina-romana-milano\\01-sala-banco-vino.jpg",
+    "raw_sha256": "7a90bd0fb70573be89da8c5d40439ff234d42922b9202af0ae0781b0cc0cca50",
+    "raw_size": [
+      2352,
+      2928
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\frezza-cascina-romana-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "frezza-milano": {
+    "club": "frezza-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\frezza-cascina-romana-milano\\01-sala-banco-vino.jpg",
+    "raw_sha256": "7a90bd0fb70573be89da8c5d40439ff234d42922b9202af0ae0781b0cc0cca50",
+    "raw_size": [
+      2352,
+      2928
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\frezza-cascina-romana-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "frezza-milano.webp": {
+    "club": "frezza-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\frezza-cascina-romana-milano\\01-sala-banco-vino.jpg",
+    "raw_sha256": "7a90bd0fb70573be89da8c5d40439ff234d42922b9202af0ae0781b0cc0cca50",
+    "raw_size": [
+      2352,
+      2928
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\frezza-cascina-romana-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
 }

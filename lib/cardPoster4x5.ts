@@ -794,6 +794,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/coco-beach-lonato-card.webp": "/images/events/cards-4x5/partner-clubs/coco-beach-lonato.webp",
   "/images/venues/editorial/cost-milano-card.webp": "/images/events/cards-4x5/partner-clubs/cost-milano.webp",
   "/images/venues/editorial/darsena-navigli-milano-card.webp": "/images/events/cards-4x5/partner-clubs/darsena-navigli-milano.webp",
+  "/images/venues/editorial/frezza-milano-card.webp": "/images/events/cards-4x5/partner-clubs/frezza-milano.webp",
   "/images/venues/editorial/principe-di-savoia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp",
   "/images/venues/editorial/il-fortino-milano-card.webp": "/images/events/cards-4x5/partner-clubs/il-fortino-milano.webp",
   "/images/venues/editorial/il-marchese-milano-card.webp": "/images/events/cards-4x5/partner-clubs/il-marchese-milano.webp",

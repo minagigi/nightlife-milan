@@ -603,6 +603,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'coco-beach-lonato': ["coco-beach-lonato-01", "coco-beach-lonato-02", "coco-beach-lonato-03", "coco-beach-lonato-04"],
   'cost-milano': ["cost-milano-01", "cost-milano-02", "cost-milano-03", "cost-milano-04"],
   'darsena-navigli-milano': ["darsena-navigli-milano-01", "darsena-navigli-milano-02", "darsena-navigli-milano-03", "darsena-navigli-milano-04"],
+  'frezza-milano-reale': ["frezza-milano-reale-01", "frezza-milano-reale-02", "frezza-milano-reale-03", "frezza-milano-reale-04"],
   'principe-di-savoia-milano': ["principe-di-savoia-milano-01", "principe-di-savoia-milano-02", "principe-di-savoia-milano-03", "principe-di-savoia-milano-04"],
   'il-fortino-milano-reale': ["il-fortino-milano-reale-01", "il-fortino-milano-reale-02", "il-fortino-milano-reale-03", "il-fortino-milano-reale-04"],
   'il-marchese-milano': ["il-marchese-milano-01", "il-marchese-milano-02", "il-marchese-milano-03", "il-marchese-milano-04"],
@@ -685,6 +686,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('coco-beach') || s.includes('coco beach')) return VENUE_MASTER_KEYS['coco-beach-lonato'];
   if (s.includes('cost-22') || s.includes('cost milano')) return VENUE_MASTER_KEYS['cost-milano'];
   if (s.includes('darsena-navigli')) return VENUE_MASTER_KEYS['darsena-navigli-milano'];
+  if (s.includes('frezza')) return VENUE_MASTER_KEYS['frezza-milano-reale'];
   if (s.includes('principe-di-savoia') || s.includes('principe di savoia')) return VENUE_MASTER_KEYS['principe-di-savoia-milano'];
   if (s.includes('il-fortino') || s.includes('fortino milano')) return VENUE_MASTER_KEYS['il-fortino-milano-reale'];
   if (s.includes('il-marchese') || s.includes('il marchese')) return VENUE_MASTER_KEYS['il-marchese-milano'];

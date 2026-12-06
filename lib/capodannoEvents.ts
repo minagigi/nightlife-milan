@@ -1917,6 +1917,7 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'darsena-navigli-milano': 'capodanno-darsena-navigli-milano',
   'darsena-milano': 'capodanno-darsena-navigli-milano',
 
+
   'fortino-milano': 'capodanno-il-fortino-milano',
   'il-fortino-bistrot': 'capodanno-il-fortino-milano',
 
