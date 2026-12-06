@@ -1938,6 +1938,8 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'base-milano-milan-vip-tables': 'capodanno-base-milano-tortona',
   'blackhole-milano': 'capodanno-black-hole-milano',
   'caciara': 'capodanno-caciara-milano',
+  'castello-sforzesco-milano': 'capodanno-castello-sforzesco-parco-sempione-milano',
+  'castello-sforzesco-parco-sempione': 'capodanno-castello-sforzesco-parco-sempione-milano',
   'principe-di-savoia-milano': 'capodanno-hotel-principe-di-savoia-milano',
   'hotel-principe-di-savoia': 'capodanno-hotel-principe-di-savoia-milano',
   'hotel-principe-di-savoia-milano': 'capodanno-hotel-principe-di-savoia-milano',

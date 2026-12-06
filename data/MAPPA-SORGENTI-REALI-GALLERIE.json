@@ -18252,5 +18252,197 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zelig-cabaret\\frontale-gala.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "castello-sforzesco-milano-01": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\01-castello-notte.jpg",
+    "raw_sha256": "41e20990cb07ba8b466e68f8181a0bed2741dd501262e469925575fb514116b8",
+    "raw_size": [
+      3840,
+      2550
+    ],
+    "centering": [
+      0.5,
+      0.4
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano-01.webp": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\01-castello-notte.jpg",
+    "raw_sha256": "41e20990cb07ba8b466e68f8181a0bed2741dd501262e469925575fb514116b8",
+    "raw_size": [
+      3840,
+      2550
+    ],
+    "centering": [
+      0.5,
+      0.4
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano-02": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\04-parco-notte.jpg",
+    "raw_sha256": "febf0e31abe825fcbeb0789e785b78612b00b6fc07735cb47690f4d141f88522",
+    "raw_size": [
+      3840,
+      2560
+    ],
+    "centering": [
+      0.68,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano-02.webp": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\04-parco-notte.jpg",
+    "raw_sha256": "febf0e31abe825fcbeb0789e785b78612b00b6fc07735cb47690f4d141f88522",
+    "raw_size": [
+      3840,
+      2560
+    ],
+    "centering": [
+      0.68,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano-03": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\06-sudest-notte.jpg",
+    "raw_sha256": "febc102fc4b428880caf0959bb474acbb392572dff843dc35aec8c255a98bd77",
+    "raw_size": [
+      3840,
+      2679
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano-03.webp": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\06-sudest-notte.jpg",
+    "raw_sha256": "febc102fc4b428880caf0959bb474acbb392572dff843dc35aec8c255a98bd77",
+    "raw_size": [
+      3840,
+      2679
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano-04": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\05-ingresso-notte.jpg",
+    "raw_sha256": "2a2ec588fd01b0af80aa17e5381af03782151a4dfc8de93b428af58625f8fecb",
+    "raw_size": [
+      1900,
+      1174
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano-04.webp": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\05-ingresso-notte.jpg",
+    "raw_sha256": "2a2ec588fd01b0af80aa17e5381af03782151a4dfc8de93b428af58625f8fecb",
+    "raw_size": [
+      1900,
+      1174
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano-card": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\02-castello-notte-fontana.jpg",
+    "raw_sha256": "bb933a9e38eda8fb8b6be9dec7e2e5eab1e7998c5094e54c41a90685c46f3c89",
+    "raw_size": [
+      3840,
+      2555
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano-card.webp": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\02-castello-notte-fontana.jpg",
+    "raw_sha256": "bb933a9e38eda8fb8b6be9dec7e2e5eab1e7998c5094e54c41a90685c46f3c89",
+    "raw_size": [
+      3840,
+      2555
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\02-castello-notte-fontana.jpg",
+    "raw_sha256": "bb933a9e38eda8fb8b6be9dec7e2e5eab1e7998c5094e54c41a90685c46f3c89",
+    "raw_size": [
+      3840,
+      2555
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "castello-sforzesco-milano.webp": {
+    "club": "castello-sforzesco-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\02-castello-notte-fontana.jpg",
+    "raw_sha256": "bb933a9e38eda8fb8b6be9dec7e2e5eab1e7998c5094e54c41a90685c46f3c89",
+    "raw_size": [
+      3840,
+      2555
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
 }

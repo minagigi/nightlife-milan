@@ -1096,6 +1096,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-base-milano': 'base-milano',
   'v-black-hole-milano': 'black-hole-milano',
   'v-caciara-milano': 'caciara-milano',
+  'v-castello-sforzesco-milano': 'castello-sforzesco-milano',
   'v-principe-di-savoia-milano': 'principe-di-savoia-milano',
   'v-il-fortino-milano': 'il-fortino-milano',
   'v-sheraton-milan-san-siro': 'sheraton-milan-san-siro',
