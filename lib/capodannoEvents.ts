@@ -1911,7 +1911,6 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'juliette-cremona': 'capodanno-cremona-lodi-juliette-magika-castello-chignolo',
   'juliette-96': 'capodanno-cremona-lodi-juliette-magika-castello-chignolo',
   'juliette-club': 'capodanno-cremona-lodi-juliette-magika-castello-chignolo',
-  'juliette-cremona': 'capodanno-cremona-lodi-juliette-magika-castello-chignolo',
   'piazza-gae-aulenti-milano': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
   'piazza-gae-aulenti': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
   'sheraton-milan-san-siro': 'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
