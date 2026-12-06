@@ -1917,6 +1917,8 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'the-dome-milano': 'capodanno-the-dome-milano',
   // PRODUZIONE-A:club2capodanno START
   'base-milano-tortona': 'capodanno-base-milano-tortona',
+  'base-milano-milano-tavoli-vip': 'capodanno-base-milano-tortona',
+  'base-milano-milan-vip-tables': 'capodanno-base-milano-tortona',
   'blackhole-milano': 'capodanno-black-hole-milano',
   'caciara': 'capodanno-caciara-milano',
   'principe-di-savoia-milano': 'capodanno-hotel-principe-di-savoia-milano',
