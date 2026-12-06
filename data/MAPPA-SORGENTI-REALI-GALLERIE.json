@@ -22606,5 +22606,65 @@
     ],
     "source_url": "",
     "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/capodanno-2027-posters/capodanno-bergamo-bolgia-osio-sopra.webp": {
+    "club": "bolgia",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bolgia-osio-sopra\\04-dj-booth-visto-dalla-pista.jpg",
+    "raw_sha256": "65ebb4c8f0e0c33ff134a2d80cc9699630865d5cfe36605fa9c6f7c9c75ee84c",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.471,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/capodanno-2027-posters/capodanno-bergamo-bolgia-osio-sopra.webp": {
+    "club": "bolgia",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bolgia-osio-sopra\\04-dj-booth-visto-dalla-pista.jpg",
+    "raw_sha256": "65ebb4c8f0e0c33ff134a2d80cc9699630865d5cfe36605fa9c6f7c9c75ee84c",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.471,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/capodanno-2027-posters/capodanno-hotel-principe-di-savoia-milano.webp": {
+    "club": "principe-di-savoia",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hotel-principe-di-savoia-milano\\06-ristorante-acanto.jpg",
+    "raw_sha256": "fd3ee5e2f2ca812df60318542f59d90b0e985e87e44a613ce3304df80ee79a44",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hotel-principe-di-savoia-milano.webp": {
+    "club": "principe-di-savoia",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hotel-principe-di-savoia-milano\\06-ristorante-acanto.jpg",
+    "raw_sha256": "fd3ee5e2f2ca812df60318542f59d90b0e985e87e44a613ce3304df80ee79a44",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
   }
 }

@@ -704,34 +704,34 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "2aaa094e2fa61e92792540222588d693eaad6e8a8d78b8f0c71e73ef1443995b",
-      "evaluated_sha256": "2aaa094e2fa61e92792540222588d693eaad6e8a8d78b8f0c71e73ef1443995b",
+      "sha256": "e4302d4e4f22cd0e5d5fa5c9b82f528a4f84928edec5feff88fbda2cbbf896d7",
+      "evaluated_sha256": "e4302d4e4f22cd0e5d5fa5c9b82f528a4f84928edec5feff88fbda2cbbf896d7",
       "venue_or_hub_key": "bolgia",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\capogiro\\capogiro_real_01.jpg",
-      "raw_sha256": "fa7dc26d85263b2e299e3b86c4c9bd118681cd0c74829e2044d8a45b798874ef",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bolgia-osio-sopra\\04-dj-booth-visto-dalla-pista.jpg",
+      "raw_sha256": "65ebb4c8f0e0c33ff134a2d80cc9699630865d5cfe36605fa9c6f7c9c75ee84c",
       "raw_size": [
-        1200,
-        800
+        2048,
+        1365
       ],
       "centering": [
-        0.5,
-        0.44
+        0.471,
+        0.5
       ],
-      "arch_sim": 0.6454,
+      "arch_sim": 0.8207,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -1843,34 +1843,34 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "ea378fddd41afa1bbcd471144f3fab8b777f0f08cd6ca0ecf2d1b2557a75c2e7",
-      "evaluated_sha256": "ea378fddd41afa1bbcd471144f3fab8b777f0f08cd6ca0ecf2d1b2557a75c2e7",
+      "sha256": "d7d98b08527803be235b731526175a07864ca0157ff8a5bd8fa3acafb650da82",
+      "evaluated_sha256": "d7d98b08527803be235b731526175a07864ca0157ff8a5bd8fa3acafb650da82",
       "venue_or_hub_key": "principe-di-savoia",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\il-marchese\\marchese_raw_01.jpg",
-      "raw_sha256": "e6f55668c385dcfbc9e0b68d6fd626ebe438ae947f760e99ab8b01da68acae6a",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hotel-principe-di-savoia-milano\\06-ristorante-acanto.jpg",
+      "raw_sha256": "fd3ee5e2f2ca812df60318542f59d90b0e985e87e44a613ce3304df80ee79a44",
       "raw_size": [
-        1080,
-        1350
+        1920,
+        1080
       ],
       "centering": [
-        0.5,
-        0.44
+        0.8,
+        0.5
       ],
-      "arch_sim": 0.6743,
+      "arch_sim": 0.7586,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
