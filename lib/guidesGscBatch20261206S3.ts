@@ -214,12 +214,6 @@ function buildS3ClosedVenuesHtml(locale: LocaleCode): string {
       tl.statusClosed,
       `Voya Rooftop (300 → 360 EUR ${ui.online}), Just Me Milano (300 → 360 EUR ${ui.gala} · 80 → 96 EUR ${ui.club})`,
     ],
-    [
-      'Hotel Principe di Savoia · Piazza della Repubblica 17',
-      capodannoEventPath('capodanno-hotel-principe-di-savoia-milano', locale),
-      tl.statusClosed,
-      `Philipp’s The Plein Hotel (350 → 420 EUR ${ui.online}), Terrazza Gallia (135-225 EUR), Just Me Milano (300 → 360 EUR ${ui.online})`,
-    ],
   ];
   const body = rows
     .map(
@@ -762,7 +756,7 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
   const terminusNye = capodannoEventPath('capodanno-albergo-terminus-como', locale);
   const barchettaNye = capodannoEventPath('capodanno-hotel-barchetta-excelsior-como', locale);
   const fenaroliNye = capodannoEventPath('capodanno-franciacorta-number-one-villa-fenaroli', locale);
-  const principeClosed = capodannoEventPath('capodanno-hotel-principe-di-savoia-milano', locale);
+  const principeNye = capodannoEventPath('capodanno-hotel-principe-di-savoia-milano', locale);
   const malpagaSold = capodannoEventPath('capodanno-castello-di-malpaga', locale);
   const palaceComoSold = capodannoEventPath('capodanno-palace-hotel-como', locale);
   const vareseSold = capodannoEventPath('capodanno-palace-grand-hotel-varese', locale);
@@ -792,7 +786,7 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
     [tl.thVenue, tl.thDistrict, tl.thNye2027, tl.thStatus],
     [
       [ui.luxuryAuditLead, 'Milano · Como · Bergamo · Varese · Pavia', ui.liveWaVerify, linkTag(luxCat, lx.lux_anc, locale)],
-      ['Hotel Principe di Savoia (5*L)', 'Piazza della Repubblica 17 · Milano', tl.statusClosed, linkTag(principeClosed, tl.statusClosed, locale)],
+      ['Hotel Principe di Savoia (5*L)', 'Piazza della Repubblica 17 · Milano', ui.principeLastNight, linkTag(principeNye, tl.statusTba, locale)],
       ['Castello di Malpaga', 'Via Marconi 20 · Cavernago (BG)', ui.soldOutCastle, linkTag(malpagaSold, ui.soldOut, locale)],
       ['Palace Hotel Como', 'Lungo Lario Trieste 16 · Como', ui.soldOutComoAlt, linkTag(palaceComoSold, ui.soldOut, locale)],
       ['Palace Grand Hotel Varese', 'Via Luciano Manara 11 · Varese', ui.soldOutRestore, linkTag(vareseSold, ui.soldOut, locale)],

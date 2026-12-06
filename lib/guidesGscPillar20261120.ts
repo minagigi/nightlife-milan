@@ -407,7 +407,6 @@ function renderClubbingGuide(locale: LocaleCode): ClubbingRendered {
 
   const fabriqueNyeUrl = capodannoEventPath('capodanno-fabrique-milano', locale);
   const ceresioNyeUrl = capodannoEventPath('capodanno-ceresio-7-milano', locale);
-  const principeNyeUrl = capodannoEventPath('capodanno-hotel-principe-di-savoia-milano', locale);
 
   // Canonical /clubs/ pages
   const justMeClubUrl = clubUrl('just-me-milano', locale);
@@ -609,7 +608,6 @@ ${p.gattopardoCitylife.tierRows
   const closedLinks = [
     fabriqueNyeUrl,
     ceresioNyeUrl,
-    principeNyeUrl,
   ];
 
   const closedTable = `<div class="taste-table-scroll"><table class="taste-data-table">

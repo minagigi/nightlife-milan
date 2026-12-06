@@ -27,7 +27,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       'TOM. The Ordinary Market (TBA) & JustMe Garda Lake Partnerklubb',
       'Smart Chic, Black Tie og Urban Chic ved Milanos Klubbporter',
       'Forhåndsgodkjenning for Herregrupper, Fysisk Pass & Flaskemeny',
-      'Stengt Nyttårsaften (Fabrique, Ceresio 7, Principe): Åpne Alternativer',
+      'Stengt Nyttårsaften (Fabrique, Ceresio 7): Åpne Alternativer',
       'Fire-Trinns Concierge Protokoll (+39 351 912 7047)',
       'Metrolinjer M1–M5, Nattbusser NM1–NM4 & Døgnåpne Garasjer',
       'Kombiner Natteliv i Milano med Termiske Bad i Lombardia',
@@ -111,7 +111,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya og The Club forventer skjorte, blazer og pene skinnsko for herrer; Gate og Magazzini tillater ren Urban Chic uten joggedress.',
       allMaleBottleDetail: 'Rene herregrupper unngår avvisning ved å forhåndsreservere VIP-bord via WhatsApp +39 351 912 7047 samt vise gyldig fysisk pass ved døren.',
-      closedAlertDetail: 'Viktig 31. desember: Fabrique Milano, Ceresio 7 og Hotel Principe di Savoia holder stengt for offentligheten. Velg åpne partnere som Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC eller Voya.',
+      closedAlertDetail: 'Viktig 31. desember: Fabrique Milano og Ceresio 7 holder stengt for offentligheten. Velg åpne partnere som Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC eller Voya. Hotel Principe di Savoia: Åpent 31.12.2026 · siste kveld før restaureringen (stengt fra 1. januar 2027) · Acanto & Principe Bar på forespørsel.',
       checklist: [
         'Menn i luksusklubber: krageskjorte, blazer og pene sko uten joggesko',
         'Kvinner: cocktailkjole eller pent antrekk med hæler',
@@ -121,7 +121,6 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', 'Stengt · Intet nyttårsevent 2027', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', 'Stengt 31. des – 3. jan', 'Voya Rooftop 20. Etasje (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', 'Stengt / Privat Selskap', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/pers.)'],
       ],
       fabriqueNyeCta: 'Alternativer til Fabrique',
       ceresioNyeCta: 'Alternativer til Ceresio 7',
@@ -216,7 +215,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       'TOM. The Ordinary Market (TBA) & JustMe Garda Lake Samstarf',
       'Smart Chic, Black Tie og Urban Chic við Innganga í Mílanó',
       'Fyrirfram Samþykki Karlahópa, Vegabréf & Flöskuseðlar',
-      'Lokað á Gamlárskvöld (Fabrique, Ceresio 7, Principe): Aðrir Kostir',
+      'Lokað á Gamlárskvöld (Fabrique, Ceresio 7): Aðrir Kostir',
       'Fjögurra Skrefa Concierge Ferli (+39 351 912 7047)',
       'Neðanjarðarlestir M1–M5, Næturvagnar NM1–NM4 & Sólarhringsbílastæði',
       'Tengja Klúbbalíf í Mílanó við Heilsulindir í Lombardíu um Áramótin',
@@ -300,7 +299,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya og The Club krefjast skyrtu, jakka og fínna leðurskóa fyrir karlmenn; Gate og Magazzini samþykkja snyrtilegan Urban Chic án íþróttagalla.',
       allMaleBottleDetail: 'Hreinir karlahópar tryggja inngöngu með fyrirframbókun VIP borðs gegnum WhatsApp +39 351 912 7047 og með því að framvísa gildu vegabréfi í frumriti.',
-      closedAlertDetail: 'Mikilvæg áramótaviðvörun: Fabrique Milano, Ceresio 7 og Hotel Principe di Savoia eru lokuð almenningi 31. desember. Veljið opna staði eins og Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC eða Voya.',
+      closedAlertDetail: 'Mikilvæg áramótaviðvörun: Fabrique Milano og Ceresio 7 eru lokuð almenningi 31. desember. Veljið opna staði eins og Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC eða Voya. Hotel Principe di Savoia: Opið 31.12.2026 · síðasta kvöldið fyrir endurbætur (lokað frá 1. janúar 2027) · Acanto og Principe Bar eftir fyrirspurn.',
       checklist: [
         'Karlar á lúxusklúbbum: skyrta, jakki, dökkar buxur og spariskór',
         'Konur: kokteilkjóll eða fínn samfestingur með hælum',
@@ -310,7 +309,6 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', 'Lokað · Ekkert áramótaevent 2027', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', 'Lokað 31. des – 3. jan', 'Voya Rooftop 20. Hæð (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', 'Lokað / Einkasamkvæmi', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/mann)'],
       ],
       fabriqueNyeCta: 'Valkostir fyrir Lokað Fabrique',
       ceresioNyeCta: 'Valkostir fyrir Ceresio 7',
@@ -405,7 +403,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       'TOM. The Ordinary Market (TBA) ja JustMe Garda Lake Yhteistyö',
       'Smart Chic, Black Tie ja Urban Chic Milanon Klubi-ovilla',
       'Miesporukoiden Ennakkohyväksyntä, Alkuperäinen Passi ja Pullolista',
-      'Suljetut Kohteet 31.12. (Fabrique, Ceresio 7, Principe) ja Avoimet Vaihtoehdot',
+      'Suljetut Kohteet 31.12. (Fabrique, Ceresio 7) ja Avoimet Vaihtoehdot',
       'Nelivaiheinen Ilmainen Concierge-protokolla (+39 351 912 7047)',
       'Metrolinjat M1–M5, Yöbussit NM1–NM4 ja Vartioidut Hallit Aamuun Asti',
       'Yhdistä Milanon Klubiviikonloppu Lombardian Kylpyläuudenvuoteen',
@@ -489,7 +487,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me Milano, Voya ja The Club edellyttävät miehiltä kauluspaitaa, bleiseriä ja siistejä nahkakenkiä (lenkkikengät, verryttelyasut, hupparit ja jalkapallopaidat kielletty); Gate ja Magazzini hyväksyvät huolitellun Urban Chic -pukeutumisen.',
       allMaleBottleDetail: 'Pelkistä miehistä koostuvat seurueet varmistavat sujuvan sisäänpääsyn varaamalla VIP-minimikulutuspöydän ennakkoon WhatsAppissa +39 351 912 7047 ja tuomalla mukanaan alkuperäisen passin tai EU-henkilökortin (kuva puhelimessa ei kelpaa).',
-      closedAlertDetail: 'Tärkeä 31.12. tiedote: Fabrique Milano (Via Fantoli 9), Ceresio 7 Rooftop ja Hotel Principe di Savoia ovat suljettuja yleisöltä uutena vuotena 2027. Suuntaa suoraan avoimiin partnerikohteisiin kuten Gate Milano, Magazzini Generali, Just Me Milano, Pineta, REPVBLIC tai Voya Rooftop.',
+      closedAlertDetail: 'Tärkeä 31.12. tiedote: Fabrique Milano (Via Fantoli 9) ja Ceresio 7 Rooftop ovat suljettuja yleisöltä uutena vuotena 2027. Suuntaa suoraan avoimiin partnerikohteisiin kuten Gate Milano, Magazzini Generali, Just Me Milano, Pineta, REPVBLIC tai Voya Rooftop. Hotel Principe di Savoia: Avoinna 31.12.2026 · viimeinen ilta ennen restaurointia (suljettu 1.1.2027 alkaen) · Acanto ja Principe Bar pyynnöstä.',
       checklist: [
         'Miesten varma valinta huippuklubeille: kauluspaita, puvuntakki, tummat housut ja juhlakengät',
         'Naisten varma valinta: cocktailmekko tai tyylikäs ilta-asu korkojen kera',
@@ -499,7 +497,6 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', 'Suljettu · Ei julkista aattoiltaa 2027', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', 'Suljettu 31.12. – 3.1.', 'Voya Rooftop 20. Kerros (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', 'Suljettu / Yksityistilaisuus', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/hlö)'],
       ],
       fabriqueNyeCta: 'Fabriquen Korvaavat Avoimet Klubit',
       ceresioNyeCta: 'Ceresio 7:n Korvaavat Kattoterassit',
@@ -594,7 +591,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       'TOM. The Ordinary Market (TBA) & JustMe Garda Lake Partner',
       'Smart Chic, Black Tie ja Urban Chic Milano Klubide Ustel',
       'Meesgruppide Eelluba, Originaalpass & Pudelikaardi Põhimõtted',
-      'Suletud 31. Detsembril (Fabrique, Ceresio 7, Principe): Alternatiivid',
+      'Suletud 31. Detsembril (Fabrique, Ceresio 7): Alternatiivid',
       'Neljasammuline Concierge Broneerimisprotokoll (+39 351 912 7047)',
       'Metroliinid M1–M5, Ööbussid NM1–NM4 & Valvega Garaažid 24/7',
       'Milano Ööelu Ühendamine Lombardia Termaalspaadega Aastavahetusel',
@@ -678,7 +675,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya ja The Club nõuavad meestelt kraega särki, pintsakut ja nahkkingi; Gate ja Magazzini lubavad puhast Urban Chic stiili ilma dressideta.',
       allMaleBottleDetail: 'Ainult meestest koosnevad seltskonnad tagavad sujuva sissepääsu broneerides VIP-laua ette WhatsAppis +39 351 912 7047 koos originaalse passi või ID-kaardiga.',
-      closedAlertDetail: 'Oluline 31.12 teade: Fabrique Milano, Ceresio 7 ja Hotel Principe di Savoia on aastavahetusel avalikkusele suletud; valige avatud partnerid Gate, Magazzini Generali, Just Me, Pineta, REPVBLIC või Voya.',
+      closedAlertDetail: 'Oluline 31.12 teade: Fabrique Milano ja Ceresio 7 on aastavahetusel avalikkusele suletud; valige avatud partnerid Gate, Magazzini Generali, Just Me, Pineta, REPVBLIC või Voya. Hotel Principe di Savoia: Avatud 31.12.2026 · viimane öö enne restaureerimist (suletud alates 1. jaanuarist 2027) · Acanto ja Principe Bar päringu alusel.',
       checklist: [
         'Mehed luksusklubides: kraega särk, pintsak, tumedad püksid ja nahkkingad',
         'Naised: kokteilkleit või pidulik kostüüm kontsadega',
@@ -688,7 +685,6 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', 'Suletud · Avalik üritus puudub 2027', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', 'Suletud 31. dets – 3. jaan', 'Voya Rooftop 20. Korrus (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', 'Suletud / Privaatüritus', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/in)'],
       ],
       fabriqueNyeCta: 'Alternatiivid Fabriquele',
       ceresioNyeCta: 'Alternatiivid Ceresio 7-le',
@@ -783,7 +779,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       'TOM. The Ordinary Market (TBA) & JustMe Garda Lake',
       'Caighdeáin Smart Chic, Black Tie & Urban Chic ag Doirse Milano',
       'Réamhúdarú Grúpaí Fear, Pas Fisiciúil & Buidéil',
-      'Áiteanna Dúnta ar an 31 Nollaig (Fabrique, Ceresio 7, Principe)',
+      'Áiteanna Dúnta ar an 31 Nollaig (Fabrique, Ceresio 7)',
       'Prótacal Concierge Ceithre Chéim (+39 351 912 7047)',
       'Línte Meitreo M1–M5, Busanna Oíche NM1–NM4 & Garáistí 24h',
       'Saol Oíche Milano a Cheangal le Spánna Teirmeacha sa Lombaird',
@@ -867,7 +863,7 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
     doorPolicyAndClosed: {
       dressCodeDetail: 'Éilíonn Il Gattopardo, Just Me, Voya agus The Club léine le coiléar, bléasar agus bróga leathair d’fhir; glacann Gate agus Magazzini le Urban Chic glan.',
       allMaleBottleDetail: 'Cinntíonn grúpaí fear iontráil réidh trí bhord VIP a chur in áirithe roimh ré ar WhatsApp +39 351 912 7047 agus pas fisiciúil bunaidh a iompar.',
-      closedAlertDetail: 'Fógra don 31 Nollaig: Tá Fabrique Milano, Ceresio 7 agus Hotel Principe di Savoia dúnta don phobal ar Oíche Chinn Bhliana 2027. Roghnaigh Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC nó Voya.',
+      closedAlertDetail: 'Fógra don 31 Nollaig: Tá Fabrique Milano agus Ceresio 7 dúnta don phobal ar Oíche Chinn Bhliana 2027. Roghnaigh Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC nó Voya. Hotel Principe di Savoia: Oscailte ar 31/12/2026 · an oíche dheireanach roimh an athchóiriú (dúnta ón 1 Eanáir 2027) · Acanto agus Principe Bar ar iarratas.',
       checklist: [
         'Fir i gclubanna só: léine, seaicéad, bríste dorcha agus bróga leathair',
         'Mná: gúna cocktail nó culaith galánta le sála',
@@ -877,7 +873,6 @@ export const CLUBBING_PILLAR_WEST_2B: Record<'no' | 'is' | 'fi' | 'et' | 'ga', C
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', 'Dúnta · Gan aon imeacht 2027', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', 'Dúnta 31 Nol – 3 Ean', 'Voya Rooftop 20ú hUrlár (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', 'Dúnta / Imeacht Príobháideach', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/duine)'],
       ],
       fabriqueNyeCta: 'Roghanna Malartacha do Fabrique',
       ceresioNyeCta: 'Roghanna Malartacha do Ceresio 7',

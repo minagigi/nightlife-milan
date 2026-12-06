@@ -138,7 +138,6 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/capodanno-2027-posters/capodanno-aria-club-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-aria-club-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-armani-prive-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-armani-prive-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-backdoor43-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-backdoor43-milano.webp",
-  "/images/events/capodanno-2027-posters/capodanno-base-milano-tortona.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-base-milano-tortona.webp",
   "/images/events/capodanno-2027-posters/capodanno-battello-navigli-darsena-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-battello-navigli-darsena-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-bergamo-bolgia-osio-sopra.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-bergamo-bolgia-osio-sopra.webp",
   "/images/events/capodanno-2027-posters/capodanno-bergamo-setai-club-bobadilla.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-bergamo-setai-club-bobadilla.webp",

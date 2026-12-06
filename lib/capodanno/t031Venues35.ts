@@ -479,14 +479,6 @@ const CLOSED_VENUE_META: Record<
       'capodanno-voya-rooftop-milano',
     ],
   },
-  'capodanno-base-milano-tortona': {
-    name: 'BASE Milano',
-    city: 'Milano',
-    address: 'Via Bergognone 34, 20144 Milano',
-    reasonIt: 'BASE Milano osserva chiusura ufficiale festiva dal 23 dicembre 2026 al 6 gennaio 2027 inclusi. Nessun evento è previsto per Capodanno.',
-    reasonEn: 'BASE Milan is officially closed for the holiday break from December 23, 2026 through January 6, 2027 inclusive. No New Year’s Eve event is scheduled.',
-    alternatives: ['capodanno-bobino-milano', 'capodanno-bischeri-milano', 'capodanno-repvblic-milano'],
-  },
   'capodanno-live-club-trezzo-milano': {
     name: 'Live Music Club Trezzo sull’Adda',
     city: 'Trezzo sull’Adda',
@@ -502,14 +494,6 @@ const CLOSED_VENUE_META: Record<
     reasonIt: 'Bloom Mezzago ha confermato ufficialmente che il locale rimane chiuso a Capodanno (31 dicembre 2026).',
     reasonEn: 'Bloom Mezzago has officially confirmed that the venue is closed for New Year’s Eve (December 31, 2026).',
     alternatives: ['capodanno-tempio-del-futuro-perduto', 'capodanno-black-hole-milano', 'capodanno-alcatraz-milano'],
-  },
-  'capodanno-hotel-principe-di-savoia-milano': {
-    name: 'Hotel Principe di Savoia Milano',
-    city: 'Milano',
-    address: 'Piazza della Repubblica 17, 20124 Milano',
-    reasonIt: 'L’Hotel Principe di Savoia sospende l’attività per lavori di restauro a partire dal 28 dicembre 2026 e non è aperto per Capodanno 2027.',
-    reasonEn: 'Hotel Principe di Savoia suspends operations for a comprehensive restoration starting December 28, 2026 and is closed for New Year’s Eve 2027.',
-    alternatives: ['capodanno-voya-rooftop-milano', 'capodanno-stk-milan', 'capodanno-radio-rooftop-milano'],
   },
   'capodanno-spirit-de-milan': {
     name: 'Spirit de Milan',

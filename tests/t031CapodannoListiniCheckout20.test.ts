@@ -39,8 +39,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
   assert.equal(
     CAPODANNO_EVENTS.length,
-    157 - getTemporarilyHiddenCapodannoSlugs().size,
-    `Expected ${157 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
+    156 - getTemporarilyHiddenCapodannoSlugs().size,
+    `Expected ${156 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
   );
   const expectedPartners = [
     'capodanno-pineta-milano',
@@ -202,14 +202,12 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-albergo-terminus-como',
   ]);
 
-  // All 16 closed/sold-out venues mark soldOutForNye (never closedForNye), excluded from open hub & 0 SKUs
+  // All 14 closed/sold-out venues mark soldOutForNye (never closedForNye), excluded from open hub & 0 SKUs
   const expectedSoldOutFromClosed = [
     'capodanno-ceresio-7-milano',
     'capodanno-fabrique-milano',
-    'capodanno-base-milano-tortona',
     'capodanno-live-club-trezzo-milano',
     'capodanno-bloom-mezzago-brianza',
-    'capodanno-hotel-principe-di-savoia-milano',
     'capodanno-spirit-de-milan',
     'capodanno-molto-club-milano',
     'capodanno-battello-navigli-darsena-milano',
@@ -224,7 +222,7 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-plastic-milano',
   ];
   const allExpectedSoldOut = ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera', ...expectedSoldOutFromClosed];
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 19);
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 17);
   const castlesCombo = getCapodannoEventBySlug('capodanno-in-castello-tolcinasco-malpaga-chignolo-po');
   assert.ok(castlesCombo);
   assert.equal(castlesCombo.priceFromEur, 0);

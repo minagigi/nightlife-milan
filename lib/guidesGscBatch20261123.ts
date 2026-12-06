@@ -266,7 +266,6 @@ function buildClosedVenuesHtml(locale: LocaleCode): string {
   const links = [
     capodannoEventPath('capodanno-fabrique-milano', locale),
     capodannoEventPath('capodanno-ceresio-7-milano', locale),
-    capodannoEventPath('capodanno-hotel-principe-di-savoia-milano', locale),
   ];
   const body = cp.doorPolicyAndClosed.closedRows
     .map(

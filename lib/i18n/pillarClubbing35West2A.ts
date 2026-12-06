@@ -27,7 +27,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       'TOM. The Ordinary Market (TBA) и JustMe Garda Lake у терм Сирмионе',
       'Smart Chic, Black Tie и Urban Chic на дверях миланских клубов',
       'Предварительное согласование мужских компаний и оригиналы документов',
-      'Закрытые 31 декабря клубы (Fabrique, Ceresio 7, Principe) и замены',
+      'Закрытые 31 декабря клубы (Fabrique, Ceresio 7) и замены',
       'Четыре шага бронирования без переплат (+39 351 912 7047)',
       'Линии метро M1–M5, ночные автобусы NM1–NM4 и гаражи 24/7',
       'Совмещение клубного Милана с термами Ломбардии на Новый год',
@@ -111,7 +111,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
     doorPolicyAndClosed: {
       dressCodeDetail: 'В Il Gattopardo, Just Me, Voya и The Club от мужчин строго требуют рубашку, пиджак или блейзер и классическую обувь; в Gate и Magazzini допускается аккуратный стиль Urban Chic без спортивных костюмов и барсеток.',
       allMaleBottleDetail: 'Чисто мужские компании избегают отказов на стандартной очереди при предварительной брони VIP-стола по WhatsApp +39 351 912 7047 и наличии оригиналов паспортов (фото на телефоне не принимаются).',
-      closedAlertDetail: 'Важное уведомление на 31 декабря 2026: Fabrique Milano (Via Fantoli 9), Ceresio 7 и Hotel Principe di Savoia не проводят открытых клубных программ в Новый год 2027. Смело выбирайте открытые партнерские клубы Gate, Magazzini Generali, Just Me, Pineta, REPVBLIC или Voya.',
+      closedAlertDetail: 'Важное уведомление на 31 декабря 2026: Fabrique Milano (Via Fantoli 9) и Ceresio 7 не проводят открытых клубных программ в Новый год 2027. Смело выбирайте открытые партнерские клубы Gate, Magazzini Generali, Just Me, Pineta, REPVBLIC или Voya. Hotel Principe di Savoia: Открыт 31.12.2026 · последняя ночь перед реставрацией (закрыт с 1 января 2027) · Acanto и Principe Bar по запросу.',
       checklist: [
         'Мужской дресс-код в премиум-клубах: сорочка, пиджак, темные брюки и кожаная обувь',
         'Женский образ: вечернее платье или стильный костюм на каблуке',
@@ -121,7 +121,6 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', 'Закрыт · Нет события на НГ 2027', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', 'Закрыт 31 дек – 3 янв', 'Voya Rooftop 20 этаж (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', 'Закрыт / Частный прием', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/чел)'],
       ],
       fabriqueNyeCta: 'Альтернативы закрытому Fabrique',
       ceresioNyeCta: 'Альтернативы Ceresio 7 и крыши',
@@ -216,7 +215,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       'TOM. The Ordinary Market (TBA) ve JustMe Garda Lake Partner',
       'Milano Kapılarında Smart Chic, Black Tie ve Urban Chic Standartları',
       'Erkek Gruplar için Ön Onay, Orijinal Kimlik ve Şişe Menüsü Kuralları',
-      '31 Aralıkta Kapalı Mekanlar (Fabrique, Ceresio 7, Principe) Alternatifleri',
+      '31 Aralıkta Kapalı Mekanlar (Fabrique, Ceresio 7) Alternatifleri',
       'Dört Adımlı Sıfır Komisyonlu Konsiyerj Protokolü (+39 351 912 7047)',
       'M1–M5 Metro, NM1–NM4 Gece Otobüsleri ve 24 Saat Açık Garajlar',
       'Yılbaşında Milano Kulüplerini Lombardiya Termal Otelleriyle Birleştirmek',
@@ -300,7 +299,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya ve The Club mekanlarında erkekler için yakalı gömlek, ceket ve klasik deri ayakkabı zorunludur; Gate ve Magazzini temiz Urban Chic kabul eder.',
       allMaleBottleDetail: 'Sadece erkeklerden oluşan grupların WhatsApp +39 351 912 7047 üzerinden önceden VIP masa ayırtması ve orijinal pasaport taşıması gerekir.',
-      closedAlertDetail: '31 Aralık Kapanış Uyarısı: Fabrique Milano, Ceresio 7 ve Hotel Principe di Savoia yılbaşında halka kapalıdır; açık partnerlerimiz Gate, Magazzini Generali, Just Me, Pineta, REPVBLIC veya Voyayı tercih edin.',
+      closedAlertDetail: '31 Aralık Kapanış Uyarısı: Fabrique Milano ve Ceresio 7 yılbaşında halka kapalıdır; açık partnerlerimiz Gate, Magazzini Generali, Just Me, Pineta, REPVBLIC veya Voyayı tercih edin. Hotel Principe di Savoia: 31.12.2026’da açık · restorasyon öncesi son gece (1 Ocak 2027’den itibaren kapalı) · Acanto ve Principe Bar talep üzerine.',
       checklist: [
         'Lüks kulüplerde erkek giyim: gömlek, ceket ve koşu spor ayakkabısız klasik stil',
         'Kadın giyim: abiye elbise veya şık gece kombini',
@@ -310,7 +309,6 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', 'Kapalı · Yılbaşı 2027 etkinliği yok', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', '31 Ara – 3 Oca Kapalı', 'Voya Rooftop 20. Kat (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', 'Kapalı / Özel Davet', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/kişi)'],
       ],
       fabriqueNyeCta: 'Fabrique Kapanışı Alternatifleri',
       ceresioNyeCta: 'Ceresio 7 Açık Çatı Alternatifleri',
@@ -405,7 +403,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       'TOM. The Ordinary Market (TBA 咨询) 与 JustMe Garda Lake 加尔达联动',
       'Smart Chic, Black Tie 与 Urban Chic 门卫审查细则全解析',
       '纯男性友人团队提前入场核准, 实体护照原件与酒水单规则',
-      '12 月 31 日暂停营业场地名单 (Fabrique, Ceresio 7, Principe) 及开放替代',
+      '12 月 31 日暂停营业场地名单 (Fabrique, Ceresio 7) 及开放替代',
       '四步官方礼宾沟通预订标准 (+39 351 912 7047)',
       '地铁 M1–M5, 夜间巴士 NM1–NM4 与非 ZTL 24 小时车库分布',
       '跨年期间将米兰夜生活与伦巴第温泉之旅无缝串联',
@@ -489,7 +487,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
     doorPolicyAndClosed: {
       dressCodeDetail: '米兰顶级夜店看重整体仪态与鞋履细节: Il Gattopardo, Just Me, Voya 与 The Club 要求男士穿有领衬衫, 西装夹克或修身大衣及干净皮鞋/切尔西靴 (严禁运动慢跑鞋, 卫衣, 足球球衣与运动腰包); Gate 与 Magazzini 接受整洁 Urban Chic 街头潮流鞋服。',
       allMaleBottleDetail: '常规周五六与 12 月 31 日客流名单实行男女比例平衡, 纯男性 4 人以上小队散客排队易被劝退。通过 WhatsApp +39 351 912 7047 预先锁定最低消费 VIP 卡座即可由门卫主管平板核销快速通道入场, 切记全员携带实体护照原件或欧盟身份证原件 (手机拍照一律无效)。',
-      closedAlertDetail: '12 月 31 日重大闭馆通知: Fabrique Milano (Via Fantoli 9), Ceresio 7 屋顶餐厅与 Hotel Principe di Savoia 均在 2027 跨年夜暂停对外售票或停业。请勿空跑白等, 直接选择开放中的 Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC 或 Voya Rooftop。',
+      closedAlertDetail: '12 月 31 日重大闭馆通知: Fabrique Milano (Via Fantoli 9) 与 Ceresio 7 屋顶餐厅均在 2027 跨年夜暂停对外售票或停业。请勿空跑白等, 直接选择开放中的 Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC 或 Voya Rooftop。Hotel Principe di Savoia：2026 年 12 月 31 日营业 · 修缮闭店前最后一晚（2027 年 1 月 1 日起闭店）· Acanto 餐厅与 Principe Bar 按需预订。',
       checklist: [
         '男士进顶级场馆标准: 有领衬衫, 西装外套, 深色无破洞长裤配正装皮鞋',
         '女士着装建议: 鸡尾酒小礼服, 连体裤或利落西装套裙搭配高跟鞋/时装靴',
@@ -499,7 +497,6 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', '闭馆 · 无 2027 公开跨年活动', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', '12 月 31 日至 1 月 3 日闭店', 'Voya Rooftop 20 楼 (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', '不对散客开放 / 私人活动', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/位)'],
       ],
       fabriqueNyeCta: '查看 Fabrique 闭馆替代方案',
       ceresioNyeCta: '查看 Ceresio 7 闭馆替代天台',
@@ -594,7 +591,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       'TOM. The Ordinary Market (TBA) ونادي JustMe Garda Lake الشريك',
       'معايير Smart Chic وBlack Tie وUrban Chic عند أبواب ميلانو',
       'الموافقة المسبقة لمجموعات الشباب وجواز السفر الأصلي وقائمة الزجاجات',
-      'الأماكن المغلقة ليلة 31 ديسمبر (Fabrique وCeresio 7 وPrincipe)',
+      'الأماكن المغلقة ليلة 31 ديسمبر (Fabrique وCeresio 7)',
       'بروتوكول الحجز بأربع خطوات (+39 351 912 7047)',
       'خطوط المترو M1–M5 وحافلات الليل NM1–NM4 والمواقف خارج ZTL',
       'دمج سهرات ميلانو مع المنتجعات الحرارية في لومبارديا لرأس السنة',
@@ -678,7 +675,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
     doorPolicyAndClosed: {
       dressCodeDetail: 'تشترط أندية Il Gattopardo وJust Me وVoya وThe Club أناقة تامة (قميص وبليزر وحذاء جلدي للرجال)، بينما يقبل Gate وMagazzini أسلوب Urban Chic المرتب بدون ملابس رياضية.',
       allMaleBottleDetail: 'يُفضل لمجموعات الشباب حجز طاولة مسبقاً عبر واتساب +39 351 912 7047 لضمان العبور عبر ممر VIP مع إحضار جواز السفر الأصلي المادي للجميع.',
-      closedAlertDetail: 'تنبيه هام ليلة 31 ديسمبر: تظل أبواب Fabrique Milano وCeresio 7 وHotel Principe di Savoia مغلقة أمام الجمهور؛ توجه مباشرة نحو Gate Milano أو Magazzini Generali أو Just Me أو Pineta أو REPVBLIC أو Voya.',
+      closedAlertDetail: 'تنبيه هام ليلة 31 ديسمبر: تظل أبواب Fabrique Milano وCeresio 7 مغلقة أمام الجمهور؛ توجه مباشرة نحو Gate Milano أو Magazzini Generali أو Just Me أو Pineta أو REPVBLIC أو Voya. Hotel Principe di Savoia: مفتوح في 31/12/2026 · آخر ليلة قبل الترميم (مغلق اعتبارًا من 1 يناير 2027) · مطعم Acanto وPrincipe Bar عند الطلب.',
       checklist: [
         'زي الرجال في النوادي الراقية: قميص بياقة وبليزر وبنطلون داكن مع حذاء جلد',
         'زي السيدات: فستان كوكتيل أو طقم سهرة أنيق مع كعب عالٍ',
@@ -688,7 +685,6 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', 'مغلق · لا فعالية عامة 2027', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', 'مغلق 31 ديسمبر – 3 يناير', 'Voya Rooftop الطابق 20 (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', 'مغلق / مناسبة خاصة', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/فرد)'],
       ],
       fabriqueNyeCta: 'بدائل إغلاق Fabrique المفتوحة',
       ceresioNyeCta: 'بدائل إغلاق Ceresio 7 المفتوحة',
@@ -783,7 +779,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       'TOM. The Ordinary Market (TBA) & JustMe Garda Lake Partnerklub',
       'Smart Chic, Black Tie og Urban Chic ved Milanos Klubdøre',
       'Forhåndsgodkendelse til Herregrupper, Fysisk Pas & Flaskekort',
-      'Lukket Nytårsaften (Fabrique, Ceresio 7, Principe): Åbne Alternativer',
+      'Lukket Nytårsaften (Fabrique, Ceresio 7): Åbne Alternativer',
       'Fire-Trins Concierge Bookingprotokol (+39 351 912 7047)',
       'Metrolinjer M1–M5, Natbusser NM1–NM4 & Døgnåbne P-Huse',
       'Kombinér Natteliv i Milano med Termiske Kurbade i Lombardiet',
@@ -867,7 +863,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya og The Club kræver kraveskjorte, blazer og pæne lædersko til mænd; Gate og Magazzini tillader ren Urban Chic uden joggingtøj.',
       allMaleBottleDetail: 'Rene herregrupper sikres indgang ved forudbestilling af VIP-bord via WhatsApp +39 351 912 7047 samt medbringelse af gyldigt originalt pas.',
-      closedAlertDetail: 'Vigtigt den 31. december: Fabrique Milano, Ceresio 7 og Hotel Principe di Savoia er lukket for offentligt nytårssalg. Vælg i stedet Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC eller Voya.',
+      closedAlertDetail: 'Vigtigt den 31. december: Fabrique Milano og Ceresio 7 er lukket for offentligt nytårssalg. Vælg i stedet Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC eller Voya. Hotel Principe di Savoia: Åbent 31.12.2026 · sidste aften før restaureringen (lukket fra 1. januar 2027) · Acanto & Principe Bar på forespørgsel.',
       checklist: [
         'Mænd i luksusklubber: skjorte, jakke, mørke bukser og pæne sko uden løbesko',
         'Kvinder: cocktailkjole eller elegant sæt med hæle',
@@ -877,7 +873,6 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', 'Lukket · Intet nytårsevent 2027', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', 'Lukket 31. dec – 3. jan', 'Voya Rooftop 20. Etage (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', 'Lukket / Privat Event', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/pers.)'],
       ],
       fabriqueNyeCta: 'Alternativer til Fabrique',
       ceresioNyeCta: 'Alternativer til Ceresio 7',
@@ -972,7 +967,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       'TOM. The Ordinary Market (TBA) & JustMe Garda Lake Partnerklubb',
       'Smart Chic, Black Tie och Urban Chic i Milanos Klubbköer',
       'Förhandsgodkännande för Herrgrupper, Fysiskt Pass & Flaskmeny',
-      'Stängt 31 December (Fabrique, Ceresio 7, Principe): Öppna Val',
+      'Stängt 31 December (Fabrique, Ceresio 7): Öppna Val',
       'Fyrstegsbokning med Concierge (+39 351 912 7047)',
       'Tunnelbana M1–M5, Nattbussar NM1–NM4 & Bevakade Garage Dygnet Runt',
       'Kombinera Milanos Klubbar med Termiska Bad i Lombardiet',
@@ -1056,7 +1051,7 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya och The Club kräver kragskjorta, kavaj och läderskor för män; Gate och Magazzini godtar vårdad Urban Chic utan träningskläder.',
       allMaleBottleDetail: 'Rena manssällskap garanteras smidig entré via förhandsbokning av VIP-bord på WhatsApp +39 351 912 7047 med giltigt fysiskt pass.',
-      closedAlertDetail: 'Viktigt den 31 december: Fabrique Milano, Ceresio 7 och Hotel Principe di Savoia håller stängt för allmänheten. Boka istället Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC eller Voya.',
+      closedAlertDetail: 'Viktigt den 31 december: Fabrique Milano och Ceresio 7 håller stängt för allmänheten. Boka istället Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC eller Voya. Hotel Principe di Savoia: Öppet 31/12/2026 · sista kvällen före restaureringen (stängt från 1 januari 2027) · Acanto & Principe Bar på förfrågan.',
       checklist: [
         'Män i lyxklubbar: skjorta, kavaj, mörka byxor och snygga skor (ej löparskor)',
         'Kvinnor: cocktailklänning eller elegant set med klackar',
@@ -1066,7 +1061,6 @@ export const CLUBBING_PILLAR_WEST_2A: Record<'ru' | 'tr' | 'zh' | 'ar' | 'da' | 
       closedRows: [
         ['Fabrique Milano (Via Fantoli 9)', 'Stängt · Inget nyårsevent 2027', 'Gate Milano (PERREO XL), Magazzini Generali, REPVBLIC'],
         ['Ceresio 7 Milano (Via Ceresio 7)', 'Stängt 31 dec – 3 jan', 'Voya Rooftop 20:e Vån (300 EUR), JustMe Milano'],
-        ['Hotel Principe di Savoia', 'Stängt / Privat Event', 'JustMe Milano Gala (300 EUR), Il Gattopardo (600 EUR/pers.)'],
       ],
       fabriqueNyeCta: 'Alternativ till Fabrique',
       ceresioNyeCta: 'Alternativ till Ceresio 7',
