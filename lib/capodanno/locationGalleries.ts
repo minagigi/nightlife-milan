@@ -21,6 +21,9 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-palace-hotel-como': ['palace-hotel-como-01'],
   'capodanno-serendepico-milano': ['serendepico-milano-03'],
   'capodanno-teatro-manzoni-milano': ['teatro-manzoni-03'],
+  // ritagli fedeli delle foto ufficiali (pelledoca.org, qiclubbing.it/foto), OK del revisore 6 dic 2026 sera
+  'capodanno-pelledoca-milano': ['pelledoca-milano'],
+  'capodanno-qi-clubbing-brescia': ['qiclubbing-01'],
 };
 
 /** Eventi senza foto vere della location ancora approvate: niente galleria, solo locandina. */
@@ -67,11 +70,9 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-nepentha-milano-duomo',
   'capodanno-new-york-lounge-milano',
   'capodanno-number-one-brescia',
-  'capodanno-pelledoca-milano',
   'capodanno-pineta-milano',
   'capodanno-piperita-milano',
   'capodanno-play-club-milano',
-  'capodanno-qi-clubbing-brescia',
   'capodanno-radio-rooftop-milano',
   'capodanno-repvblic-milano',
   'capodanno-rooftop-milano',
