@@ -7,6 +7,31 @@ import { MilanZone, VenueCategory, type Venue } from './types';
  */
 export const capodannoLocationsVenueBatchA: Venue[] = [
   {
+    id: 'v-base-milano',
+    slugs: { en: 'base-milano', it: 'base-milano' },
+    address: { streetAddress: 'Via Bergognone 34', addressLocality: 'Milano', addressRegion: 'MI', postalCode: '20144', addressCountry: 'IT' },
+    category: VenueCategory.LIVE_MUSIC_VENUE,
+    coordinates: { latitude: 45.4524, longitude: 9.1636 },
+    zone: MilanZone.TORTONA,
+    sameAs: [],
+    localizedContent: {
+      name: { en: 'BASE Milano', it: 'BASE Milano' },
+      description: { en: 'BASE Milano is the cultural centre in the former Ansaldo industrial area, at Via Bergognone 34 in the Tortona district. Its spaces include the Ground Hall with a stage, the large industrial halls Room 1400 and Room 2100, the Bocciofila room with its bocce lanes, a courtyard with an outdoor stage, a terrace looking at the Milan skyline, bistroBASE and casaBASE. By day the entrance is on Via Bergognone 34; at night guests come in from Via Tortona 54.', it: 'BASE Milano è il centro culturale nell’ex area industriale Ansaldo, in Via Bergognone 34 nel distretto Tortona. Tra i suoi spazi ci sono la Ground Hall con il palco, le grandi sale industriali Room 1400 e Room 2100, la Bocciofila con le corsie da bocce, il cortile con il palco all’aperto, la terrazza sullo skyline di Milano, bistroBASE e casaBASE. Di giorno si entra da Via Bergognone 34, di sera da Via Tortona 54.' },
+      dressCode: { en: 'Casual for the night.', it: 'Casual da sera.' },
+      altTextImg: { en: 'BASE Milano, image recreated with AI from real photos of the space.', it: 'BASE Milano, immagine ricreata con IA dalle foto reali dello spazio.' },
+      insiderTip: { en: 'At night the entrance is in Via Tortona 54, not in Via Bergognone: check the event page for the New Year’s Eve programme and which rooms are open.', it: 'La sera l’ingresso è in Via Tortona 54, non in Via Bergognone: controlla nella pagina dell’evento il programma di Capodanno e quali sale sono aperte.' },
+    },
+    image: '/images/venues/editorial/base-milano-card.webp',
+    gallery: ["/images/seo-events/master/base-milano-reale-01.webp", "/images/seo-events/master/base-milano-reale-02.webp", "/images/seo-events/master/base-milano-reale-03.webp", "/images/seo-events/master/base-milano-reale-04.webp"],
+    isManaged: false,
+    isPriority: false,
+    isFeatured: false,
+    priorityScore: 20,
+    ageRange: '20-45',
+    priceRange: '$$',
+    tags: ["Cultural Centre", "Former Ansaldo", "Terrace"],
+  },
+  {
     id: 'v-caciara-milano',
     slugs: { en: 'caciara-milano', it: 'caciara-milano' },
     address: { streetAddress: 'Via Alessandro Tadino 5', addressLocality: 'Milano', addressRegion: 'MI', postalCode: '20124', addressCountry: 'IT' },

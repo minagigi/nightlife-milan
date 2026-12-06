@@ -48,6 +48,8 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   'v-terrazza-gallia-milano': '/images/events/cards-4x5/partner-clubs/terrazza-gallia-milano.webp',
   'v-the-dome-milano': '/images/events/cards-4x5/partner-clubs/the-dome-milano.webp',
   // PRODUZIONE-A:card START
+  'v-base-milano': '/images/events/cards-4x5/partner-clubs/base-milano.webp',
+  'base-milano': '/images/events/cards-4x5/partner-clubs/base-milano.webp',
   'v-caciara-milano': '/images/events/cards-4x5/partner-clubs/caciara-milano.webp',
   'caciara-milano': '/images/events/cards-4x5/partner-clubs/caciara-milano.webp',
   'v-principe-di-savoia-milano': '/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp',
@@ -250,6 +252,7 @@ const BRAND_STEM_MATCHERS: ReadonlyArray<[string, string]> = [
   ['terrazza-gallia', '/images/events/cards-4x5/partner-clubs/terrazza-gallia-milano.webp'],
   ['the-dome', '/images/events/cards-4x5/partner-clubs/the-dome-milano.webp'],
   // PRODUZIONE-A:stem START
+  ['base-milano', '/images/events/cards-4x5/partner-clubs/base-milano.webp'],
   ['caciara', '/images/events/cards-4x5/partner-clubs/caciara-milano.webp'],
   ['principe-di-savoia', '/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp'],
   ['sheraton', '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp'],

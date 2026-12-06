@@ -445,6 +445,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'terrazza-gallia-milano', id: 'v-terrazza-gallia-milano', brandSlug: 'terrazza-gallia', aliases: ['terrazza-gallia'] },
   { canonicalSlug: 'the-dome-milano', id: 'v-the-dome-milano', brandSlug: 'the-dome', aliases: ['the-dome', 'the-dome-rooftop', 'the-dome-milano-rooftop'] },
   // PRODUZIONE-A:slug START
+  { canonicalSlug: 'base-milano', id: 'v-base-milano', brandSlug: 'base-milano', aliases: ["base-milano-tortona"] },
   { canonicalSlug: 'caciara-milano', id: 'v-caciara-milano', brandSlug: 'caciara', aliases: ["caciara"] },
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
   { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
@@ -776,7 +777,6 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'sio-cafe', 'sio-cafe-milano', 'sio-cafe-milano-bicocca',
   'le-jardin', 'le-jardin-milano', 'le-jardin-au-bord-du-lac',
   'tempio-del-futuro-perduto', 'tempio-futuro-perduto-milano',
-  'base-milano', 'base-milano-tortona',
   'jazz-cafe', 'jazz-cafe-milano',
   'masada', 'masada-milano', 'circolo-amelia', 'amelia-milano',
   'divina-milano', 'divina-club-milano', 'karma-milano', 'karma-borgo-milano',

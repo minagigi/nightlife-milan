@@ -2209,35 +2209,35 @@
   },
   "base-milano": {
     "club": "base-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\base-milano-extra-02.jpg",
-    "raw_sha256": "5f50b609e733eed3abebef983d83bfb3fbd3b5ad756e7a32868d5e6c5107035e",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\04-ingresso-facciata.jpg",
+    "raw_sha256": "69eb4ce8e444a2043685cfc80455024e8d1352c22d597b7b233386cd4c296b79",
     "raw_size": [
-      1300,
-      650
+      1600,
+      900
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\base-milano-1.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.85
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "base-milano.webp": {
     "club": "base-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\base-milano-extra-02.jpg",
-    "raw_sha256": "5f50b609e733eed3abebef983d83bfb3fbd3b5ad756e7a32868d5e6c5107035e",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\04-ingresso-facciata.jpg",
+    "raw_sha256": "69eb4ce8e444a2043685cfc80455024e8d1352c22d597b7b233386cd4c296b79",
     "raw_size": [
-      1300,
-      650
+      1600,
+      900
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\base-milano-1.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.85
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "beach-garden-01": {
     "club": "beach-garden",
@@ -17196,6 +17196,166 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "base-milano-reale-01": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\01-ground-hall-palco.jpg",
+    "raw_sha256": "ffd6f889ac5fb121726865c662daf46225ce3946f8c042ccd68dd8953a29cea9",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "base-milano-reale-01.webp": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\01-ground-hall-palco.jpg",
+    "raw_sha256": "ffd6f889ac5fb121726865c662daf46225ce3946f8c042ccd68dd8953a29cea9",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "base-milano-reale-02": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\05-cortile-palco.jpg",
+    "raw_sha256": "ca916174976c8b1b27a17a1a6f7a9a3b1b163c7154f65becf3715c3679d8eb68",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "base-milano-reale-02.webp": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\05-cortile-palco.jpg",
+    "raw_sha256": "ca916174976c8b1b27a17a1a6f7a9a3b1b163c7154f65becf3715c3679d8eb68",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "base-milano-reale-03": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\03-cortile-djset-notte.jpg",
+    "raw_sha256": "ff063d531bfbd2d6a23ac0c79afd37cca34e0a7f48c755c7d8b678d1606a33c1",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.42
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "base-milano-reale-03.webp": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\03-cortile-djset-notte.jpg",
+    "raw_sha256": "ff063d531bfbd2d6a23ac0c79afd37cca34e0a7f48c755c7d8b678d1606a33c1",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.42
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "base-milano-reale-04": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\05-cortile-palco.jpg",
+    "raw_sha256": "ca916174976c8b1b27a17a1a6f7a9a3b1b163c7154f65becf3715c3679d8eb68",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.12,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_08.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "base-milano-reale-04.webp": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\05-cortile-palco.jpg",
+    "raw_sha256": "ca916174976c8b1b27a17a1a6f7a9a3b1b163c7154f65becf3715c3679d8eb68",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.12,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_08.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "base-milano-card": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\04-ingresso-facciata.jpg",
+    "raw_sha256": "69eb4ce8e444a2043685cfc80455024e8d1352c22d597b7b233386cd4c296b79",
+    "raw_size": [
+      1600,
+      900
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "base-milano-card.webp": {
+    "club": "base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\04-ingresso-facciata.jpg",
+    "raw_sha256": "69eb4ce8e444a2043685cfc80455024e8d1352c22d597b7b233386cd4c296b79",
+    "raw_size": [
+      1600,
+      900
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }

@@ -11,6 +11,7 @@
 type AssetKeys = [string, string, string, string];
 
 export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = {
+  'capodanno-base-milano-tortona': ["base-milano-reale-01", "base-milano-reale-02", "base-milano-reale-03", "base-milano-reale-04"],
   'capodanno-caciara-milano': ["caciara-milano-reale-01", "caciara-milano-reale-02", "caciara-milano-reale-03", "caciara-milano-reale-04"],
   'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti': ["sheraton-milan-san-siro-01", "sheraton-milan-san-siro-02", "sheraton-milan-san-siro-03", "sheraton-milan-san-siro-04"],
   'capodanno-hotel-principe-di-savoia-milano': ["principe-di-savoia-milano-01", "principe-di-savoia-milano-02", "principe-di-savoia-milano-03", "principe-di-savoia-milano-04"],
