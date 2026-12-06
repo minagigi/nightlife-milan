@@ -585,11 +585,15 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'apophis-club-milano': ["apophis-club-milano-01", "apophis-club-milano-02", "apophis-club-milano-03", "apophis-club-milano-04"],
   'arco-della-pace-milano': ["arco-della-pace-milano-01", "arco-della-pace-milano-02", "arco-della-pace-milano-03", "arco-della-pace-milano-04"],
   'backdoor43-milano': ["backdoor43-milano-01", "backdoor43-milano-02", "backdoor43-milano-03", "backdoor43-milano-04"],
+  'chalet-dei-rododendri-bormio': ["chalet-dei-rododendri-bormio-01", "chalet-dei-rododendri-bormio-02", "chalet-dei-rododendri-bormio-03", "chalet-dei-rododendri-bormio-04"],
   'base-milano-reale': ["base-milano-reale-01", "base-milano-reale-02", "base-milano-reale-03", "base-milano-reale-04"],
+  'navigami-navigli-milano': ["navigami-navigli-milano-01", "navigami-navigli-milano-02", "navigami-navigli-milano-03", "navigami-navigli-milano-04"],
   'biko-milano': ["biko-milano-01", "biko-milano-02", "biko-milano-03", "biko-milano-04"],
   'black-hole-milano': ["black-hole-milano-01", "black-hole-milano-02", "black-hole-milano-03", "black-hole-milano-04"],
+  'bloom-mezzago': ["bloom-mezzago-01", "bloom-mezzago-02", "bloom-mezzago-03", "bloom-mezzago-04"],
   'blue-note-milano': ["blue-note-milano-01", "blue-note-milano-02", "blue-note-milano-03", "blue-note-milano-04"],
   'bolgia-osio-sopra': ["bolgia-osio-sopra-01", "bolgia-osio-sopra-02", "bolgia-osio-sopra-03", "bolgia-osio-sopra-04"],
+  'residence-le-orchidee-bormio': ["residence-le-orchidee-bormio-01", "residence-le-orchidee-bormio-02", "residence-le-orchidee-bormio-03", "residence-le-orchidee-bormio-04"],
   'caciara-milano-reale': ["caciara-milano-reale-01", "caciara-milano-reale-02", "caciara-milano-reale-03", "caciara-milano-reale-04"],
   'castello-di-malpaga': ["castello-di-malpaga-01", "castello-di-malpaga-02", "castello-di-malpaga-03", "castello-di-malpaga-04"],
   'castello-sforzesco-milano': ["castello-sforzesco-milano-01", "castello-sforzesco-milano-02", "castello-sforzesco-milano-03", "castello-sforzesco-milano-04"],
@@ -659,11 +663,15 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('apophis')) return VENUE_MASTER_KEYS['apophis-club-milano'];
   if (s.includes('arco-della-pace-piazza')) return VENUE_MASTER_KEYS['arco-della-pace-milano'];
   if (s.includes('backdoor43-milano')) return VENUE_MASTER_KEYS['backdoor43-milano'];
+  if (s.includes('baita-motoslitta')) return VENUE_MASTER_KEYS['chalet-dei-rododendri-bormio'];
   if (s.includes('base-milano')) return VENUE_MASTER_KEYS['base-milano-reale'];
+  if (s.includes('battello-navigli')) return VENUE_MASTER_KEYS['navigami-navigli-milano'];
   if (s.includes('biko')) return VENUE_MASTER_KEYS['biko-milano'];
   if (s.includes('black-hole') || s.includes('black hole')) return VENUE_MASTER_KEYS['black-hole-milano'];
+  if (s.includes('bloom')) return VENUE_MASTER_KEYS['bloom-mezzago'];
   if (s.includes('blue-note') || s.includes('blue note')) return VENUE_MASTER_KEYS['blue-note-milano'];
   if (s.includes('bolgia')) return VENUE_MASTER_KEYS['bolgia-osio-sopra'];
+  if (s.includes('le-orchidee') || s.includes('le orchidee')) return VENUE_MASTER_KEYS['residence-le-orchidee-bormio'];
   if (s.includes('caciara')) return VENUE_MASTER_KEYS['caciara-milano-reale'];
   if (s.includes('castello-di-malpaga') || s.includes('castello di malpaga')) return VENUE_MASTER_KEYS['castello-di-malpaga'];
   if (s.includes('castello-sforzesco')) return VENUE_MASTER_KEYS['castello-sforzesco-milano'];

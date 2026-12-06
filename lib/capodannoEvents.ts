@@ -1889,15 +1889,19 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'backdoor-43': 'capodanno-backdoor43-milano',
   'back-door-43': 'capodanno-backdoor43-milano',
 
+
+
   'arci-biko': 'capodanno-biko-milano',
   'biko-club': 'capodanno-biko-milano',
   'circolo-arci-biko': 'capodanno-biko-milano',
   'blackhole-milano': 'capodanno-black-hole-milano',
+
   'blue-note': 'capodanno-blue-note-milano-concerto-gospel-jazz',
   'bluenote-milano': 'capodanno-blue-note-milano-concerto-gospel-jazz',
   'bolgia-osio-sopra': 'capodanno-bergamo-bolgia-osio-sopra',
   'bolgia': 'capodanno-bergamo-bolgia-osio-sopra',
   'bolgia-bergamo': 'capodanno-bergamo-bolgia-osio-sopra',
+
   'caciara': 'capodanno-caciara-milano',
   'castello-malpaga': 'capodanno-castello-di-malpaga',
   'castello-colleoni-malpaga': 'capodanno-castello-di-malpaga',

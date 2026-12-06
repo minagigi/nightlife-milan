@@ -415,11 +415,15 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-apophis-club-milano': 'Apophis Club Milano',
   'v-arco-della-pace-milano': 'Arco della Pace Milano',
   'v-backdoor43-milano': 'Backdoor 43 Milano',
+  'v-chalet-dei-rododendri-bormio': 'Chalet dei Rododendri Bormio 2000',
   'v-base-milano': 'BASE Milano Tortona',
+  'v-navigami-navigli-milano': 'Navigami Battello Navigli Milano',
   'v-biko-milano': 'Circolo ARCI Biko Milano',
   'v-black-hole-milano': 'Black Hole Milano',
+  'v-bloom-mezzago': 'Bloom Mezzago',
   'v-blue-note-milano': 'Blue Note Milano',
   'v-bolgia-osio-sopra': 'Bolgia Osio Sopra Bergamo',
+  'v-residence-le-orchidee-bormio': 'Residence Le Orchidee Bormio',
   'v-caciara-milano': 'Caciara Milano',
   'v-castello-di-malpaga': 'Castello di Malpaga Cavernago',
   'v-castello-sforzesco-milano': 'Castello Sforzesco Milano',
@@ -690,9 +694,17 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     en: 'Backdoor 43 Milano: Tiny Cocktail Bar on the Naviglio Grande | Nightlife Milan',
     it: 'Backdoor 43 Milano: il minuscolo cocktail bar sul Naviglio Grande | Nightlife Milan',
   },
+  'v-chalet-dei-rododendri-bormio': {
+    en: 'Chalet dei Rododendri Bormio 2000: Dinner by Snowmobile | Nightlife Milan',
+    it: 'Chalet dei Rododendri Bormio 2000: cena in motoslitta | Nightlife Milan',
+  },
   'v-base-milano': {
     en: 'BASE Milano: Former Ansaldo Factory in the Tortona District | Nightlife Milan',
     it: 'BASE Milano: l’ex Ansaldo nel distretto Tortona | Nightlife Milan',
+  },
+  'v-navigami-navigli-milano': {
+    en: 'Navigami Milan: Boat Tours on the Navigli and the Darsena | Nightlife Milan',
+    it: 'Navigami Milano: giri in barca sui Navigli e in Darsena | Nightlife Milan',
   },
   'v-biko-milano': {
     en: 'Biko Milano: ARCI Club for Concerts and Club Nights | Nightlife Milan',
@@ -702,6 +714,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     en: 'Black Hole Milano: Seven Rooms and a Garden in Viale Umbria | Nightlife Milan',
     it: 'Black Hole Milano: sette sale e un giardino in Viale Umbria | Nightlife Milan',
   },
+  'v-bloom-mezzago': {
+    en: 'Bloom Mezzago: Historic Live Club in Brianza | Nightlife Milan',
+    it: 'Bloom Mezzago: lo storico live club della Brianza | Nightlife Milan',
+  },
   'v-blue-note-milano': {
     en: 'Blue Note Milano: Jazz Club and Dinner Concerts in Isola | Nightlife Milan',
     it: 'Blue Note Milano: jazz club e cena concerto all’Isola | Nightlife Milan',
@@ -709,6 +725,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-bolgia-osio-sopra': {
     en: 'Bolgia Osio Sopra: Techno and House Club near Bergamo | Nightlife Milan',
     it: 'Bolgia Osio Sopra: club techno e house vicino a Bergamo | Nightlife Milan',
+  },
+  'v-residence-le-orchidee-bormio': {
+    en: 'Residence Le Orchidee Bormio: Apartments in Valdisotto | Nightlife Milan',
+    it: 'Residence Le Orchidee Bormio: appartamenti a Valdisotto | Nightlife Milan',
   },
   'v-caciara-milano': {
     en: 'Caciara Milano: Restaurant with Karaoke in Via Tadino | Nightlife Milan',

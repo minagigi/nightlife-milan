@@ -2564,36 +2564,36 @@
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "bloom-mezzago": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\church-81\\sala-principale-ex-chiesa-sconsacrata-e-arcate-al-church-81-milano.webp",
-    "raw_sha256": "56556828b7cd587dff24de729d904bd3401ad4b4fd9c393cd7db570a51c5688b",
+    "club": "bloom-mezzago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bloom-mezzago\\05-sala-palco-pubblico-dice.jpg",
+    "raw_sha256": "79671619ed321de06087e3e4f19d5b7b942f36f2949974bc6fe6587356ba3c47",
     "raw_size": [
-      1600,
-      1600
+      2048,
+      1365
     ],
     "centering": [
       0.5,
-      0.48
+      0.45
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.98
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   },
   "bloom-mezzago.webp": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\church-81\\sala-principale-ex-chiesa-sconsacrata-e-arcate-al-church-81-milano.webp",
-    "raw_sha256": "56556828b7cd587dff24de729d904bd3401ad4b4fd9c393cd7db570a51c5688b",
+    "club": "bloom-mezzago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bloom-mezzago\\05-sala-palco-pubblico-dice.jpg",
+    "raw_sha256": "79671619ed321de06087e3e4f19d5b7b942f36f2949974bc6fe6587356ba3c47",
     "raw_size": [
-      1600,
-      1600
+      2048,
+      1365
     ],
     "centering": [
       0.5,
-      0.48
+      0.45
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.98
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   },
   "blue-note-milano-02": {
     "club": "blue-note-milano",
@@ -24395,5 +24395,549 @@
     "preframed_4x5": "",
     "source_url": "",
     "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "navigami-navigli-milano-01": {
+    "club": "navigami-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\battello-navigli\\03-battello-darsena.jpg",
+    "raw_sha256": "21a42a89777e7cfc1e731235f76d4918cae2aaa9448588098c8336c4f3999b97",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "navigami-navigli-milano-01.webp": {
+    "club": "navigami-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\battello-navigli\\03-battello-darsena.jpg",
+    "raw_sha256": "21a42a89777e7cfc1e731235f76d4918cae2aaa9448588098c8336c4f3999b97",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "navigami-navigli-milano-02": {
+    "club": "navigami-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\battello-navigli\\05-naviglio-aereo-sera.jpg",
+    "raw_sha256": "0f2f147f13616463e81213cba8faefdf6322a4dcd6a9caecf15d2a2818177414",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "navigami-navigli-milano-02.webp": {
+    "club": "navigami-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\battello-navigli\\05-naviglio-aereo-sera.jpg",
+    "raw_sha256": "0f2f147f13616463e81213cba8faefdf6322a4dcd6a9caecf15d2a2818177414",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "navigami-navigli-milano-03": {
+    "club": "navigami-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\battello-navigli\\01-battello-naviglio-grande.jpg",
+    "raw_sha256": "e5e4ddc8bb9443cc84c6ab744300798c071d0ebc4c12666855f228b6cefcac47",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "navigami-navigli-milano-03.webp": {
+    "club": "navigami-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\battello-navigli\\01-battello-naviglio-grande.jpg",
+    "raw_sha256": "e5e4ddc8bb9443cc84c6ab744300798c071d0ebc4c12666855f228b6cefcac47",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "navigami-navigli-milano-card": {
+    "club": "navigami-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\battello-navigli\\02-battello-dall-alto-ponte.jpg",
+    "raw_sha256": "881da23102426852125a79c25127664d3071dc933b708e1bc9da34d9d9c87179",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "navigami-navigli-milano-card.webp": {
+    "club": "navigami-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\battello-navigli\\02-battello-dall-alto-ponte.jpg",
+    "raw_sha256": "881da23102426852125a79c25127664d3071dc933b708e1bc9da34d9d9c87179",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "navigami-navigli-milano": {
+    "club": "navigami-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\battello-navigli\\02-battello-dall-alto-ponte.jpg",
+    "raw_sha256": "881da23102426852125a79c25127664d3071dc933b708e1bc9da34d9d9c87179",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "navigami-navigli-milano.webp": {
+    "club": "navigami-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\battello-navigli\\02-battello-dall-alto-ponte.jpg",
+    "raw_sha256": "881da23102426852125a79c25127664d3071dc933b708e1bc9da34d9d9c87179",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "bloom-mezzago-01": {
+    "club": "bloom-mezzago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bloom-mezzago\\06-palco-vuoto-insegna-dice.jpg",
+    "raw_sha256": "e44bd48d6b9ae291a6ff98840696dfdcb045550292a525336b8a090333f81c74",
+    "raw_size": [
+      1920,
+      2880
+    ],
+    "centering": [
+      0.5,
+      0.42
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "bloom-mezzago-01.webp": {
+    "club": "bloom-mezzago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bloom-mezzago\\06-palco-vuoto-insegna-dice.jpg",
+    "raw_sha256": "e44bd48d6b9ae291a6ff98840696dfdcb045550292a525336b8a090333f81c74",
+    "raw_size": [
+      1920,
+      2880
+    ],
+    "centering": [
+      0.5,
+      0.42
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "bloom-mezzago-02": {
+    "club": "bloom-mezzago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bloom-mezzago\\05-sala-palco-pubblico-dice.jpg",
+    "raw_sha256": "79671619ed321de06087e3e4f19d5b7b942f36f2949974bc6fe6587356ba3c47",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.2,
+      0.55
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "bloom-mezzago-02.webp": {
+    "club": "bloom-mezzago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bloom-mezzago\\05-sala-palco-pubblico-dice.jpg",
+    "raw_sha256": "79671619ed321de06087e3e4f19d5b7b942f36f2949974bc6fe6587356ba3c47",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.2,
+      0.55
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "bloom-mezzago-card": {
+    "club": "bloom-mezzago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bloom-mezzago\\05-sala-palco-pubblico-dice.jpg",
+    "raw_sha256": "79671619ed321de06087e3e4f19d5b7b942f36f2949974bc6fe6587356ba3c47",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "bloom-mezzago-card.webp": {
+    "club": "bloom-mezzago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bloom-mezzago\\05-sala-palco-pubblico-dice.jpg",
+    "raw_sha256": "79671619ed321de06087e3e4f19d5b7b942f36f2949974bc6fe6587356ba3c47",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "residence-le-orchidee-bormio-01": {
+    "club": "residence-le-orchidee-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bormio-residence-le-orchidee\\04-cucina-living.jpg",
+    "raw_sha256": "9049c7678436063caccaa69a260b9c58d785b393f00635af960e8c88ffd6bdaf",
+    "raw_size": [
+      1200,
+      900
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\bormio-residence-le-orchidee\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "residence-le-orchidee-bormio-01.webp": {
+    "club": "residence-le-orchidee-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bormio-residence-le-orchidee\\04-cucina-living.jpg",
+    "raw_sha256": "9049c7678436063caccaa69a260b9c58d785b393f00635af960e8c88ffd6bdaf",
+    "raw_size": [
+      1200,
+      900
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\bormio-residence-le-orchidee\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "residence-le-orchidee-bormio-02": {
+    "club": "residence-le-orchidee-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bormio-residence-le-orchidee\\08-mansarda-poltrone-tavolo.jpg",
+    "raw_sha256": "c8d2c7d1378f906111f1b48f72a8d5cad7f6838531a317a1a7b52acb578bd054",
+    "raw_size": [
+      1200,
+      900
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\bormio-residence-le-orchidee\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "residence-le-orchidee-bormio-02.webp": {
+    "club": "residence-le-orchidee-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bormio-residence-le-orchidee\\08-mansarda-poltrone-tavolo.jpg",
+    "raw_sha256": "c8d2c7d1378f906111f1b48f72a8d5cad7f6838531a317a1a7b52acb578bd054",
+    "raw_size": [
+      1200,
+      900
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\bormio-residence-le-orchidee\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "residence-le-orchidee-bormio-card": {
+    "club": "residence-le-orchidee-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bormio-residence-le-orchidee\\01-facciata-residence-insegna.jpg",
+    "raw_sha256": "d50b653604803e831c74a7e4cd5842a09fe3503725c159ee191620c4690d2474",
+    "raw_size": [
+      1205,
+      900
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\bormio-residence-le-orchidee\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "residence-le-orchidee-bormio-card.webp": {
+    "club": "residence-le-orchidee-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bormio-residence-le-orchidee\\01-facciata-residence-insegna.jpg",
+    "raw_sha256": "d50b653604803e831c74a7e4cd5842a09fe3503725c159ee191620c4690d2474",
+    "raw_size": [
+      1205,
+      900
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\bormio-residence-le-orchidee\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "residence-le-orchidee-bormio": {
+    "club": "residence-le-orchidee-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bormio-residence-le-orchidee\\01-facciata-residence-insegna.jpg",
+    "raw_sha256": "d50b653604803e831c74a7e4cd5842a09fe3503725c159ee191620c4690d2474",
+    "raw_size": [
+      1205,
+      900
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\bormio-residence-le-orchidee\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "residence-le-orchidee-bormio.webp": {
+    "club": "residence-le-orchidee-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\bormio-residence-le-orchidee\\01-facciata-residence-insegna.jpg",
+    "raw_sha256": "d50b653604803e831c74a7e4cd5842a09fe3503725c159ee191620c4690d2474",
+    "raw_size": [
+      1205,
+      900
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\bormio-residence-le-orchidee\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "chalet-dei-rododendri-bormio-01": {
+    "club": "chalet-dei-rododendri-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\baita-motoslitta\\03-chalet-rododendri-facciata-giorno.jpg",
+    "raw_sha256": "897acbe622c5de63ae549cad8e9e1e58ee54472890c7a32b7b183a04d7f6ded0",
+    "raw_size": [
+      1200,
+      791
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\baita-motoslitta\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "chalet-dei-rododendri-bormio-01.webp": {
+    "club": "chalet-dei-rododendri-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\baita-motoslitta\\03-chalet-rododendri-facciata-giorno.jpg",
+    "raw_sha256": "897acbe622c5de63ae549cad8e9e1e58ee54472890c7a32b7b183a04d7f6ded0",
+    "raw_size": [
+      1200,
+      791
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\baita-motoslitta\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "chalet-dei-rododendri-bormio-02": {
+    "club": "chalet-dei-rododendri-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\baita-motoslitta\\02-chalet-rododendri-terrazza-piste.jpg",
+    "raw_sha256": "c0ed24362e7f89db076415882be4256e00ea68ea56343bac1ae52adc28b020a6",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\baita-motoslitta\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "chalet-dei-rododendri-bormio-02.webp": {
+    "club": "chalet-dei-rododendri-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\baita-motoslitta\\02-chalet-rododendri-terrazza-piste.jpg",
+    "raw_sha256": "c0ed24362e7f89db076415882be4256e00ea68ea56343bac1ae52adc28b020a6",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\baita-motoslitta\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "chalet-dei-rododendri-bormio-03": {
+    "club": "chalet-dei-rododendri-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\baita-motoslitta\\04-chalet-rododendri-sala-vista.jpg",
+    "raw_sha256": "213989b884a0e0dbd61f8dbff6d0db88310d1d64bbaa672f0def5eb88de5d2c1",
+    "raw_size": [
+      1000,
+      1000
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\baita-motoslitta\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "chalet-dei-rododendri-bormio-03.webp": {
+    "club": "chalet-dei-rododendri-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\baita-motoslitta\\04-chalet-rododendri-sala-vista.jpg",
+    "raw_sha256": "213989b884a0e0dbd61f8dbff6d0db88310d1d64bbaa672f0def5eb88de5d2c1",
+    "raw_size": [
+      1000,
+      1000
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\baita-motoslitta\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "chalet-dei-rododendri-bormio-card": {
+    "club": "chalet-dei-rododendri-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\baita-motoslitta\\01-chalet-rododendri-facciata-notte.jpg",
+    "raw_sha256": "e11c4d411a5156a9739e9d147b7aa5ed14ba86a2481294f54eed1e62cea3b031",
+    "raw_size": [
+      1921,
+      1080
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\baita-motoslitta\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "chalet-dei-rododendri-bormio-card.webp": {
+    "club": "chalet-dei-rododendri-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\baita-motoslitta\\01-chalet-rododendri-facciata-notte.jpg",
+    "raw_sha256": "e11c4d411a5156a9739e9d147b7aa5ed14ba86a2481294f54eed1e62cea3b031",
+    "raw_size": [
+      1921,
+      1080
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\baita-motoslitta\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "chalet-dei-rododendri-bormio": {
+    "club": "chalet-dei-rododendri-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\baita-motoslitta\\01-chalet-rododendri-facciata-notte.jpg",
+    "raw_sha256": "e11c4d411a5156a9739e9d147b7aa5ed14ba86a2481294f54eed1e62cea3b031",
+    "raw_size": [
+      1921,
+      1080
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\baita-motoslitta\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "chalet-dei-rododendri-bormio.webp": {
+    "club": "chalet-dei-rododendri-bormio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\baita-motoslitta\\01-chalet-rododendri-facciata-notte.jpg",
+    "raw_sha256": "e11c4d411a5156a9739e9d147b7aa5ed14ba86a2481294f54eed1e62cea3b031",
+    "raw_size": [
+      1921,
+      1080
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\baita-motoslitta\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
 }
