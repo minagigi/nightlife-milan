@@ -1080,6 +1080,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-bolgia-osio-sopra': 'bolgia-osio-sopra',
   'v-residence-le-orchidee-bormio': 'residence-le-orchidee-bormio',
   'v-caciara-milano': 'caciara-milano',
+  'v-carroponte-sesto': 'carroponte-sesto',
   'v-castello-di-malpaga': 'castello-di-malpaga',
   'v-castello-sforzesco-milano': 'castello-sforzesco-milano',
   'v-circus-beatclub-brescia': 'circus-beatclub-brescia',

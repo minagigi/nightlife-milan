@@ -22,6 +22,7 @@ export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = 
   'capodanno-blue-note-milano-concerto-gospel-jazz': ["blue-note-milano-01", "blue-note-milano-02", "blue-note-milano-03", "blue-note-milano-04"],
   'capodanno-brescia-art-club-desenzano-circus-beatclub': ["circus-beatclub-brescia-01", "circus-beatclub-brescia-02", "circus-beatclub-brescia-03", "circus-beatclub-brescia-04"],
   'capodanno-caciara-milano': ["caciara-milano-reale-01", "caciara-milano-reale-02", "caciara-milano-reale-03", "caciara-milano-reale-04"],
+  'capodanno-carroponte-sesto-san-giovanni': ["carroponte-sesto-01", "carroponte-sesto-02", "carroponte-sesto-03", "carroponte-sesto-04"],
   'capodanno-castello-di-malpaga': ["castello-di-malpaga-01", "castello-di-malpaga-02", "castello-di-malpaga-03", "castello-di-malpaga-04"],
   'capodanno-castello-sforzesco-parco-sempione-milano': ["castello-sforzesco-milano-01", "castello-sforzesco-milano-02", "castello-sforzesco-milano-03", "castello-sforzesco-milano-04"],
   'capodanno-cremona-lodi-juliette-magika-castello-chignolo': ["juliette-cremona-01", "juliette-cremona-02", "juliette-cremona-03", "juliette-cremona-04"],

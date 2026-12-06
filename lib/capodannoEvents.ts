@@ -1903,6 +1903,8 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'bolgia-bergamo': 'capodanno-bergamo-bolgia-osio-sopra',
 
   'caciara': 'capodanno-caciara-milano',
+  'carroponte-sesto': 'capodanno-carroponte-sesto-san-giovanni',
+  'carro-social-club': 'capodanno-carroponte-sesto-san-giovanni',
   'castello-malpaga': 'capodanno-castello-di-malpaga',
   'castello-colleoni-malpaga': 'capodanno-castello-di-malpaga',
   'castello-sforzesco-milano': 'capodanno-castello-sforzesco-parco-sempione-milano',

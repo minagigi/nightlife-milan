@@ -425,6 +425,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-bolgia-osio-sopra': 'Bolgia Osio Sopra Bergamo',
   'v-residence-le-orchidee-bormio': 'Residence Le Orchidee Bormio',
   'v-caciara-milano': 'Caciara Milano',
+  'v-carroponte-sesto': 'Carro Social Club Carroponte Sesto San Giovanni',
   'v-castello-di-malpaga': 'Castello di Malpaga Cavernago',
   'v-castello-sforzesco-milano': 'Castello Sforzesco Milano',
   'v-circus-beatclub-brescia': 'Circus Beat Club Brescia',
@@ -733,6 +734,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-caciara-milano': {
     en: 'Caciara Milano: Restaurant with Karaoke in Via Tadino | Nightlife Milan',
     it: 'Caciara Milano: ristorante con karaoke in Via Tadino | Nightlife Milan',
+  },
+  'v-carroponte-sesto': {
+    en: 'Carro Social Club Sesto San Giovanni: Indoor Venue at Carroponte | Nightlife Milan',
+    it: 'Carro Social Club Sesto San Giovanni: il locale coperto del Carroponte | Nightlife Milan',
   },
   'v-castello-di-malpaga': {
     en: 'Castello di Malpaga: Colleoni’s Castle near Bergamo | Nightlife Milan',
