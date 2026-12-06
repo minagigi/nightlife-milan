@@ -245,7 +245,7 @@ test('Orthodox NYE 2027 @ JustMe Milano is properly linked in sitemap, Dec 31 Ju
     '/images/events/october-2026/251019-5cfdcappuccetto.webp',
     ORTHODOX_NYE_JUSTME_SILVER_MENU_SRC,
     ORTHODOX_NYE_JUSTME_GOLD_MENU_SRC,
-    ...ORTHODOX_NYE_JUSTME_FLOW_ASSET_KEYS.map((k) => `/images/seo-events/master/${k}.webp`),
+    // 6 dic 2026: le 4 immagini della galleria sono state bocciate dal revisore e tolte dal sito (galleria nascosta).
   ];
   for (const rel of assetPaths) {
     const abs = path.join(REPO_ROOT, 'public', rel.replace(/^\/+/, ''));
