@@ -386,100 +386,100 @@
     "arch_sim": 0.724
   },
   "alcatraz-milano-03": {
-    "club": "alcatraz",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_03.jpg",
-    "raw_sha256": "5acd4bb78c9cca90a98cd44204604df3db943548c52787163dfac8778c540746",
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\02-palco-concerto-pubblico-luci-rosse.jpg",
+    "raw_sha256": "66aae027b853986c2289e7b2a84832994492780413a8bc6e09988a1dbb479711",
     "raw_size": [
-      1024,
-      682
+      1920,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.4,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.987
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "alcatraz-milano-03.webp": {
-    "club": "alcatraz",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_03.jpg",
-    "raw_sha256": "5acd4bb78c9cca90a98cd44204604df3db943548c52787163dfac8778c540746",
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\02-palco-concerto-pubblico-luci-rosse.jpg",
+    "raw_sha256": "66aae027b853986c2289e7b2a84832994492780413a8bc6e09988a1dbb479711",
     "raw_size": [
-      1024,
-      682
+      1920,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.4,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.987
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "alcatraz-milano-04": {
-    "club": "alcatraz",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_04.jpg",
-    "raw_sha256": "06a1b24e28c5ccf1b7975eb81071358ef5bc5adfc40006311621a5fd7372cd23",
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\03-sala-piena-vista-laterale-palco.jpg",
+    "raw_sha256": "62808ea36027e6a5c62c11f56d0d70439e6de508bab6a63b505f6b288abe2c30",
     "raw_size": [
-      1200,
-      660
+      1920,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.35,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.982
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "alcatraz-milano-04.webp": {
-    "club": "alcatraz",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_04.jpg",
-    "raw_sha256": "06a1b24e28c5ccf1b7975eb81071358ef5bc5adfc40006311621a5fd7372cd23",
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\03-sala-piena-vista-laterale-palco.jpg",
+    "raw_sha256": "62808ea36027e6a5c62c11f56d0d70439e6de508bab6a63b505f6b288abe2c30",
     "raw_size": [
-      1200,
-      660
+      1920,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.35,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.982
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "alcatraz-milano": {
-    "club": "alcatraz",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_01.jpg",
-    "raw_sha256": "b7db64f5b0deb6b6f888f82bb89c31eba7cef6c92e75866a9af6961bfdfda305",
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\01-sala-laser-palco-pubblico.jpg",
+    "raw_sha256": "06fadacc137307cbdfb3ee4088e7b477b928565091b104ebe89ccd8b3f2e70da",
     "raw_size": [
-      1536,
-      1024
+      1920,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.6,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.985
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "alcatraz-milano.webp": {
-    "club": "alcatraz",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_01.jpg",
-    "raw_sha256": "b7db64f5b0deb6b6f888f82bb89c31eba7cef6c92e75866a9af6961bfdfda305",
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\01-sala-laser-palco-pubblico.jpg",
+    "raw_sha256": "06fadacc137307cbdfb3ee4088e7b477b928565091b104ebe89ccd8b3f2e70da",
     "raw_size": [
-      1536,
-      1024
+      1920,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.6,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\alcatraz-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.985
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "amelia-1": {
     "club": "masada",
@@ -546,100 +546,100 @@
     "arch_sim": 0.87
   },
   "amnesia-milano-03": {
-    "club": "amnesia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_f03.jpg",
-    "raw_sha256": "206e4097fa7e55149de8759cb2f786d544f51d81e149077c802c82c61cafb961",
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\04-consolle-vista-dall-alto-pista.jpg",
+    "raw_sha256": "cef47c5aa7d6e7a0ea55f52ad3dc220a140d1013fa2e46a02e992e5eee2d5e9c",
     "raw_size": [
-      1080,
-      718
+      3754,
+      2503
     ],
     "centering": [
-      0.5,
-      0.48
+      0.45,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.864
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "amnesia-milano-03.webp": {
-    "club": "amnesia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_f03.jpg",
-    "raw_sha256": "206e4097fa7e55149de8759cb2f786d544f51d81e149077c802c82c61cafb961",
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\04-consolle-vista-dall-alto-pista.jpg",
+    "raw_sha256": "cef47c5aa7d6e7a0ea55f52ad3dc220a140d1013fa2e46a02e992e5eee2d5e9c",
     "raw_size": [
-      1080,
-      718
+      3754,
+      2503
     ],
     "centering": [
-      0.5,
-      0.48
+      0.45,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.864
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "amnesia-milano-04": {
-    "club": "amnesia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_f04.jpg",
-    "raw_sha256": "368ecd6a135cf6562e6b9a6043190f7a3573fd5ef3bff238f6ed9be0f123ef5c",
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\05-pista-luci-verdi-americana.jpg",
+    "raw_sha256": "2b9bae949a5072ab0af8e8cd07f4f0941ffde7e545002cb087b4bee3ccb69725",
     "raw_size": [
-      1200,
-      800
+      3802,
+      2535
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.9
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "amnesia-milano-04.webp": {
-    "club": "amnesia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_f04.jpg",
-    "raw_sha256": "368ecd6a135cf6562e6b9a6043190f7a3573fd5ef3bff238f6ed9be0f123ef5c",
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\05-pista-luci-verdi-americana.jpg",
+    "raw_sha256": "2b9bae949a5072ab0af8e8cd07f4f0941ffde7e545002cb087b4bee3ccb69725",
     "raw_size": [
-      1200,
-      800
+      3802,
+      2535
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.9
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "amnesia-milano": {
-    "club": "amnesia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_01.jpg",
-    "raw_sha256": "040b1df7f1953663c1ce8b9eb2b601e6d3982411576065658b4996f127c3f967",
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\01-sala-piena-laser-blu-soffitto.jpg",
+    "raw_sha256": "24572baf74084a933d645535355e21c172716c009f58b9a630fc6824e3a4d1a1",
     "raw_size": [
-      1000,
-      1000
+      4045,
+      2697
     ],
     "centering": [
-      0.5,
-      0.48
+      0.49,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.97
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "amnesia-milano.webp": {
-    "club": "amnesia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_01.jpg",
-    "raw_sha256": "040b1df7f1953663c1ce8b9eb2b601e6d3982411576065658b4996f127c3f967",
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\01-sala-piena-laser-blu-soffitto.jpg",
+    "raw_sha256": "24572baf74084a933d645535355e21c172716c009f58b9a630fc6824e3a4d1a1",
     "raw_size": [
-      1000,
-      1000
+      4045,
+      2697
     ],
     "centering": [
-      0.5,
-      0.48
+      0.49,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\amnesia-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.97
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "apollo-2": {
     "club": "apollo",
@@ -11578,68 +11578,68 @@
     "arch_sim": 0.908
   },
   "v-alcatraz-2": {
-    "club": "alcatraz",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_02.jpg",
-    "raw_sha256": "812bbdf7a9706ef43f79aa5cd40ca376d4dc16355902a8e801ccaef4092b6e8e",
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\01-sala-laser-palco-pubblico.jpg",
+    "raw_sha256": "06fadacc137307cbdfb3ee4088e7b477b928565091b104ebe89ccd8b3f2e70da",
     "raw_size": [
-      1024,
-      682
+      1920,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.3,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\v-alcatraz-2.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.988
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "v-alcatraz-2.webp": {
-    "club": "alcatraz",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_02.jpg",
-    "raw_sha256": "812bbdf7a9706ef43f79aa5cd40ca376d4dc16355902a8e801ccaef4092b6e8e",
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\01-sala-laser-palco-pubblico.jpg",
+    "raw_sha256": "06fadacc137307cbdfb3ee4088e7b477b928565091b104ebe89ccd8b3f2e70da",
     "raw_size": [
-      1024,
-      682
+      1920,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.3,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\v-alcatraz-2.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.988
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "v-amnesia-2": {
-    "club": "amnesia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_02.jpg",
-    "raw_sha256": "0551f6789657823685401ca322463d917d0f4cd7ccbb1e72493bc6061050ad45",
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\02-sala-piena-barre-led-consolle-rossa.jpg",
+    "raw_sha256": "0c764b68d6533f0fb066d47992890ffd68b7e5a2c1f925ae4cf68869e0782f0c",
     "raw_size": [
-      1000,
-      1000
+      3793,
+      2529
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\v-amnesia-2.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.71
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "v-amnesia-2.webp": {
-    "club": "amnesia",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\amnesia\\amnesia_real_02.jpg",
-    "raw_sha256": "0551f6789657823685401ca322463d917d0f4cd7ccbb1e72493bc6061050ad45",
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\02-sala-piena-barre-led-consolle-rossa.jpg",
+    "raw_sha256": "0c764b68d6533f0fb066d47992890ffd68b7e5a2c1f925ae4cf68869e0782f0c",
     "raw_size": [
-      1000,
-      1000
+      3793,
+      2529
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\v-amnesia-2.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.71
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "v-fabrique-2": {
     "club": "fabrique",
@@ -20579,6 +20579,134 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_07.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/amnesia-milano.webp": {
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\01-sala-piena-laser-blu-soffitto.jpg",
+    "raw_sha256": "24572baf74084a933d645535355e21c172716c009f58b9a630fc6824e3a4d1a1",
+    "raw_size": [
+      4045,
+      2697
+    ],
+    "centering": [
+      0.49,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/v-amnesia-2.webp": {
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\02-sala-piena-barre-led-consolle-rossa.jpg",
+    "raw_sha256": "0c764b68d6533f0fb066d47992890ffd68b7e5a2c1f925ae4cf68869e0782f0c",
+    "raw_size": [
+      3793,
+      2529
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/amnesia-milano-03.webp": {
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\04-consolle-vista-dall-alto-pista.jpg",
+    "raw_sha256": "cef47c5aa7d6e7a0ea55f52ad3dc220a140d1013fa2e46a02e992e5eee2d5e9c",
+    "raw_size": [
+      3754,
+      2503
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/amnesia-milano-04.webp": {
+    "club": "amnesia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\05-pista-luci-verdi-americana.jpg",
+    "raw_sha256": "2b9bae949a5072ab0af8e8cd07f4f0941ffde7e545002cb087b4bee3ccb69725",
+    "raw_size": [
+      3802,
+      2535
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\amnesia-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/alcatraz-milano.webp": {
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\01-sala-laser-palco-pubblico.jpg",
+    "raw_sha256": "06fadacc137307cbdfb3ee4088e7b477b928565091b104ebe89ccd8b3f2e70da",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/v-alcatraz-2.webp": {
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\01-sala-laser-palco-pubblico.jpg",
+    "raw_sha256": "06fadacc137307cbdfb3ee4088e7b477b928565091b104ebe89ccd8b3f2e70da",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/alcatraz-milano-03.webp": {
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\02-palco-concerto-pubblico-luci-rosse.jpg",
+    "raw_sha256": "66aae027b853986c2289e7b2a84832994492780413a8bc6e09988a1dbb479711",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/alcatraz-milano-04.webp": {
+    "club": "alcatraz-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\03-sala-piena-vista-laterale-palco.jpg",
+    "raw_sha256": "62808ea36027e6a5c62c11f56d0d70439e6de508bab6a63b505f6b288abe2c30",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_03.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
