@@ -2520,36 +2520,36 @@
     "mode": "wave0_verified_flow_4x5"
   },
   "black-hole-milano": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\church-81\\main-deconsecrated-nave-dining-tables-and-neon-arches-at-church-81-milan.webp",
-    "raw_sha256": "56556828b7cd587dff24de729d904bd3401ad4b4fd9c393cd7db570a51c5688b",
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\12-dancefloor-palco-hd.jpg",
+    "raw_sha256": "89dece0bddb686ef5fc54b03a3ac3962a0f57e4e936b388f5fb66193ec93f01b",
     "raw_size": [
-      1600,
-      1600
+      1024,
+      683
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.969
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_cover.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/05/discoteche-milano-night-club-discoteca-eventi-feste-diciottesimo-332-1024x683.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "black-hole-milano.webp": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\church-81\\main-deconsecrated-nave-dining-tables-and-neon-arches-at-church-81-milan.webp",
-    "raw_sha256": "56556828b7cd587dff24de729d904bd3401ad4b4fd9c393cd7db570a51c5688b",
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\12-dancefloor-palco-hd.jpg",
+    "raw_sha256": "89dece0bddb686ef5fc54b03a3ac3962a0f57e4e936b388f5fb66193ec93f01b",
     "raw_size": [
-      1600,
-      1600
+      1024,
+      683
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.969
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_cover.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/05/discoteche-milano-night-club-discoteca-eventi-feste-diciottesimo-332-1024x683.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "bloom-mezzago": {
     "club": "church-81",
@@ -17357,6 +17357,166 @@
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_cover.jpg",
     "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "black-hole-milano-01": {
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\14-dancefloor-americano-hd.jpg",
+    "raw_sha256": "049246b0f11eef9a10feb7ac6b57734e7e872de0f850527ca4904ad1712b7eb8",
+    "raw_size": [
+      1024,
+      679
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_13.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/05/discoteche-milano-night-club-discoteca-eventi-feste-diciottesimo-3490290-1024x679.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "black-hole-milano-01.webp": {
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\14-dancefloor-americano-hd.jpg",
+    "raw_sha256": "049246b0f11eef9a10feb7ac6b57734e7e872de0f850527ca4904ad1712b7eb8",
+    "raw_size": [
+      1024,
+      679
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_13.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/05/discoteche-milano-night-club-discoteca-eventi-feste-diciottesimo-3490290-1024x679.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "black-hole-milano-02": {
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\15-giardino-notte-hd.jpg",
+    "raw_sha256": "ac85b399fdae4d85daad3efb764748f4df7c6e88e98e317e052e0fbe622c1873",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_14b.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/05/Spazio-Garden-Milano-4-1024x683-1024x683.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "black-hole-milano-02.webp": {
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\15-giardino-notte-hd.jpg",
+    "raw_sha256": "ac85b399fdae4d85daad3efb764748f4df7c6e88e98e317e052e0fbe622c1873",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_14b.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/05/Spazio-Garden-Milano-4-1024x683-1024x683.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "black-hole-milano-03": {
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\16-sala-albero-banner-hd.jpg",
+    "raw_sha256": "536d3ea14da303c8e8412a5dc3d9d0c3d9c4bd5b4cf013545ab21a3774f1f3e3",
+    "raw_size": [
+      1920,
+      518
+    ],
+    "centering": [
+      0.48,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_15b.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/11/discoteche-milano-night-club-discoteca-eventi-feste-bg-sala-albero.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "black-hole-milano-03.webp": {
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\16-sala-albero-banner-hd.jpg",
+    "raw_sha256": "536d3ea14da303c8e8412a5dc3d9d0c3d9c4bd5b4cf013545ab21a3774f1f3e3",
+    "raw_size": [
+      1920,
+      518
+    ],
+    "centering": [
+      0.48,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_15b.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/11/discoteche-milano-night-club-discoteca-eventi-feste-bg-sala-albero.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "black-hole-milano-04": {
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\19-sala-backstage-banner-hd.jpg",
+    "raw_sha256": "5d54ca86cb3b90155cc63c471559677e394dd01f815a2234a0175c1aa844a491",
+    "raw_size": [
+      1920,
+      518
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_17.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/11/discoteche-milano-night-club-discoteca-eventi-feste-bg-sala-backstage.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "black-hole-milano-04.webp": {
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\19-sala-backstage-banner-hd.jpg",
+    "raw_sha256": "5d54ca86cb3b90155cc63c471559677e394dd01f815a2234a0175c1aa844a491",
+    "raw_size": [
+      1920,
+      518
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_17.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/11/discoteche-milano-night-club-discoteca-eventi-feste-bg-sala-backstage.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "black-hole-milano-card": {
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\12-dancefloor-palco-hd.jpg",
+    "raw_sha256": "89dece0bddb686ef5fc54b03a3ac3962a0f57e4e936b388f5fb66193ec93f01b",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_cover.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/05/discoteche-milano-night-club-discoteca-eventi-feste-diciottesimo-332-1024x683.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "black-hole-milano-card.webp": {
+    "club": "black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\12-dancefloor-palco-hd.jpg",
+    "raw_sha256": "89dece0bddb686ef5fc54b03a3ac3962a0f57e4e936b388f5fb66193ec93f01b",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_cover.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/05/discoteche-milano-night-club-discoteca-eventi-feste-diciottesimo-332-1024x683.jpg",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
 }

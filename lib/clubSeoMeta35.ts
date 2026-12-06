@@ -411,6 +411,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-the-dome-milano': 'The Dome Milano',
   // PRODUZIONE-A:serp START
   'v-base-milano': 'BASE Milano Tortona',
+  'v-black-hole-milano': 'Black Hole Milano',
   'v-caciara-milano': 'Caciara Milano',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   'v-sheraton-milan-san-siro': 'Sheraton Milan San Siro',
@@ -618,6 +619,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-base-milano': {
     en: 'BASE Milano: Former Ansaldo Factory in the Tortona District | Nightlife Milan',
     it: 'BASE Milano: l’ex Ansaldo nel distretto Tortona | Nightlife Milan',
+  },
+  'v-black-hole-milano': {
+    en: 'Black Hole Milano: Seven Rooms and a Garden in Viale Umbria | Nightlife Milan',
+    it: 'Black Hole Milano: sette sale e un giardino in Viale Umbria | Nightlife Milan',
   },
   'v-caciara-milano': {
     en: 'Caciara Milano: Restaurant with Karaoke in Via Tadino | Nightlife Milan',

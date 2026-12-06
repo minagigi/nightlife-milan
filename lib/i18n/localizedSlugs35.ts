@@ -446,6 +446,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'the-dome-milano', id: 'v-the-dome-milano', brandSlug: 'the-dome', aliases: ['the-dome', 'the-dome-rooftop', 'the-dome-milano-rooftop'] },
   // PRODUZIONE-A:slug START
   { canonicalSlug: 'base-milano', id: 'v-base-milano', brandSlug: 'base-milano', aliases: ["base-milano-tortona"] },
+  { canonicalSlug: 'black-hole-milano', id: 'v-black-hole-milano', brandSlug: 'black-hole', aliases: ["black-hole", "blackhole-milano"] },
   { canonicalSlug: 'caciara-milano', id: 'v-caciara-milano', brandSlug: 'caciara', aliases: ["caciara"] },
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
   { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
@@ -756,7 +757,6 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'biko', 'biko-club', 'biko-milano',
   'santeria', 'santeria-paladini-8', 'santeria-milano',
   'la-cripta', 'la-cripta-club', 'la-cripta-club-milano',
-  'black-hole', 'black-hole-milano', 'blackhole-milano',
   'kozel-carroponte', 'carroponte', 'carroponte-sesto-san-giovanni', 'carroponte-milano',
   'molto-club', 'molto-carate-brianza', 'molto-club-milano',
   'circolo-magnolia', 'magnolia-milano', 'circolo-magnolia-idroscalo',
