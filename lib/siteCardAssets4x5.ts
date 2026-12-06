@@ -110,6 +110,8 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   'piazza-gae-aulenti-milano': '/images/events/cards-4x5/partner-clubs/piazza-gae-aulenti-milano.webp',
   'v-sheraton-milan-san-siro': '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp',
   'sheraton-milan-san-siro': '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp',
+  'v-villa-fenaroli-rezzato': '/images/events/cards-4x5/partner-clubs/villa-fenaroli-rezzato.webp',
+  'villa-fenaroli-rezzato': '/images/events/cards-4x5/partner-clubs/villa-fenaroli-rezzato.webp',
   // PRODUZIONE-A:card END
   'v-teatro-alla-scala-milano': '/images/events/cards-4x5/partner-clubs/teatro-alla-scala-milano.webp',
   'v-teatro-manzoni-milano': '/images/events/cards-4x5/partner-clubs/teatro-manzoni-milano.webp',
@@ -381,6 +383,7 @@ const BRAND_STEM_MATCHERS: ReadonlyArray<[string, string]> = [
   ['live-club-trezzo', '/images/events/cards-4x5/partner-clubs/live-club-trezzo.webp'],
   ['gae-aulenti', '/images/events/cards-4x5/partner-clubs/piazza-gae-aulenti-milano.webp'],
   ['sheraton', '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp'],
+  ['villa-fenaroli', '/images/events/cards-4x5/partner-clubs/villa-fenaroli-rezzato.webp'],
   // PRODUZIONE-A:stem END
   ['teatro-alla-scala', '/images/events/cards-4x5/partner-clubs/teatro-alla-scala-milano.webp'],
   ['teatro-manzoni-milano', '/images/events/cards-4x5/partner-clubs/teatro-manzoni-milano.webp'],

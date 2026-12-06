@@ -441,6 +441,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-live-club-trezzo': 'Live Music Club Trezzo sull’Adda',
   'v-piazza-gae-aulenti-milano': 'Piazza Gae Aulenti Milano',
   'v-sheraton-milan-san-siro': 'Sheraton Milan San Siro',
+  'v-villa-fenaroli-rezzato': 'Villa Fenaroli Palace Hotel Rezzato',
   // PRODUZIONE-A:serp END
   'v-teatro-alla-scala-milano': 'Teatro alla Scala',
   'v-teatro-manzoni-milano': 'Teatro Manzoni',
@@ -802,6 +803,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-sheraton-milan-san-siro': {
     en: 'Sheraton Milan San Siro: El Patio del Gaucho, Magnolia Hall & Pool Bar | Nightlife Milan',
     it: 'Sheraton Milan San Siro: El Patio del Gaucho, sala Magnolia e bar piscina | Nightlife Milan',
+  },
+  'v-villa-fenaroli-rezzato': {
+    en: 'Villa Fenaroli Rezzato: Dinner in an 18th-Century Villa | Nightlife Milan',
+    it: 'Villa Fenaroli Rezzato: cena in una villa del Settecento | Nightlife Milan',
   },
   // PRODUZIONE-A:titoli END
   'v-teatro-alla-scala-milano': {

@@ -1932,6 +1932,7 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'sheraton-milan-san-siro': 'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
   'sheraton-san-siro': 'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
   'sheraton-milano-san-siro': 'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
+
   // PRODUZIONE-A:club2capodanno END
   'teatro-alla-scala-milano': 'capodanno-teatro-alla-scala-milano',
   'teatro-manzoni-milano': 'capodanno-teatro-manzoni-milano',

@@ -483,6 +483,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'live-club-trezzo', id: 'v-live-club-trezzo', brandSlug: 'live-club-trezzo', aliases: ["live-club", "live-club-trezzo-milano", "live-music-club-trezzo", "live-music-club"] },
   { canonicalSlug: 'piazza-gae-aulenti-milano', id: 'v-piazza-gae-aulenti-milano', brandSlug: 'gae-aulenti', aliases: ["piazza-gae-aulenti"], publicPlace: true },
   { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
+  { canonicalSlug: 'villa-fenaroli-rezzato', id: 'v-villa-fenaroli-rezzato', brandSlug: 'villa-fenaroli', aliases: ["villa-fenaroli", "villa-fenaroli-palace-hotel", "villa-borromeo-fenaroli"] },
   // PRODUZIONE-A:slug END
   { canonicalSlug: 'teatro-alla-scala-milano', id: 'v-teatro-alla-scala-milano', brandSlug: 'teatro-alla-scala', aliases: ['teatro-alla-scala', 'la-scala-milano', 'scala-milano'] },
   { canonicalSlug: 'teatro-manzoni-milano', id: 'v-teatro-manzoni-milano', brandSlug: 'teatro-manzoni', aliases: ['teatro-manzoni', 'manzoni-theatre-milan'] },

@@ -1865,6 +1865,34 @@ const VENUE_AUTHORITY_33_ALL: Readonly<Record<string, VenueAuthoritySpec>> = {
       { dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: '00:00', closes: '23:59' }
     ],
   },
+  'v-villa-fenaroli-rezzato': {
+    id: 'v-villa-fenaroli-rezzato',
+    schemaType: 'Restaurant',
+    alternateNames: ["Villa Fenaroli", "Villa Fenaroli Palace Hotel", "Villa Fenaroli Rezzato"],
+    neighborhoodEn: 'Rezzato, east of Brescia',
+    neighborhoodIt: 'Rezzato, a est di Brescia',
+    metroEn: 'No metro: by car or taxi, check the route on Google Maps',
+    metroIt: 'Niente metro: in auto o in taxi, controlla il percorso su Google Maps',
+    parkingEn: 'Free parking for guests according to hotel listings, to be confirmed',
+    parkingIt: 'Parcheggio gratuito per gli ospiti secondo le schede dell’hotel, da confermare',
+    soundEn: 'Live music and dancing during the New Year’s Eve dinner',
+    soundIt: 'Musica dal vivo e ballo durante il cenone',
+    vipZonesEn: 'Frescoed restaurant, banquet room, vaulted hall, courtyard',
+    vipZonesIt: 'Ristorante affrescato, sala banchetti, sala a volte, cortile',
+    minSpendEn: 'New Year’s Eve dinner 100 euros per person; children 3 to 10, 50 euros',
+    minSpendIt: 'Cenone 100 euro a persona; bambini dai 3 ai 10 anni 50 euro',
+    entryFormulaEn: 'Dinner from 19:30; package with overnight stay available',
+    entryFormulaIt: 'Cena dalle 19:30; pacchetto con pernottamento disponibile',
+    preClubEn: 'Aperitivo in the villa before dinner',
+    preClubIt: 'Aperitivo in villa prima di cena',
+    bestNightsEn: 'New Year’s Eve and weekend dinners',
+    bestNightsIt: 'Capodanno e le cene del weekend',
+    signatureFactEn: 'An 18th-century villa near Brescia, now a hotel with frescoed rooms and a courtyard.',
+    signatureFactIt: 'Una villa del Settecento vicino a Brescia, oggi hotel con sale affrescate e cortile.',
+    openingHoursSpec: [
+
+    ],
+  },
   // PRODUZIONE-A:authority END
   'v-teatro-alla-scala-milano': {
     id: 'v-teatro-alla-scala-milano',

@@ -25867,5 +25867,165 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\frezza-cascina-romana-milano\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-01": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\02-sala-ristorante.jpg",
+    "raw_sha256": "454852eda0f4e2d27d17a893c1fe83f7547ec49be95070db8a50b0494d8d6da2",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\villa-fenaroli-rezzato\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-01.webp": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\02-sala-ristorante.jpg",
+    "raw_sha256": "454852eda0f4e2d27d17a893c1fe83f7547ec49be95070db8a50b0494d8d6da2",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\villa-fenaroli-rezzato\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-02": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\04-sala-volte-colonne.jpg",
+    "raw_sha256": "99911ebeee13735de24dfc3406304d98332c26f521f88f2d4d15235ed03a1761",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\villa-fenaroli-rezzato\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-02.webp": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\04-sala-volte-colonne.jpg",
+    "raw_sha256": "99911ebeee13735de24dfc3406304d98332c26f521f88f2d4d15235ed03a1761",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\villa-fenaroli-rezzato\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-03": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\08-balcone-vista-villa.jpg",
+    "raw_sha256": "729f9b39010acd7a5b48324155fa2ae3d2defcd3b486125fcc0d54aaf5f0f6bd",
+    "raw_size": [
+      1667,
+      2500
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-03.webp": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\08-balcone-vista-villa.jpg",
+    "raw_sha256": "729f9b39010acd7a5b48324155fa2ae3d2defcd3b486125fcc0d54aaf5f0f6bd",
+    "raw_size": [
+      1667,
+      2500
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-card": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\01-facciata-cortile-sera.jpg",
+    "raw_sha256": "99c75d48aab0f3deb26d13c4fdf8332842626ee20aebc1202ba25af5281d8235",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-card.webp": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\01-facciata-cortile-sera.jpg",
+    "raw_sha256": "99c75d48aab0f3deb26d13c4fdf8332842626ee20aebc1202ba25af5281d8235",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\01-facciata-cortile-sera.jpg",
+    "raw_sha256": "99c75d48aab0f3deb26d13c4fdf8332842626ee20aebc1202ba25af5281d8235",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato.webp": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\01-facciata-cortile-sera.jpg",
+    "raw_sha256": "99c75d48aab0f3deb26d13c4fdf8332842626ee20aebc1202ba25af5281d8235",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   }
 }

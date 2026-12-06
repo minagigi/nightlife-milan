@@ -611,6 +611,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'live-club-trezzo': ["live-club-trezzo-01", "live-club-trezzo-02", "live-club-trezzo-03", "live-club-trezzo-04"],
   'piazza-gae-aulenti-milano': ["piazza-gae-aulenti-milano-01", "piazza-gae-aulenti-milano-02", "piazza-gae-aulenti-milano-03", "piazza-gae-aulenti-milano-04"],
   'sheraton-milan-san-siro': ["sheraton-milan-san-siro-01", "sheraton-milan-san-siro-02", "sheraton-milan-san-siro-03", "sheraton-milan-san-siro-04"],
+  'villa-fenaroli-rezzato': ["villa-fenaroli-rezzato-01", "villa-fenaroli-rezzato-02", "villa-fenaroli-rezzato-03", "villa-fenaroli-rezzato-04"],
   // PRODUZIONE-A:master END
   'the-beach-milano': ['the-beach-milano-01', 'the-beach-milano-02', 'the-beach-milano-03', 'the-beach-milano-04'],
   'zelig-cabaret': ['zelig-cabaret-01', 'zelig-cabaret-02', 'zelig-cabaret-03', 'zelig-cabaret-04'],
@@ -694,6 +695,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('live-club-trezzo') || s.includes('live music club')) return VENUE_MASTER_KEYS['live-club-trezzo'];
   if (s.includes('gae-aulenti')) return VENUE_MASTER_KEYS['piazza-gae-aulenti-milano'];
   if (s.includes('sheraton')) return VENUE_MASTER_KEYS['sheraton-milan-san-siro'];
+  if (s.includes('fenaroli')) return VENUE_MASTER_KEYS['villa-fenaroli-rezzato'];
   // PRODUZIONE-A:match END
   // CAPODANNOAMILANO_2027_SELECT_START
   if (s.includes('caciara')) return VENUE_MASTER_KEYS['caciara-milano'];
