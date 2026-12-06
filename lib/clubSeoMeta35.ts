@@ -419,6 +419,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-bolgia-osio-sopra': 'Bolgia Osio Sopra Bergamo',
   'v-caciara-milano': 'Caciara Milano',
   'v-castello-sforzesco-milano': 'Castello Sforzesco Milano',
+  'v-darsena-navigli-milano': 'Darsena Navigli Milano',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   'v-il-fortino-milano': 'Il Fortino Milano',
   'v-sheraton-milan-san-siro': 'Sheraton Milan San Siro',
@@ -695,6 +696,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-castello-sforzesco-milano': {
     en: 'Castello Sforzesco Milan: Piazza Castello and Parco Sempione | Nightlife Milan',
     it: 'Castello Sforzesco Milano: Piazza Castello e Parco Sempione | Nightlife Milan',
+  },
+  'v-darsena-navigli-milano': {
+    en: 'Darsena and Navigli Milan: the Old Port and the Canals | Nightlife Milan',
+    it: 'Darsena e Navigli Milano: la vecchia darsena e i canali | Nightlife Milan',
   },
   'v-principe-di-savoia-milano': {
     en: 'Hotel Principe di Savoia Milan: Acanto, Principe Bar & Club 10 | Nightlife Milan',

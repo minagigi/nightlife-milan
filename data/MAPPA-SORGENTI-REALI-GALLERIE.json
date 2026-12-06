@@ -22175,5 +22175,229 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\blue-note-milano\\pre_02b.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A+real_logo_repasted_code"
+  },
+  "darsena-navigli-milano-01": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\07-naviglio-notte-2.jpg",
+    "raw_sha256": "a0428a3cd59bc1ec4d83f06dede8ca3fe85712a9622c0696ef9faa5a583cf30b",
+    "raw_size": [
+      3840,
+      2727
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-01.webp": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\07-naviglio-notte-2.jpg",
+    "raw_sha256": "a0428a3cd59bc1ec4d83f06dede8ca3fe85712a9622c0696ef9faa5a583cf30b",
+    "raw_size": [
+      3840,
+      2727
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-02": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\05-naviglio-sera.jpg",
+    "raw_sha256": "44120ca24e9f3687457de8e5da9d624cb4bc2657cd1bb2723e2f32e86846f6f2",
+    "raw_size": [
+      3840,
+      2477
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-02.webp": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\05-naviglio-sera.jpg",
+    "raw_sha256": "44120ca24e9f3687457de8e5da9d624cb4bc2657cd1bb2723e2f32e86846f6f2",
+    "raw_size": [
+      3840,
+      2477
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-03": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\08-piazza-xxiv-maggio.jpg",
+    "raw_sha256": "064caa843f9a2f5442e3f10feff7b849b506d716bbc8fccd6a26dcf78cec5e6b",
+    "raw_size": [
+      3840,
+      2560
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-03.webp": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\08-piazza-xxiv-maggio.jpg",
+    "raw_sha256": "064caa843f9a2f5442e3f10feff7b849b506d716bbc8fccd6a26dcf78cec5e6b",
+    "raw_size": [
+      3840,
+      2560
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-04": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\04-darsena-porta-genova.jpg",
+    "raw_sha256": "7d179c12503023058e4adea8fe03595e533e4261de3423e94bd4e477f6a02183",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_04b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-04.webp": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\04-darsena-porta-genova.jpg",
+    "raw_sha256": "7d179c12503023058e4adea8fe03595e533e4261de3423e94bd4e477f6a02183",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_04b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-05": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\03-darsena-mercato.jpg",
+    "raw_sha256": "0e8d7bed9d443eb8b6794a9f74673e31353dffed171dc770dafb84c51a561dcf",
+    "raw_size": [
+      3840,
+      2560
+    ],
+    "centering": [
+      0.85,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_05b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-05.webp": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\03-darsena-mercato.jpg",
+    "raw_sha256": "0e8d7bed9d443eb8b6794a9f74673e31353dffed171dc770dafb84c51a561dcf",
+    "raw_size": [
+      3840,
+      2560
+    ],
+    "centering": [
+      0.85,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_05b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-card": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\01-darsena-panorama.jpg",
+    "raw_sha256": "b9bc9f328882bb934e8563042695aaa9f35470cae32f72d734d359bd65f08bd5",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano-card.webp": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\01-darsena-panorama.jpg",
+    "raw_sha256": "b9bc9f328882bb934e8563042695aaa9f35470cae32f72d734d359bd65f08bd5",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\01-darsena-panorama.jpg",
+    "raw_sha256": "b9bc9f328882bb934e8563042695aaa9f35470cae32f72d734d359bd65f08bd5",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "darsena-navigli-milano.webp": {
+    "club": "darsena-navigli-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\darsena-navigli\\01-darsena-panorama.jpg",
+    "raw_sha256": "b9bc9f328882bb934e8563042695aaa9f35470cae32f72d734d359bd65f08bd5",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
 }

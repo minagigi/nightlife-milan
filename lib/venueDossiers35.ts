@@ -1074,6 +1074,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-bolgia-osio-sopra': 'bolgia-osio-sopra',
   'v-caciara-milano': 'caciara-milano',
   'v-castello-sforzesco-milano': 'castello-sforzesco-milano',
+  'v-darsena-navigli-milano': 'darsena-navigli-milano',
   'v-principe-di-savoia-milano': 'principe-di-savoia-milano',
   'v-il-fortino-milano': 'il-fortino-milano',
   'v-sheraton-milan-san-siro': 'sheraton-milan-san-siro',

@@ -783,6 +783,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/bolgia-osio-sopra-card.webp": "/images/events/cards-4x5/partner-clubs/bolgia-osio-sopra.webp",
   "/images/venues/editorial/caciara-milano-card.webp": "/images/events/cards-4x5/partner-clubs/caciara-milano.webp",
   "/images/venues/editorial/castello-sforzesco-milano-card.webp": "/images/events/cards-4x5/partner-clubs/castello-sforzesco-milano.webp",
+  "/images/venues/editorial/darsena-navigli-milano-card.webp": "/images/events/cards-4x5/partner-clubs/darsena-navigli-milano.webp",
   "/images/venues/editorial/principe-di-savoia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp",
   "/images/venues/editorial/il-fortino-milano-card.webp": "/images/events/cards-4x5/partner-clubs/il-fortino-milano.webp",
   "/images/venues/editorial/sheraton-milan-san-siro-card.webp": "/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp",

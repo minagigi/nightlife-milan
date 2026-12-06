@@ -461,6 +461,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'bolgia-osio-sopra', id: 'v-bolgia-osio-sopra', brandSlug: 'bolgia', aliases: ["bolgia", "bolgia-bergamo"], customSlugBuilder: (locale, tk) => locale === 'en' ? 'bolgia-osio-sopra' : locale === 'it' ? 'bolgia-osio-sopra-tavoli-vip' : `bolgia-osio-sopra-${tk.vipTables}` },
   { canonicalSlug: 'caciara-milano', id: 'v-caciara-milano', brandSlug: 'caciara', aliases: ["caciara"] },
   { canonicalSlug: 'castello-sforzesco-milano', id: 'v-castello-sforzesco-milano', brandSlug: 'castello-sforzesco', aliases: ["castello-sforzesco-parco-sempione"], publicPlace: true },
+  { canonicalSlug: 'darsena-navigli-milano', id: 'v-darsena-navigli-milano', brandSlug: 'darsena-navigli', aliases: ["darsena-milano"], publicPlace: true },
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
   { canonicalSlug: 'il-fortino-milano', id: 'v-il-fortino-milano', brandSlug: 'il-fortino', aliases: ["fortino-milano", "il-fortino-bistrot"] },
   { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
