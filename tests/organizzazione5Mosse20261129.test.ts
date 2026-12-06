@@ -38,7 +38,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('5 Architectural Moves (35 Locales): Capodanno 5 Contiguous Bands, Alps Hub, Single-Pass Tabs, Header/Home & Brianza/Clubs', () => {
   // 1. Mossa 1: 5 contiguous bands in Capodanno 2027 preserving 0..19 & slice(-2)
   const openNye = getCapodannoEventsForMode('capodanno-2027');
-  assert.ok(openNye.length >= 137, `Expected >= 137 open NYE events, got ${openNye.length}`);
+  // 136 dal 6/12/2026: Plastic chiuso definitivamente (ultima serata 28/06/2025) esce dal hub
+  assert.ok(openNye.length >= 136, `Expected >= 136 open NYE events, got ${openNye.length}`);
   assert.deepEqual(
     openNye.slice(0, 13).map((e) => e.slug),
     [...CAPODANNO_HEAD_13_SLUGS],
