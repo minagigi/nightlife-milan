@@ -258,7 +258,7 @@ export default async function CrmSinglePassPage({
   const topReferrers = Array.from(referrerUtmMap.values()).sort((a, b) => b.orders - a.orders);
 
   return (
-    <main className="crm-shell min-h-screen bg-[#0c0d0f] px-4 py-10 text-white sm:px-6 lg:px-8">
+    <main className="crm-shell crm-chiaro min-h-screen px-4 py-10 text-white sm:px-6 lg:px-8">
       <CrmUrlCleaner keys={['esito']} />
       <div className="mx-auto max-w-7xl space-y-8">
         <CrmNav crmPath={locale === 'en' ? '/crm' : `/${locale}/crm`} active="analisi" />

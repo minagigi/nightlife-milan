@@ -62,7 +62,7 @@ export default async function CrmContactPage({
   const emailPermissionSaved = query.esito === 'permesso-email-aggiornato';
 
   return (
-    <main className="crm-shell min-h-screen bg-[#101113] px-4 py-8 text-white sm:px-6">
+    <main className="crm-shell crm-chiaro min-h-screen px-4 py-8 text-white sm:px-6">
       <div className="mx-auto max-w-6xl">
         <CrmNav crmPath={crmPath} active="ordini" />
         <CrmUrlCleaner keys={['esito']} />

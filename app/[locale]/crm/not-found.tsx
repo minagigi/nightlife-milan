@@ -25,7 +25,7 @@ export default function CrmNotFound() {
   }, [crmPath]);
 
   return (
-    <main className="crm-shell min-h-screen bg-[#0c0d0f] px-4 py-16 text-white sm:px-6">
+    <main className="crm-shell crm-chiaro min-h-screen px-4 py-16 text-white sm:px-6">
       <div className="mx-auto max-w-xl space-y-5 border border-white/15 bg-white/[0.03] p-6">
         <p className="text-xs font-semibold uppercase tracking-wider text-[#E8C068]">CRM Nightlife Milan</p>
         <h1 className="text-2xl font-semibold">Scheda non trovata</h1>

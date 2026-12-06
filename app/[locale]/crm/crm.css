@@ -469,3 +469,92 @@ a.crm-diary-name { text-decoration: underline; text-underline-offset: 3px; }
   .c360-followup-actions { display: grid; grid-template-columns: minmax(0, 1fr); }
   .c360-client-actions .c360-btn { flex: 1 1 auto; }
 }
+
+/* ---------- Tema chiaro unico (6 dic 2026, «uniformale») ----------
+   Ordini, Recupero carrelli, Percorso lead, Analisi e Contatti eventi nascevano scuri con
+   classi Tailwind. `.crm-chiaro` li porta alla palette del Diario e di Clienti senza
+   riscrivere le pagine: i colori del tema Tailwind 4 sono variabili, quindi dentro
+   `.crm-chiaro` il bianco diventa inchiostro, il nero diventa bianco e ogni tinta
+   chiara diventa la sua gemella scura (300 → 800, 950 → 100). Le poche classi
+   con colore fisso sono riprese una per una qui sotto (token esatti con `~=`). */
+body:has(.crm-chiaro) { background: #edebe6; }
+.crm-chiaro {
+  --color-white: #0a0a0c;
+  --color-black: #ffffff;
+  --color-emerald-100: oklch(37.8% 0.077 168.94);
+  --color-emerald-200: oklch(43.2% 0.095 166.913);
+  --color-emerald-300: oklch(43.2% 0.095 166.913);
+  --color-emerald-400: oklch(50.8% 0.118 165.612);
+  --color-emerald-900: oklch(95% 0.052 163.051);
+  --color-emerald-950: oklch(95% 0.052 163.051);
+  --color-rose-100: oklch(41% 0.159 10.272);
+  --color-rose-200: oklch(45.5% 0.188 13.697);
+  --color-rose-300: oklch(45.5% 0.188 13.697);
+  --color-rose-400: oklch(51.4% 0.222 16.935);
+  --color-rose-500: oklch(58.6% 0.253 17.585);
+  --color-rose-900: oklch(94.1% 0.03 12.58);
+  --color-rose-950: oklch(94.1% 0.03 12.58);
+  --color-amber-100: oklch(41.4% 0.112 45.904);
+  --color-amber-200: oklch(47.3% 0.137 46.201);
+  --color-amber-300: oklch(47.3% 0.137 46.201);
+  --color-amber-400: oklch(55.5% 0.163 48.998);
+  --color-amber-900: oklch(96.2% 0.059 95.617);
+  --color-amber-950: oklch(96.2% 0.059 95.617);
+  --color-zinc-100: oklch(21% 0.006 285.885);
+  --color-zinc-200: oklch(27.4% 0.006 286.033);
+  --color-zinc-300: oklch(37% 0.013 285.805);
+  --color-zinc-400: oklch(44.2% 0.017 285.786);
+  --color-zinc-600: oklch(87.1% 0.006 286.286);
+  --color-zinc-800: oklch(92% 0.004 286.32);
+  --color-zinc-900: oklch(96.7% 0.001 286.375);
+  --color-sky-300: oklch(44.3% 0.11 240.79);
+  background-color: #edebe6;
+  color: #0a0a0c;
+  font-size: 15px;
+}
+/* superfici: schede bianche su fondo carta, come c360-card */
+.crm-chiaro :is([class~='bg-white/[0.02]'], [class~='bg-white/[0.025]'], [class~='bg-white/[0.03]'],
+  [class~='bg-white/[0.04]'], [class~='bg-white/[0.06]'], [class~='bg-[#17191c]'], [class~='bg-[#101113]'],
+  [class~='bg-[#0B0A09]'], [class~='bg-black/30'], [class~='bg-black/35'], [class~='bg-black/40'],
+  [class~='bg-black/50'], [class~='bg-black/60'], :is(a, button)[class~='bg-white/10']) {
+  background-color: #ffffff;
+}
+/* il bianco pieno era il pulsante principale o la scheda attiva: ora è nero come c360-btn */
+.crm-chiaro [class~='bg-white'] { background-color: #0a0a0c; color: #ffffff; }
+.crm-chiaro [class~='bg-white']:hover { background-color: #26262b; }
+.crm-chiaro [class*='hover:bg-white/']:hover { background-color: #f3f1ec; }
+.crm-chiaro :is([class~='border-[#F6F1E7]/30']) { border-color: #d6d2c8; }
+/* testi secondari: grigio caldo leggibile (come c360-muted), mai sotto 4,5:1 */
+.crm-chiaro :is([class~='text-white/35'], [class~='text-white/40'], [class~='text-white/45'], [class~='text-white/50'],
+  [class~='text-white/55'], [class~='text-white/60'], [class~='text-white/65']) {
+  color: #57534e;
+}
+.crm-chiaro :is([class~='text-white/70'], [class~='text-white/75'], [class~='text-white/80'], [class~='text-white/85'],
+  [class~='text-white/90']) {
+  color: #292524;
+}
+.crm-chiaro [class~='hover:text-white']:hover { color: #0a0a0c; }
+.crm-chiaro :is([class~='text-[#EAE3D5]']) { color: #292524; }
+/* oro del tema scuro: testo oro scuro, pulsanti pieni neri come c360-btn */
+.crm-chiaro [class~='text-[#E8C068]'] { color: #7a5300; }
+.crm-chiaro [class~='bg-[#E8C068]'] { background-color: #0a0a0c; border-color: #0a0a0c; color: #ffffff; }
+.crm-chiaro [class~='bg-[#E8C068]']:hover { background-color: #26262b; }
+.crm-chiaro [class~='hover:bg-[#E8C068]']:hover { background-color: #0a0a0c; border-color: #0a0a0c; color: #ffffff; }
+.crm-chiaro :is([class~='border-[#E8C068]'], [class~='border-[#E8C068]/60']) { border-color: #0a0a0c; }
+.crm-chiaro :is([class~='border-[#E8C068]/40'], [class~='border-[#E8C068]/45'], [class~='border-[#E8C068]/70']) { border-color: #9a7420; }
+.crm-chiaro [class~='bg-[#EAE3D5]'] { background-color: #a8a29e; }
+.crm-chiaro .crm-stack tr { border-top-color: #d6d2c8; }
+.crm-chiaro [class~='focus:border-[#E8C068]']:focus { border-color: #0a0a0c; }
+/* pulsanti pieni a tinta: con le tinte scurite il testo scuro diventa bianco */
+.crm-chiaro :is([class~='bg-emerald-300'], [class~='bg-emerald-400'], [class~='bg-rose-300'], [class~='bg-rose-400'],
+  [class~='bg-rose-400/90'], [class~='bg-amber-200'], [class~='bg-amber-300'], [class~='bg-zinc-300'],
+  [class~='bg-zinc-400']):is([class~='text-[#050505]'], [class~='text-black']) {
+  color: #ffffff;
+}
+/* etichette piene a tinta media (non scurite): il testo bianco resta bianco */
+.crm-chiaro :is([class~='bg-rose-600'], [class~='bg-zinc-500']):is([class~='text-white']) { color: #ffffff; }
+.crm-chiaro :is([class~='hover:bg-emerald-300'], [class~='hover:bg-rose-300'], [class~='hover:bg-amber-200']):is([class~='hover:text-[#050505]'], [class~='hover:text-black']):hover {
+  color: #ffffff;
+}
+.crm-chiaro :is(input, select, textarea)::placeholder { color: #78716c; }
+.crm-shell.crm-chiaro :is(input, select, textarea, a, button, summary):focus-visible { outline-color: #0a0a0c; }

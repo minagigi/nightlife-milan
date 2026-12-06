@@ -910,7 +910,7 @@ export default async function CrmPage({
   );
 
   return (
-    <main className="crm-shell min-h-screen bg-[#0c0d0f] px-3 py-8 text-white sm:px-6">
+    <main className="crm-shell crm-chiaro min-h-screen px-3 py-8 text-white sm:px-6">
       <CrmUrlCleaner keys={TRANSIENT_PARAMS} rememberList ensure={{ vista: 'ecommerce' }} />
       <div className="mx-auto max-w-[1540px] space-y-6">
         <CrmNav crmPath={crmPath} active={crmNavKeyForHome(queryParams)} />
