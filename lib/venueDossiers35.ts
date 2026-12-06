@@ -2,7 +2,7 @@ import { formatCapodannoHours35 } from '@/lib/capodanno/capodannoUi35';
 import type { LocaleCode } from './i18n/locales';
 import { isEnabledLocale, localePrefix } from './i18n/locales';
 import { localizeInternalHref } from './i18n/localizedSlugs35';
-import { Venue, VenueCategory } from './types';
+import { Venue } from './types';
 import { OCTOBER_EVENTS } from './octoberEvents';
 import { getOctoberEventSlug } from './october-events/copy';
 import { weeklyEvents } from './eventsConfig';
@@ -159,26 +159,11 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
   };
   if (map[venue.id]) return map[venue.id];
   if (venue.gallery && venue.gallery.length >= 5) return venue.gallery;
-  const baseImage = venue.image || '/images/venues/just-me-milano/just-me-milano-torre-branca-01.webp';
-  const fallback: string[] =
-    venue.category === VenueCategory.ROOFTOP
-      ? [
-          baseImage,
-          '/images/venues/ceresio-7/ceresio-7-interior-01.webp',
-          '/images/venues/terrazza-21/terrazza-21-interior-01.webp',
-          '/images/venues/mib-milano/mib-milano-interior-01.webp',
-          '/images/venues/ceresio-7/ceresio-7-interior-02.webp',
-          '/images/venues/terrazza-21/terrazza-21-interior-02.webp',
-        ]
-      : [
-          baseImage,
-          '/images/venues/gattopardo/gattopardo-interior-01.webp',
-          '/images/venues/the-club-milano/the-club-milano-interior-01.webp',
-          '/images/venues/play-club-milano/play-club-milano-interior-01.webp',
-          '/images/venues/11-clubroom/11-clubroom-interior-01.webp',
-          '/images/venues/church-81/church-81-interior-01.webp',
-        ];
-  return Array.from(new Set([...(venue.gallery || []), ...fallback])).filter((item): item is string => Boolean(item));
+  // Solo foto del locale stesso: mai riempire la galleria con foto di altri locali (6 dic 2026, The Beach mostrava
+  // Gattopardo, The Club, Play Club, 11 Clubroom e Church 81 come se fossero suoi).
+  return Array.from(new Set([...(venue.gallery || []), ...(venue.image ? [venue.image] : [])])).filter(
+    (item): item is string => Boolean(item),
+  );
 }
 
 export interface VenueUi35 {
