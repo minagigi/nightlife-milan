@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCheckedAt": "2026-12-05T05:00:16.000Z",
+  "sourceCheckedAt": "2026-12-06T05:00:56.000Z",
   "events": [
     {
       "id": "fabrique-fred-de-palma",
@@ -30312,10 +30312,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-213/249249 · owned affiliate HTML SHA-256 aaae748d3f5d43031fb760bb6af38ef9637f4e309760ab0d0d4f73f1979b20a1 · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-213/249249 · owned affiliate HTML SHA-256 a848e7d12b4b4226f2667c647309860db0d8ad8c2527f8e5f7e18b7b64df5a56 · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
       "dressCodeDetail": "men-long-trousers",
       "shortName": "Sunday Night"
     },
@@ -30603,14 +30603,21 @@
           "name": "Ticket + 2 Drinks",
           "price": 25,
           "category": "ticket",
+          "availability": "sold_out",
+          "url": "https://xceed.me/en/milano/event/san-ambroues/250300/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Ticket + 2 Drinks",
+          "price": 30,
+          "category": "ticket",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/san-ambroues/250300/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/san-ambroues/250300 · owned affiliate HTML SHA-256 c2d66ed65a922e34101cd71154b2125a38a82a2ddc4b67459547ff13358e287c · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/san-ambroues/250300 · owned affiliate HTML SHA-256 504b77af4b993766f9b5265a9287d10bd678452a7a45cc95580d612bd488045c · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -31631,10 +31638,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/monday-night-286/250223 · owned affiliate HTML SHA-256 f0107bf7386fefee5f5fdae087ad563afc3feef55870d532734c6121c35e82be · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/monday-night-286/250223 · owned affiliate HTML SHA-256 c7197359371d4c2d041ddd4e038e03e6176e2d3d124ad8bacb33e11a56987c3c · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -32281,9 +32288,9 @@
           "url": "https://xceed.me/en/milano/event/plasma-clara-cuve-william-luck-1/248722"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/plasma-clara-cuve-william-luck-1/248722 · public HTML SHA-256 4f191f4b308a8081ed3ea3ab59ef93caf36d8b4d388868aeee03a40ee00bd71a · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/plasma-clara-cuve-william-luck-1/248722 · public HTML SHA-256 a8c60646a21f69e76ab651355f6f738bf35c111af1ed2cc6145714427e060f23 · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
       "shortName": "Plasma · Clara Cuvé"
     },
     {
@@ -32373,10 +32380,10 @@
           "url": "https://xceed.me/en/milano/event/arkore-5/251155"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/arkore-5/251155 · public HTML SHA-256 8f1ce18ca1b46127c923c25b8115c281599f6466242d81a0b28beaebe11fdedc · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/arkore-5/251155 · public HTML SHA-256 9fa7420449f63fa7ba15e2ad3a512466e561af778f7c029fe804bb51820cf641 · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
     },
     {
       "id": "alcatraz-20261207-party",
@@ -33164,10 +33171,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-party-59/250224 · owned affiliate HTML SHA-256 d4a9c5a29fdf979512dc28480e56a79ac319664e6a9aa35226ad8aac509238dd · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-party-59/250224 · owned affiliate HTML SHA-256 43425ba60e720fee5d1e0b7d67e671f082b850305906a08f7da4f8b4deb2fd1b · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -33832,9 +33839,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/wednesday-night-230/250225 · owned affiliate HTML SHA-256 a6697fc9b9d5e6405a8f803333ad23f27abfe7b9fda49f83c303c8f64ffa0823 · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-230/250225 · owned affiliate HTML SHA-256 34ad2da60450d50e7287f4cd042155ce50d0de7881fee1fd78851f408fa18fee · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
     },
     {
       "id": "hollywood-20261209",
@@ -34677,9 +34684,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/thursday-night-350/250227 · owned affiliate HTML SHA-256 7751960ccc71b52be0ad1dd892e68f3bed9a1692e96037e802578475b7f159ba · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-350/250227 · owned affiliate HTML SHA-256 0ecec5e6289507619d5edfe2c29df7476c9ed655df49640fec5ce745a8b9066c · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
     },
     {
       "id": "255375",
@@ -34772,10 +34779,10 @@
           "admissionUntil": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375 · owned affiliate HTML SHA-256 72ce20897d3d49c7aa77339ceafabc919539ec6eca564b218d0a7daae299927f · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375 · owned affiliate HTML SHA-256 72ce20897d3d49c7aa77339ceafabc919539ec6eca564b218d0a7daae299927f · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -35283,10 +35290,10 @@
           "url": "https://xceed.me/en/milano/event/friday-night-714/249132/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-714/249132 · owned affiliate HTML SHA-256 2bb90369148e77818426d61587f00f28a2475824423f5374c7859675e55a1ed4 · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-714/249132 · owned affiliate HTML SHA-256 c914dc4ec243f71bc00e098aff64f0e0f29e6a2b224c53ff855f8f916f3b04cd · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -35384,9 +35391,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-729/250228 · owned affiliate HTML SHA-256 d9dbd4f01f03c619ee6c41cb4a391c99c8d040320b32d98f86c7762bf94b9aed · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-729/250228 · owned affiliate HTML SHA-256 e7ec336a2f5a2cc6c813643ddc0be3fb94b44bfae76b671dd41574d2b3460e74 · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
     },
     {
       "id": "dazi-20261211",
@@ -36056,9 +36063,9 @@
           "url": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328 · public HTML SHA-256 417eca4f94ef4989289f5287bd1c5e965aa7bfb736a967cb3bc90e5a685e3db2 · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328 · public HTML SHA-256 f2afac1bc336ea4b57932b6118b5faf026c93a2a71f10e87a492dfa3127c50b3 · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
       "shortName": "BCCO · Blawan"
     },
     {
@@ -36998,10 +37005,10 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-782/249144/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-782/249144 · owned affiliate HTML SHA-256 244a3632d541563a25662e761bef14532e4b7d2effac6111cbb51d868fa5eb87 · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-782/249144 · owned affiliate HTML SHA-256 244a3632d541563a25662e761bef14532e4b7d2effac6111cbb51d868fa5eb87 · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z",
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -37085,23 +37092,32 @@
           "name": "Aperitif + 1 Drink",
           "price": 15,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/saturday-night-788/250229/channel/nightlifemilan-1",
           "admissionFrom": "19:30",
           "admissionUntil": "22:00"
         },
         {
           "name": "Club + 1 Drink",
-          "price": 15,
+          "price": 20,
           "category": "ticket",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/saturday-night-788/250229/channel/nightlifemilan-1",
           "admissionFrom": "22:30"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-788/250229/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-788/250229 · owned affiliate HTML SHA-256 214fb2e7741b7d52e154b19b124d142720bb9e4fc7209b359324d89ced8b19b5 · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-788/250229 · owned affiliate HTML SHA-256 db83afc5bdb444aa55e23d93a8a6ed0a83392ae7e3078bb2d67db838555aa185 · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
     },
     {
       "id": "255183",
@@ -37175,7 +37191,7 @@
         },
         {
           "name": "Ticket + 2 Drinks",
-          "price": 15,
+          "price": 20,
           "category": "ticket",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
@@ -37197,11 +37213,18 @@
           "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1",
           "admissionFrom": "19:30",
           "admissionUntil": "22:30"
+        },
+        {
+          "name": "Ticket + 2 Drinks",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-christmas-party-2/255183 · owned affiliate HTML SHA-256 2c61649f92809004532079148ee9c56d8799150a5c1613656b9a32986ef84edb · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-christmas-party-2/255183 · owned affiliate HTML SHA-256 b359f0d58cae38605c3c06e91efc6058ef02bfabd5a875f8c6b514169654ac56 · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
     },
     {
       "id": "dazi-20261212",
@@ -38033,10 +38056,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-25/240990"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-25/240990 · public HTML SHA-256 0a1a347f38692c59bf54ac12cf97bcd233e9f8cea82f6b45c3cb0bc82732dd43 · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-25/240990 · public HTML SHA-256 d1c9d75151b7e567ddd1ced2cb1bf798101ca6f4fb848d94acee90ac1e5c76cc · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
     },
     {
       "id": "242145",
@@ -38137,10 +38160,10 @@
           "url": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145 · public HTML SHA-256 5bdf73001ef9cd211eeefc1ab5cc5bc5a9548fbe90c204e983bdb8f2f914b66a · checked 2026-12-05T05:00:16.000Z",
+      "provenance": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145 · public HTML SHA-256 a860f0dbb49e9bd4dc5db5a96bd41cbd6d7e7a484cb9eafb68f9cad249a27359 · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
     },
     {
       "id": "alcatraz-20261212-party",
@@ -39135,9 +39158,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-214/250230 · owned affiliate HTML SHA-256 8fec8116a851a64e62feecc9e4d94673aa3a786d647efc23531ac7029b6484a2 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-214/250230 · owned affiliate HTML SHA-256 68a402b8ed14d0905d93846efcec999a978f676fed8764af0a6db5e8d79b4c8f · checked 2026-12-06T05:00:56.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
     },
     {
       "id": "hollywood-20261213",
