@@ -1024,222 +1024,228 @@
     "arch_sim": 0.988
   },
   "aria-club-milano-bar-01": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_07_gazebo_salotti_luci_viola.jpg",
-    "raw_sha256": "46645fbb433236611e69d6d3306b7ba89bf26f58fcf20f43c745de1e0e52bad4",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\05-bar-scaffale-bottiglie.jpg",
+    "raw_sha256": "2b58f12e0361db5526fe40933600e565083d645d4cec559594f99283df68c5be",
     "raw_size": [
-      1536,
-      2048
+      2560,
+      2130
     ],
     "centering": [
-      0.5,
-      0.46
+      0.4,
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-bar-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.721
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_05c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club-milano-bar-01.webp": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_07_gazebo_salotti_luci_viola.jpg",
-    "raw_sha256": "46645fbb433236611e69d6d3306b7ba89bf26f58fcf20f43c745de1e0e52bad4",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\05-bar-scaffale-bottiglie.jpg",
+    "raw_sha256": "2b58f12e0361db5526fe40933600e565083d645d4cec559594f99283df68c5be",
     "raw_size": [
-      1536,
-      2048
+      2560,
+      2130
     ],
     "centering": [
-      0.5,
-      0.46
+      0.4,
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-bar-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.721
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_05c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club-milano-buffet-01": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_05_buffet_aperitivo_parco_aria.jpg",
-    "raw_sha256": "7a37a7124660d7d15053927141b692dd00f091948943746b004c26595dde5662",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\03-lounge-giardino-teepee-poltrone.jpg",
+    "raw_sha256": "eb477cca22f62fcff98f4904d98ffee6917058a85c3938ef047b90a8cbc8134c",
     "raw_size": [
-      2048,
-      1536
+      2000,
+      900
     ],
     "centering": [
-      0.5,
-      0.46
+      0.33,
+      0.55
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-buffet-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.636
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club-milano-buffet-01.webp": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_05_buffet_aperitivo_parco_aria.jpg",
-    "raw_sha256": "7a37a7124660d7d15053927141b692dd00f091948943746b004c26595dde5662",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\03-lounge-giardino-teepee-poltrone.jpg",
+    "raw_sha256": "eb477cca22f62fcff98f4904d98ffee6917058a85c3938ef047b90a8cbc8134c",
     "raw_size": [
-      2048,
-      1536
+      2000,
+      900
     ],
     "centering": [
-      0.5,
-      0.46
+      0.33,
+      0.55
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-buffet-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.636
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club-milano-buffet-02": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_05_cavallo_leonardo_ippodromo.jpg",
-    "raw_sha256": "a652d081803e273bd6800d8397549d8ea6470c475f4d156ac49fc33e058724d6",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\06-tavolo-prive-champagne-insegna-aria.jpg",
+    "raw_sha256": "d7a2db207753cc3bba0795a63a508e5ae5dc1f8d125103757cbd5d6b49aa4a58",
     "raw_size": [
-      2400,
-      1350
+      1707,
+      2560
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.508,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club-milano-buffet-02.webp": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_05_cavallo_leonardo_ippodromo.jpg",
-    "raw_sha256": "a652d081803e273bd6800d8397549d8ea6470c475f4d156ac49fc33e058724d6",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\06-tavolo-prive-champagne-insegna-aria.jpg",
+    "raw_sha256": "d7a2db207753cc3bba0795a63a508e5ae5dc1f8d125103757cbd5d6b49aa4a58",
     "raw_size": [
-      2400,
-      1350
+      1707,
+      2560
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.45
     ],
-    "arch_sim": 0.508,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club-milano-garden-01": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_02_pista_gazebo_bianco_notte.jpg",
-    "raw_sha256": "df7b0e9d43fb4b645a2b1377f0a5224c08f45b87e788cf770517937ce5fd6fb0",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\03-lounge-giardino-teepee-poltrone.jpg",
+    "raw_sha256": "eb477cca22f62fcff98f4904d98ffee6917058a85c3938ef047b90a8cbc8134c",
     "raw_size": [
-      2048,
-      1536
+      2000,
+      900
     ],
     "centering": [
-      0.5,
-      0.46
+      0.33,
+      0.55
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-garden-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.649
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club-milano-garden-01.webp": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_02_pista_gazebo_bianco_notte.jpg",
-    "raw_sha256": "df7b0e9d43fb4b645a2b1377f0a5224c08f45b87e788cf770517937ce5fd6fb0",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\03-lounge-giardino-teepee-poltrone.jpg",
+    "raw_sha256": "eb477cca22f62fcff98f4904d98ffee6917058a85c3938ef047b90a8cbc8134c",
     "raw_size": [
-      2048,
-      1536
+      2000,
+      900
     ],
     "centering": [
-      0.5,
-      0.46
+      0.33,
+      0.55
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-garden-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.649
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club-milano-interior-01": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_04_insegna_aria_notte_alberi.jpg",
-    "raw_sha256": "f134855113d2be6336b56a5a8c71dbe325d4e2ff44dd8c426ff57202adcb6b09",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\01-giardino-notte-insegna-aria-pista.jpg",
+    "raw_sha256": "7c9b86147f085ae65207003c80619d8b4564161a17a017d44f9116ecd5db6a88",
     "raw_size": [
-      2048,
-      1536
+      2560,
+      1707
     ],
     "centering": [
-      0.5,
-      0.45
+      0.27,
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-interior-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.757
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_01c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club-milano-interior-01.webp": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\ar_04_insegna_aria_notte_alberi.jpg",
-    "raw_sha256": "f134855113d2be6336b56a5a8c71dbe325d4e2ff44dd8c426ff57202adcb6b09",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\01-giardino-notte-insegna-aria-pista.jpg",
+    "raw_sha256": "7c9b86147f085ae65207003c80619d8b4564161a17a017d44f9116ecd5db6a88",
     "raw_size": [
-      2048,
-      1536
+      2560,
+      1707
+    ],
+    "centering": [
+      0.27,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_01c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "aria-club-milano-interior-02": {
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\04-tavoli-cena-divani-grigi.jpg",
+    "raw_sha256": "af28e6572ea1c200d62c6604c1dce8c21909166648ef311953a33f434391d2dc",
+    "raw_size": [
+      2000,
+      900
     ],
     "centering": [
       0.5,
-      0.45
+      0.55
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\aria-club-milano-interior-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.757
-  },
-  "aria-club-milano-interior-02": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_10_tramonto_insegna_aria_gazebo.jpg",
-    "raw_sha256": "45e4fb62979af273efbed2442ac44f0929e64bdc5e71ee080dfcc69fca281f30",
-    "raw_size": [
-      2400,
-      1080
-    ],
-    "centering": [
-      0.7,
-      0.5
-    ],
-    "arch_sim": 0.536,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club-milano-interior-02.webp": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_10_tramonto_insegna_aria_gazebo.jpg",
-    "raw_sha256": "45e4fb62979af273efbed2442ac44f0929e64bdc5e71ee080dfcc69fca281f30",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\04-tavoli-cena-divani-grigi.jpg",
+    "raw_sha256": "af28e6572ea1c200d62c6604c1dce8c21909166648ef311953a33f434391d2dc",
     "raw_size": [
-      2400,
-      1080
+      2000,
+      900
     ],
     "centering": [
-      0.7,
-      0.5
+      0.5,
+      0.55
     ],
-    "arch_sim": 0.536,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_05_cavallo_leonardo_ippodromo.jpg",
-    "raw_sha256": "a652d081803e273bd6800d8397549d8ea6470c475f4d156ac49fc33e058724d6",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\03-lounge-giardino-teepee-poltrone.jpg",
+    "raw_sha256": "eb477cca22f62fcff98f4904d98ffee6917058a85c3938ef047b90a8cbc8134c",
     "raw_size": [
-      2400,
-      1350
+      2000,
+      900
     ],
     "centering": [
-      0.7,
-      0.5
+      0.33,
+      0.55
     ],
-    "arch_sim": 0.508,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-club.webp": {
-    "club": "aria",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_05_cavallo_leonardo_ippodromo.jpg",
-    "raw_sha256": "a652d081803e273bd6800d8397549d8ea6470c475f4d156ac49fc33e058724d6",
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\03-lounge-giardino-teepee-poltrone.jpg",
+    "raw_sha256": "eb477cca22f62fcff98f4904d98ffee6917058a85c3938ef047b90a8cbc8134c",
     "raw_size": [
-      2400,
-      1350
+      2000,
+      900
     ],
     "centering": [
-      0.7,
-      0.5
+      0.33,
+      0.55
     ],
-    "arch_sim": 0.508,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "aria-s02-architecture": {
     "club": "aria",
@@ -18945,6 +18951,134 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hotel-principe-di-savoia-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "aria-club-milano-sala-privata-01": {
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\06-tavolo-prive-champagne-insegna-aria.jpg",
+    "raw_sha256": "d7a2db207753cc3bba0795a63a508e5ae5dc1f8d125103757cbd5d6b49aa4a58",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "aria-club-milano-sala-privata-01.webp": {
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\06-tavolo-prive-champagne-insegna-aria.jpg",
+    "raw_sha256": "d7a2db207753cc3bba0795a63a508e5ae5dc1f8d125103757cbd5d6b49aa4a58",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "aria-club-milano-sign-01": {
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\02-palco-dj-insegna-aria-folla.jpg",
+    "raw_sha256": "1dcc40f6590fb48972f7d4ffb12f3e4461687d8e9e7bc9819bfbbf4399cbc154",
+    "raw_size": [
+      2000,
+      900
+    ],
+    "centering": [
+      0.0,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_02c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "aria-club-milano-sign-01.webp": {
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\02-palco-dj-insegna-aria-folla.jpg",
+    "raw_sha256": "1dcc40f6590fb48972f7d4ffb12f3e4461687d8e9e7bc9819bfbbf4399cbc154",
+    "raw_size": [
+      2000,
+      900
+    ],
+    "centering": [
+      0.0,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_02c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "aria-dancefloor": {
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\02-palco-dj-insegna-aria-folla.jpg",
+    "raw_sha256": "1dcc40f6590fb48972f7d4ffb12f3e4461687d8e9e7bc9819bfbbf4399cbc154",
+    "raw_size": [
+      2000,
+      900
+    ],
+    "centering": [
+      0.0,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_02c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "aria-dancefloor.webp": {
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\02-palco-dj-insegna-aria-folla.jpg",
+    "raw_sha256": "1dcc40f6590fb48972f7d4ffb12f3e4461687d8e9e7bc9819bfbbf4399cbc154",
+    "raw_size": [
+      2000,
+      900
+    ],
+    "centering": [
+      0.0,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_02c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "aria-garden": {
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\01-giardino-notte-insegna-aria-pista.jpg",
+    "raw_sha256": "7c9b86147f085ae65207003c80619d8b4564161a17a017d44f9116ecd5db6a88",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.27,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_01c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "aria-garden.webp": {
+    "club": "aria-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\01-giardino-notte-insegna-aria-pista.jpg",
+    "raw_sha256": "7c9b86147f085ae65207003c80619d8b4564161a17a017d44f9116ecd5db6a88",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.27,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_01c.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
