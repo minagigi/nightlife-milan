@@ -4,15 +4,24 @@ import crypto from 'node:crypto';
 import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { requireCrmActionSession } from '@/lib/crmAuthVault';
-import { updateCustomerProfile } from '@/lib/crmCustomer360';
+import {
+  loadNoMergeTokens,
+  separateSharedContact,
+  undoSeparateSharedContact,
+  updateCustomerProfile,
+} from '@/lib/crmCustomer360';
 import { documentMetaPath, readDocumentMeta } from '@/lib/crmDocuments';
 import { isCustomerId } from '@/lib/crmIdentity';
+import { safeCrmBackHref } from '@/lib/crmListParams';
 import {
   confirmReservationDoneOrder,
   createManualCustomer,
+  loadCustomer360,
   recordBankTransferPayment,
   rejectReservationAndRefundOrder,
   sendCustomerCommunication,
+  setCustomerContactBlock,
+  setOrderArrival,
   setOrderWorkMode,
   updateCustomerPipeline,
   updateOrderFulfillment,
@@ -26,8 +35,9 @@ function field(form: FormData, key: string): string {
   return String(form.get(key) ?? '').trim();
 }
 
+/** Percorso della lista CRM per la lingua del modulo (accetta anche pt-br, zh-cn). */
 function crmBase(locale: string): string {
-  const clean = /^[a-z]{2}$/.test(locale) ? locale : 'it';
+  const clean = /^[a-z]{2}(?:-[a-z]{2})?$/i.test(locale) ? locale.toLowerCase() : 'it';
   return clean === 'en' ? '/crm' : `/${clean}/crm`;
 }
 
@@ -37,9 +47,21 @@ function customerPath(form: FormData): { id: string; path: string } {
   return { id, path: `${crmBase(field(form, 'locale'))}/customer/${id}` };
 }
 
-function done(path: string, notice: string): never {
+/** Parametri da conservare dopo un salvataggio: ritorno alla lista (`back`) e lingua dei messaggi. */
+function keptQuery(form: FormData): URLSearchParams {
+  const sp = new URLSearchParams();
+  const back = safeCrmBackHref(field(form, 'back'), crmBase(field(form, 'locale')));
+  if (back) sp.set('back', back);
+  const lingua = field(form, 'lingua');
+  if (/^[a-z]{2}$/.test(lingua)) sp.set('lingua', lingua);
+  return sp;
+}
+
+function done(form: FormData, path: string, notice: string, hash = ''): never {
   revalidatePath(path);
-  redirect(`${path}?esito=${encodeURIComponent(notice)}`);
+  const sp = keptQuery(form);
+  sp.set('esito', notice);
+  redirect(`${path}?${sp.toString()}${hash ? `#${encodeURIComponent(hash)}` : ''}`);
 }
 
 const SAFE_CODAS = new Set(['tutti', 'da_acquistare', 'da_inviare', 'completati', 'pipeline']);
@@ -83,7 +105,9 @@ function finishOrderAction(form: FormData, customerId: string, orderId: string, 
     sp.set('esito', notice);
     redirect(`${base}?${sp.toString()}`);
   }
-  redirect(`${custPath}?esito=${encodeURIComponent(notice)}${orderId ? `#ordine-${encodeURIComponent(orderId)}` : ''}`);
+  const kept = keptQuery(form);
+  kept.set('esito', notice);
+  redirect(`${custPath}?${kept.toString()}${orderId ? `#ordine-${encodeURIComponent(orderId)}` : ''}`);
 }
 
 export async function setOrderWorkModeAction(form: FormData): Promise<void> {
@@ -112,9 +136,15 @@ export async function confirmReservationDoneAction(form: FormData): Promise<void
   finishOrderAction(form, id, orderId, notice);
 }
 
-/** Bonifico ricevuto (acconto o saldo): l'ordine passa a pagato e i solleciti si fermano. */
-export async function recordBankTransferAction(form: FormData): Promise<void> {
-  await requireCrmActionSession();
+export type BankTransferFormState = {
+  /** Il server chiede una conferma esplicita prima di registrare (avviso, non errore). */
+  needsConfirm: 'supera_totale' | 'saldo_diverso_dal_residuo' | 'data_futura';
+  message: string;
+  /** Valori inseriti, da rimettere nel modulo insieme alla casella di conferma. */
+  values: { kind: 'acconto' | 'saldo'; amount: string; receivedAt: string; note: string };
+} | null;
+
+async function recordBankTransferFromForm(form: FormData): Promise<BankTransferFormState> {
   const { id } = customerPath(form);
   const orderId = field(form, 'orderId');
   const kind = field(form, 'kind') === 'acconto' ? 'acconto' : 'saldo';
@@ -127,11 +157,44 @@ export async function recordBankTransferAction(form: FormData): Promise<void> {
     amountCents,
     receivedAt: field(form, 'receivedAt') ? `${field(form, 'receivedAt')}T12:00:00.000Z` : null,
     note: field(form, 'note') || null,
+    nonce: field(form, 'nonce') || null,
+    confirm: form.get('confirm') === 'on',
   });
+  if (!res.ok && res.needsConfirm) {
+    return {
+      needsConfirm: res.needsConfirm,
+      message: res.error,
+      values: { kind, amount: field(form, 'amount'), receivedAt: field(form, 'receivedAt'), note: field(form, 'note') },
+    };
+  }
   const notice = res.ok
-    ? `Bonifico (${kind}) registrato sull'ordine ${orderId}: ordine pagato, solleciti fermati.`
+    ? res.duplicate
+      ? `Bonifico già registrato sull'ordine ${orderId}: il secondo invio dello stesso modulo è stato ignorato.`
+      : `Bonifico (${kind}) registrato sull'ordine ${orderId}: ordine pagato, solleciti fermati.`
     : `Bonifico non registrato: ${res.error}`;
   finishOrderAction(form, id, orderId, notice);
+}
+
+/** Bonifico ricevuto (acconto o saldo): l'ordine passa a pagato e i solleciti si fermano. */
+export async function recordBankTransferAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const pending = await recordBankTransferFromForm(form);
+  if (pending) {
+    const { id } = customerPath(form);
+    finishOrderAction(form, id, field(form, 'orderId'), `Bonifico non registrato: ${pending.message}`);
+  }
+}
+
+/**
+ * Stessa registrazione per il modulo della scheda (useActionState): quando il server chiede conferma
+ * l'avviso torna al modulo, che mostra la casella «Confermo comunque» senza perdere i valori inseriti.
+ */
+export async function recordBankTransferFormAction(
+  _prev: BankTransferFormState,
+  form: FormData,
+): Promise<BankTransferFormState> {
+  await requireCrmActionSession();
+  return recordBankTransferFromForm(form);
 }
 
 export async function rejectReservationAndRefundAction(form: FormData): Promise<void> {
@@ -168,7 +231,7 @@ export async function saveCustomerProfileAction(form: FormData): Promise<void> {
     p.country = field(form, 'country').toUpperCase().slice(0, 2) || p.country;
     p.language = field(form, 'language').slice(0, 20) || p.language;
   });
-  done(path, 'Anagrafica salvata');
+  done(form, path, 'Anagrafica salvata');
 }
 
 export async function savePinnedNotesAction(form: FormData): Promise<void> {
@@ -177,7 +240,7 @@ export async function savePinnedNotesAction(form: FormData): Promise<void> {
   await updateCustomerProfile(id, (p) => {
     p.pinnedNotes = field(form, 'pinnedNotes').slice(0, 4000);
   });
-  done(path, 'Note personali salvate');
+  done(form, path, 'Note personali salvate');
 }
 
 export async function addCustomerNoteAction(form: FormData): Promise<void> {
@@ -189,17 +252,18 @@ export async function addCustomerNoteAction(form: FormData): Promise<void> {
       p.notes.unshift({ id: `note_${crypto.randomBytes(6).toString('hex')}`, at: new Date().toISOString(), text: text.slice(0, 2000) });
     });
   }
-  done(path, 'Nota aggiunta al diario');
+  done(form, path, 'Nota aggiunta al diario');
 }
 
 export async function deleteCustomerNoteAction(form: FormData): Promise<void> {
   await requireCrmActionSession();
   const { id, path } = customerPath(form);
   const noteId = field(form, 'noteId');
+  if (field(form, 'confirmDelete') !== '1') done(form, path, 'Niente è stato eliminato: serve la conferma.');
   await updateCustomerProfile(id, (p) => {
     p.notes = p.notes.filter((n) => n.id !== noteId);
   });
-  done(path, 'Nota eliminata');
+  done(form, path, 'Nota eliminata');
 }
 
 export async function savePipelineAction(form: FormData): Promise<void> {
@@ -211,7 +275,7 @@ export async function savePipelineAction(form: FormData): Promise<void> {
     followUpReason: field(form, 'followUpReason'),
     tags: field(form, 'tags'),
   });
-  done(path, 'Lavorazione del lead aggiornata');
+  done(form, path, 'Lavorazione del lead aggiornata');
 }
 
 export async function saveFulfillmentAction(form: FormData): Promise<void> {
@@ -225,7 +289,7 @@ export async function saveFulfillmentAction(form: FormData): Promise<void> {
     purchasedAt: field(form, 'purchasedAt'),
     operatorNotes: field(form, 'operatorNotes'),
   });
-  done(path, 'Gestione biglietto salvata');
+  done(form, path, 'Gestione biglietto salvata');
 }
 
 /** Cambio rapido di stato dalla coda in /crm. */
@@ -250,7 +314,7 @@ export async function saveOperationalAction(form: FormData): Promise<void> {
     guestCount: field(form, 'guestCount'),
     notes: field(form, 'notes'),
   });
-  done(path, 'Dettagli operativi salvati');
+  done(form, path, 'Dettagli operativi salvati');
 }
 
 export async function sendCommunicationAction(form: FormData): Promise<void> {
@@ -266,18 +330,21 @@ export async function sendCommunicationAction(form: FormData): Promise<void> {
     body: String(form.get('body') ?? ''),
     docIds: form.getAll('docIds').map(String),
     markSent: form.get('markSent') === 'on',
+    confirmBlocked: form.get('confirmBlocked') === 'on',
   });
   const label =
-    res.outcome === 'sent' ? 'Email inviata'
+    res.needsConfirmBlocked ? 'Non inviato: il contatto è segnato «mai contattare». Se è un messaggio di servizio spunta «Invio comunque, è un messaggio di servizio» e riprova.'
+    : res.outcome === 'sent' ? 'Email inviata'
       : res.outcome === 'queued' ? 'WhatsApp in coda: parte dal Concierge entro un minuto'
         : res.outcome === 'dry_run' ? `Email non inviata (modalità prova): ${res.error || 'trasporto non configurato'}`
           : `Invio non riuscito: ${res.error || 'errore'}`;
-  done(path, label);
+  done(form, path, label);
 }
 
 export async function deleteDocumentAction(form: FormData): Promise<void> {
   await requireCrmActionSession();
   const { path } = customerPath(form);
+  if (field(form, 'confirmDelete') !== '1') done(form, path, 'Niente è stato eliminato: serve la conferma.');
   const meta = await readDocumentMeta(field(form, 'docId'));
   if (meta) {
     await deleteCrmBlob(meta.blobPathname);
@@ -287,7 +354,98 @@ export async function deleteDocumentAction(form: FormData): Promise<void> {
       await saveOrder({ ...order, documents: (order.documents || []).filter((d) => d.id !== meta.id), updatedAt: new Date().toISOString() });
     }
   }
-  done(path, 'Documento eliminato: i link inviati non funzionano più');
+  done(form, path, 'Documento eliminato: i link inviati non funzionano più');
+}
+
+/** Riquadro «Contatti consentiti»: scrive nel registro dei blocchi per tutti i recapiti della persona. */
+export async function saveContactBlockAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const { id, path } = customerPath(form);
+  let notice = 'Contatti consentiti aggiornati';
+  try {
+    const res = await setCustomerContactBlock(id, {
+      noEmail: form.get('noEmail') === 'on',
+      noWhatsapp: form.get('noWhatsapp') === 'on',
+      doNotContact: form.get('doNotContact') === 'on',
+      note: field(form, 'note'),
+    });
+    if (!res.ok) notice = `Contatti consentiti non salvati: ${res.error || 'errore'}`;
+  } catch (error) {
+    console.error(`[crm] contatti consentiti non salvati per ${id}`, error);
+    notice = 'Contatti consentiti non salvati: registro dei blocchi non raggiungibile, riprova tra poco';
+  }
+  done(form, path, notice, 'contatti-consentiti');
+}
+
+/** Riquadro «Recapiti in comune»: «Non è la stessa persona» separa le schede su quel recapito, «Annulla» le riunisce. */
+export async function separateSharedContactAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const { id, path } = customerPath(form);
+  const token = field(form, 'token');
+  const undo = field(form, 'mode') === 'undo';
+  const { customer } = await loadCustomer360(id);
+  const value = token.slice(2);
+  const belongs =
+    customer &&
+    ((token.startsWith('e:') && customer.emails.includes(value)) ||
+      (token.startsWith('p:') && customer.phones.includes(value)));
+  if (!belongs) done(form, path, 'Recapito non trovato su questa scheda: nessuna modifica.', 'recapiti-in-comune');
+  if (undo && !(await loadNoMergeTokens()).has(token)) {
+    done(form, path, 'Questo recapito non risulta separato: nessuna modifica.', 'recapiti-in-comune');
+  }
+  const ok = undo ? await undoSeparateSharedContact(token) : await separateSharedContact(token);
+  if (!ok) done(form, path, 'Recapito non valido: nessuna modifica.', 'recapiti-in-comune');
+  // Il diario si scrive solo su un profilo che esiste già: crearne uno ora aprirebbe una scheda vuota.
+  if (customer?.profile?.id) {
+    await updateCustomerProfile(customer.profile.id, (p) => {
+      p.activity.unshift({
+        at: new Date().toISOString(),
+        kind: 'identita',
+        text: undo
+          ? `Recapito ${value} di nuovo in comune: le schede collegate tornano unite`
+          : `Recapito ${value} segnato «non è la stessa persona»: le schede non si uniscono più su questo recapito`,
+      });
+    });
+  }
+  const base = crmBase(field(form, 'locale'));
+  revalidatePath(base);
+  // Dopo la separazione l'ID della scheda può cambiare: si torna alla scheda che ha ancora gli altri recapiti.
+  const after = await loadCustomer360(id);
+  let target = path;
+  if (!after.customer && customer) {
+    const other = after.workspace.customers.find(
+      (c) =>
+        customer.emails.some((e) => `e:${e}` !== token && c.emails.includes(e)) ||
+        customer.phones.some((ph) => `p:${ph}` !== token && c.phones.includes(ph)),
+    );
+    target = other ? `${base}/customer/${other.id}` : path;
+  }
+  done(
+    form,
+    target,
+    undo
+      ? 'Separazione annullata: le schede che condividono questo recapito tornano unite.'
+      : 'Fatto: le schede non si uniscono più su questo recapito. Gli acquisti legati solo a quel recapito possono comparire in una scheda a parte.',
+    'recapiti-in-comune',
+  );
+}
+
+/** Arrivo all'evento: «Arrivato», «Non presentato» oppure nessun segno. */
+export async function setOrderArrivalAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const { id } = customerPath(form);
+  const orderId = field(form, 'orderId');
+  const raw = field(form, 'arrival');
+  const status = raw === 'arrived' || raw === 'no_show' ? raw : null;
+  const saved = await setOrderArrival(orderId, status, 'staff CRM');
+  const notice = !saved
+    ? `Arrivo non salvato: ordine ${orderId} non trovato`
+    : status === 'arrived'
+      ? `Ordine ${orderId}: cliente segnato come arrivato.`
+      : status === 'no_show'
+        ? `Ordine ${orderId}: cliente segnato come non presentato.`
+        : `Ordine ${orderId}: segno di arrivo tolto.`;
+  finishOrderAction(form, id, orderId, notice);
 }
 
 export async function createCustomerAction(form: FormData): Promise<void> {

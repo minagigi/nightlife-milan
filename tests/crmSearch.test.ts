@@ -60,6 +60,34 @@ test('il prefisso 39 non viene tolto dai numeri corti e la query testuale non è
   assert.equal(matchesSearch('NLM-SP-1234', ['NLM-SP-1234 Mario']), true);
 });
 
+test('telefono parziale: prefisso scritto, trattini, parentesi e forma nazionale con lo 0', () => {
+  // «+39 333»: il prefisso scritto si toglie anche dalle query corte.
+  assert.equal(isPhoneLikeQuery('+39 333'), true);
+  assert.equal(matchesSearch('+39 333', ['Anna'], ['333 1234567']), true);
+  assert.equal(matchesSearch('+39 333', ['Anna'], ['+393331234567']), true);
+  assert.equal(matchesSearch('0039 333', ['Anna'], ['3331234567']), true);
+  assert.equal(matchesSearch('+39 333', ['Anna'], ['+39 347 000 1111']), false);
+  // «333-12»: poche cifre con un trattino, cercate dentro il numero.
+  assert.equal(isPhoneLikeQuery('333-12'), false);
+  assert.equal(matchesSearch('333-12', ['Anna'], ['+39 333 123 4567']), true);
+  assert.equal(matchesSearch('(333) 12', ['Anna'], ['+39 333 123 4567']), true);
+  assert.equal(matchesSearch('333-99', ['Anna'], ['+39 333 123 4567']), false);
+  assert.equal(matchesSearch('rossi 333-12', ['Mario Rossi'], ['+39 333 123 4567']), true);
+  assert.equal(matchesSearch('rossi +39 333', ['Mario Rossi'], ['333 123 4567']), true);
+  assert.equal(matchesSearch('bianchi 333-12', ['Mario Rossi'], ['+39 333 123 4567']), false);
+  // «0044…»: prefisso estero con 00 e numero nazionale con lo 0 davanti.
+  const uk = ['+44 7700 900123'];
+  assert.equal(matchesSearch('0044 7700 900123', ['Emma'], uk), true);
+  assert.equal(matchesSearch('0044 77', ['Emma'], uk), true);
+  assert.equal(matchesSearch('07700 900123', ['Emma'], uk), true);
+  assert.equal(matchesSearch('07700', ['Emma'], uk), true);
+  assert.equal(matchesSearch('0044 7711', ['Emma'], uk), false);
+  // I separatori restano validi nel testo: date, codici ordine ed email non cambiano.
+  assert.equal(matchesSearch('31/12', ['Capodanno 31/12 Just Me']), true);
+  assert.equal(matchesSearch('2026-12-31', ['Evento 2026-12-31']), true);
+  assert.equal(matchesSearch('+39', ['Anna senza telefono']), false);
+});
+
 test('indice riutilizzabile e query vuota', () => {
   const index = buildSearchIndex(['Giulia Ferré', 'giulia@example.com'], ['+39 347 000 1111']);
   assert.equal(matchesSearchIndex(index, parseSearchQuery('')), true);

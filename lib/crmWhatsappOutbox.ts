@@ -2,6 +2,7 @@
 // carico con un lease, invia e riporta l'esito. Nessun invio parte dal server Vercel.
 import crypto from 'node:crypto';
 import { mapWithConcurrency } from '@/lib/blobPrivateRead';
+import { readContactBlockLevel } from '@/lib/crmConsent';
 import {
   createCrmBlobJsonIfAbsent,
   deleteCrmBlob,
@@ -50,6 +51,8 @@ export type WhatsappOutboxItem = {
   communicationId?: string | null;
   recoveryTargetKey?: string | null;
   recoveryStepId?: string | null;
+  /** Invio manuale confermato dall'operatore verso un numero «mai contattare». */
+  allowDoNotContact?: boolean;
   status: 'queued' | 'processing' | 'sent' | 'failed' | 'skipped';
   attempts: number;
   leaseExpiresAt?: string | null;
@@ -72,6 +75,18 @@ export function isBlockedWhatsappRecipient(digits: string): boolean {
   return !digits || NUMERI_MAI.has(digits) || /^0+$/.test(digits) || /^(\d)\1{7,}$/.test(digits);
 }
 
+/**
+ * Ricevuta d'acquisto del sito (lib/single-pass/whatsappReceipt.ts): messaggio al cliente legato a un
+ * ordine e senza voce nello storico invii. Chi paga riceve sempre ciò che ha comprato.
+ */
+export function isPurchaseReceiptOutboxItem(item: {
+  kind: WhatsappOutboxItem['kind'];
+  orderId?: string | null;
+  communicationId?: string | null;
+}): boolean {
+  return item.kind === 'customer_message' && Boolean(item.orderId) && !item.communicationId;
+}
+
 export async function enqueueWhatsappOutboxItem(input: {
   kind: WhatsappOutboxItem['kind'];
   toDigits: string;
@@ -83,10 +98,24 @@ export async function enqueueWhatsappOutboxItem(input: {
   communicationId?: string | null;
   recoveryTargetKey?: string | null;
   recoveryStepId?: string | null;
+  /** Solo per l'invio manuale confermato dall'operatore. */
+  allowDoNotContact?: boolean;
 }): Promise<{ ok: true; item: WhatsappOutboxItem } | { ok: false; error: string }> {
   const toDigits = normalizeWhatsappDigits(input.toDigits);
   if (isBlockedWhatsappRecipient(toDigits)) {
     return { ok: false, error: 'Numero WhatsApp non valido o escluso dagli invii' };
+  }
+  // Registro dei blocchi: avvisi allo staff e ricevute d'acquisto passano sempre.
+  if (input.kind !== 'ops_alert' && !isPurchaseReceiptOutboxItem(input) && !input.allowDoNotContact) {
+    let level: Awaited<ReturnType<typeof readContactBlockLevel>>;
+    try {
+      level = await readContactBlockLevel({ phone: toDigits });
+    } catch {
+      return { ok: false, error: 'Registro dei blocchi non leggibile: messaggio non accodato' };
+    }
+    if (level === 'doNotContact' || (level !== 'none' && input.kind === 'abandoned_recovery')) {
+      return { ok: false, error: 'do_not_contact' };
+    }
   }
   const nowIso = new Date().toISOString();
   const item: WhatsappOutboxItem = {
@@ -101,6 +130,7 @@ export async function enqueueWhatsappOutboxItem(input: {
     communicationId: input.communicationId || null,
     recoveryTargetKey: input.recoveryTargetKey || null,
     recoveryStepId: input.recoveryStepId || null,
+    ...(input.allowDoNotContact ? { allowDoNotContact: true } : {}),
     status: 'queued',
     attempts: 0,
     createdAt: nowIso,
@@ -132,14 +162,22 @@ export async function leaseWhatsappOutbox(
 ): Promise<WhatsappOutboxItem[]> {
   const includeAbandoned = options?.includeAbandoned ?? true;
   const paths = (await listCrmBlobPaths(OUTBOX_PREFIX, 200)).filter((p) => p.endsWith('.json')).sort();
-  const items = await mapWithConcurrency(paths, 8, async (path) => ({
-    path,
-    item: await readCrmBlobJson<WhatsappOutboxItem>(path),
-  }));
+  const items = (
+    await mapWithConcurrency(paths, 8, async (path) => ({
+      path,
+      item: await readCrmBlobJson<WhatsappOutboxItem>(path),
+    }))
+  )
+    // Dal più vecchio al più nuovo: il nome del file è casuale e non dice l'ordine di accodamento.
+    .sort((a, b) => (a?.item?.createdAt || '').localeCompare(b?.item?.createdAt || ''));
   const leased: WhatsappOutboxItem[] = [];
   const finalize = async (item: WhatsappOutboxItem, outcome: 'failed' | 'skipped', reason: string) => {
     const done = await completeWhatsappOutboxItem(item.id, outcome, [], reason);
-    if (done && options?.onFinalized) await options.onFinalized(done).catch(() => {});
+    if (done && options?.onFinalized) {
+      await options.onFinalized(done).catch((error) => {
+        console.error('[whatsapp-outbox] esito non registrato', done.id, error instanceof Error ? error.message : error);
+      });
+    }
   };
   for (const entry of items) {
     if (leased.length >= limit) break;
@@ -160,7 +198,14 @@ export async function leaseWhatsappOutbox(
       continue;
     }
     if (options?.skipCheck) {
-      const reason = await options.skipCheck(item).catch(() => null);
+      let reason: string | null;
+      try {
+        reason = await options.skipCheck(item);
+      } catch (error) {
+        // Controllo non riuscito: il messaggio resta in coda e si riprova al prossimo giro.
+        console.error('[whatsapp-outbox] controllo non riuscito', item.id, error instanceof Error ? error.message : error);
+        continue;
+      }
       if (reason) {
         await finalize(item, 'skipped', reason);
         continue;
@@ -182,6 +227,16 @@ export async function leaseWhatsappOutbox(
     leased.push(next);
   }
   return leased;
+}
+
+/** Elenco della coda senza prendere in carico nulla (per l'operatore nel browser). */
+export async function listWhatsappOutbox(limit = 50): Promise<WhatsappOutboxItem[]> {
+  const paths = (await listCrmBlobPaths(OUTBOX_PREFIX, 200)).filter((p) => p.endsWith('.json'));
+  const items = await mapWithConcurrency(paths, 8, (path) => readCrmBlobJson<WhatsappOutboxItem>(path));
+  return items
+    .filter((item): item is WhatsappOutboxItem => Boolean(item))
+    .sort((a, b) => (a.createdAt || '').localeCompare(b.createdAt || ''))
+    .slice(0, limit);
 }
 
 /** Rimette in coda un messaggio differito (es. cap per giro o fascia notturna) senza bruciare tentativi. */

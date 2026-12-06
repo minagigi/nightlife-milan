@@ -81,6 +81,11 @@ async function persistExternalOrder(
     existing.stripe?.refundedCents === merged.stripe?.refundedCents &&
     existing.customer.fullName === merged.customer.fullName;
   if (unchanged && !(merged.status === 'paid' && !existing?.fulfillment)) {
+    // Già pagato (bonifico o lettura silenziosa) ma lo staff non è mai stato avvisato: l'avviso parte ora,
+    // con le stesse regole di un pagamento normale. Al cliente non va nulla.
+    if (existing.status === 'paid' && !existing.opsAlertAt && !opts.silentBackfill) {
+      await onOrderPaid(existing, { silentBackfill: false });
+    }
     return { orderId: merged.id, action: 'unchanged', becamePaid: false };
   }
   const saved = await saveOrder(merged, { allowLeavingPaid: leavingPaid });
@@ -308,15 +313,25 @@ export async function syncAllStripeSales(opts: {
     }
 
     if (opts.includePaymentLinks !== false && !opts.startingAfter) {
-      const links = await stripeGet<{ data?: StripePaymentLinkLike[] }>('payment_links?limit=100');
-      for (const link of links?.data || []) {
-        if (!link.metadata?.whatsapp || link.active === false) continue;
-        summary.linksScanned += 1;
-        try {
-          await count(await ingestUnopenedPaymentLink(link, opts));
-        } catch {
-          summary.errors += 1;
+      // Tutte le pagine dei link (prima solo i primi 100): massimo 10 pagine.
+      let linkCursor: string | null = null;
+      for (let linkPage = 0; linkPage < 10; linkPage += 1) {
+        const links: { data?: StripePaymentLinkLike[]; has_more?: boolean } | null = await stripeGet<{
+          data?: StripePaymentLinkLike[];
+          has_more?: boolean;
+        }>(`payment_links?limit=100${linkCursor ? `&starting_after=${encodeURIComponent(linkCursor)}` : ''}`);
+        const linkItems: StripePaymentLinkLike[] = links?.data || [];
+        for (const link of linkItems) {
+          if (!link.metadata?.whatsapp || link.active === false) continue;
+          summary.linksScanned += 1;
+          try {
+            await count(await ingestUnopenedPaymentLink(link, opts));
+          } catch {
+            summary.errors += 1;
+          }
         }
+        if (!links?.has_more || linkItems.length === 0) break;
+        linkCursor = linkItems[linkItems.length - 1].id;
       }
 
       // Cattura anche PaymentIntent diretti o da Invoice privi di CheckoutSession e privi di NLM-SP order_id dal 1 nov 2026

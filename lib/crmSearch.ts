@@ -1,7 +1,8 @@
 // Ricerca del CRM: un solo modo di confrontare testo e telefoni per vendite, contatti e clienti.
 // - minuscolo e accenti tolti ("José" = "jose", "Nicolò" = "nicolo");
 // - la query è divisa in parole e TUTTE devono comparire, in qualsiasi ordine ("Rossi Mario" trova "Mario Rossi");
-// - i telefoni si confrontano anche solo per cifre, con o senza prefisso 39 / 0039 / +39.
+// - i telefoni si confrontano anche solo per cifre, con o senza prefisso 39 / 0039 / +39;
+// - una parola fatta di cifre e separatori ("333-12", "(333)", "+39") vale anche ripulita da + ( ) . - /.
 
 export type CrmSearchValue = string | number | null | undefined;
 
@@ -25,6 +26,18 @@ function digitsOnly(value: CrmSearchValue): string {
   return value === null || value === undefined ? '' : String(value).replace(/\D/g, '');
 }
 
+/** Cifre di una parola fatta solo di cifre e separatori telefonici (+ ( ) . - /); null se contiene altro. */
+function digitToken(token: string): string | null {
+  if (!/^[\d+().\-/]+$/.test(token)) return null;
+  const digits = digitsOnly(token);
+  return digits || null;
+}
+
+/** La query comincia con un prefisso internazionale scritto per esteso (+ oppure 00). */
+function hasInternationalMarker(query: string): boolean {
+  return /^\s*(?:\+|00)/.test(query);
+}
+
 /** Forme in cifre di un numero salvato: intero, senza 00 iniziale, senza prefisso italiano. */
 export function phoneDigitVariants(value: CrmSearchValue): string[] {
   let digits = digitsOnly(value);
@@ -38,22 +51,34 @@ export function phoneDigitVariants(value: CrmSearchValue): string[] {
   return [...out];
 }
 
-/** Forme in cifre della query telefonica: con e senza 00 / 0039 / 39 davanti. */
+/**
+ * Forme in cifre della query telefonica: con e senza 00 / 0039 / 39 davanti, e senza lo 0 iniziale
+ * dei numeri scritti in forma nazionale ("07700 900123" trova +44 7700 900123).
+ */
 function queryDigitVariants(query: string): string[] {
   let digits = digitsOnly(query);
   const out = new Set<string>([digits]);
+  const international = hasInternationalMarker(query);
   if (digits.startsWith('00')) {
     digits = digits.slice(2);
     out.add(digits);
+  } else if (digits.startsWith('0') && !international) {
+    out.add(digits.slice(1));
   }
-  if (digits.startsWith('39') && digits.length - 2 >= 6) out.add(digits.slice(2));
+  // Con + o 00 scritti il 39 è di sicuro un prefisso: si toglie anche dalle query corte ("+39 333").
+  if (digits.startsWith('39') && digits.length - 2 >= (international ? 3 : 6)) out.add(digits.slice(2));
   return [...out].filter((d) => d.length >= 3);
 }
 
-/** La query sembra un numero di telefono (solo cifre e separatori, almeno 6 cifre). */
+/**
+ * La query sembra un numero di telefono: solo cifre e separatori, almeno 6 cifre
+ * (ne bastano 5 se comincia con + o 00, come "+39 333").
+ */
 export function isPhoneLikeQuery(query: string): boolean {
   const trimmed = query.trim();
-  return /^[\d\s+().\-/]+$/.test(trimmed) && digitsOnly(trimmed).length >= 6;
+  if (!/^[\d\s+().\-/]+$/.test(trimmed)) return false;
+  const count = digitsOnly(trimmed).length;
+  return count >= 6 || (count >= 5 && hasInternationalMarker(trimmed));
 }
 
 export type CrmSearchIndex = {
@@ -100,9 +125,15 @@ export function matchesSearchIndex(index: CrmSearchIndex, query: CrmSearchQuery)
   if (query.tokens.length === 0) return true;
   return query.tokens.every((token) => {
     if (index.text.includes(token)) return true;
-    // Una parola di sole cifre (es. "333" di "333 123 4567") vale anche dentro i telefoni.
-    if (/^\d{3,}$/.test(token)) return index.phones.some((pv) => pv.includes(token));
-    return false;
+    // Una parola di cifre (es. "333" di "333 123 4567", "333-12", "(333)") vale anche dentro i telefoni,
+    // ripulita dai separatori e, se scritta in forma nazionale, senza lo 0 iniziale.
+    const digits = digitToken(token);
+    if (!digits) return false;
+    // Il solo prefisso italiano ("+39", "0039") è soddisfatto da qualunque record con un telefono.
+    if ((token === '+39' || token === '0039') && index.phones.length > 0) return true;
+    const forms = [digits];
+    if (digits.startsWith('0') && !digits.startsWith('00')) forms.push(digits.slice(1));
+    return forms.some((form) => form.length >= 3 && index.phones.some((pv) => pv.includes(form)));
   });
 }
 

@@ -8,11 +8,23 @@ import {
   type RecoveryStepId,
 } from '@/lib/crmAbandonedRecoveryCopy';
 import {
+  addContactBlock,
+  blockLevel,
+  loadContactBlocks,
+  readContactBlockLevel,
+  strongerBlockLevel,
+  type ContactBlockEffectiveLevel,
+  type ContactBlocks,
+} from '@/lib/crmConsent';
+import {
+  groupCustomerIdentities,
   listCustomerIndex,
+  loadNoMergeTokens,
   readCustomerProfile,
   resolveCustomerIdForIdentity,
   updateCustomerProfile,
   type CrmCustomerIndexEntry,
+  type CustomerIdentityGroup,
 } from '@/lib/crmCustomer360';
 import { customerIdForIdentity, normalizeCustomerEmail } from '@/lib/crmIdentity';
 import type { CrmDatabase } from '@/lib/crmModel';
@@ -21,11 +33,12 @@ import { readCrmDatabase } from '@/lib/crmStore';
 import {
   enqueueWhatsappOutboxItem,
   isBlockedWhatsappRecipient,
+  isPurchaseReceiptOutboxItem,
   normalizeWhatsappDigits,
   type WhatsappOutboxItem,
   type WhatsappOutboxOutcome,
 } from '@/lib/crmWhatsappOutbox';
-import { isBlockedEmailRecipient, sendAttendeeEmail } from '@/lib/emailTransport';
+import { emailTransportProvider, isBlockedEmailRecipient, sendAttendeeEmail } from '@/lib/emailTransport';
 import { parseEventDateToIso, todayInRome } from '@/lib/eventDateParse';
 import { localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { createCartResumeToken, createOrderResumeToken } from '@/lib/single-pass/auth';
@@ -36,7 +49,7 @@ import {
   deleteCrmBlob,
   getOrderById,
   listAllCartDrafts,
-  listAllOrders,
+  listAllOrdersWithStats,
   listCrmBlobPaths,
   readCrmBlobJson,
   readIndexedOrderSummariesOnly,
@@ -76,7 +89,7 @@ export const RECOVERY_STEPS: readonly RecoveryStepSpec[] = [
     index: 1,
     minAgeHours: 1,
     maxAgeHours: 24,
-    labelIt: 'Step 1 (+1h) · Promemoria rapido e link 1-clic',
+    labelIt: 'Passo 1 (+1h) · Promemoria rapido e link 1-clic',
     shortTagIt: '+1h',
   },
   {
@@ -84,7 +97,7 @@ export const RECOVERY_STEPS: readonly RecoveryStepSpec[] = [
     index: 2,
     minAgeHours: 24,
     maxAgeHours: 72,
-    labelIt: 'Step 2 (Giorno 1 · +24h) · Supporto Concierge e metodi pagamento',
+    labelIt: 'Passo 2 (Giorno 1 · +24h) · Supporto Concierge e metodi pagamento',
     shortTagIt: '+24h',
   },
   {
@@ -92,7 +105,7 @@ export const RECOVERY_STEPS: readonly RecoveryStepSpec[] = [
     index: 3,
     minAgeHours: 72,
     maxAgeHours: 144,
-    labelIt: 'Step 3 (Giorno 3 · +72h) · Disponibilità reale e conferma posti',
+    labelIt: 'Passo 3 (Giorno 3 · +72h) · Disponibilità reale e conferma posti',
     shortTagIt: '+72h',
   },
   {
@@ -100,7 +113,7 @@ export const RECOVERY_STEPS: readonly RecoveryStepSpec[] = [
     index: 4,
     minAgeHours: 144,
     maxAgeHours: 168,
-    labelIt: 'Step 4 (Giorno 6 · +144h) · Ultimo avviso prima della chiusura a 7gg',
+    labelIt: 'Passo 4 (Giorno 6 · +144h) · Ultimo avviso prima della chiusura a 7gg',
     shortTagIt: '+6gg',
   },
 ] as const;
@@ -112,7 +125,8 @@ export type UnrecoverableReason =
   | 'past_event'
   | 'window_7d_expired'
   | 'technical_test'
-  | 'cancelled_or_opted_out';
+  | 'cancelled_or_opted_out'
+  | 'do_not_contact';
 
 export const UNRECOVERABLE_REASON_META: Record<
   UnrecoverableReason,
@@ -156,9 +170,15 @@ export const UNRECOVERABLE_REASON_META: Record<
   },
   cancelled_or_opted_out: {
     labelIt: 'Annullato o disiscritto dai solleciti',
-    shortIt: 'Annullato / Opt-out',
+    shortIt: 'Annullato / Disiscritto',
     badgeCls: 'bg-rose-400/90 text-[#050505]',
     descriptionIt: 'Ordine annullato, segnato manualmente non recuperabile o contatto disiscritto su tutti i canali.',
+  },
+  do_not_contact: {
+    labelIt: 'Contatto bloccato nel registro',
+    shortIt: 'Da non contattare',
+    badgeCls: 'bg-rose-600 text-white',
+    descriptionIt: 'Un recapito di questa persona è nel registro dei blocchi (senza solleciti o mai contattare): nessun sollecito parte.',
   },
 };
 
@@ -229,6 +249,8 @@ export type AbandonedRecoveryStateDoc = {
   optedOutPhones: Record<string, string>;
   lastRunAt?: string | null;
   lastRunSummary?: AbandonedRecoveryRunSummary | null;
+  /** Avviso dell'ultimo giro non eseguito (es. ordini non leggibili); null dopo un giro riuscito. */
+  lastRunWarning?: string | null;
 };
 
 export type ClassifiedAbandonedEntry = (
@@ -320,6 +342,7 @@ export async function readAbandonedRecoveryState(): Promise<AbandonedRecoverySta
     optedOutPhones: doc.optedOutPhones || {},
     lastRunAt: doc.lastRunAt || null,
     lastRunSummary: doc.lastRunSummary || null,
+    lastRunWarning: doc.lastRunWarning || null,
   };
 }
 
@@ -331,9 +354,20 @@ export async function writeAbandonedRecoveryState(doc: AbandonedRecoveryStateDoc
 export async function recordRecoveryEmailOptOut(rawEmail: string, nowIso = new Date().toISOString()): Promise<void> {
   const clean = normalizeCustomerEmail(rawEmail);
   if (!clean) return;
-  const doc = await readAbandonedRecoveryState();
-  doc.optedOutEmails[clean] = nowIso;
-  await writeAbandonedRecoveryState(doc);
+  // Dal 6 dic 2026 la disiscrizione vive nel registro dei blocchi: `optedOutEmails` si legge ancora
+  // ma non si scrive più (niente riscritture dello stato del recupero fuori dal giro).
+  void nowIso;
+  await addContactBlock({ email: clean, level: 'noReminders', source: 'unsubscribe-link' });
+}
+
+/** Vero se esiste il segreto con cui firmare i link di disiscrizione nuovi (non il ripiego). */
+export function recoveryUnsubscribeSecretConfigured(): boolean {
+  try {
+    unsubscribeSignature('abn:check');
+    return true;
+  } catch {
+    return false;
+  }
 }
 
 export function buildRecoveryUnsubscribeUrl(email: string, locale: string, siteOrigin?: string): string {
@@ -510,6 +544,11 @@ export function classifyEcommerceRecovery(input: {
   crmDatabase?: CrmDatabase | null;
   recoveryState?: AbandonedRecoveryStateDoc | null;
   now?: Date;
+  /** Registro dei blocchi: chi ha un recapito bloccato (anche nel suo gruppo identità) non è recuperabile. */
+  contactBlocks?: ContactBlocks | null;
+  /** Profili salvati: servono a riconoscere la stessa persona con email o telefoni diversi. */
+  profiles?: CrmCustomerIndexEntry[] | null;
+  noMergeTokens?: ReadonlySet<string>;
 }): EcommerceRecoveryClassification {
   const now = input.now || new Date();
   const nowMs = now.getTime();
@@ -551,6 +590,66 @@ export function classifyEcommerceRecovery(input: {
     }
   }
 
+  // 2b. Gruppi identità (stessa persona con email o telefoni diversi): il «già pagato» e i blocchi
+  // valgono per tutto il gruppo. I recapiti segnaposto non uniscono nessuno, come sopra.
+  const cleanGroupEmail = (raw: string | null | undefined) =>
+    !isBlockedEmailRecipient(raw || '') ? normalizeCustomerEmail(raw) : '';
+  const cleanGroupPhone = (raw: string | null | undefined) => {
+    const digits = normalizeWhatsappDigits(raw);
+    return isBlockedWhatsappRecipient(digits) ? '' : digits;
+  };
+  const identityGroups = groupCustomerIdentities(
+    input.orders.map((o) => ({
+      id: o.id,
+      email: cleanGroupEmail(o.customer?.email),
+      whatsapp: cleanGroupPhone(o.customer?.whatsapp),
+      createdAt: o.createdAt,
+    })),
+    input.carts.map((c) => ({
+      cartSessionId: c.cartSessionId,
+      createdAt: c.createdAt,
+      customer: c.customer
+        ? { ...c.customer, email: cleanGroupEmail(c.customer.email), whatsapp: cleanGroupPhone(c.customer.whatsapp) }
+        : undefined,
+    })),
+    (input.profiles || []).map((p) => ({
+      id: p.id,
+      createdAt: p.createdAt,
+      emails: (p.emails || []).map(cleanGroupEmail).filter(Boolean),
+      phones: (p.phones || []).map(cleanGroupPhone).filter(Boolean),
+    })),
+    input.noMergeTokens,
+  );
+  const groupByToken = new Map<string, CustomerIdentityGroup>();
+  const paidOrderByGroup = new Map<CustomerIdentityGroup, string>();
+  for (const g of identityGroups) {
+    for (const em of g.emails) if (em && !input.noMergeTokens?.has(`e:${em}`)) groupByToken.set(`e:${em}`, g);
+    for (const ph of g.phones) if (ph && !input.noMergeTokens?.has(`p:${ph}`)) groupByToken.set(`p:${ph}`, g);
+    const paidId = g.orderIds.find((id) => paidOrdersById.has(id));
+    if (paidId) paidOrderByGroup.set(g, paidId);
+  }
+  const identityFacts = (
+    validEmail: string,
+    validPhoneDigits: string,
+    rawEmail: string,
+    rawDigits: string,
+  ): { paidOrderId: string | null; blocked: ContactBlockEffectiveLevel } => {
+    const groups = [
+      validEmail ? groupByToken.get(`e:${validEmail}`) : undefined,
+      validPhoneDigits ? groupByToken.get(`p:${validPhoneDigits}`) : undefined,
+    ].filter((g): g is CustomerIdentityGroup => Boolean(g));
+    let paidOrderId: string | null = null;
+    for (const g of groups) paidOrderId = paidOrderId || paidOrderByGroup.get(g) || null;
+    let blocked: ContactBlockEffectiveLevel = 'none';
+    if (input.contactBlocks) {
+      const emails = new Set([rawEmail.trim().toLowerCase(), ...groups.flatMap((g) => g.emails)]);
+      const phones = new Set([rawDigits, ...groups.flatMap((g) => g.phones)]);
+      for (const email of emails) if (email) blocked = strongerBlockLevel(blocked, blockLevel(input.contactBlocks, { email }));
+      for (const phone of phones) if (phone) blocked = strongerBlockLevel(blocked, blockLevel(input.contactBlocks, { phone }));
+    }
+    return { paidOrderId, blocked };
+  };
+
   // 3. Build raw candidate list (all non-paid orders + all active pre-checkout carts)
   type DistributiveOmit<T, K extends PropertyKey> = T extends unknown ? Omit<T, K> : never;
   type DraftEntry = DistributiveOmit<
@@ -588,9 +687,11 @@ export function classifyEcommerceRecovery(input: {
     const customerIdentityKey = customerIdForIdentity(validEmail, validPhoneDigits, o.id);
     const flowState = stateDoc.records[targetKey] || null;
 
+    const facts = identityFacts(validEmail, validPhoneDigits, rawEmail, rawDigits);
     const convertedByOrderId =
       (validEmail && paidOrderByEmail.get(validEmail)) ||
       (validPhoneDigits && paidOrderByPhone.get(validPhoneDigits)) ||
+      facts.paidOrderId ||
       null;
 
     const texts = [
@@ -603,6 +704,8 @@ export function classifyEcommerceRecovery(input: {
       prelimReason = 'technical_test';
     } else if (convertedByOrderId) {
       prelimReason = 'already_converted';
+    } else if (facts.blocked !== 'none') {
+      prelimReason = 'do_not_contact';
     } else if (!validEmail && !validPhoneDigits) {
       prelimReason = 'missing_contact';
     } else if (
@@ -673,9 +776,11 @@ export function classifyEcommerceRecovery(input: {
     const customerIdentityKey = customerIdForIdentity(validEmail, validPhoneDigits, c.cartSessionId);
     const flowState = stateDoc.records[targetKey] || null;
 
+    const facts = identityFacts(validEmail, validPhoneDigits, rawEmail, rawDigits);
     const convertedByOrderId =
       (validEmail && paidOrderByEmail.get(validEmail)) ||
       (validPhoneDigits && paidOrderByPhone.get(validPhoneDigits)) ||
+      facts.paidOrderId ||
       null;
 
     const texts = [
@@ -689,6 +794,8 @@ export function classifyEcommerceRecovery(input: {
       prelimReason = 'technical_test';
     } else if (convertedByOrderId) {
       prelimReason = 'already_converted';
+    } else if (facts.blocked !== 'none') {
+      prelimReason = 'do_not_contact';
     } else if (!validEmail && !validPhoneDigits) {
       prelimReason = 'missing_contact';
     } else if (flowState?.markedUnrecoverable || (!canSendEmail && !canSendWhatsapp)) {
@@ -802,6 +909,7 @@ export function classifyEcommerceRecovery(input: {
     window_7d_expired: { count: 0, totalCents: 0 },
     technical_test: { count: 0, totalCents: 0 },
     cancelled_or_opted_out: { count: 0, totalCents: 0 },
+    do_not_contact: { count: 0, totalCents: 0 },
   };
 
   const recoverableAbandoned: ClassifiedAbandonedEntry[] = [];
@@ -1032,6 +1140,8 @@ type RecoveryWaOutcomeMarker = {
   outcome: RecoveryChannelOutcome;
   error: string | null;
   at: string;
+  /** Messaggio della coda a cui si riferisce l'esito: un esito di un invio vecchio non tocca quello nuovo. */
+  outboxId?: string | null;
 };
 
 function outboxOutcomeToRecovery(outcome: WhatsappOutboxOutcome): RecoveryChannelOutcome {
@@ -1042,6 +1152,7 @@ function outboxOutcomeToRecovery(outcome: WhatsappOutboxOutcome): RecoveryChanne
 function applyWaOutcome(doc: AbandonedRecoveryStateDoc, m: RecoveryWaOutcomeMarker): boolean {
   const ex = doc.records[m.targetKey]?.steps?.[m.stepId];
   if (!ex) return false;
+  if (m.outboxId && ex.whatsappOutboxId && m.outboxId !== ex.whatsappOutboxId) return true;
   // Un esito già definitivo non torna indietro (es. un vecchio "failed" non cancella un "sent").
   if (ex.whatsappOutcome === 'sent' && m.outcome !== 'sent') return true;
   ex.whatsappOutcome = m.outcome;
@@ -1050,7 +1161,10 @@ function applyWaOutcome(doc: AbandonedRecoveryStateDoc, m: RecoveryWaOutcomeMark
 }
 
 /** Applica allo stato gli esiti WhatsApp arrivati dal bot e restituisce i marker applicati. */
-async function applyPendingWaOutcomes(doc: AbandonedRecoveryStateDoc): Promise<string[]> {
+async function applyPendingWaOutcomes(
+  doc: AbandonedRecoveryStateDoc,
+  alreadyCovered?: (path: string, m: RecoveryWaOutcomeMarker) => boolean,
+): Promise<string[]> {
   const paths = (await listCrmBlobPaths(RECOVERY_WA_OUTCOME_PREFIX, 500).catch(() => [] as string[])).filter((p) =>
     p.endsWith('.json'),
   );
@@ -1060,6 +1174,10 @@ async function applyPendingWaOutcomes(doc: AbandonedRecoveryStateDoc): Promise<s
   );
   for (const { path, m } of markers.sort((a, b) => (a.m?.at || '').localeCompare(b.m?.at || ''))) {
     if (!m) continue;
+    if (alreadyCovered?.(path, m)) {
+      applied.push(path);
+      continue;
+    }
     if (applyWaOutcome(doc, m) || !doc.records[m.targetKey]) applied.push(path);
   }
   return applied;
@@ -1071,6 +1189,7 @@ export async function recordAbandonedRecoveryWhatsappOutcome(
   stepId: string | null | undefined,
   outcome: WhatsappOutboxOutcome,
   error: string | null = null,
+  outboxId: string | null = null,
 ): Promise<void> {
   if (!targetKey || !stepId) return;
   const marker: RecoveryWaOutcomeMarker = {
@@ -1079,13 +1198,12 @@ export async function recordAbandonedRecoveryWhatsappOutcome(
     outcome: outboxOutcomeToRecovery(outcome),
     error: error ? String(error).slice(0, 260) : null,
     at: new Date().toISOString(),
+    ...(outboxId ? { outboxId } : {}),
   };
-  // 1) marker su file proprio: nessun giro concorrente può sovrascriverlo;
+  // Marker su file proprio: nessun giro concorrente può sovrascriverlo. Lo stato del recupero lo
+  // scrive solo il giro (sotto blocco), che applica i marker all'inizio e prima di salvare.
   const safeKey = `${targetKey}-${stepId}`.replace(/[^a-zA-Z0-9_-]/g, '-');
   await writeCrmBlobJson(`${RECOVERY_WA_OUTCOME_PREFIX}${safeKey}-${Date.now()}-${crypto.randomBytes(3).toString('hex')}.json`, marker);
-  // 2) aggiornamento immediato dello stato per la pagina del CRM (se un giro lo riscrive, il marker resta).
-  const doc = await readAbandonedRecoveryState();
-  if (applyWaOutcome(doc, marker)) await writeAbandonedRecoveryState(doc);
 }
 
 /**
@@ -1105,6 +1223,7 @@ export function mergeRecoveryStateForSave(
     optedOutPhones: { ...latest.optedOutPhones, ...ours.optedOutPhones },
     lastRunAt: ours.lastRunAt ?? latest.lastRunAt,
     lastRunSummary: ours.lastRunSummary ?? latest.lastRunSummary,
+    lastRunWarning: ours.lastRunWarning ?? null,
   };
   for (const [key, stepIds] of touched) {
     const mine = ours.records[key];
@@ -1134,26 +1253,88 @@ export function mergeRecoveryStateForSave(
 }
 
 /**
+ * Testo per la pagina CRM quando il giro manuale non è partito (`flowrun=annullato:<motivo>:<n>`).
+ * Stringa vuota se il parametro non è un esito di giro annullato.
+ */
+export function abortedRecoveryRunNotice(flowrun: string): string {
+  const [kind, reason = '', count = ''] = (flowrun || '').split(':');
+  if (kind !== 'annullato') return '';
+  if (reason === 'order_read_failed') {
+    const n = Math.max(1, Number.parseInt(count, 10) || 1);
+    return `Giro non eseguito: ${n === 1 ? 'un ordine non è stato letto' : `${n} ordini non sono stati letti`} dall'archivio. Nessun messaggio inviato; riprova tra qualche minuto.`;
+  }
+  return 'Giro non eseguito: nessun messaggio inviato; riprova tra qualche minuto.';
+}
+
+/**
  * Prima di consegnare un sollecito al bot si ricontrolla che serva ancora: tra l'accodamento e l'invio
  * il cliente può aver pagato (anche con un altro ordine o con bonifico), aver chiesto lo stop
  * o lo staff può aver messo in pausa il flusso.
  */
 export function createRecoveryOutboxSkipCheck(): (item: WhatsappOutboxItem) => Promise<string | null> {
   let statePromise: Promise<AbandonedRecoveryStateDoc> | null = null;
-  let paidPhonesPromise: Promise<Set<string>> | null = null;
+  let blocksPromise: Promise<ContactBlocks> | null = null;
+  let identityPromise: Promise<{
+    paidPhones: Set<string>;
+    groupByPhone: Map<string, CustomerIdentityGroup>;
+    paidOrderIds: Set<string>;
+  }> | null = null;
   const state = () => (statePromise ||= readAbandonedRecoveryState());
-  const paidPhones = () =>
-    (paidPhonesPromise ||= readIndexedOrderSummariesOnly().then(
-      (rows) =>
-        new Set(
-          rows
-            .filter((r) => r.status === 'paid')
-            .map((r) => normalizeWhatsappDigits(r.whatsapp))
-            .filter(Boolean),
-        ),
-    ));
+  const blocks = () => (blocksPromise ||= loadContactBlocks({ fresh: true }));
+  // «Già pagato» per gruppo identità: chi ha pagato con un'altra email o un altro numero della
+  // stessa persona non riceve il sollecito.
+  const identity = () =>
+    (identityPromise ||= (async () => {
+      const [rows, profiles, noMerge] = await Promise.all([
+        readIndexedOrderSummariesOnly(),
+        listCustomerIndex(),
+        loadNoMergeTokens(),
+      ]);
+      const cleanPhone = (raw: string | null | undefined) => {
+        const digits = normalizeWhatsappDigits(raw);
+        return isBlockedWhatsappRecipient(digits) ? '' : digits;
+      };
+      const cleanEmail = (raw: string | null | undefined) =>
+        !isBlockedEmailRecipient(raw || '') ? normalizeCustomerEmail(raw) : '';
+      const groups = groupCustomerIdentities(
+        rows.map((r) => ({ id: r.id, email: cleanEmail(r.email), whatsapp: cleanPhone(r.whatsapp), createdAt: r.createdAt })),
+        [],
+        profiles.map((p) => ({
+          id: p.id,
+          createdAt: p.createdAt,
+          emails: (p.emails || []).map(cleanEmail).filter(Boolean),
+          phones: (p.phones || []).map(cleanPhone).filter(Boolean),
+        })),
+        noMerge,
+      );
+      const groupByPhone = new Map<string, CustomerIdentityGroup>();
+      for (const g of groups) {
+        for (const ph of g.phones) if (ph && !noMerge.has(`p:${ph}`)) groupByPhone.set(ph, g);
+      }
+      const paid = rows.filter((r) => r.status === 'paid');
+      return {
+        paidPhones: new Set(paid.map((r) => normalizeWhatsappDigits(r.whatsapp)).filter(Boolean)),
+        groupByPhone,
+        paidOrderIds: new Set(paid.map((r) => r.id)),
+      };
+    })());
   return async (item) => {
-    if (item.kind !== 'abandoned_recovery') return null;
+    // Avvisi allo staff e ricevute d'acquisto passano sempre.
+    if (item.kind === 'ops_alert' || isPurchaseReceiptOutboxItem(item)) return null;
+    if (item.kind !== 'abandoned_recovery') {
+      // Messaggio manuale accodato prima del blocco: verso un «mai contattare» non parte,
+      // salvo conferma esplicita dell'operatore.
+      if (item.allowDoNotContact) return null;
+      return (await readContactBlockLevel({ phone: item.toDigits })) === 'doNotContact'
+        ? 'skipped_do_not_contact'
+        : null;
+    }
+    const [registry, ids] = await Promise.all([blocks(), identity()]);
+    const group = ids.groupByPhone.get(item.toDigits);
+    let blocked = blockLevel(registry, { phone: item.toDigits });
+    for (const phone of group?.phones || []) blocked = strongerBlockLevel(blocked, blockLevel(registry, { phone }));
+    for (const email of group?.emails || []) blocked = strongerBlockLevel(blocked, blockLevel(registry, { email }));
+    if (blocked !== 'none') return 'skipped_do_not_contact';
     const doc = await state();
     const rec = item.recoveryTargetKey ? doc.records[item.recoveryTargetKey] : undefined;
     if (rec?.recoveredOrderId) return 'skipped_already_paid';
@@ -1161,15 +1342,38 @@ export function createRecoveryOutboxSkipCheck(): (item: WhatsappOutboxItem) => P
     if (rec?.markedUnrecoverable) return 'skipped_marked_unrecoverable';
     if (doc.optedOutPhones[item.toDigits]) return 'skipped_opted_out';
     if (item.orderId) {
-      const order = await getOrderById(item.orderId).catch(() => null);
+      // Una lettura fallita non vale «non pagato»: l'errore sale e il messaggio resta in coda.
+      const order = await getOrderById(item.orderId);
       if (order?.status === 'paid' || order?.status === 'cancelled') return 'skipped_already_paid';
     }
-    if ((await paidPhones()).has(item.toDigits)) return 'skipped_already_paid';
+    if (ids.paidPhones.has(item.toDigits)) return 'skipped_already_paid';
+    if (group?.orderIds.some((id) => ids.paidOrderIds.has(id))) return 'skipped_already_paid';
     return null;
   };
 }
 
-export async function setRecoveryFlowPaused(targetKey: string, paused: boolean): Promise<void> {
+/** Stesso blocco atomico del giro: una pausa o una segnalazione non si accavalla a un giro in corso. */
+async function withRecoveryLock<T>(waitMs: number, fn: () => Promise<T>): Promise<T> {
+  const deadline = Date.now() + Math.max(0, waitMs);
+  let token = await acquireRecoveryLock(new Date());
+  while (!token && Date.now() < deadline) {
+    await new Promise((resolve) => setTimeout(resolve, 400));
+    token = await acquireRecoveryLock(new Date());
+  }
+  if (!token) throw new Error('Recupero in corso, riprova tra un minuto');
+  try {
+    return await fn();
+  } finally {
+    await releaseRecoveryLock(token).catch(() => {});
+  }
+}
+
+export async function setRecoveryFlowPaused(
+  targetKey: string,
+  paused: boolean,
+  opts: { lockWaitMs?: number } = {},
+): Promise<void> {
+  await withRecoveryLock(opts.lockWaitMs ?? 10_000, async () => {
   const doc = await readAbandonedRecoveryState();
   const cur = doc.records[targetKey] || {
     targetKey,
@@ -1181,13 +1385,16 @@ export async function setRecoveryFlowPaused(targetKey: string, paused: boolean):
   cur.paused = paused;
   doc.records[targetKey] = cur;
   await writeAbandonedRecoveryState(doc);
+  });
 }
 
 export async function setCheckoutMarkedUnrecoverable(
   targetKey: string,
   markedUnrecoverable: boolean,
   reason?: string,
+  opts: { lockWaitMs?: number } = {},
 ): Promise<void> {
+  await withRecoveryLock(opts.lockWaitMs ?? 10_000, async () => {
   const doc = await readAbandonedRecoveryState();
   const cur = doc.records[targetKey] || {
     targetKey,
@@ -1200,6 +1407,7 @@ export async function setCheckoutMarkedUnrecoverable(
   cur.manualReason = markedUnrecoverable ? (reason || 'Segnato manualmente dallo staff CRM').slice(0, 180) : null;
   doc.records[targetKey] = cur;
   await writeAbandonedRecoveryState(doc);
+  });
 }
 
 /**
@@ -1212,13 +1420,27 @@ export async function runAbandonedRecoveryCycle(options?: {
   now?: Date;
   siteOrigin?: string;
   forceOutsideHours?: boolean;
-}): Promise<{ ok: boolean; locked?: boolean; summary: AbandonedRecoveryRunSummary }> {
+  /** Trasporti sostituibili (test): in produzione valgono quelli veri. */
+  deps?: {
+    sendEmail?: typeof sendAttendeeEmail;
+    enqueueWhatsapp?: typeof enqueueWhatsappOutboxItem;
+  };
+}): Promise<{
+  ok: boolean;
+  locked?: boolean;
+  /** Giro non eseguito: la lettura di almeno un ordine è andata in errore, quindi non si invia nulla. */
+  aborted?: 'order_read_failed';
+  failedReads?: number;
+  summary: AbandonedRecoveryRunSummary;
+}> {
   const now = options?.now || new Date();
   const nowIso = now.toISOString();
   const dryRun = Boolean(options?.dryRun);
   const trigger = options?.trigger || 'cron';
   const maxSendPerRun = Math.max(1, Math.min(25, options?.maxSendPerRun ?? 8));
   const siteOrigin = (options?.siteOrigin || process.env.APP_URL || 'https://nightlifemilan.com').replace(/\/+$/, '');
+  const sendEmail = options?.deps?.sendEmail || sendAttendeeEmail;
+  const enqueueWhatsapp = options?.deps?.enqueueWhatsapp || enqueueWhatsappOutboxItem;
 
   let lockToken: string | null = null;
   if (!dryRun) {
@@ -1245,12 +1467,44 @@ export async function runAbandonedRecoveryCycle(options?: {
   }
 
   try {
-    const [orders, carts, crmDb, stateDoc] = await Promise.all([
-      listAllOrders(1000),
+    const [orderRead, carts, crmDb, stateDoc, contactBlocks, noMergeTokens] = await Promise.all([
+      listAllOrdersWithStats(1000),
       listAllCartDrafts(500),
       readCrmDatabase().catch(() => null),
       readAbandonedRecoveryState(),
+      loadContactBlocks({ fresh: true }),
+      loadNoMergeTokens(),
     ]);
+    const orders = orderRead.orders;
+    if (orderRead.failedReads > 0) {
+      // Un ordine non letto potrebbe essere proprio quello pagato: meglio nessun sollecito che uno sbagliato.
+      const warning = `Giro di recupero del ${nowIso.slice(0, 16).replace('T', ' ')} UTC non eseguito: ${orderRead.failedReads} ${orderRead.failedReads === 1 ? 'ordine non leggibile' : 'ordini non leggibili'}. Nessun messaggio inviato.`;
+      console.error('[abandoned-recovery] giro annullato', { failedReads: orderRead.failedReads, trigger });
+      if (!dryRun) {
+        const latest = await readAbandonedRecoveryState();
+        latest.lastRunWarning = warning;
+        await writeAbandonedRecoveryState(latest);
+      }
+      return {
+        ok: false,
+        aborted: 'order_read_failed',
+        failedReads: orderRead.failedReads,
+        summary: {
+          at: nowIso,
+          trigger,
+          dryRun,
+          evaluatedRecoverable: 0,
+          dueCount: 0,
+          emailsSent: 0,
+          emailsDryRun: 0,
+          whatsappQueued: 0,
+          newlyRecovered: 0,
+          skippedCooldownOrWindow: 0,
+          errors: orderRead.failedReads,
+        },
+      };
+    }
+    stateDoc.lastRunWarning = null;
     // Esiti del bot arrivati dopo l'ultimo giro: entrano prima di decidere cosa rimandare.
     const appliedOutcomeMarkers = dryRun ? [] : await applyPendingWaOutcomes(stateDoc);
     const touched = new Map<string, Set<RecoveryStepId>>();
@@ -1260,12 +1514,29 @@ export async function runAbandonedRecoveryCycle(options?: {
       touched.set(key, set);
     };
 
+    const phoneToProfileId = new Map<string, string>();
+    let profilesIndex: CrmCustomerIndexEntry[] = [];
+    try {
+      profilesIndex = await listCustomerIndex();
+      for (const p of profilesIndex) {
+        for (const ph of p.phones) {
+          const digits = normalizeWhatsappDigits(ph);
+          if (digits) phoneToProfileId.set(digits, p.id);
+        }
+      }
+    } catch {
+      // Index unavailable: the language falls back to identity profile, then phone prefix.
+    }
+
     const cls = classifyEcommerceRecovery({
       orders,
       carts,
       crmDatabase: crmDb,
       recoveryState: stateDoc,
       now,
+      contactBlocks,
+      profiles: profilesIndex,
+      noMergeTokens,
     });
 
     let newlyRecovered = 0;
@@ -1293,8 +1564,6 @@ export async function runAbandonedRecoveryCycle(options?: {
     const emailWindowOpen = Boolean(options?.forceOutsideHours) || isWithinEmailSendWindow(now);
     const waWindowOpen = Boolean(options?.forceOutsideHours) || isWithinWhatsappSendWindow(now);
 
-    const phoneToProfileId = new Map<string, string>();
-    let profilesIndex: CrmCustomerIndexEntry[] = [];
     const orderIdentities = orders.map((o) => ({
       id: o.id,
       email: o.customer.email,
@@ -1308,22 +1577,18 @@ export async function runAbandonedRecoveryCycle(options?: {
           { email: entry.validEmail, phone: entry.validPhoneDigits },
           orderIdentities,
           profilesIndex,
+          noMergeTokens,
         );
       } catch {
         return entry.customerIdentityKey;
       }
     };
-    try {
-      profilesIndex = await listCustomerIndex();
-      for (const p of profilesIndex) {
-        for (const ph of p.phones) {
-          const digits = normalizeWhatsappDigits(ph);
-          if (digits) phoneToProfileId.set(digits, p.id);
-        }
-      }
-    } catch {
-      // Index unavailable: the language falls back to identity profile, then phone prefix.
-    }
+    // Stato salvato dopo ogni cliente: se il giro si interrompe, i passi già eseguiti restano scritti
+    // e non ripartono al giro dopo.
+    const saveProgress = async () => {
+      const latest = await readAbandonedRecoveryState();
+      await writeAbandonedRecoveryState(mergeRecoveryStateForSave(latest, stateDoc, touched));
+    };
 
     let dueCount = 0;
     let emailsSent = 0;
@@ -1336,6 +1601,7 @@ export async function runAbandonedRecoveryCycle(options?: {
     for (const entry of cls.allFlowCandidates) {
       if (!entry.isDueNow || !entry.nextStepSpec) continue;
       dueCount += 1;
+      try {
 
       if (sentTargetsThisRun >= maxSendPerRun) {
         skippedCooldownOrWindow += 1;
@@ -1456,8 +1722,14 @@ export async function runAbandonedRecoveryCycle(options?: {
         if (dryRun) {
           emailOutcome = 'dry_run';
           emailsDryRun += 1;
+        } else if (!recoveryUnsubscribeSecretConfigured() && emailTransportProvider() !== 'dry_run') {
+          // Senza segreto non si firmano link di disiscrizione nuovi: l'email di questo passo si salta.
+          console.error('[abandoned-recovery] email saltata: manca il segreto dei link di disiscrizione', entry.targetKey);
+          emailOutcome = retries >= RECOVERY_MAX_CHANNEL_RETRIES ? 'failed_final' : 'failed';
+          emailError = 'Manca il segreto per firmare il link di disiscrizione';
+          errors += 1;
         } else {
-          const emailRes = await sendAttendeeEmail({
+          const emailRes = await sendEmail({
             to: entry.validEmail,
             subject: rendered.emailSubject,
             html: rendered.emailHtml,
@@ -1483,7 +1755,7 @@ export async function runAbandonedRecoveryCycle(options?: {
         if (dryRun) {
           whatsappOutcome = 'dry_run';
         } else {
-          const waRes = await enqueueWhatsappOutboxItem({
+          const waRes = await enqueueWhatsapp({
             kind: 'abandoned_recovery',
             toDigits: entry.validPhoneDigits,
             device: 'secondo',
@@ -1524,6 +1796,12 @@ export async function runAbandonedRecoveryCycle(options?: {
               emailOutcome: 'skipped_catchup',
               whatsappOutcome: 'skipped_catchup',
             };
+          }
+          // Un passo precedente che ha esaurito i tentativi si chiude; con tentativi residui resta com'è.
+          const earlierExec = earlier.index < stepSpec.index ? rec.steps[earlier.id] : undefined;
+          if (earlierExec && (earlierExec.retries || 0) >= RECOVERY_MAX_CHANNEL_RETRIES) {
+            if (earlierExec.emailOutcome === 'failed') earlierExec.emailOutcome = 'failed_final';
+            if (earlierExec.whatsappOutcome === 'failed') earlierExec.whatsappOutcome = 'failed_final';
           }
         }
 
@@ -1591,10 +1869,19 @@ export async function runAbandonedRecoveryCycle(options?: {
               error: whatsappError,
             });
           }
-        }).catch(() => {});
+        }).catch((error) => {
+          console.error('[abandoned-recovery] storico cliente non aggiornato', entry.targetKey, error instanceof Error ? error.message : error);
+        });
+        await saveProgress();
       }
 
       sentTargetsThisRun += 1;
+      } catch (error) {
+        // Errore imprevisto su un cliente: il giro si ferma qui, quanto fatto finora è già salvato.
+        errors += 1;
+        console.error('[abandoned-recovery] giro interrotto', entry.targetKey, error instanceof Error ? error.message : error);
+        break;
+      }
     }
 
     const summary: AbandonedRecoveryRunSummary = {
@@ -1616,10 +1903,20 @@ export async function runAbandonedRecoveryCycle(options?: {
       stateDoc.lastRunSummary = summary;
       // Rilettura subito prima di salvare: esiti del bot, pause e segnalazioni arrivati durante il giro
       // restano (prima lo stato letto all'inizio sovrascriveva tutto).
+      // Ordine: prima la fusione, poi gli esiti del bot sul documento già fuso, poi la scrittura e solo
+      // alla fine la cancellazione dei marker. Così un «failed» arrivato durante il giro non viene coperto.
       const latest = await readAbandonedRecoveryState();
-      for (const path of await applyPendingWaOutcomes(latest)) appliedOutcomeMarkers.push(path);
-      await writeAbandonedRecoveryState(mergeRecoveryStateForSave(latest, stateDoc, touched));
-      await Promise.all([...new Set(appliedOutcomeMarkers)].map((path) => deleteCrmBlob(path).catch(() => {})));
+      const merged = mergeRecoveryStateForSave(latest, stateDoc, touched);
+      const appliedAtStart = new Set(appliedOutcomeMarkers);
+      const appliedAtEnd = await applyPendingWaOutcomes(
+        merged,
+        // Già dentro lo stato di questo giro (applicato all'inizio su un passo poi riscritto dal giro).
+        (path, m) => appliedAtStart.has(path) && Boolean(touched.get(m.targetKey)?.has(m.stepId)),
+      );
+      await writeAbandonedRecoveryState(merged);
+      await Promise.all(
+        [...new Set([...appliedAtStart, ...appliedAtEnd])].map((path) => deleteCrmBlob(path).catch(() => {})),
+      );
     }
 
     return { ok: true, summary };

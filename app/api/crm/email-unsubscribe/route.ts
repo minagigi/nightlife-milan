@@ -1,6 +1,7 @@
 import { timingSafeEqual } from 'node:crypto';
 import { unsubscribeSignature } from '@/lib/attendeeEmail';
 import { getAttendeeEmailCopy } from '@/lib/attendeeEmailCopy';
+import { addContactBlock } from '@/lib/crmConsent';
 import {
   recordRecoveryEmailOptOut,
   verifyFallbackUnsubscribeSig,
@@ -91,6 +92,10 @@ async function applyUnsubscribe(request: Request): Promise<UnsubscribeResult> {
       db.updatedAt = now;
 
       await writeCrmDatabase(db);
+      // Anche nel registro dei blocchi: recupero carrelli ed export lo leggono da lì.
+      if (existing?.email) {
+        await addContactBlock({ email: existing.email, level: 'noReminders', source: 'unsubscribe-link' });
+      }
     }
   } catch (error) {
     // L'utente finale non deve mai vedere un errore tecnico su questo link:

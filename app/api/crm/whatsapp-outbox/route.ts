@@ -2,12 +2,13 @@ import {
   createRecoveryOutboxSkipCheck,
   recordAbandonedRecoveryWhatsappOutcome,
 } from '@/lib/crmAbandonedRecovery';
-import { privateJson, requireCrmApiAccess } from '@/lib/crmApiAuth';
+import { privateJson, requireCrmApiAccess, verifyCrmMachineBearer } from '@/lib/crmApiAuth';
 import { recordWhatsappOutcome } from '@/lib/crmOperations';
 import {
   completeWhatsappOutboxItem,
   deferWhatsappOutboxItem,
   leaseWhatsappOutbox,
+  listWhatsappOutbox,
   normalizeOutboxOutcome,
   type WhatsappOutboxItem,
   type WhatsappOutboxOutcome,
@@ -18,11 +19,19 @@ export const dynamic = 'force-dynamic';
 
 /** Riporta l'esito sulla scheda cliente e sul flusso di recupero (mai più "in coda" per sempre). */
 async function recordOutcome(item: WhatsappOutboxItem, outcome: WhatsappOutboxOutcome, error: string | null) {
-  await recordWhatsappOutcome(item.customerId, item.communicationId, outcome, error).catch(() => {});
+  await recordWhatsappOutcome(item.customerId, item.communicationId, outcome, error).catch((err) => {
+    console.error('[whatsapp-outbox] esito non scritto sulla scheda cliente', item.id, err instanceof Error ? err.message : err);
+  });
   if (item.kind === 'abandoned_recovery' && item.recoveryTargetKey && item.recoveryStepId) {
-    await recordAbandonedRecoveryWhatsappOutcome(item.recoveryTargetKey, item.recoveryStepId, outcome, error).catch(
-      () => {},
-    );
+    await recordAbandonedRecoveryWhatsappOutcome(
+      item.recoveryTargetKey,
+      item.recoveryStepId,
+      outcome,
+      error,
+      item.id,
+    ).catch((err) => {
+      console.error('[whatsapp-outbox] esito non scritto sul recupero', item.id, err instanceof Error ? err.message : err);
+    });
   }
 }
 
@@ -32,6 +41,10 @@ export async function GET(request: Request) {
   if (denied) return denied;
   const sp = new URL(request.url).searchParams;
   const limit = Math.max(1, Math.min(20, Number(sp.get('limit')) || 10));
+  // Solo il bot (Bearer) prende in carico: dal browser con la sessione si guarda la coda senza toccarla.
+  if (!verifyCrmMachineBearer(request)) {
+    return privateJson({ ok: true, readOnly: true, items: await listWhatsappOutbox(limit) }, 200);
+  }
   const includeAbandoned = sp.get('includeAbandoned') !== '0';
   const items = await leaseWhatsappOutbox(limit, new Date(), {
     includeAbandoned,

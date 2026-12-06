@@ -9,7 +9,8 @@ import { profileExtra } from '@/lib/crmProfileExtra';
 import { readCrmDatabase } from '@/lib/crmStore';
 import { normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
-import { saveCustomerProfileExtraAction } from '../profile-extra-actions';
+import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
+import { saveCustomerPreferencesAction, saveCustomerProfileExtraAction } from '../profile-extra-actions';
 
 function dateTime(iso: string | null | undefined): string {
   if (!iso) return '-';
@@ -83,11 +84,14 @@ export default async function CustomerExtraSections({
   profile,
   locale,
   back,
+  lingua = '',
 }: {
   customer: Customer360;
   profile: CrmCustomerProfile | null;
   locale: string;
   back: string | null;
+  /** Lingua dei messaggi scelta a mano nella scheda: si conserva dopo il salvataggio. */
+  lingua?: string;
 }) {
   let db: CrmDatabase | null = null;
   try {
@@ -182,6 +186,7 @@ export default async function CustomerExtraSections({
             <input type="hidden" name="customerId" value={customer.id} />
             <input type="hidden" name="locale" value={locale} />
             {back && <input type="hidden" name="back" value={back} />}
+            {lingua && <input type="hidden" name="lingua" value={lingua} />}
             <label className="c360-span">
               Portato da (referente o promoter)
               <input
@@ -213,13 +218,70 @@ export default async function CustomerExtraSections({
               Il livello compare anche nei tag (VIP / VVIP) ed è filtrabile nella lista contatti.
             </p>
             <div className="c360-span">
-              <button type="submit" className="c360-btn">
-                Salva profilo
-              </button>
+              <CrmSubmitButton className="c360-btn">Salva profilo</CrmSubmitButton>
             </div>
           </form>
         </section>
       </div>
+
+      <section id="c360-preferenze" className="c360-card" aria-labelledby="c360-preferenze-titolo">
+        <h2 id="c360-preferenze-titolo" className="c360-display">
+          Ospiti e preferenze
+        </h2>
+        <form action={saveCustomerPreferencesAction} className="c360-form-grid">
+          <input type="hidden" name="customerId" value={customer.id} />
+          <input type="hidden" name="locale" value={locale} />
+          {back && <input type="hidden" name="back" value={back} />}
+          {lingua && <input type="hidden" name="lingua" value={lingua} />}
+          <label className="c360-span">
+            Ospiti abituali (nomi o quante persone porta di solito)
+            <textarea
+              name="guests"
+              maxLength={600}
+              defaultValue={extra.guests || ''}
+              placeholder="Es. viene con la moglie Anna e due amici, di solito in 4"
+              style={{ minHeight: 70 }}
+            />
+          </label>
+          <label>
+            Locale preferito
+            <input type="text" name="prefVenue" maxLength={160} defaultValue={extra.preferences?.venue || ''} />
+          </label>
+          <label>
+            Tavolo preferito
+            <input
+              type="text"
+              name="prefTable"
+              maxLength={160}
+              defaultValue={extra.preferences?.table || ''}
+              placeholder="Es. vicino alla consolle, mai accanto all'ingresso"
+            />
+          </label>
+          <label className="c360-span">
+            Bottiglie e bevande
+            <input
+              type="text"
+              name="prefBottles"
+              maxLength={200}
+              defaultValue={extra.preferences?.bottles || ''}
+              placeholder="Es. Belvedere e champagne, niente gin"
+            />
+          </label>
+          <label className="c360-span">
+            Altre preferenze
+            <textarea
+              name="prefNotes"
+              maxLength={1000}
+              defaultValue={extra.preferences?.notes || ''}
+              placeholder="Allergie, ricorrenze, cose da evitare"
+              style={{ minHeight: 70 }}
+            />
+          </label>
+          <div className="c360-span">
+            <CrmSubmitButton className="c360-btn">Salva ospiti e preferenze</CrmSubmitButton>
+          </div>
+        </form>
+      </section>
 
       <div className="c360-grid-2">
         <section className="c360-card" aria-labelledby="c360-origine">

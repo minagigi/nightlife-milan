@@ -4,11 +4,14 @@ import { notFound } from 'next/navigation';
 import type { ReactNode } from 'react';
 import '../../crm.css';
 import CrmBackLink from '@/components/crm/CrmBackLink';
+import CrmDocumentUploadFields from '@/components/crm/CrmDocumentUploadFields';
+import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
 import {
   LEAD_STAGES,
   buildCustomerTimeline,
+  loadNoMergeTokens,
   readMergedCustomerProfile,
   type CrmCustomerProfile,
   type Customer360,
@@ -48,8 +51,10 @@ import {
   savePinnedNotesAction,
   savePipelineAction,
   sendCommunicationAction,
+  setOrderArrivalAction,
   setOrderWorkModeAction,
 } from '../actions';
+import { ContactBlockSection, SharedContactsSection, loadContactBlockView } from './CustomerContactSections';
 import CustomerExtraSections from './CustomerExtraSections';
 
 export const dynamic = 'force-dynamic';
@@ -149,16 +154,52 @@ function howAndWhen(order: SinglePassOrder): string[] {
   return out;
 }
 
+/** Esito del caricamento documenti: `ok:N` = caricati, `err:N[:M]` = N non riusciti (M caricati lo stesso). */
+function uploadNotice(raw: string | string[] | undefined): string {
+  if (typeof raw !== 'string') return '';
+  const [kind, first = '', second = ''] = raw.split(':');
+  const n = Number.parseInt(first, 10) || 0;
+  if (kind === 'ok') {
+    if (n === 0) return 'Nessun documento caricato: scegli almeno un file.';
+    return n === 1 ? 'Documento caricato.' : `Documenti caricati: ${n}.`;
+  }
+  const done = Number.parseInt(second, 10) || 0;
+  return `Caricamento non riuscito per ${n === 1 ? 'un file' : `${n} file`}${done ? ` (${done === 1 ? 'un altro è stato caricato' : `altri ${done} sono stati caricati`})` : ''}: sono ammessi PDF, PNG, JPG o WebP, fino a 4 MB in tutto e 10 file per volta.`;
+}
+
 function Badge({ tone, children }: { tone: string; children: ReactNode }) {
   return <span className={`c360-badge c360-badge--${tone}`}>{children}</span>;
 }
 
-function Hidden({ customerId, locale }: { customerId: string; locale: string }) {
+/** Campi nascosti comuni: cliente, lingua del sito e ciò che va conservato dopo il salvataggio (`back`, lingua dei messaggi). */
+function Hidden({
+  customerId,
+  locale,
+  back,
+  lingua,
+}: {
+  customerId: string;
+  locale: string;
+  back: string | null;
+  lingua: string;
+}) {
   return (
     <>
       <input type="hidden" name="customerId" value={customerId} />
       <input type="hidden" name="locale" value={locale} />
+      {back && <input type="hidden" name="back" value={back} />}
+      {lingua && <input type="hidden" name="lingua" value={lingua} />}
     </>
+  );
+}
+
+/** Casella di conferma per scrivere a un contatto segnato «mai contattare». */
+function ConfirmBlockedCheckbox({ required }: { required?: boolean }) {
+  return (
+    <label style={{ display: 'flex', gap: 10, alignItems: 'center', minHeight: 44, fontWeight: 600, color: '#b52d16' }}>
+      <input type="checkbox" name="confirmBlocked" required={required} style={{ width: 20, height: 20, flex: '0 0 auto' }} />
+      Invio comunque, è un messaggio di servizio
+    </label>
   );
 }
 
@@ -167,11 +208,18 @@ function OrderCard({
   customer,
   locale,
   lang,
+  back,
+  lingua,
+  doNotContact,
 }: {
   order: SinglePassOrder;
   customer: Customer360;
   locale: string;
   lang: CrmTemplateLang;
+  back: string | null;
+  lingua: string;
+  /** Un recapito della persona è segnato «mai contattare»: gli invii chiedono la conferma esplicita. */
+  doNotContact: boolean;
 }) {
   const badge = statusBadge(order);
   const fStatus = effectiveFulfillmentStatus(order);
@@ -188,6 +236,7 @@ function OrderCard({
     customer.emails.find((e) => !isBlockedEmailRecipient(e)) ||
     order.fulfillment?.rejectionEmailTo ||
     '';
+  const arrival = order.operational?.arrival || null;
 
   return (
     <article id={`ordine-${order.id}`} className="c360-card" style={{ display: 'grid', gap: 18 }}>
@@ -259,7 +308,7 @@ function OrderCard({
         </section>
       </div>
 
-      <CrmBankTransferBox order={order} customerId={customer.id} locale={locale} />
+      <CrmBankTransferBox order={order} customerId={customer.id} locale={locale} back={back} lingua={lingua} />
 
       {order.status === 'paid' || order.paidAt ? (
         <section className="c360-card" style={{ background: '#f7f5f0', display: 'grid', gap: 14 }}>
@@ -275,7 +324,7 @@ function OrderCard({
               </p>
             </div>
             <form action={setOrderWorkModeAction} className="c360-row">
-              <Hidden customerId={customer.id} locale={locale} />
+              <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
               <input type="hidden" name="orderId" value={order.id} />
               <input type="hidden" name="originView" value="customer" />
               <input
@@ -315,7 +364,7 @@ function OrderCard({
                 </p>
               ) : (
                 <form action={rejectReservationAndRefundAction} className="c360-form-grid">
-                  <Hidden customerId={customer.id} locale={locale} />
+                  <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
                   <input type="hidden" name="orderId" value={order.id} />
                   <input type="hidden" name="originView" value="customer" />
                   <p className="c360-span" style={{ margin: 0, color: '#b52d16', fontWeight: 600 }}>
@@ -333,9 +382,9 @@ function OrderCard({
                     />
                   </label>
                   <div style={{ display: 'flex', alignItems: 'end' }}>
-                    <button type="submit" className="c360-btn c360-btn--accent">
+                    <CrmSubmitButton className="c360-btn c360-btn--accent">
                       Reinvia email rifiuto al cliente
-                    </button>
+                    </CrmSubmitButton>
                   </div>
                 </form>
               )}
@@ -349,7 +398,7 @@ function OrderCard({
                 className="c360-card"
                 style={{ display: 'grid', gap: 10, borderColor: '#22c55e' }}
               >
-                <Hidden customerId={customer.id} locale={locale} />
+                <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
                 <input type="hidden" name="orderId" value={order.id} />
                 <input type="hidden" name="originView" value="customer" />
                 <h3 style={{ margin: 0, color: '#14532d' }}>Esito positivo · Prenotazione effettuata</h3>
@@ -366,13 +415,9 @@ function OrderCard({
                   />
                 </label>
                 <div>
-                  <button
-                    type="submit"
-                    className="c360-btn"
-                    style={{ background: '#14532d', borderColor: '#14532d' }}
-                  >
+                  <CrmSubmitButton className="c360-btn" style={{ background: '#14532d', borderColor: '#14532d' }}>
                     ✓ Conferma avvenuto lavoro fatto
-                  </button>
+                  </CrmSubmitButton>
                 </div>
               </form>
 
@@ -384,7 +429,7 @@ function OrderCard({
                   action={rejectReservationAndRefundAction}
                   style={{ marginTop: 10, display: 'grid', gap: 10 }}
                 >
-                  <Hidden customerId={customer.id} locale={locale} />
+                  <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
                   <input type="hidden" name="orderId" value={order.id} />
                   <input type="hidden" name="originView" value="customer" />
                   <p style={{ margin: 0 }}>
@@ -413,9 +458,9 @@ function OrderCard({
                     Procedi anche se il pagamento risultava già rimborsato manualmente
                   </label>
                   <div>
-                    <button type="submit" className="c360-btn c360-btn--accent">
+                    <CrmSubmitButton className="c360-btn c360-btn--accent">
                       Conferma rifiuto: rimborsa e invia email al cliente
-                    </button>
+                    </CrmSubmitButton>
                   </div>
                 </form>
               </details>
@@ -428,7 +473,7 @@ function OrderCard({
         <details open={!isResOnly && (fStatus === 'da_acquistare' || fStatus === 'acquistato_da_inviare')}>
           <summary>Gestione acquisto biglietto e margine</summary>
           <form action={saveFulfillmentAction} className="c360-form-grid" style={{ marginTop: 10 }}>
-            <Hidden customerId={customer.id} locale={locale} />
+            <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
             <input type="hidden" name="orderId" value={order.id} />
             <label>
               Stato
@@ -478,10 +523,42 @@ function OrderCard({
         </details>
       ) : null}
 
+      {(order.status === 'paid' || order.paidAt) && order.status !== 'cancelled' ? (
+        <section>
+          <h3>Arrivo all&apos;evento</h3>
+          <form action={setOrderArrivalAction} className="c360-row">
+            <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+            <input type="hidden" name="orderId" value={order.id} />
+            {arrival ? (
+              <Badge tone={arrival.status === 'arrived' ? 'ok' : 'urgent'}>
+                {arrival.status === 'arrived' ? 'Arrivato' : 'Non presentato'} · segnato il {dateTime(arrival.at)}
+              </Badge>
+            ) : (
+              <span className="c360-muted">Non ancora segnato.</span>
+            )}
+            {arrival?.status !== 'arrived' && (
+              <CrmSubmitButton name="arrival" value="arrived" className="c360-btn">
+                Arrivato
+              </CrmSubmitButton>
+            )}
+            {arrival?.status !== 'no_show' && (
+              <CrmSubmitButton name="arrival" value="no_show" className="c360-btn c360-btn--ghost">
+                Non presentato
+              </CrmSubmitButton>
+            )}
+            {arrival && (
+              <CrmSubmitButton name="arrival" value="" className="c360-btn c360-btn--ghost">
+                Togli il segno
+              </CrmSubmitButton>
+            )}
+          </form>
+        </section>
+      ) : null}
+
       <details>
         <summary>Dettagli operativi modificabili</summary>
         <form action={saveOperationalAction} className="c360-form-grid" style={{ marginTop: 10 }}>
-          <Hidden customerId={customer.id} locale={locale} />
+          <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
           <input type="hidden" name="orderId" value={order.id} />
           <label>
             Data evento
@@ -531,23 +608,28 @@ function OrderCard({
                 <span className="c360-muted">
                   {(d.sizeBytes / 1024).toFixed(0)} KB · {dateTime(d.uploadedAt)}
                 </span>
-                <form action={deleteDocumentAction}>
-                  <Hidden customerId={customer.id} locale={locale} />
-                  <input type="hidden" name="docId" value={d.id} />
-                  <button type="submit" className="c360-btn c360-btn--ghost">Elimina</button>
-                </form>
+                <details>
+                  <summary aria-label={`Elimina il documento ${d.filename}`}>Elimina</summary>
+                  <form action={deleteDocumentAction} style={{ display: 'grid', gap: 6 }}>
+                    <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                    <input type="hidden" name="docId" value={d.id} />
+                    <input type="hidden" name="confirmDelete" value="1" />
+                    <p className="c360-muted" style={{ margin: 0 }}>
+                      Il file viene cancellato e i link già inviati al cliente smettono di funzionare.
+                    </p>
+                    <div>
+                      <CrmSubmitButton className="c360-btn c360-btn--accent">Conferma eliminazione</CrmSubmitButton>
+                    </div>
+                  </form>
+                </details>
               </li>
             ))}
           </ul>
         )}
         <form action="/api/crm/documents/upload" method="post" encType="multipart/form-data" className="c360-row">
-          <Hidden customerId={customer.id} locale={locale} />
+          <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
           <input type="hidden" name="orderId" value={order.id} />
-          <label style={{ flex: '1 1 260px' }}>
-            Carica PDF, PNG, JPG o WebP (fino a 4 MB per file)
-            <input type="file" name="files" multiple accept="application/pdf,image/png,image/jpeg,image/webp" />
-          </label>
-          <button type="submit" className="c360-btn">Carica documenti</button>
+          <CrmDocumentUploadFields />
         </form>
       </section>
 
@@ -557,54 +639,74 @@ function OrderCard({
           {TEMPLATE_KINDS.map((t) => {
             const rendered = renderTemplate(t.id, lang, values);
             const waText = rendered.body.replace('{documenti}', docLinks || '-');
-            const waHref = phone
-              ? `/api/crm/wa-open?${new URLSearchParams({ customerId: customer.id, to: phone, orderId: order.id, template: t.id, text: waText }).toString()}`
-              : '';
             return (
-              <form key={t.id} action={sendCommunicationAction} className="c360-card" style={{ display: 'grid', gap: 10, background: '#fbfaf7' }}>
-                <Hidden customerId={customer.id} locale={locale} />
-                <input type="hidden" name="orderId" value={order.id} />
-                <input type="hidden" name="template" value={t.id} />
-                <h3 style={{ margin: 0 }}>{t.label}</h3>
-                <label>
-                  Oggetto email
-                  <input type="text" name="subject" defaultValue={rendered.subject} />
-                </label>
-                <label>
-                  Testo (modificabile; {'{documenti}'} diventa il link ai file scelti)
-                  <textarea name="body" rows={9} defaultValue={rendered.body} />
-                </label>
-                {docs.length > 0 && (
-                  <fieldset style={{ border: '1px solid #d6d2c8', padding: 10 }}>
-                    <legend>Allega</legend>
-                    {docs.map((d) => (
-                      <label key={d.id} style={{ display: 'flex', gap: 8, alignItems: 'center', fontWeight: 400 }}>
-                        <input type="checkbox" name="docIds" value={d.id} defaultChecked={t.id === 'biglietti' || t.id === 'tavolo'} />
-                        {d.filename}
-                      </label>
-                    ))}
-                  </fieldset>
-                )}
-                {t.id === 'biglietti' && (
-                  <label style={{ display: 'flex', gap: 8, alignItems: 'center', fontWeight: 400 }}>
-                    <input type="checkbox" name="markSent" defaultChecked />
-                    Dopo l&apos;invio segna l&apos;ordine come inviato al cliente e il lead come confermato
+              <div key={t.id} className="c360-card" style={{ display: 'grid', gap: 10, background: '#fbfaf7' }}>
+                <form action={sendCommunicationAction} style={{ display: 'grid', gap: 10 }}>
+                  <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                  <input type="hidden" name="orderId" value={order.id} />
+                  <input type="hidden" name="template" value={t.id} />
+                  <h3 style={{ margin: 0 }}>{t.label}</h3>
+                  <label>
+                    Oggetto email
+                    <input type="text" name="subject" defaultValue={rendered.subject} />
                   </label>
-                )}
-                <div className="c360-row">
-                  <button type="submit" name="channel" value="email" className="c360-btn c360-btn--accent" disabled={customer.emails.length === 0}>
-                    Invia email
-                  </button>
-                  <button type="submit" name="channel" value="whatsapp" className="c360-btn c360-btn--wa" disabled={!phone}>
-                    Invia WhatsApp dal Concierge
-                  </button>
-                  {waHref && (
-                    <a className="c360-btn c360-btn--ghost" href={waHref} target="_blank" rel="noreferrer">
-                      Apri WhatsApp con il testo pronto
-                    </a>
+                  <label>
+                    Testo (modificabile; {'{documenti}'} diventa il link ai file scelti)
+                    <textarea name="body" rows={9} defaultValue={rendered.body} />
+                  </label>
+                  {docs.length > 0 && (
+                    <fieldset style={{ border: '1px solid #d6d2c8', padding: 10 }}>
+                      <legend>Allega</legend>
+                      {docs.map((d) => (
+                        <label key={d.id} style={{ display: 'flex', gap: 8, alignItems: 'center', minHeight: 44, fontWeight: 400 }}>
+                          <input type="checkbox" name="docIds" value={d.id} defaultChecked={t.id === 'biglietti' || t.id === 'tavolo'} />
+                          {d.filename}
+                        </label>
+                      ))}
+                    </fieldset>
                   )}
-                </div>
-              </form>
+                  {t.id === 'biglietti' && (
+                    <label style={{ display: 'flex', gap: 8, alignItems: 'center', minHeight: 44, fontWeight: 400 }}>
+                      <input type="checkbox" name="markSent" defaultChecked />
+                      Dopo l&apos;invio segna l&apos;ordine come inviato al cliente e il lead come confermato
+                    </label>
+                  )}
+                  {doNotContact && <ConfirmBlockedCheckbox />}
+                  <div className="c360-row">
+                    {customer.emails.length === 0 ? (
+                      <button type="button" className="c360-btn c360-btn--accent" disabled>
+                        Invia email
+                      </button>
+                    ) : (
+                      <CrmSubmitButton name="channel" value="email" className="c360-btn c360-btn--accent">
+                        Invia email
+                      </CrmSubmitButton>
+                    )}
+                    {!phone ? (
+                      <button type="button" className="c360-btn c360-btn--wa" disabled>
+                        Invia WhatsApp dal Concierge
+                      </button>
+                    ) : (
+                      <CrmSubmitButton name="channel" value="whatsapp" className="c360-btn c360-btn--wa">
+                        Invia WhatsApp dal Concierge
+                      </CrmSubmitButton>
+                    )}
+                  </div>
+                </form>
+                {phone && (
+                  <form action="/api/crm/wa-open" method="post" target="_blank" className="c360-row">
+                    <input type="hidden" name="customerId" value={customer.id} />
+                    <input type="hidden" name="to" value={phone} />
+                    <input type="hidden" name="orderId" value={order.id} />
+                    <input type="hidden" name="template" value={t.id} />
+                    <input type="hidden" name="text" value={waText} />
+                    {doNotContact && <ConfirmBlockedCheckbox required />}
+                    <button type="submit" className="c360-btn c360-btn--ghost">
+                      Apri WhatsApp con il testo pronto
+                    </button>
+                  </form>
+                )}
+              </div>
             );
           })}
         </div>
@@ -632,12 +734,21 @@ export default async function Customer360Page({
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
   const langParam = typeof query.lingua === 'string' ? query.lingua : '';
   const lang: CrmTemplateLang = isTemplateLang(langParam) ? langParam : templateLangForLocale(customer.orders[0]?.locale || profile?.language);
-  const notice = typeof query.esito === 'string' ? query.esito : typeof query.upload === 'string' ? (query.upload.startsWith('ok:') ? `Documenti caricati: ${query.upload.slice(3)}` : `Caricamento non riuscito: ${query.upload.slice(4)}`) : '';
+  // Lingua dei messaggi scelta a mano: va conservata nei moduli, altrimenti dopo un salvataggio si perde.
+  const lingua = isTemplateLang(langParam) ? langParam : '';
+  const notice = typeof query.esito === 'string' ? query.esito : uploadNotice(query.upload);
   const stage = LEAD_STAGES.find((s) => s.id === customer.leadStage);
   const timeline = buildCustomerTimeline(customer, profile);
   const primaryPhone = customer.phones[0] || '';
   const primaryEmail = customer.emails[0] || '';
   const back = safeCrmBackHref(query.back, crmPath);
+  const [blockView, noMergeTokens] = await Promise.all([
+    loadContactBlockView(customer),
+    loadNoMergeTokens().catch(() => new Set<string>()),
+  ]);
+  // Registro non leggibile: si mostra comunque la casella di conferma, il server decide.
+  const doNotContact = !blockView || blockView.level === 'doNotContact';
+  const keep = { customerId: customer.id, locale, back, lingua };
 
   return (
     <main className="crm-shell c360 c360-page">
@@ -653,6 +764,19 @@ export default async function Customer360Page({
         {notice && (
           <p className="c360-notice" role="status">
             {notice}
+          </p>
+        )}
+
+        {blockView?.level === 'doNotContact' && (
+          <p
+            role="alert"
+            style={{ margin: 0, background: '#b91c1c', color: '#ffffff', padding: '14px 16px', fontWeight: 700, fontSize: 17 }}
+          >
+            MAI CONTATTARE. Questa persona non deve ricevere messaggi: nessun invio automatico parte, e da qui si
+            scrive solo spuntando la conferma per un messaggio di servizio.{' '}
+            <a href="#contatti-consentiti" style={{ color: '#ffffff' }}>
+              Vedi il motivo
+            </a>
           </p>
         )}
 
@@ -676,14 +800,21 @@ export default async function Customer360Page({
           </div>
           <div className="c360-row">
             {primaryPhone && (
-              <a
-                className="c360-btn c360-btn--wa"
-                href={`/api/crm/wa-open?${new URLSearchParams({ customerId: customer.id, to: primaryPhone, template: 'libero', text: `Ciao ${customer.fullName.split(' ')[0]}, ` }).toString()}`}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Scrivi su WhatsApp
-              </a>
+              <form action="/api/crm/wa-open" method="post" target="_blank" className="c360-row">
+                <input type="hidden" name="customerId" value={customer.id} />
+                <input type="hidden" name="to" value={primaryPhone} />
+                <input type="hidden" name="template" value="libero" />
+                <input type="hidden" name="text" value={`Ciao ${customer.fullName.split(' ')[0]}, `} />
+                {doNotContact && (
+                  <label style={{ display: 'flex', gap: 10, alignItems: 'center', minHeight: 44, fontWeight: 600 }}>
+                    <input type="checkbox" name="confirmBlocked" required style={{ width: 20, height: 20, flex: '0 0 auto' }} />
+                    Invio comunque, è un messaggio di servizio
+                  </label>
+                )}
+                <button type="submit" className="c360-btn c360-btn--wa">
+                  Scrivi su WhatsApp
+                </button>
+              </form>
             )}
             {primaryEmail && (
               <a className="c360-btn c360-btn--ghost" href={`mailto:${primaryEmail}`}>
@@ -712,12 +843,17 @@ export default async function Customer360Page({
           </div>
         </dl>
 
-        <CustomerExtraSections customer={customer} profile={profile} locale={locale} back={back} />
+        <CustomerExtraSections customer={customer} profile={profile} locale={locale} back={back} lingua={lingua} />
+
+        <div className="c360-grid-2">
+          <ContactBlockSection customer={customer} view={blockView} keep={keep} />
+          <SharedContactsSection customer={customer} noMergeTokens={noMergeTokens} keep={keep} />
+        </div>
 
         <section className="c360-card c360-card--pinned">
           <h2 className="c360-display">Note personali fisse</h2>
           <form action={savePinnedNotesAction} style={{ display: 'grid', gap: 10 }}>
-            <Hidden customerId={customer.id} locale={locale} />
+            <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
             <textarea
               name="pinnedNotes"
               aria-label="Note personali fisse sul cliente"
@@ -734,7 +870,7 @@ export default async function Customer360Page({
           <section className="c360-card">
             <h2 className="c360-display">Lavorazione del lead</h2>
             <form action={savePipelineAction} className="c360-form-grid">
-              <Hidden customerId={customer.id} locale={locale} />
+              <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
               <label>
                 Punto di lavorazione
                 <select name="leadStage" defaultValue={customer.leadStage}>
@@ -776,7 +912,7 @@ export default async function Customer360Page({
           <section className="c360-card">
             <h2 className="c360-display">Anagrafica</h2>
             <form action={saveCustomerProfileAction} className="c360-form-grid">
-              <Hidden customerId={customer.id} locale={locale} />
+              <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
               <label className="c360-span">
                 Nome e cognome
                 <input type="text" name="fullName" defaultValue={profile?.fullName || customer.fullName} />
@@ -825,7 +961,16 @@ export default async function Customer360Page({
           </div>
           {customer.orders.length === 0 && <p className="c360-card c360-muted">Nessun acquisto o link di pagamento per ora.</p>}
           {customer.orders.map((o) => (
-            <OrderCard key={o.id} order={o} customer={customer} locale={locale} lang={lang} />
+            <OrderCard
+              key={o.id}
+              order={o}
+              customer={customer}
+              locale={locale}
+              lang={lang}
+              back={back}
+              lingua={lingua}
+              doNotContact={doNotContact}
+            />
           ))}
           {customer.carts.map((c) => (
             <article key={c.cartSessionId} className="c360-card">
@@ -841,22 +986,34 @@ export default async function Customer360Page({
           <section className="c360-card">
             <h2 className="c360-display">Diario note</h2>
             <form action={addCustomerNoteAction} style={{ display: 'grid', gap: 10 }}>
-              <Hidden customerId={customer.id} locale={locale} />
+              <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
               <textarea name="note" aria-label="Nuova nota" placeholder="Cosa è successo, cosa ha chiesto, cosa abbiamo promesso" />
               <div>
-                <button type="submit" className="c360-btn">Aggiungi nota</button>
+                <CrmSubmitButton className="c360-btn">Aggiungi nota</CrmSubmitButton>
               </div>
             </form>
+            {(profile?.notes || []).length === 0 && (
+              <p className="c360-muted" style={{ margin: '14px 0 0' }}>
+                Nessuna nota nel diario. Scrivi qui sopra la prima: resta con data e ora.
+              </p>
+            )}
             <ul style={{ listStyle: 'none', padding: 0, margin: '14px 0 0', display: 'grid', gap: 10 }}>
               {(profile?.notes || []).map((n) => (
                 <li key={n.id} style={{ borderBottom: '1px solid #e7e5e4', paddingBottom: 8 }}>
                   <p className="c360-muted" style={{ margin: 0 }}>{dateTime(n.at)}</p>
                   <p style={{ margin: '2px 0 6px', whiteSpace: 'pre-wrap' }}>{n.text}</p>
-                  <form action={deleteCustomerNoteAction}>
-                    <Hidden customerId={customer.id} locale={locale} />
-                    <input type="hidden" name="noteId" value={n.id} />
-                    <button type="submit" className="c360-btn c360-btn--ghost">Elimina nota</button>
-                  </form>
+                  <details>
+                    <summary>Elimina nota</summary>
+                    <form action={deleteCustomerNoteAction} style={{ display: 'grid', gap: 6 }}>
+                      <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                      <input type="hidden" name="noteId" value={n.id} />
+                      <input type="hidden" name="confirmDelete" value="1" />
+                      <p className="c360-muted" style={{ margin: 0 }}>La nota viene cancellata e non si può recuperare.</p>
+                      <div>
+                        <CrmSubmitButton className="c360-btn c360-btn--accent">Conferma eliminazione</CrmSubmitButton>
+                      </div>
+                    </form>
+                  </details>
                 </li>
               ))}
             </ul>
@@ -902,6 +1059,11 @@ export default async function Customer360Page({
 
         <section className="c360-card">
           <h2 className="c360-display">Cronologia completa</h2>
+          {timeline.length === 0 && (
+            <p className="c360-muted">
+              Ancora nessun evento: qui compaiono acquisti, messaggi, note e modifiche man mano che avvengono.
+            </p>
+          )}
           <ol className="c360-timeline">
             {timeline.map((e, idx) => (
               <li key={`${e.at}-${idx}`}>

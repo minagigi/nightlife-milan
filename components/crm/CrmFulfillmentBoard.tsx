@@ -2,6 +2,7 @@ import {
   LEAD_STAGES,
   type Customer360,
 } from '@/lib/crmCustomer360';
+import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import {
   effectiveFulfillmentStatus,
   fulfillmentBadgeForOrder,
@@ -19,6 +20,7 @@ import {
   createCustomerAction,
   quickFulfillmentAction,
   rejectReservationAndRefundAction,
+  savePipelineAction,
   syncAllStripeSalesAction,
 } from '@/app/[locale]/crm/customer/actions';
 
@@ -39,12 +41,28 @@ function dayLabel(date: string | null): { text: string; tone: 'urgent' | 'warn' 
   const formatted = new Intl.DateTimeFormat('it-IT', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }).format(
     new Date(`${date}T12:00:00Z`),
   );
-  return { text: days < 0 ? `Passato · ${formatted}` : `${formatted} · tra ${days} giorni`, tone: days <= 3 ? 'warn' : 'muted' };
+  // Evento già passato: tono spento, non giallo.
+  if (days < 0) return { text: `Passato · ${formatted}`, tone: 'muted' };
+  return { text: `${formatted} · tra ${days} giorni`, tone: days <= 3 ? 'warn' : 'muted' };
 }
 
+/** Prima i prossimi eventi (dal più vicino); quelli già passati in fondo, dal più recente. */
 function sortKey(order: SinglePassOrder): number {
   const days = daysUntilEvent(orderEventDate(order));
-  return days === null ? 1.5 : days;
+  if (days === null) return 1.5;
+  return days < 0 ? 100_000 - days : days;
+}
+
+/** Colonne del percorso lead: oltre questo numero di schede compare «+N altri». */
+const PIPELINE_CARD_LIMIT = 60;
+
+/** Data di ricontatto in formato italiano (es. «sab 12 dic 2026»); se non è una data resta com'è. */
+function followUpLabel(value: string): string {
+  const iso = value.slice(0, 10);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return value;
+  const parsed = new Date(`${iso}T12:00:00Z`);
+  if (Number.isNaN(parsed.getTime())) return value;
+  return new Intl.DateTimeFormat('it-IT', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(parsed);
 }
 
 function channelLabel(order: SinglePassOrder): string {
@@ -61,6 +79,7 @@ export default function CrmFulfillmentBoard({
   crmPath,
   coda,
   notice,
+  fase = '',
 }: {
   orders: SinglePassOrder[];
   customers: Customer360[];
@@ -68,7 +87,10 @@ export default function CrmFulfillmentBoard({
   crmPath: string;
   coda: CrmCoda;
   notice: string;
+  /** Percorso lead ristretto a una sola fase (?fase=): mostra tutte le sue schede, senza taglio. */
+  fase?: string;
 }) {
+  const activeStage = LEAD_STAGES.find((st) => st.id === fase) || null;
   const customerByOrder = new Map<string, Customer360>();
   for (const c of customers) for (const o of c.orders) customerByOrder.set(o.id, c);
 
@@ -159,9 +181,9 @@ export default function CrmFulfillmentBoard({
                   aria-label={`Email cliente per ${po.id}`}
                   style={{ maxWidth: 260 }}
                 />
-                <button type="submit" className="c360-btn c360-btn--accent">
+                <CrmSubmitButton className="c360-btn c360-btn--accent">
                   Reinvia email rifiuto al cliente
-                </button>
+                </CrmSubmitButton>
               </form>
             );
           })}
@@ -195,9 +217,9 @@ export default function CrmFulfillmentBoard({
         <div className="c360-row">
           <form action={syncAllStripeSalesAction}>
             <input type="hidden" name="locale" value={locale} />
-            <button type="submit" className="c360-btn c360-btn--accent">
+            <CrmSubmitButton className="c360-btn c360-btn--accent">
               Sincronizza ora tutte le vendite e i link Stripe
-            </button>
+            </CrmSubmitButton>
           </form>
         </div>
       </div>
@@ -233,40 +255,84 @@ export default function CrmFulfillmentBoard({
             <textarea name="request" placeholder="Locale, data, persone, budget" />
           </label>
           <div className="c360-span">
-            <button type="submit" className="c360-btn">Crea scheda cliente</button>
+            <CrmSubmitButton className="c360-btn">Crea scheda cliente</CrmSubmitButton>
           </div>
         </form>
       </details>
 
-      {coda === 'pipeline' && (
+      {coda === 'pipeline' && !activeStage && (
         <p className="c360-scroll-hint" aria-hidden="true">
           Scorri di lato per vedere tutte le fasi →
         </p>
       )}
+      {coda === 'pipeline' && activeStage && (
+        <div className="c360-row">
+          <a className="c360-btn c360-btn--ghost" href={`${crmPath}?coda=pipeline`}>
+            ← Tutte le fasi
+          </a>
+          <span className="c360-muted">Solo la fase «{activeStage.label}», con tutte le schede.</span>
+        </div>
+      )}
       {coda === 'pipeline' && (
         <div className="c360-pipeline" aria-label="Percorso dei lead" tabIndex={0}>
-          {LEAD_STAGES.map((stage) => {
+          {(activeStage ? [activeStage] : LEAD_STAGES).map((stage) => {
             const inStage = customers
               .filter((c) => c.leadStage === stage.id)
               .sort((a, b) => (b.lastContactAt || '').localeCompare(a.lastContactAt || ''));
+            const shown = activeStage ? inStage : inStage.slice(0, PIPELINE_CARD_LIMIT);
             return (
               <div key={stage.id} className="c360-pipeline-col">
                 <h3 style={{ margin: 0 }}>
                   {stage.label} ({inStage.length})
                 </h3>
-                {inStage.slice(0, 60).map((c) => (
-                  <a key={c.id} className="c360-pipeline-card" href={`${crmPath}/customer/${c.id}`}>
-                    <span style={{ fontWeight: 600 }}>{c.fullName}</span>
-                    <span className="c360-muted" style={{ display: 'block' }}>
-                      {c.paidOrders.length ? `${c.paidOrders.length} acquisti · ${eur(c.totalSpentCents)}` : 'Nessun acquisto'}
-                    </span>
-                    {c.profile?.followUpAt && (
-                      <span className="c360-badge c360-badge--warn" style={{ marginTop: 4 }}>
-                        Ricontattare {c.profile.followUpAt}
+                {inStage.length === 0 && (
+                  <p className="c360-muted" style={{ margin: 0 }}>
+                    Nessuno in questa fase
+                  </p>
+                )}
+                {shown.map((c) => (
+                  <div key={c.id} className="c360-pipeline-card">
+                    <a href={`${crmPath}/customer/${c.id}`} style={{ display: 'block', color: 'inherit', textDecoration: 'none' }}>
+                      <span style={{ fontWeight: 600 }}>{c.fullName}</span>
+                      <span className="c360-muted" style={{ display: 'block' }}>
+                        {c.paidOrders.length ? `${c.paidOrders.length} acquisti · ${eur(c.totalSpentCents)}` : 'Nessun acquisto'}
                       </span>
-                    )}
-                  </a>
+                      {c.profile?.followUpAt && (
+                        <span className="c360-badge c360-badge--warn" style={{ marginTop: 4 }}>
+                          Ricontattare {followUpLabel(c.profile.followUpAt)}
+                        </span>
+                      )}
+                    </a>
+                    <form action={savePipelineAction} className="c360-row" style={{ marginTop: 8, gap: 6 }}>
+                      <input type="hidden" name="customerId" value={c.id} />
+                      <input type="hidden" name="locale" value={locale} />
+                      {/* L'azione riscrive anche ricontatto e tag: si rimandano i valori attuali così restano come sono. */}
+                      <input type="hidden" name="followUpAt" value={c.profile?.followUpAt || ''} />
+                      <input type="hidden" name="followUpReason" value={c.profile?.followUpReason || ''} />
+                      <input type="hidden" name="tags" value={(c.profile?.tags || []).join(', ')} />
+                      <select
+                        name="leadStage"
+                        required
+                        defaultValue=""
+                        aria-label={`Sposta ${c.fullName} in un'altra fase`}
+                        style={{ flex: '1 1 150px', minWidth: 0 }}
+                      >
+                        <option value="">Sposta in…</option>
+                        {LEAD_STAGES.filter((st) => st.id !== stage.id).map((st) => (
+                          <option key={st.id} value={st.id}>
+                            {st.label}
+                          </option>
+                        ))}
+                      </select>
+                      <CrmSubmitButton className="c360-btn c360-btn--ghost">Sposta</CrmSubmitButton>
+                    </form>
+                  </div>
                 ))}
+                {inStage.length > shown.length && (
+                  <a className="c360-btn c360-btn--ghost" href={`${crmPath}?coda=pipeline&fase=${stage.id}`}>
+                    +{inStage.length - shown.length} altri
+                  </a>
+                )}
               </div>
             );
           })}
@@ -289,8 +355,9 @@ export default function CrmFulfillmentBoard({
               o.fulfillment?.rejectionEmailTo ||
               '';
             const href = `${crmPath}/customer/${custId}#ordine-${o.id}`;
+            const isPast = (daysUntilEvent(date) ?? 0) < 0;
             return (
-              <article key={o.id} className={`c360-queue-item c360-queue-item--${day.tone === 'urgent' ? 'urgent' : day.tone === 'warn' ? 'warn' : 'muted'}`}>
+              <article key={o.id} className={`c360-queue-item c360-queue-item--${day.tone === 'urgent' ? 'urgent' : day.tone === 'warn' ? 'warn' : 'muted'}${isPast ? ' c360-queue-item--past' : ''}`}>
                 <div>
                   <div className="c360-row">
                     <span className={`c360-badge c360-badge--${day.tone}`}>{day.text}</span>
@@ -326,13 +393,12 @@ export default function CrmFulfillmentBoard({
                         <input type="hidden" name="orderId" value={o.id} />
                         <input type="hidden" name="originView" value="board" />
                         <input type="hidden" name="coda" value={coda} />
-                        <button
-                          type="submit"
+                        <CrmSubmitButton
                           className="c360-btn"
                           style={{ background: '#14532d', borderColor: '#14532d' }}
                         >
                           ✓ Conferma lavoro fatto
-                        </button>
+                        </CrmSubmitButton>
                       </form>
                     )}
                     {status === 'da_acquistare' && !isResOnly && (
@@ -342,7 +408,7 @@ export default function CrmFulfillmentBoard({
                         <input type="hidden" name="orderId" value={o.id} />
                         <input type="hidden" name="coda" value={coda} />
                         <input type="hidden" name="status" value="acquistato_da_inviare" />
-                        <button type="submit" className="c360-btn">Segna acquistato</button>
+                        <CrmSubmitButton className="c360-btn">Segna acquistato</CrmSubmitButton>
                       </form>
                     )}
                     {status === 'acquistato_da_inviare' && (
@@ -391,9 +457,9 @@ export default function CrmFulfillmentBoard({
                             <input type="checkbox" name="confirmAlreadyRefunded" />
                             Procedi anche se il pagamento risultava già rimborsato manualmente
                           </label>
-                          <button type="submit" className="c360-btn c360-btn--accent">
+                          <CrmSubmitButton className="c360-btn c360-btn--accent">
                             Conferma rifiuto: rimborsa e invia email
-                          </button>
+                          </CrmSubmitButton>
                         </form>
                       </details>
                     </>

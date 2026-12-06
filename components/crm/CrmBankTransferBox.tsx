@@ -1,5 +1,6 @@
-import { recordBankTransferAction } from '@/app/[locale]/crm/customer/actions';
+import crypto from 'node:crypto';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
+import CrmBankTransferForm from './CrmBankTransferForm';
 
 function euro(cents: number): string {
   return new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(cents / 100);
@@ -13,10 +14,14 @@ export function CrmBankTransferBox({
   order,
   customerId,
   locale,
+  back,
+  lingua,
 }: {
   order: SinglePassOrder;
   customerId: string;
   locale: string;
+  back?: string | null;
+  lingua?: string;
 }) {
   const bt = order.bankTransfer;
   const isPaid = order.status === 'paid';
@@ -31,7 +36,8 @@ export function CrmBankTransferBox({
       </section>
     );
   }
-  const suggested = bt ? bt.balanceDueCents : Math.round(order.totalCents / 2);
+  // Importo suggerito = residuo: il saldo ancora da incassare, oppure tutto l'ordine se non c'è acconto.
+  const residualCents = bt ? bt.balanceDueCents : order.totalCents;
   const today = new Date().toISOString().slice(0, 10);
   return (
     <section className="c360-card" style={{ background: '#fffbeb', borderColor: '#f59e0b', display: 'grid', gap: 10 }}>
@@ -43,40 +49,16 @@ export function CrmBankTransferBox({
             : `Totale ordine ${euro(order.totalCents)}. Registrare il bonifico ferma subito i solleciti di pagamento e apre la lavorazione.`}
         </p>
       </div>
-      <form action={recordBankTransferAction} className="c360-row" style={{ flexWrap: 'wrap', gap: 8, alignItems: 'end' }}>
-        <input type="hidden" name="customerId" value={customerId} />
-        <input type="hidden" name="locale" value={locale} />
-        <input type="hidden" name="orderId" value={order.id} />
-        <label style={{ display: 'grid', gap: 4 }}>
-          <span className="c360-muted">Tipo</span>
-          <select name="kind" defaultValue="saldo" style={{ minHeight: 44 }}>
-            <option value="saldo">Saldo (pagato tutto)</option>
-            <option value="acconto">Acconto (pagato una parte)</option>
-          </select>
-        </label>
-        <label style={{ display: 'grid', gap: 4 }}>
-          <span className="c360-muted">Importo ricevuto (€)</span>
-          <input
-            name="amount"
-            inputMode="decimal"
-            required
-            defaultValue={((bt ? suggested : order.totalCents) / 100).toFixed(2).replace('.', ',')}
-           
-            style={{ minHeight: 44, width: 130 }}
-          />
-        </label>
-        <label style={{ display: 'grid', gap: 4 }}>
-          <span className="c360-muted">Data accredito</span>
-          <input type="date" name="receivedAt" defaultValue={today} style={{ minHeight: 44 }} />
-        </label>
-        <label style={{ display: 'grid', gap: 4, flex: '1 1 200px' }}>
-          <span className="c360-muted">Nota (CRO, banca, ordinante)</span>
-          <input name="note" maxLength={300} style={{ minHeight: 44 }} />
-        </label>
-        <button type="submit" className="c360-btn" style={{ minHeight: 44 }}>
-          Registra bonifico
-        </button>
-      </form>
+      <CrmBankTransferForm
+        customerId={customerId}
+        locale={locale}
+        orderId={order.id}
+        nonce={crypto.randomUUID()}
+        defaultAmount={(residualCents / 100).toFixed(2).replace('.', ',')}
+        today={today}
+        back={back}
+        lingua={lingua}
+      />
     </section>
   );
 }

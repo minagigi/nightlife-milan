@@ -14,9 +14,20 @@ function field(form: FormData, key: string): string {
   return String(form.get(key) ?? '').trim();
 }
 
+/** Percorso della lista CRM per la lingua del modulo (accetta anche pt-br, zh-cn). */
 function crmBase(locale: string): string {
-  const clean = /^[a-z]{2}$/.test(locale) ? locale : 'it';
+  const clean = /^[a-z]{2}(?:-[a-z]{2})?$/i.test(locale) ? locale.toLowerCase() : 'it';
   return clean === 'en' ? '/crm' : `/${clean}/crm`;
+}
+
+/** Ritorno alla scheda con l'esito, conservando `back` e la lingua dei messaggi. */
+function profileReturnHref(form: FormData, base: string, path: string, notice: string, hash = ''): string {
+  const sp = new URLSearchParams({ esito: notice });
+  const back = safeCrmBackHref(field(form, 'back'), base);
+  if (back) sp.set('back', back);
+  const lingua = field(form, 'lingua');
+  if (/^[a-z]{2}$/.test(lingua)) sp.set('lingua', lingua);
+  return `${path}?${sp.toString()}${hash ? `#${hash}` : ''}`;
 }
 
 export async function saveCustomerProfileExtraAction(form: FormData): Promise<void> {
@@ -46,8 +57,33 @@ export async function saveCustomerProfileExtraAction(form: FormData): Promise<vo
 
   revalidatePath(base);
   revalidatePath(path);
-  const sp = new URLSearchParams({ esito: 'Profilo cliente aggiornato' });
-  const back = safeCrmBackHref(field(form, 'back'), base);
-  if (back) sp.set('back', back);
-  redirect(`${path}?${sp.toString()}`);
+  redirect(profileReturnHref(form, base, path, 'Profilo cliente aggiornato'));
+}
+
+/** Ospiti abituali e preferenze (locale, tavolo, bottiglie, altre note) della scheda 360. */
+export async function saveCustomerPreferencesAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const id = field(form, 'customerId');
+  if (!isCustomerId(id)) throw new Error('Cliente non valido');
+  const base = crmBase(field(form, 'locale'));
+  const path = `${base}/customer/${id}`;
+  const line = (key: string, max: number) => field(form, key).replace(/\s+/g, ' ').slice(0, max);
+  const guests = field(form, 'guests').slice(0, 600);
+  const preferences = {
+    venue: line('prefVenue', 160) || undefined,
+    table: line('prefTable', 160) || undefined,
+    bottles: line('prefBottles', 200) || undefined,
+    notes: field(form, 'prefNotes').slice(0, 1000) || undefined,
+  };
+  const hasPreferences = Object.values(preferences).some(Boolean);
+
+  await updateCustomerProfile(id, (p) => {
+    const extra = p as typeof p & CrmProfileExtra;
+    extra.guests = guests || undefined;
+    extra.preferences = hasPreferences ? preferences : undefined;
+    p.activity.unshift({ at: new Date().toISOString(), kind: 'profilo', text: 'Aggiornati ospiti abituali e preferenze' });
+  });
+
+  revalidatePath(path);
+  redirect(profileReturnHref(form, base, path, 'Ospiti e preferenze salvati', 'c360-preferenze'));
 }

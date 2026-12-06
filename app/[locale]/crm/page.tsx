@@ -20,6 +20,7 @@ import {
 } from 'lucide-react';
 import {
   UNRECOVERABLE_REASON_META,
+  abortedRecoveryRunNotice,
   classifyEcommerceRecovery,
   readAbandonedRecoveryState,
   targetKeyForCart,
@@ -28,8 +29,15 @@ import {
   type UnrecoverableReason,
 } from '@/lib/crmAbandonedRecovery';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
+import { loadContactBlocks } from '@/lib/crmConsent';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
-import { LEAD_STAGES, buildCustomer360List, listCustomerIndex, type Customer360 } from '@/lib/crmCustomer360';
+import {
+  LEAD_STAGES,
+  buildCustomer360List,
+  listCustomerIndex,
+  loadNoMergeTokens,
+  type Customer360,
+} from '@/lib/crmCustomer360';
 import {
   effectiveFulfillmentStatus,
   fulfillmentBadgeForOrder,
@@ -53,6 +61,7 @@ import {
 import { buildSearchIndex, matchesSearchIndex, parseSearchQuery } from '@/lib/crmSearch';
 import { normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
+import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { formatOrderAmountForCustomer } from '@/lib/crmOperations';
 import CrmFulfillmentBoard, { parseCoda } from '@/components/crm/CrmFulfillmentBoard';
 import {
@@ -218,6 +227,34 @@ function buildTabHref(
 /** Parametri che descrivono un esito già mostrato: non vanno ripetuti nei link né nel ritorno alla lista. */
 const TRANSIENT_PARAMS = ['esito', 'sync', 'flowrun', 'upload'];
 
+/** Testo mostrato per ogni valore di ?esito= scritto dalle azioni della lista. */
+const ESITO_MESSAGES: Record<string, { tone: 'ok' | 'warn'; text: string }> = {
+  'ordine-eliminato': { tone: 'ok', text: 'Ordine eliminato.' },
+  'bozza-eliminata': { tone: 'ok', text: 'Bozza di carrello eliminata.' },
+  'elimina-serve-conferma': {
+    tone: 'warn',
+    text: 'Niente è stato eliminato: serve la conferma. Per un ordine pagato o rimborsato apri «Opzioni cancellazione» e scrivi ELIMINA; per una bozza apri «Elimina bozza» e premi «Conferma eliminazione».',
+  },
+  'elimina-non-trovato': {
+    tone: 'warn',
+    text: 'Niente è stato eliminato: la voce non è stata trovata o non è leggibile in questo momento. Se compare ancora in lista riprova tra poco.',
+  },
+  'recupero-in-pausa': { tone: 'ok', text: 'Recupero messo in pausa: nessun altro messaggio automatico finché non lo riprendi.' },
+  'recupero-ripreso': { tone: 'ok', text: 'Recupero ripreso: i prossimi messaggi automatici partiranno ai tempi previsti.' },
+  'non-recuperabile-segnato': { tone: 'ok', text: 'Segnato come non recuperabile: non riceverà altri messaggi automatici.' },
+  'non-recuperabile-tolto': { tone: 'ok', text: 'Riportato tra i recuperabili.' },
+  'recupero-non-salvato': {
+    tone: 'warn',
+    text: 'Modifica non salvata: il recupero automatico è in corso. Riprova tra un minuto.',
+  },
+  'gruppo-whatsapp-salvato': { tone: 'ok', text: 'Gruppo WhatsApp aggiornato.' },
+  'gruppo-whatsapp-link-scartato': {
+    tone: 'warn',
+    text: 'Stato del gruppo WhatsApp salvato, ma il link non è stato accettato: deve iniziare con https://chat.whatsapp.com/ oppure https://wa.me/.',
+  },
+  'permesso-email-aggiornato': { tone: 'ok', text: 'Permesso email aggiornato.' },
+};
+
 /** La riga appartiene alla scheda (vista + sotto-filtro)? */
 function rowInVista(row: UnifiedEcommerceRow, vista: VistaTab, sub: SubBucket): boolean {
   if (vista === 'contacts') return false;
@@ -378,7 +415,7 @@ export default async function CrmPage({
   const [{ locale }, queryParams] = await Promise.all([params, searchParams]);
   await requireCrmServerSession(locale);
 
-  const [database, allOrders, allCartDrafts, gatewayStatus, customerIndex, recoveryState] =
+  const [database, allOrders, allCartDrafts, gatewayStatus, customerIndex, recoveryState, noMergeTokens, contactBlocks] =
     await Promise.all([
       readCrmDatabase({ allowCachedFallbackOn5xx: true }),
       listAllOrders(1000),
@@ -386,12 +423,15 @@ export default async function CrmPage({
       getStripeCredentialStatus(),
       listCustomerIndex(),
       readAbandonedRecoveryState(),
+      loadNoMergeTokens(),
+      // Registro dei blocchi per la causa «Da non contattare»: se non è leggibile la lista si apre lo stesso.
+      loadContactBlocks().catch(() => null),
     ]);
 
   const authCopy = getCrmAuthCopy(locale);
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
   const siteOrigin = (process.env.APP_URL || 'https://nightlifemilan.com').replace(/\/+$/, '');
-  const customers360 = buildCustomer360List(allOrders, allCartDrafts, customerIndex);
+  const customers360 = buildCustomer360List(allOrders, allCartDrafts, customerIndex, new Date(), noMergeTokens);
   const customerIdByOrder = new Map<string, string>();
   for (const c of customers360) for (const o of c.orders) customerIdByOrder.set(o.id, c.id);
   // Identità per email E telefono: un contatto Eventbrite o un carrello apre la stessa scheda 360
@@ -419,6 +459,7 @@ export default async function CrmPage({
     vipLevelFromTags(customerById.get(id)?.profile?.tags);
   const coda = parseCoda(param(queryParams, 'coda'));
   const esito = param(queryParams, 'esito');
+  const esitoMessage = ESITO_MESSAGES[esito] || null;
 
   if (coda !== 'tutti') {
     return (
@@ -431,7 +472,16 @@ export default async function CrmPage({
               Tutte le vendite e i contatti
             </a>
           </header>
-          <CrmFulfillmentBoard orders={allOrders} customers={customers360} locale={locale} crmPath={crmPath} coda={coda} notice={esito} />
+          <form method="get" action={crmPath} role="search" className="c360-row" style={{ alignItems: 'flex-end' }}>
+            <label style={{ flex: '1 1 260px' }}>
+              Cerca cliente, telefono, email o ordine
+              <input type="search" name="q" required placeholder="Es. Rossi, 333 123 4567, NLM-SP" />
+            </label>
+            <button type="submit" className="c360-btn">
+              Cerca
+            </button>
+          </form>
+          <CrmFulfillmentBoard orders={allOrders} customers={customers360} locale={locale} crmPath={crmPath} coda={coda} notice={esitoMessage?.text || esito} fase={param(queryParams, 'fase')} />
         </div>
       </main>
     );
@@ -509,6 +559,8 @@ export default async function CrmPage({
     carts: abandonedCarts,
     crmDatabase: database,
     recoveryState,
+    contactBlocks,
+    noMergeTokens,
   });
 
   const paidGrossCents = paidOrders.reduce((s, o) => s + o.totalCents, 0);
@@ -685,6 +737,15 @@ export default async function CrmPage({
         })
         .sort((a, b) => (b.lastContactAt || '').localeCompare(a.lastContactAt || ''))
     : [];
+  // «Clienti trovati»: i primi 12, oppure tutti con ?tutti=1; poi i primi contatti Eventbrite non già in elenco.
+  const showAllClients = param(queryParams, 'tutti') === '1';
+  const clientsShown = showAllClients ? clientsFound : clientsFound.slice(0, 12);
+  const clientIdsFound = new Set(clientsFound.map((c) => c.id));
+  const eventbriteFound = hasQuery
+    ? filterCrmContacts(database, { query })
+        .filter((contact) => !clientIdsFound.has(customerIdOfContact(contact)))
+        .slice(0, 6)
+    : [];
   const ordersCapped = allOrders.length >= 1000;
   const cartsCapped = allCartDrafts.length >= 500;
 
@@ -726,7 +787,7 @@ export default async function CrmPage({
       text:
         skippedCount > 0
           ? `Sincronizzazione completata su ${scanned} transazioni (${paid} nuovi pagati, ${failed} nuovi falliti, ${cancelled} annullati; ${skippedCount} voci saltate per errore temporaneo di lettura archivio).`
-          : `Sincronizzazione gateway completata: ${scanned} transazioni verificate, ${paid} nuovi pagati, ${failed} nuovi falliti, ${cancelled} annullati.`,
+          : `Sincronizzazione pagamenti completata: ${scanned} transazioni verificate, ${paid} nuovi pagati, ${failed} nuovi falliti, ${cancelled} annullati.`,
     };
   } else if (syncBannerRaw.startsWith('err:')) {
     const parts = syncBannerRaw.split(':');
@@ -736,10 +797,10 @@ export default async function CrmPage({
       tone: 'err',
       text:
         kind === 'auth'
-          ? `Autenticazione gateway pagamenti non riuscita (${detail}). Verifica la chiave in Analisi & Gateway.`
+          ? `Accesso al servizio pagamenti non riuscito (${detail}). Verifica la chiave in Analisi & Pagamenti.`
           : kind === 'storage'
             ? `Errore temporaneo dell'archivio cloud durante la sincronizzazione (${detail}). Riprova tra pochi secondi.`
-            : `Errore temporaneo di connessione al gateway pagamenti (${detail}). Riprova tra pochi secondi.`,
+            : `Errore temporaneo di connessione al servizio pagamenti (${detail}). Riprova tra pochi secondi.`,
     };
   }
 
@@ -747,19 +808,132 @@ export default async function CrmPage({
   if (flowRunBannerRaw === 'locked') {
     flowNotice = {
       tone: 'warn',
-      text: 'Un giro del Flow di recupero 7 giorni è già in esecuzione; attendi qualche secondo e aggiorna la pagina.',
+      text: 'Un giro del recupero 7 giorni è già in esecuzione; attendi qualche secondo e aggiorna la pagina.',
     };
+  } else if (abortedRecoveryRunNotice(flowRunBannerRaw)) {
+    flowNotice = { tone: 'warn', text: abortedRecoveryRunNotice(flowRunBannerRaw) };
   } else if (flowRunBannerRaw.startsWith('ok:')) {
     const [, evalN = '0', dueN = '0', emN = '0', waN = '0', recN = '0', skipN = '0'] =
       flowRunBannerRaw.split(':');
     flowNotice = {
       tone: 'ok',
-      text: `Giro Flow 7gg completato: ${evalN} recuperabili valutati (${dueN} dovuti ora) · ${emN} email inviate · ${waN} messaggi WhatsApp accodati · ${recN} nuovi ordini recuperati${Number(skipN) > 0 ? ` (${skipN} rinviati alla fascia diurna 10:00-19:30 o per limite anti-raffica)` : ''}.`,
+      text: `Giro di recupero 7gg completato: ${evalN} recuperabili valutati (${dueN} dovuti ora) · ${emN} email inviate · ${waN} messaggi WhatsApp accodati · ${recN} nuovi ordini recuperati${Number(skipN) > 0 ? ` (${skipN} rinviati alla fascia diurna 10:00-19:30 o per limite anti-raffica)` : ''}.`,
     };
   }
 
   const fulfillmentBoard = (
-    <CrmFulfillmentBoard orders={allOrders} customers={customers360} locale={locale} crmPath={crmPath} coda={coda} notice={esito} />
+    <CrmFulfillmentBoard orders={allOrders} customers={customers360} locale={locale} crmPath={crmPath} coda={coda} notice={esitoMessage ? '' : esito} />
+  );
+
+  const kpiCards = (
+        <section className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4 xl:grid-cols-7">
+          <Link
+            href={buildTabHref(crmPath, { vista: 'paid', q: query })}
+            className="block border border-emerald-400/30 bg-emerald-950/20 p-3 sm:p-4 transition hover:border-emerald-300"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
+              Ordini Pagati
+            </p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{paidOrders.length}</p>
+            <p className="mt-1 font-mono text-xs text-emerald-200">
+              {formatEurFromCents(paidGrossCents, 'it')} · {paidGuests} ospiti
+            </p>
+            <p className="mt-0.5 text-[11px] text-white/45">
+              Base {formatEurFromCents(paidBaseCents, 'it')} + Commissioni{' '}
+              {formatEurFromCents(paidFeeCents, 'it')}
+            </p>
+          </Link>
+
+          <Link
+            href={buildTabHref(crmPath, { vista: 'failed', q: query })}
+            className="block border border-rose-400/35 bg-rose-950/20 p-3 sm:p-4 transition hover:border-rose-300"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-rose-300">
+              Pagamenti Falliti
+            </p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{failedOrders.length}</p>
+            <p className="mt-1 font-mono text-xs text-rose-200">
+              {formatEurFromCents(failedAmountCents, 'it')} rifiutati
+            </p>
+            <p className="mt-0.5 text-[11px] text-white/45">
+              {failedAttemptsTotal} tentativi registrati
+            </p>
+          </Link>
+
+          <Link
+            href={buildTabHref(crmPath, { vista: 'abandoned', q: query })}
+            className="block border border-amber-300/35 bg-amber-950/20 p-3 sm:p-4 transition hover:border-amber-200"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
+              Abbandonati Recuperabili
+            </p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{recoverableCount}</p>
+            <p className="mt-1 font-mono text-xs text-amber-200">
+              {formatEurFromCents(recoverableCents, 'it')} entro 7gg
+            </p>
+            <p className="mt-0.5 text-[11px] text-white/55">
+              {recovery.metrics.activeFlowsCount} nel Recupero Email+WA ·{' '}
+              {recovery.metrics.recoveredViaFlowCount} recuperati
+            </p>
+          </Link>
+
+          <Link
+            href={buildTabHref(crmPath, { vista: 'unrecoverable', q: query })}
+            className="block border border-zinc-400/35 bg-zinc-900/45 p-3 sm:p-4 transition hover:border-zinc-200"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-zinc-300">
+              Non Recuperabili
+            </p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{unrecoverableCount}</p>
+            <p className="mt-1 font-mono text-xs text-zinc-300">
+              {formatEurFromCents(unrecoverableCents, 'it')} isolati
+            </p>
+            <p className="mt-0.5 text-[11px] text-white/45">
+              {recovery.metrics.unrecoverableCheckoutsCount} pagamenti avviati ·{' '}
+              {recovery.metrics.unrecoverableCartsCount} carrelli
+            </p>
+          </Link>
+
+          <div className="border border-white/12 bg-white/[0.025] p-3 sm:p-4">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
+              Scontrino &amp; Resa
+            </p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">
+              {formatEurFromCents(avgPaidOrderCents, 'it')}
+            </p>
+            <p className="mt-1 font-mono text-xs text-white/75">
+              Conversione ordini: {conversionPct}%
+            </p>
+            <p className="mt-0.5 text-[11px] text-white/45">
+              Su {allOrders.length} ordini inviati
+            </p>
+          </div>
+
+          <div className="border border-white/12 bg-white/[0.025] p-3 sm:p-4">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
+              Canali E-Commerce
+            </p>
+            <p className="mt-1 font-mono text-xl font-bold text-[#E8C068]">
+              {singlePassRecordsCount} SP · {venueDirectRecordsCount} Eventi
+            </p>
+            <p className="mt-1 text-xs text-white/70">Single Pass + Schede Locali</p>
+            <p className="mt-0.5 text-[11px] text-white/45">100% catalogo Nightlife Milan</p>
+          </div>
+
+          <Link
+            href={buildTabHref(crmPath, { vista: 'contacts', q: query })}
+            className="block border border-white/15 bg-white/[0.025] p-3 sm:p-4 transition hover:border-white/40"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
+              Anagrafica Contatti
+            </p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{allContacts.length}</p>
+            <p className="mt-1 text-xs text-emerald-300">{marketingReady} marketing attivo</p>
+            <p className="mt-0.5 text-[11px] text-white/45">
+              {repeatGuests} abituali · {checkedIn} check-in
+            </p>
+          </Link>
+        </section>
   );
 
   return (
@@ -773,9 +947,9 @@ export default async function CrmPage({
               <ShieldCheck className="h-4 w-4" aria-hidden="true" />
               <span>Area interna protetta · E-Commerce &amp; Clienti Nightlife Milan</span>
               <span className="border border-white/15 bg-white/[0.04] px-2 py-0.5 font-mono text-[11px] text-white/75">
-                Gateway:{' '}
+                Pagamenti:{' '}
                 {gatewayStatus.configured
-                  ? `ATTIVO (${gatewayStatus.livemode ? 'LIVE' : 'TEST'})`
+                  ? `ATTIVO (${gatewayStatus.livemode ? 'reale' : 'prova'})`
                   : 'NON CONFIGURATO'}
               </span>
             </div>
@@ -783,8 +957,8 @@ export default async function CrmPage({
               CRM E-Commerce &amp; Clienti Nightlife Milan
             </h1>
             <p className="mt-2 max-w-4xl text-sm text-white/60">
-              Controllo unificato di tutti gli ordini pagati, pagamenti falliti, checkout non
-              saldati e carrelli abbandonati pre-checkout su tutto il catalogo{' '}
+              Controllo unificato di tutti gli ordini pagati, pagamenti falliti, pagamenti avviati non
+              saldati e carrelli abbandonati prima del pagamento su tutto il catalogo{' '}
               <span className="text-white/85">Single Pass</span>,{' '}
               <span className="text-white/85">Capodanno</span>,{' '}
               <span className="text-white/85">eventi speciali e locali</span>, insieme
@@ -796,13 +970,13 @@ export default async function CrmPage({
             <form action={reconcileCrmEcommerceAction}>
               <input type="hidden" name="locale" value={locale} />
               <input type="hidden" name="vista" value={vista} />
-              <button
-                type="submit"
+              <input type="hidden" name="back" value={currentListHref} />
+              <CrmSubmitButton
                 className="inline-flex min-h-[44px] shrink-0 items-center gap-1.5 border border-[#E8C068]/60 bg-[#E8C068] px-4 text-xs font-semibold uppercase tracking-wider text-[#050505] hover:bg-[#f2cf7e]"
               >
                 <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
                 Sincronizza Pagamenti
-              </button>
+              </CrmSubmitButton>
             </form>
 
             <a
@@ -817,7 +991,7 @@ export default async function CrmPage({
               href={`${crmPath}/single-pass`}
               className="inline-flex min-h-[44px] shrink-0 items-center border border-emerald-400/50 bg-emerald-950/40 px-3.5 text-xs font-bold uppercase tracking-wider text-emerald-200 hover:bg-emerald-900/50"
             >
-              Analisi &amp; Gateway →
+              Analisi &amp; Pagamenti →
             </Link>
 
             <a
@@ -874,6 +1048,24 @@ export default async function CrmPage({
           </div>
         )}
 
+        {esitoMessage && (
+          <div
+            role="status"
+            className={`flex items-center gap-2.5 border px-4 py-3 text-sm font-medium ${
+              esitoMessage.tone === 'ok'
+                ? 'border-emerald-400/50 bg-emerald-950/40 text-emerald-100'
+                : 'border-amber-300/50 bg-amber-950/40 text-amber-100'
+            }`}
+          >
+            {esitoMessage.tone === 'ok' ? (
+              <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-300" aria-hidden="true" />
+            ) : (
+              <AlertTriangle className="h-4 w-4 shrink-0 text-amber-300" aria-hidden="true" />
+            )}
+            <span>{esitoMessage.text}</span>
+          </div>
+        )}
+
         {flowNotice && (
           <div
             className={`flex items-center gap-2.5 border px-4 py-3 text-sm font-medium ${
@@ -898,7 +1090,7 @@ export default async function CrmPage({
               {ordersCapped ? '1000 ordini' : ''}
               {ordersCapped && cartsCapped ? ' e ' : ''}
               {cartsCapped ? '500 carrelli' : ''} più recenti. Conteggi, totali e ricerca non comprendono quelli
-              più vecchi; per lo storico completo usa l&apos;esportazione CSV o Analisi &amp; Gateway.
+              più vecchi; per lo storico completo usa l&apos;esportazione CSV o Analisi &amp; Pagamenti.
             </span>
           </div>
         )}
@@ -924,7 +1116,7 @@ export default async function CrmPage({
               </p>
             ) : (
               <ul className="mt-3 grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
-                {clientsFound.slice(0, 12).map((c) => {
+                {clientsShown.map((c) => {
                   const vip = vipLevelFromTags(c.profile?.tags);
                   const stageLabel = LEAD_STAGES.find((st) => st.id === c.leadStage)?.label || '';
                   return (
@@ -961,124 +1153,62 @@ export default async function CrmPage({
                 })}
               </ul>
             )}
-            {clientsFound.length > 12 && (
-              <p className="mt-2 text-xs text-white/55">
-                Mostrati 12 clienti su {clientsFound.length}: aggiungi una parola o le cifre del telefono per
-                restringere.
+            {clientsFound.length > 12 && !showAllClients && (
+              <p className="mt-2 flex flex-wrap items-center gap-x-3 text-xs text-white/55">
+                <span>
+                  Mostrati 12 clienti su {clientsFound.length}: aggiungi una parola o le cifre del telefono per
+                  restringere.
+                </span>
+                <a
+                  href={listHref({ tutti: '1' })}
+                  className="inline-flex min-h-[44px] items-center font-semibold text-[#E8C068] underline hover:text-white"
+                >
+                  Mostra tutti i {clientsFound.length} clienti
+                </a>
               </p>
+            )}
+            {eventbriteFound.length > 0 && (
+              <div className="mt-4 border-t border-white/15 pt-3">
+                <h3 className="text-sm font-semibold text-white">
+                  Contatti Eventbrite ({eventbriteFound.length}
+                  {contactsMatchingQueryCount > eventbriteFound.length ? ` di ${contactsMatchingQueryCount}` : ''})
+                </h3>
+                <ul className="mt-2 grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
+                  {eventbriteFound.map((contact) => (
+                    <li key={contact.id}>
+                      <a
+                        href={customerHref(customerIdOfContact(contact))}
+                        className="flex min-h-[44px] flex-col gap-1 border border-white/15 bg-black/30 p-3 text-sm text-white hover:border-[#E8C068]"
+                      >
+                        <span className="font-semibold">{contact.name}</span>
+                        <span className="text-xs text-white/65">
+                          {[contact.phone || '', contact.email || ''].filter(Boolean).join(' · ') ||
+                            'Recapiti non salvati'}
+                        </span>
+                        <span className="text-xs text-white/55">
+                          {contact.stats.events} {contact.stats.events === 1 ? 'evento' : 'eventi'} · ultimo{' '}
+                          {formatDate(contact.stats.lastEventAt)}
+                        </span>
+                        <span className="text-xs font-semibold text-[#E8C068]">Apri scheda cliente 360 →</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                {contactsMatchingQueryCount > eventbriteFound.length && (
+                  <a
+                    href={buildTabHref(crmPath, { vista: 'contacts', q: query })}
+                    className="mt-1 inline-flex min-h-[44px] items-center text-xs font-semibold text-[#E8C068] underline hover:text-white"
+                  >
+                    Vedi tutti i contatti Eventbrite trovati
+                  </a>
+                )}
+              </div>
             )}
           </section>
         )}
 
-        {/* 7 Executive KPI Cards */}
-        <section className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4 xl:grid-cols-7">
-          <Link
-            href={buildTabHref(crmPath, { vista: 'paid', q: query })}
-            className="block border border-emerald-400/30 bg-emerald-950/20 p-3 sm:p-4 transition hover:border-emerald-300"
-          >
-            <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
-              Ordini Pagati
-            </p>
-            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{paidOrders.length}</p>
-            <p className="mt-1 font-mono text-xs text-emerald-200">
-              {formatEurFromCents(paidGrossCents, 'it')} · {paidGuests} ospiti
-            </p>
-            <p className="mt-0.5 text-[11px] text-white/45">
-              Base {formatEurFromCents(paidBaseCents, 'it')} + Fee{' '}
-              {formatEurFromCents(paidFeeCents, 'it')}
-            </p>
-          </Link>
-
-          <Link
-            href={buildTabHref(crmPath, { vista: 'failed', q: query })}
-            className="block border border-rose-400/35 bg-rose-950/20 p-3 sm:p-4 transition hover:border-rose-300"
-          >
-            <p className="text-[11px] font-bold uppercase tracking-wider text-rose-300">
-              Pagamenti Falliti
-            </p>
-            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{failedOrders.length}</p>
-            <p className="mt-1 font-mono text-xs text-rose-200">
-              {formatEurFromCents(failedAmountCents, 'it')} rifiutati
-            </p>
-            <p className="mt-0.5 text-[11px] text-white/45">
-              {failedAttemptsTotal} tentativi registrati
-            </p>
-          </Link>
-
-          <Link
-            href={buildTabHref(crmPath, { vista: 'abandoned', q: query })}
-            className="block border border-amber-300/35 bg-amber-950/20 p-3 sm:p-4 transition hover:border-amber-200"
-          >
-            <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
-              Abbandonati Recuperabili
-            </p>
-            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{recoverableCount}</p>
-            <p className="mt-1 font-mono text-xs text-amber-200">
-              {formatEurFromCents(recoverableCents, 'it')} entro 7gg
-            </p>
-            <p className="mt-0.5 text-[11px] text-white/55">
-              {recovery.metrics.activeFlowsCount} nel Flow Email+WA ·{' '}
-              {recovery.metrics.recoveredViaFlowCount} recuperati
-            </p>
-          </Link>
-
-          <Link
-            href={buildTabHref(crmPath, { vista: 'unrecoverable', q: query })}
-            className="block border border-zinc-400/35 bg-zinc-900/45 p-3 sm:p-4 transition hover:border-zinc-200"
-          >
-            <p className="text-[11px] font-bold uppercase tracking-wider text-zinc-300">
-              Checkout Non Recuperabili
-            </p>
-            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{unrecoverableCount}</p>
-            <p className="mt-1 font-mono text-xs text-zinc-300">
-              {formatEurFromCents(unrecoverableCents, 'it')} isolati
-            </p>
-            <p className="mt-0.5 text-[11px] text-white/45">
-              {recovery.metrics.unrecoverableCheckoutsCount} checkout ·{' '}
-              {recovery.metrics.unrecoverableCartsCount} carrelli
-            </p>
-          </Link>
-
-          <div className="border border-white/12 bg-white/[0.025] p-3 sm:p-4">
-            <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
-              Scontrino &amp; Resa
-            </p>
-            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">
-              {formatEurFromCents(avgPaidOrderCents, 'it')}
-            </p>
-            <p className="mt-1 font-mono text-xs text-white/75">
-              Conversione ordini: {conversionPct}%
-            </p>
-            <p className="mt-0.5 text-[11px] text-white/45">
-              Su {allOrders.length} ordini inviati
-            </p>
-          </div>
-
-          <div className="border border-white/12 bg-white/[0.025] p-3 sm:p-4">
-            <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
-              Canali E-Commerce
-            </p>
-            <p className="mt-1 font-mono text-xl font-bold text-[#E8C068]">
-              {singlePassRecordsCount} SP · {venueDirectRecordsCount} Eventi
-            </p>
-            <p className="mt-1 text-xs text-white/70">Single Pass + Schede Locali</p>
-            <p className="mt-0.5 text-[11px] text-white/45">100% catalogo Nightlife Milan</p>
-          </div>
-
-          <Link
-            href={buildTabHref(crmPath, { vista: 'contacts', q: query })}
-            className="block border border-white/15 bg-white/[0.025] p-3 sm:p-4 transition hover:border-white/40"
-          >
-            <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
-              Anagrafica Contatti
-            </p>
-            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{allContacts.length}</p>
-            <p className="mt-1 text-xs text-emerald-300">{marketingReady} marketing attivo</p>
-            <p className="mt-0.5 text-[11px] text-white/45">
-              {repeatGuests} abituali · {checkedIn} check-in
-            </p>
-          </Link>
-        </section>
+        {/* Riquadri numerici: con una ricerca attiva scendono sotto la tabella. */}
+        {!hasQuery && kpiCards}
 
         {/* Primary Navigation Tabs */}
         <nav
@@ -1105,7 +1235,7 @@ export default async function CrmPage({
               },
               {
                 key: 'unrecoverable' as const,
-                label: `Checkout Non Recuperabili (${unrecoverableCount})`,
+                label: `Non Recuperabili (${unrecoverableCount})`,
               },
               {
                 key: 'contacts' as const,
@@ -1144,12 +1274,18 @@ export default async function CrmPage({
 
         {vista !== 'contacts' ? (
           <>
+            {vista === 'abandoned' && recoveryState.lastRunWarning && (
+              <p role="alert" className="border border-rose-400/60 bg-rose-950/40 p-3 text-sm font-semibold text-rose-100">
+                Avviso sull&apos;ultimo giro di recupero: {recoveryState.lastRunWarning}
+              </p>
+            )}
             {vista === 'abandoned' && (
               <CrmRecoveryFlow7dPanel
                 recovery={recovery}
                 recoveryState={recoveryState}
                 locale={locale}
                 vista={vista}
+                back={currentListHref}
               />
             )}
 
@@ -1181,7 +1317,7 @@ export default async function CrmPage({
                       },
                       {
                         id: 'abandoned_checkout' as const,
-                        label: `Checkout Recuperabili (${recovery.metrics.recoverableCheckoutsCount})`,
+                        label: `Pagamenti Avviati Recuperabili (${recovery.metrics.recoverableCheckoutsCount})`,
                       },
                       {
                         id: 'abandoned_cart' as const,
@@ -1200,11 +1336,11 @@ export default async function CrmPage({
                         },
                         {
                           id: 'abandoned_checkout',
-                          label: `Checkout Inviati (${recovery.metrics.recoverableCheckoutsCount})`,
+                          label: `Pagamenti Avviati (${recovery.metrics.recoverableCheckoutsCount})`,
                         },
                         {
                           id: 'abandoned_cart',
-                          label: `Carrelli Pre-Checkout (${recovery.metrics.recoverableCartsCount})`,
+                          label: `Carrelli Prima del Pagamento (${recovery.metrics.recoverableCartsCount})`,
                         },
                       ] as const)
                     : ([
@@ -1214,11 +1350,11 @@ export default async function CrmPage({
                         },
                         {
                           id: 'unrec_checkout',
-                          label: `Checkout Non Saldati (${recovery.metrics.unrecoverableCheckoutsCount})`,
+                          label: `Pagamenti Avviati Non Saldati (${recovery.metrics.unrecoverableCheckoutsCount})`,
                         },
                         {
                           id: 'unrec_cart',
-                          label: `Carrelli Pre-Checkout (${recovery.metrics.unrecoverableCartsCount})`,
+                          label: `Carrelli Prima del Pagamento (${recovery.metrics.unrecoverableCartsCount})`,
                         },
                       ] as const)
                 ).map((pill) => {
@@ -1352,7 +1488,7 @@ export default async function CrmPage({
                     <tr>
                       <td colSpan={6} className="p-12 text-center text-sm text-white/50">
                         Nessun ordine o carrello presente per i filtri selezionati. Non appena un
-                        visitatore aggiunge prodotti al carrello, avvia il checkout, riceve un
+                        visitatore aggiunge prodotti al carrello, avvia il pagamento, riceve un
                         rifiuto carta o completa il pagamento, comparirà automaticamente qui.
                       </td>
                     </tr>
@@ -1406,14 +1542,14 @@ export default async function CrmPage({
                                   }
                                 : row.bucket === 'unrecoverable_checkout'
                                   ? {
-                                      label: 'CHECKOUT NON RECUPERABILE',
+                                      label: 'PAGAMENTO AVVIATO · NON RECUPERABILE',
                                       cls: 'bg-zinc-400 text-[#050505]',
                                     }
                                   : {
                                       label:
                                         o.status === 'expired'
-                                          ? 'CHECKOUT SCADUTO · RECUPERABILE'
-                                          : 'CHECKOUT ABBANDONATO · RECUPERABILE',
+                                          ? 'PAGAMENTO AVVIATO SCADUTO · RECUPERABILE'
+                                          : 'PAGAMENTO AVVIATO ABBANDONATO · RECUPERABILE',
                                       cls: 'bg-amber-300 text-[#050505]',
                                     };
                         const realOrderEmail = isBlockedEmailRecipient(o.customer.email)
@@ -1626,7 +1762,7 @@ export default async function CrmPage({
                               </p>
                               <p className="text-[11px] text-white/55">
                                 {formatEurFromCents(o.subtotalBaseCents, 'it')} +{' '}
-                                {formatEurFromCents(o.feeCents, 'it')} fee
+                                {formatEurFromCents(o.feeCents, 'it')} commissioni
                               </p>
                               {cur !== 'EUR' && (
                                 <p className="mt-1 text-xs font-bold text-[#E8C068]">
@@ -1661,7 +1797,7 @@ export default async function CrmPage({
                               </div>
 
                               {row.bucket !== 'paid' && row.bucket !== 'refunded' && (
-                                <CrmRowRecoveryActions entry={row.recoveryEntry} locale={locale} />
+                                <CrmRowRecoveryActions entry={row.recoveryEntry} locale={locale} back={currentListHref} />
                               )}
 
                               {row.bucket === 'paid' && isResOnly && fStatus === 'da_acquistare' && (
@@ -1676,13 +1812,12 @@ export default async function CrmPage({
                                     <input type="hidden" name="originView" value="paid_table" />
                                     <input type="hidden" name="vista" value={vista} />
                                     <input type="hidden" name="sub" value={sub} />
-                                    <button
-                                      type="submit"
+                                    <CrmSubmitButton
                                       className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 bg-emerald-400 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-emerald-300"
                                     >
                                       <CheckCircle2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                                       Conferma lavoro fatto
-                                    </button>
+                                    </CrmSubmitButton>
                                   </form>
                                   <p className="text-[10px] text-white/70">
                                     Nessuna notifica viene inviata al cliente finale.
@@ -1720,12 +1855,11 @@ export default async function CrmPage({
                                         aria-label={`Nota interna rifiuto per ${o.id}`}
                                         className="h-11 w-full border border-white/20 bg-black/40 px-2 text-xs text-white"
                                       />
-                                      <button
-                                        type="submit"
+                                      <CrmSubmitButton
                                         className="inline-flex min-h-[44px] w-full items-center justify-center bg-rose-400 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-rose-300"
                                       >
                                         Conferma rifiuto e rimborsa
-                                      </button>
+                                      </CrmSubmitButton>
                                     </form>
                                   </details>
                                 </div>
@@ -1754,12 +1888,11 @@ export default async function CrmPage({
                                     aria-label={`Email cliente reinvio per ${o.id}`}
                                     className="h-11 w-full border border-white/25 bg-black/60 px-2 text-xs text-white"
                                   />
-                                  <button
-                                    type="submit"
+                                  <CrmSubmitButton
                                     className="inline-flex min-h-[44px] w-full items-center justify-center bg-rose-400 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-rose-300"
                                   >
                                     Reinvia email rifiuto al cliente
-                                  </button>
+                                  </CrmSubmitButton>
                                 </form>
                               )}
 
@@ -1770,6 +1903,7 @@ export default async function CrmPage({
                                 >
                                   <input type="hidden" name="orderId" value={o.id} />
                                   <input type="hidden" name="locale" value={locale} />
+                                  <input type="hidden" name="back" value={currentListHref} />
                                   <select
                                     name="whatsappGroupStatus"
                                     defaultValue={o.whatsappGroupStatus}
@@ -1788,27 +1922,26 @@ export default async function CrmPage({
                                     aria-label="Link invito gruppo WhatsApp"
                                     className="h-11 w-36 border border-white/20 bg-black/40 px-2 text-[11px] text-white"
                                   />
-                                  <button
-                                    type="submit"
+                                  <CrmSubmitButton
                                     className="inline-flex min-h-[44px] items-center gap-1 bg-white px-2 text-[10px] font-semibold uppercase text-[#050505] hover:bg-emerald-300"
                                   >
                                     <Users className="h-3 w-3" aria-hidden="true" />
                                     Salva
-                                  </button>
+                                  </CrmSubmitButton>
                                 </form>
                               )}
 
-                              {row.bucket !== 'paid' ? (
+                              {o.status !== 'paid' && !o.paidAt ? (
                                 <form action={deleteCrmOrderAction}>
                                   <input type="hidden" name="orderId" value={o.id} />
                                   <input type="hidden" name="locale" value={locale} />
-                                  <button
-                                    type="submit"
+                                  <input type="hidden" name="back" value={currentListHref} />
+                                  <CrmSubmitButton
                                     className="inline-flex min-h-[44px] items-center gap-1 border border-rose-400/40 bg-rose-950/30 px-2.5 text-[10px] font-bold uppercase tracking-wider text-rose-200 hover:bg-rose-900/50"
                                   >
                                     <Trash2 className="h-3 w-3" aria-hidden="true" />
                                     Elimina
-                                  </button>
+                                  </CrmSubmitButton>
                                 </form>
                               ) : (
                                 <details className="text-[10px] text-white/50">
@@ -1821,6 +1954,7 @@ export default async function CrmPage({
                                   >
                                     <input type="hidden" name="orderId" value={o.id} />
                                     <input type="hidden" name="locale" value={locale} />
+                                    <input type="hidden" name="back" value={currentListHref} />
                                     <input
                                       type="text"
                                       name="confirmPaid"
@@ -1828,12 +1962,11 @@ export default async function CrmPage({
                                       aria-label="Scrivi ELIMINA per confermare"
                                       className="h-11 w-28 border border-rose-400/40 bg-black/50 px-2 text-[10px] text-white"
                                     />
-                                    <button
-                                      type="submit"
+                                    <CrmSubmitButton
                                       className="min-h-[44px] border border-rose-400/50 bg-rose-950/50 px-2 text-[10px] font-bold uppercase text-rose-200 hover:bg-rose-900"
                                     >
                                       Conferma
-                                    </button>
+                                    </CrmSubmitButton>
                                   </form>
                                 </details>
                               )}
@@ -1914,7 +2047,7 @@ export default async function CrmPage({
                               </>
                             ) : (
                               <p className="font-medium text-white/70">
-                                Visitatore pre-checkout (contatti non ancora inseriti)
+                                Visitatore prima del pagamento (contatti non ancora inseriti)
                               </p>
                             )}
                             <p className="mt-1 text-[11px] text-white/50">
@@ -1958,8 +2091,8 @@ export default async function CrmPage({
                               <p className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase text-[#E8C068]">
                                 <ShoppingCart className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                                 {c.stage === 'checkout_form'
-                                  ? 'Modulo checkout iniziato (non inviato)'
-                                  : 'Prodotti nel carrello (prima del checkout)'}
+                                  ? 'Modulo di pagamento iniziato (non inviato)'
+                                  : 'Prodotti nel carrello (prima del pagamento)'}
                               </p>
                               {c.lastValidationError && (
                                 <p className="mt-1 text-[11px] leading-snug text-amber-100">
@@ -1995,7 +2128,7 @@ export default async function CrmPage({
                             </p>
                             <p className="text-[11px] text-white/55">
                               {formatEurFromCents(c.subtotalBaseCents, 'it')} +{' '}
-                              {formatEurFromCents(c.feeCents, 'it')} fee
+                              {formatEurFromCents(c.feeCents, 'it')} commissioni
                             </p>
                             {cur !== 'EUR' && (
                               <p className="mt-1 text-xs font-bold text-[#E8C068]">
@@ -2032,23 +2165,29 @@ export default async function CrmPage({
                               )}
                             </div>
 
-                            <CrmRowRecoveryActions entry={row.recoveryEntry} locale={locale} />
+                            <CrmRowRecoveryActions entry={row.recoveryEntry} locale={locale} back={currentListHref} />
 
-                            <form action={deleteCrmCartDraftAction}>
-                              <input
-                                type="hidden"
-                                name="cartSessionId"
-                                value={c.cartSessionId}
-                              />
-                              <input type="hidden" name="locale" value={locale} />
-                              <button
-                                type="submit"
-                                className="inline-flex min-h-[44px] items-center gap-1 border border-rose-400/40 bg-rose-950/30 px-2.5 text-[10px] font-bold uppercase tracking-wider text-rose-200 hover:bg-rose-900/50"
-                              >
+                            <details className="text-[10px] text-white/50">
+                              <summary className="inline-flex min-h-[44px] cursor-pointer select-none items-center gap-1 border border-rose-400/40 bg-rose-950/30 px-2.5 text-[10px] font-bold uppercase tracking-wider text-rose-200 hover:bg-rose-900/50">
                                 <Trash2 className="h-3 w-3" aria-hidden="true" />
                                 Elimina Bozza
-                              </button>
-                            </form>
+                              </summary>
+                              <form action={deleteCrmCartDraftAction} className="mt-1.5">
+                                <input
+                                  type="hidden"
+                                  name="cartSessionId"
+                                  value={c.cartSessionId}
+                                />
+                                <input type="hidden" name="locale" value={locale} />
+                                <input type="hidden" name="back" value={currentListHref} />
+                                <input type="hidden" name="confirmDraft" value="1" />
+                                <CrmSubmitButton
+                                  className="min-h-[44px] border border-rose-400/50 bg-rose-950/50 px-2 text-[10px] font-bold uppercase text-rose-200 hover:bg-rose-900"
+                                >
+                                  Conferma eliminazione
+                                </CrmSubmitButton>
+                              </form>
+                            </details>
                           </td>
                         </tr>
                       );
@@ -2272,18 +2411,31 @@ export default async function CrmPage({
                           </td>
                           <td className="crm-cell-actions px-3 py-3" data-label="Azioni">
                             <div className="flex justify-end gap-1">
-                              {contact.email && contact.emailMarketing.status === 'opted_in' && (
+                              {contact.email && !isBlockedEmailRecipient(contact.email) && (
                                 <a
                                   href={`mailto:${contact.email}`}
-                                  title="Scrivi una email"
-                                  className="grid h-11 w-11 place-items-center border border-white/15 text-white/65 hover:border-emerald-300/50 hover:text-emerald-200"
+                                  title={
+                                    contact.emailMarketing.status === 'opted_in'
+                                      ? 'Scrivi una email'
+                                      : 'Scrivi una email di solo servizio (niente promozioni)'
+                                  }
+                                  aria-label={
+                                    contact.emailMarketing.status === 'opted_in'
+                                      ? `Scrivi una email a ${contact.name}`
+                                      : `Scrivi una email di solo servizio a ${contact.name}`
+                                  }
+                                  className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-1 border border-white/15 px-2 text-white/65 hover:border-emerald-300/50 hover:text-emerald-200"
                                 >
                                   <Mail className="h-4 w-4" aria-hidden="true" />
+                                  {contact.emailMarketing.status !== 'opted_in' && (
+                                    <span className="text-[10px] font-semibold">solo servizio</span>
+                                  )}
                                 </a>
                               )}
                               <a
                                 href={customerHref(contact360Id)}
                                 title="Apri scheda cliente 360"
+                                aria-label={`Apri la scheda cliente 360 di ${contact.name}`}
                                 className="inline-flex min-h-[44px] items-center border border-[#E8C068]/70 px-2 text-[11px] font-bold text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]"
                               >
                                 360°
@@ -2291,6 +2443,7 @@ export default async function CrmPage({
                               <Link
                                 href={`${crmPath}/contact/${contact.id}?back=${encodeURIComponent(currentListHref)}`}
                                 title="Storico Eventbrite"
+                                aria-label={`Storico Eventbrite di ${contact.name}`}
                                 className="grid h-11 w-11 place-items-center border border-white/15 text-white/65 hover:border-white/35 hover:text-white"
                               >
                                 <Eye className="h-4 w-4" aria-hidden="true" />
@@ -2312,6 +2465,8 @@ export default async function CrmPage({
             />
           </>
         )}
+
+        {hasQuery && kpiCards}
 
         {hasQuery && fulfillmentBoard}
 

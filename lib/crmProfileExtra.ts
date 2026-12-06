@@ -8,13 +8,30 @@ export type CrmProfileExtra = {
   vipLevel?: CrmVipLevel;
   /** Nome utente Instagram senza @. */
   instagram?: string;
+  /** Ospiti abituali (nomi o numero), testo libero. */
+  guests?: string;
+  /** Preferenze del cliente: locale, tavolo, bottiglie, altre note. */
+  preferences?: { venue?: string; table?: string; bottles?: string; notes?: string };
 };
 
 export function profileExtra(
   profile: CrmCustomerProfile | null | undefined,
-): { broughtBy?: string; vipLevel: CrmVipLevel; instagram?: string } {
+): {
+  broughtBy?: string;
+  vipLevel: CrmVipLevel;
+  instagram?: string;
+  guests?: string;
+  preferences?: { venue?: string; table?: string; bottles?: string; notes?: string };
+} {
   const extra = (profile || {}) as CrmProfileExtra;
+  const text = (v: unknown) => (typeof v === 'string' && v.trim() ? v.trim() : undefined);
+  const prefs = extra.preferences && typeof extra.preferences === 'object' ? extra.preferences : null;
+  const preferences = prefs
+    ? { venue: text(prefs.venue), table: text(prefs.table), bottles: text(prefs.bottles), notes: text(prefs.notes) }
+    : null;
   return {
+    guests: text(extra.guests),
+    preferences: preferences && Object.values(preferences).some(Boolean) ? preferences : undefined,
     broughtBy: typeof extra.broughtBy === 'string' && extra.broughtBy ? extra.broughtBy : undefined,
     // I tag sono la fonte condivisa con l'indice clienti: se qualcuno toglie «VIP» dai tag, vale quello.
     vipLevel: vipLevelFromTags(profile?.tags),

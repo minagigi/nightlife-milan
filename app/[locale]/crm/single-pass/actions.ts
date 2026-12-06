@@ -1,10 +1,23 @@
 'use server';
 
 import { revalidatePath } from 'next/cache';
+import { redirect } from 'next/navigation';
 import { requireCrmActionSession } from '@/lib/crmAuthVault';
+import { safeCrmBackHref } from '@/lib/crmListParams';
 import { deleteOrderById, getOrderById, saveOrder } from '@/lib/single-pass/store';
 import { syncPaymentWebhookEvents, validateAndSaveStripeKey } from '@/lib/single-pass/stripe';
 import type { WhatsappMiniGroupStatus } from '@/lib/single-pass/types';
+
+/** Ritorno alla pagina Single Pass con i filtri del campo `back` (se valido) e l'esito dell'azione. */
+function singlePassReturnHref(formData: FormData, locale: string, esito: string): string {
+  const clean = /^[a-z]{2}(?:-[a-z]{2})?$/i.test(locale) ? locale.toLowerCase() : 'it';
+  const pagePath = `${clean === 'en' ? '/crm' : `/${clean}/crm`}/single-pass`;
+  const back = safeCrmBackHref(String(formData.get('back') || ''), pagePath) || pagePath;
+  const [path, qs = ''] = back.split('?');
+  const params = new URLSearchParams(qs);
+  params.set('esito', esito);
+  return `${path}?${params.toString()}`;
+}
 
 export async function saveStripeVaultAction(formData: FormData): Promise<void> {
   await requireCrmActionSession();
@@ -36,13 +49,25 @@ export async function deleteOrderAction(formData: FormData): Promise<void> {
   await requireCrmActionSession();
   const orderId = String(formData.get('orderId') || '').trim();
   const locale = String(formData.get('locale') || 'it').trim();
+  const confirmPaid = String(formData.get('confirmPaid') || '').trim();
   if (!orderId) return;
+
+  const existing = await getOrderById(orderId);
+  // Pagato o rimborsato (ha `paidAt`): si elimina solo scrivendo ELIMINA.
+  if (existing && (existing.status === 'paid' || Boolean(existing.paidAt)) && confirmPaid !== 'ELIMINA') {
+    redirect(singlePassReturnHref(formData, locale, 'elimina-serve-conferma'));
+  }
+  // Ordine non letto (assente o archivio non raggiungibile): non si elimina alla cieca.
+  if (!existing && confirmPaid !== 'ELIMINA') {
+    redirect(singlePassReturnHref(formData, locale, 'elimina-non-trovato'));
+  }
 
   await deleteOrderById(orderId);
   revalidatePath(`/${locale}/crm/single-pass`);
   revalidatePath('/crm/single-pass');
   revalidatePath(`/${locale}/crm`);
   revalidatePath('/crm');
+  redirect(singlePassReturnHref(formData, locale, 'ordine-eliminato'));
 }
 
 export async function updateOrderWhatsappGroupAction(formData: FormData): Promise<void> {
@@ -83,4 +108,11 @@ export async function updateOrderWhatsappGroupAction(formData: FormData): Promis
   revalidatePath('/crm/single-pass');
   revalidatePath(`/${locale}/crm`);
   revalidatePath('/crm');
+  redirect(
+    singlePassReturnHref(
+      formData,
+      locale,
+      inviteUrlRaw && !safeInviteUrl ? 'gruppo-whatsapp-link-scartato' : 'gruppo-whatsapp-salvato',
+    ),
+  );
 }

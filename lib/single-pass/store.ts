@@ -640,6 +640,56 @@ export async function listAllOrders(limit = 500): Promise<SinglePassOrder[]> {
     .sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }
 
+/** Toglie dall'indice le voci senza file (best effort: un errore qui non ferma chi legge). */
+async function dropOrphanIndexEntries(ids: string[]): Promise<void> {
+  try {
+    const current = await readPrivateJson<OrdersIndexDoc>(ORDERS_INDEX_PATH);
+    if (!current?.orders) return;
+    const gone = new Set(ids);
+    const kept = current.orders.filter((entry) => !gone.has(entry.id));
+    if (kept.length === current.orders.length) return;
+    await writePrivateJson(ORDERS_INDEX_PATH, {
+      version: 1 as const,
+      updatedAt: new Date().toISOString(),
+      orders: kept,
+    });
+  } catch (error) {
+    console.error('[orders-index] voci orfane non tolte', error instanceof Error ? error.message : error);
+  }
+}
+
+/**
+ * Come listAllOrders, ma conta le letture fallite invece di scartarle in silenzio. Fallita è solo la
+ * lettura che lancia un'eccezione: il recupero carrelli non invia nulla se ce ne sono. Un ID in indice
+ * senza file (voce orfana) si scarta e si toglie dall'indice, così non blocca i giri successivi.
+ */
+export async function listAllOrdersWithStats(
+  limit = 500,
+  deps: { readOrder?: (summary: SinglePassOrderSummary) => Promise<SinglePassOrder | null> } = {},
+): Promise<{ orders: SinglePassOrder[]; failedReads: number }> {
+  const summaries = await listAllOrderSummaries();
+  const readOrder = deps.readOrder || readOrderForList;
+  let failedReads = 0;
+  const orphanIds: string[] = [];
+  const orders = await mapWithConcurrency(summaries.slice(0, limit), 16, async (s) => {
+    try {
+      const order = await readOrder(s);
+      if (!order) orphanIds.push(s.id);
+      return order;
+    } catch {
+      failedReads += 1;
+      return null;
+    }
+  });
+  if (orphanIds.length > 0) await dropOrphanIndexEntries(orphanIds);
+  return {
+    orders: orders
+      .filter((o): o is SinglePassOrder => o !== null && !isExcludedPreNov1Order(o))
+      .sort((x, y) => y.createdAt.localeCompare(x.createdAt)),
+    failedReads,
+  };
+}
+
 export async function purgePreNov1OrdersFromStore(): Promise<{
   purgedOrders: SinglePassOrder[];
   deletedOrderIds: string[];

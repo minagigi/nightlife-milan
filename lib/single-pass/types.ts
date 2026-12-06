@@ -238,6 +238,8 @@ export type OrderOperationalOverrides = {
   arrivalTime?: string;
   guestCount?: number;
   notes?: string;
+  /** Arrivo all'evento segnato dallo staff. */
+  arrival?: { status: 'arrived' | 'no_show'; at: string; by: string } | null;
   updatedAt: string;
 };
 

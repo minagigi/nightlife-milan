@@ -1,8 +1,12 @@
 import { runAbandonedRecoveryCycle } from '@/lib/crmAbandonedRecovery';
-import { privateJson, requireCrmApiAccess } from '@/lib/crmApiAuth';
+import { NextResponse } from 'next/server';
+import { hasCrmCookieSession, privateJson, requireCrmApiAccess, verifyCrmMachineBearer } from '@/lib/crmApiAuth';
+import { resolveRequestOrigin } from '@/lib/crmAuthVault';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
+// Un giro salva lo stato dopo ogni cliente e può mandare fino a 25 email: serve più del tempo predefinito.
+export const maxDuration = 300;
 
 function verifyBearerCronSecret(request: Request): boolean {
   const secret = (process.env.CRON_SECRET || '').trim();
@@ -13,6 +17,11 @@ function verifyBearerCronSecret(request: Request): boolean {
 
 async function handleRun(request: Request, mutating: boolean) {
   const isVercelCron = verifyBearerCronSecret(request);
+  // Una GET aperta dal browser con la sola sessione non esegue nulla: riporta alla pagina del CRM.
+  // Cron Vercel e bot (Bearer) restano come prima; dal CRM il giro parte con il pulsante (POST).
+  if (!mutating && !isVercelCron && !verifyCrmMachineBearer(request) && (await hasCrmCookieSession())) {
+    return NextResponse.redirect(new URL('/it/crm', resolveRequestOrigin(request)), 303);
+  }
   if (!isVercelCron) {
     const denied = await requireCrmApiAccess(request, { allowMachine: true, mutating });
     if (denied) return denied;

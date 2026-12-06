@@ -1,5 +1,6 @@
 // Scheda Cliente 360: un cliente = tutte le sue vendite (sito, Concierge Stripe, link), carrelli,
 // lead WhatsApp, note, invii e documenti. Identità unita per email normalizzata e WhatsApp in cifre.
+import crypto from 'node:crypto';
 import { mapWithConcurrency } from '@/lib/blobPrivateRead';
 import { daysUntilEvent } from '@/lib/eventDateParse';
 import {
@@ -111,6 +112,8 @@ export type CrmConciergeLead = {
     product?: string;
     createdAt?: string | null;
     paidAt?: string | null;
+    /** Quando il CRM ha letto da Stripe il pagamento di questo link (una sola volta). */
+    crmIngestedAt?: string | null;
   }>;
 };
 
@@ -451,6 +454,78 @@ export function profileIndexEntry(profile: CrmCustomerProfile): CrmCustomerIndex
 
 // ---------- Raggruppamento clienti ----------
 
+const NO_MERGE_PREFIX = 'crm/v1/identity/no-merge/';
+
+/** `e:<email minuscola>` o `p:<cifre>`; stringa vuota se il recapito non è valido. */
+export function identityToken(kind: 'email' | 'phone', value: string | null | undefined): string {
+  if (kind === 'email') {
+    const em = normalizeCustomerEmail(value);
+    return em ? `e:${em}` : '';
+  }
+  const ph = normalizeWhatsappDigits(value);
+  return ph ? `p:${ph}` : '';
+}
+
+function cleanIdentityToken(token: string): string {
+  const raw = (token || '').trim();
+  if (raw.startsWith('e:')) return identityToken('email', raw.slice(2));
+  if (raw.startsWith('p:')) return identityToken('phone', raw.slice(2));
+  return '';
+}
+
+function noMergePath(token: string): string {
+  return `${NO_MERGE_PREFIX}${crypto.createHash('sha256').update(token).digest('hex')}.json`;
+}
+
+/** Recapiti che l'operatore ha dichiarato «non è la stessa persona». */
+export async function loadNoMergeTokens(): Promise<Set<string>> {
+  const paths = (await listCrmBlobPaths(NO_MERGE_PREFIX, 1000)).filter((p) => p.endsWith('.json'));
+  // Un file assente vale «nessun token»; un errore di lettura sale: con un token perso due persone
+  // dichiarate diverse tornerebbero unite. mapWithConcurrency da solo lo scarterebbe in silenzio.
+  let readError: unknown = null;
+  const docs = await mapWithConcurrency(
+    paths,
+    8,
+    (path) => readCrmBlobJson<{ token?: string }>(path),
+    (error) => {
+      readError = readError || error;
+    },
+  );
+  if (readError) throw new Error('Elenco dei recapiti separati non leggibile');
+  const out = new Set<string>();
+  for (const d of docs) {
+    const token = cleanIdentityToken(d?.token || '');
+    if (token) out.add(token);
+  }
+  return out;
+}
+
+/** Da ora le schede non si uniscono più su questo recapito (`e:<email>` o `p:<telefono>`). */
+export async function separateSharedContact(token: string): Promise<boolean> {
+  const clean = cleanIdentityToken(token);
+  if (!clean) return false;
+  await writeCrmBlobJson(noMergePath(clean), { token: clean, at: new Date().toISOString() });
+  return true;
+}
+
+export async function undoSeparateSharedContact(token: string): Promise<boolean> {
+  const clean = cleanIdentityToken(token);
+  if (!clean) return false;
+  await deleteCrmBlob(noMergePath(clean));
+  return true;
+}
+
+function identityIdAvoidingTokens(
+  email: string | null | undefined,
+  phone: string | null | undefined,
+  fallback: string,
+  noMerge: ReadonlySet<string>,
+): string {
+  const em = normalizeCustomerEmail(email);
+  const ph = normalizeWhatsappDigits(phone);
+  return customerIdForIdentity(em && !noMerge.has(`e:${em}`) ? em : '', ph && !noMerge.has(`p:${ph}`) ? ph : '', fallback);
+}
+
 class UnionFind {
   private parent = new Map<string, string>();
   find(x: string): string {
@@ -495,9 +570,16 @@ export function groupCustomerIdentities(
   orders: OrderIdentity[],
   carts: Array<Pick<AbandonedCartRecord, 'cartSessionId' | 'customer' | 'createdAt'>>,
   profiles: Array<Pick<CrmCustomerIndexEntry, 'id' | 'emails' | 'phones' | 'createdAt'>>,
+  /** Recapiti condivisi da persone diverse (`e:<email>` / `p:<cifre>`): su questi non si unisce. */
+  noMergeTokens?: ReadonlySet<string>,
 ): CustomerIdentityGroup[] {
   const uf = new UnionFind();
   const nodes = new Map<string, IdentityNode>();
+  const noMerge = noMergeTokens && noMergeTokens.size > 0 ? noMergeTokens : null;
+  // ID derivato da un recapito non condiviso: altrimenti due persone con la stessa email
+  // «separata» avrebbero lo stesso ID e tornerebbero unite.
+  const derivedIdFor = (email: string | null | undefined, phone: string | null | undefined, fallback: string) =>
+    noMerge ? identityIdAvoidingTokens(email, phone, fallback, noMerge) : customerIdForIdentity(email, phone, fallback);
 
   const addNode = (key: string, node: IdentityNode) => {
     const emails = node.emails.map(normalizeCustomerEmail).filter(Boolean);
@@ -505,8 +587,18 @@ export function groupCustomerIdentities(
     nodes.set(key, { ...node, emails, phones });
     uf.find(key);
     if (node.derivedId) uf.union(key, `id:${node.derivedId}`);
-    for (const em of emails) uf.union(key, `e:${em}`);
-    for (const ph of phones) uf.union(key, `p:${ph}`);
+    const free = [...emails.map((em) => `e:${em}`), ...phones.map((ph) => `p:${ph}`)].filter((t) => !noMerge?.has(t));
+    // Profilo che contiene un recapito «separato»: i suoi recapiti salvati possono appartenere alle due
+    // persone, quindi non le riunisce. Resta legato solo al recapito da cui nasce il suo ID o, se
+    // quello è proprio il recapito separato, al primo degli altri.
+    if (noMerge && node.kind === 'profile' && free.length < emails.length + phones.length) {
+      const own = free.filter(
+        (t) => customerIdForIdentity(t.startsWith('e:') ? t.slice(2) : '', t.startsWith('p:') ? t.slice(2) : '', '') === node.derivedId,
+      );
+      for (const t of own.length > 0 ? own : free.slice(0, 1)) uf.union(key, t);
+      return;
+    }
+    for (const t of free) uf.union(key, t);
   };
 
   for (const p of profiles) {
@@ -518,7 +610,7 @@ export function groupCustomerIdentities(
       emails: [o.email],
       phones: [o.whatsapp],
       createdAt: o.createdAt,
-      derivedId: customerIdForIdentity(o.email, o.whatsapp, o.id),
+      derivedId: derivedIdFor(o.email, o.whatsapp, o.id),
     });
   }
   for (const c of carts) {
@@ -528,7 +620,7 @@ export function groupCustomerIdentities(
       emails: [c.customer.email || ''],
       phones: [c.customer.whatsapp || ''],
       createdAt: c.createdAt,
-      derivedId: customerIdForIdentity(c.customer.email, c.customer.whatsapp, c.cartSessionId),
+      derivedId: derivedIdFor(c.customer.email, c.customer.whatsapp, c.cartSessionId),
     });
   }
 
@@ -586,17 +678,49 @@ export function effectiveLeadStage(
   orders: SinglePassOrder[],
   now: Date = new Date(),
 ): LeadStage {
-  const latestOrderEvent = orders
-    .map((o) => o.paidAt || o.createdAt)
+  // Una fase messa a mano cede solo a un pagamento più recente: un link nuovo non la scavalca.
+  const latestPaymentEvent = orders
+    .map((o) => o.paidAt || (o.status === 'paid' ? o.createdAt : ''))
+    .filter(Boolean)
     .sort()
     .pop();
   if (
     profile?.leadStage &&
     profile.leadStageManual &&
+    (!latestPaymentEvent || (profile.leadStageUpdatedAt || '') >= latestPaymentEvent)
+  ) {
+    return profile.leadStage;
+  }
+  const computed = leadStageFromOrders(profile, orders, now);
+  // Il bot ha visto il pagamento (fase del profilo da «pagato» in su, più recente degli ordini) ma
+  // l'ordine del link non risulta ancora pagato nel CRM: vale la fase del profilo.
+  const latestOrderEvent = orders
+    .map((o) => o.paidAt || o.createdAt)
+    .sort()
+    .pop();
+  const computedBeforePayment =
+    computed === 'nuovo_lead' ||
+    computed === 'in_contatto' ||
+    computed === 'preventivo_inviato' ||
+    computed === 'link_stripe_inviato';
+  if (
+    computedBeforePayment &&
+    profile?.leadStage &&
+    profile.leadStage !== 'ricontattare' &&
+    profile.leadStage !== 'perso' &&
+    LEAD_STAGE_RANK[profile.leadStage] >= LEAD_STAGE_RANK.pagato_da_acquistare &&
     (!latestOrderEvent || (profile.leadStageUpdatedAt || '') >= latestOrderEvent)
   ) {
     return profile.leadStage;
   }
+  return computed;
+}
+
+function leadStageFromOrders(
+  profile: Pick<CrmCustomerIndexEntry, 'leadStage' | 'leadStageManual' | 'leadStageUpdatedAt'> | null,
+  orders: SinglePassOrder[],
+  now: Date,
+): LeadStage {
   const statuses = orders.map((o) => effectiveFulfillmentStatus(o, now)).filter(Boolean) as OrderFulfillmentStatus[];
   if (orders.some((o) => o.status === 'paid' && (o.bankTransfer?.balanceDueCents || 0) > 0)) return 'acconto_versato';
   if (statuses.includes('da_acquistare')) return 'pagato_da_acquistare';
@@ -624,16 +748,49 @@ export function effectiveLeadStage(
   return profile?.leadStage || (orders.length ? 'link_stripe_inviato' : 'nuovo_lead');
 }
 
+/**
+ * Voce d'indice unica per una persona con più profili salvati: stessa regola della scheda
+ * (readMergedCustomerProfile). Il profilo principale vince, gli altri riempiono ciò che manca;
+ * i tag (quindi anche VIP) si sommano, la fase messa a mano più recente vale per tutti.
+ */
+export function mergeCustomerIndexEntries(entries: CrmCustomerIndexEntry[]): CrmCustomerIndexEntry | null {
+  if (entries.length === 0) return null;
+  const primary = entries[0];
+  if (entries.length === 1) return primary;
+  const others = entries.slice(1);
+  const manual = entries
+    .filter((e) => e.leadStage && e.leadStageManual)
+    .sort((a, b) => (b.leadStageUpdatedAt || '').localeCompare(a.leadStageUpdatedAt || ''))[0];
+  const staged = manual || (primary.leadStage ? primary : others.find((e) => e.leadStage));
+  const follow = primary.followUpAt ? primary : others.find((e) => e.followUpAt);
+  return {
+    ...primary,
+    fullName: primary.fullName || others.find((e) => e.fullName)?.fullName,
+    emails: [...new Set(entries.flatMap((e) => e.emails || []))],
+    phones: [...new Set(entries.flatMap((e) => e.phones || []))],
+    tags: [...new Set(entries.flatMap((e) => e.tags || []))],
+    leadStage: staged?.leadStage,
+    leadStageManual: staged?.leadStageManual,
+    leadStageUpdatedAt: staged?.leadStageUpdatedAt,
+    followUpAt: follow?.followUpAt,
+    followUpReason: follow?.followUpReason,
+    source: primary.source || others.find((e) => e.source)?.source,
+    lastContactAt: entries.map((e) => e.lastContactAt).filter(Boolean).sort().pop() || null,
+  };
+}
+
 export function buildCustomer360List(
   orders: SinglePassOrder[],
   carts: AbandonedCartRecord[],
   profiles: CrmCustomerIndexEntry[],
   now: Date = new Date(),
+  noMergeTokens?: ReadonlySet<string>,
 ): Customer360[] {
   const groups = groupCustomerIdentities(
     orders.map((o) => ({ id: o.id, email: o.customer.email, whatsapp: o.customer.whatsapp, createdAt: o.createdAt })),
     carts,
     profiles,
+    noMergeTokens,
   );
   const orderById = new Map(orders.map((o) => [o.id, o]));
   const cartById = new Map(carts.map((c) => [c.cartSessionId, c]));
@@ -642,7 +799,9 @@ export function buildCustomer360List(
   return groups.map((g) => {
     const gOrders = g.orderIds.map((id) => orderById.get(id)!).filter(Boolean).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
     const gCarts = g.cartIds.map((id) => cartById.get(id)!).filter(Boolean);
-    const profile = profileById.get(g.profileIds[0]) || null;
+    const profile = mergeCustomerIndexEntries(
+      g.profileIds.map((id) => profileById.get(id)).filter((p): p is CrmCustomerIndexEntry => Boolean(p)),
+    );
     const paid = gOrders.filter((o) => o.status === 'paid');
     const named = gOrders.find((o) => o.customer.fullName && o.customer.fullName !== 'Cliente Stripe');
     const upcoming = paid
@@ -667,7 +826,16 @@ export function buildCustomer360List(
       orders: gOrders,
       carts: gCarts,
       paidOrders: paid,
-      totalSpentCents: paid.reduce((s, o) => s + o.totalCents - (o.stripe?.refundedCents || 0), 0),
+      // Con il solo acconto a bonifico conta quanto è stato davvero ricevuto, non il totale dell'ordine.
+      totalSpentCents: paid.reduce(
+        (s, o) =>
+          s +
+          (o.bankTransfer && (o.bankTransfer.balanceDueCents || 0) > 0
+            ? Math.min(o.totalCents, o.bankTransfer.totalReceivedCents || 0)
+            : o.totalCents) -
+          (o.stripe?.refundedCents || 0),
+        0,
+      ),
       lastContactAt: contactTimes.sort().pop() || null,
       leadStage: effectiveLeadStage(profile, gOrders, now),
       nextEventDate: upcoming,
@@ -684,10 +852,14 @@ export function resolveCustomerIdForIdentity(
   identity: { email?: string; phone?: string },
   orders: OrderIdentity[],
   profiles: CrmCustomerIndexEntry[],
+  noMergeTokens?: ReadonlySet<string>,
 ): string {
-  const fallback = customerIdForIdentity(identity.email, identity.phone, `${identity.email}|${identity.phone}`);
+  const fallbackKey = `${identity.email}|${identity.phone}`;
+  const fallback = noMergeTokens?.size
+    ? identityIdAvoidingTokens(identity.email, identity.phone, fallbackKey, noMergeTokens)
+    : customerIdForIdentity(identity.email, identity.phone, fallbackKey);
   const probe = { id: '__probe__', email: identity.email || '', whatsapp: identity.phone || '', createdAt: '9999' };
-  const groups = groupCustomerIdentities([...orders, probe], [], profiles);
+  const groups = groupCustomerIdentities([...orders, probe], [], profiles, noMergeTokens);
   const g = groups.find((x) => x.orderIds.includes('__probe__'));
   // Il probe è il più recente: se il gruppo ha profili o altri ordini, il suo ID è quello già in uso.
   return g && (g.profileIds.length > 0 || g.orderIds.length > 1) ? g.id : fallback;
@@ -701,20 +873,24 @@ export function resolveCustomerIdForIdentity(
 export function createIdentityResolver(
   orders: OrderIdentity[],
   profiles: CrmCustomerIndexEntry[],
+  noMergeTokens?: ReadonlySet<string>,
 ): (identity: { email?: string; phone?: string }) => string {
-  const groups = groupCustomerIdentities(orders, [], profiles);
+  const groups = groupCustomerIdentities(orders, [], profiles, noMergeTokens);
   const byToken = new Map<string, string>();
   for (const g of groups) {
-    for (const em of g.emails) if (em) byToken.set(`e:${em}`, g.id);
-    for (const ph of g.phones) if (ph) byToken.set(`p:${ph}`, g.id);
+    for (const em of g.emails) if (em && !noMergeTokens?.has(`e:${em}`)) byToken.set(`e:${em}`, g.id);
+    for (const ph of g.phones) if (ph && !noMergeTokens?.has(`p:${ph}`)) byToken.set(`p:${ph}`, g.id);
   }
   return (identity) => {
     const em = normalizeCustomerEmail(identity.email || '');
     const ph = normalizeWhatsappDigits(identity.phone || '');
+    const fallbackKey = `${identity.email}|${identity.phone}`;
     return (
       (ph && byToken.get(`p:${ph}`)) ||
       (em && byToken.get(`e:${em}`)) ||
-      customerIdForIdentity(identity.email, identity.phone, `${identity.email}|${identity.phone}`)
+      (noMergeTokens?.size
+        ? identityIdAvoidingTokens(identity.email, identity.phone, fallbackKey, noMergeTokens)
+        : customerIdForIdentity(identity.email, identity.phone, fallbackKey))
     );
   };
 }

@@ -3,12 +3,28 @@
 import crypto from 'node:crypto';
 import { mapWithConcurrency } from '@/lib/blobPrivateRead';
 import {
+  addContactBlock,
+  consentEmail,
+  consentPhoneDigits,
+  loadContactBlocks,
+  readContactBlockLevel,
+  readContactBlockSources,
+  removeContactBlock,
+  strongerBlockLevel,
+  type ContactBlockEffectiveLevel,
+  type ContactBlockLevel,
+  type ContactBlockSource,
+  type ContactBlockSourceEntry,
+} from '@/lib/crmConsent';
+import {
   buildCustomer360List,
   findCustomer360,
   createIdentityResolver,
+  groupCustomerIdentities,
   isLeadStage,
   LEAD_STAGE_RANK,
   listCustomerIndex,
+  loadNoMergeTokens,
   profileIndexEntry,
   readCustomerProfile,
   resolveCustomerIdForIdentity,
@@ -51,17 +67,21 @@ import {
 } from '@/lib/crmWhatsappOutbox';
 import { isBlockedEmailRecipient, sendAttendeeEmail } from '@/lib/emailTransport';
 import { readCrmDatabase } from '@/lib/crmStore';
-import { parseEventDateToIso } from '@/lib/eventDateParse';
+import { parseEventDateToIso, todayInRome } from '@/lib/eventDateParse';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import {
+  createCrmBlobJsonIfAbsent,
+  deleteCrmBlob,
   getOrderById,
   listAllCartDrafts,
   listAllOrders,
   readCrmBlobBinary,
+  readCrmBlobJson,
+  writeCrmBlobJson,
   readIndexedOrderSummariesOnly,
   saveOrder,
 } from '@/lib/single-pass/store';
-import { refundOrderOnStripe } from '@/lib/single-pass/stripe';
+import { refundOrderOnStripe, resolveStripeCredentials } from '@/lib/single-pass/stripe';
 import type {
   CrmOrderDocumentMeta,
   OrderFulfillmentStatus,
@@ -92,8 +112,13 @@ export type CrmWorkspace = {
 };
 
 export async function loadCrmWorkspace(): Promise<CrmWorkspace> {
-  const [orders, carts, profiles] = await Promise.all([listAllOrders(1000), listAllCartDrafts(500), listCustomerIndex()]);
-  return { orders, profiles, customers: buildCustomer360List(orders, carts, profiles) };
+  const [orders, carts, profiles, noMergeTokens] = await Promise.all([
+    listAllOrders(1000),
+    listAllCartDrafts(500),
+    listCustomerIndex(),
+    loadNoMergeTokens(),
+  ]);
+  return { orders, profiles, customers: buildCustomer360List(orders, carts, profiles, new Date(), noMergeTokens) };
 }
 
 export async function loadCustomer360(id: string): Promise<{ workspace: CrmWorkspace; customer: Customer360 | null }> {
@@ -549,6 +574,27 @@ export async function updateOrderOperational(
   });
 }
 
+/** Arrivo all'evento segnato dallo staff: «arrivato» o «non presentato»; `null` toglie il segno. */
+export async function setOrderArrival(
+  orderId: string,
+  status: 'arrived' | 'no_show' | null,
+  by = 'staff',
+): Promise<SinglePassOrder | null> {
+  const order = await getOrderById(orderId);
+  if (!order) return null;
+  if (status !== null && status !== 'arrived' && status !== 'no_show') return null;
+  const nowIso = new Date().toISOString();
+  return saveOrder({
+    ...order,
+    operational: {
+      ...order.operational,
+      arrival: status ? { status, at: nowIso, by: by.slice(0, 80) } : null,
+      updatedAt: nowIso,
+    },
+    updatedAt: nowIso,
+  });
+}
+
 /** Valori per i modelli di messaggio ricavati dall'ordine. */
 export function templateValuesForOrder(order: SinglePassOrder | null, fullName: string): Record<string, string> {
   const date = order ? orderEventDate(order) : null;
@@ -596,11 +642,16 @@ export type SendCommunicationInput = {
   body: string;
   docIds: string[];
   markSent: boolean;
+  /** Conferma esplicita dell'operatore per scrivere a un recapito segnato «mai contattare». */
+  confirmBlocked?: boolean;
 };
+
+const DO_NOT_CONTACT_ERROR =
+  'Contatto segnato «mai contattare»: per inviare serve la conferma esplicita (messaggio di servizio)';
 
 export async function sendCustomerCommunication(
   input: SendCommunicationInput,
-): Promise<{ ok: boolean; outcome: CrmCommunication['outcome']; error?: string }> {
+): Promise<{ ok: boolean; outcome: CrmCommunication['outcome']; error?: string; needsConfirmBlocked?: boolean }> {
   const { customer } = await loadCustomer360(input.customerId);
   if (!customer) return { ok: false, outcome: 'failed', error: 'Cliente non trovato' };
   const order = input.orderId ? customer.orders.find((o) => o.id === input.orderId) || null : null;
@@ -617,8 +668,23 @@ export async function sendCustomerCommunication(
   let error: string | null = null;
   let to = '';
 
+  // Registro dei blocchi: «mai contattare» ferma anche l'invio manuale, salvo conferma esplicita.
+  // «Senza solleciti» non blocca l'invio manuale.
+  const blockedWithoutConfirm = async (contact: { email?: string; phone?: string }): Promise<string | null> => {
+    if (input.confirmBlocked) return null;
+    try {
+      return (await readContactBlockLevel(contact)) === 'doNotContact' ? DO_NOT_CONTACT_ERROR : null;
+    } catch {
+      return 'Registro dei blocchi non leggibile: riprova tra poco';
+    }
+  };
+
   if (input.channel === 'email') {
     to = (order?.customer.email && !isBlockedEmailRecipient(order.customer.email) ? order.customer.email : customer.emails[0]) || '';
+    const blockedError = to && !isBlockedEmailRecipient(to) ? await blockedWithoutConfirm({ email: to }) : null;
+    if (blockedError) {
+      return { ok: false, outcome: 'failed', error: blockedError, needsConfirmBlocked: blockedError === DO_NOT_CONTACT_ERROR };
+    }
     if (!to || isBlockedEmailRecipient(to)) {
       error = 'Nessuna email valida per questo cliente';
     } else {
@@ -648,11 +714,16 @@ export async function sendCustomerCommunication(
   } else {
     const digits = normalizeWhatsappDigits(order?.customer.whatsapp) || customer.phones[0] || '';
     to = digits;
+    const blockedError = digits ? await blockedWithoutConfirm({ phone: digits }) : null;
+    if (blockedError) {
+      return { ok: false, outcome: 'failed', error: blockedError, needsConfirmBlocked: blockedError === DO_NOT_CONTACT_ERROR };
+    }
     if (isBlockedWhatsappRecipient(digits)) {
       error = 'Nessun numero WhatsApp valido per questo cliente';
     } else {
       const res = await enqueueWhatsappOutboxItem({
         kind: 'customer_message',
+        ...(input.confirmBlocked ? { allowDoNotContact: true } : {}),
         toDigits: digits,
         device: 'secondo',
         text: body,
@@ -721,6 +792,28 @@ export async function recordWhatsappOutcome(
 }
 
 /**
+ * L'ordine, se contiene la riga di bonifico registrata con quel marker (stesso `recordedAt`).
+ * Un marker appena scritto può appartenere a un invio ancora in corso (doppio clic): si aspetta
+ * qualche secondo che la riga compaia prima di dire che manca.
+ */
+async function orderWithBankTransferEntry(
+  orderId: string,
+  markerAt: string | null | undefined,
+): Promise<SinglePassOrder | null> {
+  if (!markerAt) return null;
+  const inFlight = Math.abs(Date.now() - Date.parse(markerAt)) < 15_000;
+  for (let i = 0; ; i += 1) {
+    const current = await getOrderById(orderId);
+    const bt = current?.bankTransfer;
+    if (current && bt && (bt.recordedAt === markerAt || (bt.history || []).some((h) => h.recordedAt === markerAt))) {
+      return current;
+    }
+    if (!inFlight || i >= 5) return null;
+    await new Promise((resolve) => setTimeout(resolve, 500));
+  }
+}
+
+/**
  * Registra un bonifico ricevuto (acconto o saldo). L'ordine passa a pagato: esce dal recupero carrelli,
  * il bot non manda più solleciti e la lavorazione si apre come per un pagamento Stripe, ma senza
  * avvisi automatici (li ha già registrati lo staff).
@@ -733,9 +826,31 @@ export async function recordBankTransferPayment(input: {
   receivedAt?: string | null;
   note?: string | null;
   now?: Date;
-}): Promise<{ ok: true; order: SinglePassOrder } | { ok: false; error: string }> {
+  /** Valore casuale del modulo: una seconda registrazione con lo stesso valore viene ignorata. */
+  nonce?: string | null;
+  /** L'operatore ha letto l'avviso e conferma comunque. */
+  confirm?: boolean;
+}): Promise<
+  | { ok: true; order: SinglePassOrder; duplicate?: boolean }
+  | { ok: false; error: string; needsConfirm?: 'supera_totale' | 'saldo_diverso_dal_residuo' | 'data_futura' }
+> {
   const order = await getOrderById(input.orderId);
   if (!order) return { ok: false, error: 'Ordine non trovato' };
+  const nonce = (input.nonce || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 64);
+  const nonceMarker = nonce
+    ? `crm/v1/bank-transfer-nonce/${crypto.createHash('sha256').update(`${order.id}|${nonce}`).digest('hex')}.json`
+    : '';
+  // Stesso modulo inviato due volte (doppio clic, ricarica): vale la prima registrazione, ma solo se
+  // nell'ordine c'è davvero la riga di quel modulo. Un marker rimasto senza riga non blocca: si registra.
+  let orphanNonceMarker = false;
+  if (nonceMarker) {
+    const seen = await readCrmBlobJson<{ at?: string }>(nonceMarker);
+    if (seen) {
+      const registered = await orderWithBankTransferEntry(order.id, seen.at);
+      if (registered) return { ok: true, order: registered, duplicate: true };
+      orphanNonceMarker = true;
+    }
+  }
   if (order.status === 'cancelled') return { ok: false, error: 'Ordine annullato: riaprilo prima di registrare un bonifico' };
   const amountCents = Math.round(input.amountCents);
   if (!Number.isFinite(amountCents) || amountCents <= 0) return { ok: false, error: 'Importo non valido' };
@@ -745,6 +860,42 @@ export async function recordBankTransferPayment(input: {
   const receivedAt = Number.isFinite(receivedMs) ? new Date(receivedMs).toISOString() : nowIso;
   const prev = order.bankTransfer;
   const totalReceivedCents = (prev?.totalReceivedCents || 0) + amountCents;
+  if (!input.confirm) {
+    const euroText = (c: number) => `${(c / 100).toFixed(2).replace('.', ',')} €`;
+    const residualCents = Math.max(0, order.totalCents - (prev?.totalReceivedCents || 0));
+    if (totalReceivedCents > order.totalCents) {
+      return {
+        ok: false,
+        needsConfirm: 'supera_totale',
+        error: `Con questo bonifico il ricevuto (${euroText(totalReceivedCents)}) supera il totale dell'ordine (${euroText(order.totalCents)}): conferma per registrarlo comunque`,
+      };
+    }
+    if (input.kind === 'saldo' && amountCents !== residualCents) {
+      return {
+        ok: false,
+        needsConfirm: 'saldo_diverso_dal_residuo',
+        error: `Il saldo indicato (${euroText(amountCents)}) è diverso dal residuo (${euroText(residualCents)}): conferma per registrarlo comunque`,
+      };
+    }
+    if (Number.isFinite(receivedMs) && receivedAt.slice(0, 10) > todayInRome(now)) {
+      return {
+        ok: false,
+        needsConfirm: 'data_futura',
+        error: `La data del bonifico (${receivedAt.slice(0, 10)}) è nel futuro: conferma per registrarlo comunque`,
+      };
+    }
+  }
+  if (nonceMarker) {
+    const marker = { orderId: order.id, at: nowIso };
+    if (orphanNonceMarker) {
+      await writeCrmBlobJson(nonceMarker, marker);
+    } else if (!(await createCrmBlobJsonIfAbsent(nonceMarker, marker))) {
+      const seen = await readCrmBlobJson<{ at?: string }>(nonceMarker);
+      const registered = await orderWithBankTransferEntry(order.id, seen?.at);
+      if (registered) return { ok: true, order: registered, duplicate: true };
+      await writeCrmBlobJson(nonceMarker, marker);
+    }
+  }
   const balanceDueCents = input.kind === 'saldo' ? 0 : Math.max(0, order.totalCents - totalReceivedCents);
   const entry = { kind: input.kind, amountCents, receivedAt, recordedAt: nowIso, note: input.note?.slice(0, 300) || null };
   const paidOrder: SinglePassOrder = {
@@ -759,7 +910,14 @@ export async function recordBankTransferPayment(input: {
     },
     updatedAt: nowIso,
   };
-  const saved = await saveOrder(paidOrder);
+  let saved: SinglePassOrder;
+  try {
+    saved = await saveOrder(paidOrder);
+  } catch (error) {
+    // Salvataggio non riuscito: il modulo si può reinviare.
+    if (nonceMarker) await deleteCrmBlob(nonceMarker).catch(() => {});
+    throw error;
+  }
   const withFulfillment = await onOrderPaid(saved, { silentBackfill: true, now });
   const effectiveCustomerId = isCustomerId(input.customerId) ? input.customerId : customerIdForOrder(order);
   const euro = (c: number) => `${(c / 100).toFixed(2).replace('.', ',')} €`;
@@ -784,13 +942,55 @@ export type ConciergeLeadInput = {
   stripeLinks?: Array<{ id: string; url?: string; amountCents?: number; product?: string; createdAt?: string | null; paidAt?: string | null }>;
 };
 
-/** Lead e link inviati dal bot WhatsApp: crea o aggiorna il profilo, non invia mai nulla. */
-export async function applyConciergeLeads(leads: ConciergeLeadInput[]): Promise<{ upserted: number; skipped: number }> {
-  if (leads.length === 0) return { upserted: 0, skipped: 0 };
-  const [summaries, profiles] = await Promise.all([readIndexedOrderSummariesOnly(), listCustomerIndex()]);
+/** Quanti link pagati si leggono da Stripe in una sola chiamata del bot (gli altri al giro dopo). */
+const MAX_PAID_LINK_INGESTS_PER_CALL = 3;
+
+/**
+ * Il bot ha visto il pagamento di un suo link: si legge quel link da Stripe e l'ordine passa a pagato.
+ * Sempre in modalità silenziosa: nessun avviso allo staff, nessuna email o ricevuta al cliente.
+ */
+async function ingestPaidConciergeLink(linkId: string): Promise<void> {
+  const { ingestCheckoutSession } = await import('@/lib/single-pass/stripeExternalSync');
+  if (linkId.startsWith('cs_')) {
+    await ingestCheckoutSession(linkId, { silentBackfill: true });
+    return;
+  }
+  if (!linkId.startsWith('plink_')) return;
+  const creds = await resolveStripeCredentials();
+  if (!creds) throw new Error('Chiave gateway non configurata');
+  const res = await fetch(
+    `https://api.stripe.com/v1/checkout/sessions?payment_link=${encodeURIComponent(linkId)}&limit=10`,
+    { headers: { Authorization: `Bearer ${creds.secretKey}` }, cache: 'no-store' },
+  );
+  if (!res.ok) throw new Error(`Gateway HTTP ${res.status}`);
+  const body = (await res.json()) as { data?: Array<{ id: string; payment_status?: string }> };
+  for (const session of (body.data || []).filter((x) => x.payment_status === 'paid').slice(0, 3)) {
+    await ingestCheckoutSession(session.id, { silentBackfill: true });
+  }
+}
+
+/**
+ * Lead e link inviati dal bot WhatsApp: crea o aggiorna il profilo, non invia mai nulla.
+ * `failedPhones` (sole cifre): lead non salvati o con il pagamento non ancora letto da Stripe;
+ * il bot li rimanda al giro dopo. `upserted` non li conta.
+ */
+export async function applyConciergeLeads(
+  leads: ConciergeLeadInput[],
+  opts: { ingestPaidLink?: (linkId: string) => Promise<void> } = {},
+): Promise<{ upserted: number; skipped: number; failedPhones: string[] }> {
+  if (leads.length === 0) return { upserted: 0, skipped: 0, failedPhones: [] };
+  const [summaries, profiles, noMergeTokens] = await Promise.all([
+    readIndexedOrderSummariesOnly(),
+    listCustomerIndex(),
+    loadNoMergeTokens(),
+  ]);
   const identities = summaries.map((s) => ({ id: s.id, email: s.email, whatsapp: s.whatsapp, createdAt: s.createdAt }));
-  const resolveId = createIdentityResolver(identities, profiles);
+  const resolveId = createIdentityResolver(identities, profiles, noMergeTokens);
   const entries: CrmCustomerIndexEntry[] = [];
+  const failedPhones = new Set<string>();
+  const okPhones = new Set<string>();
+  const ingestBudget = { left: MAX_PAID_LINK_INGESTS_PER_CALL };
+  const ingestPaidLink = opts.ingestPaidLink || ingestPaidConciergeLink;
   let skipped = 0;
   // Un profilo per persona: i lead dello stesso cliente si applicano in fila, persone diverse in parallelo.
   const byId = new Map<string, Array<{ lead: ConciergeLeadInput; digits: string }>>();
@@ -805,16 +1005,31 @@ export async function applyConciergeLeads(leads: ConciergeLeadInput[]): Promise<
   }
   await mapWithConcurrency([...byId.entries()], 6, async ([id, rows]) => {
     for (const { lead, digits } of rows) {
-      entries.push(await applyOneConciergeLead(id, lead, digits));
+      try {
+        const res = await applyOneConciergeLead(id, lead, digits, ingestBudget, ingestPaidLink);
+        entries.push(res.entry);
+        if (res.complete) okPhones.add(digits);
+        else failedPhones.add(digits);
+      } catch (error) {
+        failedPhones.add(digits);
+        console.error('[concierge-sync] lead non salvato', digits.slice(-4), error instanceof Error ? error.message : error);
+      }
     }
   });
   await upsertIndexEntries(entries);
-  return { upserted: entries.length, skipped };
+  for (const digits of failedPhones) okPhones.delete(digits);
+  return { upserted: okPhones.size, skipped, failedPhones: [...failedPhones] };
 }
 
-async function applyOneConciergeLead(id: string, lead: ConciergeLeadInput, digits: string): Promise<CrmCustomerIndexEntry> {
+async function applyOneConciergeLead(
+  id: string,
+  lead: ConciergeLeadInput,
+  digits: string,
+  ingestBudget: { left: number },
+  ingestPaidLink: (linkId: string) => Promise<void>,
+): Promise<{ entry: CrmCustomerIndexEntry; complete: boolean }> {
   {
-    const profile = await updateCustomerProfile(
+    let profile = await updateCustomerProfile(
       id,
       (p) => {
         p.phones.push(digits);
@@ -835,15 +1050,16 @@ async function applyOneConciergeLead(id: string, lead: ConciergeLeadInput, digit
           stripeLinks: [...links.values()].slice(-30),
         };
         // Fase dal bot: link inviato e, se il bot ha visto il pagamento (paidAt), pagato.
-        // Non si torna mai indietro e una scelta manuale più recente del pagamento resta.
+        // Non si torna mai indietro. Una fase messa a mano resta: la scavalca solo un pagamento
+        // più recente, mai un link nuovo.
         const allLinks = [...links.values()];
         const lastPaidAt = allLinks.map((l) => l.paidAt || '').filter(Boolean).sort().pop() || '';
         const target: LeadStage = lastPaidAt ? 'pagato_da_acquistare' : links.size ? 'link_stripe_inviato' : 'in_contatto';
         const current = p.leadStage;
-        const manualIsNewer = Boolean(p.leadStageManual && (p.leadStageUpdatedAt || '') >= (lastPaidAt || '9999'));
+        const manualStays = Boolean(p.leadStageManual && (!lastPaidAt || (p.leadStageUpdatedAt || '') >= lastPaidAt));
         if (!current) {
           p.leadStage = target;
-        } else if (!manualIsNewer && current !== 'perso' && LEAD_STAGE_RANK[target] > LEAD_STAGE_RANK[current]) {
+        } else if (!manualStays && current !== 'perso' && LEAD_STAGE_RANK[target] > LEAD_STAGE_RANK[current]) {
           p.leadStage = target;
           p.leadStageManual = false;
           p.leadStageUpdatedAt = lastPaidAt || new Date().toISOString();
@@ -854,8 +1070,225 @@ async function applyOneConciergeLead(id: string, lead: ConciergeLeadInput, digit
       },
       { skipIndex: true },
     );
-    return profileIndexEntry(profile);
+
+    // Il «pagato» del bot chiude l'ordine: lettura da Stripe del link, una sola volta per link.
+    let complete = true;
+    const reported = new Set((lead.stripeLinks || []).filter((l) => l.id && l.paidAt).map((l) => l.id));
+    const toIngest = (profile.conciergeLead?.stripeLinks || []).filter(
+      (l) => reported.has(l.id) && l.paidAt && !l.crmIngestedAt,
+    );
+    const ingested: string[] = [];
+    for (const link of toIngest) {
+      if (ingestBudget.left <= 0) {
+        complete = false;
+        continue;
+      }
+      ingestBudget.left -= 1;
+      try {
+        await ingestPaidLink(link.id);
+        ingested.push(link.id);
+      } catch (error) {
+        complete = false;
+        console.error('[concierge-sync] pagamento del link non letto', link.id, error instanceof Error ? error.message : error);
+      }
+    }
+    if (ingested.length > 0) {
+      const at = new Date().toISOString();
+      profile = await updateCustomerProfile(
+        id,
+        (p) => {
+          for (const l of p.conciergeLead?.stripeLinks || []) {
+            if (ingested.includes(l.id)) l.crmIngestedAt = at;
+          }
+        },
+        { skipIndex: true },
+      );
+    }
+    return { entry: profileIndexEntry(profile), complete };
   }
+}
+
+/** Tetto dei numeri accettati in una chiamata dei blocchi del bot. */
+export const BOT_CONTACT_BLOCKS_MAX = 2000;
+
+/** Applicazione dei blocchi rifiutata per intero; `code` torna al bot in `blockedError`. */
+export class BotContactBlocksError extends Error {
+  constructor(
+    public code: 'BLOCKS_TOO_MANY',
+    message: string,
+  ) {
+    super(message);
+    this.name = 'BotContactBlocksError';
+  }
+}
+
+/**
+ * Blocchi di contatto tenuti dal bot (file sul suo PC): `noReminders` = senza solleciti ed esclusi,
+ * `doNotContact` = numeri a cui non si scrive mai. Ogni numero entra nel registro con la fonte del bot,
+ * estesa alle email della stessa persona; i numeri non più presenti perdono solo la fonte del bot.
+ */
+export async function applyBotContactBlocks(input: {
+  noReminders?: unknown;
+  doNotContact?: unknown;
+}): Promise<{ blockedApplied: number }> {
+  const clean = (raw: unknown): string[] =>
+    Array.isArray(raw) ? raw.map((x) => consentPhoneDigits(typeof x === 'string' ? x : '')).filter(Boolean) : [];
+  const rawSize = (raw: unknown) => (Array.isArray(raw) ? raw.length : 0);
+  const never = new Set(clean(input.doNotContact));
+  const quiet = new Set(clean(input.noReminders).filter((p) => !never.has(p)));
+  // Oltre il tetto non si tronca: i numeri tagliati perderebbero il blocco. Si rifiuta tutto.
+  if (
+    rawSize(input.doNotContact) > BOT_CONTACT_BLOCKS_MAX ||
+    rawSize(input.noReminders) > BOT_CONTACT_BLOCKS_MAX ||
+    never.size + quiet.size > BOT_CONTACT_BLOCKS_MAX
+  ) {
+    throw new BotContactBlocksError(
+      'BLOCKS_TOO_MANY',
+      `Blocchi del bot rifiutati: più di ${BOT_CONTACT_BLOCKS_MAX} numeri, nessuna modifica applicata`,
+    );
+  }
+  // Nessuna lista con almeno un numero valido (campo vuoto, file del bot non letto): non si toglie nulla.
+  if (never.size + quiet.size === 0) return { blockedApplied: 0 };
+
+  const [summaries, profiles, noMergeTokens, blocks] = await Promise.all([
+    readIndexedOrderSummariesOnly(),
+    listCustomerIndex(),
+    loadNoMergeTokens(),
+    loadContactBlocks({ fresh: true }),
+  ]);
+  const groups = groupCustomerIdentities(
+    summaries.map((x) => ({ id: x.id, email: x.email, whatsapp: x.whatsapp, createdAt: x.createdAt })),
+    [],
+    profiles,
+    noMergeTokens,
+  );
+  const emailsByPhone = new Map<string, string[]>();
+  for (const g of groups) {
+    for (const ph of g.phones) if (ph && !noMergeTokens.has(`p:${ph}`)) emailsByPhone.set(ph, g.emails);
+  }
+
+  type Wanted = { level: ContactBlockLevel; source: ContactBlockSource };
+  const NEVER: Wanted = { level: 'doNotContact', source: 'bot:numeri-mai' };
+  const QUIET: Wanted = { level: 'noReminders', source: 'bot:senza-solleciti' };
+  const wantedPhones = new Map<string, Wanted>();
+  const wantedEmails = new Map<string, Wanted>();
+  const want = (phone: string, w: Wanted) => {
+    wantedPhones.set(phone, w);
+    for (const raw of emailsByPhone.get(phone) || []) {
+      const email = consentEmail(raw);
+      if (email && wantedEmails.get(email)?.level !== 'doNotContact') wantedEmails.set(email, w);
+    }
+  };
+  for (const phone of quiet) want(phone, QUIET);
+  for (const phone of never) want(phone, NEVER);
+
+  const BOT_SOURCES: ContactBlockSource[] = ['bot:senza-solleciti', 'bot:esclusi', 'bot:numeri-mai'];
+  // Un lavoro per recapito (le sue scritture in fila), recapiti diversi in parallelo.
+  const jobs = new Map<string, Array<() => Promise<void>>>();
+  const push = (key: string, fn: () => Promise<void>) => jobs.set(key, [...(jobs.get(key) || []), fn]);
+  const plan = (kind: 'phone' | 'email', wanted: Map<string, Wanted>, existing: typeof blocks.phones) => {
+    const contact = (value: string) => (kind === 'phone' ? { phone: value } : { email: value });
+    for (const [value, w] of wanted) {
+      const cur = existing.get(value)?.sources || [];
+      if (!cur.some((x) => x.source === w.source && x.level === w.level)) {
+        push(`${kind}:${value}`, () => addContactBlock({ ...contact(value), level: w.level, source: w.source }));
+      }
+    }
+    for (const [value, doc] of existing) {
+      const keep = wanted.get(value)?.source;
+      for (const src of doc.sources) {
+        if (BOT_SOURCES.includes(src.source) && src.source !== keep) {
+          push(`${kind}:${value}`, () => removeContactBlock({ ...contact(value), source: src.source }));
+        }
+      }
+    }
+  };
+  plan('phone', wantedPhones, blocks.phones);
+  plan('email', wantedEmails, blocks.emails);
+  let firstError: unknown = null;
+  await mapWithConcurrency(
+    [...jobs.values()],
+    6,
+    async (fns) => {
+      for (const fn of fns) await fn();
+    },
+    (error) => {
+      firstError = firstError || error;
+    },
+  );
+  if (firstError) throw firstError instanceof Error ? firstError : new Error('Registro dei blocchi non aggiornato');
+  return { blockedApplied: wantedPhones.size };
+}
+
+export type CustomerContactBlockView = {
+  /** Scelte dell'operatore (fonte `operator`). */
+  noEmail: boolean;
+  noWhatsapp: boolean;
+  doNotContact: boolean;
+  note: string;
+  /** Livello effettivo tra tutte le fonti e tutti i recapiti della persona. */
+  level: ContactBlockEffectiveLevel;
+  /** Recapiti con le loro fonti (operatore, bot, link di disiscrizione, semina), in sola lettura. */
+  contacts: Array<{
+    kind: 'email' | 'phone';
+    value: string;
+    level: ContactBlockEffectiveLevel;
+    sources: ContactBlockSourceEntry[];
+  }>;
+};
+
+/** Blocchi di contatto di una persona, letti dal registro per tutti i recapiti del suo gruppo. */
+export async function getCustomerContactBlock(customerId: string): Promise<CustomerContactBlockView | null> {
+  const { customer } = await loadCustomer360(customerId);
+  if (!customer) return null;
+  const contacts: CustomerContactBlockView['contacts'] = [];
+  for (const email of customer.emails) {
+    const sources = await readContactBlockSources({ email });
+    contacts.push({ kind: 'email', value: email, sources, level: sources.reduce<ContactBlockEffectiveLevel>((l, x) => strongerBlockLevel(l, x.level), 'none') });
+  }
+  for (const phone of customer.phones) {
+    const sources = await readContactBlockSources({ phone });
+    contacts.push({ kind: 'phone', value: phone, sources, level: sources.reduce<ContactBlockEffectiveLevel>((l, x) => strongerBlockLevel(l, x.level), 'none') });
+  }
+  const operator = (kind: 'email' | 'phone') =>
+    contacts.filter((c) => c.kind === kind).flatMap((c) => c.sources.filter((x) => x.source === 'operator'));
+  const allOperator = [...operator('email'), ...operator('phone')];
+  return {
+    noEmail: operator('email').length > 0,
+    noWhatsapp: operator('phone').length > 0,
+    doNotContact: allOperator.some((x) => x.level === 'doNotContact'),
+    note: allOperator.find((x) => x.note)?.note || '',
+    level: contacts.reduce<ContactBlockEffectiveLevel>((l, c) => strongerBlockLevel(l, c.level), 'none'),
+    contacts,
+  };
+}
+
+/**
+ * Consensi dalla scheda: scrive solo nel registro (fonte `operator`) per tutti i recapiti della persona.
+ * `noEmail` / `noWhatsapp` = niente promozioni e solleciti su quel canale; `doNotContact` = mai contattare.
+ * Le fonti del bot, del link di disiscrizione e della semina non vengono toccate.
+ */
+export async function setCustomerContactBlock(
+  customerId: string,
+  input: { noEmail?: boolean; noWhatsapp?: boolean; doNotContact?: boolean; note?: string },
+): Promise<{ ok: boolean; error?: string }> {
+  const { customer } = await loadCustomer360(customerId);
+  if (!customer) return { ok: false, error: 'Cliente non trovato' };
+  const note = (input.note || '').trim().slice(0, 300) || null;
+  const apply = async (contact: { email?: string; phone?: string }, quiet: boolean) => {
+    if (input.doNotContact) await addContactBlock({ ...contact, level: 'doNotContact', source: 'operator', note });
+    else if (quiet) await addContactBlock({ ...contact, level: 'noReminders', source: 'operator', note });
+    else await removeContactBlock({ ...contact, source: 'operator' });
+  };
+  for (const email of customer.emails) await apply({ email }, Boolean(input.noEmail));
+  for (const phone of customer.phones) await apply({ phone }, Boolean(input.noWhatsapp));
+  const summary = input.doNotContact
+    ? 'mai contattare'
+    : [input.noEmail ? 'niente email promozionali e solleciti' : '', input.noWhatsapp ? 'niente WhatsApp promozionali e solleciti' : '']
+        .filter(Boolean)
+        .join(', ') || 'nessun blocco';
+  await logActivity(customer.id, 'consensi', `Contatti consentiti aggiornati: ${summary}`);
+  return { ok: true };
 }
 
 export async function updateCustomerPipeline(
@@ -891,11 +1324,16 @@ export async function createManualCustomer(input: {
   const email = (input.email || '').trim().toLowerCase();
   const phone = normalizeWhatsappDigits(input.phone);
   if (!fullName || (!email && !phone)) return null;
-  const [summaries, profiles] = await Promise.all([readIndexedOrderSummariesOnly(), listCustomerIndex()]);
+  const [summaries, profiles, noMergeTokens] = await Promise.all([
+    readIndexedOrderSummariesOnly(),
+    listCustomerIndex(),
+    loadNoMergeTokens(),
+  ]);
   const id = resolveCustomerIdForIdentity(
     { email, phone },
     summaries.map((s) => ({ id: s.id, email: s.email, whatsapp: s.whatsapp, createdAt: s.createdAt })),
     profiles,
+    noMergeTokens,
   );
   const nowIso = new Date().toISOString();
   await updateCustomerProfile(id, (p) => {

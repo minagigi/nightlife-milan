@@ -8,6 +8,7 @@ import {
   setRecoveryFlowPaused,
 } from '@/lib/crmAbandonedRecovery';
 import { requireCrmActionSession } from '@/lib/crmAuthVault';
+import { safeCrmBackHref } from '@/lib/crmListParams';
 import type { CrmPermissionStatus } from '@/lib/crmModel';
 import { setCrmEmailMarketingStatus } from '@/lib/crmStore';
 import {
@@ -29,6 +30,23 @@ function revalidateAllCrmViews(locale: string): void {
   revalidatePath('/crm/single-pass');
 }
 
+/** Percorso della lista CRM per la lingua del modulo (accetta anche pt-br, zh-cn). */
+function crmListPath(locale: string): string {
+  const clean = /^[a-z]{2}(?:-[a-z]{2})?$/i.test(locale) ? locale.toLowerCase() : 'it';
+  return clean === 'en' ? '/crm' : `/${clean}/crm`;
+}
+
+/** Indirizzo di ritorno: la lista con i filtri del campo `back` (se valido) più il parametro di esito. */
+function crmReturnHref(formData: FormData, locale: string, key: string, value: string): string {
+  const crmPath = crmListPath(locale);
+  const back = safeCrmBackHref(String(formData.get('back') || ''), crmPath) || crmPath;
+  const [path, qs = ''] = back.split('?');
+  const params = new URLSearchParams(qs);
+  for (const transient of ['esito', 'sync', 'flowrun', 'upload']) params.delete(transient);
+  params.set(key, value);
+  return `${path}?${params.toString()}`;
+}
+
 export async function updateCrmEmailPermission(formData: FormData): Promise<void> {
   await requireCrmActionSession();
   const contactId = String(formData.get('contactId') || '').trim();
@@ -37,6 +55,16 @@ export async function updateCrmEmailPermission(formData: FormData): Promise<void
   if (!PERMISSION_STATUSES.has(status)) return;
   await setCrmEmailMarketingStatus(contactId, status);
   revalidatePath('/', 'layout');
+  // Riscontro solo se il modulo dichiara la lingua: i moduli che non la mandano restano sulla pagina com'è oggi.
+  const locale = String(formData.get('locale') || '').trim();
+  if (locale) {
+    const crmPath = crmListPath(locale);
+    const params = new URLSearchParams();
+    const back = safeCrmBackHref(String(formData.get('back') || ''), crmPath);
+    if (back) params.set('back', back);
+    params.set('esito', 'permesso-email-aggiornato');
+    redirect(`${crmPath}/contact/${contactId}?${params.toString()}`);
+  }
 }
 
 export async function reconcileCrmEcommerceAction(formData: FormData): Promise<void> {
@@ -60,6 +88,9 @@ export async function reconcileCrmEcommerceAction(formData: FormData): Promise<v
     const cleanErr = (res.error || 'errore').replace(/:/g, ' ').slice(0, 90);
     params.set('sync', `err:${kind}:${cleanErr}`);
   }
+  if (safeCrmBackHref(String(formData.get('back') || ''), crmListPath(locale))) {
+    redirect(crmReturnHref(formData, locale, 'sync', params.get('sync') || ''));
+  }
   redirect(`${crmPath}?${params.toString()}`);
 }
 
@@ -71,12 +102,19 @@ export async function deleteCrmOrderAction(formData: FormData): Promise<void> {
   if (!orderId) return;
 
   const existing = await getOrderById(orderId);
-  if (existing?.status === 'paid' && confirmPaid !== 'ELIMINA') {
-    return;
+  // Pagato o rimborsato (ha `paidAt`): si elimina solo scrivendo ELIMINA.
+  if (existing && (existing.status === 'paid' || Boolean(existing.paidAt)) && confirmPaid !== 'ELIMINA') {
+    redirect(crmReturnHref(formData, locale, 'esito', 'elimina-serve-conferma'));
+  }
+
+  // Ordine non letto (assente o archivio non raggiungibile): non si elimina alla cieca.
+  if (!existing && confirmPaid !== 'ELIMINA') {
+    redirect(crmReturnHref(formData, locale, 'esito', 'elimina-non-trovato'));
   }
 
   await deleteOrderById(orderId);
   revalidateAllCrmViews(locale);
+  redirect(crmReturnHref(formData, locale, 'esito', 'ordine-eliminato'));
 }
 
 export async function deleteCrmCartDraftAction(formData: FormData): Promise<void> {
@@ -85,8 +123,14 @@ export async function deleteCrmCartDraftAction(formData: FormData): Promise<void
   const locale = String(formData.get('locale') || 'it').trim();
   if (!cartSessionId) return;
 
-  await deleteCartDraftById(cartSessionId);
+  // La bozza si elimina solo dal secondo clic (il modulo di conferma manda confirmDraft=1).
+  if (String(formData.get('confirmDraft') || '') !== '1') {
+    redirect(crmReturnHref(formData, locale, 'esito', 'elimina-serve-conferma'));
+  }
+
+  const existed = await deleteCartDraftById(cartSessionId);
   revalidateAllCrmViews(locale);
+  redirect(crmReturnHref(formData, locale, 'esito', existed ? 'bozza-eliminata' : 'elimina-non-trovato'));
 }
 
 export async function updateCrmOrderWhatsappGroupAction(formData: FormData): Promise<void> {
@@ -124,6 +168,14 @@ export async function updateCrmOrderWhatsappGroupAction(formData: FormData): Pro
   });
 
   revalidateAllCrmViews(locale);
+  redirect(
+    crmReturnHref(
+      formData,
+      locale,
+      'esito',
+      inviteUrlRaw && !safeInviteUrl ? 'gruppo-whatsapp-link-scartato' : 'gruppo-whatsapp-salvato',
+    ),
+  );
 }
 
 export async function runAbandonedRecoveryNowAction(formData: FormData): Promise<void> {
@@ -146,8 +198,13 @@ export async function runAbandonedRecoveryNowAction(formData: FormData): Promise
     'flowrun',
     res.locked
       ? 'locked'
-      : `ok:${s.evaluatedRecoverable}:${s.dueCount}:${s.emailsSent + s.emailsDryRun}:${s.whatsappQueued}:${s.newlyRecovered}:${s.skippedCooldownOrWindow}`,
+      : res.aborted
+        ? `annullato:${res.aborted}:${res.failedReads || 0}`
+        : `ok:${s.evaluatedRecoverable}:${s.dueCount}:${s.emailsSent + s.emailsDryRun}:${s.whatsappQueued}:${s.newlyRecovered}:${s.skippedCooldownOrWindow}`,
   );
+  if (safeCrmBackHref(String(formData.get('back') || ''), crmListPath(locale))) {
+    redirect(crmReturnHref(formData, locale, 'flowrun', params.get('flowrun') || ''));
+  }
   redirect(`${crmPath}?${params.toString()}`);
 }
 
@@ -157,8 +214,22 @@ export async function toggleRecoveryFlowPauseAction(formData: FormData): Promise
   const paused = String(formData.get('paused') || '') === '1';
   const locale = String(formData.get('locale') || 'it').trim();
   if (!/^(ord|cart):[A-Za-z0-9_-]{6,80}$/.test(targetKey)) return;
-  await setRecoveryFlowPaused(targetKey, paused);
+  let saved = true;
+  try {
+    await setRecoveryFlowPaused(targetKey, paused);
+  } catch (error) {
+    console.error(`[crm] pausa recupero non salvata per ${targetKey}`, error);
+    saved = false;
+  }
   revalidateAllCrmViews(locale);
+  redirect(
+    crmReturnHref(
+      formData,
+      locale,
+      'esito',
+      !saved ? 'recupero-non-salvato' : paused ? 'recupero-in-pausa' : 'recupero-ripreso',
+    ),
+  );
 }
 
 export async function markCheckoutUnrecoverableAction(formData: FormData): Promise<void> {
@@ -167,6 +238,20 @@ export async function markCheckoutUnrecoverableAction(formData: FormData): Promi
   const mark = String(formData.get('mark') || '') === '1';
   const locale = String(formData.get('locale') || 'it').trim();
   if (!/^(ord|cart):[A-Za-z0-9_-]{6,80}$/.test(targetKey)) return;
-  await setCheckoutMarkedUnrecoverable(targetKey, mark);
+  let saved = true;
+  try {
+    await setCheckoutMarkedUnrecoverable(targetKey, mark);
+  } catch (error) {
+    console.error(`[crm] stato non recuperabile non salvato per ${targetKey}`, error);
+    saved = false;
+  }
   revalidateAllCrmViews(locale);
+  redirect(
+    crmReturnHref(
+      formData,
+      locale,
+      'esito',
+      !saved ? 'recupero-non-salvato' : mark ? 'non-recuperabile-segnato' : 'non-recuperabile-tolto',
+    ),
+  );
 }
