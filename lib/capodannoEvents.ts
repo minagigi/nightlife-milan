@@ -2050,6 +2050,10 @@ export const CLOSED_NYE_CLUB_TO_RETIRED_EVENT: Readonly<Record<string, string>> 
   'circus-brescia': 'capodanno-brescia-art-club-desenzano-circus-beatclub',
   'circusbeatclub': 'capodanno-brescia-art-club-desenzano-circus-beatclub',
   'v-circus-beatclub-brescia': 'capodanno-brescia-art-club-desenzano-circus-beatclub',
+  'navigami-navigli-milano': 'capodanno-battello-navigli-darsena-milano',
+  'v-navigami-navigli-milano': 'capodanno-battello-navigli-darsena-milano',
+  'navigami': 'capodanno-battello-navigli-darsena-milano',
+  'battello-navigli-milano': 'capodanno-battello-navigli-darsena-milano',
 };
 
 export function getCapodannoEventForClub(clubSlug: string, clubName?: string): CapodannoEventItem | undefined {
