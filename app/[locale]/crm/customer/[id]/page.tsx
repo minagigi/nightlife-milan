@@ -270,7 +270,7 @@ function OrderCard({
                 <td>{eur(order.subtotalBaseCents)}</td>
               </tr>
               <tr>
-                <td>Servizio di Conciergerie e commissioni{feePct ? ` (${feePct}%)` : ''}</td>
+                <td>Servizio di Conciergerie &amp; Transaction Fees{feePct ? ` (${feePct}%)` : ''}</td>
                 <td>{order.feeCents ? eur(order.feeCents) : order.feeIncludedInLineItems ? 'incluso nel prezzo' : eur(0)}</td>
               </tr>
               <tr className="c360-total">
