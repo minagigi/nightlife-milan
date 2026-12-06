@@ -414,6 +414,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-black-hole-milano': 'Black Hole Milano',
   'v-caciara-milano': 'Caciara Milano',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
+  'v-il-fortino-milano': 'Il Fortino Milano',
   'v-sheraton-milan-san-siro': 'Sheraton Milan San Siro',
   // PRODUZIONE-A:serp END
   'v-teatro-alla-scala-milano': 'Teatro alla Scala',
@@ -631,6 +632,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-principe-di-savoia-milano': {
     en: 'Hotel Principe di Savoia Milan: Acanto, Principe Bar & Club 10 | Nightlife Milan',
     it: 'Hotel Principe di Savoia Milano: Acanto, Principe Bar e Club 10 | Nightlife Milan',
+  },
+  'v-il-fortino-milano': {
+    en: 'Il Fortino Milano: Milanese Bistro in Viale Bligny | Nightlife Milan',
+    it: 'Il Fortino Milano: bistrot milanese in Viale Bligny | Nightlife Milan',
   },
   'v-sheraton-milan-san-siro': {
     en: 'Sheraton Milan San Siro: El Patio del Gaucho, Magnolia Hall & Pool Bar | Nightlife Milan',

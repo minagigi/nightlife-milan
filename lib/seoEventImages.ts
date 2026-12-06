@@ -583,6 +583,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'black-hole-milano': ["black-hole-milano-01", "black-hole-milano-02", "black-hole-milano-03", "black-hole-milano-04"],
   'caciara-milano-reale': ["caciara-milano-reale-01", "caciara-milano-reale-02", "caciara-milano-reale-03", "caciara-milano-reale-04"],
   'principe-di-savoia-milano': ["principe-di-savoia-milano-01", "principe-di-savoia-milano-02", "principe-di-savoia-milano-03", "principe-di-savoia-milano-04"],
+  'il-fortino-milano-reale': ["il-fortino-milano-reale-01", "il-fortino-milano-reale-02", "il-fortino-milano-reale-03", "il-fortino-milano-reale-04"],
   'sheraton-milan-san-siro': ["sheraton-milan-san-siro-01", "sheraton-milan-san-siro-02", "sheraton-milan-san-siro-03", "sheraton-milan-san-siro-04"],
   // PRODUZIONE-A:master END
   'the-beach-milano': ['the-beach-milano-01', 'the-beach-milano-02', 'the-beach-milano-03', 'the-beach-milano-04'],
@@ -640,6 +641,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('black-hole') || s.includes('black hole')) return VENUE_MASTER_KEYS['black-hole-milano'];
   if (s.includes('caciara')) return VENUE_MASTER_KEYS['caciara-milano-reale'];
   if (s.includes('principe-di-savoia') || s.includes('principe di savoia')) return VENUE_MASTER_KEYS['principe-di-savoia-milano'];
+  if (s.includes('il-fortino') || s.includes('fortino milano')) return VENUE_MASTER_KEYS['il-fortino-milano-reale'];
   if (s.includes('sheraton')) return VENUE_MASTER_KEYS['sheraton-milan-san-siro'];
   // PRODUZIONE-A:match END
   // CAPODANNOAMILANO_2027_SELECT_START

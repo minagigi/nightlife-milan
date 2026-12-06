@@ -449,6 +449,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'black-hole-milano', id: 'v-black-hole-milano', brandSlug: 'black-hole', aliases: ["black-hole", "blackhole-milano"] },
   { canonicalSlug: 'caciara-milano', id: 'v-caciara-milano', brandSlug: 'caciara', aliases: ["caciara"] },
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
+  { canonicalSlug: 'il-fortino-milano', id: 'v-il-fortino-milano', brandSlug: 'il-fortino', aliases: ["fortino-milano", "il-fortino-bistrot"] },
   { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
   // PRODUZIONE-A:slug END
   { canonicalSlug: 'teatro-alla-scala-milano', id: 'v-teatro-alla-scala-milano', brandSlug: 'teatro-alla-scala', aliases: ['teatro-alla-scala', 'la-scala-milano', 'scala-milano'] },
