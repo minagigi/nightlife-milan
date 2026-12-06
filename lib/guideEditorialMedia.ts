@@ -860,7 +860,6 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/venues/55-milano/55-milano-interior-01.webp": "0ee2e736680b132f",
   "/images/venues/55-milano/55-milano-interior-02.webp": "1f1f1b5b139e824e",
   "/images/venues/55-milano/55-milano-interior-03.webp": "301a3bb597175713",
-  "/images/venues/55-milano/55-milano-interior-04.webp": "03071f1ba9b89806",
   "/images/venues/55-milano/55-milano-interior-05.webp": "73e1f3163229118b",
   "/images/venues/55-milano/55-milano-interior-06.webp": "1e4f1d4d59dbcd95",
   "/images/venues/55-milano/55-milano-interior-07.webp": "31091dbeb7991ad3",

@@ -204,7 +204,6 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       "/images/venues/55-milano/55-milano-interior-01.webp",
       "/images/venues/55-milano/55-milano-interior-02.webp",
       "/images/venues/55-milano/55-milano-interior-03.webp",
-      "/images/venues/55-milano/55-milano-interior-04.webp",
       "/images/venues/55-milano/55-milano-interior-05.webp",
       "/images/venues/55-milano/55-milano-interior-06.webp",
       "/images/venues/55-milano/55-milano-interior-07.webp",
