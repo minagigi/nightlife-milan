@@ -1086,6 +1086,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-castello-sforzesco-milano': 'castello-sforzesco-milano',
   'v-circus-beatclub-brescia': 'circus-beatclub-brescia',
   'v-coco-beach-lonato': 'coco-beach-lonato',
+  'v-cost-milano': 'cost-milano',
   'v-darsena-navigli-milano': 'darsena-navigli-milano',
   'v-principe-di-savoia-milano': 'principe-di-savoia-milano',
   'v-il-fortino-milano': 'il-fortino-milano',

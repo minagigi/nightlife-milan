@@ -473,6 +473,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'castello-sforzesco-milano', id: 'v-castello-sforzesco-milano', brandSlug: 'castello-sforzesco', aliases: ["castello-sforzesco-parco-sempione"], publicPlace: true },
   { canonicalSlug: 'circus-beatclub-brescia', id: 'v-circus-beatclub-brescia', brandSlug: 'circus-beatclub', aliases: ["circus-brescia", "circusbeatclub"] },
   { canonicalSlug: 'coco-beach-lonato', id: 'v-coco-beach-lonato', brandSlug: 'coco-beach', aliases: ["coco-beach-club", "coco-beach-club-lonato", "coco-beach-garda"] },
+  { canonicalSlug: 'cost-milano', id: 'v-cost-milano', brandSlug: 'cost-22', aliases: ["cost-22-milano", "cost-22", "cost-milan", "cost-dining-club", "cost-dining-club-milano"] },
   { canonicalSlug: 'darsena-navigli-milano', id: 'v-darsena-navigli-milano', brandSlug: 'darsena-navigli', aliases: ["darsena-milano"], publicPlace: true },
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
   { canonicalSlug: 'il-fortino-milano', id: 'v-il-fortino-milano', brandSlug: 'il-fortino', aliases: ["fortino-milano", "il-fortino-bistrot"] },
@@ -1024,7 +1025,7 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'twiga', 'twiga-club', 'twiga-milano', 'twiga-milan',
   'vibe-room', 'vibe-room-milano', 'vibe-room-milan', 'viberoom', 'viberoom-milano',
   'hotel-costez', 'hotel-costez-milano', 'costez', 'costez-milano',
-  'cost', 'cost-milano', 'cost-milan', 'cost-22', 'cost-22-milano', 'cost-dining-club', 'cost-dining-club-milano',
+  'cost',
   'rocca-brivio', 'rocca-brivio-sforza', 'rocca-brivio-sforza-milano',
   'social-music-city', 'social-music-city-milano',
   // Historical GSC Milan & Lombardy clubs without standalone venue detail pages

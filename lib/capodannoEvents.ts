@@ -1909,6 +1909,11 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'coco-beach-club': 'capodanno-lago-di-garda-sesto-senso-coco-beach',
   'coco-beach-club-lonato': 'capodanno-lago-di-garda-sesto-senso-coco-beach',
   'coco-beach-garda': 'capodanno-lago-di-garda-sesto-senso-coco-beach',
+  'cost-22-milano': 'capodanno-cost-22-milano-corso-como',
+  'cost-22': 'capodanno-cost-22-milano-corso-como',
+  'cost-milan': 'capodanno-cost-22-milano-corso-como',
+  'cost-dining-club': 'capodanno-cost-22-milano-corso-como',
+  'cost-dining-club-milano': 'capodanno-cost-22-milano-corso-como',
   'darsena-navigli-milano': 'capodanno-darsena-navigli-milano',
   'darsena-milano': 'capodanno-darsena-navigli-milano',
 

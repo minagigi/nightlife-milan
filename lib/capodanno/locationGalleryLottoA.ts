@@ -24,6 +24,7 @@ export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = 
   'capodanno-carroponte-sesto-san-giovanni': ["carroponte-sesto-01", "carroponte-sesto-02", "carroponte-sesto-03", "carroponte-sesto-04"],
   'capodanno-castello-di-malpaga': ["castello-di-malpaga-01", "castello-di-malpaga-02", "castello-di-malpaga-03", "castello-di-malpaga-04"],
   'capodanno-castello-sforzesco-parco-sempione-milano': ["castello-sforzesco-milano-01", "castello-sforzesco-milano-02", "castello-sforzesco-milano-03", "castello-sforzesco-milano-04"],
+  'capodanno-cost-22-milano-corso-como': ["cost-milano-01", "cost-milano-02", "cost-milano-03", "cost-milano-04"],
   'capodanno-cremona-lodi-juliette-magika-castello-chignolo': ["juliette-cremona-01", "juliette-cremona-02", "juliette-cremona-03", "juliette-cremona-04"],
   'capodanno-darsena-navigli-milano': ["darsena-navigli-milano-01", "darsena-navigli-milano-02", "darsena-navigli-milano-03", "darsena-navigli-milano-04"],
   'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti': ["sheraton-milan-san-siro-01", "sheraton-milan-san-siro-02", "sheraton-milan-san-siro-03", "sheraton-milan-san-siro-04"],

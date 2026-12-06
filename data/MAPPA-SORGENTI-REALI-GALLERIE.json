@@ -25515,5 +25515,197 @@
     "preframed_4x5": "",
     "source_url": "",
     "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "cost-milano-01": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\02-bancone-alabastro.jpg",
+    "raw_sha256": "5cddd8d2a47ea94b5cf5e2777c7ff9a9f3c283aa827b79607d8c8e11267c7a12",
+    "raw_size": [
+      1196,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano-01.webp": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\02-bancone-alabastro.jpg",
+    "raw_sha256": "5cddd8d2a47ea94b5cf5e2777c7ff9a9f3c283aa827b79607d8c8e11267c7a12",
+    "raw_size": [
+      1196,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano-02": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\03-bancone-retro-bottiglie.jpg",
+    "raw_sha256": "2f321b7ccac62970e62c948ace58a3bb1ffb4b64366f4fad5408e0e4ce020a25",
+    "raw_size": [
+      1170,
+      526
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano-02.webp": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\03-bancone-retro-bottiglie.jpg",
+    "raw_sha256": "2f321b7ccac62970e62c948ace58a3bb1ffb4b64366f4fad5408e0e4ce020a25",
+    "raw_size": [
+      1170,
+      526
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano-03": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\01-sala-lampadario-cristallo-dj.jpg",
+    "raw_sha256": "1fb8bbf04f53ee07c849c5e669fa2925d5b95fde208a8d85463ed72e9dec869f",
+    "raw_size": [
+      1200,
+      798
+    ],
+    "centering": [
+      0.85,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano-03.webp": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\01-sala-lampadario-cristallo-dj.jpg",
+    "raw_sha256": "1fb8bbf04f53ee07c849c5e669fa2925d5b95fde208a8d85463ed72e9dec869f",
+    "raw_size": [
+      1200,
+      798
+    ],
+    "centering": [
+      0.85,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano-04": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\03-bancone-retro-bottiglie.jpg",
+    "raw_sha256": "2f321b7ccac62970e62c948ace58a3bb1ffb4b64366f4fad5408e0e4ce020a25",
+    "raw_size": [
+      1170,
+      526
+    ],
+    "centering": [
+      0.1,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano-04.webp": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\03-bancone-retro-bottiglie.jpg",
+    "raw_sha256": "2f321b7ccac62970e62c948ace58a3bb1ffb4b64366f4fad5408e0e4ce020a25",
+    "raw_size": [
+      1170,
+      526
+    ],
+    "centering": [
+      0.1,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano-card": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\01-sala-lampadario-cristallo-dj.jpg",
+    "raw_sha256": "1fb8bbf04f53ee07c849c5e669fa2925d5b95fde208a8d85463ed72e9dec869f",
+    "raw_size": [
+      1200,
+      798
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano-card.webp": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\01-sala-lampadario-cristallo-dj.jpg",
+    "raw_sha256": "1fb8bbf04f53ee07c849c5e669fa2925d5b95fde208a8d85463ed72e9dec869f",
+    "raw_size": [
+      1200,
+      798
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\01-sala-lampadario-cristallo-dj.jpg",
+    "raw_sha256": "1fb8bbf04f53ee07c849c5e669fa2925d5b95fde208a8d85463ed72e9dec869f",
+    "raw_size": [
+      1200,
+      798
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cost-milano.webp": {
+    "club": "cost-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cost-22-milano\\01-sala-lampadario-cristallo-dj.jpg",
+    "raw_sha256": "1fb8bbf04f53ee07c849c5e669fa2925d5b95fde208a8d85463ed72e9dec869f",
+    "raw_size": [
+      1200,
+      798
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cost-22-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
 }

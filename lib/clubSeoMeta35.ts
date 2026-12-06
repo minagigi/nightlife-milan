@@ -431,6 +431,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-castello-sforzesco-milano': 'Castello Sforzesco Milano',
   'v-circus-beatclub-brescia': 'Circus Beat Club Brescia',
   'v-coco-beach-lonato': 'Coco Beach Club Lonato del Garda',
+  'v-cost-milano': 'Cost Disco Restaurant Milano',
   'v-darsena-navigli-milano': 'Darsena Navigli Milano',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   'v-il-fortino-milano': 'Il Fortino Milano',
@@ -760,6 +761,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-coco-beach-lonato': {
     en: 'Coco Beach Club Lonato: Club, Terrace and Beach on Lake Garda | Nightlife Milan',
     it: 'Coco Beach Club Lonato: club, terrazza e spiaggia sul Garda | Nightlife Milan',
+  },
+  'v-cost-milano': {
+    en: 'Cost Milano: Disco Restaurant in Via Tito Speri | Nightlife Milan',
+    it: 'Cost Milano: disco restaurant in Via Tito Speri | Nightlife Milan',
   },
   'v-darsena-navigli-milano': {
     en: 'Darsena and Navigli Milan: the Old Port and the Canals | Nightlife Milan',
