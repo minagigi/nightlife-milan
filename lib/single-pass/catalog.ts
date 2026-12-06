@@ -5730,6 +5730,10 @@ export const SINGLE_PASS_ONLY_VENUE_IDS = new Set<SinglePassVenueId>([]);
 export const DISABLED_DIRECT_CHECKOUT_VENUE_IDS = new Set<SinglePassVenueId>([
   'justme-thanksgiving',
   'justme-partenopea',
+  // Villa Fenaroli (Luigi, 6 dic 2026: «non far pagare e inviare link di pagamento per questo»): l'hotel
+  // non ha ancora confermato la disponibilità. Pagina e listino restano, acquisto online spento
+  // (checkout, carrello, pagamento ordini) finché la regola non si toglie da qui.
+  'villa-fenaroli',
 ]);
 
 export const DIRECT_CHECKOUT_EXCLUDED_INVENTORY_VENUE_IDS = new Set<string>([

@@ -59,6 +59,7 @@ import { getClubNyeBannerCopy35 } from '@/lib/clubSeoMeta35';
 import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
 import TerrazzaDuomoBookingModule from '@/components/single-pass/TerrazzaDuomoBookingModule';
 import {
+  DISABLED_DIRECT_CHECKOUT_VENUE_IDS,
   getSkusForVenue,
   getSkuFeeRate,
   getVenueIdByEventSlug,
@@ -331,6 +332,9 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const [capDisplayH1, ...capTitleExtra] = title.split(/\s*·\s*/);
   const capTitleQualifier = capTitleExtra.join(' · ');
   const singlePassVenueId = getVenueIdByEventSlug(event.slug);
+  // Acquisto online spento per il locale (es. Villa Fenaroli in attesa di conferma): listino visibile,
+  // niente modulo di acquisto né nota sulla fee; si prenota dal pulsante WhatsApp qui sotto.
+  const isDirectCheckoutOff = Boolean(singlePassVenueId && DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has(singlePassVenueId));
 
   return (
     <main
@@ -774,6 +778,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                   </p>
                   {event.priceFromEur > 0 &&
                     !isSoldOutPricesVisible &&
+                    !isDirectCheckoutOff &&
                     (isTerrazzaDuomo21 || Boolean(singlePassVenueId)) &&
                     (() => {
                       const spSkus = singlePassVenueId ? getSkusForVenue(singlePassVenueId) : [];
@@ -825,7 +830,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                 {/* Direct E-Commerce Booking Module */}
                 {isTerrazzaDuomo21 ? (
                   <TerrazzaDuomoBookingModule locale={locale} />
-                ) : singlePassVenueId && !isSoldOutPricesVisible ? (
+                ) : singlePassVenueId && !isSoldOutPricesVisible && !isDirectCheckoutOff ? (
                   <SinglePassVenueModule locale={locale} venueId={singlePassVenueId} />
                 ) : null}
 
