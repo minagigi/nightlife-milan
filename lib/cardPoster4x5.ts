@@ -174,7 +174,6 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/capodanno-2027-posters/capodanno-fiaccolata-maestri-di-sci-livigno-bormio-ponte-di-legno.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-fiaccolata-maestri-di-sci-livigno-bormio-ponte-di-legno.webp",
   "/images/events/capodanno-2027-posters/capodanno-franciacorta-number-one-villa-fenaroli.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-franciacorta-number-one-villa-fenaroli.webp",
   "/images/events/capodanno-2027-posters/capodanno-gate-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-gate-milano.webp",
-  "/images/events/capodanno-2027-posters/capodanno-grace-club-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-grace-club-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-hollywood-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hollywood-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti.webp",
   "/images/events/capodanno-2027-posters/capodanno-hotel-barchetta-excelsior-como.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hotel-barchetta-excelsior-como.webp",

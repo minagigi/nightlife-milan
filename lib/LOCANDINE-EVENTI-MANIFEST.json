@@ -1834,45 +1834,6 @@
       "verified_official_source": "official_club_or_xceed_flyer:capodanno-gate-milano",
       "sha256": "e5a0fbd4592a83a387ec90bc0e949b25b9481da7543c1cba4b48d754767c6ce5"
     },
-    "capodanno-2027-posters/capodanno-grace-club-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "5eadff3b01fb7656a94a261fdd35e89daa2aac877ce6f9a7690ea5e5a60e802c",
-      "evaluated_sha256": "5eadff3b01fb7656a94a261fdd35e89daa2aac877ce6f9a7690ea5e5a60e802c",
-      "venue_or_hub_key": "grace-club",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\11-clubroom-extra-01.jpg",
-      "raw_sha256": "30f390b5410b58fb7f8d723667dae0a8609827ee50b6fc34a62e5e435a53573e",
-      "raw_size": [
-        1280,
-        852
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7793,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "capodanno-2027-posters/capodanno-hierbas-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [

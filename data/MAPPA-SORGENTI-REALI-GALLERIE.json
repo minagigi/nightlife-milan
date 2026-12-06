@@ -3476,124 +3476,132 @@
     "arch_sim": 0.926
   },
   "carlsberg-ol-01": {
-    "club": "carlsberg-ol",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\carlsberg\\sorgenti\\carl_01_volte_mattoni_sala_cena.jpg",
-    "raw_sha256": "c5bd84461ad3661578b4f316af4da60118b06a495390bf706e739583a87ad0e9",
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\01-sala-murale-carlsberg-tavoli-quadri.jpg",
+    "raw_sha256": "07156c700d1d2a072479de1c28f1790498573319dbf742384c155610915824ff",
     "raw_size": [
-      1920,
-      1280
+      2560,
+      1707
     ],
     "centering": [
-      0.3,
+      0.73,
       0.5
     ],
-    "arch_sim": 0.538,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "carlsberg-ol-01.webp": {
-    "club": "carlsberg-ol",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\carlsberg\\sorgenti\\carl_01_volte_mattoni_sala_cena.jpg",
-    "raw_sha256": "c5bd84461ad3661578b4f316af4da60118b06a495390bf706e739583a87ad0e9",
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\01-sala-murale-carlsberg-tavoli-quadri.jpg",
+    "raw_sha256": "07156c700d1d2a072479de1c28f1790498573319dbf742384c155610915824ff",
     "raw_size": [
-      1920,
-      1280
+      2560,
+      1707
     ],
     "centering": [
-      0.3,
+      0.73,
       0.5
     ],
-    "arch_sim": 0.538,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "carlsberg-ol-02": {
-    "club": "carlsberg-ol",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\carlsberg-ol\\hauptsaal-des-restaurants-mit-backsteinpfeilern-und-kerzen-im-carlsberg-ol-mailand.webp",
-    "raw_sha256": "8fb6ba85a3b6283402605a76c2185db84f8f97cb7deae95e8e118f4b932fb9de",
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\04-angolo-tavolo-mattoni-lampada.jpg",
+    "raw_sha256": "700c568107ff289de57d53e16b177edae6e81ab499e25c040e380ef00b76a971",
     "raw_size": [
-      1600,
-      1600
+      2560,
+      1707
     ],
     "centering": [
-      0.5,
+      0.66,
       0.5
     ],
-    "arch_sim": 0.624,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "carlsberg-ol-02.webp": {
-    "club": "carlsberg-ol",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\carlsberg-ol\\hauptsaal-des-restaurants-mit-backsteinpfeilern-und-kerzen-im-carlsberg-ol-mailand.webp",
-    "raw_sha256": "8fb6ba85a3b6283402605a76c2185db84f8f97cb7deae95e8e118f4b932fb9de",
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\04-angolo-tavolo-mattoni-lampada.jpg",
+    "raw_sha256": "700c568107ff289de57d53e16b177edae6e81ab499e25c040e380ef00b76a971",
     "raw_size": [
-      1600,
-      1600
+      2560,
+      1707
     ],
     "centering": [
-      0.5,
+      0.66,
       0.5
     ],
-    "arch_sim": 0.624,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "carlsberg-ol-03": {
-    "club": "carlsberg-ol",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\carlsberg-ol\\historic-brick-vaulted-hall-and-painted-mural-at-carlsberg-ol-milan-porta-nuova.webp",
-    "raw_sha256": "dc5472485d4440542a347fc885e8e604b1ce95aed3ea6ad2560ad06078115dc7",
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\03-sala-tenda-rossa-tavoli-apparecchiati.jpg",
+    "raw_sha256": "5d1f6830f367bd3d8a147af3251fd0218decb76a5813b0ec23442ffcb261aa4b",
     "raw_size": [
-      1600,
-      1600
+      2560,
+      1707
     ],
     "centering": [
-      0.3,
+      0.35,
       0.5
     ],
-    "arch_sim": 0.659,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "carlsberg-ol-03.webp": {
-    "club": "carlsberg-ol",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\carlsberg-ol\\historic-brick-vaulted-hall-and-painted-mural-at-carlsberg-ol-milan-porta-nuova.webp",
-    "raw_sha256": "dc5472485d4440542a347fc885e8e604b1ce95aed3ea6ad2560ad06078115dc7",
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\03-sala-tenda-rossa-tavoli-apparecchiati.jpg",
+    "raw_sha256": "5d1f6830f367bd3d8a147af3251fd0218decb76a5813b0ec23442ffcb261aa4b",
     "raw_size": [
-      1600,
-      1600
+      2560,
+      1707
     ],
     "centering": [
-      0.3,
+      0.35,
       0.5
     ],
-    "arch_sim": 0.659,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "carlsberg-ol-04": {
-    "club": "carlsberg-ol",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\carlsberg\\sorgenti\\carl_07_archi_bancone_verde.jpg",
-    "raw_sha256": "14695b9807365cc95cbd9184e929c3f03a54ccdd53de2cec6645a8626819f2f9",
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\05-bancone-spine-birra.jpg",
+    "raw_sha256": "0e326fc9678fd54c74b266c595b34b3a6f96db40efbeffa029b2c8b376531253",
     "raw_size": [
-      1920,
-      909
+      2560,
+      1707
     ],
     "centering": [
-      0.7,
+      0.62,
       0.5
     ],
-    "arch_sim": 0.59,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "carlsberg-ol-04.webp": {
-    "club": "carlsberg-ol",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\carlsberg\\sorgenti\\carl_07_archi_bancone_verde.jpg",
-    "raw_sha256": "14695b9807365cc95cbd9184e929c3f03a54ccdd53de2cec6645a8626819f2f9",
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\05-bancone-spine-birra.jpg",
+    "raw_sha256": "0e326fc9678fd54c74b266c595b34b3a6f96db40efbeffa029b2c8b376531253",
     "raw_size": [
-      1920,
-      909
+      2560,
+      1707
     ],
     "centering": [
-      0.7,
+      0.62,
       0.5
     ],
-    "arch_sim": 0.59,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "ceresio-7-interior-01": {
     "club": "ceresio-7",
@@ -20585,6 +20593,166 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\alcatraz-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "carlsberg-ol-milano": {
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\01-sala-murale-carlsberg-tavoli-quadri.jpg",
+    "raw_sha256": "07156c700d1d2a072479de1c28f1790498573319dbf742384c155610915824ff",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "carlsberg-ol-milano.webp": {
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\01-sala-murale-carlsberg-tavoli-quadri.jpg",
+    "raw_sha256": "07156c700d1d2a072479de1c28f1790498573319dbf742384c155610915824ff",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/partner-clubs/carlsberg-ol-milano.webp": {
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\01-sala-murale-carlsberg-tavoli-quadri.jpg",
+    "raw_sha256": "07156c700d1d2a072479de1c28f1790498573319dbf742384c155610915824ff",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.73,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/carlsberg-ol-01.webp": {
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\01-sala-murale-carlsberg-tavoli-quadri.jpg",
+    "raw_sha256": "07156c700d1d2a072479de1c28f1790498573319dbf742384c155610915824ff",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.73,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/carlsberg-ol-02.webp": {
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\04-angolo-tavolo-mattoni-lampada.jpg",
+    "raw_sha256": "700c568107ff289de57d53e16b177edae6e81ab499e25c040e380ef00b76a971",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.66,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/carlsberg-ol-03.webp": {
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\03-sala-tenda-rossa-tavoli-apparecchiati.jpg",
+    "raw_sha256": "5d1f6830f367bd3d8a147af3251fd0218decb76a5813b0ec23442ffcb261aa4b",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/carlsberg-ol-04.webp": {
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\05-bancone-spine-birra.jpg",
+    "raw_sha256": "0e326fc9678fd54c74b266c595b34b3a6f96db40efbeffa029b2c8b376531253",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "carlsberg-ol-stage-candles": {
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\06-dehors-tavoli-quadretti-bastioni.jpg",
+    "raw_sha256": "cbefcda44bb85da1a606c2b51d79a55cf1bf07f0136b49971f0a6de98973060f",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "carlsberg-ol-stage-candles.webp": {
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\06-dehors-tavoli-quadretti-bastioni.jpg",
+    "raw_sha256": "cbefcda44bb85da1a606c2b51d79a55cf1bf07f0136b49971f0a6de98973060f",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/guides-editorial/carlsberg-ol-stage-candles.webp": {
+    "club": "carlsberg-ol-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\carlsberg-ol-milano\\06-dehors-tavoli-quadretti-bastioni.jpg",
+    "raw_sha256": "cbefcda44bb85da1a606c2b51d79a55cf1bf07f0136b49971f0a6de98973060f",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_05.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
