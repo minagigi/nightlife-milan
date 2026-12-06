@@ -12499,36 +12499,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.98
   },
-  "fiftyfive-milano-terrazza-01": {
-    "club": "gate",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\gate\\consolle-dj-e-pista-piena-durante-il-party-reggaeton-al-gate-milano.webp",
-    "raw_sha256": "ae0647b80f9fbac4a0302b622822d1bf23336573ef6466cfc531a8b69f99108b",
-    "raw_size": [
-      1600,
-      1600
-    ],
-    "centering": [
-      0.3,
-      0.5
-    ],
-    "arch_sim": 0.608,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "fiftyfive-milano-terrazza-01.webp": {
-    "club": "gate",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\gate\\consolle-dj-e-pista-piena-durante-il-party-reggaeton-al-gate-milano.webp",
-    "raw_sha256": "ae0647b80f9fbac4a0302b622822d1bf23336573ef6466cfc531a8b69f99108b",
-    "raw_size": [
-      1600,
-      1600
-    ],
-    "centering": [
-      0.3,
-      0.5
-    ],
-    "arch_sim": 0.608,
-    "mode": "wave0_verified_flow_4x5"
-  },
   "just-singing-rain-justme-01": {
     "club": "terminus-como",
     "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terminus-como\\terminus_raw_02.jpg",
@@ -18689,5 +18659,293 @@
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
     "nota": "copertina ritagliata (92%) dalla 55-milano-02 approvata, senza rigenerare"
+  },
+  "guide-inline-13-a": {
+    "club": "v-black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\14-dancefloor-americano-hd.jpg",
+    "raw_sha256": "049246b0f11eef9a10feb7ac6b57734e7e872de0f850527ca4904ad1712b7eb8",
+    "raw_size": [
+      1024,
+      679
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_13.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/05/discoteche-milano-night-club-discoteca-eventi-feste-diciottesimo-3490290-1024x679.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-13-a.webp": {
+    "club": "v-black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\14-dancefloor-americano-hd.jpg",
+    "raw_sha256": "049246b0f11eef9a10feb7ac6b57734e7e872de0f850527ca4904ad1712b7eb8",
+    "raw_size": [
+      1024,
+      679
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_13.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/05/discoteche-milano-night-club-discoteca-eventi-feste-diciottesimo-3490290-1024x679.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-13-b": {
+    "club": "v-black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\19-sala-backstage-banner-hd.jpg",
+    "raw_sha256": "5d54ca86cb3b90155cc63c471559677e394dd01f815a2234a0175c1aa844a491",
+    "raw_size": [
+      1920,
+      518
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_17.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/11/discoteche-milano-night-club-discoteca-eventi-feste-bg-sala-backstage.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-13-b.webp": {
+    "club": "v-black-hole-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\black-hole-milano\\19-sala-backstage-banner-hd.jpg",
+    "raw_sha256": "5d54ca86cb3b90155cc63c471559677e394dd01f815a2234a0175c1aa844a491",
+    "raw_size": [
+      1920,
+      518
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\black-hole-milano\\pre_17.jpg",
+    "source_url": "https://www.blackholemilano.com/wp-content/uploads/2019/11/discoteche-milano-night-club-discoteca-eventi-feste-bg-sala-backstage.jpg",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-13-c": {
+    "club": "v-base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\05-cortile-palco.jpg",
+    "raw_sha256": "ca916174976c8b1b27a17a1a6f7a9a3b1b163c7154f65becf3715c3679d8eb68",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-13-c.webp": {
+    "club": "v-base-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\05-cortile-palco.jpg",
+    "raw_sha256": "ca916174976c8b1b27a17a1a6f7a9a3b1b163c7154f65becf3715c3679d8eb68",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\base-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-13-d": {
+    "club": "v-caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\06-piatto-fiammeggiato-sala.jpg",
+    "raw_sha256": "66573f6d593e25f197040707d6cc1389d318a01725d5825792ede6e8a8cccd97",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-13-d.webp": {
+    "club": "v-caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\06-piatto-fiammeggiato-sala.jpg",
+    "raw_sha256": "66573f6d593e25f197040707d6cc1389d318a01725d5825792ede6e8a8cccd97",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-hero-14": {
+    "club": "v-55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\07-prive-divanetti-ledwall.jpg",
+    "raw_sha256": "9f66960fda142835fd5a93087cabcc32094a772ee286e8c1e99d19f421b9f838",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-hero-14.webp": {
+    "club": "v-55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\07-prive-divanetti-ledwall.jpg",
+    "raw_sha256": "9f66960fda142835fd5a93087cabcc32094a772ee286e8c1e99d19f421b9f838",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-14-a": {
+    "club": "v-principe-di-savoia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hotel-principe-di-savoia-milano\\07-principe-bar.jpg",
+    "raw_sha256": "b33864e4033a7b773a7b2b537bdd2c092f381efa9f1a6e67753c9f76d8a46be3",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hotel-principe-di-savoia-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-14-a.webp": {
+    "club": "v-principe-di-savoia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hotel-principe-di-savoia-milano\\07-principe-bar.jpg",
+    "raw_sha256": "b33864e4033a7b773a7b2b537bdd2c092f381efa9f1a6e67753c9f76d8a46be3",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hotel-principe-di-savoia-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-14-b": {
+    "club": "v-sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\04-ristorante-gaucho-4.jpg",
+    "raw_sha256": "fa419985792e607e1b7111441eddda0f0779c43892f31c37d058b686a2e6212b",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_13.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-14-b.webp": {
+    "club": "v-sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\04-ristorante-gaucho-4.jpg",
+    "raw_sha256": "fa419985792e607e1b7111441eddda0f0779c43892f31c37d058b686a2e6212b",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_13.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-14-c": {
+    "club": "v-55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\08-tavolata-cena-sala-viola.jpg",
+    "raw_sha256": "3f826349ae988b14b42c8f0a6f671e72a3265362c8e00e928a5fe8051d3a9ae3",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_07.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-14-c.webp": {
+    "club": "v-55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\08-tavolata-cena-sala-viola.jpg",
+    "raw_sha256": "3f826349ae988b14b42c8f0a6f671e72a3265362c8e00e928a5fe8051d3a9ae3",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_07.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-14-d": {
+    "club": "v-principe-di-savoia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hotel-principe-di-savoia-milano\\09-facciata.jpg",
+    "raw_sha256": "21b9c1989a099489a1730e1592bbe716043f89673de23f11e72c5b4d0da4818e",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hotel-principe-di-savoia-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "guide-inline-14-d.webp": {
+    "club": "v-principe-di-savoia-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hotel-principe-di-savoia-milano\\09-facciata.jpg",
+    "raw_sha256": "21b9c1989a099489a1730e1592bbe716043f89673de23f11e72c5b4d0da4818e",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hotel-principe-di-savoia-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
 }
