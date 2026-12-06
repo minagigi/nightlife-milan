@@ -3,7 +3,7 @@ import { getLocaleDef, hreflangAlternates, canonicalPageUrl, isEnabledLocale, lo
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { OFFICIAL_SERP_NAME_BY_ID } from '@/lib/clubSeoMeta35';
-import { BG_BS_CITY_META_BY_ID, isBergamoBresciaVenueId } from '@/lib/bergamo-brescia/clubsSeed';
+import { getVenueCityMeta } from '@/lib/outOfMilanVenues';
 import { getClubsHubCopy } from '@/lib/i18n/clubsHubCopy';
 import Link from '@/components/LocalizedLink';
 import Image from 'next/image';
@@ -155,8 +155,8 @@ export default async function ClubsPage({
       slug,
       name: displayName,
       image: v.gallery?.[0] || v.image || '/images/milan-nightclub-luxury-vip-champagne.webp',
-      zone: isBergamoBresciaVenueId(v.id)
-        ? BG_BS_CITY_META_BY_ID[v.id].shortZoneLabel
+      zone: getVenueCityMeta(v.id)
+        ? getVenueCityMeta(v.id)!.shortZoneLabel
         : v.id === 'v-justme-garda'
           ? 'Lago di Garda (Lonato BS)'
           : v.zone.replace(/_/g, ' '),

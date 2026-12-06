@@ -1,7 +1,7 @@
 import type { LocaleCode } from './i18n/locales';
 import type { Venue } from './types';
 import { seoTitle, withWhatsApp } from './seoMetadata';
-import { BG_BS_CITY_META_BY_ID, isBergamoBresciaVenueId } from './bergamo-brescia/clubsSeed';
+import { getVenueCityMeta, isOutOfMilanVenueId } from './outOfMilanVenues';
 
 export interface ClubSerpPack {
   city: string;
@@ -412,6 +412,15 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   // PRODUZIONE-A:serp START
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   // PRODUZIONE-A:serp END
+  'v-teatro-alla-scala-milano': 'Teatro alla Scala',
+  'v-teatro-manzoni-milano': 'Teatro Manzoni',
+  'v-teatro-carcano-milano': 'Teatro Carcano',
+  'v-zelig-cabaret-milano': 'Area Zelig',
+  'v-qc-terme-milano': 'QC Terme Milano',
+  'v-the-beach-milano': 'The Beach Milano',
+  'v-stk-milan': 'STK Milan',
+  'v-atmosfera-tram-ristorante-milano': 'ATMosfera',
+  'v-camparino-in-galleria-milano': 'Camparino in Galleria',
   'v-ristorante-torre-milano': 'Ristorante Torre Milano',
   'v-innocenti-evasioni-terrazza-triennale': 'Terrazza Triennale Milano',
   'v-setai-bergamo': 'Setai Club Bergamo',
@@ -593,6 +602,42 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     it: 'Hotel Principe di Savoia Milano: Acanto, Principe Bar e Club 10 | Nightlife Milan',
   },
   // PRODUZIONE-A:titoli END
+  'v-teatro-alla-scala-milano': {
+    en: 'Teatro alla Scala Milan: Opera House on Piazza della Scala',
+    it: 'Teatro alla Scala Milano: Teatro d’Opera in Piazza della Scala',
+  },
+  'v-teatro-manzoni-milano': {
+    en: 'Teatro Manzoni Milan: Comedy Theatre in Via Manzoni 42',
+    it: 'Teatro Manzoni Milano: Commedia e Prosa in Via Manzoni 42',
+  },
+  'v-teatro-carcano-milano': {
+    en: 'Teatro Carcano Milan: Historic Theatre in Porta Romana',
+    it: 'Teatro Carcano Milano: Teatro Storico a Porta Romana',
+  },
+  'v-zelig-cabaret-milano': {
+    en: 'Area Zelig Milan: the Cabaret Where Zelig Was Born',
+    it: 'Area Zelig Milano: il Cabaret dove è Nato Zelig',
+  },
+  'v-qc-terme-milano': {
+    en: 'QC Terme Milan: City Spa by the Spanish Walls',
+    it: 'QC Terme Milano: Spa in Città sulle Mura Spagnole',
+  },
+  'v-the-beach-milano': {
+    en: 'The Beach Milan: Club, Dinner Show and Garden in Ortica',
+    it: 'The Beach Milano: Club, Cena Spettacolo e Giardino',
+  },
+  'v-stk-milan': {
+    en: 'STK Milan: Steakhouse and Lounge in Piazza della Repubblica',
+    it: 'STK Milano: Steakhouse e Lounge in Piazza della Repubblica',
+  },
+  'v-atmosfera-tram-ristorante-milano': {
+    en: 'ATMosfera Milan: Dinner on a 1920s Vintage Tram',
+    it: 'ATMosfera Milano: Cena sul Tram Storico degli Anni Venti',
+  },
+  'v-camparino-in-galleria-milano': {
+    en: 'Camparino in Galleria Milan: Historic Bar Facing the Duomo',
+    it: 'Camparino in Galleria Milano: Bar Storico Fronte Duomo',
+  },
   'v-ristorante-torre-milano': {
     en: 'Ristorante Torre Milan: Fondazione Prada Panoramic Dining',
     it: 'Ristorante Torre Milano: Terrazza Fondazione Prada e Bar',
@@ -666,7 +711,7 @@ export function buildClubHighCtrTitle(venue: Venue, locale: string, localizedVen
     }
     return seoTitle(`JustMe Garda Lake: ${pack.titlePricesVip}`, 62);
   }
-  if (isBergamoBresciaVenueId(venue.id)) {
+  if (isOutOfMilanVenueId(venue.id)) {
     return seoTitle(`${canonicalBrand}: ${pack.titlePricesVip}`, 62);
   }
   const hasCityInName =
@@ -693,7 +738,7 @@ export function buildClubHighCtrDescription(
   const minVip = CONFIRMED_MIN_VIP_EUR[venue.id];
   const brand = OFFICIAL_SERP_NAME_BY_ID[venue.id] || localizedVenueName;
   const isGarda = venue.id === 'v-justme-garda';
-  const bgBsMeta = isBergamoBresciaVenueId(venue.id) ? BG_BS_CITY_META_BY_ID[venue.id] : null;
+  const bgBsMeta = getVenueCityMeta(venue.id);
   const cityLabel = bgBsMeta
     ? loc === 'it'
       ? bgBsMeta.cityIt

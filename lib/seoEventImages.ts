@@ -1240,7 +1240,7 @@ export function buildSeoEventImagePack(params: {
   dressCode?: string;
   posterSrc: string;
   isHalloween?: boolean;
-  customAssetKeys?: [string, string, string, string];
+  customAssetKeys?: readonly string[];
   /** Event-specific shot labels (e.g. party-only events with no dinner/show). */
   shotLabels?: [string, string, string, string];
   /** Nessuna foto verificata di quel locale: galleria vuota, nello schema solo la locandina. */

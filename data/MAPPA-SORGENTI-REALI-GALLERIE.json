@@ -15592,5 +15592,389 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hotel-principe-di-savoia-milano\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "teatro-alla-scala-02": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\06-sala-panorama.jpg",
+    "raw_sha256": "b288bf382ed76fb205a89b47d5cd18c3475bc5ba19ddaf44108f1893374c2f6e",
+    "raw_size": [
+      3840,
+      1624
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\panorama.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-02.webp": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\06-sala-panorama.jpg",
+    "raw_sha256": "b288bf382ed76fb205a89b47d5cd18c3475bc5ba19ddaf44108f1893374c2f6e",
+    "raw_size": [
+      3840,
+      1624
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\panorama.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-03": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\02-sala-soffitto-lampadario.jpg",
+    "raw_sha256": "9874b7124e30077e02216bd10c7f3e45990fc7c2d086fbd2c8e3d9b5c691f7e4",
+    "raw_size": [
+      3840,
+      2815
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\soffitto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-03.webp": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\02-sala-soffitto-lampadario.jpg",
+    "raw_sha256": "9874b7124e30077e02216bd10c7f3e45990fc7c2d086fbd2c8e3d9b5c691f7e4",
+    "raw_size": [
+      3840,
+      2815
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\soffitto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-04": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "..\\sorgenti\\teatro-alla-scala\\03-foyer.jpg",
+    "raw_sha256": "ba6b6f2e3d8fb175158dff92ce7e1de3e43f8ea88081fc0b77625cd123bf355b",
+    "raw_size": [
+      3840,
+      2829
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "..\\generati\\teatro-alla-scala\\foyer.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-04.webp": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "..\\sorgenti\\teatro-alla-scala\\03-foyer.jpg",
+    "raw_sha256": "ba6b6f2e3d8fb175158dff92ce7e1de3e43f8ea88081fc0b77625cd123bf355b",
+    "raw_size": [
+      3840,
+      2829
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "..\\generati\\teatro-alla-scala\\foyer.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-cover": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\07-facciata-giorno.jpg",
+    "raw_sha256": "33971105f835be5356286a4101387e23c20662830c58d72d3025a3a764141de1",
+    "raw_size": [
+      3840,
+      2624
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\facciata.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-cover.webp": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\07-facciata-giorno.jpg",
+    "raw_sha256": "33971105f835be5356286a4101387e23c20662830c58d72d3025a3a764141de1",
+    "raw_size": [
+      3840,
+      2624
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\facciata.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-milano": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\07-facciata-giorno.jpg",
+    "raw_sha256": "33971105f835be5356286a4101387e23c20662830c58d72d3025a3a764141de1",
+    "raw_size": [
+      3840,
+      2624
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\facciata.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-milano.webp": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\07-facciata-giorno.jpg",
+    "raw_sha256": "33971105f835be5356286a4101387e23c20662830c58d72d3025a3a764141de1",
+    "raw_size": [
+      3840,
+      2624
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\facciata.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-milano-card": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\07-facciata-giorno.jpg",
+    "raw_sha256": "33971105f835be5356286a4101387e23c20662830c58d72d3025a3a764141de1",
+    "raw_size": [
+      3840,
+      2624
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\facciata.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-alla-scala-milano-card.webp": {
+    "club": "teatro-alla-scala",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-alla-scala\\07-facciata-giorno.jpg",
+    "raw_sha256": "33971105f835be5356286a4101387e23c20662830c58d72d3025a3a764141de1",
+    "raw_size": [
+      3840,
+      2624
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-alla-scala\\facciata.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-01": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\03-tram-giallo-giardino-piscina.jpg",
+    "raw_sha256": "6373325befa8eef4a7912b8213c88816b745984baf08469ef487111ba2477778",
+    "raw_size": [
+      1600,
+      1068
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\tram.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-01.webp": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\03-tram-giallo-giardino-piscina.jpg",
+    "raw_sha256": "6373325befa8eef4a7912b8213c88816b745984baf08469ef487111ba2477778",
+    "raw_size": [
+      1600,
+      1068
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\tram.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-02": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\01-piscina-mura-spagnole-globo.jpg",
+    "raw_sha256": "386bca94ce66a898fe3da556ac546eb383fe9cb9ec310b6faebd8116d7ca802e",
+    "raw_size": [
+      1600,
+      1068
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\mura.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-02.webp": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\01-piscina-mura-spagnole-globo.jpg",
+    "raw_sha256": "386bca94ce66a898fe3da556ac546eb383fe9cb9ec310b6faebd8116d7ca802e",
+    "raw_size": [
+      1600,
+      1068
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\mura.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-03": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\02-panorama-piscina-tram-mura.jpg",
+    "raw_sha256": "8b153f109cfafe121c56fa751bd6cd3ec6d40285fa720f93a53b33ee39bacc50",
+    "raw_size": [
+      1600,
+      1066
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\panorama.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-03.webp": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\02-panorama-piscina-tram-mura.jpg",
+    "raw_sha256": "8b153f109cfafe121c56fa751bd6cd3ec6d40285fa720f93a53b33ee39bacc50",
+    "raw_size": [
+      1600,
+      1066
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\panorama.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-cover": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\07-vasca-notte-arcate-illuminate.jpg",
+    "raw_sha256": "da4fae71b064283e8c8fd172d9a6dfc35ff2d538ce95fe76f2ee6ececa883a49",
+    "raw_size": [
+      1920,
+      1196
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\notte.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-cover.webp": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\07-vasca-notte-arcate-illuminate.jpg",
+    "raw_sha256": "da4fae71b064283e8c8fd172d9a6dfc35ff2d538ce95fe76f2ee6ececa883a49",
+    "raw_size": [
+      1920,
+      1196
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\notte.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\07-vasca-notte-arcate-illuminate.jpg",
+    "raw_sha256": "da4fae71b064283e8c8fd172d9a6dfc35ff2d538ce95fe76f2ee6ececa883a49",
+    "raw_size": [
+      1920,
+      1196
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\notte.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano.webp": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\07-vasca-notte-arcate-illuminate.jpg",
+    "raw_sha256": "da4fae71b064283e8c8fd172d9a6dfc35ff2d538ce95fe76f2ee6ececa883a49",
+    "raw_size": [
+      1920,
+      1196
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\notte.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-card": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\07-vasca-notte-arcate-illuminate.jpg",
+    "raw_sha256": "da4fae71b064283e8c8fd172d9a6dfc35ff2d538ce95fe76f2ee6ececa883a49",
+    "raw_size": [
+      1920,
+      1196
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\notte.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-milano-card.webp": {
+    "club": "qc-terme-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-milano\\07-vasca-notte-arcate-illuminate.jpg",
+    "raw_sha256": "da4fae71b064283e8c8fd172d9a6dfc35ff2d538ce95fe76f2ee6ececa883a49",
+    "raw_size": [
+      1920,
+      1196
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\notte.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }

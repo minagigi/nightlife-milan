@@ -1,7 +1,8 @@
 import type { LocaleCode } from './i18n/locales';
 import type { Venue } from './types';
 import { CLUB_SERP_35 } from './clubSeoMeta35';
-import { BG_BS_CITY_META_BY_ID, isBergamoBresciaVenueId } from './bergamo-brescia/clubsSeed';
+import { getVenueCityMeta } from './outOfMilanVenues';
+import { CAPODANNO_LOCATION_B_IN_ATTESA } from './venueCapodannoLocationBatchB';
 
 export interface OpeningHoursSpecItem {
   dayOfWeek: string[];
@@ -11,7 +12,7 @@ export interface OpeningHoursSpecItem {
 
 export interface VenueAuthoritySpec {
   id: string;
-  schemaType: 'NightClub' | 'BarOrPub' | 'Restaurant' | 'MusicVenue';
+  schemaType: 'NightClub' | 'BarOrPub' | 'Restaurant' | 'MusicVenue' | 'PerformingArtsTheater' | 'DaySpa';
   alternateNames: string[];
   neighborhoodEn: string;
   neighborhoodIt: string;
@@ -48,7 +49,7 @@ const DAILY_ROOFTOP_HOURS: OpeningHoursSpecItem[] = [
   },
 ];
 
-export const VENUE_AUTHORITY_33: Readonly<Record<string, VenueAuthoritySpec>> = {
+const VENUE_AUTHORITY_33_ALL: Readonly<Record<string, VenueAuthoritySpec>> = {
   'v-justme': {
     id: 'v-justme',
     schemaType: 'NightClub',
@@ -1022,6 +1023,294 @@ export const VENUE_AUTHORITY_33: Readonly<Record<string, VenueAuthoritySpec>> = 
     ],
   },
   // PRODUZIONE-A:authority END
+  'v-teatro-alla-scala-milano': {
+    id: 'v-teatro-alla-scala-milano',
+    schemaType: 'PerformingArtsTheater',
+    alternateNames: ['Teatro alla Scala', 'La Scala', 'Scala di Milano', 'Teatro alla Scala Milano'],
+    neighborhoodEn: 'Piazza della Scala / Historic Centre',
+    neighborhoodIt: 'Piazza della Scala (Via Filodrammatici 2)',
+    openingHoursSpec: [
+      {
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '19:00',
+        closes: '23:59',
+      },
+    ],
+    metroEn: 'M1 Red / M3 Yellow Duomo, 3 minutes on foot through the Galleria; trams 1 and 2',
+    metroIt: 'M1 Rossa / M3 Gialla Duomo, 3 minuti a piedi attraverso la Galleria; tram 1 e 2',
+    parkingEn: 'Duomo car park (Via Santa Sofia) and garages around Piazza Meda; the centre is a limited traffic zone',
+    parkingIt: 'Parcheggio Duomo (Via Santa Sofia) e autorimesse intorno a Piazza Meda; il centro è zona a traffico limitato',
+    soundEn: 'Opera, ballet and symphonic concerts with the Teatro alla Scala Orchestra and Philharmonic',
+    soundIt: 'Opera, balletto e concerti sinfonici con l’Orchestra e la Filarmonica della Scala',
+    vipZonesEn: 'Stalls, four tiers of boxes and two galleries; the royal box at the centre of the horseshoe',
+    vipZonesIt: 'Platea, quattro ordini di palchi e due gallerie; il palco reale al centro del ferro di cavallo',
+    minSpendEn: 'Ticket prices depend on the performance and the seat; see the official box office',
+    minSpendIt: 'Il prezzo dipende dallo spettacolo e dal posto; vedi la biglietteria ufficiale',
+    entryFormulaEn: 'Tickets online or at the box office in Largo Ghiringhelli 1; latecomers enter at the interval',
+    entryFormulaIt: 'Biglietti online o alla biglietteria di Largo Ghiringhelli 1; chi arriva in ritardo entra all’intervallo',
+    preClubEn: 'Aperitivo in the Galleria Vittorio Emanuele II, one minute away, before the performance',
+    preClubIt: 'Aperitivo in Galleria Vittorio Emanuele II, a un minuto, prima dello spettacolo',
+    bestNightsEn: 'Season from the 7 December premiere; check the calendar for 31 December',
+    bestNightsIt: 'Stagione dalla prima del 7 dicembre; controlla il calendario per il 31 dicembre',
+    signatureFactEn: 'Opened on 3 August 1778 with Salieri’s “Europa riconosciuta”, on the site of a church after the Regio Ducal Teatro burned down in 1776.',
+    signatureFactIt: 'Inaugurato il 3 agosto 1778 con «Europa riconosciuta» di Salieri, sul sito di una chiesa dopo l’incendio del Regio Ducal Teatro del 1776.',
+  },
+  'v-teatro-manzoni-milano': {
+    id: 'v-teatro-manzoni-milano',
+    schemaType: 'PerformingArtsTheater',
+    alternateNames: ['Teatro Manzoni', 'Teatro Manzoni Milano', 'Manzoni Cafe'],
+    neighborhoodEn: 'Via Manzoni / Montenapoleone',
+    neighborhoodIt: 'Via Manzoni 42 / Quadrilatero della Moda',
+    openingHoursSpec: [
+      {
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        opens: '19:30',
+        closes: '23:30',
+      },
+    ],
+    metroEn: 'M3 Yellow Montenapoleone, 3 minutes on foot; M1 / M4 San Babila; tram 1; buses 84, 96, 97 at Piazza Cavour',
+    metroIt: 'M3 Gialla Montenapoleone, 3 minuti a piedi; M1 / M4 San Babila; tram 1; bus 84, 96, 97 in Piazza Cavour',
+    parkingEn: 'Partner garage in Piazza Meda at €5 in the listed time slots',
+    parkingIt: 'Autorimessa convenzionata in Piazza Meda a 5 € nelle fasce indicate',
+    soundEn: 'Comedy and prose; the Manzoni Cafe bar in the foyer on show nights',
+    soundIt: 'Commedia e prosa; il bar Manzoni Cafe nel foyer nelle sere di spettacolo',
+    vipZonesEn: 'Central stalls and boxes; the foyer dinner on New Year’s Eve',
+    vipZonesIt: 'Platea centrale e palchi; la cena nel foyer la sera di Capodanno',
+    minSpendEn: 'New Year’s Eve 2026: foyer dinner at €100 per person for the 21:30 show, booking required',
+    minSpendIt: 'Capodanno 2026: cena nel foyer a 100 € a persona con la replica delle 21:30, prenotazione obbligatoria',
+    entryFormulaEn: 'Tickets online or at the box office; dinner booked separately with the banqueting office',
+    entryFormulaIt: 'Biglietti online o in biglietteria; la cena si prenota a parte con l’ufficio banqueting',
+    preClubEn: 'Aperitivo between Via Manzoni and Via Montenapoleone before the show',
+    preClubIt: 'Aperitivo tra Via Manzoni e Via Montenapoleone prima dello spettacolo',
+    bestNightsEn: '31 December 2026: Vincenzo Salemme in “...e fuori nevica!” at 17:00 and 21:30, toast with the company after the late show',
+    bestNightsIt: '31 dicembre 2026: Vincenzo Salemme in «...e fuori nevica!» alle 17:00 e alle 21:30, brindisi con la compagnia dopo la replica della sera',
+    signatureFactEn: 'About 850 seats and a 400 m² atrium overlooking Galleria Manzoni, a few minutes from Via Montenapoleone.',
+    signatureFactIt: 'Circa 850 posti e un atrio di 400 m² affacciato sulla Galleria Manzoni, a pochi minuti da Via Montenapoleone.',
+  },
+  'v-teatro-carcano-milano': {
+    id: 'v-teatro-carcano-milano',
+    schemaType: 'PerformingArtsTheater',
+    alternateNames: ['Teatro Carcano', 'Teatro Carcano Milano', 'Carcano'],
+    neighborhoodEn: 'Porta Romana',
+    neighborhoodIt: 'Corso di Porta Romana 63',
+    openingHoursSpec: [
+      {
+        dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '19:30',
+        closes: '23:30',
+      },
+    ],
+    metroEn: 'MM3 Yellow Crocetta and MM4 Blue Sforza-Policlinico; trams 16 and 24; buses 65, 96, 97',
+    metroIt: 'MM3 Gialla Crocetta e MM4 Blu Sforza-Policlinico; tram 16 e 24; bus 65, 96, 97',
+    parkingEn: 'Partner car park in Via Calderon de la Barca',
+    parkingIt: 'Parcheggio convenzionato in Via Calderon de la Barca',
+    soundEn: 'Prose, comedy and dance; foyer bar open one hour before each show',
+    soundIt: 'Prosa, commedia e danza; bar del foyer aperto un’ora prima di ogni spettacolo',
+    vipZonesEn: 'Central stalls and front gallery rows',
+    vipZonesIt: 'Platea centrale e prime file della galleria',
+    minSpendEn: 'Ticket prices depend on the show; see the official calendar',
+    minSpendIt: 'Il prezzo dipende dallo spettacolo; vedi il calendario ufficiale',
+    entryFormulaEn: 'Tickets online or at the box office in Corso di Porta Romana 63',
+    entryFormulaIt: 'Biglietti online o alla biglietteria di Corso di Porta Romana 63',
+    preClubEn: 'Aperitivo along Corso di Porta Romana before the show',
+    preClubIt: 'Aperitivo lungo Corso di Porta Romana prima dello spettacolo',
+    bestNightsEn: 'Season 2026/27 directed by Lella Costa and Serena Sinigaglia',
+    bestNightsIt: 'Stagione 2026/27 con la direzione artistica di Lella Costa e Serena Sinigaglia',
+    signatureFactEn: 'Built by Luigi Canonica on the site of the former convent of San Lazzaro; the sign at the entrance reads “Lo spettacolo a Milano dal 1805”.',
+    signatureFactIt: 'Costruito da Luigi Canonica sul sito dell’ex convento di San Lazzaro; l’insegna all’ingresso dice «Lo spettacolo a Milano dal 1805».',
+  },
+  'v-zelig-cabaret-milano': {
+    id: 'v-zelig-cabaret-milano',
+    schemaType: 'PerformingArtsTheater',
+    alternateNames: ['Area Zelig', 'Zelig Cabaret', 'Zelig Milano', 'Zelig Viale Monza'],
+    neighborhoodEn: 'Viale Monza / Gorla',
+    neighborhoodIt: 'Viale Monza 140 / Gorla',
+    openingHoursSpec: [
+      {
+        dayOfWeek: ['Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        opens: '20:15',
+        closes: '01:00',
+      },
+    ],
+    metroEn: 'M1 Red Gorla, a few minutes on foot',
+    metroIt: 'M1 Rossa Gorla, a pochi minuti a piedi',
+    parkingEn: 'Street parking along Viale Monza and side streets',
+    parkingIt: 'Parcheggio in strada lungo Viale Monza e nelle vie laterali',
+    soundEn: 'Stand-up comedy and cabaret with the comedians of the Zelig scene',
+    soundIt: 'Stand-up e cabaret con i comici della scuderia Zelig',
+    vipZonesEn: 'Tables close to the stage and LED wall',
+    vipZonesIt: 'Tavolini vicino al palco e al ledwall',
+    minSpendEn: 'Ticket price depends on the show; New Year’s Eve on TicketOne',
+    minSpendIt: 'Il prezzo dipende dallo spettacolo; il Capodanno è su TicketOne',
+    entryFormulaEn: 'Tickets online; box office opens at 20:15 on show nights',
+    entryFormulaIt: 'Biglietti online; la biglietteria apre alle 20:15 nelle sere di spettacolo',
+    preClubEn: 'Dinner along the Martesana canal before the show',
+    preClubIt: 'Cena lungo la Martesana prima dello spettacolo',
+    bestNightsEn: '31 December: show from 22:15, first half until midnight and toast with the comedians',
+    bestNightsIt: '31 dicembre: spettacolo dalle 22:15, primo tempo fino a mezzanotte e brindisi con i comici',
+    signatureFactEn: 'Opened on 12 May 1986 in the rooms of an old cooperative club, it took over the role of the Derby Club and gave its name to Zelig.',
+    signatureFactIt: 'Aperto il 12 maggio 1986 nei locali di un vecchio circolo cooperativo, ha raccolto il ruolo del Derby Club e ha dato il nome a Zelig.',
+  },
+  'v-qc-terme-milano': {
+    id: 'v-qc-terme-milano',
+    schemaType: 'DaySpa',
+    alternateNames: ['QC Terme Milano', 'QC Spa Milano', 'QC Terme Porta Romana'],
+    neighborhoodEn: 'Porta Romana / Spanish Walls',
+    neighborhoodIt: 'Piazzale Medaglie d’Oro 2 / Porta Romana',
+    openingHoursSpec: [
+      { dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'], opens: '08:30', closes: '23:00' },
+      { dayOfWeek: ['Friday'], opens: '08:30', closes: '23:59' },
+      { dayOfWeek: ['Saturday'], opens: '08:00', closes: '23:59' },
+      { dayOfWeek: ['Sunday'], opens: '08:00', closes: '23:00' },
+    ],
+    metroEn: 'M3 Yellow Porta Romana and tram 9, a few steps away',
+    metroIt: 'M3 Gialla Porta Romana e tram 9, a pochi passi',
+    parkingEn: 'See the “Where to park” section of the official site',
+    parkingIt: 'Vedi la sezione «Dove parcheggiare» del sito ufficiale',
+    soundEn: 'Quiet spa; evening aperitivo in a bathrobe',
+    soundIt: 'Spa silenziosa; aperitivo serale in accappatoio',
+    vipZonesEn: 'Outdoor hot tubs by the Spanish walls, the tram bio-sauna, the Underwater Museum pool',
+    vipZonesIt: 'Vasche idromassaggio esterne lungo le mura spagnole, la biosauna nel tram, la vasca Underwater Museum',
+    minSpendEn: 'Entry by time slot; prices on the official site',
+    minSpendIt: 'Ingresso a fasce orarie; prezzi sul sito ufficiale',
+    entryFormulaEn: 'Online booking recommended; bathrobe, towels and slippers included',
+    entryFormulaIt: 'Prenotazione online consigliata; accappatoio, teli e ciabatte inclusi',
+    preClubEn: 'Evening spa with aperitivo before dinner in Porta Romana',
+    preClubIt: 'Spa serale con aperitivo prima di cena a Porta Romana',
+    bestNightsEn: 'Friday and Saturday open until midnight',
+    bestNightsIt: 'Venerdì e sabato aperta fino a mezzanotte',
+    signatureFactEn: 'The bio-sauna is inside a vintage yellow ATM tram, parked in a 1,500 m² garden enclosed by the 16th-century Spanish walls.',
+    signatureFactIt: 'La biosauna è dentro un tram giallo ATM d’epoca, in un giardino di 1.500 m² racchiuso dalle mura spagnole del Cinquecento.',
+  },
+  'v-the-beach-milano': {
+    id: 'v-the-beach-milano',
+    schemaType: 'NightClub',
+    alternateNames: ['The Beach', 'The Beach Milano', 'The Beach Club Milano'],
+    neighborhoodEn: 'Ortica / Via Corelli',
+    neighborhoodIt: 'Via Corelli 62 / Ortica',
+    openingHoursSpec: [
+      {
+        dayOfWeek: ['Friday', 'Saturday'],
+        opens: '21:00',
+        closes: '05:00',
+      },
+    ],
+    metroEn: 'M4 Blue Forlanini area; best reached by taxi or car',
+    metroIt: 'Zona M4 Blu Forlanini; meglio in taxi o in auto',
+    parkingEn: 'Large private car park for guests, entrance from Via Privata Taverna',
+    parkingIt: 'Ampio parcheggio privato per i clienti, ingresso da Via Privata Taverna',
+    soundEn: 'Commercial, reggaeton and house; dinner show in the MainRoom',
+    soundIt: 'Commerciale, reggaeton e house; cena spettacolo in MainRoom',
+    vipZonesEn: 'Private areas in the MainRoom, BlackRoom for private events, garden tables',
+    vipZonesIt: 'Aree privé in MainRoom, BlackRoom per eventi privati, tavoli in giardino',
+    minSpendEn: 'Tables and dinner prices depend on the night',
+    minSpendIt: 'Prezzi di tavoli e cena secondo la serata',
+    entryFormulaEn: 'Dinner booking or list entry; tables on request',
+    entryFormulaIt: 'Prenotazione della cena o ingresso in lista; tavoli su richiesta',
+    preClubEn: 'Crazy Dinner in the MainRoom that turns into the party',
+    preClubIt: 'Crazy Dinner in MainRoom che diventa la festa',
+    bestNightsEn: 'Friday and Saturday with the Crazy Dinner; New Year’s Eve on 31 December',
+    bestNightsIt: 'Venerdì e sabato con la Crazy Dinner; Capodanno il 31 dicembre',
+    signatureFactEn: 'Over twenty years in Milan nightlife, with two indoor rooms, a palm garden with three bars and a restaurant of over 500 seats.',
+    signatureFactIt: 'Da oltre vent’anni nella nightlife milanese, con due sale interne, un giardino con palme e tre bar e un ristorante da oltre 500 coperti.',
+  },
+  'v-stk-milan': {
+    id: 'v-stk-milan',
+    schemaType: 'Restaurant',
+    alternateNames: ['STK Milan', 'STK Milano', 'STK Steakhouse Milano', 'STK Milan Il Duca'],
+    neighborhoodEn: 'Piazza della Repubblica / Porta Nuova',
+    neighborhoodIt: 'Piazza della Repubblica 13 (ME Milan Il Duca)',
+    openingHoursSpec: [
+      {
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '19:00',
+        closes: '01:00',
+      },
+    ],
+    metroEn: 'M3 Yellow Repubblica, right outside; M2 / M3 Centrale nearby',
+    metroIt: 'M3 Gialla Repubblica, davanti all’ingresso; M2 / M3 Centrale vicina',
+    parkingEn: 'Hotel valet and garages around Piazza della Repubblica',
+    parkingIt: 'Valet dell’hotel e autorimesse intorno a Piazza della Repubblica',
+    soundEn: 'Resident DJ through dinner in the lounge',
+    soundIt: 'DJ resident durante la cena nella lounge',
+    vipZonesEn: 'Velvet banquettes in the main room, private rooms with a long table behind the glass wall',
+    vipZonesIt: 'Divanetti in velluto nella sala principale, sale private con tavolo lungo dietro la vetrata',
+    minSpendEn: 'À la carte steakhouse; private rooms on request',
+    minSpendIt: 'Steakhouse alla carta; sale private su richiesta',
+    entryFormulaEn: 'Table booking recommended',
+    entryFormulaIt: 'Prenotazione del tavolo consigliata',
+    preClubEn: 'Cocktail at the violet-lit bar before dinner',
+    preClubIt: 'Cocktail al bancone illuminato di viola prima di cena',
+    bestNightsEn: 'Every night 19:00-01:00, with the DJ at weekends',
+    bestNightsIt: 'Tutte le sere 19:00-01:00, con il DJ nel weekend',
+    signatureFactEn: 'Modern steakhouse and lounge inside the ME Milan Il Duca hotel, with a Wine Spectator Award of Excellence since 2022.',
+    signatureFactIt: 'Steakhouse moderna con lounge dentro l’hotel ME Milan Il Duca, con il Wine Spectator Award of Excellence dal 2022.',
+  },
+  'v-atmosfera-tram-ristorante-milano': {
+    id: 'v-atmosfera-tram-ristorante-milano',
+    schemaType: 'Restaurant',
+    alternateNames: ['ATMosfera', 'Tram ATMosfera', 'ATMosfera tram ristorante', 'Tram ristorante Milano'],
+    neighborhoodEn: 'Departure from Piazza Castello / Castello Sforzesco',
+    neighborhoodIt: 'Partenza da Piazza Castello 2 / Castello Sforzesco',
+    openingHoursSpec: [
+      {
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+        opens: '20:00',
+        closes: '23:00',
+      },
+    ],
+    metroEn: 'M1 Red Cairoli, 2 minutes on foot; trams 1, 2, 4, 12, 14',
+    metroIt: 'M1 Rossa Cairoli, 2 minuti a piedi; tram 1, 2, 4, 12, 14',
+    parkingEn: 'Sant’Angelo and Piazza Cordusio car parks',
+    parkingIt: 'Parcheggi Sant’Angelo e Piazza Cordusio',
+    soundEn: 'Soft background music on board during dinner',
+    soundIt: 'Musica di sottofondo a bordo durante la cena',
+    vipZonesEn: 'Whole tram in exclusive use for groups over 8 people',
+    vipZonesIt: 'Tram intero in esclusiva per gruppi oltre le 8 persone',
+    minSpendEn: 'Dinner €90 per person with five courses, sparkling wine, wine and coffee; Sunday lunch €75',
+    minSpendIt: 'Cena 90 € a persona con cinque portate, spumante, vino e caffè; pranzo della domenica 75 €',
+    entryFormulaEn: 'Online booking only, in even numbers, up to 8 people per booking',
+    entryFormulaIt: 'Prenotazione solo online, a coppie, fino a 8 persone per prenotazione',
+    preClubEn: 'Meet at Piazza Castello 2 fifteen minutes before departure',
+    preClubIt: 'Ritrovo in Piazza Castello 2 quindici minuti prima della partenza',
+    bestNightsEn: 'Every evening except special dates: ATMosfera 1 at 20:00, ATMosfera 2 at 20:30',
+    bestNightsIt: 'Tutte le sere tranne le date speciali: ATMosfera 1 alle 20:00, ATMosfera 2 alle 20:30',
+    signatureFactEn: 'Two restored 1920s “Carrelli” trams with teak benches and 24 seats each, with the chef cooking on board.',
+    signatureFactIt: 'Due tram «Carrelli» degli anni Venti restaurati, con panche in teak e 24 posti ciascuno, e lo chef che cucina a bordo.',
+  },
+  'v-camparino-in-galleria-milano': {
+    id: 'v-camparino-in-galleria-milano',
+    schemaType: 'BarOrPub',
+    alternateNames: ['Camparino', 'Camparino in Galleria', 'Bar Camparino Milano'],
+    neighborhoodEn: 'Duomo / Galleria Vittorio Emanuele II',
+    neighborhoodIt: 'Piazza del Duomo 21 / Galleria Vittorio Emanuele II',
+    openingHoursSpec: [
+      {
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        opens: '08:00',
+        closes: '23:00',
+      },
+      { dayOfWeek: ['Sunday'], opens: '08:00', closes: '22:00' },
+    ],
+    metroEn: 'M1 Red / M3 Yellow Duomo, one minute on foot',
+    metroIt: 'M1 Rossa / M3 Gialla Duomo, a un minuto a piedi',
+    parkingEn: 'Duomo car park (Via Santa Sofia); the centre is a limited traffic zone',
+    parkingIt: 'Parcheggio Duomo (Via Santa Sofia); il centro è zona a traffico limitato',
+    soundEn: 'Historic café bar, no DJ',
+    soundIt: 'Bar storico, senza DJ',
+    vipZonesEn: 'Ground-floor Art Nouveau counter facing the Duomo; upstairs room with the Campari bottle wall',
+    vipZonesIt: 'Bancone Liberty del piano terra davanti al Duomo; sala al piano di sopra con la parete di bottiglie Campari',
+    minSpendEn: 'No minimum at the counter; table service upstairs by booking',
+    minSpendIt: 'Nessun minimo al bancone; servizio al tavolo al piano di sopra su prenotazione',
+    entryFormulaEn: 'Walk-in at the counter; table booking on camparino.com',
+    entryFormulaIt: 'Al bancone senza prenotazione; tavolo su camparino.com',
+    preClubEn: 'Campari Seltz at the counter before dinner in the centre',
+    preClubIt: 'Campari Seltz al bancone prima di cena in centro',
+    bestNightsEn: 'Aperitivo hour with the Duomo façade lit up outside the windows',
+    bestNightsIt: 'L’ora dell’aperitivo con la facciata del Duomo illuminata oltre le vetrine',
+    signatureFactEn: 'Opened in 1915 on the corner where Gaspare Campari had started his café in 1867; the Art Nouveau interiors were restored by Lissoni Associati in 2019.',
+    signatureFactIt: 'Aperto nel 1915 sull’angolo dove Gaspare Campari aveva avviato il suo caffè nel 1867; gli interni Liberty sono stati restaurati da Lissoni Associati nel 2019.',
+  },
   'v-ristorante-torre-milano': {
     id: 'v-ristorante-torre-milano',
     schemaType: 'Restaurant',
@@ -1456,6 +1745,11 @@ export const VENUE_AUTHORITY_33: Readonly<Record<string, VenueAuthoritySpec>> = 
   },
 };
 
+/** Le schede Capodanno del lotto B ancora in revisione non hanno specifiche pubbliche. */
+export const VENUE_AUTHORITY_33: Readonly<Record<string, VenueAuthoritySpec>> = Object.fromEntries(
+  Object.entries(VENUE_AUTHORITY_33_ALL).filter(([id]) => !CAPODANNO_LOCATION_B_IN_ATTESA.has(id)),
+);
+
 export function getVenueAuthoritySpec(venueId: string): VenueAuthoritySpec | undefined {
   return VENUE_AUTHORITY_33[venueId];
 }
@@ -1470,8 +1764,8 @@ export function buildCityQualifiedVenueH1(
       ? 'JustMe Garda Lake (Lago di Garda)'
       : 'JustMe Garda Lake';
   }
-  if (isBergamoBresciaVenueId(venue.id)) {
-    const meta = BG_BS_CITY_META_BY_ID[venue.id];
+  if (getVenueCityMeta(venue.id)) {
+    const meta = getVenueCityMeta(venue.id)!;
     const cityLabel = locale === 'it' ? meta.cityIt : meta.cityEn;
     if (localizedVenueName.toLowerCase().includes(venue.address.addressLocality.toLowerCase())) {
       return localizedVenueName;
@@ -1506,7 +1800,7 @@ export function buildVenueAuthorityFaqs(
   const spec = VENUE_AUTHORITY_33[venue.id];
   const loc = (CLUB_SERP_35[locale as LocaleCode] ? locale : 'en') as LocaleCode;
   const isGarda = venue.id === 'v-justme-garda';
-  const bgBsMeta = isBergamoBresciaVenueId(venue.id) ? BG_BS_CITY_META_BY_ID[venue.id] : null;
+  const bgBsMeta = getVenueCityMeta(venue.id);
   const city = bgBsMeta
     ? loc === 'it'
       ? bgBsMeta.cityIt

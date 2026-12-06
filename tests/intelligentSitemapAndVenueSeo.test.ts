@@ -29,10 +29,12 @@ import {
   VENUE_AUTHORITY_33,
 } from '../lib/venueAuthority33';
 import { TEMPORARILY_HIDDEN_VENUE_IDS } from '../lib/temporarilyHiddenVenues';
+import { CAPODANNO_LOCATION_B_PUBBLICATE } from '../lib/venueCapodannoLocationBatchB';
 
-test('Pillar A: all 49 active public venues have full authority specs, SERP meta, FAQs, and rich Club schema', () => {
-  assert.equal(mockVenues.length, 49 - TEMPORARILY_HIDDEN_VENUE_IDS.size);
-  assert.equal(Object.keys(VENUE_AUTHORITY_33).length, 49);
+test('Pillar A: all active public venues (49 + Capodanno lotto B online) have full authority specs, SERP meta, FAQs, and rich Club schema', () => {
+  const totalVenues = 49 + CAPODANNO_LOCATION_B_PUBBLICATE.size;
+  assert.equal(mockVenues.length, totalVenues - TEMPORARILY_HIDDEN_VENUE_IDS.size);
+  assert.equal(Object.keys(VENUE_AUTHORITY_33).length, totalVenues);
   assert.equal(Object.keys(CLUB_SERP_35).length, 35);
 
   for (const venue of mockVenues) {

@@ -1,5 +1,5 @@
 import type { Venue } from './types';
-import { BG_BS_CITY_META_BY_ID, isBergamoBresciaVenueId } from './bergamo-brescia/clubsSeed';
+import { getVenueCityMeta } from './outOfMilanVenues';
 
 export type VenueGeoCoordinates = Readonly<{
   latitude: number;
@@ -12,8 +12,9 @@ export type VenueGeoCoordinates = Readonly<{
  * be used as a district filter key.
  */
 export function venueLocationLabel(venue: Pick<Venue, 'zone' | 'address'> & { id?: string }): string {
-  if (venue.id && isBergamoBresciaVenueId(venue.id)) {
-    return BG_BS_CITY_META_BY_ID[venue.id].shortZoneLabel;
+  const cityMeta = getVenueCityMeta(venue.id);
+  if (cityMeta) {
+    return cityMeta.shortZoneLabel;
   }
   const loc = venue.address?.addressLocality?.trim();
   if (loc && loc.toLowerCase() !== 'milano' && loc.toLowerCase() !== 'milan') {

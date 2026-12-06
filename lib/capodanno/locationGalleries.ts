@@ -1,0 +1,62 @@
+/**
+ * Gallerie delle pagine Capodanno 2027 legate alla loro location (6 dic 2026).
+ * Regola dell'utente: ogni immagine parte da una foto reale di quel luogo, abbellita, mai
+ * un altro locale. Il revisore dedicato ha bocciato le foto «di riserva» (pool di altri
+ * locali) usate su decine di eventi: qui per ogni evento si danno le immagini della sua
+ * location approvate, oppure si nasconde la galleria finché non sono pronte (resta la locandina).
+ * Le voci nuove si aggiungono in coda alle due tabelle.
+ */
+
+/** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
+export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03'],
+  'capodanno-teatro-alla-scala-milano': ['teatro-alla-scala-02', 'teatro-alla-scala-03', 'teatro-alla-scala-04'],
+};
+
+/** Eventi senza foto vere della location ancora approvate: niente galleria, solo locandina. */
+export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<string>([
+  // lotto B: foto di altri locali bocciate dal revisore (fase 1, 6 dic 2026)
+  'capodanno-mantova-mascara-all-music-vanita',
+  'capodanno-molto-club-milano',
+  'capodanno-movie-club-milano',
+  'capodanno-nidaba-theatre-navigli',
+  'capodanno-old-fashion-triennale',
+  'capodanno-oneway-club-milano',
+  'capodanno-ortodosso-justme-milano',
+  'capodanno-pavia-le-rotonde-di-garlasco-oltrepo',
+  'capodanno-piazza-cavour-como-fuochi-lago',
+  'capodanno-piazza-della-loggia-brescia',
+  'capodanno-piazza-duomo-milano',
+  'capodanno-piazza-lecco-sondrio-lodi',
+  'capodanno-piazza-sordello-mantova-fuochi-laghi',
+  'capodanno-piazza-varese-pavia-cremona',
+  'capodanno-piazza-vittorio-veneto-citta-alta-bergamo',
+  'capodanno-plastic-milano',
+  'capodanno-q-club-milano',
+  'capodanno-qc-terme-bormio-bagni-nuovi-vecchi',
+  'capodanno-qc-terme-san-pellegrino',
+  'capodanno-rocket-club-milano-navigli',
+  'capodanno-sali-milano',
+  'capodanno-santeria-toscana-31',
+  'capodanno-sio-cafe-milano-bicocca',
+  'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino',
+  'capodanno-super-g-cervinia',
+  'capodanno-super-g-cortina',
+  'capodanno-super-g-madonna-di-campiglio',
+  'capodanno-tambourine-seregno-brianza',
+  'capodanno-teatro-manzoni-carcano-milano',
+  'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
+  'capodanno-the-box-courmayeur',
+  'capodanno-the-club-milano',
+  'capodanno-the-sanctuary-milano',
+  'capodanno-varese-shed-club-palace-grand-hotel',
+  'capodanno-zangola-club-madonna-di-campiglio',
+  'capodanno-zoo-club-milano',
+]);
+
+export function getCapodannoGalleryOverride(eventSlug: string): { customAssetKeys?: readonly string[]; hideGallery?: boolean } {
+  const keys = CAPODANNO_LOCATION_GALLERY_KEYS[eventSlug];
+  if (keys && keys.length > 0) return { customAssetKeys: keys };
+  if (CAPODANNO_GALLERY_PENDING_SLUGS.has(eventSlug)) return { hideGallery: true };
+  return {};
+}

@@ -1095,6 +1095,15 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   // PRODUZIONE-A:dossier START
   'v-principe-di-savoia-milano': 'principe-di-savoia-milano',
   // PRODUZIONE-A:dossier END
+  'v-teatro-alla-scala-milano': 'teatro-alla-scala-milano',
+  'v-teatro-manzoni-milano': 'teatro-manzoni-milano',
+  'v-teatro-carcano-milano': 'teatro-carcano-milano',
+  'v-zelig-cabaret-milano': 'zelig-cabaret-milano',
+  'v-qc-terme-milano': 'qc-terme-milano',
+  'v-the-beach-milano': 'the-beach-milano',
+  'v-stk-milan': 'stk-milan',
+  'v-atmosfera-tram-ristorante-milano': 'atmosfera-tram-ristorante-milano',
+  'v-camparino-in-galleria-milano': 'camparino-in-galleria-milano',
   'v-ristorante-torre-milano': 'ristorante-torre-milano',
   'v-innocenti-evasioni-terrazza-triennale': 'innocenti-evasioni-terrazza-triennale',
   'v-philipps': 'philipps-milano',

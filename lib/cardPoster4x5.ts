@@ -796,6 +796,15 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   // PRODUZIONE-A:poster START
   "/images/venues/editorial/principe-di-savoia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp",
   // PRODUZIONE-A:poster END
+  "/images/venues/editorial/teatro-alla-scala-milano-card.webp": "/images/events/cards-4x5/partner-clubs/teatro-alla-scala-milano.webp",
+  "/images/venues/editorial/teatro-manzoni-milano-card.webp": "/images/events/cards-4x5/partner-clubs/teatro-manzoni-milano.webp",
+  "/images/venues/editorial/teatro-carcano-milano-card.webp": "/images/events/cards-4x5/partner-clubs/teatro-carcano-milano.webp",
+  "/images/venues/editorial/zelig-cabaret-milano-card.webp": "/images/events/cards-4x5/partner-clubs/zelig-cabaret-milano.webp",
+  "/images/venues/editorial/qc-terme-milano-card.webp": "/images/events/cards-4x5/partner-clubs/qc-terme-milano.webp",
+  "/images/venues/editorial/the-beach-milano-card.webp": "/images/events/cards-4x5/partner-clubs/the-beach-milano.webp",
+  "/images/venues/editorial/stk-milan-card.webp": "/images/events/cards-4x5/partner-clubs/stk-milan.webp",
+  "/images/venues/editorial/atmosfera-tram-ristorante-milano-card.webp": "/images/events/cards-4x5/partner-clubs/atmosfera-tram-ristorante-milano.webp",
+  "/images/venues/editorial/camparino-in-galleria-milano-card.webp": "/images/events/cards-4x5/partner-clubs/camparino-in-galleria-milano.webp",
   "/images/venues/editorial/the-roof-milano-card.webp": "/images/events/cards-4x5/partner-clubs/the-roof-milano.webp",
   "/images/venues/just-me-milano/just-me-milano-torre-branca-01.webp": "/images/events/cards-4x5/partner-clubs/just-me-milano.webp",
   "/images/venues/pineta-milano/pineta-milano-ingresso-01.webp": "/images/events/cards-4x5/partner-clubs/pineta-club-milano.webp",

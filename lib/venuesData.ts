@@ -1,6 +1,7 @@
 import { rooftopVenueBatch } from './venueRooftopBatch';
 import { capodannoLocationsVenueBatchA } from './venueCapodannoLocationsA';
 import { superClubVenueBatch } from './venueSuperClubBatch';
+import { capodannoLocationVenueBatchB } from './venueCapodannoLocationBatchB';
 import { bergamoBresciaVenueBatch } from './bergamo-brescia/clubsSeed';
 import { isTemporarilyHiddenVenueId } from './temporarilyHiddenVenues';
 import { Venue, MilanZone, VenueCategory } from './types';
@@ -1254,7 +1255,7 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
 ];
 
 const existingIds = new Set(ALL_RAW_VENUES_DATA.map((v) => v.id));
-for (const extra of [...rooftopVenueBatch, ...capodannoLocationsVenueBatchA, ...superClubVenueBatch, ...bergamoBresciaVenueBatch]) {
+for (const extra of [...rooftopVenueBatch, ...capodannoLocationsVenueBatchA, ...superClubVenueBatch, ...bergamoBresciaVenueBatch, ...capodannoLocationVenueBatchB]) {
   if (!existingIds.has(extra.id)) {
     ALL_RAW_VENUES_DATA.push(extra);
     existingIds.add(extra.id);

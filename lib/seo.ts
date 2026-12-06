@@ -262,7 +262,7 @@ export interface ClubSchemaOptions {
   canonicalUrl: string;
   name: string;
   description: string;
-  schemaType?: 'NightClub' | 'BarOrPub' | 'Restaurant' | 'MusicVenue';
+  schemaType?: 'NightClub' | 'BarOrPub' | 'Restaurant' | 'MusicVenue' | 'PerformingArtsTheater' | 'DaySpa';
   alternateNames?: readonly string[];
   neighborhoodName?: string;
   hasMapUrl?: string;

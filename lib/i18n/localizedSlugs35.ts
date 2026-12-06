@@ -446,6 +446,15 @@ const CANONICAL_VENUE_BASES: Array<{
   // PRODUZIONE-A:slug START
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
   // PRODUZIONE-A:slug END
+  { canonicalSlug: 'teatro-alla-scala-milano', id: 'v-teatro-alla-scala-milano', brandSlug: 'teatro-alla-scala', aliases: ['teatro-alla-scala', 'la-scala-milano', 'scala-milano'] },
+  { canonicalSlug: 'teatro-manzoni-milano', id: 'v-teatro-manzoni-milano', brandSlug: 'teatro-manzoni', aliases: ['teatro-manzoni', 'manzoni-theatre-milan'] },
+  { canonicalSlug: 'teatro-carcano-milano', id: 'v-teatro-carcano-milano', brandSlug: 'teatro-carcano', aliases: ['teatro-carcano', 'carcano-milano'] },
+  { canonicalSlug: 'zelig-cabaret-milano', id: 'v-zelig-cabaret-milano', brandSlug: 'zelig', aliases: ['area-zelig', 'zelig-milano', 'zelig-cabaret', 'area-zelig-milano'] },
+  { canonicalSlug: 'qc-terme-milano', id: 'v-qc-terme-milano', brandSlug: 'qc-terme', aliases: ['qc-terme', 'qc-spa-milano', 'qc-terme-milano-porta-romana'] },
+  { canonicalSlug: 'the-beach-milano', id: 'v-the-beach-milano', brandSlug: 'the-beach', aliases: ['the-beach', 'the-beach-milan', 'the-beach-club', 'the-beach-club-milano'] },
+  { canonicalSlug: 'stk-milan', id: 'v-stk-milan', brandSlug: 'stk', aliases: ['stk-milano', 'stk-steakhouse-milano', 'stk-milan-il-duca'] },
+  { canonicalSlug: 'atmosfera-tram-ristorante-milano', id: 'v-atmosfera-tram-ristorante-milano', brandSlug: 'atmosfera-tram', aliases: ['atmosfera-tram', 'tram-atmosfera-milano', 'atmosfera-atm'] },
+  { canonicalSlug: 'camparino-in-galleria-milano', id: 'v-camparino-in-galleria-milano', brandSlug: 'camparino', aliases: ['camparino', 'camparino-in-galleria', 'camparino-milano'] },
   { canonicalSlug: 'ristorante-torre-milano', id: 'v-ristorante-torre-milano', brandSlug: 'ristorante-torre', aliases: ['ristorante-torre'] },
   { canonicalSlug: 'innocenti-evasioni-terrazza-triennale', id: 'v-innocenti-evasioni-terrazza-triennale', brandSlug: 'terrazza-triennale', aliases: ['terrazza-triennale'] },
   { canonicalSlug: 'super-club-milano', id: 'v-super-club-milano', brandSlug: 'super-club', aliases: ['super-club', 'superclub', 'superclub-milano', 'superclub-milano-tortona'] },
@@ -595,7 +604,6 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   // Removed catalog entries + brandSlugs + historical aliases (excluding active 41 venues)
   'old-fashion', 'old-fashion-milano', 'old-fashion-milan', 'old-fashion-triennale',
   'grace-club', 'grace-milano', 'grace-club-milano', 'grace-club-milan', 'the-grace-club', 'the-grace-club-milano',
-  'the-beach', 'the-beach-milano', 'the-beach-milan', 'the-beach-club', 'the-beach-club-milano',
   'lime', 'lime-club', 'lime-milano', 'lime-milan', 'lime-club-milano',
   'the-sanctuary', 'the-sanctuary-milano', 'the-sanctuary-milan', 'sanctuary', 'sanctuary-milano', 'sanctuary-eco-retreat',
   'apophis', 'apophis-club', 'apophis-milano', 'apophis-milan', 'apophis-club-milano',
