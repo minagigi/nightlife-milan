@@ -421,6 +421,21 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-stk-milan': 'STK Milan',
   'v-atmosfera-tram-ristorante-milano': 'ATMosfera',
   'v-camparino-in-galleria-milano': 'Camparino in Galleria',
+  'v-serendepico-milano': 'Serendepico Milano',
+  'v-santeria-toscana-31-milano': 'Santeria Toscana 31',
+  'v-stopesce-agrate-brianza': 'StoPesce Agrate Brianza',
+  'v-palace-grand-hotel-varese': 'Palace Grand Hotel Varese',
+  'v-palace-hotel-como': 'Palace Hotel Como',
+  'v-super-g-cortina': 'Super G Cortina',
+  'v-super-g-campiglio': 'Super G Campiglio',
+  'v-super-g-cervinia': 'Super G Cervinia',
+  'v-zangola-campiglio': 'Zangola Madonna di Campiglio',
+  'v-qc-terme-san-pellegrino': 'QC Terme San Pellegrino',
+  'v-rocket-club-milano': 'Rocket Milano',
+  'v-shed-club-busto-arsizio': 'Shed Club Busto Arsizio',
+  'v-terme-di-sirmione': 'Terme di Sirmione',
+  'v-nidaba-theatre-milano': 'Nidaba Theatre',
+  'v-zoo-club-cinisello-balsamo': 'Zoo Club Cinisello Balsamo',
   'v-ristorante-torre-milano': 'Ristorante Torre Milano',
   'v-innocenti-evasioni-terrazza-triennale': 'Terrazza Triennale Milano',
   'v-setai-bergamo': 'Setai Club Bergamo',
@@ -637,6 +652,66 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-camparino-in-galleria-milano': {
     en: 'Camparino in Galleria Milan: Historic Bar Facing the Duomo',
     it: 'Camparino in Galleria Milano: Bar Storico Fronte Duomo',
+  },
+  'v-serendepico-milano': {
+    en: 'Serendepico Milan: Restaurant Facing the Castello Sforzesco',
+    it: 'Serendepico Milano: Ristorante davanti al Castello Sforzesco',
+  },
+  'v-santeria-toscana-31-milano': {
+    en: 'Santeria Toscana 31 Milan: Concerts, Bar and Restaurant',
+    it: 'Santeria Toscana 31 Milano: Concerti, Bar e Ristorante',
+  },
+  'v-stopesce-agrate-brianza': {
+    en: 'StoPesce Agrate Brianza: Fish Counter with a Kitchen',
+    it: 'StoPesce Agrate Brianza: Pescheria con Cucina e Brace',
+  },
+  'v-palace-grand-hotel-varese': {
+    en: 'Palace Grand Hotel Varese: 1913 Art Nouveau Hotel',
+    it: 'Palace Grand Hotel Varese: Hotel Liberty sul Colle Campigli',
+  },
+  'v-palace-hotel-como': {
+    en: 'Palace Hotel Como: Lakefront Hotel on Lungo Lario Trieste',
+    it: 'Palace Hotel Como: Hotel sul Lungolago con Ristorante',
+  },
+  'v-super-g-cortina': {
+    en: 'Super G Cortina: Faloria Mountain Club in the Dolomites',
+    it: 'Super G Cortina: Mountain Club sul Faloria fra le Dolomiti',
+  },
+  'v-super-g-campiglio': {
+    en: 'Super G Campiglio: Après-Ski Arena in the Piana di Nambino',
+    it: 'Super G Campiglio: Après-Ski nella Piana di Nambino',
+  },
+  'v-super-g-cervinia': {
+    en: 'Super G Cervinia: Après-Ski at 2,450 m under the Matterhorn',
+    it: 'Super G Cervinia: Après-Ski a 2.450 m sotto il Cervino',
+  },
+  'v-zangola-campiglio': {
+    en: 'Zangola Madonna di Campiglio: Dinner, DJ Sets and Live Music',
+    it: 'Zangola Madonna di Campiglio: Cena, DJ Set e Musica Live',
+  },
+  'v-qc-terme-san-pellegrino': {
+    en: 'QC Terme San Pellegrino: Spa in an Art Nouveau Palace',
+    it: 'QC Terme San Pellegrino: Spa in un Palazzo Liberty',
+  },
+  'v-rocket-club-milano': {
+    en: 'Rocket Milan: Club on the Naviglio Grande',
+    it: 'Rocket Milano: Club sul Naviglio Grande',
+  },
+  'v-shed-club-busto-arsizio': {
+    en: 'Shed Club Busto Arsizio: Club, Lounge and Restaurant',
+    it: 'Shed Club Busto Arsizio: Discoteca, Lounge e Ristorante',
+  },
+  'v-terme-di-sirmione': {
+    en: 'Terme di Sirmione: Thermal Spa and Lake Garda Infinity Pool',
+    it: 'Terme di Sirmione: Spa Termale con Infinity Pool sul Garda',
+  },
+  'v-nidaba-theatre-milano': {
+    en: 'Nidaba Theatre Milan: Live Music in the Navigli Since 1996',
+    it: 'Nidaba Theatre Milano: Musica dal Vivo ai Navigli dal 1996',
+  },
+  'v-zoo-club-cinisello-balsamo': {
+    en: 'Zoo Club Cinisello Balsamo: Latin Dance Club',
+    it: 'Zoo Club Cinisello Balsamo: Discoteca di Balli Latini',
   },
   'v-ristorante-torre-milano': {
     en: 'Ristorante Torre Milan: Fondazione Prada Panoramic Dining',

@@ -21,6 +21,7 @@ import {
   toCompactSitemapEntries,
 } from '../lib/sitemapBuilder';
 import { isBergamoBresciaVenueId } from '../lib/bergamo-brescia/clubsSeed';
+import { getVenueCityMeta } from '../lib/outOfMilanVenues';
 import {
   buildCityQualifiedVenueH1,
   buildVenueAuthorityFaqs,
@@ -54,6 +55,13 @@ test('Pillar A: all active public venues (49 + Capodanno lotto B online) have fu
     } else if (isBergamoBresciaVenueId(venue.id)) {
       assert.match(h1It, /Bergamo|Brescia|Franciacorta/i);
       assert.match(h1En, /Bergamo|Brescia|Franciacorta/i);
+      assert.doesNotMatch(h1It, /Milano|Milan/i);
+      assert.doesNotMatch(h1En, /Milano|Milan/i);
+    } else if (getVenueCityMeta(venue.id)) {
+      const meta = getVenueCityMeta(venue.id)!;
+      const town = (label: string) => label.split(' (')[0].toLowerCase();
+      assert.ok(h1It.toLowerCase().includes(town(meta.cityIt)), `H1 it senza città per ${venue.id}: ${h1It}`);
+      assert.ok(h1En.toLowerCase().includes(town(meta.cityEn)), `H1 en senza città per ${venue.id}: ${h1En}`);
       assert.doesNotMatch(h1It, /Milano|Milan/i);
       assert.doesNotMatch(h1En, /Milano|Milan/i);
     } else {
@@ -90,7 +98,11 @@ test('Pillar A: all active public venues (49 + Capodanno lotto B online) have fu
 
     assert.equal(schema['@type'], spec.schemaType);
     assert.ok(Array.isArray(schema.alternateName) && schema.alternateName.length >= 1);
-    assert.ok(Array.isArray(schema.openingHoursSpecification) && schema.openingHoursSpecification.length >= 1);
+    if (spec.openingHoursSpec.length > 0) {
+      assert.ok(Array.isArray(schema.openingHoursSpecification) && schema.openingHoursSpecification.length >= 1);
+    } else {
+      assert.ok(CAPODANNO_LOCATION_B_PUBBLICATE.has(venue.id), `${venue.id}: senza orari ammesso solo per le location Capodanno senza orari da fonte`);
+    }
     assert.equal('aggregateRating' in schema, false);
   }
 });

@@ -10655,35 +10655,35 @@
   },
   "the-beach-milano": {
     "club": "the-beach-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-beach-milano.jpg",
-    "raw_sha256": "60d99d2b6ed12fbc0ef7113d216793c039ffe9d1fc942d821b291d15462d2133",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\04-mainroom-tavoli-cena.jpg",
+    "raw_sha256": "e9252e56ba1dc8c0ef238a31509469e6d4d337dda42e53e4058f3818e9f2ef5a",
     "raw_size": [
-      1024,
-      682
+      2578,
+      1054
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.7
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-beach-milano.webp": {
     "club": "the-beach-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\the-beach-milano.jpg",
-    "raw_sha256": "60d99d2b6ed12fbc0ef7113d216793c039ffe9d1fc942d821b291d15462d2133",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\04-mainroom-tavoli-cena.jpg",
+    "raw_sha256": "e9252e56ba1dc8c0ef238a31509469e6d4d337dda42e53e4058f3818e9f2ef5a",
     "raw_size": [
-      1024,
-      682
+      2578,
+      1054
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.7
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-club-milano-interior-01": {
     "club": "the-club",
@@ -14513,33 +14513,35 @@
   },
   "serendepico-milano-03": {
     "club": "serendepico-milano",
-    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_v2_25.jpg",
-    "raw_sha256": "e93b71ed79afaed8476c9717a84a90e65c15df810867a99b994e6aa304b97253",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\serendepico-milano\\08-vista-castello-notte.jpg",
+    "raw_sha256": "d3ef8de3f0a813f9ae47ce1240f6a609c3bae8a16b74c9af4b455a40908561ce",
     "raw_size": [
-      1537,
-      1023
+      2400,
+      1674
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "mode": "real_optical_4x5_venue_master",
-    "arch_sim": 0.8272
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\serendepico-milano\\filarete-notte.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "serendepico-milano-03.webp": {
     "club": "serendepico-milano",
-    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\serendepico-milano_v2_25.jpg",
-    "raw_sha256": "e93b71ed79afaed8476c9717a84a90e65c15df810867a99b994e6aa304b97253",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\serendepico-milano\\08-vista-castello-notte.jpg",
+    "raw_sha256": "d3ef8de3f0a813f9ae47ce1240f6a609c3bae8a16b74c9af4b455a40908561ce",
     "raw_size": [
-      1537,
-      1023
+      2400,
+      1674
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "mode": "real_optical_4x5_venue_master",
-    "arch_sim": 0.8272
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\serendepico-milano\\filarete-notte.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "serendepico-milano-04": {
     "club": "serendepico-milano",
@@ -15974,6 +15976,518 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-milano\\notte.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-manzoni-03": {
+    "club": "teatro-manzoni",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-manzoni\\07-ingresso-colonne.png",
+    "raw_sha256": "26273716fb9420afb9df63490d5568f901f21a6c2e8352203b87360ab23852e8",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-manzoni\\ingresso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-manzoni-03.webp": {
+    "club": "teatro-manzoni",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-manzoni\\07-ingresso-colonne.png",
+    "raw_sha256": "26273716fb9420afb9df63490d5568f901f21a6c2e8352203b87360ab23852e8",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-manzoni\\ingresso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-manzoni-01": {
+    "club": "teatro-manzoni",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-manzoni\\05-sala-e-palchi.png",
+    "raw_sha256": "7c7967685c1b4bca960d43f5f2b40ca3f4f6c6e0f0e023f5bbc70f17fe3a53f8",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "..\\generati\\teatro-manzoni\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-manzoni-01.webp": {
+    "club": "teatro-manzoni",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-manzoni\\05-sala-e-palchi.png",
+    "raw_sha256": "7c7967685c1b4bca960d43f5f2b40ca3f4f6c6e0f0e023f5bbc70f17fe3a53f8",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "..\\generati\\teatro-manzoni\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-manzoni-milano": {
+    "club": "teatro-manzoni",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-manzoni\\05-sala-e-palchi.png",
+    "raw_sha256": "7c7967685c1b4bca960d43f5f2b40ca3f4f6c6e0f0e023f5bbc70f17fe3a53f8",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "..\\generati\\teatro-manzoni\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-manzoni-milano.webp": {
+    "club": "teatro-manzoni",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-manzoni\\05-sala-e-palchi.png",
+    "raw_sha256": "7c7967685c1b4bca960d43f5f2b40ca3f4f6c6e0f0e023f5bbc70f17fe3a53f8",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "..\\generati\\teatro-manzoni\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-manzoni-milano-card": {
+    "club": "teatro-manzoni",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-manzoni\\05-sala-e-palchi.png",
+    "raw_sha256": "7c7967685c1b4bca960d43f5f2b40ca3f4f6c6e0f0e023f5bbc70f17fe3a53f8",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "..\\generati\\teatro-manzoni\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-manzoni-milano-card.webp": {
+    "club": "teatro-manzoni",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-manzoni\\05-sala-e-palchi.png",
+    "raw_sha256": "7c7967685c1b4bca960d43f5f2b40ca3f4f6c6e0f0e023f5bbc70f17fe3a53f8",
+    "raw_size": [
+      1600,
+      1200
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "..\\generati\\teatro-manzoni\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "serendepico-milano-cover": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\serendepico-milano\\06-vista-castello-piazza.jpg",
+    "raw_sha256": "cb3a97d06b1812db0a94d588bb3ae323f832e0813c7f9e3790d64abfe3239a7b",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\serendepico-milano\\castello.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "serendepico-milano-cover.webp": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\serendepico-milano\\06-vista-castello-piazza.jpg",
+    "raw_sha256": "cb3a97d06b1812db0a94d588bb3ae323f832e0813c7f9e3790d64abfe3239a7b",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\serendepico-milano\\castello.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "serendepico-milano": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\serendepico-milano\\06-vista-castello-piazza.jpg",
+    "raw_sha256": "cb3a97d06b1812db0a94d588bb3ae323f832e0813c7f9e3790d64abfe3239a7b",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\serendepico-milano\\castello.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "serendepico-milano.webp": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\serendepico-milano\\06-vista-castello-piazza.jpg",
+    "raw_sha256": "cb3a97d06b1812db0a94d588bb3ae323f832e0813c7f9e3790d64abfe3239a7b",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\serendepico-milano\\castello.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "serendepico-milano-card": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\serendepico-milano\\06-vista-castello-piazza.jpg",
+    "raw_sha256": "cb3a97d06b1812db0a94d588bb3ae323f832e0813c7f9e3790d64abfe3239a7b",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\serendepico-milano\\castello.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "serendepico-milano-card.webp": {
+    "club": "serendepico-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\serendepico-milano\\06-vista-castello-piazza.jpg",
+    "raw_sha256": "cb3a97d06b1812db0a94d588bb3ae323f832e0813c7f9e3790d64abfe3239a7b",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\serendepico-milano\\castello.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-01": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\08-sala-gloria-ristorante.jpg",
+    "raw_sha256": "511692eb04e5ad614c3bc73d158757413699c829253ee2fec47a174cfcc85885",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\sala-gloria.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-01.webp": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\08-sala-gloria-ristorante.jpg",
+    "raw_sha256": "511692eb04e5ad614c3bc73d158757413699c829253ee2fec47a174cfcc85885",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\sala-gloria.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-cover": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\05-vista-notturna-lungolago.jpg",
+    "raw_sha256": "d940007803d0607a1dda0d924aefdf2d5489eec966c4b51026202189db50de0a",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\lungolago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-cover.webp": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\05-vista-notturna-lungolago.jpg",
+    "raw_sha256": "d940007803d0607a1dda0d924aefdf2d5489eec966c4b51026202189db50de0a",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\lungolago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\05-vista-notturna-lungolago.jpg",
+    "raw_sha256": "d940007803d0607a1dda0d924aefdf2d5489eec966c4b51026202189db50de0a",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\lungolago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como.webp": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\05-vista-notturna-lungolago.jpg",
+    "raw_sha256": "d940007803d0607a1dda0d924aefdf2d5489eec966c4b51026202189db50de0a",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\lungolago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-card": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\05-vista-notturna-lungolago.jpg",
+    "raw_sha256": "d940007803d0607a1dda0d924aefdf2d5489eec966c4b51026202189db50de0a",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\lungolago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-card.webp": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\05-vista-notturna-lungolago.jpg",
+    "raw_sha256": "d940007803d0607a1dda0d924aefdf2d5489eec966c4b51026202189db50de0a",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\lungolago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-carcano-cover": {
+    "club": "teatro-carcano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-carcano\\06-affitta-8-1780929213.jpg",
+    "raw_sha256": "dcc75f622a2e329adbd2c8c7b1eaf5d934d96eace04454161c3bf0eb3c1401da",
+    "raw_size": [
+      1000,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-carcano\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-carcano-cover.webp": {
+    "club": "teatro-carcano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-carcano\\06-affitta-8-1780929213.jpg",
+    "raw_sha256": "dcc75f622a2e329adbd2c8c7b1eaf5d934d96eace04454161c3bf0eb3c1401da",
+    "raw_size": [
+      1000,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-carcano\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-carcano-milano": {
+    "club": "teatro-carcano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-carcano\\06-affitta-8-1780929213.jpg",
+    "raw_sha256": "dcc75f622a2e329adbd2c8c7b1eaf5d934d96eace04454161c3bf0eb3c1401da",
+    "raw_size": [
+      1000,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-carcano\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-carcano-milano.webp": {
+    "club": "teatro-carcano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-carcano\\06-affitta-8-1780929213.jpg",
+    "raw_sha256": "dcc75f622a2e329adbd2c8c7b1eaf5d934d96eace04454161c3bf0eb3c1401da",
+    "raw_size": [
+      1000,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-carcano\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-carcano-milano-card": {
+    "club": "teatro-carcano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-carcano\\06-affitta-8-1780929213.jpg",
+    "raw_sha256": "dcc75f622a2e329adbd2c8c7b1eaf5d934d96eace04454161c3bf0eb3c1401da",
+    "raw_size": [
+      1000,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-carcano\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "teatro-carcano-milano-card.webp": {
+    "club": "teatro-carcano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\teatro-carcano\\06-affitta-8-1780929213.jpg",
+    "raw_sha256": "dcc75f622a2e329adbd2c8c7b1eaf5d934d96eace04454161c3bf0eb3c1401da",
+    "raw_size": [
+      1000,
+      800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\teatro-carcano\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "the-beach-milano-05": {
+    "club": "the-beach-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\04-mainroom-tavoli-cena.jpg",
+    "raw_sha256": "e9252e56ba1dc8c0ef238a31509469e6d4d337dda42e53e4058f3818e9f2ef5a",
+    "raw_size": [
+      2578,
+      1054
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "the-beach-milano-05.webp": {
+    "club": "the-beach-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\04-mainroom-tavoli-cena.jpg",
+    "raw_sha256": "e9252e56ba1dc8c0ef238a31509469e6d4d337dda42e53e4058f3818e9f2ef5a",
+    "raw_size": [
+      2578,
+      1054
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "the-beach-milano-card": {
+    "club": "the-beach-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\04-mainroom-tavoli-cena.jpg",
+    "raw_sha256": "e9252e56ba1dc8c0ef238a31509469e6d4d337dda42e53e4058f3818e9f2ef5a",
+    "raw_size": [
+      2578,
+      1054
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "the-beach-milano-card.webp": {
+    "club": "the-beach-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\04-mainroom-tavoli-cena.jpg",
+    "raw_sha256": "e9252e56ba1dc8c0ef238a31509469e6d4d337dda42e53e4058f3818e9f2ef5a",
+    "raw_size": [
+      2578,
+      1054
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }

@@ -20,6 +20,7 @@ import type { LocaleCode } from '@/lib/i18n/locales';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { getVenueCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
 import { isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
+import { isOutOfMilanVenueId } from '@/lib/outOfMilanVenues';
 
 export const revalidate = 3600;
 
@@ -264,7 +265,7 @@ export default async function ZonePage({ params }: Props) {
 
   const zLoc = getZoneLocalized35(zone.slug, loc);
   const allVenues = getVenues();
-  const zoneVenues = allVenues.filter((v) => v.zone === zone.id);
+  const zoneVenues = allVenues.filter((v) => v.zone === zone.id && !isOutOfMilanVenueId(v.id));
   const displayedVenues = zoneVenues.length > 0 ? zoneVenues : allVenues.slice(0, 6);
 
   const venueIds = new Set(displayedVenues.map((v) => v.id));

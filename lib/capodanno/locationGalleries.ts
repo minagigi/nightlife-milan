@@ -9,6 +9,11 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-the-beach-milano': [],
+  'capodanno-teatro-manzoni-carcano-milano': [],
+  'capodanno-palace-hotel-como': ['palace-hotel-como-01'],
+  'capodanno-serendepico-milano': ['serendepico-milano-03'],
+  'capodanno-teatro-manzoni-milano': ['teatro-manzoni-03'],
   'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03'],
   'capodanno-teatro-alla-scala-milano': ['teatro-alla-scala-02', 'teatro-alla-scala-03', 'teatro-alla-scala-04'],
 };
@@ -44,7 +49,6 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-super-g-cortina',
   'capodanno-super-g-madonna-di-campiglio',
   'capodanno-tambourine-seregno-brianza',
-  'capodanno-teatro-manzoni-carcano-milano',
   'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
   'capodanno-the-box-courmayeur',
   'capodanno-the-club-milano',

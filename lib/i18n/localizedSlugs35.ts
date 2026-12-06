@@ -455,6 +455,131 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'stk-milan', id: 'v-stk-milan', brandSlug: 'stk', aliases: ['stk-milano', 'stk-steakhouse-milano', 'stk-milan-il-duca'] },
   { canonicalSlug: 'atmosfera-tram-ristorante-milano', id: 'v-atmosfera-tram-ristorante-milano', brandSlug: 'atmosfera-tram', aliases: ['atmosfera-tram', 'tram-atmosfera-milano', 'atmosfera-atm'] },
   { canonicalSlug: 'camparino-in-galleria-milano', id: 'v-camparino-in-galleria-milano', brandSlug: 'camparino', aliases: ['camparino', 'camparino-in-galleria', 'camparino-milano'] },
+  { canonicalSlug: 'serendepico-milano', id: 'v-serendepico-milano', brandSlug: 'serendepico', aliases: ['serendepico', 'serendipico', 'serendipico-milano'] },
+  { canonicalSlug: 'santeria-toscana-31-milano', id: 'v-santeria-toscana-31-milano', brandSlug: 'santeria-toscana-31', aliases: ['santeria-toscana-31', 'santeria-toscana', 'santeria-toscana-milano'] },
+  {
+    canonicalSlug: 'stopesce-agrate-brianza',
+    id: 'v-stopesce-agrate-brianza',
+    brandSlug: 'stopesce-agrate-brianza',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'stopesce-agrate-brianza';
+      if (locale === 'it') return 'stopesce-agrate-brianza-tavoli-vip';
+      return `stopesce-agrate-brianza-${tk.vipTables}`;
+    },
+    aliases: ['stopesce-agrate', 'sto-pesce-agrate'],
+  },
+  {
+    canonicalSlug: 'palace-grand-hotel-varese',
+    id: 'v-palace-grand-hotel-varese',
+    brandSlug: 'palace-grand-hotel-varese',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'palace-grand-hotel-varese';
+      if (locale === 'it') return 'palace-grand-hotel-varese-tavoli-vip';
+      return `palace-grand-hotel-varese-${tk.vipTables}`;
+    },
+    aliases: ['palace-varese', 'palace-hotel-varese', 'grand-hotel-palace-varese'],
+  },
+  {
+    canonicalSlug: 'palace-hotel-como',
+    id: 'v-palace-hotel-como',
+    brandSlug: 'palace-hotel-como',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'palace-hotel-como';
+      if (locale === 'it') return 'palace-hotel-como-tavoli-vip';
+      return `palace-hotel-como-${tk.vipTables}`;
+    },
+    aliases: ['palace-hotel-lake-como', 'palace-como', 'antica-darsena-como'],
+  },
+  {
+    canonicalSlug: 'super-g-cortina',
+    id: 'v-super-g-cortina',
+    brandSlug: 'super-g-cortina',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'super-g-cortina';
+      if (locale === 'it') return 'super-g-cortina-tavoli-vip';
+      return `super-g-cortina-${tk.vipTables}`;
+    },
+    aliases: ['super-g-faloria', 'super-g-faloria-mountain-club', 'super-g-cortina-d-ampezzo'],
+  },
+  {
+    canonicalSlug: 'super-g-campiglio',
+    id: 'v-super-g-campiglio',
+    brandSlug: 'super-g-campiglio',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'super-g-campiglio';
+      if (locale === 'it') return 'super-g-campiglio-tavoli-vip';
+      return `super-g-campiglio-${tk.vipTables}`;
+    },
+    aliases: ['super-g-madonna-di-campiglio', 'arena-super-g-campiglio'],
+  },
+  {
+    canonicalSlug: 'super-g-cervinia',
+    id: 'v-super-g-cervinia',
+    brandSlug: 'super-g-cervinia',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'super-g-cervinia';
+      if (locale === 'it') return 'super-g-cervinia-tavoli-vip';
+      return `super-g-cervinia-${tk.vipTables}`;
+    },
+    aliases: ['super-g-breuil-cervinia', 'super-g-plan-torrette'],
+  },
+  {
+    canonicalSlug: 'zangola-madonna-di-campiglio',
+    id: 'v-zangola-campiglio',
+    brandSlug: 'zangola-madonna-di-campiglio',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'zangola-madonna-di-campiglio';
+      if (locale === 'it') return 'zangola-madonna-di-campiglio-tavoli-vip';
+      return `zangola-madonna-di-campiglio-${tk.vipTables}`;
+    },
+    aliases: ['zangola', 'zangola-club', 'zangola-campiglio', 'zangola-club-campiglio'],
+  },
+  {
+    canonicalSlug: 'qc-terme-san-pellegrino',
+    id: 'v-qc-terme-san-pellegrino',
+    brandSlug: 'qc-terme-san-pellegrino',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'qc-terme-san-pellegrino';
+      if (locale === 'it') return 'qc-terme-san-pellegrino-tavoli-vip';
+      return `qc-terme-san-pellegrino-${tk.vipTables}`;
+    },
+    aliases: ['qc-spa-san-pellegrino', 'qc-terme-val-brembana'],
+  },
+  { canonicalSlug: 'rocket-club-milano', id: 'v-rocket-club-milano', brandSlug: 'rocket', aliases: ['rocket-milano', 'rocket-club', 'rocket-navigli'] },
+  {
+    canonicalSlug: 'shed-club-busto-arsizio',
+    id: 'v-shed-club-busto-arsizio',
+    brandSlug: 'shed-club-busto-arsizio',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'shed-club-busto-arsizio';
+      if (locale === 'it') return 'shed-club-busto-arsizio-tavoli-vip';
+      return `shed-club-busto-arsizio-${tk.vipTables}`;
+    },
+    aliases: ['shed-club', 'shed-club-busto', 'shed-busto-arsizio'],
+  },
+  {
+    canonicalSlug: 'terme-di-sirmione',
+    id: 'v-terme-di-sirmione',
+    brandSlug: 'terme-di-sirmione',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'terme-di-sirmione';
+      if (locale === 'it') return 'terme-di-sirmione-tavoli-vip';
+      return `terme-di-sirmione-${tk.vipTables}`;
+    },
+    aliases: ['aquaria-sirmione', 'terme-sirmione', 'aquaria-terme-di-sirmione', 'spa-thermal-garden-sirmione'],
+  },
+  { canonicalSlug: 'nidaba-theatre-milano', id: 'v-nidaba-theatre-milano', brandSlug: 'nidaba-theatre', aliases: ['nidaba', 'nidaba-theatre', 'nidaba-navigli'] },
+  {
+    canonicalSlug: 'zoo-club-cinisello-balsamo',
+    id: 'v-zoo-club-cinisello-balsamo',
+    brandSlug: 'zoo-club-cinisello-balsamo',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'zoo-club-cinisello-balsamo';
+      if (locale === 'it') return 'zoo-club-cinisello-balsamo-tavoli-vip';
+      return `zoo-club-cinisello-balsamo-${tk.vipTables}`;
+    },
+    aliases: ['zoo-club', 'zoo-club-cinisello', 'zoolatino', 'zoo-latino', 'zoo-club-milano'],
+  },
   { canonicalSlug: 'ristorante-torre-milano', id: 'v-ristorante-torre-milano', brandSlug: 'ristorante-torre', aliases: ['ristorante-torre'] },
   { canonicalSlug: 'innocenti-evasioni-terrazza-triennale', id: 'v-innocenti-evasioni-terrazza-triennale', brandSlug: 'terrazza-triennale', aliases: ['terrazza-triennale'] },
   { canonicalSlug: 'super-club-milano', id: 'v-super-club-milano', brandSlug: 'super-club', aliases: ['super-club', 'superclub', 'superclub-milano', 'superclub-milano-tortona'] },
@@ -625,13 +750,11 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'rock-n-roll', 'rock-n-roll-milano', 'rocknroll-milano',
   'legend-club', 'legend-club-milano',
   'biko', 'biko-club', 'biko-milano',
-  'santeria', 'santeria-toscana-31', 'santeria-paladini-8', 'santeria-milano',
-  'nidaba', 'nidaba-theatre', 'nidaba-theatre-milano',
+  'santeria', 'santeria-paladini-8', 'santeria-milano',
   'la-cripta', 'la-cripta-club', 'la-cripta-club-milano',
   'black-hole', 'black-hole-milano', 'blackhole-milano',
   'kozel-carroponte', 'carroponte', 'carroponte-sesto-san-giovanni', 'carroponte-milano',
   'molto-club', 'molto-carate-brianza', 'molto-club-milano',
-  'zoo-club', 'zoo-club-cinisello', 'zoo-club-milano',
   'circolo-magnolia', 'magnolia-milano', 'circolo-magnolia-idroscalo',
   'blue-note', 'blue-note-milano',
   'movie-club', 'movie-club-desio', 'movie-club-milano',
@@ -649,7 +772,6 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'q-club', 'q-club-milano',
   'sio-cafe', 'sio-cafe-milano', 'sio-cafe-milano-bicocca',
   'le-jardin', 'le-jardin-milano', 'le-jardin-au-bord-du-lac',
-  'rocket', 'rocket-club', 'rocket-club-milano',
   'tempio-del-futuro-perduto', 'tempio-futuro-perduto-milano',
   'base-milano', 'base-milano-tortona',
   'jazz-cafe', 'jazz-cafe-milano',
