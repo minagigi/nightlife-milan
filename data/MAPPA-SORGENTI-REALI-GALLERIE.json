@@ -2596,132 +2596,132 @@
     "arch_sim": 0.98
   },
   "blue-note-milano-02": {
-    "club": "blue-note",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f01.jpg",
-    "raw_sha256": "2632565a00ad441e3db4ea8a62cb5741b6e266ed7a15fc29828ec826ddf58402",
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-04-tavolo-cena-dettaglio-piatti.jpg",
+    "raw_sha256": "a0d3600ff3f03d550702e5e411a2dfef1254e7eb978332c6250a29773c25cae2",
     "raw_size": [
-      1620,
+      1920,
       1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.55,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\blue-note-milano-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.991
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\blue-note-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "blue-note-milano-02.webp": {
-    "club": "blue-note",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f01.jpg",
-    "raw_sha256": "2632565a00ad441e3db4ea8a62cb5741b6e266ed7a15fc29828ec826ddf58402",
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-04-tavolo-cena-dettaglio-piatti.jpg",
+    "raw_sha256": "a0d3600ff3f03d550702e5e411a2dfef1254e7eb978332c6250a29773c25cae2",
     "raw_size": [
-      1620,
+      1920,
       1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.55,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\blue-note-milano-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.991
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\blue-note-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "blue-note-milano-03": {
-    "club": "blue-note",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f02.jpg",
-    "raw_sha256": "ab4e66fc6004b64fec158ffc9c110339b3fda79b8157554ff3f633f2cd9d6a6e",
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-02-sala-pubblico-dal-palco-batteria.jpg",
+    "raw_sha256": "426a0b8719b48b6efcd0e31a9b6599aef81551a0bd17e52ff560b1484394a13a",
     "raw_size": [
-      1600,
-      860
+      1620,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.0,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\blue-note-milano-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.983
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_confetti_code_20261206_capodanno_A"
   },
   "blue-note-milano-03.webp": {
-    "club": "blue-note",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f02.jpg",
-    "raw_sha256": "ab4e66fc6004b64fec158ffc9c110339b3fda79b8157554ff3f633f2cd9d6a6e",
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-02-sala-pubblico-dal-palco-batteria.jpg",
+    "raw_sha256": "426a0b8719b48b6efcd0e31a9b6599aef81551a0bd17e52ff560b1484394a13a",
     "raw_size": [
-      1600,
-      860
+      1620,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      0.0,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\blue-note-milano-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.983
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_confetti_code_20261206_capodanno_A"
   },
   "blue-note-milano-04": {
-    "club": "blue-note",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f03.jpg",
-    "raw_sha256": "d8cdf5d2c312ed3ad4433ff4f120863b3b869a77f5a102367f67be9c385bf938",
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-02-sala-pubblico-dal-palco-batteria.jpg",
+    "raw_sha256": "426a0b8719b48b6efcd0e31a9b6599aef81551a0bd17e52ff560b1484394a13a",
     "raw_size": [
-      1200,
-      900
+      1620,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      1.0,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\blue-note-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.941
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_confetti_code_20261206_capodanno_A"
   },
   "blue-note-milano-04.webp": {
-    "club": "blue-note",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f03.jpg",
-    "raw_sha256": "d8cdf5d2c312ed3ad4433ff4f120863b3b869a77f5a102367f67be9c385bf938",
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-02-sala-pubblico-dal-palco-batteria.jpg",
+    "raw_sha256": "426a0b8719b48b6efcd0e31a9b6599aef81551a0bd17e52ff560b1484394a13a",
     "raw_size": [
-      1200,
-      900
+      1620,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      1.0,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\blue-note-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.941
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_confetti_code_20261206_capodanno_A"
   },
   "blue-note-milano": {
-    "club": "blue-note",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f01.jpg",
-    "raw_sha256": "2632565a00ad441e3db4ea8a62cb5741b6e266ed7a15fc29828ec826ddf58402",
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-01-sala-dall-alto-tavoli-palco.jpg",
+    "raw_sha256": "104f2f92624959873e333945f4229304bd2055313c86021a1101a784735e451f",
     "raw_size": [
       1620,
       1080
     ],
     "centering": [
-      0.5,
-      0.46
+      0.75,
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\blue-note-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.82
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\blue-note-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A+real_logo_repasted_code"
   },
   "blue-note-milano.webp": {
-    "club": "blue-note",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\blue-note\\blue-note_real_f01.jpg",
-    "raw_sha256": "2632565a00ad441e3db4ea8a62cb5741b6e266ed7a15fc29828ec826ddf58402",
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-01-sala-dall-alto-tavoli-palco.jpg",
+    "raw_sha256": "104f2f92624959873e333945f4229304bd2055313c86021a1101a784735e451f",
     "raw_size": [
       1620,
       1080
     ],
     "centering": [
-      0.5,
-      0.46
+      0.75,
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\blue-note-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.82
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\blue-note-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A+real_logo_repasted_code"
   },
   "bobino-milano-cena-01": {
     "club": "bobino",
@@ -22111,5 +22111,69 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\fabrique-milano\\pre_03.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "blue-note-milano-01": {
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-02-sala-pubblico-dal-palco-batteria.jpg",
+    "raw_sha256": "426a0b8719b48b6efcd0e31a9b6599aef81551a0bd17e52ff560b1484394a13a",
+    "raw_size": [
+      1620,
+      1080
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\blue-note-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "blue-note-milano-01.webp": {
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-02-sala-pubblico-dal-palco-batteria.jpg",
+    "raw_sha256": "426a0b8719b48b6efcd0e31a9b6599aef81551a0bd17e52ff560b1484394a13a",
+    "raw_size": [
+      1620,
+      1080
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\blue-note-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "blue-note-milano-card": {
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-01-sala-dall-alto-tavoli-palco.jpg",
+    "raw_sha256": "104f2f92624959873e333945f4229304bd2055313c86021a1101a784735e451f",
+    "raw_size": [
+      1620,
+      1080
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\blue-note-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A+real_logo_repasted_code"
+  },
+  "blue-note-milano-card.webp": {
+    "club": "blue-note-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\blue-note-milano\\hd-01-sala-dall-alto-tavoli-palco.jpg",
+    "raw_sha256": "104f2f92624959873e333945f4229304bd2055313c86021a1101a784735e451f",
+    "raw_size": [
+      1620,
+      1080
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\blue-note-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A+real_logo_repasted_code"
   }
 }

@@ -415,6 +415,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-base-milano': 'BASE Milano Tortona',
   'v-biko-milano': 'Circolo ARCI Biko Milano',
   'v-black-hole-milano': 'Black Hole Milano',
+  'v-blue-note-milano': 'Blue Note Milano',
   'v-bolgia-osio-sopra': 'Bolgia Osio Sopra Bergamo',
   'v-caciara-milano': 'Caciara Milano',
   'v-castello-sforzesco-milano': 'Castello Sforzesco Milano',
@@ -678,6 +679,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-black-hole-milano': {
     en: 'Black Hole Milano: Seven Rooms and a Garden in Viale Umbria | Nightlife Milan',
     it: 'Black Hole Milano: sette sale e un giardino in Viale Umbria | Nightlife Milan',
+  },
+  'v-blue-note-milano': {
+    en: 'Blue Note Milano: Jazz Club and Dinner Concerts in Isola | Nightlife Milan',
+    it: 'Blue Note Milano: jazz club e cena concerto all’Isola | Nightlife Milan',
   },
   'v-bolgia-osio-sopra': {
     en: 'Bolgia Osio Sopra: Techno and House Club near Bergamo | Nightlife Milan',

@@ -16,6 +16,7 @@ export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = 
   'capodanno-bergamo-bolgia-osio-sopra': ["bolgia-osio-sopra-01", "bolgia-osio-sopra-02", "bolgia-osio-sopra-03", "bolgia-osio-sopra-04"],
   'capodanno-biko-milano': ["biko-milano-01", "biko-milano-02", "biko-milano-03", "biko-milano-04"],
   'capodanno-black-hole-milano': ["black-hole-milano-01", "black-hole-milano-02", "black-hole-milano-03", "black-hole-milano-04"],
+  'capodanno-blue-note-milano-concerto-gospel-jazz': ["blue-note-milano-01", "blue-note-milano-02", "blue-note-milano-03", "blue-note-milano-04"],
   'capodanno-caciara-milano': ["caciara-milano-reale-01", "caciara-milano-reale-02", "caciara-milano-reale-03", "caciara-milano-reale-04"],
   'capodanno-castello-sforzesco-parco-sempione-milano': ["castello-sforzesco-milano-01", "castello-sforzesco-milano-02", "castello-sforzesco-milano-03", "castello-sforzesco-milano-04"],
   'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti': ["sheraton-milan-san-siro-01", "sheraton-milan-san-siro-02", "sheraton-milan-san-siro-03", "sheraton-milan-san-siro-04"],

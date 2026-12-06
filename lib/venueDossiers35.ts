@@ -1070,6 +1070,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-base-milano': 'base-milano',
   'v-biko-milano': 'biko-milano',
   'v-black-hole-milano': 'black-hole-milano',
+  'v-blue-note-milano': 'blue-note-milano',
   'v-bolgia-osio-sopra': 'bolgia-osio-sopra',
   'v-caciara-milano': 'caciara-milano',
   'v-castello-sforzesco-milano': 'castello-sforzesco-milano',

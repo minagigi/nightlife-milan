@@ -1888,6 +1888,8 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'biko-club': 'capodanno-biko-milano',
   'circolo-arci-biko': 'capodanno-biko-milano',
   'blackhole-milano': 'capodanno-black-hole-milano',
+  'blue-note': 'capodanno-blue-note-milano-concerto-gospel-jazz',
+  'bluenote-milano': 'capodanno-blue-note-milano-concerto-gospel-jazz',
   'bolgia-osio-sopra': 'capodanno-bergamo-bolgia-osio-sopra',
   'bolgia': 'capodanno-bergamo-bolgia-osio-sopra',
   'bolgia-bergamo': 'capodanno-bergamo-bolgia-osio-sopra',
