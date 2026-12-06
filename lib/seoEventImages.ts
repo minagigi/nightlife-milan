@@ -596,9 +596,11 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'residence-le-orchidee-bormio': ["residence-le-orchidee-bormio-01", "residence-le-orchidee-bormio-02", "residence-le-orchidee-bormio-03", "residence-le-orchidee-bormio-04"],
   'caciara-milano-reale': ["caciara-milano-reale-01", "caciara-milano-reale-02", "caciara-milano-reale-03", "caciara-milano-reale-04"],
   'carroponte-sesto': ["carroponte-sesto-01", "carroponte-sesto-02", "carroponte-sesto-03", "carroponte-sesto-04"],
+  'cascina-corten-milano': ["cascina-corten-milano-01", "cascina-corten-milano-02", "cascina-corten-milano-03", "cascina-corten-milano-04"],
   'castello-di-malpaga': ["castello-di-malpaga-01", "castello-di-malpaga-02", "castello-di-malpaga-03", "castello-di-malpaga-04"],
   'castello-sforzesco-milano': ["castello-sforzesco-milano-01", "castello-sforzesco-milano-02", "castello-sforzesco-milano-03", "castello-sforzesco-milano-04"],
   'circus-beatclub-brescia': ["circus-beatclub-brescia-01", "circus-beatclub-brescia-02", "circus-beatclub-brescia-03", "circus-beatclub-brescia-04"],
+  'coco-beach-lonato': ["coco-beach-lonato-01", "coco-beach-lonato-02", "coco-beach-lonato-03", "coco-beach-lonato-04"],
   'darsena-navigli-milano': ["darsena-navigli-milano-01", "darsena-navigli-milano-02", "darsena-navigli-milano-03", "darsena-navigli-milano-04"],
   'principe-di-savoia-milano': ["principe-di-savoia-milano-01", "principe-di-savoia-milano-02", "principe-di-savoia-milano-03", "principe-di-savoia-milano-04"],
   'il-fortino-milano-reale': ["il-fortino-milano-reale-01", "il-fortino-milano-reale-02", "il-fortino-milano-reale-03", "il-fortino-milano-reale-04"],
@@ -675,9 +677,11 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('le-orchidee') || s.includes('le orchidee')) return VENUE_MASTER_KEYS['residence-le-orchidee-bormio'];
   if (s.includes('caciara')) return VENUE_MASTER_KEYS['caciara-milano-reale'];
   if (s.includes('carroponte') || s.includes('carro social')) return VENUE_MASTER_KEYS['carroponte-sesto'];
+  if (s.includes('cascina-corten') || s.includes('cascina corten')) return VENUE_MASTER_KEYS['cascina-corten-milano'];
   if (s.includes('castello-di-malpaga') || s.includes('castello di malpaga')) return VENUE_MASTER_KEYS['castello-di-malpaga'];
   if (s.includes('castello-sforzesco')) return VENUE_MASTER_KEYS['castello-sforzesco-milano'];
   if (s.includes('circus-beatclub')) return VENUE_MASTER_KEYS['circus-beatclub-brescia'];
+  if (s.includes('coco-beach') || s.includes('coco beach')) return VENUE_MASTER_KEYS['coco-beach-lonato'];
   if (s.includes('darsena-navigli')) return VENUE_MASTER_KEYS['darsena-navigli-milano'];
   if (s.includes('principe-di-savoia') || s.includes('principe di savoia')) return VENUE_MASTER_KEYS['principe-di-savoia-milano'];
   if (s.includes('il-fortino') || s.includes('fortino milano')) return VENUE_MASTER_KEYS['il-fortino-milano-reale'];

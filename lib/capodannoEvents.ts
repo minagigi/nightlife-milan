@@ -1899,10 +1899,16 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'caciara': 'capodanno-caciara-milano',
   'carroponte-sesto': 'capodanno-carroponte-sesto-san-giovanni',
   'carro-social-club': 'capodanno-carroponte-sesto-san-giovanni',
+
   'castello-malpaga': 'capodanno-castello-di-malpaga',
   'castello-colleoni-malpaga': 'capodanno-castello-di-malpaga',
   'castello-sforzesco-milano': 'capodanno-castello-sforzesco-parco-sempione-milano',
   'castello-sforzesco-parco-sempione': 'capodanno-castello-sforzesco-parco-sempione-milano',
+
+  'coco-beach-lonato': 'capodanno-lago-di-garda-sesto-senso-coco-beach',
+  'coco-beach-club': 'capodanno-lago-di-garda-sesto-senso-coco-beach',
+  'coco-beach-club-lonato': 'capodanno-lago-di-garda-sesto-senso-coco-beach',
+  'coco-beach-garda': 'capodanno-lago-di-garda-sesto-senso-coco-beach',
   'darsena-navigli-milano': 'capodanno-darsena-navigli-milano',
   'darsena-milano': 'capodanno-darsena-navigli-milano',
 

@@ -20,7 +20,6 @@ export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = 
   'capodanno-biko-milano': ["biko-milano-01", "biko-milano-02", "biko-milano-03", "biko-milano-04"],
   'capodanno-black-hole-milano': ["black-hole-milano-01", "black-hole-milano-02", "black-hole-milano-03", "black-hole-milano-04"],
   'capodanno-blue-note-milano-concerto-gospel-jazz': ["blue-note-milano-01", "blue-note-milano-02", "blue-note-milano-03", "blue-note-milano-04"],
-  'capodanno-brescia-art-club-desenzano-circus-beatclub': ["circus-beatclub-brescia-01", "circus-beatclub-brescia-02", "circus-beatclub-brescia-03", "circus-beatclub-brescia-04"],
   'capodanno-caciara-milano': ["caciara-milano-reale-01", "caciara-milano-reale-02", "caciara-milano-reale-03", "caciara-milano-reale-04"],
   'capodanno-carroponte-sesto-san-giovanni': ["carroponte-sesto-01", "carroponte-sesto-02", "carroponte-sesto-03", "carroponte-sesto-04"],
   'capodanno-castello-di-malpaga': ["castello-di-malpaga-01", "castello-di-malpaga-02", "castello-di-malpaga-03", "castello-di-malpaga-04"],
@@ -31,6 +30,7 @@ export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = 
   'capodanno-hotel-principe-di-savoia-milano': ["principe-di-savoia-milano-01", "principe-di-savoia-milano-02", "principe-di-savoia-milano-03", "principe-di-savoia-milano-04"],
   'capodanno-il-fortino-milano': ["il-fortino-milano-reale-01", "il-fortino-milano-reale-02", "il-fortino-milano-reale-03", "il-fortino-milano-reale-04"],
   'capodanno-il-marchese-milano': ["il-marchese-milano-01", "il-marchese-milano-02", "il-marchese-milano-03", "il-marchese-milano-04"],
+  'capodanno-lago-di-garda-sesto-senso-coco-beach': ["coco-beach-lonato-01", "coco-beach-lonato-02", "coco-beach-lonato-03", "coco-beach-lonato-04"],
   'capodanno-live-club-trezzo-milano': ["live-club-trezzo-01", "live-club-trezzo-02", "live-club-trezzo-03", "live-club-trezzo-04"],
 };
 

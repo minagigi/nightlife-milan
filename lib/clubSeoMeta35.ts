@@ -426,9 +426,11 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-residence-le-orchidee-bormio': 'Residence Le Orchidee Bormio',
   'v-caciara-milano': 'Caciara Milano',
   'v-carroponte-sesto': 'Carro Social Club Carroponte Sesto San Giovanni',
+  'v-cascina-corten-milano': 'Cascina Corten Milano',
   'v-castello-di-malpaga': 'Castello di Malpaga Cavernago',
   'v-castello-sforzesco-milano': 'Castello Sforzesco Milano',
   'v-circus-beatclub-brescia': 'Circus Beat Club Brescia',
+  'v-coco-beach-lonato': 'Coco Beach Club Lonato del Garda',
   'v-darsena-navigli-milano': 'Darsena Navigli Milano',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   'v-il-fortino-milano': 'Il Fortino Milano',
@@ -739,6 +741,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     en: 'Carro Social Club Sesto San Giovanni: Indoor Venue at Carroponte | Nightlife Milan',
     it: 'Carro Social Club Sesto San Giovanni: il locale coperto del Carroponte | Nightlife Milan',
   },
+  'v-cascina-corten-milano': {
+    en: 'Cascina Corten Milano: Restaurant and Pizzeria in Cascina Merlata | Nightlife Milan',
+    it: 'Cascina Corten Milano: ristorante e pizzeria a Cascina Merlata | Nightlife Milan',
+  },
   'v-castello-di-malpaga': {
     en: 'Castello di Malpaga: Colleoni’s Castle near Bergamo | Nightlife Milan',
     it: 'Castello di Malpaga: il castello del Colleoni vicino a Bergamo | Nightlife Milan',
@@ -750,6 +756,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-circus-beatclub-brescia': {
     en: 'Circus Beat Club Brescia: Dance Club in Via Dalmazia | Nightlife Milan',
     it: 'Circus Beat Club Brescia: il club di Via Dalmazia | Nightlife Milan',
+  },
+  'v-coco-beach-lonato': {
+    en: 'Coco Beach Club Lonato: Club, Terrace and Beach on Lake Garda | Nightlife Milan',
+    it: 'Coco Beach Club Lonato: club, terrazza e spiaggia sul Garda | Nightlife Milan',
   },
   'v-darsena-navigli-milano': {
     en: 'Darsena and Navigli Milan: the Old Port and the Canals | Nightlife Milan',

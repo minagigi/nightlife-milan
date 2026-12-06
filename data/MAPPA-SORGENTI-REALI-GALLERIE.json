@@ -25163,5 +25163,357 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carroponte-sesto\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cascina-corten-milano-01": {
+    "club": "cascina-corten-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
+    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
+    "raw_size": [
+      1280,
+      593
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cascina-corten-milano-01.webp": {
+    "club": "cascina-corten-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
+    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
+    "raw_size": [
+      1280,
+      593
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cascina-corten-milano-02": {
+    "club": "cascina-corten-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
+    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
+    "raw_size": [
+      1280,
+      593
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cascina-corten-milano-02.webp": {
+    "club": "cascina-corten-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
+    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
+    "raw_size": [
+      1280,
+      593
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cascina-corten-milano-card": {
+    "club": "cascina-corten-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
+    "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
+    "raw_size": [
+      1398,
+      752
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cascina-corten-milano-card.webp": {
+    "club": "cascina-corten-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
+    "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
+    "raw_size": [
+      1398,
+      752
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cascina-corten-milano": {
+    "club": "cascina-corten-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
+    "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
+    "raw_size": [
+      1398,
+      752
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cascina-corten-milano.webp": {
+    "club": "cascina-corten-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
+    "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
+    "raw_size": [
+      1398,
+      752
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-01": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\02-vista-aerea-lido.jpg",
+    "raw_sha256": "3e65ca71cce773c4493d9fc62e44c8b9705106339915405e9548c252c30087f4",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-01.webp": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\02-vista-aerea-lido.jpg",
+    "raw_sha256": "3e65ca71cce773c4493d9fc62e44c8b9705106339915405e9548c252c30087f4",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-02": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\05-sala-ristorante-cena.jpg",
+    "raw_sha256": "9f1a87e30c1f83d8842dbc6724049be40167e4502303c7c2ba58234f8b2cfb50",
+    "raw_size": [
+      2048,
+      1368
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\coco-beach-lonato\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-02.webp": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\05-sala-ristorante-cena.jpg",
+    "raw_sha256": "9f1a87e30c1f83d8842dbc6724049be40167e4502303c7c2ba58234f8b2cfb50",
+    "raw_size": [
+      2048,
+      1368
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\coco-beach-lonato\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-03": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\06-sala-club-consolle.jpg",
+    "raw_sha256": "07a114f2fb546702aadc8711b592aee45983ffc06f57c18337aa5db098bf964b",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.0
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-03.webp": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\06-sala-club-consolle.jpg",
+    "raw_sha256": "07a114f2fb546702aadc8711b592aee45983ffc06f57c18337aa5db098bf964b",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.0
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-04": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\07-palco-esterno-notte.jpg",
+    "raw_sha256": "2a3c2188ceaa02f1e3ff1b35310887ec0bff158d410289348b256857baf57ecf",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.0
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-04.webp": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\07-palco-esterno-notte.jpg",
+    "raw_sha256": "2a3c2188ceaa02f1e3ff1b35310887ec0bff158d410289348b256857baf57ecf",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.0
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-card": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\03-terrazza-tramonto.jpg",
+    "raw_sha256": "8f255a81b31752bf819ba3bf4bfd08450ceee9614f80500597f8bc8d05790cad",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.0
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-card.webp": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\03-terrazza-tramonto.jpg",
+    "raw_sha256": "8f255a81b31752bf819ba3bf4bfd08450ceee9614f80500597f8bc8d05790cad",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.0
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\03-terrazza-tramonto.jpg",
+    "raw_sha256": "8f255a81b31752bf819ba3bf4bfd08450ceee9614f80500597f8bc8d05790cad",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.0
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato.webp": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\03-terrazza-tramonto.jpg",
+    "raw_sha256": "8f255a81b31752bf819ba3bf4bfd08450ceee9614f80500597f8bc8d05790cad",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.0
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-05": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\01-spiaggia-lago-giorno.jpg",
+    "raw_sha256": "aa991c613b357adc61cddbd34b3ece0b2183b89d0ece80c16a6f74e2b9d4fa2a",
+    "raw_size": [
+      2048,
+      1280
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "coco-beach-lonato-05.webp": {
+    "club": "coco-beach-lonato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\coco-beach-lonato\\01-spiaggia-lago-giorno.jpg",
+    "raw_sha256": "aa991c613b357adc61cddbd34b3ece0b2183b89d0ece80c16a6f74e2b9d4fa2a",
+    "raw_size": [
+      2048,
+      1280
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   }
 }
