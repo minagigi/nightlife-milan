@@ -589,8 +589,8 @@ function venuesCompactSection(m: Model, l: string, tier = 0): string {
   const rows = tier >= 6 ? others.map((v) => venueUrl(v, l)) : others
     .map((v) => `- [${en(v.localizedContent.name)}](${venueUrl(v, l)})${tier >= 1 ? '' : ` · ${venueAddress(v)}`}${tier >= 5 ? '' : ` · ${v.category.toLowerCase()}`}`); // categoria: è nelle schede e nei sotto-file
   const bgbs = BERGAMO_BRESCIA_ACTIVE_NIGHTS.filter((n) => n.kind === 'weekly');
-  const bgbsRows = bgbs.map((n) => `- **${n.venueName}** (${n.city}, ${n.province}) · ${llmsT(l, 'every')} ${dayName(n.dayOfWeek ?? 0, l)} · ${oneLine(n.titleEn.split(' · ')[0])} · ${abs(bergamoBresciaNightPath(n.id, l))}`);
-  const bgbsPriceRows = Object.keys(BG_BS_LISTINI).flatMap((id) => {
+  const bgbsRows = bgbs.map((n) => `- **${n.venueName}** (${n.city}, ${n.province}) · ${llmsT(l, 'every')} ${dayName(n.dayOfWeek ?? 0, l)}${tier >= 6 ? '' : ` · ${oneLine(n.titleEn.split(' · ')[0])}`} · ${abs(bergamoBresciaNightPath(n.id, l))}`);
+  const bgbsPriceRows = tier >= 6 ? [] : Object.keys(BG_BS_LISTINI).flatMap((id) => {
     const first = BERGAMO_BRESCIA_ACTIVE_NIGHTS.find((n) => n.venueId === id);
     const sum = bgBsListinoSummary(id, l);
     return first && sum ? [`- **${first.venueName}** · ${sum}`] : []; // il link è già nella riga della serata qui sopra

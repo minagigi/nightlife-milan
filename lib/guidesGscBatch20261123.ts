@@ -438,7 +438,7 @@ function renderPiazzaVaresePaviaCremonaGuide(locale: LocaleCode): RenderedGuide 
       ['Le Rotonde di Garlasco (Pavia)', 'Via Leonardo da Vinci 48, Garlasco (20:00 - 07:00)', 'Multi-Room Clubbing & Grand Buffet', '15 / 25 / 30 EUR · Hotel 89 EUR', linkTag(garlascoUrl, tl.statusConfirmed)],
       ['Cremona & Lodi · Juliette / Castello', 'Cremona & Lodi District (20:30 - 05:00)', 'Gala Dinner Show, Commercial & House', '40 EUR · Buffet 65-70 · Gala 130-140 EUR', linkTag(cremonaUrl, tl.statusConfirmed)],
       ['Palace Grand Hotel Varese', 'Via Luciano Manara 11, Varese', 'Closed for Restoration until May 2027', '0 EUR (Sold Out / Closed)', linkTag(vareseClubUrl, tl.statusClosed)],
-      ['Hotel Barchetta Excelsior Como', 'Piazza Cavour 1, Como (20:00 - 00:30)', '5-Course DOCG Gala + Lake Fireworks', '175 EUR (87.50 EUR 5-12y)', linkTag(barchettaUrl, tl.statusConfirmed)],
+      ['Hotel Barchetta Excelsior Como', 'Piazza Cavour 1, Como (20:30 - 00:30)', '5-Course DOCG Gala + Lake Fireworks', '175 EUR (87.50 EUR 5-12y)', linkTag(barchettaUrl, tl.statusConfirmed)],
       ['Voya Rooftop Milano (20° Piano)', 'Viale Achille Papa 30 (A8 Exit Portello)', 'Panoramic Gala & Open-Bar Clubbing', '300 EUR All-Inclusive', linkTag(voyaNye, tl.statusConfirmed)],
       ['Just Me Milano (ex Just Cavalli)', 'Parco Sempione · Torre Branca', 'Great Gatsby Gala & Clubbing 05:00', '80 / 300 EUR · VIP 600-5.000 EUR', linkTag(justMeNye, tl.statusConfirmed)],
       ['Bischeri Milano (Sud / A7 Corridor)', 'Via Giuseppe Ripamonti, Milano Sud', 'Gala Dinner Show & Dancefloor', tl.bischeriRates, linkTag(bischeriNye, tl.statusConfirmed)],
@@ -565,7 +565,7 @@ function renderPiazzaCavourComoGuide(locale: LocaleCode): RenderedGuide {
     [l.thSpa, l.thProvince, l.thStatus, l.thOfficialRate, l.thIncluded, l.thLink],
     [
       ['Piazza Cavour & Lungo Lario Fireworks', 'Como (CO) · Primo Bacino (21:00 - 02:30)', l.statusConfirmed, '0 EUR', 'Free Waterfront Midnight Fireworks', linkTag(cavourUrl, l.bookAction)],
-      ['Hotel Barchetta Excelsior Como', 'Como (CO) · Piazza Cavour 1 (20:00 - 00:30)', l.statusConfirmed, '175 EUR', l.rowBarchettaIncl, linkTag(barchettaUrl, l.bookAction)],
+      ['Hotel Barchetta Excelsior Como', 'Como (CO) · Piazza Cavour 1 (20:30 - 00:30)', l.statusConfirmed, '175 EUR', l.rowBarchettaIncl, linkTag(barchettaUrl, l.bookAction)],
       ['Albergo Terminus · Bar delle Terme', 'Como (CO) · Lungo Lario Trieste 14 (20:00 - 01:30)', l.statusConfirmed, '240 EUR', l.rowTerminusIncl, linkTag(terminusUrl, l.bookAction)],
       ['Palace Hotel Como', 'Como (CO) · Lungo Lario Trieste 16', l.statusSoldOut, l.soldOutLabel, l.rowPalaceIncl, linkTag(palaceComoUrl, l.soldOutLabel)],
       ['Navigazione Laghi (Winter Line)', 'Como / Garda / Maggiore Public Ferry', l.statusConfirmed, '0 EUR Info', 'Public Winter Timetable · Lakefront Galas Open', linkTag(crocieraUrl, l.bookAction)],

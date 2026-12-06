@@ -10,6 +10,8 @@ import {
   getCapodannoLastTables,
   getLastTablesNyeLabel35,
 } from '../lib/capodanno/lastTablesNye35';
+import { SKU_BY_ID } from '../lib/single-pass/catalog';
+import { isTemporarilyHiddenCapodannoSlug } from '../lib/temporarilyHiddenVenues';
 
 test('Como lake hotels: last 3 tables before total sell-out (5 Dec 2026)', () => {
   for (const slug of ['capodanno-hotel-barchetta-excelsior-como', 'capodanno-albergo-terminus-como']) {
@@ -39,4 +41,17 @@ test('detail view and NYE cards render the last-tables badge', () => {
   const cards = fs.readFileSync(path.join(__dirname, '..', 'components', 'CapodannoInteractiveFilter.tsx'), 'utf8');
   assert.match(detail, /data-last-tables-nye=\{lastTablesForNye\}/);
   assert.match(cards, /data-last-tables-nye=\{lastTables\}/);
+});
+
+test('Hotel Barchetta Excelsior Como email reconciliation (6 Dec 2026): 20:30 start, no formal dress code, Terrazza 21 stays hidden', () => {
+  const barchetta = getCapodannoEventBySlug('capodanno-hotel-barchetta-excelsior-como')!;
+  assert.ok(barchetta);
+  assert.equal(barchetta.hours, '20:30 – 00:30');
+  assert.equal(barchetta.startISO, '2026-12-31T20:30:00+01:00');
+  assert.equal(barchetta.endISO, '2027-01-01T00:30:00+01:00');
+  assert.match(barchetta.dressCodeIt, /Nessun dress code richiesto/i);
+  assert.match(barchetta.dressCodeEn, /No dress code required/i);
+  assert.equal(SKU_BY_ID.get('barchetta-como-gala-adult')?.arrivalTime, '20:30');
+  assert.equal(SKU_BY_ID.get('barchetta-como-gala-child')?.arrivalTime, '20:30');
+  assert.equal(isTemporarilyHiddenCapodannoSlug('capodanno-terrazza-duomo-21'), true);
 });

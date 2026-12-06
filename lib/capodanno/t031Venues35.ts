@@ -277,7 +277,7 @@ const BARCHETTA_MENU_IT: CapodannoMenuCard[] = [
     id: 'barchetta-como-nye-2027',
     title: 'Hotel Barchetta Excelsior Como · Cenone di San Silvestro al Ristorante Bistro',
     price: '175€',
-    subtitle: '31 dicembre 2026 · Piazza Cavour 1, Como · Cena conclusa prima della mezzanotte per i fuochi sul lungolago',
+    subtitle: '31 dicembre 2026 dalle ore 20:30 · Piazza Cavour 1, Como · Cena conclusa prima della mezzanotte per i fuochi sul lungolago',
     courses: [
       {
         course: 'Aperitivo di Benvenuto',
@@ -307,7 +307,7 @@ const BARCHETTA_MENU_EN: CapodannoMenuCard[] = [
     id: 'barchetta-como-nye-2027',
     title: 'Hotel Barchetta Excelsior Como · New Year’s Eve Gala Dinner at Ristorante Bistro',
     price: '€175',
-    subtitle: 'December 31, 2026 · Piazza Cavour 1, Como · Dinner finishes before midnight to watch lakefront fireworks',
+    subtitle: 'December 31, 2026 from 20:30 · Piazza Cavour 1, Como · Dinner finishes before midnight to watch lakefront fireworks',
     courses: [
       {
         course: 'Welcome Aperitif',
@@ -861,24 +861,24 @@ export function getT031OverrideContent(
         ? 'Capodanno Hotel Barchetta Excelsior Como 2027 · Cenone Vista Lago'
         : 'Hotel Barchetta Excelsior Como NYE 2027 · Lakefront Gala Dinner',
       subtitle: isIt
-        ? 'Piazza Cavour 1, 22100 Como · Ristorante Bistro · Cenone 5 Portate con Vini DOCG 175€ · Fuochi sul Lungolago'
-        : 'Piazza Cavour 1, 22100 Como · Ristorante Bistro · 5-Course Gala Dinner with DOCG Wines €175 · Lakefront Fireworks',
+        ? 'Piazza Cavour 1, 22100 Como · Ristorante Bistro · Inizio ore 20:30 · Cenone 5 Portate con Vini DOCG 175€ · Fuochi sul Lungolago'
+        : 'Piazza Cavour 1, 22100 Como · Ristorante Bistro · 20:30 Start · 5-Course Gala Dinner with DOCG Wines €175 · Lakefront Fireworks',
       description: isIt
-        ? 'Festeggia il Capodanno 2027 affacciato su Piazza Cavour e sul Lago di Como al Ristorante Bistro dell’Hotel Barchetta Excelsior. Il Cenone di San Silvestro del 31 dicembre 2026 (175€ a persona, bevande e abbinamento vini inclusi) comprende aperitivo gourmet di 5 assaggi, menù servito di cinque portate (capesante, anatra affumicata, risotto Carnaroli alle spugnole e scampi, filetto di vitello al pimentón, semifreddo ai pistacchi) con Franciacorta Brut DOCG, Sassella Riserva DOCG e Torcolato Maculan. La cena si conclude prima della mezzanotte per ammirare i fuochi d’artificio sul lungolago.'
-        : 'Celebrate New Year’s Eve 2027 overlooking Piazza Cavour and Lake Como at Ristorante Bistro inside Hotel Barchetta Excelsior. The December 31, 2026 New Year’s Eve Gala Dinner (€175 per person, wines and beverages included) offers a 5-bite welcome aperitif, a five-course served menu (scallops, smoked duck, morel and langoustine risotto, veal fillet, pistachio semifreddo) paired with Franciacorta Brut DOCG, Sassella Riserva DOCG and Torcolato Maculan. Dinner concludes before midnight so guests can enjoy the lakefront fireworks.',
+        ? 'Festeggia il Capodanno 2027 affacciato su Piazza Cavour e sul Lago di Como al Ristorante Bistro dell’Hotel Barchetta Excelsior. Il Cenone di San Silvestro del 31 dicembre 2026 inizia alle ore 20:30 (175€ a persona, bevande e abbinamento vini inclusi, nessun dress code formale richiesto) e comprende aperitivo gourmet di 5 assaggi e menù servito di cinque portate (capesante, anatra affumicata, risotto Carnaroli alle spugnole e scampi, filetto di vitello al pimentón, semifreddo ai pistacchi) con Franciacorta Brut DOCG, Sassella Riserva DOCG e Torcolato Maculan. La cena si conclude prima della mezzanotte per ammirare i fuochi d’artificio sul lungolago.'
+        : 'Celebrate New Year’s Eve 2027 overlooking Piazza Cavour and Lake Como at Ristorante Bistro inside Hotel Barchetta Excelsior. Starting at 20:30 on December 31, 2026 (€175 per person, wines and beverages included, no formal dress code required), the New Year’s Eve Gala Dinner offers a 5-bite welcome aperitif and a five-course served menu (scallops, smoked duck, morel and langoustine risotto, veal fillet, pistachio semifreddo) paired with Franciacorta Brut DOCG, Sassella Riserva DOCG and Torcolato Maculan. Dinner concludes before midnight so guests can enjoy the lakefront fireworks.',
       musicAndFormat: isIt
-        ? 'Cenone di San Silvestro di 5 Portate al Ristorante Bistro + Fuochi d’Artificio sul Lungolago di Como'
-        : '5-Course Served New Year’s Eve Gala Dinner at Ristorante Bistro + Lake Como Midnight Fireworks',
-      dressCode: isIt ? 'Elegante / Gala di San Silvestro' : 'Elegant / New Year’s Eve Gala',
+        ? 'Cenone di San Silvestro di 5 Portate dalle 20:30 al Ristorante Bistro + Fuochi d’Artificio sul Lungolago di Como'
+        : '5-Course Served New Year’s Eve Gala Dinner from 20:30 at Ristorante Bistro + Lake Como Midnight Fireworks',
+      dressCode: isIt ? 'Nessun dress code richiesto (stile libero curato)' : 'No dress code required (smart casual welcome)',
       priceSummary: isIt
-        ? 'Cenone di Gala Adulti 175€ (vini e bevande inclusi) · Bambini 5–12 anni 87,50€ (-50%) · 0–4 anni a consumo'
-        : 'Adult Gala Dinner €175 (wines & drinks included) · Kids 5–12 €87.50 (50% off) · Ages 0–4 à la carte',
+        ? 'Cenone di Gala Adulti 175€ dalle 20:30 (vini e bevande inclusi) · Bambini 5–12 anni 87,50€ (-50%) · 0–4 anni a consumo'
+        : 'Adult Gala Dinner €175 from 20:30 (wines & drinks included) · Kids 5–12 €87.50 (50% off) · Ages 0–4 à la carte',
       tiers: isIt
         ? [
             {
-              label: 'Cenone di San Silvestro Adulti · Ristorante Bistro (31 dic 2026)',
+              label: 'Cenone di San Silvestro Adulti · Ristorante Bistro (31 dic 2026 · ore 20:30)',
               price: '175€',
-              details: 'Aperitivo di benvenuto + menù servito di 5 portate + abbinamento vini DOCG (Franciacorta Brut, Sassella Riserva, Torcolato) e bevande incluse. Conclusione prima di mezzanotte per i fuochi sul lungolago.',
+              details: 'Inizio ore 20:30 · Aperitivo di benvenuto + menù servito di 5 portate + abbinamento vini DOCG (Franciacorta Brut, Sassella Riserva, Torcolato) e bevande incluse. Conclusione prima di mezzanotte per i fuochi sul lungolago.',
             },
             {
               label: 'Tariffa Bambini 5–12 anni (sconto 50%)',
@@ -888,9 +888,9 @@ export function getT031OverrideContent(
           ]
         : [
             {
-              label: 'Adult New Year’s Eve Gala Dinner · Ristorante Bistro (Dec 31, 2026)',
+              label: 'Adult New Year’s Eve Gala Dinner · Ristorante Bistro (Dec 31, 2026 · 20:30)',
               price: '€175',
-              details: 'Welcome aperitif + 5-course served dinner + DOCG wine pairing (Franciacorta Brut, Sassella Riserva, Torcolato) and beverages included. Finishes before midnight for lakefront fireworks.',
+              details: 'Starts at 20:30 · Welcome aperitif + 5-course served dinner + DOCG wine pairing (Franciacorta Brut, Sassella Riserva, Torcolato) and beverages included. Finishes before midnight for lakefront fireworks.',
             },
             {
               label: 'Children Ages 5–12 (50% Discount)',
@@ -901,34 +901,34 @@ export function getT031OverrideContent(
       highlights: isIt
         ? [
             'Posizione privilegiata fronte lago in Piazza Cavour 1 nel centro di Como',
-            'Cenone servito 5 portate + aperitivo gourmet a 175€ con vini DOCG e bevande incluse',
-            'Cena programmata per terminare prima della mezzanotte per vedere i fuochi sul lungolago',
-            'Struttura ufficiale del gruppo Palace Hotel Como (alternativa confermata con disponibilità aperta)',
+            'Inizio ore 20:30 · Cenone servito 5 portate + aperitivo gourmet a 175€ con vini DOCG e bevande incluse',
+            'Cena programmata per terminare prima della mezzanotte per vedere i fuochi sul lungolago (nessun dress code richiesto)',
+            'Struttura ufficiale del gruppo Palace Hotel Como (ultimi tavoli confermati con ingresso nominativo alla reception)',
           ]
         : [
             'Prime lakefront address at Piazza Cavour 1 in the heart of Como',
-            '5-course served Gala Dinner + welcome aperitif at €175 with DOCG wines and beverages included',
-            'Timed to finish before midnight for the Lake Como lakefront fireworks',
-            'Official sister property of Palace Hotel Como with confirmed availability',
+            '20:30 start · 5-course served Gala Dinner + welcome aperitif at €175 with DOCG wines and beverages included',
+            'Timed to finish before midnight for the Lake Como lakefront fireworks (no formal dress code required)',
+            'Official sister property of Palace Hotel Como (last confirmed tables with direct name check-in at reception)',
           ],
       sourceBasis: isIt
-        ? 'Listino e menù ufficiali Capodanno 31 dicembre 2026 Hotel Barchetta Excelsior Como. Disponibilità confermata dalla struttura; prenotazione gestita da Nightlife Milan con conferma previa verifica disponibilità.'
-        : 'Official December 31, 2026 rate card and menu from Hotel Barchetta Excelsior Como. Availability confirmed by the property; booking handled by Nightlife Milan subject to live availability verification.',
+        ? 'Listino, menù e indicazioni operative ufficiali Capodanno 31 dicembre 2026 Hotel Barchetta Excelsior Como (inizio ore 20:30, nessun dress code richiesto, accredito nominativo alla reception).'
+        : 'Official December 31, 2026 rate card, menu, and front-office confirmation from Hotel Barchetta Excelsior Como (20:30 start, no formal dress code required, direct name check-in at reception).',
       menusHeading: isIt ? 'Menù Ufficiale Cenone di San Silvestro 2027 · Ristorante Bistro' : 'Official NYE 2027 Gala Dinner Menu · Ristorante Bistro',
       menus: isIt ? BARCHETTA_MENU_IT : BARCHETTA_MENU_EN,
       conditionsHeading: isIt ? 'Condizioni Ufficiali · Hotel Barchetta Excelsior Como' : 'Official Conditions · Hotel Barchetta Excelsior Como',
       conditions: isIt
         ? [
-            'Tariffa adulti fissa 175€ a persona (bevande e abbinamento vini inclusi).',
+            'Tariffa adulti fissa 175€ a persona (bevande e abbinamento vini inclusi); inizio dell’evento alle ore 20:30, nessun dress code formale richiesto.',
             'Bambini 0–4 anni a consumo, bambini 5–12 anni sconto 50% (87,50€), oltre 12 anni tariffa intera.',
             'La cena si conclude prima della mezzanotte per consentire agli ospiti di assistere ai fuochi sul lungolago.',
-            'Condizioni struttura: acconto non rimborsabile; prenotazione confermata da Nightlife Milan dopo verifica disponibilità.',
+            'Condizioni struttura: prepagamento integrale del saldo non rimborsabile per la conferma del tavolo a sistema; ingresso su lista nominativa alla reception (nessun voucher cartaceo richiesto).',
           ]
         : [
-            'Fixed adult rate €175 per person (beverages and wine pairing included).',
+            'Fixed adult rate €175 per person (beverages and wine pairing included); dinner starts at 20:30 with no formal dress code required.',
             'Children 0–4 à la carte, ages 5–12 50% discount (€87.50), ages 13+ full adult rate.',
             'Dinner finishes before midnight so guests can watch the lakefront fireworks.',
-            'Booking confirmed by Nightlife Milan after verifying live availability with the hotel.',
+            'Hotel policy: non-refundable full prepayment required to confirm the table reservation; direct name check-in at reception (no paper voucher required).',
           ],
       offerPricesEur: [175, 87.5],
       shots: isIt

@@ -38,8 +38,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
   assert.equal(
     CAPODANNO_EVENTS.length,
-    158 - getTemporarilyHiddenCapodannoSlugs().size,
-    `Expected ${158 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
+    157 - getTemporarilyHiddenCapodannoSlugs().size,
+    `Expected ${157 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
   );
   const expectedPartners = [
     'capodanno-pineta-milano',

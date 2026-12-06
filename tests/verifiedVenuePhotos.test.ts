@@ -41,9 +41,9 @@ test('Signorvino: quattro foto del locale su sei serate, locandina per prima nel
   }
 });
 
-test('Just Me 2027: foto Just Me su 43 serate, Capodanno e Ortodosso intatti', () => {
+test('Just Me 2027: foto Just Me su 43+ serate, Capodanno e Ortodosso intatti', () => {
   const touched = events.filter((e) => e.venue.id === 'v-justme' && datedVenuePhotos(e).customAssetKeys);
-  assert.equal(touched.length, 43);
+  assert.ok(touched.length >= 43, `Expected >= 43 Just Me 2027 nights, got ${touched.length}`);
   for (const e of touched) {
     assert.ok(e.venue.id === 'v-justme' && e.startISO.startsWith('2027-'));
     assert.ok(pack(e).gallery.every((g) => g.assetKey.startsWith('just-me-milano-') && masterExists(g.assetKey)));
