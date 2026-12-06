@@ -2212,16 +2212,16 @@ const ALL_B: Venue[] = [
     localizedContent: {
       name: { en: 'Piazza Mario Cermenati, Lecco', it: 'Piazza Mario Cermenati, Lecco' },
       description: {
-        en: 'Piazza Mario Cermenati is on the lakefront of Lecco, by the harbour, with the monument to Mario Cermenati and the Torre Viscontea. Behind the town rise the Resegone and Monte San Martino, and Piazza XX Settembre and Piazza Garibaldi are a short walk away. The station is five to eight minutes away on foot. It is a public space, open at all hours. No square has been confirmed for New Year’s Eve in Lecco: this one hosted an accordion evening in 2023 and a concert with a big screen in 2019, no square event was listed for 31 December 2025 and nothing has been announced for 31 December 2026.',
-        it: 'Piazza Mario Cermenati è sul lungolago di Lecco, vicino al porto, con il monumento a Mario Cermenati e la Torre Viscontea. Dietro la città si alzano il Resegone e il San Martino, e piazza XX Settembre e piazza Garibaldi sono a pochi passi. La stazione è a 5-8 minuti a piedi. È uno spazio pubblico, aperto a ogni ora. A Lecco nessuna piazza è confermata per Capodanno: questa ha ospitato una serata con la fisarmonica nel 2023 e un concerto con maxischermo nel 2019, per il 31 dicembre 2025 non risultavano eventi in piazza e per il 31 dicembre 2026 non è stato annunciato niente.',
+        en: 'Piazza Mario Cermenati is on the lakefront of Lecco, by the harbour, with the monument to Mario Cermenati, a few steps from the Torre Viscontea. Behind the town rise the Resegone and Monte San Martino, and Piazza XX Settembre and Piazza Garibaldi are a short walk away. The station is five to eight minutes away on foot. It is a public space, open at all hours. No square has been confirmed for New Year’s Eve in Lecco: no square event was listed for 31 December 2025, the city’s New Year concert was indoors on 1 January, and nothing has been announced for 31 December 2026.',
+        it: 'Piazza Mario Cermenati è sul lungolago di Lecco, vicino al porto, con il monumento a Mario Cermenati, a pochi passi dalla Torre Viscontea. Dietro la città si alzano il Resegone e il San Martino, e piazza XX Settembre e piazza Garibaldi sono a pochi passi. La stazione è a 5-8 minuti a piedi. È uno spazio pubblico, aperto a ogni ora. A Lecco nessuna piazza è confermata per Capodanno: per il 31 dicembre 2025 non risultavano eventi in piazza, il concerto di Capodanno della città era al chiuso il 1° gennaio e per il 31 dicembre 2026 non è stato annunciato niente.',
       },
       dressCode: {
         en: 'Warm winter clothes and comfortable shoes: it is an open-air square by the lake.',
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto sul lago.',
       },
       altTextImg: {
-        en: 'Piazza Mario Cermenati in Lecco with the monument and the Torre Viscontea, image recreated with AI from real photos of the place.',
-        it: 'Piazza Mario Cermenati a Lecco con il monumento e la Torre Viscontea, immagine ricreata con IA dalle foto reali del luogo.',
+        en: 'Piazza Mario Cermenati in Lecco with the monument on the lakefront, image recreated with AI from real photos of the place.',
+        it: 'Piazza Mario Cermenati a Lecco con il monumento sul lungolago, immagine ricreata con IA dalle foto reali del luogo.',
       },
       insiderTip: {
         en: 'On 1 January 2026 the New Year’s concert was at Sala Ticozzi, free with booking through the Lecco Infopoint: ask the Infopoint about the next edition. The station is 5 to 8 minutes on foot, and there is parking on the lakefront and in Piazza Cermenati.',

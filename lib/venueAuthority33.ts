@@ -2122,8 +2122,8 @@ const VENUE_AUTHORITY_33_ALL: Readonly<Record<string, VenueAuthoritySpec>> = {
     preClubIt: 'Una passeggiata sul lungolago e al porto',
     bestNightsEn: 'Open at all hours; no event announced here for 31 December 2026',
     bestNightsIt: 'Aperta a ogni ora; nessun evento annunciato qui per il 31 dicembre 2026',
-    signatureFactEn: 'On New Year’s Eve 2023 the square hosted an accordion evening with Danilo Ponti from 22:00.',
-    signatureFactIt: 'A Capodanno 2023 la piazza ha ospitato una serata con la fisarmonica di Danilo Ponti dalle 22.',
+    signatureFactEn: 'The lakefront square is named after Mario Cermenati, whose monument stands here, with the Resegone behind the town.',
+    signatureFactIt: 'La piazza sul lungolago porta il nome di Mario Cermenati, il cui monumento è qui, con il Resegone alle spalle della città.',
   },
   'v-piazza-sondrio': {
     id: 'v-piazza-sondrio',

@@ -389,7 +389,7 @@ export const OUT_OF_MILAN_CITY_META_BY_ID: Readonly<Record<string, VenueCityMeta
     shortZoneLabel: 'Pavia · Centro storico',
     highwayExitIt: 'A7 Milano-Genova, uscita Bereguardo-Pavia Nord, poi raccordo A53 per Pavia',
     highwayExitEn: 'A7 Milan-Genoa motorway, Bereguardo-Pavia Nord exit, then the A53 link road to Pavia',
-    driveFromMilanMin: 45,
+    driveFromMilanMin: 40,
   },
   'v-piazza-cremona': {
     province: 'CR',
@@ -415,7 +415,7 @@ export const OUT_OF_MILAN_CITY_META_BY_ID: Readonly<Record<string, VenueCityMeta
     shortZoneLabel: 'Lecco · Lungolago',
     highwayExitIt: 'SS36 del Lago di Como e dello Spluga, uscite di Lecco',
     highwayExitEn: 'SS36 Lake Como and Splügen road, Lecco exits',
-    driveFromMilanMin: 50,
+    driveFromMilanMin: 55,
   },
   'v-piazza-sondrio': {
     province: 'SO',
@@ -428,7 +428,7 @@ export const OUT_OF_MILAN_CITY_META_BY_ID: Readonly<Record<string, VenueCityMeta
     shortZoneLabel: 'Sondrio · Valtellina',
     highwayExitIt: 'SS36 fino a Colico, poi SS38 della Valtellina fino a Sondrio',
     highwayExitEn: 'SS36 to Colico, then the SS38 through Valtellina to Sondrio',
-    driveFromMilanMin: 120,
+    driveFromMilanMin: 130,
   },
   'v-piazza-lodi': {
     province: 'LO',
@@ -441,7 +441,7 @@ export const OUT_OF_MILAN_CITY_META_BY_ID: Readonly<Record<string, VenueCityMeta
     shortZoneLabel: 'Lodi · Centro storico',
     highwayExitIt: 'A1 Milano-Bologna, uscita Lodi',
     highwayExitEn: 'A1 Milan-Bologna motorway, Lodi exit',
-    driveFromMilanMin: 40,
+    driveFromMilanMin: 35,
   },
 };
 
