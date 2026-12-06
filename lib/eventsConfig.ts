@@ -1288,7 +1288,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     pricing: { club: 'Upon request via WhatsApp', tables: 'VIP Privé upon request via WhatsApp' },
     dressCode: { en: 'Smart & Club Chic (no tracksuits).', it: 'Smart & Club Chic (vietate tute sportive).' },
     faqs: defaultFaqs('Setai Club Bergamo', 'Località Portico 21, Orio al Serio (BG)', '18+ / 20+', 'Smart & Club Chic', 'Commercial, Urban and Reggaeton'),
-    image: '/images/neutri/attesa/weekly-posters-setai-bergamo-friday.webp',
+    image: '/images/events/cards-4x5/weekly-posters/setai-bergamo-friday.webp',
     priority: 68
   },
   {
@@ -1308,7 +1308,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     pricing: { club: 'Upon request via WhatsApp', tables: 'Table with bottle from €120 incl. 2 entries (Prosecco table €70) up to €1,400' },
     dressCode: { en: 'Club Chic & Fashion.', it: 'Club Chic & Fashion.' },
     faqs: defaultFaqs('Setai Club Bergamo', 'Località Portico 21, Orio al Serio (BG)', '20+', 'Club Chic', 'Tech-House, House and Commercial'),
-    image: '/images/neutri/attesa/weekly-posters-setai-bergamo-saturday.webp',
+    image: '/images/events/cards-4x5/weekly-posters/setai-bergamo-saturday.webp',
     priority: 68
   },
   {
@@ -1328,7 +1328,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     pricing: { aperitif: 'Feel dinner + Capogiro night €65 per person', club: 'Men €20 · Women €15 (drink included)', tables: 'From €390 minimum spend (1 complimentary extra per bottle)' },
     dressCode: { en: 'Adult Smart Elegant (25+).', it: 'Adult Smart Elegant (25+).' },
     faqs: defaultFaqs('Capogiro Joyclub Bergamo', 'Via Trento 14, Curno (BG)', '25+', 'Adult Smart Elegant', 'Dinner Show, Voice Bar and House/Revival'),
-    image: '/images/neutri/attesa/weekly-posters-capogiro-bergamo-friday.webp',
+    image: '/images/events/cards-4x5/weekly-posters/capogiro-bergamo-friday.webp',
     priority: 68
   },
   {
@@ -1408,7 +1408,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     pricing: { club: 'Upon request via WhatsApp', tables: 'VIP Booths upon request via WhatsApp' },
     dressCode: { en: 'Smart Club Chic.', it: 'Smart Club Chic.' },
     faqs: defaultFaqs('Tiky Klub Bergamo', 'Via Nazionale 93, Seriate (BG)', '20+', 'Smart Club Chic', 'House and Tech-House'),
-    image: '/images/neutri/attesa/weekly-posters-tiky-klub-bergamo-saturday.webp',
+    image: '/images/events/cards-4x5/weekly-posters/tiky-klub-bergamo-saturday.webp',
     priority: 67
   },
   {
@@ -1448,7 +1448,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     pricing: { club: 'Guest list €15 incl. 1 drink · University list €10 incl. 1 drink', tables: 'Superprivé tables from €150 incl. 5 entries' },
     dressCode: { en: 'Smart Urban Clubwear (Club Card + ID).', it: 'Smart Urban Clubwear (Tessera Club + Documento).' },
     faqs: defaultFaqs('Zero Club Bergamo', 'Via Evaristo Baschenis 9, Bergamo', '18+ / 20+', 'Smart Urban Clubwear', 'Tech-House and Hip-Hop/Urban'),
-    image: '/images/neutri/attesa/weekly-posters-zero-club-bergamo-friday.webp',
+    image: '/images/events/cards-4x5/weekly-posters/zero-club-bergamo-friday.webp',
     priority: 67
   },
   {
@@ -1488,7 +1488,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     pricing: { aperitif: 'Dinner Show upon request', club: 'Upon request via WhatsApp', tables: 'Luxury Privé upon request via WhatsApp' },
     dressCode: { en: 'Strictly Elegant (21+).', it: 'Elegante Curato (21+).' },
     faqs: defaultFaqs('Qi Clubbing Franciacorta', 'Via dell’Industria 83, Erbusco (BS)', '21+', 'Strictly Elegant', 'Dinner Show, House and Commercial'),
-    image: '/images/neutri/attesa/weekly-posters-qi-clubbing-brescia-friday.webp',
+    image: '/images/events/cards-4x5/weekly-posters/qi-clubbing-brescia-friday.webp',
     priority: 68
   },
   {
@@ -1508,7 +1508,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     pricing: { aperitif: 'Dinner Show upon request', club: 'Upon request via WhatsApp', tables: 'Luxury Privé upon request via WhatsApp' },
     dressCode: { en: 'Strictly Elegant (21+ / 25+).', it: 'Elegante Curato (21+ / 25+).' },
     faqs: defaultFaqs('Qi Clubbing Franciacorta', 'Via dell’Industria 83, Erbusco (BS)', '21+ / 25+', 'Strictly Elegant', 'Dinner Show, House and Tech-House'),
-    image: '/images/neutri/attesa/weekly-posters-qi-clubbing-brescia-saturday.webp',
+    image: '/images/events/cards-4x5/weekly-posters/qi-clubbing-brescia-saturday.webp',
     priority: 68
   },
   {
@@ -1528,7 +1528,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     pricing: { club: 'Upon request via WhatsApp', tables: 'VIP Balcony upon request via WhatsApp · full bottle list below' },
     dressCode: { en: 'Smart Club Casual (original physical ID mandatory).', it: 'Smart Club Casual (documento fisico originale obbligatorio).' },
     faqs: defaultFaqs('Number One Franciacorta', 'Via Provinciale 1/B, Corte Franca (BS)', '18+', 'Smart Club Casual', 'EDM, Commercial, Tech-House and Urban'),
-    image: '/images/neutri/attesa/weekly-posters-number-one-brescia-saturday.webp',
+    image: '/images/events/cards-4x5/weekly-posters/number-one-brescia-saturday.webp',
     priority: 68
   },
 
@@ -4198,7 +4198,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       it: "Smart Chic Cena & Discoteca."
     },
     faqs: defaultFaqs("Pelledoca Music & Club Milano", "Viale Enrico Forlanini 121, Parco Forlanini, Milan", "23+", "Smart Chic Dinner & Club.", "Dinner Show, Commercial, Revival, House"),
-    image: "/images/neutri/attesa/weekly-posters-pelledoca-resident-weekly.webp",
+    image: "/images/events/cards-4x5/weekly-posters/pelledoca-resident-weekly.webp",
     priority: 79
   },
   {
@@ -4221,7 +4221,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       it: "Smart Chic Cena & Discoteca."
     },
     faqs: defaultFaqs("Pelledoca Music & Club Milano", "Viale Enrico Forlanini 121, Parco Forlanini, Milan", "23+", "Smart Chic Dinner & Club.", "Dinner Show, Commercial, Revival, House"),
-    image: "/images/neutri/attesa/weekly-posters-pelledoca-resident-weekly.webp",
+    image: "/images/events/cards-4x5/weekly-posters/pelledoca-resident-weekly.webp",
     priority: 79
   },
   {

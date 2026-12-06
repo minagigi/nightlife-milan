@@ -929,6 +929,21 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/alessandro-winter-2026/super-g-campiglio-tedua-05-gennaio-2027.webp": "/images/events/cards-4x5/alessandro-winter-2026/super-g-campiglio-tedua-05-gennaio-2027.webp",
   "/images/events/alessandro-winter-2026/super-g-cortina-il-pagante-27-dicembre-2026.webp": "/images/events/cards-4x5/alessandro-winter-2026/super-g-cortina-il-pagante-27-dicembre-2026.webp",
   "/images/events/alessandro-winter-2026/super-g-cortina-bresh-05-gennaio-2027.webp": "/images/events/cards-4x5/alessandro-winter-2026/super-g-cortina-bresh-05-gennaio-2027.webp",
+  "/images/events/weekly-posters/capogiro-bergamo-friday.webp": "/images/events/cards-4x5/weekly-posters/capogiro-bergamo-friday.webp",
+  "/images/events/weekly-posters/number-one-brescia-immacolata-7-dicembre.webp": "/images/events/cards-4x5/weekly-posters/number-one-brescia-immacolata-7-dicembre.webp",
+  "/images/events/weekly-posters/number-one-brescia-saturday.webp": "/images/events/cards-4x5/weekly-posters/number-one-brescia-saturday.webp",
+  "/images/events/weekly-posters/number-one-brescia-student-xmas-22-dicembre.webp": "/images/events/cards-4x5/weekly-posters/number-one-brescia-student-xmas-22-dicembre.webp",
+  "/images/events/weekly-posters/qi-clubbing-brescia-friday.webp": "/images/events/cards-4x5/weekly-posters/qi-clubbing-brescia-friday.webp",
+  "/images/events/weekly-posters/qi-clubbing-brescia-immacolata-7-dicembre.webp": "/images/events/cards-4x5/weekly-posters/qi-clubbing-brescia-immacolata-7-dicembre.webp",
+  "/images/events/weekly-posters/qi-clubbing-brescia-natale-25-dicembre.webp": "/images/events/cards-4x5/weekly-posters/qi-clubbing-brescia-natale-25-dicembre.webp",
+  "/images/events/weekly-posters/qi-clubbing-brescia-saturday.webp": "/images/events/cards-4x5/weekly-posters/qi-clubbing-brescia-saturday.webp",
+  "/images/events/weekly-posters/setai-bergamo-friday.webp": "/images/events/cards-4x5/weekly-posters/setai-bergamo-friday.webp",
+  "/images/events/weekly-posters/setai-bergamo-immacolata-7-dicembre.webp": "/images/events/cards-4x5/weekly-posters/setai-bergamo-immacolata-7-dicembre.webp",
+  "/images/events/weekly-posters/setai-bergamo-natale-25-dicembre.webp": "/images/events/cards-4x5/weekly-posters/setai-bergamo-natale-25-dicembre.webp",
+  "/images/events/weekly-posters/setai-bergamo-saturday.webp": "/images/events/cards-4x5/weekly-posters/setai-bergamo-saturday.webp",
+  "/images/events/weekly-posters/tiky-klub-bergamo-saturday.webp": "/images/events/cards-4x5/weekly-posters/tiky-klub-bergamo-saturday.webp",
+  "/images/events/weekly-posters/zero-club-bergamo-friday.webp": "/images/events/cards-4x5/weekly-posters/zero-club-bergamo-friday.webp",
+  "/images/events/weekly-posters/pelledoca-resident-weekly.webp": "/images/events/cards-4x5/weekly-posters/pelledoca-resident-weekly.webp",
 };
 
 export function toCardPoster4x5(src: string | undefined | null): string {

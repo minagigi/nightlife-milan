@@ -477,7 +477,7 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/philipps-milano.webp": "ecc4c4c8a0129b3e",
   "/images/pillars/aperitivo-01.webp": "87c747564e4b6334",
   "/images/pillars/aperitivo-02.webp": "0f0f4d4f0f0b075f",
-  "/images/pillars/aperitivo-03.webp": "4fce4e5a5ed79786",
+  "/images/neutri/pillar-aperitivo-03.webp": "c6c6c6c6c6c6c6c6",
   "/images/pillars/aperitivo-04.webp": "cfce4e5a5a5a5a59",
   "/images/pillars/aperitivo-05.webp": "9b0b096c35953d2f",
   "/images/pillars/bottle-prices-01.webp": "995060039b323737",

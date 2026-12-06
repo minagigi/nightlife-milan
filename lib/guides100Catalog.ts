@@ -2768,7 +2768,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "inlineImages": [
       "/images/pillars/rooftops-01.webp",
       "/images/pillars/rooftops-02.webp",
-      "/images/pillars/aperitivo-03.webp",
+      "/images/neutri/pillar-aperitivo-03.webp",
       "/images/pillars/fw-04.webp"
     ],
     "relatedVenues": [
@@ -3941,7 +3941,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "consolePrice": "1.200€–2.500€+ (Combined Dinner Show + VIP Privé Table)",
     "image": "/images/pillars/rooftops-01.webp",
     "inlineImages": [
-      "/images/pillars/aperitivo-03.webp",
+      "/images/neutri/pillar-aperitivo-03.webp",
       "/images/pillars/door-policy-04.webp",
       "/images/pillars/rooftops-01.webp"
     ],
@@ -4419,7 +4419,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/neutri/pillars-vip-tables-04.webp",
     "inlineImages": [
       "/images/pillars/rooftops-01.webp",
-      "/images/pillars/aperitivo-03.webp",
+      "/images/neutri/pillar-aperitivo-03.webp",
     ],
     "relatedVenues": [
       "voya-rooftop-milan",
@@ -4555,7 +4555,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "consolePrice": "1.500€–4.000€+ (Combined Dinner + Open Bar + Branded LED Wall)",
     "image": "/images/pillars/aperitivo-02.webp",
     "inlineImages": [
-      "/images/pillars/aperitivo-03.webp",
+      "/images/neutri/pillar-aperitivo-03.webp",
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/events-best-01.webp",
     ],
@@ -5589,7 +5589,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/rooftops-01.webp",
     "inlineImages": [
       "/images/pillars/rooftops-02.webp",
-      "/images/pillars/aperitivo-03.webp",
+      "/images/neutri/pillar-aperitivo-03.webp",
       "/images/pillars/events-special-04.webp",
       "/images/pillars/vip-tables-01.webp"
     ],
@@ -6208,7 +6208,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "consolePrice": "1.500€–6.000€+ (30–200 guests Post-Expo Company Party)",
     "image": "/images/pillars/rooftops-02.webp",
     "inlineImages": [
-      "/images/pillars/aperitivo-03.webp",
+      "/images/neutri/pillar-aperitivo-03.webp",
       "/images/pillars/events-special-04.webp",
       "/images/pillars/football-afterparties-01.webp",
     ],
@@ -7097,7 +7097,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/guest-lists-04.webp",
       "/images/pillars/guest-lists-01.webp",
       "/images/pillars/rooftops-02.webp",
-      "/images/pillars/aperitivo-03.webp"
+      "/images/neutri/pillar-aperitivo-03.webp"
     ],
     "relatedVenues": [
       "pineta-milan",
@@ -7375,7 +7375,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/events-special-04.webp",
       "/images/pillars/football-afterparties-01.webp",
       "/images/pillars/rooftops-02.webp",
-      "/images/pillars/aperitivo-03.webp"
+      "/images/neutri/pillar-aperitivo-03.webp"
     ],
     "relatedVenues": [
       "just-me-milan",
@@ -8205,7 +8205,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/football-afterparties-01.webp",
       "/images/pillars/concert-afterparties-02.webp",
-      "/images/pillars/aperitivo-03.webp"
+      "/images/neutri/pillar-aperitivo-03.webp"
     ],
     "relatedVenues": [
       "voya-rooftop-milan",

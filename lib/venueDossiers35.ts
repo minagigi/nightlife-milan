@@ -99,7 +99,7 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
       '/images/seo-events/master/gate-s07-getting-there-exterior.webp',
     ],
     'v-pelledoca': [
-      '/images/neutri/attesa/partner-clubs-pelledoca-milano.webp',
+      '/images/events/cards-4x5/partner-clubs/pelledoca-milano.webp',
       '/images/events/cards-4x5/capodanno-2027-posters/capodanno-pelledoca-milano.webp',
       '/images/events/capodanno-2027-menus/pelledoca-nye-2027-menu-cenone-120.webp',
     ],
