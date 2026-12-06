@@ -3864,36 +3864,36 @@
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "ciq-milano": {
-    "club": "justme-garda",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\justme-garda\\justme-garda_real_02.jpg",
-    "raw_sha256": "a4dad193107535b96c8d52d19f78951264bf067d270b860e46d730e9dc040a92",
+    "club": "ciq-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ciq-milano\\03-ingresso-insegna-ciq.jpg",
+    "raw_sha256": "bfa709319d1b05d72d9671a7677b6a3d885b17ac1f04d6cf164396c33a0b1c3d",
     "raw_size": [
-      800,
-      1000
+      1024,
+      858
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\justme-garda-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.985
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   },
   "ciq-milano.webp": {
-    "club": "justme-garda",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\justme-garda\\justme-garda_real_02.jpg",
-    "raw_sha256": "a4dad193107535b96c8d52d19f78951264bf067d270b860e46d730e9dc040a92",
+    "club": "ciq-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ciq-milano\\03-ingresso-insegna-ciq.jpg",
+    "raw_sha256": "bfa709319d1b05d72d9671a7677b6a3d885b17ac1f04d6cf164396c33a0b1c3d",
     "raw_size": [
-      800,
-      1000
+      1024,
+      858
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\justme-garda-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.985
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   },
   "circolo-magnolia-2": {
     "club": "magnolia",
@@ -26475,5 +26475,133 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\bobadilla-dalmine\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "ciq-milano-01": {
+    "club": "ciq-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ciq-milano\\01-cascina-casottello.jpg",
+    "raw_sha256": "f344a87a6ae7b8078ce4868a0431864743bdad6275e132cc9bcd5c5154609b41",
+    "raw_size": [
+      1827,
+      942
+    ],
+    "centering": [
+      0.3,
+      0.55
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "ciq-milano-01.webp": {
+    "club": "ciq-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ciq-milano\\01-cascina-casottello.jpg",
+    "raw_sha256": "f344a87a6ae7b8078ce4868a0431864743bdad6275e132cc9bcd5c5154609b41",
+    "raw_size": [
+      1827,
+      942
+    ],
+    "centering": [
+      0.3,
+      0.55
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "ciq-milano-02": {
+    "club": "ciq-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ciq-milano\\05-sala-interna-sedie.jpg",
+    "raw_sha256": "bcfa7b84ec0c21600dbe20ca556070b6206a4960c201ce2e80ed3d9b5e986aa3",
+    "raw_size": [
+      1023,
+      575
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\ciq-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "ciq-milano-02.webp": {
+    "club": "ciq-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ciq-milano\\05-sala-interna-sedie.jpg",
+    "raw_sha256": "bcfa7b84ec0c21600dbe20ca556070b6206a4960c201ce2e80ed3d9b5e986aa3",
+    "raw_size": [
+      1023,
+      575
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\ciq-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "ciq-milano-03": {
+    "club": "ciq-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ciq-milano\\01-cascina-casottello.jpg",
+    "raw_sha256": "f344a87a6ae7b8078ce4868a0431864743bdad6275e132cc9bcd5c5154609b41",
+    "raw_size": [
+      1827,
+      942
+    ],
+    "centering": [
+      0.78,
+      0.55
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "ciq-milano-03.webp": {
+    "club": "ciq-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ciq-milano\\01-cascina-casottello.jpg",
+    "raw_sha256": "f344a87a6ae7b8078ce4868a0431864743bdad6275e132cc9bcd5c5154609b41",
+    "raw_size": [
+      1827,
+      942
+    ],
+    "centering": [
+      0.78,
+      0.55
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "ciq-milano-card": {
+    "club": "ciq-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ciq-milano\\03-ingresso-insegna-ciq.jpg",
+    "raw_sha256": "bfa709319d1b05d72d9671a7677b6a3d885b17ac1f04d6cf164396c33a0b1c3d",
+    "raw_size": [
+      1024,
+      858
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "ciq-milano-card.webp": {
+    "club": "ciq-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ciq-milano\\03-ingresso-insegna-ciq.jpg",
+    "raw_sha256": "bfa709319d1b05d72d9671a7677b6a3d885b17ac1f04d6cf164396c33a0b1c3d",
+    "raw_size": [
+      1024,
+      858
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   }
 }

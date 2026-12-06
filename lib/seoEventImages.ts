@@ -600,6 +600,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'cascina-corten-milano': ["cascina-corten-milano-01", "cascina-corten-milano-02", "cascina-corten-milano-03", "cascina-corten-milano-04"],
   'castello-di-malpaga': ["castello-di-malpaga-01", "castello-di-malpaga-02", "castello-di-malpaga-03", "castello-di-malpaga-04"],
   'castello-sforzesco-milano': ["castello-sforzesco-milano-01", "castello-sforzesco-milano-02", "castello-sforzesco-milano-03", "castello-sforzesco-milano-04"],
+  'ciq-milano': ["ciq-milano-01", "ciq-milano-02", "ciq-milano-03", "ciq-milano-04"],
   'circus-beatclub-brescia': ["circus-beatclub-brescia-01", "circus-beatclub-brescia-02", "circus-beatclub-brescia-03", "circus-beatclub-brescia-04"],
   'coco-beach-lonato': ["coco-beach-lonato-01", "coco-beach-lonato-02", "coco-beach-lonato-03", "coco-beach-lonato-04"],
   'cost-milano': ["cost-milano-01", "cost-milano-02", "cost-milano-03", "cost-milano-04"],
@@ -686,6 +687,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('cascina-corten') || s.includes('cascina corten')) return VENUE_MASTER_KEYS['cascina-corten-milano'];
   if (s.includes('castello-di-malpaga') || s.includes('castello di malpaga')) return VENUE_MASTER_KEYS['castello-di-malpaga'];
   if (s.includes('castello-sforzesco')) return VENUE_MASTER_KEYS['castello-sforzesco-milano'];
+  if (s.includes('ciq')) return VENUE_MASTER_KEYS['ciq-milano'];
   if (s.includes('circus-beatclub')) return VENUE_MASTER_KEYS['circus-beatclub-brescia'];
   if (s.includes('coco-beach') || s.includes('coco beach')) return VENUE_MASTER_KEYS['coco-beach-lonato'];
   if (s.includes('cost-22') || s.includes('cost milano')) return VENUE_MASTER_KEYS['cost-milano'];

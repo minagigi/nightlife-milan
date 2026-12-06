@@ -430,6 +430,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-cascina-corten-milano': 'Cascina Corten Milano',
   'v-castello-di-malpaga': 'Castello di Malpaga Cavernago',
   'v-castello-sforzesco-milano': 'Castello Sforzesco Milano',
+  'v-ciq-milano': 'CIQ Milano Cascina Casottello',
   'v-circus-beatclub-brescia': 'Circus Beat Club Brescia',
   'v-coco-beach-lonato': 'Coco Beach Club Lonato del Garda',
   'v-cost-milano': 'Cost Disco Restaurant Milano',
@@ -761,6 +762,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-castello-sforzesco-milano': {
     en: 'Castello Sforzesco Milan: Piazza Castello and Parco Sempione | Nightlife Milan',
     it: 'Castello Sforzesco Milano: Piazza Castello e Parco Sempione | Nightlife Milan',
+  },
+  'v-ciq-milano': {
+    en: 'C.I.Q. Milano: Cultural Centre in Cascina Casottello, Corvetto | Nightlife Milan',
+    it: 'C.I.Q. Milano: centro culturale nella Cascina Casottello a Corvetto | Nightlife Milan',
   },
   'v-circus-beatclub-brescia': {
     en: 'Circus Beat Club Brescia: Dance Club in Via Dalmazia | Nightlife Milan',

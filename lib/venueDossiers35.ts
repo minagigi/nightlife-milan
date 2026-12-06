@@ -1085,6 +1085,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-cascina-corten-milano': 'cascina-corten-milano',
   'v-castello-di-malpaga': 'castello-di-malpaga',
   'v-castello-sforzesco-milano': 'castello-sforzesco-milano',
+  'v-ciq-milano': 'ciq-milano',
   'v-circus-beatclub-brescia': 'circus-beatclub-brescia',
   'v-coco-beach-lonato': 'coco-beach-lonato',
   'v-cost-milano': 'cost-milano',

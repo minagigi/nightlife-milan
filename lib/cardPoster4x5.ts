@@ -791,6 +791,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/cascina-corten-milano-card.webp": "/images/events/cards-4x5/partner-clubs/cascina-corten-milano.webp",
   "/images/venues/editorial/castello-di-malpaga-card.webp": "/images/events/cards-4x5/partner-clubs/castello-di-malpaga.webp",
   "/images/venues/editorial/castello-sforzesco-milano-card.webp": "/images/events/cards-4x5/partner-clubs/castello-sforzesco-milano.webp",
+  "/images/venues/editorial/ciq-milano-card.webp": "/images/events/cards-4x5/partner-clubs/ciq-milano.webp",
   "/images/venues/editorial/circus-beatclub-brescia-card.webp": "/images/events/cards-4x5/partner-clubs/circus-beatclub-brescia.webp",
   "/images/venues/editorial/coco-beach-lonato-card.webp": "/images/events/cards-4x5/partner-clubs/coco-beach-lonato.webp",
   "/images/venues/editorial/cost-milano-card.webp": "/images/events/cards-4x5/partner-clubs/cost-milano.webp",
