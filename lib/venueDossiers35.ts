@@ -99,7 +99,7 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
       '/images/seo-events/master/gate-s07-getting-there-exterior.webp',
     ],
     'v-pelledoca': [
-      '/images/events/cards-4x5/partner-clubs/pelledoca-milano.webp',
+      '/images/neutri/attesa/partner-clubs-pelledoca-milano.webp',
       '/images/events/cards-4x5/capodanno-2027-posters/capodanno-pelledoca-milano.webp',
       '/images/events/capodanno-2027-menus/pelledoca-nye-2027-menu-cenone-120.webp',
     ],
@@ -109,26 +109,26 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
       '/images/events/cards-4x5/october-2026/251849-garda-ritmo.webp',
     ],
     'v-setai-bergamo': [
-      '/images/events/cards-4x5/partner-clubs/setai-club-bergamo.webp',
+      '/images/neutri/attesa/partner-clubs-setai-club-bergamo.webp',
     ],
     'v-capogiro-bergamo': [
-      '/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp',
+      '/images/neutri/attesa/partner-clubs-capogiro-curno-bergamo.webp',
       '/images/seo-events/master/capogiro-01.webp',
       '/images/seo-events/master/capogiro-02.webp',
       '/images/seo-events/master/capogiro-03.webp',
       '/images/seo-events/master/capogiro-04.webp',
     ],
     'v-tiky-klub-bergamo': [
-      '/images/events/cards-4x5/partner-clubs/tiky-klub-seriate-bergamo.webp',
+      '/images/neutri/attesa/partner-clubs-tiky-klub-seriate-bergamo.webp',
     ],
     'v-zero-club-bergamo': [
-      '/images/events/cards-4x5/partner-clubs/zero-club-bergamo.webp',
+      '/images/neutri/attesa/partner-clubs-zero-club-bergamo.webp',
     ],
     'v-qi-clubbing-brescia': [
-      '/images/events/cards-4x5/partner-clubs/qi-clubbing-erbusco-brescia.webp',
+      '/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp',
     ],
     'v-number-one-brescia': [
-      '/images/events/cards-4x5/partner-clubs/number-one-corte-franca-brescia.webp',
+      '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp',
     ],
   };
   if (map[venue.id]) return map[venue.id];

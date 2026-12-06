@@ -389,7 +389,7 @@ function renderDiscotecaTechno2027Guide(locale: LocaleCode): RenderedGuide {
   const amnNye = capodannoEventPath('capodanno-amnesia-milano', locale);
   const tunNye = capodannoEventPath('capodanno-tunnel-club-milano', locale);
   const supNye = capodannoEventPath('capodanno-superclub-milano-tortona', locale);
-  const voltNye = capodannoEventPath('capodanno-volt-club-milano', locale);
+  const voltNye = clubUrl('volt-club-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */;
   const airportsGuide = guideUrl('g-115', locale);
 
   const technoSoundRoomsTable = makeTable(
@@ -400,7 +400,7 @@ function renderDiscotecaTechno2027Guide(locale: LocaleCode): RenderedGuide {
       ['Super Club Milano (Void Acoustics)', 'Via Tortona 27 · M2 Porta Genova (380 sqm)', 'Precision Void Sound, House & Electronic Showcases', '20-35 EUR Ticket · VIP 300-1.200 EUR', linkTag(supNye, tl.statusConfirmed, locale)],
       ['Tempio del Futuro Perduto & Gate Milano', 'Via Luigi Nono 9 (M5) & Via Valtellina 21 (Farini)', 'Industrial Hard/Raw Techno & Multi-Format Arena', '15-30 EUR · Xceed Official Link 0% Extra', linkTag(gateClub, tl.statusConfirmed, locale)],
       ['Magazzini Generali (1.200+ Warehouse)', 'Via Pietrasanta 16 · Ripamonti / M3 Lodi TIBB', 'Electronic Headliners & Mezzanine VIP Balcony', '20-35 EUR · NYE 2027 30/80 EUR + VIP', linkTag(magClub, tl.statusConfirmed, locale)],
-      ['Volt Club Milano (Fri/Sat Regular Only)', 'Via Molino delle Armi 16 · M4 Vetra', 'Boutique Darkroom (Closed Dec 31, 2026 / Sold Out)', '20-30 EUR Regular · 0 EUR Closed Dec 31', linkTag(voltNye, tl.statusClosed, locale)],
+      ['Volt Club Milano (Fri/Sat Regular Only)', 'Via Molino delle Armi 16 · M4 Vetra', 'Boutique Darkroom (Closed Dec 31, 2026)', '20-30 EUR Regular · 0 EUR Closed Dec 31', linkTag(voltNye, tl.statusClosed, locale)],
     ],
     locale,
     true,

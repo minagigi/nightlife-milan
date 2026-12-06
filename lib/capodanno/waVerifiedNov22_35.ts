@@ -30,7 +30,7 @@ const DICTS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', WaNov
     menusHeading: 'Menu Ufficiale Capodanno 2027',
     uponRequest: 'Su richiesta',
     tbaStatus: 'Programma 2027 in attesa di pubblicazione ufficiale',
-    closedBadge: 'Chiuso a Capodanno 2027 (Sold Out)',
+    closedBadge: 'Chiuso a Capodanno 2027',
     dressElegant: 'Elegante / Smart Chic di San Silvestro',
     dressCasual: 'Smart Casual / Urban Chic',
     waBook: 'Info e prenotazioni ufficiali via Concierge WhatsApp +39 351 912 7047',
@@ -42,7 +42,7 @@ const DICTS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', WaNov
     menusHeading: 'Official NYE 2027 Menu',
     uponRequest: 'Upon request',
     tbaStatus: 'Official NYE 2027 programme pending release',
-    closedBadge: 'Closed on NYE 2027 (Sold Out)',
+    closedBadge: 'Closed on NYE 2027',
     dressElegant: 'New Year’s Eve Smart Chic / Elegant',
     dressCasual: 'Smart Casual / Urban Chic',
     waBook: 'Official bookings & live updates via WhatsApp Concierge +39 351 912 7047',
@@ -54,7 +54,7 @@ const DICTS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', WaNov
     menusHeading: 'Menú Oficial Nochevieja 2027',
     uponRequest: 'Bajo petición',
     tbaStatus: 'Programa oficial 2027 pendiente de publicación',
-    closedBadge: 'Cerrado en Nochevieja 2027 (Sold Out)',
+    closedBadge: 'Cerrado en Nochevieja 2027',
     dressElegant: 'Elegante / Smart Chic de Nochevieja',
     dressCasual: 'Smart Casual / Urban Chic',
     waBook: 'Reservas oficiales en WhatsApp Concierge +39 351 912 7047',
@@ -66,7 +66,7 @@ const DICTS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', WaNov
     menusHeading: 'Menu Officiel Nouvel An 2027',
     uponRequest: 'Sur demande',
     tbaStatus: 'Programme officiel 2027 en cours de publication',
-    closedBadge: 'Fermé le 31 Décembre 2026 (Sold Out)',
+    closedBadge: 'Fermé pour le Nouvel An 2027',
     dressElegant: 'Élégant / Smart Chic du Réveillon',
     dressCasual: 'Smart Casual / Urban Chic',
     waBook: 'Réservations officielles sur WhatsApp +39 351 912 7047',
@@ -78,7 +78,7 @@ const DICTS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', WaNov
     menusHeading: 'Offizielles Silvestermenü 2027',
     uponRequest: 'Auf Anfrage',
     tbaStatus: 'Offizielles Silvesterprogramm 2027 noch nicht veröffentlicht',
-    closedBadge: 'An Silvester 2027 geschlossen (Sold Out)',
+    closedBadge: 'An Silvester 2027 geschlossen',
     dressElegant: 'Elegant / Smart Chic',
     dressCasual: 'Smart Casual / Urban Chic',
     waBook: 'Offizielle Buchungen über WhatsApp +39 351 912 7047',
@@ -90,7 +90,7 @@ const DICTS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', WaNov
     menusHeading: 'Menu Oficial Réveillon 2027',
     uponRequest: 'Sob consulta',
     tbaStatus: 'Programa oficial 2027 ainda não divulgado',
-    closedBadge: 'Fechado no Réveillon 2027 (Sold Out)',
+    closedBadge: 'Fechado no Réveillon 2027',
     dressElegant: 'Elegante / Smart Chic',
     dressCasual: 'Smart Casual / Urban Chic',
     waBook: 'Reservas oficiais via WhatsApp +39 351 912 7047',
@@ -102,7 +102,7 @@ const DICTS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', WaNov
     menusHeading: 'Officieel Oud & Nieuw Menu 2027',
     uponRequest: 'Op aanvraag',
     tbaStatus: 'Officieel 2027-programma nog niet gepubliceerd',
-    closedBadge: 'Gesloten op Oud & Nieuw 2027 (Sold Out)',
+    closedBadge: 'Gesloten met Oud en Nieuw 2027',
     dressElegant: 'Elegant / Smart Chic',
     dressCasual: 'Smart Casual / Urban Chic',
     waBook: 'Officiële boekingen via WhatsApp +39 351 912 7047',
@@ -114,7 +114,7 @@ const DICTS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', WaNov
     menusHeading: 'Официальное Новогоднее Меню 2027',
     uponRequest: 'По запросу',
     tbaStatus: 'Официальная программа 2027 еще не опубликована',
-    closedBadge: 'Закрыто на Новый год 2027 (Sold Out)',
+    closedBadge: 'Закрыто на Новый год 2027',
     dressElegant: 'Элегантный / Smart Chic',
     dressCasual: 'Smart Casual / Urban Chic',
     waBook: 'Официальное бронирование в WhatsApp +39 351 912 7047',
@@ -479,21 +479,21 @@ function buildCircusClosed(locale: string, d: WaNov22Dict): CapodannoLocalizedEv
   const isIt = locale === 'it';
   return {
     title: isIt
-      ? 'Capodanno Brescia & Desenzano 2027 · Circus Beatclub Chiuso (Sold Out) · Art Club Info'
-      : `${d.nyePrefix} Brescia & Desenzano · Circus Beatclub Closed (Sold Out) · Art Club TBA`,
+      ? 'Capodanno Brescia & Desenzano 2027 · Circus Beatclub chiuso a Capodanno · Art Club Info'
+      : `${d.nyePrefix} Brescia & Desenzano · Circus Beatclub Closed on NYE · Art Club TBA`,
     subtitle: isIt
       ? 'Brescia / Desenzano del Garda (BS) · Circus Beatclub Chiuso il 31/12'
       : 'Brescia / Desenzano del Garda (BS) · Circus Beatclub Closed Dec 31',
     description: isIt
-      ? 'Aggiornamento ufficiale Capodanno 2027 per Brescia e Desenzano: il Circus Beatclub Brescia ha confermato direttamente la chiusura per la notte di Capodanno (evento Sold Out / non prenotabile). Per l’Art Club Desenzano il listino 2027 è in attesa di pubblicazione. Alternative aperte confermate sul Lago di Garda e a Brescia: Coco Beach Club Lonato (da 15€ / Dinner Show 120€), JustMe Garda Lake e Villa Fenaroli (100€).'
-      : 'Official NYE 2027 update for Brescia and Desenzano: Circus Beatclub Brescia directly confirmed it is closed on New Year’s Eve (Sold Out / not bookable). Art Club Desenzano 2027 pricing is TBA. Confirmed open alternatives on Lake Garda and Brescia: Coco Beach Club Lonato (from €15 / €120 Gala), JustMe Garda Lake and Villa Fenaroli (€100).',
+      ? 'Aggiornamento ufficiale Capodanno 2027 per Brescia e Desenzano: il Circus Beatclub Brescia ha confermato direttamente la chiusura per la notte di Capodanno (non prenotabile). Per l’Art Club Desenzano il listino 2027 è in attesa di pubblicazione. Alternative aperte confermate sul Lago di Garda e a Brescia: Coco Beach Club Lonato (da 15€ / Dinner Show 120€), JustMe Garda Lake e Villa Fenaroli (100€).'
+      : 'Official NYE 2027 update for Brescia and Desenzano: Circus Beatclub Brescia directly confirmed it is closed on New Year’s Eve (not bookable). Art Club Desenzano 2027 pricing is TBA. Confirmed open alternatives on Lake Garda and Brescia: Coco Beach Club Lonato (from €15 / €120 Gala), JustMe Garda Lake and Villa Fenaroli (€100).',
     musicAndFormat: isIt
       ? 'Avviso Ufficiale: Circus Beatclub Brescia Chiuso il 31/12 · Art Club Desenzano in aggiornamento'
       : 'Official Notice: Circus Beatclub Brescia Closed Dec 31 · Art Club Desenzano TBA',
     dressCode: d.dressElegant,
     priceSummary: isIt
-      ? 'Circus Beatclub: Chiuso 31/12 (Sold Out) · Art Club Desenzano: TBA · Alternative aperte: Coco Beach & JustMe Garda'
-      : 'Circus Beatclub: Closed Dec 31 (Sold Out) · Art Club Desenzano: TBA · Open alternatives: Coco Beach & JustMe Garda',
+      ? 'Circus Beatclub: chiuso a Capodanno 2027 · Art Club Desenzano: TBA · Alternative aperte: Coco Beach & JustMe Garda'
+      : 'Circus Beatclub: closed on NYE 2027 · Art Club Desenzano: TBA · Open alternatives: Coco Beach & JustMe Garda',
     tiers: [
       {
         label: isIt ? 'Circus Beatclub Brescia' : 'Circus Beatclub Brescia',

@@ -1172,7 +1172,7 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       altTextImg: { en: "Pelledoca Milano Viale Forlanini 121 music restaurant singing dinner and club", it: "Pelledoca Milano Viale Forlanini 121 music restaurant cena cantata e discoteca" },
       insiderTip: { en: "Convenient parking right along Viale Forlanini 121 and direct M4 Blu metro access make Pelledoca effortless for large dinner-show groups.", it: "Il comodo parcheggio su Viale Forlanini 121 e la linea M4 Blu rendono il Pelledoca comodissimo per grandi tavolate di cena cantata e compleanni." }
     },
-    image: "/images/events/cards-4x5/partner-clubs/pelledoca-milano.webp",
+    image: "/images/neutri/attesa/partner-clubs-pelledoca-milano.webp",
     gallery: [
     ],
     isManaged: true,

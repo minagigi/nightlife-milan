@@ -405,7 +405,7 @@ function renderClubbingGuide(locale: LocaleCode): ClubbingRendered {
   const gattopardoNyeUrl = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
   const gardaNyeUrl = capodannoEventPath('capodanno-justme-garda-lake', locale);
 
-  const fabriqueNyeUrl = capodannoEventPath('capodanno-fabrique-milano', locale);
+  const fabriqueNyeUrl = clubUrl('fabrique-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */;
   const ceresioNyeUrl = clubUrl('ceresio-7-milano', locale);
 
   // Canonical /clubs/ pages

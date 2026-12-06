@@ -462,6 +462,8 @@ const CLOSED_VENUE_META: Record<
     reasonIt: string;
     reasonEn: string;
     alternatives: string[];
+    /** «Sold Out» solo con una fonte citata (URL o comunicato con data); senza fonte il locale è «Chiuso a Capodanno 2027». */
+    soldOutSource?: string;
   }
 > = {
   'capodanno-fabrique-milano': {
@@ -495,44 +497,36 @@ const CLOSED_VENUE_META: Record<
     reasonEn: 'Bloom Mezzago has officially confirmed that the venue is closed for New Year’s Eve (December 31, 2026).',
     alternatives: ['capodanno-tempio-del-futuro-perduto', 'capodanno-black-hole-milano', 'capodanno-alcatraz-milano'],
   },
-  'capodanno-spirit-de-milan': {
-    name: 'Spirit de Milan',
-    city: 'Milano',
-    address: 'Viale Molise 62 (ex Macello, Spirit in Gir), 20137 Milano',
-    reasonIt: "Spirit de Milan ha lasciato la sede storica di Via Bovisasca e dal 10 dicembre 2026 è all’ex Macello («Spirit in Gir», Viale Molise 62) sotto un tendone da circo; il sito ufficiale annuncia una serata anche a Capodanno. Programma e prezzi non sono ancora pubblicati: non è prenotabile tramite noi.",
-    reasonEn: "Spirit de Milan has left its historic Via Bovisasca venue and from December 10, 2026 runs “Spirit in Gir” under a circus tent at the former Macello (Viale Molise 62); the official site announces a New Year’s Eve night too. Programme and prices are not published yet, so it is not bookable through us.",
-    alternatives: ['capodanno-blue-note-milano-concerto-gospel-jazz', 'capodanno-bobino-milano', 'capodanno-bischeri-milano'],
-  },
   'capodanno-molto-club-milano': {
     name: 'Molto Club',
     city: 'Carate Brianza',
     address: 'Via della Valle 71, 20841 Carate Brianza (MB)',
-    reasonIt: 'Molto Club è un locale esclusivamente estivo all’aperto (maggio–settembre) ed è chiuso durante la stagione invernale e a Capodanno.',
-    reasonEn: 'Molto Club is a seasonal open-air summer venue (May–September) and remains closed throughout winter and New Year’s Eve.',
+    reasonIt: 'Molto Club è un locale estivo all’aperto: la stagione è in primavera ed estate, d’inverno e a Capodanno è chiuso.',
+    reasonEn: 'Molto Club is an open-air summer venue: it runs in spring and summer and is closed in winter and on New Year’s Eve.',
     alternatives: ['capodanno-pineta-milano', 'capodanno-justme-milano-torre-branca', 'capodanno-the-club-milano'],
   },
   'capodanno-battello-navigli-darsena-milano': {
     name: 'Battello sui Navigli (Navigami)',
     city: 'Milano',
     address: 'Alzaia Naviglio Grande 4 / Darsena, 20144 Milano',
-    reasonIt: 'La navigazione turistica sui Navigli (Navigami) non organizza feste o cenoni di Capodanno a bordo la notte del 31 dicembre 2026: l’esperienza è pertanto dichiarata Sold Out.',
-    reasonEn: 'Navigli boat tour operator Navigami does not host New Year’s Eve gala dinners or countdown cruises on December 31, 2026, so this option is marked Sold Out.',
+    reasonIt: 'La navigazione turistica sui Navigli (Navigami) non organizza feste o cenoni di Capodanno a bordo la notte del 31 dicembre 2026: quella sera i battelli non partono.',
+    reasonEn: 'Navigli boat tour operator Navigami does not run New Year’s Eve dinners or countdown cruises on December 31, 2026: no boats sail that night.',
     alternatives: ['capodanno-bischeri-milano', 'capodanno-bobino-milano', 'capodanno-blue-note-milano-concerto-gospel-jazz'],
   },
   'capodanno-backdoor43-milano': {
     name: 'BackDoor43 Milano',
     city: 'Milano',
     address: 'Ripa di Porta Ticinese 43, 20143 Milano',
-    reasonIt: 'Il Farmily Group ha confermato ufficialmente che BackDoor43 rimane chiuso dal 30 dicembre 2026 al 1° gennaio 2027 inclusi. L’evento è dichiarato Sold Out e non prenotabile per San Silvestro.',
-    reasonEn: 'Farmily Group officially confirmed that BackDoor43 is closed from December 30, 2026 through January 1, 2027 inclusive. Consequently, this venue is marked Sold Out for New Year’s Eve.',
+    reasonIt: 'Il Farmily Group ha confermato ufficialmente che BackDoor43 rimane chiuso dal 30 dicembre 2026 al 1° gennaio 2027 inclusi: a San Silvestro il locale è chiuso.',
+    reasonEn: 'Farmily Group officially confirmed that BackDoor43 is closed from December 30, 2026 through January 1, 2027 inclusive, so the venue is closed on New Year’s Eve.',
     alternatives: ['capodanno-mib-milano-piazza-affari', 'capodanno-radio-rooftop-milano', 'capodanno-voya-rooftop-milano'],
   },
   'capodanno-legend-club-milano': {
     name: 'Legend Club Milano',
     city: 'Milano',
     address: 'Viale Enrico Fermi 98, 20161 Milano',
-    reasonIt: 'La direzione del Legend Club Milano ha confermato ufficialmente via email che non è previsto alcun evento la notte del 31 dicembre 2026: l’appuntamento è dichiarato Sold Out.',
-    reasonEn: 'Legend Club Milano management officially confirmed by email that no New Year’s Eve event is scheduled for December 31, 2026, so this venue is marked Sold Out.',
+    reasonIt: 'La direzione del Legend Club Milano ha confermato ufficialmente via email che non è previsto alcun evento la notte del 31 dicembre 2026: quella notte il locale è chiuso.',
+    reasonEn: 'Legend Club Milano management officially confirmed by email that no New Year’s Eve event is scheduled for December 31, 2026: the club is closed that night.',
     alternatives: ['capodanno-alcatraz-milano', 'capodanno-magazzini-generali-milano', 'capodanno-gate-milano'],
   },
   'capodanno-nidaba-theatre-navigli': {
@@ -547,8 +541,8 @@ const CLOSED_VENUE_META: Record<
     name: 'Circus Beatclub Brescia & Art Club Desenzano',
     city: 'Brescia / Desenzano del Garda',
     address: 'Via Dalmazia 127, Brescia · Desenzano del Garda (BS)',
-    reasonIt: 'Il Circus Beatclub Brescia ha confermato direttamente la chiusura per la notte del 31 dicembre 2026 e la scheda è dichiarata Sold Out senza disponibilità su Nightlife Milan.',
-    reasonEn: 'Circus Beatclub Brescia directly confirmed it is closed on December 31, 2026 and this event listing is marked Sold Out with no availability on Nightlife Milan.',
+    reasonIt: 'Il Circus Beatclub Brescia ha confermato direttamente la chiusura per la notte del 31 dicembre 2026.',
+    reasonEn: 'Circus Beatclub Brescia directly confirmed it is closed on December 31, 2026.',
     alternatives: [
       'capodanno-justme-garda-lake',
       'capodanno-lago-di-garda-sesto-senso-coco-beach',
@@ -560,8 +554,8 @@ const CLOSED_VENUE_META: Record<
     city: 'Cavernago',
     province: 'BG',
     address: 'Piazza Castello, 24050 Cavernago (BG)',
-    reasonIt: 'La direzione eventi del Castello di Malpaga (Piazza Castello, Cavernago, Bergamo) ha confermato ufficialmente via email di non avere attività in programma per la notte del 31 dicembre 2026: la scheda di Capodanno 2027 è dichiarata Sold Out su Nightlife Milan.',
-    reasonEn: 'Castello di Malpaga events management (Piazza Castello, Cavernago, Bergamo) officially confirmed by email that no New Year’s Eve activities are scheduled for December 31, 2026: New Year’s Eve 2027 is marked Sold Out on Nightlife Milan.',
+    reasonIt: 'La direzione eventi del Castello di Malpaga (Piazza Castello, Cavernago, Bergamo) ha confermato ufficialmente via email di non avere attività in programma per la notte del 31 dicembre 2026: quella notte il castello è chiuso.',
+    reasonEn: 'Castello di Malpaga events management (Piazza Castello, Cavernago, Bergamo) officially confirmed by email that no New Year’s Eve activities are scheduled for December 31, 2026: the castle is closed that night.',
     alternatives: [
       'capodanno-in-villa-borromeo-fenaroli-reale',
       'capodanno-bergamo-setai-club-bobadilla',
@@ -601,7 +595,6 @@ const CLOSED_VENUE_META: Record<
 };
 
 export const T031_CLOSED_SLUGS = new Set<string>([
-  'capodanno-ceresio-7-milano',
   ...Object.keys(CLOSED_VENUE_META),
 ]);
 
@@ -609,38 +602,38 @@ const CLOSED_LABELS_BY_LOCALE: Partial<
   Record<LocaleCode, { closedTag: string; bannerPrefix: string; altHeading: string; altSub: string }>
 > = {
   it: {
-    closedTag: 'Sold Out Capodanno 2027',
-    bannerPrefix: 'SOLD OUT CAPODANNO 2027 · STRUTTURA CHIUSA IL 31 DICEMBRE 2026',
+    closedTag: 'Chiuso a Capodanno 2027',
+    bannerPrefix: 'CHIUSO A CAPODANNO 2027 · IL LOCALE NON APRE IL 31 DICEMBRE 2026',
     altHeading: 'Alternative Aperte e Confermate per Capodanno 2027',
     altSub: 'Scopri qui sotto le migliori location aperte e prenotabili per la notte del 31 dicembre 2026:',
   },
   en: {
-    closedTag: 'Sold Out NYE 2027',
-    bannerPrefix: 'SOLD OUT NYE 2027 · VENUE CLOSED ON DECEMBER 31, 2026',
+    closedTag: 'Closed on NYE 2027',
+    bannerPrefix: 'CLOSED ON NYE 2027 · THE VENUE DOES NOT OPEN ON DECEMBER 31, 2026',
     altHeading: 'Confirmed Open Alternatives for NYE 2027',
     altSub: 'Explore verified Milan & Lombardy venues officially open and bookable for December 31, 2026:',
   },
   es: {
-    closedTag: 'Sold Out Nochevieja 2027',
-    bannerPrefix: 'SOLD OUT NOCHEVIEJA 2027 · LOCAL CERRADO EL 31 DE DICIEMBRE DE 2026',
+    closedTag: 'Cerrado en Nochevieja 2027',
+    bannerPrefix: 'CERRADO EN NOCHEVIEJA 2027 · EL LOCAL NO ABRE EL 31 DE DICIEMBRE DE 2026',
     altHeading: 'Alternativas Abiertas y Confirmadas para Nochevieja 2027',
     altSub: 'Descubre abajo los mejores locales abiertos y reservables para el 31 de diciembre de 2026:',
   },
   fr: {
-    closedTag: 'Sold Out Nouvel An 2027',
-    bannerPrefix: 'SOLD OUT NOUVEL AN 2027 · ÉTABLISSEMENT FERMÉ LE 31 DÉCEMBRE 2026',
+    closedTag: 'Fermé pour le Nouvel An 2027',
+    bannerPrefix: 'FERMÉ POUR LE NOUVEL AN 2027 · L’ÉTABLISSEMENT N’OUVRE PAS LE 31 DÉCEMBRE 2026',
     altHeading: 'Alternatives Ouvertes et Confirmées pour le Nouvel An 2027',
     altSub: 'Découvrez ci-dessous les lieux officiellement ouverts et réservables pour le 31 décembre 2026 :',
   },
   de: {
-    closedTag: 'Sold Out Silvester 2027',
-    bannerPrefix: 'SOLD OUT SILVESTER 2027 · LOCATION AM 31. DEZEMBER 2026 GESCHLOSSEN',
+    closedTag: 'An Silvester 2027 geschlossen',
+    bannerPrefix: 'AN SILVESTER 2027 GESCHLOSSEN · DIE LOCATION ÖFFNET AM 31. DEZEMBER 2026 NICHT',
     altHeading: 'Bestätigte Geöffnete Alternativen für Silvester 2027',
     altSub: 'Entdecken Sie unten offiziell geöffnete und buchbare Locations für den 31. Dezember 2026:',
   },
   pt: {
-    closedTag: 'Sold Out Réveillon 2027',
-    bannerPrefix: 'SOLD OUT RÉVEILLON 2027 · LOCAL FECHADO EM 31 DE DEZEMBRO DE 2026',
+    closedTag: 'Fechado no Réveillon 2027',
+    bannerPrefix: 'FECHADO NO RÉVEILLON 2027 · O LOCAL NÃO ABRE EM 31 DE DEZEMBRO DE 2026',
     altHeading: 'Alternativas Abertas e Confirmadas para o Réveillon 2027',
     altSub: 'Explore abaixo os locais oficialmente abertos e disponíveis para 31 de dezembro de 2026:',
   },
@@ -1832,8 +1825,9 @@ export function getT031OverrideContent(
   if (closedMeta) {
     const w = getWords35(loc);
     const customLabels = CLOSED_LABELS_BY_LOCALE[loc];
-    const closedTag = customLabels ? customLabels.closedTag : w.soldOutNye2027Badge;
-    const bannerPrefix = customLabels ? customLabels.bannerPrefix : w.soldOutNye2027Badge;
+    const soldOut = Boolean(closedMeta.soldOutSource);
+    const closedTag = soldOut ? w.soldOutNye2027Badge : customLabels ? customLabels.closedTag : w.closedNye2027Badge;
+    const bannerPrefix = soldOut ? w.soldOutNye2027Badge : customLabels ? customLabels.bannerPrefix : w.closedNye2027Badge;
     const altHeading = customLabels ? customLabels.altHeading : w.confirmedAlternativesHeading;
     const altSub = customLabels ? customLabels.altSub : w.freeAdviceTpl;
     const reason = isIt ? closedMeta.reasonIt : locale === 'en' ? closedMeta.reasonEn : `${closedMeta.name} (${closedMeta.address}): ${closedTag}.`;
@@ -1843,7 +1837,7 @@ export function getT031OverrideContent(
           ? [
               {
                 q: `${closedMeta.name} è aperto a Capodanno 2027 (31 dicembre 2026)?`,
-                a: `No, l’evento è indicato come Sold Out. ${closedMeta.reasonIt}`,
+                a: soldOut ? `No: Capodanno esaurito (fonte: ${closedMeta.soldOutSource}). ${closedMeta.reasonIt}` : `No, la notte del 31 dicembre 2026 il locale è chiuso. ${closedMeta.reasonIt}`,
               },
               {
                 q: `Quali sono le migliori alternative aperte e prenotabili a Capodanno 2027?`,
@@ -1853,7 +1847,7 @@ export function getT031OverrideContent(
           : [
               {
                 q: `Is ${closedMeta.name} open for New Year’s Eve 2027 (December 31, 2026)?`,
-                a: `No, it is marked Sold Out. ${closedMeta.reasonEn}`,
+                a: soldOut ? `No: New Year’s Eve is sold out (source: ${closedMeta.soldOutSource}). ${closedMeta.reasonEn}` : `No, the venue is closed on the night of December 31, 2026. ${closedMeta.reasonEn}`,
               },
               {
                 q: `What are the best confirmed open alternatives for NYE 2027?`,
@@ -1885,9 +1879,9 @@ export function getT031OverrideContent(
         `${closedMeta.name} (${closedMeta.address})`,
         reason,
         isIt
-          ? 'Evento dichiarato Sold Out: nessun biglietto o cenone in vendita per la notte del 31 dicembre 2026'
+          ? soldOut ? 'Capodanno esaurito: nessun biglietto o cenone ancora in vendita per la notte del 31 dicembre 2026' : 'Locale chiuso il 31 dicembre 2026: nessun biglietto né cenone in vendita'
           : locale === 'en'
-            ? 'Marked Sold Out: no tickets or gala dinner on sale for December 31, 2026 at this venue'
+            ? soldOut ? 'Sold out: no tickets or gala dinner left for December 31, 2026 at this venue' : 'Closed on December 31, 2026: no tickets or gala dinner on sale at this venue'
             : `${closedTag} · ${w.dateBadge}`,
         isIt
           ? 'Assistenza Concierge Nightlife Milan per alternative aperte: WhatsApp +39 351 912 7047'
@@ -1896,7 +1890,7 @@ export function getT031OverrideContent(
             : w.freeAdviceTpl,
       ],
       sourceBasis: `${reason} Concierge WhatsApp +39 351 912 7047.`,
-      soldOutForNye: true,
+      ...(soldOut ? { soldOutForNye: true } : { closedForNye: true }),
       closureBannerTitle: `${bannerPrefix} · ${closedMeta.name.toUpperCase()}`,
       closureBannerBody: reason,
       alternativesHeading: altHeading,
@@ -1907,4 +1901,15 @@ export function getT031OverrideContent(
   }
 
   return null;
+}
+
+/** Nota «chiuso a Capodanno» per la scheda del locale quando l'evento è stato ritirato (308). */
+export function getClosedNyeVenueNote35(eventSlug: string, locale: string): { title: string; body: string } | null {
+  const meta = CLOSED_VENUE_META[eventSlug];
+  if (!meta) return null;
+  const w = getWords35(locale as LocaleCode);
+  const labels = CLOSED_LABELS_BY_LOCALE[locale as LocaleCode];
+  const title = `${meta.name} · ${labels ? labels.closedTag : w.closedNye2027Badge}`;
+  const body = locale === 'it' ? meta.reasonIt : locale === 'en' ? meta.reasonEn : `${meta.name} (${meta.address}): ${w.closedNye2027Badge}.`;
+  return { title, body };
 }

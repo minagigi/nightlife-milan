@@ -36,13 +36,13 @@ const FORBIDDEN_THIRD_PARTY_RE = /331[\s\-]?478[\s\-]?8258|umberto-falcone|perre
 
 test('Capodanno 2027 catalog reconciled cleanly to 126 events (T-032 + WA Audit + Church 81 + Carlsberg Ol + Malpaga Sold Out)', () => {
   const hiddenCount = getTemporarilyHiddenCapodannoSlugs().size;
-  assert.equal(CAPODANNO_EVENT_BASE_SLUGS.length, 153 - hiddenCount); // BASE Milano, Palace Grand Hotel Varese e Ceresio 7 ritirati
-  assert.equal(CAPODANNO_EVENTS.length, 154 - hiddenCount);
+  assert.equal(CAPODANNO_EVENT_BASE_SLUGS.length, 143 - hiddenCount); // BASE, Palace Varese, Ceresio 7 e 10 locali chiusi il 31/12 ritirati
+  assert.equal(CAPODANNO_EVENTS.length, 144 - hiddenCount);
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-carlsberg-ol-milano'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-il-marchese-milano'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-frezza-milano-cascina-romana'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-beach-garden-milano'));
-  assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-castello-di-malpaga'));
+  assert.ok(!CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-castello-di-malpaga')); // chiuso il 31/12: ritirato con 308
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-bischeri-milano'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-tom-the-ordinary-market-milano'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-gate-milano'));

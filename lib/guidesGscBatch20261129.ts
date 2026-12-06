@@ -626,8 +626,8 @@ function renderTechnoCapodanno2027Guide(locale: LocaleCode): RenderedGuide {
   const magNye = capodannoEventPath('capodanno-magazzini-generali-milano', locale);
   const temNye = capodannoEventPath('capodanno-tempio-del-futuro-perduto', locale);
   const apoNye = capodannoEventPath('capodanno-apollo-club-milano', locale);
-  const voltNye = capodannoEventPath('capodanno-volt-club-milano', locale);
-  const fabNye = capodannoEventPath('capodanno-fabrique-milano', locale);
+  const voltNye = clubUrl('volt-club-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */;
+  const fabNye = clubUrl('fabrique-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */;
   const tecGuide = guideUrl('g-134', locale);
   const voltGuide = guideUrl('g-23', locale);
   const magGuide = guideUrl('g-35', locale);
@@ -642,8 +642,8 @@ function renderTechnoCapodanno2027Guide(locale: LocaleCode): RenderedGuide {
       ['Super Club Milano (Void Acoustics)', 'Via Tortona 27 · M2 Porta Genova (380 sqm)', 'Electronic Showcases & Precision Void Sound', '40 Party · 70 Buffet · 140 Dinner · VIP 350-1.200', linkTag(supNye, tl.statusConfirmed, locale)],
       ['Magazzini Generali (1.200+ Arena)', 'Via Pietrasanta 16 · Ripamonti / M3 Lodi TIBB', 'Warehouse Club Night & Mezzanine Balcony', '30 Party · 80 Buffet · VIP 300 / 600 / 900 EUR', linkTag(magNye, tl.statusConfirmed, locale)],
       ['Tempio del Futuro Perduto & Apollo Club', 'Via Luigi Nono 9 (Monumentale) & Via Borsi 9/2', 'Industrial Techno Rave & Canal House Groove', '35 - 70 EUR Confirmed Dec 31 Lineups', linkTag(temNye, tl.statusConfirmed, locale)],
-      ['Volt Club Milano (Via Molino delle Armi 16)', 'M4 Vetra · Centro / Ticinese', 'No Event Scheduled on Dec 31, 2026', '0 EUR (Closed Dec 31 / Sold Out)', linkTag(voltNye, tl.statusClosed, locale)],
-      ['Fabrique Milano (Via Fantoli 9)', 'Mecenate · East Milan', 'No Event Scheduled on Dec 31, 2026', '0 EUR (Closed Dec 31 / Sold Out)', linkTag(fabNye, tl.statusClosed, locale)],
+      ['Volt Club Milano (Via Molino delle Armi 16)', 'M4 Vetra · Centro / Ticinese', 'No Event Scheduled on Dec 31, 2026', '0 EUR (Closed on NYE 2027)', linkTag(voltNye, tl.statusClosed, locale)],
+      ['Fabrique Milano (Via Fantoli 9)', 'Mecenate · East Milan', 'No Event Scheduled on Dec 31, 2026', '0 EUR (Closed on NYE 2027)', linkTag(fabNye, tl.statusClosed, locale)],
     ],
     locale,
     true,

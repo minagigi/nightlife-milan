@@ -546,7 +546,7 @@ function renderMagazziniGeneraliGuide(locale: LocaleCode): RenderedGuide {
 
   const magClub = clubUrl('magazzini-generali-milano', locale);
   const magNye = capodannoEventPath('capodanno-magazzini-generali-milano', locale);
-  const fabNye = capodannoEventPath('capodanno-fabrique-milano', locale);
+  const fabNye = clubUrl('fabrique-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */;
   const gateClub = clubUrl('gate-milano', locale);
   const amnClub = clubUrl('amnesia-milano', locale);
   const bobClub = clubUrl('bobino-milano', locale);

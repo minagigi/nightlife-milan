@@ -581,45 +581,6 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false
     },
-    "capodanno-2027-posters/capodanno-backdoor43-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "da9f739463e213fe54de6c343186e24001359b01927c60a2ab0aac4d46eead80",
-      "evaluated_sha256": "da9f739463e213fe54de6c343186e24001359b01927c60a2ab0aac4d46eead80",
-      "venue_or_hub_key": "backdoor43",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\backdoor43\\backdoor43_real_01.jpg",
-      "raw_sha256": "9f3929b4e399551c32a94cbb174a8c9637f28d280f49e8c5d2e9ac680bd5a8cc",
-      "raw_size": [
-        1024,
-        981
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.674,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "capodanno-2027-posters/capodanno-base-milano-tortona.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [
@@ -864,45 +825,6 @@
       "verified_official_source": "official_club_or_xceed_flyer:capodanno-black-hole-milano",
       "sha256": "b5ea406f0aca34b6f6343a8814cf50a68c8a2a448b4959686268e4d07d2b442a",
       "evaluated_sha256": "b5ea406f0aca34b6f6343a8814cf50a68c8a2a448b4959686268e4d07d2b442a"
-    },
-    "capodanno-2027-posters/capodanno-bloom-mezzago-brianza.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "6b9d11334c3a85dac512ace1126b72517cf00d6306135586626a2ca210170458",
-      "evaluated_sha256": "6b9d11334c3a85dac512ace1126b72517cf00d6306135586626a2ca210170458",
-      "venue_or_hub_key": "bloom-mezzago",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_bloom-mezzago.jpg",
-      "raw_sha256": "877ab3af4e6055d233b8ee83eed7fbf81dbff118a033ad6e6276a4ef53925e73",
-      "raw_size": [
-        1600,
-        1146
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7386,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-blue-note-milano-concerto-gospel-jazz.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1152,45 +1074,6 @@
       "design_score": 9.6,
       "critic_verified": true,
       "evaluated_sha256": "6560a56b34e506cf5fac8d2ca305d48d0bb8127b6856ebb6cf51f802254a6305"
-    },
-    "capodanno-2027-posters/capodanno-castello-di-malpaga.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "a29e2010ac1131f5d2cd53495017ec0c4e895bb9b9af8f23be2fbb3e758e039f",
-      "evaluated_sha256": "a29e2010ac1131f5d2cd53495017ec0c4e895bb9b9af8f23be2fbb3e758e039f",
-      "venue_or_hub_key": "hub-castelli-ville",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\barchetta-como\\barchetta_raw_01.jpg",
-      "raw_sha256": "334af32d518a0811e91d41b65c341a6f12e1669a83ac27fa1663273b00bfb98e",
-      "raw_size": [
-        1080,
-        1350
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.6375,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": true
     },
     "capodanno-2027-posters/capodanno-castello-sforzesco-parco-sempione-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1665,44 +1548,6 @@
         0.44
       ],
       "arch_sim": 0.817,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "capodanno-2027-posters/capodanno-fabrique-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/weekly-posters/fabrique-20261204-holy-priest.webp"
-      ],
-      "is_homologous_venue_fallback": false,
-      "club_visual_dna": {
-        "palette": [
-          "#08080A",
-          "#D8292F",
-          "#F4F2EE"
-        ],
-        "visual_subject": "Fabrique Milano live concert and electronic arena crowd photography",
-        "typography_archetype": "fabrique-arena-bold-grotesk",
-        "layout_anchor": "bottom-left-editorial",
-        "notes": "Ispirato ai flyer ufficiali Fabrique Milano"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "3f6366f34a7c084e166d3cf22ade87d3a18a7f79d50939f48d655ba5c5d58248",
-      "evaluated_sha256": "3f6366f34a7c084e166d3cf22ade87d3a18a7f79d50939f48d655ba5c5d58248",
-      "venue_or_hub_key": "fabrique",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_04.jpg",
-      "raw_sha256": "277d51d20656ba023b2c23037d6599ea9b54e24ce9c32b7943c4dd4a4156a5cf",
-      "raw_size": [
-        1000,
-        645
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7852,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -2481,45 +2326,6 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": true
     },
-    "capodanno-2027-posters/capodanno-legend-club-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "87a193b8ea4aacbc4cf498c055d565c9ecea5913f308c3afe6a626ac7738db7d",
-      "evaluated_sha256": "87a193b8ea4aacbc4cf498c055d565c9ecea5913f308c3afe6a626ac7738db7d",
-      "venue_or_hub_key": "legend-club",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_live-club-trezzo.jpg",
-      "raw_sha256": "10f3971d0c88276f79923ea096f3c4805dc980097d1390d01dffafa3f143d63a",
-      "raw_size": [
-        1920,
-        1080
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7516,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "capodanno-2027-posters/capodanno-lime-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [
@@ -2554,45 +2360,6 @@
         0.44
       ],
       "arch_sim": 0.7793,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "capodanno-2027-posters/capodanno-live-club-trezzo-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "3fd9f448ce7ef627df1d0f1d1f577f7d95863bed4191bb67dbfa1e2a2d4670bb",
-      "evaluated_sha256": "3fd9f448ce7ef627df1d0f1d1f577f7d95863bed4191bb67dbfa1e2a2d4670bb",
-      "venue_or_hub_key": "live-club-trezzo",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_live-club-trezzo.jpg",
-      "raw_sha256": "10f3971d0c88276f79923ea096f3c4805dc980097d1390d01dffafa3f143d63a",
-      "raw_size": [
-        1920,
-        1080
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7513,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -4922,45 +4689,6 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false
     },
-    "weekly-posters/capogiro-bergamo-friday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "73b68d7baa1f5577db1762195c9ab1d356476210bb63e69f6b9fbada416b20c1",
-      "evaluated_sha256": "73b68d7baa1f5577db1762195c9ab1d356476210bb63e69f6b9fbada416b20c1",
-      "venue_or_hub_key": "capogiro",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\capogiro\\capogiro_real_02.jpg",
-      "raw_sha256": "fcfc63a17c893f284251426b2d5995611e864c92faa3a9ecd4c2cd5ccd6a5e6e",
-      "raw_size": [
-        1200,
-        683
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7922,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "weekly-posters/capogiro-bergamo-immacolata-7-dicembre.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [
@@ -4995,45 +4723,6 @@
         0.44
       ],
       "arch_sim": 0.7545,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/capogiro-bergamo-natale-25-dicembre.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "c8504b3320d5a5d6a1b70f3a3ece8697b6ce262235d4449ae8f9c424c88f758d",
-      "evaluated_sha256": "c8504b3320d5a5d6a1b70f3a3ece8697b6ce262235d4449ae8f9c424c88f758d",
-      "venue_or_hub_key": "capogiro",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\capogiro\\capogiro_real_01.jpg",
-      "raw_sha256": "fa7dc26d85263b2e299e3b86c4c9bd118681cd0c74829e2044d8a45b798874ef",
-      "raw_size": [
-        1200,
-        800
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7543,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -5437,45 +5126,6 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false
     },
-    "weekly-posters/justme-garda-resident-weekly.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp",
-        "public/images/events/weekly-posters/justme-wednesday-club-campanini.webp"
-      ],
-      "is_homologous_venue_fallback": false,
-      "club_visual_dna": {
-        "palette": [
-          "#08070B",
-          "#DFB86B",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Just Me luxury pavilion dinner & VIP bottle service photography",
-        "typography_archetype": "justme-couture-didone",
-        "layout_anchor": "bottom-centered-editorial",
-        "notes": "Ispirato ai flyer ufficiali Just Me"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "43d1bfc1832f61c5ca54404da66b4a6f6a62009e5f8a565f5b3368d3ef4b45eb",
-      "evaluated_sha256": "43d1bfc1832f61c5ca54404da66b4a6f6a62009e5f8a565f5b3368d3ef4b45eb",
-      "venue_or_hub_key": "justme-garda",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\justme-garda\\justme-garda_real_01.jpg",
-      "raw_sha256": "8db5d12a11172087291e644c6ec5dd8fa331d636f212e9ac121c07eace71ee8e",
-      "raw_size": [
-        1024,
-        683
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.8228,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "weekly-posters/justme-wednesday-club-campanini.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "official_club_or_xceed_flyer:justme-wednesday-club-campanini",
@@ -5741,161 +5391,6 @@
         0.44
       ],
       "arch_sim": 0.7648,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/number-one-brescia-immacolata-7-dicembre.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "ded4e6b33f1c79008837323badd3c3f228d90ec1d37c1f61390e1260e252e8f7",
-      "evaluated_sha256": "ded4e6b33f1c79008837323badd3c3f228d90ec1d37c1f61390e1260e252e8f7",
-      "venue_or_hub_key": "number-one",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\numberone\\numberone_real_f01.jpg",
-      "raw_sha256": "5ce0eaff80074ef328ac2c7a81ce1123cd48a868d91fbd28271363d90515bc58",
-      "raw_size": [
-        1200,
-        800
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.8002,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/number-one-brescia-saturday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "5d8f068ac74b9f49aa5ce15e43f78e43cd66e365310315e7bc1cf19371be8d52",
-      "evaluated_sha256": "5d8f068ac74b9f49aa5ce15e43f78e43cd66e365310315e7bc1cf19371be8d52",
-      "venue_or_hub_key": "number-one",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\numberone\\numberone_real_f01.jpg",
-      "raw_sha256": "5ce0eaff80074ef328ac2c7a81ce1123cd48a868d91fbd28271363d90515bc58",
-      "raw_size": [
-        1200,
-        800
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.8002,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/number-one-brescia-student-xmas-22-dicembre.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "c91af153be1458d07d90755b4044cc4d315ac3043ab6190788071756abac8589",
-      "evaluated_sha256": "c91af153be1458d07d90755b4044cc4d315ac3043ab6190788071756abac8589",
-      "venue_or_hub_key": "number-one",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\numberone\\numberone_real_f04.jpg",
-      "raw_sha256": "364b5660a27789386df0254c488c1c236e5f7fc9ac3034964ba2ca06e96e0b3a",
-      "raw_size": [
-        1280,
-        720
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.8191,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/pelledoca-resident-weekly.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pelledoca-milano.webp"
-      ],
-      "is_homologous_venue_fallback": false,
-      "club_visual_dna": {
-        "palette": [
-          "#0A0C0A",
-          "#D4AF6A",
-          "#F5F1E8"
-        ],
-        "visual_subject": "Pelledoca Milano Parco Forlanini chandelier dinner show & dancefloor",
-        "typography_archetype": "pelledoca-dinner-club-didone",
-        "layout_anchor": "bottom-centered-editorial",
-        "notes": "Ispirato al flyer ufficiale Pelledoca Milano"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "dd0309498b6e7978a3988dbfb445aff5997c77dc25c846104de2b4261a9f3dd3",
-      "evaluated_sha256": "dd0309498b6e7978a3988dbfb445aff5997c77dc25c846104de2b4261a9f3dd3",
-      "venue_or_hub_key": "pelledoca",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\pelledoca-milano.jpg",
-      "raw_sha256": "2a17bf410212a790a742e169efe2abd67434555fea100babb380ef0dee77b666",
-      "raw_size": [
-        1600,
-        1067
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.709,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -6239,162 +5734,6 @@
       "verified_official_source": "official_club_or_xceed_flyer:playclub-tuesday",
       "sha256": "dddba8d3b0699232d9eb454e884071d63419426e28ba94be2f653137ed84bbe5"
     },
-    "weekly-posters/qi-clubbing-brescia-friday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "69d1e6f8a7e697eb28df0d337c42c20a6f1c8f7c1de60cc0768e523bff1d2e85",
-      "evaluated_sha256": "69d1e6f8a7e697eb28df0d337c42c20a6f1c8f7c1de60cc0768e523bff1d2e85",
-      "venue_or_hub_key": "qi-clubbing",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\qiclubbing\\qiclubbing_real_01.jpg",
-      "raw_sha256": "e43eb9d53ff722a8a6b30a1fca38d64ca743626b60905f18f7fb5d56559414e0",
-      "raw_size": [
-        683,
-        1024
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7637,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/qi-clubbing-brescia-immacolata-7-dicembre.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "8a60220dbf659aa93abc86baec9c77f8b0889dce034c924d34906c00219a5dec",
-      "evaluated_sha256": "8a60220dbf659aa93abc86baec9c77f8b0889dce034c924d34906c00219a5dec",
-      "venue_or_hub_key": "qi-clubbing",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\qiclubbing\\qiclubbing_real_01.jpg",
-      "raw_sha256": "e43eb9d53ff722a8a6b30a1fca38d64ca743626b60905f18f7fb5d56559414e0",
-      "raw_size": [
-        683,
-        1024
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7638,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/qi-clubbing-brescia-natale-25-dicembre.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "12fe73d7f21274465f379d4fa25d51d97005a9c42083380a3be3e567140439bd",
-      "evaluated_sha256": "12fe73d7f21274465f379d4fa25d51d97005a9c42083380a3be3e567140439bd",
-      "venue_or_hub_key": "qi-clubbing",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\qiclubbing\\qiclubbing_real_04.jpg",
-      "raw_sha256": "49ae7cbff2967a44cd64f9969a3e068a8c0bd5c5dd2e56014464fc22ccd8fc67",
-      "raw_size": [
-        683,
-        1024
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7593,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/qi-clubbing-brescia-saturday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.8,
-      "critic_verified": true,
-      "sha256": "2678f19302d302fd33a14fcb003494f8c32fbd83249e816b3a0ef8ef68c1c277",
-      "evaluated_sha256": "2678f19302d302fd33a14fcb003494f8c32fbd83249e816b3a0ef8ef68c1c277",
-      "venue_or_hub_key": "qi-clubbing",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\qiclubbing\\qiclubbing_real_01.jpg",
-      "raw_sha256": "e43eb9d53ff722a8a6b30a1fca38d64ca743626b60905f18f7fb5d56559414e0",
-      "raw_size": [
-        683,
-        1024
-      ],
-      "centering": [
-        0.5,
-        0.5
-      ],
-      "arch_sim": 0.7179,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "weekly-posters/radio-rooftop-resident-weekly.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [
@@ -6608,162 +5947,6 @@
         0.44
       ],
       "arch_sim": 0.8592,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/setai-bergamo-friday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "3ffc92b243f8f0e24598121616beb3ddc3fab4f34daad07c76417d5381a9c697",
-      "evaluated_sha256": "3ffc92b243f8f0e24598121616beb3ddc3fab4f34daad07c76417d5381a9c697",
-      "venue_or_hub_key": "setai",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\setai\\setai_real_01.jpg",
-      "raw_sha256": "659fbfe73e227b910ab6722f47535e8aad49b150b903b50f5cb13d4ca4be30b3",
-      "raw_size": [
-        1280,
-        720
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7627,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/setai-bergamo-immacolata-7-dicembre.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "e3f9694c0baa127b0aac4a7a316b3b763b009a2ced3be815dba47375c6aa2a14",
-      "evaluated_sha256": "e3f9694c0baa127b0aac4a7a316b3b763b009a2ced3be815dba47375c6aa2a14",
-      "venue_or_hub_key": "setai",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\setai\\setai_real_01.jpg",
-      "raw_sha256": "659fbfe73e227b910ab6722f47535e8aad49b150b903b50f5cb13d4ca4be30b3",
-      "raw_size": [
-        1280,
-        720
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7628,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/setai-bergamo-natale-25-dicembre.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "c830e9893b81802f05eb7357d6523af4f82c6bc94b42754240ee0b1f885bc7d0",
-      "evaluated_sha256": "c830e9893b81802f05eb7357d6523af4f82c6bc94b42754240ee0b1f885bc7d0",
-      "venue_or_hub_key": "setai",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\setai\\setai_real_01.jpg",
-      "raw_sha256": "659fbfe73e227b910ab6722f47535e8aad49b150b903b50f5cb13d4ca4be30b3",
-      "raw_size": [
-        1280,
-        720
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7629,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/setai-bergamo-saturday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.9,
-      "critic_verified": true,
-      "sha256": "d298f7ca3a48b3c520ba38f3cf1cd6ff0874c9456bee44a0f38070e2b79202b3",
-      "evaluated_sha256": "d298f7ca3a48b3c520ba38f3cf1cd6ff0874c9456bee44a0f38070e2b79202b3",
-      "venue_or_hub_key": "setai",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\setai\\setai_real_01.jpg",
-      "raw_sha256": "659fbfe73e227b910ab6722f47535e8aad49b150b903b50f5cb13d4ca4be30b3",
-      "raw_size": [
-        1280,
-        720
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.763,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -7276,123 +6459,6 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false
     },
-    "weekly-posters/tiky-klub-bergamo-friday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "43f60b5c4da94a1b95e8ed8b458bc2af2150f0b4c046ca976b4da1e1ba96f377",
-      "evaluated_sha256": "43f60b5c4da94a1b95e8ed8b458bc2af2150f0b4c046ca976b4da1e1ba96f377",
-      "venue_or_hub_key": "tiky-klub",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\setai\\setai_real_01.jpg",
-      "raw_sha256": "659fbfe73e227b910ab6722f47535e8aad49b150b903b50f5cb13d4ca4be30b3",
-      "raw_size": [
-        1280,
-        720
-      ],
-      "centering": [
-        0.45,
-        0.44
-      ],
-      "arch_sim": 0.767,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/tiky-klub-bergamo-saturday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "60ff58d4bb32127b3e81f36e4a774bc5b46c7a1528c09b17029eef8e2c75a991",
-      "evaluated_sha256": "60ff58d4bb32127b3e81f36e4a774bc5b46c7a1528c09b17029eef8e2c75a991",
-      "venue_or_hub_key": "tiky-klub",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\qiclubbing\\qiclubbing_real_02.jpg",
-      "raw_sha256": "b5c5bae6d8dcfe818cb6f48aad82e5154f5ce7eaf62e789b4a8e6981e3cd833e",
-      "raw_size": [
-        1280,
-        720
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.6457,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/tiky-klub-bergamo-wednesday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "fc78af41c65a66c88fd585efaff3cd6e2fce88cabfec5f3cb81df95f22b44fc5",
-      "evaluated_sha256": "fc78af41c65a66c88fd585efaff3cd6e2fce88cabfec5f3cb81df95f22b44fc5",
-      "venue_or_hub_key": "tiky-klub",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\capogiro\\capogiro_real_01.jpg",
-      "raw_sha256": "fa7dc26d85263b2e299e3b86c4c9bd118681cd0c74829e2044d8a45b798874ef",
-      "raw_size": [
-        1200,
-        800
-      ],
-      "centering": [
-        0.42,
-        0.44
-      ],
-      "arch_sim": 0.7993,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "weekly-posters/tocqueville-milano-weekly.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [
@@ -7817,123 +6883,6 @@
       "source_kind": "official_flyer",
       "verified_official_source": "official_club_or_xceed_flyer:zangola-twish-2026-12-29",
       "sha256": "e002f9cfaa96d718804fcf032e076434fb8abfdd685f14a0e301bb0316df1996"
-    },
-    "weekly-posters/zero-club-bergamo-friday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "933bbfa5be3a8f30bf17c3ebfbe488001c754a273bfd099992391c0b67e803ea",
-      "evaluated_sha256": "933bbfa5be3a8f30bf17c3ebfbe488001c754a273bfd099992391c0b67e803ea",
-      "venue_or_hub_key": "zero-club",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\setai\\setai_real_02.jpg",
-      "raw_sha256": "973443c5f46c21305b02dc06cfc288a76c1302cb6312f2754bfab33767d5aeae",
-      "raw_size": [
-        1200,
-        800
-      ],
-      "centering": [
-        0.56,
-        0.48
-      ],
-      "arch_sim": 0.793,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/zero-club-bergamo-saturday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "0b1faadf80ab34913893e25c637639d8ce970cb2fa7193cbdc6a9dd297c01b82",
-      "evaluated_sha256": "0b1faadf80ab34913893e25c637639d8ce970cb2fa7193cbdc6a9dd297c01b82",
-      "venue_or_hub_key": "zero-club",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\capogiro\\capogiro_real_01.jpg",
-      "raw_sha256": "fa7dc26d85263b2e299e3b86c4c9bd118681cd0c74829e2044d8a45b798874ef",
-      "raw_size": [
-        1200,
-        800
-      ],
-      "centering": [
-        0.56,
-        0.46
-      ],
-      "arch_sim": 0.7507,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
-    "weekly-posters/zero-club-bergamo-wednesday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "6477362d97acfd564701ef0dcc03ec0df46200288e7ab561022ea3f0024c508a",
-      "evaluated_sha256": "6477362d97acfd564701ef0dcc03ec0df46200288e7ab561022ea3f0024c508a",
-      "venue_or_hub_key": "zero-club",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\capogiro\\capogiro_real_02.jpg",
-      "raw_sha256": "fcfc63a17c893f284251426b2d5995611e864c92faa3a9ecd4c2cd5ccd6a5e6e",
-      "raw_size": [
-        1200,
-        683
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7921,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
     },
     "alessandro-winter-2026/meraviglioso-cortina-pranzo-05-dicembre-2026.webp": {
       "source_kind": "official_flyer",
@@ -8624,16 +7573,6 @@
       "top_ui_safe_zone_clear": true,
       "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
     },
-    "capodanno-2027-posters/capodanno-molto-club-milano.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "sha256": "e560c683aaf487beaca1f2dd0ac82153e5432b8921bfc629303d2bf97a0a876e",
-      "evaluated_sha256": "e560c683aaf487beaca1f2dd0ac82153e5432b8921bfc629303d2bf97a0a876e",
-      "revisione_ok_ref": "REVISIONE.jsonl#1292",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-molto-club-milano",
-      "top_ui_safe_zone_clear": true,
-      "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
-    },
     "capodanno-2027-posters/capodanno-monza-brianza-noir-club-parco-di-monza.webp": {
       "source_kind": "typographic_no_photo_flyer",
       "sha256": "e498610a162e8151a19e99311c49e210b7854e16d989275bb85560847adc05b9",
@@ -8671,16 +7610,6 @@
       "revisione_ok_ref": "REVISIONE.jsonl#1296",
       "sostituire_quando_copertina_approvata": true,
       "locale_key": "capodanno-nepentha-milano-duomo",
-      "top_ui_safe_zone_clear": true,
-      "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
-    },
-    "capodanno-2027-posters/capodanno-nidaba-theatre-navigli.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "sha256": "f9bd2418c680315b75ee97d470eab7f1711741f9e28df19125e0d66c4663f88e",
-      "evaluated_sha256": "f9bd2418c680315b75ee97d470eab7f1711741f9e28df19125e0d66c4663f88e",
-      "revisione_ok_ref": "REVISIONE.jsonl#1354",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-nidaba-theatre-navigli",
       "top_ui_safe_zone_clear": true,
       "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
     },
@@ -8791,16 +7720,6 @@
       "revisione_ok_ref": "REVISIONE.jsonl#1308",
       "sostituire_quando_copertina_approvata": true,
       "locale_key": "capodanno-piazza-vittorio-veneto-citta-alta-bergamo",
-      "top_ui_safe_zone_clear": true,
-      "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
-    },
-    "capodanno-2027-posters/capodanno-plastic-milano.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "sha256": "8689625d944ca79612fab779735f7450535d7c0aa427aa2cb751d1577e65e20c",
-      "evaluated_sha256": "8689625d944ca79612fab779735f7450535d7c0aa427aa2cb751d1577e65e20c",
-      "revisione_ok_ref": "REVISIONE.jsonl#1356",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-plastic-milano",
       "top_ui_safe_zone_clear": true,
       "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
     },
@@ -8981,16 +7900,6 @@
       "revisione_ok_ref": "REVISIONE.jsonl#1357",
       "sostituire_quando_copertina_approvata": true,
       "locale_key": "capodanno-varese-shed-club-palace-grand-hotel",
-      "top_ui_safe_zone_clear": true,
-      "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
-    },
-    "capodanno-2027-posters/capodanno-volt-club-milano.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "sha256": "c92b281c9bbd761e8d6e50de12087a0a4167c690dd22bb2d866f0ee1ccecf980",
-      "evaluated_sha256": "c92b281c9bbd761e8d6e50de12087a0a4167c690dd22bb2d866f0ee1ccecf980",
-      "revisione_ok_ref": "REVISIONE.jsonl#1355",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-volt-club-milano",
       "top_ui_safe_zone_clear": true,
       "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
     },

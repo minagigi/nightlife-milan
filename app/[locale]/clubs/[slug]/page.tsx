@@ -8,7 +8,8 @@ import { getLocalizedGuideSlug35 } from '@/lib/guides100Catalog';
 import { seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { buildClubHighCtrDescription, buildClubHighCtrTitle, getClubNyeBannerCopy35, OFFICIAL_SERP_NAME_BY_ID } from '@/lib/clubSeoMeta35';
-import { getCapodannoEventForClub } from '@/lib/capodannoEvents';
+import { getCapodannoEventForClub, CLOSED_NYE_CLUB_TO_RETIRED_EVENT } from '@/lib/capodannoEvents';
+import { getClosedNyeVenueNote35 } from '@/lib/capodanno/t031Venues35';
 import { capodannoEventPath } from '@/lib/capodanno/routes';
 import { getCapodannoLocalizedEventContent, getCapodannoLocalizedEventTitle } from '@/lib/capodanno/i18n';
 import Image from 'next/image';
@@ -1844,6 +1845,8 @@ export default async function ClubPage({ params }: Props) {
     return matched && !matched.closedForNye && !matched.soldOutForNye ? matched : undefined;
   })();
   const nyeBannerCopy = getClubNyeBannerCopy35(locCode);
+  const closedNyeEventSlug = CLOSED_NYE_CLUB_TO_RETIRED_EVENT[venue.slugs.en] ?? CLOSED_NYE_CLUB_TO_RETIRED_EVENT[slug];
+  const closedNyeNote = !openCapEvent && closedNyeEventSlug ? getClosedNyeVenueNote35(closedNyeEventSlug, locCode) : null;
   const guide118Href = `${lp}/${guidesDir}/${getExistingGuideSlug35('g-118', locCode)}`;
   const reciprocalGuides = reciprocalGuideIds
     .map((gid) => mockGuides.find((g) => g.id === gid))
@@ -2085,6 +2088,13 @@ export default async function ClubPage({ params }: Props) {
               ))}
             </div>
           </section>
+
+          {closedNyeNote && (
+            <section className="p-6 sm:p-8 bg-[#F6F1E7] text-[#050505]" data-closed-nye-note>
+              <h2 className="text-xl md:text-2xl font-display font-bold text-[#050505] mb-2">{closedNyeNote.title}</h2>
+              <p className="text-[15px] text-[#1F1C18] leading-relaxed">{closedNyeNote.body}</p>
+            </section>
+          )}
 
           {/* Editorial Deep-Dive Dossier — NYE 2027 Warm Ivory Architectural Feature */}
           {openCapEvent && (() => {

@@ -39,8 +39,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
   assert.equal(
     CAPODANNO_EVENTS.length,
-    154 - getTemporarilyHiddenCapodannoSlugs().size, // BASE Milano, Palace Grand Hotel Varese e Ceresio 7 ritirati
-    `Expected ${154 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
+    144 - getTemporarilyHiddenCapodannoSlugs().size, // BASE, Palace Varese, Ceresio 7 e 10 locali chiusi ritirati
+    `Expected ${144 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
   );
   const expectedPartners = [
     'capodanno-pineta-milano',
@@ -202,29 +202,18 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-albergo-terminus-como',
   ]);
 
-  // All 13 closed/sold-out venues mark soldOutForNye (never closedForNye), excluded from open hub & 0 SKUs
+  // Locali chiusi il 31/12 con fonte: evento ritirato con 308 (6 dic 2026). Restano nel catalogo come «chiusi»
+  // solo quelli senza ritiro deciso; «Sold Out» resta solo dove c'è una fonte (Palace Hotel Como, Tram ATMosfera).
   const expectedSoldOutFromClosed = [
-    'capodanno-fabrique-milano',
-    'capodanno-live-club-trezzo-milano',
-    'capodanno-bloom-mezzago-brianza',
-    'capodanno-spirit-de-milan',
-    'capodanno-molto-club-milano',
     'capodanno-battello-navigli-darsena-milano',
-    'capodanno-backdoor43-milano',
-    'capodanno-legend-club-milano',
-    'capodanno-nidaba-theatre-navigli',
     'capodanno-brescia-art-club-desenzano-circus-beatclub',
-    'capodanno-castello-di-malpaga',
-    'capodanno-volt-club-milano',
-    // Plastic: chiuso definitivamente (ultima serata 28/06/2025)
-    'capodanno-plastic-milano',
   ];
   const allExpectedSoldOut = ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera', ...expectedSoldOutFromClosed];
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 15); // Palace Grand Hotel Varese e Ceresio 7 ritirati (redirect 308)
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 4); // Ceresio 7 ritirato dal lotto A
   const castlesCombo = getCapodannoEventBySlug('capodanno-in-castello-tolcinasco-malpaga-chignolo-po');
   assert.ok(castlesCombo);
   assert.equal(castlesCombo.priceFromEur, 0);
-  assert.match(castlesCombo.priceSummaryIt, /Malpaga Sold Out/i);
+  assert.match(castlesCombo.priceSummaryIt, /Malpaga chiuso il 31\/12/i);
   for (const slug of expectedSoldOutFromClosed) {
     assert.ok(CLOSED_CAPODANNO_SLUGS.has(slug), `Expected closed->SoldOut slug ${slug}`);
   }
@@ -232,8 +221,9 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     assert.ok(SOLDOUT_CAPODANNO_SLUGS.has(slug), `Expected sold-out slug ${slug}`);
     const ev = getCapodannoEventBySlug(slug)!;
     assert.ok(ev, `Missing event ${slug}`);
-    assert.equal(ev.soldOutForNye, true, `Expected soldOutForNye=true on ${slug}`);
-    assert.equal(Boolean(ev.closedForNye), false, `Expected closedForNye falsy on ${slug}`);
+    const closed = expectedSoldOutFromClosed.includes(slug) && slug !== 'capodanno-ceresio-7-milano'; // Ceresio: lotto A
+    assert.equal(Boolean(ev.closedForNye), closed, `closedForNye on ${slug}`);
+    assert.equal(Boolean(ev.soldOutForNye), !closed, `soldOutForNye on ${slug}`);
     assert.equal(ev.priceFromEur, 0, `Expected priceFromEur=0 on ${slug}`);
     assert.equal(openHub.some((e) => e.slug === slug), false, `SoldOut ${slug} leaked into capodanno-2027 hub`);
     assert.equal(getVenueIdByEventSlug(slug), null, `SoldOut ${slug} must have no checkout venueId`);
@@ -284,11 +274,8 @@ test('T-032 & Email Reconcile: active venues, Jazz Cafe Orient Express 170€/40
 
   // Active event pages + clean posters + 4 real gallery masters each
   const activeCheckSlugs = [
-    'capodanno-backdoor43-milano',
     'capodanno-teatro-manzoni-milano',
     'capodanno-jazz-cafe-milano',
-    'capodanno-legend-club-milano',
-    'capodanno-nidaba-theatre-navigli',
     'capodanno-ciq-milano-corvetto',
   ];
   for (const slug of activeCheckSlugs) {

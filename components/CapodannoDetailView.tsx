@@ -404,7 +404,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                       className="border border-amber-400/60 bg-amber-950/90 px-3 py-1 text-xs font-extrabold uppercase text-amber-100"
                       data-sold-out-for-nye-badge
                     >
-                      {ui.soldOutNye2027Badge}
+                      {isClosedForNye ? ui.closedNye2027Badge : ui.soldOutNye2027Badge}
                     </span>
                   )}
                 </div>

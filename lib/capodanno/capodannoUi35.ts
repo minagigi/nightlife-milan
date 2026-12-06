@@ -1365,13 +1365,10 @@ export function formatCapodannoHours35(hours: string, locale: string): string {
   const translated = translateCapodannoHoursText35(trimmed, locale);
   if (translated) return translated;
   const w = getWords35(locale);
-  if (
-    trimmed.includes('Sold Out') ||
-    trimmed.startsWith('Chiuso') ||
-    trimmed.startsWith('Sede chiusa') ||
-    trimmed.startsWith('Esaurito') ||
-    trimmed.startsWith('Nessuna')
-  ) {
+  if (trimmed.startsWith('Chiuso') || trimmed.startsWith('Sede chiusa') || trimmed.startsWith('Nessuna')) {
+    return w.closedNye2027Badge;
+  }
+  if (trimmed.includes('Sold Out') || trimmed.startsWith('Esaurito')) {
     return w.soldOutNye2027Badge;
   }
   if (trimmed.startsWith('Orari') || trimmed.includes('su richiesta')) {
@@ -1382,7 +1379,10 @@ export function formatCapodannoHours35(hours: string, locale: string): string {
 
 export function formatCapodannoPriceBadge35(event: CapodannoEventItem, locale: string): string {
   const w = getWords35(locale);
-  if (event.soldOutForNye || event.closedForNye) {
+  if (event.closedForNye) {
+    return w.closedNye2027Badge;
+  }
+  if (event.soldOutForNye) {
     return w.soldOutNye2027Badge;
   }
   if (event.priceFromEur === 0) {

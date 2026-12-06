@@ -389,7 +389,7 @@ function renderInternationalNye2027Guide(locale: LocaleCode): RenderedGuide {
   const voyaNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
   const theClubNye = capodannoEventPath('capodanno-the-club-milano', locale);
   const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
-  const voltNye = capodannoEventPath('capodanno-volt-club-milano', locale);
+  const voltNye = clubUrl('volt-club-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */;
   const hollyNye = capodannoEventPath('capodanno-hollywood-milano', locale);
 
   const arrivalTable = makeTable(
@@ -412,7 +412,7 @@ function renderInternationalNye2027Guide(locale: LocaleCode): RenderedGuide {
       ['Voya Rooftop Milano (20th Floor)', 'Portello / CityLife · Viale Achille Papa 30', tl.voyaRates, linkTag(voyaNye, tl.statusConfirmed, locale)],
       ['The Club Milano (Brera)', 'Corso Garibaldi 97 · 20121 · M2 Moscova', tl.theClubRates, linkTag(theClubNye, tl.statusConfirmed, locale)],
       ['Dazi Milano (Arco della Pace Tollhouse)', 'Piazza Sempione 1 · 20145 · 18+ · 20:00-05:00', 'Gala Dinner Show 160 EUR · Toast 23:30 50 EUR · After 00:00 40 EUR · Tables 250-320 EUR', linkTag(daziNye, tl.statusConfirmed, locale)],
-      ['Volt Club & Fabrique (Both Closed Dec 31)', 'Via Molino delle Armi 16 & Mecenate District', '0 EUR Closed on Dec 31, 2026 (Sold Out)', linkTag(voltNye, tl.statusClosed, locale)],
+      ['Volt Club & Fabrique (Both Closed Dec 31)', 'Via Molino delle Armi 16 & Mecenate District', '0 EUR · Closed on Dec 31, 2026', linkTag(voltNye, tl.statusClosed, locale)],
     ],
     locale,
     true,

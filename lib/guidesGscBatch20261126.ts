@@ -551,7 +551,7 @@ function renderBrescia2027Guide(locale: LocaleCode): RenderedGuide {
       ['Piazza della Loggia Brescia', 'Centro Storico Brescia (Metro Vittoria)', 'Municipal Live Concert & Midnight Toast', '0 EUR (Free Public Square)', linkTag(loggiaUrl, tl.statusConfirmed, locale)],
       ['Coco Beach Club Lago di Garda', 'Via Catullo 5, Lonato del Garda (BS)', 'Dinner Show, Wintergarden & Mainroom', '15 / 20-25 EUR · Gala 120-150 · VIP 640', linkTag(cocoUrl, tl.statusConfirmed, locale)],
       ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · Garda Peninsula (until 03:00)', 'Thermal Pools, Saunas, Aufguss & DJ Set', '198 EUR Confirmed Online', linkTag(sirmUrl, tl.statusConfirmed, locale)],
-      ['Circus Beatclub & Art Club Desenzano', 'Via Dalmazia 127 Brescia · Desenzano (BS)', 'Closed on December 31, 2026 (No NYE Event)', '0 EUR (Closed)', linkTag(closedBsUrl, tl.statusClosed, locale)],
+      ['Circus Beatclub & Art Club Desenzano', 'Via Dalmazia 127 Brescia · Desenzano (BS)', 'Closed on December 31, 2026 (No NYE Event)', '0 EUR (Closed on NYE 2027)', linkTag(closedBsUrl, tl.statusClosed, locale)],
     ],
     locale,
     true,

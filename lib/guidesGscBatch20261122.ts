@@ -264,7 +264,7 @@ function buildClosedVenuesHtml(locale: LocaleCode): string {
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
   const links = [
-    capodannoEventPath('capodanno-fabrique-milano', locale),
+    clubUrl('fabrique-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */,
     clubUrl('ceresio-7-milano', locale),
   ];
   const body = cp.doorPolicyAndClosed.closedRows

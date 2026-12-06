@@ -272,7 +272,7 @@ export function buildClosedVenuesHtml(locale: LocaleCode): string {
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
   const links = [
-    capodannoEventPath('capodanno-fabrique-milano', locale),
+    clubUrl('fabrique-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */,
     clubUrl('ceresio-7-milano', locale),
   ];
   const body = cp.doorPolicyAndClosed.closedRows
@@ -432,7 +432,7 @@ function renderVoltGuide(locale: LocaleCode): RenderedGuide {
   const tl = cp.tableLabels;
 
   const voltClub = clubUrl('volt-club-milano', locale);
-  const voltNye = capodannoEventPath('capodanno-volt-club-milano', locale);
+  const voltNye = clubUrl('volt-club-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */;
   const apolloClub = clubUrl('apollo-club-milano', locale);
   const bobinoClub = clubUrl('bobino-milano', locale);
   const bobinoNye = capodannoEventPath('capodanno-bobino-milano', locale);
@@ -453,14 +453,14 @@ function renderVoltGuide(locale: LocaleCode): RenderedGuide {
       ['Volt Club · Elevated Ring Privé Booth', '8 - 10 pax (100% Bottle Credit + Dedicated Hostess)', '700 - 1.000 EUR', tl.dressEveningElegance],
       ['Volt Club · Backstage & DJ Console Booth', '10 - 15 pax (Behind International Resident/Guest DJ)', '1.200 - 2.500 EUR', tl.dressBlackTie],
       ['Volt Club · Fashion & Design Week Showcase', 'Capsule Label Nights (Pre-Authorization Required)', '1.000 - 3.500 EUR', tl.dressBlackTie],
-      [`Volt Club · ${lx.nye} Status`, 'Via Molino delle Armi 16 (31/12/2026)', '0 EUR (Closed Dec 31 / Sold Out)', tl.statusClosed],
+      [`Volt Club · ${lx.nye} Status`, 'Via Molino delle Armi 16 (31/12/2026)', '0 EUR (Closed on NYE 2027)', tl.statusClosed],
     ],
   );
 
   const electronicCircuit = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
     [
-      ['Volt Club Milano', 'Via Molino delle Armi 16 (M4 Vetra)', 'Melodic Techno, Afro-House & Indie Dance', '0 EUR (Closed Dec 31 / Sold Out)', linkTag(voltNye, tl.statusClosed)],
+      ['Volt Club Milano', 'Via Molino delle Armi 16 (M4 Vetra)', 'Melodic Techno, Afro-House & Indie Dance', '0 EUR (Closed on NYE 2027)', linkTag(voltNye, tl.statusClosed)],
       ['Apollo Club Milano', 'Via Giosuè Borsi 9 (Navigli / Darsena)', 'House, Nu-Disco & Electronic', '20-25 EUR · VIP 250-900 EUR', linkTag(apolloClub, tl.statusConfirmed)],
       ['TOM. The Ordinary Market', 'Via della Chiusa 15 (300 m from Volt)', 'Soulful House, Nu-Disco & Cocktail', tl.tomRates, linkTag(tomNye, tl.statusTba)],
       ['Bobino Milano (Partner)', 'Piazzale Stazione Genova 4 (M2)', 'House Revival, Aperitivo & Club 30+', tl.bobinoRates, linkTag(bobinoNye, tl.statusConfirmed)],

@@ -293,16 +293,9 @@ test('Reggaeton 35L, Just Me (ex Just Cavalli, zero Roberto Cavalli), Gattopardo
   assert.ok(/ex Just Cavalli/i.test(itJustMeText), 'Just Me IT profile should mention ex Just Cavalli');
   assert.ok(!/Roberto Cavalli|Privé Cavalli/i.test(itJustMeText), 'Just Me IT profile leaked Roberto Cavalli');
 
-  const fabrique = getCapodannoEventBySlug(FABRIQUE_SLUG);
-  assert.ok(fabrique, 'Missing Fabrique event');
-  assert.ok(CLOSED_CAPODANNO_SLUGS.has(FABRIQUE_SLUG), 'Fabrique must be marked in CLOSED_CAPODANNO_SLUGS');
-  assert.equal(fabrique.priceFromEur, 0);
-  const fabIt = getCapodannoLocalizedEventContent(fabrique, 'it');
-  assert.ok(
-    /Gate|Magazzini|Just/i.test(`${fabIt.subtitle} ${fabIt.description} ${fabIt.priceSummary}`) ||
-      (fabIt.alternativeSlugs || []).length >= 2,
-    'Fabrique IT copy should offer open alternatives',
-  );
+  // Fabrique chiuso il 31/12 (email del 19/11/2026): evento ritirato con 308 verso Pelledoca, la serata aperta più vicina.
+  assert.equal(getCapodannoEventBySlug(FABRIQUE_SLUG), undefined, 'Fabrique event must be retired');
+  assert.equal(CLOSED_CAPODANNO_SLUGS.has(FABRIQUE_SLUG), false);
 });
 
 test('Zero duplicate -vip-guide-vip-guide slugs and legacy guide alias resolution works', () => {

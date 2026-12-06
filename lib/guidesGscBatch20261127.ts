@@ -447,7 +447,7 @@ function renderClubTechnoMilanoGuide(locale: LocaleCode): RenderedGuide {
   const amnNye = capodannoEventPath('capodanno-amnesia-milano', locale);
   const tunNye = capodannoEventPath('capodanno-tunnel-club-milano', locale);
   const supNye = capodannoEventPath('capodanno-superclub-milano-tortona', locale);
-  const voltNye = capodannoEventPath('capodanno-volt-club-milano', locale);
+  const voltNye = clubUrl('volt-club-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */;
   const tecNyeCat = capodannoCategoryPath('capodanno-techno-elettronica-milano', locale);
   const voltGuide = guideUrl('g-23', locale);
   const graceSuperGuide = guideUrl('g-40', locale);
@@ -474,7 +474,7 @@ function renderClubTechnoMilanoGuide(locale: LocaleCode): RenderedGuide {
       ['Tunnel Club Centrale (Railway Vaults)', '40 EUR Party · 70 Buffet · 140 Gala · VIP 350-1.200 EUR', tl.dressUrbanChic, linkTag(tunNye, tl.statusConfirmed, locale)],
       ['Super Club Tortona (Void Acoustics)', '40 EUR Party · 70 Buffet · 140 Gala · VIP 350-1.200 EUR', tl.dressUrbanChic, linkTag(supNye, tl.statusConfirmed, locale)],
       ['Gate Milano Isola (NYE Special)', '20 - 50 EUR Release Tiers · VIP 500 / 600 EUR (10 pax)', tl.dressUrbanChic, linkTag(gateNye, tl.statusConfirmed, locale)],
-      ['Volt Club Milano (Via Molino delle Armi)', '0 EUR (Closed Dec 31, 2026 / Sold Out)', tl.dressSmartChic, linkTag(voltNye, tl.statusClosed, locale)],
+      ['Volt Club Milano (Via Molino delle Armi)', '0 EUR (Closed on NYE 2027)', tl.dressSmartChic, linkTag(voltNye, tl.statusClosed, locale)],
     ],
     locale,
     true,

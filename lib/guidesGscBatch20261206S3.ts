@@ -205,7 +205,7 @@ function buildS3ClosedVenuesHtml(locale: LocaleCode): string {
   const rows: Array<[string, string, string, string]> = [
     [
       'Fabrique Milano · Via Fantoli 9',
-      capodannoEventPath('capodanno-fabrique-milano', locale),
+      `${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${getLocalizedVenueSlug35('fabrique-milano', locale)}`,
       tl.statusClosed,
       `Gate Milano PERREO XL (20-50 EUR · 24-60 EUR ${ui.online}), Magazzini Generali (30 EUR), REPVBLIC (45 EUR ${ui.waTransfer0} · 54 EUR ${ui.online})`,
     ],
@@ -758,7 +758,8 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
   const barchettaNye = capodannoEventPath('capodanno-hotel-barchetta-excelsior-como', locale);
   const fenaroliNye = capodannoEventPath('capodanno-franciacorta-number-one-villa-fenaroli', locale);
   const principeNye = capodannoEventPath('capodanno-hotel-principe-di-savoia-milano', locale);
-  const malpagaSold = capodannoEventPath('capodanno-castello-di-malpaga', locale);
+  // Malpaga chiuso il 31/12 (email del 24/11/2026): l'evento è ritirato, il link va alla pagina dei castelli.
+  const malpagaSold = capodannoEventPath('capodanno-in-castello-tolcinasco-malpaga-chignolo-po', locale);
   const palaceComoSold = capodannoEventPath('capodanno-palace-hotel-como', locale);
   const vareseClosed = capodannoEventPath('capodanno-varese-shed-club-palace-grand-hotel', locale);
   const larioSold = capodannoEventPath('capodanno-lecco-orsa-maggiore-villa-lario-valsassina', locale);
@@ -788,7 +789,7 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
     [
       [ui.luxuryAuditLead, 'Milano · Como · Bergamo · Varese · Pavia', ui.liveWaVerify, linkTag(luxCat, lx.lux_anc, locale)],
       ['Hotel Principe di Savoia (5*L)', 'Piazza della Repubblica 17 · Milano', ui.principeLastNight, linkTag(principeNye, tl.statusTba, locale)],
-      ['Castello di Malpaga', 'Via Marconi 20 · Cavernago (BG)', ui.soldOutCastle, linkTag(malpagaSold, ui.soldOut, locale)],
+      ['Castello di Malpaga', 'Via Marconi 20 · Cavernago (BG)', ui.soldOutCastle, linkTag(malpagaSold, ui.soldOutCastle, locale)],
       ['Palace Hotel Como', 'Lungo Lario Trieste 16 · Como', ui.soldOutComoAlt, linkTag(palaceComoSold, ui.soldOut, locale)],
       ['Palace Grand Hotel Varese', 'Via Luciano Manara 11 · Varese', ui.closedRestoration, linkTag(vareseClosed, tl.statusClosed, locale)],
       ['Villa Lario (Lago di Como / Lecco)', 'Mandello del Lario (LC)', ui.soldOutWinter, linkTag(larioSold, ui.soldOut, locale)],
