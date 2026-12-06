@@ -810,7 +810,8 @@ function renderMantovaMascaraVanitaGuide(locale: LocaleCode): RenderedGuide {
   const justMeGardaUrl = capodannoEventPath('capodanno-justme-garda-lake', locale);
   const cocoGardaUrl = capodannoEventPath('capodanno-lago-di-garda-sesto-senso-coco-beach', locale);
   const fenaroliUrl = capodannoEventPath('capodanno-in-villa-borromeo-fenaroli-reale', locale);
-  const bresciaClosedUrl = capodannoEventPath('capodanno-brescia-art-club-desenzano-circus-beatclub', locale);
+  // evento Circus/Art Club ritirato con 308: il link va alla scheda del Circus, che mostra la nota «chiuso»
+  const bresciaClosedUrl = clubUrl('circus-beatclub-brescia', locale);
   const gateNye = capodannoEventPath('capodanno-gate-milano', locale);
   const pinetaNye = capodannoEventPath('capodanno-pineta-milano', locale);
   const justMeNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);

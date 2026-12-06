@@ -39,8 +39,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
   assert.equal(
     CAPODANNO_EVENTS.length,
-    143 - getTemporarilyHiddenCapodannoSlugs().size, // BASE, Palace Varese, Ceresio 7 e 10 locali chiusi ritirati
-    `Expected ${143 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
+    141 - getTemporarilyHiddenCapodannoSlugs().size, // Battello Navigli e Circus/Art Club ritirati; BASE, Palace Varese, Ceresio 7 e 10 locali chiusi ritirati
+    `Expected ${141 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
   );
   const expectedPartners = [
     'capodanno-pineta-milano',
@@ -202,14 +202,17 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-albergo-terminus-como',
   ]);
 
-  // Locali chiusi il 31/12 con fonte: evento ritirato con 308 (6 dic 2026). Restano nel catalogo come «chiusi»
-  // solo quelli senza ritiro deciso; «Sold Out» resta solo dove c'è una fonte (Palace Hotel Como, Tram ATMosfera).
-  const expectedSoldOutFromClosed = [
-    'capodanno-battello-navigli-darsena-milano',
-    'capodanno-brescia-art-club-desenzano-circus-beatclub',
-  ];
+  // Locali chiusi il 31/12: tutti ritirati con 308 (6 dic 2026, anche Battello Navigli e Circus/Art Club):
+  // nessun evento resta in catalogo come «chiuso»; «Sold Out» resta solo dove c'è una fonte (Palace Hotel Como, Tram ATMosfera).
+  const expectedSoldOutFromClosed: string[] = [];
+  const retiredClosed = ['capodanno-battello-navigli-darsena-milano', 'capodanno-brescia-art-club-desenzano-circus-beatclub'];
+  for (const slug of retiredClosed) {
+    assert.equal(getCapodannoEventBySlug(slug), undefined, `${slug} ritirato`);
+    assert.ok(getT031OverrideContent(slug, 'it'), `${slug}: la nota «chiuso» resta per la scheda`);
+  }
+  assert.equal(CLOSED_CAPODANNO_SLUGS.size, 0);
   const allExpectedSoldOut = ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera', ...expectedSoldOutFromClosed];
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 4); // Ceresio 7 ritirato dal lotto A
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 2); // Ceresio 7 ritirato dal lotto A
   const castlesCombo = getCapodannoEventBySlug('capodanno-in-castello-tolcinasco-malpaga-chignolo-po');
   assert.ok(castlesCombo);
   assert.equal(castlesCombo.priceFromEur, 0);

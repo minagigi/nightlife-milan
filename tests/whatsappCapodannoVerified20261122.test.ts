@@ -68,16 +68,13 @@ test('WhatsApp-verified NYE 2027 venues (TOM, Mood Live, Coco Beach, Carroponte,
   assert.equal(getSkusForVenue('the-beach').length, 9);
 
   // Circus Beatclub & Volt Club Closed (Sold Out) + 2 remaining TBAs have priceFromEur === 0
-  const circus = getCapodannoEventBySlug('capodanno-brescia-art-club-desenzano-circus-beatclub');
-  assert.ok(circus);
-  assert.equal(circus.closedForNye, true);
-  assert.equal(circus.priceFromEur, 0);
+  // Circus Beatclub chiuso il 31/12: evento ritirato con 308 verso JustMe Garda Lake (6 dic 2026), la scheda resta con la nota.
+  assert.equal(getCapodannoEventBySlug('capodanno-brescia-art-club-desenzano-circus-beatclub'), undefined);
 
   // Volt chiuso il 31/12 (email del 23/11/2026): evento ritirato con 308 verso TOM, stesso indirizzo.
   assert.equal(getCapodannoEventBySlug('capodanno-volt-club-milano'), undefined);
 
   for (const slug of [
-    'capodanno-brescia-art-club-desenzano-circus-beatclub',
     'capodanno-oneway-club-milano',
     'capodanno-bergamo-bolgia-osio-sopra',
   ]) {
@@ -93,7 +90,6 @@ test('WhatsApp-verified NYE 2027 venues (TOM, Mood Live, Coco Beach, Carroponte,
     'capodanno-lago-di-garda-sesto-senso-coco-beach',
     'capodanno-carroponte-sesto-san-giovanni',
     'capodanno-mantova-mascara-all-music-vanita',
-    'capodanno-brescia-art-club-desenzano-circus-beatclub',
     'capodanno-the-beach-milano',
     'capodanno-oneway-club-milano',
     'capodanno-bergamo-bolgia-osio-sopra',

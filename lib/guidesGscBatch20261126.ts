@@ -536,7 +536,8 @@ function renderBrescia2027Guide(locale: LocaleCode): RenderedGuide {
   const francUrl = capodannoEventPath('capodanno-franciacorta-number-one-villa-fenaroli', locale);
   const cocoUrl = capodannoEventPath('capodanno-lago-di-garda-sesto-senso-coco-beach', locale);
   const sirmUrl = capodannoEventPath('capodanno-terme-di-sirmione-aquaria-lago-di-garda', locale);
-  const closedBsUrl = capodannoEventPath('capodanno-brescia-art-club-desenzano-circus-beatclub', locale);
+  // evento Circus/Art Club ritirato con 308: il link va alla scheda del Circus, che mostra la nota «chiuso»
+  const closedBsUrl = clubUrl('circus-beatclub-brescia', locale);
   const lombCat = capodannoCategoryPath('capodanno-lombardia', locale);
   const piazzaCat = capodannoCategoryPath('capodanno-in-piazza', locale);
   const a35Guide = guideUrl('g-113', locale);
