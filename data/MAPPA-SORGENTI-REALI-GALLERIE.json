@@ -22890,5 +22890,20 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\il-marchese-milano\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/capodanno-2027-posters/capodanno-base-milano-tortona.webp": {
+    "club": "base-milano",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\04-ingresso-facciata.jpg",
+    "raw_sha256": "69eb4ce8e444a2043685cfc80455024e8d1352c22d597b7b233386cd4c296b79",
+    "raw_size": [
+      1600,
+      900
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
   }
 }
