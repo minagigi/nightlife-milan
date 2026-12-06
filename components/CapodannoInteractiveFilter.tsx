@@ -17,6 +17,7 @@ import { isRepvblicNyeSlug } from '@/lib/capodanno/repvblic35';
 import { isGateNyeSlug } from '@/lib/capodanno/gate35';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import { getCapodannoLastTables, getLastTablesNyeLabel35 } from '@/lib/capodanno/lastTablesNye35';
+import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { getHumanCarouselCopy } from '@/lib/i18n/humanCarouselCopy35';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { getCapodannoCategoryCardPoster4x5 } from '@/lib/siteCardAssets4x5';
@@ -174,7 +175,9 @@ export default function CapodannoInteractiveFilter({
     const dress = localized.dressCode;
     const tiers = localized.tiers;
     const detailHref = capodannoEventPath(event.slug, locale);
-    const lastTables = event.soldOutForNye || event.closedForNye ? undefined : getCapodannoLastTables(event.slug);
+    const soldOutPricesVisible = isSoldOutPricesVisibleNye(event.slug);
+    const lastTables =
+      event.soldOutForNye || event.closedForNye || soldOutPricesVisible ? undefined : getCapodannoLastTables(event.slug);
     return (
       <article
         key={event.slug}
@@ -208,9 +211,14 @@ export default function CapodannoInteractiveFilter({
                   <span
                     className="bg-[#25D366] px-2 py-0.5 font-mono text-[10px] font-extrabold uppercase text-[#050505]"
                     data-selling-fast-badge
+                    data-sold-out-prices-visible={soldOutPricesVisible ? 'true' : undefined}
                     data-last-tables-nye={lastTables}
                   >
-                    {lastTables ? getLastTablesNyeLabel35(locale, lastTables) : scarcity.sellingFastBadge}
+                    {soldOutPricesVisible
+                      ? w.soldOutNye2027Badge
+                      : lastTables
+                        ? getLastTablesNyeLabel35(locale, lastTables)
+                        : scarcity.sellingFastBadge}
                   </span>
                 )}
               </div>

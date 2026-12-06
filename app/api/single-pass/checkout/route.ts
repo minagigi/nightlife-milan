@@ -51,6 +51,7 @@ import {
   createEmbeddedPaymentIntentForOrder,
 } from '@/lib/single-pass/stripe';
 import { CURRENT_TERMS_VERSION } from '@/lib/single-pass/mandateCopy35';
+import { isSoldOutSinglePassVenue } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import type {
   CheckoutFieldKey,
   OrderAttribution,
@@ -117,6 +118,10 @@ export async function POST(request: Request) {
     const resolvedSku = resolveCatalogSku(skuId, nowMs);
     if (!resolvedSku) {
       return jsonError(`Confirmed package not available: ${skuId}`, 'INVALID_SKU', 400);
+    }
+    // Sold out (Terrazza Gallia dal 5 dic 2026): il listino resta sul sito, ma non si vende più online.
+    if (isSoldOutSinglePassVenue(resolvedSku.venueId)) {
+      return jsonError(`Sold out: ${skuId}`, 'VENUE_DIRECT_CHECKOUT_DISABLED', 409);
     }
     const maxQty = getSkuMaxQuantity(resolvedSku);
     const qty = Math.max(1, Math.min(maxQty, Math.floor(Number(rawItem.quantity) || 1)));

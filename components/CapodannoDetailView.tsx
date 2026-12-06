@@ -38,6 +38,10 @@ import { localePrefix } from '@/lib/i18n/locales';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import { getCapodannoLastTables, getLastTablesNyeLabel35 } from '@/lib/capodanno/lastTablesNye35';
 import {
+  SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG,
+  isSoldOutPricesVisibleNye,
+} from '@/lib/capodanno/soldOutPricesVisibleNye';
+import {
   CAPODANNO_EVENTS,
   getCapodannoEventBySlug,
   getCapodannoEventForClub,
@@ -120,7 +124,13 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const isClosedForNye = Boolean(event.closedForNye || localized.closedForNye);
   const isSoldOutForNye = Boolean(event.soldOutForNye || localized.soldOutForNye);
   const isUnavailableForNye = isClosedForNye || isSoldOutForNye;
-  const lastTablesForNye = isUnavailableForNye ? undefined : getCapodannoLastTables(event.slug);
+  // Sold out col listino in vista (Terrazza Gallia): badge SOLD OUT, prezzi visibili, niente acquisto online.
+  const isSoldOutPricesVisible = !isUnavailableForNye && isSoldOutPricesVisibleNye(event.slug);
+  const soldOutAlternative = isSoldOutPricesVisible
+    ? getCapodannoEventBySlug(SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG)
+    : undefined;
+  const lastTablesForNye =
+    isUnavailableForNye || isSoldOutPricesVisible ? undefined : getCapodannoLastTables(event.slug);
   const lastTablesLabel = lastTablesForNye ? getLastTablesNyeLabel35(locale, lastTablesForNye) : '';
   const multiOfferPrices = isPartyOnly ? partyOfferPrices : localized.offerPricesEur;
   const alternativeSlugList =
@@ -207,7 +217,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
     event.priceFromEur > 0 ||
     event.category === 'piazza';
 
-  const offerAvailability = isUnavailableForNye
+  const offerAvailability = isUnavailableForNye || isSoldOutPricesVisible
     ? 'https://schema.org/SoldOut'
     : 'https://schema.org/InStock';
 
@@ -372,7 +382,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                   <span className="border border-[#F6F1E7]/30 bg-[#050505] px-3 py-1 text-xs font-semibold text-[#F6F1E7]">
                     {event.city} ({event.province})
                   </span>
-                  {!isPartyOnly && !isUnavailableForNye && event.priceFromEur > 0 && !lastTablesForNye && (
+                  {!isPartyOnly && !isUnavailableForNye && !isSoldOutPricesVisible && event.priceFromEur > 0 && !lastTablesForNye && (
                     <span
                       className="bg-[#25D366] px-3 py-1 text-xs font-extrabold uppercase text-[#050505]"
                       data-almost-sold-out-badge
@@ -389,7 +399,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                       {lastTablesLabel}
                     </span>
                   )}
-                  {isUnavailableForNye && (
+                  {(isUnavailableForNye || isSoldOutPricesVisible) && (
                     <span
                       className="border border-amber-400/60 bg-amber-950/90 px-3 py-1 text-xs font-extrabold uppercase text-amber-100"
                       data-sold-out-for-nye-badge
@@ -689,7 +699,28 @@ export default function CapodannoDetailView({ locale, event }: Props) {
               </>
             ) : (
               <>
-                {event.priceFromEur > 0 ? (
+                {isSoldOutPricesVisible ? (
+                  <div
+                    role="status"
+                    data-sold-out-prices-visible
+                    className="border-l-4 border-[#050505] bg-[#EAE3D5] py-3 pl-4 pr-3 text-[#050505]"
+                  >
+                    <p className="text-sm font-extrabold uppercase tracking-wide text-[#050505]">
+                      {ui.soldOutNye2027Badge}
+                    </p>
+                    {soldOutAlternative ? (
+                      <p className="mt-2 text-sm font-bold text-[#050505]">
+                        {ui.confirmedAlternativesHeading} ·{' '}
+                        <Link
+                          href={capodannoEventPath(soldOutAlternative.slug, locale)}
+                          className="underline decoration-2 underline-offset-4 hover:text-[#3D3830]"
+                        >
+                          {getCapodannoLocalizedEventTitle(soldOutAlternative, locale)} →
+                        </Link>
+                      </p>
+                    ) : null}
+                  </div>
+                ) : event.priceFromEur > 0 ? (
                   <div
                     role="alert"
                     data-urgency-alert
@@ -729,7 +760,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                         {ui.pricesHeadingPrefix} · {event.venueName}
                       </h2>
                     </div>
-                    {!isPartyOnly && event.priceFromEur > 0 && (
+                    {!isPartyOnly && !isSoldOutPricesVisible && event.priceFromEur > 0 && (
                       <span
                         className="bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase text-[#F6F1E7]"
                         data-selling-fast-badge
@@ -742,6 +773,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                     {sourceBasis}
                   </p>
                   {event.priceFromEur > 0 &&
+                    !isSoldOutPricesVisible &&
                     (isTerrazzaDuomo21 || Boolean(singlePassVenueId)) &&
                     (() => {
                       const spSkus = singlePassVenueId ? getSkusForVenue(singlePassVenueId) : [];
@@ -793,7 +825,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                 {/* Direct E-Commerce Booking Module */}
                 {isTerrazzaDuomo21 ? (
                   <TerrazzaDuomoBookingModule locale={locale} />
-                ) : singlePassVenueId ? (
+                ) : singlePassVenueId && !isSoldOutPricesVisible ? (
                   <SinglePassVenueModule locale={locale} venueId={singlePassVenueId} />
                 ) : null}
 
