@@ -1053,6 +1053,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-terrazza-gallia-milano': 'terrazza-gallia-milano',
   'v-the-dome-milano': 'the-dome-milano',
   // PRODUZIONE-A:dossier START
+  'v-albergo-terminus-como': 'albergo-terminus-como',
   'v-base-milano': 'base-milano',
   'v-black-hole-milano': 'black-hole-milano',
   'v-caciara-milano': 'caciara-milano',

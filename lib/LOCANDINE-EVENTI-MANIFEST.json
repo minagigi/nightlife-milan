@@ -1364,34 +1364,34 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "5efdb083516e78ad59532a77a1f24b97d5c5f509ff4d839088309ffc73969b94",
-      "evaluated_sha256": "5efdb083516e78ad59532a77a1f24b97d5c5f509ff4d839088309ffc73969b94",
-      "venue_or_hub_key": "palace-como",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\terminus-como\\terminus-como_real_01.jpg",
-      "raw_sha256": "2cdcaf7dc745c50baab08f5c2f632e4a67e80b4b70ab8b497a901b3ef9260706",
+      "sha256": "ecefea941b94ca21a06a98a1bfbe5263ca05eb387e39e74642a8748b9c40764b",
+      "evaluated_sha256": "ecefea941b94ca21a06a98a1bfbe5263ca05eb387e39e74642a8748b9c40764b",
+      "venue_or_hub_key": "hub-laghi-crociera",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\albergo-terminus-como\\02-facciata-torretta.jpg",
+      "raw_sha256": "c6833e35d3d002da694a024dac112ce3a2804d45c48418031cb6ac045ed52df8",
       "raw_size": [
-        1280,
-        780
+        1920,
+        1440
       ],
       "centering": [
         0.5,
-        0.44
+        0.5
       ],
-      "arch_sim": 0.7858,
+      "arch_sim": 0.6597,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,

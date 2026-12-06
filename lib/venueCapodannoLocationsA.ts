@@ -7,6 +7,31 @@ import { MilanZone, VenueCategory, type Venue } from './types';
  */
 export const capodannoLocationsVenueBatchA: Venue[] = [
   {
+    id: 'v-albergo-terminus-como',
+    slugs: { en: 'albergo-terminus-como', it: 'albergo-terminus-como' },
+    address: { streetAddress: 'Lungo Lario Trieste 14', addressLocality: 'Como', addressRegion: 'CO', postalCode: '22100', addressCountry: 'IT' },
+    category: VenueCategory.LOUNGE_BAR,
+    coordinates: { latitude: 45.8143, longitude: 9.0822 },
+    zone: MilanZone.CENTRO_STORICO,
+    sameAs: [],
+    localizedContent: {
+      name: { en: 'Albergo Terminus', it: 'Albergo Terminus' },
+      description: { en: 'Albergo Terminus is a four-star hotel in a 19th-century Beaux Arts building with a square turret, at Lungo Lario Trieste 14 on the Como lakefront. On the ground floor is the Bar delle Terme, with its sign at the entrance, which works as bar and restaurant for breakfast and dinner, and some rooms look over the lake. Piazza Cavour and the Como-Brunate funicular are a few steps away, and Como Nord Lago station is about two minutes on foot. We found no official website for the hotel, and no New Year’s Eve programme has been confirmed.', it: 'L’Albergo Terminus è un quattro stelle in un palazzo ottocentesco in stile Beaux Arts con torretta, in Lungo Lario Trieste 14 sul lungolago di Como. Al piano terra c’è il Bar delle Terme, con l’insegna all’ingresso, che fa da bar e ristorante per colazione e cena, e alcune camere guardano il lago. Piazza Cavour e la funicolare Como-Brunate sono a pochi passi, la stazione di Como Nord Lago a circa due minuti a piedi. Non abbiamo trovato un sito ufficiale dell’hotel e per Capodanno non è confermato nessun programma.' },
+      dressCode: { en: 'Smart casual, a little more elegant for dinner.', it: 'Casual curato, un po’ più elegante per la cena.' },
+      altTextImg: { en: 'Albergo Terminus in Como, image recreated with AI from real photos of the place.', it: 'Albergo Terminus a Como, immagine ricreata con IA dalle foto reali del luogo.' },
+      insiderTip: { en: 'No New Year’s Eve programme is published: call the hotel before booking. At midnight the lakefront and Piazza Cavour are a few steps from the door.', it: 'Non c’è un programma di Capodanno pubblicato: chiama l’hotel prima di prenotare. A mezzanotte il lungolago e Piazza Cavour sono a pochi passi dalla porta.' },
+    },
+    image: '/images/venues/editorial/albergo-terminus-como-card.webp',
+    gallery: ["/images/seo-events/master/albergo-terminus-como-01.webp", "/images/seo-events/master/albergo-terminus-como-02.webp", "/images/seo-events/master/albergo-terminus-como-03.webp", "/images/seo-events/master/albergo-terminus-como-04.webp"],
+    isManaged: false,
+    isPriority: false,
+    isFeatured: false,
+    priorityScore: 18,
+    ageRange: '30-70',
+    priceRange: '$$$',
+    tags: ["Lakefront Hotel", "Bar delle Terme", "Lake Como"],
+  },
+  {
     id: 'v-base-milano',
     slugs: { en: 'base-milano', it: 'base-milano' },
     address: { streetAddress: 'Via Bergognone 34', addressLocality: 'Milano', addressRegion: 'MI', postalCode: '20144', addressCountry: 'IT' },

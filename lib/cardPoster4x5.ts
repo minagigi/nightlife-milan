@@ -786,6 +786,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/terrazza-gallia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/terrazza-gallia-milano.webp",
   "/images/venues/editorial/the-dome-milano-card.webp": "/images/events/cards-4x5/partner-clubs/the-dome-milano.webp",
   // PRODUZIONE-A:poster START
+  "/images/venues/editorial/albergo-terminus-como-card.webp": "/images/events/cards-4x5/partner-clubs/albergo-terminus-como.webp",
   "/images/venues/editorial/base-milano-card.webp": "/images/events/cards-4x5/partner-clubs/base-milano.webp",
   "/images/venues/editorial/black-hole-milano-card.webp": "/images/events/cards-4x5/partner-clubs/black-hole-milano.webp",
   "/images/venues/editorial/caciara-milano-card.webp": "/images/events/cards-4x5/partner-clubs/caciara-milano.webp",

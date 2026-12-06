@@ -1927,6 +1927,10 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'la-cripta-club': 'capodanno-la-cripta-club-milano',
   'the-dome-milano': 'capodanno-the-dome-milano',
   // PRODUZIONE-A:club2capodanno START
+  'albergo-terminus-como': 'capodanno-albergo-terminus-como',
+  'albergo-terminus': 'capodanno-albergo-terminus-como',
+  'bar-delle-terme-como': 'capodanno-albergo-terminus-como',
+
   'blackhole-milano': 'capodanno-black-hole-milano',
   'caciara': 'capodanno-caciara-milano',
   'castello-sforzesco-milano': 'capodanno-castello-sforzesco-parco-sempione-milano',
