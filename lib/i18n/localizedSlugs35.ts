@@ -445,6 +445,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'the-dome-milano', id: 'v-the-dome-milano', brandSlug: 'the-dome', aliases: ['the-dome', 'the-dome-rooftop', 'the-dome-milano-rooftop'] },
   // PRODUZIONE-A:slug START
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
+  { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
   // PRODUZIONE-A:slug END
   { canonicalSlug: 'teatro-alla-scala-milano', id: 'v-teatro-alla-scala-milano', brandSlug: 'teatro-alla-scala', aliases: ['teatro-alla-scala', 'la-scala-milano', 'scala-milano'] },
   { canonicalSlug: 'teatro-manzoni-milano', id: 'v-teatro-manzoni-milano', brandSlug: 'teatro-manzoni', aliases: ['teatro-manzoni', 'manzoni-theatre-milan'] },

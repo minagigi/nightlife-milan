@@ -1022,6 +1022,34 @@ const VENUE_AUTHORITY_33_ALL: Readonly<Record<string, VenueAuthoritySpec>> = {
       { dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: '00:00', closes: '23:59' }
     ],
   },
+  'v-sheraton-milan-san-siro': {
+    id: 'v-sheraton-milan-san-siro',
+    schemaType: 'Restaurant',
+    alternateNames: ["Sheraton San Siro", "Sheraton Milan San Siro Hotel", "El Patio del Gaucho", "El Patio del Gaucho Javier Zanetti"],
+    neighborhoodEn: 'San Siro, west Milan',
+    neighborhoodIt: 'San Siro, Milano ovest',
+    metroEn: 'Away from the metro lines of the centre: taxi or car recommended, check the route on Google Maps',
+    metroIt: 'Lontano dalle linee della metro del centro: meglio taxi o auto, controlla il percorso su Google Maps',
+    parkingEn: 'Ask the hotel about parking when you book',
+    parkingIt: 'Chiedi all’hotel del parcheggio al momento della prenotazione',
+    soundEn: 'Background music in the restaurant and bar; music for the gala on New Year’s Eve',
+    soundIt: 'Musica di sottofondo al ristorante e al bar; musica per il gala a Capodanno',
+    vipZonesEn: 'El Patio del Gaucho long table, Magnolia hall, pool bar, lobby lounge',
+    vipZonesIt: 'Tavolata di El Patio del Gaucho, sala Magnolia, bar piscina, lounge della hall',
+    minSpendEn: 'À la carte at the restaurant; New Year’s Eve price set by the event package',
+    minSpendIt: 'Alla carta al ristorante; il prezzo di Capodanno lo fissa il pacchetto dell’evento',
+    entryFormulaEn: 'Restaurant and bar open to non-residents; reservation recommended',
+    entryFormulaIt: 'Ristorante e bar aperti anche a chi non dorme in hotel; meglio prenotare',
+    preClubEn: 'Dinner at El Patio del Gaucho before moving to the clubs of the centre',
+    preClubIt: 'Cena a El Patio del Gaucho prima di spostarsi nei club del centro',
+    bestNightsEn: 'Weekend dinners and brunch, New Year’s Eve gala',
+    bestNightsIt: 'Cene e brunch del weekend, gala di Capodanno',
+    signatureFactEn: 'Its Argentine steakhouse, El Patio del Gaucho, carries the name of former Inter captain Javier Zanetti.',
+    signatureFactIt: 'La sua steakhouse argentina, El Patio del Gaucho, porta il nome dell’ex capitano dell’Inter Javier Zanetti.',
+    openingHoursSpec: [
+      { dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: '00:00', closes: '23:59' }
+    ],
+  },
   // PRODUZIONE-A:authority END
   'v-teatro-alla-scala-milano': {
     id: 'v-teatro-alla-scala-milano',

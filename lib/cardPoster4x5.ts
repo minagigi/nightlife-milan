@@ -795,6 +795,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/the-dome-milano-card.webp": "/images/events/cards-4x5/partner-clubs/the-dome-milano.webp",
   // PRODUZIONE-A:poster START
   "/images/venues/editorial/principe-di-savoia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp",
+  "/images/venues/editorial/sheraton-milan-san-siro-card.webp": "/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp",
   // PRODUZIONE-A:poster END
   "/images/venues/editorial/teatro-alla-scala-milano-card.webp": "/images/events/cards-4x5/partner-clubs/teatro-alla-scala-milano.webp",
   "/images/venues/editorial/teatro-manzoni-milano-card.webp": "/images/events/cards-4x5/partner-clubs/teatro-manzoni-milano.webp",

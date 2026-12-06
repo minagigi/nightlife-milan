@@ -580,6 +580,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'the-dome-milano': ['the-dome-milano-01', 'the-dome-milano-02', 'the-dome-milano-03', 'the-dome-milano-04'],
   // PRODUZIONE-A:master START
   'principe-di-savoia-milano': ["principe-di-savoia-milano-01", "principe-di-savoia-milano-02", "principe-di-savoia-milano-03", "principe-di-savoia-milano-04"],
+  'sheraton-milan-san-siro': ["sheraton-milan-san-siro-01", "sheraton-milan-san-siro-02", "sheraton-milan-san-siro-03", "sheraton-milan-san-siro-04"],
   // PRODUZIONE-A:master END
   'the-beach-milano': ['the-beach-milano-01', 'the-beach-milano-02', 'the-beach-milano-03', 'the-beach-milano-04'],
   'zelig-cabaret': ['zelig-cabaret-01', 'zelig-cabaret-02', 'zelig-cabaret-03', 'zelig-cabaret-04'],
@@ -633,6 +634,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   const s = `${slug} ${venueName} ${categorySlug}`.toLowerCase();
   // PRODUZIONE-A:match START
   if (s.includes('principe-di-savoia') || s.includes('principe di savoia')) return VENUE_MASTER_KEYS['principe-di-savoia-milano'];
+  if (s.includes('sheraton')) return VENUE_MASTER_KEYS['sheraton-milan-san-siro'];
   // PRODUZIONE-A:match END
   // CAPODANNOAMILANO_2027_SELECT_START
   if (s.includes('caciara')) return VENUE_MASTER_KEYS['caciara-milano'];

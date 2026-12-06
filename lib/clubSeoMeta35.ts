@@ -411,6 +411,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-the-dome-milano': 'The Dome Milano',
   // PRODUZIONE-A:serp START
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
+  'v-sheraton-milan-san-siro': 'Sheraton Milan San Siro',
   // PRODUZIONE-A:serp END
   'v-teatro-alla-scala-milano': 'Teatro alla Scala',
   'v-teatro-manzoni-milano': 'Teatro Manzoni',
@@ -615,6 +616,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-principe-di-savoia-milano': {
     en: 'Hotel Principe di Savoia Milan: Acanto, Principe Bar & Club 10 | Nightlife Milan',
     it: 'Hotel Principe di Savoia Milano: Acanto, Principe Bar e Club 10 | Nightlife Milan',
+  },
+  'v-sheraton-milan-san-siro': {
+    en: 'Sheraton Milan San Siro: El Patio del Gaucho, Magnolia Hall & Pool Bar | Nightlife Milan',
+    it: 'Sheraton Milan San Siro: El Patio del Gaucho, sala Magnolia e bar piscina | Nightlife Milan',
   },
   // PRODUZIONE-A:titoli END
   'v-teatro-alla-scala-milano': {

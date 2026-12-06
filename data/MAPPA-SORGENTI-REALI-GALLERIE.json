@@ -10667,7 +10667,8 @@
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB",
+    "arch_sim": 0.7
   },
   "the-beach-milano.webp": {
     "club": "the-beach-milano",
@@ -10683,7 +10684,8 @@
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB",
+    "arch_sim": 0.7
   },
   "the-club-milano-interior-01": {
     "club": "the-club",
@@ -14525,7 +14527,8 @@
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\serendepico-milano\\filarete-notte.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB",
+    "arch_sim": 0.8272
   },
   "serendepico-milano-03.webp": {
     "club": "serendepico-milano",
@@ -14541,7 +14544,8 @@
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\serendepico-milano\\filarete-notte.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB",
+    "arch_sim": 0.8272
   },
   "serendepico-milano-04": {
     "club": "serendepico-milano",
@@ -16490,5 +16494,197 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\tavoli.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "sheraton-milan-san-siro-01": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\01-ristorante-gaucho-1.jpg",
+    "raw_sha256": "a50dff13611e94daefbcf06471ddb0ac5a625503d3626e7e78369a2eaa651352",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.68,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro-01.webp": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\01-ristorante-gaucho-1.jpg",
+    "raw_sha256": "a50dff13611e94daefbcf06471ddb0ac5a625503d3626e7e78369a2eaa651352",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.68,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro-02": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\07-lobby-2.jpg",
+    "raw_sha256": "2e4df0cc3c2878956300d1a77ba9b3e45853ef80cc33b430700efa0a2407a66d",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro-02.webp": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\07-lobby-2.jpg",
+    "raw_sha256": "2e4df0cc3c2878956300d1a77ba9b3e45853ef80cc33b430700efa0a2407a66d",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro-03": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\02-ristorante-gaucho-2.jpg",
+    "raw_sha256": "9aaaf6ace7a61ed9559ca41d3049d7d41cae1a27e700876bbd14985d7fc3bf18",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.72,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_11.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro-03.webp": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\02-ristorante-gaucho-2.jpg",
+    "raw_sha256": "9aaaf6ace7a61ed9559ca41d3049d7d41cae1a27e700876bbd14985d7fc3bf18",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.72,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_11.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro-04": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\04-ristorante-gaucho-4.jpg",
+    "raw_sha256": "fa419985792e607e1b7111441eddda0f0779c43892f31c37d058b686a2e6212b",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_13.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro-04.webp": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\04-ristorante-gaucho-4.jpg",
+    "raw_sha256": "fa419985792e607e1b7111441eddda0f0779c43892f31c37d058b686a2e6212b",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_13.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro-card": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\03-ristorante-gaucho-3.jpg",
+    "raw_sha256": "0721a0e6704722593cdc25d9849ed90465512596bb5b863fbef11ccf3a8cfc69",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro-card.webp": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\03-ristorante-gaucho-3.jpg",
+    "raw_sha256": "0721a0e6704722593cdc25d9849ed90465512596bb5b863fbef11ccf3a8cfc69",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\03-ristorante-gaucho-3.jpg",
+    "raw_sha256": "0721a0e6704722593cdc25d9849ed90465512596bb5b863fbef11ccf3a8cfc69",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "sheraton-milan-san-siro.webp": {
+    "club": "sheraton-milan-san-siro",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\03-ristorante-gaucho-3.jpg",
+    "raw_sha256": "0721a0e6704722593cdc25d9849ed90465512596bb5b863fbef11ccf3a8cfc69",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
 }

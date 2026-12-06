@@ -50,6 +50,8 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   // PRODUZIONE-A:card START
   'v-principe-di-savoia-milano': '/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp',
   'principe-di-savoia-milano': '/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp',
+  'v-sheraton-milan-san-siro': '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp',
+  'sheraton-milan-san-siro': '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp',
   // PRODUZIONE-A:card END
   'v-teatro-alla-scala-milano': '/images/events/cards-4x5/partner-clubs/teatro-alla-scala-milano.webp',
   'v-teatro-manzoni-milano': '/images/events/cards-4x5/partner-clubs/teatro-manzoni-milano.webp',
@@ -247,6 +249,7 @@ const BRAND_STEM_MATCHERS: ReadonlyArray<[string, string]> = [
   ['the-dome', '/images/events/cards-4x5/partner-clubs/the-dome-milano.webp'],
   // PRODUZIONE-A:stem START
   ['principe-di-savoia', '/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp'],
+  ['sheraton', '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp'],
   // PRODUZIONE-A:stem END
   ['teatro-alla-scala', '/images/events/cards-4x5/partner-clubs/teatro-alla-scala-milano.webp'],
   ['teatro-manzoni-milano', '/images/events/cards-4x5/partner-clubs/teatro-manzoni-milano.webp'],
