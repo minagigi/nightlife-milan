@@ -13,47 +13,60 @@ export default function robots(): MetadataRoute.Robots {
     };
   }
 
+  // Aree private: valgono per tutti, anche per i bot con un gruppo proprio
+  // (un bot con un gruppo suo ignora quello di '*', quindi vanno ripetute).
+  const privatePaths = [
+    '/api/',
+    '/crm/',
+    '/*/crm/',
+    '/analytics/',
+    '/*/analytics/',
+    '/private/',
+    '/cart',
+    '/*/cart',
+    '/checkout',
+    '/*/checkout',
+    '/account',
+    '/*/account',
+    '/thank-you',
+    '/*/thank-you',
+  ];
+  const open = ['/', '/llms.txt', '/llms-full.txt'];
+
+  // Bot di ricerca e AI con gruppo esplicito (regola 6 dic 2026, controllo:
+  // flotta-siti-vercel-gsc-ga4/scripts/controlla_accesso_crawler_ai.py).
+  const namedBots = [
+    // motori di ricerca
+    'Googlebot',
+    'Bingbot',
+    'Slurp',
+    // OpenAI
+    'GPTBot',
+    'OAI-SearchBot',
+    'ChatGPT-User',
+    // Anthropic
+    'ClaudeBot',
+    'Claude-SearchBot',
+    'Claude-User',
+    'anthropic-ai',
+    'Claude-Web',
+    // Perplexity
+    'PerplexityBot',
+    'Perplexity-User',
+    // altri assistenti
+    'Google-Extended',
+    'Applebot',
+    'Applebot-Extended',
+    'Meta-ExternalAgent',
+    'Amazonbot',
+    'CCBot',
+    'YouBot',
+  ];
+
   return {
     rules: [
-      {
-        userAgent: '*',
-        allow: ['/', '/llms.txt', '/llms-full.txt'],
-        disallow: [
-          '/api/',
-          '/crm/',
-          '/*/crm/',
-          '/analytics/',
-          '/*/analytics/',
-          '/private/',
-          '/cart',
-          '/*/cart',
-          '/checkout',
-          '/*/checkout',
-          '/account',
-          '/*/account',
-          '/thank-you',
-          '/*/thank-you',
-        ],
-      },
-      // Explicitly allow all major search engines
-      { userAgent: 'Googlebot', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'Bingbot', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'Slurp', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      // Allow AI search crawlers — critical for ChatGPT, Perplexity, Claude, Gemini & Apple Intelligence indexing
-      { userAgent: 'GPTBot', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'OAI-SearchBot', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'ChatGPT-User', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'ClaudeBot', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'anthropic-ai', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'Claude-Web', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'PerplexityBot', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'Google-Extended', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'Applebot', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'Applebot-Extended', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'Meta-ExternalAgent', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'Amazonbot', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'CCBot', allow: ['/', '/llms.txt', '/llms-full.txt'] },
-      { userAgent: 'YouBot', allow: ['/', '/llms.txt', '/llms-full.txt'] },
+      { userAgent: '*', allow: open, disallow: privatePaths },
+      ...namedBots.map((userAgent) => ({ userAgent, allow: open, disallow: privatePaths })),
     ],
     sitemap: [
       `${baseUrl}/sitemap-index.xml`,
