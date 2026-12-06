@@ -409,6 +409,9 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-terrazza-aperol-milano': 'Terrazza Aperol Milano',
   'v-terrazza-gallia-milano': 'Terrazza Gallia Milano',
   'v-the-dome-milano': 'The Dome Milano',
+  // PRODUZIONE-A:serp START
+  'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
+  // PRODUZIONE-A:serp END
   'v-ristorante-torre-milano': 'Ristorante Torre Milano',
   'v-innocenti-evasioni-terrazza-triennale': 'Terrazza Triennale Milano',
   'v-setai-bergamo': 'Setai Club Bergamo',
@@ -584,6 +587,12 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     en: 'The Dome Milan: 7th Floor Rooftop Facing the Duomo Spires',
     it: 'The Dome Milano: Rooftop al 7° Piano Fronte Duomo',
   },
+  // PRODUZIONE-A:titoli START
+  'v-principe-di-savoia-milano': {
+    en: 'Hotel Principe di Savoia Milan: Acanto, Principe Bar & Club 10 | Nightlife Milan',
+    it: 'Hotel Principe di Savoia Milano: Acanto, Principe Bar e Club 10 | Nightlife Milan',
+  },
+  // PRODUZIONE-A:titoli END
   'v-ristorante-torre-milano': {
     en: 'Ristorante Torre Milan: Fondazione Prada Panoramic Dining',
     it: 'Ristorante Torre Milano: Terrazza Fondazione Prada e Bar',

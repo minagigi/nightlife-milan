@@ -992,6 +992,36 @@ export const VENUE_AUTHORITY_33: Readonly<Record<string, VenueAuthoritySpec>> = 
     signatureFactEn: '7th-floor terrace on the corner of Piazza del Duomo, so close to the cathedral that the gilded Madonnina, 108.5 metres up, seems within reach.',
     signatureFactIt: 'Terrazza al settimo piano sull’angolo di Piazza del Duomo, così vicina alla cattedrale che la Madonnina dorata, a 108,5 metri, sembra a portata di mano.',
   },
+  // PRODUZIONE-A:authority START
+  'v-principe-di-savoia-milano': {
+    id: 'v-principe-di-savoia-milano',
+    schemaType: 'Restaurant',
+    alternateNames: ["Principe di Savoia", "Hotel Principe di Savoia Milano", "Hotel Principe di Savoia, Dorchester Collection", "Ristorante Acanto"],
+    neighborhoodEn: 'Piazza della Repubblica / Porta Nuova',
+    neighborhoodIt: 'Piazza della Repubblica 17 (Porta Nuova)',
+    metroEn: 'M3 Yellow Repubblica and suburban railway, right outside the hotel; Centrale station is a 7-minute walk',
+    metroIt: 'M3 Gialla Repubblica e passante ferroviario davanti all’hotel; la Stazione Centrale è a 7 minuti a piedi',
+    parkingEn: 'Hotel valet parking; public car parks around Piazza della Repubblica',
+    parkingIt: 'Parcheggio con valet dell’hotel; parcheggi pubblici intorno a Piazza della Repubblica',
+    soundEn: 'Piano and lounge music in the Principe Bar; quiet dining at Acanto',
+    soundIt: 'Pianoforte e musica lounge al Principe Bar; cena tranquilla all’Acanto',
+    vipZonesEn: 'Acanto dining room, Principe Bar armchairs, garden terrace, penthouse terrace with the Porta Nuova skyline',
+    vipZonesIt: 'Sala dell’Acanto, poltrone del Principe Bar, terrazza giardino, terrazza dell’attico con lo skyline di Porta Nuova',
+    minSpendEn: 'À la carte at the restaurant and bar; New Year’s Eve 2027 sold out',
+    minSpendIt: 'Alla carta al ristorante e al bar; Capodanno 2027 sold out',
+    entryFormulaEn: 'Restaurant and bar open to non-residents with a reservation until the closure for restoration',
+    entryFormulaIt: 'Ristorante e bar aperti anche a chi non dorme in hotel, su prenotazione, fino alla chiusura per restauro',
+    preClubEn: 'Aperitivo at the Principe Bar before the clubs of Corso Como and Porta Nuova',
+    preClubIt: 'Aperitivo al Principe Bar prima dei club di Corso Como e Porta Nuova',
+    bestNightsEn: 'December 2026 evenings, the last ones before the restoration',
+    bestNightsIt: 'Le sere di dicembre 2026, le ultime prima del restauro',
+    signatureFactEn: 'Opened in 1927 on Piazza della Repubblica and part of Dorchester Collection since 2003, it closes for a restoration that will enlarge its rooms and suites, with reopening expected in 2029.',
+    signatureFactIt: 'Aperto nel 1927 in Piazza della Repubblica e parte di Dorchester Collection dal 2003, chiude per un restauro che allargherà camere e suite, con riapertura prevista nel 2029.',
+    openingHoursSpec: [
+      { dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: '00:00', closes: '23:59' }
+    ],
+  },
+  // PRODUZIONE-A:authority END
   'v-ristorante-torre-milano': {
     id: 'v-ristorante-torre-milano',
     schemaType: 'Restaurant',

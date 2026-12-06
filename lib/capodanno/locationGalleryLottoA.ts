@@ -11,6 +11,7 @@
 type AssetKeys = [string, string, string, string];
 
 export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = {
+  'capodanno-hotel-principe-di-savoia-milano': ["principe-di-savoia-milano-01", "principe-di-savoia-milano-02", "principe-di-savoia-milano-03", "principe-di-savoia-milano-04"],
 };
 
 export const LOTTO_A_GALLERY_HIDDEN: ReadonlySet<string> = new Set<string>([

@@ -1092,6 +1092,9 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-terrazza-aperol-milano': 'terrazza-aperol-milano',
   'v-terrazza-gallia-milano': 'terrazza-gallia-milano',
   'v-the-dome-milano': 'the-dome-milano',
+  // PRODUZIONE-A:dossier START
+  'v-principe-di-savoia-milano': 'principe-di-savoia-milano',
+  // PRODUZIONE-A:dossier END
   'v-ristorante-torre-milano': 'ristorante-torre-milano',
   'v-innocenti-evasioni-terrazza-triennale': 'innocenti-evasioni-terrazza-triennale',
   'v-philipps': 'philipps-milano',

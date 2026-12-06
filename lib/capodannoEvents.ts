@@ -1917,6 +1917,11 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'oneway-club': 'capodanno-oneway-club-milano',
   'la-cripta-club': 'capodanno-la-cripta-club-milano',
   'the-dome-milano': 'capodanno-the-dome-milano',
+  // PRODUZIONE-A:club2capodanno START
+  'principe-di-savoia-milano': 'capodanno-hotel-principe-di-savoia-milano',
+  'hotel-principe-di-savoia': 'capodanno-hotel-principe-di-savoia-milano',
+  'hotel-principe-di-savoia-milano': 'capodanno-hotel-principe-di-savoia-milano',
+  // PRODUZIONE-A:club2capodanno END
   'sali-milano': 'capodanno-sali-milano',
   'nidaba-theatre': 'capodanno-nidaba-theatre-navigli',
   'ahynama-club': 'capodanno-ahynama-club-latino-milano',

@@ -47,6 +47,10 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   'v-terrazza-aperol-milano': '/images/events/cards-4x5/partner-clubs/terrazza-aperol-milano.webp',
   'v-terrazza-gallia-milano': '/images/events/cards-4x5/partner-clubs/terrazza-gallia-milano.webp',
   'v-the-dome-milano': '/images/events/cards-4x5/partner-clubs/the-dome-milano.webp',
+  // PRODUZIONE-A:card START
+  'v-principe-di-savoia-milano': '/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp',
+  'principe-di-savoia-milano': '/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp',
+  // PRODUZIONE-A:card END
   'v-ristorante-torre-milano': '/images/events/cards-4x5/partner-clubs/ristorante-torre-milano.webp',
   'v-innocenti-evasioni-terrazza-triennale': '/images/events/cards-4x5/partner-clubs/innocenti-evasioni-terrazza-triennale.webp',
   'v-philipps': '/images/events/cards-4x5/partner-clubs/philipps-milano.webp',
@@ -197,6 +201,9 @@ const BRAND_STEM_MATCHERS: ReadonlyArray<[string, string]> = [
   ['terrazza-aperol', '/images/events/cards-4x5/partner-clubs/terrazza-aperol-milano.webp'],
   ['terrazza-gallia', '/images/events/cards-4x5/partner-clubs/terrazza-gallia-milano.webp'],
   ['the-dome', '/images/events/cards-4x5/partner-clubs/the-dome-milano.webp'],
+  // PRODUZIONE-A:stem START
+  ['principe-di-savoia', '/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp'],
+  // PRODUZIONE-A:stem END
   ['ristorante-torre', '/images/events/cards-4x5/partner-clubs/ristorante-torre-milano.webp'],
   ['triennale', '/images/events/cards-4x5/partner-clubs/innocenti-evasioni-terrazza-triennale.webp'],
   ['philipps', '/images/events/cards-4x5/partner-clubs/philipps-milano.webp'],

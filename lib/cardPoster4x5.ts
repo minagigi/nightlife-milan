@@ -793,6 +793,9 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/terrazza-aperol-milano-card.webp": "/images/events/cards-4x5/partner-clubs/terrazza-aperol-milano.webp",
   "/images/venues/editorial/terrazza-gallia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/terrazza-gallia-milano.webp",
   "/images/venues/editorial/the-dome-milano-card.webp": "/images/events/cards-4x5/partner-clubs/the-dome-milano.webp",
+  // PRODUZIONE-A:poster START
+  "/images/venues/editorial/principe-di-savoia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp",
+  // PRODUZIONE-A:poster END
   "/images/venues/editorial/the-roof-milano-card.webp": "/images/events/cards-4x5/partner-clubs/the-roof-milano.webp",
   "/images/venues/just-me-milano/just-me-milano-torre-branca-01.webp": "/images/events/cards-4x5/partner-clubs/just-me-milano.webp",
   "/images/venues/pineta-milano/pineta-milano-ingresso-01.webp": "/images/events/cards-4x5/partner-clubs/pineta-club-milano.webp",
