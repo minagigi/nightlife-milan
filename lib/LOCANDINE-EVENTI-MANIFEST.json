@@ -4014,45 +4014,6 @@
       "critic_verified": true,
       "evaluated_sha256": "6f691c119a0d523b37a26bee31ab6d6156fa72136b0f056e9cc7a1c5cad994aa"
     },
-    "capodanno-2027-posters/capodanno-sali-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "b1cd5b17f38b8a757f5ae3c7da564cb6b6f3cab1dc2eb66e6632ea468b5b7181",
-      "evaluated_sha256": "b1cd5b17f38b8a757f5ae3c7da564cb6b6f3cab1dc2eb66e6632ea468b5b7181",
-      "venue_or_hub_key": "hub-navigli-darsena",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-02.jpg",
-      "raw_sha256": "912a524c1aa4b157d42a737a73bfe765a2d7842d16f5dd8ec180e858488e0696",
-      "raw_size": [
-        1620,
-        1080
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.698,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": true
-    },
     "capodanno-2027-posters/capodanno-santeria-toscana-31.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [

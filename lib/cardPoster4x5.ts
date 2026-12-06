@@ -229,7 +229,6 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/capodanno-2027-posters/capodanno-radio-rooftop-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-radio-rooftop-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-repvblic-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-repvblic-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-rocket-club-milano-navigli.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-rocket-club-milano-navigli.webp",
-  "/images/events/capodanno-2027-posters/capodanno-sali-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-sali-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-attico-tobago-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-attico-tobago-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-santeria-toscana-31.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-santeria-toscana-31.webp",
   "/images/events/capodanno-2027-posters/capodanno-sio-cafe-milano-bicocca.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-sio-cafe-milano-bicocca.webp",

@@ -72,6 +72,8 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
     dressCode: 'Elegant with red or luminous accessory (21+)',
     posterSrc: ORTHODOX_NYE_JUSTME_POSTER_SRC,
     customAssetKeys: [...ORTHODOX_NYE_JUSTME_FLOW_ASSET_KEYS],
+    // 6 dic 2026: il revisore ha bocciato le 4 immagini (sorgenti non del Just Me): galleria nascosta finché non ci sono foto vere approvate.
+    hideGallery: true,
     shotLabels: c.shotLabels,
   });
 
@@ -643,9 +645,9 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
         </section>
 
         {/* Bespoke Winter Flow Gallery (4 Real Contextualized Architectural Shots) */}
+        {imagePack.gallery.length > 0 && (
         <section
           data-seo-flow-gallery="orthodox-nye-justme-2027"
-          data-lead-shot="/images/seo-events/master/orthodox-nye-justme-01-torre-branca.webp"
           className="mt-10 space-y-6 border border-[#24242C] bg-[#0B0C10] p-6 sm:p-10"
         >
           <div>
@@ -674,6 +676,7 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
             ))}
           </div>
         </section>
+        )}
 
         {/* 5. Official 6-Step 100% Prepayment Terms */}
         <section id="payment-terms" className="mt-10 space-y-5 border-t border-[#F6F1E7]/15 pt-8">
