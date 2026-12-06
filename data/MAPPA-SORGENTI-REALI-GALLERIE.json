@@ -674,130 +674,132 @@
     "arch_sim": 0.994
   },
   "apollo-milano-interior-01": {
-    "club": "apollo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-01.jpg",
-    "raw_sha256": "6742e2194f05cd3ebc12b20bca1c51eedcf9103ef7a08ebccf06194e7c3ed603",
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
     "raw_size": [
       1920,
       1280
     ],
     "centering": [
-      0.3,
+      0.62,
       0.5
     ],
-    "arch_sim": 0.399,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "apollo-milano-interior-01.webp": {
-    "club": "apollo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-01.jpg",
-    "raw_sha256": "6742e2194f05cd3ebc12b20bca1c51eedcf9103ef7a08ebccf06194e7c3ed603",
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
     "raw_size": [
       1920,
       1280
     ],
     "centering": [
-      0.3,
+      0.62,
       0.5
     ],
-    "arch_sim": 0.399,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "apollo-milano-interior-02": {
-    "club": "apollo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-01.jpg",
-    "raw_sha256": "6742e2194f05cd3ebc12b20bca1c51eedcf9103ef7a08ebccf06194e7c3ed603",
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\02-bancone-bar-pavimento-scacchi.jpg",
+    "raw_sha256": "9ad32bfd3a9096f0745d0adc571d9d1873f9970f4655466da801182c948b88e3",
     "raw_size": [
       1920,
-      1280
+      1286
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\apollo-milano-interior-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.994
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "apollo-milano-interior-02.webp": {
-    "club": "apollo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-01.jpg",
-    "raw_sha256": "6742e2194f05cd3ebc12b20bca1c51eedcf9103ef7a08ebccf06194e7c3ed603",
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\02-bancone-bar-pavimento-scacchi.jpg",
+    "raw_sha256": "9ad32bfd3a9096f0745d0adc571d9d1873f9970f4655466da801182c948b88e3",
+    "raw_size": [
+      1920,
+      1286
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "apollo-milano-interior-03": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\03-salotto-velluto-verde-lampada-globo.jpg",
+    "raw_sha256": "863910e1fb0094fa36c38e3ce032a64df4875faf82822d1c90c034b153b0e32b",
+    "raw_size": [
+      1920,
+      1279
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "apollo-milano-interior-03.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\03-salotto-velluto-verde-lampada-globo.jpg",
+    "raw_sha256": "863910e1fb0094fa36c38e3ce032a64df4875faf82822d1c90c034b153b0e32b",
+    "raw_size": [
+      1920,
+      1279
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "apollo-milano-interior-04": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\04-consolle-giradischi-vinili-candele.jpg",
+    "raw_sha256": "90cd0d15bf2de37fddfcafde2fafabf65189b4ed646397b56818f82f06c97d88",
     "raw_size": [
       1920,
       1280
     ],
     "centering": [
-      0.5,
-      0.48
+      0.62,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\apollo-milano-interior-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.994
-  },
-  "apollo-milano-interior-03": {
-    "club": "apollo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-02.jpg",
-    "raw_sha256": "912a524c1aa4b157d42a737a73bfe765a2d7842d16f5dd8ec180e858488e0696",
-    "raw_size": [
-      1620,
-      1080
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\apollo-milano-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.724
-  },
-  "apollo-milano-interior-03.webp": {
-    "club": "apollo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-02.jpg",
-    "raw_sha256": "912a524c1aa4b157d42a737a73bfe765a2d7842d16f5dd8ec180e858488e0696",
-    "raw_size": [
-      1620,
-      1080
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\apollo-milano-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.724
-  },
-  "apollo-milano-interior-04": {
-    "club": "apollo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-03.jpg",
-    "raw_sha256": "e47c870b7b406df4375f5df98fec0af57362284cef692c73bea2887af425c3b7",
-    "raw_size": [
-      1620,
-      1080
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\apollo-milano-interior-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.884
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "apollo-milano-interior-04.webp": {
-    "club": "apollo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-03.jpg",
-    "raw_sha256": "e47c870b7b406df4375f5df98fec0af57362284cef692c73bea2887af425c3b7",
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\04-consolle-giradischi-vinili-candele.jpg",
+    "raw_sha256": "90cd0d15bf2de37fddfcafde2fafabf65189b4ed646397b56818f82f06c97d88",
     "raw_size": [
-      1620,
-      1080
+      1920,
+      1280
     ],
     "centering": [
-      0.5,
-      0.48
+      0.62,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\apollo-milano-interior-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.884
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "apophis-club": {
     "club": "atmosfera",
@@ -19711,6 +19713,406 @@
       0.45
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/apollo-milano-interior-01.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/apollo-milano-interior-02.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\02-bancone-bar-pavimento-scacchi.jpg",
+    "raw_sha256": "9ad32bfd3a9096f0745d0adc571d9d1873f9970f4655466da801182c948b88e3",
+    "raw_size": [
+      1920,
+      1286
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/apollo-milano-interior-03.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\03-salotto-velluto-verde-lampada-globo.jpg",
+    "raw_sha256": "863910e1fb0094fa36c38e3ce032a64df4875faf82822d1c90c034b153b0e32b",
+    "raw_size": [
+      1920,
+      1279
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/apollo-milano-interior-04.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\04-consolle-giradischi-vinili-candele.jpg",
+    "raw_sha256": "90cd0d15bf2de37fddfcafde2fafabf65189b4ed646397b56818f82f06c97d88",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "apollo-club-milano": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "apollo-club-milano.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/apollo-club-milano.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-01.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-02.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\02-bancone-bar-pavimento-scacchi.jpg",
+    "raw_sha256": "9ad32bfd3a9096f0745d0adc571d9d1873f9970f4655466da801182c948b88e3",
+    "raw_size": [
+      1920,
+      1286
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-03.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\03-salotto-velluto-verde-lampada-globo.jpg",
+    "raw_sha256": "863910e1fb0094fa36c38e3ce032a64df4875faf82822d1c90c034b153b0e32b",
+    "raw_size": [
+      1920,
+      1279
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-04.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\04-consolle-giradischi-vinili-candele.jpg",
+    "raw_sha256": "90cd0d15bf2de37fddfcafde2fafabf65189b4ed646397b56818f82f06c97d88",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "apollo-milano-interior-05": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\05-sala-giochi-ping-pong-flipper.jpg",
+    "raw_sha256": "44888657ef2c0acb37fadf84a3ecce90a994b7ac2786cddc6d25baddf67f4f0c",
+    "raw_size": [
+      1920,
+      1286
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_05b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "apollo-milano-interior-05.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\05-sala-giochi-ping-pong-flipper.jpg",
+    "raw_sha256": "44888657ef2c0acb37fadf84a3ecce90a994b7ac2786cddc6d25baddf67f4f0c",
+    "raw_size": [
+      1920,
+      1286
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_05b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-05.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\05-sala-giochi-ping-pong-flipper.jpg",
+    "raw_sha256": "44888657ef2c0acb37fadf84a3ecce90a994b7ac2786cddc6d25baddf67f4f0c",
+    "raw_size": [
+      1920,
+      1286
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_05b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "apollo-milano-interior-06": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\06-consolle-dj-pista-schermo-boiler-room.jpg",
+    "raw_sha256": "ddd0a7e0b369b5e70ecbcca1ad0dc23843f52af619e86eb48d1a22f7a93e6b1b",
+    "raw_size": [
+      1920,
+      1920
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "apollo-milano-interior-06.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\06-consolle-dj-pista-schermo-boiler-room.jpg",
+    "raw_sha256": "ddd0a7e0b369b5e70ecbcca1ad0dc23843f52af619e86eb48d1a22f7a93e6b1b",
+    "raw_size": [
+      1920,
+      1920
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-06.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\06-consolle-dj-pista-schermo-boiler-room.jpg",
+    "raw_sha256": "ddd0a7e0b369b5e70ecbcca1ad0dc23843f52af619e86eb48d1a22f7a93e6b1b",
+    "raw_size": [
+      1920,
+      1920
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/apollo-club-milano.jpg": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/partner-clubs/apollo-club-milano.webp": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-01.jpg": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-02.jpg": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\02-bancone-bar-pavimento-scacchi.jpg",
+    "raw_sha256": "9ad32bfd3a9096f0745d0adc571d9d1873f9970f4655466da801182c948b88e3",
+    "raw_size": [
+      1920,
+      1286
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-03.jpg": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\03-salotto-velluto-verde-lampada-globo.jpg",
+    "raw_sha256": "863910e1fb0094fa36c38e3ce032a64df4875faf82822d1c90c034b153b0e32b",
+    "raw_size": [
+      1920,
+      1279
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-04.jpg": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\04-consolle-giradischi-vinili-candele.jpg",
+    "raw_sha256": "90cd0d15bf2de37fddfcafde2fafabf65189b4ed646397b56818f82f06c97d88",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-05.jpg": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\05-sala-giochi-ping-pong-flipper.jpg",
+    "raw_sha256": "44888657ef2c0acb37fadf84a3ecce90a994b7ac2786cddc6d25baddf67f4f0c",
+    "raw_size": [
+      1920,
+      1286
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_05b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/apollo-milano/apollo-milano-interior-06.jpg": {
+    "club": "apollo-club-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\06-consolle-dj-pista-schermo-boiler-room.jpg",
+    "raw_sha256": "ddd0a7e0b369b5e70ecbcca1ad0dc23843f52af619e86eb48d1a22f7a93e6b1b",
+    "raw_size": [
+      1920,
+      1920
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_06.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }

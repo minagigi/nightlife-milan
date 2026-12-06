@@ -693,7 +693,6 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       "/images/venues/apollo-milano/apollo-milano-interior-04.webp",
       "/images/venues/apollo-milano/apollo-milano-interior-05.webp",
       "/images/venues/apollo-milano/apollo-milano-interior-06.webp",
-      "/images/venues/apollo-milano/apollo-milano-interior-07.webp",
     ]
   },
   {
