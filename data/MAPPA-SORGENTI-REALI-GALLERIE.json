@@ -23129,5 +23129,85 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\agriturismo-dolce-luna-milano\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "ceresio-7-milano": {
+    "club": "ceresio-7-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ceresio-7-milano\\03-piscina-rooftop-skyline-porta-nuova.webp",
+    "raw_sha256": "a34a50c0bc420e76b319462ec3022f3553771d36d82a4b55c25791895d8324cd",
+    "raw_size": [
+      1920,
+      1408
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "ceresio-7-milano.webp": {
+    "club": "ceresio-7-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ceresio-7-milano\\03-piscina-rooftop-skyline-porta-nuova.webp",
+    "raw_sha256": "a34a50c0bc420e76b319462ec3022f3553771d36d82a4b55c25791895d8324cd",
+    "raw_size": [
+      1920,
+      1408
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "/images/ceresio-7-milano.webp": {
+    "club": "ceresio-7-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ceresio-7-milano\\03-piscina-rooftop-skyline-porta-nuova.webp",
+    "raw_sha256": "a34a50c0bc420e76b319462ec3022f3553771d36d82a4b55c25791895d8324cd",
+    "raw_size": [
+      1920,
+      1408
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "/images/ceresio-7-milano.jpg": {
+    "club": "ceresio-7-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ceresio-7-milano\\03-piscina-rooftop-skyline-porta-nuova.webp",
+    "raw_sha256": "a34a50c0bc420e76b319462ec3022f3553771d36d82a4b55c25791895d8324cd",
+    "raw_size": [
+      1920,
+      1408
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/partner-clubs/ceresio-7-milano.webp": {
+    "club": "ceresio-7-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\ceresio-7-milano\\03-piscina-rooftop-skyline-porta-nuova.webp",
+    "raw_sha256": "a34a50c0bc420e76b319462ec3022f3553771d36d82a4b55c25791895d8324cd",
+    "raw_size": [
+      1920,
+      1408
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   }
 }

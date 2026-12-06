@@ -420,7 +420,7 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/55-milano.webp": "0383819824230638",
   "/images/apollo-club-milano.webp": "67d91d399b3be1c1",
   "/images/armani-prive-milano.webp": "c96ececacae373c9",
-  "/images/ceresio-7-milano.webp": "808000910c4e4cc8",
+  "/images/ceresio-7-milano.webp": "000266e64e476170",
   "/images/church-81-milano.webp": "1313032ba1c046c6",
   "/images/dazi-milano.webp": "0e332b2929490e0f",
   "/images/events-gallery/just-me-saturday/just-me-milano-aperitivo-buffet-saturday.webp": "d6d7d941503601c2",
