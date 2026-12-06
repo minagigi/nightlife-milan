@@ -3722,132 +3722,136 @@
     "arch_sim": 0.946
   },
   "church-81-interior-01": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\church-81-extra-03.jpg",
-    "raw_sha256": "fb78247bfd91a038baf5ce23a48326c9901140372d16c5029d9c3a511565092a",
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\01-sala-principale-pista-vista-dall-alto.webp",
+    "raw_sha256": "06a7f6f418aa34e275efe79431344cdcfa0e7fd50441b1ae36e4d5ba7aee546b",
     "raw_size": [
-      1100,
-      1100
+      1707,
+      2560
     ],
     "centering": [
       0.5,
-      0.48
+      0.55
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.973
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota": "scritta vera rimessa in codice dal preframe"
   },
   "church-81-interior-01.webp": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\church-81-extra-03.jpg",
-    "raw_sha256": "fb78247bfd91a038baf5ce23a48326c9901140372d16c5029d9c3a511565092a",
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\01-sala-principale-pista-vista-dall-alto.webp",
+    "raw_sha256": "06a7f6f418aa34e275efe79431344cdcfa0e7fd50441b1ae36e4d5ba7aee546b",
     "raw_size": [
-      1100,
-      1100
+      1707,
+      2560
     ],
     "centering": [
       0.5,
-      0.48
+      0.55
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.973
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota": "scritta vera rimessa in codice dal preframe"
   },
   "church-81-interior-02": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\church-81\\grande-nef-et-tables-de-diner-aux-arcades-lumineuses-au-church-81-milan.webp",
-    "raw_sha256": "56556828b7cd587dff24de729d904bd3401ad4b4fd9c393cd7db570a51c5688b",
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\03-bar-lampadario-cristallo-sala.jpg",
+    "raw_sha256": "2ddb853daeb39a6a02d07246846ddb52cb4263a93ce46f5e43f6e4d8512c692c",
     "raw_size": [
-      1600,
-      1600
+      1707,
+      2560
     ],
     "centering": [
       0.5,
-      0.48
+      0.45
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.991
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota": "scritta vera rimessa in codice dal preframe"
   },
   "church-81-interior-02.webp": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\church-81\\grande-nef-et-tables-de-diner-aux-arcades-lumineuses-au-church-81-milan.webp",
-    "raw_sha256": "56556828b7cd587dff24de729d904bd3401ad4b4fd9c393cd7db570a51c5688b",
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\03-bar-lampadario-cristallo-sala.jpg",
+    "raw_sha256": "2ddb853daeb39a6a02d07246846ddb52cb4263a93ce46f5e43f6e4d8512c692c",
     "raw_size": [
-      1600,
-      1600
+      1707,
+      2560
     ],
     "centering": [
       0.5,
-      0.48
+      0.45
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.991
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota": "scritta vera rimessa in codice dal preframe"
   },
   "church-81-interior-03": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\church-81\\main-deconsecrated-nave-dining-tables-and-neon-arches-at-church-81-milan.webp",
-    "raw_sha256": "56556828b7cd587dff24de729d904bd3401ad4b4fd9c393cd7db570a51c5688b",
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\07-tavolo-prive-neon-church81.jpg",
+    "raw_sha256": "3675c35f16a01e8e089234b13b3a7353047a844323db7c774d72bb1b975a047e",
     "raw_size": [
-      1600,
-      1600
+      1707,
+      2560
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.969
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "church-81-interior-03.webp": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\church-81\\main-deconsecrated-nave-dining-tables-and-neon-arches-at-church-81-milan.webp",
-    "raw_sha256": "56556828b7cd587dff24de729d904bd3401ad4b4fd9c393cd7db570a51c5688b",
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\07-tavolo-prive-neon-church81.jpg",
+    "raw_sha256": "3675c35f16a01e8e089234b13b3a7353047a844323db7c774d72bb1b975a047e",
     "raw_size": [
-      1600,
-      1600
+      1707,
+      2560
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.969
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "church-81-interior-04": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\church-81\\sala-principale-ex-chiesa-sconsacrata-e-arcate-al-church-81-milano.webp",
-    "raw_sha256": "56556828b7cd587dff24de729d904bd3401ad4b4fd9c393cd7db570a51c5688b",
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\06-sala-cena-tavoli-luci-rosa.jpg",
+    "raw_sha256": "4a652f696345964e037fcf3be4554649d6b5d4652ae46aee261fc5817df7b64f",
     "raw_size": [
-      1600,
-      1600
+      1707,
+      2560
     ],
     "centering": [
       0.5,
-      0.48
+      0.55
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.98
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "church-81-interior-04.webp": {
-    "club": "church-81",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\church-81\\sala-principale-ex-chiesa-sconsacrata-e-arcate-al-church-81-milano.webp",
-    "raw_sha256": "56556828b7cd587dff24de729d904bd3401ad4b4fd9c393cd7db570a51c5688b",
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\06-sala-cena-tavoli-luci-rosa.jpg",
+    "raw_sha256": "4a652f696345964e037fcf3be4554649d6b5d4652ae46aee261fc5817df7b64f",
     "raw_size": [
-      1600,
-      1600
+      1707,
+      2560
     ],
     "centering": [
       0.5,
-      0.48
+      0.55
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\church-81-interior-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.98
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "ciq-milano": {
     "club": "justme-garda",
@@ -19351,6 +19355,362 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\aria-club-milano\\pre_01c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/church-81-interior-01.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\01-sala-principale-pista-vista-dall-alto.webp",
+    "raw_sha256": "06a7f6f418aa34e275efe79431344cdcfa0e7fd50441b1ae36e4d5ba7aee546b",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota": "scritta vera rimessa in codice dal preframe"
+  },
+  "/images/seo-events/master/church-81-interior-02.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\03-bar-lampadario-cristallo-sala.jpg",
+    "raw_sha256": "2ddb853daeb39a6a02d07246846ddb52cb4263a93ce46f5e43f6e4d8512c692c",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota": "scritta vera rimessa in codice dal preframe"
+  },
+  "/images/seo-events/master/church-81-interior-03.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\07-tavolo-prive-neon-church81.jpg",
+    "raw_sha256": "3675c35f16a01e8e089234b13b3a7353047a844323db7c774d72bb1b975a047e",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/church-81-interior-04.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\06-sala-cena-tavoli-luci-rosa.jpg",
+    "raw_sha256": "4a652f696345964e037fcf3be4554649d6b5d4652ae46aee261fc5817df7b64f",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "church-81-milano": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\01-sala-principale-pista-vista-dall-alto.webp",
+    "raw_sha256": "06a7f6f418aa34e275efe79431344cdcfa0e7fd50441b1ae36e4d5ba7aee546b",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "church-81-milano.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\01-sala-principale-pista-vista-dall-alto.webp",
+    "raw_sha256": "06a7f6f418aa34e275efe79431344cdcfa0e7fd50441b1ae36e4d5ba7aee546b",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/church-81-milano.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\01-sala-principale-pista-vista-dall-alto.webp",
+    "raw_sha256": "06a7f6f418aa34e275efe79431344cdcfa0e7fd50441b1ae36e4d5ba7aee546b",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/church-81/church-81-interior-01.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\01-sala-principale-pista-vista-dall-alto.webp",
+    "raw_sha256": "06a7f6f418aa34e275efe79431344cdcfa0e7fd50441b1ae36e4d5ba7aee546b",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota": "scritta vera rimessa in codice dal preframe"
+  },
+  "/images/venues/church-81/church-81-interior-02.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\03-bar-lampadario-cristallo-sala.jpg",
+    "raw_sha256": "2ddb853daeb39a6a02d07246846ddb52cb4263a93ce46f5e43f6e4d8512c692c",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota": "scritta vera rimessa in codice dal preframe"
+  },
+  "/images/venues/church-81/church-81-interior-03.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\07-tavolo-prive-neon-church81.jpg",
+    "raw_sha256": "3675c35f16a01e8e089234b13b3a7353047a844323db7c774d72bb1b975a047e",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/church-81/church-81-interior-04.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\06-sala-cena-tavoli-luci-rosa.jpg",
+    "raw_sha256": "4a652f696345964e037fcf3be4554649d6b5d4652ae46aee261fc5817df7b64f",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "church-81-interior-05": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\09-scala-insegna-church-neon.webp",
+    "raw_sha256": "43c2e12ddd5beae76ecb03d8637517191c79c1996a361f94cd7d38ef2c558ed6",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "church-81-interior-05.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\09-scala-insegna-church-neon.webp",
+    "raw_sha256": "43c2e12ddd5beae76ecb03d8637517191c79c1996a361f94cd7d38ef2c558ed6",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/church-81/church-81-interior-05.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\09-scala-insegna-church-neon.webp",
+    "raw_sha256": "43c2e12ddd5beae76ecb03d8637517191c79c1996a361f94cd7d38ef2c558ed6",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "church-81-interior-06": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\11-parete-mattoni-insegna-church81.jpg",
+    "raw_sha256": "b4a86a8df61578b86470bf87e60cf14eb0761406e778acb60237692b416cd81f",
+    "raw_size": [
+      1366,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "church-81-interior-06.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\11-parete-mattoni-insegna-church81.jpg",
+    "raw_sha256": "b4a86a8df61578b86470bf87e60cf14eb0761406e778acb60237692b416cd81f",
+    "raw_size": [
+      1366,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/church-81/church-81-interior-06.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\11-parete-mattoni-insegna-church81.jpg",
+    "raw_sha256": "b4a86a8df61578b86470bf87e60cf14eb0761406e778acb60237692b416cd81f",
+    "raw_size": [
+      1366,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "church-81-interior-07": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\02-sala-soppalco-travi-luci-blu.jpg",
+    "raw_sha256": "9e2eb29f5ca27a75fd8f3f0871e7b625122d376952655ac99cc97be3a7682605",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_07.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "church-81-interior-07.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\02-sala-soppalco-travi-luci-blu.jpg",
+    "raw_sha256": "9e2eb29f5ca27a75fd8f3f0871e7b625122d376952655ac99cc97be3a7682605",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_07.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/church-81/church-81-interior-07.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\02-sala-soppalco-travi-luci-blu.jpg",
+    "raw_sha256": "9e2eb29f5ca27a75fd8f3f0871e7b625122d376952655ac99cc97be3a7682605",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_07.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/church-81-milano.jpg": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\01-sala-principale-pista-vista-dall-alto.webp",
+    "raw_sha256": "06a7f6f418aa34e275efe79431344cdcfa0e7fd50441b1ae36e4d5ba7aee546b",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/partner-clubs/church-81.webp": {
+    "club": "church-81-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\church-81-milano\\01-sala-principale-pista-vista-dall-alto.webp",
+    "raw_sha256": "06a7f6f418aa34e275efe79431344cdcfa0e7fd50441b1ae36e4d5ba7aee546b",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\church-81-milano\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
