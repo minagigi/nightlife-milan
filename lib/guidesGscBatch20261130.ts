@@ -630,7 +630,7 @@ function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
       ['Setai Club Bergamo (Multi-Room Arena)', 'Località Portico 21, Orio al Serio (BG) · 4m BGY/A4', 'Juice Tech-House, Commercial, Urban & Countdown', 'Gala Dinner, Entry & VIP Privé via WhatsApp', linkTag(setaiNye, tl.statusConfirmed, locale)],
       ['Capogiro Joyclub Bergamo (25+ Target)', 'Via Trento 14, Curno (BG) · 8m A4 / SS671', 'Singing Gala Dinner, Live Voice Bar & House Room', '20:30 Gala & VIP Tables via WhatsApp', linkTag(capoNye, tl.statusConfirmed, locale)],
       ['Tiky Klub Seriate & Zero Club Bergamo', 'Via Nazionale 93 (Seriate) & Via Baschenis 9 (Centro)', 'Boutique House/Tech-House & Dual-Room Urban', '23:00-05:00 Countdown Entry & Console VIP', linkTag(tikyNye, tl.statusConfirmed, locale)],
-      ['Bolgia Osio Sopra & QC Terme San Pellegrino', 'Via Vaccarezza 9 (Osio) & Val Brembana (BG)', 'Electronic Arena (Early Dec Release) & Thermal Spa', 'TBA Waitlist (0 EUR; Sirmione 198 EUR Confirmed)', linkTag(qcSpNye, tl.statusTba, locale)],
+      ['Bolgia Osio Sopra & QC Terme San Pellegrino', 'Via Vaccarezza 8 (Osio) & Val Brembana (BG)', 'Electronic Arena (Early Dec Release) & Thermal Spa', 'TBA Waitlist (0 EUR; Sirmione 198 EUR Confirmed)', linkTag(qcSpNye, tl.statusTba, locale)],
     ],
     locale,
     true,
