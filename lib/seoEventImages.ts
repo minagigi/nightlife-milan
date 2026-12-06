@@ -592,6 +592,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'black-hole-milano': ["black-hole-milano-01", "black-hole-milano-02", "black-hole-milano-03", "black-hole-milano-04"],
   'bloom-mezzago': ["bloom-mezzago-01", "bloom-mezzago-02", "bloom-mezzago-03", "bloom-mezzago-04"],
   'blue-note-milano': ["blue-note-milano-01", "blue-note-milano-02", "blue-note-milano-03", "blue-note-milano-04"],
+  'bobadilla-dalmine': ["bobadilla-dalmine-01", "bobadilla-dalmine-02", "bobadilla-dalmine-03", "bobadilla-dalmine-04"],
   'bolgia-osio-sopra': ["bolgia-osio-sopra-01", "bolgia-osio-sopra-02", "bolgia-osio-sopra-03", "bolgia-osio-sopra-04"],
   'residence-le-orchidee-bormio': ["residence-le-orchidee-bormio-01", "residence-le-orchidee-bormio-02", "residence-le-orchidee-bormio-03", "residence-le-orchidee-bormio-04"],
   'caciara-milano-reale': ["caciara-milano-reale-01", "caciara-milano-reale-02", "caciara-milano-reale-03", "caciara-milano-reale-04"],
@@ -677,6 +678,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('black-hole') || s.includes('black hole')) return VENUE_MASTER_KEYS['black-hole-milano'];
   if (s.includes('bloom')) return VENUE_MASTER_KEYS['bloom-mezzago'];
   if (s.includes('blue-note') || s.includes('blue note')) return VENUE_MASTER_KEYS['blue-note-milano'];
+  if (s.includes('bobadilla')) return VENUE_MASTER_KEYS['bobadilla-dalmine'];
   if (s.includes('bolgia')) return VENUE_MASTER_KEYS['bolgia-osio-sopra'];
   if (s.includes('le-orchidee') || s.includes('le orchidee')) return VENUE_MASTER_KEYS['residence-le-orchidee-bormio'];
   if (s.includes('caciara')) return VENUE_MASTER_KEYS['caciara-milano-reale'];

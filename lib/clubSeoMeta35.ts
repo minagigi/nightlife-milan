@@ -422,6 +422,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-black-hole-milano': 'Black Hole Milano',
   'v-bloom-mezzago': 'Bloom Mezzago',
   'v-blue-note-milano': 'Blue Note Milano',
+  'v-bobadilla-dalmine': 'Bobadilla Dalmine',
   'v-bolgia-osio-sopra': 'Bolgia Osio Sopra Bergamo',
   'v-residence-le-orchidee-bormio': 'Residence Le Orchidee Bormio',
   'v-caciara-milano': 'Caciara Milano',
@@ -728,6 +729,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-blue-note-milano': {
     en: 'Blue Note Milano: Jazz Club and Dinner Concerts in Isola | Nightlife Milan',
     it: 'Blue Note Milano: jazz club e cena concerto all’Isola | Nightlife Milan',
+  },
+  'v-bobadilla-dalmine': {
+    en: 'Bobadilla Dalmine: Restaurant and Club near Bergamo | Nightlife Milan',
+    it: 'Bobadilla Dalmine: ristorante e club vicino a Bergamo | Nightlife Milan',
   },
   'v-bolgia-osio-sopra': {
     en: 'Bolgia Osio Sopra: Techno and House Club near Bergamo | Nightlife Milan',

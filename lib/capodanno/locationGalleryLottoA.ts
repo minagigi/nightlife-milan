@@ -17,6 +17,7 @@ export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = 
   'capodanno-arco-della-pace-piazza-gae-aulenti-milano': ["piazza-gae-aulenti-milano-01", "piazza-gae-aulenti-milano-02", "piazza-gae-aulenti-milano-03", "piazza-gae-aulenti-milano-04"],
   'capodanno-backdoor43-milano': ["backdoor43-milano-01", "backdoor43-milano-02", "backdoor43-milano-03", "backdoor43-milano-04"],
   'capodanno-bergamo-bolgia-osio-sopra': ["bolgia-osio-sopra-01", "bolgia-osio-sopra-02", "bolgia-osio-sopra-03", "bolgia-osio-sopra-04"],
+  'capodanno-bergamo-setai-club-bobadilla': ["bobadilla-dalmine-01", "bobadilla-dalmine-02", "bobadilla-dalmine-03", "bobadilla-dalmine-04"],
   'capodanno-biko-milano': ["biko-milano-01", "biko-milano-02", "biko-milano-03", "biko-milano-04"],
   'capodanno-black-hole-milano': ["black-hole-milano-01", "black-hole-milano-02", "black-hole-milano-03", "black-hole-milano-04"],
   'capodanno-blue-note-milano-concerto-gospel-jazz': ["blue-note-milano-01", "blue-note-milano-02", "blue-note-milano-03", "blue-note-milano-04"],

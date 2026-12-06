@@ -783,6 +783,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/black-hole-milano-card.webp": "/images/events/cards-4x5/partner-clubs/black-hole-milano.webp",
   "/images/venues/editorial/bloom-mezzago-card.webp": "/images/events/cards-4x5/partner-clubs/bloom-mezzago.webp",
   "/images/venues/editorial/blue-note-milano-card.webp": "/images/events/cards-4x5/partner-clubs/blue-note-milano.webp",
+  "/images/venues/editorial/bobadilla-dalmine-card.webp": "/images/events/cards-4x5/partner-clubs/bobadilla-dalmine.webp",
   "/images/venues/editorial/bolgia-osio-sopra-card.webp": "/images/events/cards-4x5/partner-clubs/bolgia-osio-sopra.webp",
   "/images/venues/editorial/residence-le-orchidee-bormio-card.webp": "/images/events/cards-4x5/partner-clubs/residence-le-orchidee-bormio.webp",
   "/images/venues/editorial/caciara-milano-card.webp": "/images/events/cards-4x5/partner-clubs/caciara-milano.webp",

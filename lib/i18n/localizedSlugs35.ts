@@ -464,6 +464,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'black-hole-milano', id: 'v-black-hole-milano', brandSlug: 'black-hole', aliases: ["black-hole", "blackhole-milano"] },
   { canonicalSlug: 'bloom-mezzago', id: 'v-bloom-mezzago', brandSlug: 'bloom-mezzago', aliases: ["bloom", "bloom-club-mezzago"] },
   { canonicalSlug: 'blue-note-milano', id: 'v-blue-note-milano', brandSlug: 'blue-note', aliases: ["blue-note", "bluenote-milano"] },
+  { canonicalSlug: 'bobadilla-dalmine', id: 'v-bobadilla-dalmine', brandSlug: 'bobadilla', aliases: ["bobadilla-feeling-club", "bobadilla-club-bergamo"] },
   { canonicalSlug: 'bolgia-osio-sopra', id: 'v-bolgia-osio-sopra', brandSlug: 'bolgia', aliases: ["bolgia", "bolgia-bergamo"], customSlugBuilder: (locale, tk) => locale === 'en' ? 'bolgia-osio-sopra' : locale === 'it' ? 'bolgia-osio-sopra-tavoli-vip' : `bolgia-osio-sopra-${tk.vipTables}` },
   { canonicalSlug: 'residence-le-orchidee-bormio', id: 'v-residence-le-orchidee-bormio', brandSlug: 'residence-le-orchidee', aliases: ["le-orchidee-bormio", "bormio-residence-le-orchidee"] },
   { canonicalSlug: 'caciara-milano', id: 'v-caciara-milano', brandSlug: 'caciara', aliases: ["caciara"] },

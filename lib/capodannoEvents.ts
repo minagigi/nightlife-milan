@@ -1892,6 +1892,9 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
 
   'blue-note': 'capodanno-blue-note-milano-concerto-gospel-jazz',
   'bluenote-milano': 'capodanno-blue-note-milano-concerto-gospel-jazz',
+  'bobadilla-dalmine': 'capodanno-bergamo-setai-club-bobadilla',
+  'bobadilla-feeling-club': 'capodanno-bergamo-setai-club-bobadilla',
+  'bobadilla-club-bergamo': 'capodanno-bergamo-setai-club-bobadilla',
   'bolgia-osio-sopra': 'capodanno-bergamo-bolgia-osio-sopra',
   'bolgia': 'capodanno-bergamo-bolgia-osio-sopra',
   'bolgia-bergamo': 'capodanno-bergamo-bolgia-osio-sopra',

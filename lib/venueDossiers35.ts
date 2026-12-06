@@ -1077,6 +1077,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-black-hole-milano': 'black-hole-milano',
   'v-bloom-mezzago': 'bloom-mezzago',
   'v-blue-note-milano': 'blue-note-milano',
+  'v-bobadilla-dalmine': 'bobadilla-dalmine',
   'v-bolgia-osio-sopra': 'bolgia-osio-sopra',
   'v-residence-le-orchidee-bormio': 'residence-le-orchidee-bormio',
   'v-caciara-milano': 'caciara-milano',
