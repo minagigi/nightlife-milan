@@ -1883,6 +1883,7 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'albergo-terminus-como': 'capodanno-albergo-terminus-como',
   'albergo-terminus': 'capodanno-albergo-terminus-como',
   'bar-delle-terme-como': 'capodanno-albergo-terminus-como',
+  'apophis-club-milano': 'capodanno-apophis-club-milano',
   'arco-della-pace-milano': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
   'arco-della-pace-piazza-sempione': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
 
@@ -1898,6 +1899,9 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'caciara': 'capodanno-caciara-milano',
   'castello-sforzesco-milano': 'capodanno-castello-sforzesco-parco-sempione-milano',
   'castello-sforzesco-parco-sempione': 'capodanno-castello-sforzesco-parco-sempione-milano',
+  'circus-beatclub-brescia': 'capodanno-brescia-art-club-desenzano-circus-beatclub',
+  'circus-brescia': 'capodanno-brescia-art-club-desenzano-circus-beatclub',
+  'circusbeatclub': 'capodanno-brescia-art-club-desenzano-circus-beatclub',
   'darsena-navigli-milano': 'capodanno-darsena-navigli-milano',
   'darsena-milano': 'capodanno-darsena-navigli-milano',
 

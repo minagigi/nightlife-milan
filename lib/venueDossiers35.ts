@@ -1067,6 +1067,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   // PRODUZIONE-A:dossier START
   'v-agriturismo-dolce-luna-milano': 'agriturismo-dolce-luna-milano',
   'v-albergo-terminus-como': 'albergo-terminus-como',
+  'v-apophis-club-milano': 'apophis-club-milano',
   'v-arco-della-pace-milano': 'arco-della-pace-milano',
   'v-base-milano': 'base-milano',
   'v-biko-milano': 'biko-milano',
@@ -1075,6 +1076,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-bolgia-osio-sopra': 'bolgia-osio-sopra',
   'v-caciara-milano': 'caciara-milano',
   'v-castello-sforzesco-milano': 'castello-sforzesco-milano',
+  'v-circus-beatclub-brescia': 'circus-beatclub-brescia',
   'v-darsena-navigli-milano': 'darsena-navigli-milano',
   'v-principe-di-savoia-milano': 'principe-di-savoia-milano',
   'v-il-fortino-milano': 'il-fortino-milano',

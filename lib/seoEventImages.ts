@@ -582,6 +582,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   // PRODUZIONE-A:master START
   'agriturismo-dolce-luna-milano': ["agriturismo-dolce-luna-milano-01", "agriturismo-dolce-luna-milano-02", "agriturismo-dolce-luna-milano-03", "agriturismo-dolce-luna-milano-04"],
   'albergo-terminus-como': ["albergo-terminus-como-01", "albergo-terminus-como-02", "albergo-terminus-como-03", "albergo-terminus-como-04"],
+  'apophis-club-milano': ["apophis-club-milano-01", "apophis-club-milano-02", "apophis-club-milano-03", "apophis-club-milano-04"],
   'arco-della-pace-milano': ["arco-della-pace-milano-01", "arco-della-pace-milano-02", "arco-della-pace-milano-03", "arco-della-pace-milano-04"],
   'base-milano-reale': ["base-milano-reale-01", "base-milano-reale-02", "base-milano-reale-03", "base-milano-reale-04"],
   'biko-milano': ["biko-milano-01", "biko-milano-02", "biko-milano-03", "biko-milano-04"],
@@ -590,6 +591,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'bolgia-osio-sopra': ["bolgia-osio-sopra-01", "bolgia-osio-sopra-02", "bolgia-osio-sopra-03", "bolgia-osio-sopra-04"],
   'caciara-milano-reale': ["caciara-milano-reale-01", "caciara-milano-reale-02", "caciara-milano-reale-03", "caciara-milano-reale-04"],
   'castello-sforzesco-milano': ["castello-sforzesco-milano-01", "castello-sforzesco-milano-02", "castello-sforzesco-milano-03", "castello-sforzesco-milano-04"],
+  'circus-beatclub-brescia': ["circus-beatclub-brescia-01", "circus-beatclub-brescia-02", "circus-beatclub-brescia-03", "circus-beatclub-brescia-04"],
   'darsena-navigli-milano': ["darsena-navigli-milano-01", "darsena-navigli-milano-02", "darsena-navigli-milano-03", "darsena-navigli-milano-04"],
   'principe-di-savoia-milano': ["principe-di-savoia-milano-01", "principe-di-savoia-milano-02", "principe-di-savoia-milano-03", "principe-di-savoia-milano-04"],
   'il-fortino-milano-reale': ["il-fortino-milano-reale-01", "il-fortino-milano-reale-02", "il-fortino-milano-reale-03", "il-fortino-milano-reale-04"],
@@ -650,6 +652,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   // PRODUZIONE-A:match START
   if (s.includes('dolce-luna')) return VENUE_MASTER_KEYS['agriturismo-dolce-luna-milano'];
   if (s.includes('terminus')) return VENUE_MASTER_KEYS['albergo-terminus-como'];
+  if (s.includes('apophis')) return VENUE_MASTER_KEYS['apophis-club-milano'];
   if (s.includes('arco-della-pace-piazza')) return VENUE_MASTER_KEYS['arco-della-pace-milano'];
   if (s.includes('base-milano')) return VENUE_MASTER_KEYS['base-milano-reale'];
   if (s.includes('biko')) return VENUE_MASTER_KEYS['biko-milano'];
@@ -658,6 +661,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('bolgia')) return VENUE_MASTER_KEYS['bolgia-osio-sopra'];
   if (s.includes('caciara')) return VENUE_MASTER_KEYS['caciara-milano-reale'];
   if (s.includes('castello-sforzesco')) return VENUE_MASTER_KEYS['castello-sforzesco-milano'];
+  if (s.includes('circus-beatclub')) return VENUE_MASTER_KEYS['circus-beatclub-brescia'];
   if (s.includes('darsena-navigli')) return VENUE_MASTER_KEYS['darsena-navigli-milano'];
   if (s.includes('principe-di-savoia') || s.includes('principe di savoia')) return VENUE_MASTER_KEYS['principe-di-savoia-milano'];
   if (s.includes('il-fortino') || s.includes('fortino milano')) return VENUE_MASTER_KEYS['il-fortino-milano-reale'];

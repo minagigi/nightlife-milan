@@ -775,6 +775,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   // PRODUZIONE-A:poster START
   "/images/venues/editorial/agriturismo-dolce-luna-milano-card.webp": "/images/events/cards-4x5/partner-clubs/agriturismo-dolce-luna-milano.webp",
   "/images/venues/editorial/albergo-terminus-como-card.webp": "/images/events/cards-4x5/partner-clubs/albergo-terminus-como.webp",
+  "/images/venues/editorial/apophis-club-milano-card.webp": "/images/events/cards-4x5/partner-clubs/apophis-club-milano.webp",
   "/images/venues/editorial/arco-della-pace-milano-card.webp": "/images/events/cards-4x5/partner-clubs/arco-della-pace-milano.webp",
   "/images/venues/editorial/base-milano-card.webp": "/images/events/cards-4x5/partner-clubs/base-milano.webp",
   "/images/venues/editorial/biko-milano-card.webp": "/images/events/cards-4x5/partner-clubs/biko-milano.webp",
@@ -783,6 +784,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/bolgia-osio-sopra-card.webp": "/images/events/cards-4x5/partner-clubs/bolgia-osio-sopra.webp",
   "/images/venues/editorial/caciara-milano-card.webp": "/images/events/cards-4x5/partner-clubs/caciara-milano.webp",
   "/images/venues/editorial/castello-sforzesco-milano-card.webp": "/images/events/cards-4x5/partner-clubs/castello-sforzesco-milano.webp",
+  "/images/venues/editorial/circus-beatclub-brescia-card.webp": "/images/events/cards-4x5/partner-clubs/circus-beatclub-brescia.webp",
   "/images/venues/editorial/darsena-navigli-milano-card.webp": "/images/events/cards-4x5/partner-clubs/darsena-navigli-milano.webp",
   "/images/venues/editorial/principe-di-savoia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp",
   "/images/venues/editorial/il-fortino-milano-card.webp": "/images/events/cards-4x5/partner-clubs/il-fortino-milano.webp",

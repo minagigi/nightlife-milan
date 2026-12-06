@@ -412,6 +412,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   // PRODUZIONE-A:serp START
   'v-agriturismo-dolce-luna-milano': 'Agriturismo Dolce Luna Milano',
   'v-albergo-terminus-como': 'Albergo Terminus Como',
+  'v-apophis-club-milano': 'Apophis Club Milano',
   'v-arco-della-pace-milano': 'Arco della Pace Milano',
   'v-base-milano': 'BASE Milano Tortona',
   'v-biko-milano': 'Circolo ARCI Biko Milano',
@@ -420,6 +421,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-bolgia-osio-sopra': 'Bolgia Osio Sopra Bergamo',
   'v-caciara-milano': 'Caciara Milano',
   'v-castello-sforzesco-milano': 'Castello Sforzesco Milano',
+  'v-circus-beatclub-brescia': 'Circus Beat Club Brescia',
   'v-darsena-navigli-milano': 'Darsena Navigli Milano',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   'v-il-fortino-milano': 'Il Fortino Milano',
@@ -672,6 +674,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     en: 'Albergo Terminus Como: Bar delle Terme on the Lakefront | Nightlife Milan',
     it: 'Albergo Terminus Como: Bar delle Terme sul lungolago | Nightlife Milan',
   },
+  'v-apophis-club-milano': {
+    en: 'Apophis Club Milano: Members Club with an LED Ceiling | Nightlife Milan',
+    it: 'Apophis Club Milano: club per soci con il soffitto a LED | Nightlife Milan',
+  },
   'v-arco-della-pace-milano': {
     en: 'Arco della Pace Milan: the Arch on Piazza Sempione | Nightlife Milan',
     it: 'Arco della Pace Milano: l’arco di Piazza Sempione | Nightlife Milan',
@@ -703,6 +709,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-castello-sforzesco-milano': {
     en: 'Castello Sforzesco Milan: Piazza Castello and Parco Sempione | Nightlife Milan',
     it: 'Castello Sforzesco Milano: Piazza Castello e Parco Sempione | Nightlife Milan',
+  },
+  'v-circus-beatclub-brescia': {
+    en: 'Circus Beat Club Brescia: Dance Club in Via Dalmazia | Nightlife Milan',
+    it: 'Circus Beat Club Brescia: il club di Via Dalmazia | Nightlife Milan',
   },
   'v-darsena-navigli-milano': {
     en: 'Darsena and Navigli Milan: the Old Port and the Canals | Nightlife Milan',
