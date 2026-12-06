@@ -91,6 +91,12 @@ export interface Venue {
   priceRange?: string;
   tags?: string[];
   entryDifficulty?: 'Easy' | 'Medium' | 'Hard' | 'Exclusive';
+  /**
+   * Luogo pubblico (piazza, castello, parco): la scheda non mostra tavoli VIP, listini, pacchetti,
+   * prenotazioni né offerte nel JSON-LD. Va di pari passo con `publicPlace: true` nella base slug
+   * di lib/i18n/localizedSlugs35.ts (slug localizzato senza il token tavoli-vip).
+   */
+  isPublicPlace?: boolean;
 }
 
 export interface Performer {

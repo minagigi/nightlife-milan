@@ -29,6 +29,8 @@ import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
 import { getPhilippsMenuUi35 } from '@/lib/philippsMenu35';
 import ClubGestionaleRatesMatrix from '@/components/ClubGestionaleRatesMatrix';
+import PublicPlaceVenuePage from '@/components/PublicPlaceVenuePage';
+import { getPublicPlaceCopy35 } from '@/lib/i18n/publicPlace35';
 import { getTocHeading35, getTocLabel35 } from '@/lib/i18n/contextualSilo35';
 import TasteMotionLayer from '@/components/TasteMotionLayer';
 import VenueEventsAutoCarousel from '@/components/VenueEventsAutoCarousel';
@@ -1534,12 +1536,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const name = getLocalizedText(venue.localizedContent.name, locale);
   const rawDescription = getLocalizedText(venue.localizedContent.description, locale);
-  const metaDescription = buildClubHighCtrDescription(venue, locale, name, rawDescription);
+  const isPublicPlace = venue.isPublicPlace === true;
+  // luogo pubblico: meta description senza tavoli VIP / prenotazioni, costruita da nome + indirizzo
+  const metaDescription = isPublicPlace
+    ? `${name}, ${venue.address.streetAddress}, ${venue.address.addressLocality}: ${getPublicPlaceCopy35(locale).metaTail}`
+    : buildClubHighCtrDescription(venue, locale, name, rawDescription);
 
-  const title = buildClubHighCtrTitle(venue, locale, name);
+  // luogo pubblico: in it/en il titolo editoriale, nelle altre lingue "Nome: Piazza pubblica" (mai tavoli VIP / prezzi)
+  const title = isPublicPlace && locale !== 'it' && locale !== 'en'
+    ? seoTitle(`${OFFICIAL_SERP_NAME_BY_ID[venue.id] || name}: ${getPublicPlaceCopy35(locale).categoryLabel}`, 62)
+    : buildClubHighCtrTitle(venue, locale, name);
 
   const authoritySpec = getVenueAuthoritySpec(venue.id);
-  const baseKeywords = venueKeywords[venue.id]?.[locale as 'en' | 'it']
+  const baseKeywords = isPublicPlace
+    ? [name]
+    : venueKeywords[venue.id]?.[locale as 'en' | 'it']
     ?? (locale === 'it'
       ? [`${name} milano`, 'prezzi tavoli', 'lista', 'vita notturna milano 2026']
       : [`${name} milan`, 'vip tables prices', 'guestlist', 'milan nightlife 2026']);
@@ -1580,7 +1591,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         url: ogImage.startsWith('http') ? ogImage : `${baseUrl}${ogImage}`,
         width: 1200,
         height: 630,
-        alt: venue.id === 'v-justme-garda'
+        alt: isPublicPlace
+          ? `${name}, ${venue.address.addressLocality}`
+          : venue.id === 'v-justme-garda'
           ? (locale === 'it'
               ? `${name} Lonato del Garda (Lago di Garda) | Dinner Show e Tavoli VIP`
               : `${name} Lonato del Garda (Lake Garda) | Dinner Show & VIP tables`)
@@ -1613,6 +1626,15 @@ export default async function ClubPage({ params }: Props) {
 
   const dict = await getDictionary(locale as 'en' | 'it');
   const t = dict.club;
+
+  // Luogo pubblico (piazza, castello, parco): scheda dedicata, senza sezioni club / tavoli VIP / prezzi.
+  if (venue.isPublicPlace) {
+    const publicSlug = getLocalizedVenueSlug35(venue.id, (locale as LocaleCode) || 'en');
+    if (slug !== venue.slugs.en && slug !== publicSlug) {
+      permanentRedirect(`${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${publicSlug}`);
+    }
+    return <PublicPlaceVenuePage venue={venue} locale={locale} allVenues={mockVenues} backLabel={t.back} />;
+  }
   
   // Map specific venues to dictionary keys for detailed content
   const dictKeyMap: Record<string, string> = {

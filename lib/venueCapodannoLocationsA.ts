@@ -105,6 +105,7 @@ export const capodannoLocationsVenueBatchA: Venue[] = [
     ageRange: '18-70',
     priceRange: '$',
     tags: ["Castle", "Public Square", "Parco Sempione"],
+    isPublicPlace: true,
   },
   {
     id: 'v-principe-di-savoia-milano',

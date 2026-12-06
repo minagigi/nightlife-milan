@@ -411,6 +411,12 @@ const CANONICAL_VENUE_BASES: Array<{
   brandSlug: string;
   aliases: string[];
   customSlugBuilder?: (locale: LocaleCode, tk: SlugLangTokens) => string;
+  /**
+   * Luogo pubblico (piazza, castello, parco): slug localizzato `${brandSlug}-${tk.milan}` senza il token
+   * tavoli-vip. I vecchi slug `${brandSlug}-${tk.milan}-${tk.vipTables}` (35 lingue) restano risolti e
+   * finiscono in redirect permanente sul nuovo slug. Va insieme a `isPublicPlace: true` nel record Venue.
+   */
+  publicPlace?: boolean;
 }> = [
   { canonicalSlug: 'just-me-milano', id: 'v-justme', brandSlug: 'just-me', aliases: ['just-me', 'justme', 'just-me-milan', 'justme-milano', 'just-cavalli', 'just-cavalli-milano'] },
   { canonicalSlug: 'pineta-club-milano', id: 'v-pineta', brandSlug: 'pineta-club', aliases: ['pineta', 'pineta-milano', 'pineta-corso-como'] },
@@ -449,7 +455,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'base-milano', id: 'v-base-milano', brandSlug: 'base', aliases: ["base-milano-tortona", "base-milano-milano-tavoli-vip", "base-milano-milan-vip-tables"] },
   { canonicalSlug: 'black-hole-milano', id: 'v-black-hole-milano', brandSlug: 'black-hole', aliases: ["black-hole", "blackhole-milano"] },
   { canonicalSlug: 'caciara-milano', id: 'v-caciara-milano', brandSlug: 'caciara', aliases: ["caciara"] },
-  { canonicalSlug: 'castello-sforzesco-milano', id: 'v-castello-sforzesco-milano', brandSlug: 'castello-sforzesco', aliases: ["castello-sforzesco-parco-sempione"] },
+  { canonicalSlug: 'castello-sforzesco-milano', id: 'v-castello-sforzesco-milano', brandSlug: 'castello-sforzesco', aliases: ["castello-sforzesco-parco-sempione"], publicPlace: true },
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
   { canonicalSlug: 'il-fortino-milano', id: 'v-il-fortino-milano', brandSlug: 'il-fortino', aliases: ["fortino-milano", "il-fortino-bistrot"] },
   { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
@@ -825,12 +831,16 @@ const CANONICAL_VENUE_BASES: Array<{
 ];
 
 export const VENUE_SLUGS_35: Record<string, Record<LocaleCode, string>> = {};
+const PUBLIC_PLACE_CANONICAL_SLUGS: ReadonlySet<string> = new Set(
+  CANONICAL_VENUE_BASES.filter((v) => v.publicPlace).map((v) => v.canonicalSlug),
+);
 const venueSlugToCanonical = new Map<string, string>();
 
 for (const v of CANONICAL_VENUE_BASES) {
   const map35 = build35SlugMap((locale, tk) => {
     if (v.customSlugBuilder) return v.customSlugBuilder(locale, tk);
     if (locale === 'en') return v.canonicalSlug;
+    if (v.publicPlace) return `${v.brandSlug}-${tk.milan}`;
     return `${v.brandSlug}-${tk.milan}-${tk.vipTables}`;
   });
   VENUE_SLUGS_35[v.canonicalSlug] = map35;
@@ -847,6 +857,28 @@ for (const v of CANONICAL_VENUE_BASES) {
   for (const locSlug of Object.values(map35)) {
     venueSlugToCanonical.set(locSlug, v.canonicalSlug);
   }
+  if (v.publicPlace) {
+    // vecchi slug "tavoli VIP" del luogo pubblico: restano noti e vanno in redirect permanente sul nuovo slug
+    for (const legacySlug of publicPlaceLegacyVenueSlugs(v.brandSlug)) {
+      venueSlugToCanonical.set(legacySlug, v.canonicalSlug);
+    }
+  }
+}
+
+/** Vecchi slug di un luogo pubblico (prima del 6 dic 2026): `${brandSlug}-${tk.milan}-${tk.vipTables}` in 35 lingue. */
+export function publicPlaceLegacyVenueSlugs(brandSlug: string): string[] {
+  const out = new Set<string>([`${brandSlug}-milano-tavoli-vip`, `${brandSlug}-milan-vip-tables`]);
+  for (const locale of ALL_35_LOCALES) {
+    const tk = SLUG_TOKENS_35[locale];
+    out.add(sanitizeAsciiSlug(`${brandSlug}-${tk.milan}-${tk.vipTables}`));
+  }
+  return [...out];
+}
+
+/** true se lo slug, id o alias appartiene a una base marcata `publicPlace`. */
+export function isPublicPlaceVenueSlug(venueSlugOrId: string): boolean {
+  const canonical = resolveVenueSlug(venueSlugOrId);
+  return PUBLIC_PLACE_CANONICAL_SLUGS.has(canonical);
 }
 
 const VENUE_SUFFIXES: readonly string[] = (() => {
