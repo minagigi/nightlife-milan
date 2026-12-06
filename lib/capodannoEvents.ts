@@ -1886,6 +1886,8 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'apophis-club-milano': 'capodanno-apophis-club-milano',
   'arco-della-pace-milano': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
   'arco-della-pace-piazza-sempione': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
+  'backdoor-43': 'capodanno-backdoor43-milano',
+  'back-door-43': 'capodanno-backdoor43-milano',
 
   'arci-biko': 'capodanno-biko-milano',
   'biko-club': 'capodanno-biko-milano',
@@ -1897,6 +1899,8 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'bolgia': 'capodanno-bergamo-bolgia-osio-sopra',
   'bolgia-bergamo': 'capodanno-bergamo-bolgia-osio-sopra',
   'caciara': 'capodanno-caciara-milano',
+  'castello-malpaga': 'capodanno-castello-di-malpaga',
+  'castello-colleoni-malpaga': 'capodanno-castello-di-malpaga',
   'castello-sforzesco-milano': 'capodanno-castello-sforzesco-parco-sempione-milano',
   'castello-sforzesco-parco-sempione': 'capodanno-castello-sforzesco-parco-sempione-milano',
   'circus-beatclub-brescia': 'capodanno-brescia-art-club-desenzano-circus-beatclub',

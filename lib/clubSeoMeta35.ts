@@ -414,12 +414,14 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-albergo-terminus-como': 'Albergo Terminus Como',
   'v-apophis-club-milano': 'Apophis Club Milano',
   'v-arco-della-pace-milano': 'Arco della Pace Milano',
+  'v-backdoor43-milano': 'Backdoor 43 Milano',
   'v-base-milano': 'BASE Milano Tortona',
   'v-biko-milano': 'Circolo ARCI Biko Milano',
   'v-black-hole-milano': 'Black Hole Milano',
   'v-blue-note-milano': 'Blue Note Milano',
   'v-bolgia-osio-sopra': 'Bolgia Osio Sopra Bergamo',
   'v-caciara-milano': 'Caciara Milano',
+  'v-castello-di-malpaga': 'Castello di Malpaga Cavernago',
   'v-castello-sforzesco-milano': 'Castello Sforzesco Milano',
   'v-circus-beatclub-brescia': 'Circus Beat Club Brescia',
   'v-darsena-navigli-milano': 'Darsena Navigli Milano',
@@ -684,6 +686,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     en: 'Arco della Pace Milan: the Arch on Piazza Sempione | Nightlife Milan',
     it: 'Arco della Pace Milano: l’arco di Piazza Sempione | Nightlife Milan',
   },
+  'v-backdoor43-milano': {
+    en: 'Backdoor 43 Milano: Tiny Cocktail Bar on the Naviglio Grande | Nightlife Milan',
+    it: 'Backdoor 43 Milano: il minuscolo cocktail bar sul Naviglio Grande | Nightlife Milan',
+  },
   'v-base-milano': {
     en: 'BASE Milano: Former Ansaldo Factory in the Tortona District | Nightlife Milan',
     it: 'BASE Milano: l’ex Ansaldo nel distretto Tortona | Nightlife Milan',
@@ -707,6 +713,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-caciara-milano': {
     en: 'Caciara Milano: Restaurant with Karaoke in Via Tadino | Nightlife Milan',
     it: 'Caciara Milano: ristorante con karaoke in Via Tadino | Nightlife Milan',
+  },
+  'v-castello-di-malpaga': {
+    en: 'Castello di Malpaga: Colleoni’s Castle near Bergamo | Nightlife Milan',
+    it: 'Castello di Malpaga: il castello del Colleoni vicino a Bergamo | Nightlife Milan',
   },
   'v-castello-sforzesco-milano': {
     en: 'Castello Sforzesco Milan: Piazza Castello and Parco Sempione | Nightlife Milan',
