@@ -1,3 +1,4 @@
+import { formatCapodannoHours35 } from '@/lib/capodanno/capodannoUi35';
 import type { LocaleCode } from './i18n/locales';
 import { isEnabledLocale, localePrefix } from './i18n/locales';
 import { localizeInternalHref } from './i18n/localizedSlugs35';
@@ -1318,7 +1319,7 @@ export function resolveVenueEventsForCarousel(
       id: `${venue.id}-prop-nye-2027`,
       title: isIt ? openCapEv.titleIt : openCapEv.titleEn,
       dateLabel: '2026-12-31',
-      timeLabel: openCapEv.hours || '20:30 - 05:00',
+      timeLabel: formatCapodannoHours35(openCapEv.hours || '20:30 - 05:00', locale),
       priceLabel: stripFeePct(
         typeof openCapEv.priceFromEur === 'number' && openCapEv.priceFromEur > 0
           ? `€${openCapEv.priceFromEur}`
@@ -1377,7 +1378,7 @@ export function resolveVenueEventsForCarousel(
         id: `cap-${capEv.slug}`,
         title: isIt ? capEv.titleIt : capEv.titleEn,
         dateLabel: '2026-12-31',
-        timeLabel: capEv.hours || '20:30 – 05:00',
+        timeLabel: formatCapodannoHours35(capEv.hours || '20:30 – 05:00', locale),
         priceLabel: nightUi.uponRequest,
         categoryLabel: isIt ? 'Capodanno 31 Dicembre' : 'New Year’s Eve 31 Dec',
         genres: ['Cenone / Gala', 'Countdown', 'VIP Privé'],
@@ -1402,7 +1403,7 @@ export function resolveVenueEventsForCarousel(
       id: `cap-${capEvent.slug}`,
       title: isIt ? capEvent.titleIt : capEvent.titleEn,
       dateLabel: '2026-12-31',
-      timeLabel: capEvent.hours || '20:30 – 06:00',
+      timeLabel: formatCapodannoHours35(capEvent.hours || '20:30 – 06:00', locale),
       priceLabel: capEvent.priceFromEur > 0 ? `€${capEvent.priceFromEur}` : isIt ? 'Su richiesta WA' : 'Upon request WA',
       categoryLabel: isIt ? 'Capodanno 31 Dicembre' : 'New Year’s Eve 31 Dec',
       genres: ['Cenone / Buffet', 'Countdown', 'Open Format'],

@@ -1,3 +1,4 @@
+import { translateCapodannoHoursText35 } from './hoursText35';
 import { SITE_CONTACT } from '@/config/contact';
 import type {
   CapodannoAudience,
@@ -1361,6 +1362,8 @@ export function formatCapodannoHours35(hours: string, locale: string): string {
   if (/^\d{2}:\d{2}\s*[–-]\s*\d{2}:\d{2}$/.test(trimmed)) {
     return hours;
   }
+  const translated = translateCapodannoHoursText35(trimmed, locale);
+  if (translated) return translated;
   const w = getWords35(locale);
   if (
     trimmed.includes('Sold Out') ||

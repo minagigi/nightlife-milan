@@ -1,3 +1,4 @@
+import { formatCapodannoHours35 } from '@/lib/capodanno/capodannoUi35';
 import type { LocaleCode } from './i18n/localeRegistry';
 import { isEnabledLocale, localePrefix } from './i18n/localeRegistry';
 import { getLocalizedDir35 } from './i18n/dirTokens35';
@@ -865,7 +866,7 @@ export function resolveVenueWeeklyHeroSchedule(
         dayPillLabel: dayLabel,
         badgeLabel: `${ui.specialDateBadge} · ${dayLabel}`,
         title: locCode === 'it' ? capEv.titleIt : capEv.titleEn,
-        timeLabel: capEv.hours || '20:30 - 05:00',
+        timeLabel: formatCapodannoHours35(capEv.hours || '20:30 - 05:00', locCode),
         priceLabel: capEv.priceFromEur > 0 ? `€${capEv.priceFromEur}` : ui.uponRequest,
         genres: ['Hip-Hop', 'Reggaeton', 'Commercial Hits'],
         imageSrc: toCardPoster4x5(capEv.image || '/images/events/capodanno-2027-posters/capodanno-aria-club-milano.webp'),
@@ -1042,7 +1043,7 @@ export function resolveVenueWeeklyHeroSchedule(
           dayPillLabel: shortDay,
           badgeLabel: badgePrefix,
           title: locCode === 'it' ? capEv.titleIt : capEv.titleEn,
-          timeLabel: capEv.hours || '20:30 - 05:00',
+          timeLabel: formatCapodannoHours35(capEv.hours || '20:30 - 05:00', locCode),
           priceLabel: capEv.priceFromEur > 0 ? `€${capEv.priceFromEur}` : ui.uponRequest,
           genres: ['New Year Gala', 'Countdown', 'VIP Tables'],
           imageSrc: toCardPoster4x5(capEv.image),

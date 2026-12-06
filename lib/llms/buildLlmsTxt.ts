@@ -19,6 +19,7 @@
  * settimanali, sitemap-events come rete di sicurezza) + otherVenues.json.
  * Gli URL di ogni lingua si costruiscono con gli stessi helper delle sitemap.
  */
+import { formatCapodannoHours35 } from '@/lib/capodanno/capodannoUi35';
 import { mockVenues, mockGuides, mockZones, mockEvents } from '@/lib/data';
 import { weeklyEvents, type WeeklyEvent } from '@/lib/eventsConfig';
 import { getAllCalendarEvents } from '@/lib/calendarEvents';
@@ -833,7 +834,7 @@ function topicBlocks(m: Model, l: string, topic: LlmsTopic): string[] {
           `### ${i + 1}. ${c.venueName} (${c.city})${c.closedForNye ? ` · ${llmsT(l, 'closed_nye', { n: 1 }).replace(/\s*\(1\)/, '')}` : c.soldOutForNye ? ` · ${llmsT(l, 'sold_out')}` : ''}`,
           `- ${capoUrl(c, l)}`,
           `- ${oneLine(title)}. ${oneLine(sub)}`,
-          `- ${llmsT(l, 'p_address')}: ${oneLine(c.address)} · ${llmsT(l, 'label_hours')}: ${oneLine(c.hours)}`,
+          `- ${llmsT(l, 'p_address')}: ${oneLine(c.address)} · ${llmsT(l, 'label_hours')}: ${oneLine(formatCapodannoHours35(c.hours, l))}`,
           `- ${capoPrice(c, l)}`,
           ...tiers.map((t) => `- ${oneLine(t.label)}: ${oneLine(t.price)}${t.details ? ` (${oneLine(t.details)})` : ''}`),
           music ? `- ${llmsT(l, 'label_music')}: ${clipSentence(oneLine(music), 400)}` : '',
