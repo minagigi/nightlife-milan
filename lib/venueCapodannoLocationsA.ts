@@ -7,6 +7,31 @@ import { MilanZone, VenueCategory, type Venue } from './types';
  */
 export const capodannoLocationsVenueBatchA: Venue[] = [
   {
+    id: 'v-caciara-milano',
+    slugs: { en: 'caciara-milano', it: 'caciara-milano' },
+    address: { streetAddress: 'Via Alessandro Tadino 5', addressLocality: 'Milano', addressRegion: 'MI', postalCode: '20124', addressCountry: 'IT' },
+    category: VenueCategory.LOUNGE_BAR,
+    coordinates: { latitude: 45.4789, longitude: 9.2063 },
+    zone: MilanZone.PORTA_VENEZIA,
+    sameAs: [],
+    localizedContent: {
+      name: { en: 'Caciara', it: 'Caciara' },
+      description: { en: 'Caciara is a restaurant at Via Alessandro Tadino 5, on the corner with Via Lazzaro Palazzi, near Porta Venezia. The room has a wooden bar counter, a colourful mural, red and white striped banquettes, a wall of bottles and a staircase lined with photos, plus a few tables outside. Pasta is flamed at the table and served on painted ceramic plates with the Caciara name, and the evenings include karaoke and live music. Opening times differ between online listings.', it: 'Caciara è un ristorante in Via Alessandro Tadino 5, all’angolo con Via Lazzaro Palazzi, vicino a Porta Venezia. La sala ha un bancone in legno, un murale colorato, divanetti a righe rosse e bianche, una parete di bottiglie e una scala con foto alle pareti, più qualche tavolo all’aperto. La pasta viene fiammeggiata al tavolo e servita in piatti di ceramica dipinta con il nome Caciara, e la sera ci sono karaoke e musica dal vivo. Gli orari cambiano da un sito all’altro.' },
+      dressCode: { en: 'Casual.', it: 'Casual.' },
+      altTextImg: { en: 'Caciara Milano, image recreated with AI from real photos of the restaurant.', it: 'Caciara Milano, immagine ricreata con IA dalle foto reali del ristorante.' },
+      insiderTip: { en: 'Opening times differ between listings: book a table and confirm the New Year’s Eve menu before you go.', it: 'Gli orari online non coincidono: prenota il tavolo e conferma il menu di Capodanno prima di andare.' },
+    },
+    image: '/images/venues/editorial/caciara-milano-card.webp',
+    gallery: ["/images/seo-events/master/caciara-milano-reale-01.webp", "/images/seo-events/master/caciara-milano-reale-02.webp", "/images/seo-events/master/caciara-milano-reale-03.webp", "/images/seo-events/master/caciara-milano-reale-04.webp"],
+    isManaged: false,
+    isPriority: false,
+    isFeatured: false,
+    priorityScore: 22,
+    ageRange: '25-50',
+    priceRange: '$$',
+    tags: ["Restaurant", "Karaoke", "Live Music"],
+  },
+  {
     id: 'v-principe-di-savoia-milano',
     slugs: { en: 'principe-di-savoia-milano', it: 'principe-di-savoia-milano' },
     address: { streetAddress: 'Piazza della Repubblica 17', addressLocality: 'Milano', addressRegion: 'MI', postalCode: '20124', addressCountry: 'IT' },

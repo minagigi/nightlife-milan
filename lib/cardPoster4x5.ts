@@ -794,6 +794,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/terrazza-gallia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/terrazza-gallia-milano.webp",
   "/images/venues/editorial/the-dome-milano-card.webp": "/images/events/cards-4x5/partner-clubs/the-dome-milano.webp",
   // PRODUZIONE-A:poster START
+  "/images/venues/editorial/caciara-milano-card.webp": "/images/events/cards-4x5/partner-clubs/caciara-milano.webp",
   "/images/venues/editorial/principe-di-savoia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp",
   "/images/venues/editorial/sheraton-milan-san-siro-card.webp": "/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp",
   // PRODUZIONE-A:poster END

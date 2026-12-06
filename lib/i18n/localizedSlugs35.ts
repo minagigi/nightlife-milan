@@ -445,6 +445,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'terrazza-gallia-milano', id: 'v-terrazza-gallia-milano', brandSlug: 'terrazza-gallia', aliases: ['terrazza-gallia'] },
   { canonicalSlug: 'the-dome-milano', id: 'v-the-dome-milano', brandSlug: 'the-dome', aliases: ['the-dome', 'the-dome-rooftop', 'the-dome-milano-rooftop'] },
   // PRODUZIONE-A:slug START
+  { canonicalSlug: 'caciara-milano', id: 'v-caciara-milano', brandSlug: 'caciara', aliases: ["caciara"] },
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
   { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
   // PRODUZIONE-A:slug END

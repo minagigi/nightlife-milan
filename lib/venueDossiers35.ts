@@ -1093,6 +1093,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-terrazza-gallia-milano': 'terrazza-gallia-milano',
   'v-the-dome-milano': 'the-dome-milano',
   // PRODUZIONE-A:dossier START
+  'v-caciara-milano': 'caciara-milano',
   'v-principe-di-savoia-milano': 'principe-di-savoia-milano',
   'v-sheraton-milan-san-siro': 'sheraton-milan-san-siro',
   // PRODUZIONE-A:dossier END

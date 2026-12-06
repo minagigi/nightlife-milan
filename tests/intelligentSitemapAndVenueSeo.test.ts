@@ -102,7 +102,7 @@ test('Pillar A: all active public venues (48 + Capodanno lotti A e B online) hav
     if (spec.openingHoursSpec.length > 0) {
       assert.ok(Array.isArray(schema.openingHoursSpecification) && schema.openingHoursSpecification.length >= 1);
     } else {
-      assert.ok(CAPODANNO_LOCATION_B_PUBBLICATE.has(venue.id), `${venue.id}: senza orari ammesso solo per le location Capodanno senza orari da fonte`);
+      assert.ok(CAPODANNO_LOCATION_B_PUBBLICATE.has(venue.id) || capodannoLocationsVenueBatchA.some((v) => v.id === venue.id), `${venue.id}: senza orari ammesso solo per le location Capodanno senza orari da fonte`);
     }
     assert.equal('aggregateRating' in schema, false);
   }

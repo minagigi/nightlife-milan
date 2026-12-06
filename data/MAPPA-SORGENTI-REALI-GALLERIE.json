@@ -17006,5 +17006,197 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\collina.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "caciara-milano-reale-01": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\01-sala-bancone-murale.jpg",
+    "raw_sha256": "e3a616d06bf056dc1d3cc342e4870b8125793f14412f4e2ae5e5cdc950391136",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano-reale-01.webp": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\01-sala-bancone-murale.jpg",
+    "raw_sha256": "e3a616d06bf056dc1d3cc342e4870b8125793f14412f4e2ae5e5cdc950391136",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano-reale-02": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\06-piatto-fiammeggiato-sala.jpg",
+    "raw_sha256": "66573f6d593e25f197040707d6cc1389d318a01725d5825792ede6e8a8cccd97",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano-reale-02.webp": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\06-piatto-fiammeggiato-sala.jpg",
+    "raw_sha256": "66573f6d593e25f197040707d6cc1389d318a01725d5825792ede6e8a8cccd97",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano-reale-03": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\07-piatto-ceramica-caciara.jpg",
+    "raw_sha256": "6e4bc7c79dc81e5066c9a3d61b8025d4eabaae338393f043da0c403baabada08",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_05b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano-reale-03.webp": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\07-piatto-ceramica-caciara.jpg",
+    "raw_sha256": "6e4bc7c79dc81e5066c9a3d61b8025d4eabaae338393f043da0c403baabada08",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_05b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano-reale-04": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\04-scala-foto-parete.jpg",
+    "raw_sha256": "2f53cdd8b49bd95bd0c93353a4659483dd0e1c5ec907888611974a5c44585e8f",
+    "raw_size": [
+      1024,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano-reale-04.webp": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\04-scala-foto-parete.jpg",
+    "raw_sha256": "2f53cdd8b49bd95bd0c93353a4659483dd0e1c5ec907888611974a5c44585e8f",
+    "raw_size": [
+      1024,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano-card": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\02-sala-divanetti-bancone.jpg",
+    "raw_sha256": "91a25855439a3f56a91edb4b75dfc67965733418a7f0340861c79c8ea7a34df3",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano-card.webp": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\02-sala-divanetti-bancone.jpg",
+    "raw_sha256": "91a25855439a3f56a91edb4b75dfc67965733418a7f0340861c79c8ea7a34df3",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\02-sala-divanetti-bancone.jpg",
+    "raw_sha256": "91a25855439a3f56a91edb4b75dfc67965733418a7f0340861c79c8ea7a34df3",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "caciara-milano.webp": {
+    "club": "caciara-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\caciara-milano\\02-sala-divanetti-bancone.jpg",
+    "raw_sha256": "91a25855439a3f56a91edb4b75dfc67965733418a7f0340861c79c8ea7a34df3",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\caciara-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
 }

@@ -410,6 +410,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-terrazza-gallia-milano': 'Terrazza Gallia Milano',
   'v-the-dome-milano': 'The Dome Milano',
   // PRODUZIONE-A:serp START
+  'v-caciara-milano': 'Caciara Milano',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   'v-sheraton-milan-san-siro': 'Sheraton Milan San Siro',
   // PRODUZIONE-A:serp END
@@ -613,6 +614,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     it: 'The Dome Milano: Rooftop al 7° Piano Fronte Duomo',
   },
   // PRODUZIONE-A:titoli START
+  'v-caciara-milano': {
+    en: 'Caciara Milano: Restaurant with Karaoke in Via Tadino | Nightlife Milan',
+    it: 'Caciara Milano: ristorante con karaoke in Via Tadino | Nightlife Milan',
+  },
   'v-principe-di-savoia-milano': {
     en: 'Hotel Principe di Savoia Milan: Acanto, Principe Bar & Club 10 | Nightlife Milan',
     it: 'Hotel Principe di Savoia Milano: Acanto, Principe Bar e Club 10 | Nightlife Milan',
