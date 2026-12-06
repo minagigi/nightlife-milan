@@ -568,7 +568,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'barchetta-como': ['barchetta-como-real-01', 'barchetta-como-real-02', 'barchetta-como-real-03', 'barchetta-como-real-04'],
   'terminus-como': ['terminus-como-real-01', 'terminus-como-real-02', 'terminus-como-real-03', 'terminus-como-real-04'],
   'palace-como': ['palace-como-real-01', 'palace-como-real-02', 'palace-como-real-03', 'palace-como-real-04'],
-  'ceresio-7': ['ceresio-7-interior-01', 'ceresio-7-interior-02', 'ceresio-7-interior-03', 'ceresio-7-interior-04'],
+  'ceresio-7': ['ceresio-7-interior-01', 'ceresio-7-interior-02', 'ceresio-7-interior-03', 'ceresio-7-interior-06'],
   'mib': ['mib-milano-interior-01', 'mib-milano-interior-02', 'mib-milano-interior-03', 'mib-milano-interior-04'],
   'dazi': ['dazi-milano-interior-01', 'dazi-milano-interior-02', 'dazi-milano-interior-03', 'dazi-milano-interior-04'],
   'church-81': ['church-81-interior-01', 'church-81-interior-02', 'church-81-interior-03', 'church-81-interior-04'],

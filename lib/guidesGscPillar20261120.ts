@@ -406,7 +406,7 @@ function renderClubbingGuide(locale: LocaleCode): ClubbingRendered {
   const gardaNyeUrl = capodannoEventPath('capodanno-justme-garda-lake', locale);
 
   const fabriqueNyeUrl = capodannoEventPath('capodanno-fabrique-milano', locale);
-  const ceresioNyeUrl = capodannoEventPath('capodanno-ceresio-7-milano', locale);
+  const ceresioNyeUrl = clubUrl('ceresio-7-milano', locale);
 
   // Canonical /clubs/ pages
   const justMeClubUrl = clubUrl('just-me-milano', locale);

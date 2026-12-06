@@ -80,3 +80,32 @@ test('Hotel Principe di Savoia: aperto il 31 dicembre 2026 (ultima notte prima d
     for (const a of alerts) assert.match(a, /Hotel Principe di Savoia[:：] ?[^']*2027/, f);
   }
 });
+
+test('Ceresio 7 Milano: chiuso dal 31/12/2026 al 03/01/2027, evento Capodanno ritirato e redirect permanente alla pagina Capodanno Rooftop Milano in tutte le lingue; la pagina del locale resta', async () => {
+  const { capodannoEventSlug, capodannoCategoryPath, resolveRetiredCapodannoEventRedirect, CAPODANNO_EVENT_BASE_SLUGS } = await import('../lib/capodanno/routes');
+  const { CAPODANNO_EVENTS, CLOSED_CAPODANNO_SLUGS, SOLDOUT_CAPODANNO_SLUGS } = await import('../lib/capodannoEvents');
+  const slug = 'capodanno-ceresio-7-milano';
+  assert.ok(!CAPODANNO_EVENT_BASE_SLUGS.includes(slug));
+  assert.ok(!CAPODANNO_EVENTS.some((e: { slug: string }) => e.slug === slug));
+  assert.ok(!CLOSED_CAPODANNO_SLUGS.has(slug) && !SOLDOUT_CAPODANNO_SLUGS.has(slug));
+  const { enabledLocaleCodes } = await import('../lib/i18n/localeRegistry');
+  assert.ok(enabledLocaleCodes.length >= 35);
+  for (const loc of enabledLocaleCodes) {
+    const old = capodannoEventSlug(slug, loc);
+    assert.equal(resolveRetiredCapodannoEventRedirect(old, loc), capodannoCategoryPath('capodanno-rooftop-milano', loc), loc);
+  }
+  assert.equal(resolveRetiredCapodannoEventRedirect(`${slug}-2027`, 'it'), capodannoCategoryPath('capodanno-rooftop-milano', 'it'));
+  const { resolveLegacyOrExpiredEventRedirect } = await import('../lib/i18n/localizedSlugs35');
+  assert.equal(resolveLegacyOrExpiredEventRedirect(capodannoEventSlug(slug, 'de'), 'de'), capodannoCategoryPath('capodanno-rooftop-milano', 'de'));
+  const libDir = path.join(__dirname, '..', 'lib');
+  const posters = fs.readFileSync(path.join(libDir, 'cardPoster4x5.ts'), 'utf8');
+  assert.doesNotMatch(posters, /capodanno-ceresio-7-milano/);
+  for (const f of fs.readdirSync(libDir).filter((n) => /^guidesGsc.*\.ts$/.test(n))) {
+    assert.doesNotMatch(fs.readFileSync(path.join(libDir, f), 'utf8'), /capodannoEventPath\('capodanno-ceresio-7-milano'/, f);
+  }
+  const { allVenuesIncludingTemporarilyHidden } = await import('../lib/venuesData');
+  const venue = (allVenuesIncludingTemporarilyHidden as unknown as Array<{ id: string; gallery?: string[] }>).find((v) => v.id === 'v-ceresio-7');
+  assert.ok(venue);
+  assert.ok(!(venue.gallery || []).some((g) => g.includes('ceresio-7-interior-04')));
+  assert.ok((venue.gallery || []).some((g) => g.includes('ceresio-7-interior-03')));
+});

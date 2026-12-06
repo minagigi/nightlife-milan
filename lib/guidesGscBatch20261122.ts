@@ -265,7 +265,7 @@ function buildClosedVenuesHtml(locale: LocaleCode): string {
   const tl = cp.tableLabels;
   const links = [
     capodannoEventPath('capodanno-fabrique-milano', locale),
-    capodannoEventPath('capodanno-ceresio-7-milano', locale),
+    clubUrl('ceresio-7-milano', locale),
   ];
   const body = cp.doorPolicyAndClosed.closedRows
     .map(

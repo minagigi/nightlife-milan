@@ -36,8 +36,8 @@ const FORBIDDEN_THIRD_PARTY_RE = /331[\s\-]?478[\s\-]?8258|umberto-falcone|perre
 
 test('Capodanno 2027 catalog reconciled cleanly to 126 events (T-032 + WA Audit + Church 81 + Carlsberg Ol + Malpaga Sold Out)', () => {
   const hiddenCount = getTemporarilyHiddenCapodannoSlugs().size;
-  assert.equal(CAPODANNO_EVENT_BASE_SLUGS.length, 154 - hiddenCount); // BASE Milano e Palace Grand Hotel Varese ritirati
-  assert.equal(CAPODANNO_EVENTS.length, 155 - hiddenCount);
+  assert.equal(CAPODANNO_EVENT_BASE_SLUGS.length, 153 - hiddenCount); // BASE Milano, Palace Grand Hotel Varese e Ceresio 7 ritirati
+  assert.equal(CAPODANNO_EVENTS.length, 154 - hiddenCount);
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-carlsberg-ol-milano'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-il-marchese-milano'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-frezza-milano-cascina-romana'));

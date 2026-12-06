@@ -39,8 +39,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
   assert.equal(
     CAPODANNO_EVENTS.length,
-    155 - getTemporarilyHiddenCapodannoSlugs().size, // BASE Milano e Palace Grand Hotel Varese ritirati
-    `Expected ${155 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
+    154 - getTemporarilyHiddenCapodannoSlugs().size, // BASE Milano, Palace Grand Hotel Varese e Ceresio 7 ritirati
+    `Expected ${154 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
   );
   const expectedPartners = [
     'capodanno-pineta-milano',
@@ -202,9 +202,8 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-albergo-terminus-como',
   ]);
 
-  // All 14 closed/sold-out venues mark soldOutForNye (never closedForNye), excluded from open hub & 0 SKUs
+  // All 13 closed/sold-out venues mark soldOutForNye (never closedForNye), excluded from open hub & 0 SKUs
   const expectedSoldOutFromClosed = [
-    'capodanno-ceresio-7-milano',
     'capodanno-fabrique-milano',
     'capodanno-live-club-trezzo-milano',
     'capodanno-bloom-mezzago-brianza',
@@ -221,7 +220,7 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-plastic-milano',
   ];
   const allExpectedSoldOut = ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera', ...expectedSoldOutFromClosed];
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 16); // Palace Grand Hotel Varese ritirato (chiuso per restauro, redirect 308)
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 15); // Palace Grand Hotel Varese e Ceresio 7 ritirati (redirect 308)
   const castlesCombo = getCapodannoEventBySlug('capodanno-in-castello-tolcinasco-malpaga-chignolo-po');
   assert.ok(castlesCombo);
   assert.equal(castlesCombo.priceFromEur, 0);
@@ -254,7 +253,7 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-terrazza-gallia-excelsior-milano',
     'capodanno-the-beach-milano',
     'capodanno-zelig-cabaret-milano',
-    ...expectedSoldOutFromClosed.filter((s) => s !== 'capodanno-ceresio-7-milano'),
+    ...expectedSoldOutFromClosed,
   ];
   const forbiddenRe = /\bstripe\b|\+20%|fee inclusa|commissione|commission/i;
   for (const loc of ALL_35_LOCALES) {

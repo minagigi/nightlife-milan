@@ -778,7 +778,6 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/venues/ceresio-7/ceresio-7-interior-01.webp": "feffffcafffffffc",
   "/images/venues/ceresio-7/ceresio-7-interior-02.webp": "00000091830f0cc8",
   "/images/venues/ceresio-7/ceresio-7-interior-03.webp": "8ebecfc6148d0f0f",
-  "/images/venues/ceresio-7/ceresio-7-interior-04.webp": "0e1f5f7446161717",
   "/images/venues/ceresio-7/ceresio-7-interior-05.webp": "7f3d7d7bb3c51c3c",
   "/images/venues/ceresio-7/ceresio-7-interior-06.webp": "40226820246470e0",
   "/images/venues/ceresio-7/ceresio-7-interior-07.webp": "67476d49410b1b1f",
@@ -1063,8 +1062,7 @@ const VENUE_PHOTO_CANDIDATES: Record<string, string[]> = {
     "/images/guides-editorial/ceresio-pool-dusk.webp",
     "/images/venues/ceresio-7/ceresio-7-interior-01.webp",
     "/images/venues/ceresio-7/ceresio-7-interior-02.webp",
-    "/images/venues/ceresio-7/ceresio-7-interior-03.webp",
-    "/images/venues/ceresio-7/ceresio-7-interior-04.webp"
+    "/images/venues/ceresio-7/ceresio-7-interior-03.webp"
   ],
   "terrazza-21": [
     "/images/guides-editorial/terrazza-duomo-skyline.webp",
@@ -1225,7 +1223,6 @@ const GLOBAL_EDITORIAL_FALLBACK_SRCS: string[] = [
   "/images/venues/ceresio-7/ceresio-7-interior-01.webp",
   "/images/venues/ceresio-7/ceresio-7-interior-02.webp",
   "/images/venues/ceresio-7/ceresio-7-interior-03.webp",
-  "/images/venues/ceresio-7/ceresio-7-interior-04.webp",
   "/images/venues/magazzini-generali/magazzini-generali-interior-01.webp",
   "/images/venues/magazzini-generali/magazzini-generali-interior-02.webp",
   "/images/venues/magazzini-generali/magazzini-generali-interior-04.webp",

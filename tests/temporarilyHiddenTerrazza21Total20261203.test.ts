@@ -11,7 +11,6 @@ import {
   getCapodannoEventsForMode,
 } from '../lib/capodannoEvents';
 import { CAPODANNO_MASTER_SEO_35 } from '../lib/capodanno/capodannoMasterSeo35';
-import { getCeresio7ClosedNyeContent } from '../lib/capodanno/ceresio7Closed35';
 import { getCapodannoLocalizedEventContent } from '../lib/capodanno/i18n';
 import {
   CAPODANNO_EVENT_BASE_SLUGS,
@@ -184,11 +183,6 @@ test('Terrazza Duomo 21 (v-terrazza21, Capodanno & MA.RE, weekly/dated/past even
       JSON.stringify(CAPODANNO_MASTER_SEO_35[loc]),
       FORBIDDEN_TD21_RE,
       `CAPODANNO_MASTER_SEO_35[${loc}] still mentions Terrazza 21`,
-    );
-    assert.doesNotMatch(
-      JSON.stringify(getCeresio7ClosedNyeContent(loc)),
-      FORBIDDEN_TD21_RE,
-      `Ceresio 7 closed NYE content (${loc}) still mentions Terrazza 21`,
     );
     assert.doesNotMatch(
       getHubSeoMeta35('rooftops', loc).description,

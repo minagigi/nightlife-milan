@@ -716,7 +716,6 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       "/images/venues/ceresio-7/ceresio-7-interior-01.webp",
       "/images/venues/ceresio-7/ceresio-7-interior-02.webp",
       "/images/venues/ceresio-7/ceresio-7-interior-03.webp",
-      "/images/venues/ceresio-7/ceresio-7-interior-04.webp",
       "/images/venues/ceresio-7/ceresio-7-interior-05.webp",
       "/images/venues/ceresio-7/ceresio-7-interior-06.webp",
       "/images/venues/ceresio-7/ceresio-7-interior-07.webp",

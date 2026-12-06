@@ -666,7 +666,7 @@ function renderRooftopDuomoVoyaGuide(locale: LocaleCode): RenderedGuide {
   const voyaClub = clubUrl('voya-rooftop-milan', locale);
   const voyaNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
   const radioGuide = guideUrl('g-129', locale);
-  const ceresioNye = capodannoEventPath('capodanno-ceresio-7-milano', locale);
+  const ceresioNye = clubUrl('ceresio-7-milano', locale);
   const mibNye = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
   const armaniClub = clubUrl('armani-prive-milan', locale);
   const justMeClub = clubUrl('just-me-milano', locale);

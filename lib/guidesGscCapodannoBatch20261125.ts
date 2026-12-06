@@ -433,7 +433,7 @@ function renderVoyaGuide(locale: LocaleCode): RenderedGuide {
   const voyXmas = christmasVoyaPath(locale);
   const rooftopNyeCat = capodannoCategoryPath('capodanno-rooftop-milano', locale);
   const radNye = capodannoEventPath('capodanno-radio-rooftop-milano', locale);
-  const cerClosed = capodannoEventPath('capodanno-ceresio-7-milano', locale);
+  const cerClosed = clubUrl('ceresio-7-milano', locale);
   const rooftopGuide = guideUrl('g-rooftops-milan', locale);
   const duomoVoyaGuide = guideUrl('g-32', locale);
 

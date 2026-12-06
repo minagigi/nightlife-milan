@@ -11,6 +11,7 @@ import {
   EXISTING_14_GUIDE_SLUGS_35,
   getLocalizedGenreSlug35,
   getLocalizedSeoPagePath35,
+  getLocalizedVenueSlug35,
   getLocalizedZoneSlug35,
 } from './i18n/localizedSlugs35';
 import { getZoneLocalized35, getGenreLocalized35 } from './i18n/zonesAndGenres35';
@@ -210,7 +211,7 @@ function buildS3ClosedVenuesHtml(locale: LocaleCode): string {
     ],
     [
       'Ceresio 7 Milano · Via Ceresio 7',
-      capodannoEventPath('capodanno-ceresio-7-milano', locale),
+      `${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${getLocalizedVenueSlug35('ceresio-7-milano', locale)}`,
       tl.statusClosed,
       `Voya Rooftop (300 → 360 EUR ${ui.online}), Just Me Milano (300 → 360 EUR ${ui.gala} · 80 → 96 EUR ${ui.club})`,
     ],

@@ -18,8 +18,12 @@ import {
   TERRAZZA_DUOMO_21_NYE_OFFER_PRICES_EUR,
   getTerrazzaDuomo21NyeContent,
 } from '../lib/capodanno/terrazzaDuomo21_35';
-import { getCeresio7ClosedNyeContent } from '../lib/capodanno/ceresio7Closed35';
-import { resolveCapodannoEventBaseSlugByLocalizedSlug } from '../lib/capodanno/routes';
+import {
+  capodannoCategoryPath,
+  capodannoEventSlug,
+  resolveCapodannoEventBaseSlugByLocalizedSlug,
+  resolveRetiredCapodannoEventRedirect,
+} from '../lib/capodanno/routes';
 import { selectMasterAssetKeys } from '../lib/seoEventImages';
 import {
   SINGLE_PASS_FEE_RATE,
@@ -183,16 +187,6 @@ test('All 35 locales cover Terrazza Duomo 21 / MA.RE & Ceresio 7 closed with zer
       `Public fee/percentage breakdown leaked in Terrazza ${loc}`,
     );
 
-    const c7 = getCeresio7ClosedNyeContent(loc);
-    const c7Json = JSON.stringify(c7);
-    assert.equal(c7.soldOutForNye, true);
-    assert.equal(Boolean(c7.closedForNye), false);
-    assert.equal(c7.tiers.length, 0, `Closed Ceresio 7 must have 0 price tiers in ${loc}`);
-    assert.ok(c7.closureBannerTitle && c7.closureBannerTitle.length > 10);
-    assert.equal(c7Json.includes('!'), false, `Exclamation in Ceresio 7 ${loc}`);
-    assert.equal(c7Json.includes('\u2014'), false, `Em-dash in Ceresio 7 ${loc}`);
-    assert.equal(/100–350|350–1\.200|40–50€/.test(c7Json), false, `Invented prices in Ceresio 7 ${loc}`);
-
     const fee20 = formatFeeLabel35(loc, 0.2, false);
     assert.ok(fee20.includes('Transaction Fees') && fee20.includes('20%'), `Missing Concierge & Transaction Fees 20% label in ${loc}: ${fee20}`);
     const ui35 = getTerrazzaCheckoutUi35(loc);
@@ -288,12 +282,18 @@ test('All 35 locales cover Terrazza Duomo 21 / MA.RE & Ceresio 7 closed with zer
   }
 });
 
-test('Ceresio 7 is excluded from purchasable lists/categories while its detail page resolves cleanly', () => {
-  const c7 = getCapodannoEventBySlug('capodanno-ceresio-7-milano');
-  assert.ok(c7);
-  assert.equal(c7.soldOutForNye, true);
-  assert.equal(Boolean(c7.closedForNye), false);
-  assert.equal(c7.priceFromEur, 0);
+test('Ceresio 7 (closed 31/12/2026 - 03/01/2027): NYE event withdrawn, 308 to the Capodanno Rooftop Milano page in all 35 locales', () => {
+  const slug = 'capodanno-ceresio-7-milano';
+  assert.equal(getCapodannoEventBySlug(slug), undefined);
+  assert.equal(allCapodannoEventsIncludingTemporarilyHidden.some((e) => e.slug === slug), false);
+  for (const loc of ALL_35_LOCALES) {
+    const target = capodannoCategoryPath('capodanno-rooftop-milano', loc);
+    assert.equal(resolveRetiredCapodannoEventRedirect(capodannoEventSlug(slug, loc), loc), target, loc);
+  }
+  assert.equal(
+    resolveRetiredCapodannoEventRedirect(`${slug}-2027`, 'it'),
+    capodannoCategoryPath('capodanno-rooftop-milano', 'it'),
+  );
 
   for (const mode of [
     'capodanno-2027',

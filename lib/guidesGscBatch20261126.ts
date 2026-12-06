@@ -415,7 +415,7 @@ function renderRadioRooftopGuide(locale: LocaleCode): RenderedGuide {
   const voyaNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
   const jmNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
   const repNye = capodannoEventPath('capodanno-repvblic-milano', locale);
-  const cerNye = capodannoEventPath('capodanno-ceresio-7-milano', locale);
+  const cerNye = clubUrl('ceresio-7-milano', locale);
 
   const radioScheduleTable = makeTable(
     [tl.thFormula, tl.thDistrict, tl.thNye2027, tl.thDressCode],
@@ -436,7 +436,7 @@ function renderRadioRooftopGuide(locale: LocaleCode): RenderedGuide {
       ['Voya Rooftop Milano (20° Piano · 85m)', 'Viale Achille Papa 30 (CityLife M5)', 'Panoramic Dining & VIP 300-500+ EUR', '300 EUR 6-Course (360 Online)', linkTag(voyaNye, tl.statusConfirmed, locale)],
       ['Just Me Milano · Torre Branca Dome', 'Viale Luigi Camoens 2 (Parco Sempione)', 'Open 7/7 · VIP 320-1.000 EUR', '80 EUR Party · 300 EUR Gatsby Gala', linkTag(jmNye, tl.statusConfirmed, locale)],
       ['REPVBLIC Milano (200 m Walk)', 'Piazza della Repubblica 12 (M3)', 'VIP 300 / 600 EUR (WhatsApp 0% Fee)', '45 EUR · VIP 600 / 1.200 EUR', linkTag(repNye, tl.statusConfirmed, locale)],
-      ['Ceresio 7 Milano (Holiday Closure)', 'Via Ceresio 7 (Porta Volta)', 'Closed Dec 31 - Jan 3 (Reopens Jan 4)', '0 EUR (Sold Out / Closed)', linkTag(cerNye, tl.statusClosed, locale)],
+      ['Ceresio 7 Milano (Holiday Closure)', 'Via Ceresio 7 (Porta Volta)', 'Closed Dec 31 - Jan 3 (Reopens Jan 4)', '0 EUR (Closed)', linkTag(cerNye, tl.statusClosed, locale)],
     ],
     locale,
     true,
@@ -551,7 +551,7 @@ function renderBrescia2027Guide(locale: LocaleCode): RenderedGuide {
       ['Piazza della Loggia Brescia', 'Centro Storico Brescia (Metro Vittoria)', 'Municipal Live Concert & Midnight Toast', '0 EUR (Free Public Square)', linkTag(loggiaUrl, tl.statusConfirmed, locale)],
       ['Coco Beach Club Lago di Garda', 'Via Catullo 5, Lonato del Garda (BS)', 'Dinner Show, Wintergarden & Mainroom', '15 / 20-25 EUR · Gala 120-150 · VIP 640', linkTag(cocoUrl, tl.statusConfirmed, locale)],
       ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · Garda Peninsula (until 03:00)', 'Thermal Pools, Saunas, Aufguss & DJ Set', '198 EUR Confirmed Online', linkTag(sirmUrl, tl.statusConfirmed, locale)],
-      ['Circus Beatclub & Art Club Desenzano', 'Via Dalmazia 127 Brescia · Desenzano (BS)', 'Closed on December 31, 2026 (No NYE Event)', '0 EUR (Sold Out / Closed)', linkTag(closedBsUrl, tl.statusClosed, locale)],
+      ['Circus Beatclub & Art Club Desenzano', 'Via Dalmazia 127 Brescia · Desenzano (BS)', 'Closed on December 31, 2026 (No NYE Event)', '0 EUR (Closed)', linkTag(closedBsUrl, tl.statusClosed, locale)],
     ],
     locale,
     true,
