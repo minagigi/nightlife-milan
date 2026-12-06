@@ -786,6 +786,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/darsena-navigli-milano-card.webp": "/images/events/cards-4x5/partner-clubs/darsena-navigli-milano.webp",
   "/images/venues/editorial/principe-di-savoia-milano-card.webp": "/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp",
   "/images/venues/editorial/il-fortino-milano-card.webp": "/images/events/cards-4x5/partner-clubs/il-fortino-milano.webp",
+  "/images/venues/editorial/piazza-gae-aulenti-milano-card.webp": "/images/events/cards-4x5/partner-clubs/piazza-gae-aulenti-milano.webp",
   "/images/venues/editorial/sheraton-milan-san-siro-card.webp": "/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp",
   // PRODUZIONE-A:poster END
   "/images/venues/editorial/teatro-alla-scala-milano-card.webp": "/images/events/cards-4x5/partner-clubs/teatro-alla-scala-milano.webp",

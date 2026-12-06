@@ -1077,6 +1077,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-darsena-navigli-milano': 'darsena-navigli-milano',
   'v-principe-di-savoia-milano': 'principe-di-savoia-milano',
   'v-il-fortino-milano': 'il-fortino-milano',
+  'v-piazza-gae-aulenti-milano': 'piazza-gae-aulenti-milano',
   'v-sheraton-milan-san-siro': 'sheraton-milan-san-siro',
   // PRODUZIONE-A:dossier END
   'v-teatro-alla-scala-milano': 'teatro-alla-scala-milano',

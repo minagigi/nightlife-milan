@@ -22399,5 +22399,197 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\darsena-navigli\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano-01": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\01-piazza-sera.jpg",
+    "raw_sha256": "8a80bd63f3f43f3eca739b83336142dacc8a15df34141ab710b4d9f10168ce66",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\piazza-gae-aulenti\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano-01.webp": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\01-piazza-sera.jpg",
+    "raw_sha256": "8a80bd63f3f43f3eca739b83336142dacc8a15df34141ab710b4d9f10168ce66",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\piazza-gae-aulenti\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano-02": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\04-getti-acqua.jpg",
+    "raw_sha256": "13573e93094f6145dee51accb4e0ecaebeb55600d99cbad68e5f8fd3be28bbdd",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      0.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\piazza-gae-aulenti\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano-02.webp": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\04-getti-acqua.jpg",
+    "raw_sha256": "13573e93094f6145dee51accb4e0ecaebeb55600d99cbad68e5f8fd3be28bbdd",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      0.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\piazza-gae-aulenti\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano-03": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\08-piazza-panorama.jpg",
+    "raw_sha256": "4d86904079ec04bab798f64949e11cf2a5d96569b23697bbcb26fc0f3233a8ed",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\piazza-gae-aulenti\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano-03.webp": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\08-piazza-panorama.jpg",
+    "raw_sha256": "4d86904079ec04bab798f64949e11cf2a5d96569b23697bbcb26fc0f3233a8ed",
+    "raw_size": [
+      3840,
+      2880
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\piazza-gae-aulenti\\pre_03b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano-card": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\03-natale.jpg",
+    "raw_sha256": "8ffe689762f73a3a98228783a63db58e3a98a57c0a64f03bb08d79885cfba97e",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\piazza-gae-aulenti\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano-card.webp": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\03-natale.jpg",
+    "raw_sha256": "8ffe689762f73a3a98228783a63db58e3a98a57c0a64f03bb08d79885cfba97e",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\piazza-gae-aulenti\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\03-natale.jpg",
+    "raw_sha256": "8ffe689762f73a3a98228783a63db58e3a98a57c0a64f03bb08d79885cfba97e",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\piazza-gae-aulenti\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano.webp": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\03-natale.jpg",
+    "raw_sha256": "8ffe689762f73a3a98228783a63db58e3a98a57c0a64f03bb08d79885cfba97e",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\piazza-gae-aulenti\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano-04": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\07-dal-basso.jpg",
+    "raw_sha256": "3e174a8a6bc2ef2dddefadcd1565652469381a283c218dd7145d548da2d72d28",
+    "raw_size": [
+      3840,
+      2560
+    ],
+    "centering": [
+      0.72,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "piazza-gae-aulenti-milano-04.webp": {
+    "club": "piazza-gae-aulenti-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\piazza-gae-aulenti\\07-dal-basso.jpg",
+    "raw_sha256": "3e174a8a6bc2ef2dddefadcd1565652469381a283c218dd7145d548da2d72d28",
+    "raw_size": [
+      3840,
+      2560
+    ],
+    "centering": [
+      0.72,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   }
 }

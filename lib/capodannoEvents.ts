@@ -1903,6 +1903,8 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'hotel-principe-di-savoia-milano': 'capodanno-hotel-principe-di-savoia-milano',
   'fortino-milano': 'capodanno-il-fortino-milano',
   'il-fortino-bistrot': 'capodanno-il-fortino-milano',
+  'piazza-gae-aulenti-milano': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
+  'piazza-gae-aulenti': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
   'sheraton-milan-san-siro': 'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
   'sheraton-san-siro': 'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
   'sheraton-milano-san-siro': 'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',

@@ -72,6 +72,8 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   'principe-di-savoia-milano': '/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp',
   'v-il-fortino-milano': '/images/events/cards-4x5/partner-clubs/il-fortino-milano.webp',
   'il-fortino-milano': '/images/events/cards-4x5/partner-clubs/il-fortino-milano.webp',
+  'v-piazza-gae-aulenti-milano': '/images/events/cards-4x5/partner-clubs/piazza-gae-aulenti-milano.webp',
+  'piazza-gae-aulenti-milano': '/images/events/cards-4x5/partner-clubs/piazza-gae-aulenti-milano.webp',
   'v-sheraton-milan-san-siro': '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp',
   'sheraton-milan-san-siro': '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp',
   // PRODUZIONE-A:card END
@@ -326,6 +328,7 @@ const BRAND_STEM_MATCHERS: ReadonlyArray<[string, string]> = [
   ['darsena-navigli', '/images/events/cards-4x5/partner-clubs/darsena-navigli-milano.webp'],
   ['principe-di-savoia', '/images/events/cards-4x5/partner-clubs/principe-di-savoia-milano.webp'],
   ['il-fortino', '/images/events/cards-4x5/partner-clubs/il-fortino-milano.webp'],
+  ['gae-aulenti', '/images/events/cards-4x5/partner-clubs/piazza-gae-aulenti-milano.webp'],
   ['sheraton', '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp'],
   // PRODUZIONE-A:stem END
   ['teatro-alla-scala', '/images/events/cards-4x5/partner-clubs/teatro-alla-scala-milano.webp'],

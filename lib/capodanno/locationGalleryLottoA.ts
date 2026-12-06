@@ -12,7 +12,7 @@ type AssetKeys = [string, string, string, string];
 
 export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = {
   'capodanno-albergo-terminus-como': ["albergo-terminus-como-01", "albergo-terminus-como-02", "albergo-terminus-como-03", "albergo-terminus-como-04"],
-  'capodanno-arco-della-pace-piazza-gae-aulenti-milano': ["arco-della-pace-milano-01", "arco-della-pace-milano-02", "arco-della-pace-milano-03", "arco-della-pace-milano-04"],
+  'capodanno-arco-della-pace-piazza-gae-aulenti-milano': ["piazza-gae-aulenti-milano-01", "piazza-gae-aulenti-milano-02", "piazza-gae-aulenti-milano-03", "piazza-gae-aulenti-milano-04"],
   'capodanno-bergamo-bolgia-osio-sopra': ["bolgia-osio-sopra-01", "bolgia-osio-sopra-02", "bolgia-osio-sopra-03", "bolgia-osio-sopra-04"],
   'capodanno-biko-milano': ["biko-milano-01", "biko-milano-02", "biko-milano-03", "biko-milano-04"],
   'capodanno-black-hole-milano': ["black-hole-milano-01", "black-hole-milano-02", "black-hole-milano-03", "black-hole-milano-04"],

@@ -422,6 +422,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-darsena-navigli-milano': 'Darsena Navigli Milano',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   'v-il-fortino-milano': 'Il Fortino Milano',
+  'v-piazza-gae-aulenti-milano': 'Piazza Gae Aulenti Milano',
   'v-sheraton-milan-san-siro': 'Sheraton Milan San Siro',
   // PRODUZIONE-A:serp END
   'v-teatro-alla-scala-milano': 'Teatro alla Scala',
@@ -708,6 +709,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-il-fortino-milano': {
     en: 'Il Fortino Milano: Milanese Bistro in Viale Bligny | Nightlife Milan',
     it: 'Il Fortino Milano: bistrot milanese in Viale Bligny | Nightlife Milan',
+  },
+  'v-piazza-gae-aulenti-milano': {
+    en: 'Piazza Gae Aulenti Milan: Porta Nuova Square and Fountains | Nightlife Milan',
+    it: 'Piazza Gae Aulenti Milano: la piazza di Porta Nuova e le fontane | Nightlife Milan',
   },
   'v-sheraton-milan-san-siro': {
     en: 'Sheraton Milan San Siro: El Patio del Gaucho, Magnolia Hall & Pool Bar | Nightlife Milan',
