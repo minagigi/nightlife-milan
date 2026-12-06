@@ -17,6 +17,7 @@ import { getGsc20261129DisplayHeadline } from './guidesGscBatch20261129';
 import { getGsc20261130DisplayHeadline } from './guidesGscBatch20261130';
 import { getGsc20261201DisplayHeadline } from './guidesGscBatch20261201';
 import { getGsc20261202S1DisplayHeadline } from './guidesGscBatch20261202S1';
+import { getGsc20261206S3DisplayHeadline } from './guidesGscBatch20261206S3';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -310,6 +311,11 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const gsc20261206s3 = getGsc20261206S3DisplayHeadline(guideId, locale);
+  if (gsc20261206s3) {
+    return clampConciseHeadline(gsc20261206s3);
+  }
+
   const gsc20261202s1 = getGsc20261202S1DisplayHeadline(guideId, locale);
   if (gsc20261202s1) {
     return clampConciseHeadline(gsc20261202s1);
@@ -1559,6 +1565,8 @@ function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
   if (src.includes('zero-club')) return plate(src, 'Zero Club Bergamo · Dual-Room Club', 'Bergamo Centro');
   if (src.includes('amnesia')) return plate(src, 'Amnesia Milano · Sound System & Mainstage', 'Via Alfonso Gatto 14 · M4 Repetti');
   if (src.includes('dazi-milano')) return plate(src, 'Dazi Milano · Caselli Daziari Arco della Pace', 'Piazza Sempione 1 · 20145');
+  if (src.includes('justme-garda')) return plate(src, 'JustMe Garda Lake · Resort & Arena Lonato', 'Via Lavagnone 13 · Lago di Garda');
+  if (src.includes('terrazza-gallia')) return plate(src, 'Terrazza Gallia Excelsior · Rooftop 5 Stelle', 'Piazza Duca d’Aosta 9 · Milano');
   if (src.includes('11-clubroom')) return plate(src, '11 Clubroom · Boutique Clubroom & Privé', 'Via de Tocqueville 11 · 20154');
   if (src.includes('palace-como-fireworks')) return plate(src, 'Capodanno 2027 · Countdown & Fuochi', 'Nightlife Milan · Partner Network');
   return plate(src, fallbackTitle, 'Nightlife Milan · Partner Network');
@@ -1569,10 +1577,10 @@ const ROOFTOP_IDS = new Set([
 ]);
 const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128']);
 const DINNER_IDS = new Set([
-  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145',
+  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149',
 ]);
 const ELECTRONIC_IDS = new Set([
-  'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139',
+  'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139', 'g-148',
 ]);
 
 interface SingleVenueGuideSpec {
@@ -1762,6 +1770,62 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/venues/editorial/03-milano-dress-code-door-policy.webp',
     ],
     allowFaqPlate: false,
+  },
+  'g-146': {
+    candidates: [
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/pineta-lounge.webp',
+      '/images/guides-editorial/repvblic-club.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/guides-editorial/the-club-brera.webp',
+      '/images/guides-editorial/gate-neon.webp',
+      '/images/guides-editorial/bischeri-gala.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-147': {
+    candidates: [
+      '/images/seo-events/master/justme-garda-02.webp',
+      '/images/seo-events/master/justme-garda-03.webp',
+      '/images/seo-events/master/justme-garda-04.webp',
+      '/images/guides-editorial/terme-thermal-night.webp',
+      '/images/guides-editorial/palace-como-fireworks.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/just-me-dancefloor.webp',
+      '/images/guides-editorial/just-me-exterior.webp',
+    ],
+    allowFaqPlate: false,
+  },
+  'g-148': {
+    candidates: [
+      '/images/venues/magazzini-generali/magazzini-generali-interior-01.webp',
+      '/images/seo-events/master/alcatraz-milano.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/apollo-navigli.webp',
+      '/images/guides-editorial/pineta-lounge.webp',
+      '/images/guides-editorial/repvblic-club.webp',
+      '/images/guides-editorial/the-club-brera.webp',
+      '/images/guides-editorial/hollywood-corso-como.webp',
+      '/images/seo-events/master/justme-garda-01.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-149': {
+    candidates: [
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
+      '/images/seo-events/master/terrazza-gallia-01.webp',
+      '/images/seo-events/master/terrazza-gallia-02.webp',
+      '/images/guides-editorial/terminus-como-lake.webp',
+      '/images/guides-editorial/barchetta-como-dining.webp',
+      '/images/guides-editorial/terme-villa-gala.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/armani-prive-lounge.webp',
+      '/images/guides-editorial/ceresio-pool-dusk.webp',
+    ],
+    allowFaqPlate: true,
   },
   'g-141': {
     candidates: [

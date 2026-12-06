@@ -2,13 +2,15 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
+import { NextRequest } from 'next/server';
+import { middleware } from '../middleware';
 import {
   CLOSED_CAPODANNO_SLUGS,
   getCapodannoEventBySlug,
   isPartnerCapodannoSlug,
 } from '../lib/capodannoEvents';
 import { getCapodannoLocalizedEventContent } from '../lib/capodanno/i18n';
-import { capodannoEventPath } from '../lib/capodanno/routes';
+import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from '../lib/capodanno/routes';
 import {
   mockGuides,
   mockVenues,
@@ -110,7 +112,7 @@ test('Terme di Sirmione confirms 198 EUR, non-partner status, JustMe Garda Lake 
 });
 
 test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections, >= 18 H3, 0 inner H2, 6 FAQs, clean limits & images <= 300 KB across all 35 locales', () => {
-  const expectedActiveGuides = 145 - getTemporarilyHiddenGuideIds().size;
+  const expectedActiveGuides = 149 - getTemporarilyHiddenGuideIds().size;
   assert.equal(mockGuides.length, expectedActiveGuides, `Expected ${expectedActiveGuides} total active guides, got ${mockGuides.length}`);
 
   for (const id of ([
@@ -173,6 +175,10 @@ test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections,
     'g-145',
     'g-66',
     'g-100',
+    'g-146',
+    'g-147',
+    'g-148',
+    'g-149',
   ] as const).filter((id) => !isTemporarilyHiddenGuideId(id))) {
     const guide = mockGuides.find((g) => g.id === id);
     assert.ok(guide, `Missing guide ${id}`);
@@ -450,6 +456,10 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     'g-145',
     'g-66',
     'g-100',
+    'g-146',
+    'g-147',
+    'g-148',
+    'g-149',
   ] as const) {
     const hero = GUIDE_HERO_IMAGES_114[gid];
     const inlines = GUIDE_INLINE_IMAGES_114[gid] || [];
@@ -592,5 +602,77 @@ test('Sprint Capodanno 3x (2026-12-02-s1): g-15, g-16, g-18, g-20 & g-19 include
     for (const [txt, cnt] of pCounts.entries()) {
       assert.ok(cnt < 3, `Cross-page <p> boilerplate (${cnt}x in ${loc}): ${txt.slice(0, 90)}`);
     }
+  }
+});
+
+test('Strategia Carbon Capodanno 3x (2026-12-06-s3): g-146, g-147, g-148, g-149 & g-117 include exact primary_money_route link in paragraph 1 & tables across all 35 locales with zero cross-page <p> boilerplate, zero 308/307 internal redirects & full 35-locale parity', async () => {
+  const allInternalHrefs = new Set<string>();
+  const englishLeakRe =
+    /CityLife 20th Floor Skyline|Evening Dress Code &amp; Door Policy|Dec 31, 2026 Verified Closed Venues|New Year's Day Thermal Spa Escapes|Rooftop NYE 2027|International NYE Guide|Free Public Squares Milan NYE|0 EUR Waitlist|\(90\/48 Online\)|\(360 Online\)|Sold Out \(Official Castle Notice\)|TBA · Waitlist via Concierge WhatsApp/i;
+
+  for (const loc of ALL_35_LOCALES) {
+    const waveTargets: Array<[string, string]> = [
+      ['g-146', capodannoPath(loc)],
+      ['g-147', capodannoEventPath('capodanno-justme-garda-lake', loc)],
+      ['g-148', capodannoCategoryPath('capodanno-economico-low-cost-milano', loc)],
+      ['g-149', capodannoCategoryPath('capodanno-hotel-5-stelle-ville-castelli', loc)],
+      ['g-117', capodannoEventPath('capodanno-number-one-brescia', loc)],
+    ];
+    const pCounts = new Map<string, number>();
+    for (const [gid, expectedHref] of waveTargets) {
+      const guide = mockGuides.find((g) => g.id === gid);
+      assert.ok(guide, `Missing guide ${gid}`);
+      const sec1 = guide.sections[0].content[loc] || '';
+      const firstPMatch = sec1.match(/<p>([\s\S]*?)<\/p>/i);
+      assert.ok(firstPMatch, `${gid} (${loc}) missing first <p> in section 1`);
+      assert.ok(
+        firstPMatch[1].includes(`href="${expectedHref}"`),
+        `${gid} (${loc}) first <p> missing primary_money_route ${expectedHref}`,
+      );
+      const tables = sec1.match(/<table[\s\S]*?<\/table>/gi) || [];
+      assert.ok(tables.length >= 2, `${gid} (${loc}) expected >= 2 tables in section 1`);
+      for (const tbl of tables) {
+        assert.ok(
+          tbl.includes(`href="${expectedHref}"`),
+          `${gid} (${loc}) table missing primary_money_route ${expectedHref}`,
+        );
+      }
+
+      const fullHtml = guide.sections.map((s) => s.content[loc] || '').join('\n');
+      const faqsTxt = (guide.faqs || []).map((f) => `${f.question[loc]} ${f.answer[loc]}`).join('\n');
+      for (const m of fullHtml.matchAll(/href="([^"]+)"/g)) {
+        if (m[1].startsWith('/')) allInternalHrefs.add(m[1]);
+      }
+      if (loc !== 'en') {
+        assert.equal(englishLeakRe.test(fullHtml), false, `${gid} (${loc}) leaked hardcoded English label`);
+      }
+      assert.equal(
+        /20%\s*(?:de\s+)?(?:Concierge|Servizio|Servicio|Service|Serviço)/i.test(`${fullHtml}\n${faqsTxt}`),
+        false,
+        `${gid} (${loc}) has non-canonical pre-posed 20% fee label`,
+      );
+
+      const pMatches = fullHtml.match(/<p>([\s\S]*?)<\/p>/gi) || [];
+      for (const rawP of pMatches) {
+        const plain = stripTags(rawP);
+        if (plain.length >= 320) {
+          pCounts.set(plain, (pCounts.get(plain) || 0) + 1);
+        }
+      }
+    }
+    for (const [txt, cnt] of pCounts.entries()) {
+      assert.ok(cnt < 3, `Wave 2026-12-06-s3 cross-page <p> boilerplate (${cnt}x in ${loc}): ${txt.slice(0, 90)}`);
+    }
+  }
+
+  for (const href of allInternalHrefs) {
+    const req = new NextRequest(`https://nightlifemilan.com${href}`, {
+      headers: {
+        'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)',
+      },
+    });
+    const res = await middleware(req);
+    assert.equal(res.status, 200, `Internal link ${href} did not return 200 OK (got ${res.status} -> ${res.headers.get('location')})`);
+    assert.equal(res.headers.get('location'), null, `Internal link ${href} redirected to ${res.headers.get('location')}`);
   }
 });

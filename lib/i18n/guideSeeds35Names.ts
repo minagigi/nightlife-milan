@@ -778,6 +778,38 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Bester Aperitivo am Arco della Pace 2027: Dazi & Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
     pt: { name: 'Melhor Aperitivo no Arco della Pace 2027: Dazi e Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
   },
+  'g-146': {
+    en: { name: 'Milan NYE 2027 Complete Itinerary: Parties, Gala Dinners & Tickets', shortName: 'NYE Itinerary', zone: 'Parco Sempione, Porta Garibaldi, CityLife, Repubblica & Duomo' },
+    it: { name: 'Réveillon Milano 2027 Itinerario Completo: Feste, Cenone e Biglietti', shortName: 'Itinerario 2027', zone: 'Parco Sempione, Porta Garibaldi, CityLife, Repubblica & Duomo' },
+    es: { name: 'Nochevieja Milán 2027 Ruta Completa: Fiestas, Cenas y Entradas', shortName: 'Ruta Nochevieja', zone: 'Parco Sempione, Porta Garibaldi, CityLife, Repubblica & Duomo' },
+    fr: { name: 'Réveillon Milan 2027 Itinéraire Complet : Soirées, Dîners et Billets', shortName: 'Itinéraire 2027', zone: 'Parco Sempione, Porta Garibaldi, CityLife, Repubblica & Duomo' },
+    de: { name: 'Silvester Mailand 2027 Kompletter Guide: Partys, Dinner & Tickets', shortName: 'Silvester Route', zone: 'Parco Sempione, Porta Garibaldi, CityLife, Repubblica & Duomo' },
+    pt: { name: 'Réveillon Milão 2027 Roteiro Completo: Festas, Ceia e Ingressos', shortName: 'Réveillon Milão', zone: 'Parco Sempione, Porta Garibaldi, CityLife, Repubblica & Duomo' },
+  },
+  'g-147': {
+    en: { name: 'JustMe Garda Lake NYE 2027: Gala Dinner, Tickets & VIP Tables', shortName: 'JustMe Garda', zone: 'Via Lavagnone 13, Lonato del Garda, Desenzano & Sirmione (BS)' },
+    it: { name: 'Capodanno JustMe Garda Lake 2027: Prezzi Cenone, Biglietti e Tavoli', shortName: 'JustMe Garda', zone: 'Via Lavagnone 13, Lonato del Garda, Desenzano & Sirmione (BS)' },
+    es: { name: 'Nochevieja JustMe Garda Lake 2027: Cena, Entradas y Mesas VIP', shortName: 'JustMe Garda', zone: 'Via Lavagnone 13, Lonato del Garda, Desenzano & Sirmione (BS)' },
+    fr: { name: 'Nouvel An JustMe Garda Lake 2027 : Gala, Billets et Tables VIP', shortName: 'JustMe Garda', zone: 'Via Lavagnone 13, Lonato del Garda, Desenzano & Sirmione (BS)' },
+    de: { name: 'Silvester JustMe Garda Lake 2027: Dinner, Tickets & VIP-Tische', shortName: 'JustMe Garda', zone: 'Via Lavagnone 13, Lonato del Garda, Desenzano & Sirmione (BS)' },
+    pt: { name: 'Réveillon JustMe Garda Lake 2027: Ceia, Ingressos e Mesas VIP', shortName: 'JustMe Garda', zone: 'Via Lavagnone 13, Lonato del Garda, Desenzano & Sirmione (BS)' },
+  },
+  'g-148': {
+    en: { name: 'Budget New Year’s Eve Milan 2027 Under 50 EUR: Clubs & Squares', shortName: 'Budget NYE', zone: 'Scalo Farini, Navigli, Ripamonti, Sempione & Piazza Duomo' },
+    it: { name: 'Capodanno Economico Low Cost Milano 2027 Sotto 50 Euro: Club e Piazze', shortName: 'Low Cost 2027', zone: 'Scalo Farini, Navigli, Ripamonti, Sempione & Piazza Duomo' },
+    es: { name: 'Nochevieja Económica en Milán 2027 por Menos de 50 Euros: Clubes', shortName: 'Low Cost Milán', zone: 'Scalo Farini, Navigli, Ripamonti, Sempione & Piazza Duomo' },
+    fr: { name: 'Nouvel An Pas Cher à Milan 2027 à Moins de 50 Euros : Clubs', shortName: 'Budget Milan', zone: 'Scalo Farini, Navigli, Ripamonti, Sempione & Piazza Duomo' },
+    de: { name: 'Günstiges Silvester Mailand 2027 Unter 50 Euro: Clubs & Plätze', shortName: 'Unter 50 EUR', zone: 'Scalo Farini, Navigli, Ripamonti, Sempione & Piazza Duomo' },
+    pt: { name: 'Réveillon Econômico em Milão 2027 Abaixo de 50 Euros: Baladas', shortName: 'Abaixo 50 EUR', zone: 'Scalo Farini, Navigli, Ripamonti, Sempione & Piazza Duomo' },
+  },
+  'g-149': {
+    en: { name: '5-Star Hotels, Villas & Castles NYE Milan 2027: Gala Dinners', shortName: '5-Star Hotels', zone: 'Porta Nuova, Centrale, San Siro, Lago di Como & Franciacorta' },
+    it: { name: 'Capodanno Hotel 5 Stelle, Ville e Castelli Milano 2027: Cenoni Gala', shortName: 'Hotel & Ville', zone: 'Porta Nuova, Centrale, San Siro, Lago di Como & Franciacorta' },
+    es: { name: 'Nochevieja Hoteles 5 Estrellas, Villas y Castillos Milán 2027', shortName: 'Hoteles 5*', zone: 'Porta Nuova, Centrale, San Siro, Lago di Como & Franciacorta' },
+    fr: { name: 'Nouvel An Hôtels 5 Étoiles, Villas et Châteaux Milan 2027', shortName: 'Hôtels & Villas', zone: 'Porta Nuova, Centrale, San Siro, Lago di Como & Franciacorta' },
+    de: { name: 'Silvester 5-Sterne-Hotels, Villen & Schlösser Mailand 2027', shortName: '5-Sterne Gala', zone: 'Porta Nuova, Centrale, San Siro, Lago di Como & Franciacorta' },
+    pt: { name: 'Réveillon Hotéis 5 Estrelas, Vilas e Castelos Milão 2027', shortName: 'Hotéis & Vilas', zone: 'Porta Nuova, Centrale, San Siro, Lago di Como & Franciacorta' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {

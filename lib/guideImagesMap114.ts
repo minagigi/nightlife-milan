@@ -164,6 +164,10 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-143': '/images/guides-editorial/palace-como-fireworks.webp',
   'g-144': '/images/guides-editorial/the-club-vip-bottles.webp',
   'g-145': '/images/venues/dazi-milano/dazi-milano-interior-01.webp',
+  'g-146': '/images/guides-editorial/voya-rooftop-20f.webp',
+  'g-147': '/images/seo-events/master/justme-garda-01.webp',
+  'g-148': '/images/guides-editorial/gate-neon.webp',
+  'g-149': '/images/guides-editorial/philipps-plein-chandeliers.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -327,6 +331,10 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-143': ['/images/guides-editorial/voya-rooftop-20f.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01.webp', '/images/guides-editorial/bischeri-gala.webp', '/images/guides-editorial/just-me-pavilion.webp'],
   'g-144': ['/images/guides-editorial/just-me-vip-table.webp', '/images/guides-editorial/pineta-vip.webp', '/images/guides-editorial/repvblic-vip-lounge.webp', '/images/guides-editorial/the-club-prive-console.webp'],
   'g-145': ['/images/venues/dazi-milano/dazi-milano-interior-03.webp', '/images/venues/dazi-milano/dazi-milano-interior-05.webp', '/images/guides-editorial/fiftyfive-loft.webp', '/images/guides-editorial/just-me-exterior.webp'],
+  'g-146': ['/images/guides-editorial/just-me-pavilion.webp', '/images/guides-editorial/pineta-lounge.webp', '/images/guides-editorial/repvblic-club.webp', '/images/guides-editorial/fiftyfive-loft.webp'],
+  'g-147': ['/images/seo-events/master/justme-garda-02.webp', '/images/seo-events/master/justme-garda-03.webp', '/images/seo-events/master/justme-garda-04.webp', '/images/guides-editorial/terme-thermal-night.webp'],
+  'g-148': ['/images/venues/magazzini-generali/magazzini-generali-interior-01.webp', '/images/seo-events/master/alcatraz-milano.webp', '/images/guides-editorial/fiftyfive-loft.webp', '/images/guides-editorial/apollo-navigli.webp'],
+  'g-149': ['/images/guides-editorial/philipps-plein-dinnershow.webp', '/images/seo-events/master/terrazza-gallia-01.webp', '/images/guides-editorial/terminus-como-lake.webp', '/images/guides-editorial/barchetta-como-dining.webp'],
 };
 
 export function getGuideHeroImage114(guideId: string, fallback?: string): string {
