@@ -1319,8 +1319,14 @@ export function createRecoveryOutboxSkipCheck(): (item: WhatsappOutboxItem) => P
       };
     })());
   return async (item) => {
-    // Avvisi allo staff e ricevute d'acquisto passano sempre.
-    if (item.kind === 'ops_alert' || isPurchaseReceiptOutboxItem(item)) return null;
+    // Passano sempre solo gli avvisi allo staff; la ricevuta d'acquisto si ferma su «mai contattare».
+    if (item.kind === 'ops_alert') return null;
+    if (isPurchaseReceiptOutboxItem(item)) {
+      // Un errore di lettura sale: la ricevuta resta in coda e si riprova al giro dopo.
+      return (await readContactBlockLevel({ phone: item.toDigits })) === 'doNotContact'
+        ? 'skipped_do_not_contact'
+        : null;
+    }
     if (item.kind !== 'abandoned_recovery') {
       // Messaggio manuale accodato prima del blocco: verso un «mai contattare» non parte,
       // salvo conferma esplicita dell'operatore.

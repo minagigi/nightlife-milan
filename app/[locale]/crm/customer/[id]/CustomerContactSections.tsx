@@ -116,7 +116,7 @@ export function ContactBlockSection({
         <form action={saveContactBlockAction} style={{ display: 'grid', gap: 6 }}>
           <Keep {...keep} />
           <p className="c360-muted" style={{ margin: 0 }}>
-            Vale per tutti i recapiti di questa persona. Ricevute e biglietti di un acquisto arrivano sempre.
+            Vale per tutti i recapiti di questa persona. Con «mai contattare» non partono nemmeno ricevute e biglietti: restano solo gli avvisi allo staff.
           </p>
           <label style={CHECK_LABEL}>
             <input type="checkbox" name="noEmail" defaultChecked={view.noEmail} style={CHECK_BOX} />

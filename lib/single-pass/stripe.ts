@@ -6,6 +6,7 @@ import { queueWhatsappReceipt } from './whatsappReceipt';
 import { SINGLE_PASS_FEE_RATE } from './catalog';
 import { buildSinglePassOrderEmail, buildStaffActivationEmail } from './email';
 import { formatFeeLabel35 } from './i18n35';
+import { readContactBlockLevel } from '@/lib/crmConsent';
 import {
   NLM_CRM_MIN_ORDER_UNIX,
   getOrderById,
@@ -371,7 +372,19 @@ export async function markOrderPaidIdempotently(
   // Persist email timestamps BEFORE calling email transport to prevent concurrent webhook/verify double-sends
   await saveOrder(updated);
 
+  // 6 dic 2026: a un «mai contattare» non parte nemmeno l'email di conferma (lo staff è avvisato comunque).
+  let customerBlocked = false;
   if (shouldSendEmail) {
+    try {
+      customerBlocked =
+        (await readContactBlockLevel({ email: updated.customer?.email, phone: updated.customer?.whatsapp })) ===
+        'doNotContact';
+    } catch {
+      customerBlocked = false;
+    }
+  }
+
+  if (shouldSendEmail && !customerBlocked) {
     try {
       const msg = buildSinglePassOrderEmail(updated);
       const emailResult = await sendAttendeeEmail(msg);

@@ -105,13 +105,17 @@ export async function enqueueWhatsappOutboxItem(input: {
   if (isBlockedWhatsappRecipient(toDigits)) {
     return { ok: false, error: 'Numero WhatsApp non valido o escluso dagli invii' };
   }
-  // Registro dei blocchi: avvisi allo staff e ricevute d'acquisto passano sempre.
-  if (input.kind !== 'ops_alert' && !isPurchaseReceiptOutboxItem(input) && !input.allowDoNotContact) {
+  // Registro dei blocchi: passano sempre solo gli avvisi allo staff. Dal 6 dic 2026 (Luigi:
+  // «preferisco bloccarli del tutto») a un «mai contattare» non partono nemmeno ricevute e biglietti.
+  if (input.kind !== 'ops_alert' && !input.allowDoNotContact) {
+    const receipt = isPurchaseReceiptOutboxItem(input);
     let level: Awaited<ReturnType<typeof readContactBlockLevel>>;
     try {
       level = await readContactBlockLevel({ phone: toDigits });
     } catch {
-      return { ok: false, error: 'Registro dei blocchi non leggibile: messaggio non accodato' };
+      // La ricevuta di chi ha pagato non si perde per un errore di lettura: si ricontrolla alla consegna.
+      if (!receipt) return { ok: false, error: 'Registro dei blocchi non leggibile: messaggio non accodato' };
+      level = 'none';
     }
     if (level === 'doNotContact' || (level !== 'none' && input.kind === 'abandoned_recovery')) {
       return { ok: false, error: 'do_not_contact' };

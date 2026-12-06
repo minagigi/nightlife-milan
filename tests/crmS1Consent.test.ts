@@ -131,7 +131,7 @@ test('il blocco su un altro recapito dello stesso gruppo ferma il recupero (caus
   assert.equal(cls.allFlowCandidates.length, 0);
 });
 
-test('la coda rifiuta un «mai contattare», ma avvisi allo staff e ricevute passano', async () => {
+test('la coda rifiuta un «mai contattare», ricevute comprese; passano solo gli avvisi allo staff', async () => {
   clearMemoryStoreForTests();
   await addContactBlock({ phone: '393407770001', level: 'doNotContact', source: 'operator' });
   const recovery = await enqueueWhatsappOutboxItem({ kind: 'abandoned_recovery', toDigits: '393407770001', device: 'secondo', text: 'x' });
@@ -147,7 +147,11 @@ test('la coda rifiuta un «mai contattare», ma avvisi allo staff e ricevute pas
   const receipt = await enqueueWhatsappOutboxItem({
     kind: 'customer_message', toDigits: '393407770001', device: 'secondo', text: 'ricevuta', orderId: 'NLM-SP-20261201-RIC001',
   });
-  assert.equal(receipt.ok, true, 'chi paga riceve la ricevuta');
+  assert.deepEqual(receipt, { ok: false, error: 'do_not_contact' }, 'a un «mai contattare» non parte nemmeno la ricevuta');
+  const receiptSoft = await enqueueWhatsappOutboxItem({
+    kind: 'customer_message', toDigits: '393407770009', device: 'secondo', text: 'ricevuta', orderId: 'NLM-SP-20261201-RIC009',
+  });
+  assert.equal(receiptSoft.ok, true, 'chi non è bloccato riceve la ricevuta');
   const alert = await enqueueWhatsappOutboxItem({ kind: 'ops_alert', toDigits: '393407770001', device: 'personale', text: 'avviso' });
   assert.equal(alert.ok, true);
 
@@ -160,7 +164,7 @@ test('la coda rifiuta un «mai contattare», ma avvisi allo staff e ricevute pas
   );
 });
 
-test('un messaggio accodato prima del blocco non parte; la ricevuta sì', async () => {
+test('un messaggio accodato prima del blocco non parte, e nemmeno la ricevuta', async () => {
   clearMemoryStoreForTests();
   await writeAbandonedRecoveryState(emptyRecoveryStateDoc());
   const manual = await enqueueWhatsappOutboxItem({
@@ -181,9 +185,10 @@ test('un messaggio accodato prima del blocco non parte; la ricevuta sì', async 
       finalized.push(`${item.kind}:${item.status}:${item.error}`);
     },
   });
-  assert.deepEqual(leased.map((i) => i.text), ['ricevuta']);
+  assert.deepEqual(leased.map((i) => i.text), []);
   assert.deepEqual(finalized.sort(), [
     'abandoned_recovery:skipped:skipped_do_not_contact',
+    'customer_message:skipped:skipped_do_not_contact',
     'customer_message:skipped:skipped_do_not_contact',
   ]);
 });
