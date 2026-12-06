@@ -411,7 +411,9 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-the-dome-milano': 'The Dome Milano',
   // PRODUZIONE-A:serp START
   'v-albergo-terminus-como': 'Albergo Terminus Como',
+  'v-arco-della-pace-milano': 'Arco della Pace Milano',
   'v-base-milano': 'BASE Milano Tortona',
+  'v-biko-milano': 'Circolo ARCI Biko Milano',
   'v-black-hole-milano': 'Black Hole Milano',
   'v-bolgia-osio-sopra': 'Bolgia Osio Sopra Bergamo',
   'v-caciara-milano': 'Caciara Milano',
@@ -661,9 +663,17 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     en: 'Albergo Terminus Como: Bar delle Terme on the Lakefront | Nightlife Milan',
     it: 'Albergo Terminus Como: Bar delle Terme sul lungolago | Nightlife Milan',
   },
+  'v-arco-della-pace-milano': {
+    en: 'Arco della Pace Milan: the Arch on Piazza Sempione | Nightlife Milan',
+    it: 'Arco della Pace Milano: l’arco di Piazza Sempione | Nightlife Milan',
+  },
   'v-base-milano': {
     en: 'BASE Milano: Former Ansaldo Factory in the Tortona District | Nightlife Milan',
     it: 'BASE Milano: l’ex Ansaldo nel distretto Tortona | Nightlife Milan',
+  },
+  'v-biko-milano': {
+    en: 'Biko Milano: ARCI Club for Concerts and Club Nights | Nightlife Milan',
+    it: 'Biko Milano: circolo ARCI di concerti e serate | Nightlife Milan',
   },
   'v-black-hole-milano': {
     en: 'Black Hole Milano: Seven Rooms and a Garden in Viale Umbria | Nightlife Milan',

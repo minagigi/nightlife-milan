@@ -581,7 +581,9 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'the-dome-milano': ['the-dome-milano-01', 'the-dome-milano-02', 'the-dome-milano-03', 'the-dome-milano-04'],
   // PRODUZIONE-A:master START
   'albergo-terminus-como': ["albergo-terminus-como-01", "albergo-terminus-como-02", "albergo-terminus-como-03", "albergo-terminus-como-04"],
+  'arco-della-pace-milano': ["arco-della-pace-milano-01", "arco-della-pace-milano-02", "arco-della-pace-milano-03", "arco-della-pace-milano-04"],
   'base-milano-reale': ["base-milano-reale-01", "base-milano-reale-02", "base-milano-reale-03", "base-milano-reale-04"],
+  'biko-milano': ["biko-milano-01", "biko-milano-02", "biko-milano-03", "biko-milano-04"],
   'black-hole-milano': ["black-hole-milano-01", "black-hole-milano-02", "black-hole-milano-03", "black-hole-milano-04"],
   'bolgia-osio-sopra': ["bolgia-osio-sopra-01", "bolgia-osio-sopra-02", "bolgia-osio-sopra-03", "bolgia-osio-sopra-04"],
   'caciara-milano-reale': ["caciara-milano-reale-01", "caciara-milano-reale-02", "caciara-milano-reale-03", "caciara-milano-reale-04"],
@@ -642,7 +644,9 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   const s = `${slug} ${venueName} ${categorySlug}`.toLowerCase();
   // PRODUZIONE-A:match START
   if (s.includes('terminus')) return VENUE_MASTER_KEYS['albergo-terminus-como'];
+  if (s.includes('arco-della-pace-piazza')) return VENUE_MASTER_KEYS['arco-della-pace-milano'];
   if (s.includes('base-milano')) return VENUE_MASTER_KEYS['base-milano-reale'];
+  if (s.includes('biko')) return VENUE_MASTER_KEYS['biko-milano'];
   if (s.includes('black-hole') || s.includes('black hole')) return VENUE_MASTER_KEYS['black-hole-milano'];
   if (s.includes('bolgia')) return VENUE_MASTER_KEYS['bolgia-osio-sopra'];
   if (s.includes('caciara')) return VENUE_MASTER_KEYS['caciara-milano-reale'];

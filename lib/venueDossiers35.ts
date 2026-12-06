@@ -1066,7 +1066,9 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-the-dome-milano': 'the-dome-milano',
   // PRODUZIONE-A:dossier START
   'v-albergo-terminus-como': 'albergo-terminus-como',
+  'v-arco-della-pace-milano': 'arco-della-pace-milano',
   'v-base-milano': 'base-milano',
+  'v-biko-milano': 'biko-milano',
   'v-black-hole-milano': 'black-hole-milano',
   'v-bolgia-osio-sopra': 'bolgia-osio-sopra',
   'v-caciara-milano': 'caciara-milano',

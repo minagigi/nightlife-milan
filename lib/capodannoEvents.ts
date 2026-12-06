@@ -1927,7 +1927,12 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'albergo-terminus-como': 'capodanno-albergo-terminus-como',
   'albergo-terminus': 'capodanno-albergo-terminus-como',
   'bar-delle-terme-como': 'capodanno-albergo-terminus-como',
+  'arco-della-pace-milano': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
+  'arco-della-pace-piazza-sempione': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
 
+  'arci-biko': 'capodanno-biko-milano',
+  'biko-club': 'capodanno-biko-milano',
+  'circolo-arci-biko': 'capodanno-biko-milano',
   'blackhole-milano': 'capodanno-black-hole-milano',
   'bolgia-osio-sopra': 'capodanno-bergamo-bolgia-osio-sopra',
   'bolgia': 'capodanno-bergamo-bolgia-osio-sopra',

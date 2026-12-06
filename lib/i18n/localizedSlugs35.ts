@@ -453,7 +453,9 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'the-dome-milano', id: 'v-the-dome-milano', brandSlug: 'the-dome', aliases: ['the-dome', 'the-dome-rooftop', 'the-dome-milano-rooftop'] },
   // PRODUZIONE-A:slug START
   { canonicalSlug: 'albergo-terminus-como', id: 'v-albergo-terminus-como', brandSlug: 'albergo-terminus', aliases: ["albergo-terminus", "bar-delle-terme-como"], customSlugBuilder: (locale, tk) => locale === 'en' ? 'albergo-terminus-como' : locale === 'it' ? 'albergo-terminus-como-tavoli-vip' : `albergo-terminus-como-${tk.vipTables}` },
+  { canonicalSlug: 'arco-della-pace-milano', id: 'v-arco-della-pace-milano', brandSlug: 'arco-della-pace', aliases: ["arco-della-pace-piazza-sempione"], publicPlace: true },
   { canonicalSlug: 'base-milano', id: 'v-base-milano', brandSlug: 'base', aliases: ["base-milano-tortona", "base-milano-milano-tavoli-vip", "base-milano-milan-vip-tables"] },
+  { canonicalSlug: 'biko-milano', id: 'v-biko-milano', brandSlug: 'biko', aliases: ["arci-biko", "biko-club", "circolo-arci-biko"] },
   { canonicalSlug: 'black-hole-milano', id: 'v-black-hole-milano', brandSlug: 'black-hole', aliases: ["black-hole", "blackhole-milano"] },
   { canonicalSlug: 'bolgia-osio-sopra', id: 'v-bolgia-osio-sopra', brandSlug: 'bolgia', aliases: ["bolgia", "bolgia-bergamo"], customSlugBuilder: (locale, tk) => locale === 'en' ? 'bolgia-osio-sopra' : locale === 'it' ? 'bolgia-osio-sopra-tavoli-vip' : `bolgia-osio-sopra-${tk.vipTables}` },
   { canonicalSlug: 'caciara-milano', id: 'v-caciara-milano', brandSlug: 'caciara', aliases: ["caciara"] },
@@ -1014,7 +1016,6 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'live-club', 'live-club-trezzo', 'live-club-trezzo-milano', 'live-music-club-trezzo',
   'rock-n-roll', 'rock-n-roll-milano', 'rocknroll-milano',
   'legend-club', 'legend-club-milano',
-  'biko', 'biko-club', 'biko-milano',
   'santeria', 'santeria-paladini-8', 'santeria-milano',
   'la-cripta', 'la-cripta-club', 'la-cripta-club-milano',
   'kozel-carroponte', 'carroponte', 'carroponte-sesto-san-giovanni', 'carroponte-milano',

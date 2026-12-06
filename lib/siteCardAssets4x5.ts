@@ -50,8 +50,12 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   // PRODUZIONE-A:card START
   'v-albergo-terminus-como': '/images/events/cards-4x5/partner-clubs/albergo-terminus-como.webp',
   'albergo-terminus-como': '/images/events/cards-4x5/partner-clubs/albergo-terminus-como.webp',
+  'v-arco-della-pace-milano': '/images/events/cards-4x5/partner-clubs/arco-della-pace-milano.webp',
+  'arco-della-pace-milano': '/images/events/cards-4x5/partner-clubs/arco-della-pace-milano.webp',
   'v-base-milano': '/images/events/cards-4x5/partner-clubs/base-milano.webp',
   'base-milano': '/images/events/cards-4x5/partner-clubs/base-milano.webp',
+  'v-biko-milano': '/images/events/cards-4x5/partner-clubs/biko-milano.webp',
+  'biko-milano': '/images/events/cards-4x5/partner-clubs/biko-milano.webp',
   'v-black-hole-milano': '/images/events/cards-4x5/partner-clubs/black-hole-milano.webp',
   'black-hole-milano': '/images/events/cards-4x5/partner-clubs/black-hole-milano.webp',
   'v-bolgia-osio-sopra': '/images/events/cards-4x5/partner-clubs/bolgia-osio-sopra.webp',
@@ -307,7 +311,9 @@ const BRAND_STEM_MATCHERS: ReadonlyArray<[string, string]> = [
   ['the-dome', '/images/events/cards-4x5/partner-clubs/the-dome-milano.webp'],
   // PRODUZIONE-A:stem START
   ['albergo-terminus', '/images/events/cards-4x5/partner-clubs/albergo-terminus-como.webp'],
+  ['arco-della-pace', '/images/events/cards-4x5/partner-clubs/arco-della-pace-milano.webp'],
   ['base-milano', '/images/events/cards-4x5/partner-clubs/base-milano.webp'],
+  ['biko-milano', '/images/events/cards-4x5/partner-clubs/biko-milano.webp'],
   ['black-hole', '/images/events/cards-4x5/partner-clubs/black-hole-milano.webp'],
   ['bolgia', '/images/events/cards-4x5/partner-clubs/bolgia-osio-sopra.webp'],
   ['caciara', '/images/events/cards-4x5/partner-clubs/caciara-milano.webp'],

@@ -2380,36 +2380,36 @@
     "arch_sim": 0.985
   },
   "biko-milano": {
-    "club": "ceresio-7",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\ceresio-7-extra-01.jpg",
-    "raw_sha256": "b5c6f6cbba83528ef0d3e4c9cfc48e6b2e924d962748a01568169a28297ba68a",
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\06-palco-batteria-insegna-biko.jpg",
+    "raw_sha256": "ecfd62bb528fd296f637ee17635b1633f6d9ce633b1346fc7c98ca4d7860bbf1",
     "raw_size": [
-      2000,
-      1333
+      1080,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      1.0,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\ceresio-7-interior-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.877
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_confetti_code_20261206_capodanno_A"
   },
   "biko-milano.webp": {
-    "club": "ceresio-7",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\ceresio-7-extra-01.jpg",
-    "raw_sha256": "b5c6f6cbba83528ef0d3e4c9cfc48e6b2e924d962748a01568169a28297ba68a",
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\06-palco-batteria-insegna-biko.jpg",
+    "raw_sha256": "ecfd62bb528fd296f637ee17635b1633f6d9ce633b1346fc7c98ca4d7860bbf1",
     "raw_size": [
-      2000,
-      1333
+      1080,
+      1080
     ],
     "centering": [
-      0.5,
-      0.48
+      1.0,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\ceresio-7-interior-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.877
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_confetti_code_20261206_capodanno_A"
   },
   "bischeri-milano-01": {
     "club": "bischeri",
@@ -21661,6 +21661,390 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\ceresio-7-milano\\pre_06b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "biko-milano-01": {
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\06-palco-batteria-insegna-biko.jpg",
+    "raw_sha256": "ecfd62bb528fd296f637ee17635b1633f6d9ce633b1346fc7c98ca4d7860bbf1",
+    "raw_size": [
+      1080,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\biko-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "biko-milano-01.webp": {
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\06-palco-batteria-insegna-biko.jpg",
+    "raw_sha256": "ecfd62bb528fd296f637ee17635b1633f6d9ce633b1346fc7c98ca4d7860bbf1",
+    "raw_size": [
+      1080,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\biko-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "biko-milano-02": {
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\02-sala-pubblico-fascio-luce-2026.jpg",
+    "raw_sha256": "1c0609b12361705e8226799254e315e3991e5cb93951be9160f2c8a63d9db50f",
+    "raw_size": [
+      1200,
+      1519
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\biko-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "biko-milano-02.webp": {
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\02-sala-pubblico-fascio-luce-2026.jpg",
+    "raw_sha256": "1c0609b12361705e8226799254e315e3991e5cb93951be9160f2c8a63d9db50f",
+    "raw_size": [
+      1200,
+      1519
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\biko-milano\\pre_02b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "biko-milano-03": {
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\01-interno-bar.jpg",
+    "raw_sha256": "d5de88df5cd33eb1ffec83642e770c385d6e4e395861d75ee6ed6293332dfabe",
+    "raw_size": [
+      1423,
+      800
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\biko-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "biko-milano-03.webp": {
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\01-interno-bar.jpg",
+    "raw_sha256": "d5de88df5cd33eb1ffec83642e770c385d6e4e395861d75ee6ed6293332dfabe",
+    "raw_size": [
+      1423,
+      800
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\biko-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "biko-milano-04": {
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\05-sala-piena-vista-dall-alto-palco.jpg",
+    "raw_sha256": "2c5da5132e8dd0268c4c2afdc55a07954bf3a85f0b19cb1330ca8e6cd27b2c03",
+    "raw_size": [
+      1000,
+      563
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\biko-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "biko-milano-04.webp": {
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\05-sala-piena-vista-dall-alto-palco.jpg",
+    "raw_sha256": "2c5da5132e8dd0268c4c2afdc55a07954bf3a85f0b19cb1330ca8e6cd27b2c03",
+    "raw_size": [
+      1000,
+      563
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\biko-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "biko-milano-card": {
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\06-palco-batteria-insegna-biko.jpg",
+    "raw_sha256": "ecfd62bb528fd296f637ee17635b1633f6d9ce633b1346fc7c98ca4d7860bbf1",
+    "raw_size": [
+      1080,
+      1080
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_confetti_code_20261206_capodanno_A"
+  },
+  "biko-milano-card.webp": {
+    "club": "biko-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\biko-milano\\06-palco-batteria-insegna-biko.jpg",
+    "raw_sha256": "ecfd62bb528fd296f637ee17635b1633f6d9ce633b1346fc7c98ca4d7860bbf1",
+    "raw_size": [
+      1080,
+      1080
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_confetti_code_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-01": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\03-arco-magia-notte.jpg",
+    "raw_sha256": "74124afa78771d66a40d7250a5ef2aae723a42aa719066f9abe14a0b66417527",
+    "raw_size": [
+      1920,
+      1842
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-01.webp": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\03-arco-magia-notte.jpg",
+    "raw_sha256": "74124afa78771d66a40d7250a5ef2aae723a42aa719066f9abe14a0b66417527",
+    "raw_size": [
+      1920,
+      1842
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_01b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-02": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\02-arco-notte-2.jpg",
+    "raw_sha256": "5c4ef5494af4bda4d2fae5b02461c29feb47fcbd8be26f3232096bba7c0ed295",
+    "raw_size": [
+      1920,
+      2556
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-02.webp": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\02-arco-notte-2.jpg",
+    "raw_sha256": "5c4ef5494af4bda4d2fae5b02461c29feb47fcbd8be26f3232096bba7c0ed295",
+    "raw_size": [
+      1920,
+      2556
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-03": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\06-arco-nordovest.jpg",
+    "raw_sha256": "0fcbdadac7c58df7ae29bc8cd73bbabf2ba6e8c8bc66d0ba8fc6b54942925805",
+    "raw_size": [
+      3840,
+      2618
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-03.webp": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\06-arco-nordovest.jpg",
+    "raw_sha256": "0fcbdadac7c58df7ae29bc8cd73bbabf2ba6e8c8bc66d0ba8fc6b54942925805",
+    "raw_size": [
+      3840,
+      2618
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-04": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\07-arco-con-castello.jpg",
+    "raw_sha256": "f0a4b0f5566041a24f3be36744d077040ed515bc051b6c55456b9314aaae6012",
+    "raw_size": [
+      1920,
+      2600
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-04.webp": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\07-arco-con-castello.jpg",
+    "raw_sha256": "f0a4b0f5566041a24f3be36744d077040ed515bc051b6c55456b9314aaae6012",
+    "raw_size": [
+      1920,
+      2600
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-05": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\08-arco-parco-sullo-sfondo.jpg",
+    "raw_sha256": "604b341d8c419ec958fdae69d0f6ec213d092c6410c4c884d83016446c008905",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_05b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-05.webp": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\08-arco-parco-sullo-sfondo.jpg",
+    "raw_sha256": "604b341d8c419ec958fdae69d0f6ec213d092c6410c4c884d83016446c008905",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_05b.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-card": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\02-arco-notte-2.jpg",
+    "raw_sha256": "5c4ef5494af4bda4d2fae5b02461c29feb47fcbd8be26f3232096bba7c0ed295",
+    "raw_size": [
+      1920,
+      2556
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano-card.webp": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\02-arco-notte-2.jpg",
+    "raw_sha256": "5c4ef5494af4bda4d2fae5b02461c29feb47fcbd8be26f3232096bba7c0ed295",
+    "raw_size": [
+      1920,
+      2556
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\02-arco-notte-2.jpg",
+    "raw_sha256": "5c4ef5494af4bda4d2fae5b02461c29feb47fcbd8be26f3232096bba7c0ed295",
+    "raw_size": [
+      1920,
+      2556
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "arco-della-pace-milano.webp": {
+    "club": "arco-della-pace-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\arco-della-pace\\02-arco-notte-2.jpg",
+    "raw_sha256": "5c4ef5494af4bda4d2fae5b02461c29feb47fcbd8be26f3232096bba7c0ed295",
+    "raw_size": [
+      1920,
+      2556
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_coverb.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
