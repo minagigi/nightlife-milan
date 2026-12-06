@@ -24,6 +24,7 @@ import {
   capodannoEventPath,
   capodannoEventSlug,
   isHiddenCapodannoEventLocalizedSlug,
+  resolveRetiredCapodannoEventRedirect,
   resolveCapodannoCategoryIdByLocalizedSlug,
   resolveCapodannoEventBaseSlugByLocalizedSlug,
 } from '@/lib/capodanno/routes';
@@ -2378,6 +2379,8 @@ export function resolveLegacyOrExpiredEventRedirect(rawSlug: string, targetLocal
   if (!rawSlug) return null;
   const hiddenDest = resolveTemporarilyHiddenEventRedirect(rawSlug, targetLocale);
   if (hiddenDest) return hiddenDest;
+  const retiredNye = resolveRetiredCapodannoEventRedirect(rawSlug, targetLocale);
+  if (retiredNye) return retiredNye;
   const slug = sanitizeAsciiSlug(rawSlug) || rawSlug;
   const stripped = stripDatedPartyPrefix(slug);
 

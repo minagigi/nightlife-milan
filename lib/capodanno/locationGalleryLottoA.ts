@@ -42,7 +42,6 @@ export const LOTTO_A_GALLERY_HIDDEN: ReadonlySet<string> = new Set<string>([
   'capodanno-encanto-club-latino-milano',
   'capodanno-fiaccolata-maestri-di-sci-livigno-bormio-ponte-di-legno',
   'capodanno-franciacorta-number-one-villa-fenaroli',
-  'capodanno-grace-club-milano',
   'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
   'capodanno-hotel-principe-di-savoia-milano',
   'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale',

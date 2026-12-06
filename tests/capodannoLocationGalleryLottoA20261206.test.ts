@@ -20,3 +20,17 @@ test('lotto A: gallerie bocciate dal revisore nascoste, gallerie della location 
   const detail = fs.readFileSync(path.join(__dirname, '..', 'components', 'CapodannoDetailView.tsx'), 'utf8');
   assert.match(detail, /getLottoALocationGallery\(event\.slug\)/);
 });
+
+test('Grace Club Milano = Pineta Milano: evento Grace ritirato, redirect permanente verso Pineta in tutte le lingue', async () => {
+  const { capodannoEventSlug, capodannoEventPath, resolveRetiredCapodannoEventRedirect, CAPODANNO_EVENT_BASE_SLUGS } = await import('../lib/capodanno/routes');
+  const { CAPODANNO_EVENTS } = await import('../lib/capodannoEvents');
+  assert.ok(!CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-grace-club-milano'));
+  assert.ok(!CAPODANNO_EVENTS.some((e: { slug: string }) => e.slug === 'capodanno-grace-club-milano'));
+  const { enabledLocaleCodes } = await import('../lib/i18n/localeRegistry');
+  assert.ok(enabledLocaleCodes.length >= 35);
+  for (const loc of enabledLocaleCodes) {
+    const old = capodannoEventSlug('capodanno-grace-club-milano', loc);
+    assert.equal(resolveRetiredCapodannoEventRedirect(old, loc), capodannoEventPath('capodanno-pineta-milano', loc), loc);
+  }
+  assert.equal(resolveRetiredCapodannoEventRedirect('capodanno-pineta-milano-2027', 'it'), null);
+});
