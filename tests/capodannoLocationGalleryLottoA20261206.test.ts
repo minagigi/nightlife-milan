@@ -55,29 +55,23 @@ test('BASE Milano: nessun Capodanno nel calendario ufficiale, evento ritirato e 
   assert.doesNotMatch(posters, /capodanno-base-milano-tortona/);
 });
 
-test('Hotel Principe di Savoia: aperto il 31 dicembre 2026 (ultima notte prima del restauro dal 1 gennaio 2027), niente Sold Out né chiusura', async () => {
-  const { CAPODANNO_EVENTS, CLOSED_CAPODANNO_SLUGS, SOLDOUT_CAPODANNO_SLUGS } = await import('../lib/capodannoEvents');
-  const { T031_CLOSED_SLUGS } = await import('../lib/capodanno/t031Venues35');
+test('Hotel Principe di Savoia: chiuso per restauro dal 28/12/2026 (prenotazioni Dorchester: «closed on December 28/31, 2026»), evento Capodanno ritirato con 308 verso Terrazza Gallia; la scheda resta con la nota', async () => {
+  const { CAPODANNO_EVENTS } = await import('../lib/capodannoEvents');
+  const { CAPODANNO_EVENT_BASE_SLUGS, capodannoEventSlug, capodannoEventPath, resolveRetiredCapodannoEventRedirect } = await import('../lib/capodanno/routes');
+  const { getClosedNyeVenueNote35 } = await import('../lib/capodanno/t031Venues35');
   const slug = 'capodanno-hotel-principe-di-savoia-milano';
-  assert.ok(!CLOSED_CAPODANNO_SLUGS.has(slug) && !SOLDOUT_CAPODANNO_SLUGS.has(slug) && !T031_CLOSED_SLUGS.has(slug));
-  const ev = CAPODANNO_EVENTS.find((e: { slug: string }) => e.slug === slug) as any;
-  assert.ok(ev);
-  assert.ok(!ev.soldOutForNye && !ev.closedForNye);
-  assert.equal(ev.priceFromEur, 0);
-  const text = [ev.hours, ev.priceSummaryIt, ev.priceSummaryEn, ev.titleIt, ev.titleEn, ev.descriptionIt, ev.descriptionEn].join(' ');
-  assert.doesNotMatch(text, /sold out|28 dicembre|dec(ember)? 28|chiuso per restauro dal 28/i);
-  assert.match(ev.descriptionIt, /1° gennaio 2027/);
-  assert.match(ev.descriptionEn, /January 1, 2027/);
-  const libDir = path.join(__dirname, '..', 'lib');
-  for (const f of ['i18n/pillarGuides20261206S3.ts', 'guidesGscBatch20261206S3.ts', 'venueAuthority33.ts', 'venueCapodannoLocationsA.ts']) {
-    const src = fs.readFileSync(path.join(libDir, f), 'utf8');
-    assert.doesNotMatch(src, /Principe di Savoia[^'\n]{0,80}(closed for NYE|chiuso per San Silvestro|sold out)/i, f);
+  assert.ok(!CAPODANNO_EVENT_BASE_SLUGS.includes(slug));
+  assert.ok(!CAPODANNO_EVENTS.some((e: { slug: string }) => e.slug === slug));
+  for (const loc of ['it', 'en', 'de', 'fr', 'es']) {
+    assert.equal(resolveRetiredCapodannoEventRedirect(capodannoEventSlug(slug, loc), loc), capodannoEventPath('capodanno-terrazza-gallia-excelsior-milano', loc));
   }
-  for (const f of fs.readdirSync(path.join(libDir, 'i18n')).filter((n) => n.startsWith('pillarClubbing35'))) {
-    const src = fs.readFileSync(path.join(libDir, 'i18n', f), 'utf8');
-    assert.doesNotMatch(src, /\['Hotel Principe di Savoia'|, Principe\)|Ceresio 7\S* \S+ Hotel Principe/, f);
-    const alerts = src.match(/closedAlertDetail: '[^\n]*/g) || [];
-    for (const a of alerts) assert.match(a, /Hotel Principe di Savoia[:：] ?[^']*2027/, f);
+  assert.match(getClosedNyeVenueNote35(slug, 'it')!.body, /28 dicembre 2026/);
+  assert.match(getClosedNyeVenueNote35(slug, 'en')!.body, /December 28, 2026/);
+  assert.equal(fs.existsSync(path.join(__dirname, '..', 'public/images/events/capodanno-2027-posters', `${slug}.webp`)), false);
+  const libDir = path.join(__dirname, '..', 'lib');
+  for (const f of ['i18n/pillarGuides20261206S3.ts', 'venueAuthority33.ts', 'venueCapodannoLocationsA.ts', 'capodannoEvents.ts']) {
+    const src = fs.readFileSync(path.join(libDir, f), 'utf8');
+    assert.doesNotMatch(src, /Principe di Savoia[^'\n;]{0,60}(aperto il 31|open on December 31|1° gennaio 2027|January 1, 2027|sold out)/i, f);
   }
 });
 

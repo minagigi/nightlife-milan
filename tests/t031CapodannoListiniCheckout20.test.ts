@@ -39,8 +39,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
   assert.equal(
     CAPODANNO_EVENTS.length,
-    144 - getTemporarilyHiddenCapodannoSlugs().size, // BASE, Palace Varese, Ceresio 7 e 10 locali chiusi ritirati
-    `Expected ${144 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
+    143 - getTemporarilyHiddenCapodannoSlugs().size, // BASE, Palace Varese, Ceresio 7 e 10 locali chiusi ritirati
+    `Expected ${143 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
   );
   const expectedPartners = [
     'capodanno-pineta-milano',

@@ -111,7 +111,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya și The Club cer domnilor cămașă, sacou și pantofi din piele; Gate și Magazzini acceptă Urban Chic îngrijit fără trening.',
       allMaleBottleDetail: 'Grupurile formate doar din băieți își asigură accesul printr-o masă VIP rezervată din timp pe WhatsApp +39 351 912 7047 și act de identitate original.',
-      closedAlertDetail: 'Atenționare 31 decembrie: Fabrique Milano și Ceresio 7 sunt închise publicului; orientați-vă spre Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC sau Voya. Hotel Principe di Savoia: Deschis pe 31.12.2026 · ultima noapte înainte de restaurare (închis de la 1 ianuarie 2027) · Acanto și Principe Bar la cerere.',
+      closedAlertDetail: 'Atenționare 31 decembrie: Fabrique Milano și Ceresio 7 sunt închise publicului; orientați-vă spre Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC sau Voya. Hotel Principe di Savoia: Închis pentru restaurare de la 28.12.2026 · fără eveniment de Revelion · se redeschide în 2029.',
       checklist: [
         'Domnii în cluburile premium: cămașă cu guler, sacou, pantaloni închiși și pantofi eleganți',
         'Doamnele: rochie de cocktail sau ținută de seară cu tocuri',
@@ -298,7 +298,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya a The Club vyžadujú od mužov košeľu, sako a uzavretú koženú obuv; Gate a Magazzini akceptujú upravený Urban Chic bez teplákových súprav.',
       allMaleBottleDetail: 'Čisto mužské skupiny si zaistia hladký vstup vopred potvrdeným VIP stolom cez WhatsApp +39 351 912 7047 a originálnym fyzickým dokladom totožnosti.',
-      closedAlertDetail: 'Dôležité upozornenie na 31. decembra: Fabrique Milano a Ceresio 7 zostávajú zatvorené; zvoľte Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC alebo Voya. Hotel Principe di Savoia: Otvorené 31. 12. 2026 · posledná noc pred rekonštrukciou (zatvorené od 1. januára 2027) · Acanto a Principe Bar na požiadanie.',
+      closedAlertDetail: 'Dôležité upozornenie na 31. decembra: Fabrique Milano a Ceresio 7 zostávajú zatvorené; zvoľte Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC alebo Voya. Hotel Principe di Savoia: Zatvorené pre rekonštrukciu od 28. 12. 2026 · žiadny silvestrovský program · znovu otvorí v roku 2029.',
       checklist: [
         'Páni v prémiových kluboch: košeľa s golierom, sako, tmavé nohavice a spoločenská obuv',
         'Dámy: kokteilové šaty alebo elegantný komplet na podpätkoch',
@@ -485,7 +485,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya in The Club od moških zahtevajo srajco, suknjič in usnjene čevlje; Gate in Magazzini sprejemata urejen Urban Chic brez trenirk.',
       allMaleBottleDetail: 'Izključno moške družbe si zanesljiv vstop zagotovijo z vnaprej odobreno VIP mizo prek WhatsAppa +39 351 912 7047 in originalnim osebnim dokumentom.',
-      closedAlertDetail: 'Opozorilo za 31. december: Fabrique Milano in Ceresio 7 bodo zaprti za javnost; izberite Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC ali Voya. Hotel Principe di Savoia: Odprto 31. 12. 2026 · zadnja noč pred prenovo (zaprto od 1. januarja 2027) · Acanto in Principe Bar na povpraševanje.',
+      closedAlertDetail: 'Opozorilo za 31. december: Fabrique Milano in Ceresio 7 bodo zaprti za javnost; izberite Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC ali Voya. Hotel Principe di Savoia: Zaprto zaradi prenove od 28. 12. 2026 · brez silvestrovanja · ponovno odprtje leta 2029.',
       checklist: [
         'Moški v vrhunskih klubih: srajca, suknjič, temne hlače in svečani čevlji',
         'Ženske: koktajl obleka ali urejena večerna oprava s petami',
@@ -672,7 +672,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya та The Club вимагають від чоловіків сорочку, піджак і класичне шкіряне взуття; Gate і Magazzini приймають охайний Urban Chic без спортивних костюмів.',
       allMaleBottleDetail: 'Суто чоловічі компанії гарантують вхід завдяки завчасно підтвердженому VIP-столу через WhatsApp +39 351 912 7047 та оригіналу фізичного паспорта.',
-      closedAlertDetail: 'Важливе попередження на 31 грудня: Fabrique Milano та Ceresio 7 не працюють для публіки; обирайте Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC або Voya. Hotel Principe di Savoia: Працює 31.12.2026 · остання ніч перед реставрацією (зачинено з 1 січня 2027) · Acanto та Principe Bar за запитом.',
+      closedAlertDetail: 'Важливе попередження на 31 грудня: Fabrique Milano та Ceresio 7 не працюють для публіки; обирайте Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC або Voya. Hotel Principe di Savoia: Зачинено на реставрацію з 28.12.2026 · новорічного заходу не буде · відкриється у 2029 році.',
       checklist: [
         'Чоловікам у преміальних клубах: сорочка з коміром, піджак, темні штани і класичне взуття',
         'Жінкам: коктейльна сукня або елегантний образ на підборах',

@@ -1837,45 +1837,6 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false
     },
-    "capodanno-2027-posters/capodanno-hotel-principe-di-savoia-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": false,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
-        "typography_archetype": "outfit-grotesk-editorial",
-        "layout_anchor": "top-photo-and-bottom-editorial",
-        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "d7d98b08527803be235b731526175a07864ca0157ff8a5bd8fa3acafb650da82",
-      "evaluated_sha256": "d7d98b08527803be235b731526175a07864ca0157ff8a5bd8fa3acafb650da82",
-      "venue_or_hub_key": "principe-di-savoia",
-      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hotel-principe-di-savoia-milano\\06-ristorante-acanto.jpg",
-      "raw_sha256": "fd3ee5e2f2ca812df60318542f59d90b0e985e87e44a613ce3304df80ee79a44",
-      "raw_size": [
-        1920,
-        1080
-      ],
-      "centering": [
-        0.8,
-        0.5
-      ],
-      "arch_sim": 0.7586,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "capodanno-2027-posters/capodanno-il-fortino-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [

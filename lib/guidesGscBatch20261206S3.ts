@@ -757,7 +757,8 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
   const terminusNye = capodannoEventPath('capodanno-albergo-terminus-como', locale);
   const barchettaNye = capodannoEventPath('capodanno-hotel-barchetta-excelsior-como', locale);
   const fenaroliNye = capodannoEventPath('capodanno-franciacorta-number-one-villa-fenaroli', locale);
-  const principeNye = capodannoEventPath('capodanno-hotel-principe-di-savoia-milano', locale);
+  // Principe di Savoia chiuso dal 28/12/2026 (evento ritirato con 308): il link va alla scheda dell'hotel.
+  const principeNye = `${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${getLocalizedVenueSlug35('principe-di-savoia-milano', locale)}`;
   // Malpaga chiuso il 31/12 (email del 24/11/2026): l'evento è ritirato, il link va alla pagina dei castelli.
   const malpagaSold = capodannoEventPath('capodanno-in-castello-tolcinasco-malpaga-chignolo-po', locale);
   const palaceComoSold = capodannoEventPath('capodanno-palace-hotel-como', locale);
@@ -788,7 +789,7 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
     [tl.thVenue, tl.thDistrict, tl.thNye2027, tl.thStatus],
     [
       [ui.luxuryAuditLead, 'Milano · Como · Bergamo · Varese · Pavia', ui.liveWaVerify, linkTag(luxCat, lx.lux_anc, locale)],
-      ['Hotel Principe di Savoia (5*L)', 'Piazza della Repubblica 17 · Milano', ui.principeLastNight, linkTag(principeNye, tl.statusTba, locale)],
+      ['Hotel Principe di Savoia (5*L)', 'Piazza della Repubblica 17 · Milano', ui.principeLastNight, linkTag(principeNye, tl.statusClosed, locale)],
       ['Castello di Malpaga', 'Via Marconi 20 · Cavernago (BG)', ui.soldOutCastle, linkTag(malpagaSold, ui.soldOutCastle, locale)],
       ['Palace Hotel Como', 'Lungo Lario Trieste 16 · Como', ui.soldOutComoAlt, linkTag(palaceComoSold, ui.soldOut, locale)],
       ['Palace Grand Hotel Varese', 'Via Luciano Manara 11 · Varese', ui.closedRestoration, linkTag(vareseClosed, tl.statusClosed, locale)],

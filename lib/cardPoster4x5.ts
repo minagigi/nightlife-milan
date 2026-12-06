@@ -169,7 +169,6 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/capodanno-2027-posters/capodanno-hollywood-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hollywood-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti.webp",
   "/images/events/capodanno-2027-posters/capodanno-hotel-barchetta-excelsior-como.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hotel-barchetta-excelsior-como.webp",
-  "/images/events/capodanno-2027-posters/capodanno-hotel-principe-di-savoia-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hotel-principe-di-savoia-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-il-gattopardo-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-il-gattopardo-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale.webp",
   "/images/events/capodanno-2027-posters/capodanno-in-castello-tolcinasco-malpaga-chignolo-po.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-in-castello-tolcinasco-malpaga-chignolo-po.webp",

@@ -111,7 +111,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     doorPolicyAndClosed: {
       dressCodeDetail: 'Milan door directors prioritize overall silhouette, footwear and group composition over logos. At Black Tie and luxury venues such as Il Gattopardo, Just Me Milano, Voya Rooftop and The Club, men should wear tailored trousers, a crisp collared shirt, blazer or structured overshirt and clean leather loafers or Chelsea boots. Street-casual venues like Gate Milano and Magazzini Generali accept Urban Chic sneakers provided guests arrive neat and avoid tracksuits, hoodies, football kits or shoulder pouches.',
       allMaleBottleDetail: 'Standard guestlist accreditation on Friday, Saturday and December 31 enforces gender balance; all-male groups of four or more guests risk refusal in the walk-in queue. Pre-booking a VIP minimum-spend table through +39 351 912 7047 registers your names on the door manager’s tablet for dedicated priority entry regardless of gender ratio, provided every guest carries a valid original passport, EU ID or driving license (phone photos are never valid).',
-      closedAlertDetail: 'Crucial December 31 notice for visitors planning around major Milan clubs: Fabrique Milano (Via Fantoli 9) and Ceresio 7 Rooftop are officially closed or unavailable for public NYE 2027 admission. Redirect straight to confirmed open partner venues such as PERREO XL @ Gate Milano, Magazzini Generali, Just Me Milano, Pineta, REPVBLIC or Voya Rooftop. Hotel Principe di Savoia: Open Dec 31, 2026 · last night before restoration (closed from Jan 1, 2027) · Acanto & Principe Bar on request.',
+      closedAlertDetail: 'Crucial December 31 notice for visitors planning around major Milan clubs: Fabrique Milano (Via Fantoli 9) and Ceresio 7 Rooftop are officially closed or unavailable for public NYE 2027 admission. Redirect straight to confirmed open partner venues such as PERREO XL @ Gate Milano, Magazzini Generali, Just Me Milano, Pineta, REPVBLIC or Voya Rooftop. Hotel Principe di Savoia: Closed for restoration from Dec 28, 2026 · no NYE event · reopens in 2029.',
       checklist: [
         'Men luxury clubs: collared shirt, blazer/tailored coat, dark non-ripped trousers and leather shoes (no running sneakers)',
         'Women: cocktail dress, jumpsuit or structured blazer set with heels or sleek evening footwear',
@@ -299,7 +299,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     doorPolicyAndClosed: {
       dressCodeDetail: 'A Milano i responsabili alla porta valutano coerenza stilistica, calzature e composizione del gruppo molto più dei loghi appariscenti. Nei locali eleganti e Black Tie come Il Gattopardo, Just Me Milano, Voya Rooftop e The Club sono richiesti per l’uomo pantaloni sartoriali o jeans scuri senza strappi, camicia con colletto, giacca o cappotto curato e scarpe eleganti in pelle o stivaletti; nei club urbani come Gate Milano e Magazzini Generali sono ammesse sneakers pulite purché non si indossino tute, felpe sportive, maglie da calcio o borselli a tracolla.',
       allMaleBottleDetail: 'Sulle liste d’ingresso standard di venerdì, sabato e 31 dicembre vige la regola dell’equilibrio tra uomini e donne: comitive di soli ragazzi da 4–8 persone rischiano il fermo in coda. Prenotando in anticipo un tavolo con minimum spending tramite WhatsApp +39 351 912 7047 il gruppo viene inserito sul tablet VIP del Direttore di Porta con accesso dedicato prioritario, fermo restando l’obbligo di documento fisico originale valido (carta d’identità, passaporto o patente; le foto su smartphone non sono valide).',
-      closedAlertDetail: 'Avviso fondamentale per il 31 dicembre 2026: Fabrique Milano (Via Fantoli 9) e Ceresio 7 Rooftop risultano ufficialmente chiusi o non disponibili per ingressi pubblici a Capodanno 2027. Non recarti in loco inutilmente e scegli subito un’alternativa partner confermata tra PERREO XL @ Gate Milano, Magazzini Generali, Just Me Milano, Pineta, REPVBLIC o Voya Rooftop. Hotel Principe di Savoia: Aperto il 31/12/2026 · ultima notte prima del restauro (chiuso dal 1° gennaio 2027) · Acanto e Principe Bar su richiesta.',
+      closedAlertDetail: 'Avviso fondamentale per il 31 dicembre 2026: Fabrique Milano (Via Fantoli 9) e Ceresio 7 Rooftop risultano ufficialmente chiusi o non disponibili per ingressi pubblici a Capodanno 2027. Non recarti in loco inutilmente e scegli subito un’alternativa partner confermata tra PERREO XL @ Gate Milano, Magazzini Generali, Just Me Milano, Pineta, REPVBLIC o Voya Rooftop. Hotel Principe di Savoia: Chiuso per restauro dal 28/12/2026 · niente evento di Capodanno · riapre nel 2029.',
       checklist: [
         'Abbigliamento uomo nei top club: camicia, giacca o maglioncino curato, pantalone scuro e scarpa pulita (vietate tute e scarpe da running)',
         'Abbigliamento donna: abito da sera, jumpsuit o completo elegante con tacco o stivale raffinato',
@@ -487,7 +487,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     doorPolicyAndClosed: {
       dressCodeDetail: 'En Il Gattopardo, Just Me Milano, Voya y The Club los hombres necesitan camisa de cuello, americana y zapatos elegantes (prohibidos chándales, zapatillas deportivas o riñoneras). Gate Milano y Magazzini aceptan Urban Chic limpio.',
       allMaleBottleDetail: 'Los grupos exclusivamente masculinos corren riesgo de rechazo en lista estándar; reservando mesa VIP previa vía WhatsApp +39 351 912 7047 se garantiza entrada prioritaria con documento físico original (pasaporte o DNI).',
-      closedAlertDetail: 'Aviso importante: Fabrique Milano y Ceresio 7 permanecen cerrados al público el 31 de diciembre. Elige directamente alternativas abiertas como Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC o Voya. Hotel Principe di Savoia: Abierto el 31/12/2026 · última noche antes de la restauración (cerrado desde el 1 de enero de 2027) · Acanto y Principe Bar bajo petición.',
+      closedAlertDetail: 'Aviso importante: Fabrique Milano y Ceresio 7 permanecen cerrados al público el 31 de diciembre. Elige directamente alternativas abiertas como Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC o Voya. Hotel Principe di Savoia: Cerrado por restauración desde el 28/12/2026 · sin evento de Nochevieja · reabre en 2029.',
       checklist: [
         'Hombres en clubes de lujo: camisa, chaqueta y zapato elegante de piel',
         'Mujeres: vestido cóctel o conjunto elegante de noche con tacón o botín',
@@ -675,7 +675,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya et The Club exigent tenue soignée (chemise, veste et chaussures en cuir pour les hommes) ; Gate et Magazzini acceptent l’Urban Chic propre hors survêtements et sacoches.',
       allMaleBottleDetail: 'Les groupes 100% masculins évitent tout refus en réservant une table minimum spending via WhatsApp +39 351 912 7047, pièce d’identité originale physique exigée à toutes les portes.',
-      closedAlertDetail: 'Alerte 31 décembre : Fabrique Milano et Ceresio 7 sont fermés au public pour le Nouvel An 2027. Orientez-vous vers Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC ou Voya. Hotel Principe di Savoia: Ouvert le 31/12/2026 · dernière nuit avant la restauration (fermé dès le 1er janvier 2027) · Acanto et Principe Bar sur demande.',
+      closedAlertDetail: 'Alerte 31 décembre : Fabrique Milano et Ceresio 7 sont fermés au public pour le Nouvel An 2027. Orientez-vous vers Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC ou Voya. Hotel Principe di Savoia: Fermé pour restauration dès le 28/12/2026 · pas de soirée du Nouvel An · réouverture en 2029.',
       checklist: [
         'Hommes clubs élégants : chemise, veste et chaussures habillées sans baskets de sport',
         'Femmes : robe cocktail ou ensemble élégant avec talons ou bottines',
@@ -863,7 +863,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     doorPolicyAndClosed: {
       dressCodeDetail: 'Bei Il Gattopardo, Just Me, Voya und The Club sind Hemd, Sakko und saubere Lederschuhe für Herren Pflicht; Gate und Magazzini akzeptieren gepflegten Urban Chic ohne Trainingsanzug oder Bauchtasche.',
       allMaleBottleDetail: 'Reine Herrengruppen sollten zwingend einen Mindestverzehr-Tisch vorab über WhatsApp +39 351 912 7047 buchen; Original-Reisepass oder Personalausweis ist stets mitzuführen.',
-      closedAlertDetail: 'Wichtige Silvester-Meldung: Fabrique Milano und Ceresio 7 sind am 31. Dezember für regulären Publikumsverkehr geschlossen. Weichen Sie direkt auf Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC oder Voya aus. Hotel Principe di Savoia: Geöffnet am 31.12.2026 · letzte Nacht vor der Restaurierung (ab 1. Januar 2027 geschlossen) · Acanto & Principe Bar auf Anfrage.',
+      closedAlertDetail: 'Wichtige Silvester-Meldung: Fabrique Milano und Ceresio 7 sind am 31. Dezember für regulären Publikumsverkehr geschlossen. Weichen Sie direkt auf Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC oder Voya aus. Hotel Principe di Savoia: Ab 28.12.2026 wegen Restaurierung geschlossen · keine Silvesterfeier · Wiedereröffnung 2029.',
       checklist: [
         'Herren-Standard Top-Clubs: Hemd mit Kragen, Sakko/Blazer und Lederschuhe',
         'Damen-Standard: Cocktailkleid oder eleganter Zweiteiler mit Absatzschuhen',
@@ -1051,7 +1051,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     doorPolicyAndClosed: {
       dressCodeDetail: 'Il Gattopardo, Just Me, Voya e The Club cobram camisa social, blazer e sapatos elegantes para homens; Gate e Magazzini permitem Urban Chic bem cuidado sem agasalhos esportivos.',
       allMaleBottleDetail: 'Grupos masculinos garantem entrada tranquila reservando mesa com consumação mínima pelo WhatsApp +39 351 912 7047 e portando passaporte físico original.',
-      closedAlertDetail: 'Aviso de 31 de dezembro: Fabrique Milano e Ceresio 7 ficam fechados ao público no Réveillon 2027. Escolha parceiros abertos como Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC ou Voya. Hotel Principe di Savoia: Aberto em 31/12/2026 · última noite antes da restauração (fechado a partir de 1º de janeiro de 2027) · Acanto e Principe Bar sob consulta.',
+      closedAlertDetail: 'Aviso de 31 de dezembro: Fabrique Milano e Ceresio 7 ficam fechados ao público no Réveillon 2027. Escolha parceiros abertos como Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC ou Voya. Hotel Principe di Savoia: Fechado para restauração a partir de 28/12/2026 · sem evento de Réveillon · reabre em 2029.',
       checklist: [
         'Homens clubes elegantes: camisa, blazer e sapato social sem tênis de corrida',
         'Mulheres: vestido coquetel ou conjunto social com salto',
@@ -1239,7 +1239,7 @@ export const CLUBBING_PILLAR_WEST_1: Record<'en' | 'it' | 'es' | 'fr' | 'de' | '
     doorPolicyAndClosed: {
       dressCodeDetail: 'Bij Il Gattopardo, Just Me, Voya en The Club is nette avondkleding verplicht (overhemd, colbert en leren schoenen voor heren); Gate en Magazzini accepteren verzorgde Urban Chic zonder trainingspak.',
       allMaleBottleDetail: 'Reeds vooraf geboekte VIP-tafels via WhatsApp +39 351 912 7047 zorgen voor gegarandeerde doorgang bij zuivere mannengroepen op vertoon van een geldig fysiek paspoort of ID.',
-      closedAlertDetail: 'Belangrijk bericht voor 31 december: Fabrique Milano en Ceresio 7 zijn gesloten voor regulier publiek. Kies direct voor open partnerclubs zoals Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC of Voya. Hotel Principe di Savoia: Open op 31-12-2026 · laatste avond vóór de restauratie (gesloten vanaf 1 januari 2027) · Acanto & Principe Bar op aanvraag.',
+      closedAlertDetail: 'Belangrijk bericht voor 31 december: Fabrique Milano en Ceresio 7 zijn gesloten voor regulier publiek. Kies direct voor open partnerclubs zoals Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC of Voya. Hotel Principe di Savoia: Gesloten voor restauratie vanaf 28-12-2026 · geen oudejaarsfeest · heropening in 2029.',
       checklist: [
         'Heren in topclubs: kraaghemd, colbert en nette leren schoenen zonder sportlogo',
         'Dames: cocktailjurk of elegante avondcombinatie met hakken',

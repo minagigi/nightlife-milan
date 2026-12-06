@@ -29,7 +29,7 @@ test('Halloween hub selection and canonical invariants hold after Stage Entertai
 });
 
 test('Capodanno and October inventories exclude removed Stage Entertainment venues', () => {
-  assert.equal(CAPODANNO_EVENTS.length, 144 - getTemporarilyHiddenCapodannoSlugs().size); // BASE, Palace Varese, Ceresio 7 e 10 locali chiusi il 31/12 ritirati
+  assert.equal(CAPODANNO_EVENTS.length, 143 - getTemporarilyHiddenCapodannoSlugs().size); // BASE, Palace Varese, Ceresio 7 e 10 locali chiusi il 31/12 ritirati
   for (const ev of CAPODANNO_EVENTS) {
     assert.equal(/teatro-lirico|teatro-nazionale|lirico.*nazionale/i.test(ev.slug), false);
   }

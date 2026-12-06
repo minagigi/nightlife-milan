@@ -577,6 +577,20 @@ const CLOSED_VENUE_META: Record<
       'capodanno-pineta-milano',
     ],
   },
+  'capodanno-hotel-principe-di-savoia-milano': {
+    name: 'Hotel Principe di Savoia Milano',
+    city: 'Milano',
+    address: 'Piazza della Repubblica 17, 20124 Milano',
+    reasonIt: 'L’Hotel Principe di Savoia chiude per restauro dal 28 dicembre 2026 e riapre nel 2029: la notte di Capodanno (31 dicembre 2026) è chiuso. Fonte: sistema di prenotazione ufficiale Dorchester Collection.',
+    reasonEn: 'Hotel Principe di Savoia closes for restoration from December 28, 2026 and reopens in 2029: it is closed on New Year’s Eve (December 31, 2026). Source: official Dorchester Collection booking system.',
+    alternatives: [
+      'capodanno-terrazza-gallia-excelsior-milano',
+      'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
+      'capodanno-voya-rooftop-milano',
+      'capodanno-albergo-terminus-como',
+      'capodanno-hotel-barchetta-excelsior-como',
+    ],
+  },
   'capodanno-plastic-milano': {
     name: 'Plastic Milano',
     city: 'Milano',
