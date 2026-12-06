@@ -20908,14 +20908,14 @@
   },
   "/images/events/cards-4x5/partner-clubs/amnesia-milano.webp": {
     "club": "amnesia",
-    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\02-sala-piena-barre-led-consolle-rossa.jpg",
-    "raw_sha256": "0c764b68d6533f0fb066d47992890ffd68b7e5a2c1f925ae4cf68869e0782f0c",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\01-sala-piena-laser-blu-soffitto.jpg",
+    "raw_sha256": "24572baf74084a933d645535355e21c172716c009f58b9a630fc6824e3a4d1a1",
     "raw_size": [
-      3793,
-      2529
+      4045,
+      2697
     ],
     "centering": [
-      0.5,
+      0.49,
       0.5
     ],
     "source_url": "",
@@ -22591,5 +22591,20 @@
     "preframed_4x5": "",
     "source_url": "",
     "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "/images/events/capodanno-2027-posters/capodanno-base-milano-tortona.webp": {
+    "club": "base-milano",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\04-ingresso-facciata.jpg",
+    "raw_sha256": "69eb4ce8e444a2043685cfc80455024e8d1352c22d597b7b233386cd4c296b79",
+    "raw_size": [
+      1600,
+      900
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
   }
 }

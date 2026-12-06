@@ -587,34 +587,34 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "99a6954a737f9f9abc91e6fa6f8692a9cc812e24e5bd791195ea9f6741da30d4",
-      "evaluated_sha256": "99a6954a737f9f9abc91e6fa6f8692a9cc812e24e5bd791195ea9f6741da30d4",
+      "sha256": "6f4d09f7e14020022fb37950fdddc6170cb6d17696232b996d596f88b6327e40",
+      "evaluated_sha256": "6f4d09f7e14020022fb37950fdddc6170cb6d17696232b996d596f88b6327e40",
       "venue_or_hub_key": "base-milano",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\base-milano-extra-02.jpg",
-      "raw_sha256": "5f50b609e733eed3abebef983d83bfb3fbd3b5ad756e7a32868d5e6c5107035e",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\base-milano\\04-ingresso-facciata.jpg",
+      "raw_sha256": "69eb4ce8e444a2043685cfc80455024e8d1352c22d597b7b233386cd4c296b79",
       "raw_size": [
-        1300,
-        650
+        1600,
+        900
       ],
       "centering": [
         0.5,
-        0.44
+        0.5
       ],
-      "arch_sim": 0.6194,
+      "arch_sim": 0.7344,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
