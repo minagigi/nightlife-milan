@@ -257,65 +257,67 @@
   },
   "55-milano-friday-dinner-show-01": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-    "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\01-sala-intera-dall-alto-palco-bar-tavoli.png",
+    "raw_sha256": "346b755a45fe0310c74e65792d289a96a4d89d95399e39acf9aab151ffc2bede",
     "raw_size": [
-      4096,
-      3072
+      2560,
+      2560
     ],
     "centering": [
-      0.5,
+      0.6,
       0.5
     ],
-    "arch_sim": 0.416,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "55-milano-friday-dinner-show-01.webp": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-    "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\01-sala-intera-dall-alto-palco-bar-tavoli.png",
+    "raw_sha256": "346b755a45fe0310c74e65792d289a96a4d89d95399e39acf9aab151ffc2bede",
     "raw_size": [
-      4096,
-      3072
+      2560,
+      2560
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-saturday-the-wall-01": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\02-sala-cena-salottini-gialli-palco-ledwall.jpg",
+    "raw_sha256": "1171613916d8a201fb50cbcd43b23f7586d83bd9dad8923cd95a2cc9dc780b8c",
+    "raw_size": [
+      1080,
+      1350
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "arch_sim": 0.416,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "55-milano-saturday-the-wall-01": {
-    "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-    "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
-    "raw_size": [
-      4096,
-      3072
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-cena-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.95
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "55-milano-saturday-the-wall-01.webp": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-    "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\02-sala-cena-salottini-gialli-palco-ledwall.jpg",
+    "raw_sha256": "1171613916d8a201fb50cbcd43b23f7586d83bd9dad8923cd95a2cc9dc780b8c",
     "raw_size": [
-      4096,
-      3072
+      1080,
+      1350
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-cena-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.95
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "55-milano": {
     "club": "55-milano",
@@ -4689,35 +4691,35 @@
   },
   "fiftyfive-milano-cena-01": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-    "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\02-sala-cena-salottini-gialli-palco-ledwall.jpg",
+    "raw_sha256": "1171613916d8a201fb50cbcd43b23f7586d83bd9dad8923cd95a2cc9dc780b8c",
     "raw_size": [
-      4096,
-      3072
+      1080,
+      1350
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-cena-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.95
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "fiftyfive-milano-cena-01.webp": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-    "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\02-sala-cena-salottini-gialli-palco-ledwall.jpg",
+    "raw_sha256": "1171613916d8a201fb50cbcd43b23f7586d83bd9dad8923cd95a2cc9dc780b8c",
     "raw_size": [
-      4096,
-      3072
+      1080,
+      1350
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fiftyfive-milano-cena-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.95
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "fiftyfive-milano-dj-01": {
     "club": "55-milano",
@@ -4753,35 +4755,35 @@
   },
   "fiftyfive-milano-interior-01": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_06_sala_aperitivo_volta.jpg",
-    "raw_sha256": "7775b214916e6e0b473291ecad4b38327a3f2a13e2a970f1bf0a6dd9d26a59ca",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\01-sala-intera-dall-alto-palco-bar-tavoli.png",
+    "raw_sha256": "346b755a45fe0310c74e65792d289a96a4d89d95399e39acf9aab151ffc2bede",
     "raw_size": [
-      4624,
-      3472
+      2560,
+      2560
     ],
     "centering": [
-      0.5,
-      0.45
+      0.6,
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\fiftyfive-milano-interior-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.897
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "fiftyfive-milano-interior-01.webp": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_06_sala_aperitivo_volta.jpg",
-    "raw_sha256": "7775b214916e6e0b473291ecad4b38327a3f2a13e2a970f1bf0a6dd9d26a59ca",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\01-sala-intera-dall-alto-palco-bar-tavoli.png",
+    "raw_sha256": "346b755a45fe0310c74e65792d289a96a4d89d95399e39acf9aab151ffc2bede",
     "raw_size": [
-      4624,
-      3472
+      2560,
+      2560
     ],
     "centering": [
-      0.5,
-      0.45
+      0.6,
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\fiftyfive-milano-interior-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.897
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "fiftyfive-milano-interior-07": {
     "club": "55-milano",
@@ -4817,35 +4819,35 @@
   },
   "fiftyfive-milano-lounge-01": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_08_lampadario_oro_salotti.jpg",
-    "raw_sha256": "d531e14333083c356146e032d6a6acff130b22ec8e08c299fd8b4cbf2a5ae1e9",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\03-palco-consolle-ledwall-laser-verde.jpg",
+    "raw_sha256": "2aef0afd37b292cc723a39ed0411d49ff3f84f566fb42622c7052b5fb9542080",
     "raw_size": [
-      3648,
-      2736
+      1080,
+      1350
     ],
     "centering": [
       0.5,
-      0.45
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\fiftyfive-milano-lounge-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.886
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "fiftyfive-milano-lounge-01.webp": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_08_lampadario_oro_salotti.jpg",
-    "raw_sha256": "d531e14333083c356146e032d6a6acff130b22ec8e08c299fd8b4cbf2a5ae1e9",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\03-palco-consolle-ledwall-laser-verde.jpg",
+    "raw_sha256": "2aef0afd37b292cc723a39ed0411d49ff3f84f566fb42622c7052b5fb9542080",
     "raw_size": [
-      3648,
-      2736
+      1080,
+      1350
     ],
     "centering": [
       0.5,
-      0.45
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\fiftyfive-milano-lounge-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.886
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "frezza-milano-01": {
     "club": "frezza-milano",
@@ -15055,33 +15057,35 @@
   },
   "55-milano-sunday-royal-apericena-01": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_08_lampadario_oro_salotti.jpg",
-    "raw_sha256": "d531e14333083c356146e032d6a6acff130b22ec8e08c299fd8b4cbf2a5ae1e9",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\03-palco-consolle-ledwall-laser-verde.jpg",
+    "raw_sha256": "2aef0afd37b292cc723a39ed0411d49ff3f84f566fb42622c7052b5fb9542080",
     "raw_size": [
-      3648,
-      2736
+      1080,
+      1350
     ],
     "centering": [
-      0.3,
+      0.5,
       0.5
     ],
-    "arch_sim": 0.478,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "55-milano-sunday-royal-apericena-01.webp": {
     "club": "55-milano",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_08_lampadario_oro_salotti.jpg",
-    "raw_sha256": "d531e14333083c356146e032d6a6acff130b22ec8e08c299fd8b4cbf2a5ae1e9",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\03-palco-consolle-ledwall-laser-verde.jpg",
+    "raw_sha256": "2aef0afd37b292cc723a39ed0411d49ff3f84f566fb42622c7052b5fb9542080",
     "raw_size": [
-      3648,
-      2736
+      1080,
+      1350
     ],
     "centering": [
-      0.3,
+      0.5,
       0.5
     ],
-    "arch_sim": 0.478,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "signorvino-navigli-01": {
     "club": "signorvino-navigli",
@@ -18472,6 +18476,198 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\castello-sforzesco-parco-sempione\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-01": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\01-sala-intera-dall-alto-palco-bar-tavoli.png",
+    "raw_sha256": "346b755a45fe0310c74e65792d289a96a4d89d95399e39acf9aab151ffc2bede",
+    "raw_size": [
+      2560,
+      2560
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-01.webp": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\01-sala-intera-dall-alto-palco-bar-tavoli.png",
+    "raw_sha256": "346b755a45fe0310c74e65792d289a96a4d89d95399e39acf9aab151ffc2bede",
+    "raw_size": [
+      2560,
+      2560
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-02": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\02-sala-cena-salottini-gialli-palco-ledwall.jpg",
+    "raw_sha256": "1171613916d8a201fb50cbcd43b23f7586d83bd9dad8923cd95a2cc9dc780b8c",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-02.webp": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\02-sala-cena-salottini-gialli-palco-ledwall.jpg",
+    "raw_sha256": "1171613916d8a201fb50cbcd43b23f7586d83bd9dad8923cd95a2cc9dc780b8c",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-03": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\03-palco-consolle-ledwall-laser-verde.jpg",
+    "raw_sha256": "2aef0afd37b292cc723a39ed0411d49ff3f84f566fb42622c7052b5fb9542080",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-03.webp": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\03-palco-consolle-ledwall-laser-verde.jpg",
+    "raw_sha256": "2aef0afd37b292cc723a39ed0411d49ff3f84f566fb42622c7052b5fb9542080",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-05": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\06-sala-cena-ledwall-luci-viola.jpg",
+    "raw_sha256": "84ee556f0d891474a597d7dee2a1b88c98e3be5e6868290f415c161f5f17024b",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-05.webp": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\06-sala-cena-ledwall-luci-viola.jpg",
+    "raw_sha256": "84ee556f0d891474a597d7dee2a1b88c98e3be5e6868290f415c161f5f17024b",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-06": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\07-prive-divanetti-ledwall.jpg",
+    "raw_sha256": "9f66960fda142835fd5a93087cabcc32094a772ee286e8c1e99d19f421b9f838",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-06.webp": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\07-prive-divanetti-ledwall.jpg",
+    "raw_sha256": "9f66960fda142835fd5a93087cabcc32094a772ee286e8c1e99d19f421b9f838",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-07": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\08-tavolata-cena-sala-viola.jpg",
+    "raw_sha256": "3f826349ae988b14b42c8f0a6f671e72a3265362c8e00e928a5fe8051d3a9ae3",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_07.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "55-milano-interior-07.webp": {
+    "club": "55-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\55-milano\\08-tavolata-cena-sala-viola.jpg",
+    "raw_sha256": "3f826349ae988b14b42c8f0a6f671e72a3265362c8e00e928a5fe8051d3a9ae3",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\55-milano\\pre_07.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
