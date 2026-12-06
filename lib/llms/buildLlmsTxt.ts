@@ -604,7 +604,7 @@ function venuesCompactSection(m: Model, l: string, tier = 0): string {
     `## ${llmsT(l, 'h_venues', { n: m.venues.length })}`, '', ...rows, '',
     `### ${llmsT(l, 'h_bgbs', { n: bgbs.length })}`, '', ...bgbsRows, '', ...bgbsPriceRows, ...(bgbsPriceRows.length ? [''] : []),
     ...(tier >= 3 ? [] : [`### ${llmsT(l, 'h_venues_events', { n: placeList.length })}`, '', placeList.join(' · '), '']), // sono comunque nei sotto-file eventi e Capodanno
-    moreVenuesBlock(l),
+    moreVenuesBlock(l, tier >= 7), // livello 7: solo il titolo col link al file completo, dove ci sono tutti
   ].join('\n');
 }
 function bookingSection(l: string): string {
@@ -623,7 +623,7 @@ function zonesSection(l: string, detailed: boolean): string {
 }
 
 // ---------- altri locali (richieste tramite il concierge, con la nostra proposta) ----------
-function moreVenuesBlock(l: string): string {
+function moreVenuesBlock(l: string, onlyTitle = false): string {
   const all = [...otherList('city'), ...otherList('montagna')].filter((o) => o.type !== 'resort-overview');
   const byCity = new Map<string, string[]>();
   for (const o of all) {
@@ -631,7 +631,7 @@ function moreVenuesBlock(l: string): string {
     byCity.set(c, [...(byCity.get(c) || []), o.name]);
   }
   const rows = [...byCity.entries()].map(([c, names]) => `- **${c}:** ${names.join(', ')}`);
-  return [`### ${llmsT(l, 'h_more', { n: all.length, file: fileUrl(llmsFullPath(l)) })}`, '', ...rows, ''].join('\n');
+  return [`### ${llmsT(l, 'h_more', { n: all.length, file: fileUrl(llmsFullPath(l)) })}`, '', ...(onlyTitle ? [] : rows), ''].join('\n');
 }
 // ---------- locali che non trattiamo ----------
 const norm = (s: string) => s.toLowerCase();
@@ -747,7 +747,7 @@ export async function buildLlmsMain(l: string, now: Date = new Date()): Promise<
   // Tutto deve restare nel file principale: se una lingua lunga supera il tetto,
   // si accorciano prima gli indirizzi dei locali, poi i prezzi delle serate non partner (sono nei sotto-file).
   let res: LlmsBuildResult | null = null;
-  for (let tier = 0; tier <= 6; tier++) {
+  for (let tier = 0; tier <= 7; tier++) {
     res = finish(m, [
       headerLines(m, l, llmsT(l, 'title_main'), 'main').join('\n'),
       factsSection(l),

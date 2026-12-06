@@ -218,9 +218,11 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-brescia-art-club-desenzano-circus-beatclub',
     'capodanno-castello-di-malpaga',
     'capodanno-volt-club-milano',
+    // Plastic: chiuso definitivamente (ultima serata 28/06/2025)
+    'capodanno-plastic-milano',
   ];
   const allExpectedSoldOut = ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera', ...expectedSoldOutFromClosed];
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 18);
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 19);
   const castlesCombo = getCapodannoEventBySlug('capodanno-in-castello-tolcinasco-malpaga-chignolo-po');
   assert.ok(castlesCombo);
   assert.equal(castlesCombo.priceFromEur, 0);
