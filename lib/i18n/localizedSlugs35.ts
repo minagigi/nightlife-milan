@@ -469,6 +469,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'il-fortino-milano', id: 'v-il-fortino-milano', brandSlug: 'il-fortino', aliases: ["fortino-milano", "il-fortino-bistrot"] },
   { canonicalSlug: 'il-marchese-milano', id: 'v-il-marchese-milano', brandSlug: 'il-marchese', aliases: ["il-marchese"] },
   { canonicalSlug: 'juliette-cremona', id: 'v-juliette-cremona', brandSlug: 'juliette', aliases: ["juliette-96", "juliette-club"] },
+  { canonicalSlug: 'live-club-trezzo', id: 'v-live-club-trezzo', brandSlug: 'live-club-trezzo', aliases: ["live-club", "live-club-trezzo-milano", "live-music-club-trezzo", "live-music-club"] },
   { canonicalSlug: 'piazza-gae-aulenti-milano', id: 'v-piazza-gae-aulenti-milano', brandSlug: 'gae-aulenti', aliases: ["piazza-gae-aulenti"], publicPlace: true },
   { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
   // PRODUZIONE-A:slug END
@@ -1021,7 +1022,6 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'shillings', 'shillings-milano', 'shillings-club', 'shillings-club-milano',
   'duro', 'duro-club', 'duro-milano', 'duro-club-milano',
   'encanto', 'encanto-club', 'encanto-club-latino', 'encanto-club-latino-milano', 'encanto-milano',
-  'live-club', 'live-club-trezzo', 'live-club-trezzo-milano', 'live-music-club-trezzo',
   'rock-n-roll', 'rock-n-roll-milano', 'rocknroll-milano',
   'legend-club', 'legend-club-milano',
   'santeria', 'santeria-paladini-8', 'santeria-milano',

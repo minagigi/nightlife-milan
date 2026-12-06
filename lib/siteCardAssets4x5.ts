@@ -82,6 +82,8 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   'il-marchese-milano': '/images/events/cards-4x5/partner-clubs/il-marchese-milano.webp',
   'v-juliette-cremona': '/images/events/cards-4x5/partner-clubs/juliette-cremona.webp',
   'juliette-cremona': '/images/events/cards-4x5/partner-clubs/juliette-cremona.webp',
+  'v-live-club-trezzo': '/images/events/cards-4x5/partner-clubs/live-club-trezzo.webp',
+  'live-club-trezzo': '/images/events/cards-4x5/partner-clubs/live-club-trezzo.webp',
   'v-piazza-gae-aulenti-milano': '/images/events/cards-4x5/partner-clubs/piazza-gae-aulenti-milano.webp',
   'piazza-gae-aulenti-milano': '/images/events/cards-4x5/partner-clubs/piazza-gae-aulenti-milano.webp',
   'v-sheraton-milan-san-siro': '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp',
@@ -343,6 +345,7 @@ const BRAND_STEM_MATCHERS: ReadonlyArray<[string, string]> = [
   ['il-fortino', '/images/events/cards-4x5/partner-clubs/il-fortino-milano.webp'],
   ['il-marchese', '/images/events/cards-4x5/partner-clubs/il-marchese-milano.webp'],
   ['juliette', '/images/events/cards-4x5/partner-clubs/juliette-cremona.webp'],
+  ['live-club-trezzo', '/images/events/cards-4x5/partner-clubs/live-club-trezzo.webp'],
   ['gae-aulenti', '/images/events/cards-4x5/partner-clubs/piazza-gae-aulenti-milano.webp'],
   ['sheraton', '/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp'],
   // PRODUZIONE-A:stem END

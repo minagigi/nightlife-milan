@@ -1082,6 +1082,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-il-fortino-milano': 'il-fortino-milano',
   'v-il-marchese-milano': 'il-marchese-milano',
   'v-juliette-cremona': 'juliette-cremona',
+  'v-live-club-trezzo': 'live-club-trezzo',
   'v-piazza-gae-aulenti-milano': 'piazza-gae-aulenti-milano',
   'v-sheraton-milan-san-siro': 'sheraton-milan-san-siro',
   // PRODUZIONE-A:dossier END

@@ -427,6 +427,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-il-fortino-milano': 'Il Fortino Milano',
   'v-il-marchese-milano': 'Il Marchese Milano Osteria e Amaro Bar',
   'v-juliette-cremona': 'Juliette Club Cremona',
+  'v-live-club-trezzo': 'Live Music Club Trezzo sull’Adda',
   'v-piazza-gae-aulenti-milano': 'Piazza Gae Aulenti Milano',
   'v-sheraton-milan-san-siro': 'Sheraton Milan San Siro',
   // PRODUZIONE-A:serp END
@@ -734,6 +735,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-juliette-cremona': {
     en: 'Juliette Cremona: Club and Restaurant in Via Mantova | Nightlife Milan',
     it: 'Juliette Cremona: club e ristorante in Via Mantova | Nightlife Milan',
+  },
+  'v-live-club-trezzo': {
+    en: 'Live Music Club Trezzo sull’Adda: Concerts and Parties | Nightlife Milan',
+    it: 'Live Music Club Trezzo sull’Adda: concerti e feste | Nightlife Milan',
   },
   'v-piazza-gae-aulenti-milano': {
     en: 'Piazza Gae Aulenti Milan: Porta Nuova Square and Fountains | Nightlife Milan',

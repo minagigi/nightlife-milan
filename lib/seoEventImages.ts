@@ -597,6 +597,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'il-fortino-milano-reale': ["il-fortino-milano-reale-01", "il-fortino-milano-reale-02", "il-fortino-milano-reale-03", "il-fortino-milano-reale-04"],
   'il-marchese-milano': ["il-marchese-milano-01", "il-marchese-milano-02", "il-marchese-milano-03", "il-marchese-milano-04"],
   'juliette-cremona': ["juliette-cremona-01", "juliette-cremona-02", "juliette-cremona-03", "juliette-cremona-04"],
+  'live-club-trezzo': ["live-club-trezzo-01", "live-club-trezzo-02", "live-club-trezzo-03", "live-club-trezzo-04"],
   'piazza-gae-aulenti-milano': ["piazza-gae-aulenti-milano-01", "piazza-gae-aulenti-milano-02", "piazza-gae-aulenti-milano-03", "piazza-gae-aulenti-milano-04"],
   'sheraton-milan-san-siro': ["sheraton-milan-san-siro-01", "sheraton-milan-san-siro-02", "sheraton-milan-san-siro-03", "sheraton-milan-san-siro-04"],
   // PRODUZIONE-A:master END
@@ -668,6 +669,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('il-fortino') || s.includes('fortino milano')) return VENUE_MASTER_KEYS['il-fortino-milano-reale'];
   if (s.includes('il-marchese') || s.includes('il marchese')) return VENUE_MASTER_KEYS['il-marchese-milano'];
   if (s.includes('juliette')) return VENUE_MASTER_KEYS['juliette-cremona'];
+  if (s.includes('live-club-trezzo') || s.includes('live music club')) return VENUE_MASTER_KEYS['live-club-trezzo'];
   if (s.includes('gae-aulenti')) return VENUE_MASTER_KEYS['piazza-gae-aulenti-milano'];
   if (s.includes('sheraton')) return VENUE_MASTER_KEYS['sheraton-milan-san-siro'];
   // PRODUZIONE-A:match END

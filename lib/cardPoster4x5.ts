@@ -790,6 +790,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/venues/editorial/il-fortino-milano-card.webp": "/images/events/cards-4x5/partner-clubs/il-fortino-milano.webp",
   "/images/venues/editorial/il-marchese-milano-card.webp": "/images/events/cards-4x5/partner-clubs/il-marchese-milano.webp",
   "/images/venues/editorial/juliette-cremona-card.webp": "/images/events/cards-4x5/partner-clubs/juliette-cremona.webp",
+  "/images/venues/editorial/live-club-trezzo-card.webp": "/images/events/cards-4x5/partner-clubs/live-club-trezzo.webp",
   "/images/venues/editorial/piazza-gae-aulenti-milano-card.webp": "/images/events/cards-4x5/partner-clubs/piazza-gae-aulenti-milano.webp",
   "/images/venues/editorial/sheraton-milan-san-siro-card.webp": "/images/events/cards-4x5/partner-clubs/sheraton-milan-san-siro.webp",
   // PRODUZIONE-A:poster END

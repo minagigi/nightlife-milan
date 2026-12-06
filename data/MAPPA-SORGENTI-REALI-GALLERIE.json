@@ -6182,34 +6182,36 @@
     "arch_sim": 0.968
   },
   "live-club-trezzo": {
-    "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terrazza-duomo-21\\t21_raw_01.jpg",
-    "raw_sha256": "8c372a9f9c781f3341136e5dc25fde85f74f1460cd62711099987d15c532df47",
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\04-panoramica-sala-dall-alto.jpg",
+    "raw_sha256": "2673e414655e32faff5346eb2465850729ebbcfda48567f25f06b9fc2633f8f5",
     "raw_size": [
-      1080,
-      1350
+      2000,
+      1160
     ],
     "centering": [
-      0.5,
+      0.05,
       0.5
     ],
-    "arch_sim": 0.649,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   },
   "live-club-trezzo.webp": {
-    "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\terrazza-duomo-21\\t21_raw_01.jpg",
-    "raw_sha256": "8c372a9f9c781f3341136e5dc25fde85f74f1460cd62711099987d15c532df47",
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\04-panoramica-sala-dall-alto.jpg",
+    "raw_sha256": "2673e414655e32faff5346eb2465850729ebbcfda48567f25f06b9fc2633f8f5",
     "raw_size": [
-      1080,
-      1350
+      2000,
+      1160
     ],
     "centering": [
-      0.5,
+      0.05,
       0.5
     ],
-    "arch_sim": 0.649,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   },
   "loolapaloosa-milano": {
     "club": "terrazza-duomo-21",
@@ -23813,6 +23815,166 @@
     "centering": [
       0.5,
       0.45
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "live-club-trezzo-01": {
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\02-sala-principale-pubblico-palco.jpg",
+    "raw_sha256": "7fe404df8c80875a488c8e7a67cbc45cd3cc5f96282c6e30e0b6c22168dcfa27",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "live-club-trezzo-01.webp": {
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\02-sala-principale-pubblico-palco.jpg",
+    "raw_sha256": "7fe404df8c80875a488c8e7a67cbc45cd3cc5f96282c6e30e0b6c22168dcfa27",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "live-club-trezzo-02": {
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\03-sala-party-palco-truss.jpg",
+    "raw_sha256": "5941b4db5c81dd434dbd65ef72cfc1d8f14250e9aa743f7f5d5de16682a745ed",
+    "raw_size": [
+      1400,
+      788
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "live-club-trezzo-02.webp": {
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\03-sala-party-palco-truss.jpg",
+    "raw_sha256": "5941b4db5c81dd434dbd65ef72cfc1d8f14250e9aa743f7f5d5de16682a745ed",
+    "raw_size": [
+      1400,
+      788
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "live-club-trezzo-03": {
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\01-palco-sala-concerto-orchestra.jpg",
+    "raw_sha256": "245ba15fdac374421ec3fcbb4de5829a6832a17accb3942b22987534051c2ea6",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.27,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "live-club-trezzo-03.webp": {
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\01-palco-sala-concerto-orchestra.jpg",
+    "raw_sha256": "245ba15fdac374421ec3fcbb4de5829a6832a17accb3942b22987534051c2ea6",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.27,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "live-club-trezzo-04": {
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\05-palco-luci-gialle.jpg",
+    "raw_sha256": "e74c6e61f0249acf814388bf9e6b2744ab3565155b835a232be7c22ba46299f4",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "live-club-trezzo-04.webp": {
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\05-palco-luci-gialle.jpg",
+    "raw_sha256": "e74c6e61f0249acf814388bf9e6b2744ab3565155b835a232be7c22ba46299f4",
+    "raw_size": [
+      1024,
+      683
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "live-club-trezzo-card": {
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\04-panoramica-sala-dall-alto.jpg",
+    "raw_sha256": "2673e414655e32faff5346eb2465850729ebbcfda48567f25f06b9fc2633f8f5",
+    "raw_size": [
+      2000,
+      1160
+    ],
+    "centering": [
+      0.05,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "live-club-trezzo-card.webp": {
+    "club": "live-club-trezzo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\live-club-trezzo\\04-panoramica-sala-dall-alto.jpg",
+    "raw_sha256": "2673e414655e32faff5346eb2465850729ebbcfda48567f25f06b9fc2633f8f5",
+    "raw_size": [
+      2000,
+      1160
+    ],
+    "centering": [
+      0.05,
+      0.5
     ],
     "preframed_4x5": "",
     "source_url": "",
