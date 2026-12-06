@@ -39,8 +39,8 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
   assert.equal(
     CAPODANNO_EVENTS.length,
-    156 - getTemporarilyHiddenCapodannoSlugs().size,
-    `Expected ${156 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
+    155 - getTemporarilyHiddenCapodannoSlugs().size, // BASE Milano e Palace Grand Hotel Varese ritirati
+    `Expected ${155 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
   );
   const expectedPartners = [
     'capodanno-pineta-milano',
@@ -212,7 +212,6 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-molto-club-milano',
     'capodanno-battello-navigli-darsena-milano',
     'capodanno-backdoor43-milano',
-    'capodanno-palace-grand-hotel-varese',
     'capodanno-legend-club-milano',
     'capodanno-nidaba-theatre-navigli',
     'capodanno-brescia-art-club-desenzano-circus-beatclub',
@@ -222,7 +221,7 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     'capodanno-plastic-milano',
   ];
   const allExpectedSoldOut = ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera', ...expectedSoldOutFromClosed];
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 17);
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 16); // Palace Grand Hotel Varese ritirato (chiuso per restauro, redirect 308)
   const castlesCombo = getCapodannoEventBySlug('capodanno-in-castello-tolcinasco-malpaga-chignolo-po');
   assert.ok(castlesCombo);
   assert.equal(castlesCombo.priceFromEur, 0);
@@ -287,7 +286,6 @@ test('T-032 & Email Reconcile: active venues, Jazz Cafe Orient Express 170€/40
   // Active event pages + clean posters + 4 real gallery masters each
   const activeCheckSlugs = [
     'capodanno-backdoor43-milano',
-    'capodanno-palace-grand-hotel-varese',
     'capodanno-teatro-manzoni-milano',
     'capodanno-jazz-cafe-milano',
     'capodanno-legend-club-milano',

@@ -436,7 +436,7 @@ function renderPiazzaVaresePaviaCremonaGuide(locale: LocaleCode): RenderedGuide 
       ['Piazze Varese, Pavia & Cremona', 'Centri Storici (21:00 - 02:30)', 'Outdoor Countdown & Live Stage', '0 EUR (Free Public Square)', linkTag(piazzaUrl, tl.statusConfirmed)],
       ['Le Rotonde di Garlasco (Pavia)', 'Via Leonardo da Vinci 48, Garlasco (20:00 - 07:00)', 'Multi-Room Clubbing & Grand Buffet', '15 / 25 / 30 EUR · Hotel 89 EUR', linkTag(garlascoUrl, tl.statusConfirmed)],
       ['Cremona & Lodi · Juliette / Castello', 'Cremona & Lodi District (20:30 - 05:00)', 'Gala Dinner Show, Commercial & House', '40 EUR · Buffet 65-70 · Gala 130-140 EUR', linkTag(cremonaUrl, tl.statusConfirmed)],
-      ['Palace Grand Hotel Varese', 'Via Luciano Manara 11, Varese', 'Closed for Restoration until May 2027', '0 EUR (Sold Out / Closed)', linkTag(vareseClubUrl, tl.statusClosed)],
+      ['Palace Grand Hotel Varese', 'Via Luciano Manara 11, Varese', 'Closed for Restoration until May 2027', '0 EUR (Closed)', linkTag(vareseClubUrl, tl.statusClosed)],
       ['Hotel Barchetta Excelsior Como', 'Piazza Cavour 1, Como (20:30 - 00:30)', '5-Course DOCG Gala + Lake Fireworks', '175 EUR (87.50 EUR 5-12y)', linkTag(barchettaUrl, tl.statusConfirmed)],
       ['Voya Rooftop Milano (20° Piano)', 'Viale Achille Papa 30 (A8 Exit Portello)', 'Panoramic Gala & Open-Bar Clubbing', '300 EUR All-Inclusive', linkTag(voyaNye, tl.statusConfirmed)],
       ['Just Me Milano (ex Just Cavalli)', 'Parco Sempione · Torre Branca', 'Great Gatsby Gala & Clubbing 05:00', '80 / 300 EUR · VIP 600-5.000 EUR', linkTag(justMeNye, tl.statusConfirmed)],
@@ -678,7 +678,7 @@ function renderVareseShedPalaceGuide(locale: LocaleCode): RenderedGuide {
   const tl = cp.tableLabels;
 
   const vareseStatusUrl = capodannoEventPath('capodanno-varese-shed-club-palace-grand-hotel', locale);
-  const palaceVareseUrl = capodannoEventPath('capodanno-palace-grand-hotel-varese', locale);
+  const palaceVareseUrl = capodannoEventPath('capodanno-varese-shed-club-palace-grand-hotel', locale);
   const piazzaVareseUrl = capodannoEventPath('capodanno-piazza-varese-pavia-cremona', locale);
   const barchettaUrl = capodannoEventPath('capodanno-hotel-barchetta-excelsior-como', locale);
   const terminusUrl = capodannoEventPath('capodanno-albergo-terminus-como', locale);
@@ -695,7 +695,7 @@ function renderVareseShedPalaceGuide(locale: LocaleCode): RenderedGuide {
   const vareseStatusTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
     [
-      ['Palace Grand Hotel Varese', 'Via Luciano Manara 11, Varese (Colle Campigli)', 'Closed for Major Restoration until May 2027', '0 EUR (Sold Out / Closed)', linkTag(palaceVareseUrl, tl.statusClosed)],
+      ['Palace Grand Hotel Varese', 'Via Luciano Manara 11, Varese (Colle Campigli)', 'Closed for Major Restoration until May 2027', '0 EUR (Closed)', linkTag(palaceVareseUrl, tl.statusClosed)],
       ['Shed Club Busto Arsizio', 'Busto Arsizio (VA) · A8 Castellanza / Busto', 'Dinner Show & Clubbing Program Pending', 'TBA (WhatsApp Waitlist)', linkTag(vareseStatusUrl, tl.statusTba)],
       ['Piazza Varese Countdown', 'Centro Storico Varese (21:00 - 02:30)', 'Free Public Outdoor Midnight Countdown', '0 EUR (Free Entry)', linkTag(piazzaVareseUrl, tl.statusConfirmed)],
       ['Hotel Barchetta Excelsior Como', 'Piazza Cavour 1, Como (30 min A8/A9)', '5-Course DOCG Gala + Lake Fireworks', '175 EUR Confirmed', linkTag(barchettaUrl, tl.statusConfirmed)],

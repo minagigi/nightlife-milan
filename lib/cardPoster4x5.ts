@@ -204,7 +204,6 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/capodanno-2027-posters/capodanno-nidaba-theatre-navigli.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-nidaba-theatre-navigli.webp",
   "/images/events/capodanno-2027-posters/capodanno-old-fashion-triennale.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-old-fashion-triennale.webp",
   "/images/events/capodanno-2027-posters/capodanno-oneway-club-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-oneway-club-milano.webp",
-  "/images/events/capodanno-2027-posters/capodanno-palace-grand-hotel-varese.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-palace-grand-hotel-varese.webp",
   "/images/events/capodanno-2027-posters/capodanno-palace-hotel-como.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-palace-hotel-como.webp",
   "/images/events/capodanno-2027-posters/capodanno-pavia-le-rotonde-di-garlasco-oltrepo.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-pavia-le-rotonde-di-garlasco-oltrepo.webp",
   "/images/events/capodanno-2027-posters/capodanno-pelledoca-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-pelledoca-milano.webp",

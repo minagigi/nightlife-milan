@@ -759,7 +759,7 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
   const principeNye = capodannoEventPath('capodanno-hotel-principe-di-savoia-milano', locale);
   const malpagaSold = capodannoEventPath('capodanno-castello-di-malpaga', locale);
   const palaceComoSold = capodannoEventPath('capodanno-palace-hotel-como', locale);
-  const vareseSold = capodannoEventPath('capodanno-palace-grand-hotel-varese', locale);
+  const vareseClosed = capodannoEventPath('capodanno-varese-shed-club-palace-grand-hotel', locale);
   const larioSold = capodannoEventPath('capodanno-lecco-orsa-maggiore-villa-lario-valsassina', locale);
   const tolcinascoTba = capodannoEventPath('capodanno-in-castello-tolcinasco-malpaga-chignolo-po', locale);
   const chignoloTba = capodannoEventPath('capodanno-cremona-lodi-juliette-magika-castello-chignolo', locale);
@@ -789,7 +789,7 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
       ['Hotel Principe di Savoia (5*L)', 'Piazza della Repubblica 17 · Milano', ui.principeLastNight, linkTag(principeNye, tl.statusTba, locale)],
       ['Castello di Malpaga', 'Via Marconi 20 · Cavernago (BG)', ui.soldOutCastle, linkTag(malpagaSold, ui.soldOut, locale)],
       ['Palace Hotel Como', 'Lungo Lario Trieste 16 · Como', ui.soldOutComoAlt, linkTag(palaceComoSold, ui.soldOut, locale)],
-      ['Palace Grand Hotel Varese', 'Via Luciano Manara 11 · Varese', ui.soldOutRestore, linkTag(vareseSold, ui.soldOut, locale)],
+      ['Palace Grand Hotel Varese', 'Via Luciano Manara 11 · Varese', ui.closedRestoration, linkTag(vareseClosed, tl.statusClosed, locale)],
       ['Villa Lario (Lago di Como / Lecco)', 'Mandello del Lario (LC)', ui.soldOutWinter, linkTag(larioSold, ui.soldOut, locale)],
       ['Castello di Tolcinasco & Chignolo Po', 'Pieve Emanuele (MI) & Chignolo Po (PV)', ui.tbaWaitlistWa, linkTag(tolcinascoTba, tl.statusTba, locale)],
     ],

@@ -29,7 +29,7 @@ test('Halloween hub selection and canonical invariants hold after Stage Entertai
 });
 
 test('Capodanno and October inventories exclude removed Stage Entertainment venues', () => {
-  assert.equal(CAPODANNO_EVENTS.length, 157 - getTemporarilyHiddenCapodannoSlugs().size);
+  assert.equal(CAPODANNO_EVENTS.length, 156 - getTemporarilyHiddenCapodannoSlugs().size); // Palace Grand Hotel Varese ritirato
   for (const ev of CAPODANNO_EVENTS) {
     assert.equal(/teatro-lirico|teatro-nazionale|lirico.*nazionale/i.test(ev.slug), false);
   }

@@ -527,14 +527,6 @@ const CLOSED_VENUE_META: Record<
     reasonEn: 'Farmily Group officially confirmed that BackDoor43 is closed from December 30, 2026 through January 1, 2027 inclusive. Consequently, this venue is marked Sold Out for New Year’s Eve.',
     alternatives: ['capodanno-mib-milano-piazza-affari', 'capodanno-radio-rooftop-milano', 'capodanno-voya-rooftop-milano'],
   },
-  'capodanno-palace-grand-hotel-varese': {
-    name: 'Palace Grand Hotel Varese',
-    city: 'Varese',
-    address: 'Via Luciano Manara 11, 21100 Varese',
-    reasonIt: 'Il Palace Grand Hotel Varese è chiuso per importanti lavori di ristrutturazione e riaprirà a maggio 2027. La serata di Capodanno 2027 risulta pertanto Sold Out senza disponibilità.',
-    reasonEn: 'Palace Grand Hotel Varese is closed for major restoration works with reopening scheduled for May 2027. New Year’s Eve 2027 is therefore marked Sold Out with no availability.',
-    alternatives: ['capodanno-hotel-barchetta-excelsior-como', 'capodanno-albergo-terminus-como', 'capodanno-voya-rooftop-milano'],
-  },
   'capodanno-legend-club-milano': {
     name: 'Legend Club Milano',
     city: 'Milano',
@@ -547,8 +539,8 @@ const CLOSED_VENUE_META: Record<
     name: 'Nidaba Theatre Navigli',
     city: 'Milano',
     address: 'Via Emilio Gola 12, 20143 Milano',
-    reasonIt: 'Il Nidaba Theatre sui Navigli ha confermato ufficialmente via email di restare sempre chiuso a Capodanno: nessuna serata in programma il 31 dicembre 2026 (Sold Out).',
-    reasonEn: 'Nidaba Theatre in Navigli officially confirmed by email that the venue is always closed on New Year’s Eve: no December 31, 2026 event scheduled (Sold Out).',
+    reasonIt: 'Il Nidaba Theatre sui Navigli ha confermato ufficialmente via email di restare sempre chiuso a Capodanno: nessuna serata in programma il 31 dicembre 2026.',
+    reasonEn: 'Nidaba Theatre in Navigli officially confirmed by email that the venue is always closed on New Year’s Eve: no December 31, 2026 event scheduled.',
     alternatives: ['capodanno-blue-note-milano-concerto-gospel-jazz', 'capodanno-bobino-milano', 'capodanno-bischeri-milano'],
   },
   'capodanno-brescia-art-club-desenzano-circus-beatclub': {
@@ -580,8 +572,8 @@ const CLOSED_VENUE_META: Record<
     name: 'Volt Club Milano',
     city: 'Milano',
     address: 'Via Molino delle Armi 16, 20122 Milano',
-    reasonIt: 'La direzione del Volt Club Milano (Via Molino delle Armi 16) ha confermato ufficialmente via email che il locale rimane chiuso la notte di Capodanno (31 dicembre 2026): l’appuntamento è pertanto dichiarato Sold Out su Nightlife Milan.',
-    reasonEn: 'Volt Club Milano management (Via Molino delle Armi 16) officially confirmed by email that the club is closed on New Year’s Eve (December 31, 2026): this listing is therefore marked Sold Out on Nightlife Milan.',
+    reasonIt: 'La direzione del Volt Club Milano (Via Molino delle Armi 16) ha confermato ufficialmente via email che il locale rimane chiuso la notte di Capodanno (31 dicembre 2026): nessuna serata in programma.',
+    reasonEn: 'Volt Club Milano management (Via Molino delle Armi 16) officially confirmed by email that the club is closed on New Year’s Eve (December 31, 2026): no event is scheduled.',
     alternatives: [
       'capodanno-tom-the-ordinary-market-milano',
       'capodanno-amnesia-milano',
