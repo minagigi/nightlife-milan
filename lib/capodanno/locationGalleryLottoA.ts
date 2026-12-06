@@ -11,6 +11,7 @@
 type AssetKeys = [string, string, string, string];
 
 export const LOTTO_A_LOCATION_ASSET_KEYS: Readonly<Record<string, AssetKeys>> = {
+  'capodanno-agriturismo-dolce-luna-milano': ["agriturismo-dolce-luna-milano-01", "agriturismo-dolce-luna-milano-02", "agriturismo-dolce-luna-milano-03", "agriturismo-dolce-luna-milano-04"],
   'capodanno-albergo-terminus-como': ["albergo-terminus-como-01", "albergo-terminus-como-02", "albergo-terminus-como-03", "albergo-terminus-como-04"],
   'capodanno-arco-della-pace-piazza-gae-aulenti-milano': ["piazza-gae-aulenti-milano-01", "piazza-gae-aulenti-milano-02", "piazza-gae-aulenti-milano-03", "piazza-gae-aulenti-milano-04"],
   'capodanno-bergamo-bolgia-osio-sopra': ["bolgia-osio-sopra-01", "bolgia-osio-sopra-02", "bolgia-osio-sopra-03", "bolgia-osio-sopra-04"],

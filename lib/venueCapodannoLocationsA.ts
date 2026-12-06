@@ -7,6 +7,31 @@ import { MilanZone, VenueCategory, type Venue } from './types';
  */
 export const capodannoLocationsVenueBatchA: Venue[] = [
   {
+    id: 'v-agriturismo-dolce-luna-milano',
+    slugs: { en: 'agriturismo-dolce-luna-milano', it: 'agriturismo-dolce-luna-milano' },
+    address: { streetAddress: 'Via Gaetano Airaghi 131', addressLocality: 'Milano', addressRegion: 'MI', postalCode: '20153', addressCountry: 'IT' },
+    category: VenueCategory.LOUNGE_BAR,
+    coordinates: { latitude: 45.476, longitude: 9.087 },
+    zone: MilanZone.CITY_LIFE,
+    sameAs: [],
+    localizedContent: {
+      name: { en: 'Agriturismo Dolce Luna', it: 'Agriturismo Dolce Luna' },
+      description: { en: 'Agriturismo Dolce Luna is an organic farm of 11 hectares in the Parco Agricolo Sud Milano, at Via Gaetano Airaghi 131 near San Siro. It has 20 rooms, a restaurant and events hall inside a glass greenhouse, a garden, a pool with palm trees, a vegetable garden and farm animals living free: horses, geese, donkeys, goats, ostriches and cows. The official site has pages for music events, weddings and parties; no New Year’s Eve page was found, so the programme for 31 December is to be confirmed with the farm.', it: 'L’Agriturismo Dolce Luna è una tenuta agricola biologica di 11 ettari nel Parco Agricolo Sud Milano, in Via Gaetano Airaghi 131 vicino a San Siro. Ha 20 camere, un ristorante e sala eventi dentro una serra vetrata, un giardino, una piscina con le palme, l’orto e gli animali della fattoria in libertà: cavalli, oche, asini, capre, struzzi e mucche. Il sito ufficiale ha pagine per eventi musicali, matrimoni e feste; una pagina di Capodanno non c’è, quindi il programma del 31 dicembre va confermato con la struttura.' },
+      dressCode: { en: 'Smart casual.', it: 'Casual curato.' },
+      altTextImg: { en: 'Agriturismo Dolce Luna in Milan, image recreated with AI from real photos of the farm.', it: 'Agriturismo Dolce Luna a Milano, immagine ricreata con IA dalle foto reali della tenuta.' },
+      insiderTip: { en: 'Book one of the 20 rooms if you want to stay after the dinner, and ask the farm directly for the New Year’s Eve menu, which is not online.', it: 'Prenota una delle 20 camere se vuoi restare dopo la cena, e chiedi direttamente alla tenuta il menu di Capodanno, che online non c’è.' },
+    },
+    image: '/images/venues/editorial/agriturismo-dolce-luna-milano-card.webp',
+    gallery: ["/images/seo-events/master/agriturismo-dolce-luna-milano-01.webp", "/images/seo-events/master/agriturismo-dolce-luna-milano-02.webp", "/images/seo-events/master/agriturismo-dolce-luna-milano-03.webp", "/images/seo-events/master/agriturismo-dolce-luna-milano-04.webp", "/images/seo-events/master/agriturismo-dolce-luna-milano-05.webp"],
+    isManaged: false,
+    isPriority: false,
+    isFeatured: false,
+    priorityScore: 22,
+    ageRange: '25-65',
+    priceRange: '$$',
+    tags: ["Farm Stay", "Greenhouse Dining Room", "Parco Sud"],
+  },
+  {
     id: 'v-albergo-terminus-como',
     slugs: { en: 'albergo-terminus-como', it: 'albergo-terminus-como' },
     address: { streetAddress: 'Lungo Lario Trieste 14', addressLocality: 'Como', addressRegion: 'CO', postalCode: '22100', addressCountry: 'IT' },

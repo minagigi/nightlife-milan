@@ -410,6 +410,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-terrazza-gallia-milano': 'Terrazza Gallia Milano',
   'v-the-dome-milano': 'The Dome Milano',
   // PRODUZIONE-A:serp START
+  'v-agriturismo-dolce-luna-milano': 'Agriturismo Dolce Luna Milano',
   'v-albergo-terminus-como': 'Albergo Terminus Como',
   'v-arco-della-pace-milano': 'Arco della Pace Milano',
   'v-base-milano': 'BASE Milano Tortona',
@@ -663,6 +664,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
     it: 'The Dome Milano: Rooftop al 7° Piano Fronte Duomo',
   },
   // PRODUZIONE-A:titoli START
+  'v-agriturismo-dolce-luna-milano': {
+    en: 'Agriturismo Dolce Luna Milano: Organic Farm near San Siro | Nightlife Milan',
+    it: 'Agriturismo Dolce Luna Milano: tenuta biologica vicino a San Siro | Nightlife Milan',
+  },
   'v-albergo-terminus-como': {
     en: 'Albergo Terminus Como: Bar delle Terme on the Lakefront | Nightlife Milan',
     it: 'Albergo Terminus Como: Bar delle Terme sul lungolago | Nightlife Milan',

@@ -48,6 +48,8 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   'v-terrazza-gallia-milano': '/images/events/cards-4x5/partner-clubs/terrazza-gallia-milano.webp',
   'v-the-dome-milano': '/images/events/cards-4x5/partner-clubs/the-dome-milano.webp',
   // PRODUZIONE-A:card START
+  'v-agriturismo-dolce-luna-milano': '/images/events/cards-4x5/partner-clubs/agriturismo-dolce-luna-milano.webp',
+  'agriturismo-dolce-luna-milano': '/images/events/cards-4x5/partner-clubs/agriturismo-dolce-luna-milano.webp',
   'v-albergo-terminus-como': '/images/events/cards-4x5/partner-clubs/albergo-terminus-como.webp',
   'albergo-terminus-como': '/images/events/cards-4x5/partner-clubs/albergo-terminus-como.webp',
   'v-arco-della-pace-milano': '/images/events/cards-4x5/partner-clubs/arco-della-pace-milano.webp',
@@ -318,6 +320,7 @@ const BRAND_STEM_MATCHERS: ReadonlyArray<[string, string]> = [
   ['terrazza-gallia', '/images/events/cards-4x5/partner-clubs/terrazza-gallia-milano.webp'],
   ['the-dome', '/images/events/cards-4x5/partner-clubs/the-dome-milano.webp'],
   // PRODUZIONE-A:stem START
+  ['dolce-luna', '/images/events/cards-4x5/partner-clubs/agriturismo-dolce-luna-milano.webp'],
   ['albergo-terminus', '/images/events/cards-4x5/partner-clubs/albergo-terminus-como.webp'],
   ['arco-della-pace', '/images/events/cards-4x5/partner-clubs/arco-della-pace-milano.webp'],
   ['base-milano', '/images/events/cards-4x5/partner-clubs/base-milano.webp'],

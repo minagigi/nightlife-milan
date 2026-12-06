@@ -452,6 +452,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'terrazza-gallia-milano', id: 'v-terrazza-gallia-milano', brandSlug: 'terrazza-gallia', aliases: ['terrazza-gallia'] },
   { canonicalSlug: 'the-dome-milano', id: 'v-the-dome-milano', brandSlug: 'the-dome', aliases: ['the-dome', 'the-dome-rooftop', 'the-dome-milano-rooftop'] },
   // PRODUZIONE-A:slug START
+  { canonicalSlug: 'agriturismo-dolce-luna-milano', id: 'v-agriturismo-dolce-luna-milano', brandSlug: 'dolce-luna', aliases: ["dolce-luna-milano", "agriturismo-dolceluna"] },
   { canonicalSlug: 'albergo-terminus-como', id: 'v-albergo-terminus-como', brandSlug: 'albergo-terminus', aliases: ["albergo-terminus", "bar-delle-terme-como"], customSlugBuilder: (locale, tk) => locale === 'en' ? 'albergo-terminus-como' : locale === 'it' ? 'albergo-terminus-como-tavoli-vip' : `albergo-terminus-como-${tk.vipTables}` },
   { canonicalSlug: 'arco-della-pace-milano', id: 'v-arco-della-pace-milano', brandSlug: 'arco-della-pace', aliases: ["arco-della-pace-piazza-sempione"], publicPlace: true },
   { canonicalSlug: 'base-milano', id: 'v-base-milano', brandSlug: 'base', aliases: ["base-milano-tortona", "base-milano-milano-tavoli-vip", "base-milano-milan-vip-tables"] },
