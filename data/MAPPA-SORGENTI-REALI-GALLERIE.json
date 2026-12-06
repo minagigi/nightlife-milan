@@ -5364,130 +5364,132 @@
     "arch_sim": 0.591
   },
   "hollywood-interior-01": {
-    "club": "hollywood",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\hollywood-extra-01.jpg",
-    "raw_sha256": "ce0aacb9b03409023628c981526c8bd2ae1248e650252bc4cdddd354b3d088ec",
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\01-pista-piena-soffitto-luci.jpg",
+    "raw_sha256": "1a88fa2937d0391131dd4b1a5eca7dff19dfb6a04b3547a695ca6c0d355696fc",
     "raw_size": [
-      1200,
-      800
+      1784,
+      1152
     ],
     "centering": [
-      0.7,
+      0.52,
       0.5
     ],
-    "arch_sim": 0.566,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "hollywood-interior-01.webp": {
-    "club": "hollywood",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\hollywood-extra-01.jpg",
-    "raw_sha256": "ce0aacb9b03409023628c981526c8bd2ae1248e650252bc4cdddd354b3d088ec",
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\01-pista-piena-soffitto-luci.jpg",
+    "raw_sha256": "1a88fa2937d0391131dd4b1a5eca7dff19dfb6a04b3547a695ca6c0d355696fc",
     "raw_size": [
-      1200,
-      800
+      1784,
+      1152
     ],
     "centering": [
-      0.7,
+      0.52,
       0.5
     ],
-    "arch_sim": 0.566,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "hollywood-interior-02": {
-    "club": "hollywood",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\hollywood\\confetti-shower-and-late-night-party-energy-at-hollywood-milan.webp",
-    "raw_sha256": "6d9a1741a92b4af5c98fa01a6020bcad37e33637ed5a235d7b82958bdfe147d2",
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\02-consolle-luci-rosse-griglia-led.jpg",
+    "raw_sha256": "9c1d14f9c89fc6e815e229ea2fc921f754a23084d400ebbc0907fcb060e7b1f7",
     "raw_size": [
-      1600,
-      1600
+      2048,
+      1365
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\hollywood-interior-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.948
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "hollywood-interior-02.webp": {
-    "club": "hollywood",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\hollywood\\confetti-shower-and-late-night-party-energy-at-hollywood-milan.webp",
-    "raw_sha256": "6d9a1741a92b4af5c98fa01a6020bcad37e33637ed5a235d7b82958bdfe147d2",
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\02-consolle-luci-rosse-griglia-led.jpg",
+    "raw_sha256": "9c1d14f9c89fc6e815e229ea2fc921f754a23084d400ebbc0907fcb060e7b1f7",
     "raw_size": [
-      1600,
-      1600
+      2048,
+      1365
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\hollywood-interior-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.948
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "hollywood-interior-03": {
-    "club": "hollywood",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\hollywood\\consegna-bottiglie-al-prive-sotto-luci-rosse-dell-hollywood-milano.webp",
-    "raw_sha256": "f683dc0fcf748dfe6125d448a461db18afa9e087de8a1072468268bca26fc8af",
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\04-tavoli-prive-bottiglie-scintille.jpg",
+    "raw_sha256": "40fee781478ed91c3c25c4ba4da67ac9b6e0e624c87a0c9168ee7140a79d58d2",
     "raw_size": [
-      1600,
-      1600
+      2048,
+      1365
     ],
     "centering": [
-      0.5,
-      0.48
+      0.35,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\hollywood-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.964
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_03c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "hollywood-interior-03.webp": {
-    "club": "hollywood",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\hollywood\\consegna-bottiglie-al-prive-sotto-luci-rosse-dell-hollywood-milano.webp",
-    "raw_sha256": "f683dc0fcf748dfe6125d448a461db18afa9e087de8a1072468268bca26fc8af",
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\04-tavoli-prive-bottiglie-scintille.jpg",
+    "raw_sha256": "40fee781478ed91c3c25c4ba4da67ac9b6e0e624c87a0c9168ee7140a79d58d2",
     "raw_size": [
-      1600,
-      1600
+      2048,
+      1365
     ],
     "centering": [
-      0.5,
-      0.48
+      0.35,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\hollywood-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.964
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_03c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "hollywood-interior-04": {
-    "club": "hollywood",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\hollywood\\coriandoli-e-show-notturno-in-pista-all-hollywood-milano.webp",
-    "raw_sha256": "6d9a1741a92b4af5c98fa01a6020bcad37e33637ed5a235d7b82958bdfe147d2",
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
     "raw_size": [
-      1600,
-      1600
+      2560,
+      1708
     ],
     "centering": [
-      0.5,
-      0.48
+      0.33,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\hollywood-interior-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.692
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "hollywood-interior-04.webp": {
-    "club": "hollywood",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\hollywood\\coriandoli-e-show-notturno-in-pista-all-hollywood-milano.webp",
-    "raw_sha256": "6d9a1741a92b4af5c98fa01a6020bcad37e33637ed5a235d7b82958bdfe147d2",
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
     "raw_size": [
-      1600,
-      1600
+      2560,
+      1708
     ],
     "centering": [
-      0.5,
-      0.48
+      0.33,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\hollywood-interior-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.692
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "il-marchese-01": {
     "club": "il-marchese",
@@ -20113,6 +20115,470 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\apollo-club-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/hollywood-interior-01.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\01-pista-piena-soffitto-luci.jpg",
+    "raw_sha256": "1a88fa2937d0391131dd4b1a5eca7dff19dfb6a04b3547a695ca6c0d355696fc",
+    "raw_size": [
+      1784,
+      1152
+    ],
+    "centering": [
+      0.52,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/hollywood-interior-02.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\02-consolle-luci-rosse-griglia-led.jpg",
+    "raw_sha256": "9c1d14f9c89fc6e815e229ea2fc921f754a23084d400ebbc0907fcb060e7b1f7",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/hollywood-interior-03.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\04-tavoli-prive-bottiglie-scintille.jpg",
+    "raw_sha256": "40fee781478ed91c3c25c4ba4da67ac9b6e0e624c87a0c9168ee7140a79d58d2",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_03c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/hollywood-interior-04.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.33,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "hollywood-milano": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "hollywood-milano.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/hollywood-milano.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-01.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\01-pista-piena-soffitto-luci.jpg",
+    "raw_sha256": "1a88fa2937d0391131dd4b1a5eca7dff19dfb6a04b3547a695ca6c0d355696fc",
+    "raw_size": [
+      1784,
+      1152
+    ],
+    "centering": [
+      0.52,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-02.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\02-consolle-luci-rosse-griglia-led.jpg",
+    "raw_sha256": "9c1d14f9c89fc6e815e229ea2fc921f754a23084d400ebbc0907fcb060e7b1f7",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-03.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\04-tavoli-prive-bottiglie-scintille.jpg",
+    "raw_sha256": "40fee781478ed91c3c25c4ba4da67ac9b6e0e624c87a0c9168ee7140a79d58d2",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_03c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-04.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.33,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "hollywood-interior-05": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\09-sala-vuota-bar-illuminato-divanetti.jpg",
+    "raw_sha256": "97ed7a0e47cb66e1597a1e20f87369d41f2a96698ac47b72d35021f57f361b75",
+    "raw_size": [
+      1521,
+      1015
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "hollywood-interior-05.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\09-sala-vuota-bar-illuminato-divanetti.jpg",
+    "raw_sha256": "97ed7a0e47cb66e1597a1e20f87369d41f2a96698ac47b72d35021f57f361b75",
+    "raw_size": [
+      1521,
+      1015
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-05.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\09-sala-vuota-bar-illuminato-divanetti.jpg",
+    "raw_sha256": "97ed7a0e47cb66e1597a1e20f87369d41f2a96698ac47b72d35021f57f361b75",
+    "raw_size": [
+      1521,
+      1015
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "hollywood-interior-06": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\10-bar-e-salottini-sala-vuota.jpg",
+    "raw_sha256": "eb969f78e54ad5733be02cd0fbadcb4d840d28bd1b3ebc3377f6533d09cb3e4e",
+    "raw_size": [
+      1478,
+      985
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "hollywood-interior-06.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\10-bar-e-salottini-sala-vuota.jpg",
+    "raw_sha256": "eb969f78e54ad5733be02cd0fbadcb4d840d28bd1b3ebc3377f6533d09cb3e4e",
+    "raw_size": [
+      1478,
+      985
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-06.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\10-bar-e-salottini-sala-vuota.jpg",
+    "raw_sha256": "eb969f78e54ad5733be02cd0fbadcb4d840d28bd1b3ebc3377f6533d09cb3e4e",
+    "raw_size": [
+      1478,
+      985
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "hollywood-interior-07": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\11-corridoio-ingresso-neon.jpg",
+    "raw_sha256": "22d742f9733ab7e2f58b12742701e84e2db64ffeb8d7caf61add30eed8d93331",
+    "raw_size": [
+      1637,
+      1091
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_07.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "hollywood-interior-07.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\11-corridoio-ingresso-neon.jpg",
+    "raw_sha256": "22d742f9733ab7e2f58b12742701e84e2db64ffeb8d7caf61add30eed8d93331",
+    "raw_size": [
+      1637,
+      1091
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_07.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-07.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\11-corridoio-ingresso-neon.jpg",
+    "raw_sha256": "22d742f9733ab7e2f58b12742701e84e2db64ffeb8d7caf61add30eed8d93331",
+    "raw_size": [
+      1637,
+      1091
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_07.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/hollywood-milano.jpg": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/partner-clubs/hollywood-club-milano.webp": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-01.jpg": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\01-pista-piena-soffitto-luci.jpg",
+    "raw_sha256": "1a88fa2937d0391131dd4b1a5eca7dff19dfb6a04b3547a695ca6c0d355696fc",
+    "raw_size": [
+      1784,
+      1152
+    ],
+    "centering": [
+      0.52,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-02.jpg": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\02-consolle-luci-rosse-griglia-led.jpg",
+    "raw_sha256": "9c1d14f9c89fc6e815e229ea2fc921f754a23084d400ebbc0907fcb060e7b1f7",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-03.jpg": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\04-tavoli-prive-bottiglie-scintille.jpg",
+    "raw_sha256": "40fee781478ed91c3c25c4ba4da67ac9b6e0e624c87a0c9168ee7140a79d58d2",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.35,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_03c.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-04.jpg": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.33,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-05.jpg": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\09-sala-vuota-bar-illuminato-divanetti.jpg",
+    "raw_sha256": "97ed7a0e47cb66e1597a1e20f87369d41f2a96698ac47b72d35021f57f361b75",
+    "raw_size": [
+      1521,
+      1015
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_05.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-06.jpg": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\10-bar-e-salottini-sala-vuota.jpg",
+    "raw_sha256": "eb969f78e54ad5733be02cd0fbadcb4d840d28bd1b3ebc3377f6533d09cb3e4e",
+    "raw_size": [
+      1478,
+      985
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_06.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/venues/hollywood/hollywood-interior-07.jpg": {
+    "club": "hollywood-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\11-corridoio-ingresso-neon.jpg",
+    "raw_sha256": "22d742f9733ab7e2f58b12742701e84e2db64ffeb8d7caf61add30eed8d93331",
+    "raw_size": [
+      1637,
+      1091
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\hollywood-milano\\pre_07.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
