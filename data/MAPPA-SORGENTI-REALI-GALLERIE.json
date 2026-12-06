@@ -4552,100 +4552,100 @@
     "arch_sim": 0.974
   },
   "fabrique-milano-03": {
-    "club": "fabrique",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_03.jpg",
-    "raw_sha256": "650f34cf2b6781c0c55202b1989c2bee85d3871032b7a758ac9bd26bcc19a2bc",
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\02-sala-luci-a-festone-bar-americane.jpg",
+    "raw_sha256": "e290a96a0dddb2f1fc01263a7fc311357d0f922f9efb668676f30b2908565f5d",
     "raw_size": [
-      1600,
-      1068
+      4797,
+      3198
     ],
     "centering": [
-      0.5,
-      0.48
+      0.4,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fabrique-milano-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.992
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   },
   "fabrique-milano-03.webp": {
-    "club": "fabrique",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_03.jpg",
-    "raw_sha256": "650f34cf2b6781c0c55202b1989c2bee85d3871032b7a758ac9bd26bcc19a2bc",
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\02-sala-luci-a-festone-bar-americane.jpg",
+    "raw_sha256": "e290a96a0dddb2f1fc01263a7fc311357d0f922f9efb668676f30b2908565f5d",
     "raw_size": [
-      1600,
-      1068
+      4797,
+      3198
     ],
     "centering": [
-      0.5,
-      0.48
+      0.4,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fabrique-milano-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.992
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   },
   "fabrique-milano-04": {
-    "club": "fabrique",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_04.jpg",
-    "raw_sha256": "277d51d20656ba023b2c23037d6599ea9b54e24ce9c32b7943c4dd4a4156a5cf",
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\03-concerto-pubblico-palco-americana.jpg",
+    "raw_sha256": "bb94052c4361071fb5730d12710a539a3db2ad48ed48f34b5e7c23e2e2cbe659",
     "raw_size": [
-      1000,
-      645
+      1440,
+      891
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fabrique-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.974
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\fabrique-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "fabrique-milano-04.webp": {
-    "club": "fabrique",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_04.jpg",
-    "raw_sha256": "277d51d20656ba023b2c23037d6599ea9b54e24ce9c32b7943c4dd4a4156a5cf",
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\03-concerto-pubblico-palco-americana.jpg",
+    "raw_sha256": "bb94052c4361071fb5730d12710a539a3db2ad48ed48f34b5e7c23e2e2cbe659",
     "raw_size": [
-      1000,
-      645
+      1440,
+      891
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fabrique-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.974
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\fabrique-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "fabrique-milano": {
-    "club": "fabrique",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_01.jpg",
-    "raw_sha256": "49e258fade068b774bb36a29859e0a02e774652d954ce3f98f9c07628c083997",
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\01-sala-dall-alto-salotti-palco-luci.jpg",
+    "raw_sha256": "7db213318ba20db1b93dc30ea245495ba831148bd9d21d2dd1731a6e332e6b6a",
     "raw_size": [
-      1536,
-      1024
+      7807,
+      5147
     ],
     "centering": [
-      0.5,
-      0.48
+      1.0,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fabrique-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.986
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\fabrique-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "fabrique-milano.webp": {
-    "club": "fabrique",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_01.jpg",
-    "raw_sha256": "49e258fade068b774bb36a29859e0a02e774652d954ce3f98f9c07628c083997",
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\01-sala-dall-alto-salotti-palco-luci.jpg",
+    "raw_sha256": "7db213318ba20db1b93dc30ea245495ba831148bd9d21d2dd1731a6e332e6b6a",
     "raw_size": [
-      1536,
-      1024
+      7807,
+      5147
     ],
     "centering": [
-      0.5,
-      0.48
+      1.0,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\fabrique-milano.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.986
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\fabrique-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "feat-barona-1": {
     "club": "palace-como",
@@ -11650,36 +11650,36 @@
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "v-fabrique-2": {
-    "club": "fabrique",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_02.jpg",
-    "raw_sha256": "7ff31d0ac929b4bb7d4ae1e1d6ffd41d97f61c40eeedbcc09a816f5c7f2419e7",
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\01-sala-dall-alto-salotti-palco-luci.jpg",
+    "raw_sha256": "7db213318ba20db1b93dc30ea245495ba831148bd9d21d2dd1731a6e332e6b6a",
     "raw_size": [
-      1140,
-      680
+      7807,
+      5147
     ],
     "centering": [
-      0.5,
-      0.48
+      0.27,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\v-fabrique-2.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.784
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\fabrique-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "v-fabrique-2.webp": {
-    "club": "fabrique",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\fabrique\\fabrique_real_02.jpg",
-    "raw_sha256": "7ff31d0ac929b4bb7d4ae1e1d6ffd41d97f61c40eeedbcc09a816f5c7f2419e7",
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\01-sala-dall-alto-salotti-palco-luci.jpg",
+    "raw_sha256": "7db213318ba20db1b93dc30ea245495ba831148bd9d21d2dd1731a6e332e6b6a",
     "raw_size": [
-      1140,
-      680
+      7807,
+      5147
     ],
     "centering": [
-      0.5,
-      0.48
+      0.27,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\v-fabrique-2.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.784
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\fabrique-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "v-gate-2": {
     "club": "gate",
@@ -22045,6 +22045,70 @@
       0.45
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\arco-della-pace\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/fabrique-milano.webp": {
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\01-sala-dall-alto-salotti-palco-luci.jpg",
+    "raw_sha256": "7db213318ba20db1b93dc30ea245495ba831148bd9d21d2dd1731a6e332e6b6a",
+    "raw_size": [
+      7807,
+      5147
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\fabrique-milano\\pre_coverb.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/v-fabrique-2.webp": {
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\01-sala-dall-alto-salotti-palco-luci.jpg",
+    "raw_sha256": "7db213318ba20db1b93dc30ea245495ba831148bd9d21d2dd1731a6e332e6b6a",
+    "raw_size": [
+      7807,
+      5147
+    ],
+    "centering": [
+      0.27,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\fabrique-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/fabrique-milano-03.webp": {
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\02-sala-luci-a-festone-bar-americane.jpg",
+    "raw_sha256": "e290a96a0dddb2f1fc01263a7fc311357d0f922f9efb668676f30b2908565f5d",
+    "raw_size": [
+      4797,
+      3198
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "/images/seo-events/master/fabrique-milano-04.webp": {
+    "club": "fabrique-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\fabrique-milano\\03-concerto-pubblico-palco-americana.jpg",
+    "raw_sha256": "bb94052c4361071fb5730d12710a539a3db2ad48ed48f34b5e7c23e2e2cbe659",
+    "raw_size": [
+      1440,
+      891
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\fabrique-milano\\pre_03.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   }
