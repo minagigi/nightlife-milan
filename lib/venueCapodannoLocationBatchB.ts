@@ -1870,8 +1870,8 @@ const ALL_B: Venue[] = [
     localizedContent: {
       name: { en: 'The Sanctuary', it: 'The Sanctuary' },
       description: {
-        en: 'The Sanctuary is a restaurant and lounge near Porta Genova, listed at Via Valenza 16, with an outdoor bar and a lounge by the pool. Its first home was in Via Conte Rosso 17, in Lambrate.',
-        it: 'The Sanctuary è un ristorante e lounge vicino a Porta Genova, indicato in Via Valenza 16, con un bar all’aperto e una lounge a bordo piscina. La prima sede era in Via Conte Rosso 17, a Lambrate.',
+        en: 'The Sanctuary is a restaurant and lounge near Porta Genova, in Via Valenza 16, with an outdoor bar and a lounge by the pool. Its first home was in Via Conte Rosso 17, in Lambrate.',
+        it: 'The Sanctuary è un ristorante e lounge vicino a Porta Genova, in Via Valenza 16, con un bar all’aperto e una lounge a bordo piscina. La prima sede era in Via Conte Rosso 17, a Lambrate.',
       },
       dressCode: {
         en: 'Smart casual.',
@@ -1882,8 +1882,8 @@ const ALL_B: Venue[] = [
         it: 'The Sanctuary a Milano, bar all’aperto e lounge a bordo piscina.',
       },
       insiderTip: {
-        en: 'Sources give two addresses, Via Valenza 16 and Via Pier Andrea Saccardo 12: check before you go. M2 Porta Genova is nearby.',
-        it: 'Le fonti danno due indirizzi, Via Valenza 16 e Via Pier Andrea Saccardo 12: verifica prima di andare. La M2 Porta Genova è vicina.',
+        en: 'Open Tuesday to Sunday from 11:00 to 02:00. M2 Porta Genova is nearby.',
+        it: 'Aperto dal martedì alla domenica dalle 11 alle 2. La M2 Porta Genova è vicina.',
       },
     },
     image: '/images/venues/editorial/the-sanctuary-milano-card.webp',
