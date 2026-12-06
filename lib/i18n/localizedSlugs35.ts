@@ -464,6 +464,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'darsena-navigli-milano', id: 'v-darsena-navigli-milano', brandSlug: 'darsena-navigli', aliases: ["darsena-milano"], publicPlace: true },
   { canonicalSlug: 'principe-di-savoia-milano', id: 'v-principe-di-savoia-milano', brandSlug: 'principe-di-savoia', aliases: ["hotel-principe-di-savoia", "hotel-principe-di-savoia-milano"] },
   { canonicalSlug: 'il-fortino-milano', id: 'v-il-fortino-milano', brandSlug: 'il-fortino', aliases: ["fortino-milano", "il-fortino-bistrot"] },
+  { canonicalSlug: 'il-marchese-milano', id: 'v-il-marchese-milano', brandSlug: 'il-marchese', aliases: ["il-marchese", "il-marchese-milano"] },
   { canonicalSlug: 'piazza-gae-aulenti-milano', id: 'v-piazza-gae-aulenti-milano', brandSlug: 'gae-aulenti', aliases: ["piazza-gae-aulenti"], publicPlace: true },
   { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
   // PRODUZIONE-A:slug END

@@ -422,6 +422,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-darsena-navigli-milano': 'Darsena Navigli Milano',
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   'v-il-fortino-milano': 'Il Fortino Milano',
+  'v-il-marchese-milano': 'Il Marchese Milano Osteria e Amaro Bar',
   'v-piazza-gae-aulenti-milano': 'Piazza Gae Aulenti Milano',
   'v-sheraton-milan-san-siro': 'Sheraton Milan San Siro',
   // PRODUZIONE-A:serp END
@@ -709,6 +710,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-il-fortino-milano': {
     en: 'Il Fortino Milano: Milanese Bistro in Viale Bligny | Nightlife Milan',
     it: 'Il Fortino Milano: bistrot milanese in Viale Bligny | Nightlife Milan',
+  },
+  'v-il-marchese-milano': {
+    en: 'Il Marchese Milano: Roman Osteria and Amaro Bar | Nightlife Milan',
+    it: 'Il Marchese Milano: osteria romana e amaro bar | Nightlife Milan',
   },
   'v-piazza-gae-aulenti-milano': {
     en: 'Piazza Gae Aulenti Milan: Porta Nuova Square and Fountains | Nightlife Milan',
