@@ -442,6 +442,17 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-terme-di-sirmione': 'Terme di Sirmione',
   'v-nidaba-theatre-milano': 'Nidaba Theatre',
   'v-zoo-club-cinisello-balsamo': 'Zoo Club Cinisello Balsamo',
+  'v-piazza-duomo-milano': 'Piazza del Duomo Milano',
+  'v-piazza-cavour-como': 'Piazza Cavour Como',
+  'v-piazza-loggia-brescia': 'Piazza della Loggia Brescia',
+  'v-piazza-vittorio-veneto-bergamo': 'Piazza Vittorio Veneto Bergamo',
+  'v-piazza-sordello-mantova': 'Piazza Sordello Mantova',
+  'v-piazza-varese': 'Piazza Monte Grappa Varese',
+  'v-piazza-pavia': 'Piazza della Vittoria Pavia',
+  'v-piazza-cremona': 'Piazza del Comune Cremona',
+  'v-piazza-lecco': 'Piazza Cermenati Lecco',
+  'v-piazza-sondrio': 'Piazza Garibaldi Sondrio',
+  'v-piazza-lodi': 'Piazza della Vittoria Lodi',
   'v-1930-milano': '1930 Cocktail Bar Milano',
   'v-charlie-disco-club-aprica': 'Charlie Disco Club Aprica',
   'v-mood-live-segrate': 'Mood Live Segrate',
@@ -768,6 +779,50 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-zoo-club-cinisello-balsamo': {
     en: 'Zoo Club Cinisello Balsamo: Latin Dance Club',
     it: 'Zoo Club Cinisello Balsamo: Discoteca di Balli Latini',
+  },
+  'v-piazza-duomo-milano': {
+    en: 'Piazza del Duomo, Milan: the Square on New Year’s Eve',
+    it: 'Piazza del Duomo, Milano: la Piazza a Capodanno',
+  },
+  'v-piazza-cavour-como': {
+    en: 'Piazza Cavour, Como: the Lakefront Square',
+    it: 'Piazza Cavour, Como: la Piazza sul Lago',
+  },
+  'v-piazza-loggia-brescia': {
+    en: 'Piazza della Loggia, Brescia: the Renaissance Square',
+    it: 'Piazza della Loggia, Brescia: la Piazza del Rinascimento',
+  },
+  'v-piazza-vittorio-veneto-bergamo': {
+    en: 'Piazza Vittorio Veneto, Bergamo: the Lower Town Square',
+    it: 'Piazza Vittorio Veneto, Bergamo: la Piazza di Città Bassa',
+  },
+  'v-piazza-sordello-mantova': {
+    en: 'Piazza Sordello, Mantua: the Square of the Gonzaga',
+    it: 'Piazza Sordello, Mantova: la Piazza dei Gonzaga',
+  },
+  'v-piazza-varese': {
+    en: 'Piazza Monte Grappa, Varese: the Civic Tower Square',
+    it: 'Piazza Monte Grappa, Varese: la Piazza della Torre',
+  },
+  'v-piazza-pavia': {
+    en: 'Piazza della Vittoria, Pavia: the Old Town Square',
+    it: 'Piazza della Vittoria, Pavia: la Piazza del Centro',
+  },
+  'v-piazza-cremona': {
+    en: 'Piazza del Comune, Cremona: the Torrazzo Square',
+    it: 'Piazza del Comune, Cremona: la Piazza del Torrazzo',
+  },
+  'v-piazza-lecco': {
+    en: 'Piazza Cermenati, Lecco: the Lakefront Square',
+    it: 'Piazza Cermenati, Lecco: la Piazza sul Lago',
+  },
+  'v-piazza-sondrio': {
+    en: 'Piazza Garibaldi, Sondrio: the Town Square',
+    it: 'Piazza Garibaldi, Sondrio: la Piazza Centrale',
+  },
+  'v-piazza-lodi': {
+    en: 'Piazza della Vittoria, Lodi: the Arcaded Square',
+    it: 'Piazza della Vittoria, Lodi: la Piazza dei Portici',
   },
   'v-1930-milano': {
     en: '1930 Milan: Members-Only Speakeasy of the Farmily Group',
