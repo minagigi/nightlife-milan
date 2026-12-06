@@ -86,6 +86,7 @@ export const capodannoLocationsVenueBatchA: Venue[] = [
     slugs: { en: 'castello-sforzesco-milano', it: 'castello-sforzesco-milano' },
     address: { streetAddress: 'Piazza Castello', addressLocality: 'Milano', addressRegion: 'MI', postalCode: '20121', addressCountry: 'IT' },
     category: VenueCategory.LIVE_MUSIC_VENUE,
+    isPublicPlace: true,
     coordinates: { latitude: 45.471, longitude: 9.17969 },
     zone: MilanZone.CENTRO_STORICO,
     sameAs: [],
@@ -105,7 +106,6 @@ export const capodannoLocationsVenueBatchA: Venue[] = [
     ageRange: '18-70',
     priceRange: '$',
     tags: ["Castle", "Public Square", "Parco Sempione"],
-    isPublicPlace: true,
   },
   {
     id: 'v-principe-di-savoia-milano',
