@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCheckedAt": "2026-12-06T05:00:56.000Z",
+  "sourceCheckedAt": "2026-12-06T09:43:31.000Z",
   "events": [
     {
       "id": "fabrique-fred-de-palma",
@@ -30312,10 +30312,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-213/249249 · owned affiliate HTML SHA-256 a848e7d12b4b4226f2667c647309860db0d8ad8c2527f8e5f7e18b7b64df5a56 · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-213/249249 · owned affiliate HTML SHA-256 b761b1e9e0a5e62fff6434a7c161d19404519a760b91af2bd2128b826fe325eb · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers",
       "shortName": "Sunday Night"
     },
@@ -30614,10 +30614,10 @@
           "url": "https://xceed.me/en/milano/event/san-ambroues/250300/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/san-ambroues/250300 · owned affiliate HTML SHA-256 504b77af4b993766f9b5265a9287d10bd678452a7a45cc95580d612bd488045c · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/san-ambroues/250300 · owned affiliate HTML SHA-256 b43f880ed69c4090cafd9b7f896ffccafd8ab8bc8ed31340eca5349b46cc8cfc · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -31638,10 +31638,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/monday-night-286/250223 · owned affiliate HTML SHA-256 c7197359371d4c2d041ddd4e038e03e6176e2d3d124ad8bacb33e11a56987c3c · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/monday-night-286/250223 · owned affiliate HTML SHA-256 c7197359371d4c2d041ddd4e038e03e6176e2d3d124ad8bacb33e11a56987c3c · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -32288,9 +32288,9 @@
           "url": "https://xceed.me/en/milano/event/plasma-clara-cuve-william-luck-1/248722"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/plasma-clara-cuve-william-luck-1/248722 · public HTML SHA-256 a8c60646a21f69e76ab651355f6f738bf35c111af1ed2cc6145714427e060f23 · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/plasma-clara-cuve-william-luck-1/248722 · public HTML SHA-256 a8c60646a21f69e76ab651355f6f738bf35c111af1ed2cc6145714427e060f23 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "shortName": "Plasma · Clara Cuvé"
     },
     {
@@ -32380,10 +32380,10 @@
           "url": "https://xceed.me/en/milano/event/arkore-5/251155"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/arkore-5/251155 · public HTML SHA-256 9fa7420449f63fa7ba15e2ad3a512466e561af778f7c029fe804bb51820cf641 · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/arkore-5/251155 · public HTML SHA-256 6ae04c10e676bfaeb5938d2c80ddd60f80385a95527abfbcedaab17711427ae1 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "alcatraz-20261207-party",
@@ -33171,10 +33171,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-party-59/250224 · owned affiliate HTML SHA-256 43425ba60e720fee5d1e0b7d67e671f082b850305906a08f7da4f8b4deb2fd1b · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-party-59/250224 · owned affiliate HTML SHA-256 08163620e838eb5ee96159ad7993fc6a67e7730abba8192d857fb62561303111 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -33839,9 +33839,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/wednesday-night-230/250225 · owned affiliate HTML SHA-256 34ad2da60450d50e7287f4cd042155ce50d0de7881fee1fd78851f408fa18fee · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-230/250225 · owned affiliate HTML SHA-256 dd16f71ad8f7934d6a6b7b7442707513a6bcb39ce6d5e4cb0569d04bcba11832 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "hollywood-20261209",
@@ -34684,9 +34684,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/thursday-night-350/250227 · owned affiliate HTML SHA-256 0ecec5e6289507619d5edfe2c29df7476c9ed655df49640fec5ce745a8b9066c · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-350/250227 · owned affiliate HTML SHA-256 0ecec5e6289507619d5edfe2c29df7476c9ed655df49640fec5ce745a8b9066c · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "255375",
@@ -34779,10 +34779,10 @@
           "admissionUntil": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375 · owned affiliate HTML SHA-256 72ce20897d3d49c7aa77339ceafabc919539ec6eca564b218d0a7daae299927f · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375 · owned affiliate HTML SHA-256 72ce20897d3d49c7aa77339ceafabc919539ec6eca564b218d0a7daae299927f · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -35290,10 +35290,10 @@
           "url": "https://xceed.me/en/milano/event/friday-night-714/249132/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-714/249132 · owned affiliate HTML SHA-256 c914dc4ec243f71bc00e098aff64f0e0f29e6a2b224c53ff855f8f916f3b04cd · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-714/249132 · owned affiliate HTML SHA-256 2bb90369148e77818426d61587f00f28a2475824423f5374c7859675e55a1ed4 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -35391,9 +35391,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-729/250228 · owned affiliate HTML SHA-256 e7ec336a2f5a2cc6c813643ddc0be3fb94b44bfae76b671dd41574d2b3460e74 · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-729/250228 · owned affiliate HTML SHA-256 30da503144dc36760f81ec2bb75aa79ef7f97f8d5e968c75f0178814446136d3 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "dazi-20261211",
@@ -36063,9 +36063,9 @@
           "url": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328 · public HTML SHA-256 f2afac1bc336ea4b57932b6118b5faf026c93a2a71f10e87a492dfa3127c50b3 · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328 · public HTML SHA-256 b3f6d6380c969dd5b1319765f3859ea5c0fef3fb2544c6c59e1747ada8d1ca2a · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "shortName": "BCCO · Blawan"
     },
     {
@@ -37005,10 +37005,10 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-782/249144/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-782/249144 · owned affiliate HTML SHA-256 244a3632d541563a25662e761bef14532e4b7d2effac6111cbb51d868fa5eb87 · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-782/249144 · owned affiliate HTML SHA-256 33a14314acd756c277d9b6395de0157f857431aeccbf3a21e31058099ffa6645 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -37115,9 +37115,9 @@
           "admissionUntil": "22:00"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-788/250229 · owned affiliate HTML SHA-256 db83afc5bdb444aa55e23d93a8a6ed0a83392ae7e3078bb2d67db838555aa185 · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-788/250229 · owned affiliate HTML SHA-256 c6c817cc3e599be28b799b336406518a1fd386bf9cca1fecece833856a4ca396 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "255183",
@@ -37222,9 +37222,9 @@
           "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-christmas-party-2/255183 · owned affiliate HTML SHA-256 b359f0d58cae38605c3c06e91efc6058ef02bfabd5a875f8c6b514169654ac56 · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-christmas-party-2/255183 · owned affiliate HTML SHA-256 b359f0d58cae38605c3c06e91efc6058ef02bfabd5a875f8c6b514169654ac56 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "dazi-20261212",
@@ -38056,10 +38056,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-25/240990"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-25/240990 · public HTML SHA-256 d1c9d75151b7e567ddd1ced2cb1bf798101ca6f4fb848d94acee90ac1e5c76cc · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-25/240990 · public HTML SHA-256 d1c9d75151b7e567ddd1ced2cb1bf798101ca6f4fb848d94acee90ac1e5c76cc · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "242145",
@@ -38160,10 +38160,10 @@
           "url": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145 · public HTML SHA-256 a860f0dbb49e9bd4dc5db5a96bd41cbd6d7e7a484cb9eafb68f9cad249a27359 · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145 · public HTML SHA-256 a860f0dbb49e9bd4dc5db5a96bd41cbd6d7e7a484cb9eafb68f9cad249a27359 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "alcatraz-20261212-party",
@@ -39158,9 +39158,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-214/250230 · owned affiliate HTML SHA-256 68a402b8ed14d0905d93846efcec999a978f676fed8764af0a6db5e8d79b4c8f · checked 2026-12-06T05:00:56.000Z",
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-214/250230 · owned affiliate HTML SHA-256 68a402b8ed14d0905d93846efcec999a978f676fed8764af0a6db5e8d79b4c8f · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-06T05:00:56.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "hollywood-20261213",
@@ -39548,9 +39548,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/monday-night-287/251336 · owned affiliate HTML SHA-256 7183eb109da94c61358f12775698c1aacdb0befea2bc3b2c3a7ad99a892a61de · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/monday-night-287/251336 · owned affiliate HTML SHA-256 ca56faeba1c2cb716eca2ba7677dfc217cbefb26bd90edbabba294e1cbca1f26 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "voya-20261215",
@@ -39980,9 +39980,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-party-60/251337 · owned affiliate HTML SHA-256 b342f90ec32bcfb56994d78f87c11913d3bf0e8c7e79755e6c63b10768589705 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-party-60/251337 · owned affiliate HTML SHA-256 d5e40ffc5ce2f8553304395ad81d9de6cc870e18d066af6333843cac6ada694c · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "incantami-signorvino-2026-12-16",
@@ -40198,9 +40198,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/wednesday-night-232/251338 · owned affiliate HTML SHA-256 34580821b21476fe869cf19afe1fc32deedbd25efeb1918564a313790e8cfd30 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-232/251338 · owned affiliate HTML SHA-256 8f705ad2f22831897b007744e5ef75adec0e412baf71d5226218f3c166b05876 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "fiftyfive-20261216",
@@ -40818,9 +40818,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/thursday-night-355/251339 · owned affiliate HTML SHA-256 6cfd6742319e04cdbfd98628e0f142169cf2a915fa7cc00c3abe443428c1efcd · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-355/251339 · owned affiliate HTML SHA-256 d9d3042ad5fae5bb3e948d30aed185c4b21f78a81b0eda23976934e18e3fc958 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "dazi-20261217",
@@ -41775,10 +41775,10 @@
           "url": "https://xceed.me/en/milano/event/friday-night-715/249135/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-715/249135 · owned affiliate HTML SHA-256 43aa5d3a0cd41c41e9005040c34882abf0d9a70be824685a082080da89f28c95 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-715/249135 · owned affiliate HTML SHA-256 51488d325cafac54ed5d7f037a6ef58a78b06a7dfd32cb6449876b6e581ade67 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -41857,11 +41857,28 @@
           "category": "table",
           "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/friday-night-731/251340/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-731/251340/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-731/251340/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-731/251340 · owned affiliate HTML SHA-256 235e3e8855b311855891e12f427315ebf7f8d6a776e3daf7ba04b9f3a0846b8f · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-731/251340 · owned affiliate HTML SHA-256 49c30841690085a45c236752b776566efe7ab35f21761e985f2d55a461abb692 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "dazi-20261218",
@@ -42527,7 +42544,7 @@
           "name": "BACKSTAGE - Early Bird",
           "price": 25,
           "category": "ticket",
-          "availability": "available",
+          "availability": "sold_out",
           "url": "https://xceed.me/en/milano/event/ben-klock-ignez-1/236329"
         },
         {
@@ -42536,11 +42553,18 @@
           "category": "ticket",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/ben-klock-ignez-1/236329"
+        },
+        {
+          "name": "BACKSTAGE - Second Release",
+          "price": 30,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/ben-klock-ignez-1/236329"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/ben-klock-ignez-1/236329 · public HTML SHA-256 9af15eb6c45ad52f1ad0c21deebefcdd502ed8817bd33698bd7c8f1a0df718bc · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/ben-klock-ignez-1/236329 · public HTML SHA-256 74cc3d044669c020e05b2170b508a72120111cb1b14ca023305a061904fd18a6 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "shortName": "Ben Klock & Ignez"
     },
     {
@@ -43391,10 +43415,10 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-768/249142/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-768/249142 · owned affiliate HTML SHA-256 59778aaf3ce94e40ef0759a5baf60d9fe0cdf9b8cdf5b04a6070c67fc6f8a98c · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-768/249142 · owned affiliate HTML SHA-256 befd854d1c4e2bbc31aeaee6f25cb156abe39ccbeac48d646d297118a7ad7995 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -43426,7 +43450,7 @@
         "bytes": 181062,
         "sha256": "8e87b2e66b6bef98e4c1d90028ad2b9bdbeb5b0e98c17bb172b7f53720b3ea8d"
       },
-      "age": "22+",
+      "age": "21+",
       "dressCode": "Elegant",
       "genres": [
         "House",
@@ -43435,24 +43459,6 @@
       ],
       "performers": [],
       "offers": [
-        {
-          "name": "Christmas Garden Aperitif + Branca Tower",
-          "price": 15,
-          "category": "guestlist",
-          "availability": "available",
-          "url": "https://wa.me/393519127047",
-          "admissionFrom": "20:30",
-          "admissionUntil": "21:30"
-        },
-        {
-          "name": "Christmas Garden Party + Branca Tower",
-          "price": 20,
-          "category": "guestlist",
-          "availability": "available",
-          "url": "https://wa.me/393519127047",
-          "admissionFrom": "21:30",
-          "admissionUntil": "01:00"
-        },
         {
           "name": "Dehor Table",
           "price": 320,
@@ -43490,15 +43496,25 @@
         },
         {
           "name": "Aperitif + 1 Drink",
-          "price": 15,
+          "price": 20,
           "category": "ticket",
           "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-789/251341/channel/nightlifemilan-1"
+          "url": "https://xceed.me/en/milano/event/saturday-night-789/251341/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-789/251341/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-789/251341 · owned affiliate HTML SHA-256 46094e8783e9e828899a5849f23eadbdc3a2caacf3e094d3d57d6ba6d29ae527 · checked 2026-12-01T07:20:19.000Z · Christmas Garden Parco Sempione (all December Saturdays) synced from official venue communication COMUNICATI & FLYER 2026-12-04: aperitif 20:30-21:30 ·15€, party from 21:30 · 20€, Branca Tower last climb 23:30, free list paid at the desk, list admission until 01:00, minimum age 22",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-789/251341 · owned affiliate HTML SHA-256 ab19c8fe5eb3beb594041e05f2526e7b82e789efdead44795f4f5a15530b28d8 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -44119,9 +44135,9 @@
           "url": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003 · owned affiliate HTML SHA-256 81577ffb10a6c8f977e8ddef370788e87df67bc0388e5aafd4aa3d05bd8bb94a · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/brescia/event/wonderfest-the-christmas-party/254003 · owned affiliate HTML SHA-256 5abb606a844787c8a00582f432a5a0fa738656fc756394fb196daf27af72ae08 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "shortName": "Wonderfest Xmas"
     },
     {
@@ -44242,9 +44258,9 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792 · public HTML SHA-256 8ebeef84c3a1a0cf3be00bd9510bfcd1cc5f501caf60e8cf88e0a492104c9680 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-xxxxl-edition-reggaeton-and-urban/247792 · public HTML SHA-256 bc188c0fe6ecade38129e9554a63e61714e3727e15204813f961570b5148e0a0 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "shortName": "Perreo XL XXXXL"
     },
     {
@@ -44333,9 +44349,9 @@
           "url": "https://xceed.me/en/milano/event/nameless-on-tour-xmas-edition/253986"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/nameless-on-tour-xmas-edition/253986 · public HTML SHA-256 9e896b3a4284c6d95f052c6a7837ab72e67944d51574f3a5fb4ed08fcf42e331 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/nameless-on-tour-xmas-edition/253986 · public HTML SHA-256 b6d09c1af3230ed171a847785dfd1fc24759bcabc33e4a2e7098a329543d0b90 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "shortName": "Nameless Xmas"
     },
     {
@@ -45019,9 +45035,9 @@
           "url": "https://xceed.me/en/milano/event/sunday-night-215/251346/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-215/251346 · owned affiliate HTML SHA-256 e08f66ae5ac790b479de5fd4aa67e761701418e8ea3f97569ad00ce47a58d3ea · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-215/251346 · owned affiliate HTML SHA-256 03908820277dee067ec1663831f05c3e887738d0f3e73b0132386fde2141525c · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -45575,9 +45591,9 @@
           "url": "https://xceed.me/en/milano/event/monday-night-288/251350/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/monday-night-288/251350 · owned affiliate HTML SHA-256 3e1b5cb3d9c0acbfbbf32702ee15ea9350024807ae2008deabcf221196e467eb · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/monday-night-288/251350 · owned affiliate HTML SHA-256 fae90b271b7156319ea7e0bc628941c9e5818ce01d7eafe2eb0da4ef940934f4 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -45711,10 +45727,10 @@
           "url": "https://xceed.me/en/milano/event/xmas-party-12/250374/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/xmas-party-12/250374 · owned affiliate HTML SHA-256 f45e9e7e87db8356942f6afee5a2ac92a48330525a59c2ef6def8c68750aeae1 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/xmas-party-12/250374 · owned affiliate HTML SHA-256 7f8f1b36c7516c0594c54eb359459849af162acaaf5bb6a26965f619107b08d9 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -45815,9 +45831,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-party-61/251352 · owned affiliate HTML SHA-256 48a0761b846aa03dd738096302505a36089b651514efa1b3028bfa46c39053e0 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-party-61/251352 · owned affiliate HTML SHA-256 ac307eddd299f5f1305c9e7b7e41ba5b9611e7cb40bbd8378f3837768115560e · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "fiftyfive-20261222",
@@ -46043,10 +46059,10 @@
           "url": "https://xceed.me/en/milano/event/aira/238459"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/aira/238459 · public HTML SHA-256 6d3ed83a297a6f7aaf87b07623bd489c6c87d818a7fa36db2a1f2ce7c5d6733a · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/aira/238459 · public HTML SHA-256 ce60192a43fb0cd907f6e3a4697be25dd60e94b57606d090af4fdd46211f4dfd · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "hollywood-20261222",
@@ -46345,10 +46361,10 @@
           "url": "https://xceed.me/en/milano/event/christmas-school-party-2/249067/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/christmas-school-party-2/249067 · owned affiliate HTML SHA-256 8f805b2e902d53f30f5c409e5e7100e69d2b421336cdf5090236f1855c453756 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/christmas-school-party-2/249067 · owned affiliate HTML SHA-256 66cf9675b7abc53cb6f169f2a7a20f01f6aa9841fb0f3690a876573110877559 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -46439,9 +46455,9 @@
           "url": "https://xceed.me/en/milano/event/wednesday-night-233/251356/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/wednesday-night-233/251356 · owned affiliate HTML SHA-256 5abf369132a87346c54c2e6e76c569f71a73edb5500a8b2d4c1b3b1b600b6c4b · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-233/251356 · owned affiliate HTML SHA-256 5d9a9860800210adbab8c5896660211b42b9aaff3b8645e8ab09bcbba2ebfca8 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -47062,9 +47078,9 @@
           "url": "https://xceed.me/en/milano/event/thursday-night-371/251360/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/thursday-night-371/251360 · owned affiliate HTML SHA-256 0d144a1c274e2c94406fe6972e781cdd0b68ba9c8decd5f9b468f230a91b9091 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-371/251360 · owned affiliate HTML SHA-256 6fdc5ed510316e129f628f44f0f2921e6c170dfd0417100af8fc6fa970a1d1b5 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -47954,12 +47970,22 @@
           "price": 15,
           "category": "ticket",
           "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-732/251344/channel/nightlifemilan-1"
+          "url": "https://xceed.me/en/milano/event/friday-night-732/251344/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-732/251344/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-732/251344 · owned affiliate HTML SHA-256 804918dcbd28ed4be10dc4e03d521805ba141a7d3c31b4df5c4db783c89b8eb4 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-732/251344 · owned affiliate HTML SHA-256 3f634dfcf7a65f275e32147ef8e5f28c24559211929e06eb564fb0f0efc6c5d6 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -48785,10 +48811,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-26/240992"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-26/240992 · public HTML SHA-256 a4868c924ffc16a66e4d0106f03a47c6dc40369b70389af1c3817c62af9a45d7 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-26/240992 · public HTML SHA-256 47a1ccda06899c9f1a1a8e0c4518599b642d56dccb9be026a454b036e6fff6cf · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "alcatraz-20261225-party",
@@ -49635,7 +49661,7 @@
         "bytes": 181062,
         "sha256": "8e87b2e66b6bef98e4c1d90028ad2b9bdbeb5b0e98c17bb172b7f53720b3ea8d"
       },
-      "age": "22+",
+      "age": "21+",
       "dressCode": "Elegant",
       "genres": [
         "House",
@@ -49644,24 +49670,6 @@
       ],
       "performers": [],
       "offers": [
-        {
-          "name": "Christmas Garden Aperitif + Branca Tower",
-          "price": 15,
-          "category": "guestlist",
-          "availability": "available",
-          "url": "https://wa.me/393519127047",
-          "admissionFrom": "20:30",
-          "admissionUntil": "21:30"
-        },
-        {
-          "name": "Christmas Garden Party + Branca Tower",
-          "price": 20,
-          "category": "guestlist",
-          "availability": "available",
-          "url": "https://wa.me/393519127047",
-          "admissionFrom": "21:30",
-          "admissionUntil": "01:00"
-        },
         {
           "name": "Dehor Table",
           "price": 320,
@@ -49702,12 +49710,22 @@
           "price": 15,
           "category": "ticket",
           "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-791/251343/channel/nightlifemilan-1"
+          "url": "https://xceed.me/en/milano/event/saturday-night-791/251343/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-791/251343/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-791/251343 · owned affiliate HTML SHA-256 c62564457c425f93d7e914febfa358007bb6169a22c078c8992a1267e9f3b36f · checked 2026-12-01T07:20:19.000Z · Christmas Garden Parco Sempione (all December Saturdays) synced from official venue communication COMUNICATI & FLYER 2026-12-04: aperitif 20:30-21:30 ·15€, party from 21:30 · 20€, Branca Tower last climb 23:30, free list paid at the desk, list admission until 01:00, minimum age 22",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-791/251343 · owned affiliate HTML SHA-256 da8766197cddba30617493ff3e6b1f83c8a4f8e21136c917322c2da56d053788 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -50457,10 +50475,10 @@
           "url": "https://xceed.me/en/milano/event/angerfist/248494"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/angerfist/248494 · public HTML SHA-256 1c1a178ff5db6611436c0520def7d5e6bc9de39f8881e79a93a2ef6468ef2aff · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/angerfist/248494 · public HTML SHA-256 1f7d5f6b2541425c77f2f907618c91a1da804be3e5000949b928966d727423ec · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "alcatraz-20261226-party",
@@ -51379,9 +51397,9 @@
           "url": "https://xceed.me/en/milano/event/sunday-night-216/251348/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-216/251348 · owned affiliate HTML SHA-256 e40b55608cd8d6416a7ffb32b91c9d5b106693af13b3ac93ec7d529169de9198 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-216/251348 · owned affiliate HTML SHA-256 cc3c9ff6bd269b00e8b1b1616b57b2b0ee47d416f9b3e892e497ad2033a1710a · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -52266,9 +52284,9 @@
           "url": "https://xceed.me/en/milano/event/monday-night-289/251351/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/monday-night-289/251351 · owned affiliate HTML SHA-256 4489cdb637ba507cdb3ac2cf37f33e8fdbb989b7330239b1d11dfe3559e4d0da · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/monday-night-289/251351 · owned affiliate HTML SHA-256 f0dfe74a1256d8ab4c6adca533520611fd70ea62c6c8deaa0f7eec51a113b742 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -52763,9 +52781,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-party-62/251354 · owned affiliate HTML SHA-256 389f8bb5db568bab41998fb775f9b0589cd068da66d82a267ab21337d7fb8c4c · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-party-62/251354 · owned affiliate HTML SHA-256 5b843a915d88e231ca9bf927859de19e3a1a27371e106d908b51eb78a6a51518 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "fiftyfive-20261229",
@@ -53594,9 +53612,9 @@
           "url": "https://xceed.me/en/milano/event/wednesday-night-234/251358/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/wednesday-night-234/251358 · owned affiliate HTML SHA-256 bd7764f239dea8680bfa7bc45d1001f9c573efcb353647264e583b68ae480ce2 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-234/251358 · owned affiliate HTML SHA-256 bb9de88fc97be2ef2f1093d3ac83102362128bf63aae340673558a17ad0db111 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -54407,10 +54425,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/gatsby-nye-2027/248439 · owned affiliate HTML SHA-256 abe114e9bd11f6ed3a9d0b577c6132126a5b1df2084a0369fbdd02bdb01017c2 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/gatsby-nye-2027/248439 · owned affiliate HTML SHA-256 76b6960f7ecf05126acbbc4ffbb78c07350510202475aec6c0f6b286d9735f95 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -54521,10 +54539,10 @@
           "url": "https://xceed.me/en/milano/event/capodanno-2027-moulin-rouge-pineta-club-milano/252170/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/capodanno-2027-moulin-rouge-pineta-club-milano/252170 · owned affiliate HTML SHA-256 a481355fa43bdd7d8edf99215b7af8424b0fdf109ba3cb192f662a745228ff9f · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/capodanno-2027-moulin-rouge-pineta-club-milano/252170 · owned affiliate HTML SHA-256 a28db785a87db24ef276a9439275152f03dcf57e4f5c003fece3c03baf2d9b31 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "shortName": "Capodanno 2027 - Moulin Rouge",
       "dressCodeDetail": "men-long-trousers"
     },
@@ -54637,9 +54655,9 @@
           "url": "https://xceed.me/en/brescia/event/new-years-eve-42/250310"
         }
       ],
-      "provenance": "https://xceed.me/en/brescia/event/new-years-eve-42/250310 · owned affiliate HTML SHA-256 c09ceaff7af4b50ac1c5ad771ed423937e686b4d5442687c4bb880a3899b3363 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/brescia/event/new-years-eve-42/250310 · owned affiliate HTML SHA-256 fc9a921c798263095683c233018c417e7cfb715b6fa5b5f3d07d3ac21931c5ce · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "superg-xceed-244898",
@@ -54960,10 +54978,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-new-years-eve-1/247797"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-new-years-eve-1/247797 · public HTML SHA-256 cb8c20df89189af41dfd6dd893ff091113882a50a1d3711bd6c6009ad78c6126 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-new-years-eve-1/247797 · public HTML SHA-256 fc99bc4c2123a2d21c549fd777282acda5f594d1ec4b7bc379ea418a107aa137 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "251529",
@@ -55031,9 +55049,9 @@
           "url": "https://xceed.me/en/milano/event/the-midnight-ball/251529"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/the-midnight-ball/251529 · public HTML SHA-256 23cba5e13cbdaf96666e02257f6106ea830c40053168c285d918beb02348da63 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/the-midnight-ball/251529 · public HTML SHA-256 a1d206440bc74a6d90b18f99fdf86639afee9f69890f72860c8215dac102aef1 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "shortName": "The Midnight Ball"
     },
     {
@@ -55461,29 +55479,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-748/252700/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/friday-night-748/252700 · owned affiliate HTML SHA-256 3fff8a1fdd2e7e5ea03b4e09605539d85024ec7a7b34a41197fdc059f584d416 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "alessandro-thebox-20270101",
@@ -55815,29 +55865,53 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-806/252701/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-806/252701 · owned affiliate HTML SHA-256 cdf87657239c2c9b03fcdb67959ad97f49999f42a014ad9ab6ee33a8cc55c8fe · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "alessandro-thebox-20270102",
@@ -56218,29 +56292,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-247/252702/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-247/252702 · owned affiliate HTML SHA-256 b38f8eccc4de9217a35b331672d3f0f72a2d08fc23cd5db0e652641c8258c981 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "superg-xceed-253457",
@@ -56538,29 +56644,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-303/252703/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/monday-night-303/252703 · owned affiliate HTML SHA-256 bb7d722a40a6e587892adfad94af5678b26f0cc39f3da0f83be17533be7f76fb · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "superg-xceed-253459",
@@ -56851,29 +56989,68 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 13,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Pink Pass [Girls Only]",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 2 Drinks",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 2 Drinks",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-80/252737/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/university-party-80/252737 · owned affiliate HTML SHA-256 45c7e32ed30e09106d37adca27b9ea9b4bc2324fa870bbe89febea38fa330442 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "superg-xceed-253460",
@@ -56990,29 +57167,61 @@
       ],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/wednesday-night-246/252704/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-246/252704 · owned affiliate HTML SHA-256 ce4f13bcd0ccf2bdf60ff38de835ca47b402646b45c4d1ce8c2c3e542a1e8c75 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252708",
@@ -57057,29 +57266,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-386/252708/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-386/252708 · owned affiliate HTML SHA-256 a9c603c50bfea0f6afe7b2036c31723e52689595192a8a294fc5f05b33444ef8 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252738",
@@ -57124,29 +57365,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-753/252738/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/friday-night-753/252738 · owned affiliate HTML SHA-256 5438ef8443ac8be6be4d0271784ce0a0e3b2d6181dd46fe8aa7d91a4446d604b · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252706",
@@ -57191,29 +57464,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-807/252706/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-807/252706 · owned affiliate HTML SHA-256 35cb520a6848544ee1a0931ae554aa6767acc5832c8353e4c33d4cc6d7bf9441 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "240993",
@@ -57478,10 +57783,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-27/240993"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-27/240993 · public HTML SHA-256 c3644b81ce7bbd258e5e30f47b88f4a35f6c1948e3e2fb74fb20d808c58ea8eb · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-27/240993 · public HTML SHA-256 ecd9d54ccba4aa1d515493748b8c90893fcedd7b243c74706c519040368f7c29 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252711",
@@ -57526,29 +57831,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-248/252711/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-248/252711 · owned affiliate HTML SHA-256 4078031ef15516d295ea71e1867d909294151b6b69a4d440851348efe2c914c9 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252710",
@@ -57593,29 +57930,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-304/252710/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/monday-night-304/252710 · owned affiliate HTML SHA-256 f0582ee9ac239e5de8fec69810604ee16091163d0b2ee5135f1c79e341a29c92 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252709",
@@ -57660,29 +58029,68 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 13,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Pink Pass [Girls Only]",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 2 Drinks",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 2 Drinks",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-77/252709/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/university-party-77/252709 · owned affiliate HTML SHA-256 554ff0b32fc998d30748664c64c84e792b7490a778d7ecc3e8d8cc2bcf175634 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "251019",
@@ -57748,10 +58156,10 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/il-ritorno-di-cappuccetto-rosso/251019 · owned affiliate HTML SHA-256 7422b32355bc84197029af0bd28f9bf65839421db6651f444fc84369c91b0f11 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/il-ritorno-di-cappuccetto-rosso/251019 · owned affiliate HTML SHA-256 8f26966b43b51dbfd046a0490ce538d4c0e074890a2591c8d57eda74307abd2b · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252712",
@@ -57796,29 +58204,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-387/252712/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-387/252712 · owned affiliate HTML SHA-256 cefb8ce835c3e25af3fc79cd17a736429b55dbcf3098691a0a74227374ff6108 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252714",
@@ -57863,29 +58303,53 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-750/252714/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/friday-night-750/252714 · owned affiliate HTML SHA-256 d342b8d6c613c4aa65c0402b85c45189fb733473f736de8a0d84695497a38db4 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252399",
@@ -57986,10 +58450,10 @@
           "url": "https://xceed.me/en/milano/event/verbind-fjaak/252399"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/verbind-fjaak/252399 · public HTML SHA-256 02b158276d332ed53b6956240657e4578eaeed1b2e1128f0b967c37bbdf242c8 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/verbind-fjaak/252399 · public HTML SHA-256 6100e8525feecc80980e6c0663cd1a6d6efdac96682dc62741e7696cfc81584a · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252713",
@@ -58034,29 +58498,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-808/252713/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-808/252713 · owned affiliate HTML SHA-256 1bf00e0e34ae5ffaa22d436d6352885c001125a7ba0581860dc5a53a85f04896 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "240994",
@@ -58321,10 +58817,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-28/240994"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-28/240994 · public HTML SHA-256 f4e7f2e056e38573bc2f03bf7cf308c9db2b303641a8c9cd76dc7f2fe1681777 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-28/240994 · public HTML SHA-256 dd4bdb961eece5c591dacd3dacc6d54065408d712d6ba7b0b75e66c254ac696b · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "251879",
@@ -58425,10 +58921,10 @@
           "url": "https://xceed.me/en/milano/event/novocaine-lobster/251879"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/novocaine-lobster/251879 · public HTML SHA-256 39a9f2909edd887ac90492a5ad0a6b5b082d512990bc7e246c1b91534333a52e · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/novocaine-lobster/251879 · public HTML SHA-256 5d5c3fc2c8e54cb4e3ad69faf256bea4081e15b79b3d8874c682451fd5e93947 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252719",
@@ -58473,29 +58969,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-249/252719/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-249/252719 · owned affiliate HTML SHA-256 8f258812a96a393b0a38fe5aa45543ac73e5a305fb58a38a871ce1a7580bd827 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252718",
@@ -58540,29 +59068,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-305/252718/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/monday-night-305/252718 · owned affiliate HTML SHA-256 886b49eb4eb1918af9295147e52c6475438cb744fcc38348160e070d90fda2dd · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252720",
@@ -58607,29 +59167,68 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 13,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Pink Pass [Girls Only]",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 2 Drinks",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 2 Drinks",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-78/252720/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/university-party-78/252720 · owned affiliate HTML SHA-256 22807d9dcd9536aa89cb260c27f2330cf9feffb27efb835badc14de7692d310d · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252721",
@@ -58681,29 +59280,61 @@
       ],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/wednesday-night-247/252721/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-247/252721 · owned affiliate HTML SHA-256 22462954357c41ebc53617654a1648b19730502548e41aa40fc54f2d93c827c8 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252740",
@@ -58748,29 +59379,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-390/252740/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-390/252740 · owned affiliate HTML SHA-256 b64a9dc856e2b7d090419bb8bc7c18c657af0e7c1bdebaa49c357e260e9bc3df · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252723",
@@ -58815,29 +59478,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-751/252723/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/friday-night-751/252723 · owned affiliate HTML SHA-256 6f7ee1b02ab250f6f0508d3c8124645385cbfeef0667a527e4bd355ad6350fc0 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "253238",
@@ -58939,10 +59634,10 @@
           "url": "https://xceed.me/en/milano/event/plasma-blk/253238"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/plasma-blk/253238 · public HTML SHA-256 69d5fb8c5404a408e44885e2d6fe53461498a92c5136f71bc1e72224de46531d · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/plasma-blk/253238 · public HTML SHA-256 0fdb7f040367a082bd534b61ebdfd0819f0887c9ebb9405bfc351977557b749e · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z",
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "shortName": "PLASMA: BLK"
     },
     {
@@ -58988,29 +59683,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-809/252725/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-809/252725 · owned affiliate HTML SHA-256 54668497d1ba9404f7ec9997de7a96f7d545a696d1ba6fc402b9c6e83e4e499e · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "240995",
@@ -59275,10 +60002,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-29/240995"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-29/240995 · public HTML SHA-256 88fce756d0a5d34bfd0944884dae16c0f8268c2e7ffac2dc510c6c9045c57297 · checked 2026-12-01T07:20:19.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-29/240995 · public HTML SHA-256 d50f1d89bf767f71a02c164e36e7ab12aa5a357834b29f0684606f97c58f52f5 · checked 2026-12-06T09:43:31.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-01T07:20:19.000Z"
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252726",
@@ -59323,29 +60050,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-250/252726/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-250/252726 · owned affiliate HTML SHA-256 cdab33e90ac62102f4e6251d012023e108dd478cb0c4145f35338ad32d11c542 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252724",
@@ -59390,29 +60149,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-306/252724/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/monday-night-306/252724 · owned affiliate HTML SHA-256 fb0c0730e65345739e2a6a4fd22460e90e6585d7dc43edd28d2a640c4df1f700 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252727",
@@ -59457,29 +60248,68 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 13,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Pink Pass [Girls Only]",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 2 Drinks",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 2 Drinks",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-79/252727/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/university-party-79/252727 · owned affiliate HTML SHA-256 1e3a625e9c556623e41e91844791edd7331ca7fb3e1111e1be6937ed6d187471 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252728",
@@ -59531,29 +60361,61 @@
       ],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/wednesday-night-248/252728/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-248/252728 · owned affiliate HTML SHA-256 bcbba8cecd950b479a008c036a15920dc58a4259178922e0a19982fc64d7d7f9 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252741",
@@ -59598,29 +60460,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-391/252741/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-391/252741 · owned affiliate HTML SHA-256 c7952f7a7f93d481581aed44ceb45bb14967564d0e34be58c97f4b1efbb971cd · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252733",
@@ -59665,29 +60559,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/friday-night-752/252733/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/friday-night-752/252733 · owned affiliate HTML SHA-256 57070e3f5c237b14524d5c4c02592340b0a80b23a137a7bf58e04ec183b8d684 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252731",
@@ -59732,29 +60658,434 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/saturday-night-810/252731/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-810/252731 · owned affiliate HTML SHA-256 85c4e2d2c5ab8369997cea0dd816e4f1e0d2ea5312fc0d2f89f4137cf1faeb3a · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
+    },
+    {
+      "id": "240996",
+      "sourceUrl": "https://xceed.me/en/milano/event/perreo-xl-30/240996",
+      "affiliateUrl": null,
+      "affiliateStatus": "unknown",
+      "officialName": "PERREO XL",
+      "startISO": "2027-01-30T23:00:00+01:00",
+      "endISO": "2027-01-31T05:00:00+01:00",
+      "venue": {
+        "id": "v-gate",
+        "name": "Gate Milano",
+        "address": "Via Valtellina, 21, 20159 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Valtellina, 21",
+          "addressLocality": "Milano",
+          "addressCountry": "IT",
+          "postalCode": "20159"
+        },
+        "latitude": null,
+        "longitude": null
+      },
+      "image": {
+        "src": "/images/events/october-2026/240987-7df90f3be756.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 190466,
+        "sha256": "3754d1e01a6960217b599521a6c5590f49f6c4b70eca85f49e3cbb1bf5ff971c"
+      },
+      "age": "18+",
+      "dressCode": "Smart casual",
+      "genres": [
+        "Techno",
+        "Hard Techno",
+        "House"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "VIP FACE - F1",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F2",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F3",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F4",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F5",
+          "price": 600,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F6",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F7",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F8",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F9",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F10",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F11",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F12",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F13",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F14",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F15",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F16",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F17",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F18",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F19",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F20",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F21",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP BALCONY - B1",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP BALCONY - B2",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP BALCONY - B3",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP BALCONY - B4",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP BALCONY - B5",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "VIP FACE - F22",
+          "price": 300,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "CONSOLE - C1",
+          "price": 500,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "CONSOLE - C2",
+          "price": 500,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "CONSOLE - C3",
+          "price": 500,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        },
+        {
+          "name": "Women General Admission",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996",
+          "audience": "women"
+        },
+        {
+          "name": "Men General Admission",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/perreo-xl-30/240996"
+        }
+      ],
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-30/240996 · public HTML SHA-256 abd0305860e9039c7150d0c50876b756e9d3c18205b42573510b31c5a8347765 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "startTimeKnown": true,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
+    },
+    {
+      "id": "251764",
+      "sourceUrl": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764",
+      "affiliateUrl": null,
+      "affiliateStatus": "unknown",
+      "officialName": "SCHRANZ MOVEMENT: ORNELLA",
+      "startISO": "2027-01-30T23:00:00+01:00",
+      "endISO": "2027-01-31T05:00:00+01:00",
+      "venue": {
+        "id": "v-gate",
+        "name": "Gate Milano",
+        "address": "Via Valtellina, 21, 20159 Milano, IT",
+        "structuredAddress": {
+          "streetAddress": "Via Valtellina, 21",
+          "addressLocality": "Milano",
+          "addressCountry": "IT",
+          "postalCode": "20159"
+        },
+        "latitude": null,
+        "longitude": null
+      },
+      "image": {
+        "src": "/images/events/october-2026/248553-7ee294113782.webp",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 98636,
+        "sha256": "04515f5129a8d2d8bbae6d24b693d683b1958b7fa41d82bd69cbdeee7acc1e7e"
+      },
+      "age": "18+",
+      "dressCode": "Smart casual",
+      "genres": [
+        "Hard Techno",
+        "Schranz"
+      ],
+      "performers": [],
+      "offers": [
+        {
+          "name": "R1",
+          "price": 500,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764"
+        },
+        {
+          "name": "R2",
+          "price": 500,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764"
+        },
+        {
+          "name": "R3",
+          "price": 500,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764"
+        },
+        {
+          "name": "R4",
+          "price": 500,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764"
+        },
+        {
+          "name": "R5",
+          "price": 500,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764"
+        },
+        {
+          "name": "Early Bird",
+          "price": 10,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764"
+        },
+        {
+          "name": "First Release",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764"
+        },
+        {
+          "name": "Second Release",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764"
+        },
+        {
+          "name": "Final Release",
+          "price": 25,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764"
+        }
+      ],
+      "provenance": "https://xceed.me/en/milano/event/schranz-movement-ornella/251764 · public HTML SHA-256 61817e0a4a43caa7a79bb00e7bcb0293b8f473dc6bd434b11c74a2f838121491 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "startTimeKnown": true,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252732",
@@ -59799,29 +61130,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/sunday-night-251/252732/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-251/252732 · owned affiliate HTML SHA-256 b0e1dc725118dbc79e5a5f69c75d8c92e81d8d87a248f04e6c8f8e274d7d130e · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252744",
@@ -59866,29 +61229,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/monday-night-307/252744/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/monday-night-307/252744 · owned affiliate HTML SHA-256 371f49346f6e08ff47d1bf4b3f69365c1fec14d3b7ff9df80cd6861e3ea6e89b · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252745",
@@ -59933,29 +61328,68 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 13,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Pink Pass [Girls Only]",
+          "price": 0,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 2 Drinks",
+          "price": 13,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 2 Drinks",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/university-party-81/252745/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/university-party-81/252745 · owned affiliate HTML SHA-256 bbe306483cb9738c5affc008a8b1c9635e373110515ac52f9ff1cde978921b3b · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252746",
@@ -60007,29 +61441,61 @@
       ],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/wednesday-night-249/252746/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-249/252746 · owned affiliate HTML SHA-256 1a3c38d0c3c185f2319089ca05fe8bc03164c0dc5ce61eaeac96b177fe8f9968 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252747",
@@ -60074,29 +61540,61 @@
       "performers": [],
       "offers": [
         {
-          "name": "Aperitif + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1"
-        },
-        {
-          "name": "Club Entry + 1 Drink",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1"
-        },
-        {
-          "name": "VIP Privé Table",
+          "name": "Dehor Table",
           "price": 320,
           "category": "table",
           "availability": "available",
           "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Dance Floor Table",
+          "price": 640,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Central Table",
+          "price": 1280,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1"
+        },
+        {
+          "name": "VIP Front Table",
+          "price": 3200,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1"
+        },
+        {
+          "name": "DJ Table",
+          "price": 5000,
+          "category": "table",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1"
+        },
+        {
+          "name": "Aperitif + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
+          "name": "Club + 1 Drink",
+          "price": 15,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1",
+          "admissionFrom": "22:30"
         }
       ],
-      "provenance": "Automated partner Xceed sync (https://xceed.me/en/milano/event/thursday-night-392/252747/channel/nightlifemilan-1) · COMUNICATI & FLYER",
-      "halloween": false
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-392/252747 · owned affiliate HTML SHA-256 1aeb170826651708d5a5984163f830249f7d86226628089c96f47964cd034307 · checked 2026-12-06T09:43:31.000Z",
+      "halloween": false,
+      "commercialCheckedAt": "2026-12-06T09:43:31.000Z"
     },
     {
       "id": "252748",
