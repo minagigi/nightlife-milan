@@ -96,7 +96,7 @@ test('giro di recupero: GET con la sola sessione reindirizza senza eseguire, con
   cookieSession = true;
   const viaBrowser = await runRoute.GET(new Request(`${BASE}/api/crm/abandoned-recovery/run`));
   assert.equal(viaBrowser.status, 303);
-  assert.equal(viaBrowser.headers.get('location'), `${BASE}/it/crm`);
+  assert.equal(viaBrowser.headers.get('location'), `${BASE}/it/crm?vista=abandoned`);
   assert.equal((await recovery.readAbandonedRecoveryState()).lastRunAt, null, 'nessun giro eseguito');
 
   cookieSession = false;

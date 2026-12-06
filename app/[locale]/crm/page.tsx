@@ -58,9 +58,20 @@ import {
   type CrmSortKey,
   type CrmVipLevel,
 } from '@/lib/crmListParams';
-import { buildSearchIndex, matchesSearchIndex, parseSearchQuery } from '@/lib/crmSearch';
+import { buildSearchIndex, customerSearchIndex, matchesSearchIndex, parseSearchQuery } from '@/lib/crmSearch';
 import { normalizeWhatsappDigits } from '@/lib/crmWhatsappOutbox';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
+import CrmDiaryHome from '@/components/crm/CrmDiaryHome';
+import CrmNav from '@/components/crm/CrmNav';
+import { isDiaryHome, parseDiaryParams } from '@/lib/crmDiary';
+import { loadDiaryHome } from '@/lib/crmDiaryData';
+import {
+  buildTabHref,
+  crmListBaseParams,
+  crmNavKeyForHome,
+  listHref as crmListHref,
+  type CrmVistaTab,
+} from '@/lib/crmNav';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { formatOrderAmountForCustomer } from '@/lib/crmOperations';
 import CrmFulfillmentBoard, { parseCoda } from '@/components/crm/CrmFulfillmentBoard';
@@ -106,7 +117,7 @@ export const metadata: Metadata = {
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 
-type VistaTab = 'ecommerce' | 'paid' | 'failed' | 'abandoned' | 'unrecoverable' | 'contacts';
+type VistaTab = CrmVistaTab;
 type SubBucket =
   | 'all'
   | 'paid'
@@ -201,28 +212,6 @@ const permissionLabels: Record<CrmPermissionStatus, { label: string; color: stri
   not_opted_in: { label: 'Solo transazionale', color: 'bg-[#EAE3D5]' },
   opted_out: { label: 'Disiscritto', color: 'bg-rose-400' },
 };
-
-function buildTabHref(
-  crmPath: string,
-  next: {
-    vista?: VistaTab;
-    sub?: SubBucket;
-    channel?: string;
-    venue?: string;
-    q?: string;
-    ord?: string;
-  },
-): string {
-  const sp = new URLSearchParams();
-  if (next.vista && next.vista !== 'ecommerce') sp.set('vista', next.vista);
-  if (next.sub && next.sub !== 'all') sp.set('sub', next.sub);
-  if (next.channel && next.channel !== 'all') sp.set('channel', next.channel);
-  if (next.venue && next.venue !== 'all') sp.set('venue', next.venue);
-  if (next.q) sp.set('q', next.q);
-  if (next.ord && next.ord !== 'recenti') sp.set('ord', next.ord);
-  const qs = sp.toString();
-  return qs ? `${crmPath}?${qs}` : crmPath;
-}
 
 /** Parametri che descrivono un esito già mostrato: non vanno ripetuti nei link né nel ritorno alla lista. */
 const TRANSIENT_PARAMS = ['esito', 'sync', 'flowrun', 'upload'];
@@ -415,6 +404,15 @@ export default async function CrmPage({
   const [{ locale }, queryParams] = await Promise.all([params, searchParams]);
   await requireCrmServerSession(locale);
 
+  // Indirizzo senza parametri della lista: il diario, con le sue sole letture.
+  if (isDiaryHome(queryParams)) {
+    const diaryPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
+    const { tipo, giorni } = parseDiaryParams(queryParams);
+    const now = new Date();
+    const data = await loadDiaryHome({ giorni, tipo, now });
+    return <CrmDiaryHome crmPath={diaryPath} locale={locale} tipo={tipo} giorni={giorni} data={data} now={now} />;
+  }
+
   const [database, allOrders, allCartDrafts, gatewayStatus, customerIndex, recoveryState, noMergeTokens, contactBlocks] =
     await Promise.all([
       readCrmDatabase({ allowCachedFallbackOn5xx: true }),
@@ -466,9 +464,10 @@ export default async function CrmPage({
       <main className="crm-shell c360 c360-page">
         <CrmUrlCleaner keys={TRANSIENT_PARAMS} rememberList />
         <div className="c360-wrap">
+          <CrmNav crmPath={crmPath} active={crmNavKeyForHome(queryParams)} />
           <header className="c360-row" style={{ justifyContent: 'space-between' }}>
             <h1 className="c360-display">CRM Nightlife Milan</h1>
-            <a className="c360-btn c360-btn--ghost" href={crmPath}>
+            <a className="c360-btn c360-btn--ghost" href={`${crmPath}?vista=ecommerce`}>
               Tutte le vendite e i contatti
             </a>
           </header>
@@ -526,21 +525,9 @@ export default async function CrmPage({
   const todayIso = new Date().toISOString().slice(0, 10);
 
   // Link che conservano ricerca, scheda e filtri correnti (senza gli esiti già mostrati).
-  const baseListParams = new URLSearchParams();
-  for (const [key, value] of Object.entries(queryParams)) {
-    if (typeof value === 'string' && value && key !== 'p' && !TRANSIENT_PARAMS.includes(key)) {
-      baseListParams.set(key, value);
-    }
-  }
-  const listHref = (overrides: Record<string, string | null>): string => {
-    const sp = new URLSearchParams(baseListParams);
-    for (const [key, value] of Object.entries(overrides)) {
-      if (value === null || value === '') sp.delete(key);
-      else sp.set(key, value);
-    }
-    const qs = sp.toString();
-    return qs ? `${crmPath}?${qs}` : crmPath;
-  };
+  // `vista` c'è sempre: l'indirizzo senza parametri è il diario.
+  const baseListParams = crmListBaseParams(queryParams, TRANSIENT_PARAMS);
+  const listHref = (overrides: Record<string, string | null>): string => crmListHref(crmPath, baseListParams, overrides);
   const currentListHref = listHref({ p: pageParam > 1 ? String(pageParam) : null });
   const customerHref = (id: string, hash?: string): string =>
     `${crmPath}/customer/${id}?back=${encodeURIComponent(currentListHref)}${hash ? `#${hash}` : ''}`;
@@ -719,21 +706,7 @@ export default async function CrmPage({
     ? customers360
         .filter((c) => {
           if (!vipFilterMatches(vipFilter, vipLevelFromTags(c.profile?.tags))) return false;
-          return matchesSearchIndex(
-            buildSearchIndex(
-              [
-                c.fullName,
-                c.profile?.fullName,
-                ...c.emails,
-                ...(c.profile?.tags || []),
-                c.profile?.followUpReason,
-                ...c.orders.map((o) => `${o.id} ${o.operational?.eventName || ''} ${o.items.map((i) => `${i.venueName} ${i.title}`).join(' ')}`),
-                ...c.carts.map((cart) => cart.itemSummary),
-              ],
-              c.phones,
-            ),
-            searchQuery,
-          );
+          return matchesSearchIndex(customerSearchIndex(c), searchQuery);
         })
         .sort((a, b) => (b.lastContactAt || '').localeCompare(a.lastContactAt || ''))
     : [];
@@ -938,8 +911,9 @@ export default async function CrmPage({
 
   return (
     <main className="crm-shell min-h-screen bg-[#0c0d0f] px-3 py-8 text-white sm:px-6">
-      <CrmUrlCleaner keys={TRANSIENT_PARAMS} rememberList />
+      <CrmUrlCleaner keys={TRANSIENT_PARAMS} rememberList ensure={{ vista: 'ecommerce' }} />
       <div className="mx-auto max-w-[1540px] space-y-6">
+        <CrmNav crmPath={crmPath} active={crmNavKeyForHome(queryParams)} />
         {/* Top Header */}
         <header className="flex flex-col gap-5 border-b border-white/15 pb-6 xl:flex-row xl:items-end xl:justify-between">
           <div>
@@ -1389,7 +1363,7 @@ export default async function CrmPage({
                 method="get"
                 className="grid gap-3 md:grid-cols-2 xl:grid-cols-[minmax(260px,1.6fr)_minmax(180px,1fr)_minmax(200px,1fr)_minmax(170px,0.8fr)_auto_auto]"
               >
-                {vista !== 'ecommerce' && <input type="hidden" name="vista" value={vista} />}
+                <input type="hidden" name="vista" value={vista} />
                 {sub !== 'all' && <input type="hidden" name="sub" value={sub} />}
 
                 <label className="text-xs text-white/60">

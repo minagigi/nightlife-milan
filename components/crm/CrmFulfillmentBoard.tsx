@@ -11,6 +11,7 @@ import {
   orderHeadline,
 } from '@/lib/crmFulfillment';
 import { customerIdForOrder } from '@/lib/crmIdentity';
+import { fulfillmentQueues } from '@/lib/crmDiary';
 import { formatOrderAmountForCustomer } from '@/lib/crmOperations';
 import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { daysUntilEvent } from '@/lib/eventDateParse';
@@ -95,8 +96,10 @@ export default function CrmFulfillmentBoard({
   for (const c of customers) for (const o of c.orders) customerByOrder.set(o.id, c);
 
   const withStatus = orders.map((o) => ({ order: o, status: effectiveFulfillmentStatus(o) }));
-  const toBuy = withStatus.filter((x) => x.status === 'da_acquistare').map((x) => x.order).sort((a, b) => sortKey(a) - sortKey(b));
-  const toSend = withStatus.filter((x) => x.status === 'acquistato_da_inviare').map((x) => x.order).sort((a, b) => sortKey(a) - sortKey(b));
+  // Stesso contatore della striscia del diario.
+  const queues = fulfillmentQueues(orders);
+  const toBuy = [...queues.toBuy].sort((a, b) => sortKey(a) - sortKey(b));
+  const toSend = [...queues.toSend].sort((a, b) => sortKey(a) - sortKey(b));
   const completed = withStatus
     .filter(
       (x) =>
@@ -209,7 +212,7 @@ export default function CrmFulfillmentBoard({
       <div className="c360-row" style={{ justifyContent: 'space-between' }}>
         <nav className="c360-tabs" aria-label="Code di lavoro">
           {tabs.map((t) => (
-            <a key={t.id} className="c360-tab" aria-current={coda === t.id ? 'page' : undefined} href={t.id === 'tutti' ? crmPath : `${crmPath}?coda=${t.id}`}>
+            <a key={t.id} className="c360-tab" aria-current={coda === t.id ? 'page' : undefined} href={t.id === 'tutti' ? `${crmPath}?vista=ecommerce` : `${crmPath}?coda=${t.id}`}>
               {t.label}
             </a>
           ))}

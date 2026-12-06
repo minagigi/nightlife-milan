@@ -90,16 +90,32 @@ export function paginateRows<T>(rows: T[], page: number, size = CRM_PAGE_SIZE): 
   };
 }
 
+/** L'indirizzo è l'elenco della sezione Clienti (`crmPath/clienti` o `crmPath/clienti?…`). */
+export function isCrmClientiHref(value: string, crmPath: string): boolean {
+  const clienti = `${crmPath}/clienti`;
+  return value === clienti || value.startsWith(`${clienti}?`);
+}
+
 /**
- * Indirizzo di ritorno alla lista CRM: accettato solo se è la lista stessa (`crmPath` o `crmPath?…`),
+ * Indirizzo di una lista del CRM a cui si può tornare: la home (`crmPath` o `crmPath?…`) oppure l'elenco
+ * Clienti (`crmPath/clienti` o `crmPath/clienti?…`). Nient'altro: un ritorno non può portare fuori dal CRM
+ * né su un altro sito. Il valore si controlla così com'è, senza spazi tolti.
+ */
+export function isCrmListHref(value: unknown, crmPath: string): value is string {
+  if (typeof value !== 'string') return false;
+  if (!value || value.length > 2000) return false;
+  if (!crmPath.startsWith('/') || crmPath.startsWith('//')) return false;
+  if (value !== crmPath && !value.startsWith(`${crmPath}?`) && !isCrmClientiHref(value, crmPath)) return false;
+  if (/[\\\u0000-\u001f]/.test(value) || value.includes('//')) return false;
+  return true;
+}
+
+/**
+ * Indirizzo di ritorno alla lista CRM (?back=): accettato solo se `isCrmListHref` lo riconosce,
  * così ?back= non può portare fuori dal CRM né su un altro sito.
  */
 export function safeCrmBackHref(raw: unknown, crmPath: string): string | null {
   if (typeof raw !== 'string') return null;
   const value = raw.trim();
-  if (!value || value.length > 2000) return null;
-  if (!crmPath.startsWith('/') || crmPath.startsWith('//')) return null;
-  if (value !== crmPath && !value.startsWith(`${crmPath}?`)) return null;
-  if (/[\\\u0000-\u001f]/.test(value) || value.includes('//')) return null;
-  return value;
+  return isCrmListHref(value, crmPath) ? value : null;
 }

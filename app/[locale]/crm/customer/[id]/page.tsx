@@ -4,18 +4,29 @@ import { notFound } from 'next/navigation';
 import type { ReactNode } from 'react';
 import '../../crm.css';
 import CrmBackLink from '@/components/crm/CrmBackLink';
+import CrmNav from '@/components/crm/CrmNav';
 import CrmDocumentUploadFields from '@/components/crm/CrmDocumentUploadFields';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
+import { readAbandonedRecoveryState } from '@/lib/crmAbandonedRecovery';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
+import { followUpDay, followUpLabel, followUpStateOf, removableContacts } from '@/lib/crmClientList';
+import { loadContactBlocks } from '@/lib/crmConsent';
 import {
   LEAD_STAGES,
-  buildCustomerTimeline,
   loadNoMergeTokens,
+  readCustomerProfile,
   readMergedCustomerProfile,
   type CrmCustomerProfile,
   type Customer360,
 } from '@/lib/crmCustomer360';
+import {
+  buildDiaryEvents,
+  diaryAmountLabel,
+  diaryTimeLabel,
+  groupDiaryByDay,
+  type DiaryEvent,
+} from '@/lib/crmDiary';
 import { signedDocumentUrl } from '@/lib/crmDocuments';
 import {
   FULFILLMENT_LABELS,
@@ -37,8 +48,10 @@ import {
 import { formatOrderAmountForCustomer, loadCustomer360, templateValuesForOrder } from '@/lib/crmOperations';
 import { safeCrmBackHref } from '@/lib/crmListParams';
 import { isBlockedEmailRecipient } from '@/lib/emailTransport';
+import { todayInRome } from '@/lib/eventDateParse';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import type { SinglePassOrder } from '@/lib/single-pass/types';
+import { completeFollowUpAction, removeContactAction, setFollowUpAction } from '../../clienti/actions';
 import {
   addCustomerNoteAction,
   confirmReservationDoneAction,
@@ -715,6 +728,53 @@ function OrderCard({
   );
 }
 
+/** Parti della scheda nella barra di ancore. */
+const SCHEDA_PARTS = [
+  { id: 'riepilogo', label: 'Riepilogo' },
+  { id: 'ordini', label: 'Ordini' },
+  { id: 'messaggi', label: 'Messaggi' },
+  { id: 'note', label: 'Note e preferenze' },
+  { id: 'storico', label: 'Storico' },
+] as const;
+
+/** Fatti dello Storico mostrati subito; gli altri dentro «Mostra i precedenti». */
+const HISTORY_FIRST = 100;
+
+/** Giorni dello Storico: stesse righe del diario in home, senza il nome del cliente. */
+function HistoryDays({
+  days,
+  orderIds,
+}: {
+  days: Array<{ dayKey: string; label: string; events: DiaryEvent[] }>;
+  orderIds: ReadonlySet<string>;
+}) {
+  return (
+    <>
+      {days.map((day) => (
+        <div key={day.dayKey} className="crm-diary-day">
+          <h3 style={{ margin: '8px 0 0' }}>{day.label}</h3>
+          <ol className="crm-diary">
+            {day.events.map((e) => (
+              <li key={e.id} className="crm-diary-row">
+                <span className="crm-diary-time">{diaryTimeLabel(e)}</span>
+                <span className="crm-diary-kind">
+                  <Badge tone={e.tone}>{e.label}</Badge>
+                </span>
+                <span className="crm-diary-body">
+                  <span className="crm-diary-text">
+                    {e.orderId && orderIds.has(e.orderId) ? <a href={`#ordine-${e.orderId}`}>{e.text}</a> : e.text}
+                  </span>
+                </span>
+                <span className="crm-diary-amount">{diaryAmountLabel(e.amountCents)}</span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      ))}
+    </>
+  );
+}
+
 export default async function Customer360Page({
   params,
   searchParams,
@@ -738,21 +798,56 @@ export default async function Customer360Page({
   const lingua = isTemplateLang(langParam) ? langParam : '';
   const notice = typeof query.esito === 'string' ? query.esito : uploadNotice(query.upload);
   const stage = LEAD_STAGES.find((s) => s.id === customer.leadStage);
-  const timeline = buildCustomerTimeline(customer, profile);
   const primaryPhone = customer.phones[0] || '';
   const primaryEmail = customer.emails[0] || '';
   const back = safeCrmBackHref(query.back, crmPath);
-  const [blockView, noMergeTokens] = await Promise.all([
+  const [blockView, noMergeTokens, recoveryState, contactBlocks] = await Promise.all([
     loadContactBlockView(customer),
     loadNoMergeTokens().catch(() => new Set<string>()),
+    // Solo per lo Storico: se non si leggono, la scheda si apre lo stesso senza solleciti e blocchi nello Storico.
+    readAbandonedRecoveryState().catch(() => null),
+    loadContactBlocks().catch(() => null),
   ]);
   // Registro non leggibile: si mostra comunque la casella di conferma, il server decide.
   const doNotContact = !blockView || blockView.level === 'doNotContact';
   const keep = { customerId: customer.id, locale, back, lingua };
+  const now = new Date();
+
+  // Promemoria: quello del profilo principale; se manca, quello delle schede unite (come nell'elenco Clienti).
+  const followSource = followUpDay(profile?.followUpAt) ? profile : customer.profile;
+  const followUpAt = followUpDay(followSource?.followUpAt) || '';
+  const followUpReason = followUpAt ? (followSource?.followUpReason || '').trim() : '';
+  const followState = followUpStateOf(followUpAt, todayInRome(now));
+
+  const holderIds = [...new Set([customer.id, ...(customer.profileIds || [])])];
+  const holderProfiles = (await Promise.all(holderIds.map((pid) => readCustomerProfile(pid).catch(() => null)))).filter(
+    (p): p is CrmCustomerProfile => Boolean(p),
+  );
+  const contactRows = removableContacts(
+    customer,
+    holderProfiles.map((p) => ({ id: p.id, emails: p.emails, phones: p.phones, fromConcierge: Boolean(p.conciergeLead) })),
+  );
+
+  const history = buildDiaryEvents({
+    orders: customer.orders,
+    carts: customer.carts,
+    customers: [customer],
+    profiles: profile ? [profile] : [],
+    recoveryState,
+    contactBlocks,
+    sinceIso: '',
+    onlyCustomerId: customer.id,
+    includeCardEvents: true,
+  });
+  const historyFirst = groupDiaryByDay(history.slice(0, HISTORY_FIRST), now);
+  const historyRest = groupDiaryByDay(history.slice(HISTORY_FIRST), now);
+  const orderIds = new Set(customer.orders.map((o) => o.id));
+  const langHref = (l: string) => `?${new URLSearchParams(back ? { lingua: l, back } : { lingua: l }).toString()}#ordini`;
 
   return (
     <main className="crm-shell c360 c360-page">
-      <div className="c360-wrap">
+      <div className="c360-wrap c360-scheda">
+        <CrmNav crmPath={crmPath} active="clienti" />
         <CrmUrlCleaner keys={['esito', 'upload']} />
         <nav className="c360-row" aria-label="Navigazione CRM">
           <CrmBackLink className="c360-btn c360-btn--ghost" crmPath={crmPath} back={back} />
@@ -761,199 +856,188 @@ export default async function Customer360Page({
           </a>
         </nav>
 
-        {notice && (
-          <p className="c360-notice" role="status">
-            {notice}
-          </p>
-        )}
-
-        {blockView?.level === 'doNotContact' && (
-          <p
-            role="alert"
-            style={{ margin: 0, background: '#b91c1c', color: '#ffffff', padding: '14px 16px', fontWeight: 700, fontSize: 17 }}
-          >
-            MAI CONTATTARE. Questa persona non deve ricevere messaggi: nessun invio automatico parte, e da qui si
-            scrive solo spuntando la conferma per un messaggio di servizio.{' '}
-            <a href="#contatti-consentiti" style={{ color: '#ffffff' }}>
-              Vedi il motivo
+        <nav className="c360-tabs c360-anchors" aria-label="Parti della scheda">
+          {SCHEDA_PARTS.map((part) => (
+            <a key={part.id} className="c360-tab" href={`#${part.id}`}>
+              {part.label}
             </a>
-          </p>
-        )}
+          ))}
+        </nav>
 
-        <header className="c360-card c360-card--ink" style={{ display: 'grid', gap: 12 }}>
-          <div className="c360-row" style={{ justifyContent: 'space-between' }}>
-            <h1 className="c360-display">{profile?.fullName || customer.fullName}</h1>
+        <div id="riepilogo" className="c360-block">
+          {notice && (
+            <p className="c360-notice" role="status">
+              {notice}
+            </p>
+          )}
+
+          {blockView?.level === 'doNotContact' && (
+            <p
+              role="alert"
+              style={{ margin: 0, background: '#b91c1c', color: '#ffffff', padding: '14px 16px', fontWeight: 700, fontSize: 17 }}
+            >
+              MAI CONTATTARE. Questa persona non deve ricevere messaggi: nessun invio automatico parte, e da qui si
+              scrive solo spuntando la conferma per un messaggio di servizio.{' '}
+              <a href="#contatti-consentiti" style={{ color: '#ffffff' }}>
+                Vedi il motivo
+              </a>
+            </p>
+          )}
+
+          <header className="c360-card c360-card--ink" style={{ display: 'grid', gap: 12 }}>
+            <div className="c360-row" style={{ justifyContent: 'space-between' }}>
+              <h1 className="c360-display">{profile?.fullName || customer.fullName}</h1>
+              <div className="c360-row">
+                {stage && <Badge tone="info">{stage.label}</Badge>}
+                {customer.nextEventDate && <Badge tone="urgent">Prossimo evento: {eventDay(customer.nextEventDate)}</Badge>}
+              </div>
+            </div>
+            <div className="c360-row" style={{ fontSize: 16 }}>
+              {primaryPhone && <span>WhatsApp +{primaryPhone}</span>}
+              {primaryEmail && (
+                <a href={`mailto:${primaryEmail}`} style={{ color: '#ffffff' }}>
+                  {primaryEmail}
+                </a>
+              )}
+              {customer.country && <span>Paese {customer.country}</span>}
+              {customer.language && <span>Lingua {customer.language}</span>}
+            </div>
             <div className="c360-row">
-              {stage && <Badge tone="info">{stage.label}</Badge>}
-              {customer.nextEventDate && <Badge tone="urgent">Prossimo evento: {eventDay(customer.nextEventDate)}</Badge>}
+              {primaryPhone && (
+                <form action="/api/crm/wa-open" method="post" target="_blank" className="c360-row">
+                  <input type="hidden" name="customerId" value={customer.id} />
+                  <input type="hidden" name="to" value={primaryPhone} />
+                  <input type="hidden" name="template" value="libero" />
+                  <input type="hidden" name="text" value={`Ciao ${customer.fullName.split(' ')[0]}, `} />
+                  {doNotContact && (
+                    <label style={{ display: 'flex', gap: 10, alignItems: 'center', minHeight: 44, fontWeight: 600 }}>
+                      <input type="checkbox" name="confirmBlocked" required style={{ width: 20, height: 20, flex: '0 0 auto' }} />
+                      Invio comunque, è un messaggio di servizio
+                    </label>
+                  )}
+                  <button type="submit" className="c360-btn c360-btn--wa">
+                    Scrivi su WhatsApp
+                  </button>
+                </form>
+              )}
+              {primaryEmail && (
+                <a className="c360-btn c360-btn--ghost" href={`mailto:${primaryEmail}`}>
+                  Scrivi una email
+                </a>
+              )}
             </div>
-          </div>
-          <div className="c360-row" style={{ fontSize: 16 }}>
-            {primaryPhone && <span>WhatsApp +{primaryPhone}</span>}
-            {primaryEmail && (
-              <a href={`mailto:${primaryEmail}`} style={{ color: '#ffffff' }}>
-                {primaryEmail}
-              </a>
-            )}
-            {customer.country && <span>Paese {customer.country}</span>}
-            {customer.language && <span>Lingua {customer.language}</span>}
-          </div>
-          <div className="c360-row">
-            {primaryPhone && (
-              <form action="/api/crm/wa-open" method="post" target="_blank" className="c360-row">
-                <input type="hidden" name="customerId" value={customer.id} />
-                <input type="hidden" name="to" value={primaryPhone} />
-                <input type="hidden" name="template" value="libero" />
-                <input type="hidden" name="text" value={`Ciao ${customer.fullName.split(' ')[0]}, `} />
-                {doNotContact && (
-                  <label style={{ display: 'flex', gap: 10, alignItems: 'center', minHeight: 44, fontWeight: 600 }}>
-                    <input type="checkbox" name="confirmBlocked" required style={{ width: 20, height: 20, flex: '0 0 auto' }} />
-                    Invio comunque, è un messaggio di servizio
-                  </label>
-                )}
-                <button type="submit" className="c360-btn c360-btn--wa">
-                  Scrivi su WhatsApp
-                </button>
-              </form>
-            )}
-            {primaryEmail && (
-              <a className="c360-btn c360-btn--ghost" href={`mailto:${primaryEmail}`}>
-                Scrivi una email
-              </a>
-            )}
-          </div>
-        </header>
+          </header>
 
-        <dl className="c360-kpis">
-          <div className="c360-kpi">
-            <dt>Totale speso</dt>
-            <dd>{eur(customer.totalSpentCents)}</dd>
-          </div>
-          <div className="c360-kpi">
-            <dt>Acquisti pagati</dt>
-            <dd>{customer.paidOrders.length}</dd>
-          </div>
-          <div className="c360-kpi">
-            <dt>Ultimo contatto</dt>
-            <dd style={{ fontSize: 18 }}>{dateTime(customer.lastContactAt)}</dd>
-          </div>
-          <div className="c360-kpi">
-            <dt>Ricontattare</dt>
-            <dd style={{ fontSize: 18 }}>{profile?.followUpAt ? eventDay(profile.followUpAt) : 'non fissato'}</dd>
-          </div>
-        </dl>
-
-        <CustomerExtraSections customer={customer} profile={profile} locale={locale} back={back} lingua={lingua} />
-
-        <div className="c360-grid-2">
-          <ContactBlockSection customer={customer} view={blockView} keep={keep} />
-          <SharedContactsSection customer={customer} noMergeTokens={noMergeTokens} keep={keep} />
-        </div>
-
-        <section className="c360-card c360-card--pinned">
-          <h2 className="c360-display">Note personali fisse</h2>
-          <form action={savePinnedNotesAction} style={{ display: 'grid', gap: 10 }}>
-            <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
-            <textarea
-              name="pinnedNotes"
-              aria-label="Note personali fisse sul cliente"
-              defaultValue={profile?.pinnedNotes || ''}
-              placeholder="Preferenze, abitudini, cose da ricordare sempre su questo cliente"
-            />
-            <div>
-              <button type="submit" className="c360-btn">Salva note fisse</button>
+          <dl className="c360-kpis">
+            <div className="c360-kpi">
+              <dt>Totale speso</dt>
+              <dd>{eur(customer.totalSpentCents)}</dd>
             </div>
-          </form>
-        </section>
+            <div className="c360-kpi">
+              <dt>Acquisti pagati</dt>
+              <dd>{customer.paidOrders.length}</dd>
+            </div>
+            <div className="c360-kpi">
+              <dt>Ultimo contatto</dt>
+              <dd style={{ fontSize: 18 }}>{dateTime(customer.lastContactAt)}</dd>
+            </div>
+            <div className="c360-kpi">
+              <dt>Ricontattare</dt>
+              <dd style={{ fontSize: 18 }}>{followUpAt ? eventDay(followUpAt) : 'non fissato'}</dd>
+            </div>
+          </dl>
 
-        <div className="c360-grid-2">
-          <section className="c360-card">
-            <h2 className="c360-display">Lavorazione del lead</h2>
-            <form action={savePipelineAction} className="c360-form-grid">
-              <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
-              <label>
-                Punto di lavorazione
-                <select name="leadStage" defaultValue={customer.leadStage}>
-                  {LEAD_STAGES.map((s) => (
-                    <option key={s.id} value={s.id}>
-                      {s.label}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <label>
-                Ricontattare il
-                <input type="date" name="followUpAt" defaultValue={profile?.followUpAt || ''} />
-              </label>
-              <label className="c360-span">
-                Motivo del ricontatto
-                <input type="text" name="followUpReason" defaultValue={profile?.followUpReason || ''} />
-              </label>
-              <label className="c360-span">
-                Tag (separati da virgola)
-                <input type="text" name="tags" defaultValue={(profile?.tags || []).join(', ')} placeholder="VIP, Capodanno, gruppo" />
-              </label>
-              <div className="c360-span">
-                <button type="submit" className="c360-btn">Salva lavorazione</button>
-              </div>
-            </form>
-            {profile?.conciergeLead && (
-              <div style={{ marginTop: 16, borderTop: '1px solid #e7e5e4', paddingTop: 12 }}>
-                <h3>Richiesta al Concierge WhatsApp</h3>
-                <p className="c360-muted" style={{ margin: 0 }}>
-                  Primo contatto {dateTime(profile.conciergeLead.firstContactAt)} · ultimo {dateTime(profile.conciergeLead.lastContactAt)}
+          <div className="c360-grid-2">
+            <section id="promemoria" className="c360-card" aria-labelledby="c360-promemoria">
+              <h2 id="c360-promemoria" className="c360-display">
+                Promemoria
+              </h2>
+              {followUpAt ? (
+                <p style={{ margin: '0 0 12px', overflowWrap: 'anywhere' }}>
+                  <Badge tone={followState === 'scaduto' ? 'urgent' : followState === 'oggi' ? 'warn' : 'info'}>
+                    {followState === 'scaduto' ? 'In ritardo' : followState === 'oggi' ? 'Oggi' : 'In programma'}
+                  </Badge>{' '}
+                  Ricontattare il <strong>{followUpLabel(followUpAt)}</strong>
+                  {followUpReason ? `: ${followUpReason}` : ''}
                 </p>
-                {profile.conciergeLead.request && <p>{profile.conciergeLead.request}</p>}
-                {profile.conciergeLead.lastMessage && <p className="c360-muted">Ultimo messaggio: “{profile.conciergeLead.lastMessage}”</p>}
-              </div>
-            )}
-          </section>
+              ) : (
+                <p className="c360-muted" style={{ margin: '0 0 12px' }}>
+                  Nessun promemoria. Scegli il giorno in cui ricontattare questo cliente: lo ritrovi nel diario e nella
+                  sezione Clienti.
+                </p>
+              )}
+              <form action={setFollowUpAction} className="c360-form-grid">
+                <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                <input type="hidden" name="ritorno" value="scheda" />
+                <label>
+                  Ricontattare il
+                  <input type="date" name="followUpAt" required defaultValue={followUpAt} />
+                </label>
+                <label>
+                  Motivo
+                  <input type="text" name="followUpReason" maxLength={300} defaultValue={followUpReason} placeholder="Es. confermare i posti per sabato" />
+                </label>
+                <div className="c360-span c360-followup-actions">
+                  <CrmSubmitButton className="c360-btn">Salva promemoria</CrmSubmitButton>
+                </div>
+              </form>
+              {followUpAt && (
+                <form action={completeFollowUpAction} className="c360-followup-actions" style={{ marginTop: 10 }}>
+                  <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                  <input type="hidden" name="ritorno" value="scheda" />
+                  <CrmSubmitButton className="c360-btn c360-btn--ghost">Fatto: l&apos;ho ricontattato</CrmSubmitButton>
+                </form>
+              )}
+            </section>
 
-          <section className="c360-card">
-            <h2 className="c360-display">Anagrafica</h2>
-            <form action={saveCustomerProfileAction} className="c360-form-grid">
-              <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
-              <label className="c360-span">
-                Nome e cognome
-                <input type="text" name="fullName" defaultValue={profile?.fullName || customer.fullName} />
-              </label>
-              <label>
-                Email
-                <input type="email" name="email" defaultValue={primaryEmail} />
-              </label>
-              <label>
-                WhatsApp
-                <input type="tel" name="phone" defaultValue={primaryPhone ? `+${primaryPhone}` : ''} />
-              </label>
-              <label>
-                Paese (sigla)
-                <input type="text" name="country" defaultValue={profile?.country || customer.country} />
-              </label>
-              <label>
-                Lingua
-                <input type="text" name="language" defaultValue={profile?.language || customer.language} />
-              </label>
-              <div className="c360-span">
-                <button type="submit" className="c360-btn">Salva anagrafica</button>
-              </div>
-            </form>
-            {customer.emails.length + customer.phones.length > 2 && (
-              <p className="c360-muted">
-                Altri recapiti collegati: {[...customer.emails.slice(1), ...customer.phones.slice(1).map((p) => `+${p}`)].join(', ')}
-              </p>
-            )}
-          </section>
+            <section className="c360-card">
+              <h2 className="c360-display">Lavorazione del lead</h2>
+              <form action={savePipelineAction} className="c360-form-grid">
+                <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                {/* Il promemoria si cambia nel suo riquadro: qui restano i valori salvati, così salvare la fase non lo azzera. */}
+                <input type="hidden" name="followUpAt" value={profile?.followUpAt || ''} />
+                <input type="hidden" name="followUpReason" value={profile?.followUpReason || ''} />
+                <label>
+                  Punto di lavorazione
+                  <select name="leadStage" defaultValue={customer.leadStage}>
+                    {LEAD_STAGES.map((s) => (
+                      <option key={s.id} value={s.id}>
+                        {s.label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label className="c360-span">
+                  Tag (separati da virgola)
+                  <input type="text" name="tags" defaultValue={(profile?.tags || []).join(', ')} placeholder="VIP, Capodanno, gruppo" />
+                </label>
+                <div className="c360-span">
+                  <button type="submit" className="c360-btn">Salva lavorazione</button>
+                </div>
+              </form>
+              {profile?.conciergeLead && (
+                <div style={{ marginTop: 16, borderTop: '1px solid #e7e5e4', paddingTop: 12 }}>
+                  <h3>Richiesta al Concierge WhatsApp</h3>
+                  <p className="c360-muted" style={{ margin: 0 }}>
+                    Primo contatto {dateTime(profile.conciergeLead.firstContactAt)} · ultimo {dateTime(profile.conciergeLead.lastContactAt)}
+                  </p>
+                  {profile.conciergeLead.request && <p>{profile.conciergeLead.request}</p>}
+                  {profile.conciergeLead.lastMessage && <p className="c360-muted">Ultimo messaggio: “{profile.conciergeLead.lastMessage}”</p>}
+                </div>
+              )}
+            </section>
+          </div>
         </div>
 
-        <section style={{ display: 'grid', gap: 16 }}>
+        <section id="ordini" className="c360-block" aria-labelledby="c360-ordini-titolo">
           <div className="c360-row" style={{ justifyContent: 'space-between' }}>
-            <h2 className="c360-display" style={{ margin: 0 }}>
+            <h2 id="c360-ordini-titolo" className="c360-display" style={{ margin: 0 }}>
               Acquisti e proposte ({customer.orders.length})
             </h2>
             <div className="c360-row" aria-label="Lingua dei messaggi">
               <span className="c360-muted">Lingua dei messaggi:</span>
               {TEMPLATE_LANGS.map((l) => (
-                <a key={l.id} className="c360-tab" aria-current={l.id === lang ? 'page' : undefined} href={`?${new URLSearchParams(back ? { lingua: l.id, back } : { lingua: l.id }).toString()}`}>
+                <a key={l.id} className="c360-tab" aria-current={l.id === lang ? 'page' : undefined} href={langHref(l.id)}>
                   {l.label}
                 </a>
               ))}
@@ -982,96 +1066,198 @@ export default async function Customer360Page({
           ))}
         </section>
 
-        <div className="c360-grid-2">
-          <section className="c360-card">
-            <h2 className="c360-display">Diario note</h2>
-            <form action={addCustomerNoteAction} style={{ display: 'grid', gap: 10 }}>
-              <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
-              <textarea name="note" aria-label="Nuova nota" placeholder="Cosa è successo, cosa ha chiesto, cosa abbiamo promesso" />
-              <div>
-                <CrmSubmitButton className="c360-btn">Aggiungi nota</CrmSubmitButton>
-              </div>
-            </form>
-            {(profile?.notes || []).length === 0 && (
-              <p className="c360-muted" style={{ margin: '14px 0 0' }}>
-                Nessuna nota nel diario. Scrivi qui sopra la prima: resta con data e ora.
-              </p>
-            )}
-            <ul style={{ listStyle: 'none', padding: 0, margin: '14px 0 0', display: 'grid', gap: 10 }}>
-              {(profile?.notes || []).map((n) => (
-                <li key={n.id} style={{ borderBottom: '1px solid #e7e5e4', paddingBottom: 8 }}>
-                  <p className="c360-muted" style={{ margin: 0 }}>{dateTime(n.at)}</p>
-                  <p style={{ margin: '2px 0 6px', whiteSpace: 'pre-wrap' }}>{n.text}</p>
+        <section id="messaggi" className="c360-card" aria-labelledby="c360-messaggi-titolo">
+          <h2 id="c360-messaggi-titolo" className="c360-display">
+            Storico invii
+          </h2>
+          <p className="c360-muted" style={{ marginTop: 0 }}>
+            Per scrivere al cliente usa «Scrivi su WhatsApp» o «Scrivi una email» in alto, oppure il riquadro degli invii
+            dentro l&apos;ordine.
+          </p>
+          {(profile?.communications || []).length === 0 ? (
+            <p className="c360-muted">Nessun messaggio inviato dal CRM.</p>
+          ) : (
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 10 }}>
+              {(profile?.communications || []).map((c) => (
+                <li key={c.id} style={{ borderBottom: '1px solid #e7e5e4', paddingBottom: 8 }}>
+                  <div className="c360-row">
+                    <Badge tone={c.outcome === 'sent' ? 'ok' : c.outcome === 'queued' || c.outcome === 'opened' || c.outcome === 'skipped' ? 'warn' : 'urgent'}>
+                      {c.channel === 'email' ? 'Email' : c.channel === 'whatsapp' ? 'WhatsApp Concierge' : 'WhatsApp aperto'} ·{' '}
+                      {c.outcome === 'sent'
+                        ? 'inviato'
+                        : c.outcome === 'queued'
+                          ? 'in coda'
+                          : c.outcome === 'opened'
+                            ? 'chat aperta, invio a mano'
+                            : c.outcome === 'skipped'
+                              ? 'non inviato di proposito'
+                              : c.outcome === 'dry_run'
+                                ? 'non inviato'
+                                : 'non riuscito'}
+                    </Badge>
+                    <span className="c360-muted">{dateTime(c.at)}</span>
+                  </div>
+                  {c.subject && <p style={{ margin: '4px 0 0', fontWeight: 600 }}>{c.subject}</p>}
                   <details>
-                    <summary>Elimina nota</summary>
-                    <form action={deleteCustomerNoteAction} style={{ display: 'grid', gap: 6 }}>
-                      <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
-                      <input type="hidden" name="noteId" value={n.id} />
-                      <input type="hidden" name="confirmDelete" value="1" />
-                      <p className="c360-muted" style={{ margin: 0 }}>La nota viene cancellata e non si può recuperare.</p>
-                      <div>
-                        <CrmSubmitButton className="c360-btn c360-btn--accent">Conferma eliminazione</CrmSubmitButton>
-                      </div>
-                    </form>
+                    <summary>Testo inviato{c.documentIds.length ? ` e ${c.documentIds.length} allegati` : ''}</summary>
+                    <p style={{ whiteSpace: 'pre-wrap' }}>{c.text}</p>
                   </details>
+                  {c.error && <p className="c360-muted">Errore: {c.error}</p>}
                 </li>
               ))}
             </ul>
+          )}
+        </section>
+
+        <div id="note" className="c360-block">
+          <section className="c360-card c360-card--pinned">
+            <h2 className="c360-display">Note personali fisse</h2>
+            <form action={savePinnedNotesAction} style={{ display: 'grid', gap: 10 }}>
+              <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+              <textarea
+                name="pinnedNotes"
+                aria-label="Note personali fisse sul cliente"
+                defaultValue={profile?.pinnedNotes || ''}
+                placeholder="Preferenze, abitudini, cose da ricordare sempre su questo cliente"
+              />
+              <div>
+                <button type="submit" className="c360-btn">Salva note fisse</button>
+              </div>
+            </form>
           </section>
 
-          <section className="c360-card">
-            <h2 className="c360-display">Storico invii</h2>
-            {(profile?.communications || []).length === 0 ? (
-              <p className="c360-muted">Nessun messaggio inviato dal CRM.</p>
-            ) : (
-              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 10 }}>
-                {(profile?.communications || []).map((c) => (
-                  <li key={c.id} style={{ borderBottom: '1px solid #e7e5e4', paddingBottom: 8 }}>
-                    <div className="c360-row">
-                      <Badge tone={c.outcome === 'sent' ? 'ok' : c.outcome === 'queued' || c.outcome === 'opened' || c.outcome === 'skipped' ? 'warn' : 'urgent'}>
-                        {c.channel === 'email' ? 'Email' : c.channel === 'whatsapp' ? 'WhatsApp Concierge' : 'WhatsApp aperto'} ·{' '}
-                        {c.outcome === 'sent'
-                          ? 'inviato'
-                          : c.outcome === 'queued'
-                            ? 'in coda'
-                            : c.outcome === 'opened'
-                              ? 'chat aperta, invio a mano'
-                              : c.outcome === 'skipped'
-                                ? 'non inviato di proposito'
-                                : c.outcome === 'dry_run'
-                                  ? 'non inviato'
-                                  : 'non riuscito'}
-                      </Badge>
-                      <span className="c360-muted">{dateTime(c.at)}</span>
-                    </div>
-                    {c.subject && <p style={{ margin: '4px 0 0', fontWeight: 600 }}>{c.subject}</p>}
+          <div className="c360-grid-2">
+            <section className="c360-card">
+              <h2 className="c360-display">Diario note</h2>
+              <form action={addCustomerNoteAction} style={{ display: 'grid', gap: 10 }}>
+                <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                <textarea name="note" aria-label="Nuova nota" placeholder="Cosa è successo, cosa ha chiesto, cosa abbiamo promesso" />
+                <div>
+                  <CrmSubmitButton className="c360-btn">Aggiungi nota</CrmSubmitButton>
+                </div>
+              </form>
+              {(profile?.notes || []).length === 0 && (
+                <p className="c360-muted" style={{ margin: '14px 0 0' }}>
+                  Nessuna nota nel diario. Scrivi qui sopra la prima: resta con data e ora.
+                </p>
+              )}
+              <ul style={{ listStyle: 'none', padding: 0, margin: '14px 0 0', display: 'grid', gap: 10 }}>
+                {(profile?.notes || []).map((n) => (
+                  <li key={n.id} style={{ borderBottom: '1px solid #e7e5e4', paddingBottom: 8 }}>
+                    <p className="c360-muted" style={{ margin: 0 }}>{dateTime(n.at)}</p>
+                    <p style={{ margin: '2px 0 6px', whiteSpace: 'pre-wrap' }}>{n.text}</p>
                     <details>
-                      <summary>Testo inviato{c.documentIds.length ? ` e ${c.documentIds.length} allegati` : ''}</summary>
-                      <p style={{ whiteSpace: 'pre-wrap' }}>{c.text}</p>
+                      <summary>Elimina nota</summary>
+                      <form action={deleteCustomerNoteAction} style={{ display: 'grid', gap: 6 }}>
+                        <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                        <input type="hidden" name="noteId" value={n.id} />
+                        <input type="hidden" name="confirmDelete" value="1" />
+                        <p className="c360-muted" style={{ margin: 0 }}>La nota viene cancellata e non si può recuperare.</p>
+                        <div>
+                          <CrmSubmitButton className="c360-btn c360-btn--accent">Conferma eliminazione</CrmSubmitButton>
+                        </div>
+                      </form>
                     </details>
-                    {c.error && <p className="c360-muted">Errore: {c.error}</p>}
                   </li>
                 ))}
               </ul>
-            )}
-          </section>
+            </section>
+
+            <section id="anagrafica" className="c360-card" aria-labelledby="c360-anagrafica-titolo">
+              <h2 id="c360-anagrafica-titolo" className="c360-display">
+                Anagrafica
+              </h2>
+              <form action={saveCustomerProfileAction} className="c360-form-grid">
+                <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                <label className="c360-span">
+                  Nome e cognome
+                  <input type="text" name="fullName" defaultValue={profile?.fullName || customer.fullName} />
+                </label>
+                <label>
+                  Email
+                  <input type="email" name="email" defaultValue={primaryEmail} />
+                </label>
+                <label>
+                  WhatsApp
+                  <input type="tel" name="phone" defaultValue={primaryPhone ? `+${primaryPhone}` : ''} />
+                </label>
+                <label>
+                  Paese (sigla)
+                  <input type="text" name="country" defaultValue={profile?.country || customer.country} />
+                </label>
+                <label>
+                  Lingua
+                  <input type="text" name="language" defaultValue={profile?.language || customer.language} />
+                </label>
+                <div className="c360-span">
+                  <button type="submit" className="c360-btn">Salva anagrafica</button>
+                </div>
+              </form>
+              {contactRows.length > 0 && (
+                <div style={{ marginTop: 16, borderTop: '1px solid #e7e5e4', paddingTop: 12 }}>
+                  <h3>Recapiti di questa scheda</h3>
+                  <ul className="c360-contacts">
+                    {contactRows.map((c) => {
+                      const label = c.kind === 'phone' ? `WhatsApp +${c.value}` : c.value;
+                      return (
+                        <li key={`${c.kind}:${c.value}`} className="c360-contact">
+                          <span className="c360-contact-value">{label}</span>
+                          {c.removable ? (
+                            <form action={removeContactAction}>
+                              <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+                              <input type="hidden" name="kind" value={c.kind} />
+                              <input type="hidden" name="value" value={c.value} />
+                              <label className="c360-muted" style={{ display: 'inline-flex', gap: 6, alignItems: 'center', marginRight: 8 }}>
+                                <input type="checkbox" name="confirmDelete" value="1" required /> confermo
+                              </label>
+                              <CrmSubmitButton className="c360-btn c360-btn--ghost" ariaLabel={`Rimuovi ${label} da questa scheda`}>
+                                Rimuovi
+                              </CrmSubmitButton>
+                            </form>
+                          ) : (
+                            <span className="c360-muted">Resta: {c.reason}</span>
+                          )}
+                        </li>
+                      );
+                    })}
+                  </ul>
+                  <p className="c360-muted" style={{ marginBottom: 0 }}>
+                    Per unire due schede aggiungi qui un recapito dell&apos;altra: diventano una sola.
+                  </p>
+                </div>
+              )}
+            </section>
+          </div>
+
+          <div className="c360-grid-2">
+            <ContactBlockSection customer={customer} view={blockView} keep={keep} />
+            <SharedContactsSection customer={customer} noMergeTokens={noMergeTokens} keep={keep} />
+          </div>
+
+          <CustomerExtraSections customer={customer} profile={profile} locale={locale} back={back} lingua={lingua} />
         </div>
 
-        <section className="c360-card">
-          <h2 className="c360-display">Cronologia completa</h2>
-          {timeline.length === 0 && (
-            <p className="c360-muted">
-              Ancora nessun evento: qui compaiono acquisti, messaggi, note e modifiche man mano che avvengono.
+        <section id="storico" className="c360-card" aria-labelledby="c360-storico-titolo">
+          <h2 id="c360-storico-titolo" className="c360-display">
+            Storico · cronologia completa
+          </h2>
+          {history.length === 0 ? (
+            <p className="c360-muted" style={{ margin: 0 }}>
+              Ancora nessun fatto: qui compaiono acquisti, messaggi, note e modifiche man mano che avvengono.
             </p>
+          ) : (
+            <div style={{ display: 'grid', gap: 8 }}>
+              <HistoryDays days={historyFirst} orderIds={orderIds} />
+            </div>
           )}
-          <ol className="c360-timeline">
-            {timeline.map((e, idx) => (
-              <li key={`${e.at}-${idx}`}>
-                <span className="c360-muted">{dateTime(e.at)}</span>
-                <span>{e.text}</span>
-              </li>
-            ))}
-          </ol>
+          {historyRest.length > 0 && (
+            <details style={{ marginTop: 12 }}>
+              <summary>Mostra i precedenti ({history.length - HISTORY_FIRST})</summary>
+              <div style={{ display: 'grid', gap: 8 }}>
+                <HistoryDays days={historyRest} orderIds={orderIds} />
+              </div>
+            </details>
+          )}
         </section>
       </div>
     </main>

@@ -1,45 +1,57 @@
 'use client';
 
-import { useEffect, useState, type CSSProperties } from 'react';
+import { useEffect, useSyncExternalStore, type CSSProperties } from 'react';
+import { isCrmClientiHref, isCrmListHref } from '@/lib/crmListParams';
 import { CRM_LIST_STORAGE_KEY } from './CrmUrlCleaner';
 
+/** La lista salvata cambia solo con una navigazione: non serve ascoltare altro. */
+const subscribeNothing = () => () => {};
+
+function readStoredList(): string {
+  try {
+    return window.sessionStorage.getItem(CRM_LIST_STORAGE_KEY) || '';
+  } catch {
+    // sessionStorage non disponibile: resta il link alla lista.
+    return '';
+  }
+}
+
+const noStoredListOnServer = () => '';
+
 /**
- * «← Torna al CRM»: usa ?back= (già validato dal server); se manca, ad esempio dopo il redirect di
- * un salvataggio, riprende l'ultima lista vista in questa scheda del browser, purché sia del CRM.
+ * «← Torna al CRM» (o «← Torna ai clienti» quando il ritorno è l'elenco Clienti): usa ?back= (già
+ * validato dal server); se manca, ad esempio dopo il redirect di un salvataggio, riprende l'ultima lista
+ * vista in questa scheda del browser, purché sia una lista del CRM.
  */
 export default function CrmBackLink({
   crmPath,
   back,
   className,
   style,
-  label = '← Torna al CRM',
+  label,
 }: {
   crmPath: string;
   back: string | null;
   className?: string;
   style?: CSSProperties;
+  /** Testo fisso; senza, dipende dalla lista a cui si torna. */
   label?: string;
 }) {
-  const [href, setHref] = useState(back || crmPath);
+  const stored = useSyncExternalStore(subscribeNothing, readStoredList, noStoredListOnServer);
+  const href = back || (isCrmListHref(stored, crmPath) ? stored : crmPath);
 
   useEffect(() => {
+    if (!back) return;
     try {
-      if (back) {
-        window.sessionStorage.setItem(CRM_LIST_STORAGE_KEY, back);
-        return;
-      }
-      const stored = window.sessionStorage.getItem(CRM_LIST_STORAGE_KEY) || '';
-      if (stored === crmPath || (stored.startsWith(`${crmPath}?`) && !stored.includes('//') && !stored.includes('\\'))) {
-        setHref(stored);
-      }
+      window.sessionStorage.setItem(CRM_LIST_STORAGE_KEY, back);
     } catch {
-      // sessionStorage non disponibile: resta il link alla lista.
+      // sessionStorage non disponibile: il link usa comunque ?back=.
     }
-  }, [back, crmPath]);
+  }, [back]);
 
   return (
     <a href={href} className={className} style={style}>
-      {label}
+      {label || (isCrmClientiHref(href, crmPath) ? '← Torna ai clienti' : '← Torna al CRM')}
     </a>
   );
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Mail, MessageCircle, Save } from 'lucide-react';
 import { notFound } from 'next/navigation';
 import CrmBackLink from '@/components/crm/CrmBackLink';
+import CrmNav from '@/components/crm/CrmNav';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
@@ -63,6 +64,7 @@ export default async function CrmContactPage({
   return (
     <main className="crm-shell min-h-screen bg-[#101113] px-4 py-8 text-white sm:px-6">
       <div className="mx-auto max-w-6xl">
+        <CrmNav crmPath={crmPath} active="ordini" />
         <CrmUrlCleaner keys={['esito']} />
         {emailPermissionSaved && (
           <p role="status" className="mb-4 border border-emerald-300/50 bg-emerald-300/10 px-4 py-3 text-sm font-semibold text-emerald-100">

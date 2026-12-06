@@ -147,3 +147,45 @@ export function matchesSearch(
   if (!parsed.raw) return true;
   return matchesSearchIndex(buildSearchIndex(fields, phones), parsed);
 }
+
+/** Dati minimi di un cliente per la ricerca (la forma di `Customer360`, senza importarne il modulo). */
+export type CrmCustomerSearchSource = {
+  fullName: string;
+  emails: string[];
+  phones: string[];
+  profile: { fullName?: string; tags?: string[]; followUpReason?: string } | null;
+  orders: Array<{
+    id: string;
+    operational?: { eventName?: string } | null;
+    items: Array<{ venueName: string; title: string }>;
+  }>;
+  carts: Array<{ itemSummary: string }>;
+};
+
+/**
+ * Campi su cui si cerca un cliente: nome, email, etichette, motivo del ricontatto, ordini (codice, evento,
+ * locale, titolo) e carrelli; i telefoni a parte per il confronto per cifre. Un solo elenco per
+ * «Clienti trovati» nella lista ordini e per la sezione Clienti.
+ */
+export function customerSearchFields(c: CrmCustomerSearchSource): { fields: CrmSearchValue[]; phones: string[] } {
+  return {
+    fields: [
+      c.fullName,
+      c.profile?.fullName,
+      ...c.emails,
+      ...(c.profile?.tags || []),
+      c.profile?.followUpReason,
+      ...c.orders.map(
+        (o) => `${o.id} ${o.operational?.eventName || ''} ${o.items.map((i) => `${i.venueName} ${i.title}`).join(' ')}`,
+      ),
+      ...c.carts.map((cart) => cart.itemSummary),
+    ],
+    phones: c.phones,
+  };
+}
+
+/** Indice di ricerca pronto per un cliente. */
+export function customerSearchIndex(c: CrmCustomerSearchSource): CrmSearchIndex {
+  const { fields, phones } = customerSearchFields(c);
+  return buildSearchIndex(fields, phones);
+}

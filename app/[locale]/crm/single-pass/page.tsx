@@ -14,6 +14,7 @@ import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
 import { paginateRows, parsePageParam } from '@/lib/crmListParams';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
+import CrmNav from '@/components/crm/CrmNav';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
 import { localePrefix } from '@/lib/i18n/locales';
 import { SINGLE_PASS_VENUES, formatEurFromCents } from '@/lib/single-pass/catalog';
@@ -260,6 +261,7 @@ export default async function CrmSinglePassPage({
     <main className="crm-shell min-h-screen bg-[#0c0d0f] px-4 py-10 text-white sm:px-6 lg:px-8">
       <CrmUrlCleaner keys={['esito']} />
       <div className="mx-auto max-w-7xl space-y-8">
+        <CrmNav crmPath={locale === 'en' ? '/crm' : `/${locale}/crm`} active="analisi" />
         {/* Header & Quick Nav */}
         <header className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-6">
           <div>

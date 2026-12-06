@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { requireCrmServerSession, resolveActiveCrmCredentials } from '@/lib/crmAuthVault';
 import { crmHomePath } from '@/lib/crmSession';
+import CrmNav from '@/components/crm/CrmNav';
 import CrmCredentialsClient from './CrmCredentialsClient';
 
 export const dynamic = 'force-dynamic';
@@ -32,12 +33,15 @@ export default async function CrmCredentialsPage({
   const copy = getCrmAuthCopy(locale);
 
   return (
-    <CrmCredentialsClient
-      locale={locale}
-      copy={copy}
-      currentUsername={active?.username || session.username}
-      source={active?.source || 'env'}
-      crmHref={crmHomePath(locale)}
-    />
+    <>
+      <CrmNav crmPath={crmHomePath(locale)} />
+      <CrmCredentialsClient
+        locale={locale}
+        copy={copy}
+        currentUsername={active?.username || session.username}
+        source={active?.source || 'env'}
+        crmHref={crmHomePath(locale)}
+      />
+    </>
   );
 }

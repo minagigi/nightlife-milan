@@ -230,6 +230,8 @@ export async function saveCustomerProfileAction(form: FormData): Promise<void> {
     if (phone) p.phones = [phone, ...p.phones];
     p.country = field(form, 'country').toUpperCase().slice(0, 2) || p.country;
     p.language = field(form, 'language').slice(0, 20) || p.language;
+    // Storico della scheda: l'anagrafica non conserva le versioni, resta almeno la data della modifica.
+    p.activity.unshift({ at: new Date().toISOString(), kind: 'anagrafica', text: 'Anagrafica modificata dallo staff' });
   });
   done(form, path, 'Anagrafica salvata');
 }
@@ -261,7 +263,11 @@ export async function deleteCustomerNoteAction(form: FormData): Promise<void> {
   const noteId = field(form, 'noteId');
   if (field(form, 'confirmDelete') !== '1') done(form, path, 'Niente è stato eliminato: serve la conferma.');
   await updateCustomerProfile(id, (p) => {
+    const removed = p.notes.find((n) => n.id === noteId);
     p.notes = p.notes.filter((n) => n.id !== noteId);
+    if (removed) {
+      p.activity.unshift({ at: new Date().toISOString(), kind: 'nota_eliminata', text: 'Nota eliminata dallo staff' });
+    }
   });
   done(form, path, 'Nota eliminata');
 }
@@ -343,7 +349,7 @@ export async function sendCommunicationAction(form: FormData): Promise<void> {
 
 export async function deleteDocumentAction(form: FormData): Promise<void> {
   await requireCrmActionSession();
-  const { path } = customerPath(form);
+  const { id, path } = customerPath(form);
   if (field(form, 'confirmDelete') !== '1') done(form, path, 'Niente è stato eliminato: serve la conferma.');
   const meta = await readDocumentMeta(field(form, 'docId'));
   if (meta) {
@@ -353,6 +359,14 @@ export async function deleteDocumentAction(form: FormData): Promise<void> {
     if (order) {
       await saveOrder({ ...order, documents: (order.documents || []).filter((d) => d.id !== meta.id), updatedAt: new Date().toISOString() });
     }
+    await updateCustomerProfile(id, (p) => {
+      p.activity.unshift({
+        at: new Date().toISOString(),
+        kind: 'documento_eliminato',
+        text: `Documento ${meta.filename} eliminato dall'ordine ${meta.orderId}`.slice(0, 300),
+        orderId: meta.orderId,
+      });
+    });
   }
   done(form, path, 'Documento eliminato: i link inviati non funzionano più');
 }
@@ -438,6 +452,12 @@ export async function setOrderArrivalAction(form: FormData): Promise<void> {
   const raw = field(form, 'arrival');
   const status = raw === 'arrived' || raw === 'no_show' ? raw : null;
   const saved = await setOrderArrival(orderId, status, 'staff CRM');
+  // Il segno tolto non resta sull'ordine: lo ricorda solo lo storico della scheda.
+  if (saved && status === null) {
+    await updateCustomerProfile(id, (p) => {
+      p.activity.unshift({ at: new Date().toISOString(), kind: 'arrivo', text: `Ordine ${orderId}: segno di arrivo tolto`, orderId });
+    });
+  }
   const notice = !saved
     ? `Arrivo non salvato: ordine ${orderId} non trovato`
     : status === 'arrived'

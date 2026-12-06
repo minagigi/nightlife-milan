@@ -144,7 +144,15 @@ export type CrmCustomerProfile = {
 export type CrmCustomerIndexEntry = Pick<
   CrmCustomerProfile,
   'id' | 'fullName' | 'emails' | 'phones' | 'leadStage' | 'leadStageManual' | 'leadStageUpdatedAt' | 'followUpAt' | 'followUpReason' | 'tags' | 'updatedAt' | 'createdAt' | 'source'
-> & { lastContactAt?: string | null };
+> & {
+  lastContactAt?: string | null;
+  /**
+   * Ultimo fatto scritto a mano o da un invio (note, messaggi, attività, link del Concierge, primo contatto).
+   * `null` = nessun fatto; chiave assente = voce scritta prima del 6 dic 2026 (si riempie alla prossima scrittura).
+   */
+  lastActivityAt?: string | null;
+  language?: string;
+};
 
 type ProfilesIndexDoc = { version: 1; updatedAt: string; customers: CrmCustomerIndexEntry[] };
 
@@ -231,9 +239,23 @@ export async function readMergedCustomerProfile(
   };
 }
 
+/** Data più recente in formato ISO UTC; le date non leggibili si saltano. */
+function latestIso(values: Array<string | null | undefined>): string | null {
+  let best = '';
+  for (const v of values) {
+    if (!v) continue;
+    const ms = Date.parse(v);
+    if (!Number.isFinite(ms)) continue;
+    const iso = new Date(ms).toISOString();
+    if (iso > best) best = iso;
+  }
+  return best || null;
+}
+
 function toIndexEntry(p: CrmCustomerProfile): CrmCustomerIndexEntry {
   const lastComm = p.communications[0]?.at || null;
   const lastLead = p.conciergeLead?.lastContactAt || null;
+  const language = p.language || p.conciergeLead?.language;
   return {
     id: p.id,
     fullName: p.fullName,
@@ -249,6 +271,14 @@ function toIndexEntry(p: CrmCustomerProfile): CrmCustomerIndexEntry {
     updatedAt: p.updatedAt,
     source: p.source,
     lastContactAt: [lastComm, lastLead].filter(Boolean).sort().pop() || null,
+    lastActivityAt: latestIso([
+      ...p.notes.map((n) => n.at),
+      ...p.communications.map((c) => c.at),
+      ...p.activity.map((a) => a.at),
+      ...(p.conciergeLead?.stripeLinks || []).map((l) => l.createdAt),
+      p.conciergeLead?.firstContactAt,
+    ]),
+    ...(language ? { language } : {}),
   };
 }
 
@@ -763,6 +793,7 @@ export function mergeCustomerIndexEntries(entries: CrmCustomerIndexEntry[]): Crm
     .sort((a, b) => (b.leadStageUpdatedAt || '').localeCompare(a.leadStageUpdatedAt || ''))[0];
   const staged = manual || (primary.leadStage ? primary : others.find((e) => e.leadStage));
   const follow = primary.followUpAt ? primary : others.find((e) => e.followUpAt);
+  const mergedLanguage = primary.language || others.find((e) => e.language)?.language;
   return {
     ...primary,
     fullName: primary.fullName || others.find((e) => e.fullName)?.fullName,
@@ -776,6 +807,10 @@ export function mergeCustomerIndexEntries(entries: CrmCustomerIndexEntry[]): Crm
     followUpReason: follow?.followUpReason,
     source: primary.source || others.find((e) => e.source)?.source,
     lastContactAt: entries.map((e) => e.lastContactAt).filter(Boolean).sort().pop() || null,
+    ...(entries.some((e) => e.lastActivityAt !== undefined)
+      ? { lastActivityAt: latestIso(entries.map((e) => e.lastActivityAt)) }
+      : {}),
+    ...(mergedLanguage ? { language: mergedLanguage } : {}),
   };
 }
 

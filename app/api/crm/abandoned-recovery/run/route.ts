@@ -17,10 +17,10 @@ function verifyBearerCronSecret(request: Request): boolean {
 
 async function handleRun(request: Request, mutating: boolean) {
   const isVercelCron = verifyBearerCronSecret(request);
-  // Una GET aperta dal browser con la sola sessione non esegue nulla: riporta alla pagina del CRM.
+  // Una GET aperta dal browser con la sola sessione non esegue nulla: riporta al Recupero carrelli del CRM.
   // Cron Vercel e bot (Bearer) restano come prima; dal CRM il giro parte con il pulsante (POST).
   if (!mutating && !isVercelCron && !verifyCrmMachineBearer(request) && (await hasCrmCookieSession())) {
-    return NextResponse.redirect(new URL('/it/crm', resolveRequestOrigin(request)), 303);
+    return NextResponse.redirect(new URL('/it/crm?vista=abandoned', resolveRequestOrigin(request)), 303);
   }
   if (!isVercelCron) {
     const denied = await requireCrmApiAccess(request, { allowMachine: true, mutating });
