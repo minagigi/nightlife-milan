@@ -452,7 +452,7 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'terrazza-gallia-milano', id: 'v-terrazza-gallia-milano', brandSlug: 'terrazza-gallia', aliases: ['terrazza-gallia'] },
   { canonicalSlug: 'the-dome-milano', id: 'v-the-dome-milano', brandSlug: 'the-dome', aliases: ['the-dome', 'the-dome-rooftop', 'the-dome-milano-rooftop'] },
   // PRODUZIONE-A:slug START
-  { canonicalSlug: 'albergo-terminus-como', id: 'v-albergo-terminus-como', brandSlug: 'albergo-terminus', aliases: ["albergo-terminus", "bar-delle-terme-como"] },
+  { canonicalSlug: 'albergo-terminus-como', id: 'v-albergo-terminus-como', brandSlug: 'albergo-terminus', aliases: ["albergo-terminus", "bar-delle-terme-como"], customSlugBuilder: (locale, tk) => locale === 'en' ? 'albergo-terminus-como' : locale === 'it' ? 'albergo-terminus-como-tavoli-vip' : `albergo-terminus-como-${tk.vipTables}` },
   { canonicalSlug: 'base-milano', id: 'v-base-milano', brandSlug: 'base', aliases: ["base-milano-tortona", "base-milano-milano-tavoli-vip", "base-milano-milan-vip-tables"] },
   { canonicalSlug: 'black-hole-milano', id: 'v-black-hole-milano', brandSlug: 'black-hole', aliases: ["black-hole", "blackhole-milano"] },
   { canonicalSlug: 'caciara-milano', id: 'v-caciara-milano', brandSlug: 'caciara', aliases: ["caciara"] },
