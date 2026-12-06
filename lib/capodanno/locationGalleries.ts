@@ -9,6 +9,9 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-varese-shed-club-palace-grand-hotel': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03'],
+  'capodanno-palace-grand-hotel-varese': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03'],
+  'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03'],
   'capodanno-the-beach-milano': [],
   'capodanno-teatro-manzoni-carcano-milano': [],
   'capodanno-palace-hotel-como': ['palace-hotel-como-01'],
@@ -46,14 +49,12 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-sio-cafe-milano-bicocca',
   'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino',
   'capodanno-super-g-cervinia',
-  'capodanno-super-g-cortina',
   'capodanno-super-g-madonna-di-campiglio',
   'capodanno-tambourine-seregno-brianza',
   'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
   'capodanno-the-box-courmayeur',
   'capodanno-the-club-milano',
   'capodanno-the-sanctuary-milano',
-  'capodanno-varese-shed-club-palace-grand-hotel',
   'capodanno-zangola-club-madonna-di-campiglio',
   'capodanno-zoo-club-milano',
 ]);

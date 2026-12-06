@@ -496,7 +496,10 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/palace-grand-hotel-varese-card.webp',
-    gallery: master('palace-grand-hotel-varese', 5),
+    gallery: [
+      '/images/seo-events/master/palace-grand-hotel-varese-02.webp',
+      '/images/seo-events/master/palace-grand-hotel-varese-03.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -572,7 +575,10 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/super-g-cortina-card.webp',
-    gallery: master('super-g-cortina', 5),
+    gallery: [
+      '/images/seo-events/master/super-g-cortina-02.webp',
+      '/images/seo-events/master/super-g-cortina-03.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -921,6 +927,8 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-palace-grand-hotel-varese',
+  'v-super-g-cortina',
   'v-the-beach-milano',
   'v-teatro-carcano-milano',
   'v-palace-hotel-como',

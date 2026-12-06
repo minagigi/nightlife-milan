@@ -16686,5 +16686,325 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\sheraton-milan-san-siro\\pre_cover.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "super-g-cortina-02": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\08-ristorante.jpg",
+    "raw_sha256": "eb3692f53fd9aa7d5f4c5276aaa88cbe812765098adba72c1258f1935898704f",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\lounge.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina-02.webp": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\08-ristorante.jpg",
+    "raw_sha256": "eb3692f53fd9aa7d5f4c5276aaa88cbe812765098adba72c1258f1935898704f",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\lounge.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina-03": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\06-rifugio-inverno.jpg",
+    "raw_sha256": "9cf9f88c11d44f05749931d794c5448227b29d342a783dfb48c007b32a10b971",
+    "raw_size": [
+      1072,
+      1546
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\rifugio.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina-03.webp": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\06-rifugio-inverno.jpg",
+    "raw_sha256": "9cf9f88c11d44f05749931d794c5448227b29d342a783dfb48c007b32a10b971",
+    "raw_size": [
+      1072,
+      1546
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\rifugio.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina-cover": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\03-serata.jpg",
+    "raw_sha256": "eeabb5c1712a34399460e625af9b4473741cde1acab38e1faf5394d23a074e7a",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\dolomiti-ora-blu.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina-cover.webp": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\03-serata.jpg",
+    "raw_sha256": "eeabb5c1712a34399460e625af9b4473741cde1acab38e1faf5394d23a074e7a",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\dolomiti-ora-blu.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\03-serata.jpg",
+    "raw_sha256": "eeabb5c1712a34399460e625af9b4473741cde1acab38e1faf5394d23a074e7a",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\dolomiti-ora-blu.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina.webp": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\03-serata.jpg",
+    "raw_sha256": "eeabb5c1712a34399460e625af9b4473741cde1acab38e1faf5394d23a074e7a",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\dolomiti-ora-blu.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina-card": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\03-serata.jpg",
+    "raw_sha256": "eeabb5c1712a34399460e625af9b4473741cde1acab38e1faf5394d23a074e7a",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\dolomiti-ora-blu.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina-card.webp": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\03-serata.jpg",
+    "raw_sha256": "eeabb5c1712a34399460e625af9b4473741cde1acab38e1faf5394d23a074e7a",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\dolomiti-ora-blu.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-02": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\01-sala-ballo-eventi.jpg",
+    "raw_sha256": "280dadbd83e22342f28a1b533ee19c5312332c656dfaa0f49b6e19c4b3550a77",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\salone-ballo.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-02.webp": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\01-sala-ballo-eventi.jpg",
+    "raw_sha256": "280dadbd83e22342f28a1b533ee19c5312332c656dfaa0f49b6e19c4b3550a77",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\salone-ballo.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-03": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\08-colonnato-giardino.jpg",
+    "raw_sha256": "0a8c7c07d1e0de23617f770254053d060766c55a2b5af52634295b5a451fd4e1",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\colonnato.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-03.webp": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\08-colonnato-giardino.jpg",
+    "raw_sha256": "0a8c7c07d1e0de23617f770254053d060766c55a2b5af52634295b5a451fd4e1",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\colonnato.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-cover": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\06-aerea-parco-lago.jpg",
+    "raw_sha256": "9e3b869d52cf90dfab1c7dae3dcddb0cb3b0b2ee200f98f856665bbf4282b034",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\collina.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-cover.webp": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\06-aerea-parco-lago.jpg",
+    "raw_sha256": "9e3b869d52cf90dfab1c7dae3dcddb0cb3b0b2ee200f98f856665bbf4282b034",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\collina.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\06-aerea-parco-lago.jpg",
+    "raw_sha256": "9e3b869d52cf90dfab1c7dae3dcddb0cb3b0b2ee200f98f856665bbf4282b034",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\collina.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese.webp": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\06-aerea-parco-lago.jpg",
+    "raw_sha256": "9e3b869d52cf90dfab1c7dae3dcddb0cb3b0b2ee200f98f856665bbf4282b034",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\collina.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-card": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\06-aerea-parco-lago.jpg",
+    "raw_sha256": "9e3b869d52cf90dfab1c7dae3dcddb0cb3b0b2ee200f98f856665bbf4282b034",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\collina.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-card.webp": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\06-aerea-parco-lago.jpg",
+    "raw_sha256": "9e3b869d52cf90dfab1c7dae3dcddb0cb3b0b2ee200f98f856665bbf4282b034",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\collina.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }
