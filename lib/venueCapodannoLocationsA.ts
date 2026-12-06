@@ -97,7 +97,7 @@ export const capodannoLocationsVenueBatchA: Venue[] = [
       insiderTip: { en: 'Stand by the fountain in Piazza Castello for the full view of the lit Filarete Tower. Nothing is confirmed at the Castello for 31 December yet: check the City of Milan announcements before going.', it: 'Mettiti vicino alla fontana di Piazza Castello per vedere tutta la Torre del Filarete illuminata. Per il 31 dicembre al Castello non c’è ancora niente di confermato: controlla gli annunci del Comune di Milano prima di andare.' },
     },
     image: '/images/venues/editorial/castello-sforzesco-milano-card.webp',
-    gallery: ["/images/seo-events/master/castello-sforzesco-milano-01.webp", "/images/seo-events/master/castello-sforzesco-milano-02.webp", "/images/seo-events/master/castello-sforzesco-milano-03.webp", "/images/seo-events/master/castello-sforzesco-milano-04.webp"],
+    gallery: ["/images/seo-events/master/castello-sforzesco-milano-01.webp", "/images/seo-events/master/castello-sforzesco-milano-02.webp", "/images/seo-events/master/castello-sforzesco-milano-03.webp", "/images/seo-events/master/castello-sforzesco-milano-04.webp", "/images/seo-events/master/castello-sforzesco-milano-05.webp"],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
