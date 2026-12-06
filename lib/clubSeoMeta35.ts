@@ -437,6 +437,7 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-principe-di-savoia-milano': 'Hotel Principe di Savoia Milano',
   'v-il-fortino-milano': 'Il Fortino Milano',
   'v-il-marchese-milano': 'Il Marchese Milano Osteria e Amaro Bar',
+  'v-jazz-cafe-milano': 'Jazz Cafè Milano Corso Sempione',
   'v-juliette-cremona': 'Juliette Club Cremona',
   'v-live-club-trezzo': 'Live Music Club Trezzo sull’Adda',
   'v-piazza-gae-aulenti-milano': 'Piazza Gae Aulenti Milano',
@@ -787,6 +788,10 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-il-marchese-milano': {
     en: 'Il Marchese Milano: Roman Osteria and Amaro Bar | Nightlife Milan',
     it: 'Il Marchese Milano: osteria romana e amaro bar | Nightlife Milan',
+  },
+  'v-jazz-cafe-milano': {
+    en: 'Jazz Cafè Milano: Dinner and Club in Corso Sempione | Nightlife Milan',
+    it: 'Jazz Cafè Milano: cena e club in Corso Sempione | Nightlife Milan',
   },
   'v-juliette-cremona': {
     en: 'Juliette Cremona: Club and Restaurant in Via Mantova | Nightlife Milan',

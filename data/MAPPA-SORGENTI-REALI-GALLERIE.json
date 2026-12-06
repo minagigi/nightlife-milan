@@ -25934,35 +25934,35 @@
   },
   "villa-fenaroli-rezzato-03": {
     "club": "villa-fenaroli-rezzato",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\08-balcone-vista-villa.jpg",
-    "raw_sha256": "729f9b39010acd7a5b48324155fa2ae3d2defcd3b486125fcc0d54aaf5f0f6bd",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\03-sala-banchetti-lampadari.jpg",
+    "raw_sha256": "b20a23c527be3ffca4747f61e17a9e72df6f5c9319adbd4fd3628cc6c6a75aec",
     "raw_size": [
-      1667,
-      2500
+      2500,
+      1667
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "preframed_4x5": "",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\villa-fenaroli-rezzato\\pre_03.jpg",
     "source_url": "",
-    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "villa-fenaroli-rezzato-03.webp": {
     "club": "villa-fenaroli-rezzato",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\08-balcone-vista-villa.jpg",
-    "raw_sha256": "729f9b39010acd7a5b48324155fa2ae3d2defcd3b486125fcc0d54aaf5f0f6bd",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\03-sala-banchetti-lampadari.jpg",
+    "raw_sha256": "b20a23c527be3ffca4747f61e17a9e72df6f5c9319adbd4fd3628cc6c6a75aec",
     "raw_size": [
-      1667,
-      2500
+      2500,
+      1667
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "preframed_4x5": "",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\villa-fenaroli-rezzato\\pre_03.jpg",
     "source_url": "",
-    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
   "villa-fenaroli-rezzato-card": {
     "club": "villa-fenaroli-rezzato",
@@ -26022,6 +26022,262 @@
     ],
     "centering": [
       0.55,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano-01": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\05-bar-centrale-bancone.jpg",
+    "raw_sha256": "87748da1985505e2479d68b80fb4a1e46bdd2dfa6e92ead6c97c980b35d0947d",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano-01.webp": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\05-bar-centrale-bancone.jpg",
+    "raw_sha256": "87748da1985505e2479d68b80fb4a1e46bdd2dfa6e92ead6c97c980b35d0947d",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_01.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano-02": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\09-sala-centrale-lunga.jpg",
+    "raw_sha256": "357fd4cc73cad2c8750511899bbb00eadb82c708365beb1cca02f426101a4494",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.6,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano-02.webp": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\09-sala-centrale-lunga.jpg",
+    "raw_sha256": "357fd4cc73cad2c8750511899bbb00eadb82c708365beb1cca02f426101a4494",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.6,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_02.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano-03": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\06-sala-bistrot-velluto-rosso.jpg",
+    "raw_sha256": "1094483aeb9f8a361083da39fe972cfbf5488dd350622b68494b8fd768436fe9",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.7,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano-03.webp": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\06-sala-bistrot-velluto-rosso.jpg",
+    "raw_sha256": "1094483aeb9f8a361083da39fe972cfbf5488dd350622b68494b8fd768436fe9",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.7,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_03.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano-04": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\10-sala-wine-tavoli.jpg",
+    "raw_sha256": "0cff50ff8effa8aa67c5fa2cfea1d6a05b85283dacd4e35a0de89ee3fb1aa1c8",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.4,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano-04.webp": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\10-sala-wine-tavoli.jpg",
+    "raw_sha256": "0cff50ff8effa8aa67c5fa2cfea1d6a05b85283dacd4e35a0de89ee3fb1aa1c8",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.4,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano-card": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\08-sala-centrale-tenda-rossa.jpg",
+    "raw_sha256": "65e082edcbcb215d6f0067715e171a949853740e835a190fb4f379f4de51e5cb",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano-card.webp": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\08-sala-centrale-tenda-rossa.jpg",
+    "raw_sha256": "65e082edcbcb215d6f0067715e171a949853740e835a190fb4f379f4de51e5cb",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\08-sala-centrale-tenda-rossa.jpg",
+    "raw_sha256": "65e082edcbcb215d6f0067715e171a949853740e835a190fb4f379f4de51e5cb",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "jazz-cafe-milano.webp": {
+    "club": "jazz-cafe-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\jazz-cafe-milano\\08-sala-centrale-tenda-rossa.jpg",
+    "raw_sha256": "65e082edcbcb215d6f0067715e171a949853740e835a190fb4f379f4de51e5cb",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\jazz-cafe-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-04": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\05-camera-suite.jpg",
+    "raw_sha256": "17263772e541766861554bd0ac47e73ed843537cc721560f43b1e772f4cdec4a",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\villa-fenaroli-rezzato\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-04.webp": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\05-camera-suite.jpg",
+    "raw_sha256": "17263772e541766861554bd0ac47e73ed843537cc721560f43b1e772f4cdec4a",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\villa-fenaroli-rezzato\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-05": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\08-balcone-vista-villa.jpg",
+    "raw_sha256": "729f9b39010acd7a5b48324155fa2ae3d2defcd3b486125fcc0d54aaf5f0f6bd",
+    "raw_size": [
+      1667,
+      2500
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "villa-fenaroli-rezzato-05.webp": {
+    "club": "villa-fenaroli-rezzato",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\08-balcone-vista-villa.jpg",
+    "raw_sha256": "729f9b39010acd7a5b48324155fa2ae3d2defcd3b486125fcc0d54aaf5f0f6bd",
+    "raw_size": [
+      1667,
+      2500
+    ],
+    "centering": [
+      0.5,
       0.5
     ],
     "preframed_4x5": "",

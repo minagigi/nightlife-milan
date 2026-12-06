@@ -1092,6 +1092,7 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-principe-di-savoia-milano': 'principe-di-savoia-milano',
   'v-il-fortino-milano': 'il-fortino-milano',
   'v-il-marchese-milano': 'il-marchese-milano',
+  'v-jazz-cafe-milano': 'jazz-cafe-milano',
   'v-juliette-cremona': 'juliette-cremona',
   'v-live-club-trezzo': 'live-club-trezzo',
   'v-piazza-gae-aulenti-milano': 'piazza-gae-aulenti-milano',

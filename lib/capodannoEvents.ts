@@ -1921,6 +1921,8 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'fortino-milano': 'capodanno-il-fortino-milano',
   'il-fortino-bistrot': 'capodanno-il-fortino-milano',
 
+  'jazzcafe-milano': 'capodanno-jazz-cafe-milano',
+  'jazz-cafe-corso-sempione': 'capodanno-jazz-cafe-milano',
   'juliette-cremona': 'capodanno-cremona-lodi-juliette-magika-castello-chignolo',
   'juliette-96': 'capodanno-cremona-lodi-juliette-magika-castello-chignolo',
   'juliette-club': 'capodanno-cremona-lodi-juliette-magika-castello-chignolo',
