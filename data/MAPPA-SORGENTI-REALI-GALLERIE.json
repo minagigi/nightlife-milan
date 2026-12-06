@@ -20755,5 +20755,275 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\carlsberg-ol-milano\\pre_05.jpg",
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "/images/events/capodanno-2027-posters/capodanno-apollo-club-milano.webp": {
+    "club": "apollo",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/capodanno-2027-posters/capodanno-apollo-club-milano.webp": {
+    "club": "apollo",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+    "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/capodanno-2027-posters/capodanno-aria-club-milano.webp": {
+    "club": "aria-club",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\01-giardino-notte-insegna-aria-pista.jpg",
+    "raw_sha256": "7c9b86147f085ae65207003c80619d8b4564161a17a017d44f9116ecd5db6a88",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/capodanno-2027-posters/capodanno-aria-club-milano.webp": {
+    "club": "aria-club",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\01-giardino-notte-insegna-aria-pista.jpg",
+    "raw_sha256": "7c9b86147f085ae65207003c80619d8b4564161a17a017d44f9116ecd5db6a88",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/capodanno-2027-posters/capodanno-castello-sforzesco-parco-sempione-milano.webp": {
+    "club": "castello-sforzesco",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\02-castello-notte-fontana.jpg",
+    "raw_sha256": "bb933a9e38eda8fb8b6be9dec7e2e5eab1e7998c5094e54c41a90685c46f3c89",
+    "raw_size": [
+      3840,
+      2555
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/capodanno-2027-posters/capodanno-castello-sforzesco-parco-sempione-milano.webp": {
+    "club": "castello-sforzesco",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\02-castello-notte-fontana.jpg",
+    "raw_sha256": "bb933a9e38eda8fb8b6be9dec7e2e5eab1e7998c5094e54c41a90685c46f3c89",
+    "raw_size": [
+      3840,
+      2555
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/capodanno-2027-posters/capodanno-hollywood-milano.webp": {
+    "club": "hollywood",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hollywood-milano.webp": {
+    "club": "hollywood",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+    "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
+    "raw_size": [
+      2560,
+      1708
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/capodanno-2027-posters/capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti.webp": {
+    "club": "sheraton-san-siro",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\03-ristorante-gaucho-3.jpg",
+    "raw_sha256": "0721a0e6704722593cdc25d9849ed90465512596bb5b863fbef11ccf3a8cfc69",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti.webp": {
+    "club": "sheraton-san-siro",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\03-ristorante-gaucho-3.jpg",
+    "raw_sha256": "0721a0e6704722593cdc25d9849ed90465512596bb5b863fbef11ccf3a8cfc69",
+    "raw_size": [
+      1336,
+      890
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/partner-clubs/amnesia-milano.webp": {
+    "club": "amnesia",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\amnesia-milano\\01-sala-piena-laser-blu-soffitto.jpg",
+    "raw_sha256": "24572baf74084a933d645535355e21c172716c009f58b9a630fc6824e3a4d1a1",
+    "raw_size": [
+      4045,
+      2697
+    ],
+    "centering": [
+      0.49,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "card_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/partner-clubs/aria-club-milano.webp": {
+    "club": "aria-club",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\01-giardino-notte-insegna-aria-pista.jpg",
+    "raw_sha256": "7c9b86147f085ae65207003c80619d8b4564161a17a017d44f9116ecd5db6a88",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      1.0,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "card_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/weekly-posters/apollo-club-resident-weekly.webp": {
+    "club": "apollo",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\06-consolle-dj-pista-schermo-boiler-room.jpg",
+    "raw_sha256": "ddd0a7e0b369b5e70ecbcca1ad0dc23843f52af619e86eb48d1a22f7a93e6b1b",
+    "raw_size": [
+      1920,
+      1920
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "card_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/weekly-posters/apollo-club-resident-weekly.webp": {
+    "club": "apollo",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\06-consolle-dj-pista-schermo-boiler-room.jpg",
+    "raw_sha256": "ddd0a7e0b369b5e70ecbcca1ad0dc23843f52af619e86eb48d1a22f7a93e6b1b",
+    "raw_size": [
+      1920,
+      1920
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "card_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/weekly-posters/hollywood-milano-weekly.webp": {
+    "club": "hollywood",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\01-pista-piena-soffitto-luci.jpg",
+    "raw_sha256": "1a88fa2937d0391131dd4b1a5eca7dff19dfb6a04b3547a695ca6c0d355696fc",
+    "raw_size": [
+      1784,
+      1152
+    ],
+    "centering": [
+      0.52,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "card_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/weekly-posters/hollywood-milano-weekly.webp": {
+    "club": "hollywood",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\01-pista-piena-soffitto-luci.jpg",
+    "raw_sha256": "1a88fa2937d0391131dd4b1a5eca7dff19dfb6a04b3547a695ca6c0d355696fc",
+    "raw_size": [
+      1784,
+      1152
+    ],
+    "centering": [
+      0.52,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "card_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/weekly-posters/alcatraz-all-you-can-dance.webp": {
+    "club": "alcatraz",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\01-sala-laser-palco-pubblico.jpg",
+    "raw_sha256": "06fadacc137307cbdfb3ee4088e7b477b928565091b104ebe89ccd8b3f2e70da",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "card_from_approved_cover_20261206_capodanno_A"
+  },
+  "/images/events/cards-4x5/weekly-posters/alcatraz-all-you-can-dance.webp": {
+    "club": "alcatraz",
+    "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\01-sala-laser-palco-pubblico.jpg",
+    "raw_sha256": "06fadacc137307cbdfb3ee4088e7b477b928565091b104ebe89ccd8b3f2e70da",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "source_url": "",
+    "mode": "card_from_approved_cover_20261206_capodanno_A"
   }
 }

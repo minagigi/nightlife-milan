@@ -353,34 +353,34 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "231fe2962ecebf285c94f6824e17712986319db9949bd5cc15d86b42084f2c84",
-      "evaluated_sha256": "231fe2962ecebf285c94f6824e17712986319db9949bd5cc15d86b42084f2c84",
+      "sha256": "1fe53dee9bc81711ca143d1a8bc54dfe4bb4f7127eb4b1b8af1d2fef14c0ac6c",
+      "evaluated_sha256": "1fe53dee9bc81711ca143d1a8bc54dfe4bb4f7127eb4b1b8af1d2fef14c0ac6c",
       "venue_or_hub_key": "apollo",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\apollo-milano-extra-02.jpg",
-      "raw_sha256": "912a524c1aa4b157d42a737a73bfe765a2d7842d16f5dd8ec180e858488e0696",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\01-sala-palco-tenda-rossa-tavoli-cena.jpg",
+      "raw_sha256": "7dec77d91b657f8e05aa10b6297f17adf9ace14dedf8379a148ea681174efed0",
       "raw_size": [
-        1620,
-        1080
+        1920,
+        1280
       ],
       "centering": [
-        0.5,
-        0.44
+        0.3,
+        0.5
       ],
-      "arch_sim": 0.698,
+      "arch_sim": 0.7615,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -509,34 +509,34 @@
         "public/images/events/october-2026/242612-d6dfa52deb0b.webp",
         "public/images/halloween/2026/user-selection/03-aria-halloween-poster.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
-          "#09080E",
-          "#9D4EDD",
-          "#F2EEF8"
+          "#09080B",
+          "#D4AF6A",
+          "#F6F1E7"
         ],
-        "visual_subject": "High-fashion nocturnal club portrait and architectural San Siro winter pavilion lighting in deep obsidian, amethyst rim light and silver mirror reflections",
-        "typography_archetype": "aria-wide-fashion-sans",
-        "layout_anchor": "bottom-wide-tracked",
-        "notes": "Derivato direttamente dal flyer ufficiale ARIA SATURDAY FEVER (242612): ritratto moda notturno + wordmark ARIA spaziato, zero scritte 3D metalliche o palme cartoon"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "16b232783712ea6696f362d34560bae73f3d7025a19bf8e0f744f806c2d0957e",
-      "evaluated_sha256": "16b232783712ea6696f362d34560bae73f3d7025a19bf8e0f744f806c2d0957e",
+      "sha256": "955a6054ebabeba01042ed654e6860a6fd970950fe233a9a562282b1a9bef9b1",
+      "evaluated_sha256": "955a6054ebabeba01042ed654e6860a6fd970950fe233a9a562282b1a9bef9b1",
       "venue_or_hub_key": "aria-club",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\aria\\sorgenti\\aria_gmaps_notte_02.jpg",
-      "raw_sha256": "e60a688a4213bd7f0bbd059a4baef48210773672412276fa221a40164004560d",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\aria-club-milano\\01-giardino-notte-insegna-aria-pista.jpg",
+      "raw_sha256": "7c9b86147f085ae65207003c80619d8b4564161a17a017d44f9116ecd5db6a88",
       "raw_size": [
-        1920,
-        1080
+        2560,
+        1707
       ],
       "centering": [
-        0.5,
-        0.44
+        1.0,
+        0.5
       ],
-      "arch_sim": 0.8361,
+      "arch_sim": 0.8706,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -862,7 +862,8 @@
     "capodanno-2027-posters/capodanno-black-hole-milano.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "official_club_or_xceed_flyer:capodanno-black-hole-milano",
-      "sha256": "113c8b852356e469876ab6ec7856fd8b03d818f61a56ce7dbae336107e7825e8"
+      "sha256": "b5ea406f0aca34b6f6343a8814cf50a68c8a2a448b4959686268e4d07d2b442a",
+      "evaluated_sha256": "b5ea406f0aca34b6f6343a8814cf50a68c8a2a448b4959686268e4d07d2b442a"
     },
     "capodanno-2027-posters/capodanno-bloom-mezzago-brianza.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1197,38 +1198,38 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "6a4adf79dc54d5d57114066ab296bd1f90b4f3bb4272e7f8ab168bc427d82208",
-      "evaluated_sha256": "6a4adf79dc54d5d57114066ab296bd1f90b4f3bb4272e7f8ab168bc427d82208",
-      "venue_or_hub_key": "hub-castello-sempione",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\55-milano\\sorgenti\\55_12_pista_serata_club_volta.jpg",
-      "raw_sha256": "9241d688b6fbbb428bf7eaefac0e865cdca01b3447d8e64704f3891f072e3d4b",
+      "sha256": "1f4ba8c79990914d9e7493fdb87340235b5e551054d1a331d8ba28622a5756e7",
+      "evaluated_sha256": "1f4ba8c79990914d9e7493fdb87340235b5e551054d1a331d8ba28622a5756e7",
+      "venue_or_hub_key": "castello-sforzesco",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-sforzesco-parco-sempione\\02-castello-notte-fontana.jpg",
+      "raw_sha256": "bb933a9e38eda8fb8b6be9dec7e2e5eab1e7998c5094e54c41a90685c46f3c89",
       "raw_size": [
-        4096,
-        3072
+        3840,
+        2555
       ],
       "centering": [
         0.5,
-        0.44
+        0.5
       ],
-      "arch_sim": 0.8418,
+      "arch_sim": 0.7224,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": true
+      "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-ceresio-7-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1832,7 +1833,8 @@
     "capodanno-2027-posters/capodanno-gate-milano.webp": {
       "source_kind": "official_flyer",
       "verified_official_source": "official_club_or_xceed_flyer:capodanno-gate-milano",
-      "sha256": "e5a0fbd4592a83a387ec90bc0e949b25b9481da7543c1cba4b48d754767c6ce5"
+      "sha256": "5b60b27ef6b0a0b315ec45d7099a5864c2c37e495c794385cc3a23d11a766af8",
+      "evaluated_sha256": "5b60b27ef6b0a0b315ec45d7099a5864c2c37e495c794385cc3a23d11a766af8"
     },
     "capodanno-2027-posters/capodanno-hierbas-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1879,34 +1881,34 @@
         "public/images/halloween/2026/user-selection/tocqueville-poster.webp",
         "public/images/events/october-2026/theclub-20261001-3fd44825ead2.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
-          "#08070B",
-          "#E6C17A",
-          "#F8F3EB"
+          "#09080B",
+          "#D4AF6A",
+          "#F6F1E7"
         ],
-        "visual_subject": "Iconic Corso Como 15 international runway & VIP booth flash photography, champagne bottle service glow, velvet rope glamour, crisp editorial depth",
-        "typography_archetype": "rythmoteque-bold-condensed-split",
-        "layout_anchor": "asymmetric-left-magazine",
-        "notes": "Ispirato ai flyer storici del distretto Corso Como: fotografia flash ad alto contrasto con lettering condensato incisivo e zero tunnel neon sintetici"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "2a53a407acfa19380059d2fe28c901e28d3a0ac775041a6b5ac24ff04976d3f6",
-      "evaluated_sha256": "2a53a407acfa19380059d2fe28c901e28d3a0ac775041a6b5ac24ff04976d3f6",
+      "sha256": "14bd7e97403964d577b3b415dafdbcc8f223a0e4caf6519619ee97cf47d6174f",
+      "evaluated_sha256": "14bd7e97403964d577b3b415dafdbcc8f223a0e4caf6519619ee97cf47d6174f",
       "venue_or_hub_key": "hollywood",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\hollywood-extra-01.jpg",
-      "raw_sha256": "ce0aacb9b03409023628c981526c8bd2ae1248e650252bc4cdddd354b3d088ec",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\08-prive-divanetti-luci-rosse-schermo.jpg",
+      "raw_sha256": "9044e103d6b4bdfc4b5b3313bd4104d9f82cdd0cdea2e9d27676c851d44b3561",
       "raw_size": [
-        1200,
-        800
+        2560,
+        1708
       ],
       "centering": [
-        0.5,
-        0.44
+        0.56,
+        0.5
       ],
-      "arch_sim": 0.725,
+      "arch_sim": 0.7439,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -1918,38 +1920,38 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "4547c9114be01d85870254b0e78cca495b4858b822fd2ef9d62079a08af075db",
-      "evaluated_sha256": "4547c9114be01d85870254b0e78cca495b4858b822fd2ef9d62079a08af075db",
-      "venue_or_hub_key": "hub-hotel-gala",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\barchetta-como\\barchetta_raw_01.jpg",
-      "raw_sha256": "334af32d518a0811e91d41b65c341a6f12e1669a83ac27fa1663273b00bfb98e",
+      "sha256": "f14aa610b0d55abd89ad3ff685cb31413c2472f258c5ee639fd9b48a6885e2db",
+      "evaluated_sha256": "f14aa610b0d55abd89ad3ff685cb31413c2472f258c5ee639fd9b48a6885e2db",
+      "venue_or_hub_key": "sheraton-san-siro",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\sheraton-milan-san-siro\\03-ristorante-gaucho-3.jpg",
+      "raw_sha256": "0721a0e6704722593cdc25d9849ed90465512596bb5b863fbef11ccf3a8cfc69",
       "raw_size": [
-        1080,
-        1350
+        1336,
+        890
       ],
       "centering": [
-        0.5,
-        0.44
+        0.45,
+        0.5
       ],
-      "arch_sim": 0.8622,
+      "arch_sim": 0.8406,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": true
+      "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-hotel-barchetta-excelsior-como.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -6158,34 +6160,34 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "7a8d6bdc89f237e934712a3760b9be92d031495e372d9b2ab9306b39b3432635",
-      "evaluated_sha256": "7a8d6bdc89f237e934712a3760b9be92d031495e372d9b2ab9306b39b3432635",
+      "sha256": "cd9466847d874560a4d6058b5830cc28fc92facdd7da9b26cd108e62b7897f75",
+      "evaluated_sha256": "cd9466847d874560a4d6058b5830cc28fc92facdd7da9b26cd108e62b7897f75",
       "venue_or_hub_key": "alcatraz",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\alcatraz\\alcatraz_real_03.jpg",
-      "raw_sha256": "5acd4bb78c9cca90a98cd44204604df3db943548c52787163dfac8778c540746",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\01-sala-laser-palco-pubblico.jpg",
+      "raw_sha256": "06fadacc137307cbdfb3ee4088e7b477b928565091b104ebe89ccd8b3f2e70da",
       "raw_size": [
-        1024,
-        682
+        1920,
+        1080
       ],
       "centering": [
-        0.5,
-        0.44
+        0.3,
+        0.5
       ],
-      "arch_sim": 0.7243,
+      "arch_sim": 0.6711,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -6256,34 +6258,34 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "523960d751db0645c70e4e09409b36ed45fbc47472529f27ba5ae3ed28ad1d69",
-      "evaluated_sha256": "523960d751db0645c70e4e09409b36ed45fbc47472529f27ba5ae3ed28ad1d69",
+      "sha256": "792b3d478d4b9446c55e542b5b8944332b790f4b664c06e21dbf1f52514b0da6",
+      "evaluated_sha256": "792b3d478d4b9446c55e542b5b8944332b790f4b664c06e21dbf1f52514b0da6",
       "venue_or_hub_key": "apollo",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\apollo\\apollo_real_01.jpg",
-      "raw_sha256": "aff35df6c0fe1eaea4158e32f9092e4c79d384abb0d5295de919d047825dc69d",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\06-consolle-dj-pista-schermo-boiler-room.jpg",
+      "raw_sha256": "ddd0a7e0b369b5e70ecbcca1ad0dc23843f52af619e86eb48d1a22f7a93e6b1b",
       "raw_size": [
-        1620,
-        1080
+        1920,
+        1920
       ],
       "centering": [
-        0.5,
-        0.44
+        0.55,
+        0.5
       ],
-      "arch_sim": 0.4436,
+      "arch_sim": 0.5122,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -6964,34 +6966,34 @@
         "public/images/halloween/2026/user-selection/tocqueville-poster.webp",
         "public/images/events/october-2026/theclub-20261001-3fd44825ead2.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
-          "#08070B",
-          "#E6C17A",
-          "#F8F3EB"
+          "#09080B",
+          "#D4AF6A",
+          "#F6F1E7"
         ],
-        "visual_subject": "Iconic Corso Como 15 international runway & VIP booth flash photography, champagne bottle service glow, velvet rope glamour, crisp editorial depth",
-        "typography_archetype": "rythmoteque-bold-condensed-split",
-        "layout_anchor": "asymmetric-left-magazine",
-        "notes": "Ispirato ai flyer storici del distretto Corso Como: fotografia flash ad alto contrasto con lettering condensato incisivo e zero tunnel neon sintetici"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "aede9c92e23868fc28ee7ef6ed10d20d6873e46bd172b14972a8924e770a445c",
-      "evaluated_sha256": "aede9c92e23868fc28ee7ef6ed10d20d6873e46bd172b14972a8924e770a445c",
+      "sha256": "e4144d2a48e4022d91a41e6cce3e9f7560cef1628b86428a3c8d54a650abd07f",
+      "evaluated_sha256": "e4144d2a48e4022d91a41e6cce3e9f7560cef1628b86428a3c8d54a650abd07f",
       "venue_or_hub_key": "hollywood",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\hollywood-extra-01.jpg",
-      "raw_sha256": "ce0aacb9b03409023628c981526c8bd2ae1248e650252bc4cdddd354b3d088ec",
+      "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\01-pista-piena-soffitto-luci.jpg",
+      "raw_sha256": "1a88fa2937d0391131dd4b1a5eca7dff19dfb6a04b3547a695ca6c0d355696fc",
       "raw_size": [
-        1200,
-        800
+        1784,
+        1152
       ],
       "centering": [
-        0.5,
-        0.44
+        0.52,
+        0.5
       ],
-      "arch_sim": 0.725,
+      "arch_sim": 0.8347,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
