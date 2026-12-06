@@ -302,7 +302,7 @@ function renderBaita2027Guide(locale: LocaleCode): RenderedGuide {
   const baitaMatrix = makeTable(
     [l.thSpa, l.thProvince, l.thStatus, l.thOfficialRate, l.thIncluded, l.thLink],
     [
-      ['Baita Alta Quota + Motoslitta / Snowcat', 'Livigno · Bormio · Madesimo · Tonale (SO/BS)', l.statusConfirmed, '160 - 320 EUR', 'Snowmobile/Snowcat + Valtellina Gala + DJ', linkTag(baitaUrl, l.bookAction, locale)],
+      ['Baita Alta Quota + Motoslitta / Snowcat', 'Livigno · Bormio · Madesimo · Tonale (SO/BS)', l.statusConfirmed, 'NYE 2027 programme and prices not published yet', 'Snowmobile/Snowcat transfer to a mountain hut', linkTag(baitaUrl, l.bookAction, locale)],
       ['Kosmo Taste the Mountain (Mottolino)', 'Livigno (SO) · Via Bondi 473 (20:00 - 04:00)', l.statusConfirmed, '230 EUR', 'Alpine Fine Dining + Midnight Mountain Party', linkTag(livignoUrl, l.bookAction, locale)],
       ['Stalet Après-Ski · Carosello 3000', 'Livigno (SO) · Via Saroch (Table 4 pax)', l.statusConfirmed, '280 EUR (0 EUR 22:30)', 'Reserved Table 4 pax (+70 EUR/extra) · Free 22:30', linkTag(livignoUrl, l.bookAction, locale)],
       ['Top New Year 3000m (Summit Chalet)', 'Livigno (SO) · Carosello 3000 Peak', l.statusConfirmed, '350 EUR', '3,000m Panoramic Alpine Gala & Cableway', linkTag(livignoUrl, l.bookAction, locale)],

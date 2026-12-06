@@ -470,7 +470,7 @@ function renderClubTechnoMilanoGuide(locale: LocaleCode): RenderedGuide {
   const technoNyeTable = makeTable(
     [tl.thVenue, tl.thNye2027, tl.thDressCode, tl.thStatus],
     [
-      ['Amnesia Milano (31/12 Marathon)', '40 EUR Party · 70 Buffet · 140 Gala · VIP 350-1.200 EUR', tl.dressUrbanChic, linkTag(amnNye, tl.statusConfirmed, locale)],
+      ['Amnesia Milano (31/12)', 'NYE 2027 programme and prices not published yet', tl.dressUrbanChic, linkTag(amnNye, tl.statusConfirmed, locale)],
       ['Tunnel Club Centrale (Railway Vaults)', '40 EUR Party · 70 Buffet · 140 Gala · VIP 350-1.200 EUR', tl.dressUrbanChic, linkTag(tunNye, tl.statusConfirmed, locale)],
       ['Super Club Tortona (Void Acoustics)', '40 EUR Party · 70 Buffet · 140 Gala · VIP 350-1.200 EUR', tl.dressUrbanChic, linkTag(supNye, tl.statusConfirmed, locale)],
       ['Gate Milano Isola (NYE Special)', '20 - 50 EUR Release Tiers · VIP 500 / 600 EUR (10 pax)', tl.dressUrbanChic, linkTag(gateNye, tl.statusConfirmed, locale)],

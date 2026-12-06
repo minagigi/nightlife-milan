@@ -715,7 +715,7 @@ function renderCorsoComoDistrictGuide(locale: LocaleCode): RenderedGuide {
       ['3. Tocqueville 13 (Dinner Show & Club)', 'Via Alessio di Tocqueville 13 · 20154', 'Dinner Show, Commercial & Fashion Afterparty', tl.tocquevilleRates, linkTag(tocqClub, tl.statusConfirmed, locale)],
       ['4. Pineta Milano (Crystal Hall)', 'Via Messina 38 · M5 Cenisio (4 min walk)', 'House, Commercial, Dinner Show & Reggaeton', tl.pinetaRates, linkTag(pinClub, tl.statusConfirmed, locale)],
       ['5. The Club Milano (Wed-Sun 23:30-05:00)', 'Corso Garibaldi 97 · 20121 · M2 Moscova', 'House, Commercial & Velvet VIP Rooms', tl.theClubRates, linkTag(theClub, tl.statusConfirmed, locale)],
-      ['6-7. Loolapaloosa & The Grace Club', 'Corso Como Nightlife Block · Porta Garibaldi', 'Commercial, Latin & Late-Night Student Nights', 'After-Dinner 40 - 50 EUR · Buffet 65 EUR · Gala 130 EUR', linkTag(looloNye, tl.statusConfirmed, locale)],
+      ['6-7. Loolapaloosa & The Grace Club', 'Corso Como Nightlife Block · Porta Garibaldi', 'Commercial, Latin & Late-Night Student Nights', 'NYE 2027 programme and prices not published yet', linkTag(looloNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,

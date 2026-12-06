@@ -637,7 +637,7 @@ function renderTechnoCapodanno2027Guide(locale: LocaleCode): RenderedGuide {
   const technoNyeVenuesTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
     [
-      ['Amnesia Milano (NYE Mainstage)', 'Via Alfonso Gatto 14 · M4 Repetti', 'Peak-Time Techno, Tech-House & Midnight Show', '40 Party · 70 Buffet · 140 Dinner · VIP 350-1.200', linkTag(amnNye, tl.statusConfirmed, locale)],
+      ['Amnesia Milano (NYE Mainstage)', 'Via Alfonso Gatto 14 · M4 Repetti', 'Peak-Time Techno & Tech-House', 'NYE 2027 programme and prices not published yet', linkTag(amnNye, tl.statusConfirmed, locale)],
       ['Tunnel Club Milano (Railway Arch)', 'Via Giovanni Battista Sammartini 30 · Centrale', 'Underground Techno, Raw House & Clubbing', '40 Party · 70 Buffet · 140 Dinner · VIP 350-1.200', linkTag(tunNye, tl.statusConfirmed, locale)],
       ['Super Club Milano (Void Acoustics)', 'Via Tortona 27 · M2 Porta Genova (380 sqm)', 'Electronic Showcases & Precision Void Sound', '40 Party · 70 Buffet · 140 Dinner · VIP 350-1.200', linkTag(supNye, tl.statusConfirmed, locale)],
       ['Magazzini Generali (1.200+ Arena)', 'Via Pietrasanta 16 · Ripamonti / M3 Lodi TIBB', 'Warehouse Club Night & Mezzanine Balcony', '30 Party · 80 Buffet · VIP 300 / 600 / 900 EUR', linkTag(magNye, tl.statusConfirmed, locale)],

@@ -152,16 +152,14 @@ function renderApolloGuide(locale: LocaleCode): RenderedGuide {
       ['Apollo Club · Dancefloor Bottle Table (6 - 8 pax)', 'Central Club Room · 100% Bottle Credit', '250 - 300 EUR', tl.dressUrbanChic],
       ['Apollo Club · Club Room Privé (8 - 10 pax)', 'Raised Side Lounge · Hostess Service', '400 - 650 EUR', tl.dressSmartChic],
       ['Apollo Club · Stage & DJ Booth Super Privé (10 - 12 pax)', 'Front-Stage Console Area · Security', '750 - 1.400 EUR', tl.dressSmartChic],
-      [`Apollo Club · ${lx.nye} After-Dinner (from 23:00)`, 'Via Giosue Borsi 9/2 · 1 Drink Included', '40 EUR', tl.dressEveningElegance],
-      [`Apollo Club · ${lx.nye} Royal Gala Buffet (from 20:30)`, 'Buffet, Drink & Midnight Toast', '70 EUR', tl.dressEveningElegance],
-      [`Apollo Club · ${lx.nye} Seated Gala Dinner (from 20:00)`, 'Full Menu with Wines + Party', '140 EUR · VIP 350 - 1.200 EUR', tl.dressEveningElegance],
+      [`Apollo Club · ${lx.nye}`, 'Via Giosue Borsi 9/2', 'NYE 2027 programme and prices not published yet', tl.dressEveningElegance],
     ],
   );
 
   const navigliTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
-      ['Apollo Club Milano', 'Via Giosue Borsi 9/2 (M2 Porta Genova 450 m)', '15-25 EUR · VIP 250-1.400 EUR', '40 / 70 / 140 EUR · VIP 350-1.200 EUR', linkTag(apoNye, tl.statusConfirmed)],
+      ['Apollo Club Milano', 'Via Giosue Borsi 9/2 (M2 Porta Genova 450 m)', '15-25 EUR · VIP 250-1.400 EUR', 'NYE 2027 programme and prices not published yet', linkTag(apoNye, tl.statusConfirmed)],
       ['Volt Club Milano', 'Via Molino delle Armi 16 (M4 Vetra)', '20-30 EUR · VIP 350-2.500 EUR', 'Electronic Night (WhatsApp)', linkTag(voltClub, tl.statusBenchmark)],
       ['Bobino Milano', 'Piazzale Cantore 14 (Darsena)', tl.bobinoRates, tl.bobinoRates, linkTag(bobinoNye, tl.statusConfirmed)],
       ['Magazzini Generali Milano', 'Via Pietrasanta 16 (Live + Club)', tl.magazziniRates, '35 / 80 EUR · VIP 400-750 EUR', linkTag(magNye, tl.statusConfirmed)],
