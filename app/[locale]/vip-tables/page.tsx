@@ -495,7 +495,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       siteName: 'Nightlife Milan',
       locale: getLocaleDef(locale)?.ogLocale || 'en_US',
       images: [{
-        url: `${baseUrl}/images/pillars/vip-tables-hero.webp`,
+        url: `${baseUrl}/images/neutri/pillars-vip-tables-hero.webp`,
         width: 768,
         height: 1024,
         alt: copy.title,
@@ -505,7 +505,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       card: 'summary_large_image',
       title,
       description,
-      images: [`${baseUrl}/images/pillars/vip-tables-hero.webp`],
+      images: [`${baseUrl}/images/neutri/pillars-vip-tables-hero.webp`],
       site: '@nightlifemilan',
     },
   };
@@ -623,7 +623,7 @@ export default async function VipTablesPage({ params }: { params: Promise<{ loca
           <div className="lg:col-span-5">
             <div className="overflow-hidden border border-[#F6F1E7]/18 bg-[#0B0A09]">
               <Image
-                src="/images/pillars/vip-tables-hero.webp"
+                src="/images/neutri/pillars-vip-tables-hero.webp"
                 alt={copy.title}
                 width={768}
                 height={1024}

@@ -123,7 +123,7 @@ test('5 Architectural Moves (35 Locales): Capodanno 5 Contiguous Bands, Alps Hub
 
   const itChapters = getAlpineWinterHubCopy35('it').chapters;
   const masterSet = new Set([
-    '/images/seo-events/master/capodanno-baita-neve-flow-01.webp',
+    '/images/neutri/capodanno-baita-neve-flow-01.webp',
     ...itChapters.map((c) => c.imageSrc),
   ]);
   assert.equal(masterSet.size, 5, 'Hero + 4 chapters on /alps-apres-ski must use 5 distinct master images');

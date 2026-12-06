@@ -860,7 +860,7 @@ export function applyGscGuidesBatch20261125(guidesList: Guide[]): void {
       id: 'g-32',
       renderer: renderRooftopDuomoVoyaGuide,
       genres: [MusicGenre.HOUSE, MusicGenre.COMMERCIAL, MusicGenre.LIVE_MUSIC],
-      hero: '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01.webp',
+      hero: '/images/neutri/venues-voya-rooftop-milan-voya-rooftop-milan-interior-01.webp',
       modified: '2026-12-04',
     },
   ];

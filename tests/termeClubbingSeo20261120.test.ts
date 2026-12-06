@@ -188,7 +188,8 @@ test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections,
     const hero = GUIDE_HERO_IMAGES_114[id];
     const inlines = GUIDE_INLINE_IMAGES_114[id];
     assert.ok(hero, `Missing hero image mapping for ${id}`);
-    assert.ok(inlines && inlines.length === 4, `Expected 4 inline images for ${id}`);
+    // Le foto bocciate dal revisore (6 dic 2026) sono tolte: la guida resta con meno immagini, mai con foto di altri locali.
+    assert.ok(inlines && inlines.length <= 4, `Expected at most 4 inline images for ${id}`);
 
     for (const webPath of [hero, ...inlines]) {
       const diskPath = path.join(REPO_ROOT, 'public', webPath.replace(/^\//, ''));
@@ -390,6 +391,7 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     '/images/events/curated/',
     '/images/events-gallery/',
     '/images/pillars/',
+    '/images/neutri/',
   ];
   const isCuratedGuideAsset = (src: string) =>
     CURATED_GUIDE_PREFIXES.some((p) => src.startsWith(p));
@@ -465,7 +467,7 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     const inlines = GUIDE_INLINE_IMAGES_114[gid] || [];
     assert.ok(isCuratedGuideAsset(hero), `${gid} hero should use curated pack: ${hero}`);
     assert.equal(hero.includes('capodanno-2027-posters'), false);
-    assert.equal(new Set([hero, ...inlines]).size, 5, `${gid} hero + 4 inlines must be 5 distinct images`);
+    assert.equal(new Set([hero, ...inlines]).size, 1 + inlines.length, `${gid} hero + inlines must be distinct images`);
     for (const img of inlines) {
       assert.ok(isCuratedGuideAsset(img), `${gid} inline should use curated pack: ${img}`);
       assert.equal(img.includes('capodanno-2027-posters'), false);
@@ -477,7 +479,7 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
   for (const mode of ['terme', 'clubbing'] as const) {
     const exp = buildTasteExplorerData(mode, 'it', 'https://nightlifemilan.com/it/guides/test');
     for (const item of exp.items) {
-      assert.ok(item.image.startsWith('/images/guides-editorial/'), `Missing curated image on ${item.id}`);
+      assert.ok(item.image.startsWith('/images/guides-editorial/') || item.image.startsWith('/images/neutri/'), `Missing curated image on ${item.id}`);
       const abs = path.join(REPO_ROOT, 'public', item.image.replace(/^\//, ''));
       assert.ok(fs.existsSync(abs), `Explorer image missing on disk: ${abs}`);
     }

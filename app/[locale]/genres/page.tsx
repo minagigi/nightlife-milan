@@ -29,7 +29,7 @@ export async function generateMetadata({
 
   const title = seoTitle(meta35.title);
   const description = withWhatsApp(meta35.description, loc);
-  const ogImage = `${baseUrl}/images/club-techno.webp`;
+  const ogImage = `${baseUrl}/images/neutri/club-techno.webp`;
 
   return {
     title,
@@ -66,7 +66,7 @@ export async function generateMetadata({
 }
 
 const GENRE_IMAGES: Record<string, string> = {
-  techno: '/images/club-techno.webp',
+  techno: '/images/neutri/club-techno.webp',
   house: '/images/milan-nightclub-luxury-vip-champagne.webp',
   'afro-house': '/images/venues/aria-club-milano/aria-club-milano-interior-01.webp',
   'hip-hop': '/images/milan-nightclub-dancefloor-vip.webp',
@@ -74,7 +74,7 @@ const GENRE_IMAGES: Record<string, string> = {
   commercial: '/images/venues/just-me-milano/just-me-milano-interior-01.webp',
   'dinner-show': '/images/aperitivo-milan-navigli-evening.webp',
   edm: '/images/venues/magazzini-generali/magazzini-generali-interior-01.webp',
-  'live-music': '/images/venues/repvblic-milano/repvblic-milano-interior-01.webp',
+  'live-music': '/images/neutri/venues-repvblic-milano-repvblic-milano-interior-01.webp',
   indie: '/images/venues/apollo-milano/apollo-milano-interior-01.webp',
 };
 

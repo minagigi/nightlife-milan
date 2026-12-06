@@ -92,7 +92,7 @@ export const superClubVenueBatch: Venue[] = [
         it: 'Contatta il concierge ufficiale Nightlife Milan su WhatsApp (+39 351 912 7047) per i prossimi showcase elettronici e le opzioni tavolo VIP a Milano.',
       },
     },
-    image: '/images/club-techno.webp',
+    image: '/images/neutri/club-techno.webp',
     gallery: ['/images/milan-club-crowd-dancefloor-night.webp'],
     isManaged: false,
     isPriority: false,

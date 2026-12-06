@@ -303,7 +303,7 @@ export async function getAllCalendarEvents(): Promise<{ event: Event; venue: Ven
         ...pinetaVenue,
         id: 'v-zangola-campiglio',
         slugs: { en: 'pineta-club-milano', it: 'pineta-milano' },
-        image: '/images/seo-events/master/zangola-campiglio-01.webp',
+        image: '/images/neutri/zangola-campiglio-01.webp',
         address: {
           streetAddress: 'Via Nambino, 17',
           addressLocality: 'Madonna di Campiglio',

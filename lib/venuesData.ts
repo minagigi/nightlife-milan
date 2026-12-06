@@ -70,7 +70,7 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       altTextImg: { en: "Voya Rooftop Milan skyline view from 20th floor at night", it: "Vista skyline di Milano dal Voya Rooftop al 20° piano" },
       insiderTip: { en: "Go for sunset, stay for the night. Window tables go first: book a day ahead.", it: "Vai al tramonto, resta per la notte. I tavoli sulla vetrata vanno via subito: prenota con un giorno di anticipo." }
     },
-    image: "/images/voya-rooftop-milan.webp",
+    image: "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp",
     isManaged: true,
     isPriority: true,
     isFeatured: true,
@@ -79,9 +79,6 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     priceRange: "$$$",
     tags: ["20th Floor", "Skyline View", "Lounge"],
     gallery: [
-      "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01.webp",
-      "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-02.webp",
-      "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-03.webp",
       "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp",
       "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp",
       "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp",
@@ -111,7 +108,7 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       altTextImg: { en: "Pineta Club Milan aperitivo cantato Via Messina 38 Corso Como nightclub", it: "Aperitivo Cantato Pineta Club Milano Via Messina 38 Corso Como" },
       insiderTip: { en: "Come for the buffet at 19:30 to claim a table: by 22:00 it's standing room only.", it: "Arriva al buffet delle 19:30 per prendere il tavolo: alle 22:00 si sta solo in piedi." }
     },
-    image: "/images/venues/pineta-milano/pineta-milano-ingresso-01.webp",
+    image: "/images/venues/pineta-milano/pineta-milano-lounge-01.webp",
     isManaged: true,
     isPriority: true,
     isFeatured: true,
@@ -120,7 +117,6 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     priceRange: "$$$",
     tags: ["Singing Aperitivo", "Chic", "Commercial"],
     gallery: [
-      "/images/venues/pineta-milano/pineta-milano-ingresso-01.webp",
       "/images/venues/pineta-milano/pineta-milano-lounge-01.webp",
       "/images/venues/pineta-milano/pineta-milano-party-01.webp",
       "/images/venues/pineta-milano/pineta-milano-interior-01.webp",
@@ -151,7 +147,7 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       altTextImg: { en: "Play Club Dancefloor", it: "Pista da ballo del Play Club" },
       insiderTip: { en: "Clean fashion sneakers are fine here: leave the gym kit at home.", it: "Le sneakers fashion pulite vanno bene: lascia a casa il completo da palestra." }
     },
-    image: "/images/play-club-milano.webp",
+    image: "/images/venues/play-club-milano/play-club-milano-interior-02.webp",
     isManaged: true,
     isPriority: true,
     isFeatured: false,
@@ -160,9 +156,7 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     priceRange: "$$",
     tags: ["Urban", "Afrobeats", "Hip-Hop"],
     gallery: [
-      "/images/venues/play-club-milano/play-club-milano-interior-01.webp",
       "/images/venues/play-club-milano/play-club-milano-interior-02.webp",
-      "/images/venues/play-club-milano/play-club-milano-interior-03.webp",
       "/images/venues/play-club-milano/play-club-milano-interior-04.webp",
       "/images/venues/play-club-milano/play-club-milano-interior-05.webp",
       "/images/venues/play-club-milano/play-club-milano-interior-06.webp",
@@ -232,7 +226,7 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       altTextImg: { en: "REPVBLIC Milano Piazza della Repubblica 12", it: "REPVBLIC Milano Piazza della Repubblica 12" },
       insiderTip: { en: "Regular weekly nights (Tue/Thu/Fri/Sat/Sun): Dancefloor tables from €300 (5 guests), Privé from €600 (10–12 guests). Booking exclusively via WhatsApp +39 351 912 7047 (no online ticket links). Confirmed NYE 2027: Early Bird €45, Dancefloor €600, Privé €1,200.", it: "Serate regolari (Mar/Gio/Ven/Sab/Dom): Tavolo Pista da 300 € (5 pers.), Privè da 600 € (10–12 pers.). Prenotazione esclusivamente via WhatsApp +39 351 912 7047 (nessun link acquisto biglietto). Capodanno 2027 confermato: Early Bird 45 €, Dancefloor 600 €, Privè 1.200 €." }
     },
-    image: "/images/repvblic-milano.webp",
+    image: "/images/venues/repvblic-milano/repvblic-milano-interior-02.webp",
     isManaged: true,
     isPriority: true,
     isFeatured: true,
@@ -241,10 +235,8 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     priceRange: "$$",
     tags: ["Tech House", "Hip-Hop", "Indoor Club"],
     gallery: [
-      "/images/venues/repvblic-milano/repvblic-milano-interior-01.webp",
       "/images/venues/repvblic-milano/repvblic-milano-interior-02.webp",
       "/images/venues/repvblic-milano/repvblic-milano-interior-03.webp",
-      "/images/venues/repvblic-milano/repvblic-milano-interior-04.webp",
       "/images/venues/repvblic-milano/repvblic-milano-interior-05.webp",
       "/images/venues/repvblic-milano/repvblic-milano-interior-06.webp",
       "/images/venues/repvblic-milano/repvblic-milano-interior-07.webp",
@@ -365,9 +357,6 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     tags: ["Business", "Dinner Show", "Elite"],
     gallery: [
       "/images/venues/mib-milano/mib-milano-interior-01.webp",
-      "/images/venues/mib-milano/mib-milano-interior-02.webp",
-      "/images/venues/mib-milano/mib-milano-interior-03.webp",
-      "/images/venues/mib-milano/mib-milano-interior-04.webp",
       "/images/venues/mib-milano/mib-milano-interior-05.webp",
       "/images/venues/mib-milano/mib-milano-interior-06.webp",
       "/images/venues/mib-milano/mib-milano-interior-07.webp",
@@ -528,7 +517,6 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     gallery: [
       "/images/venues/magazzini-generali/magazzini-generali-interior-01.webp",
       "/images/venues/magazzini-generali/magazzini-generali-interior-02.webp",
-      "/images/venues/magazzini-generali/magazzini-generali-interior-03.webp",
       "/images/venues/magazzini-generali/magazzini-generali-interior-04.webp",
       "/images/venues/magazzini-generali/magazzini-generali-interior-05.webp",
       "/images/venues/magazzini-generali/magazzini-generali-interior-06.webp",
@@ -599,7 +587,7 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       altTextImg: { en: "Volt Club Dancefloor", it: "Pista da ballo del Volt" },
       insiderTip: { en: "All black, comfortable shoes. The night peaks well after 2:00.", it: "Total black, scarpe comode. La notte esplode ben dopo le 2:00." }
     },
-    image: "/images/volt-club-milano.webp",
+    image: "/images/venues/volt-club-milano/volt-club-milano-interior-03.webp",
     isPriority: false,
     isFeatured: false,
     priorityScore: 30,
@@ -607,8 +595,6 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     priceRange: "$$$",
     tags: ["Techno", "Minimalist", "Electronic"],
     gallery: [
-      "/images/venues/volt-club-milano/volt-club-milano-interior-01.webp",
-      "/images/venues/volt-club-milano/volt-club-milano-interior-02.webp",
       "/images/venues/volt-club-milano/volt-club-milano-interior-03.webp",
       "/images/venues/volt-club-milano/volt-club-milano-interior-04.webp",
       "/images/venues/volt-club-milano/volt-club-milano-interior-05.webp",
@@ -842,11 +828,8 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       altTextImg: { en: "Tocqueville 13 Corso Como Milan VIP tables and dinner show", it: "Tocqueville 13 Corso Como Milano tavoli VIP e dinner show" },
       insiderTip: { en: "Book the Friday or Saturday Dinner Show to keep your table as the room converts into a full nightclub at midnight.", it: "Prenota il Dinner Show del venerdì o sabato per mantenere la tua base tavolo quando a mezzanotte la sala diventa discoteca." }
     },
-    image: "/images/seo-events/master/tocqueville-13.webp",
+    image: "/images/seo-events/master/tocqueville-13-04.webp",
     gallery: [
-      "/images/seo-events/master/tocqueville-13.webp",
-      "/images/seo-events/master/tocqueville-13-02.webp",
-      "/images/seo-events/master/tocqueville-13-03.webp",
       "/images/seo-events/master/tocqueville-13-04.webp",
     ],
     isManaged: true,
@@ -1076,9 +1059,7 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     image: "/images/events/cards-4x5/partner-clubs/tom-the-ordinary-market-milano.webp",
     gallery: [
       "/images/seo-events/master/tom-milano-01.webp",
-      "/images/seo-events/master/tom-milano-02.webp",
       "/images/seo-events/master/tom-milano-03.webp",
-      "/images/seo-events/master/tom-milano-04.webp",
       "/images/guides-editorial/tom-milano-dinner.webp"
     ],
     isManaged: true,
@@ -1194,10 +1175,6 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     },
     image: "/images/events/cards-4x5/partner-clubs/pelledoca-milano.webp",
     gallery: [
-      "/images/seo-events/master/pelledoca-milano.webp",
-      "/images/seo-events/master/pelledoca-milano-02.webp",
-      "/images/seo-events/master/pelledoca-milano-03.webp",
-      "/images/seo-events/master/pelledoca-milano-04.webp"
     ],
     isManaged: true,
     isPriority: false,

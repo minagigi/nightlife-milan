@@ -1,4 +1,5 @@
 import type { OctoberEventRecord } from '@/lib/october-events/types';
+import { FOTO_MASTER_BOCCIATE } from '@/lib/capodanno/fotoBocciate';
 
 /**
  * Foto del locale giusto sui soli casi approvati dall'utente (3 dic 2026). Nessun'altra
@@ -63,14 +64,17 @@ const DATED_HIDDEN_VENUES = new Set([
 ]);
 
 export interface VenuePhotoOptions {
-  customAssetKeys?: AssetKeys;
+  customAssetKeys?: readonly string[];
   hideGallery?: boolean;
 }
 
 export function weeklyVenuePhotos(weekly: { clubSlug: string }): VenuePhotoOptions {
   if (WEEKLY_HIDDEN.has(weekly.clubSlug)) return { hideGallery: true };
-  const customAssetKeys = WEEKLY_ASSET_KEYS[weekly.clubSlug];
-  return customAssetKeys ? { customAssetKeys } : {};
+  const keys = WEEKLY_ASSET_KEYS[weekly.clubSlug];
+  if (!keys) return {};
+  // Le foto bocciate dal revisore (6 dic 2026) non tornano online nemmeno sulle settimanali.
+  const customAssetKeys = keys.filter((key) => !FOTO_MASTER_BOCCIATE.has(key));
+  return customAssetKeys.length > 0 ? { customAssetKeys } : { hideGallery: true };
 }
 
 export function datedVenuePhotos(

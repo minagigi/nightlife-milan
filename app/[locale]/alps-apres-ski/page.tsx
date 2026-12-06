@@ -49,7 +49,7 @@ import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 export const revalidate = 3600;
 
 const BASE_URL = process.env.APP_URL || 'https://nightlifemilan.com';
-const HUB_POSTER_SRC = '/images/seo-events/master/capodanno-baita-neve-flow-01.webp';
+const HUB_POSTER_SRC = '/images/neutri/capodanno-baita-neve-flow-01.webp';
 
 const ALPINE_NYE_SPECS: ReadonlyArray<{
   slug: string;

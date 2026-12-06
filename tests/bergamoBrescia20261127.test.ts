@@ -1,3 +1,4 @@
+import { FOTO_MASTER_BOCCIATE } from '../lib/capodanno/fotoBocciate';
 import assert from 'node:assert/strict';
 import { access } from 'node:fs/promises';
 import path from 'node:path';
@@ -101,8 +102,8 @@ test('All 58 Bergamo & Brescia Flow assets exist with exact 1080x1350 and 1920x1
     '/images/events/weekly-posters/bergamo-brescia-hub-2026.webp',
     ...BERGAMO_BRESCIA_ACTIVE_NIGHTS.map((n) => n.posterSrc),
     ...BERGAMO_BRESCIA_NYE_SLUGS.map((s) => `/images/events/capodanno-2027-posters/${s}.webp`),
-    ...bergamoBresciaVenueBatch.map((v) => v.image!),
-    ...bergamoBresciaVenueBatch.map((v) => v.gallery![0]!),
+    ...bergamoBresciaVenueBatch.map((v) => v.image).filter((src): src is string => Boolean(src) && !src!.startsWith('/images/neutri/')),
+    ...bergamoBresciaVenueBatch.map((v) => v.gallery?.[0]).filter((src): src is string => Boolean(src)),
   ]);
 
   for (const rel of posterPaths) {
@@ -115,6 +116,7 @@ test('All 58 Bergamo & Brescia Flow assets exist with exact 1080x1350 and 1920x1
 
   for (const prefix of ['setai', 'capogiro', 'tiky', 'zeroclub', 'qiclubbing', 'numberone']) {
     for (const idx of ['01', '02', '03', '04']) {
+      if (FOTO_MASTER_BOCCIATE.has(`${prefix}-${idx}`)) continue; // bocciata dal revisore: il locale resta solo testo
       const rel = `/images/seo-events/master/${prefix}-${idx}.webp`;
       const abs = path.join(process.cwd(), 'public', rel.replace(/^\//, ''));
       await access(abs);

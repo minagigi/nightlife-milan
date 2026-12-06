@@ -1,3 +1,4 @@
+import { FOTO_MASTER_BOCCIATE } from '../lib/capodanno/fotoBocciate';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -79,6 +80,7 @@ test('CapodannoaMilano 2027 Import: 15 non-theatre venues (+20% checkout, 35 loc
     for (const mk of mKeys) {
       assert.equal(seenGalleryKeys.has(mk), false, `Cross-venue gallery sharing detected on ${mk}`);
       seenGalleryKeys.add(mk);
+      if (FOTO_MASTER_BOCCIATE.has(mk)) continue; // bocciata dal revisore: tolta dal sito e dalla pagina
       const mAbs = path.join(REPO_ROOT, 'public/images/seo-events/master', `${mk}.webp`);
       assert.ok(fs.existsSync(mAbs), `Missing gallery master: ${mAbs}`);
       assert.ok(fs.statSync(mAbs).size <= 300 * 1024, `Gallery master > 300KB: ${mAbs}`);

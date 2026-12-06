@@ -874,7 +874,7 @@ export function buildTasteExplorerData(
 
     const items: TasteExplorerItem[] = specs.map((sp) => {
       const media = EXPLORER_VENUE_PHOTOS[sp.id] || {
-        src: '/images/guides-editorial/terme-thermal-night.webp',
+        src: '/images/neutri/guides-editorial-terme-thermal-night.webp',
         caption: sp.name,
       };
       return {

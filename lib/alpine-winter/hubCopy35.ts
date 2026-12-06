@@ -58,10 +58,10 @@ export interface AlpineWinterHubCopy {
 }
 
 const CHAPTER_IMAGES = {
-  courmayeur: '/images/seo-events/master/zangola-campiglio-01.webp',
-  campiglio: '/images/seo-events/master/zangola-campiglio-02.webp',
-  cortinaCervinia: '/images/seo-events/master/capodanno-aprica-www-flow-01.webp',
-  valtellina: '/images/seo-events/master/terme-alpine-snow-flow-01.webp',
+  courmayeur: '/images/neutri/zangola-campiglio-01.webp',
+  campiglio: '/images/neutri/zangola-campiglio-02.webp',
+  cortinaCervinia: '/images/neutri/capodanno-aprica-www-flow-01.webp',
+  valtellina: '/images/neutri/terme-alpine-snow-flow-01.webp',
 } as const;
 
 interface CompactAlpineLocaleStrings {

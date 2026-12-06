@@ -33,7 +33,6 @@ export const rooftopVenueBatch: Venue[] = [
     image: '/images/venues/editorial/radio-rooftop-bar-milano-card.webp',
     gallery: [
       '/images/seo-events/master/radio-rooftop-real-01.webp',
-      '/images/seo-events/master/radio-rooftop-real-02.webp',
       '/images/seo-events/master/radio-rooftop-real-03.webp',
       '/images/seo-events/master/radio-rooftop-real-04.webp',
     ],
@@ -139,10 +138,6 @@ export const rooftopVenueBatch: Venue[] = [
     },
     image: '/images/venues/editorial/terrazza-gallia-milano-card.webp',
     gallery: [
-      '/images/seo-events/master/terrazza-gallia-01.webp',
-      '/images/seo-events/master/terrazza-gallia-02.webp',
-      '/images/seo-events/master/terrazza-gallia-03.webp',
-      '/images/seo-events/master/terrazza-gallia-04.webp',
     ],
     isManaged: false,
     isPriority: false,

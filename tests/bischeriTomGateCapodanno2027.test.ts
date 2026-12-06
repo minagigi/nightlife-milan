@@ -174,9 +174,7 @@ test('capodanno-tom-the-ordinary-market-milano resolves cleanly with The Midnigh
   for (const rel of [
     'public/images/events/capodanno-2027-posters/capodanno-tom-the-ordinary-market-milano.webp',
     'public/images/seo-events/master/tom-milano-01.webp',
-    'public/images/seo-events/master/tom-milano-02.webp',
     'public/images/seo-events/master/tom-milano-03.webp',
-    'public/images/seo-events/master/tom-milano-04.webp',
   ]) {
     assert.ok(fs.existsSync(path.join(REPO_ROOT, rel)), `Missing TOM asset ${rel}`);
   }

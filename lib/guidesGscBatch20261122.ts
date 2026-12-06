@@ -1017,7 +1017,7 @@ export function applyGscGuidesBatch20261122(guidesList: Guide[]): void {
         GUIDE_100_SLUGS_MAP['g-120'] as Record<LocaleCode, string>,
         renderBormioGuide,
         [MusicGenre.COMMERCIAL, MusicGenre.HOUSE],
-        '/images/guides-editorial/terme-alpine-snow.webp',
+        '/images/neutri/guides-editorial-terme-alpine-snow.webp',
         '2026-11-22',
       ),
     );

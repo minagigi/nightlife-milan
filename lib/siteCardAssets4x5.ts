@@ -574,7 +574,6 @@ const VENUE_GUIDE_ID_MAP: Readonly<Record<string, string>> = {
 
 const DISJOINT_EDITORIAL_GUIDE_POOL: readonly string[] = [
   '/images/guides-editorial/just-me-pavilion.webp',
-  '/images/guides-editorial/pineta-lounge.webp',
   '/images/guides-editorial/voya-rooftop-20f.webp',
   '/images/guides-editorial/fiftyfive-loft.webp',
   '/images/guides-editorial/repvblic-vip-lounge.webp',
@@ -584,7 +583,6 @@ const DISJOINT_EDITORIAL_GUIDE_POOL: readonly string[] = [
   '/images/guides-editorial/gattopardo-nave.webp',
   '/images/guides-editorial/hollywood-corso-como.webp',
   '/images/guides-editorial/philipps-plein-chandeliers.webp',
-  '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-03.webp',
   '/images/guides-editorial/the-club-brera.webp',
   '/images/guides-editorial/tom-milano-dinner.webp',
   '/images/guides-editorial/bischeri-dinner.webp',
@@ -597,18 +595,11 @@ const DISJOINT_EDITORIAL_GUIDE_POOL: readonly string[] = [
   '/images/guides-editorial/the-club-vip-bottles.webp',
   '/images/guides-editorial/bischeri-gala.webp',
   '/images/guides-editorial/terme-villa-gala.webp',
-  '/images/guides-editorial/terme-thermal-night.webp',
-  '/images/guides-editorial/terme-alpine-snow.webp',
   '/images/guides-editorial/palace-como-fireworks.webp',
   '/images/guides-editorial/terminus-como-lake.webp',
   '/images/guides-editorial/barchetta-como-dining.webp',
   '/images/pillars/vip-tables-01.webp',
-  '/images/pillars/vip-tables-02.webp',
-  '/images/pillars/vip-tables-03.webp',
-  '/images/pillars/vip-tables-04.webp',
   '/images/pillars/bottle-prices-01.webp',
-  '/images/pillars/bottle-prices-02.webp',
-  '/images/pillars/bottle-prices-03.webp',
   '/images/pillars/bottle-prices-04.webp',
   '/images/pillars/door-policy-01.webp',
   '/images/pillars/door-policy-02.webp',
@@ -650,12 +641,12 @@ export function getGuideCardPhoto4x5(guideIdOrSlug: string | undefined | null, i
     return getVenueCardPhoto4x5(VENUE_GUIDE_ID_MAP[clean]);
   }
   // Voya skyline: g-18 already carries the Voya venue card.
-  if (clean === 'g-32') return '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01.webp';
+  if (clean === 'g-32') return '/images/neutri/venues-voya-rooftop-milan-voya-rooftop-milan-interior-01.webp';
   if (clean.includes('dress-code')) return '/images/pillars/door-policy-01.webp';
   if (clean.includes('vip') || clean.includes('bottle')) return '/images/pillars/bottle-prices-01.webp';
   if (clean.includes('rooftop')) return '/images/pillars/rooftops-01.webp';
   if (clean.includes('san-siro') || clean.includes('football')) return '/images/pillars/football-afterparties-01.webp';
-  if (clean.includes('speakeasy') || clean.includes('secret')) return '/images/pillars/zone-inline-02-a.webp';
+  if (clean.includes('speakeasy') || clean.includes('secret')) return '/images/neutri/pillars-zone-inline-02-a.webp';
   if (clean.includes('interview') || clean.includes('intervista')) return '/images/pillars/intent-international-02.webp';
   if (clean.includes('techno')) return '/images/pillars/genre-card-02.webp';
   if (clean === 'g-new-years-eve-2027') {
@@ -671,7 +662,7 @@ export function getGuideCardPhoto4x5(guideIdOrSlug: string | undefined | null, i
 export function getHubOrPillarCardPhoto4x5(hrefOrKey: string | undefined | null, fallbackIndex = 0): string {
   const clean = (hrefOrKey || '').trim().toLowerCase();
   if (clean.includes('alps-apres-ski') || clean.includes('montagna-apres-ski') || clean.includes('apres-ski')) {
-    return '/images/seo-events/master/capodanno-baita-neve-flow-01.webp';
+    return '/images/neutri/capodanno-baita-neve-flow-01.webp';
   }
   if (clean.includes('bergamo-brescia')) {
     return '/images/pillars/capodanno-partner-clubs-01.webp';
@@ -681,7 +672,7 @@ export function getHubOrPillarCardPhoto4x5(hrefOrKey: string | undefined | null,
   if (clean.includes('aperitivo')) return '/images/pillars/aperitivo-01.webp';
   if (clean.includes('rooftops') || clean.includes('terrazze')) return '/images/pillars/rooftops-01.webp';
   if (clean.includes('door-policy') || clean.includes('dress-code')) return '/images/pillars/door-policy-01.webp';
-  if (clean.includes('private-parties') || clean.includes('feste-private')) return '/images/pillars/vip-tables-02.webp';
+  if (clean.includes('private-parties') || clean.includes('feste-private')) return '/images/neutri/pillars-vip-tables-02.webp';
   if (clean.includes('guest-lists') || clean.includes('liste')) return '/images/pillars/door-policy-02.webp';
   if (clean.includes('concierge')) return '/images/pillars/concierge-01.webp';
   if (clean.includes('football-afterparties') || clean.includes('dopo-partita')) return '/images/pillars/football-afterparties-01.webp';
@@ -736,7 +727,7 @@ export function resolveCardImageByHref(
     return getGuideCardPhoto4x5(slug, resolvedIndex);
   }
   if (clean.includes('alps-apres-ski') || clean.includes('montagna-apres-ski') || clean.includes('apres-ski')) {
-    return '/images/seo-events/master/capodanno-baita-neve-flow-01.webp';
+    return '/images/neutri/capodanno-baita-neve-flow-01.webp';
   }
   const lastSlug = clean.split('/').filter(Boolean).pop() || '';
   if (isCapodannoCategorySlugAnyLocale(lastSlug)) {

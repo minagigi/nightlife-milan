@@ -211,7 +211,7 @@ const PRIORITY_FASHION_VENUES = [
     roleEn: 'Singing Dinners for Showrooms, Model Agencies & High-Energy Clubbing',
     specsIt: 'Capacità Buyout: fino a 650 ospiti · Brandizzazione LED Wall & Bottle Show',
     specsEn: 'Buyout Capacity: up to 650 guests · Custom LED Wall Branding & Bottle Shows',
-    image: '/images/venues/pineta-milano/pineta-milano-ingresso-01.webp',
+    image: '/images/neutri/venues-pineta-milano-pineta-milano-ingresso-01.webp',
   },
   {
     rank: 3,
@@ -247,7 +247,7 @@ const PRIORITY_FASHION_VENUES = [
     roleEn: 'Press Days, Luxury Brand Sunset Cocktails & Private 360° Skyline Parties',
     specsIt: 'Capacità Buyout: fino a 300 ospiti al 20° piano · Vista CityLife & Duomo/San Siro',
     specsEn: 'Buyout Capacity: up to 300 guests on the 20th floor · 360° Skyline Glass Walls',
-    image: '/images/voya-rooftop-milan.webp',
+    image: '/images/neutri/voya-rooftop-milan.webp',
   },
   {
     rank: 6,
@@ -259,7 +259,7 @@ const PRIORITY_FASHION_VENUES = [
     roleEn: 'Streetwear & Urban Capsule Afterparties, Dirty Monday & Fashion Weekends',
     specsIt: 'Capacità Buyout: fino a 600 ospiti · Lighting Rig Immersivo & Console Privé',
     specsEn: 'Buyout Capacity: up to 600 guests · Immersive Lighting Rig & Console Privé',
-    image: '/images/repvblic-milano.webp',
+    image: '/images/neutri/repvblic-milano.webp',
   },
 ];
 

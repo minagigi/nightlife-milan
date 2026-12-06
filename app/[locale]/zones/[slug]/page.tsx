@@ -25,37 +25,37 @@ import { isOutOfMilanVenueId } from '@/lib/outOfMilanVenues';
 export const revalidate = 3600;
 
 const ZONE_HERO_MAP: Record<string, string> = {
-  'brera': '/images/pillars/zone-hero-01.webp',
+  'brera': '/images/neutri/pillars-zone-hero-01.webp',
   'navigli': '/images/pillars/zone-hero-02.webp',
   'corso-como': '/images/pillars/zone-hero-03.webp',
   'isola': '/images/pillars/zone-hero-04.webp',
   'porta-venezia': '/images/pillars/zone-hero-05.webp',
-  'arco-della-pace': '/images/pillars/zone-hero-06.webp',
-  'ripamonti': '/images/pillars/zone-hero-07.webp',
-  'nolo': '/images/pillars/zone-hero-08.webp',
-  'porta-romana': '/images/pillars/zone-hero-09.webp',
+  'arco-della-pace': '/images/neutri/pillars-zone-hero-06.webp',
+  'ripamonti': '/images/neutri/pillars-zone-hero-07.webp',
+  'nolo': '/images/neutri/pillars-zone-hero-08.webp',
+  'porta-romana': '/images/neutri/pillars-zone-hero-09.webp',
   'lambrate': '/images/pillars/zone-hero-10.webp',
-  'parco-sempione': '/images/pillars/zone-hero-11.webp',
-  'duomo-san-babila': '/images/pillars/zone-hero-12.webp',
-  'citylife-portello': '/images/pillars/zone-hero-13.webp',
+  'parco-sempione': '/images/neutri/pillars-zone-hero-11.webp',
+  'duomo-san-babila': '/images/neutri/pillars-zone-hero-12.webp',
+  'citylife-portello': '/images/neutri/pillars-zone-hero-13.webp',
   'san-siro': '/images/pillars/zone-hero-14.webp',
 };
 
 const ZONE_INLINE_MAP: Record<string, string[]> = {
-  'brera': ['/images/pillars/zone-inline-01-a.webp', '/images/pillars/zone-inline-01-b.webp', '/images/pillars/zone-inline-01-c.webp', '/images/pillars/zone-inline-01-d.webp'],
-  'navigli': ['/images/pillars/zone-inline-02-a.webp', '/images/pillars/zone-inline-02-b.webp', '/images/pillars/zone-inline-02-c.webp', '/images/pillars/zone-inline-02-d.webp'],
+  'brera': ['/images/pillars/zone-inline-01-d.webp'],
+  'navigli': ['/images/pillars/zone-inline-02-b.webp', '/images/pillars/zone-inline-02-c.webp', '/images/pillars/zone-inline-02-d.webp'],
   'corso-como': ['/images/pillars/zone-inline-03-a.webp', '/images/pillars/zone-inline-03-b.webp', '/images/pillars/zone-inline-03-c.webp', '/images/pillars/zone-inline-03-d.webp'],
-  'isola': ['/images/pillars/zone-inline-04-a.webp', '/images/pillars/zone-inline-04-b.webp', '/images/pillars/zone-inline-04-c.webp', '/images/pillars/zone-inline-04-d.webp'],
-  'porta-venezia': ['/images/pillars/zone-inline-05-a.webp', '/images/pillars/zone-inline-05-b.webp', '/images/pillars/zone-inline-05-c.webp', '/images/pillars/zone-inline-05-d.webp'],
-  'arco-della-pace': ['/images/pillars/zone-inline-06-a.webp', '/images/pillars/zone-inline-06-b.webp', '/images/pillars/zone-inline-06-c.webp', '/images/pillars/zone-inline-06-d.webp'],
+  'isola': ['/images/pillars/zone-inline-04-d.webp'],
+  'porta-venezia': ['/images/pillars/zone-inline-05-a.webp', '/images/pillars/zone-inline-05-c.webp'],
+  'arco-della-pace': ['/images/pillars/zone-inline-06-d.webp'],
   'ripamonti': ['/images/pillars/zone-inline-07-a.webp', '/images/pillars/zone-inline-07-b.webp', '/images/pillars/zone-inline-07-c.webp', '/images/pillars/zone-inline-07-d.webp'],
   'nolo': ['/images/pillars/zone-inline-08-a.webp', '/images/pillars/zone-inline-08-b.webp', '/images/pillars/zone-inline-08-c.webp', '/images/pillars/zone-inline-08-d.webp'],
   'porta-romana': ['/images/pillars/zone-inline-09-a.webp', '/images/pillars/zone-inline-09-b.webp', '/images/pillars/zone-inline-09-c.webp', '/images/pillars/zone-inline-09-d.webp'],
-  'lambrate': ['/images/pillars/zone-inline-10-a.webp', '/images/pillars/zone-inline-10-b.webp', '/images/pillars/zone-inline-10-c.webp', '/images/pillars/zone-inline-10-d.webp'],
-  'parco-sempione': ['/images/pillars/zone-inline-11-a.webp', '/images/pillars/zone-inline-11-b.webp', '/images/pillars/zone-inline-11-c.webp', '/images/pillars/zone-inline-11-d.webp'],
-  'duomo-san-babila': ['/images/pillars/zone-inline-12-a.webp', '/images/pillars/zone-inline-12-b.webp', '/images/pillars/zone-inline-12-c.webp', '/images/pillars/zone-inline-12-d.webp'],
-  'citylife-portello': ['/images/pillars/zone-inline-13-a.webp', '/images/pillars/zone-inline-13-b.webp', '/images/pillars/zone-inline-13-c.webp', '/images/pillars/zone-inline-13-d.webp'],
-  'san-siro': ['/images/pillars/zone-inline-14-a.webp', '/images/pillars/zone-inline-14-b.webp', '/images/pillars/zone-inline-14-c.webp', '/images/pillars/zone-inline-14-d.webp'],
+  'lambrate': ['/images/pillars/zone-inline-10-d.webp'],
+  'parco-sempione': ['/images/pillars/zone-inline-11-b.webp', '/images/pillars/zone-inline-11-c.webp', '/images/pillars/zone-inline-11-d.webp'],
+  'duomo-san-babila': ['/images/pillars/zone-inline-12-a.webp', '/images/pillars/zone-inline-12-c.webp', '/images/pillars/zone-inline-12-d.webp'],
+  'citylife-portello': ['/images/pillars/zone-inline-13-b.webp', '/images/pillars/zone-inline-13-c.webp', '/images/pillars/zone-inline-13-d.webp'],
+  'san-siro': ['/images/pillars/zone-inline-14-a.webp', '/images/pillars/zone-inline-14-c.webp'],
 };
 
 
@@ -222,7 +222,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     zoneLangAlternates[getLocaleDef(l)!.hreflang] = `${baseUrl}${localePrefix(l)}/${getLocalizedDir35('zones', l)}/${getLocalizedZoneSlug35(zone.slug, l)}`;
   }
 
-  const heroImg = ZONE_HERO_MAP[zone.slug] || zone.image || '/images/pillars/zone-hero-01.webp';
+  const heroImg = ZONE_HERO_MAP[zone.slug] || zone.image || '/images/neutri/pillars-zone-hero-01.webp';
   const ogImage = `${baseUrl}${heroImg}`;
 
   return {
@@ -297,7 +297,7 @@ export default async function ZonePage({ params }: Props) {
       <div data-zone-top-hero="true" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
         <div className="relative mx-auto aspect-[4/5] w-full max-w-[560px] rounded-2xl overflow-hidden border border-champagne/30">
           <Image quality={92}
-            src={ZONE_HERO_MAP[zone.slug] || ZONE_HERO_MAP[slug] || zone.image || '/images/pillars/zone-hero-01.webp'}
+            src={ZONE_HERO_MAP[zone.slug] || ZONE_HERO_MAP[slug] || zone.image || '/images/neutri/pillars-zone-hero-01.webp'}
             alt={`${zLoc.name} - ${zLoc.vibe}`}
             fill
             priority

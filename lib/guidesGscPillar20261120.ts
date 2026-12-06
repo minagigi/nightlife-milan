@@ -737,7 +737,7 @@ function buildTermeGuide(): Guide {
     author: 'Nightlife Milan Editorial Desk',
     datePublished: '2026-11-20',
     dateModified: '2026-12-06',
-    image: '/images/seo-events/master/capodanno-terme-milano-flow-01.webp',
+    image: '/images/neutri/capodanno-terme-milano-flow-01.webp',
   };
 }
 

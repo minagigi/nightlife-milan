@@ -342,7 +342,6 @@ function gallerySources(id: SeriesId): string[] {
     PINETA_SCENE,
     `${SITE_URL}/images/venues/pineta-milano/pineta-milano-lounge-01.webp`,
     `${SITE_URL}/images/venues/pineta-milano/pineta-milano-party-01.webp`,
-    `${SITE_URL}/images/venues/pineta-milano/pineta-milano-ingresso-01.webp`,
   ];
   const aria = [
     `${SITE_URL}/images/venues/aria-club-milano/aria-club-milano-buffet-01.webp`,

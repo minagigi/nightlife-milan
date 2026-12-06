@@ -817,7 +817,7 @@ export function applyGscGuidesBatch20261126(guidesList: Guide[]): void {
       id: 'g-128',
       renderer: renderBaita2027Guide,
       genres: [MusicGenre.COMMERCIAL, MusicGenre.HOUSE],
-      hero: '/images/guides-editorial/terme-alpine-snow.webp',
+      hero: '/images/neutri/guides-editorial-terme-alpine-snow.webp',
     },
     {
       id: 'g-129',

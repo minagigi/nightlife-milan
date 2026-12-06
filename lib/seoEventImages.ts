@@ -1,4 +1,5 @@
 import { CAPODANNO_NAVIGATION } from '@/lib/capodanno/routes';
+import { FOTO_MASTER_BOCCIATE } from '@/lib/capodanno/fotoBocciate';
 import { SITE_CONTACT } from '@/config/contact';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { isEnabledLocale, type LocaleCode } from '@/lib/i18n/localeRegistry';
@@ -1278,9 +1279,10 @@ export function buildSeoEventImagePack(params: {
   const h3B = params.h3List[1] || h2B;
   const anchors: [string, string, string, string] = [params.h1, h2A, h3A, h3B];
 
-  const assetKeys: readonly string[] = params.hideGallery
+  const assetKeys: readonly string[] = (params.hideGallery
     ? []
-    : params.customAssetKeys || selectMasterAssetKeys(params.eventSlug, params.venueName, params.categorySlug);
+    : params.customAssetKeys || selectMasterAssetKeys(params.eventSlug, params.venueName, params.categorySlug)
+  ).filter((key) => !FOTO_MASTER_BOCCIATE.has(key));
 
   const venueCore = params.venueName.split('(')[0].trim().toLowerCase();
   const h1HasVenue = venueCore.length > 2 && params.h1.toLowerCase().includes(venueCore);

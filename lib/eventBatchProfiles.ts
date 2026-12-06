@@ -79,7 +79,7 @@ const ARIA_IMAGES = [
 ] as const;
 
 const PINETA_IMAGES = [
-  '/images/venues/pineta-milano/pineta-milano-ingresso-01.webp',
+  '/images/venues/pineta-milano/pineta-milano-interior-02.webp',
   '/images/venues/pineta-milano/pineta-milano-lounge-01.webp',
   '/images/venues/pineta-milano/pineta-milano-party-01.webp',
   '/images/venues/pineta-milano/pineta-milano-interior-01.webp',

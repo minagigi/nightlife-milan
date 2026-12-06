@@ -1586,9 +1586,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/venues/just-me-milano/just-me-milano-aperitivo-01.webp",
     "inlineImages": [
       "/images/pillars/aperitivo-01.webp",
-      "/images/pillars/vip-tables-02.webp",
       "/images/pillars/events-special-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "just-me-milan",
@@ -1654,10 +1652,9 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "320€–400€ (up to 6–8 guests, 100% bottle credit)",
     "privePrice": "600€–800€ (up to 8–10 guests, Crystal Chandelier Privé)",
     "consolePrice": "1.000€–2.000€+ (10–12 guests, DJ Booth Super Privé)",
-    "image": "/images/venues/pineta-milano/pineta-milano-aperitivo-01.webp",
+    "image": "/images/neutri/venues-pineta-milano-pineta-milano-aperitivo-01.webp",
     "inlineImages": [
       "/images/pillars/vip-tables-01.webp",
-      "/images/pillars/events-best-02.webp",
       "/images/pillars/door-policy-03.webp",
       "/images/pillars/bottle-prices-04.webp"
     ],
@@ -1730,7 +1727,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/football-afterparties-01.webp",
       "/images/pillars/football-afterparties-02.webp",
       "/images/pillars/football-afterparties-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "aria-club-milan",
@@ -1796,7 +1792,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "300€–350€ (up to 6–8 guests, 100% bottle credit)",
     "privePrice": "500€–800€ (up to 8–10 guests, Skyline Glass Privé)",
     "consolePrice": "900€–1.800€+ (10–12 guests, 20th Floor DJ Stage)",
-    "image": "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01.webp",
+    "image": "/images/neutri/venues-voya-rooftop-milan-voya-rooftop-milan-interior-01.webp",
     "inlineImages": [
       "/images/pillars/rooftops-01.webp",
       "/images/pillars/rooftops-02.webp",
@@ -1869,7 +1865,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/venues/55-milano/55-milano-friday-dinner-show-01.webp",
     "inlineImages": [
       "/images/pillars/aperitivo-01.webp",
-      "/images/pillars/private-parties-02.webp",
       "/images/pillars/events-special-03.webp",
       "/images/pillars/aperitivo-04.webp"
     ],
@@ -1937,12 +1932,10 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "Weekly 250€–350€ · NYE Dec 31 Dancefloor Table 600€ (6 guests)",
     "privePrice": "Weekly 500€–900€ · NYE Dec 31 Privé Table 1.200€ (10 guests)",
     "consolePrice": "1.000€–1.800€ Weekly Console · NYE VIP Privé 1.200€ (10 guests)",
-    "image": "/images/venues/repvblic-milano/repvblic-milano-interior-01.webp",
+    "image": "/images/neutri/venues-repvblic-milano-repvblic-milano-interior-01.webp",
     "inlineImages": [
       "/images/pillars/fw-01.webp",
-      "/images/pillars/vip-tables-02.webp",
       "/images/pillars/door-policy-03.webp",
-      "/images/pillars/events-best-04.webp"
     ],
     "relatedVenues": [
       "repvblic-milan",
@@ -2008,11 +2001,9 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "320€–400€ (up to 6–8 guests, Lower Floor / Dancefloor)",
     "privePrice": "600€–1.000€ (up to 8–10 guests, Upper Floor VIP Privé)",
     "consolePrice": "1.200€–2.500€+ (10–15 guests, DJ Console Super Privé)",
-    "image": "/images/pillars/venue-tocqueville.webp",
+    "image": "/images/neutri/pillars-venue-tocqueville.webp",
     "inlineImages": [
       "/images/pillars/events-best-01.webp",
-      "/images/pillars/events-best-02.webp",
-      "/images/pillars/vip-tables-03.webp",
       "/images/pillars/events-this-week-04.webp"
     ],
     "relatedVenues": [
@@ -2083,7 +2074,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "inlineImages": [
       "/images/pillars/fw-01.webp",
       "/images/pillars/door-policy-02.webp",
-      "/images/pillars/vip-tables-03.webp",
       "/images/pillars/fw-04.webp"
     ],
     "relatedVenues": [
@@ -2149,12 +2139,11 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "350€–450€ (up to 6–8 guests, 100% bottle credit)",
     "privePrice": "700€–1.000€ (up to 8–10 guests, Raised Privé)",
     "consolePrice": "1.200€–2.500€+ (10–15 guests, Backstage & DJ Booth)",
-    "image": "/images/venues/volt-club-milano/volt-club-milano-interior-01.webp",
+    "image": "/images/neutri/venues-volt-club-milano-volt-club-milano-interior-01.webp",
     "inlineImages": [
       "/images/pillars/concert-afterparties-01.webp",
       "/images/pillars/concert-afterparties-02.webp",
       "/images/pillars/door-policy-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "volt-club-milan",
@@ -2220,10 +2209,8 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "200€–250€ (up to 6–8 guests, 100% bottle credit)",
     "privePrice": "350€–500€ (up to 8–10 guests, Balcony & Stage Privé)",
     "consolePrice": "600€–1.200€+ (10–15 guests, Main Stage Super Privé)",
-    "image": "/images/pillars/venue-alcatraz.webp",
+    "image": "/images/neutri/pillars-venue-alcatraz.webp",
     "inlineImages": [
-      "/images/pillars/private-parties-01.webp",
-      "/images/pillars/bottle-prices-02.webp",
       "/images/pillars/events-this-week-03.webp",
       "/images/pillars/guest-lists-04.webp"
     ],
@@ -2295,7 +2282,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "inlineImages": [
       "/images/pillars/concert-afterparties-01.webp",
       "/images/pillars/concert-afterparties-02.webp",
-      "/images/pillars/vip-tables-03.webp",
       "/images/pillars/events-this-week-04.webp"
     ],
     "relatedVenues": [
@@ -2367,7 +2353,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/concert-afterparties-01.webp",
       "/images/pillars/concert-afterparties-02.webp",
       "/images/pillars/concert-afterparties-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "amnesia-milan",
@@ -2436,8 +2421,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/venues/hollywood/hollywood-interior-01.webp",
     "inlineImages": [
       "/images/pillars/events-best-01.webp",
-      "/images/pillars/events-best-02.webp",
-      "/images/pillars/guest-lists-03.webp",
       "/images/pillars/intent-18plus-04.webp"
     ],
     "relatedVenues": [
@@ -2578,9 +2561,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/venues/11-clubroom/11-clubroom-interior-01.webp",
     "inlineImages": [
       "/images/pillars/events-best-01.webp",
-      "/images/pillars/events-best-02.webp",
       "/images/pillars/door-policy-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "11-clubroom-milan",
@@ -2648,8 +2629,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "consolePrice": "750€–1.400€+ (10–15 guests, Crystal Chandelier Stage)",
     "image": "/images/venues/gattopardo/gattopardo-interior-01.webp",
     "inlineImages": [
-      "/images/pillars/private-parties-01.webp",
-      "/images/pillars/private-parties-02.webp",
       "/images/pillars/events-special-03.webp",
       "/images/pillars/aperitivo-04.webp"
     ],
@@ -2720,8 +2699,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/venues/mib-milano/mib-milano-interior-01.webp",
     "inlineImages": [
       "/images/pillars/aperitivo-01.webp",
-      "/images/pillars/bottle-prices-02.webp",
-      "/images/pillars/private-parties-03.webp",
       "/images/pillars/door-policy-04.webp"
     ],
     "relatedVenues": [
@@ -2787,7 +2764,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "300€+ (6–8 guests, Lounge Table)",
     "privePrice": "500€+ (8–10 guests, Privé)",
     "consolePrice": "300€ New Year’s Eve 2027 (6 courses, 20:00–05:00)",
-    "image": "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01.webp",
+    "image": "/images/neutri/venues-voya-rooftop-milan-voya-rooftop-milan-interior-01.webp",
     "inlineImages": [
       "/images/pillars/rooftops-01.webp",
       "/images/pillars/rooftops-02.webp",
@@ -3072,8 +3049,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/venues/church-81/church-81-interior-01.webp",
     "inlineImages": [
       "/images/pillars/football-afterparties-01.webp",
-      "/images/pillars/private-parties-02.webp",
-      "/images/pillars/bottle-prices-03.webp",
       "/images/pillars/aperitivo-04.webp"
     ],
     "relatedVenues": [
@@ -3143,8 +3118,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/guide-hero-02.webp",
     "inlineImages": [
       "/images/pillars/events-best-01.webp",
-      "/images/pillars/bottle-prices-02.webp",
-      "/images/pillars/bottle-prices-03.webp",
       "/images/pillars/guest-lists-04.webp"
     ],
     "relatedVenues": [
@@ -3355,9 +3328,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "consolePrice": "800€–1.500€+ (10–12 guests, Stage & Console Privé)",
     "image": "/images/pillars/guide-hero-11.webp",
     "inlineImages": [
-      "/images/pillars/private-parties-01.webp",
-      "/images/pillars/bottle-prices-02.webp",
-      "/images/pillars/guest-lists-03.webp",
       "/images/pillars/aperitivo-04.webp"
     ],
     "relatedVenues": [
@@ -3423,10 +3393,8 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "250€–350€ (Graduation Dancefloor VIP Table)",
     "privePrice": "500€–800€ (Private Graduation Privé for 15–30 Guests)",
     "consolePrice": "900€–1.800€+ (Full Stage Privé + Custom LED Graduation Sign)",
-    "image": "/images/pillars/private-parties-01.webp",
+    "image": "/images/neutri/pillars-private-parties-01.webp",
     "inlineImages": [
-      "/images/pillars/private-parties-02.webp",
-      "/images/pillars/private-parties-03.webp",
       "/images/pillars/private-parties-04.webp",
       "/images/pillars/aperitivo-01.webp"
     ],
@@ -3493,9 +3461,8 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "250€–320€ (6–8 passes, 100% bottle spend)",
     "privePrice": "450€–750€ (Reserved Graduation Privé with HACCP Cake Storage)",
     "consolePrice": "850€–1.600€+ (20–40 Guests Combined Aperitivo + Nightclub Package)",
-    "image": "/images/pillars/private-parties-02.webp",
+    "image": "/images/neutri/pillars-private-parties-02.webp",
     "inlineImages": [
-      "/images/pillars/private-parties-03.webp",
       "/images/pillars/events-special-04.webp",
       "/images/pillars/aperitivo-01.webp",
       "/images/pillars/rooftops-02.webp"
@@ -3563,12 +3530,10 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "220€–320€ (6–8 guests, 100% bottle credit)",
     "privePrice": "450€–700€ (10–15 guests, Elevated Graduation Privé)",
     "consolePrice": "800€–1.500€+ (25–50 guests Private Graduation Zone)",
-    "image": "/images/pillars/private-parties-03.webp",
+    "image": "/images/neutri/pillars-private-parties-03.webp",
     "inlineImages": [
       "/images/pillars/private-parties-04.webp",
-      "/images/pillars/private-parties-01.webp",
       "/images/pillars/aperitivo-02.webp",
-      "/images/pillars/vip-tables-03.webp"
     ],
     "relatedVenues": [
       "mib-milan",
@@ -3635,10 +3600,8 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "consolePrice": "900€–1.800€+ (Large Group Graduation Package with Sparklers)",
     "image": "/images/pillars/private-parties-04.webp",
     "inlineImages": [
-      "/images/pillars/private-parties-01.webp",
       "/images/pillars/rooftops-02.webp",
       "/images/pillars/events-special-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "55-milano",
@@ -3703,10 +3666,8 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "220€–320€ (6–8 guests, 100% bottle credit)",
     "privePrice": "450€–700€ (8–12 guests, Private Graduation Privé)",
     "consolePrice": "800€–1.500€+ (20–40 guests All-Inclusive Graduation Night)",
-    "image": "/images/pillars/private-parties-01.webp",
+    "image": "/images/neutri/pillars-private-parties-01.webp",
     "inlineImages": [
-      "/images/pillars/private-parties-02.webp",
-      "/images/pillars/events-best-03.webp",
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/football-afterparties-01.webp"
     ],
@@ -3773,9 +3734,8 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "250€–350€ (6–8 guests, 100% bottle credit)",
     "privePrice": "500€–900€ (Fashion & Creative Privé)",
     "consolePrice": "1.000€–2.000€+ (Custom Branded Graduation Party)",
-    "image": "/images/pillars/fw-02.webp",
+    "image": "/images/neutri/pillars-fw-02.webp",
     "inlineImages": [
-      "/images/pillars/private-parties-03.webp",
       "/images/pillars/events-tonight-04.webp",
       "/images/pillars/rooftops-01.webp",
       "/images/pillars/door-policy-02.webp"
@@ -3847,8 +3807,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "inlineImages": [
       "/images/pillars/intent-18plus-04.webp",
       "/images/pillars/events-special-01.webp",
-      "/images/pillars/private-parties-02.webp",
-      "/images/pillars/vip-tables-03.webp"
     ],
     "relatedVenues": [
       "old-fashion-milan",
@@ -3913,12 +3871,10 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "250€–350€ (6–8 guests, 100% bottle credit)",
     "privePrice": "500€–800€ (8–12 guests, VIP Birthday Privé + Bottle Parade)",
     "consolePrice": "900€–1.800€+ (12–20 guests, DJ Console + Custom LED Name Board)",
-    "image": "/images/pillars/vip-tables-04.webp",
+    "image": "/images/neutri/pillars-vip-tables-04.webp",
     "inlineImages": [
       "/images/pillars/events-best-01.webp",
       "/images/pillars/rooftops-02.webp",
-      "/images/pillars/guest-lists-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "just-me-milan",
@@ -3985,7 +3941,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "consolePrice": "1.200€–2.500€+ (Combined Dinner Show + VIP Privé Table)",
     "image": "/images/pillars/rooftops-01.webp",
     "inlineImages": [
-      "/images/pillars/vip-tables-02.webp",
       "/images/pillars/aperitivo-03.webp",
       "/images/pillars/door-policy-04.webp",
       "/images/pillars/rooftops-01.webp"
@@ -4127,7 +4082,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/aperitivo-01.webp",
       "/images/pillars/door-policy-02.webp",
-      "/images/pillars/vip-tables-03.webp"
     ],
     "relatedVenues": [
       "ceresio-7-milan",
@@ -4194,9 +4148,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/bottle-prices-04.webp",
     "inlineImages": [
       "/images/pillars/bottle-prices-01.webp",
-      "/images/pillars/bottle-prices-02.webp",
-      "/images/pillars/bottle-prices-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "just-me-milan",
@@ -4264,7 +4215,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/guest-lists-01.webp",
     "inlineImages": [
       "/images/pillars/guest-lists-02.webp",
-      "/images/pillars/guest-lists-03.webp",
       "/images/pillars/bottle-prices-04.webp",
       "/images/pillars/rooftops-01.webp"
     ],
@@ -4330,9 +4280,8 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "300€–400€ (8–10 guests, 100% bottle credit)",
     "privePrice": "600€–1.000€ (12–16 guests, Double Privé Booth with Sparklers)",
     "consolePrice": "1.200€–2.200€+ (20–30 guests Dinner + VIP Club + Limo Transfer)",
-    "image": "/images/pillars/bottle-prices-02.webp",
+    "image": "/images/neutri/pillars-bottle-prices-02.webp",
     "inlineImages": [
-      "/images/pillars/bottle-prices-03.webp",
       "/images/pillars/guest-lists-04.webp",
       "/images/pillars/vip-tables-01.webp",
       "/images/pillars/aperitivo-02.webp"
@@ -4400,12 +4349,9 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "320€–400€ (6–8 guests, 100% bottle credit)",
     "privePrice": "600€–1.000€ (8–10 guests, VIP Privé + Custom LED Message)",
     "consolePrice": "1.200€–2.500€+ (Dom Pérignon / Don Julio 1942 Parade)",
-    "image": "/images/pillars/guest-lists-03.webp",
+    "image": "/images/neutri/pillars-guest-lists-03.webp",
     "inlineImages": [
-      "/images/pillars/vip-tables-04.webp",
       "/images/pillars/rooftops-01.webp",
-      "/images/pillars/bottle-prices-02.webp",
-      "/images/pillars/events-best-03.webp"
     ],
     "relatedVenues": [
       "just-me-milan",
@@ -4470,12 +4416,10 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "250€–350€ (6–8 guests, 100% bottle credit)",
     "privePrice": "500€–850€ (10–15 guests, Private Curtained/Elevated Privé + Cake & Sparklers)",
     "consolePrice": "900€–1.800€+ (20–40 guests Exclusive Surprise Zone + LED Screen Reveal)",
-    "image": "/images/pillars/vip-tables-04.webp",
+    "image": "/images/neutri/pillars-vip-tables-04.webp",
     "inlineImages": [
       "/images/pillars/rooftops-01.webp",
-      "/images/pillars/private-parties-02.webp",
       "/images/pillars/aperitivo-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "voya-rooftop-milan",
@@ -4614,7 +4558,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/aperitivo-03.webp",
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/events-best-01.webp",
-      "/images/pillars/vip-tables-02.webp"
     ],
     "relatedVenues": [
       "55-milano",
@@ -4752,8 +4695,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "inlineImages": [
       "/images/pillars/aperitivo-01.webp",
       "/images/pillars/aperitivo-02.webp",
-      "/images/pillars/events-best-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "pineta-milan",
@@ -4893,7 +4834,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/football-afterparties-03.webp",
       "/images/pillars/football-afterparties-04.webp",
       "/images/pillars/rooftops-01.webp",
-      "/images/pillars/vip-tables-02.webp"
     ],
     "relatedVenues": [
       "aria-club-milan",
@@ -4963,7 +4903,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/football-afterparties-04.webp",
       "/images/pillars/football-afterparties-01.webp",
       "/images/pillars/football-afterparties-02.webp",
-      "/images/pillars/vip-tables-03.webp"
     ],
     "relatedVenues": [
       "aria-club-milan",
@@ -5033,7 +4972,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/football-afterparties-01.webp",
       "/images/pillars/events-special-02.webp",
       "/images/pillars/rooftops-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "aria-club-milan",
@@ -5101,7 +5039,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/concert-afterparties-01.webp",
     "inlineImages": [
       "/images/pillars/events-tonight-02.webp",
-      "/images/pillars/events-best-03.webp",
       "/images/pillars/events-this-week-04.webp",
       "/images/pillars/vip-tables-01.webp"
     ],
@@ -5168,7 +5105,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "500€–800€ (Fashion Week Dancefloor Table)",
     "privePrice": "1.200€–2.500€ (Runway & Model Privé Booth)",
     "consolePrice": "3.000€–8.000€+ (Backstage DJ Console next to Special Guest Headliners)",
-    "image": "/images/pillars/fw-02.webp",
+    "image": "/images/neutri/pillars-fw-02.webp",
     "inlineImages": [
       "/images/pillars/fw-03.webp",
       "/images/pillars/fw-04.webp",
@@ -5243,7 +5180,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/fw-04.webp",
       "/images/pillars/rooftops-01.webp",
       "/images/pillars/rooftops-02.webp",
-      "/images/pillars/vip-tables-03.webp"
     ],
     "relatedVenues": [
       "just-me-milan",
@@ -5311,7 +5247,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "inlineImages": [
       "/images/pillars/fw-01.webp",
       "/images/pillars/door-policy-02.webp",
-      "/images/pillars/vip-tables-03.webp",
       "/images/pillars/rooftops-04.webp"
     ],
     "relatedVenues": [
@@ -5452,7 +5387,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/events-tonight-03.webp",
       "/images/pillars/concert-afterparties-04.webp",
       "/images/pillars/rooftops-01.webp",
-      "/images/pillars/vip-tables-02.webp"
     ],
     "relatedVenues": [
       "apollo-club-milan",
@@ -5517,12 +5451,9 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "500€–900€ (6–8 guests, 100% bottle credit)",
     "privePrice": "1.500€–3.500€ (8–12 guests, F1 Paddock VIP Privé)",
     "consolePrice": "4.000€–12.000€+ (10–15 guests, Dom Pérignon / Cristal Methuselah Parade)",
-    "image": "/images/pillars/vip-tables-03.webp",
+    "image": "/images/neutri/pillars-vip-tables-03.webp",
     "inlineImages": [
-      "/images/pillars/vip-tables-04.webp",
       "/images/pillars/rooftops-01.webp",
-      "/images/pillars/fw-02.webp",
-      "/images/pillars/bottle-prices-03.webp"
     ],
     "relatedVenues": [
       "just-me-milan",
@@ -5590,7 +5521,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/rooftops-04.webp",
     "inlineImages": [
       "/images/pillars/aperitivo-01.webp",
-      "/images/pillars/vip-tables-02.webp",
       "/images/pillars/events-special-03.webp",
       "/images/pillars/rooftops-04.webp"
     ],
@@ -5725,7 +5655,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "320€–420€ (6–8 guests, 100% bottle credit)",
     "privePrice": "600€–1.100€ (8–12 guests, VIP Privé with Invoice Option)",
     "consolePrice": "1.200€–3.000€+ (Corporate Brand Dinner + VIP Club Package)",
-    "image": "/images/pillars/events-best-02.webp",
+    "image": "/images/neutri/pillars-events-best-02.webp",
     "inlineImages": [
       "/images/pillars/fw-03.webp",
       "/images/pillars/aperitivo-04.webp",
@@ -5799,7 +5729,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "inlineImages": [
       "/images/pillars/aperitivo-04.webp",
       "/images/pillars/rooftops-01.webp",
-      "/images/pillars/vip-tables-02.webp",
       "/images/pillars/door-policy-03.webp"
     ],
     "relatedVenues": [
@@ -5869,7 +5798,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "inlineImages": [
       "/images/pillars/rooftops-01.webp",
       "/images/pillars/aperitivo-02.webp",
-      "/images/pillars/vip-tables-03.webp",
       "/images/pillars/events-tonight-04.webp"
     ],
     "relatedVenues": [
@@ -5936,9 +5864,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "consolePrice": "1.200€–3.000€+ (10–15 guests, Super Privé DJ Console & Bottle Parade)",
     "image": "/images/pillars/bottle-prices-01.webp",
     "inlineImages": [
-      "/images/pillars/vip-tables-02.webp",
       "/images/pillars/football-afterparties-03.webp",
-      "/images/pillars/events-best-04.webp",
       "/images/pillars/rooftops-01.webp"
     ],
     "relatedVenues": [
@@ -6009,7 +5935,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/rooftops-03.webp",
       "/images/pillars/aperitivo-04.webp",
       "/images/pillars/events-special-01.webp",
-      "/images/pillars/vip-tables-02.webp"
     ],
     "relatedVenues": [
       "ceresio-7-milan",
@@ -6148,7 +6073,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/concert-afterparties-01.webp",
       "/images/pillars/concert-afterparties-02.webp",
       "/images/pillars/events-this-week-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "fabrique-milan",
@@ -6287,7 +6211,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/aperitivo-03.webp",
       "/images/pillars/events-special-04.webp",
       "/images/pillars/football-afterparties-01.webp",
-      "/images/pillars/vip-tables-02.webp"
     ],
     "relatedVenues": [
       "voya-rooftop-milan",
@@ -6356,7 +6279,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/events-special-01.webp",
       "/images/pillars/aperitivo-02.webp",
-      "/images/pillars/vip-tables-03.webp"
     ],
     "relatedVenues": [
       "voya-rooftop-milan",
@@ -6424,9 +6346,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/fw-04.webp",
     "inlineImages": [
       "/images/pillars/fw-01.webp",
-      "/images/pillars/fw-02.webp",
       "/images/pillars/door-policy-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "just-me-milan",
@@ -6495,7 +6415,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "inlineImages": [
       "/images/pillars/rooftops-02.webp",
       "/images/pillars/fw-03.webp",
-      "/images/pillars/vip-tables-04.webp",
       "/images/pillars/aperitivo-01.webp"
     ],
     "relatedVenues": [
@@ -6560,9 +6479,8 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "600€–900€ (NYE Dancefloor VIP Table up to 6–8 guests)",
     "privePrice": "1.200€–2.200€ (NYE Elevated Privé up to 8–10 guests)",
     "consolePrice": "2.500€–6.000€+ (NYE Super Privé DJ Console & Dom Pérignon Countdown)",
-    "image": "/images/pillars/vip-tables-02.webp",
+    "image": "/images/neutri/pillars-vip-tables-02.webp",
     "inlineImages": [
-      "/images/pillars/vip-tables-03.webp",
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/aperitivo-01.webp",
       "/images/pillars/events-special-02.webp"
@@ -6635,7 +6553,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/rooftops-01.webp",
       "/images/pillars/rooftops-02.webp",
-      "/images/pillars/vip-tables-03.webp"
     ],
     "relatedVenues": [
       "voya-rooftop-milan",
@@ -6702,9 +6619,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/aperitivo-04.webp",
     "inlineImages": [
       "/images/pillars/aperitivo-01.webp",
-      "/images/pillars/events-best-02.webp",
       "/images/pillars/events-special-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "pineta-milan",
@@ -6772,8 +6687,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/events-special-01.webp",
     "inlineImages": [
       "/images/pillars/concert-afterparties-02.webp",
-      "/images/pillars/vip-tables-03.webp",
-      "/images/pillars/events-best-04.webp",
       "/images/pillars/football-afterparties-01.webp"
     ],
     "relatedVenues": [
@@ -6844,7 +6757,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/events-special-03.webp",
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/aperitivo-01.webp",
-      "/images/pillars/vip-tables-02.webp"
     ],
     "relatedVenues": [
       "gattopardo-milano",
@@ -6914,7 +6826,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/aperitivo-01.webp",
       "/images/pillars/events-special-02.webp",
-      "/images/pillars/vip-tables-03.webp"
     ],
     "relatedVenues": [
       "voya-rooftop-milan",
@@ -6981,8 +6892,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/door-policy-04.webp",
     "inlineImages": [
       "/images/pillars/rooftops-01.webp",
-      "/images/pillars/vip-tables-02.webp",
-      "/images/pillars/events-best-03.webp",
       "/images/pillars/aperitivo-04.webp"
     ],
     "relatedVenues": [
@@ -7050,7 +6959,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/rooftops-01.webp",
     "inlineImages": [
       "/images/pillars/rooftops-02.webp",
-      "/images/pillars/guest-lists-03.webp",
       "/images/pillars/aperitivo-04.webp",
       "/images/pillars/vip-tables-01.webp"
     ],
@@ -7119,9 +7027,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/guest-lists-02.webp",
     "inlineImages": [
       "/images/pillars/events-special-03.webp",
-      "/images/pillars/events-best-04.webp",
       "/images/pillars/vip-tables-01.webp",
-      "/images/pillars/bottle-prices-02.webp"
     ],
     "relatedVenues": [
       "just-me-milan",
@@ -7186,7 +7092,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "250€–320€ (6–8 girls, 100% bottle credit)",
     "privePrice": "450€–750€ (8–12 girls, Elevated Privé + Sparkler Show)",
     "consolePrice": "850€–1.600€+ (Dinner + Limousine + VIP Privé Package)",
-    "image": "/images/pillars/guest-lists-03.webp",
+    "image": "/images/neutri/pillars-guest-lists-03.webp",
     "inlineImages": [
       "/images/pillars/guest-lists-04.webp",
       "/images/pillars/guest-lists-01.webp",
@@ -7401,7 +7307,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/rooftops-03.webp",
       "/images/pillars/events-special-04.webp",
       "/images/pillars/rooftops-01.webp",
-      "/images/pillars/vip-tables-02.webp"
     ],
     "relatedVenues": [
       "just-me-milan",
@@ -7535,12 +7440,9 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "250€–400€ (6–8 guests, 100% bottle credit)",
     "privePrice": "500€–1.000€ (8–10 guests, Elevated Privé)",
     "consolePrice": "900€–2.500€+ (10–15 guests, DJ Console Super Privé)",
-    "image": "/images/pillars/events-best-04.webp",
+    "image": "/images/neutri/pillars-events-best-04.webp",
     "inlineImages": [
       "/images/pillars/events-best-01.webp",
-      "/images/pillars/events-best-02.webp",
-      "/images/pillars/events-best-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "pineta-milan",
@@ -7818,9 +7720,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/rooftops-04.webp",
     "inlineImages": [
       "/images/pillars/events-best-01.webp",
-      "/images/pillars/fw-02.webp",
       "/images/pillars/events-this-week-03.webp",
-      "/images/pillars/vip-tables-04.webp"
     ],
     "relatedVenues": [
       "repvblic-milan",
@@ -7888,7 +7788,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/intent-18plus-01.webp",
     "inlineImages": [
       "/images/pillars/concert-afterparties-02.webp",
-      "/images/pillars/private-parties-03.webp",
       "/images/pillars/concert-afterparties-04.webp",
       "/images/pillars/vip-tables-01.webp"
     ],
@@ -7960,7 +7859,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/events-tonight-03.webp",
       "/images/pillars/events-tonight-04.webp",
       "/images/pillars/aperitivo-01.webp",
-      "/images/pillars/fw-02.webp"
     ],
     "relatedVenues": [
       "bobino-milan",
@@ -8030,7 +7928,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/rooftops-01.webp",
       "/images/pillars/events-special-02.webp",
-      "/images/pillars/vip-tables-03.webp"
     ],
     "relatedVenues": [
       "voya-rooftop-milan",
@@ -8167,7 +8064,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "consolePrice": "1.200€–3.000€+ (10–15 guests, Main Console)",
     "image": "/images/pillars/fw-01.webp",
     "inlineImages": [
-      "/images/pillars/events-best-02.webp",
       "/images/pillars/door-policy-03.webp",
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/vip-tables-01.webp"
@@ -8235,9 +8131,8 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "250€–400€ (6–8 guests, 100% bottle credit + guaranteed entry for Brianza groups)",
     "privePrice": "500€–950€ (8–10 guests, Elevated Privé)",
     "consolePrice": "1.000€–2.500€+ (10–15 guests, Super Privé + Optional Van Transfer from Brianza)",
-    "image": "/images/pillars/events-best-02.webp",
+    "image": "/images/neutri/pillars-events-best-02.webp",
     "inlineImages": [
-      "/images/pillars/vip-tables-03.webp",
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/bottle-prices-01.webp",
       "/images/pillars/aperitivo-02.webp"
@@ -8305,7 +8200,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "280€–400€ (6–8 guests, 100% bottle credit + 100% guaranteed door clearance)",
     "privePrice": "550€–1.000€ (8–10 guests, VIP Privé)",
     "consolePrice": "1.000€–2.500€+ (10–15 guests, Super Privé DJ Console)",
-    "image": "/images/pillars/vip-tables-03.webp",
+    "image": "/images/neutri/pillars-vip-tables-03.webp",
     "inlineImages": [
       "/images/pillars/rooftops-04.webp",
       "/images/pillars/football-afterparties-01.webp",
@@ -8379,8 +8274,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "inlineImages": [
       "/images/pillars/rooftops-01.webp",
       "/images/pillars/events-special-02.webp",
-      "/images/pillars/vip-tables-03.webp",
-      "/images/pillars/events-best-04.webp"
     ],
     "relatedVenues": [
       "voya-rooftop-milan",
@@ -8448,7 +8341,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "image": "/images/pillars/vip-tables-01.webp",
     "inlineImages": [
       "/images/pillars/concert-afterparties-02.webp",
-      "/images/pillars/events-best-03.webp",
       "/images/pillars/aperitivo-04.webp",
       "/images/pillars/rooftops-01.webp"
     ],
@@ -8520,7 +8412,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/rooftops-03.webp",
       "/images/pillars/events-special-04.webp",
       "/images/pillars/events-tonight-01.webp",
-      "/images/pillars/vip-tables-02.webp"
     ],
     "relatedVenues": [
       "aria-club-milan",
@@ -8655,9 +8546,8 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "pistaPrice": "250€-350€ (6-8 guests, 100% bottle credit)",
     "privePrice": "500€-850€ (8-10 guests, Elevated VIP Privé)",
     "consolePrice": "900€-2.200€+ (10-15 guests, Super Privé Stage)",
-    "image": "/images/pillars/zone-hero-13.webp",
+    "image": "/images/neutri/pillars-zone-hero-13.webp",
     "inlineImages": [
-      "/images/pillars/zone-inline-13-a.webp",
       "/images/pillars/zone-inline-13-b.webp",
       "/images/pillars/zone-inline-13-d.webp",
       "/images/pillars/concert-afterparties-01.webp"

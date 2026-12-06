@@ -1,4 +1,5 @@
 import { MilanZone, VenueCategory, type Venue } from './types';
+import { FOTO_MASTER_BOCCIATE } from './capodanno/fotoBocciate';
 
 /**
  * Schede location dei Capodanno 2027 (lotto B, dicembre 2026): ogni evento Capodanno
@@ -7,7 +8,9 @@ import { MilanZone, VenueCategory, type Venue } from './types';
  */
 
 const master = (key: string, n: number): string[] =>
-  Array.from({ length: n }, (_, i) => `/images/seo-events/master/${key}-${String(i + 1).padStart(2, '0')}.webp`);
+  Array.from({ length: n }, (_, i) => `${key}-${String(i + 1).padStart(2, '0')}`)
+    .filter((k) => !FOTO_MASTER_BOCCIATE.has(k))
+    .map((k) => `/images/seo-events/master/${k}.webp`);
 
 const ALL_B: Venue[] = [
   {

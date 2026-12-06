@@ -128,7 +128,7 @@ const INTENTS: Record<EventIntent, {
     },
     heading: { en: 'International Parties Milan', it: 'Serate Internazionali Milano', es: 'Fiestas Internacionales Milan', fr: 'Soirees Internationales Milan', de: 'Internationale Partys Mailand', pt: 'Festas Internacionais Milao' },
     audience: { en: 'International crowd, expats, visitors and mixed groups looking for premium Milan nightlife.', it: 'Pubblico internazionale, expat, visitatori e gruppi misti che cercano la nightlife premium di Milano.', es: 'Publico internacional, expatriados, visitantes y grupos mixtos que buscan nightlife premium.', fr: 'Public international, expatries, visiteurs et groupes mixtes recherchant une nightlife premium.', de: 'Internationales Publikum, Expats, Besucher und gemischte Gruppen fur gehobenes Nachtleben.', pt: 'Publico internacional, expatriados, visitantes e grupos mistos que procuram nightlife premium.' },
-    hero: '/images/pillars/intent-international-hero.webp',
+    hero: '/images/neutri/pillars-intent-international-hero.webp',
     venueIds: ['v-justme', 'v-pineta'],
   },
   'university-erasmus': {
@@ -150,7 +150,7 @@ const INTENTS: Record<EventIntent, {
     },
     heading: { en: 'University & Erasmus Parties Milan', it: 'Serate Universitarie ed Erasmus Milano', es: 'Fiestas Universitarias y Erasmus Milan', fr: 'Soirees Etudiantes et Erasmus Milan', de: 'Studenten- und Erasmus-Partys Mailand', pt: 'Festas Universitarias e Erasmus Milao' },
     audience: { en: 'University students, Erasmus groups and international students who want a social, energetic club night.', it: 'Studenti universitari, gruppi Erasmus e studenti internazionali che cercano una serata sociale ed energica.', es: 'Universitarios, grupos Erasmus y estudiantes internacionales que buscan una noche social y energica.', fr: 'Etudiants, groupes Erasmus et internationaux qui recherchent une soiree sociale et energique.', de: 'Studierende, Erasmus-Gruppen und internationale Studierende fur eine lebhafte Clubnacht.', pt: 'Universitarios, grupos Erasmus e estudantes internacionais que procuram uma noite social e energica.' },
-    hero: '/images/pillars/intent-erasmus-hero.webp',
+    hero: '/images/neutri/pillars-intent-erasmus-hero.webp',
     venueIds: ['v-justme', 'v-pineta', 'v-aria'],
     terms: ['university', 'universitario', 'universitaria', 'erasmus', 'student', 'college'],
   },
@@ -195,7 +195,7 @@ const INTENTS: Record<EventIntent, {
     },
     heading: { en: '21+ Parties Milan', it: 'Serate 21+ Milano', es: 'Fiestas 21+ Milan', fr: 'Soirees 21+ Milan', de: 'Partys ab 21 in Mailand', pt: 'Festas 21+ Milao' },
     audience: { en: 'A mature international 21+ crowd, with elegant dress code and premium table service.', it: 'Pubblico internazionale adulto 21+, dress code elegante e servizio tavoli premium.', es: 'Publico internacional adulto 21+, codigo elegante y servicio de mesas premium.', fr: 'Public international adulte 21+, tenue elegante et service de tables premium.', de: 'Internationales Publikum ab 21, eleganter Dresscode und Premium-Tischservice.', pt: 'Publico internacional adulto 21+, dress code elegante e servico de mesas premium.' },
-    hero: '/images/pillars/intent-21plus-hero.webp',
+    hero: '/images/neutri/pillars-intent-21plus-hero.webp',
     venueIds: ['v-justme'],
   },
 };

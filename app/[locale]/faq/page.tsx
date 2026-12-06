@@ -48,13 +48,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'website',
       siteName: 'Nightlife Milan',
       locale: isIt ? 'it_IT' : 'en_US',
-      images: [{ url: `${baseUrl}/images/faq-hero.webp`, width: 1200, height: 630, alt: tr(locale, 'Milan nightlife FAQ', 'FAQ vita notturna Milano') }],
+      images: [{ url: `${baseUrl}/images/neutri/faq-hero.webp`, width: 1200, height: 630, alt: tr(locale, 'Milan nightlife FAQ', 'FAQ vita notturna Milano') }],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: [`${baseUrl}/images/faq-hero.webp`],
+      images: [`${baseUrl}/images/neutri/faq-hero.webp`],
       site: '@nightlifemilan',
     },
   };
@@ -201,7 +201,7 @@ export default async function FAQPage({ params }: Props) {
 
         {/* Hero */}
         <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-          <div className="relative mx-auto aspect-[4/5] w-full max-w-[540px] rounded-2xl overflow-hidden border border-white/10 mb-8"><Image src="/images/faq-hero.webp" alt={tr(locale, "Milan Nightlife Frequently Asked Questions and VIP Concierge Guide", "Domande Frequenti Vita Notturna Milano e Guida Concierge VIP")} title={tr(locale, "Milan Nightlife FAQ 2026", "FAQ Vita Notturna Milano 2026")} fill priority quality={92} sizes="(max-width: 768px) 100vw, 540px" className="object-cover" /><div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent" /></div>
+          <div className="relative mx-auto aspect-[4/5] w-full max-w-[540px] rounded-2xl overflow-hidden border border-white/10 mb-8"><Image src="/images/neutri/faq-hero.webp" alt={tr(locale, "Milan Nightlife Frequently Asked Questions and VIP Concierge Guide", "Domande Frequenti Vita Notturna Milano e Guida Concierge VIP")} title={tr(locale, "Milan Nightlife FAQ 2026", "FAQ Vita Notturna Milano 2026")} fill priority quality={92} sizes="(max-width: 768px) 100vw, 540px" className="object-cover" /><div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/40 to-transparent" /></div>
           <h1 className="font-serif text-5xl md:text-6xl font-bold text-champagne tracking-tight mb-6">
             {tr(locale, 'Frequently Asked Questions', 'Domande Frequenti')}
           </h1>

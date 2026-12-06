@@ -1,3 +1,4 @@
+import { FOTO_MASTER_BOCCIATE } from '../lib/capodanno/fotoBocciate';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -175,6 +176,7 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     const masterKeys = selectMasterAssetKeys(slug, ev.venueName);
     assert.equal(masterKeys.length, 4, `Expected 4 master photos for ${slug}`);
     for (const k of masterKeys) {
+      if (FOTO_MASTER_BOCCIATE.has(k)) continue; // bocciata dal revisore
       assert.ok(
         fs.existsSync(path.join(REPO_ROOT, 'public', 'images', 'seo-events', 'master', `${k}.webp`)),
         `Missing SEO master photo ${k}.webp for ${slug}`,
@@ -302,6 +304,7 @@ test('T-032 & Email Reconcile: active venues, Jazz Cafe Orient Express 170€/40
     assert.ok(fs.statSync(posterPath).size <= 300 * 1024, `Poster too large (>300KB): ${posterPath}`);
     const masterKeys = selectMasterAssetKeys(slug, ev.venueName, ev.category);
     for (const key of masterKeys) {
+      if (FOTO_MASTER_BOCCIATE.has(key)) continue; // bocciata dal revisore
       const mp = path.join(REPO_ROOT, 'public/images/seo-events/master', `${key}.webp`);
       assert.ok(fs.existsSync(mp), `Missing master image ${key}.webp for ${slug}`);
     }
@@ -315,6 +318,7 @@ test('T-032 & Email Reconcile: active venues, Jazz Cafe Orient Express 170€/40
   ]) {
     const ev = getCapodannoEventBySlug(slug)!;
     for (const key of selectMasterAssetKeys(slug, ev.venueName, ev.category)) {
+      if (FOTO_MASTER_BOCCIATE.has(key)) continue; // bocciata dal revisore
       const mp = path.join(REPO_ROOT, 'public/images/seo-events/master', `${key}.webp`);
       assert.ok(fs.existsSync(mp), `Missing refreshed master ${key}.webp for ${slug}`);
     }

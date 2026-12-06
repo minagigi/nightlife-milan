@@ -184,14 +184,6 @@
     "label": "room"
   },
   {
-    "venueId": "v-mibmilano",
-    "index": 2,
-    "src": "/images/venues/mib-milano/mib-milano-interior-02.webp",
-    "width": 1200,
-    "height": 896,
-    "label": "room"
-  },
-  {
     "venueId": "arci-bellezza",
     "index": 1,
     "src": "/images/events/october-2026/venues/arci-bellezza-1-86bd1986ac81.webp",

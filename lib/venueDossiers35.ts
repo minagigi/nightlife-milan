@@ -44,11 +44,8 @@ function venueStreet(venue: Venue): string {
 export function getEnhancedVenueGallery(venue: Venue): string[] {
   const map: Record<string, string[]> = {
     'v-tocqueville': [
-      '/images/pillars/venue-tocqueville.webp',
-      '/images/seo-events/master/tocqueville-13.webp',
     ],
     'v-alcatraz': [
-      '/images/pillars/venue-alcatraz.webp',
       '/images/seo-events/master/alcatraz-milano.webp',
       '/images/seo-events/master/v-alcatraz-2.webp',
     ],
@@ -80,9 +77,7 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
     'v-tom': [
       '/images/events/cards-4x5/partner-clubs/tom-the-ordinary-market-milano.webp',
       '/images/seo-events/master/tom-milano-01.webp',
-      '/images/seo-events/master/tom-milano-02.webp',
       '/images/seo-events/master/tom-milano-03.webp',
-      '/images/seo-events/master/tom-milano-04.webp',
       '/images/guides-editorial/tom-milano-dinner.webp',
     ],
     'v-bischeri': [
@@ -105,7 +100,6 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
     ],
     'v-pelledoca': [
       '/images/events/cards-4x5/partner-clubs/pelledoca-milano.webp',
-      '/images/seo-events/master/pelledoca-milano.webp',
       '/images/events/cards-4x5/capodanno-2027-posters/capodanno-pelledoca-milano.webp',
       '/images/events/capodanno-2027-menus/pelledoca-nye-2027-menu-cenone-120.webp',
     ],
@@ -116,10 +110,6 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
     ],
     'v-setai-bergamo': [
       '/images/events/cards-4x5/partner-clubs/setai-club-bergamo.webp',
-      '/images/seo-events/master/setai-01.webp',
-      '/images/seo-events/master/setai-02.webp',
-      '/images/seo-events/master/setai-03.webp',
-      '/images/seo-events/master/setai-04.webp',
     ],
     'v-capogiro-bergamo': [
       '/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp',
@@ -130,31 +120,15 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
     ],
     'v-tiky-klub-bergamo': [
       '/images/events/cards-4x5/partner-clubs/tiky-klub-seriate-bergamo.webp',
-      '/images/seo-events/master/tiky-01.webp',
-      '/images/seo-events/master/tiky-02.webp',
-      '/images/seo-events/master/tiky-03.webp',
-      '/images/seo-events/master/tiky-04.webp',
     ],
     'v-zero-club-bergamo': [
       '/images/events/cards-4x5/partner-clubs/zero-club-bergamo.webp',
-      '/images/seo-events/master/zeroclub-01.webp',
-      '/images/seo-events/master/zeroclub-02.webp',
-      '/images/seo-events/master/zeroclub-03.webp',
-      '/images/seo-events/master/zeroclub-04.webp',
     ],
     'v-qi-clubbing-brescia': [
       '/images/events/cards-4x5/partner-clubs/qi-clubbing-erbusco-brescia.webp',
-      '/images/seo-events/master/qiclubbing-01.webp',
-      '/images/seo-events/master/qiclubbing-02.webp',
-      '/images/seo-events/master/qiclubbing-03.webp',
-      '/images/seo-events/master/qiclubbing-04.webp',
     ],
     'v-number-one-brescia': [
       '/images/events/cards-4x5/partner-clubs/number-one-corte-franca-brescia.webp',
-      '/images/seo-events/master/numberone-01.webp',
-      '/images/seo-events/master/numberone-02.webp',
-      '/images/seo-events/master/numberone-03.webp',
-      '/images/seo-events/master/numberone-04.webp',
     ],
   };
   if (map[venue.id]) return map[venue.id];
