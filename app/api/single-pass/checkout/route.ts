@@ -206,7 +206,9 @@ export async function POST(request: Request) {
   );
   if (!carlsbergValidation.ok) {
     return jsonError(
-      'Children up to 12 years tickets at Carlsberg Øl Milano require at least 1 Adult Seated Gala Dinner ticket in the same order.',
+      carlsbergValidation.errorCode === 'VOYA_KIDS_REQUIRES_ADULT'
+        ? 'The Kids Menu up to 11 years at Voya Rooftop requires at least 1 adult New Year\'s Eve dinner place in the same order.'
+        : 'Children up to 12 years tickets at Carlsberg Øl Milano require at least 1 Adult Seated Gala Dinner ticket in the same order.',
       carlsbergValidation.errorCode,
       400,
       {

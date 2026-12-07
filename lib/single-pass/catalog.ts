@@ -250,8 +250,8 @@ const RAW_SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
     eventSlug: 'capodanno-voya-rooftop-milano',
     partner: false,
     name: 'Voya Rooftop Milan (20° Piano)',
-    taglineIt: 'Rooftop Skyline 300€ All-Inclusive · Cenone 6 Portate a 85m & Vista Fuochi 360°',
-    taglineEn: 'Rooftop Skyline €300 All-Inclusive · 6-Course Gala Dinner at 85m & 360° Fireworks View',
+    taglineIt: 'Rooftop Skyline 300€ All-Inclusive · Bambini fino a 11 anni 100€ · Cenone 6 Portate a 85m & Vista Fuochi 360°',
+    taglineEn: 'Rooftop Skyline €300 All-Inclusive · Kids up to 11 €100 · 6-Course Gala Dinner at 85m & 360° Fireworks View',
     district: 'Portello / CityLife',
     address: 'Viale Achille Papa 30 (20° Piano), 20149 Milano',
     hours: '20:00 – 05:00',
@@ -2338,6 +2338,26 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     guestsPerUnit: 1,
     genderPolicy: 'equal',
     requiresDietary: false,
+    confirmed: true,
+  },
+  // Luigi, 8 dic 2026: bambini fino a 11 anni inclusi 100 € con menu bambini standard (menu indicativo).
+  {
+    id: 'voya-nye-kids-u11-100',
+    venueId: 'voya',
+    category: 'gala-dinner',
+    titleIt: 'Voya Rooftop · Menu Bambini fino a 11 anni inclusi · Posto al Tavolo Famiglia',
+    titleEn: 'Voya Rooftop · Kids Menu up to 11 years inclusive · Family Table Seat',
+    descriptionIt:
+      'Quota per i bambini fino a 11 anni inclusi: menu bambini standard di 5 portate ispirato ai piatti del Voya, posto al tavolo con la famiglia, acqua, bibita e brindisi analcolico a mezzanotte. Si prenota insieme ad almeno 1 quota adulti (300€). Menu a titolo di esempio: la proposta definitiva della cucina potrà variare nel numero e nel tipo di portate.',
+    descriptionEn:
+      "Rate for children up to 11 years inclusive: standard 5-course kids menu inspired by Voya's dishes, a seat at the family table, water, a soft drink and an alcohol-free midnight toast. Book together with at least 1 adult place (€300). Sample menu: the kitchen's final offering may vary in the number and type of courses.",
+    arrivalTime: '20:00',
+    basePriceCents: 10000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    requiresDietary: false,
+    maxQuantityPerOrder: 20,
+    eventDateLabel: '2026-12-31',
     confirmed: true,
   },
 
@@ -6126,7 +6146,7 @@ export type TerrazzaCartValidationResult =
       maxCapacity: number;
     };
 
-export type CarlsbergKidsCartErrorCode = 'CARLSBERG_KIDS_REQUIRES_ADULT';
+export type CarlsbergKidsCartErrorCode = 'CARLSBERG_KIDS_REQUIRES_ADULT' | 'VOYA_KIDS_REQUIRES_ADULT';
 
 export type CarlsbergKidsCartValidationResult =
   | { ok: true }
@@ -6142,31 +6162,37 @@ export type CartValidationResult =
   | ApricaCartValidationResult
   | CarlsbergKidsCartValidationResult;
 
+/** Quote bambini che si vendono solo insieme ad almeno 1 quota adulti dello stesso locale. */
+const KIDS_REQUIRE_ADULT_RULES: ReadonlyArray<{
+  kidsSkuId: string;
+  adultSkuIds: readonly string[];
+  errorCode: CarlsbergKidsCartErrorCode;
+}> = [
+  { kidsSkuId: 'carlsberg-ol-kids-u12-40', adultSkuIds: ['carlsberg-ol-family-gala-75'], errorCode: 'CARLSBERG_KIDS_REQUIRES_ADULT' },
+  { kidsSkuId: 'voya-nye-kids-u11-100', adultSkuIds: ['voya-nye-gala-dinner'], errorCode: 'VOYA_KIDS_REQUIRES_ADULT' },
+];
+
+/** Controlla tutte le quote bambini (Carlsberg Øl, Voya Rooftop): serve almeno 1 adulto dello stesso locale. */
 export function validateCarlsbergKidsCart(
   entries: ReadonlyArray<{ sku: SinglePassSku; quantity: number }>,
 ): CarlsbergKidsCartValidationResult {
-  let adultQty = 0;
-  let kidsQty = 0;
-  for (const { sku, quantity } of entries) {
-    if (sku.venueId !== 'carlsberg-ol') continue;
-    const qty = Math.max(0, Math.floor(quantity));
-    if (qty <= 0) continue;
-    if (sku.id === 'carlsberg-ol-family-gala-75') {
-      adultQty += qty;
-    } else if (sku.id === 'carlsberg-ol-kids-u12-40') {
-      kidsQty += qty;
+  for (const rule of KIDS_REQUIRE_ADULT_RULES) {
+    let adultQty = 0;
+    let kidsQty = 0;
+    for (const { sku, quantity } of entries) {
+      const qty = Math.max(0, Math.floor(quantity));
+      if (qty <= 0) continue;
+      if (rule.adultSkuIds.includes(sku.id)) adultQty += qty;
+      else if (sku.id === rule.kidsSkuId) kidsQty += qty;
     }
-  }
-  if (kidsQty > 0 && adultQty < 1) {
-    return {
-      ok: false,
-      errorCode: 'CARLSBERG_KIDS_REQUIRES_ADULT',
-      kidsQty,
-      adultQty,
-    };
+    if (kidsQty > 0 && adultQty < 1) {
+      return { ok: false, errorCode: rule.errorCode, kidsQty, adultQty };
+    }
   }
   return { ok: true };
 }
+
+export const validateKidsRequireAdultCart = validateCarlsbergKidsCart;
 
 export function validateApricaCart(
   entries: ReadonlyArray<{ sku: SinglePassSku; quantity: number }>,

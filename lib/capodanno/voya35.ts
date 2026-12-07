@@ -5,6 +5,7 @@ import type {
   CapodannoMenuCard,
   CapodannoRelatedHolidayBanner,
 } from '@/lib/capodanno/repvblic35';
+import { getVoyaKidsPack } from '@/lib/capodanno/voyaKids35';
 
 const VOYA_ADDR = 'Viale Achille Papa 30 (Portello / CityLife), 20149 Milano';
 export function getVoyaNyeMenuImageSrc(locale: string): string {
@@ -46,6 +47,15 @@ function buildVoyaContent(loc: LocaleCode, p: VoyaBasePack): CapodannoLocalizedE
     imageSrc: getVoyaNyeMenuImageSrc(loc),
     imageAlt: `${p.menuTitle} · Voya Rooftop Milano 2027`,
   };
+  const kids = getVoyaKidsPack(loc);
+  const kidsMenu: CapodannoMenuCard = {
+    id: 'voya-nye-kids-100',
+    title: kids.label,
+    price: kids.price,
+    subtitle: kids.disclaimer,
+    beverages: kids.beverages,
+    courses: kids.courses.map(([course, dish]) => ({ course, dish })),
+  };
   const relatedHolidayBanner: CapodannoRelatedHolidayBanner = {
     badge: p.bannerBadge,
     title: p.bannerTitle,
@@ -59,18 +69,23 @@ function buildVoyaContent(loc: LocaleCode, p: VoyaBasePack): CapodannoLocalizedE
     description: p.description,
     musicAndFormat: p.musicAndFormat,
     dressCode: p.dressCode,
-    priceSummary: p.priceSummary,
+    priceSummary: `${p.priceSummary} · ${kids.label}: ${kids.price}`,
     tiers: [
       {
         label: p.tierLabel,
         price: p.tierPrice,
         details: p.tierDetails,
       },
+      {
+        label: kids.label,
+        price: kids.price,
+        details: `${kids.details} ${kids.disclaimer}`,
+      },
     ],
-    highlights: p.highlights,
+    highlights: [...p.highlights, `${kids.label}: ${kids.price}`],
     sourceBasis: p.sourceBasis,
     menusHeading: p.menusHeading,
-    menus: [menu],
+    menus: [menu, kidsMenu],
     relatedHolidayBanner,
   };
 }

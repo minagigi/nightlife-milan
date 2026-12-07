@@ -67,8 +67,10 @@ test('Voya NYE 2027 has single confirmed €300 rate, 6+ courses, Christmas link
     const content = getVoyaNyeContent(loc);
     const localized = getCapodannoLocalizedEventContent(ev, loc);
     assert.equal(localized.title, content.title);
-    assert.equal(content.tiers.length, 1, `Expected single tier for Voya NYE in ${loc}`);
-    assert.equal(content.menus?.length, 1, `Expected 1 menu card for Voya NYE in ${loc}`);
+    // 8 dic 2026: adulti 300 € + Menu Bambini fino a 11 anni 100 € (menu indicativo)
+    assert.equal(content.tiers.length, 2, `Expected adult + kids tier for Voya NYE in ${loc}`);
+    assert.match(content.tiers[1].price, /100/, `Expected 100€ kids tier for Voya NYE in ${loc}`);
+    assert.equal(content.menus?.length, 2, `Expected adult + kids menu cards for Voya NYE in ${loc}`);
     assert.ok((content.menus?.[0].courses.length || 0) >= 6, `Expected >= 6 Voya NYE courses in ${loc}`);
     assert.equal(content.relatedHolidayBanner?.href, christmasVoyaPath(loc));
 

@@ -965,6 +965,13 @@ export function localizeSinglePassSku(
       description: vc.tiers[0]?.details || sku.descriptionEn,
     };
   }
+  if (sku.id === 'voya-nye-kids-u11-100') {
+    const vc = getVoyaNyeContent(locale);
+    return {
+      title: vc.tiers[1]?.label || sku.titleEn,
+      description: vc.tiers[1]?.details || sku.descriptionEn,
+    };
+  }
   if (sku.id === 'carlsberg-ol-family-gala-75') {
     const cc = getCarlsbergOlNyeContent(locale);
     return {

@@ -5,6 +5,7 @@ import {
   localizeSinglePassSku,
   localizeVenueAgeBand,
 } from './i18n35Packs';
+import { getVoyaKidsPack } from '@/lib/capodanno/voyaKids35';
 
 export { localizeSinglePassSku, localizeVenueAgeBand };
 
@@ -712,6 +713,9 @@ const CARLSBERG_KIDS_VALIDATION_35: Record<LocaleCode, string> = {
 };
 
 export function formatCartValidationError35(locale: string, errorCode: string): string {
+  if (errorCode === 'VOYA_KIDS_REQUIRES_ADULT') {
+    return getVoyaKidsPack(locale).cartError;
+  }
   if (errorCode === 'CARLSBERG_KIDS_REQUIRES_ADULT') {
     return (
       (CARLSBERG_KIDS_VALIDATION_35 as Record<string, string | undefined>)[locale] ||
