@@ -46,6 +46,7 @@ import {
   CAPODANNO_CATEGORY_PAGES,
   getCapodannoCategoryPageDef,
   getCapodannoEventsForMode,
+  CAPODANNO_END_TIME_UNKNOWN_SLUGS,
 } from '@/lib/capodannoEvents';
 import { isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 
@@ -197,7 +198,7 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                   name: getCapodannoLocalizedEventTitle(ev, locale),
                   description: getCapodannoLocalizedEventContent(ev, locale).description,
                   startDate: ev.startISO,
-                  endDate: ev.endISO,
+                  endDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug) ? undefined : ev.endISO,
                   eventStatus: ev.closedForNye
                     ? 'https://schema.org/EventCancelled'
                     : 'https://schema.org/EventScheduled',

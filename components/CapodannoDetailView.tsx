@@ -46,6 +46,7 @@ import {
   getCapodannoEventBySlug,
   getCapodannoEventForClub,
   type CapodannoEventItem,
+  CAPODANNO_END_TIME_UNKNOWN_SLUGS,
 } from '@/lib/capodannoEvents';
 import { mockVenues } from '@/lib/data';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
@@ -230,7 +231,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
         name: title,
         description,
         startDate: event.startISO,
-        endDate: event.endISO,
+        endDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(event.slug) ? undefined : event.endISO,
         eventStatus: isClosedForNye
           ? 'https://schema.org/EventCancelled'
           : 'https://schema.org/EventScheduled',

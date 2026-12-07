@@ -5,6 +5,7 @@
  *   20..K1-1  -> Open Milan City clubs, rooftops, restaurants & gala venues (city === 'Milano')
  *   K1..K2-1  -> CAPODANNO_ALPINE_MOUNTAIN_SLUGS (Alps, Dolomites, Valtellina & Mountain Thermal Spas)
  *   K2..N-3   -> Monza & Brianza, Greater Milan Hinterland, Bergamo, Brescia, Lakes & Lombardy
+ *   N-2-T..N-3 -> CAPODANNO_TAIL_OPEN_SLUGS (open events pinned at the end of the "others", rank 9000+)
  *   N-2       -> capodanno-ortodosso-justme-milano (rank 9998, penultimate)
  *   N-1       -> capodanno-justme-garda-lake (rank 9999, last; -1 override only on lombardia)
  *
@@ -48,6 +49,15 @@ export const CAPODANNO_REMAINING_PARTNER_SLUGS: readonly string[] = [
 export const CAPODANNO_TAIL_2_SLUGS: readonly string[] = [
   'capodanno-ortodosso-justme-milano',
   'capodanno-justme-garda-lake',
+];
+
+/**
+ * Open events pinned at the very end of the "other open events", right before
+ * Just Me Ortodosso (9998) and Just Me Garda Lake (9999).
+ * 7 dic 2026: Farinami Garden (Capodanno 2027, materiale di Axel) va in fondo agli altri.
+ */
+export const CAPODANNO_TAIL_OPEN_SLUGS: readonly string[] = [
+  'capodanno-farinami-garden-sesto-san-giovanni',
 ];
 
 export const CAPODANNO_ALPINE_MOUNTAIN_SLUGS: readonly string[] = [
@@ -107,7 +117,6 @@ export const CAPODANNO_NON_PARTNER_PRIORITY_SLUGS: readonly string[] = [
   'capodanno-piperita-milano',
   'capodanno-stopesce-agrate-brianza',
   'capodanno-la-cantina-paderno',
-  'capodanno-farinami-garden-sesto-san-giovanni',
   'capodanno-stessa-direzione-milano',
   'capodanno-rotonda-della-besana-milano',
   'capodanno-il-fortino-milano',
@@ -174,6 +183,8 @@ export function getCapodannoPriorityRank(
   if ((mode === 'lombardia' || mode === 'capodanno-lombardia') && slug === 'capodanno-justme-garda-lake') return -1;
   if (slug === 'capodanno-ortodosso-justme-milano') return 9998;
   if (slug === 'capodanno-justme-garda-lake') return 9999;
+  const tailOpenIdx = CAPODANNO_TAIL_OPEN_SLUGS.indexOf(slug);
+  if (tailOpenIdx !== -1) return 9000 + tailOpenIdx;
 
   const headIdx = CAPODANNO_HEAD_13_SLUGS.indexOf(slug);
   if (headIdx !== -1) return headIdx;

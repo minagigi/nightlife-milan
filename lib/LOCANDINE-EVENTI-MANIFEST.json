@@ -1234,8 +1234,9 @@
     },
     "capodanno-2027-posters/capodanno-farinami-garden-sesto-san-giovanni.webp": {
       "source_kind": "official_flyer",
-      "verified_official_source": "https://www.capodannoamilano.com/wp-content/uploads/2025/12/FARINAMI-GARDEN-LOCANDINA.jpeg",
-      "sha256": "cb0696c59d83cceb388e0120043e3c340ff59835fe65a50af2ff27413d27640c"
+      "verified_official_source": "official_club_or_xceed_flyer:farinami-garden-capodanno-2027-menu-carne (locandina ufficiale inviata da Axel Milan, 7 dic 2026)",
+      "note": "7 dic 2026: locandina ufficiale Menù di carne 110 €, pieno palco 1080x1214 + barra contatti NLM 136px, nessun contatto del locale stampato",
+      "sha256": "b05016657b14795f58326cf70767a90a4ca957c84b0d1207391961d2f60ac923"
     },
     "capodanno-2027-posters/capodanno-fiaccolata-maestri-di-sci-livigno-bormio-ponte-di-legno.webp": {
       "source_kind": "typographic_no_photo_flyer",
