@@ -31,5 +31,4 @@ export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<st
   'spirit-de-milan',
   'the-box-courmayeur',
   'tunnel-club-milano',
-  'zoo-club-cinisello-balsamo',
 ]);

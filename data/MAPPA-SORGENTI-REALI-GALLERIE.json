@@ -29651,5 +29651,101 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\salotto.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "zoo-club-cinisello-cover": {
+    "club": "zoo-club-cinisello",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zoo-club-cinisello\\fv-zoo-club-cinisello-balsamo-01.jpg",
+    "raw_sha256": "cd26ae8772ca369f8c86ef8581a3c191728284c69a6f82067b1ce16d6033f42b",
+    "raw_size": [
+      1100,
+      701
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zoo-club-cinisello\\lounge-verde.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "zoo-club-cinisello-cover.webp": {
+    "club": "zoo-club-cinisello",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zoo-club-cinisello\\fv-zoo-club-cinisello-balsamo-01.jpg",
+    "raw_sha256": "cd26ae8772ca369f8c86ef8581a3c191728284c69a6f82067b1ce16d6033f42b",
+    "raw_size": [
+      1100,
+      701
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zoo-club-cinisello\\lounge-verde.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "zoo-club-cinisello-balsamo": {
+    "club": "zoo-club-cinisello",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zoo-club-cinisello\\fv-zoo-club-cinisello-balsamo-01.jpg",
+    "raw_sha256": "cd26ae8772ca369f8c86ef8581a3c191728284c69a6f82067b1ce16d6033f42b",
+    "raw_size": [
+      1100,
+      701
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zoo-club-cinisello\\lounge-verde.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "zoo-club-cinisello-balsamo.webp": {
+    "club": "zoo-club-cinisello",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zoo-club-cinisello\\fv-zoo-club-cinisello-balsamo-01.jpg",
+    "raw_sha256": "cd26ae8772ca369f8c86ef8581a3c191728284c69a6f82067b1ce16d6033f42b",
+    "raw_size": [
+      1100,
+      701
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zoo-club-cinisello\\lounge-verde.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "zoo-club-cinisello-balsamo-card": {
+    "club": "zoo-club-cinisello",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zoo-club-cinisello\\fv-zoo-club-cinisello-balsamo-01.jpg",
+    "raw_sha256": "cd26ae8772ca369f8c86ef8581a3c191728284c69a6f82067b1ce16d6033f42b",
+    "raw_size": [
+      1100,
+      701
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zoo-club-cinisello\\lounge-verde.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "zoo-club-cinisello-balsamo-card.webp": {
+    "club": "zoo-club-cinisello",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zoo-club-cinisello\\fv-zoo-club-cinisello-balsamo-01.jpg",
+    "raw_sha256": "cd26ae8772ca369f8c86ef8581a3c191728284c69a6f82067b1ce16d6033f42b",
+    "raw_size": [
+      1100,
+      701
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zoo-club-cinisello\\lounge-verde.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }

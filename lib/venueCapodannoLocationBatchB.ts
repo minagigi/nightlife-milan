@@ -944,8 +944,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual; scarpe adatte a ballare.',
       },
       altTextImg: {
-        en: 'Zoo Club in Cinisello Balsamo, Latin dance room.',
-        it: 'Zoo Club a Cinisello Balsamo, sala di balli latini.',
+        en: 'Zoo Club in Cinisello Balsamo, the green lounge with the tree, ferns and clay planters, image recreated with AI from a real photo of the club.',
+        it: 'Zoo Club a Cinisello Balsamo, la lounge verde con l’albero, le felci e le vasche di argilla, immagine ricreata con IA da una foto reale del locale.',
       },
       insiderTip: {
         en: 'The nights start at 22:00, and at 21:00 on Sunday. The New Year’s Eve 2027 programme has not been published yet: call +39 331 791 3067 for news.',
@@ -953,7 +953,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/zoo-club-cinisello-balsamo-card.webp',
-    gallery: master('zoo-club-cinisello', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2365,6 +2366,7 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-zoo-club-cinisello-balsamo',
   'v-molto-club-carate-brianza',
   'v-the-sanctuary-milano',
   'v-tambourine-seregno',
