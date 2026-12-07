@@ -24,6 +24,10 @@ import {
   GSC_BATCH_20261206_S3_LEX,
   GSC_BATCH_20261206_S3_UI_35,
 } from './i18n/pillarGuides20261206S3';
+import {
+  GSC_BATCH_20261206_S3_POTENZIA_35,
+  type Gsc20261206S3PotenziaPack,
+} from './i18n/pillarGuides20261206S3Potenzia';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from './capodanno/routes';
 import { orthodoxNyeJustMePath } from './orthodox-nye/justme35';
 import { christmasVoyaPath } from './christmas/voya35';
@@ -169,6 +173,10 @@ interface RenderedGuide {
 }
 
 const BATCH_20261206_S3_CACHE = new Map<string, RenderedGuide>();
+
+function pot35(locale: LocaleCode): Gsc20261206S3PotenziaPack {
+  return GSC_BATCH_20261206_S3_POTENZIA_35[locale] || GSC_BATCH_20261206_S3_POTENZIA_35.en;
+}
 
 export function getGsc20261206S3DisplayHeadline(guideId: string, locale: LocaleCode): string | null {
   const lx = GSC_BATCH_20261206_S3_LEX[locale] || GSC_BATCH_20261206_S3_LEX.en;
@@ -534,7 +542,9 @@ function renderReveillonMilao2027Guide(locale: LocaleCode): RenderedGuide {
 ${itineraryTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
 ${priorityVenuesTable}
-<p>${linkTag(hubNye, lx.hub_anc, locale)} · ${linkTag(discoCat, cp.h2[0], locale)} · ${linkTag(cenoneCat, ui.ancCenoneNye, locale)} · ${linkTag(rooftopCat, ui.ancRooftopNye, locale)} · ${linkTag(lowCat, lx.low_disp, locale)} · ${linkTag(luxCat, lx.lux_disp, locale)} · ${linkTag(gateNye, ui.ancGate20, locale)} · ${linkTag(intlGuide, ui.ancIntlGuide, locale)}.</p>`;
+<p>${linkTag(hubNye, lx.hub_anc, locale)} · ${linkTag(discoCat, cp.h2[0], locale)} · ${linkTag(cenoneCat, ui.ancCenoneNye, locale)} · ${linkTag(rooftopCat, ui.ancRooftopNye, locale)} · ${linkTag(lowCat, lx.low_disp, locale)} · ${linkTag(luxCat, lx.lux_disp, locale)} · ${linkTag(gateNye, ui.ancGate20, locale)} · ${linkTag(intlGuide, ui.ancIntlGuide, locale)}.</p>
+<h3>${escapeHtml(pot35(locale).rev_pot_h3, locale)}</h3>
+<p>${escapeHtml(pot35(locale).rev_pot_p, locale)} ${linkTag(hubNye, lx.hub_anc, locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('parco-sempione', locale), zoneLabel('parco-sempione', 'Parco Sempione', locale), locale)} · ${linkTag(zoneUrl('corso-como', locale), zoneLabel('corso-como', 'Corso Como', locale), locale)} · ${linkTag(zoneUrl('citylife-portello', locale), zoneLabel('citylife-portello', 'CityLife & Portello', locale), locale)} · ${linkTag(zoneUrl('navigli', locale), zoneLabel('navigli', 'Navigli', locale), locale)} · ${linkTag(hubUrl('/vip-tables', locale), ui.ancVipTables, locale)}.</p>`;
   const footerCta = buildFooterCta(hubNye, lx.hub_anc, jmNye, ui.ancJmTorreBranca, locale);
@@ -616,7 +626,9 @@ function renderJustMeGardaLake2027Guide(locale: LocaleCode): RenderedGuide {
 ${gardaTiersTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
 ${gardaBresciaCompare}
-<p>${linkTag(garNye, lx.gar_anc, locale)} · ${linkTag(gardaCat, ui.ancLombardiaNye, locale)} · ${linkTag(sirmioneNye, ui.ancSirmione198, locale)} · ${linkTag(jmMiNye, ui.ancJmTorreBranca, locale)} · ${linkTag(jmOrthodox, ui.ancOrthodoxNye, locale)} · ${linkTag(discoCat, cp.h2[0], locale)} · ${linkTag(termeGuide, ui.ancTermeGuide, locale)} · ${linkTag(jmMiGuide, ui.ancJmGuide, locale)}.</p>`;
+<p>${linkTag(garNye, lx.gar_anc, locale)} · ${linkTag(gardaCat, ui.ancLombardiaNye, locale)} · ${linkTag(sirmioneNye, ui.ancSirmione198, locale)} · ${linkTag(jmMiNye, ui.ancJmTorreBranca, locale)} · ${linkTag(jmOrthodox, ui.ancOrthodoxNye, locale)} · ${linkTag(discoCat, cp.h2[0], locale)} · ${linkTag(termeGuide, ui.ancTermeGuide, locale)} · ${linkTag(jmMiGuide, ui.ancJmGuide, locale)}.</p>
+<h3>${escapeHtml(pot35(locale).gar_pot_h3, locale)}</h3>
+<p>${escapeHtml(pot35(locale).gar_pot_p, locale)} ${linkTag(garNye, lx.gar_anc, locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(gardaCat, ui.ancLombardiaNye, locale)} · ${linkTag(zoneUrl('parco-sempione', locale), zoneLabel('parco-sempione', 'Parco Sempione', locale), locale)} · ${linkTag(genreUrl('house', locale), genreLabel('house', 'House', locale), locale)} · ${linkTag(genreUrl('commercial', locale), genreLabel('commercial', 'Commercial', locale), locale)} · ${linkTag(hubUrl('/vip-tables', locale), ui.ancVipTables, locale)}.</p>`;
   const footerCta = buildFooterCta(garNye, lx.gar_anc, capodannoPath(locale), lx.nye, locale);
@@ -709,7 +721,9 @@ function renderEconomicoLowCost2027Guide(locale: LocaleCode): RenderedGuide {
 ${under50Table}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
 ${squaresAndFeesTable}
-<p>${linkTag(lowCat, lx.low_anc, locale)} · ${linkTag(piazzeCat, ui.ancPiazzeNye, locale)} · ${linkTag(discoCat, cp.h2[0], locale)} · ${linkTag(pinNye, ui.ancPineta40, locale)} · ${linkTag(gateNye, ui.ancGate20, locale)} · ${linkTag(fifNye, ui.anc55From30, locale)} · ${linkTag(repNye, ui.ancRep45, locale)} · ${linkTag(daziNye, ui.ancDazi40, locale)}.</p>`;
+<p>${linkTag(lowCat, lx.low_anc, locale)} · ${linkTag(piazzeCat, ui.ancPiazzeNye, locale)} · ${linkTag(discoCat, cp.h2[0], locale)} · ${linkTag(pinNye, ui.ancPineta40, locale)} · ${linkTag(gateNye, ui.ancGate20, locale)} · ${linkTag(fifNye, ui.anc55From30, locale)} · ${linkTag(repNye, ui.ancRep45, locale)} · ${linkTag(daziNye, ui.ancDazi40, locale)}.</p>
+<h3>${escapeHtml(pot35(locale).low_pot_h3, locale)}</h3>
+<p>${escapeHtml(pot35(locale).low_pot_p, locale)} ${linkTag(lowCat, lx.low_anc, locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('isola', locale), zoneLabel('isola', 'Isola', locale), locale)} · ${linkTag(zoneUrl('navigli', locale), zoneLabel('navigli', 'Navigli', locale), locale)} · ${linkTag(zoneUrl('parco-sempione', locale), zoneLabel('parco-sempione', 'Parco Sempione', locale), locale)} · ${linkTag(genreUrl('reggaeton', locale), genreLabel('reggaeton', 'Reggaeton', locale), locale)} · ${linkTag(genreUrl('techno', locale), genreLabel('techno', 'Techno', locale), locale)}.</p>`;
   const footerCta = buildFooterCta(lowCat, lx.low_anc, capodannoPath(locale), lx.nye, locale);
@@ -773,13 +787,13 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
       [`${lx.lux_disp} · ${lx.nye}`, ui.hubAllDistricts, ui.luxuryAuditLead, `100 EUR - 2.500 EUR (${ui.exempt0} · ${ui.fee20})`, linkTag(luxCat, lx.lux_anc, locale)],
       ['Philipp’s · The Plein Hotel (5*L)', 'Via Daniele Manin 21 · Turati', ui.hauteCoutureGala, `350 → 420 EUR ${ui.gala} · 70/100 → 84/120 EUR ${ui.club} (${ui.online}) · 1.000-2.500 EUR x2`, linkTag(pleinNye, tl.statusConfirmed, locale)],
       ['Voya Rooftop Milano (85 m)', 'Viale Achille Papa 30 · Portello', ui.seafood6Course, `300 → 360 EUR (${ui.online} · ${ui.waTransfer0})`, linkTag(voyNye, tl.statusConfirmed, locale)],
-      ['Terrazza Gallia · Excelsior Gallia (5*L)', 'Piazza Duca d’Aosta 9 · Centrale', ui.cereaRooftop, `135 / 165 / 195-225 EUR · 60-90 EUR ${ui.kidsU12}`, linkTag(galliaNye, tl.statusConfirmed, locale)],
+      ['Terrazza Gallia · Excelsior Gallia (5*L)', 'Piazza Duca d’Aosta 9 · Centrale', ui.cereaRooftop, `135 / 165 / 195-225 EUR · 60-90 EUR ${ui.kidsU12}`, linkTag(galliaNye, ui.soldOut, locale)],
       ['Albergo Terminus Como (4*S)', 'Lungo Lario Trieste 14 · Como', ui.lakefrontGala, `240 EUR ${ui.gala} (20:00-01:30)`, linkTag(terminusNye, tl.statusConfirmed, locale)],
       ['Radio Rooftop · ME Milan Il Duca (5*)', 'Via Marco Polo 18 · Porta Nuova', ui.panoramicSkyline, `200 EUR ${ui.gala}`, linkTag(radioNye, tl.statusConfirmed, locale)],
       ['Rotonda della Besana', 'Via Enrico Besana 12 · Porta Romana', ui.historicDomeGala, `190 EUR ${ui.gala}`, linkTag(besanaNye, tl.statusConfirmed, locale)],
       ['Hotel Barchetta Excelsior Como (4*)', 'Piazza Cavour 1 · Como', ui.lakefrontGala, `175 EUR ${ui.adults} · 87,50 EUR ${ui.kids512}`, linkTag(barchettaNye, tl.statusConfirmed, locale)],
       ['Sheraton San Siro · El Patio del Gaucho', 'Via Caldera 3 · San Siro', ui.argentineResort, `150 EUR ${ui.gala}`, linkTag(sheratonNye, tl.statusConfirmed, locale)],
-      ['Villa Fenaroli Palace Hotel', 'Via Mazzini 14 · Rezzato (BS)', ui.nobleVillaGala, `100 EUR ${ui.adults} · 50 EUR ${ui.kids310} (+160/200 EUR)`, linkTag(fenaroliNye, tl.statusConfirmed, locale)],
+      ['Villa Fenaroli Palace Hotel', 'Via Mazzini 14 · Rezzato (BS)', ui.nobleVillaGala, tl.statusTba, linkTag(fenaroliNye, tl.statusTba, locale)],
     ],
     locale,
     true,
@@ -807,7 +821,9 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
 ${luxuryConfirmedTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
 ${luxuryAuditTable}
-<p>${linkTag(luxCat, lx.lux_anc, locale)} · ${linkTag(rooftopCat, ui.ancRooftopNye, locale)} · ${linkTag(cenoneCat, ui.ancCenoneNye, locale)} · ${linkTag(comoCat, ui.ancLombardiaNye, locale)} · ${linkTag(pleinNye, ui.ancPlein350, locale)} · ${linkTag(galliaNye, ui.ancGallia, locale)} · ${linkTag(voyXmas, ui.ancVoyaXmas, locale)} · ${linkTag(chignoloTba, ui.ancChignolo, locale)}.</p>`;
+<p>${linkTag(luxCat, lx.lux_anc, locale)} · ${linkTag(rooftopCat, ui.ancRooftopNye, locale)} · ${linkTag(cenoneCat, ui.ancCenoneNye, locale)} · ${linkTag(comoCat, ui.ancLombardiaNye, locale)} · ${linkTag(pleinNye, ui.ancPlein350, locale)} · ${linkTag(galliaNye, ui.ancGallia, locale)} · ${linkTag(voyXmas, ui.ancVoyaXmas, locale)} · ${linkTag(chignoloTba, ui.ancChignolo, locale)}.</p>
+<h3>${escapeHtml(pot35(locale).lux_pot_h3, locale)}</h3>
+<p>${escapeHtml(pot35(locale).lux_pot_p, locale)} ${linkTag(luxCat, lx.lux_anc, locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('duomo-san-babila', locale), zoneLabel('duomo-san-babila', 'Duomo & San Babila', locale), locale)} · ${linkTag(zoneUrl('brera', locale), zoneLabel('brera', 'Brera', locale), locale)} · ${linkTag(zoneUrl('citylife-portello', locale), zoneLabel('citylife-portello', 'CityLife & Portello', locale), locale)} · ${linkTag(comoCat, ui.ancLombardiaNye, locale)} · ${linkTag(hubUrl('/vip-concierge', locale), ui.ancVipConcierge, locale)}.</p>`;
   const footerCta = buildFooterCta(luxCat, lx.lux_anc, capodannoPath(locale), lx.nye, locale);

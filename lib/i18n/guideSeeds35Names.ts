@@ -810,6 +810,38 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Silvester 5-Sterne-Hotels, Villen & Schlösser Mailand 2027', shortName: '5-Sterne Gala', zone: 'Porta Nuova, Centrale, San Siro, Lago di Como & Franciacorta' },
     pt: { name: 'Réveillon Hotéis 5 Estrelas, Vilas e Castelos Milão 2027', shortName: 'Hotéis & Vilas', zone: 'Porta Nuova, Centrale, San Siro, Lago di Como & Franciacorta' },
   },
+  'g-150': {
+    en: { name: 'Mountain Chalet, Snowmobile & Thermal Spa NYE Lombardy 2027', shortName: 'Chalet & Spa', zone: 'Livigno, Bormio, Valmalenco, Aprica, Tonale & Sirmione' },
+    it: { name: 'Capodanno in Baita, Motoslitta e Terme in Montagna Lombardia 2027', shortName: 'Baita & Terme', zone: 'Livigno, Bormio, Valmalenco, Aprica, Tonale & Sirmione' },
+    es: { name: 'Nochevieja en Cabaña, Moto de Nieve y Termas Lombardía 2027', shortName: 'Cabaña & Spa', zone: 'Livigno, Bormio, Valmalenco, Aprica, Tonale & Sirmione' },
+    fr: { name: 'Nouvel An en Chalet, Motoneige et Thermes en Lombardie 2027', shortName: 'Chalet & Spa', zone: 'Livigno, Bormio, Valmalenco, Aprica, Tonale & Sirmione' },
+    de: { name: 'Silvester Berghütte, Motorschlitten & Thermen Lombardei 2027', shortName: 'Hütte & Therme', zone: 'Livigno, Bormio, Valmalenco, Aprica, Tonale & Sirmione' },
+    pt: { name: 'Réveillon em Chalé, Motoneve e Termas na Montanha Lombardia 2027', shortName: 'Chalé & Spa', zone: 'Livigno, Bormio, Valmalenco, Aprica, Tonale & Sirmione' },
+  },
+  'g-151': {
+    en: { name: 'Piazza Duomo Milan NYE 2027: Free Concert, Squares & Afterparties', shortName: 'Piazza Duomo', zone: 'Piazza del Duomo, Piazza Affari, Scala, Repubblica & Sempione' },
+    it: { name: 'Capodanno Piazza Duomo Milano 2027: Concerto, Piazze e Afterparty', shortName: 'Piazza Duomo', zone: 'Piazza del Duomo, Piazza Affari, Scala, Repubblica & Sempione' },
+    es: { name: 'Nochevieja Piazza Duomo Milán 2027: Concierto y Clubes Afterparty', shortName: 'Piazza Duomo', zone: 'Piazza del Duomo, Piazza Affari, Scala, Repubblica & Sempione' },
+    fr: { name: 'Nouvel An Piazza Duomo Milan 2027 : Concert et Clubs Afterparty', shortName: 'Piazza Duomo', zone: 'Piazza del Duomo, Piazza Affari, Scala, Repubblica & Sempione' },
+    de: { name: 'Silvester Piazza Duomo Mailand 2027: Konzert & Afterparty-Clubs', shortName: 'Piazza Duomo', zone: 'Piazza del Duomo, Piazza Affari, Scala, Repubblica & Sempione' },
+    pt: { name: 'Réveillon Piazza Duomo Milão 2027: Concerto e Baladas Afterparty', shortName: 'Piazza Duomo', zone: 'Piazza del Duomo, Piazza Affari, Scala, Repubblica & Sempione' },
+  },
+  'g-152': {
+    en: { name: 'Unusual & Special New Year’s Eve Milan 2027: 16 Unique Formats', shortName: 'Special NYE', zone: 'Porta Romana, Sempione, Isola, CityLife, Porta Nuova & Garda' },
+    it: { name: 'Capodanno Particolare e Insolito a Milano 2027: 16 Format Speciali', shortName: 'Format Speciali', zone: 'Porta Romana, Sempione, Isola, CityLife, Porta Nuova & Garda' },
+    es: { name: 'Nochevieja Original e Inusual en Milán 2027: 16 Planes Especiales', shortName: 'Planes Únicos', zone: 'Porta Romana, Sempione, Isola, CityLife, Porta Nuova & Garda' },
+    fr: { name: 'Nouvel An Insolite et Original à Milan 2027 : 16 Formats Spéciaux', shortName: 'Nouvel An Unique', zone: 'Porta Romana, Sempione, Isola, CityLife, Porta Nuova & Garda' },
+    de: { name: 'Besonderes & Ungewöhnliches Silvester Mailand 2027: 16 Formate', shortName: 'Besonders 2027', zone: 'Porta Romana, Sempione, Isola, CityLife, Porta Nuova & Garda' },
+    pt: { name: 'Réveillon Diferente e Inusitado em Milão 2027: 16 Formatos Únicos', shortName: 'Formatos Únicos', zone: 'Porta Romana, Sempione, Isola, CityLife, Porta Nuova & Garda' },
+  },
+  'g-153': {
+    en: { name: 'Super G Cortina, Campiglio, Courmayeur & Cervinia NYE 2027 & VIP Tables', shortName: 'Super G Alps', zone: 'Cortina d’Ampezzo, Madonna di Campiglio, Courmayeur & Breuil-Cervinia' },
+    it: { name: 'Super G Cortina, Campiglio, Courmayeur e Cervinia: Capodanno 2027 e Tavoli VIP', shortName: 'Super G Alpi', zone: 'Cortina d’Ampezzo, Madonna di Campiglio, Courmayeur e Breuil-Cervinia' },
+    es: { name: 'Super G Cortina, Campiglio, Courmayeur y Cervinia: Nochevieja 2027 y Mesas VIP', shortName: 'Super G Alpes', zone: 'Cortina d’Ampezzo, Madonna di Campiglio, Courmayeur y Breuil-Cervinia' },
+    fr: { name: 'Super G Cortina, Campiglio, Courmayeur et Cervinia : Nouvel An 2027 et Tables VIP', shortName: 'Super G Alpes', zone: 'Cortina d’Ampezzo, Madonna di Campiglio, Courmayeur et Breuil-Cervinia' },
+    de: { name: 'Super G Cortina, Campiglio, Courmayeur & Cervinia: Silvester 2027 & VIP-Tische', shortName: 'Super G Alpen', zone: 'Cortina d’Ampezzo, Madonna di Campiglio, Courmayeur & Breuil-Cervinia' },
+    pt: { name: 'Super G Cortina, Campiglio, Courmayeur e Cervinia: Réveillon 2027 e Mesas VIP', shortName: 'Super G Alpes', zone: 'Cortina d’Ampezzo, Madonna di Campiglio, Courmayeur e Breuil-Cervinia' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {

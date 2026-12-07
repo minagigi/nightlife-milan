@@ -18,6 +18,7 @@ import { TERME_PILLAR_35 } from './i18n/pillarTerme35';
 import { CLUBBING_PILLAR_35 } from './i18n/pillarClubbing35';
 import { GSC_BATCH_20261122_LEX } from './i18n/pillarGuides20261122';
 import { GSC_BATCH_20261126_LEX } from './i18n/pillarGuides20261126';
+import { GSC_BATCH_20261207_S1_POTENZIA_LEX } from './i18n/pillarGuides20261207S1Potenzia';
 import { ROOFTOP_DUOMO_VOYA_35 } from './i18n/rooftopDuomoVoya35';
 import { buildClosedVenuesHtml, buildPartner18MatrixHtml } from './guidesGscBatch20261124';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from './capodanno/routes';
@@ -152,9 +153,11 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
 
   const lx = GSC_BATCH_20261126_LEX[locale] || GSC_BATCH_20261126_LEX.en;
   const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
+  const lx7 = GSC_BATCH_20261207_S1_POTENZIA_LEX[locale] || GSC_BATCH_20261207_S1_POTENZIA_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
+  const caciaraNye = capodannoEventPath('capodanno-caciara-milano', locale);
   const cenoneCat = capodannoCategoryPath('capodanno-locali-cenone-milano', locale);
   const lombardiaCat = capodannoCategoryPath('capodanno-lombardia', locale);
   const jmNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
@@ -175,7 +178,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thNye2027, tl.thDressCode, tl.thStatus],
     [
       ['Carlsberg Øl Milano (Cena Cantata)', 'Porta Nuova · Bastioni di Porta Nuova 9 (M2)', '75 EUR Adults · 40 EUR Kids U12 + DJ', tl.dressSmartChic, linkTag(carlGuide, tl.statusConfirmed, locale)],
-      ['Villa Fenaroli Palace Hotel', 'Rezzato · Brescia (A4 Est · 19:30 - 04:00)', '100 EUR Adult · 50 EUR 3-10y', tl.dressEveningElegance, linkTag(fenNye, tl.statusConfirmed, locale)],
+      ['Villa Fenaroli Palace Hotel', 'Rezzato · Brescia (A4 Est)', tl.statusTba, tl.dressEveningElegance, linkTag(fenNye, tl.statusTba, locale)],
       ['Bobino Milano (Bobino Legends)', 'Navigli · P.le Stazione Genova 4 (M2)', '120 EUR Gala · 30-50 EUR Party', tl.dressSmartChic, linkTag(bobNye, tl.statusConfirmed, locale)],
       ['JustMe Garda Lake (Official Partner)', 'Lonato / Desenzano (BS · Lago di Garda)', '130 EUR Gala · 70 Buffet · 20 Entry', tl.dressEveningElegance, linkTag(gardaNye, tl.statusConfirmed, locale)],
       ['Il Marchese Milano (Amaro Bar & DJ)', 'Scala / Brera · Via dei Bossi 3 (M1/M3)', '150 EUR Gala · 60 EUR 00:30', tl.dressEveningElegance, linkTag(marcNye, tl.statusConfirmed, locale)],
@@ -184,6 +187,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
       ['Hotel Barchetta Excelsior Como', 'Como · Piazza Cavour 1 (Lake Fireworks)', '175 EUR 5-Course DOCG Gala', tl.dressEveningElegance, linkTag(barchNye, tl.statusConfirmed, locale)],
       ['Just Me Milano (ex Just Cavalli)', 'Parco Sempione · Torre Branca (0% Fee)', '300 EUR Gatsby Gala · 80 Party', tl.dressBlackTie, linkTag(jmNye, tl.statusConfirmed, locale)],
       ['Voya Rooftop Milano (20F · 85 m)', 'CityLife · Viale Achille Papa 30 (M5 Portello)', '300 EUR (360 EUR Online)', tl.dressBlackTie, linkTag(voyaNye, tl.statusConfirmed, locale)],
+      ['Capodanno in Lombardia 2027 (12 Province)', 'Brescia · Garda · Como · Bergamo · Mantova (A4 / A8 / SS36)', '0 - 198 EUR', tl.dressEveningElegance, linkTag(lombardiaCat, lx7.ancLombardia, locale)],
     ],
     locale,
     true,
@@ -200,11 +204,29 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
     locale,
   );
 
+  const cenonePayTable = makeTable(
+    [tl.thVenue, tl.thDistrict, tl.thNye2027, tl.thStatus],
+    [
+      ['Carlsberg Øl Milano (Cena Cantata)', 'Porta Nuova · Bastioni di Porta Nuova 9 (M2)', `75 / 40 EUR (90 / 48 EUR ${lx7.online})`, linkTag(carlGuide, tl.statusConfirmed, locale)],
+      ['Caciara Milano (La Dolce Vita)', 'Porta Venezia · Via Alessandro Tadino 5 (21:00 - 04:00)', `140 / 40 EUR (168 / 48 EUR ${lx7.online})`, linkTag(caciaraNye, tl.statusConfirmed, locale)],
+      ['Villa Fenaroli Palace Hotel', 'Rezzato (BS) · Via Mazzini 14 (A4 Est)', tl.statusTba, linkTag(fenNye, tl.statusTba, locale)],
+      ['Pineta Milano (Moulin Rouge Show)', 'Garibaldi · Via Messina 38 (M5 Cenisio)', `160 / 40 EUR (192 / 48 EUR ${lx7.online})`, linkTag(pinNye, tl.statusConfirmed, locale)],
+      ['Just Me Milano (ex Just Cavalli)', 'Parco Sempione · Torre Branca', `300 / 80 EUR (360 / 96 EUR ${lx7.online})`, linkTag(jmNye, tl.statusConfirmed, locale)],
+      ['Voya Rooftop Milano (20F · 85 m)', 'CityLife · Viale Achille Papa 30 (M5 Portello)', `300 EUR (360 EUR ${lx7.online})`, linkTag(voyaNye, tl.statusConfirmed, locale)],
+      ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · Lago di Garda (19:00 - 03:00)', `198 EUR (${lx7.transfer})`, linkTag(lombardiaCat, lx7.ancLombardia, locale)],
+    ],
+    locale,
+    true,
+  );
+
   const s1 = `<h3>${escapeHtml(lx.cen_h3, locale)}</h3>
-<p>${escapeHtml(lx.cen_lead, locale)}</p>
+<p>${escapeHtml(lx.cen_lead, locale)} ${escapeHtml(lx7.cenAdd, locale)} ${linkTag(lombardiaCat, lx7.ancLombardia, locale)} · ${linkTag(caciaraNye, lx7.ancCaciara, locale)}.</p>
 <p>${escapeHtml(lx.cen_deep, locale)}</p>
 <h3>${escapeHtml(cp.h3[0], locale)}</h3>
 ${proximityDinnerTable}
+<h3>${escapeHtml(lx7.cenH3, locale)}</h3>
+<p>${escapeHtml(lx7.cenNote, locale)}</p>
+${cenonePayTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
 <p>${linkTag(cenoneCat, lx.cen_disp, locale)} · ${linkTag(lombardiaCat, lx.lombardy, locale)} · ${linkTag(dinGuide, 'Cena Cantata Milano', locale)} · ${linkTag(carlGuide, 'Carlsberg Øl 75 / 40 EUR', locale)} · ${linkTag(voyaNye, 'Voya Rooftop 20F', locale)} · ${linkTag(daziNye, 'Dazi Arco della Pace', locale)} · ${linkTag(phGuide, "Philipp's Milano", locale)}.</p>`;
 
@@ -530,6 +552,8 @@ function renderBrescia2027Guide(locale: LocaleCode): RenderedGuide {
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
+  const lx7 = GSC_BATCH_20261207_S1_POTENZIA_LEX[locale] || GSC_BATCH_20261207_S1_POTENZIA_LEX.en;
+  const caciaraUrl = capodannoEventPath('capodanno-caciara-milano', locale);
   const loggiaUrl = capodannoEventPath('capodanno-piazza-della-loggia-brescia', locale);
   const gardaUrl = capodannoEventPath('capodanno-justme-garda-lake', locale);
   const fenUrl = capodannoEventPath('capodanno-in-villa-borromeo-fenaroli-reale', locale);
@@ -548,11 +572,12 @@ function renderBrescia2027Guide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
     [
       ['JustMe Garda Lake · Just Me in Rouge', 'Via Lavagnone 13, Lonato / Desenzano (BS)', 'Singing Gala Dinner, Rouge Show & House', '20 Entry · 70 Buffet · 130 Gala · VIP 440-2.000', linkTag(gardaUrl, tl.statusConfirmed, locale)],
-      ['Villa Fenaroli Palace Hotel', 'Via Mazzini 14, Rezzato (BS · 19:30 - 04:00)', '18th-Century Villa Gala Dinner & DJ Set', '100 EUR Adult · 50 EUR 3-10y · 0-2y Free', linkTag(fenUrl, tl.statusConfirmed, locale)],
+      ['Villa Fenaroli Palace Hotel', 'Via Mazzini 14, Rezzato (BS)', '18th-Century Villa Gala Dinner & DJ Set', tl.statusTba, linkTag(fenUrl, tl.statusTba, locale)],
       ['Piazza della Loggia Brescia', 'Centro Storico Brescia (Metro Vittoria)', 'Municipal Live Concert & Midnight Toast', '0 EUR (Free Public Square)', linkTag(loggiaUrl, tl.statusConfirmed, locale)],
       ['Coco Beach Club Lago di Garda', 'Via Catullo 5, Lonato del Garda (BS)', 'Dinner Show, Wintergarden & Mainroom', '15 / 20-25 EUR · Gala 120-150 · VIP 640', linkTag(cocoUrl, tl.statusConfirmed, locale)],
       ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · Garda Peninsula (until 03:00)', 'Thermal Pools, Saunas, Aufguss & DJ Set', '198 EUR Confirmed Online', linkTag(sirmUrl, tl.statusConfirmed, locale)],
       ['Circus Beatclub & Art Club Desenzano', 'Via Dalmazia 127 Brescia · Desenzano (BS)', 'Closed on December 31, 2026 (No NYE Event)', '0 EUR (Closed on NYE 2027)', linkTag(closedBsUrl, tl.statusClosed, locale)],
+      ['Caciara Milano (La Dolce Vita)', 'Milano · Porta Venezia · Via Alessandro Tadino 5', '7-Course Dinner Show, Live Performance & DJ Set', '140 EUR Gala · 40 EUR After-Dinner', linkTag(caciaraUrl, lx7.ancCaciara, locale)],
     ],
     locale,
     true,
@@ -569,13 +594,30 @@ function renderBrescia2027Guide(locale: LocaleCode): RenderedGuide {
     locale,
   );
 
+  const bresciaPayTable = makeTable(
+    [tl.thVenue, tl.thDistrict, tl.thNye2027, tl.thStatus],
+    [
+      ['Piazza della Loggia Brescia', 'Centro Storico Brescia (Metro Vittoria)', `0 EUR (${tl.statusConfirmed})`, linkTag(piazzaCat, tl.statusConfirmed, locale)],
+      ['JustMe Garda Lake · Just Me in Rouge', 'Lonato del Garda (BS) · Via Lavagnone 13', `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${lx7.online})`, linkTag(gardaUrl, tl.statusConfirmed, locale)],
+      ['Villa Fenaroli Palace Hotel', 'Rezzato (BS) · Via Mazzini 14', tl.statusTba, linkTag(fenUrl, tl.statusTba, locale)],
+      ['Coco Beach Club Lago di Garda', 'Lonato del Garda (BS) · Via Catullo 5', `15 / 20-25 EUR · 120-150 EUR Gala`, linkTag(cocoUrl, tl.statusConfirmed, locale)],
+      ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · Garda Peninsula (19:00 - 03:00)', `198 EUR (${lx7.transfer})`, linkTag(sirmUrl, tl.statusConfirmed, locale)],
+      ['Caciara Milano (La Dolce Vita)', 'Milano · Porta Venezia (A4 · 50 min)', `140 / 40 EUR (168 / 48 EUR ${lx7.online})`, linkTag(caciaraUrl, lx7.ancCaciara, locale)],
+    ],
+    locale,
+    true,
+  );
+
   const s1 = `<h3>${escapeHtml(lx.bre_h3, locale)}</h3>
-<p>${escapeHtml(lx.bre_lead, locale)}</p>
+<p>${escapeHtml(lx.bre_lead, locale)} ${escapeHtml(lx7.breAdd, locale)} ${linkTag(caciaraUrl, lx7.ancCaciara, locale)} · ${linkTag(lombCat, lx7.ancLombardia, locale)}.</p>
 <p>${escapeHtml(lx.bre_deep, locale)}</p>
 <h3>${escapeHtml(cp.h3[0], locale)}</h3>
 ${bresciaGardaTable}
+<h3>${escapeHtml(lx7.breH3, locale)}</h3>
+<p>${escapeHtml(lx7.breNote, locale)}</p>
+${bresciaPayTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
-<p>${linkTag(loggiaUrl, 'Piazza della Loggia Brescia', locale)} · ${linkTag(gardaUrl, 'JustMe Garda Lake', locale)} · ${linkTag(fenUrl, 'Villa Fenaroli 100 EUR', locale)} · ${linkTag(francUrl, 'Franciacorta 2027', locale)} · ${linkTag(cocoUrl, 'Coco Beach Garda', locale)} · ${linkTag(sirmUrl, 'Terme di Sirmione 198 EUR', locale)} · ${linkTag(piazzaCat, 'Piazze 0 EUR', locale)}.</p>`;
+<p>${linkTag(loggiaUrl, 'Piazza della Loggia Brescia', locale)} · ${linkTag(gardaUrl, 'JustMe Garda Lake', locale)} · ${linkTag(fenUrl, 'Villa Fenaroli', locale)} · ${linkTag(francUrl, 'Franciacorta 2027', locale)} · ${linkTag(cocoUrl, 'Coco Beach Garda', locale)} · ${linkTag(sirmUrl, 'Terme di Sirmione 198 EUR', locale)} · ${linkTag(piazzaCat, 'Piazze 0 EUR', locale)}.</p>`;
 
   const s2 = `<h3>${escapeHtml(cp.h3[16], locale)}</h3>
 <p>${escapeHtml(cp.conciergeAndTransit.metroParkingDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail, locale)}</p>
@@ -776,6 +818,7 @@ function buildLazyGuide(
   renderer: (loc: LocaleCode) => RenderedGuide,
   genres: MusicGenre[],
   heroImage: string,
+  modified = '2026-11-26',
 ): Guide {
   const sections: GuideSection[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
     id: `${id}-sec-${idx + 1}`,
@@ -796,7 +839,7 @@ function buildLazyGuide(
     relatedGenres: genres,
     author: 'Nightlife Milan Editorial Desk',
     datePublished: '2026-11-26',
-    dateModified: '2026-11-26',
+    dateModified: modified,
     image: heroImage,
   };
 }
@@ -807,12 +850,14 @@ export function applyGscGuidesBatch20261126(guidesList: Guide[]): void {
     renderer: (loc: LocaleCode) => RenderedGuide;
     genres: MusicGenre[];
     hero: string;
+    modified?: string;
   }> = [
     {
       id: 'g-127',
       renderer: renderCenoneVicinoAMeGuide,
       genres: [MusicGenre.COMMERCIAL, MusicGenre.HOUSE],
       hero: '/images/guides-editorial/bischeri-dinner.webp',
+      modified: '2026-12-07',
     },
     {
       id: 'g-128',
@@ -831,6 +876,7 @@ export function applyGscGuidesBatch20261126(guidesList: Guide[]): void {
       renderer: renderBrescia2027Guide,
       genres: [MusicGenre.COMMERCIAL, MusicGenre.HOUSE],
       hero: '/images/seo-events/master/capodanno-villa-castello-flow-01.webp',
+      modified: '2026-12-07',
     },
     {
       id: 'g-131',
@@ -849,6 +895,7 @@ export function applyGscGuidesBatch20261126(guidesList: Guide[]): void {
           sp.renderer,
           sp.genres,
           sp.hero,
+          sp.modified,
         ),
       );
     }

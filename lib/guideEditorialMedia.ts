@@ -18,6 +18,8 @@ import { getGsc20261130DisplayHeadline } from './guidesGscBatch20261130';
 import { getGsc20261201DisplayHeadline } from './guidesGscBatch20261201';
 import { getGsc20261202S1DisplayHeadline } from './guidesGscBatch20261202S1';
 import { getGsc20261206S3DisplayHeadline } from './guidesGscBatch20261206S3';
+import { getGsc20261207S1DisplayHeadline } from './guidesGscBatch20261207S1';
+import { getPartnerBoost20261207DisplayHeadline } from './guidesPartnerBoost20261207';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -311,6 +313,16 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const partnerBoost20261207 = getPartnerBoost20261207DisplayHeadline(guideId, locale);
+  if (partnerBoost20261207) {
+    return clampConciseHeadline(partnerBoost20261207);
+  }
+
+  const gsc20261207s1 = getGsc20261207S1DisplayHeadline(guideId, locale);
+  if (gsc20261207s1) {
+    return clampConciseHeadline(gsc20261207s1);
+  }
+
   const gsc20261206s3 = getGsc20261206S3DisplayHeadline(guideId, locale);
   if (gsc20261206s3) {
     return clampConciseHeadline(gsc20261206s3);
@@ -416,6 +428,16 @@ export function getEditorialDisplayHeadline(
 }
 
 const IMAGE_DHASH_64: Record<string, string> = {
+  "/images/seo-events/master/super-g-cortina-03.webp": "00dc0da52cc47508",
+  "/images/seo-events/master/super-g-campiglio-01.webp": "116167632b4bfa9c",
+  "/images/seo-events/master/super-g-cervinia-01.webp": "8c266772523ccc1c",
+  "/images/seo-events/master/zangola-campiglio-05.webp": "00013f1f3e060d87",
+  "/images/venues/editorial/super-g-cortina-card.webp": "0f2b286c0f0e0d85",
+  "/images/venues/editorial/super-g-campiglio-card.webp": "030f1f0c30f07087",
+  "/images/venues/editorial/super-g-cervinia-card.webp": "0ccc2f1d12f5871f",
+  "/images/venues/editorial/zangola-madonna-di-campiglio-card.webp": "ff0f232f0d199bd9",
+  "/images/seo-events/master/chalet-dei-rododendri-bormio-01.webp": "e0a1f1614e20101f",
+  "/images/venues/editorial/kosmo-livigno-card.webp": "6220024662783848",
   "/images/11-clubroom-milan.webp": "87c747564e4b6334",
   "/images/55-milano.webp": "0383819824230638",
   "/images/apollo-club-milano.webp": "67d91d399b3be1c1",
@@ -1381,6 +1403,12 @@ function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
   if (src.includes('dazi-milano')) return plate(src, 'Dazi Milano · Caselli Daziari Arco della Pace', 'Piazza Sempione 1 · 20145');
   if (src.includes('justme-garda')) return plate(src, 'JustMe Garda Lake · Resort & Arena Lonato', 'Via Lavagnone 13 · Lago di Garda');
   if (src.includes('terrazza-gallia')) return plate(src, 'Terrazza Gallia Excelsior · Rooftop 5 Stelle', 'Piazza Duca d’Aosta 9 · Milano');
+  if (src.includes('super-g-cortina')) return plate(src, 'Super G Cortina · Faloria Mountain Club', 'Cortina d’Ampezzo · Dolomiti');
+  if (src.includes('super-g-campiglio')) return plate(src, 'Super G Madonna di Campiglio · Meraviglioso', 'Madonna di Campiglio · Brenta');
+  if (src.includes('super-g-cervinia')) return plate(src, 'Super G Cervinia · Mountain Club & Après-Ski', 'Breuil-Cervinia · Matterhorn');
+  if (src.includes('zangola')) return plate(src, 'Zangola Club · Historic Alpine Nightclub', 'Madonna di Campiglio · Trentino');
+  if (src.includes('chalet-dei-rododendri')) return plate(src, 'Chalet dei Rododendri · Baita in Quota', 'Bormio · Alta Valtellina');
+  if (src.includes('kosmo-livigno')) return plate(src, 'Kosmo Taste the Mountain · Alpine Dining', 'Livigno · Mottolino');
   if (src.includes('11-clubroom')) return plate(src, '11 Clubroom · Boutique Clubroom & Privé', 'Via de Tocqueville 11 · 20154');
   if (src.includes('palace-como-fireworks')) return plate(src, 'Capodanno 2027 · Countdown & Fuochi', 'Nightlife Milan · Partner Network');
   return plate(src, fallbackTitle, 'Nightlife Milan · Partner Network');
@@ -1389,7 +1417,7 @@ function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
 const ROOFTOP_IDS = new Set([
   'g-rooftops-milan', 'g-8', 'g-18', 'g-32', 'g-33', 'g-39', 'g-50', 'g-51', 'g-73', 'g-75', 'g-76', 'g-81', 'g-87', 'g-93', 'g-129',
 ]);
-const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128']);
+const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128', 'g-150', 'g-153']);
 const DINNER_IDS = new Set([
   'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149',
 ]);
@@ -1485,9 +1513,10 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
   },
   'g-32': {
     candidates: [
-      '/images/guides-editorial/voya-rooftop-20f.webp',
+      ...VENUE_PHOTO_CANDIDATES['voya-rooftop-milan'],
+      '/images/seo-events/master/the-dome-milano.webp',
+      '/images/seo-events/master/terrazza-gallia-milano.webp',
       VENUE_PHOTO_CANDIDATES['mib-milano'][0],
-      '/images/guides-editorial/radio-skyline-dusk.webp',
       '/images/guides-editorial/just-me-pavilion.webp',
       '/images/guides-editorial/aria-garden.webp',
       '/images/guides-editorial/armani-prive-lounge.webp',
@@ -1535,11 +1564,26 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
     ],
     allowFaqPlate: false,
   },
+  'g-87': {
+    candidates: [
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp',
+      '/images/seo-events/master/the-dome-milano.webp',
+      '/images/seo-events/master/terrazza-gallia-milano.webp',
+      '/images/guides-editorial/ceresio-pool-dusk.webp',
+      '/images/seo-events/master/the-roof-milano.webp',
+      '/images/guides-editorial/philipps-plein-terrace-statue.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/armani-prive-lounge.webp',
+    ],
+    allowFaqPlate: true,
+  },
   'g-125': {
     candidates: [
       ...VENUE_PHOTO_CANDIDATES['carlsberg-ol'],
       '/images/guides-editorial/bischeri-dinner.webp',
-      '/images/guides-editorial/gattopardo-nave.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
       '/images/guides-editorial/gate-neon.webp',
       '/images/venues/editorial/03-milano-dress-code-door-policy.webp',
     ],
@@ -1637,6 +1681,63 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/venues/editorial/03-milano-dress-code-door-policy.webp',
     ],
     allowFaqPlate: false,
+  },
+  'g-150': {
+    candidates: [
+      '/images/seo-events/master/chalet-dei-rododendri-bormio-01.webp',
+      '/images/venues/editorial/kosmo-livigno-card.webp',
+      '/images/guides-editorial/terminus-como-lake.webp',
+      '/images/guides-editorial/barchetta-como-dining.webp',
+      '/images/guides-editorial/palace-como-fireworks.webp',
+      '/images/seo-events/master/justme-garda-01.webp',
+      '/images/seo-events/master/super-g-cortina-03.webp',
+      '/images/seo-events/master/super-g-campiglio-01.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-151': {
+    candidates: [
+      '/images/venues/dazi-milano/dazi-milano-interior-01.webp',
+      '/images/guides-editorial/repvblic-club.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/the-club-brera.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/guides-editorial/bischeri-gala.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-152': {
+    candidates: [
+      '/images/seo-events/master/blue-note-milano.webp',
+      '/images/guides-editorial/terme-villa-gala.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/bischeri-gala.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/terminus-como-lake.webp',
+      '/images/guides-editorial/palace-como-fireworks.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-153': {
+    candidates: [
+      '/images/seo-events/master/super-g-campiglio-01.webp',
+      '/images/seo-events/master/super-g-cervinia-01.webp',
+      '/images/seo-events/master/super-g-cortina-03.webp',
+      '/images/seo-events/master/zangola-campiglio-05.webp',
+      '/images/venues/editorial/super-g-campiglio-card.webp',
+      '/images/venues/editorial/super-g-cervinia-card.webp',
+      '/images/venues/editorial/zangola-madonna-di-campiglio-card.webp',
+      '/images/seo-events/master/chalet-dei-rododendri-bormio-01.webp',
+      '/images/venues/editorial/kosmo-livigno-card.webp',
+      '/images/guides-editorial/palace-como-fireworks.webp',
+    ],
+    allowFaqPlate: true,
   },
 };
 

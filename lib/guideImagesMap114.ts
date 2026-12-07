@@ -168,6 +168,10 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-147': '/images/seo-events/master/justme-garda-01.webp',
   'g-148': '/images/guides-editorial/gate-neon.webp',
   'g-149': '/images/guides-editorial/philipps-plein-chandeliers.webp',
+  'g-150': '/images/guides-editorial/terme-villa-gala.webp',
+  'g-151': '/images/venues/mib-milano/mib-milano-interior-05.webp',
+  'g-152': '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+  'g-153': '/images/venues/editorial/super-g-cortina-card.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -272,7 +276,7 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-84': ['/images/venues/editorial/03-milano-dress-code-door-policy.webp', '/images/venues/just-me-milano/just-me-milano-interior-01.webp', '/images/venues/armani-prive-milano/armani-prive-milano-interior-03.webp', '/images/venues/repvblic-milano/repvblic-milano-interior-02.webp'],
   'g-85': ['/images/seo-events/master/capodanno-villa-castello-flow-01.webp', '/images/venues/gattopardo/gattopardo-interior-07.webp', '/images/venues/just-me-milano/just-me-milano-torre-branca-01.webp'],
   'g-86': ['/images/seo-events/master/capodanno-justme-milano-torre-branca.webp', '/images/guides-editorial/apollo-navigli.webp'],
-  'g-87': ['/images/seo-events/master/capodanno-rooftop-duomo-flow-01.webp', '/images/guides-editorial/apollo-navigli.webp'],
+  'g-87': ['/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp', '/images/seo-events/master/the-dome-milano.webp', '/images/seo-events/master/terrazza-gallia-milano.webp', '/images/guides-editorial/ceresio-pool-dusk.webp'],
   'g-88': ['/images/seo-events/master/capodanno-gran-gala-famiglie-flow-01.webp', '/images/seo-events/master/capodanno-tram-storico-flow-01.webp', '/images/pillars/guide-12.webp'],
   'g-89': ['/images/venues/gattopardo/gattopardo-interior-02.webp', '/images/venues/just-me-milano/just-me-milano-party-01.webp', '/images/seo-events/master/alcatraz-milano.webp', '/images/seo-events/master/fabrique-milano.webp'],
   'g-90': ['/images/venues/55-milano/55-milano-friday-dinner-show-01.webp', '/images/venues/mib-milano/mib-milano-interior-07.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp'],
@@ -312,7 +316,7 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-124': ['/images/guides-editorial/pineta-dancefloor.webp', '/images/guides-editorial/gate-neon.webp', '/images/guides-editorial/just-me-dancefloor.webp', '/images/guides-editorial/palace-como-fireworks.webp'],
   'g-125': ['/images/seo-events/master/carlsberg-ol-02.webp', '/images/seo-events/master/carlsberg-ol-03.webp', '/images/guides-editorial/carlsberg-ol-stage-candles.webp', '/images/seo-events/master/carlsberg-ol-04.webp'],
   'g-126': ['/images/guides-editorial/philipps-plein-dinnershow.webp', '/images/guides-editorial/philipps-plein-monogram-bar.webp', '/images/guides-editorial/philipps-plein-bottle-parade.webp', '/images/guides-editorial/philipps-plein-mezzanine.webp'],
-  'g-127': ['/images/guides-editorial/bischeri-gala.webp', '/images/guides-editorial/tom-milano-dinner.webp', '/images/guides-editorial/fiftyfive-loft.webp', '/images/guides-editorial/gattopardo-nave.webp'],
+  'g-127': ['/images/guides-editorial/bischeri-gala.webp', '/images/guides-editorial/tom-milano-dinner.webp', '/images/guides-editorial/fiftyfive-loft.webp', '/images/guides-editorial/philipps-plein-dinnershow.webp'],
   'g-128': ['/images/guides-editorial/terme-villa-gala.webp', '/images/guides-editorial/terminus-como-lake.webp', '/images/guides-editorial/palace-como-fireworks.webp'],
   'g-129': ['/images/venues/editorial/radio-rooftop-bar-milano.webp', '/images/seo-events/master/radio-rooftop-real-03.webp', '/images/seo-events/master/radio-rooftop-real-04.webp', '/images/seo-events/master/terrazza-gallia-milano.webp'],
   'g-130': ['/images/guides-editorial/palace-como-fireworks.webp', '/images/guides-editorial/just-me-pavilion.webp', '/images/guides-editorial/bischeri-gala.webp'],
@@ -335,6 +339,10 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-147': ['/images/seo-events/master/justme-garda-02.webp', '/images/seo-events/master/justme-garda-03.webp', '/images/seo-events/master/justme-garda-04.webp'],
   'g-148': ['/images/venues/magazzini-generali/magazzini-generali-interior-01.webp', '/images/seo-events/master/alcatraz-milano.webp', '/images/guides-editorial/fiftyfive-loft.webp', '/images/guides-editorial/apollo-navigli.webp'],
   'g-149': ['/images/guides-editorial/philipps-plein-dinnershow.webp', '/images/guides-editorial/terminus-como-lake.webp', '/images/guides-editorial/barchetta-como-dining.webp'],
+  'g-150': ['/images/guides-editorial/terminus-como-lake.webp', '/images/guides-editorial/barchetta-como-dining.webp', '/images/guides-editorial/palace-como-fireworks.webp', '/images/seo-events/master/justme-garda-01.webp'],
+  'g-151': ['/images/venues/dazi-milano/dazi-milano-interior-01.webp', '/images/guides-editorial/repvblic-club.webp', '/images/guides-editorial/just-me-pavilion.webp', '/images/guides-editorial/voya-rooftop-20f.webp'],
+  'g-152': ['/images/seo-events/master/blue-note-milano.webp', '/images/guides-editorial/terme-villa-gala.webp', '/images/guides-editorial/voya-rooftop-20f.webp', '/images/guides-editorial/bischeri-gala.webp'],
+  'g-153': ['/images/seo-events/master/super-g-campiglio-01.webp', '/images/seo-events/master/super-g-cervinia-01.webp', '/images/seo-events/master/super-g-cortina-03.webp', '/images/seo-events/master/zangola-campiglio-05.webp'],
 };
 
 export function getGuideHeroImage114(guideId: string, fallback?: string): string {
