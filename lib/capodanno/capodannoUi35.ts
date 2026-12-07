@@ -1256,8 +1256,9 @@ export function getWords35(locale: string): LocaleWords35 {
   const exp = getExpansionSeed35(code);
   return {
     ...base,
-    tocCategoriesTpl: base.tocCategoriesTpl.replace(/\b16\b/g, '19'),
-    categoryBoxHeading: base.categoryBoxHeading.replace(/\b16\b/g, '19'),
+    tocCategoriesTpl: base.tocCategoriesTpl.replace(/16/g, '19'),
+    categoryBoxHeading: base.categoryBoxHeading.replace(/16/g, '19'),
+    categoryBoxEyebrow: base.categoryBoxEyebrow.replace(/16/g, '19'),
     cats: {
       ...base.cats,
       'capodanno-solo-traveler-milano': { label: exp.soloShort, badge: exp.soloBadge },

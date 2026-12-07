@@ -280,7 +280,7 @@ export default function CapodannoInteractiveFilter({
 
   return (
     <div className="mt-8 space-y-10" data-capodanno-interactive-filter>
-      {/* 16 Dedicated SEO Category Pages — Horizontal Human Carousel */}
+      {/* 19 Dedicated SEO Category Pages — Horizontal Human Carousel */}
       <div id="categorie-capodanno" data-capodanno-category-cards="true" className="border-b border-[#F6F1E7]/14 pb-8 text-[#F6F1E7]">
         <div className="mb-4 flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
           <div>
@@ -338,7 +338,7 @@ export default function CapodannoInteractiveFilter({
       </div>
 
       {/* Interactive Multi-Filter Controls — open editorial section without heavy box */}
-      <div id="filtro-eventi" className="border-b border-[#F6F1E7]/16 pb-8">
+      <div id="filtro-eventi" data-capodanno-filter="true" className="border-b border-[#F6F1E7]/16 pb-8">
         <div className="flex flex-col justify-between gap-4 pb-4 sm:flex-row sm:items-center">
           <div>
             <p className="text-xs font-bold uppercase tracking-widest text-champagne">

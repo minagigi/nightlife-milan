@@ -224,6 +224,7 @@ export default function SinglePassStorefront({
         key={sku.id}
         id={sku.id}
         data-single-pass-sku={sku.id}
+        data-event-card="true"
         className="flex flex-col justify-between border border-[#050505]/20 bg-[#F6F1E7] p-5"
       >
         <div>

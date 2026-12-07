@@ -183,7 +183,7 @@ export function getPriority4SegmentMeta35(
       faqs: [
         { q: s.soloFaq1[0], a: s.soloFaq1[1] },
         { q: s.soloFaq2[0], a: s.soloFaq2[1] },
-        { q: s.feeFaq[0], a: s.feeFaq[1] },
+        { q: `${s.soloShort} · ${s.feeFaq[0]}`, a: `${s.soloH1} · ${s.feeFaq[1]}` },
       ],
     };
   }
@@ -199,7 +199,7 @@ export function getPriority4SegmentMeta35(
       faqs: [
         { q: s.singleFaq1[0], a: s.singleFaq1[1] },
         { q: s.singleFaq2[0], a: s.singleFaq2[1] },
-        { q: s.feeFaq[0], a: s.feeFaq[1] },
+        { q: `${s.singleShort} · ${s.feeFaq[0]}`, a: `${s.singleH1} · ${s.feeFaq[1]}` },
       ],
     };
   }
@@ -215,7 +215,7 @@ export function getPriority4SegmentMeta35(
       faqs: [
         { q: s.honeyFaq1[0], a: s.honeyFaq1[1] },
         { q: s.honeyFaq2[0], a: s.honeyFaq2[1] },
-        { q: s.feeFaq[0], a: s.feeFaq[1] },
+        { q: `${s.honeyShort} · ${s.feeFaq[0]}`, a: `${s.honeyH1} · ${s.feeFaq[1]}` },
       ],
     };
   }
@@ -230,7 +230,7 @@ export function getPriority4SegmentMeta35(
     faqs: [
       { q: s.socialFaq1[0], a: s.socialFaq1[1] },
       { q: s.socialFaq2[0], a: s.socialFaq2[1] },
-      { q: s.feeFaq[0], a: s.feeFaq[1] },
+      { q: `${s.socialShort} · ${s.feeFaq[0]}`, a: `${s.socialH1} · ${s.feeFaq[1]}` },
     ],
   };
 }
