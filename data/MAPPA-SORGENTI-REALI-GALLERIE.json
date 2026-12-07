@@ -9568,36 +9568,36 @@
     "arch_sim": 0.35
   },
   "tambourine-seregno": {
-    "club": "aprica",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\capodanno-aprica-world-winter-week-20261125\\location\\sorgenti\\sorgente_01_apres_ski_aprica.jpg",
-    "raw_sha256": "aa7889f71f5f0eacb3851795ff7b1b4bd5074739622121396ccc56743297e6a7",
+    "club": "tambourine-seregno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\02-esterno.jpg",
+    "raw_sha256": "9b771a8229892041b999116b44ae4877f26c10fd2ee5046487aa9882c39cc9a2",
     "raw_size": [
-      1600,
-      900
+      2000,
+      1334
     ],
     "centering": [
-      0.5,
-      0.48
+      0.0,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\capodanno-aprica-www-flow-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.494
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\tambourine-seregno-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
   },
   "tambourine-seregno.webp": {
-    "club": "aprica",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\capodanno-aprica-world-winter-week-20261125\\location\\sorgenti\\sorgente_01_apres_ski_aprica.jpg",
-    "raw_sha256": "aa7889f71f5f0eacb3851795ff7b1b4bd5074739622121396ccc56743297e6a7",
+    "club": "tambourine-seregno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\02-esterno.jpg",
+    "raw_sha256": "9b771a8229892041b999116b44ae4877f26c10fd2ee5046487aa9882c39cc9a2",
     "raw_size": [
-      1600,
-      900
+      2000,
+      1334
     ],
     "centering": [
-      0.5,
-      0.48
+      0.0,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\capodanno-aprica-www-flow-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.494
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\tambourine-seregno-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
   },
   "teatro-manzoni-real-01": {
     "club": "teatro-manzoni",
@@ -13611,33 +13611,35 @@
   },
   "stopesce-agrate-01": {
     "club": "stopesce-agrate",
-    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_real_03.jpg",
-    "raw_sha256": "936f7ff328dd99a4fc051444eb189440d9db74b675675d6efeaf8d34e4072c5f",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stopesce-agrate\\07-antipasto-crudo-brindisi.jpg",
+    "raw_sha256": "b2ab923c4dce1b9550a9e4d02207426bca5381204957ccd99aabef399d238cb6",
     "raw_size": [
-      1365,
-      1706
+      2000,
+      3000
     ],
     "centering": [
       0.5,
-      0.48
+      0.15
     ],
-    "mode": "real_optical_4x5_venue_master",
-    "arch_sim": 0.7348
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stopesce-agrate\\brindisi-crudo.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "stopesce-agrate-01.webp": {
     "club": "stopesce-agrate",
-    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_real_03.jpg",
-    "raw_sha256": "936f7ff328dd99a4fc051444eb189440d9db74b675675d6efeaf8d34e4072c5f",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stopesce-agrate\\07-antipasto-crudo-brindisi.jpg",
+    "raw_sha256": "b2ab923c4dce1b9550a9e4d02207426bca5381204957ccd99aabef399d238cb6",
     "raw_size": [
-      1365,
-      1706
+      2000,
+      3000
     ],
     "centering": [
       0.5,
-      0.48
+      0.15
     ],
-    "mode": "real_optical_4x5_venue_master",
-    "arch_sim": 0.7348
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stopesce-agrate\\brindisi-crudo.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "stopesce-agrate-02": {
     "club": "stopesce-agrate",
@@ -13671,33 +13673,35 @@
   },
   "stopesce-agrate-03": {
     "club": "stopesce-agrate",
-    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_clean_02.jpg",
-    "raw_sha256": "a0f8e568548e473bea6190a9baf9d44667d58e0b8252a918fafce570a6d8f775",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stopesce-agrate\\04-ingresso-sera.jpg",
+    "raw_sha256": "12a9fee613e3e6513f86c61d9053c2db87be353cb6a330d1e367a57bf0e69e40",
     "raw_size": [
       1080,
       1920
     ],
     "centering": [
       0.5,
-      0.48
+      0.6
     ],
-    "mode": "real_optical_4x5_venue_master",
-    "arch_sim": 0.8563
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stopesce-agrate\\ingresso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "stopesce-agrate-03.webp": {
     "club": "stopesce-agrate",
-    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_clean_02.jpg",
-    "raw_sha256": "a0f8e568548e473bea6190a9baf9d44667d58e0b8252a918fafce570a6d8f775",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stopesce-agrate\\04-ingresso-sera.jpg",
+    "raw_sha256": "12a9fee613e3e6513f86c61d9053c2db87be353cb6a330d1e367a57bf0e69e40",
     "raw_size": [
       1080,
       1920
     ],
     "centering": [
       0.5,
-      0.48
+      0.6
     ],
-    "mode": "real_optical_4x5_venue_master",
-    "arch_sim": 0.8563
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stopesce-agrate\\ingresso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "stopesce-agrate-04": {
     "club": "stopesce-agrate",
@@ -28653,5 +28657,549 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\1930-milano\\bancone.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "masada-milano-cover": {
+    "club": "masada-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\masada-milano\\02-libreria.jpg",
+    "raw_sha256": "e9fceecc8c56d85df9d78ef020ec07d6c92ccccd87dad2204e809f0c36bdf42b",
+    "raw_size": [
+      1080,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\masada-milano\\libreria.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "masada-milano-cover.webp": {
+    "club": "masada-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\masada-milano\\02-libreria.jpg",
+    "raw_sha256": "e9fceecc8c56d85df9d78ef020ec07d6c92ccccd87dad2204e809f0c36bdf42b",
+    "raw_size": [
+      1080,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\masada-milano\\libreria.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "masada-milano": {
+    "club": "masada-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\masada-milano\\02-libreria.jpg",
+    "raw_sha256": "e9fceecc8c56d85df9d78ef020ec07d6c92ccccd87dad2204e809f0c36bdf42b",
+    "raw_size": [
+      1080,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\masada-milano\\libreria.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "masada-milano.webp": {
+    "club": "masada-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\masada-milano\\02-libreria.jpg",
+    "raw_sha256": "e9fceecc8c56d85df9d78ef020ec07d6c92ccccd87dad2204e809f0c36bdf42b",
+    "raw_size": [
+      1080,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\masada-milano\\libreria.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "masada-milano-card": {
+    "club": "masada-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\masada-milano\\02-libreria.jpg",
+    "raw_sha256": "e9fceecc8c56d85df9d78ef020ec07d6c92ccccd87dad2204e809f0c36bdf42b",
+    "raw_size": [
+      1080,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\masada-milano\\libreria.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "masada-milano-card.webp": {
+    "club": "masada-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\masada-milano\\02-libreria.jpg",
+    "raw_sha256": "e9fceecc8c56d85df9d78ef020ec07d6c92ccccd87dad2204e809f0c36bdf42b",
+    "raw_size": [
+      1080,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\masada-milano\\libreria.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "santeria-toscana-31-04": {
+    "club": "santeria-toscana-31",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\santeria-toscana-31\\03-bancone-dettaglio.jpg",
+    "raw_sha256": "c462b323ea6f9573ac95196fdd560652265e592919daae34f36799a7f38927fc",
+    "raw_size": [
+      1920,
+      1268
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\santeria-toscana-31\\bancone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "santeria-toscana-31-04.webp": {
+    "club": "santeria-toscana-31",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\santeria-toscana-31\\03-bancone-dettaglio.jpg",
+    "raw_sha256": "c462b323ea6f9573ac95196fdd560652265e592919daae34f36799a7f38927fc",
+    "raw_size": [
+      1920,
+      1268
+    ],
+    "centering": [
+      0.6,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\santeria-toscana-31\\bancone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "santeria-toscana-31-01": {
+    "club": "santeria-toscana-31",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\santeria-toscana-31\\05-palco-teatro2.jpg",
+    "raw_sha256": "0b78d212cdfabe6570d894d99e856a8048570ca0b71edc4c71c36e0c220896d6",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\santeria-toscana-31\\teatro-concerto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "santeria-toscana-31-01.webp": {
+    "club": "santeria-toscana-31",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\santeria-toscana-31\\05-palco-teatro2.jpg",
+    "raw_sha256": "0b78d212cdfabe6570d894d99e856a8048570ca0b71edc4c71c36e0c220896d6",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\santeria-toscana-31\\teatro-concerto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "santeria-toscana-31-milano": {
+    "club": "santeria-toscana-31",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\santeria-toscana-31\\05-palco-teatro2.jpg",
+    "raw_sha256": "0b78d212cdfabe6570d894d99e856a8048570ca0b71edc4c71c36e0c220896d6",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\santeria-toscana-31\\teatro-concerto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "santeria-toscana-31-milano.webp": {
+    "club": "santeria-toscana-31",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\santeria-toscana-31\\05-palco-teatro2.jpg",
+    "raw_sha256": "0b78d212cdfabe6570d894d99e856a8048570ca0b71edc4c71c36e0c220896d6",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\santeria-toscana-31\\teatro-concerto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "santeria-toscana-31-milano-card": {
+    "club": "santeria-toscana-31",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\santeria-toscana-31\\05-palco-teatro2.jpg",
+    "raw_sha256": "0b78d212cdfabe6570d894d99e856a8048570ca0b71edc4c71c36e0c220896d6",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\santeria-toscana-31\\teatro-concerto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "santeria-toscana-31-milano-card.webp": {
+    "club": "santeria-toscana-31",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\santeria-toscana-31\\05-palco-teatro2.jpg",
+    "raw_sha256": "0b78d212cdfabe6570d894d99e856a8048570ca0b71edc4c71c36e0c220896d6",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\santeria-toscana-31\\teatro-concerto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stopesce-agrate-brianza": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stopesce-agrate\\04-ingresso-sera.jpg",
+    "raw_sha256": "12a9fee613e3e6513f86c61d9053c2db87be353cb6a330d1e367a57bf0e69e40",
+    "raw_size": [
+      1080,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.6
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stopesce-agrate\\ingresso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stopesce-agrate-brianza.webp": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stopesce-agrate\\04-ingresso-sera.jpg",
+    "raw_sha256": "12a9fee613e3e6513f86c61d9053c2db87be353cb6a330d1e367a57bf0e69e40",
+    "raw_size": [
+      1080,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.6
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stopesce-agrate\\ingresso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stopesce-agrate-brianza-card": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stopesce-agrate\\04-ingresso-sera.jpg",
+    "raw_sha256": "12a9fee613e3e6513f86c61d9053c2db87be353cb6a330d1e367a57bf0e69e40",
+    "raw_size": [
+      1080,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.6
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stopesce-agrate\\ingresso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stopesce-agrate-brianza-card.webp": {
+    "club": "stopesce-agrate",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stopesce-agrate\\04-ingresso-sera.jpg",
+    "raw_sha256": "12a9fee613e3e6513f86c61d9053c2db87be353cb6a330d1e367a57bf0e69e40",
+    "raw_size": [
+      1080,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.6
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stopesce-agrate\\ingresso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-san-pellegrino-01": {
+    "club": "qc-terme-san-pellegrino",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-san-pellegrino\\01-interno-spa.jpg",
+    "raw_sha256": "2807dd76c03418a41c273899bb6052adf6f6a87deaab7b7df7c5e0d01ac19409",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-san-pellegrino\\scalone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-san-pellegrino-01.webp": {
+    "club": "qc-terme-san-pellegrino",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-san-pellegrino\\01-interno-spa.jpg",
+    "raw_sha256": "2807dd76c03418a41c273899bb6052adf6f6a87deaab7b7df7c5e0d01ac19409",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-san-pellegrino\\scalone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-san-pellegrino": {
+    "club": "qc-terme-san-pellegrino",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-san-pellegrino\\01-interno-spa.jpg",
+    "raw_sha256": "2807dd76c03418a41c273899bb6052adf6f6a87deaab7b7df7c5e0d01ac19409",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-san-pellegrino\\scalone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-san-pellegrino.webp": {
+    "club": "qc-terme-san-pellegrino",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-san-pellegrino\\01-interno-spa.jpg",
+    "raw_sha256": "2807dd76c03418a41c273899bb6052adf6f6a87deaab7b7df7c5e0d01ac19409",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-san-pellegrino\\scalone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-san-pellegrino-card": {
+    "club": "qc-terme-san-pellegrino",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-san-pellegrino\\01-interno-spa.jpg",
+    "raw_sha256": "2807dd76c03418a41c273899bb6052adf6f6a87deaab7b7df7c5e0d01ac19409",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-san-pellegrino\\scalone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "qc-terme-san-pellegrino-card.webp": {
+    "club": "qc-terme-san-pellegrino",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-san-pellegrino\\01-interno-spa.jpg",
+    "raw_sha256": "2807dd76c03418a41c273899bb6052adf6f6a87deaab7b7df7c5e0d01ac19409",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-san-pellegrino\\scalone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "tambourine-seregno-01": {
+    "club": "tambourine-seregno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\02-esterno.jpg",
+    "raw_sha256": "9b771a8229892041b999116b44ae4877f26c10fd2ee5046487aa9882c39cc9a2",
+    "raw_size": [
+      2000,
+      1334
+    ],
+    "centering": [
+      0.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\tambourine-seregno-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "tambourine-seregno-01.webp": {
+    "club": "tambourine-seregno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\02-esterno.jpg",
+    "raw_sha256": "9b771a8229892041b999116b44ae4877f26c10fd2ee5046487aa9882c39cc9a2",
+    "raw_size": [
+      2000,
+      1334
+    ],
+    "centering": [
+      0.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\tambourine-seregno-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "tambourine-seregno-card": {
+    "club": "tambourine-seregno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\02-esterno.jpg",
+    "raw_sha256": "9b771a8229892041b999116b44ae4877f26c10fd2ee5046487aa9882c39cc9a2",
+    "raw_size": [
+      2000,
+      1334
+    ],
+    "centering": [
+      0.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\tambourine-seregno-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "tambourine-seregno-card.webp": {
+    "club": "tambourine-seregno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\02-esterno.jpg",
+    "raw_sha256": "9b771a8229892041b999116b44ae4877f26c10fd2ee5046487aa9882c39cc9a2",
+    "raw_size": [
+      2000,
+      1334
+    ],
+    "centering": [
+      0.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\tambourine-seregno-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "the-sanctuary-04": {
+    "club": "the-sanctuary",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-sanctuary\\fv-the-sanctuary-milano-06.jpg",
+    "raw_sha256": "543a69161251cc705badcc6e7b34ad7d71dc8992009c631f92748e76bfe1e5f9",
+    "raw_size": [
+      1277,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.6
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-sanctuary\\the-sanctuary-04-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "the-sanctuary-04.webp": {
+    "club": "the-sanctuary",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-sanctuary\\fv-the-sanctuary-milano-06.jpg",
+    "raw_sha256": "543a69161251cc705badcc6e7b34ad7d71dc8992009c631f92748e76bfe1e5f9",
+    "raw_size": [
+      1277,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.6
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-sanctuary\\the-sanctuary-04-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "the-sanctuary-milano": {
+    "club": "the-sanctuary",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-sanctuary\\fv-the-sanctuary-milano-06.jpg",
+    "raw_sha256": "543a69161251cc705badcc6e7b34ad7d71dc8992009c631f92748e76bfe1e5f9",
+    "raw_size": [
+      1277,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.6
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-sanctuary\\the-sanctuary-04-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "the-sanctuary-milano.webp": {
+    "club": "the-sanctuary",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-sanctuary\\fv-the-sanctuary-milano-06.jpg",
+    "raw_sha256": "543a69161251cc705badcc6e7b34ad7d71dc8992009c631f92748e76bfe1e5f9",
+    "raw_size": [
+      1277,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.6
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-sanctuary\\the-sanctuary-04-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "the-sanctuary-milano-card": {
+    "club": "the-sanctuary",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-sanctuary\\fv-the-sanctuary-milano-06.jpg",
+    "raw_sha256": "543a69161251cc705badcc6e7b34ad7d71dc8992009c631f92748e76bfe1e5f9",
+    "raw_size": [
+      1277,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.6
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-sanctuary\\the-sanctuary-04-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "the-sanctuary-milano-card.webp": {
+    "club": "the-sanctuary",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-sanctuary\\fv-the-sanctuary-milano-06.jpg",
+    "raw_sha256": "543a69161251cc705badcc6e7b34ad7d71dc8992009c631f92748e76bfe1e5f9",
+    "raw_size": [
+      1277,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.6
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-sanctuary\\the-sanctuary-04-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
   }
 }

@@ -430,8 +430,8 @@ const ALL_B: Venue[] = [
         it: 'Da casual a smart casual; più elegante per Capodanno.',
       },
       altTextImg: {
-        en: 'Santeria Toscana 31 in Milan, bar counter and lounge, image recreated with AI from real photos of the venue.',
-        it: 'Santeria Toscana 31 a Milano, bancone del bar e lounge, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'Santeria Toscana 31 in Milan, the concert room with the lit stage and the audience, image recreated with AI from real photos of the venue.',
+        it: 'Santeria Toscana 31 a Milano, la sala concerti con il palco illuminato e il pubblico, immagine ricreata con IA dalle foto reali del locale.',
       },
       insiderTip: {
         en: 'The bar opens at 11:00 every day and stays open until 03:00 on Friday and Saturday, so you can have dinner there and stay for the concert in the Teatro. Trolleybuses 90 and 91 run along the outer ring road right outside.',
@@ -439,7 +439,9 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/santeria-toscana-31-milano-card.webp',
-    gallery: master('santeria-toscana-31', 4),
+    gallery: [
+      '/images/seo-events/master/santeria-toscana-31-04.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -467,8 +469,8 @@ const ALL_B: Venue[] = [
         it: 'Casual; smart casual per Capodanno.',
       },
       altTextImg: {
-        en: 'StoPesce Agrate Brianza, dining room and fish counter, image recreated with AI from real photos of the restaurant.',
-        it: 'StoPesce Agrate Brianza, sala e banco del pesce, immagine ricreata con IA dalle foto reali del ristorante.',
+        en: 'StoPesce Agrate Brianza, the entrance under the lit RISTORANTE sign at night, image recreated with AI from real photos of the restaurant.',
+        it: 'StoPesce Agrate Brianza, l’ingresso sotto l’insegna luminosa RISTORANTE di sera, immagine ricreata con IA dalle foto reali del ristorante.',
       },
       insiderTip: {
         en: 'For New Year’s Eve the Sto’Cenone seafood dinner is followed by a DJ set, with a children’s menu too: a good choice if you are celebrating with the family. This is the Agrate branch; do not confuse it with the one in Viale Cassala, Milan.',
@@ -476,7 +478,9 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/stopesce-agrate-brianza-card.webp',
-    gallery: master('stopesce-agrate', 3),
+    gallery: [
+      '/images/seo-events/master/stopesce-agrate-01.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -740,8 +744,8 @@ const ALL_B: Venue[] = [
         it: 'Costume da bagno, ciabatte e accappatoio.',
       },
       altTextImg: {
-        en: 'QC Terme San Pellegrino, Art Nouveau staircase hall with Christmas trees, image recreated with AI from real photos of the spa.',
-        it: 'QC Terme San Pellegrino, atrio Liberty con lo scalone e gli alberi di Natale, immagine ricreata con IA dalle foto reali della spa.',
+        en: 'QC Terme San Pellegrino, the Art Nouveau hall with the grand staircase and the stained-glass ceiling, image recreated with AI from real photos of the spa.',
+        it: 'QC Terme San Pellegrino, il salone Liberty con lo scalone e il soffitto a vetrate, immagine ricreata con IA dalle foto reali della spa.',
       },
       insiderTip: {
         en: 'Book an evening slot to see the façade lit with projections when you come out. From Milan take the A4 to Dalmine and then the Val Brembana road; plan about an hour and a quarter.',
@@ -749,7 +753,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/qc-terme-san-pellegrino-card.webp',
-    gallery: master('qc-terme-san-pellegrino', 2),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -1127,7 +1132,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/masada-milano-card.webp',
-    gallery: master('masada-milano', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -1639,8 +1645,8 @@ const ALL_B: Venue[] = [
         it: 'Casual.',
       },
       altTextImg: {
-        en: 'Tambourine in Seregno, concert room with stage, image recreated with AI from real photos of the venue.',
-        it: 'Tambourine a Seregno, sala concerti con il palco, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'Tambourine in Seregno, the lounge with the orange wall, the sofa and the old mirror, real photo of the venue with evening colour grading.',
+        it: 'Tambourine a Seregno, il salotto con la parete arancione, il divano e lo specchio antico, foto reale del locale con colori serali.',
       },
       insiderTip: {
         en: 'Entry is for ARCI members: the 2025/26 card costs €12. On 6 December 2026 the calendar had no New Year’s Eve 2027 event yet, so check before you go.',
@@ -1648,7 +1654,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/tambourine-seregno-card.webp',
-    gallery: master('tambourine-seregno', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -1899,8 +1906,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual.',
       },
       altTextImg: {
-        en: 'The Sanctuary in Milan, outdoor bar and poolside lounge.',
-        it: 'The Sanctuary a Milano, bar all’aperto e lounge a bordo piscina.',
+        en: 'The Sanctuary in Milan, the reflecting pool among the palms in the garden, real photo of the venue.',
+        it: 'The Sanctuary a Milano, la vasca a specchio tra le palme del giardino, foto reale del locale.',
       },
       insiderTip: {
         en: 'Open Tuesday to Sunday from 11:00 to 02:00. M2 Porta Genova is nearby.',
@@ -1908,7 +1915,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/the-sanctuary-milano-card.webp',
-    gallery: master('the-sanctuary-milano', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2342,6 +2350,12 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-the-sanctuary-milano',
+  'v-tambourine-seregno',
+  'v-qc-terme-san-pellegrino',
+  'v-stopesce-agrate-brianza',
+  'v-santeria-toscana-31-milano',
+  'v-masada-milano',
   'v-1930-milano',
   'v-tempio-del-futuro-perduto-milano',
   'v-shed-club-busto-arsizio',
