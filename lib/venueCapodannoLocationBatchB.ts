@@ -284,6 +284,7 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/stk-milan-card.webp',
     gallery: [
+      '/images/seo-events/master/stk-milan-01.webp',
       '/images/seo-events/master/stk-milan-02.webp',
       '/images/seo-events/master/stk-milan-03.webp',
     ],

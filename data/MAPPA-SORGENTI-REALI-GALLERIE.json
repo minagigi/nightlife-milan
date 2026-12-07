@@ -17947,65 +17947,65 @@
   },
   "stk-milan": {
     "club": "stk-milan",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\02-sala-principale-divanetti.jpg",
-    "raw_sha256": "30cd396bcd5e4c6e18e1dc4044d837b470a27ddec2ecff3bdff41fe3ac9fc11c",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\04-bar-lounge-led.jpg",
+    "raw_sha256": "10e2dee6f2d4727f8caa698e00c5befe7d7fdee0931019ddebb6bcefb5babbf8",
     "raw_size": [
-      2560,
-      1708
+      1334,
+      2000
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\sala.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\bar.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "stk-milan.webp": {
     "club": "stk-milan",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\02-sala-principale-divanetti.jpg",
-    "raw_sha256": "30cd396bcd5e4c6e18e1dc4044d837b470a27ddec2ecff3bdff41fe3ac9fc11c",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\04-bar-lounge-led.jpg",
+    "raw_sha256": "10e2dee6f2d4727f8caa698e00c5befe7d7fdee0931019ddebb6bcefb5babbf8",
     "raw_size": [
-      2560,
-      1708
+      1334,
+      2000
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\sala.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\bar.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "stk-milan-card": {
     "club": "stk-milan",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\02-sala-principale-divanetti.jpg",
-    "raw_sha256": "30cd396bcd5e4c6e18e1dc4044d837b470a27ddec2ecff3bdff41fe3ac9fc11c",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\04-bar-lounge-led.jpg",
+    "raw_sha256": "10e2dee6f2d4727f8caa698e00c5befe7d7fdee0931019ddebb6bcefb5babbf8",
     "raw_size": [
-      2560,
-      1708
+      1334,
+      2000
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\sala.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\bar.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "stk-milan-card.webp": {
     "club": "stk-milan",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\02-sala-principale-divanetti.jpg",
-    "raw_sha256": "30cd396bcd5e4c6e18e1dc4044d837b470a27ddec2ecff3bdff41fe3ac9fc11c",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\04-bar-lounge-led.jpg",
+    "raw_sha256": "10e2dee6f2d4727f8caa698e00c5befe7d7fdee0931019ddebb6bcefb5babbf8",
     "raw_size": [
-      2560,
-      1708
+      1334,
+      2000
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\sala.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\bar.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
@@ -29457,6 +29457,38 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\camera-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan-cover": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\04-bar-lounge-led.jpg",
+    "raw_sha256": "10e2dee6f2d4727f8caa698e00c5befe7d7fdee0931019ddebb6bcefb5babbf8",
+    "raw_size": [
+      1334,
+      2000
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\bar.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "stk-milan-cover.webp": {
+    "club": "stk-milan",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\stk-milan\\04-bar-lounge-led.jpg",
+    "raw_sha256": "10e2dee6f2d4727f8caa698e00c5befe7d7fdee0931019ddebb6bcefb5babbf8",
+    "raw_size": [
+      1334,
+      2000
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\bar.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
