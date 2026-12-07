@@ -29587,5 +29587,69 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\mascara-mantova\\bar.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-01": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\04-finestra-vista-lago.jpg",
+    "raw_sha256": "0bb3312d782836edb273fbc09206cb9420540af3d5d5552211f145cfec4bbed7",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\finestra-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-01.webp": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\04-finestra-vista-lago.jpg",
+    "raw_sha256": "0bb3312d782836edb273fbc09206cb9420540af3d5d5552211f145cfec4bbed7",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\finestra-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-04": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\03-salone-poltrone-giardino.jpg",
+    "raw_sha256": "3a70acec5aa34a27983c600dd9f7972010770370cbb0f526c1e3191776c80de5",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\salotto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-grand-hotel-varese-04.webp": {
+    "club": "palace-grand-hotel-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-grand-hotel-varese\\03-salone-poltrone-giardino.jpg",
+    "raw_sha256": "3a70acec5aa34a27983c600dd9f7972010770370cbb0f526c1e3191776c80de5",
+    "raw_size": [
+      1920,
+      1280
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-grand-hotel-varese\\salotto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }

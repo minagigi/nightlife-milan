@@ -9,6 +9,9 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03', 'qc-terme-milano-04'],
+  'capodanno-varese-shed-club-palace-grand-hotel': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03', 'palace-grand-hotel-varese-01', 'palace-grand-hotel-varese-04', 'shed-club-busto-cover'],
+  'capodanno-palace-grand-hotel-varese': ['palace-grand-hotel-varese-01', 'palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03', 'palace-grand-hotel-varese-04'],
   'capodanno-mantova-mascara-all-music-vanita': ['mascara-mantova-01', 'mascara-mantova-02', 'mascara-mantova-03'],
   'capodanno-the-beach-milano': ['the-beach-milano-02', 'the-beach-milano-03', 'the-beach-milano-04'],
   'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
@@ -21,10 +24,9 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-the-sanctuary-milano': [],
   'capodanno-qc-terme-san-pellegrino': [],
   'capodanno-stopesce-agrate-brianza': ['stopesce-agrate-01'],
-  'capodanno-santeria-toscana-31': ['santeria-toscana-31-04'],
+  'capodanno-santeria-toscana-31': ['santeria-toscana-31-01', 'santeria-toscana-31-04'],
   'capodanno-masada-circolo-amelia-milano': [],
   'capodanno-tempio-del-futuro-perduto': [],
-  'capodanno-varese-shed-club-palace-grand-hotel': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03'],
   'capodanno-qc-terme-bormio-bagni-nuovi-vecchi': [],
   'capodanno-zangola-club-madonna-di-campiglio': ['zangola-campiglio-05'],
   'capodanno-terme-di-sirmione-aquaria-lago-di-garda': ['terme-sirmione-02', 'terme-sirmione-03', 'terme-sirmione-04'],
@@ -33,7 +35,6 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-super-g-cervinia': ['super-g-cervinia-01'],
   'capodanno-zelig-cabaret-milano': ['zelig-cabaret-03'],
   'capodanno-teatro-manzoni-carcano-milano': ['teatro-carcano-01', 'teatro-carcano-03'],
-  'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03', 'qc-terme-milano-04'],
   'capodanno-teatro-alla-scala-milano': ['teatro-alla-scala-01', 'teatro-alla-scala-02', 'teatro-alla-scala-03', 'teatro-alla-scala-04'],
   'capodanno-serendepico-milano': ['serendepico-milano-03'],
   'capodanno-teatro-manzoni-milano': ['teatro-manzoni-03'],

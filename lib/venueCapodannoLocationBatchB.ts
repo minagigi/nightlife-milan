@@ -442,6 +442,7 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/santeria-toscana-31-milano-card.webp',
     gallery: [
+      '/images/seo-events/master/santeria-toscana-31-01.webp',
       '/images/seo-events/master/santeria-toscana-31-04.webp',
     ],
     isManaged: false,
@@ -510,8 +511,8 @@ const ALL_B: Venue[] = [
         it: 'Elegante per cene ed eventi.',
       },
       altTextImg: {
-        en: 'Palace Grand Hotel Varese, Art Nouveau palace on Colle Campigli and its ballroom, real photo of the hotel.',
-        it: 'Palace Grand Hotel Varese, palazzo Liberty sul Colle Campigli e sala da ballo, foto reale dell’hotel.',
+        en: 'Palace Grand Hotel Varese, Art Nouveau palace on Colle Campigli above the park and the lake, image recreated with AI from real photos of the hotel.',
+        it: 'Palace Grand Hotel Varese, palazzo Liberty sul Colle Campigli sopra il parco e il lago, immagine ricreata con IA da foto reali dell’hotel.',
       },
       insiderTip: {
         en: 'Check the reopening date before planning: the hotel has announced restoration works until May 2027. Varese is reached by train from Milano Porta Garibaldi or Cadorna; from the station it is a short taxi ride up the hill.',
@@ -520,8 +521,10 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/palace-grand-hotel-varese-card.webp',
     gallery: [
+      '/images/seo-events/master/palace-grand-hotel-varese-01.webp',
       '/images/seo-events/master/palace-grand-hotel-varese-02.webp',
       '/images/seo-events/master/palace-grand-hotel-varese-03.webp',
+      '/images/seo-events/master/palace-grand-hotel-varese-04.webp',
     ],
     isManaged: false,
     isPriority: false,
@@ -834,6 +837,7 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/shed-club-busto-arsizio-card.webp',
     gallery: [
+      '/images/seo-events/master/shed-club-busto-cover.webp',
     ],
     isManaged: false,
     isPriority: false,
