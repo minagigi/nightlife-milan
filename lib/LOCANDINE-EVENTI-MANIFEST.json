@@ -818,7 +818,9 @@
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false,
-      "arch_sim": 0.5286
+      "arch_sim": 0.5286,
+      "design_score": 9.5,
+      "design_score_fonte": "OK del revisore dedicato, REVISIONE.jsonl#1682"
     },
     "capodanno-2027-posters/capodanno-blue-note-milano-concerto-gospel-jazz.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -901,7 +903,9 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false,
       "arch_sim": 0.6326,
-      "evaluated_sha256": "0b8cde9392c50f86301d5f433de4b7542ec4e5b2f186d3884432ea95801c559a"
+      "evaluated_sha256": "0b8cde9392c50f86301d5f433de4b7542ec4e5b2f186d3884432ea95801c559a",
+      "design_score": 9.5,
+      "design_score_fonte": "OK del revisore dedicato, REVISIONE.jsonl#1684"
     },
     "capodanno-2027-posters/capodanno-caciara-milano.webp": {
       "source_kind": "official_flyer",
@@ -1031,38 +1035,38 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
-          "#0B0807",
-          "#DA9B52",
-          "#F7F1E6"
+          "#09080B",
+          "#D4AF6A",
+          "#F6F1E7"
         ],
-        "visual_subject": "Authentic Cascina Corten restored Lombard farmhouse banquet hall with warm architectural lighting and floral tables",
-        "typography_archetype": "cascina-gala-serif",
-        "layout_anchor": "lower-third-editorial-clear-top",
-        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-cascina-corten-milano (top 54% architettura pura libera da scritte)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false,
-      "venue_or_hub_key": "cascina-corten",
-      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_02.jpg",
-      "raw_sha256": "0a375415c5e0cccf1a2b82f0e2b72e649e63150dccb59914ec4724defa3ab383",
+      "venue_or_hub_key": "cascina-corten-milano",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
+      "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
       "raw_size": [
-        1168,
-        1752
+        1398,
+        752
       ],
       "centering": [
-        0.5,
-        0.44
+        0.35,
+        0.5
       ],
-      "arch_sim": 0.7127,
-      "sha256": "6560a56b34e506cf5fac8d2ca305d48d0bb8127b6856ebb6cf51f802254a6305",
+      "arch_sim": 0.5465,
+      "sha256": "a5425b8efac049a562d6855bb07b472cf8a311e318e75686dc7f991ece268e76",
       "design_score": 9.6,
       "critic_verified": true,
-      "evaluated_sha256": "6560a56b34e506cf5fac8d2ca305d48d0bb8127b6856ebb6cf51f802254a6305"
+      "evaluated_sha256": "a5425b8efac049a562d6855bb07b472cf8a311e318e75686dc7f991ece268e76"
     },
     "capodanno-2027-posters/capodanno-castello-sforzesco-parco-sempione-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1314,38 +1318,38 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "d14e5240166faa2463acb9137707d28bbbbd59bedcb93d85fb38a3125e74be9e",
-      "evaluated_sha256": "d14e5240166faa2463acb9137707d28bbbbd59bedcb93d85fb38a3125e74be9e",
-      "venue_or_hub_key": "hub-castelli-ville",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\barchetta-como\\barchetta_raw_02.jpg",
-      "raw_sha256": "06a108f91ca086de7ac94eb0a2c0ac9123f939bcc9b063bb488c779205f7f625",
+      "sha256": "8a2856936fa934a6f66e8d2448f10481f2447f35ac2b34ad393007c20e9b5f37",
+      "evaluated_sha256": "8a2856936fa934a6f66e8d2448f10481f2447f35ac2b34ad393007c20e9b5f37",
+      "venue_or_hub_key": "castello-di-chignolo-po",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-chignolo-po\\02-facciata-torre-notte-cena-corte.jpg",
+      "raw_sha256": "99df0b1807fb6c40d2c5fb0277beb410aac05bea562dc083b21d0ca01f6e1fc6",
       "raw_size": [
-        1080,
-        1350
+        2560,
+        1706
       ],
       "centering": [
         0.5,
-        0.44
+        0.5
       ],
-      "arch_sim": 0.6697,
+      "arch_sim": 0.8406,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": true
+      "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-crociera-lago-di-como-garda-maggiore.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1592,34 +1596,34 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "cb170037eff0bad02f29616267552b1994a2022d4fd2ef4374c39ff0f53ebfdb",
-      "evaluated_sha256": "cb170037eff0bad02f29616267552b1994a2022d4fd2ef4374c39ff0f53ebfdb",
-      "venue_or_hub_key": "number-one",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\numberone\\numberone_real_f01.jpg",
-      "raw_sha256": "5ce0eaff80074ef328ac2c7a81ce1123cd48a868d91fbd28271363d90515bc58",
+      "sha256": "955ff4fca93e9ea453f002517c9cb94fcaa2ce3337eeb47998ba86c98a70f033",
+      "evaluated_sha256": "955ff4fca93e9ea453f002517c9cb94fcaa2ce3337eeb47998ba86c98a70f033",
+      "venue_or_hub_key": "villa-fenaroli-rezzato",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\02-sala-ristorante.jpg",
+      "raw_sha256": "454852eda0f4e2d27d17a893c1fe83f7547ec49be95070db8a50b0494d8d6da2",
       "raw_size": [
-        1200,
-        800
+        2500,
+        1667
       ],
       "centering": [
         0.5,
-        0.44
+        0.5
       ],
-      "arch_sim": 0.8006,
+      "arch_sim": 0.7901,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
@@ -1988,38 +1992,38 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "ad09d4315bbac446dac04a466ef0437c29c34ee887dbc96f3b919b3e1564224b",
-      "evaluated_sha256": "ad09d4315bbac446dac04a466ef0437c29c34ee887dbc96f3b919b3e1564224b",
-      "venue_or_hub_key": "hub-castelli-ville",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\barchetta-como\\barchetta-como_real_01.jpg",
-      "raw_sha256": "5dadbb782145453b1bc83b5008473dd2409e84d66e96f928f7c66c0be0700947",
+      "sha256": "dddeefe144c374ee72ffaa19584e1c2cb1bf147c3cb85071e8a783365d7dab09",
+      "evaluated_sha256": "dddeefe144c374ee72ffaa19584e1c2cb1bf147c3cb85071e8a783365d7dab09",
+      "venue_or_hub_key": "v-castello-di-tolcinasco",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\castello-di-malpaga\\02-facciata-notturna.jpg",
+      "raw_sha256": "a473921a040fbdd6def2e2cd6ff5559c243ac3d47f03b3f3b5ab3e9075ecd380",
       "raw_size": [
-        1428,
-        1920
+        2048,
+        1432
       ],
       "centering": [
         0.5,
-        0.44
+        0.5
       ],
-      "arch_sim": 0.7871,
+      "arch_sim": 0.9243,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": true,
+      "is_city_or_regional_hub": false,
       "physical_venue_signage": [
         {
           "text": "9J",
@@ -2033,38 +2037,38 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": true,
+      "is_homologous_venue_fallback": false,
       "club_visual_dna": {
         "palette": [
           "#09080B",
           "#D4AF6A",
           "#F6F1E7"
         ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
+        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
+        "typography_archetype": "outfit-grotesk-editorial",
+        "layout_anchor": "top-photo-and-bottom-editorial",
+        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "10fafa8abd7b35649782bedeb7f4f766a830b4fd3ff28650b7881897cc360254",
-      "evaluated_sha256": "10fafa8abd7b35649782bedeb7f4f766a830b4fd3ff28650b7881897cc360254",
-      "venue_or_hub_key": "hub-castelli-ville",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\barchetta-como\\barchetta-como_real_02.jpg",
-      "raw_sha256": "fbb20110ea8f11e43b93e85a431bf8fe08c2888206a31219e2cad0e5ee66ecde",
+      "sha256": "2e642cc66b1a42f27c5564ec13c074ba7f5992f16a8b61031c5c427bba55cd3a",
+      "evaluated_sha256": "2e642cc66b1a42f27c5564ec13c074ba7f5992f16a8b61031c5c427bba55cd3a",
+      "venue_or_hub_key": "villa-fenaroli-rezzato",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\villa-fenaroli-rezzato\\01-facciata-cortile-sera.jpg",
+      "raw_sha256": "99c75d48aab0f3deb26d13c4fdf8332842626ee20aebc1202ba25af5281d8235",
       "raw_size": [
-        1680,
-        1120
+        2500,
+        1667
       ],
       "centering": [
-        0.5,
-        0.44
+        0.55,
+        0.5
       ],
-      "arch_sim": 0.6467,
+      "arch_sim": 0.9357,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": true
+      "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-jazz-cafe-milano.webp": {
       "source_kind": "official_flyer",
