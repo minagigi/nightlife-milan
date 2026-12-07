@@ -1964,8 +1964,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza del Duomo in Milan, the cathedral façade lit up at night. Photo by Nxr-at, CC BY-SA 4.0, via Wikimedia Commons, colours adjusted.',
-        it: 'Piazza del Duomo a Milano, la facciata del Duomo illuminata di notte. Foto di Nxr-at, CC BY-SA 4.0, da Wikimedia Commons, colori modificati.',
+        en: 'Piazza del Duomo in Milan, the cathedral façade lit up at night. Photo by Nxr-at, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Piazza del Duomo a Milano, la facciata del Duomo illuminata di notte. Foto di Nxr-at, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'Come by metro: M1 and M3 stop at Duomo, and the square is inside Area C with no parking. On 31 December 2025 the Christmas market closed at 18:00 and some metro stations had restrictions from 19:00, so check the City of Milan notices on the day.',
@@ -2003,8 +2003,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto sul lago.',
       },
       altTextImg: {
-        en: 'Piazza Cavour in Como at night, the lakefront buildings reflected in the lake and the dome of the Duomo. Photo by Maurizio Moro, CC BY-SA 4.0, via Wikimedia Commons, colours adjusted.',
-        it: 'Piazza Cavour a Como di notte, i palazzi del lungolago riflessi nel lago e la cupola del Duomo. Foto di Maurizio Moro, CC BY-SA 4.0, da Wikimedia Commons, colori modificati.',
+        en: 'Piazza Cavour in Como at night, the lakefront buildings reflected in the lake and the dome of the Duomo. Photo by Maurizio Moro, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Piazza Cavour a Como di notte, i palazzi del lungolago riflessi nel lago e la cupola del Duomo. Foto di Maurizio Moro, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'If the fireworks return, face the lake: the barge sits beyond the breakwater, so the edge of the square, the lakeside gardens and Viale Geno give the clearest view. The centre is a restricted traffic zone: park at Valmulini or Sant’Agostino, or take the train to Como San Giovanni, about 10 minutes on foot, or Como Lago.',
@@ -2012,7 +2012,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/piazza-cavour-como-card.webp',
-    gallery: ["/images/seo-events/master/piazza-cavour-como-01.webp", "/images/seo-events/master/piazza-cavour-como-02.webp", "/images/seo-events/master/piazza-cavour-como-03.webp", "/images/seo-events/master/piazza-cavour-como-04.webp"],
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2027,7 +2028,7 @@ const ALL_B: Venue[] = [
     address: { streetAddress: 'Piazza della Loggia', addressLocality: 'Brescia', addressRegion: 'BS', postalCode: '25121', addressCountry: 'IT' },
     category: VenueCategory.LIVE_MUSIC_VENUE,
     isPublicPlace: true,
-    credito: { autore: 'Zairon', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Brescia_Piazza_della_Loggia_7.jpg', modificata: true },
+    credito: { autore: 'Wolfgang Moroder', licenza: 'CC BY-SA 3.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/3.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Palazzo_della_Loggia_e_piazza_Brescia.jpg', modificata: true },
     coordinates: { latitude: 45.5398, longitude: 10.22 },
     zone: MilanZone.PORTA_VENEZIA,
     sameAs: [],
@@ -2042,8 +2043,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza della Loggia in Brescia, the Clock Tower above the porticoes. Photo by Zairon, CC BY-SA 4.0, via Wikimedia Commons, colours adjusted.',
-        it: 'Piazza della Loggia a Brescia, la Torre dell’Orologio sopra i portici. Foto di Zairon, CC BY-SA 4.0, da Wikimedia Commons, colori modificati.',
+        en: 'Piazza della Loggia in Brescia with Palazzo della Loggia and its dome. Photo by Wolfgang Moroder, CC BY-SA 3.0, via Wikimedia Commons, cropped.',
+        it: 'Piazza della Loggia a Brescia con Palazzo della Loggia e la sua cupola. Foto di Wolfgang Moroder, CC BY-SA 3.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'Leave the firecrackers at home: for the 2025 party a city ordinance banned fireworks and spray cans in the square area. Take the metro to Vittoria, about 5 minutes on foot, or use the Vittoria car park, as the centre is a restricted traffic zone.',
@@ -2051,7 +2052,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/piazza-loggia-brescia-card.webp',
-    gallery: ["/images/seo-events/master/piazza-loggia-brescia-01.webp", "/images/seo-events/master/piazza-loggia-brescia-02.webp", "/images/seo-events/master/piazza-loggia-brescia-03.webp", "/images/seo-events/master/piazza-loggia-brescia-04.webp"],
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2081,8 +2083,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza Vittorio Veneto in Bergamo with the Torre dei Caduti. Photo by Radosław Botev, CC BY 3.0 pl, via Wikimedia Commons, colours adjusted.',
-        it: 'Piazza Vittorio Veneto a Bergamo con la Torre dei Caduti. Foto di Radosław Botev, CC BY 3.0 pl, da Wikimedia Commons, colori modificati.',
+        en: 'Piazza Vittorio Veneto in Bergamo with the Torre dei Caduti. Photo by Radosław Botev, CC BY 3.0 pl, via Wikimedia Commons, cropped.',
+        it: 'Piazza Vittorio Veneto a Bergamo con la Torre dei Caduti. Foto di Radosław Botev, CC BY 3.0 pl, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'The station is about 5 minutes away on foot, and the funicular takes you up to the Città Alta. By car, use the underground car park under Piazza Vittorio Veneto or the one in Piazzale degli Alpini.',
@@ -2090,7 +2092,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/piazza-vittorio-veneto-bergamo-card.webp',
-    gallery: ["/images/seo-events/master/piazza-vittorio-veneto-bergamo-01.webp", "/images/seo-events/master/piazza-vittorio-veneto-bergamo-02.webp", "/images/seo-events/master/piazza-vittorio-veneto-bergamo-03.webp", "/images/seo-events/master/piazza-vittorio-veneto-bergamo-04.webp"],
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2120,8 +2123,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza Sordello in Mantua seen from under the porticoes. Photo by Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons, colours adjusted.',
-        it: 'Piazza Sordello a Mantova vista da sotto i portici. Foto di Jakub Hałun, CC BY-SA 4.0, da Wikimedia Commons, colori modificati.',
+        en: 'Piazza Sordello in Mantua seen from under the porticoes. Photo by Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Piazza Sordello a Mantova vista da sotto i portici. Foto di Jakub Hałun, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'In 2025 there were security checks at the entrances to the square, so allow extra time and carry little. The station is about 15 minutes on foot; the centre is a restricted traffic zone, so park at Cadorna or Porta Cerese.',
@@ -2144,7 +2147,7 @@ const ALL_B: Venue[] = [
     address: { streetAddress: 'Piazza Monte Grappa', addressLocality: 'Varese', addressRegion: 'VA', postalCode: '21100', addressCountry: 'IT' },
     category: VenueCategory.LIVE_MUSIC_VENUE,
     isPublicPlace: true,
-    credito: { autore: 'Flodur63', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Varese,_VA_-_Piazza_Monte_Grappa_v_O,_Torre_Civica.jpg', modificata: true },
+    credito: { autore: 'Phyrexian', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Varese_-_Piazza_Monte_Grappa_3878.jpg', modificata: true },
     coordinates: { latitude: 45.8196, longitude: 8.8251 },
     zone: MilanZone.SEMPIONE,
     sameAs: [],
@@ -2159,8 +2162,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza Monte Grappa in Varese with the Torre Civica. Photo by Flodur63, CC BY-SA 4.0, via Wikimedia Commons, colours adjusted.',
-        it: 'Piazza Monte Grappa a Varese con la Torre Civica. Foto di Flodur63, CC BY-SA 4.0, da Wikimedia Commons, colori modificati.',
+        en: 'Piazza Monte Grappa in Varese with the fountain and the Torre Civica. Photo by Phyrexian, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Piazza Monte Grappa a Varese con la fontana e la Torre Civica. Foto di Phyrexian, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'No event in this square is confirmed for 31 December: check the City of Varese announcements before you go. The stations are about 10 minutes on foot; by car, use the Kennedy or Piazza Repubblica car parks.',
@@ -2183,7 +2186,7 @@ const ALL_B: Venue[] = [
     address: { streetAddress: 'Piazza della Vittoria', addressLocality: 'Pavia', addressRegion: 'PV', postalCode: '27100', addressCountry: 'IT' },
     category: VenueCategory.LIVE_MUSIC_VENUE,
     isPublicPlace: true,
-    credito: { autore: 'MFonzatti', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:MSR2026-16_Piazza_della_Vittoria.jpg', modificata: true },
+    credito: { autore: 'Congolandia.g', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Broletto_di_Pavia_-_sera.jpg', modificata: true },
     coordinates: { latitude: 45.1869, longitude: 9.1544 },
     zone: MilanZone.PORTA_ROMANA,
     sameAs: [],
@@ -2198,8 +2201,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza della Vittoria in Pavia with the dome of the Duomo. Photo by MFonzatti, CC BY-SA 4.0, via Wikimedia Commons, colours adjusted.',
-        it: 'Piazza della Vittoria a Pavia con la cupola del Duomo. Foto di MFonzatti, CC BY-SA 4.0, da Wikimedia Commons, colori modificati.',
+        en: 'The Broletto of Pavia on Piazza della Vittoria, lit up in the evening. Photo by Congolandia.g, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Il Broletto di Pavia su piazza della Vittoria, illuminato la sera. Foto di Congolandia.g, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'Walk on to Piazza del Duomo, just behind the Broletto, to see the cathedral and the Regisole. The station is about 12 minutes on foot; by car, use the Castello or Piazza Petrarca car parks.',
@@ -2237,8 +2240,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'The façade of Cremona Cathedral seen from the porticoes of Piazza del Comune. Photo by Memi26, CC BY-SA 4.0, via Wikimedia Commons, colours adjusted.',
-        it: 'La facciata del Duomo di Cremona vista dai portici di Piazza del Comune. Foto di Memi26, CC BY-SA 4.0, da Wikimedia Commons, colori modificati.',
+        en: 'The façade of Cremona Cathedral seen from the porticoes of Piazza del Comune. Photo by Memi26, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'La facciata del Duomo di Cremona vista dai portici di Piazza del Comune. Foto di Memi26, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'Stand under the porticoes of Palazzo del Comune to see the Duomo façade and the Torrazzo together. The station is about 15 minutes on foot; by car, use the Mercato or Via Verdi car parks.',
@@ -2276,8 +2279,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto sul lago.',
       },
       altTextImg: {
-        en: 'The monument to Mario Cermenati in Lecco, with the mountains above the town. Photo by ACorana, CC BY-SA 4.0, via Wikimedia Commons, colours adjusted.',
-        it: 'Il monumento a Mario Cermenati a Lecco, con le montagne sopra la città. Foto di ACorana, CC BY-SA 4.0, da Wikimedia Commons, colori modificati.',
+        en: 'The monument to Mario Cermenati in Lecco, with the mountains above the town. Photo by ACorana, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Il monumento a Mario Cermenati a Lecco, con le montagne sopra la città. Foto di ACorana, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'On 1 January 2026 the New Year’s concert was at Sala Ticozzi, free with booking through the Lecco Infopoint: ask the Infopoint about the next edition. The station is 5 to 8 minutes on foot, and there is parking on the lakefront and in Piazza Cermenati.',
@@ -2300,7 +2303,7 @@ const ALL_B: Venue[] = [
     address: { streetAddress: 'Piazza Garibaldi', addressLocality: 'Sondrio', addressRegion: 'SO', postalCode: '23100', addressCountry: 'IT' },
     category: VenueCategory.LIVE_MUSIC_VENUE,
     isPublicPlace: true,
-    credito: { autore: 'Lantus', licenza: 'CC BY-SA 3.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/3.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Piazza_Garibaldi_Sondrio_20260422.jpg', modificata: true },
+    credito: { autore: 'Lantus', licenza: 'CC BY-SA 3.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/3.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Banca_Popolare_di_Sondrio_1871_20260422.jpg', modificata: true },
     coordinates: { latitude: 46.17, longitude: 9.8723 },
     zone: MilanZone.PORTA_VENEZIA,
     sameAs: [],
@@ -2315,8 +2318,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto in montagna.',
       },
       altTextImg: {
-        en: 'Piazza Garibaldi in Sondrio with the monument and the mountains of Valtellina. Photo by Lantus, CC BY-SA 3.0, via Wikimedia Commons, colours adjusted.',
-        it: 'Piazza Garibaldi a Sondrio con il monumento e le montagne della Valtellina. Foto di Lantus, CC BY-SA 3.0, da Wikimedia Commons, colori modificati.',
+        en: 'Piazza Garibaldi in Sondrio with the Banca Popolare di Sondrio building and the mountains of Valtellina. Photo by Lantus, CC BY-SA 3.0, via Wikimedia Commons, cropped.',
+        it: 'Piazza Garibaldi a Sondrio con la sede della Banca Popolare di Sondrio e le montagne della Valtellina. Foto di Lantus, CC BY-SA 3.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'For New Year’s Eve 2024 the City of Sondrio reported large crowds in the square, with concerts from 22:30: arrive early. The station is about 8 minutes on foot; by car, park in the centre at Piazza Campello or Via Trieste.',
@@ -2339,7 +2342,7 @@ const ALL_B: Venue[] = [
     address: { streetAddress: 'Piazza della Vittoria', addressLocality: 'Lodi', addressRegion: 'LO', postalCode: '26900', addressCountry: 'IT' },
     category: VenueCategory.LIVE_MUSIC_VENUE,
     isPublicPlace: true,
-    credito: { autore: 'Gabriele Zuffetti', licenza: 'CC BY-SA 3.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/3.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Piazza_duomo_lodi.jpg', modificata: true },
+    credito: { autore: 'Arbalete', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Lodi_-_palazzo_Broletto_-_addobbi_natalizi_-_01.jpg', modificata: true },
     coordinates: { latitude: 45.3141, longitude: 9.5033 },
     zone: MilanZone.PORTA_ROMANA,
     sameAs: [],
@@ -2354,8 +2357,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza della Vittoria in Lodi with the Duomo façade and the bell tower. Photo by Gabriele Zuffetti, CC BY-SA 3.0, via Wikimedia Commons, colours adjusted.',
-        it: 'Piazza della Vittoria a Lodi con la facciata del Duomo e il campanile. Foto di Gabriele Zuffetti, CC BY-SA 3.0, da Wikimedia Commons, colori modificati.',
+        en: 'The Broletto of Lodi on Piazza della Vittoria with its Christmas lights, at night. Photo by Arbalete, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Il Broletto di Lodi su piazza della Vittoria con le luminarie di Natale, di notte. Foto di Arbalete, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'The square has had no New Year’s Eve event since 2019, but on 1 January 2026 the Infonote orchestra played at 15:45 in the Church of San Francesco. The station is about 10 minutes on foot; by car, use the Piazza Castello or Via Cavour car parks.',
@@ -2379,6 +2382,9 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-piazza-vittorio-veneto-bergamo',
+  'v-piazza-loggia-brescia',
+  'v-piazza-cavour-como',
   'v-sali-milano',
   'v-zoo-club-cinisello-balsamo',
   'v-molto-club-carate-brianza',

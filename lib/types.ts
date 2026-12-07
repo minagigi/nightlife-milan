@@ -100,7 +100,7 @@ export interface Venue {
   /**
    * Credito della foto di copertina quando è di terzi con licenza che chiede l'attribuzione (es. Wikimedia
    * Commons CC BY-SA): mostrato come didascalia sotto la cover e ripetuto in localizedContent.altTextImg.
-   * Le foto in pubblico dominio non lo hanno. `modificata`: colori modificati da noi (grading).
+   * Le foto in pubblico dominio non lo hanno. `modificata`: foto ritagliata da noi (indicazione delle modifiche chiesta dalla licenza).
    */
   credito?: {
     autore: string;

@@ -92,11 +92,11 @@ export function buildPublicPlaceSchema(venue: Venue, locale: string, canonicalUr
 }
 
 const CREDITO_COPY: Record<string, { foto: string; modificata: string }> = {
-  it: { foto: 'Foto', modificata: 'colori modificati' },
-  en: { foto: 'Photo', modificata: 'colours adjusted' },
-  de: { foto: 'Foto', modificata: 'Farben bearbeitet' },
-  fr: { foto: 'Photo', modificata: 'couleurs retouchées' },
-  es: { foto: 'Foto', modificata: 'colores retocados' },
+  it: { foto: 'Foto', modificata: 'ritagliata' },
+  en: { foto: 'Photo', modificata: 'cropped' },
+  de: { foto: 'Foto', modificata: 'zugeschnitten' },
+  fr: { foto: 'Photo', modificata: 'recadrée' },
+  es: { foto: 'Foto', modificata: 'recortada' },
 };
 
 /** Didascalia del credito della cover (foto di terzi con licenza che chiede l'attribuzione). */

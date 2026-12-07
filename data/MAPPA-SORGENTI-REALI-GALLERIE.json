@@ -29843,5 +29843,293 @@
     "preframed_4x5": "..\\generati\\attico-tobago\\tavolata-composito.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "piazza-cavour-como-cover": {
+    "club": "piazza-cavour-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cavour-como\\08-piazza-hotel.jpg",
+    "raw_sha256": "42cfed59de048816d9a3084bce39073bef05e4708f2d2a5e3842177d02031770",
+    "raw_size": [
+      1920,
+      1277
+    ],
+    "centering": [
+      0.53,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cavour-como\\lago-duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cavour-como-cover.webp": {
+    "club": "piazza-cavour-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cavour-como\\08-piazza-hotel.jpg",
+    "raw_sha256": "42cfed59de048816d9a3084bce39073bef05e4708f2d2a5e3842177d02031770",
+    "raw_size": [
+      1920,
+      1277
+    ],
+    "centering": [
+      0.53,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cavour-como\\lago-duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cavour-como": {
+    "club": "piazza-cavour-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cavour-como\\08-piazza-hotel.jpg",
+    "raw_sha256": "42cfed59de048816d9a3084bce39073bef05e4708f2d2a5e3842177d02031770",
+    "raw_size": [
+      1920,
+      1277
+    ],
+    "centering": [
+      0.53,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cavour-como\\lago-duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cavour-como.webp": {
+    "club": "piazza-cavour-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cavour-como\\08-piazza-hotel.jpg",
+    "raw_sha256": "42cfed59de048816d9a3084bce39073bef05e4708f2d2a5e3842177d02031770",
+    "raw_size": [
+      1920,
+      1277
+    ],
+    "centering": [
+      0.53,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cavour-como\\lago-duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cavour-como-card": {
+    "club": "piazza-cavour-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cavour-como\\08-piazza-hotel.jpg",
+    "raw_sha256": "42cfed59de048816d9a3084bce39073bef05e4708f2d2a5e3842177d02031770",
+    "raw_size": [
+      1920,
+      1277
+    ],
+    "centering": [
+      0.53,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cavour-como\\lago-duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cavour-como-card.webp": {
+    "club": "piazza-cavour-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cavour-como\\08-piazza-hotel.jpg",
+    "raw_sha256": "42cfed59de048816d9a3084bce39073bef05e4708f2d2a5e3842177d02031770",
+    "raw_size": [
+      1920,
+      1277
+    ],
+    "centering": [
+      0.53,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cavour-como\\lago-duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-loggia-brescia-cover": {
+    "club": "piazza-loggia-brescia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-loggia-brescia\\05-palazzo-piazza.jpg",
+    "raw_sha256": "5637a5481cb10fb20c95bc85a684d7854957adf2d42d395858ca3fbc2385efc3",
+    "raw_size": [
+      3840,
+      2105
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-loggia-brescia\\palazzo-loggia-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-loggia-brescia-cover.webp": {
+    "club": "piazza-loggia-brescia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-loggia-brescia\\05-palazzo-piazza.jpg",
+    "raw_sha256": "5637a5481cb10fb20c95bc85a684d7854957adf2d42d395858ca3fbc2385efc3",
+    "raw_size": [
+      3840,
+      2105
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-loggia-brescia\\palazzo-loggia-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-loggia-brescia": {
+    "club": "piazza-loggia-brescia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-loggia-brescia\\05-palazzo-piazza.jpg",
+    "raw_sha256": "5637a5481cb10fb20c95bc85a684d7854957adf2d42d395858ca3fbc2385efc3",
+    "raw_size": [
+      3840,
+      2105
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-loggia-brescia\\palazzo-loggia-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-loggia-brescia.webp": {
+    "club": "piazza-loggia-brescia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-loggia-brescia\\05-palazzo-piazza.jpg",
+    "raw_sha256": "5637a5481cb10fb20c95bc85a684d7854957adf2d42d395858ca3fbc2385efc3",
+    "raw_size": [
+      3840,
+      2105
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-loggia-brescia\\palazzo-loggia-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-loggia-brescia-card": {
+    "club": "piazza-loggia-brescia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-loggia-brescia\\05-palazzo-piazza.jpg",
+    "raw_sha256": "5637a5481cb10fb20c95bc85a684d7854957adf2d42d395858ca3fbc2385efc3",
+    "raw_size": [
+      3840,
+      2105
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-loggia-brescia\\palazzo-loggia-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-loggia-brescia-card.webp": {
+    "club": "piazza-loggia-brescia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-loggia-brescia\\05-palazzo-piazza.jpg",
+    "raw_sha256": "5637a5481cb10fb20c95bc85a684d7854957adf2d42d395858ca3fbc2385efc3",
+    "raw_size": [
+      3840,
+      2105
+    ],
+    "centering": [
+      0.75,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-loggia-brescia\\palazzo-loggia-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-vittorio-veneto-bergamo-cover": {
+    "club": "piazza-vittorio-veneto-bergamo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-vittorio-veneto-bergamo\\04-torre-caduti-2.jpg",
+    "raw_sha256": "339f98d5b45b5747fd73d5e7b52f3e8d99d2c01c118afd6f36ab2442e315142a",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.97,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-vittorio-veneto-bergamo\\torre-caduti-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-vittorio-veneto-bergamo-cover.webp": {
+    "club": "piazza-vittorio-veneto-bergamo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-vittorio-veneto-bergamo\\04-torre-caduti-2.jpg",
+    "raw_sha256": "339f98d5b45b5747fd73d5e7b52f3e8d99d2c01c118afd6f36ab2442e315142a",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.97,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-vittorio-veneto-bergamo\\torre-caduti-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-vittorio-veneto-bergamo": {
+    "club": "piazza-vittorio-veneto-bergamo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-vittorio-veneto-bergamo\\04-torre-caduti-2.jpg",
+    "raw_sha256": "339f98d5b45b5747fd73d5e7b52f3e8d99d2c01c118afd6f36ab2442e315142a",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.97,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-vittorio-veneto-bergamo\\torre-caduti-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-vittorio-veneto-bergamo.webp": {
+    "club": "piazza-vittorio-veneto-bergamo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-vittorio-veneto-bergamo\\04-torre-caduti-2.jpg",
+    "raw_sha256": "339f98d5b45b5747fd73d5e7b52f3e8d99d2c01c118afd6f36ab2442e315142a",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.97,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-vittorio-veneto-bergamo\\torre-caduti-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-vittorio-veneto-bergamo-card": {
+    "club": "piazza-vittorio-veneto-bergamo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-vittorio-veneto-bergamo\\04-torre-caduti-2.jpg",
+    "raw_sha256": "339f98d5b45b5747fd73d5e7b52f3e8d99d2c01c118afd6f36ab2442e315142a",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.97,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-vittorio-veneto-bergamo\\torre-caduti-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-vittorio-veneto-bergamo-card.webp": {
+    "club": "piazza-vittorio-veneto-bergamo",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-vittorio-veneto-bergamo\\04-torre-caduti-2.jpg",
+    "raw_sha256": "339f98d5b45b5747fd73d5e7b52f3e8d99d2c01c118afd6f36ab2442e315142a",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.97,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-vittorio-veneto-bergamo\\torre-caduti-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
   }
 }
