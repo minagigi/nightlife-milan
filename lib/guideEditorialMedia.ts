@@ -664,7 +664,7 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/bobino-milano-cena-01.webp": "a9c1e1e757974e07",
   "/images/seo-events/master/bobino-milano-live-01.webp": "e0a18f25153c3f2f",
   "/images/seo-events/master/bobino-milano-party-01.webp": "e0210f894967e74e",
-  "/images/seo-events/master/bobino-milano.webp": "70747464786c4ccc",
+  "/images/seo-events/master/bobino-milano.webp": "0602928272747c31",
   "/images/seo-events/master/capodanno-gran-gala-famiglie-flow-01.webp": "84d8189bcf0e0e0f",
   "/images/seo-events/master/capodanno-justme-milano-torre-branca.webp": "c49419194d0f0f0f",
   "/images/seo-events/master/capodanno-piazza-duomo-flow-01.webp": "030c220245468f9c",
