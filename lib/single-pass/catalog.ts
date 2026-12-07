@@ -5733,6 +5733,10 @@ export const DISABLED_DIRECT_CHECKOUT_VENUE_IDS = new Set<SinglePassVenueId>([
   // non ha ancora confermato la disponibilità. Pagina e listino restano, acquisto online spento
   // (checkout, carrello, pagamento ordini) finché la regola non si toglie da qui.
   'villa-fenaroli',
+  // Black Hole (Luigi, 7 dic 2026: «non far comprare il capodanno al black hole, dai disponibilità per solo
+  // tavoli»): i biglietti li vende solo l'organizzazione Toilet sul sito ufficiale. Acquisto online spento,
+  // in pagina solo tavoli su richiesta via WhatsApp.
+  'black-hole',
 ]);
 
 export const DIRECT_CHECKOUT_EXCLUDED_INVENTORY_VENUE_IDS = new Set<string>([
