@@ -426,43 +426,14 @@
       "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-arci-bellezza-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "db8971f98fdd5e84480692dd5fed87daa9ac289de73954b5dd2a52bfe6322880",
-      "evaluated_sha256": "db8971f98fdd5e84480692dd5fed87daa9ac289de73954b5dd2a52bfe6322880",
-      "venue_or_hub_key": "arci-bellezza",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\arci-bellezza\\arci-bellezza_real_03.jpg",
-      "raw_sha256": "3723a32478eb5e554f42064206b14424f0f2d2da3879cbb4158ee6f647892243",
-      "raw_size": [
-        1440,
-        1440
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.678,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "source_kind": "typographic_no_photo_flyer",
+      "revisione_ok_ref": "REVISIONE.jsonl#1739",
+      "sostituire_quando_copertina_approvata": true,
+      "locale_key": "capodanno-arci-bellezza-milano",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
+      "sha256": "65b731dae16babf08aa469e2be82d537efa6b7eceb52977d2ad7513f57748b8e",
+      "evaluated_sha256": "65b731dae16babf08aa469e2be82d537efa6b7eceb52977d2ad7513f57748b8e"
     },
     "capodanno-2027-posters/capodanno-arco-della-pace-piazza-gae-aulenti-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -621,43 +592,14 @@
       "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-beach-garden-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#081116",
-          "#D2AE6D",
-          "#F2EFE9"
-        ],
-        "visual_subject": "Illuminated winter glasshouse pavilion reflecting on tranquil dark lake water at Idroscalo Milan, warm golden chandeliers inside, elegant New Year's Eve crowd",
-        "typography_archetype": "jardin-pavilion-serif",
-        "layout_anchor": "centered-editorial-clean",
-        "notes": "Veranda invernale illuminata sull'acqua con tipografia completa e margini di sicurezza (zero scritte tagliate in testa o fuochi finti)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "50020763d5a761ce895b6f57241ccc930fbe4abb401f1d347c729e7cb6a1e765",
-      "evaluated_sha256": "50020763d5a761ce895b6f57241ccc930fbe4abb401f1d347c729e7cb6a1e765",
-      "venue_or_hub_key": "beach-garden",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\beach-garden\\beach-garden_real_01.jpg",
-      "raw_sha256": "048025dae80e853023724eae5a9210f3bc385ab137c9176d2735401a362fd880",
-      "raw_size": [
-        1798,
-        1201
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.8049,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "source_kind": "typographic_no_photo_flyer",
+      "revisione_ok_ref": "REVISIONE.jsonl#1740",
+      "sostituire_quando_copertina_approvata": true,
+      "locale_key": "capodanno-beach-garden-milano",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
+      "sha256": "064cc82ece5e4c5b8696d69523cfca7c19c68e6672ddf2b77b6426c4c3ebc81c",
+      "evaluated_sha256": "064cc82ece5e4c5b8696d69523cfca7c19c68e6672ddf2b77b6426c4c3ebc81c"
     },
     "capodanno-2027-posters/capodanno-bergamo-bolgia-osio-sopra.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -738,43 +680,14 @@
       "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-biko-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "fce50d39b2338d8b92838a3ce68cfd8ca9d6fc68b12e4930f15f2b6d3fd10729",
-      "evaluated_sha256": "fce50d39b2338d8b92838a3ce68cfd8ca9d6fc68b12e4930f15f2b6d3fd10729",
-      "venue_or_hub_key": "biko",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_biko-milano.jpg",
-      "raw_sha256": "fc3340dd3107bce2c6c1516b96f4e3b3e0deb42bcecc3e9d38cc202af040a3bc",
-      "raw_size": [
-        1600,
-        900
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.6947,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "source_kind": "typographic_no_photo_flyer",
+      "revisione_ok_ref": "REVISIONE.jsonl#1743",
+      "sostituire_quando_copertina_approvata": true,
+      "locale_key": "capodanno-biko-milano",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
+      "sha256": "c77844e897408c042c691e4f8b66ca94f65570060334a0951eff3e146329f54a",
+      "evaluated_sha256": "c77844e897408c042c691e4f8b66ca94f65570060334a0951eff3e146329f54a"
     },
     "capodanno-2027-posters/capodanno-bischeri-milano.webp": {
       "source_kind": "official_flyer",
@@ -1196,43 +1109,14 @@
       "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-circolo-magnolia-idroscalo.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "0e88b7e72dc2bd3aeb7bcd303048508cd3fbdc1e55e53888127395e78aea2d98",
-      "evaluated_sha256": "0e88b7e72dc2bd3aeb7bcd303048508cd3fbdc1e55e53888127395e78aea2d98",
-      "venue_or_hub_key": "circolo-magnolia",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\magnolia\\magnolia_real_03.jpg",
-      "raw_sha256": "62295db9749511e935724ff6de8e226fdd0e354e11cfc9def076afe4ff702cf1",
-      "raw_size": [
-        1600,
-        1067
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.6868,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "source_kind": "typographic_no_photo_flyer",
+      "revisione_ok_ref": "REVISIONE.jsonl#1741",
+      "sostituire_quando_copertina_approvata": true,
+      "locale_key": "capodanno-circolo-magnolia-idroscalo",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
+      "sha256": "adfbd66965b9563020d0574e432519d206a3045d8be9e7a05a2228aad50603d8",
+      "evaluated_sha256": "adfbd66965b9563020d0574e432519d206a3045d8be9e7a05a2228aad50603d8"
     },
     "capodanno-2027-posters/capodanno-como-made-club-villa-erba-palace-hotel.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1508,43 +1392,14 @@
       "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-fabbrica-del-vapore-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "b836a35be1a3562a80ac4d8d8c529dc964b12bb15d885c362d686cc8e662c708",
-      "evaluated_sha256": "b836a35be1a3562a80ac4d8d8c529dc964b12bb15d885c362d686cc8e662c708",
-      "venue_or_hub_key": "fabbrica-del-vapore",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\fabbrica-del-vapore-extra-02.jpg",
-      "raw_sha256": "3988477a1a8916f5a497f9951688b81ef01e326e89aa6bc725a51bbdaa293804",
-      "raw_size": [
-        1280,
-        720
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.817,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "source_kind": "typographic_no_photo_flyer",
+      "revisione_ok_ref": "REVISIONE.jsonl#1745",
+      "sostituire_quando_copertina_approvata": true,
+      "locale_key": "capodanno-fabbrica-del-vapore-milano",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
+      "sha256": "d8ff83146593df4f3a45611ba5572d0a3cdeffc9cac3749d9888d3aa8a6ada2b",
+      "evaluated_sha256": "d8ff83146593df4f3a45611ba5572d0a3cdeffc9cac3749d9888d3aa8a6ada2b"
     },
     "capodanno-2027-posters/capodanno-farinami-garden-sesto-san-giovanni.webp": {
       "source_kind": "official_flyer",
@@ -1552,43 +1407,14 @@
       "sha256": "cb0696c59d83cceb388e0120043e3c340ff59835fe65a50af2ff27413d27640c"
     },
     "capodanno-2027-posters/capodanno-fiaccolata-maestri-di-sci-livigno-bormio-ponte-di-legno.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "dbf1e8dd1090ee59298688d1099c3d6ea17f72c632716dbee5549e7e03819635",
-      "evaluated_sha256": "dbf1e8dd1090ee59298688d1099c3d6ea17f72c632716dbee5549e7e03819635",
-      "venue_or_hub_key": "hub-montagna-alpi",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\capodanno-aprica-world-winter-week-20261125\\location\\sorgenti\\sorgente_01_apres_ski_aprica.jpg",
-      "raw_sha256": "aa7889f71f5f0eacb3851795ff7b1b4bd5074739622121396ccc56743297e6a7",
-      "raw_size": [
-        1600,
-        900
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7754,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "source_kind": "typographic_no_photo_flyer",
+      "revisione_ok_ref": "REVISIONE.jsonl#1742",
+      "sostituire_quando_copertina_approvata": true,
+      "locale_key": "capodanno-fiaccolata-maestri-di-sci-livigno-bormio-ponte-di-legno",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": true
+      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
+      "sha256": "adabcdcadb8e4eda18ab22b3bd0c2df17cc6234ab87764ccafe46b4ae2634fd9",
+      "evaluated_sha256": "adabcdcadb8e4eda18ab22b3bd0c2df17cc6234ab87764ccafe46b4ae2634fd9"
     },
     "capodanno-2027-posters/capodanno-franciacorta-number-one-villa-fenaroli.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -1792,43 +1618,14 @@
       "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-hotel-barchetta-excelsior-como.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "1af0b1e8b16e7cdc70b747961c4c00d4da9c9c76159712e64ea3c8c4067b8c10",
-      "evaluated_sha256": "1af0b1e8b16e7cdc70b747961c4c00d4da9c9c76159712e64ea3c8c4067b8c10",
-      "venue_or_hub_key": "barchetta-como",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\barchetta-como\\barchetta_raw_01.jpg",
-      "raw_sha256": "334af32d518a0811e91d41b65c341a6f12e1669a83ac27fa1663273b00bfb98e",
-      "raw_size": [
-        1080,
-        1350
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.8622,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "source_kind": "typographic_no_photo_flyer",
+      "revisione_ok_ref": "REVISIONE.jsonl#1738",
+      "sostituire_quando_copertina_approvata": true,
+      "locale_key": "capodanno-hotel-barchetta-excelsior-como",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
+      "sha256": "fef4f9247d6e2a6e2ad9f17ce9ea8c7ddd1e3bcb9199497049c23cea9a9b98f6",
+      "evaluated_sha256": "fef4f9247d6e2a6e2ad9f17ce9ea8c7ddd1e3bcb9199497049c23cea9a9b98f6"
     },
     "capodanno-2027-posters/capodanno-il-fortino-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -2320,43 +2117,14 @@
       "is_city_or_regional_hub": false
     },
     "capodanno-2027-posters/capodanno-livigno-valtellina-stalet-kosmo-mottolino.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "1963e98d7e7fc7244d3557c38671826742f2c00d983b89064f74bcbf4db77474",
-      "evaluated_sha256": "1963e98d7e7fc7244d3557c38671826742f2c00d983b89064f74bcbf4db77474",
-      "venue_or_hub_key": "hub-montagna-alpi",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\capodanno-aprica-world-winter-week-20261125\\location\\sorgenti\\sorgente_04_piste_palabione_aprica.jpg",
-      "raw_sha256": "ea26d1c11a3f5d3f749031002002f86a1bbb565ffcf8dad2204d8d09b87a5040",
-      "raw_size": [
-        1600,
-        900
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7645,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "source_kind": "typographic_no_photo_flyer",
+      "revisione_ok_ref": "REVISIONE.jsonl#1744",
+      "sostituire_quando_copertina_approvata": true,
+      "locale_key": "capodanno-livigno-valtellina-stalet-kosmo-mottolino",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": true
+      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
+      "sha256": "b381820e30519a9e808c2026a680555c75c6b64637776b655a8c21dde2762d55",
+      "evaluated_sha256": "b381820e30519a9e808c2026a680555c75c6b64637776b655a8c21dde2762d55"
     },
     "capodanno-2027-posters/capodanno-loolapaloosa-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -5091,43 +4859,14 @@
       "sha256": "a06e23891a4ee73cbbefb86ab2f7c8bdb327b34ccc7bd024d9af5aaf04d03df2"
     },
     "weekly-posters/loolapaloosa-resident-weekly.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "74cd4d3ae43c65b46cff07cc6d3ba71cbaebf65ae7f2f27ec89d7df644e31f0c",
-      "evaluated_sha256": "74cd4d3ae43c65b46cff07cc6d3ba71cbaebf65ae7f2f27ec89d7df644e31f0c",
-      "venue_or_hub_key": "loolapaloosa",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\loolapaloosa-milano.jpg",
-      "raw_sha256": "eb9dd9d4963d90a038ed1162db423f0887bc661b04747a09867ab2dabf299122",
-      "raw_size": [
-        1138,
-        800
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7518,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "source_kind": "typographic_no_photo_flyer",
+      "revisione_ok_ref": "REVISIONE.jsonl#1746",
+      "sostituire_quando_copertina_approvata": true,
+      "locale_key": "capodanno-loolapaloosa-milano",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
+      "sha256": "8826f8915f3953225868b1b86d8f1b03470bf17a7b82a4d02875586033de3303",
+      "evaluated_sha256": "8826f8915f3953225868b1b86d8f1b03470bf17a7b82a4d02875586033de3303"
     },
     "weekly-posters/magazzini-20261203-entropia.webp": {
       "source_kind": "official_flyer",
