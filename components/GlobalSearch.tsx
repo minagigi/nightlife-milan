@@ -1,5 +1,6 @@
 'use client';
 
+import { CAPODANNO_END_TIME_UNKNOWN_SLUGS } from '@/lib/capodanno/capodannoUnknownDetailsSlugs';
 import { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import {
@@ -1571,7 +1572,7 @@ export default function GlobalSearch({
           isSoldOut: Boolean(ev.soldOutForNye || ev.closedForNye),
           title: isIt ? ev.titleIt : ev.titleEn,
           summary: isIt ? ev.priceSummaryIt : ev.priceSummaryEn,
-          searchTerms: `${ev.venueName} ${ev.city} ${ev.province} ${ev.address} ${ev.musicTag} ${ev.venueType} ${ev.formulas.join(' ')} ${ev.slug === 'capodanno-world-winter-week-aprica' ? 'aprica valtellina sondrio world winter week settimana bianca neve montagna piste sci snowboard apres ski charlie disco club residence appartamento hotel pullman' : ''} capodanno 2027 new years eve nye 31 dicembre`,
+          searchTerms: `${ev.venueName} ${ev.city} ${ev.province} ${ev.address} ${CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug) ? '' : ev.musicTag} ${ev.venueType} ${ev.formulas.join(' ')} ${ev.slug === 'capodanno-world-winter-week-aprica' ? 'aprica valtellina sondrio world winter week settimana bianca neve montagna piste sci snowboard apres ski charlie disco club residence appartamento hotel pullman' : ''} capodanno 2027 new years eve nye 31 dicembre`,
         }))
       : CAPODANNO_FLAGSHIP_EVENTS_FALLBACK.map((ev) => ({
           slug: ev.slug,

@@ -14,6 +14,7 @@ import {
   getCapodannoUiCopy,
 } from '@/lib/capodanno/i18n';
 import { isRepvblicNyeSlug } from '@/lib/capodanno/repvblic35';
+import { CAPODANNO_END_TIME_UNKNOWN_SLUGS } from '@/lib/capodanno/capodannoUnknownDetailsSlugs';
 import { isGateNyeSlug } from '@/lib/capodanno/gate35';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import { getCapodannoLastTables, getLastTablesNyeLabel35 } from '@/lib/capodanno/lastTablesNye35';
@@ -66,7 +67,7 @@ export default function CapodannoInteractiveFilter({
       if (venueType !== 'all' && ev.venueType !== venueType) return false;
       if (audience !== 'all' && !ev.audiences.includes(audience)) return false;
       if (formula !== 'all' && !ev.formulas.includes(formula)) return false;
-      if (musicTag !== 'all' && ev.musicTag !== musicTag) return false;
+      if (musicTag !== 'all' && (ev.musicTag !== musicTag || CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug))) return false;
       if (zoneTag !== 'all' && ev.zoneTag !== zoneTag) return false;
       if (budget === 'free' && (ev.category !== 'piazza' || ev.priceFromEur > 0)) return false;
       if (budget === 'low' && ((ev.category !== 'piazza' && ev.priceFromEur <= 0) || ev.priceFromEur > 35)) return false;

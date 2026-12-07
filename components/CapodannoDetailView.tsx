@@ -230,7 +230,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
         '@type': 'Event',
         name: title,
         description,
-        startDate: event.startISO,
+        startDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(event.slug) ? event.startISO.slice(0, 10) : event.startISO,
         endDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(event.slug) ? undefined : event.endISO,
         eventStatus: isClosedForNye
           ? 'https://schema.org/EventCancelled'
@@ -253,7 +253,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
             addressCountry: 'IT',
           },
         },
-        performer:
+        performer: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(event.slug) ? undefined :
           event.slug === 'capodanno-bischeri-milano'
             ? {
                 '@type': 'Person',

@@ -197,7 +197,7 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                   '@type': 'Event',
                   name: getCapodannoLocalizedEventTitle(ev, locale),
                   description: getCapodannoLocalizedEventContent(ev, locale).description,
-                  startDate: ev.startISO,
+                  startDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug) ? ev.startISO.slice(0, 10) : ev.startISO,
                   endDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug) ? undefined : ev.endISO,
                   eventStatus: ev.closedForNye
                     ? 'https://schema.org/EventCancelled'
@@ -210,7 +210,7 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                     name: 'Nightlife Milan',
                     url: SITE_URL,
                   },
-                  performer:
+                  performer: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug) ? undefined :
                     ev.slug === 'capodanno-bischeri-milano'
                       ? { '@type': 'Person', name: 'DJ Gigi Zeus' }
                       : ev.slug === 'capodanno-gate-milano'
