@@ -117,8 +117,8 @@ const ALL_B: Venue[] = [
         it: 'Teatro Carcano di Milano, sala e ingresso su Corso di Porta Romana, immagine ricreata con IA dalle foto reali del teatro.',
       },
       insiderTip: {
-        en: 'MM3 Crocetta and MM4 Sforza-Policlinico are a short walk away, as are trams 16 and 24; the partner car park is in Via Calderon de la Barca. Check the official calendar for the 31 December programme.',
-        it: 'MM3 Crocetta e MM4 Sforza-Policlinico sono a pochi passi, come i tram 16 e 24; il parcheggio convenzionato è in Via Calderon de la Barca. Controlla sul calendario ufficiale il programma del 31 dicembre.',
+        en: 'MM3 Crocetta and MM4 Sforza-Policlinico are a short walk away, as are trams 16 and 24; the partner car park is in Via Calderon de la Barca. On 31 December 2026 Gioele Dix Late Night Show opens hall doors at 22:00 with a complimentary gift bag, runs 22:30–24:00 with a midnight toast in the auditorium, and continues in the foyer with a DJ set and cash bar until 01:30 (€84 full, €71.40 Under 30 / Over 65).',
+        it: 'MM3 Crocetta e MM4 Sforza-Policlinico sono a pochi passi, come i tram 16 e 24; il parcheggio convenzionato è in Via Calderon de la Barca. Il 31 dicembre 2026 per Gioele Dix Late Night Show la sala apre alle 22:00 con gift bag in omaggio, spettacolo 22:30–24:00 con brindisi in sala e DJ set nel foyer con bar a pagamento fino alle 01:30 (intero 84 €, ridotto Under 30 / Over 65 a 71,40 €).',
       },
     },
     image: '/images/venues/editorial/teatro-carcano-milano-card.webp',

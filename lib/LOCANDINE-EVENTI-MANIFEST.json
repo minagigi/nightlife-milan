@@ -3812,12 +3812,12 @@
         "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
         "typography_archetype": "outfit-grotesk-editorial",
         "layout_anchor": "top-photo-and-bottom-editorial",
-        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
+        "notes": "Priority 2: approved cover + lower-third weekly event text from eventsConfig.ts, single contacts bar"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "cd9466847d874560a4d6058b5830cc28fc92facdd7da9b26cd108e62b7897f75",
-      "evaluated_sha256": "cd9466847d874560a4d6058b5830cc28fc92facdd7da9b26cd108e62b7897f75",
+      "sha256": "8fbd2c4bc34ceeea91abafaf1f6a822e462bb7e74f9aed9af27f8507db4006ee",
+      "evaluated_sha256": "8fbd2c4bc34ceeea91abafaf1f6a822e462bb7e74f9aed9af27f8507db4006ee",
       "venue_or_hub_key": "alcatraz",
       "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\alcatraz-milano\\01-sala-laser-palco-pubblico.jpg",
       "raw_sha256": "06fadacc137307cbdfb3ee4088e7b477b928565091b104ebe89ccd8b3f2e70da",
@@ -3910,12 +3910,12 @@
         "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
         "typography_archetype": "outfit-grotesk-editorial",
         "layout_anchor": "top-photo-and-bottom-editorial",
-        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
+        "notes": "Priority 2: approved cover + lower-third weekly event text from eventsConfig.ts, single contacts bar"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "792b3d478d4b9446c55e542b5b8944332b790f4b664c06e21dbf1f52514b0da6",
-      "evaluated_sha256": "792b3d478d4b9446c55e542b5b8944332b790f4b664c06e21dbf1f52514b0da6",
+      "sha256": "387a5e9692346aefa4ff8c97b1763132a423a564c29f05bbbbfdeac2c9e0dd30",
+      "evaluated_sha256": "387a5e9692346aefa4ff8c97b1763132a423a564c29f05bbbbfdeac2c9e0dd30",
       "venue_or_hub_key": "apollo",
       "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\apollo-club-milano\\06-consolle-dj-pista-schermo-boiler-room.jpg",
       "raw_sha256": "ddd0a7e0b369b5e70ecbcca1ad0dc23843f52af619e86eb48d1a22f7a93e6b1b",
@@ -4456,12 +4456,12 @@
         "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
         "typography_archetype": "outfit-grotesk-editorial",
         "layout_anchor": "top-photo-and-bottom-editorial",
-        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
+        "notes": "Priority 2: approved cover + lower-third weekly event text from eventsConfig.ts, single contacts bar"
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "e4144d2a48e4022d91a41e6cce3e9f7560cef1628b86428a3c8d54a650abd07f",
-      "evaluated_sha256": "e4144d2a48e4022d91a41e6cce3e9f7560cef1628b86428a3c8d54a650abd07f",
+      "sha256": "1068a057a6ac1bc8b828e83cd9b074b2ed01597721e6ef66d523943052c7d084",
+      "evaluated_sha256": "1068a057a6ac1bc8b828e83cd9b074b2ed01597721e6ef66d523943052c7d084",
       "venue_or_hub_key": "hollywood",
       "raw_real_photo": "D:\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\hollywood-milano\\01-pista-piena-soffitto-luci.jpg",
       "raw_sha256": "1a88fa2937d0391131dd4b1a5eca7dff19dfb6a04b3547a695ca6c0d355696fc",

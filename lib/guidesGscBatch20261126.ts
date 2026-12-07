@@ -672,7 +672,7 @@ function renderTeatroMilano2027Guide(locale: LocaleCode): RenderedGuide {
     [
       ['Teatro Manzoni Milano · Vincenzo Salemme', 'Via Alessandro Manzoni 42 (M3 Montenapoleone)', 'Comedy "...E fuori nevica" (17:00 & 21:30)', '40-67 EUR (17:00) · 70-130 EUR (21:30)', linkTag(manzUrl, tl.statusConfirmed, locale)],
       ['Bistrot Fioraio Bianchi @ Teatro Manzoni', 'Via Manzoni 42 Foyer (20:00 Pre-Show Dinner)', 'Seated New Year Dinner in Historic Foyer', '100 EUR / pax (Dinner Only)', linkTag(manzUrl, tl.statusConfirmed, locale)],
-      ['Teatro Carcano Milano · Gioele Dix', 'Corso di Porta Romana 63 (M3 Crocetta)', 'New Year Special Stage Show + Midnight Toast', '84 EUR Confirmed', linkTag(carcUrl, tl.statusConfirmed, locale)],
+      ['Teatro Carcano Milano · Gioele Dix Late Night Show', 'Corso di Porta Romana 63 (M3 Crocetta · M4 Sforza)', '22:00 Gift Bag · 22:30 Show + Cast Toast · Foyer DJ Set 01:30', '84 EUR Full · 71.40 EUR U30/O65', linkTag(carcUrl, tl.statusConfirmed, locale)],
       ['Teatro alla Scala · Lo Schiaccianoci', 'Piazza della Scala / Via Filodrammatici 2 (17:00)', 'Rudolf Nureyev Ballet (17:00 - 19:10)', '60 - 250 EUR (Zone 1: 300 EUR)', linkTag(scalaUrl, tl.statusConfirmed, locale)],
       ['Area Zelig Cabaret Milano', 'Viale Monza 140 (M1 Turro · 22:15 - 02:00)', 'Two-Act Live Comedy Gala + Cast Toast', '107 EUR Tribuna · 135 EUR Platea', linkTag(zeligUrl, tl.statusConfirmed, locale)],
       ['Il Marchese · Pre/Post Scala & Manzoni', 'Via dei Bossi 3 (100 m from Teatro alla Scala)', 'Noble Gala Dinner, Amaro Bar & DJ Set', '150 EUR Gala · 60 EUR (00:30 + 2 Drinks)', linkTag(marcNye, tl.statusConfirmed, locale)],
