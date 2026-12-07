@@ -562,6 +562,9 @@ export function getGenreCardPhoto4x5(genreSlug: string | undefined | null, fallb
 const CAPODANNO_CATEGORY_POSTER_4X5: Readonly<Record<string, string>> = {
   'capodanno-2027': '/images/events/cards-4x5/capodanno-categories/capodanno-2027.webp',
   'eventi-capodanno-milano-2027': '/images/events/cards-4x5/capodanno-categories/capodanno-2027.webp',
+  'capodanno-solo-traveler-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-solo-traveler-milano.webp',
+  'capodanno-luna-di-miele-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-luna-di-miele-milano.webp',
+  'capodanno-social-table-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-social-table-milano.webp',
   'capodanno-rooftop-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-rooftop-milano.webp',
   'capodanno-discoteche-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-discoteche-milano.webp',
   'capodanno-locali-cenone-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-locali-cenone-milano.webp',

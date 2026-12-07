@@ -33,6 +33,16 @@ import SinglePassStorefront from '@/components/single-pass/SinglePassStorefront'
 import SinglePassAtmosphereGallery from '@/components/single-pass/SinglePassAtmosphereGallery';
 import { getSinglePassCopy } from '@/lib/single-pass/i18n35';
 import {
+  CapodannoHoneymoonFourTerritories,
+  CapodannoMasterPrioritySpotlight,
+  CapodannoPriorityEditorialGuide,
+  CapodannoPriorityHeroCard,
+} from '@/components/capodanno/CapodannoExpansionSections';
+import {
+  getExpansionSeed35,
+  isPriority4NyeSegment,
+} from '@/lib/capodanno/expansion4Segments35';
+import {
   CAPODANNO_CATEGORY_PAGES,
   getCapodannoCategoryPageDef,
   getCapodannoEventsForMode,
@@ -91,6 +101,16 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
   const venueMapCopy = getEventVenueCopy(locCode);
   const paymentTerms = getPaymentTerms35(locale);
   const spCopy = getSinglePassCopy(locale);
+  const expSeed = getExpansionSeed35(locale);
+  const isPriority4Hub = isPriority4NyeSegment(pageDef.slug);
+  const storefrontPreset =
+    pageDef.slug === 'capodanno-solo-traveler-milano'
+      ? ('solo-traveler' as const)
+      : pageDef.slug === 'capodanno-single-milano'
+        ? ('single' as const)
+        : pageDef.slug === 'capodanno-social-table-milano'
+          ? ('social-duo' as const)
+          : null;
 
   const title = isMasterHub
     ? masterSeo.h1
@@ -349,6 +369,14 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                 <>
                   <li className="shrink-0">
                     <a
+                      href="#esperienze-su-misura-capodanno"
+                      className="inline-flex min-h-[36px] items-center border border-[#25D366]/60 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]"
+                    >
+                      1–4 · {expSeed.soloShort.split(' ')[0]} / Single / {expSeed.honeyShort.split('(')[0].trim()} / Social 2x
+                    </a>
+                  </li>
+                  <li className="shrink-0">
+                    <a
                       href="#locali-partner-capodanno"
                       className="inline-flex min-h-[36px] items-center border border-[#25D366]/60 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]"
                     >
@@ -364,6 +392,26 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                     </a>
                   </li>
                 </>
+              )}
+              {pageDef.slug === 'capodanno-luna-di-miele-milano' && (
+                <li className="shrink-0">
+                  <a
+                    href="#luna-di-miele-4-territori"
+                    className="inline-flex min-h-[36px] items-center border border-[#25D366]/60 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]"
+                  >
+                    {expSeed.territoriesTocLabel}
+                  </a>
+                </li>
+              )}
+              {isPriority4Hub && (
+                <li className="shrink-0">
+                  <a
+                    href="#guida-percorso-capodanno"
+                    className="inline-flex min-h-[36px] items-center border border-[#EAE3D5]/45 bg-[#141311] px-3 py-1.5 text-[#F6F1E7]"
+                  >
+                    {expSeed.guideTocLabel}
+                  </a>
+                </li>
               )}
               <li className="shrink-0">
                 <a
@@ -417,12 +465,24 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
           </nav>
         </div>
 
-        {/* Dedicated Single Pass E-Commerce Embed or Callout */}
-        {mode === 'capodanno-single-milano' && (
-          <div className="mt-8 space-y-8">
-            <SinglePassStorefront locale={locale} embedded />
-            <SinglePassAtmosphereGallery locale={locale as LocaleCode} />
+        {/* Priority 4 Segment Hero 4:5 Card (guarantees og:image === 1st <img> in <body>) + Storefront / 4-Territory Carousels */}
+        {isPriority4NyeSegment(pageDef.slug) && (
+          <CapodannoPriorityHeroCard
+            slug={pageDef.slug}
+            locale={locale}
+            canonicalPath={canonicalPath}
+          />
+        )}
+        {storefrontPreset && (
+          <div className="mt-8">
+            <SinglePassStorefront locale={locale} embedded presetMode={storefrontPreset} />
+            <div className="mt-8">
+              <SinglePassAtmosphereGallery locale={locale as LocaleCode} />
+            </div>
           </div>
+        )}
+        {pageDef.slug === 'capodanno-luna-di-miele-milano' && (
+          <CapodannoHoneymoonFourTerritories locale={locale} />
         )}
         {mode === 'capodanno-2027' && (
           <div className="mt-6">
@@ -449,7 +509,7 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
           </div>
         )}
 
-        {/* Interactive Filter + 16 Category Pages + Event Cards */}
+        {/* Interactive Filter + 19 Category Pages + Event Cards */}
         <CapodannoInteractiveFilter
           events={events}
           categoryPages={CAPODANNO_CATEGORY_PAGES}
@@ -458,6 +518,12 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
           locale={locale}
           prefix={prefix}
         />
+
+        {/* Bespoke 35-Locale Editorial Section for Priority 4 Segments or Master Hub 4-Segment Spotlight */}
+        {isPriority4NyeSegment(pageDef.slug) && (
+          <CapodannoPriorityEditorialGuide slug={pageDef.slug} locale={locale} />
+        )}
+        {isMasterHub && <CapodannoMasterPrioritySpotlight locale={locale} />}
 
         {/* Vetrina Dedicata ai 21 Locali Partner Ufficiali (doppio link: Scheda Capodanno 2027 + Scheda Locale) */}
         {isMasterHub && (

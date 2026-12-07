@@ -20,17 +20,29 @@ const LOCALE_SET = new Set<string>(LOCALES.map((l) => l.code));
 const EVENT_DIR_SET = new Set<string>(ALL_EVENT_DIR_TOKENS.map((d) => d.toLowerCase()));
 const BASE_CAPODANNO_CAT_SET = new Set<string>([
   'capodanno-2027',
+  'capodanno-solo-traveler-milano',
+  'capodanno-single-milano',
+  'capodanno-luna-di-miele-milano',
+  'capodanno-social-table-milano',
   'capodanno-discoteche-milano',
   'capodanno-locali-cenone-milano',
+  'capodanno-hotel-5-stelle-ville-castelli',
   'capodanno-hotel-lusso-milano',
   'capodanno-ville-castelli-milano',
   'capodanno-rooftop-milano',
   'capodanno-famiglie-bambini-milano',
-  'capodanno-single-milano',
   'capodanno-coppie-romantico-milano',
+  'capodanno-over-30-40-milano',
+  'capodanno-techno-elettronica-milano',
+  'capodanno-latino-reggaeton-hiphop-milano',
+  'capodanno-economico-low-cost-milano',
+  'capodanno-terme-spa-baita-montagna',
   'capodanno-terme-spa-lombardia',
   'capodanno-montagna-alpi',
   'capodanno-lago-como-garda',
+  'capodanno-speciale',
+  'capodanno-lombardia',
+  'capodanno-in-piazza',
 ]);
 
 function isDismissedInCurrentSession(): boolean {

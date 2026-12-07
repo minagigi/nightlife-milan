@@ -34,6 +34,10 @@ import {
   capodannoPath,
 } from '@/lib/capodanno/routes';
 import { getWords35 } from '@/lib/capodanno/capodannoUi35';
+import {
+  getPriority4SegmentMeta35,
+  isPriority4NyeSegment,
+} from '@/lib/capodanno/expansion4Segments35';
 import type { CapodannoEventItem } from '@/lib/capodannoEvents';
 import type { OctoberEventRecord } from '@/lib/october-events/types';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
@@ -956,8 +960,32 @@ const CAPODANNO_CATEGORIES_QUICK = [
   {
     id: 'capodanno-2027',
     label: { it: 'Tutti i 129 Eventi Capodanno 2027', en: 'All 129 NYE 2027 Events' },
-    badge: { it: 'Catalogo Master (129)', en: 'Master Catalog (129)' },
+    badge: { it: 'Catalogo Master (19 Categorie)', en: 'Master Catalog (19 Categories)' },
     terms: 'capodanno 2027 milano lombardia tutti 129 eventi new years eve',
+  },
+  {
+    id: 'capodanno-solo-traveler-milano',
+    label: { it: 'Capodanno Solo Traveler & Viaggiatori', en: 'NYE Solo Travelers & Visitors Milan' },
+    badge: { it: '1 · SOLO TRAVELER · Ingresso Garantito & Host', en: '1 · SOLO TRAVELER · Verified Entry & Host' },
+    terms: 'capodanno solo traveler viaggiare da solo alone milano 2027 single pass international english whatsapp group',
+  },
+  {
+    id: 'capodanno-single-milano',
+    label: { it: 'Capodanno per Single (Tavoli Condivisi Cena & VIP)', en: 'Singles NYE Milan (Shared Dinner & VIP Tables)' },
+    badge: { it: '2 · SINGLE · Tavoli Condivisi per Fascia d’Età', en: '2 · SINGLES · Age-Matched Shared Tables' },
+    terms: 'capodanno single milano tavoli condivisi cena cantata cenone tavolo vip serata conoscere gente fascia eta',
+  },
+  {
+    id: 'capodanno-luna-di-miele-milano',
+    label: { it: 'Capodanno Luna di Miele: Milano, Montagna, BS & BG', en: 'NYE Honeymoon: Milan, Alps, Brescia & Bergamo' },
+    badge: { it: '3 · LUNA DI MIELE · Tavolo Privato a Due', en: '3 · HONEYMOON · Private Table for Two' },
+    terms: 'capodanno luna di miele honeymoon viaggio di nozze sposi milano montagna alpi brescia bergamo garda sirmione franciacorta voya super g courmayeur campiglio cortina aprica bormio',
+  },
+  {
+    id: 'capodanno-social-table-milano',
+    label: { it: 'Tavoli Social Table in 2 (Amici & Coppie)', en: 'NYE Social Tables for 2 (Couples & Friends)' },
+    badge: { it: '4 · SOCIAL TABLE 2X · Duo Coppie & Amici', en: '4 · SOCIAL TABLE 2X · Duo Couples & Friends' },
+    terms: 'capodanno social table in 2 due persone coppia amici tavoli condivisi duo 2 quote milano',
   },
   {
     id: 'capodanno-rooftop-milano',
@@ -968,7 +996,7 @@ const CAPODANNO_CATEGORIES_QUICK = [
   {
     id: 'capodanno-discoteche-milano',
     label: { it: 'Capodanno in Discoteca & Top Club Milano', en: 'NYE Nightclubs & Top Clubs Milan' },
-    badge: { it: 'Just Me · Pineta · Aria · Repvblic · Volt', en: 'Just Me · Pineta · Aria · Repvblic · Volt' },
+    badge: { it: 'Just Me · Pineta · Aria · Repvblic', en: 'Just Me · Pineta · Aria · Repvblic' },
     terms: 'capodanno discoteche milano club ballare tavoli vip just me pineta aria repvblic hollywood the club tocqueville',
   },
   {
@@ -980,20 +1008,14 @@ const CAPODANNO_CATEGORIES_QUICK = [
   {
     id: 'capodanno-hotel-5-stelle-ville-castelli',
     label: { it: 'Capodanno Hotel 5 Stelle, Ville & Castelli', en: 'NYE 5-Star Luxury Hotels, Villas & Castles' },
-    badge: { it: 'Principe di Savoia · Gallia · Ville Storiche', en: 'Principe di Savoia · Gallia · Historic Villas' },
-    terms: 'capodanno hotel 5 stelle lusso ville castelli principe di savoia terrazza gallia',
+    badge: { it: 'Terrazza Gallia · Sheraton · Ville Storiche', en: 'Terrazza Gallia · Sheraton · Historic Villas' },
+    terms: 'capodanno hotel 5 stelle lusso ville castelli terrazza gallia sheraton',
   },
   {
     id: 'capodanno-coppie-romantico-milano',
     label: { it: 'Capodanno Romantico per Coppie', en: 'Romantic NYE for Couples in Milan' },
     badge: { it: 'Rooftop · Terme · Cenone a Lume di Candela', en: 'Rooftops · Spas · Candlelight Gala' },
     terms: 'capodanno coppie romantico milano tavolo per due rooftop terme',
-  },
-  {
-    id: 'capodanno-single-milano',
-    label: { it: 'Capodanno per Single & Gruppi di Amici', en: 'NYE for Singles & Groups of Friends' },
-    badge: { it: 'Tavoli Social · Party & Open Bar', en: 'Social Tables · Party & Clubbing' },
-    terms: 'capodanno single milano gruppi amici conoscere gente festa',
   },
   {
     id: 'capodanno-over-30-40-milano',
@@ -1517,10 +1539,11 @@ export default function GlobalSearch({
       })
       .slice(0, activeTab === 'clubs' ? 19 : 8);
 
-    // 2. Capodanno 2027 Categories & Events (16 Categories + 129 Events)
+    // 2. Capodanno 2027 Categories & Events (19 Categories + Open Events)
     const scoredCapodannoCategories = CAPODANNO_CATEGORIES_QUICK.map((cat) => {
-      const label = cat.label[typedLocale];
-      const badge = cat.badge[typedLocale];
+      const p4 = isPriority4NyeSegment(cat.id) ? getPriority4SegmentMeta35(cat.id, currentLocale) : null;
+      const label = p4 ? p4.shortLabel : (cat.label[typedLocale as 'it' | 'en'] || getWords35(currentLocale).cats[cat.id]?.label || cat.label.en);
+      const badge = p4 ? p4.badge : (cat.badge[typedLocale as 'it' | 'en'] || getWords35(currentLocale).cats[cat.id]?.badge || cat.badge.en);
       const score = isBrowsingCategory
         ? 50
         : matchTokensScore(label, `${badge} ${cat.terms}`, qTokens, fullQuery);

@@ -2531,6 +2531,9 @@ const NYE_EVENT_STEM_MATCHERS: ReadonlyArray<readonly [RegExp, string]> = [
 ];
 
 const NYE_CAT_STEM_MATCHERS: ReadonlyArray<readonly [RegExp, string]> = [
+  [/(?:^|-)(?:solo-traveler|solo-travel|duzi-lvxing|safar-fardi)(?:-|$)/i, 'capodanno-solo-traveler-milano'],
+  [/(?:^|-)(?:luna-di-miele|luna-de-miel|honeymoon|lune-de-miel|flitterwochen|lua-de-mel|huwelijksreis|medovyj|balayi|miyue|shahr-alasal|meden-mesec|medeni-mjesec|medeni-mesec|svatebni-cesta|bryllupsrejse|bryllupsreise|mesinadalad|haamatka|taxidi-meliou|naszut|mi-na-meala|medus-menesis|medaus-menuo|qamar-il-ghasel|podroz-poslubna|luna-de-miere|svadobna-cesta|medeni-tedni|smekmanad|brudkaupsferd|medovyj-misjac|muaji-i-mjaltit)(?:-|$)/i, 'capodanno-luna-di-miele-milano'],
+  [/(?:^|-)(?:social-table|gongxiang-zhuo|tawila-mushtaraka)(?:-|$)/i, 'capodanno-social-table-milano'],
   [/(?:^|-)(?:rooftop|terrazz|terrace|skyline)(?:-|$)/i, 'capodanno-rooftop-milano'],
   [/(?:^|-)(?:hotel-5|ville-castelli|villas-castles|luxury-hotel|castell|villa)(?:-|$)/i, 'capodanno-hotel-5-stelle-ville-castelli'],
   [/(?:^|-)(?:cenone|gala-dinner|dinner-show|cena)(?:-|$)/i, 'capodanno-locali-cenone-milano'],

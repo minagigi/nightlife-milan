@@ -51,6 +51,10 @@ import {
   type CapodannoCategoryPageDef,
   type CapodannoEventItem,
 } from '@/lib/capodannoEvents';
+import {
+  getPriority4SegmentMeta35,
+  isPriority4NyeSegment,
+} from '@/lib/capodanno/expansion4Segments35';
 import { SITE_CONTACT } from '@/config/contact';
 
 const DANGLING_WORDS = new Set([
@@ -593,11 +597,25 @@ export function getCapodannoUiCopy(locale: string): CapodannoUiCopy {
   };
 }
 
+export function getCapodannoLocalizedCategorySeoTitle(
+  pageDef: CapodannoCategoryPageDef,
+  locale: string,
+  eventsCount: number,
+): string {
+  if (isPriority4NyeSegment(pageDef.slug)) {
+    return getPriority4SegmentMeta35(pageDef.slug, locale).seoTitle;
+  }
+  return getCapodannoLocalizedCategoryTitle(pageDef, locale, eventsCount);
+}
+
 export function getCapodannoLocalizedCategoryTitle(
   pageDef: CapodannoCategoryPageDef,
   locale: string,
   eventsCount: number,
 ): string {
+  if (isPriority4NyeSegment(pageDef.slug)) {
+    return getPriority4SegmentMeta35(pageDef.slug, locale).h1;
+  }
   if (locale === 'it') return pageDef.titleIt;
   if (locale === 'en') return pageDef.titleEn;
   const ui = getCapodannoUiCopy(locale);
@@ -616,6 +634,9 @@ export function getCapodannoLocalizedCategorySubtitle(
   locale: string,
   eventsCount: number,
 ): string {
+  if (isPriority4NyeSegment(pageDef.slug)) {
+    return getPriority4SegmentMeta35(pageDef.slug, locale).subtitle;
+  }
   if (locale === 'it') return pageDef.subtitleIt;
   if (locale === 'en') return pageDef.subtitleEn;
   const nav = capodannoNavigation(locale);

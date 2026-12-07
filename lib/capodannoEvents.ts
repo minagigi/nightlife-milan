@@ -17,6 +17,14 @@ import {
   isTemporarilyHiddenVenueName,
   scrubTerrazza21Mentions,
 } from './temporarilyHiddenVenues';
+import {
+  EXPANSION_SEEDS_35,
+} from './capodanno/expansion4Seeds35';
+import {
+  HONEYMOON_ALL_ELIGIBLE_SLUGS,
+  SOCIAL_TABLE_DUO_CURATED_SLUGS,
+  SOLO_TRAVELER_CURATED_SLUGS,
+} from './capodanno/expansion4Segments35';
 
 export {
   CAPODANNO_HEAD_13_SLUGS,
@@ -36,12 +44,15 @@ export type CapodannoCategory =
   | 'piazza';
 
 export type CapodannoSubCategorySlug =
+  | 'capodanno-solo-traveler-milano'
+  | 'capodanno-single-milano'
+  | 'capodanno-luna-di-miele-milano'
+  | 'capodanno-social-table-milano'
   | 'capodanno-rooftop-milano'
   | 'capodanno-discoteche-milano'
   | 'capodanno-locali-cenone-milano'
   | 'capodanno-hotel-5-stelle-ville-castelli'
   | 'capodanno-coppie-romantico-milano'
-  | 'capodanno-single-milano'
   | 'capodanno-famiglie-bambini-milano'
   | 'capodanno-over-30-40-milano'
   | 'capodanno-techno-elettronica-milano'
@@ -161,8 +172,68 @@ const RAW_CAPODANNO_CATEGORY_PAGES: readonly CapodannoCategoryPageDef[] = [
     titleEn: 'New Year’s Eve 2027 Milan & Lombardy: All __OPEN_COUNT__ Club, Rooftop, Dinner Show, Theatre, Special & Public Square Events',
     subtitleIt: 'Il catalogo completo con filtri interattivi per tipologia di locale, target (coppie, single, famiglie, over 30/40), genere musicale, quartiere e fascia di prezzo.',
     subtitleEn: 'The complete directory with interactive filters by venue type, target crowd (couples, singles, families, 30+ adults), music genre, district, and budget.',
-    quickAnswerIt: 'Usa i filtri interattivi o scegli una delle 16 pagine categoria dedicate per confrontare i __OPEN_COUNT__ eventi aperti di Capodanno 2027 tra Milano, Lago di Garda e Lombardia: Rooftop panoramici, Discoteche (inclusi JustMe Milano, Capodanno Ortodosso e JustMe Garda Lake), Locali con Cenone Cantato e Capodanno per Famiglie (Carlsberg Øl Milano 75€ adulti · 40€ bambini fino a 12 anni), Teatri (Manzoni, Carcano, Scala), Hotel 5★ e Ville, Speakeasy, Terme e Baita in Motoslitta.',
-    quickAnswerEn: 'Use our interactive filters or browse 16 dedicated category pages across __OPEN_COUNT__ open New Year’s Eve 2027 events in Milan, Lake Garda, and Lombardy: Panoramic Rooftops, Nightclubs (including JustMe Milan, Orthodox New Year, and JustMe Garda Lake), Singing Dinner Shows & Family NYE (Carlsberg Øl Milan €75 adults · €40 kids up to 12), Theatres (Manzoni, Carcano, La Scala), 5★ Hotels & Villas, Speakeasies, Thermal Spas & Snowmobile Chalets.',
+    quickAnswerIt: 'Usa i filtri interattivi o scegli una delle 19 pagine categoria dedicate per confrontare i __OPEN_COUNT__ eventi aperti di Capodanno 2027 tra Milano, Alpi, Lago di Garda, Brescia, Bergamo e Lombardia: dai 4 percorsi su misura (1. Solo Traveler, 2. Single con Tavoli Condivisi Cena e Serata, 3. Luna di Miele tra Milano, Montagna, Brescia e Bergamo, 4. Social Table in 2 per Amici e Coppie) fino a Rooftop panoramici, Discoteche, Locali con Cenone Cantato e Famiglie (Carlsberg Øl Milano 75€ adulti · 40€ bambini fino a 12 anni), Teatri (Manzoni, Carcano, Scala), Hotel 5★ e Ville, Speakeasy, Terme e Baita in Motoslitta.',
+    quickAnswerEn: 'Use our interactive filters or browse 19 dedicated category pages across __OPEN_COUNT__ open New Year’s Eve 2027 events in Milan, the Alps, Lake Garda, Brescia, Bergamo, and Lombardy: starting with 4 tailored paths (1. Solo Travelers, 2. Singles Shared Dinner & VIP Tables, 3. Honeymoon Private Tables across Milan, Alps, Brescia & Bergamo, 4. Duo Social Tables for Pairs of Friends & Couples), plus Panoramic Rooftops, Nightclubs, Singing Dinner Shows & Family NYE (Carlsberg Øl Milan €75 adults · €40 kids up to 12), Theatres (Manzoni, Carcano, La Scala), 5★ Hotels & Villas, Speakeasies, Thermal Spas & Snowmobile Chalets.',
+  },
+  {
+    slug: 'capodanno-solo-traveler-milano',
+    path: '/events/capodanno-solo-traveler-milano',
+    group: 'target',
+    badgeIt: EXPANSION_SEEDS_35.it.soloBadge,
+    badgeEn: EXPANSION_SEEDS_35.en.soloBadge,
+    shortLabelIt: EXPANSION_SEEDS_35.it.soloShort,
+    shortLabelEn: EXPANSION_SEEDS_35.en.soloShort,
+    titleIt: EXPANSION_SEEDS_35.it.soloH1,
+    titleEn: EXPANSION_SEEDS_35.en.soloH1,
+    subtitleIt: EXPANSION_SEEDS_35.it.soloSub,
+    subtitleEn: EXPANSION_SEEDS_35.en.soloSub,
+    quickAnswerIt: `${EXPANSION_SEEDS_35.it.soloDoorBody} ${EXPANSION_SEEDS_35.it.soloAgeBody}`,
+    quickAnswerEn: `${EXPANSION_SEEDS_35.en.soloDoorBody} ${EXPANSION_SEEDS_35.en.soloAgeBody}`,
+  },
+  {
+    slug: 'capodanno-single-milano',
+    path: '/events/capodanno-single-milano',
+    group: 'target',
+    badgeIt: EXPANSION_SEEDS_35.it.singleBadge,
+    badgeEn: EXPANSION_SEEDS_35.en.singleBadge,
+    shortLabelIt: EXPANSION_SEEDS_35.it.singleShort,
+    shortLabelEn: EXPANSION_SEEDS_35.en.singleShort,
+    titleIt: EXPANSION_SEEDS_35.it.singleH1,
+    titleEn: EXPANSION_SEEDS_35.en.singleH1,
+    subtitleIt: EXPANSION_SEEDS_35.it.singleSub,
+    subtitleEn: EXPANSION_SEEDS_35.en.singleSub,
+    quickAnswerIt: `${EXPANSION_SEEDS_35.it.singleDinnerBody} ${EXPANSION_SEEDS_35.it.singleNightBody}`,
+    quickAnswerEn: `${EXPANSION_SEEDS_35.en.singleDinnerBody} ${EXPANSION_SEEDS_35.en.singleNightBody}`,
+  },
+  {
+    slug: 'capodanno-luna-di-miele-milano',
+    path: '/events/capodanno-luna-di-miele-milano',
+    group: 'target',
+    badgeIt: EXPANSION_SEEDS_35.it.honeyBadge,
+    badgeEn: EXPANSION_SEEDS_35.en.honeyBadge,
+    shortLabelIt: EXPANSION_SEEDS_35.it.honeyShort,
+    shortLabelEn: EXPANSION_SEEDS_35.en.honeyShort,
+    titleIt: EXPANSION_SEEDS_35.it.honeyH1,
+    titleEn: EXPANSION_SEEDS_35.en.honeyH1,
+    subtitleIt: EXPANSION_SEEDS_35.it.honeySub,
+    subtitleEn: EXPANSION_SEEDS_35.en.honeySub,
+    quickAnswerIt: `${EXPANSION_SEEDS_35.it.terrMilanBody} ${EXPANSION_SEEDS_35.it.terrBresciaBody}`,
+    quickAnswerEn: `${EXPANSION_SEEDS_35.en.terrMilanBody} ${EXPANSION_SEEDS_35.en.terrBresciaBody}`,
+  },
+  {
+    slug: 'capodanno-social-table-milano',
+    path: '/events/capodanno-social-table-milano',
+    group: 'target',
+    badgeIt: EXPANSION_SEEDS_35.it.socialBadge,
+    badgeEn: EXPANSION_SEEDS_35.en.socialBadge,
+    shortLabelIt: EXPANSION_SEEDS_35.it.socialShort,
+    shortLabelEn: EXPANSION_SEEDS_35.en.socialShort,
+    titleIt: EXPANSION_SEEDS_35.it.socialH1,
+    titleEn: EXPANSION_SEEDS_35.en.socialH1,
+    subtitleIt: EXPANSION_SEEDS_35.it.socialSub,
+    subtitleEn: EXPANSION_SEEDS_35.en.socialSub,
+    quickAnswerIt: `${EXPANSION_SEEDS_35.it.socialFriendsBody} ${EXPANSION_SEEDS_35.it.socialCouplesBody}`,
+    quickAnswerEn: `${EXPANSION_SEEDS_35.en.socialFriendsBody} ${EXPANSION_SEEDS_35.en.socialCouplesBody}`,
   },
   {
     slug: 'capodanno-rooftop-milano',
@@ -238,21 +309,6 @@ const RAW_CAPODANNO_CATEGORY_PAGES: readonly CapodannoCategoryPageDef[] = [
     subtitleEn: 'Curated romantic New Year’s Eve experiences for couples in Milan and Lombardy: candlelit rooftop dinners for two, midnight thermal pools, snowmobile Alpine chalets, lake cruises, and 5-star hotels.',
     quickAnswerIt: 'Le 7 esperienze più romantiche per le coppie a Capodanno 2027 sono: (1) Capodanno alle Terme a mezzanotte alle Terme di Sirmione · SPA & Thermal Garden (ex Aquaria) sul Lago di Garda con tariffa ufficiale confermata e prenotabile a 198€ fino alle 03:00 (mentre QC Terme Milano Porta Romana, Bormio e San Pellegrino sono al momento in lista d’attesa 2027 senza prezzi pubblicati); (2) Cenone vista guglie a Terrazza Duomo 21 & Terrazza MA.RE 5° Piano (300–380€), Voya Rooftop (300€) o Terrazza Gallia; (3) Cenone in centro da Bischeri (140€) o sul Lago di Como (Barchetta 175€, Terminus 240€); (4) Cenone in Baita ad alta quota con salita in motoslitta a Livigno/Bormio/Tonale (150–320€); (5) Castelli e Ville storiche con pernottamento; (6) Gala al Teatro alla Scala o Blue Note Jazz (115€); (7) Speakeasy segreti (1930, Camparino; BackDoor43 chiuso a Capodanno).',
     quickAnswerEn: 'The 7 most romantic NYE 2027 experiences for couples are: (1) Confirmed midnight thermal gala at Terme di Sirmione · SPA & Thermal Garden (formerly Aquaria) on Lake Garda at €198 until 03:00 (online booking open, while QC Terme Milan, Bormio & San Pellegrino are on TBA priority waitlist); (2) Candlelit Duomo-view dinners at Terrazza Duomo 21 & 5th Floor Terrazza MA.RE (€300–€380), Voya Rooftop (€300), or Terrazza Gallia; (3) Central Milan gala dinner at Bischeri (€140) or Lake Como (Barchetta €175, Terminus €240); (4) High-altitude Alpine chalets by snowmobile (€150–€320); (5) Historic Castles & Villas with overnight suites; (6) Teatro alla Scala or Blue Note Jazz Gala (€115); (7) Secret Speakeasies.',
-  },
-  {
-    slug: 'capodanno-single-milano',
-    path: '/events/capodanno-single-milano',
-    group: 'target',
-    badgeIt: 'Single & Gruppi di Amici',
-    badgeEn: 'Singles & Groups of Friends',
-    shortLabelIt: 'Per Single & Amici',
-    shortLabelEn: 'For Singles & Friends',
-    titleIt: 'Capodanno per Single e Gruppi di Amici a Milano 2027: Cene Cantate, Tavoli Social, Party Tram e Top Club',
-    titleEn: 'New Year’s Eve for Singles & Groups in Milan 2027: Social Dinner Shows, Party Tram, Royal Buffets & Top Clubs',
-    subtitleIt: 'Dove andare a Capodanno a Milano se sei single o con un gruppo di amici: i format più conviviali con tavoli social durante il cenone, le cene cantate dove si balla tra i tavoli, i buffet imperiali e le feste con il miglior pubblico.',
-    subtitleEn: 'Where to celebrate New Year’s Eve in Milan for singles and groups of friends: convivial singing dinner shows, social tables, party trams, Latin fiestas, and multi-room club parties.',
-    quickAnswerIt: 'Per i single e i gruppi di amici che vogliono conoscere persone nuove e divertirsi fin dalle 20:30, i format migliori a Milano sono: (1) Le Cene Cantate e i Royal Buffet conviviali (Pineta 40€/160€, Jazz Cafè Corso Sempione, Loolapaloosa, The Beach, Pelledoca, 55 Milano, Bobino Legends cenone 120€ / party 30–50€, Il Gattopardo); (2) Il Party Tram Storico Carrelli 1928 itinerante per il centro (95–130€); (3) I Villaggi di Capodanno in Hotel con tavoli social e open wine (Ripamonti Hotel, Crowne Plaza: da 99€); (4) Le Feste Latine (Ahynama, Encanto, Gate PERREO XL) e i grandi party multi-sala (Alcatraz 3 piste, Circolo Magnolia, Santeria Toscana 31).',
-    quickAnswerEn: 'For singles and groups of friends looking to mingle from 20:30 onwards, top Milan formats include: (1) Convivial Singing Dinner Shows & Club Galas (Pineta €40/€160, Jazz Cafè, Loolapaloosa, The Beach, Pelledoca, 55 Milano, Bobino Legends €120 dinner / €30–€50 party, Il Gattopardo); (2) The 1928 Historic Party Tram tour (€95–€130); (3) All-Inclusive Hotel Party Villages with social tables (Ripamonti, Crowne Plaza from €99); (4) Salsa/Reggaeton nights (Ahynama, Encanto, Gate PERREO XL) and multi-room arenas (Alcatraz, Circolo Magnolia, Santeria).',
   },
   {
     slug: 'capodanno-famiglie-bambini-milano',
@@ -1308,7 +1364,7 @@ const UNSORTED_CAPODANNO_EVENTS: CapodannoEventItem[] = SEEDS.map((rawSeed: any[
         ? 'piazza'
         : rawCategory;
 
-  const classified = classifyCapodannoSeed(
+  const rawClassified = classifyCapodannoSeed(
     slug,
     category,
     province,
@@ -1319,6 +1375,32 @@ const UNSORTED_CAPODANNO_EVENTS: CapodannoEventItem[] = SEEDS.map((rawSeed: any[
     musicAndFormatIt,
     descriptionIt
   );
+
+  const isClosedOrSoldOut = CLOSED_CAPODANNO_SLUGS.has(slug) || SOLDOUT_CAPODANNO_SLUGS.has(slug);
+  const augmentedSubs = new Set<CapodannoSubCategorySlug>(rawClassified.subCategories);
+  if (!isClosedOrSoldOut && category !== 'piazza') {
+    if (HONEYMOON_ALL_ELIGIBLE_SLUGS.has(slug)) {
+      augmentedSubs.add('capodanno-luna-di-miele-milano');
+    }
+    if (
+      SOLO_TRAVELER_CURATED_SLUGS.has(slug) ||
+      (province === 'MI' && rawClassified.subCategories.includes('capodanno-single-milano'))
+    ) {
+      augmentedSubs.add('capodanno-solo-traveler-milano');
+    }
+    if (
+      SOCIAL_TABLE_DUO_CURATED_SLUGS.has(slug) ||
+      (province === 'MI' &&
+        rawClassified.subCategories.includes('capodanno-single-milano') &&
+        (rawClassified.formulas.includes('cenone') || rawClassified.formulas.includes('tavolo-vip')))
+    ) {
+      augmentedSubs.add('capodanno-social-table-milano');
+    }
+  }
+  const classified = {
+    ...rawClassified,
+    subCategories: Array.from(augmentedSubs),
+  };
 
   return {
     slug,

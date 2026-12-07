@@ -10,6 +10,10 @@ import {
   getCapodannoEventBySlug,
 } from '@/lib/capodannoEvents';
 import { getCapodannoLocalizedEventContent } from '@/lib/capodanno/i18n';
+import {
+  PRIORITY_4_NYE_SEGMENTS,
+  getPriority4SegmentMeta35,
+} from '@/lib/capodanno/expansion4Segments35';
 import { isRepvblicNyeSlug } from '@/lib/capodanno/repvblic35';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
@@ -436,11 +440,23 @@ export function HomeHalloweenAndCapodannoSections({
           </HumanEventCarousel>
 
           <div className="mt-5 pt-5 border-t border-[#F6F1E7]/14 flex flex-wrap gap-2">
+            {PRIORITY_4_NYE_SEGMENTS.map((segId) => {
+              const segMeta = getPriority4SegmentMeta35(segId, locale);
+              return (
+                <Link
+                  key={segId}
+                  href={capodannoCategoryPath(segId, locale)}
+                  prefetch={false}
+                  className="px-3.5 py-2 text-[13px] font-bold border border-[#25D366]/60 bg-[#141311] text-[#F6F1E7] hover:bg-[#25D366] hover:text-[#050505] transition-colors"
+                >
+                  {segMeta.shortLabel}
+                </Link>
+              );
+            })}
             <Link href={capodannoCategoryPath('capodanno-rooftop-milano', locale)} prefetch={false} className="px-3.5 py-2 text-[13px] font-bold border border-[#EAE3D5]/40 bg-[#141311] text-[#F6F1E7] hover:bg-[#F6F1E7] hover:text-[#050505] transition-colors">{isIt ? 'Rooftop & Terrazze (Voya N°1 · 300€)' : 'Rooftops (Voya #1 · €300)'}</Link>
             <Link href={capodannoCategoryPath('capodanno-discoteche-milano', locale)} prefetch={false} className="px-3.5 py-2 text-[13px] font-semibold border border-[#EAE3D5]/28 bg-[#050505] text-[#EAE3D5] hover:bg-[#141311] hover:text-[#F6F1E7] transition-colors">{isIt ? 'Discoteche & Club' : 'Nightclubs'}</Link>
             <Link href={capodannoCategoryPath('capodanno-locali-cenone-milano', locale)} prefetch={false} className="px-3.5 py-2 text-[13px] font-semibold border border-[#EAE3D5]/28 bg-[#050505] text-[#EAE3D5] hover:bg-[#141311] hover:text-[#F6F1E7] transition-colors">{isIt ? 'Locali & Cenone Show' : 'Dinner Shows'}</Link>
             <Link href={capodannoCategoryPath('capodanno-coppie-romantico-milano', locale)} prefetch={false} className="px-3.5 py-2 text-[13px] font-semibold border border-[#EAE3D5]/28 bg-[#050505] text-[#EAE3D5] hover:bg-[#141311] hover:text-[#F6F1E7] transition-colors">{isIt ? 'Per Coppie (Romantico)' : 'For Couples'}</Link>
-            <Link href={capodannoCategoryPath('capodanno-single-milano', locale)} prefetch={false} className="px-3.5 py-2 text-[13px] font-semibold border border-[#EAE3D5]/28 bg-[#050505] text-[#EAE3D5] hover:bg-[#141311] hover:text-[#F6F1E7] transition-colors">{isIt ? 'Per Single & Amici' : 'For Singles'}</Link>
             <Link href={capodannoCategoryPath('capodanno-famiglie-bambini-milano', locale)} prefetch={false} className="px-3.5 py-2 text-[13px] font-semibold border border-[#EAE3D5]/28 bg-[#050505] text-[#EAE3D5] hover:bg-[#141311] hover:text-[#F6F1E7] transition-colors">{isIt ? 'Per Famiglie & Bimbi' : 'For Families'}</Link>
             <Link href={capodannoCategoryPath('capodanno-over-30-40-milano', locale)} prefetch={false} className="px-3.5 py-2 text-[13px] font-semibold border border-[#EAE3D5]/28 bg-[#050505] text-[#EAE3D5] hover:bg-[#141311] hover:text-[#F6F1E7] transition-colors">{isIt ? 'Over 30 / Over 40' : 'Adults 30+/40+'}</Link>
             <Link href={capodannoCategoryPath('capodanno-hotel-5-stelle-ville-castelli', locale)} prefetch={false} className="px-3.5 py-2 text-[13px] font-semibold border border-[#EAE3D5]/28 bg-[#050505] text-[#EAE3D5] hover:bg-[#141311] hover:text-[#F6F1E7] transition-colors">{isIt ? 'Hotel 5 Stelle & Ville' : '5-Star Hotels & Villas'}</Link>

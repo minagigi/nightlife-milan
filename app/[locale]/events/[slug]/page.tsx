@@ -70,6 +70,7 @@ import { getCapodannoMasterSeo35 } from '@/lib/capodanno/capodannoMasterSeo35';
 import {
   buildCapodannoMetaDescription,
   cleanCapodannoSeoTitle,
+  getCapodannoLocalizedCategorySeoTitle,
   getCapodannoLocalizedCategorySubtitle,
   getCapodannoLocalizedCategoryTitle,
   getCapodannoLocalizedEventSubtitle,
@@ -224,16 +225,14 @@ function buildCapodannoCategoryMetadata(catId: string, locale: string): Metadata
   const def = getCapodannoCategoryPageDef(catId);
   const modeEvents = getCapodannoEventsForMode(catId);
   const eventsCount = modeEvents.length;
-  const heroImage = catId === 'capodanno-single-milano'
-    ? '/images/events/capodanno-2027-posters/capodanno-gate-milano.webp'
-    : getCapodannoCategoryCardPoster4x5(catId);
+  const heroImage = getCapodannoCategoryCardPoster4x5(catId);
   const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
   const canonical = `${baseUrl}${capodannoCategoryPath(catId, locale)}`;
   const isMasterHub = catId === 'capodanno-2027';
   const masterSeo = isMasterHub ? getCapodannoMasterSeo35(locale) : null;
   const title = masterSeo
     ? cleanCapodannoSeoTitle(masterSeo.metaTitle, 62)
-    : cleanCapodannoSeoTitle(getCapodannoLocalizedCategoryTitle(def, locale, eventsCount), 62);
+    : cleanCapodannoSeoTitle(getCapodannoLocalizedCategorySeoTitle(def, locale, eventsCount), 62);
   const description = masterSeo
     ? masterSeo.metaDescription
     : buildCapodannoMetaDescription(getCapodannoLocalizedCategorySubtitle(def, locale, eventsCount), locale);

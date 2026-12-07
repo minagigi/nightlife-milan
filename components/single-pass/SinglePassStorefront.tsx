@@ -16,7 +16,8 @@ import {
 } from 'lucide-react';
 import Link from '@/components/LocalizedLink';
 import { SITE_CONTACT } from '@/config/contact';
-import { capodannoEventPath } from '@/lib/capodanno/routes';
+import { capodannoCategoryPath, capodannoEventPath } from '@/lib/capodanno/routes';
+import { getExpansionSeed35 } from '@/lib/capodanno/expansion4Segments35';
 import { christmasVoyaPath } from '@/lib/christmas/voya35';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
@@ -64,12 +65,16 @@ const ALL_CATEGORIES: readonly SinglePassPackageCategory[] = [
   'holiday-special',
 ];
 
+export type SinglePassPresetMode = 'solo-traveler' | 'single' | 'social-duo';
+
 export default function SinglePassStorefront({
   locale,
   embedded = false,
+  presetMode,
 }: {
   locale: string;
   embedded?: boolean;
+  presetMode?: SinglePassPresetMode;
 }) {
   const router = useRouter();
   const {
@@ -88,6 +93,13 @@ export default function SinglePassStorefront({
   const [selectedCategory, setSelectedCategory] = useState<'all' | SinglePassPackageCategory>('all');
   const [justAddedId, setJustAddedId] = useState<string | null>(null);
   const [menuChoices, setMenuChoices] = useState<Record<string, string>>({});
+  const [activePreset, setActivePreset] = useState<SinglePassPresetMode>(presetMode || 'single');
+
+  useEffect(() => {
+    if (presetMode) {
+      setActivePreset(presetMode);
+    }
+  }, [presetMode]);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
@@ -105,8 +117,10 @@ export default function SinglePassStorefront({
   const copy = getSinglePassCopy(locale);
   const extras = getSinglePassPageExtras35(locale);
   const tabCopy = getStorefrontTabsCopy35(locale);
+  const expSeed = getExpansionSeed35(locale);
   const lp = localePrefix(locale);
   const locCode = (locale || 'en') as LocaleCode;
+  const orderQty = activePreset === 'social-duo' ? 2 : 1;
 
   const courmayeurDatedGroups = useMemo(
     () => getCourmayeurDatedStorefrontEvents(Date.parse('2026-11-29T00:00:00+01:00')),
@@ -176,7 +190,7 @@ export default function SinglePassStorefront({
 
   const handleAdd = (skuId: string, dietaryDefault?: string) => {
     const choice = menuChoices[skuId] || dietaryDefault;
-    addItem(skuId, 1, choice, true, undefined, undefined, 'single-pass');
+    addItem(skuId, orderQty, choice, true, undefined, undefined, 'single-pass');
     setJustAddedId(skuId);
     window.setTimeout(() => {
       setJustAddedId((cur) => (cur === skuId ? null : cur));
@@ -185,7 +199,7 @@ export default function SinglePassStorefront({
 
   const handleBuyNow = (skuId: string, dietaryDefault?: string) => {
     const choice = menuChoices[skuId] || dietaryDefault;
-    addItem(skuId, 1, choice, false, undefined, undefined, 'single-pass');
+    addItem(skuId, orderQty, choice, false, undefined, undefined, 'single-pass');
     router.push(`${lp}/checkout`);
   };
 
@@ -269,6 +283,14 @@ export default function SinglePassStorefront({
             <p className="mt-1 font-sans text-[11px] text-[#5C4415]">
               {copy.feeCalculatedAtCheckoutNote}
             </p>
+            {activePreset === 'social-duo' && (
+              <p
+                data-social-duo-qty-badge="2"
+                className="mt-2 inline-block bg-[#050505] px-2.5 py-1 font-mono text-[10px] font-extrabold uppercase tracking-wider text-[#25D366]"
+              >
+                {expSeed.duoQtyBadge}
+              </p>
+            )}
           </div>
 
           <div className="mt-4 grid grid-cols-1 gap-2 md:grid-cols-2">
@@ -562,6 +584,73 @@ export default function SinglePassStorefront({
               >
                 {copy.drawerCheckoutCta}
               </Link>
+            </div>
+          </div>
+
+          {/* Priority 4 Segment Quick Selector (1. Solo Traveler · 2. Single Shared · 3. Honeymoon Private 2p · 4. Social Table Duo 2x) */}
+          <div
+            data-single-pass-priority4-bar="true"
+            className="mt-6 border border-[#050505]/25 bg-[#0B0A09] p-4 text-[#F6F1E7] sm:p-5"
+          >
+            <p className="font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-[#25D366]">
+              {expSeed.storeBarEyebrow}
+            </p>
+            <p className="mt-1 font-serif text-base font-bold text-[#F6F1E7] sm:text-lg">
+              {expSeed.storeBarHeading}
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <button
+                type="button"
+                data-preset-mode="solo-traveler"
+                onClick={() => {
+                  setActivePreset('solo-traveler');
+                  setSelectedCategory('all');
+                }}
+                className={`min-h-[44px] border px-3.5 py-2 text-left text-xs font-extrabold uppercase tracking-wider transition ${
+                  activePreset === 'solo-traveler'
+                    ? 'border-[#25D366] bg-[#25D366] text-[#050505]'
+                    : 'border-[#F6F1E7]/25 bg-[#141311] text-[#F6F1E7] hover:border-[#EAE3D5]'
+                }`}
+              >
+                1 · {expSeed.soloShort}
+              </button>
+              <button
+                type="button"
+                data-preset-mode="single"
+                onClick={() => {
+                  setActivePreset('single');
+                }}
+                className={`min-h-[44px] border px-3.5 py-2 text-left text-xs font-extrabold uppercase tracking-wider transition ${
+                  activePreset === 'single'
+                    ? 'border-[#25D366] bg-[#25D366] text-[#050505]'
+                    : 'border-[#F6F1E7]/25 bg-[#141311] text-[#F6F1E7] hover:border-[#EAE3D5]'
+                }`}
+              >
+                2 · {expSeed.singleShort}
+              </button>
+              <Link
+                href={capodannoCategoryPath('capodanno-luna-di-miele-milano', locale)}
+                locale={locale}
+                data-preset-mode="honeymoon-link"
+                className="inline-flex min-h-[44px] items-center gap-1.5 border border-[#EAE3D5]/45 bg-[#141311] px-3.5 py-2 text-xs font-extrabold uppercase tracking-wider text-[#EAE3D5] transition hover:bg-[#EAE3D5] hover:text-[#050505]"
+              >
+                <span>3 · {expSeed.honeyShort}</span>
+                <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              </Link>
+              <button
+                type="button"
+                data-preset-mode="social-duo"
+                onClick={() => {
+                  setActivePreset('social-duo');
+                }}
+                className={`min-h-[44px] border px-3.5 py-2 text-left text-xs font-extrabold uppercase tracking-wider transition ${
+                  activePreset === 'social-duo'
+                    ? 'border-[#25D366] bg-[#25D366] text-[#050505]'
+                    : 'border-[#F6F1E7]/25 bg-[#141311] text-[#F6F1E7] hover:border-[#EAE3D5]'
+                }`}
+              >
+                4 · {expSeed.socialShort} (2x)
+              </button>
             </div>
           </div>
 

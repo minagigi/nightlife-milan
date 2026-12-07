@@ -159,7 +159,18 @@ export function getCapodannoPriorityRank(
   province?: string,
   city?: string,
 ): number {
-  if (mode === 'capodanno-rooftop-milano' && slug === 'capodanno-voya-rooftop-milano') return -1;
+  if (
+    (mode === 'capodanno-rooftop-milano' || mode === 'capodanno-luna-di-miele-milano') &&
+    slug === 'capodanno-voya-rooftop-milano'
+  ) {
+    return -1;
+  }
+  if (mode === 'capodanno-luna-di-miele-milano' && slug === 'capodanno-terme-di-sirmione-aquaria-lago-di-garda') {
+    return 0.5;
+  }
+  if (mode === 'capodanno-luna-di-miele-milano' && slug === 'capodanno-justme-garda-lake') {
+    return 480;
+  }
   if ((mode === 'lombardia' || mode === 'capodanno-lombardia') && slug === 'capodanno-justme-garda-lake') return -1;
   if (slug === 'capodanno-ortodosso-justme-milano') return 9998;
   if (slug === 'capodanno-justme-garda-lake') return 9999;

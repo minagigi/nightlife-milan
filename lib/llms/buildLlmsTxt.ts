@@ -25,6 +25,10 @@ import { weeklyEvents, type WeeklyEvent } from '@/lib/eventsConfig';
 import { getAllCalendarEvents } from '@/lib/calendarEvents';
 import { CAPODANNO_EVENTS, type CapodannoEventItem } from '@/lib/capodannoEvents';
 import { capodannoEventPath, capodannoCategoryPath } from '@/lib/capodanno/routes';
+import {
+  PRIORITY_4_NYE_SEGMENTS,
+  getPriority4SegmentMeta35,
+} from '@/lib/capodanno/expansion4Segments35';
 import { getCapodannoLocalizedEventContent } from '@/lib/capodanno/i18n';
 import { getCapodannoPriorityRank } from '@/lib/capodanno/partnerPrioritySlugs';
 import { OCTOBER_EVENTS } from '@/lib/octoberEvents';
@@ -550,11 +554,19 @@ function weeklyAllSection(m: Model, l: string, tier = 0): string {
   }
   return out.join('\n');
 }
-function capodannoCompactSection(m: Model, l: string): string {
+function capodannoCompactSection(m: Model, l: string, tier = 0): string {
   const open = m.capodanno.filter((c) => !c.closedForNye);
   const closed = m.capodanno.filter((c) => c.closedForNye);
+  const priorityLines = tier >= 7
+    ? []
+    : PRIORITY_4_NYE_SEGMENTS.map((catId) => {
+        const meta = getPriority4SegmentMeta35(catId, l);
+        return `- **${oneLine(meta.shortLabel)}**: ${abs(capodannoCategoryPath(catId, l))}`;
+      });
   const out = [`## ${llmsT(l, 'h_capodanno', { n: open.length })}`, '',
-    `${llmsT(l, 'capodanno_hub')}: ${abs(capodannoCategoryPath('capodanno-2027', l))}`, ''];
+    `${llmsT(l, 'capodanno_hub')}: ${abs(capodannoCategoryPath('capodanno-2027', l))}`,
+    ...(priorityLines.length ? ['', ...priorityLines] : []),
+    ''];
   open.forEach((c, i) => out.push(`${i + 1}. **${c.venueName}** (${c.city}) · ${c.soldOutForNye ? llmsT(l, 'sold_out') : c.priceFromEur > 0 ? `${llmsT(l, 'from')} ${eur(c.priceFromEur)}` : llmsT(l, 'on_request')} · ${capoUrl(c, l)}`));
   if (closed.length) {
     out.push('', `### ${llmsT(l, 'closed_nye', { n: closed.length })}`, '');
@@ -755,7 +767,7 @@ export async function buildLlmsMain(l: string, now: Date = new Date()): Promise<
       partnersSection(m, l, false),
       pricesSection(m, l),
       tier >= 4 ? '' : weekMatrixSection(m, l), // i giorni sono comunque nell'elenco completo delle serate
-      capodannoCompactSection(m, l),
+      capodannoCompactSection(m, l, tier),
       specialsSection(l, false),
       weeklyAllSection(m, l, tier),
       sanSiroSection(m, l),
@@ -822,8 +834,16 @@ function topicBlocks(m: Model, l: string, topic: LlmsTopic): string[] {
       }
       return blocks;
     }
-    case 'capodanno':
-      return m.capodanno.map((c, i) => {
+    case 'capodanno': {
+      const priorityBlocks = PRIORITY_4_NYE_SEGMENTS.map((catId) => {
+        const meta = getPriority4SegmentMeta35(catId, l);
+        return [
+          `### ${oneLine(meta.badge)} · ${oneLine(meta.shortLabel)}`,
+          `- ${abs(capodannoCategoryPath(catId, l))}`,
+          `- ${oneLine(meta.h1)}. ${oneLine(meta.subtitle)}`,
+        ].join('\n');
+      });
+      const eventBlocks = m.capodanno.map((c, i) => {
         const lc = l === 'en' || l === 'it' ? null : capoContent(c, l);
         const title = l === 'it' ? c.titleIt : lc?.title || c.titleEn;
         const sub = l === 'it' ? c.subtitleIt : lc?.subtitle || c.subtitleEn;
@@ -842,6 +862,8 @@ function topicBlocks(m: Model, l: string, topic: LlmsTopic): string[] {
           c.xceedUrl ? `- ${llmsT(l, 'label_tickets')}: ${c.xceedUrl}` : '',
         ].filter(Boolean).join('\n');
       });
+      return [...priorityBlocks, ...eventBlocks];
+    }
     case 'weekly':
       return DAY_ORDER.flatMap((dow) => m.weekly.filter((w) => w.dayOfWeek === dow).sort((a, b) => (b.priority || 0) - (a.priority || 0)).map((w) => [
         `### ${dayName(dow, l)} · ${w.clubName} · ${oneLine(td(l, w.name))}`,

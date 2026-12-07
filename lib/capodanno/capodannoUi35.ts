@@ -13,6 +13,11 @@ import type { CapodannoLocalizedEventContent } from '@/lib/capodanno/repvblic35'
 import { capodannoNavigation } from '@/lib/capodanno/routes';
 import { enabledLocaleCodes, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { EURO_WORDS_24 } from './capodannoUi35Euro';
+import {
+  getExpansionSeed35,
+  getPriority4SegmentMeta35,
+  isPriority4NyeSegment,
+} from './expansion4Segments35';
 
 export type LocaleWords35 = {
   eventsBreadcrumb: string;
@@ -1247,10 +1252,26 @@ const WORDS_35: Partial<Record<LocaleCode, LocaleWords35>> & { en: LocaleWords35
 
 export function getWords35(locale: string): LocaleWords35 {
   const code = (enabledLocaleCodes.includes(locale as LocaleCode) ? locale : 'en') as LocaleCode;
-  return WORDS_35[code] || (EURO_WORDS_24 as Record<string, LocaleWords35>)[code] || WORDS_35.en;
+  const base = WORDS_35[code] || (EURO_WORDS_24 as Record<string, LocaleWords35>)[code] || WORDS_35.en;
+  const exp = getExpansionSeed35(code);
+  return {
+    ...base,
+    tocCategoriesTpl: base.tocCategoriesTpl.replace(/\b16\b/g, '19'),
+    categoryBoxHeading: base.categoryBoxHeading.replace(/\b16\b/g, '19'),
+    cats: {
+      ...base.cats,
+      'capodanno-solo-traveler-milano': { label: exp.soloShort, badge: exp.soloBadge },
+      'capodanno-single-milano': { label: exp.singleShort, badge: exp.singleBadge },
+      'capodanno-luna-di-miele-milano': { label: exp.honeyShort, badge: exp.honeyBadge },
+      'capodanno-social-table-milano': { label: exp.socialShort, badge: exp.socialBadge },
+    },
+  };
 }
 
 export function getCapodannoCategoryBadge35(slug: string, locale: string, fallbackIt: string, fallbackEn: string): string {
+  if (isPriority4NyeSegment(slug)) {
+    return getPriority4SegmentMeta35(slug, locale).badge;
+  }
   if (locale === 'it') return fallbackIt;
   if (locale === 'en') return fallbackEn;
   const w = getWords35(locale);
@@ -1258,6 +1279,9 @@ export function getCapodannoCategoryBadge35(slug: string, locale: string, fallba
 }
 
 export function getCapodannoCategoryShortLabel35(slug: string, locale: string, fallbackIt: string, fallbackEn: string): string {
+  if (isPriority4NyeSegment(slug)) {
+    return getPriority4SegmentMeta35(slug, locale).shortLabel;
+  }
   if (locale === 'it') return fallbackIt;
   if (locale === 'en') return fallbackEn;
   const w = getWords35(locale);
@@ -1269,6 +1293,9 @@ export function getCapodannoCategoryQuickAnswer35(
   locale: string,
   eventsCount: number,
 ): string {
+  if (isPriority4NyeSegment(pageDef.slug)) {
+    return getPriority4SegmentMeta35(pageDef.slug, locale).quickAnswer;
+  }
   if (locale === 'it') return pageDef.quickAnswerIt;
   if (locale === 'en') return pageDef.quickAnswerEn;
   const w = getWords35(locale);
@@ -1286,6 +1313,9 @@ export function getCapodannoHubFaqs35(params: {
   paymentSteps: readonly string[];
 }): Array<{ q: string; a: string }> {
   const { pageDef, locale, eventsCount, paymentSteps } = params;
+  if (isPriority4NyeSegment(pageDef.slug)) {
+    return [...getPriority4SegmentMeta35(pageDef.slug, locale).faqs];
+  }
   const w = getWords35(locale);
   const nav = capodannoNavigation(locale);
   const label = w.cats[pageDef.slug]?.label || (locale === 'it' ? pageDef.shortLabelIt : pageDef.shortLabelEn) || nav.h1;
