@@ -195,7 +195,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Kick off the weekend at Milan\'s most glamorous venue. Friday Night at Just Me regularly features international guest DJs, stunning performances, and the city\'s elite crowd. Booking a table in advance is highly recommended.',
       it: 'Dai il via al weekend nel locale più glamour di Milano. Il venerdì sera al Just Me ospita regolarmente DJ internazionali, performance mozzafiato e l\'élite della città. La prenotazione anticipata del tavolo è vivamente consigliata.'
     },
-    pricing: { aperitif: 'From €15', club: 'From €15', tables: 'From €320 to €5,000' },
+    pricing: { aperitif: 'From €15', club: 'From €20', tables: 'From €320 to €5,000' },
     dressCode: {
       en: 'Strictly Elegant. Dress to impress.',
       it: 'Strettamente Elegante. Vestiti per impressionare.'
@@ -250,7 +250,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Urban Chic', 'Hip-Hop and R&B'),
     image: '/images/events/october-2026/249249-sunday-uptown-06dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/sunday-night-213/249249/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/sunday-night-214/250230/channel/nightlifemilan-1',
     priority: 100
   },
 
