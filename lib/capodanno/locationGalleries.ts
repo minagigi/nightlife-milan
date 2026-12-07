@@ -9,10 +9,11 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
+  'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03', 'super-g-cortina-01'],
   'capodanno-stk-milan': ['stk-milan-02', 'stk-milan-03', 'stk-milan-01'],
   'capodanno-palace-hotel-como': ['palace-hotel-como-01', 'palace-hotel-como-02', 'palace-hotel-como-04', 'palace-hotel-como-05'],
   'capodanno-molto-club-milano': [],
-  'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
   'capodanno-tambourine-seregno-brianza': ['tambourine-seregno-01'],
   'capodanno-piperita-milano': ['piperita-milano-01'],
   'capodanno-mantova-mascara-all-music-vanita': ['mascara-mantova-01'],
@@ -27,7 +28,6 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-zangola-club-madonna-di-campiglio': ['zangola-campiglio-05'],
   'capodanno-terme-di-sirmione-aquaria-lago-di-garda': ['terme-sirmione-02', 'terme-sirmione-03', 'terme-sirmione-04'],
   'capodanno-pavia-le-rotonde-di-garlasco-oltrepo': [],
-  'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03'],
   'capodanno-super-g-madonna-di-campiglio': ['super-g-campiglio-01'],
   'capodanno-super-g-cervinia': ['super-g-cervinia-01'],
   'capodanno-zelig-cabaret-milano': ['zelig-cabaret-03'],

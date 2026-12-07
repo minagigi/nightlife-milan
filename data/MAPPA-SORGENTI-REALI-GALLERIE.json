@@ -17765,9 +17765,9 @@
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-composito.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+    "mode": "composite_code_r3_night_plus_real_neon_20261207_lottoB"
   },
   "camparino-galleria-04.webp": {
     "club": "camparino-galleria",
@@ -17781,9 +17781,9 @@
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-composito.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+    "mode": "composite_code_r3_night_plus_real_neon_20261207_lottoB"
   },
   "camparino-in-galleria-milano": {
     "club": "camparino-galleria",
@@ -17797,9 +17797,9 @@
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-composito.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+    "mode": "composite_code_r3_night_plus_real_neon_20261207_lottoB"
   },
   "camparino-in-galleria-milano.webp": {
     "club": "camparino-galleria",
@@ -17813,9 +17813,9 @@
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-composito.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+    "mode": "composite_code_r3_night_plus_real_neon_20261207_lottoB"
   },
   "camparino-in-galleria-milano-card": {
     "club": "camparino-galleria",
@@ -17829,9 +17829,9 @@
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-composito.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+    "mode": "composite_code_r3_night_plus_real_neon_20261207_lottoB"
   },
   "camparino-in-galleria-milano-card.webp": {
     "club": "camparino-galleria",
@@ -17845,9 +17845,9 @@
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\camparino-galleria\\vetrata-composito.preframe.jpg",
     "source_url": null,
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+    "mode": "composite_code_r3_night_plus_real_neon_20261207_lottoB"
   },
   "stk-milan-02": {
     "club": "stk-milan",
@@ -29489,6 +29489,38 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\stk-milan\\bar.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina-01": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\04-cantina-wine-room.jpg",
+    "raw_sha256": "ab0b7b5a03c6f762ab227aebf639a10de2ca46090bf6d175eba5b2f0f9efcf07",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\wine-room.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cortina-01.webp": {
+    "club": "super-g-cortina",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cortina\\04-cantina-wine-room.jpg",
+    "raw_sha256": "ab0b7b5a03c6f762ab227aebf639a10de2ca46090bf6d175eba5b2f0f9efcf07",
+    "raw_size": [
+      2560,
+      1707
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\wine-room.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
