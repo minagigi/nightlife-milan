@@ -18465,26 +18465,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
   },
   "capodanno-farinami-garden-sesto-san-giovanni": {
     "en": {
-      "title": "New Year’s Eve 2027 · Farinami Garden: Meat menu €110",
+      "title": "New Year’s Eve 2027 · Farinami Garden: Meat menu €120",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Thursday, December 31, 2026",
-      "description": "New Year’s Eve 2027 at Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (near M1 Sesto Rondò), on Thursday, December 31, 2026. Meat menu: €110 per person. Times to be confirmed. Reservations at Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) are confirmed via online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees, supporting Klarna, Scalapay, Affirm, and Clearpay) or 0%-fee bank transfer on WhatsApp +39 351 912 7047.",
+      "description": "New Year’s Eve 2027 at Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (near M1 Sesto Rondò), on Thursday, December 31, 2026. Meat menu: €120 per person. Times to be confirmed. Reservations at Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) are confirmed via online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees, supporting Klarna, Scalapay, Affirm, and Clearpay) or 0%-fee bank transfer on WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Meat menu",
       "dressCode": "To be confirmed",
-      "priceSummary": "Meat menu €110",
+      "priceSummary": "Meat menu €120",
       "tiers": [
         {
           "label": "Meat menu",
-          "price": "€110",
+          "price": "€120",
           "details": "Starters: Hand-chopped Fassona beef tartare, marinated anchovies and lemon gel; Porcini flan with Parmesan fondue. First courses: Vegetable lasagnette; Tagliatelle with wild boar ragù. Main course: Braised pork cheek on potato velouté with red wine reduction. Dessert: Panettone and pandoro with the chef’s cream."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) (Sesto San Giovanni · North-East Milan)",
         "Thursday, December 31, 2026",
-        "Meat menu €110",
+        "Meat menu €120",
         "Instant online checkout (+20%) or 0%-fee bank transfer via WhatsApp +39 351 912 7047"
       ],
-      "sourceBasis": "Meat menu and €110 price: Farinami Garden’s official New Year’s Eve 2027 poster.",
+      "sourceBasis": "Meat menu and €120 price: Farinami Garden’s official New Year’s Eve 2027 poster.",
       "scheduleHeading": "December 31 Timeline · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Booking & Payment Terms · Farinami Garden",
@@ -18493,12 +18493,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Meat menu: times to be confirmed. For allergies, coeliac needs or large tables, message the concierge on WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "How much is New Year’s Eve 2027 at Farinami Garden?",
-          "a": "Meat menu: €110 per person. Reservations at Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) are confirmed via online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees, supporting Klarna, Scalapay, Affirm, and Clearpay) or 0%-fee bank transfer on WhatsApp +39 351 912 7047."
+          "a": "Meat menu: €120 per person. Reservations at Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) are confirmed via online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees, supporting Klarna, Scalapay, Affirm, and Clearpay) or 0%-fee bank transfer on WhatsApp +39 351 912 7047."
         },
         {
           "q": "What is on the Farinami Garden meat menu?",
@@ -18514,7 +18514,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Meat menu · Farinami Garden",
-          "price": "€110",
+          "price": "€120",
           "courses": [
             {
               "course": "Starters",
@@ -18538,26 +18538,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "it": {
-      "title": "Capodanno 2027 · Farinami Garden: Menù di carne 110 €",
+      "title": "Capodanno 2027 · Farinami Garden: Menù di carne 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Giovedì 31 dicembre 2026",
-      "description": "Capodanno 2027 al Farinami Garden, in Via Nino Bixio 1 a Sesto San Giovanni (vicino alla M1 Sesto Rondò), giovedì 31 dicembre 2026. Menù di carne: 110 € a persona. Orari in aggiornamento. Posti garantiti presso Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) con pagamento online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, attivi Klarna, Scalapay, Affirm e Clearpay) oppure tramite bonifico bancario a 0% commissioni su WhatsApp +39 351 912 7047.",
+      "description": "Capodanno 2027 al Farinami Garden, in Via Nino Bixio 1 a Sesto San Giovanni (vicino alla M1 Sesto Rondò), giovedì 31 dicembre 2026. Menù di carne: 120 € a persona. Orari in aggiornamento. Posti garantiti presso Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) con pagamento online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, attivi Klarna, Scalapay, Affirm e Clearpay) oppure tramite bonifico bancario a 0% commissioni su WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Menù di carne",
       "dressCode": "In aggiornamento",
-      "priceSummary": "Menù di carne 110 €",
+      "priceSummary": "Menù di carne 120 €",
       "tiers": [
         {
           "label": "Menù di carne",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Antipasti: Battuta di Fassona, alici marinate e gel al limone; Flan di porcini con fonduta di parmigiano. Primi: Lasagnette alle verdure; Tagliatelle al ragù di cinghiale. Secondo: Guancia di maiale al brasato su vellutata di patate e riduzione al vino rosso. Dessert: Panettone e pandoro con crema dello chef."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) (Sesto San Giovanni · Nord-Est Milano)",
         "Giovedì 31 dicembre 2026",
-        "Menù di carne 110 €",
+        "Menù di carne 120 €",
         "Prenotazione diretta online (+20%) o bonifico 0% via WhatsApp +39 351 912 7047"
       ],
-      "sourceBasis": "Menù di carne e prezzo di 110 €: locandina ufficiale del Farinami Garden per il Capodanno 2027.",
+      "sourceBasis": "Menù di carne e prezzo di 120 €: locandina ufficiale del Farinami Garden per il Capodanno 2027.",
       "scheduleHeading": "Programma e Orari 31 Dicembre · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Condizioni di Prenotazione e Pagamento · Farinami Garden",
@@ -18566,12 +18566,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Menù di carne: orari in aggiornamento. Per allergie, celiachia o tavolate scrivi al concierge WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Quanto costa il Capodanno 2027 al Farinami Garden?",
-          "a": "Menù di carne: 110 € a persona. Posti garantiti presso Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) con pagamento online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, attivi Klarna, Scalapay, Affirm e Clearpay) oppure tramite bonifico bancario a 0% commissioni su WhatsApp +39 351 912 7047."
+          "a": "Menù di carne: 120 € a persona. Posti garantiti presso Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) con pagamento online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, attivi Klarna, Scalapay, Affirm e Clearpay) oppure tramite bonifico bancario a 0% commissioni su WhatsApp +39 351 912 7047."
         },
         {
           "q": "Cosa c’è nel menù di carne del Farinami Garden?",
@@ -18587,7 +18587,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Menù di carne · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Antipasti",
@@ -18611,26 +18611,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "es": {
-      "title": "Nochevieja 2027 · Farinami Garden: Menú de carne 110 €",
+      "title": "Nochevieja 2027 · Farinami Garden: Menú de carne 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Jueves 31 de diciembre de 2026",
-      "description": "Nochevieja 2027 en Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (cerca de la parada M1 Sesto Rondò), el jueves 31 de diciembre de 2026. Menú de carne: 110 € por persona. Horarios por confirmar. Reserva confirmada en Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) mediante pago online (+20% Servizio di Conciergerie & Transaction Fees, también con Klarna, Scalapay, Affirm y Clearpay) o transferencia bancaria sin recargo (0%) en WhatsApp +39 351 912 7047.",
+      "description": "Nochevieja 2027 en Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (cerca de la parada M1 Sesto Rondò), el jueves 31 de diciembre de 2026. Menú de carne: 120 € por persona. Horarios por confirmar. Reserva confirmada en Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) mediante pago online (+20% Servizio di Conciergerie & Transaction Fees, también con Klarna, Scalapay, Affirm y Clearpay) o transferencia bancaria sin recargo (0%) en WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Menú de carne",
       "dressCode": "Por confirmar",
-      "priceSummary": "Menú de carne 110 €",
+      "priceSummary": "Menú de carne 120 €",
       "tiers": [
         {
           "label": "Menú de carne",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Entrantes: Tartar de ternera Fassona cortado a cuchillo, anchoas marinadas y gel de limón; Flan de boletus con fondue de parmesano. Primeros: Lasañitas de verduras; Tagliatelle con ragú de jabalí. Segundo: Carrillera de cerdo estofada sobre crema de patata y reducción de vino tinto. Postre: Panettone y pandoro con la crema del chef."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Jueves 31 de diciembre de 2026",
-        "Menú de carne 110 €",
+        "Menú de carne 120 €",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
-      "sourceBasis": "Menú de carne y precio de 110 €: cartel oficial de Farinami Garden para la Nochevieja 2027.",
+      "sourceBasis": "Menú de carne y precio de 120 €: cartel oficial de Farinami Garden para la Nochevieja 2027.",
       "scheduleHeading": "Programa y Horarios de la Noche · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Condiciones de Reserva y Opciones de Pago · Farinami Garden",
@@ -18639,12 +18639,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Menú de carne: horarios por confirmar. Para alergias, celiaquía o mesas grandes, escribe al concierge por WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "¿Cuánto cuesta la Nochevieja 2027 en Farinami Garden?",
-          "a": "Menú de carne: 110 € por persona. Reserva confirmada en Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) mediante pago online (+20% Servizio di Conciergerie & Transaction Fees, también con Klarna, Scalapay, Affirm y Clearpay) o transferencia bancaria sin recargo (0%) en WhatsApp +39 351 912 7047."
+          "a": "Menú de carne: 120 € por persona. Reserva confirmada en Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) mediante pago online (+20% Servizio di Conciergerie & Transaction Fees, también con Klarna, Scalapay, Affirm y Clearpay) o transferencia bancaria sin recargo (0%) en WhatsApp +39 351 912 7047."
         },
         {
           "q": "¿Qué incluye el menú de carne de Farinami Garden?",
@@ -18660,7 +18660,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Menú de carne · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Entrantes",
@@ -18684,26 +18684,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "fr": {
-      "title": "Réveillon du Nouvel An 2027 · Farinami Garden: Menu viande 110 €",
+      "title": "Réveillon du Nouvel An 2027 · Farinami Garden: Menu viande 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Jeudi 31 décembre 2026",
-      "description": "Réveillon du Nouvel An 2027 au Farinami Garden, Via Nino Bixio 1 à Sesto San Giovanni (près du métro M1 Sesto Rondò), le jeudi 31 décembre 2026. Menu viande : 110 € par personne. Horaires à confirmer. Places bloquées chez Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) par paiement en ligne (+20% Servizio di Conciergerie & Transaction Fees, Klarna/Scalapay/Affirm/Clearpay inclus) ou virement bancaire sans frais (0%) via WhatsApp +39 351 912 7047.",
+      "description": "Réveillon du Nouvel An 2027 au Farinami Garden, Via Nino Bixio 1 à Sesto San Giovanni (près du métro M1 Sesto Rondò), le jeudi 31 décembre 2026. Menu viande : 120 € par personne. Horaires à confirmer. Places bloquées chez Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) par paiement en ligne (+20% Servizio di Conciergerie & Transaction Fees, Klarna/Scalapay/Affirm/Clearpay inclus) ou virement bancaire sans frais (0%) via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Menu viande",
       "dressCode": "À confirmer",
-      "priceSummary": "Menu viande 110 €",
+      "priceSummary": "Menu viande 120 €",
       "tiers": [
         {
           "label": "Menu viande",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Entrées : Tartare de bœuf Fassona au couteau, anchois marinés et gel de citron; Flan aux cèpes et fondue de parmesan. Premiers plats : Petites lasagnes aux légumes; Tagliatelles au ragoût de sanglier. Plat : Joue de porc braisée sur velouté de pommes de terre et réduction au vin rouge. Dessert : Panettone et pandoro à la crème du chef."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Jeudi 31 décembre 2026",
-        "Menu viande 110 €",
+        "Menu viande 120 €",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
-      "sourceBasis": "Menu viande et prix de 110 € : affiche officielle du Farinami Garden pour le Réveillon 2027.",
+      "sourceBasis": "Menu viande et prix de 120 € : affiche officielle du Farinami Garden pour le Réveillon 2027.",
       "scheduleHeading": "Programme et Horaires de la Soirée · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Conditions de Réservation et Moyens de Paiement · Farinami Garden",
@@ -18712,12 +18712,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Menu viande : horaires à confirmer. Pour les allergies, la maladie cœliaque ou les grandes tablées, écrivez au concierge sur WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Combien coûte le Réveillon 2027 au Farinami Garden ?",
-          "a": "Menu viande : 110 € par personne. Places bloquées chez Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) par paiement en ligne (+20% Servizio di Conciergerie & Transaction Fees, Klarna/Scalapay/Affirm/Clearpay inclus) ou virement bancaire sans frais (0%) via WhatsApp +39 351 912 7047."
+          "a": "Menu viande : 120 € par personne. Places bloquées chez Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) par paiement en ligne (+20% Servizio di Conciergerie & Transaction Fees, Klarna/Scalapay/Affirm/Clearpay inclus) ou virement bancaire sans frais (0%) via WhatsApp +39 351 912 7047."
         },
         {
           "q": "Que contient le menu viande du Farinami Garden ?",
@@ -18733,7 +18733,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Menu viande · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Entrées",
@@ -18757,26 +18757,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "de": {
-      "title": "Silvester 2027 · Farinami Garden: Fleischmenü 110 €",
+      "title": "Silvester 2027 · Farinami Garden: Fleischmenü 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Donnerstag, 31. Dezember 2026",
-      "description": "Silvester 2027 im Farinami Garden, Via Nino Bixio 1 in Sesto San Giovanni (nahe der U-Bahn M1 Sesto Rondò), am Donnerstag, 31. Dezember 2026. Fleischmenü: 110 € pro Person. Uhrzeiten folgen. Verbindliche Reservierung im Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) per Online-Checkout (+20% Servizio di Conciergerie & Transaction Fees inkl. Klarna, Scalapay, Affirm, Clearpay) oder per Überweisung mit 0% Aufschlag über WhatsApp +39 351 912 7047.",
+      "description": "Silvester 2027 im Farinami Garden, Via Nino Bixio 1 in Sesto San Giovanni (nahe der U-Bahn M1 Sesto Rondò), am Donnerstag, 31. Dezember 2026. Fleischmenü: 120 € pro Person. Uhrzeiten folgen. Verbindliche Reservierung im Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) per Online-Checkout (+20% Servizio di Conciergerie & Transaction Fees inkl. Klarna, Scalapay, Affirm, Clearpay) oder per Überweisung mit 0% Aufschlag über WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Fleischmenü",
       "dressCode": "Wird noch bekanntgegeben",
-      "priceSummary": "Fleischmenü 110 €",
+      "priceSummary": "Fleischmenü 120 €",
       "tiers": [
         {
           "label": "Fleischmenü",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Vorspeisen: Tatar vom Fassona-Rind, marinierte Sardellen und Zitronengel; Steinpilzflan mit Parmesanfondue. Erste Gänge: Gemüse-Lasagnette; Tagliatelle mit Wildschweinragout. Hauptgang: Geschmorte Schweinebacke auf Kartoffelcreme mit Rotweinreduktion. Dessert: Panettone und Pandoro mit Creme des Küchenchefs."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Donnerstag, 31. Dezember 2026",
-        "Fleischmenü 110 €",
+        "Fleischmenü 120 €",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
-      "sourceBasis": "Fleischmenü und Preis von 110 €: offizielles Silvesterplakat 2027 des Farinami Garden.",
+      "sourceBasis": "Fleischmenü und Preis von 120 €: offizielles Silvesterplakat 2027 des Farinami Garden.",
       "scheduleHeading": "Programm und Zeitplan des Abends · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Buchungsbedingungen und Zahlungsarten · Farinami Garden",
@@ -18785,12 +18785,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Fleischmenü: Uhrzeiten folgen. Bei Allergien, Zöliakie oder großen Gruppen schreiben Sie dem Concierge per WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Was kostet Silvester 2027 im Farinami Garden?",
-          "a": "Fleischmenü: 110 € pro Person. Verbindliche Reservierung im Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) per Online-Checkout (+20% Servizio di Conciergerie & Transaction Fees inkl. Klarna, Scalapay, Affirm, Clearpay) oder per Überweisung mit 0% Aufschlag über WhatsApp +39 351 912 7047."
+          "a": "Fleischmenü: 120 € pro Person. Verbindliche Reservierung im Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) per Online-Checkout (+20% Servizio di Conciergerie & Transaction Fees inkl. Klarna, Scalapay, Affirm, Clearpay) oder per Überweisung mit 0% Aufschlag über WhatsApp +39 351 912 7047."
         },
         {
           "q": "Was gibt es im Fleischmenü des Farinami Garden?",
@@ -18806,7 +18806,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Fleischmenü · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Vorspeisen",
@@ -18830,26 +18830,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "pt": {
-      "title": "Réveillon 2027 · Farinami Garden: Menu de carne 110 €",
+      "title": "Réveillon 2027 · Farinami Garden: Menu de carne 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Quinta-feira, 31 de dezembro de 2026",
-      "description": "Réveillon 2027 no Farinami Garden, Via Nino Bixio 1, em Sesto San Giovanni (perto da estação M1 Sesto Rondò), quinta-feira, 31 de dezembro de 2026. Menu de carne: 110 € por pessoa. Horários a confirmar. Reserva garantida no Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) via checkout online (+20% Servizio di Conciergerie & Transaction Fees, aceitando Klarna/Scalapay/Affirm/Clearpay) ou transferência bancária com 0% de taxa pelo WhatsApp +39 351 912 7047.",
+      "description": "Réveillon 2027 no Farinami Garden, Via Nino Bixio 1, em Sesto San Giovanni (perto da estação M1 Sesto Rondò), quinta-feira, 31 de dezembro de 2026. Menu de carne: 120 € por pessoa. Horários a confirmar. Reserva garantida no Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) via checkout online (+20% Servizio di Conciergerie & Transaction Fees, aceitando Klarna/Scalapay/Affirm/Clearpay) ou transferência bancária com 0% de taxa pelo WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Menu de carne",
       "dressCode": "A confirmar",
-      "priceSummary": "Menu de carne 110 €",
+      "priceSummary": "Menu de carne 120 €",
       "tiers": [
         {
           "label": "Menu de carne",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Entradas: Tártaro de novilho Fassona cortado à faca, anchovas marinadas e gel de limão; Flan de cogumelos porcini com fondue de parmesão. Primeiros pratos: Pequenas lasanhas de legumes; Tagliatelle com ragu de javali. Prato principal: Bochecha de porco estufada sobre creme de batata e redução de vinho tinto. Sobremesa: Panettone e pandoro com creme do chef."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Quinta-feira, 31 de dezembro de 2026",
-        "Menu de carne 110 €",
+        "Menu de carne 120 €",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
-      "sourceBasis": "Menu de carne e preço de 110 €: cartaz oficial do Farinami Garden para o Réveillon 2027.",
+      "sourceBasis": "Menu de carne e preço de 120 €: cartaz oficial do Farinami Garden para o Réveillon 2027.",
       "scheduleHeading": "Programa e Horários da Noite · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Condições de Reserva e Pagamento · Farinami Garden",
@@ -18858,12 +18858,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Menu de carne: horários a confirmar. Para alergias, doença celíaca ou mesas grandes, escreva ao concierge no WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Quanto custa o Réveillon 2027 no Farinami Garden?",
-          "a": "Menu de carne: 110 € por pessoa. Reserva garantida no Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) via checkout online (+20% Servizio di Conciergerie & Transaction Fees, aceitando Klarna/Scalapay/Affirm/Clearpay) ou transferência bancária com 0% de taxa pelo WhatsApp +39 351 912 7047."
+          "a": "Menu de carne: 120 € por pessoa. Reserva garantida no Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) via checkout online (+20% Servizio di Conciergerie & Transaction Fees, aceitando Klarna/Scalapay/Affirm/Clearpay) ou transferência bancária com 0% de taxa pelo WhatsApp +39 351 912 7047."
         },
         {
           "q": "O que inclui o menu de carne do Farinami Garden?",
@@ -18879,7 +18879,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Menu de carne · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Entradas",
@@ -18903,26 +18903,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "nl": {
-      "title": "Oud en Nieuw 2027 · Farinami Garden: Vleesmenu € 110",
+      "title": "Oud en Nieuw 2027 · Farinami Garden: Vleesmenu € 120",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Donderdag 31 december 2026",
-      "description": "Oud en Nieuw 2027 in Farinami Garden, Via Nino Bixio 1 in Sesto San Giovanni (vlak bij metro M1 Sesto Rondò), op donderdag 31 december 2026. Vleesmenu: € 110 per persoon. Tijden volgen nog. Reservering bij Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) via online checkout (+20% Servizio di Conciergerie & Transaction Fees incl. Klarna/Scalapay/Clearpay) of 0% bankoverschrijving via WhatsApp +39 351 912 7047.",
+      "description": "Oud en Nieuw 2027 in Farinami Garden, Via Nino Bixio 1 in Sesto San Giovanni (vlak bij metro M1 Sesto Rondò), op donderdag 31 december 2026. Vleesmenu: € 120 per persoon. Tijden volgen nog. Reservering bij Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) via online checkout (+20% Servizio di Conciergerie & Transaction Fees incl. Klarna/Scalapay/Clearpay) of 0% bankoverschrijving via WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Vleesmenu",
       "dressCode": "Volgt nog",
-      "priceSummary": "Vleesmenu € 110",
+      "priceSummary": "Vleesmenu € 120",
       "tiers": [
         {
           "label": "Vleesmenu",
-          "price": "€ 110",
+          "price": "€ 120",
           "details": "Voorgerechten: Tartaar van Fassona-rund, gemarineerde ansjovis en citroengel; Eekhoorntjesbroodflan met Parmezaanse fondue. Pasta: Groentelasagnette; Tagliatelle met ragù van wild zwijn. Hoofdgerecht: Gestoofde varkenswang op aardappelvelouté met rodewijnreductie. Dessert: Panettone en pandoro met crème van de chef."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Donderdag 31 december 2026",
-        "Vleesmenu € 110",
+        "Vleesmenu € 120",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
-      "sourceBasis": "Vleesmenu en prijs van € 110: officiële affiche van Farinami Garden voor Oud en Nieuw 2027.",
+      "sourceBasis": "Vleesmenu en prijs van € 120: officiële affiche van Farinami Garden voor Oud en Nieuw 2027.",
       "scheduleHeading": "Programma en Tijden van de Avond · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Boekingsvoorwaarden en Betaalopties · Farinami Garden",
@@ -18931,12 +18931,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Vleesmenu: tijden volgen nog. Voor allergieën, coeliakie of grote tafels stuur je de concierge een WhatsApp op +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Wat kost Oud en Nieuw 2027 in Farinami Garden?",
-          "a": "Vleesmenu: € 110 per persoon. Reservering bij Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) via online checkout (+20% Servizio di Conciergerie & Transaction Fees incl. Klarna/Scalapay/Clearpay) of 0% bankoverschrijving via WhatsApp +39 351 912 7047."
+          "a": "Vleesmenu: € 120 per persoon. Reservering bij Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) via online checkout (+20% Servizio di Conciergerie & Transaction Fees incl. Klarna/Scalapay/Clearpay) of 0% bankoverschrijving via WhatsApp +39 351 912 7047."
         },
         {
           "q": "Wat staat er op het vleesmenu van Farinami Garden?",
@@ -18952,7 +18952,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Vleesmenu · Farinami Garden",
-          "price": "€ 110",
+          "price": "€ 120",
           "courses": [
             {
               "course": "Voorgerechten",
@@ -18976,26 +18976,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "ru": {
-      "title": "Новый год 2027 · Farinami Garden: Мясное меню 110 €",
+      "title": "Новый год 2027 · Farinami Garden: Мясное меню 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Четверг, 31 декабря 2026",
-      "description": "Новый год 2027 в Farinami Garden: Via Nino Bixio 1, Сесто-Сан-Джованни (рядом со станцией M1 Sesto Rondò), четверг, 31 декабря 2026. Мясное меню: 110 € с человека. Время уточняется. Гарантированная бронь в Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) при оплате онлайн (+20% Servizio di Conciergerie & Transaction Fees) либо банковским переводом без наценки (0%) через WhatsApp +39 351 912 7047.",
+      "description": "Новый год 2027 в Farinami Garden: Via Nino Bixio 1, Сесто-Сан-Джованни (рядом со станцией M1 Sesto Rondò), четверг, 31 декабря 2026. Мясное меню: 120 € с человека. Время уточняется. Гарантированная бронь в Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) при оплате онлайн (+20% Servizio di Conciergerie & Transaction Fees) либо банковским переводом без наценки (0%) через WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Мясное меню",
       "dressCode": "Уточняется",
-      "priceSummary": "Мясное меню 110 €",
+      "priceSummary": "Мясное меню 120 €",
       "tiers": [
         {
           "label": "Мясное меню",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Закуски: Тартар из говядины фассона, маринованные анчоусы и лимонный гель; Флан из белых грибов с пармезановым фондю. Первые блюда: Овощная лазанья; Тальятелле с рагу из кабана. Горячее: Тушёная свиная щёчка на картофельном велюте с соусом из красного вина. Десерт: Панеттоне и пандоро с кремом от шефа."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Четверг, 31 декабря 2026",
-        "Мясное меню 110 €",
+        "Мясное меню 120 €",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
-      "sourceBasis": "Мясное меню и цена 110 €: официальная афиша Farinami Garden на Новый год 2027.",
+      "sourceBasis": "Мясное меню и цена 120 €: официальная афиша Farinami Garden на Новый год 2027.",
       "scheduleHeading": "Программа и расписание вечера · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Условия бронирования и оплаты · Farinami Garden",
@@ -19004,12 +19004,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Мясное меню: время уточняется. Об аллергиях, целиакии или больших компаниях напишите консьержу в WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Сколько стоит Новый год 2027 в Farinami Garden?",
-          "a": "Мясное меню: 110 € с человека. Гарантированная бронь в Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) при оплате онлайн (+20% Servizio di Conciergerie & Transaction Fees) либо банковским переводом без наценки (0%) через WhatsApp +39 351 912 7047."
+          "a": "Мясное меню: 120 € с человека. Гарантированная бронь в Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) при оплате онлайн (+20% Servizio di Conciergerie & Transaction Fees) либо банковским переводом без наценки (0%) через WhatsApp +39 351 912 7047."
         },
         {
           "q": "Что входит в мясное меню Farinami Garden?",
@@ -19025,7 +19025,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Мясное меню · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Закуски",
@@ -19049,26 +19049,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "tr": {
-      "title": "Yılbaşı 2027 · Farinami Garden: Et menüsü 110 €",
+      "title": "Yılbaşı 2027 · Farinami Garden: Et menüsü 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · 31 Aralık 2026 Perşembe",
-      "description": "Yılbaşı 2027 Farinami Garden’da: Via Nino Bixio 1, Sesto San Giovanni (M1 Sesto Rondò durağına yakın), 31 Aralık 2026 Perşembe. Et menüsü: 110 € kişi başı. Saatler netleşecek. Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) rezervasyonları online ödeme (+%20 Servizio di Conciergerie & Transaction Fees) veya WhatsApp +39 351 912 7047 üzerinden %0 ek ücretli banka havalesiyle kesinleşir.",
+      "description": "Yılbaşı 2027 Farinami Garden’da: Via Nino Bixio 1, Sesto San Giovanni (M1 Sesto Rondò durağına yakın), 31 Aralık 2026 Perşembe. Et menüsü: 120 € kişi başı. Saatler netleşecek. Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) rezervasyonları online ödeme (+%20 Servizio di Conciergerie & Transaction Fees) veya WhatsApp +39 351 912 7047 üzerinden %0 ek ücretli banka havalesiyle kesinleşir.",
       "musicAndFormat": "Et menüsü",
       "dressCode": "Netleşecek",
-      "priceSummary": "Et menüsü 110 €",
+      "priceSummary": "Et menüsü 120 €",
       "tiers": [
         {
           "label": "Et menüsü",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Başlangıçlar: Bıçakla doğranmış Fassona dana tartar, marine hamsi ve limon jeli; Parmesan fondülü porçini mantarlı flan. Makarnalar: Sebzeli küçük lazanya; Yaban domuzu ragulu tagliatelle. Ana yemek: Patates kremasında kırmızı şarap soslu, ağır ateşte pişmiş domuz yanağı. Tatlı: Şefin kremasıyla panettone ve pandoro."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "31 Aralık 2026 Perşembe",
-        "Et menüsü 110 €",
+        "Et menüsü 120 €",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
-      "sourceBasis": "Et menüsü ve 110 € fiyat: Farinami Garden’ın resmi 2027 yılbaşı afişi.",
+      "sourceBasis": "Et menüsü ve 120 € fiyat: Farinami Garden’ın resmi 2027 yılbaşı afişi.",
       "scheduleHeading": "Gece Programı ve Saatler · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Rezervasyon ve Ödeme Koşulları · Farinami Garden",
@@ -19077,12 +19077,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Et menüsü: saatler netleşecek. Alerji, çölyak veya kalabalık masalar için concierge’e WhatsApp’tan yazın: +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Farinami Garden’da 2027 yılbaşı ne kadar?",
-          "a": "Et menüsü: 110 € kişi başı. Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) rezervasyonları online ödeme (+%20 Servizio di Conciergerie & Transaction Fees) veya WhatsApp +39 351 912 7047 üzerinden %0 ek ücretli banka havalesiyle kesinleşir."
+          "a": "Et menüsü: 120 € kişi başı. Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) rezervasyonları online ödeme (+%20 Servizio di Conciergerie & Transaction Fees) veya WhatsApp +39 351 912 7047 üzerinden %0 ek ücretli banka havalesiyle kesinleşir."
         },
         {
           "q": "Farinami Garden et menüsünde neler var?",
@@ -19098,7 +19098,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Et menüsü · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Başlangıçlar",
@@ -19122,26 +19122,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "zh": {
-      "title": "2027跨年之夜 · Farinami Garden：肉类套餐 110 €",
+      "title": "2027跨年之夜 · Farinami Garden：肉类套餐 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · 2026年12月31日（周四）",
-      "description": "2027跨年之夜·Farinami Garden：Via Nino Bixio 1，Sesto San Giovanni（近地铁M1 Sesto Rondò站），2026年12月31日（周四）。肉类套餐：每人110 €。时间待定。Farinami Garden（Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)）席位可通过网站在线结账（+20% Servizio di Conciergerie & Transaction Fees）或联系 WhatsApp +39 351 912 7047 安排 0% 手续费银行汇款锁定。",
+      "description": "2027跨年之夜·Farinami Garden：Via Nino Bixio 1，Sesto San Giovanni（近地铁M1 Sesto Rondò站），2026年12月31日（周四）。肉类套餐：每人120 €。时间待定。Farinami Garden（Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)）席位可通过网站在线结账（+20% Servizio di Conciergerie & Transaction Fees）或联系 WhatsApp +39 351 912 7047 安排 0% 手续费银行汇款锁定。",
       "musicAndFormat": "肉类套餐",
       "dressCode": "待定",
-      "priceSummary": "肉类套餐 110 €",
+      "priceSummary": "肉类套餐 120 €",
       "tiers": [
         {
           "label": "肉类套餐",
-          "price": "110 €",
+          "price": "120 €",
           "details": "前菜：手切法索纳牛肉塔塔、腌凤尾鱼配柠檬啫喱；牛肝菌芙兰配帕玛森芝士酱。第一道（意面）：蔬菜千层面；野猪肉酱宽面。主菜：红酒汁慢炖猪脸颊肉配土豆浓汤。甜点：潘妮朵尼与潘多洛配主厨奶油。"
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "2026年12月31日（周四）",
-        "肉类套餐 110 €",
+        "肉类套餐 120 €",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
-      "sourceBasis": "肉类套餐及110欧元价格：Farinami Garden 2027跨年官方海报。",
+      "sourceBasis": "肉类套餐及120欧元价格：Farinami Garden 2027跨年官方海报。",
       "scheduleHeading": "跨年晚间流程与时间 · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "预订条款与付款方式 · Farinami Garden",
@@ -19150,12 +19150,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "肉类套餐：时间待定。如有过敏、乳糜泻或多人订桌，请通过WhatsApp +39 351 912 7047 联系礼宾。"
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Farinami Garden 2027跨年夜多少钱？",
-          "a": "肉类套餐：每人110 €。Farinami Garden（Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)）席位可通过网站在线结账（+20% Servizio di Conciergerie & Transaction Fees）或联系 WhatsApp +39 351 912 7047 安排 0% 手续费银行汇款锁定。"
+          "a": "肉类套餐：每人120 €。Farinami Garden（Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)）席位可通过网站在线结账（+20% Servizio di Conciergerie & Transaction Fees）或联系 WhatsApp +39 351 912 7047 安排 0% 手续费银行汇款锁定。"
         },
         {
           "q": "Farinami Garden 肉类套餐有哪些菜？",
@@ -19171,7 +19171,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "肉类套餐 · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "前菜",
@@ -19195,26 +19195,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "ar": {
-      "title": "ليلة رأس السنة 2027 · Farinami Garden: قائمة اللحوم 110 €",
+      "title": "ليلة رأس السنة 2027 · Farinami Garden: قائمة اللحوم 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · الخميس 31 ديسمبر 2026",
-      "description": "ليلة رأس السنة 2027 في Farinami Garden، Via Nino Bixio 1، سيستو سان جوفاني (قرب محطة المترو M1 Sesto Rondò)، الخميس 31 ديسمبر 2026. قائمة اللحوم: 110 € للشخص. المواعيد قيد التحديث. يتم تأكيد الحجز في Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) عبر الدفع الإلكتروني (+20% Servizio di Conciergerie & Transaction Fees) أو عبر تحويل بنكي بدون عمولة (0%) من خلال واتساب +39 351 912 7047.",
+      "description": "ليلة رأس السنة 2027 في Farinami Garden، Via Nino Bixio 1، سيستو سان جوفاني (قرب محطة المترو M1 Sesto Rondò)، الخميس 31 ديسمبر 2026. قائمة اللحوم: 120 € للشخص. المواعيد قيد التحديث. يتم تأكيد الحجز في Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) عبر الدفع الإلكتروني (+20% Servizio di Conciergerie & Transaction Fees) أو عبر تحويل بنكي بدون عمولة (0%) من خلال واتساب +39 351 912 7047.",
       "musicAndFormat": "قائمة اللحوم",
       "dressCode": "قيد التحديث",
-      "priceSummary": "قائمة اللحوم 110 €",
+      "priceSummary": "قائمة اللحوم 120 €",
       "tiers": [
         {
           "label": "قائمة اللحوم",
-          "price": "110 €",
+          "price": "120 €",
           "details": "المقبلات: تارتار لحم بقر فاسونا مفروم بالسكين مع أنشوجة متبلة وجل الليمون؛ فلان فطر البورتشيني مع فوندو البارميزان. الأطباق الأولى: لازانيا صغيرة بالخضار؛ تالياتيلي بصلصة راغو الخنزير البري. الطبق الرئيسي: خد خنزير مطهو ببطء على كريمة البطاطس مع صلصة النبيذ الأحمر. الحلوى: بانيتوني وباندورو مع كريمة الشيف."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "الخميس 31 ديسمبر 2026",
-        "قائمة اللحوم 110 €",
+        "قائمة اللحوم 120 €",
         "WhatsApp Concierge: +39 351 912 7047"
       ],
-      "sourceBasis": "قائمة اللحوم وسعر 110 €: الملصق الرسمي لـ Farinami Garden لليلة رأس السنة 2027.",
+      "sourceBasis": "قائمة اللحوم وسعر 120 €: الملصق الرسمي لـ Farinami Garden لليلة رأس السنة 2027.",
       "scheduleHeading": "برنامج السهرة والمواعيد · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "شروط الحجز وخيارات الدفع · Farinami Garden",
@@ -19223,12 +19223,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "قائمة اللحوم: المواعيد قيد التحديث. للحساسية أو مرض السيلياك أو الطاولات الكبيرة راسل الكونسيرج على واتساب +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "كم تكلفة ليلة رأس السنة 2027 في Farinami Garden؟",
-          "a": "قائمة اللحوم: 110 € للشخص. يتم تأكيد الحجز في Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) عبر الدفع الإلكتروني (+20% Servizio di Conciergerie & Transaction Fees) أو عبر تحويل بنكي بدون عمولة (0%) من خلال واتساب +39 351 912 7047."
+          "a": "قائمة اللحوم: 120 € للشخص. يتم تأكيد الحجز في Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) عبر الدفع الإلكتروني (+20% Servizio di Conciergerie & Transaction Fees) أو عبر تحويل بنكي بدون عمولة (0%) من خلال واتساب +39 351 912 7047."
         },
         {
           "q": "ماذا تتضمن قائمة اللحوم في Farinami Garden؟",
@@ -19244,7 +19244,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "قائمة اللحوم · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "المقبلات",
@@ -19268,26 +19268,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "bg": {
-      "title": "Нова година 2027 · Farinami Garden: Месно меню 110 €",
+      "title": "Нова година 2027 · Farinami Garden: Месно меню 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Четвъртък, 31 декември 2026",
-      "description": "Нова година 2027 във Farinami Garden, Via Nino Bixio 1, Сесто Сан Джовани (до метростанция M1 Sesto Rondò), четвъртък, 31 декември 2026. Месно меню: 110 € на човек. Часовете предстоят. Резервация в Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) чрез онлайн плащане (+20% Servizio di Conciergerie & Transaction Fees) или банков превод с 0% оскъпяване през WhatsApp +39 351 912 7047.",
+      "description": "Нова година 2027 във Farinami Garden, Via Nino Bixio 1, Сесто Сан Джовани (до метростанция M1 Sesto Rondò), четвъртък, 31 декември 2026. Месно меню: 120 € на човек. Часовете предстоят. Резервация в Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) чрез онлайн плащане (+20% Servizio di Conciergerie & Transaction Fees) или банков превод с 0% оскъпяване през WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Месно меню",
       "dressCode": "Предстои",
-      "priceSummary": "Месно меню 110 €",
+      "priceSummary": "Месно меню 120 €",
       "tiers": [
         {
           "label": "Месно меню",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Предястия: Тартар от говеждо Фасона, мариновани аншоа и лимонов гел; Флан от манатарки с фондю от пармезан. Първи ястия: Зеленчукови лазаниети; Талиатели с рагу от глиган. Основно ястие: Задушена свинска бузичка върху картофено велуте с редукция от червено вино. Десерт: Панетоне и пандоро с крем на шефа."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Четвъртък, 31 декември 2026",
-        "Месно меню 110 €",
+        "Месно меню 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Месно меню и цена 110 €: официалният плакат на Farinami Garden за Нова година 2027.",
+      "sourceBasis": "Месно меню и цена 120 €: официалният плакат на Farinami Garden за Нова година 2027.",
       "scheduleHeading": "Програма и часове на вечерта · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Условия за резервация и плащане · Farinami Garden",
@@ -19296,12 +19296,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Месно меню: часовете предстоят. За алергии, цьолиакия или големи маси пишете на консиержа в WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Колко струва Нова година 2027 във Farinami Garden?",
-          "a": "Месно меню: 110 € на човек. Резервация в Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) чрез онлайн плащане (+20% Servizio di Conciergerie & Transaction Fees) или банков превод с 0% оскъпяване през WhatsApp +39 351 912 7047."
+          "a": "Месно меню: 120 € на човек. Резервация в Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) чрез онлайн плащане (+20% Servizio di Conciergerie & Transaction Fees) или банков превод с 0% оскъпяване през WhatsApp +39 351 912 7047."
         },
         {
           "q": "Какво включва месното меню на Farinami Garden?",
@@ -19317,7 +19317,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Месно меню · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Предястия",
@@ -19341,26 +19341,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "hr": {
-      "title": "Doček Nove godine 2027 · Farinami Garden: Mesni meni 110 €",
+      "title": "Doček Nove godine 2027 · Farinami Garden: Mesni meni 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Četvrtak, 31. prosinca 2026.",
-      "description": "Doček Nove godine 2027 u Farinami Gardenu, Via Nino Bixio 1, Sesto San Giovanni (blizu stanice M1 Sesto Rondò), četvrtak, 31. prosinca 2026.. Mesni meni: 110 € po osobi. Satnica uskoro. Potvrda mjesta u Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online plaćanjem (+20% Servizio di Conciergerie & Transaction Fees) ili bankovnom uplatom s 0% naknade na WhatsApp +39 351 912 7047.",
+      "description": "Doček Nove godine 2027 u Farinami Gardenu, Via Nino Bixio 1, Sesto San Giovanni (blizu stanice M1 Sesto Rondò), četvrtak, 31. prosinca 2026.. Mesni meni: 120 € po osobi. Satnica uskoro. Potvrda mjesta u Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online plaćanjem (+20% Servizio di Conciergerie & Transaction Fees) ili bankovnom uplatom s 0% naknade na WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Mesni meni",
       "dressCode": "Uskoro",
-      "priceSummary": "Mesni meni 110 €",
+      "priceSummary": "Mesni meni 120 €",
       "tiers": [
         {
           "label": "Mesni meni",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Predjela: Tatarski biftek od junetine Fassona, marinirani inćuni i gel od limuna; Flan od vrganja s fondueom od parmezana. Prva jela: Lazanjete s povrćem; Tagliatelle s ragùom od divlje svinje. Glavno jelo: Pirjani svinjski obrazi na kremi od krumpira s redukcijom crnog vina. Desert: Panettone i pandoro s kremom chefa."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Četvrtak, 31. prosinca 2026.",
-        "Mesni meni 110 €",
+        "Mesni meni 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Mesni meni i cijena od 110 €: službeni plakat Farinami Gardena za doček 2027.",
+      "sourceBasis": "Mesni meni i cijena od 120 €: službeni plakat Farinami Gardena za doček 2027.",
       "scheduleHeading": "Program i satnica večeri · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Uvjeti rezervacije i plaćanja · Farinami Garden",
@@ -19369,12 +19369,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Mesni meni: satnica uskoro. Za alergije, celijakiju ili veće stolove pišite concierge službi na WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Koliko košta doček Nove 2027. u Farinami Gardenu?",
-          "a": "Mesni meni: 110 € po osobi. Potvrda mjesta u Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online plaćanjem (+20% Servizio di Conciergerie & Transaction Fees) ili bankovnom uplatom s 0% naknade na WhatsApp +39 351 912 7047."
+          "a": "Mesni meni: 120 € po osobi. Potvrda mjesta u Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online plaćanjem (+20% Servizio di Conciergerie & Transaction Fees) ili bankovnom uplatom s 0% naknade na WhatsApp +39 351 912 7047."
         },
         {
           "q": "Što sadrži mesni meni Farinami Gardena?",
@@ -19390,7 +19390,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Mesni meni · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Predjela",
@@ -19414,26 +19414,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "cs": {
-      "title": "Silvestr 2027 · Farinami Garden: Masové menu 110 €",
+      "title": "Silvestr 2027 · Farinami Garden: Masové menu 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Čtvrtek 31. prosince 2026",
-      "description": "Silvestr 2027 ve Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (u stanice M1 Sesto Rondò), čtvrtek 31. prosince 2026. Masové menu: 110 € za osobu. Časy budou upřesněny. Garantovaná rezervace v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online platbou (+20% Servizio di Conciergerie & Transaction Fees) nebo bezpoplatkovým převodem (0%) na WhatsApp +39 351 912 7047.",
+      "description": "Silvestr 2027 ve Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (u stanice M1 Sesto Rondò), čtvrtek 31. prosince 2026. Masové menu: 120 € za osobu. Časy budou upřesněny. Garantovaná rezervace v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online platbou (+20% Servizio di Conciergerie & Transaction Fees) nebo bezpoplatkovým převodem (0%) na WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Masové menu",
       "dressCode": "Bude upřesněno",
-      "priceSummary": "Masové menu 110 €",
+      "priceSummary": "Masové menu 120 €",
       "tiers": [
         {
           "label": "Masové menu",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Předkrmy: Tatarák z hovězího Fassona, marinované ančovičky a citronový gel; Hříbkový flan s parmazánovým fondue. První chody: Zeleninové lasagnette; Tagliatelle s ragú z divočáka. Hlavní chod: Dušená vepřová líčka na bramborovém velouté s redukcí z červeného vína. Dezert: Panettone a pandoro s krémem šéfkuchaře."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Čtvrtek 31. prosince 2026",
-        "Masové menu 110 €",
+        "Masové menu 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Masové menu a cena 110 €: oficiální plakát Farinami Garden na Silvestr 2027.",
+      "sourceBasis": "Masové menu a cena 120 €: oficiální plakát Farinami Garden na Silvestr 2027.",
       "scheduleHeading": "Program a harmonogram večera · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Podmínky rezervace a platby · Farinami Garden",
@@ -19442,12 +19442,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Masové menu: časy budou upřesněny. Kvůli alergiím, celiakii nebo velkým stolům napište concierge na WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Kolik stojí Silvestr 2027 ve Farinami Garden?",
-          "a": "Masové menu: 110 € za osobu. Garantovaná rezervace v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online platbou (+20% Servizio di Conciergerie & Transaction Fees) nebo bezpoplatkovým převodem (0%) na WhatsApp +39 351 912 7047."
+          "a": "Masové menu: 120 € za osobu. Garantovaná rezervace v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online platbou (+20% Servizio di Conciergerie & Transaction Fees) nebo bezpoplatkovým převodem (0%) na WhatsApp +39 351 912 7047."
         },
         {
           "q": "Co obsahuje masové menu Farinami Garden?",
@@ -19463,7 +19463,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Masové menu · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Předkrmy",
@@ -19487,26 +19487,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "da": {
-      "title": "Nytårsaften 2027 · Farinami Garden: Kødmenu 110 €",
+      "title": "Nytårsaften 2027 · Farinami Garden: Kødmenu 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Torsdag den 31. december 2026",
-      "description": "Nytårsaften 2027 på Farinami Garden, Via Nino Bixio 1 i Sesto San Giovanni (tæt på metrostationen M1 Sesto Rondò), torsdag den 31. december 2026. Kødmenu: 110 € pr. person. Tidspunkter oplyses senere. Pladser hos Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekræftes via online betaling (+20% Servizio di Conciergerie & Transaction Fees) eller 0% bankoverførsel på WhatsApp +39 351 912 7047.",
+      "description": "Nytårsaften 2027 på Farinami Garden, Via Nino Bixio 1 i Sesto San Giovanni (tæt på metrostationen M1 Sesto Rondò), torsdag den 31. december 2026. Kødmenu: 120 € pr. person. Tidspunkter oplyses senere. Pladser hos Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekræftes via online betaling (+20% Servizio di Conciergerie & Transaction Fees) eller 0% bankoverførsel på WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Kødmenu",
       "dressCode": "Oplyses senere",
-      "priceSummary": "Kødmenu 110 €",
+      "priceSummary": "Kødmenu 120 €",
       "tiers": [
         {
           "label": "Kødmenu",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Forretter: Knivskåret tatar af Fassona-okse, marinerede ansjoser og citrongel; Karljohanflan med parmesanfondue. Pastaretter: Grøntsagslasagnette; Tagliatelle med vildsvineragù. Hovedret: Braiseret svinekæbe på kartoffelvelouté med rødvinsreduktion. Dessert: Panettone og pandoro med kokkens creme."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Torsdag den 31. december 2026",
-        "Kødmenu 110 €",
+        "Kødmenu 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Kødmenu og pris på 110 €: Farinami Gardens officielle nytårsplakat 2027.",
+      "sourceBasis": "Kødmenu og pris på 120 €: Farinami Gardens officielle nytårsplakat 2027.",
       "scheduleHeading": "Aftenens program og tider · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Bookings- og betalingsbetingelser · Farinami Garden",
@@ -19515,12 +19515,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Kødmenu: tidspunkter oplyses senere. Ved allergier, cøliaki eller store selskaber kan du skrive til concierge på WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Hvad koster nytårsaften 2027 på Farinami Garden?",
-          "a": "Kødmenu: 110 € pr. person. Pladser hos Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekræftes via online betaling (+20% Servizio di Conciergerie & Transaction Fees) eller 0% bankoverførsel på WhatsApp +39 351 912 7047."
+          "a": "Kødmenu: 120 € pr. person. Pladser hos Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekræftes via online betaling (+20% Servizio di Conciergerie & Transaction Fees) eller 0% bankoverførsel på WhatsApp +39 351 912 7047."
         },
         {
           "q": "Hvad er der på Farinami Gardens kødmenu?",
@@ -19536,7 +19536,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Kødmenu · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Forretter",
@@ -19560,26 +19560,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "et": {
-      "title": "Aastavahetus 2027 · Farinami Garden: Lihamenüü 110 €",
+      "title": "Aastavahetus 2027 · Farinami Garden: Lihamenüü 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Neljapäev, 31. detsember 2026",
-      "description": "Aastavahetus 2027 Farinami Gardenis, Via Nino Bixio 1, Sesto San Giovanni (metroojaama M1 Sesto Rondò lähedal), neljapäev, 31. detsember 2026. Lihamenüü: 110 € inimese kohta. Kellaajad selguvad. Broneering kohas Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) kinnitatakse veebimaksega (+20% Servizio di Conciergerie & Transaction Fees) või 0% pangaülekandega WhatsAppis +39 351 912 7047.",
+      "description": "Aastavahetus 2027 Farinami Gardenis, Via Nino Bixio 1, Sesto San Giovanni (metroojaama M1 Sesto Rondò lähedal), neljapäev, 31. detsember 2026. Lihamenüü: 120 € inimese kohta. Kellaajad selguvad. Broneering kohas Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) kinnitatakse veebimaksega (+20% Servizio di Conciergerie & Transaction Fees) või 0% pangaülekandega WhatsAppis +39 351 912 7047.",
       "musicAndFormat": "Lihamenüü",
       "dressCode": "Selgub",
-      "priceSummary": "Lihamenüü 110 €",
+      "priceSummary": "Lihamenüü 120 €",
       "tiers": [
         {
           "label": "Lihamenüü",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Eelroad: Noaga hakitud Fassona veise tartar, marineeritud anšoovised ja sidrunigeel; Kivipuravikuflan parmesanifondüüga. Pastaroad: Köögiviljalasanjetid; Tagliatelle metsseaguljašiga. Pearoog: Hautatud seapõsk kartulivelouté ja punaveinikastmega. Magustoit: Panettone ja pandoro koka kreemiga."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Neljapäev, 31. detsember 2026",
-        "Lihamenüü 110 €",
+        "Lihamenüü 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Lihamenüü ja hind 110 €: Farinami Gardeni ametlik 2027.",
+      "sourceBasis": "Lihamenüü ja hind 120 €: Farinami Gardeni ametlik 2027.",
       "scheduleHeading": "Õhtu ajakava ja programm · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Broneerimise ja maksmise tingimused · Farinami Garden",
@@ -19588,12 +19588,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Lihamenüü: kellaajad selguvad. Allergiate, tsöliaakia või suurte seltskondade puhul kirjutage concierge’ile WhatsAppis +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Kui palju maksab aastavahetus 2027 Farinami Gardenis?",
-          "a": "Lihamenüü: 110 € inimese kohta. Broneering kohas Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) kinnitatakse veebimaksega (+20% Servizio di Conciergerie & Transaction Fees) või 0% pangaülekandega WhatsAppis +39 351 912 7047."
+          "a": "Lihamenüü: 120 € inimese kohta. Broneering kohas Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) kinnitatakse veebimaksega (+20% Servizio di Conciergerie & Transaction Fees) või 0% pangaülekandega WhatsAppis +39 351 912 7047."
         },
         {
           "q": "Mis on Farinami Gardeni lihamenüüs?",
@@ -19609,7 +19609,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Lihamenüü · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Eelroad",
@@ -19633,26 +19633,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "fi": {
-      "title": "Uudenvuodenaatto 2027 · Farinami Garden: Lihamenu 110 €",
+      "title": "Uudenvuodenaatto 2027 · Farinami Garden: Lihamenu 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Torstai 31. joulukuuta 2026",
-      "description": "Uudenvuodenaatto 2027 Farinami Gardenissa, Via Nino Bixio 1, Sesto San Giovanni (lähellä metroasemaa M1 Sesto Rondò), torstai 31. joulukuuta 2026. Lihamenu: 110 € hengeltä. Ajat tarkentuvat. Paikat kohteessa Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) vahvistetaan verkkomaksulla (+20% Servizio di Conciergerie & Transaction Fees) tai kuluttomalla (0%) tilisiirrolla WhatsAppissa +39 351 912 7047.",
+      "description": "Uudenvuodenaatto 2027 Farinami Gardenissa, Via Nino Bixio 1, Sesto San Giovanni (lähellä metroasemaa M1 Sesto Rondò), torstai 31. joulukuuta 2026. Lihamenu: 120 € hengeltä. Ajat tarkentuvat. Paikat kohteessa Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) vahvistetaan verkkomaksulla (+20% Servizio di Conciergerie & Transaction Fees) tai kuluttomalla (0%) tilisiirrolla WhatsAppissa +39 351 912 7047.",
       "musicAndFormat": "Lihamenu",
       "dressCode": "Tarkentuu",
-      "priceSummary": "Lihamenu 110 €",
+      "priceSummary": "Lihamenu 120 €",
       "tiers": [
         {
           "label": "Lihamenu",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Alkuruoat: Veitsellä leikattu Fassona-naudan tartar, marinoitua anjovista ja sitruunageeliä; Herkkutattiflan ja parmesaanifondue. Pastat: Kasvislasagnette; Tagliatellea villisikaragulla. Pääruoka: Haudutettu porsaanposki perunaveloutén ja punaviinikastikkeen kera. Jälkiruoka: Panettonea ja pandoroa kokin kreemillä."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Torstai 31. joulukuuta 2026",
-        "Lihamenu 110 €",
+        "Lihamenu 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Lihamenu ja 110 € hinta: Farinami Gardenin virallinen uudenvuoden 2027 juliste.",
+      "sourceBasis": "Lihamenu ja 120 € hinta: Farinami Gardenin virallinen uudenvuoden 2027 juliste.",
       "scheduleHeading": "Illan ohjelma ja aikataulu · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Varaus- ja maksuehdot · Farinami Garden",
@@ -19661,12 +19661,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Lihamenu: ajat tarkentuvat. Allergioista, keliakiasta tai isoista seurueista voit kirjoittaa conciergelle WhatsAppissa +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Paljonko uusivuosi 2027 maksaa Farinami Gardenissa?",
-          "a": "Lihamenu: 110 € hengeltä. Paikat kohteessa Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) vahvistetaan verkkomaksulla (+20% Servizio di Conciergerie & Transaction Fees) tai kuluttomalla (0%) tilisiirrolla WhatsAppissa +39 351 912 7047."
+          "a": "Lihamenu: 120 € hengeltä. Paikat kohteessa Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) vahvistetaan verkkomaksulla (+20% Servizio di Conciergerie & Transaction Fees) tai kuluttomalla (0%) tilisiirrolla WhatsAppissa +39 351 912 7047."
         },
         {
           "q": "Mitä Farinami Gardenin lihamenuun kuuluu?",
@@ -19682,7 +19682,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Lihamenu · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Alkuruoat",
@@ -19706,26 +19706,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "el": {
-      "title": "Πρωτοχρονιά 2027 · Farinami Garden: Μενού κρέατος 110 €",
+      "title": "Πρωτοχρονιά 2027 · Farinami Garden: Μενού κρέατος 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Πέμπτη 31 Δεκεμβρίου 2026",
-      "description": "Πρωτοχρονιά 2027 στο Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (κοντά στον σταθμό M1 Sesto Rondò), πέμπτη 31 Δεκεμβρίου 2026. Μενού κρέατος: 110 € το άτομο. Οι ώρες θα ανακοινωθούν. Η κράτηση στο Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) κατοχυρώνεται με online πληρωμή (+20% Servizio di Conciergerie & Transaction Fees) ή με τραπεζικό έμβασμα 0% μέσω WhatsApp +39 351 912 7047.",
+      "description": "Πρωτοχρονιά 2027 στο Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (κοντά στον σταθμό M1 Sesto Rondò), πέμπτη 31 Δεκεμβρίου 2026. Μενού κρέατος: 120 € το άτομο. Οι ώρες θα ανακοινωθούν. Η κράτηση στο Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) κατοχυρώνεται με online πληρωμή (+20% Servizio di Conciergerie & Transaction Fees) ή με τραπεζικό έμβασμα 0% μέσω WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Μενού κρέατος",
       "dressCode": "Θα ανακοινωθούν",
-      "priceSummary": "Μενού κρέατος 110 €",
+      "priceSummary": "Μενού κρέατος 120 €",
       "tiers": [
         {
           "label": "Μενού κρέατος",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Ορεκτικά: Ταρτάρ μοσχαριού Fassona, μαριναρισμένος γαύρος και ζελέ λεμονιού; Φλαν με μανιτάρια πορτσίνι και φοντί παρμεζάνας. Πρώτα πιάτα: Μικρά λαζάνια λαχανικών; Ταλιατέλες με ραγού αγριογούρουνου. Κυρίως πιάτο: Μπρεζέ χοιρινό μάγουλο σε βελουτέ πατάτας με σάλτσα κόκκινου κρασιού. Επιδόρπιο: Πανετόνε και πανδόρο με κρέμα του σεφ."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Πέμπτη 31 Δεκεμβρίου 2026",
-        "Μενού κρέατος 110 €",
+        "Μενού κρέατος 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Μενού κρέατος και τιμή 110 €: επίσημη αφίσα του Farinami Garden για την Πρωτοχρονιά 2027.",
+      "sourceBasis": "Μενού κρέατος και τιμή 120 €: επίσημη αφίσα του Farinami Garden για την Πρωτοχρονιά 2027.",
       "scheduleHeading": "Πρόγραμμα και ώρες βραδιάς · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Όροι κράτησης και τρόποι πληρωμής · Farinami Garden",
@@ -19734,12 +19734,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Μενού κρέατος: οι ώρες θα ανακοινωθούν. Για αλλεργίες, κοιλιοκάκη ή μεγάλες παρέες γράψτε στον concierge στο WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Πόσο κοστίζει η Πρωτοχρονιά 2027 στο Farinami Garden;",
-          "a": "Μενού κρέατος: 110 € το άτομο. Η κράτηση στο Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) κατοχυρώνεται με online πληρωμή (+20% Servizio di Conciergerie & Transaction Fees) ή με τραπεζικό έμβασμα 0% μέσω WhatsApp +39 351 912 7047."
+          "a": "Μενού κρέατος: 120 € το άτομο. Η κράτηση στο Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) κατοχυρώνεται με online πληρωμή (+20% Servizio di Conciergerie & Transaction Fees) ή με τραπεζικό έμβασμα 0% μέσω WhatsApp +39 351 912 7047."
         },
         {
           "q": "Τι περιλαμβάνει το μενού κρέατος του Farinami Garden;",
@@ -19755,7 +19755,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Μενού κρέατος · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Ορεκτικά",
@@ -19779,26 +19779,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "hu": {
-      "title": "Szilveszter 2027 · Farinami Garden: Húsos menü 110 €",
+      "title": "Szilveszter 2027 · Farinami Garden: Húsos menü 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · 2026. december 31., csütörtök",
-      "description": "Szilveszter 2027 a Farinami Gardenben: Via Nino Bixio 1, Sesto San Giovanni (az M1 Sesto Rondò megálló közelében), 2026. december 31., csütörtök. Húsos menü: 110 € fejenként. Az időpontokat később közöljük. A helyek a(z) Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) szilveszterére online fizetéssel (+20% Servizio di Conciergerie & Transaction Fees) vagy 0%-os banki utalással biztosíthatók WhatsAppon (+39 351 912 7047).",
+      "description": "Szilveszter 2027 a Farinami Gardenben: Via Nino Bixio 1, Sesto San Giovanni (az M1 Sesto Rondò megálló közelében), 2026. december 31., csütörtök. Húsos menü: 120 € fejenként. Az időpontokat később közöljük. A helyek a(z) Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) szilveszterére online fizetéssel (+20% Servizio di Conciergerie & Transaction Fees) vagy 0%-os banki utalással biztosíthatók WhatsAppon (+39 351 912 7047).",
       "musicAndFormat": "Húsos menü",
       "dressCode": "Később közöljük",
-      "priceSummary": "Húsos menü 110 €",
+      "priceSummary": "Húsos menü 120 €",
       "tiers": [
         {
           "label": "Húsos menü",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Előételek: Késsel vágott Fassona marhatatár, pácolt szardella és citromzselé; Vargányás flan parmezános fondüvel. Tésztaételek: Zöldséges lasagnette; Tagliatelle vaddisznóraguval. Főétel: Párolt sertéspofa burgonyakrémen, vörösboros mártással. Desszert: Panettone és pandoro a séf krémjével."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "2026. december 31., csütörtök",
-        "Húsos menü 110 €",
+        "Húsos menü 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Húsos menü és 110 €-s ár: a Farinami Garden hivatalos 2027-es szilveszteri plakátja.",
+      "sourceBasis": "Húsos menü és 120 €-s ár: a Farinami Garden hivatalos 2027-es szilveszteri plakátja.",
       "scheduleHeading": "Az este programja és menetrendje · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Foglalási és fizetési feltételek · Farinami Garden",
@@ -19807,12 +19807,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Húsos menü: az időpontokat később közöljük. Allergia, cöliákia vagy nagy társaság esetén írj a concierge-nek WhatsAppon: +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Mennyibe kerül a 2027-es szilveszter a Farinami Gardenben?",
-          "a": "Húsos menü: 110 € fejenként. A helyek a(z) Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) szilveszterére online fizetéssel (+20% Servizio di Conciergerie & Transaction Fees) vagy 0%-os banki utalással biztosíthatók WhatsAppon (+39 351 912 7047)."
+          "a": "Húsos menü: 120 € fejenként. A helyek a(z) Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) szilveszterére online fizetéssel (+20% Servizio di Conciergerie & Transaction Fees) vagy 0%-os banki utalással biztosíthatók WhatsAppon (+39 351 912 7047)."
         },
         {
           "q": "Mi van a Farinami Garden húsos menüjében?",
@@ -19828,7 +19828,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Húsos menü · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Előételek",
@@ -19852,26 +19852,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "ga": {
-      "title": "Oíche Chinn Bhliana 2027 · Farinami Garden: Biachlár feola €110",
+      "title": "Oíche Chinn Bhliana 2027 · Farinami Garden: Biachlár feola €120",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Déardaoin, 31 Nollaig 2026",
-      "description": "Oíche Chinn Bhliana 2027 ag Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (gar do stáisiún M1 Sesto Rondò), Déardaoin, 31 Nollaig 2026. Biachlár feola: €110 an duine. Amanna le deimhniú. Deimhnítear áiteanna ag Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) trí íocaíocht ar líne (+20% Servizio di Conciergerie & Transaction Fees) nó aistriú bainc 0% ar WhatsApp +39 351 912 7047.",
+      "description": "Oíche Chinn Bhliana 2027 ag Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (gar do stáisiún M1 Sesto Rondò), Déardaoin, 31 Nollaig 2026. Biachlár feola: €120 an duine. Amanna le deimhniú. Deimhnítear áiteanna ag Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) trí íocaíocht ar líne (+20% Servizio di Conciergerie & Transaction Fees) nó aistriú bainc 0% ar WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Biachlár feola",
       "dressCode": "Le deimhniú",
-      "priceSummary": "Biachlár feola €110",
+      "priceSummary": "Biachlár feola €120",
       "tiers": [
         {
           "label": "Biachlár feola",
-          "price": "€110",
+          "price": "€120",
           "details": "Réamhchúrsaí: Tartar mairteola Fassona gearrtha le scian, ainseabhaithe marinálta agus glóthach líomóide; Flan porcini le fondue parmesan. Céadchúrsaí pasta: Lasagnette glasraí; Tagliatelle le ragù torc allta. Príomhchúrsa: Leiceann muice galstofa ar velouté prátaí le laghdú fíona dheirg. Milseog: Panettone agus pandoro le huachtar an chócaire."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Déardaoin, 31 Nollaig 2026",
-        "Biachlár feola €110",
+        "Biachlár feola €120",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Biachlár feola agus praghas €110: póstaer oifigiúil Farinami Garden d’Oíche Chinn Bhliana 2027.",
+      "sourceBasis": "Biachlár feola agus praghas €120: póstaer oifigiúil Farinami Garden d’Oíche Chinn Bhliana 2027.",
       "scheduleHeading": "Clár agus Amchlár na hOíche · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Coinníollacha Áirithinte agus Íocaíochta · Farinami Garden",
@@ -19880,12 +19880,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Biachlár feola: amanna le deimhniú. Maidir le hailléirgí, galar céiliach nó grúpaí móra, scríobh chuig an concierge ar WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Cé mhéad a chosnaíonn Oíche Chinn Bhliana 2027 ag Farinami Garden?",
-          "a": "Biachlár feola: €110 an duine. Deimhnítear áiteanna ag Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) trí íocaíocht ar líne (+20% Servizio di Conciergerie & Transaction Fees) nó aistriú bainc 0% ar WhatsApp +39 351 912 7047."
+          "a": "Biachlár feola: €120 an duine. Deimhnítear áiteanna ag Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) trí íocaíocht ar líne (+20% Servizio di Conciergerie & Transaction Fees) nó aistriú bainc 0% ar WhatsApp +39 351 912 7047."
         },
         {
           "q": "Cad atá ar bhiachlár feola Farinami Garden?",
@@ -19901,7 +19901,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Biachlár feola · Farinami Garden",
-          "price": "€110",
+          "price": "€120",
           "courses": [
             {
               "course": "Réamhchúrsaí",
@@ -19925,26 +19925,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "lv": {
-      "title": "Vecgada vakars 2027 · Farinami Garden: Gaļas ēdienkarte 110 €",
+      "title": "Vecgada vakars 2027 · Farinami Garden: Gaļas ēdienkarte 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Ceturtdiena, 2026. gada 31. decembris",
-      "description": "Vecgada vakars 2027 Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (netālu no metro stacijas M1 Sesto Rondò), ceturtdiena, 2026. gada 31. decembris. Gaļas ēdienkarte: 110 € personai. Laiki tiks precizēti. Rezervācija vietā Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) tiek apstiprināta ar tiešsaistes maksājumu (+20% Servizio di Conciergerie & Transaction Fees) vai 0% bankas pārskaitījumu WhatsApp +39 351 912 7047.",
+      "description": "Vecgada vakars 2027 Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (netālu no metro stacijas M1 Sesto Rondò), ceturtdiena, 2026. gada 31. decembris. Gaļas ēdienkarte: 120 € personai. Laiki tiks precizēti. Rezervācija vietā Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) tiek apstiprināta ar tiešsaistes maksājumu (+20% Servizio di Conciergerie & Transaction Fees) vai 0% bankas pārskaitījumu WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Gaļas ēdienkarte",
       "dressCode": "Tiks precizēts",
-      "priceSummary": "Gaļas ēdienkarte 110 €",
+      "priceSummary": "Gaļas ēdienkarte 120 €",
       "tiers": [
         {
           "label": "Gaļas ēdienkarte",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Uzkodas: Ar nazi kapāts Fassona liellopa tartars, marinēti anšovi un citronu želeja; Baraviku flans ar parmezāna fondī. Pastas ēdieni: Dārzeņu lazanjetes; Tagliatelle ar mežacūkas ragū. Pamatēdiens: Sautēti cūkas vaigi uz kartupeļu velutē ar sarkanvīna mērci. Deserts: Panettone un pandoro ar šefpavāra krēmu."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Ceturtdiena, 2026. gada 31. decembris",
-        "Gaļas ēdienkarte 110 €",
+        "Gaļas ēdienkarte 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Gaļas ēdienkarte un cena 110 €: Farinami Garden oficiālā 2027.",
+      "sourceBasis": "Gaļas ēdienkarte un cena 120 €: Farinami Garden oficiālā 2027.",
       "scheduleHeading": "Vakara programma un laiki · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Rezervācijas un apmaksas noteikumi · Farinami Garden",
@@ -19953,12 +19953,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Gaļas ēdienkarte: laiki tiks precizēti. Par alerģijām, celiakiju vai lielām grupām rakstiet konsjeržam WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Cik maksā Vecgada vakars 2027 Farinami Garden?",
-          "a": "Gaļas ēdienkarte: 110 € personai. Rezervācija vietā Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) tiek apstiprināta ar tiešsaistes maksājumu (+20% Servizio di Conciergerie & Transaction Fees) vai 0% bankas pārskaitījumu WhatsApp +39 351 912 7047."
+          "a": "Gaļas ēdienkarte: 120 € personai. Rezervācija vietā Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) tiek apstiprināta ar tiešsaistes maksājumu (+20% Servizio di Conciergerie & Transaction Fees) vai 0% bankas pārskaitījumu WhatsApp +39 351 912 7047."
         },
         {
           "q": "Kas ir Farinami Garden gaļas ēdienkartē?",
@@ -19974,7 +19974,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Gaļas ēdienkarte · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Uzkodas",
@@ -19998,26 +19998,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "lt": {
-      "title": "Naujųjų metų sutikimas 2027 · Farinami Garden: Mėsos meniu 110 €",
+      "title": "Naujųjų metų sutikimas 2027 · Farinami Garden: Mėsos meniu 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Ketvirtadienis, 2026 m. gruodžio 31 d.",
-      "description": "Naujųjų metų sutikimas 2027 Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (netoli metro stoties M1 Sesto Rondò), ketvirtadienis, 2026 m. gruodžio 31 d.. Mėsos meniu: 110 € asmeniui. Laikas bus patikslintas. Vietos Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) patvirtinamos apmokant internetu (+20% Servizio di Conciergerie & Transaction Fees) arba 0% bankiniu pavedimu per WhatsApp +39 351 912 7047.",
+      "description": "Naujųjų metų sutikimas 2027 Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (netoli metro stoties M1 Sesto Rondò), ketvirtadienis, 2026 m. gruodžio 31 d.. Mėsos meniu: 120 € asmeniui. Laikas bus patikslintas. Vietos Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) patvirtinamos apmokant internetu (+20% Servizio di Conciergerie & Transaction Fees) arba 0% bankiniu pavedimu per WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Mėsos meniu",
       "dressCode": "Bus patikslinta",
-      "priceSummary": "Mėsos meniu 110 €",
+      "priceSummary": "Mėsos meniu 120 €",
       "tiers": [
         {
           "label": "Mėsos meniu",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Užkandžiai: Peiliu kapotas Fassona jautienos tartaras, marinuoti ančiuviai ir citrinų želė; Baravykų flanas su parmezano fondiu. Makaronų patiekalai: Daržovių lazanjetės; Tagliatelle su šerno ragu. Pagrindinis patiekalas: Troškinti kiaulės žandai ant bulvių veliutė su raudonojo vyno padažu. Desertas: Panettone ir pandoro su šefo kremu."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Ketvirtadienis, 2026 m. gruodžio 31 d.",
-        "Mėsos meniu 110 €",
+        "Mėsos meniu 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Mėsos meniu ir 110 € kaina: oficialus Farinami Garden 2027 m.",
+      "sourceBasis": "Mėsos meniu ir 120 € kaina: oficialus Farinami Garden 2027 m.",
       "scheduleHeading": "Vakaro programa ir laikai · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Rezervavimo ir mokėjimo sąlygos · Farinami Garden",
@@ -20026,12 +20026,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Mėsos meniu: laikas bus patikslintas. Dėl alergijų, celiakijos ar didelių kompanijų rašykite konsjeržui WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Kiek kainuoja 2027 m. Naujųjų sutikimas Farinami Garden?",
-          "a": "Mėsos meniu: 110 € asmeniui. Vietos Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) patvirtinamos apmokant internetu (+20% Servizio di Conciergerie & Transaction Fees) arba 0% bankiniu pavedimu per WhatsApp +39 351 912 7047."
+          "a": "Mėsos meniu: 120 € asmeniui. Vietos Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) patvirtinamos apmokant internetu (+20% Servizio di Conciergerie & Transaction Fees) arba 0% bankiniu pavedimu per WhatsApp +39 351 912 7047."
         },
         {
           "q": "Kas įeina į Farinami Garden mėsos meniu?",
@@ -20047,7 +20047,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Mėsos meniu · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Užkandžiai",
@@ -20071,26 +20071,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "mt": {
-      "title": "Lejlet l-Ewwel tas-Sena 2027 · Farinami Garden: Menu tal-laħam €110",
+      "title": "Lejlet l-Ewwel tas-Sena 2027 · Farinami Garden: Menu tal-laħam €120",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Il-Ħamis, 31 ta’ Diċembru 2026",
-      "description": "Lejlet l-Ewwel tas-Sena 2027 f’Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (qrib l-istazzjon M1 Sesto Rondò), il-Ħamis, 31 ta’ Diċembru 2026. Menu tal-laħam: €110 għal kull persuna. Il-ħinijiet għad iridu jiġu kkonfermati. Il-booking f’Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) jiġi kkonfermat permezz ta’ ħlas online (+20% Servizio di Conciergerie & Transaction Fees) jew trasferiment bankarju 0% fuq WhatsApp +39 351 912 7047.",
+      "description": "Lejlet l-Ewwel tas-Sena 2027 f’Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (qrib l-istazzjon M1 Sesto Rondò), il-Ħamis, 31 ta’ Diċembru 2026. Menu tal-laħam: €120 għal kull persuna. Il-ħinijiet għad iridu jiġu kkonfermati. Il-booking f’Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) jiġi kkonfermat permezz ta’ ħlas online (+20% Servizio di Conciergerie & Transaction Fees) jew trasferiment bankarju 0% fuq WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Menu tal-laħam",
       "dressCode": "Għad irid jiġi kkonfermat",
-      "priceSummary": "Menu tal-laħam €110",
+      "priceSummary": "Menu tal-laħam €120",
       "tiers": [
         {
           "label": "Menu tal-laħam",
-          "price": "€110",
+          "price": "€120",
           "details": "Antipasti: Tartar taċ-ċanga Fassona maqtugħ bis-sikkina, inċova mmarinata u ġell tal-lumi; Flan tal-porcini b’fondue tal-parmiġġjan. L-ewwel platti: Lasagnette tal-ħxejjex; Tagliatelle bir-ragù taċ-ċingjal. Il-platt ewlieni: Ħaddejn tal-majjal stuffati fuq velouté tal-patata bi tnaqqis tal-inbid aħmar. Deżerta: Panettone u pandoro bil-krema taċ-chef."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Il-Ħamis, 31 ta’ Diċembru 2026",
-        "Menu tal-laħam €110",
+        "Menu tal-laħam €120",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Menu tal-laħam u prezz ta’ €110: il-poster uffiċjali ta’ Farinami Garden għall-Ewwel tas-Sena 2027.",
+      "sourceBasis": "Menu tal-laħam u prezz ta’ €120: il-poster uffiċjali ta’ Farinami Garden għall-Ewwel tas-Sena 2027.",
       "scheduleHeading": "Programm u Ħinijiet tas-Serata · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Kundizzjonijiet ta’ Booking u Ħlas · Farinami Garden",
@@ -20099,12 +20099,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Menu tal-laħam: il-ħinijiet għad iridu jiġu kkonfermati. Għal allerġiji, ċeljakija jew gruppi kbar ikteb lill-concierge fuq WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Kemm jiswa l-Ewwel tas-Sena 2027 f’Farinami Garden?",
-          "a": "Menu tal-laħam: €110 għal kull persuna. Il-booking f’Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) jiġi kkonfermat permezz ta’ ħlas online (+20% Servizio di Conciergerie & Transaction Fees) jew trasferiment bankarju 0% fuq WhatsApp +39 351 912 7047."
+          "a": "Menu tal-laħam: €120 għal kull persuna. Il-booking f’Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) jiġi kkonfermat permezz ta’ ħlas online (+20% Servizio di Conciergerie & Transaction Fees) jew trasferiment bankarju 0% fuq WhatsApp +39 351 912 7047."
         },
         {
           "q": "X’fih il-menu tal-laħam ta’ Farinami Garden?",
@@ -20120,7 +20120,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Menu tal-laħam · Farinami Garden",
-          "price": "€110",
+          "price": "€120",
           "courses": [
             {
               "course": "Antipasti",
@@ -20144,26 +20144,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "pl": {
-      "title": "Sylwester 2027 · Farinami Garden: Menu mięsne 110 €",
+      "title": "Sylwester 2027 · Farinami Garden: Menu mięsne 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Czwartek, 31 grudnia 2026",
-      "description": "Sylwester 2027 w Farinami Garden, Via Nino Bixio 1 w Sesto San Giovanni (blisko stacji M1 Sesto Rondò), czwartek, 31 grudnia 2026. Menu mięsne: 110 € za osobę. Godziny wkrótce. Rezerwacja w Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potwierdzana płatnością online (+20% Servizio di Conciergerie & Transaction Fees, w tym Klarna/Scalapay/Clearpay) lub przelewem bankowym 0% na WhatsApp +39 351 912 7047.",
+      "description": "Sylwester 2027 w Farinami Garden, Via Nino Bixio 1 w Sesto San Giovanni (blisko stacji M1 Sesto Rondò), czwartek, 31 grudnia 2026. Menu mięsne: 120 € za osobę. Godziny wkrótce. Rezerwacja w Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potwierdzana płatnością online (+20% Servizio di Conciergerie & Transaction Fees, w tym Klarna/Scalapay/Clearpay) lub przelewem bankowym 0% na WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Menu mięsne",
       "dressCode": "Wkrótce",
-      "priceSummary": "Menu mięsne 110 €",
+      "priceSummary": "Menu mięsne 120 €",
       "tiers": [
         {
           "label": "Menu mięsne",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Przystawki: Tatar z wołowiny Fassona, marynowane anchois i żel cytrynowy; Flan z borowików z fondue z parmezanu. Pierwsze dania: Lasagnette z warzywami; Tagliatelle z ragù z dzika. Danie główne: Duszony policzek wieprzowy na kremie ziemniaczanym z redukcją z czerwonego wina. Deser: Panettone i pandoro z kremem szefa kuchni."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Czwartek, 31 grudnia 2026",
-        "Menu mięsne 110 €",
+        "Menu mięsne 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Menu mięsne i cena 110 €: oficjalny plakat Farinami Garden na Sylwestra 2027.",
+      "sourceBasis": "Menu mięsne i cena 120 €: oficjalny plakat Farinami Garden na Sylwestra 2027.",
       "scheduleHeading": "Program i harmonogram nocy · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Warunki rezerwacji i płatności · Farinami Garden",
@@ -20172,12 +20172,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Menu mięsne: godziny wkrótce. W sprawie alergii, celiakii lub dużych stolików napisz do konsjerża na WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Ile kosztuje Sylwester 2027 w Farinami Garden?",
-          "a": "Menu mięsne: 110 € za osobę. Rezerwacja w Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potwierdzana płatnością online (+20% Servizio di Conciergerie & Transaction Fees, w tym Klarna/Scalapay/Clearpay) lub przelewem bankowym 0% na WhatsApp +39 351 912 7047."
+          "a": "Menu mięsne: 120 € za osobę. Rezerwacja w Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potwierdzana płatnością online (+20% Servizio di Conciergerie & Transaction Fees, w tym Klarna/Scalapay/Clearpay) lub przelewem bankowym 0% na WhatsApp +39 351 912 7047."
         },
         {
           "q": "Co jest w menu mięsnym Farinami Garden?",
@@ -20193,7 +20193,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Menu mięsne · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Przystawki",
@@ -20217,26 +20217,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "ro": {
-      "title": "Revelion 2027 · Farinami Garden: Meniu cu carne 110 €",
+      "title": "Revelion 2027 · Farinami Garden: Meniu cu carne 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Joi, 31 decembrie 2026",
-      "description": "Revelion 2027 la Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (lângă stația M1 Sesto Rondò), joi, 31 decembrie 2026. Meniu cu carne: 110 € de persoană. Orele vor fi anunțate. Locurile la Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) se confirmă prin plată online (+20% Servizio di Conciergerie & Transaction Fees) sau transfer bancar cu 0% comision prin WhatsApp +39 351 912 7047.",
+      "description": "Revelion 2027 la Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (lângă stația M1 Sesto Rondò), joi, 31 decembrie 2026. Meniu cu carne: 120 € de persoană. Orele vor fi anunțate. Locurile la Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) se confirmă prin plată online (+20% Servizio di Conciergerie & Transaction Fees) sau transfer bancar cu 0% comision prin WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Meniu cu carne",
       "dressCode": "Va fi anunțat",
-      "priceSummary": "Meniu cu carne 110 €",
+      "priceSummary": "Meniu cu carne 120 €",
       "tiers": [
         {
           "label": "Meniu cu carne",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Aperitive: Tartar de vită Fassona tocat cu cuțitul, hamsii marinate și gel de lămâie; Flan cu hribi și fondue de parmezan. Feluri întâi: Lasagnette cu legume; Tagliatelle cu ragù de mistreț. Fel principal: Obraz de porc înăbușit pe velouté de cartofi cu reducție de vin roșu. Desert: Panettone și pandoro cu crema bucătarului-șef."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Joi, 31 decembrie 2026",
-        "Meniu cu carne 110 €",
+        "Meniu cu carne 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Meniul cu carne și prețul de 110 €: afișul oficial Farinami Garden pentru Revelionul 2027.",
+      "sourceBasis": "Meniul cu carne și prețul de 120 €: afișul oficial Farinami Garden pentru Revelionul 2027.",
       "scheduleHeading": "Programul și orele serii · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Condiții de rezervare și plată · Farinami Garden",
@@ -20245,12 +20245,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Meniu cu carne: orele vor fi anunțate. Pentru alergii, celiachie sau mese mari scrieți concierge-ului pe WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Cât costă Revelionul 2027 la Farinami Garden?",
-          "a": "Meniu cu carne: 110 € de persoană. Locurile la Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) se confirmă prin plată online (+20% Servizio di Conciergerie & Transaction Fees) sau transfer bancar cu 0% comision prin WhatsApp +39 351 912 7047."
+          "a": "Meniu cu carne: 120 € de persoană. Locurile la Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) se confirmă prin plată online (+20% Servizio di Conciergerie & Transaction Fees) sau transfer bancar cu 0% comision prin WhatsApp +39 351 912 7047."
         },
         {
           "q": "Ce conține meniul cu carne de la Farinami Garden?",
@@ -20266,7 +20266,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Meniu cu carne · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Aperitive",
@@ -20290,26 +20290,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "sk": {
-      "title": "Silvester 2027 · Farinami Garden: Mäsové menu 110 €",
+      "title": "Silvester 2027 · Farinami Garden: Mäsové menu 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Štvrtok 31. decembra 2026",
-      "description": "Silvester 2027 vo Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (pri stanici M1 Sesto Rondò), štvrtok 31. decembra 2026. Mäsové menu: 110 € na osobu. Časy upresníme. Rezervácia v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online platbou (+20% Servizio di Conciergerie & Transaction Fees) alebo prevodom s 0% prirážkou na WhatsApp +39 351 912 7047.",
+      "description": "Silvester 2027 vo Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (pri stanici M1 Sesto Rondò), štvrtok 31. decembra 2026. Mäsové menu: 120 € na osobu. Časy upresníme. Rezervácia v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online platbou (+20% Servizio di Conciergerie & Transaction Fees) alebo prevodom s 0% prirážkou na WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Mäsové menu",
       "dressCode": "Upresníme",
-      "priceSummary": "Mäsové menu 110 €",
+      "priceSummary": "Mäsové menu 120 €",
       "tiers": [
         {
           "label": "Mäsové menu",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Predjedlá: Tatarský biftek z hovädzieho Fassona, marinované ančovičky a citrónový gél; Dubákový flan s parmezánovým fondue. Prvé chody: Zeleninové lasagnette; Tagliatelle s ragú z diviaka. Hlavný chod: Dusené bravčové líčka na zemiakovom velouté s redukciou z červeného vína. Dezert: Panettone a pandoro s krémom šéfkuchára."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Štvrtok 31. decembra 2026",
-        "Mäsové menu 110 €",
+        "Mäsové menu 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Mäsové menu a cena 110 €: oficiálny plagát Farinami Garden na Silvester 2027.",
+      "sourceBasis": "Mäsové menu a cena 120 €: oficiálny plagát Farinami Garden na Silvester 2027.",
       "scheduleHeading": "Program a harmonogram večera · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Podmienky rezervácie a platby · Farinami Garden",
@@ -20318,12 +20318,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Mäsové menu: časy upresníme. Pre alergie, celiakiu alebo veľké stoly napíšte concierge na WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Koľko stojí Silvester 2027 vo Farinami Garden?",
-          "a": "Mäsové menu: 110 € na osobu. Rezervácia v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online platbou (+20% Servizio di Conciergerie & Transaction Fees) alebo prevodom s 0% prirážkou na WhatsApp +39 351 912 7047."
+          "a": "Mäsové menu: 120 € na osobu. Rezervácia v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) online platbou (+20% Servizio di Conciergerie & Transaction Fees) alebo prevodom s 0% prirážkou na WhatsApp +39 351 912 7047."
         },
         {
           "q": "Čo obsahuje mäsové menu Farinami Garden?",
@@ -20339,7 +20339,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Mäsové menu · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Predjedlá",
@@ -20363,26 +20363,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "sl": {
-      "title": "Silvestrovo 2027 · Farinami Garden: Mesni meni 110 €",
+      "title": "Silvestrovo 2027 · Farinami Garden: Mesni meni 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Četrtek, 31. december 2026",
-      "description": "Silvestrovo 2027 v Farinami Gardnu, Via Nino Bixio 1, Sesto San Giovanni (blizu postaje M1 Sesto Rondò), četrtek, 31. december 2026. Mesni meni: 110 € na osebo. Urnik bo objavljen pozneje. Mesta v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potrdite s spletnim plačilom (+20% Servizio di Conciergerie & Transaction Fees) ali bančnim nakazilom 0% prek WhatsAppa +39 351 912 7047.",
+      "description": "Silvestrovo 2027 v Farinami Gardnu, Via Nino Bixio 1, Sesto San Giovanni (blizu postaje M1 Sesto Rondò), četrtek, 31. december 2026. Mesni meni: 120 € na osebo. Urnik bo objavljen pozneje. Mesta v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potrdite s spletnim plačilom (+20% Servizio di Conciergerie & Transaction Fees) ali bančnim nakazilom 0% prek WhatsAppa +39 351 912 7047.",
       "musicAndFormat": "Mesni meni",
       "dressCode": "Objavljeno pozneje",
-      "priceSummary": "Mesni meni 110 €",
+      "priceSummary": "Mesni meni 120 €",
       "tiers": [
         {
           "label": "Mesni meni",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Predjedi: Tatarski biftek iz govedine Fassona, marinirani inčuni in limonin gel; Jurčkov flan s parmezanovim fonduejem. Prve jedi: Zelenjavne lazanjete; Tagliatelle z ragujem iz divjega prašiča. Glavna jed: Dušena svinjska lička na krompirjevem velouteju z redukcijo rdečega vina. Sladica: Panettone in pandoro s kremo šefa kuhinje."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Četrtek, 31. december 2026",
-        "Mesni meni 110 €",
+        "Mesni meni 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Mesni meni in cena 110 €: uradni plakat Farinami Gardna za silvestrovo 2027.",
+      "sourceBasis": "Mesni meni in cena 120 €: uradni plakat Farinami Gardna za silvestrovo 2027.",
       "scheduleHeading": "Program in časovnica večera · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Pogoji rezervacije in plačila · Farinami Garden",
@@ -20391,12 +20391,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Mesni meni: urnik bo objavljen pozneje. Za alergije, celiakijo ali večje mize pišite concierge službi na WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Koliko stane silvestrovo 2027 v Farinami Gardnu?",
-          "a": "Mesni meni: 110 € na osebo. Mesta v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potrdite s spletnim plačilom (+20% Servizio di Conciergerie & Transaction Fees) ali bančnim nakazilom 0% prek WhatsAppa +39 351 912 7047."
+          "a": "Mesni meni: 120 € na osebo. Mesta v Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potrdite s spletnim plačilom (+20% Servizio di Conciergerie & Transaction Fees) ali bančnim nakazilom 0% prek WhatsAppa +39 351 912 7047."
         },
         {
           "q": "Kaj vsebuje mesni meni Farinami Gardna?",
@@ -20412,7 +20412,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Mesni meni · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Predjedi",
@@ -20436,26 +20436,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "sv": {
-      "title": "Nyårsafton 2027 · Farinami Garden: Köttmeny 110 €",
+      "title": "Nyårsafton 2027 · Farinami Garden: Köttmeny 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Torsdag 31 december 2026",
-      "description": "Nyårsafton 2027 på Farinami Garden, Via Nino Bixio 1 i Sesto San Giovanni (nära tunnelbanan M1 Sesto Rondò), torsdag 31 december 2026. Köttmeny: 110 € per person. Tider meddelas senare. Bokning på Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekräftas via onlinebetalning (+20% Servizio di Conciergerie & Transaction Fees) eller avgiftsfri (0%) banköverföring på WhatsApp +39 351 912 7047.",
+      "description": "Nyårsafton 2027 på Farinami Garden, Via Nino Bixio 1 i Sesto San Giovanni (nära tunnelbanan M1 Sesto Rondò), torsdag 31 december 2026. Köttmeny: 120 € per person. Tider meddelas senare. Bokning på Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekräftas via onlinebetalning (+20% Servizio di Conciergerie & Transaction Fees) eller avgiftsfri (0%) banköverföring på WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Köttmeny",
       "dressCode": "Meddelas senare",
-      "priceSummary": "Köttmeny 110 €",
+      "priceSummary": "Köttmeny 120 €",
       "tiers": [
         {
           "label": "Köttmeny",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Förrätter: Knivskuren tartar på Fassonanöt, marinerad ansjovis och citrongelé; Karljohansvampflan med parmesanfondue. Pastarätter: Grönsakslasagnette; Tagliatelle med vildsvinsragù. Huvudrätt: Bräserad fläskkind på potatisvelouté med rödvinsreduktion. Dessert: Panettone och pandoro med kockens kräm."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Torsdag 31 december 2026",
-        "Köttmeny 110 €",
+        "Köttmeny 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Köttmeny och pris 110 €: Farinami Gardens officiella nyårsaffisch 2027.",
+      "sourceBasis": "Köttmeny och pris 120 €: Farinami Gardens officiella nyårsaffisch 2027.",
       "scheduleHeading": "Kvällens program och hålltider · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Boknings- och betalningsvillkor · Farinami Garden",
@@ -20464,12 +20464,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Köttmeny: tider meddelas senare. Vid allergier, celiaki eller stora sällskap, skriv till concierge på WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Vad kostar nyårsafton 2027 på Farinami Garden?",
-          "a": "Köttmeny: 110 € per person. Bokning på Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekräftas via onlinebetalning (+20% Servizio di Conciergerie & Transaction Fees) eller avgiftsfri (0%) banköverföring på WhatsApp +39 351 912 7047."
+          "a": "Köttmeny: 120 € per person. Bokning på Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekräftas via onlinebetalning (+20% Servizio di Conciergerie & Transaction Fees) eller avgiftsfri (0%) banköverföring på WhatsApp +39 351 912 7047."
         },
         {
           "q": "Vad ingår i Farinami Gardens köttmeny?",
@@ -20485,7 +20485,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Köttmeny · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Förrätter",
@@ -20509,26 +20509,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "no": {
-      "title": "Nyttårsaften 2027 · Farinami Garden: Kjøttmeny 110 €",
+      "title": "Nyttårsaften 2027 · Farinami Garden: Kjøttmeny 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Torsdag 31. desember 2026",
-      "description": "Nyttårsaften 2027 på Farinami Garden, Via Nino Bixio 1 i Sesto San Giovanni (nær T-banestasjonen M1 Sesto Rondò), torsdag 31. desember 2026. Kjøttmeny: 110 € per person. Tidspunktene kommer senere. Reservasjon på Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekreftes via nettbetaling (+20% Servizio di Conciergerie & Transaction Fees) eller 0% bankoverføring på WhatsApp +39 351 912 7047.",
+      "description": "Nyttårsaften 2027 på Farinami Garden, Via Nino Bixio 1 i Sesto San Giovanni (nær T-banestasjonen M1 Sesto Rondò), torsdag 31. desember 2026. Kjøttmeny: 120 € per person. Tidspunktene kommer senere. Reservasjon på Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekreftes via nettbetaling (+20% Servizio di Conciergerie & Transaction Fees) eller 0% bankoverføring på WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Kjøttmeny",
       "dressCode": "Kommer senere",
-      "priceSummary": "Kjøttmeny 110 €",
+      "priceSummary": "Kjøttmeny 120 €",
       "tiers": [
         {
           "label": "Kjøttmeny",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Forretter: Knivskåret tartar av Fassona-storfe, marinert ansjos og sitrongelé; Steinsoppflan med parmesanfondue. Pastaretter: Grønnsakslasagnette; Tagliatelle med villsvinragù. Hovedrett: Braisert svinekinn på potetvelouté med rødvinsreduksjon. Dessert: Panettone og pandoro med kokkens krem."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Torsdag 31. desember 2026",
-        "Kjøttmeny 110 €",
+        "Kjøttmeny 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Kjøttmeny og pris på 110 €: Farinami Gardens offisielle nyttårsplakat 2027.",
+      "sourceBasis": "Kjøttmeny og pris på 120 €: Farinami Gardens offisielle nyttårsplakat 2027.",
       "scheduleHeading": "Kveldens program og tider · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Bestillings- og betalingsvilkår · Farinami Garden",
@@ -20537,12 +20537,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Kjøttmeny: tidspunktene kommer senere. Ved allergier, cøliaki eller store selskaper kan du skrive til concierge på WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Hva koster nyttårsaften 2027 på Farinami Garden?",
-          "a": "Kjøttmeny: 110 € per person. Reservasjon på Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekreftes via nettbetaling (+20% Servizio di Conciergerie & Transaction Fees) eller 0% bankoverføring på WhatsApp +39 351 912 7047."
+          "a": "Kjøttmeny: 120 € per person. Reservasjon på Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) bekreftes via nettbetaling (+20% Servizio di Conciergerie & Transaction Fees) eller 0% bankoverføring på WhatsApp +39 351 912 7047."
         },
         {
           "q": "Hva står på kjøttmenyen til Farinami Garden?",
@@ -20558,7 +20558,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Kjøttmeny · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Forretter",
@@ -20582,26 +20582,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "is": {
-      "title": "Gamlárskvöld 2027 · Farinami Garden: Kjötmatseðill 110 €",
+      "title": "Gamlárskvöld 2027 · Farinami Garden: Kjötmatseðill 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Fimmtudagur 31. desember 2026",
-      "description": "Gamlárskvöld 2027 á Farinami Garden, Via Nino Bixio 1 í Sesto San Giovanni (nálægt neðanjarðarstöðinni M1 Sesto Rondò), fimmtudagur 31. desember 2026. Kjötmatseðill: 110 € á mann. Tímasetningar koma síðar. Sæti á Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) staðfestast með netgreiðslu (+20% Servizio di Conciergerie & Transaction Fees) eða 0% millifærslu á WhatsApp +39 351 912 7047.",
+      "description": "Gamlárskvöld 2027 á Farinami Garden, Via Nino Bixio 1 í Sesto San Giovanni (nálægt neðanjarðarstöðinni M1 Sesto Rondò), fimmtudagur 31. desember 2026. Kjötmatseðill: 120 € á mann. Tímasetningar koma síðar. Sæti á Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) staðfestast með netgreiðslu (+20% Servizio di Conciergerie & Transaction Fees) eða 0% millifærslu á WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Kjötmatseðill",
       "dressCode": "Kemur síðar",
-      "priceSummary": "Kjötmatseðill 110 €",
+      "priceSummary": "Kjötmatseðill 120 €",
       "tiers": [
         {
           "label": "Kjötmatseðill",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Forréttir: Hnífskorið tartar úr Fassona-nauti, marineraðar ansjósur og sítrónuhlaup; Steinsveppaflan með parmesanfondú. Pastaréttir: Grænmetislasagnette; Tagliatelle með villisvínaragù. Aðalréttur: Hægelduð svínakinn á kartöfluveloute með rauðvínsgljáa. Eftirréttur: Panettone og pandoro með kremi kokksins."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Fimmtudagur 31. desember 2026",
-        "Kjötmatseðill 110 €",
+        "Kjötmatseðill 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Kjötmatseðill og verð 110 €: opinbert áramótaplakat Farinami Garden 2027.",
+      "sourceBasis": "Kjötmatseðill og verð 120 €: opinbert áramótaplakat Farinami Garden 2027.",
       "scheduleHeading": "Dagskrá og tímasetningar kvöldsins · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Bókunar- og greiðsluskilmálar · Farinami Garden",
@@ -20610,12 +20610,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Kjötmatseðill: tímasetningar koma síðar. Vegna ofnæmis, glútenóþols eða stórra hópa skaltu skrifa móttökustjóra á WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Hvað kostar gamlárskvöld 2027 á Farinami Garden?",
-          "a": "Kjötmatseðill: 110 € á mann. Sæti á Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) staðfestast með netgreiðslu (+20% Servizio di Conciergerie & Transaction Fees) eða 0% millifærslu á WhatsApp +39 351 912 7047."
+          "a": "Kjötmatseðill: 120 € á mann. Sæti á Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) staðfestast með netgreiðslu (+20% Servizio di Conciergerie & Transaction Fees) eða 0% millifærslu á WhatsApp +39 351 912 7047."
         },
         {
           "q": "Hvað er á kjötmatseðli Farinami Garden?",
@@ -20631,7 +20631,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Kjötmatseðill · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Forréttir",
@@ -20655,26 +20655,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "uk": {
-      "title": "Новий рік 2027 · Farinami Garden: М’ясне меню 110 €",
+      "title": "Новий рік 2027 · Farinami Garden: М’ясне меню 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Четвер, 31 грудня 2026",
-      "description": "Новий рік 2027 у Farinami Garden: Via Nino Bixio 1, Сесто-Сан-Джованні (поруч зі станцією M1 Sesto Rondò), четвер, 31 грудня 2026. М’ясне меню: 110 € з особи. Час уточнюється. Бронювання у Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) підтверджується онлайн-оплатою (+20% Servizio di Conciergerie & Transaction Fees) або переказом з 0% комісії через WhatsApp +39 351 912 7047.",
+      "description": "Новий рік 2027 у Farinami Garden: Via Nino Bixio 1, Сесто-Сан-Джованні (поруч зі станцією M1 Sesto Rondò), четвер, 31 грудня 2026. М’ясне меню: 120 € з особи. Час уточнюється. Бронювання у Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) підтверджується онлайн-оплатою (+20% Servizio di Conciergerie & Transaction Fees) або переказом з 0% комісії через WhatsApp +39 351 912 7047.",
       "musicAndFormat": "М’ясне меню",
       "dressCode": "Уточнюється",
-      "priceSummary": "М’ясне меню 110 €",
+      "priceSummary": "М’ясне меню 120 €",
       "tiers": [
         {
           "label": "М’ясне меню",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Закуски: Тартар з яловичини фассона, мариновані анчоуси та лимонний гель; Флан з білих грибів із пармезановим фондю. Перші страви: Овочева лазанья; Тальятеле з рагу з кабана. Основна страва: Тушкована свиняча щічка на картопляному велюте з соусом з червоного вина. Десерт: Панетоне та пандоро з кремом від шефа."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Четвер, 31 грудня 2026",
-        "М’ясне меню 110 €",
+        "М’ясне меню 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "М’ясне меню та ціна 110 €: офіційна афіша Farinami Garden на Новий рік 2027.",
+      "sourceBasis": "М’ясне меню та ціна 120 €: офіційна афіша Farinami Garden на Новий рік 2027.",
       "scheduleHeading": "Програма та розклад вечора · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Умови бронювання та оплати · Farinami Garden",
@@ -20683,12 +20683,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "М’ясне меню: час уточнюється. Про алергії, целіакію чи великі компанії напишіть консьєржу у WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Скільки коштує Новий рік 2027 у Farinami Garden?",
-          "a": "М’ясне меню: 110 € з особи. Бронювання у Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) підтверджується онлайн-оплатою (+20% Servizio di Conciergerie & Transaction Fees) або переказом з 0% комісії через WhatsApp +39 351 912 7047."
+          "a": "М’ясне меню: 120 € з особи. Бронювання у Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) підтверджується онлайн-оплатою (+20% Servizio di Conciergerie & Transaction Fees) або переказом з 0% комісії через WhatsApp +39 351 912 7047."
         },
         {
           "q": "Що входить у м’ясне меню Farinami Garden?",
@@ -20704,7 +20704,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "М’ясне меню · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Закуски",
@@ -20728,26 +20728,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "sq": {
-      "title": "Viti i Ri 2027 · Farinami Garden: Menu me mish 110 €",
+      "title": "Viti i Ri 2027 · Farinami Garden: Menu me mish 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · E enjte, 31 dhjetor 2026",
-      "description": "Viti i Ri 2027 në Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (pranë stacionit M1 Sesto Rondò), e enjte, 31 dhjetor 2026. Menu me mish: 110 € për person. Oraret së shpejti. Rezervimi në Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) konfirmohet me pagesë online (+20% Servizio di Conciergerie & Transaction Fees) ose transfertë bankare 0% në WhatsApp +39 351 912 7047.",
+      "description": "Viti i Ri 2027 në Farinami Garden, Via Nino Bixio 1, Sesto San Giovanni (pranë stacionit M1 Sesto Rondò), e enjte, 31 dhjetor 2026. Menu me mish: 120 € për person. Oraret së shpejti. Rezervimi në Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) konfirmohet me pagesë online (+20% Servizio di Conciergerie & Transaction Fees) ose transfertë bankare 0% në WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Menu me mish",
       "dressCode": "Së shpejti",
-      "priceSummary": "Menu me mish 110 €",
+      "priceSummary": "Menu me mish 120 €",
       "tiers": [
         {
           "label": "Menu me mish",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Antipasta: Tartar viçi Fassona i prerë me thikë, açuge të marinuara dhe xhel limoni; Flan me kërpudha porçini dhe fondu parmixhani. Pjata të para: Lazanja të vogla me perime; Taliatele me ragu derri të egër. Pjata kryesore: Faqe derri e zier ngadalë mbi krem patatesh me reduktim vere të kuqe. Ëmbëlsirë: Panetone dhe pandoro me kremin e shefit."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "E enjte, 31 dhjetor 2026",
-        "Menu me mish 110 €",
+        "Menu me mish 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Menuja me mish dhe çmimi 110 €: posteri zyrtar i Farinami Garden për Vitin e Ri 2027.",
+      "sourceBasis": "Menuja me mish dhe çmimi 120 €: posteri zyrtar i Farinami Garden për Vitin e Ri 2027.",
       "scheduleHeading": "Programi dhe oraret e mbrëmjes · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Kushtet e rezervimit dhe pagesës · Farinami Garden",
@@ -20756,12 +20756,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Menu me mish: oraret së shpejti. Për alergji, celiaki ose tavolina të mëdha shkruajini concierge-it në WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Sa kushton Viti i Ri 2027 në Farinami Garden?",
-          "a": "Menu me mish: 110 € për person. Rezervimi në Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) konfirmohet me pagesë online (+20% Servizio di Conciergerie & Transaction Fees) ose transfertë bankare 0% në WhatsApp +39 351 912 7047."
+          "a": "Menu me mish: 120 € për person. Rezervimi në Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) konfirmohet me pagesë online (+20% Servizio di Conciergerie & Transaction Fees) ose transfertë bankare 0% në WhatsApp +39 351 912 7047."
         },
         {
           "q": "Çfarë përfshin menuja me mish e Farinami Garden?",
@@ -20777,7 +20777,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Menu me mish · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Antipasta",
@@ -20801,26 +20801,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "sr": {
-      "title": "Дочек Нове године 2027 · Farinami Garden: Месни мени 110 €",
+      "title": "Дочек Нове године 2027 · Farinami Garden: Месни мени 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Четвртак, 31. децембар 2026.",
-      "description": "Дочек Нове године 2027 у Farinami Garden-у, Via Nino Bixio 1, Сесто Сан Ђовани (близу станице M1 Sesto Rondò), четвртак, 31. децембар 2026.. Месни мени: 110 € по особи. Сатница ускоро. Резервација у Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) потврђује се онлајн уплатом (+20% Servizio di Conciergerie & Transaction Fees) или банковном уплатом са 0% накнаде на WhatsApp +39 351 912 7047.",
+      "description": "Дочек Нове године 2027 у Farinami Garden-у, Via Nino Bixio 1, Сесто Сан Ђовани (близу станице M1 Sesto Rondò), четвртак, 31. децембар 2026.. Месни мени: 120 € по особи. Сатница ускоро. Резервација у Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) потврђује се онлајн уплатом (+20% Servizio di Conciergerie & Transaction Fees) или банковном уплатом са 0% накнаде на WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Месни мени",
       "dressCode": "Ускоро",
-      "priceSummary": "Месни мени 110 €",
+      "priceSummary": "Месни мени 120 €",
       "tiers": [
         {
           "label": "Месни мени",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Предјела: Тартар од јунетине Фасона, маринирани инћуни и гел од лимуна; Флан од вргања са фондиом од пармезана. Прва јела: Лазањете са поврћем; Талијателе са рагуом од дивље свиње. Главно јело: Динстани свињски образи на крему од кромпира са редукцијом црног вина. Десерт: Панетоне и пандоро са кремом шефа."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Четвртак, 31. децембар 2026.",
-        "Месни мени 110 €",
+        "Месни мени 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Месни мени и цена од 110 €: званични плакат Farinami Garden-а за дочек 2027.",
+      "sourceBasis": "Месни мени и цена од 120 €: званични плакат Farinami Garden-а за дочек 2027.",
       "scheduleHeading": "Програм и сатница вечери · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Услови резервације и плаћања · Farinami Garden",
@@ -20829,12 +20829,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Месни мени: сатница ускоро. За алергије, целијакију или веће столове пишите консијержу на WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Колико кошта дочек Нове 2027. у Farinami Garden-у?",
-          "a": "Месни мени: 110 € по особи. Резервација у Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) потврђује се онлајн уплатом (+20% Servizio di Conciergerie & Transaction Fees) или банковном уплатом са 0% накнаде на WhatsApp +39 351 912 7047."
+          "a": "Месни мени: 120 € по особи. Резервација у Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) потврђује се онлајн уплатом (+20% Servizio di Conciergerie & Transaction Fees) или банковном уплатом са 0% накнаде на WhatsApp +39 351 912 7047."
         },
         {
           "q": "Шта садржи месни мени Farinami Garden-а?",
@@ -20850,7 +20850,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Месни мени · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Предјела",
@@ -20874,26 +20874,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "bs": {
-      "title": "Doček Nove godine 2027 · Farinami Garden: Mesni meni 110 €",
+      "title": "Doček Nove godine 2027 · Farinami Garden: Mesni meni 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Četvrtak, 31. decembar 2026.",
-      "description": "Doček Nove godine 2027 u Farinami Gardenu, Via Nino Bixio 1, Sesto San Giovanni (blizu stanice M1 Sesto Rondò), četvrtak, 31. decembar 2026.. Mesni meni: 110 € po osobi. Satnica uskoro. Rezervacija u Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potvrđuje se online plaćanjem (+20% Servizio di Conciergerie & Transaction Fees) ili bankovnom uplatom s 0% provizije na WhatsApp +39 351 912 7047.",
+      "description": "Doček Nove godine 2027 u Farinami Gardenu, Via Nino Bixio 1, Sesto San Giovanni (blizu stanice M1 Sesto Rondò), četvrtak, 31. decembar 2026.. Mesni meni: 120 € po osobi. Satnica uskoro. Rezervacija u Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potvrđuje se online plaćanjem (+20% Servizio di Conciergerie & Transaction Fees) ili bankovnom uplatom s 0% provizije na WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Mesni meni",
       "dressCode": "Uskoro",
-      "priceSummary": "Mesni meni 110 €",
+      "priceSummary": "Mesni meni 120 €",
       "tiers": [
         {
           "label": "Mesni meni",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Predjela: Tatarski biftek od junetine Fassona, marinirani inćuni i gel od limuna; Flan od vrganja s fondueom od parmezana. Prva jela: Lazanjete s povrćem; Tagliatelle s raguom od divlje svinje. Glavno jelo: Dinstani svinjski obrazi na kremi od krompira s redukcijom crnog vina. Desert: Panettone i pandoro s kremom chefa."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Četvrtak, 31. decembar 2026.",
-        "Mesni meni 110 €",
+        "Mesni meni 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Mesni meni i cijena od 110 €: zvanični plakat Farinami Gardena za doček 2027.",
+      "sourceBasis": "Mesni meni i cijena od 120 €: zvanični plakat Farinami Gardena za doček 2027.",
       "scheduleHeading": "Program i satnica večeri · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Uslovi rezervacije i plaćanja · Farinami Garden",
@@ -20902,12 +20902,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Mesni meni: satnica uskoro. Za alergije, celijakiju ili veće stolove pišite concierge službi na WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Koliko košta doček Nove 2027. u Farinami Gardenu?",
-          "a": "Mesni meni: 110 € po osobi. Rezervacija u Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potvrđuje se online plaćanjem (+20% Servizio di Conciergerie & Transaction Fees) ili bankovnom uplatom s 0% provizije na WhatsApp +39 351 912 7047."
+          "a": "Mesni meni: 120 € po osobi. Rezervacija u Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) potvrđuje se online plaćanjem (+20% Servizio di Conciergerie & Transaction Fees) ili bankovnom uplatom s 0% provizije na WhatsApp +39 351 912 7047."
         },
         {
           "q": "Što sadrži mesni meni Farinami Gardena?",
@@ -20923,7 +20923,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Mesni meni · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Predjela",
@@ -20947,26 +20947,26 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
       ]
     },
     "mk": {
-      "title": "Дочек на Нова година 2027 · Farinami Garden: Месно мени 110 €",
+      "title": "Дочек на Нова година 2027 · Farinami Garden: Месно мени 120 €",
       "subtitle": "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI) · Четврток, 31 декември 2026",
-      "description": "Дочек на Нова година 2027 во Farinami Garden, Via Nino Bixio 1, Сесто Сан Џовани (близу станицата M1 Sesto Rondò), четврток, 31 декември 2026. Месно мени: 110 € по лице. Часовите наскоро. Резервацијата во Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) се потврдува со онлајн наплата (+20% Servizio di Conciergerie & Transaction Fees) или банкарска уплата со 0% провизија на WhatsApp +39 351 912 7047.",
+      "description": "Дочек на Нова година 2027 во Farinami Garden, Via Nino Bixio 1, Сесто Сан Џовани (близу станицата M1 Sesto Rondò), четврток, 31 декември 2026. Месно мени: 120 € по лице. Часовите наскоро. Резервацијата во Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) се потврдува со онлајн наплата (+20% Servizio di Conciergerie & Transaction Fees) или банкарска уплата со 0% провизија на WhatsApp +39 351 912 7047.",
       "musicAndFormat": "Месно мени",
       "dressCode": "Наскоро",
-      "priceSummary": "Месно мени 110 €",
+      "priceSummary": "Месно мени 120 €",
       "tiers": [
         {
           "label": "Месно мени",
-          "price": "110 €",
+          "price": "120 €",
           "details": "Предјадења: Тартар од говедско Фасона, маринирани аншоа и гел од лимон; Флан од вргањ со фонди од пармезан. Први јадења: Лазањети со зеленчук; Талјатели со рагу од дива свиња. Главно јадење: Динстани свински образи на крем од компир со редукција од црвено вино. Десерт: Панетоне и пандоро со крем на шефот."
         }
       ],
       "highlights": [
         "Farinami Garden · Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
         "Четврток, 31 декември 2026",
-        "Месно мени 110 €",
+        "Месно мени 120 €",
         "WhatsApp: +39 351 912 7047"
       ],
-      "sourceBasis": "Месно мени и цена од 110 €: официјалниот плакат на Farinami Garden за дочекот 2027.",
+      "sourceBasis": "Месно мени и цена од 120 €: официјалниот плакат на Farinami Garden за дочекот 2027.",
       "scheduleHeading": "Програма и саатница на вечерта · Farinami Garden",
       "schedule": [],
       "conditionsHeading": "Услови за резервација и плаќање · Farinami Garden",
@@ -20975,12 +20975,12 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         "Месно мени: часовите наскоро. За алергии, целијакија или поголеми маси пишете му на консиержот на WhatsApp +39 351 912 7047."
       ],
       "offerPricesEur": [
-        110
+        120
       ],
       "customFaqs": [
         {
           "q": "Колку чини дочекот на 2027 во Farinami Garden?",
-          "a": "Месно мени: 110 € по лице. Резервацијата во Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) се потврдува со онлајн наплата (+20% Servizio di Conciergerie & Transaction Fees) или банкарска уплата со 0% провизија на WhatsApp +39 351 912 7047."
+          "a": "Месно мени: 120 € по лице. Резервацијата во Farinami Garden (Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)) се потврдува со онлајн наплата (+20% Servizio di Conciergerie & Transaction Fees) или банкарска уплата со 0% провизија на WhatsApp +39 351 912 7047."
         },
         {
           "q": "Што содржи месното мени на Farinami Garden?",
@@ -20996,7 +20996,7 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
         {
           "id": "farinami-menu-carne-2027",
           "title": "Месно мени · Farinami Garden",
-          "price": "110 €",
+          "price": "120 €",
           "courses": [
             {
               "course": "Предјадења",

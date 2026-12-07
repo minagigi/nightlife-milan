@@ -1322,8 +1322,8 @@ const RAW_SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
     "eventSlug": "capodanno-farinami-garden-sesto-san-giovanni",
     "partner": false,
     "name": "Farinami Garden",
-    "taglineIt": "Menù di carne di Capodanno · 110 € a persona",
-    "taglineEn": "New Year’s Eve meat menu · €110 per person",
+    "taglineIt": "Menù di carne di Capodanno · 120 € a persona",
+    "taglineEn": "New Year’s Eve meat menu · €120 per person",
     "district": "Sesto San Giovanni · Nord-Est Milano",
     "address": "Via Nino Bixio 1, 20099 Sesto San Giovanni (MI)",
     "hours": "TBA",
@@ -4941,7 +4941,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     "confirmed": true
   },
   {
-    "id": "farinami-carne-110",
+    "id": "farinami-carne-120",
     "venueId": "farinami-garden",
     "category": "gala-dinner",
     "featured": true,
@@ -4950,7 +4950,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     "descriptionIt": "Antipasti: battuta di Fassona, alici marinate e gel al limone; flan di porcini con fonduta di parmigiano. Primi: lasagnette alle verdure; tagliatelle al ragù di cinghiale. Secondo: guancia di maiale al brasato su vellutata di patate e riduzione al vino rosso. Dessert: panettone e pandoro con crema dello chef. Orari in aggiornamento. Prenotazione diretta online (+20% Servizio di Conciergerie & Transaction Fees calcolato al checkout) o bonifico 0% fee su WhatsApp +39 351 912 7047.",
     "descriptionEn": "Starters: hand-chopped Fassona beef tartare, marinated anchovies and lemon gel; porcini flan with Parmesan fondue. First courses: vegetable lasagnette; tagliatelle with wild boar ragù. Main course: braised pork cheek on potato velouté with red wine reduction. Dessert: panettone and pandoro with the chef’s cream. Times to be confirmed. Direct online booking (+20% Concierge Service & Transaction Fees at checkout) or 0%-fee bank transfer via WhatsApp +39 351 912 7047.",
     "arrivalTime": "TBA",
-    "basePriceCents": 11000,
+    "basePriceCents": 12000,
     "guestsPerUnit": 1,
     "genderPolicy": "equal",
     "maxQuantityPerOrder": 16,
