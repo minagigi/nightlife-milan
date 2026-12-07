@@ -1422,8 +1422,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual; più elegante per Capodanno.',
       },
       altTextImg: {
-        en: 'Piperita in Milan, the aircraft-style bar with portholes and numbered panel, real photo of the venue with evening colour grading.',
-        it: 'Piperita a Milano, il bancone a fusoliera con gli oblò e il pannello numerato, foto reale del locale con colori serali.',
+        en: 'Piperita in Milan, the aircraft-style bar with portholes and numbered panel, real photos of the venue and images recreated with AI from them.',
+        it: 'Piperita a Milano, il bancone a fusoliera con gli oblò e il pannello numerato, foto reali del locale e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
         en: 'The amatriciana is served until 02:00, handy after the countdown. Gruppo Tavola points to a car park nearby.',
@@ -1432,6 +1432,7 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/piperita-milano-card.webp',
     gallery: [
+      '/images/seo-events/master/piperita-milano-01.webp',
     ],
     isManaged: false,
     isPriority: false,

@@ -13491,33 +13491,35 @@
   },
   "piperita-milano-01": {
     "club": "piperita-milano",
-    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_04.jpg",
-    "raw_sha256": "e18191c9582d4b083f8f349359f17dbf75c39c9beb49df99973300eff8fe435b",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piperita-milano\\02-giraffa-arredo.jpg",
+    "raw_sha256": "0c1bebb94d92e6f67137a2be8139ce27bbc9bbc8061feadee3fbd2f259e9e257",
     "raw_size": [
-      1000,
-      1499
+      1280,
+      1707
     ],
     "centering": [
-      0.5,
-      0.46
+      0.0,
+      0.5
     ],
-    "mode": "real_optical_4x5_venue_master",
-    "arch_sim": 0.8318
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piperita-milano\\giraffa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "piperita-milano-01.webp": {
     "club": "piperita-milano",
-    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\piperita-milano_real_04.jpg",
-    "raw_sha256": "e18191c9582d4b083f8f349359f17dbf75c39c9beb49df99973300eff8fe435b",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piperita-milano\\02-giraffa-arredo.jpg",
+    "raw_sha256": "0c1bebb94d92e6f67137a2be8139ce27bbc9bbc8061feadee3fbd2f259e9e257",
     "raw_size": [
-      1000,
-      1499
+      1280,
+      1707
     ],
     "centering": [
-      0.5,
-      0.46
+      0.0,
+      0.5
     ],
-    "mode": "real_optical_4x5_venue_master",
-    "arch_sim": 0.8318
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piperita-milano\\giraffa.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "piperita-milano-02": {
     "club": "piperita-milano",
