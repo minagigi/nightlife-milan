@@ -25164,38 +25164,6 @@
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
-  "cascina-corten-milano-01": {
-    "club": "cascina-corten-milano",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
-    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
-    "raw_size": [
-      1280,
-      593
-    ],
-    "centering": [
-      0.4,
-      0.5
-    ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_02.jpg",
-    "source_url": "",
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
-  },
-  "cascina-corten-milano-01.webp": {
-    "club": "cascina-corten-milano",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
-    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
-    "raw_size": [
-      1280,
-      593
-    ],
-    "centering": [
-      0.4,
-      0.5
-    ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_02.jpg",
-    "source_url": "",
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
-  },
   "cascina-corten-milano-02": {
     "club": "cascina-corten-milano",
     "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
@@ -25230,67 +25198,71 @@
   },
   "cascina-corten-milano-card": {
     "club": "cascina-corten-milano",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
-    "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
+    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
     "raw_size": [
-      1398,
-      752
+      1280,
+      593
     ],
     "centering": [
-      0.35,
+      0.4,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_cover.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_02.jpg",
     "source_url": "",
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota_7dic": "copertina sostituita: la vista aerea era un'immagine IA (C2PA/SynthID); ora la foto di galleria approvata della sala"
   },
   "cascina-corten-milano-card.webp": {
     "club": "cascina-corten-milano",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
-    "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
+    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
     "raw_size": [
-      1398,
-      752
+      1280,
+      593
     ],
     "centering": [
-      0.35,
+      0.4,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_cover.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_02.jpg",
     "source_url": "",
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota_7dic": "copertina sostituita: la vista aerea era un'immagine IA (C2PA/SynthID); ora la foto di galleria approvata della sala"
   },
   "cascina-corten-milano": {
     "club": "cascina-corten-milano",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
-    "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
+    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
     "raw_size": [
-      1398,
-      752
+      1280,
+      593
     ],
     "centering": [
-      0.35,
+      0.4,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_cover.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_02.jpg",
     "source_url": "",
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota_7dic": "copertina sostituita: la vista aerea era un'immagine IA (C2PA/SynthID); ora la foto di galleria approvata della sala"
   },
   "cascina-corten-milano.webp": {
     "club": "cascina-corten-milano",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
-    "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
+    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
     "raw_size": [
-      1398,
-      752
+      1280,
+      593
     ],
     "centering": [
-      0.35,
+      0.4,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_cover.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_02.jpg",
     "source_url": "",
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota_7dic": "copertina sostituita: la vista aerea era un'immagine IA (C2PA/SynthID); ora la foto di galleria approvata della sala"
   },
   "coco-beach-lonato-01": {
     "club": "coco-beach-lonato",
@@ -27229,36 +27201,6 @@
     ],
     "centering": [
       0.5,
-      0.5
-    ],
-    "source_url": "",
-    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
-  },
-  "/images/events/capodanno-2027-posters/capodanno-cascina-corten-milano.webp": {
-    "club": "cascina-corten-milano",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
-    "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
-    "raw_size": [
-      1398,
-      752
-    ],
-    "centering": [
-      0.35,
-      0.5
-    ],
-    "source_url": "",
-    "mode": "locandina_from_approved_cover_20261206_capodanno_A"
-  },
-  "/images/events/cards-4x5/capodanno-2027-posters/capodanno-cascina-corten-milano.webp": {
-    "club": "cascina-corten-milano",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
-    "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
-    "raw_size": [
-      1398,
-      752
-    ],
-    "centering": [
-      0.35,
       0.5
     ],
     "source_url": "",

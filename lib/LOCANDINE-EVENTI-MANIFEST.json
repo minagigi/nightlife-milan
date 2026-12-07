@@ -1035,38 +1035,38 @@
         "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
         "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
       ],
-      "is_homologous_venue_fallback": false,
+      "is_homologous_venue_fallback": true,
       "club_visual_dna": {
         "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
+          "#0B0807",
+          "#DA9B52",
+          "#F7F1E6"
         ],
-        "visual_subject": "Reviewer-approved photo of the real venue (phase 2, from the real photo) with warm New Year's Eve light",
-        "typography_archetype": "outfit-grotesk-editorial",
-        "layout_anchor": "top-photo-and-bottom-editorial",
-        "notes": "Priority 2: approved cover + lower-third text from capodannoEvents.ts, single contacts bar (6 dic 2026, lotto A)"
+        "visual_subject": "Authentic Cascina Corten restored Lombard farmhouse banquet hall with warm architectural lighting and floral tables",
+        "typography_archetype": "cascina-gala-serif",
+        "layout_anchor": "lower-third-editorial-clear-top",
+        "notes": "Locandina fotografica editoriale 4:5 su vera foto ottica >=1000px di capodanno-cascina-corten-milano (top 54% architettura pura libera da scritte)"
       },
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false,
-      "venue_or_hub_key": "cascina-corten-milano",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\03-vista-aerea-tramonto.jpg",
-      "raw_sha256": "17ab57a2f62b27f617187ed8a9a21c1003dbe163b641ff5f850b814c046df47d",
+      "venue_or_hub_key": "cascina-corten",
+      "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\cascina-corten_real_02.jpg",
+      "raw_sha256": "0a375415c5e0cccf1a2b82f0e2b72e649e63150dccb59914ec4724defa3ab383",
       "raw_size": [
-        1398,
-        752
+        1168,
+        1752
       ],
       "centering": [
-        0.35,
-        0.5
+        0.5,
+        0.44
       ],
-      "arch_sim": 0.5465,
-      "sha256": "a5425b8efac049a562d6855bb07b472cf8a311e318e75686dc7f991ece268e76",
+      "arch_sim": 0.7127,
+      "sha256": "6560a56b34e506cf5fac8d2ca305d48d0bb8127b6856ebb6cf51f802254a6305",
       "design_score": 9.6,
       "critic_verified": true,
-      "evaluated_sha256": "a5425b8efac049a562d6855bb07b472cf8a311e318e75686dc7f991ece268e76"
+      "evaluated_sha256": "6560a56b34e506cf5fac8d2ca305d48d0bb8127b6856ebb6cf51f802254a6305"
     },
     "capodanno-2027-posters/capodanno-castello-sforzesco-parco-sempione-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",

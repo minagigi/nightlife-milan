@@ -448,7 +448,7 @@ export const capodannoLocationsVenueBatchA: Venue[] = [
       insiderTip: { en: 'For New Year’s Eve ask for a table in the first-floor restaurant, by the windows over the park; families can book the children’s menu.', it: 'Per Capodanno chiedi un tavolo nel ristorante al primo piano, vicino alle vetrate sul parco; le famiglie possono prenotare il menu bambini.' },
     },
     image: '/images/venues/editorial/cascina-corten-milano-card.webp',
-    gallery: ["/images/seo-events/master/cascina-corten-milano-01.webp", "/images/seo-events/master/cascina-corten-milano-02.webp"],
+    gallery: ["/images/seo-events/master/cascina-corten-milano-02.webp"],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
