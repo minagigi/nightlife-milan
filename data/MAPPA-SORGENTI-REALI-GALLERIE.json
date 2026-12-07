@@ -29523,5 +29523,69 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cortina\\wine-room.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "mascara-mantova-02": {
+    "club": "mascara-mantova",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\mascara-mantova\\03-pista-mirrorball.jpg",
+    "raw_sha256": "8fc9c43d28aacece9e14e971c822d62e2c820477316332b48879e5e080fc147c",
+    "raw_size": [
+      2362,
+      1575
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\mascara-mantova\\pista.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "mascara-mantova-02.webp": {
+    "club": "mascara-mantova",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\mascara-mantova\\03-pista-mirrorball.jpg",
+    "raw_sha256": "8fc9c43d28aacece9e14e971c822d62e2c820477316332b48879e5e080fc147c",
+    "raw_size": [
+      2362,
+      1575
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\mascara-mantova\\pista.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "mascara-mantova-03": {
+    "club": "mascara-mantova",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\mascara-mantova\\04-bancone-bar.jpg",
+    "raw_sha256": "7b048802a67318ab96ad65bc0ef79c7b2a8841b940f7025c29433de9439b4965",
+    "raw_size": [
+      2362,
+      1575
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\mascara-mantova\\bar.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "mascara-mantova-03.webp": {
+    "club": "mascara-mantova",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\mascara-mantova\\04-bancone-bar.jpg",
+    "raw_sha256": "7b048802a67318ab96ad65bc0ef79c7b2a8841b940f7025c29433de9439b4965",
+    "raw_size": [
+      2362,
+      1575
+    ],
+    "centering": [
+      0.3,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\mascara-mantova\\bar.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }

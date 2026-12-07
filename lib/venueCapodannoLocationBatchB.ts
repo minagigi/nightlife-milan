@@ -1178,6 +1178,8 @@ const ALL_B: Venue[] = [
     image: '/images/venues/editorial/mascara-mantova-card.webp',
     gallery: [
       '/images/seo-events/master/mascara-mantova-01.webp',
+      '/images/seo-events/master/mascara-mantova-02.webp',
+      '/images/seo-events/master/mascara-mantova-03.webp',
     ],
     isManaged: false,
     isPriority: false,

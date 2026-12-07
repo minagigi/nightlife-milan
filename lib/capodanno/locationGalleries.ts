@@ -9,6 +9,7 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-mantova-mascara-all-music-vanita': ['mascara-mantova-01', 'mascara-mantova-02', 'mascara-mantova-03'],
   'capodanno-the-beach-milano': ['the-beach-milano-02', 'the-beach-milano-03', 'the-beach-milano-04'],
   'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
   'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03', 'super-g-cortina-01'],
@@ -17,7 +18,6 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-molto-club-milano': [],
   'capodanno-tambourine-seregno-brianza': ['tambourine-seregno-01'],
   'capodanno-piperita-milano': ['piperita-milano-01'],
-  'capodanno-mantova-mascara-all-music-vanita': ['mascara-mantova-01'],
   'capodanno-the-sanctuary-milano': [],
   'capodanno-qc-terme-san-pellegrino': [],
   'capodanno-stopesce-agrate-brianza': ['stopesce-agrate-01'],
