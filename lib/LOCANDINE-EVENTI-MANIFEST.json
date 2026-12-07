@@ -7099,14 +7099,10 @@
       "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
     },
     "capodanno-2027-posters/capodanno-repvblic-milano.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "sha256": "d7300deb19079b24c603ce610b47bc5845e92c1758e20a1e6c2b1086479c05ac",
-      "evaluated_sha256": "d7300deb19079b24c603ce610b47bc5845e92c1758e20a1e6c2b1086479c05ac",
-      "revisione_ok_ref": "REVISIONE.jsonl#1315",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-repvblic-milano",
-      "top_ui_safe_zone_clear": true,
-      "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
+      "source_kind": "official_flyer",
+      "verified_official_source": "official_club_or_xceed_flyer:capodanno-repvblic-milano",
+      "sha256": "635e139095e800239b0ae907cb001267654bb3f0ac8d85bbe34ee2fee20a2f84",
+      "note": "7 dic 2026: rimessa la locandina ufficiale del Repvblic (sorgenti/assets/repvblic.jpg) intatta con barra Nightlife Milan, al posto della temporanea solo testo del lotto B (richiesta di Luigi)"
     },
     "capodanno-2027-posters/capodanno-rocket-club-milano-navigli.webp": {
       "source_kind": "typographic_no_photo_flyer",
