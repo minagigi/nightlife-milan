@@ -2149,7 +2149,7 @@ const ALL_B: Venue[] = [
     address: { streetAddress: 'Piazza Monte Grappa', addressLocality: 'Varese', addressRegion: 'VA', postalCode: '21100', addressCountry: 'IT' },
     category: VenueCategory.LIVE_MUSIC_VENUE,
     isPublicPlace: true,
-    credito: { autore: 'Phyrexian', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Varese_-_Piazza_Monte_Grappa_3878.jpg', modificata: true },
+    credito: { autore: 'Flodur63', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Varese,_VA_-_Piazza_Monte_Grappa_v_O,_Torre_Civica.jpg', modificata: true },
     coordinates: { latitude: 45.8196, longitude: 8.8251 },
     zone: MilanZone.SEMPIONE,
     sameAs: [],
@@ -2164,8 +2164,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza Monte Grappa in Varese with the Torre Civica and the Christmas tree. Photo by Phyrexian, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
-        it: 'Piazza Monte Grappa a Varese con la Torre Civica e l’albero di Natale. Foto di Phyrexian, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
+        en: 'The Torre Civica of Varese on Piazza Monte Grappa, with the Christmas tree. Photo by Flodur63, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'La Torre Civica di Varese su piazza Monte Grappa, con l’albero di Natale. Foto di Flodur63, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'No event in this square is confirmed for 31 December: check the City of Varese announcements before you go. The stations are about 10 minutes on foot; by car, use the Kennedy or Piazza Repubblica car parks.',
@@ -2173,7 +2173,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/piazza-varese-card.webp',
-    gallery: ["/images/seo-events/master/piazza-varese-01.webp", "/images/seo-events/master/piazza-varese-02.webp", "/images/seo-events/master/piazza-varese-03.webp", "/images/seo-events/master/piazza-varese-04.webp"],
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2387,6 +2388,7 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-piazza-varese',
   'v-noir-club-lissone',
   'v-piazza-lodi',
   'v-piazza-sondrio',

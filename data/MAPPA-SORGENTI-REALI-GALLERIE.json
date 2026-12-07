@@ -30581,5 +30581,101 @@
     "preframed_4x5": "generati\\noir-lissone\\sala-prive-ritocco.preframe.jpg",
     "source_url": null,
     "mode": "code_retouch_panel_from_r2_lottoB_20261207"
+  },
+  "piazza-varese-cover": {
+    "club": "piazza-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-varese\\02-torre-civica.jpg",
+    "raw_sha256": "c0ff9d214aa468ddd7715c606a6a15f0395a5832eefc316604e04f2061cb94e3",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-varese\\torre-civica-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-varese-cover.webp": {
+    "club": "piazza-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-varese\\02-torre-civica.jpg",
+    "raw_sha256": "c0ff9d214aa468ddd7715c606a6a15f0395a5832eefc316604e04f2061cb94e3",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-varese\\torre-civica-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-varese": {
+    "club": "piazza-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-varese\\02-torre-civica.jpg",
+    "raw_sha256": "c0ff9d214aa468ddd7715c606a6a15f0395a5832eefc316604e04f2061cb94e3",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-varese\\torre-civica-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-varese.webp": {
+    "club": "piazza-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-varese\\02-torre-civica.jpg",
+    "raw_sha256": "c0ff9d214aa468ddd7715c606a6a15f0395a5832eefc316604e04f2061cb94e3",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-varese\\torre-civica-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-varese-card": {
+    "club": "piazza-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-varese\\02-torre-civica.jpg",
+    "raw_sha256": "c0ff9d214aa468ddd7715c606a6a15f0395a5832eefc316604e04f2061cb94e3",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-varese\\torre-civica-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-varese-card.webp": {
+    "club": "piazza-varese",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-varese\\02-torre-civica.jpg",
+    "raw_sha256": "c0ff9d214aa468ddd7715c606a6a15f0395a5832eefc316604e04f2061cb94e3",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-varese\\torre-civica-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
   }
 }

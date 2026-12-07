@@ -13,7 +13,6 @@ export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<st
   'piazza-lecco',
   'piazza-pavia',
   'piazza-sordello-mantova',
-  'piazza-varese',
   'q-club-milano',
   'qc-terme-bormio-bagni-nuovi',
   'rocket-club-milano',
