@@ -11,7 +11,6 @@ export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<st
   'noir-club-lissone',
   'old-fashion-milano',
   'oneway-club-sesto-san-giovanni',
-  'piazza-cremona',
   'piazza-duomo-milano',
   'piazza-lecco',
   'piazza-lodi',

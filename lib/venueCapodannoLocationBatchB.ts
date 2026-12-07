@@ -2108,7 +2108,7 @@ const ALL_B: Venue[] = [
     address: { streetAddress: 'Piazza Sordello', addressLocality: 'Mantova', addressRegion: 'MN', postalCode: '46100', addressCountry: 'IT' },
     category: VenueCategory.LIVE_MUSIC_VENUE,
     isPublicPlace: true,
-    credito: { autore: 'Jakub Hałun', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:20110720_Mantova_Piazza_Sordello_3514.jpg', modificata: true },
+    credito: { autore: 'Capricornis crispus', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Piazza_Sordello_-_Mantova.jpg', modificata: true },
     coordinates: { latitude: 45.159, longitude: 10.7917 },
     zone: MilanZone.PORTA_ROMANA,
     sameAs: [],
@@ -2123,8 +2123,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza Sordello in Mantua seen from under the porticoes. Photo by Jakub Hałun, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
-        it: 'Piazza Sordello a Mantova vista da sotto i portici. Foto di Jakub Hałun, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
+        en: 'Palazzo Bonacolsi on Piazza Sordello in Mantua. Photo by Capricornis crispus, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Palazzo Bonacolsi su piazza Sordello a Mantova. Foto di Capricornis crispus, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'In 2025 there were security checks at the entrances to the square, so allow extra time and carry little. The station is about 15 minutes on foot; the centre is a restricted traffic zone, so park at Cadorna or Porta Cerese.',
@@ -2162,8 +2162,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza Monte Grappa in Varese with the fountain and the Torre Civica. Photo by Phyrexian, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
-        it: 'Piazza Monte Grappa a Varese con la fontana e la Torre Civica. Foto di Phyrexian, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
+        en: 'Piazza Monte Grappa in Varese with the Torre Civica and the Christmas tree. Photo by Phyrexian, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Piazza Monte Grappa a Varese con la Torre Civica e l’albero di Natale. Foto di Phyrexian, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'No event in this square is confirmed for 31 December: check the City of Varese announcements before you go. The stations are about 10 minutes on foot; by car, use the Kennedy or Piazza Repubblica car parks.',
@@ -2201,8 +2201,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'The Broletto of Pavia on Piazza della Vittoria, lit up in the evening. Photo by Congolandia.g, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
-        it: 'Il Broletto di Pavia su piazza della Vittoria, illuminato la sera. Foto di Congolandia.g, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
+        en: 'Piazza della Vittoria in Pavia with the dome of the Duomo. Photo by Congolandia.g, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Piazza della Vittoria a Pavia con la cupola del Duomo. Foto di Congolandia.g, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'Walk on to Piazza del Duomo, just behind the Broletto, to see the cathedral and the Regisole. The station is about 12 minutes on foot; by car, use the Castello or Piazza Petrarca car parks.',
@@ -2249,7 +2249,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/piazza-cremona-card.webp',
-    gallery: ["/images/seo-events/master/piazza-cremona-01.webp", "/images/seo-events/master/piazza-cremona-02.webp", "/images/seo-events/master/piazza-cremona-03.webp", "/images/seo-events/master/piazza-cremona-04.webp"],
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2318,8 +2319,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto in montagna.',
       },
       altTextImg: {
-        en: 'Piazza Garibaldi in Sondrio with the Banca Popolare di Sondrio building and the mountains of Valtellina. Photo by Lantus, CC BY-SA 3.0, via Wikimedia Commons, cropped.',
-        it: 'Piazza Garibaldi a Sondrio con la sede della Banca Popolare di Sondrio e le montagne della Valtellina. Foto di Lantus, CC BY-SA 3.0, da Wikimedia Commons, ritagliata.',
+        en: 'Piazza Garibaldi in Sondrio with the obelisk, the Banca Popolare di Sondrio and the mountains of Valtellina. Photo by Lantus, CC BY-SA 3.0, via Wikimedia Commons, cropped.',
+        it: 'Piazza Garibaldi a Sondrio con l’obelisco, la Banca Popolare di Sondrio e le montagne della Valtellina. Foto di Lantus, CC BY-SA 3.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'For New Year’s Eve 2024 the City of Sondrio reported large crowds in the square, with concerts from 22:30: arrive early. The station is about 8 minutes on foot; by car, park in the centre at Piazza Campello or Via Trieste.',
@@ -2382,6 +2383,7 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-piazza-cremona',
   'v-piazza-vittorio-veneto-bergamo',
   'v-piazza-loggia-brescia',
   'v-piazza-cavour-como',

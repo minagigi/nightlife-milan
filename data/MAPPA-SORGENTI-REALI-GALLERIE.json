@@ -30131,5 +30131,101 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-vittorio-veneto-bergamo\\torre-caduti-vera.preframe.jpg",
     "source_url": null,
     "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cremona-cover": {
+    "club": "piazza-cremona",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cremona\\05-duomo-portici.jpg",
+    "raw_sha256": "1021c7ad92da62cce3c7f9970828a795c27a3c40e4fa28481f856f0b9b513a26",
+    "raw_size": [
+      1280,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cremona\\duomo-dai-portici-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cremona-cover.webp": {
+    "club": "piazza-cremona",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cremona\\05-duomo-portici.jpg",
+    "raw_sha256": "1021c7ad92da62cce3c7f9970828a795c27a3c40e4fa28481f856f0b9b513a26",
+    "raw_size": [
+      1280,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cremona\\duomo-dai-portici-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cremona": {
+    "club": "piazza-cremona",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cremona\\05-duomo-portici.jpg",
+    "raw_sha256": "1021c7ad92da62cce3c7f9970828a795c27a3c40e4fa28481f856f0b9b513a26",
+    "raw_size": [
+      1280,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cremona\\duomo-dai-portici-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cremona.webp": {
+    "club": "piazza-cremona",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cremona\\05-duomo-portici.jpg",
+    "raw_sha256": "1021c7ad92da62cce3c7f9970828a795c27a3c40e4fa28481f856f0b9b513a26",
+    "raw_size": [
+      1280,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cremona\\duomo-dai-portici-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cremona-card": {
+    "club": "piazza-cremona",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cremona\\05-duomo-portici.jpg",
+    "raw_sha256": "1021c7ad92da62cce3c7f9970828a795c27a3c40e4fa28481f856f0b9b513a26",
+    "raw_size": [
+      1280,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cremona\\duomo-dai-portici-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-cremona-card.webp": {
+    "club": "piazza-cremona",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-cremona\\05-duomo-portici.jpg",
+    "raw_sha256": "1021c7ad92da62cce3c7f9970828a795c27a3c40e4fa28481f856f0b9b513a26",
+    "raw_size": [
+      1280,
+      1707
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cremona\\duomo-dai-portici-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
   }
 }
