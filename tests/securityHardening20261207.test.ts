@@ -62,3 +62,110 @@ test('login CRM: dopo 5 errori la connessione è bloccata, le altre no', async (
   // finestra successiva: di nuovo libero
   assert.equal(await crmLoginBlocked(ip, now + 16 * 60 * 1000), false);
 });
+
+import {
+  clearCrmAuthMemoryStoreForTests,
+  createCrmRecoveryGrant,
+  encryptCrmVaultSecret,
+  hashCrmPassword,
+  resolveActiveCrmCredentials,
+  updateCrmVaultCredentials,
+  verifyCrmCredentialsInput,
+  verifyCrmPasswordHash,
+  verifyCrmRecoveryGrant,
+  writeCrmVaultDocForTests,
+} from '@/lib/crmAuthVault';
+import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
+
+const VAULT_SECRET = 'test-crm-session-secret-with-at-least-thirty-two-bytes-12345';
+
+async function withVaultEnv(fn: () => Promise<void>): Promise<void> {
+  const prev = {
+    BLOB_READ_WRITE_TOKEN: process.env.BLOB_READ_WRITE_TOKEN,
+    CRM_SESSION_SECRET: process.env.CRM_SESSION_SECRET,
+    CRM_USER: process.env.CRM_USER,
+    CRM_PASSWORD: process.env.CRM_PASSWORD,
+  };
+  delete process.env.BLOB_READ_WRITE_TOKEN;
+  process.env.CRM_SESSION_SECRET = VAULT_SECRET;
+  process.env.CRM_USER = 'admin-env';
+  process.env.CRM_PASSWORD = 'env-password-123';
+  clearCrmAuthMemoryStoreForTests();
+  try {
+    await fn();
+  } finally {
+    clearCrmAuthMemoryStoreForTests();
+    for (const [k, v] of Object.entries(prev)) {
+      if (v === undefined) delete process.env[k];
+      else process.env[k] = v;
+    }
+  }
+}
+
+test('password CRM: impronta scrypt, mai la password in chiaro', () => {
+  const h = hashCrmPassword('una-password-lunga-1');
+  assert.equal(h.algo, 'scrypt');
+  assert.ok(!JSON.stringify(h).includes('una-password-lunga-1'));
+  assert.equal(verifyCrmPasswordHash('una-password-lunga-1', h), true);
+  assert.equal(verifyCrmPasswordHash('una-password-lunga-2', h), false);
+  assert.notDeepEqual(hashCrmPassword('una-password-lunga-1'), h);
+});
+
+test('password CRM: il cambio salva solo l’impronta', () =>
+  withVaultEnv(async () => {
+    const res = await updateCrmVaultCredentials('env-password-123', 'admin-nuovo', 'password-nuova-456');
+    assert.equal(res.ok, true);
+    const active = await resolveActiveCrmCredentials();
+    assert.equal(active?.username, 'admin-nuovo');
+    assert.equal(active?.checkPassword('password-nuova-456'), true);
+    assert.equal(active?.legacyEncrypted, undefined);
+    assert.equal((await verifyCrmCredentialsInput('admin-nuovo', 'password-nuova-456')).ok, true);
+  }));
+
+test('password CRM: il vecchio vault cifrato si converte al primo accesso, stessa epoca', () =>
+  withVaultEnv(async () => {
+    const box = encryptCrmVaultSecret({
+      username: 'admin-vecchio',
+      password: 'vecchia-password-789',
+      updatedAt: '2026-11-01T00:00:00.000Z',
+      updatedBy: 'test',
+    });
+    writeCrmVaultDocForTests({
+      version: 1,
+      passwordEpoch: 4,
+      updatedAt: '2026-11-01T00:00:00.000Z',
+      encrypted: box,
+    });
+    const before = await resolveActiveCrmCredentials();
+    assert.equal(before?.legacyEncrypted, true);
+    assert.equal(before?.passwordEpoch, 4);
+    const login = await verifyCrmCredentialsInput('admin-vecchio', 'vecchia-password-789');
+    assert.equal(login.ok, true);
+    const after = await resolveActiveCrmCredentials();
+    assert.equal(after?.legacyEncrypted, undefined);
+    assert.equal(after?.passwordEpoch, 4);
+    assert.equal(after?.checkPassword('vecchia-password-789'), true);
+  }));
+
+test('recupero CRM: il permesso vale 15 minuti e solo per l’epoca corrente', () =>
+  withVaultEnv(async () => {
+    const now = 1_900_000_000;
+    const grant = createCrmRecoveryGrant(3, VAULT_SECRET, now);
+    assert.equal(verifyCrmRecoveryGrant(grant, 3, VAULT_SECRET, now + 60), true);
+    assert.equal(verifyCrmRecoveryGrant(grant, 4, VAULT_SECRET, now + 60), false);
+    assert.equal(verifyCrmRecoveryGrant(grant, 3, VAULT_SECRET, now + 16 * 60), false);
+    assert.equal(verifyCrmRecoveryGrant(grant, 3, 'altro-segreto-lungo-abbastanza-1234567890', now + 60), false);
+    assert.equal(verifyCrmRecoveryGrant(grant.replace(/\.3\./, '.9.'), 9, VAULT_SECRET, now + 60), false);
+    const res = await updateCrmVaultCredentials({ recoveryGrant: true }, 'admin-env', 'scelta-dopo-recupero-1');
+    assert.equal(res.ok, true);
+    assert.equal((await verifyCrmCredentialsInput('admin-env', 'scelta-dopo-recupero-1')).ok, true);
+  }));
+
+test('limite in memoria: oltre la soglia la connessione è fermata, le altre no', () => {
+  const lim = createMemoryRateLimiter({ windowMs: 1000, maxPerKey: 2 });
+  assert.equal(lim.take('a', 0), true);
+  assert.equal(lim.take('a', 10), true);
+  assert.equal(lim.take('a', 20), false);
+  assert.equal(lim.take('b', 20), true);
+  assert.equal(lim.take('a', 1500), true);
+});

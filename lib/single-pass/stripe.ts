@@ -462,7 +462,13 @@ export async function verifyPaymentIntentAndFinalizeOrder(
     return { ok: false, order, reason: 'PAYMENT_UNAVAILABLE' };
   }
 
-  if (pi.metadata?.order_id && pi.metadata.order_id !== order.id) {
+  // Il pagamento deve appartenere a questo ordine: o lo dice la metadata che il
+  // sito scrive su ogni PaymentIntent, o è proprio quello salvato sull'ordine.
+  // Un pagamento riuscito di un altro incasso (senza metadata) non può segnare
+  // pagato un ordine qualsiasi.
+  const piOrderId = pi.metadata?.order_id || '';
+  const isStoredPi = Boolean(order.stripePaymentIntentId && (pi.id || targetPiId) === order.stripePaymentIntentId);
+  if (piOrderId ? piOrderId !== order.id : !isStoredPi) {
     return { ok: false, order, reason: 'ORDER_MISMATCH' };
   }
 

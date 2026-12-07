@@ -1,7 +1,10 @@
 import { NextResponse } from 'next/server';
 import {
+  CRM_RECOVERY_GRANT_COOKIE,
+  CRM_RECOVERY_GRANT_TTL_SECONDS,
   assertSameOriginRequest,
   consumeCrmRecoveryChallenge,
+  createCrmRecoveryGrant,
   resolveActiveCrmCredentials,
 } from '@/lib/crmAuthVault';
 import {
@@ -50,13 +53,25 @@ export async function POST(request: Request) {
     active.passwordEpoch,
   );
 
+  // La password non viene mai restituita: il link apre la sessione e dà un
+  // permesso di 15 minuti per sceglierne una nuova.
   const response = NextResponse.json({
     ok: true,
     username: active.username,
-    password: active.password,
     source: active.source,
     crmHref: crmHomePath(locale),
   });
+  response.cookies.set(
+    CRM_RECOVERY_GRANT_COOKIE,
+    createCrmRecoveryGrant(active.passwordEpoch, sessionSecret),
+    {
+      httpOnly: true,
+      secure: process.env.NODE_ENV === 'production',
+      sameSite: 'strict',
+      path: '/api/crm/credentials',
+      maxAge: CRM_RECOVERY_GRANT_TTL_SECONDS,
+    },
+  );
   response.cookies.set(CRM_SESSION_COOKIE, sessionToken, {
     httpOnly: true,
     secure: process.env.NODE_ENV === 'production',

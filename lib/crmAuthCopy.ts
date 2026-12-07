@@ -58,6 +58,7 @@ export interface CrmAuthCopy {
   foundBoxSubtitle: string;
   activeUserLabel: string;
   activePasswordLabel: string;
+  passwordNotShownNote: string;
   copyButton: string;
   copiedButton: string;
   openCrmNowCta: string;
@@ -143,19 +144,21 @@ const IT_COPY: CrmAuthCopy = {
   invalidTokenBody:
     'Questo collegamento di sicurezza ha superato i 15 minuti di validità oppure non è completo. Richiedi un nuovo link dalla pagina di accesso.',
   usedTokenBody:
-    'Questo collegamento monouso è già stato utilizzato. Per motivi di sicurezza ogni link mostra le credenziali una sola volta: richiedine uno nuovo in pochi secondi.',
+    'Questo collegamento monouso è già stato utilizzato. Per motivi di sicurezza ogni link vale una volta sola: richiedine uno nuovo in pochi secondi.',
   requestNewLinkCta: 'Richiedi un nuovo link di recupero',
-  foundBoxTitle: 'Credenziali CRM attive ritrovate',
+  foundBoxTitle: 'Accesso al CRM ripristinato',
   foundBoxSubtitle:
-    'La tua sessione amministrativa è già attiva. Puoi copiare i dati qui sotto per conservarli, entrare subito nel CRM oppure scegliere una nuova password.',
+    'La tua sessione amministrativa è già attiva. Puoi entrare subito nel CRM oppure scegliere qui sotto una password nuova.',
   activeUserLabel: 'Utente attivo',
   activePasswordLabel: 'Password attiva',
+  passwordNotShownNote:
+    'La password non viene mostrata: è salvata in modo che nessuno, nemmeno il sito, possa leggerla. Se non la ricordi, scegline una nuova qui sotto (hai 15 minuti).',
   copyButton: 'Copia',
   copiedButton: 'Copiato',
   openCrmNowCta: 'Entra subito nel CRM',
   changePasswordSectionTitle: 'Aggiorna utente o password CRM',
   changePasswordSectionLead:
-    'Se preferisci impostare una nuova password più comoda da ricordare, compilala qui sotto. Tutte le sessioni precedenti verranno revocate subito.',
+    'Scegli la nuova password, senza bisogno di quella vecchia. Tutte le sessioni precedenti verranno revocate subito.',
   currentPasswordLabel: 'Password attuale',
   currentPasswordRequired: 'Inserisci la password attuale.',
   currentPasswordWrong: 'La password attuale inserita non corrisponde a quella attiva.',
@@ -236,19 +239,21 @@ const EN_COPY: CrmAuthCopy = {
   invalidTokenBody:
     'This security link has passed its 15-minute window or is incomplete. Request a fresh link from the sign-in page.',
   usedTokenBody:
-    'This one-time link has already been used. Each recovery link reveals credentials once; request a fresh link in seconds.',
+    'This one-time link has already been used. Each recovery link works once; request a fresh link in seconds.',
   requestNewLinkCta: 'Request a new recovery link',
-  foundBoxTitle: 'Active CRM credentials',
+  foundBoxTitle: 'CRM access restored',
   foundBoxSubtitle:
-    'Your admin session is now active. Copy your credentials below, jump straight into the CRM or set a new password.',
+    'Your admin session is now active. Jump straight into the CRM or set a new password below.',
   activeUserLabel: 'Active username',
   activePasswordLabel: 'Active password',
+  passwordNotShownNote:
+    'The password is not shown: it is stored so that nobody, not even the site, can read it. If you do not remember it, set a new one below (you have 15 minutes).',
   copyButton: 'Copy',
   copiedButton: 'Copied',
   openCrmNowCta: 'Enter CRM now',
   changePasswordSectionTitle: 'Update CRM username or password',
   changePasswordSectionLead:
-    'Want to switch to a password that is easier to keep track of? Set it below. Earlier sessions are invalidated right away.',
+    'Choose the new password; the old one is not needed. Earlier sessions are invalidated right away.',
   currentPasswordLabel: 'Current password',
   currentPasswordRequired: 'Enter your current password.',
   currentPasswordWrong: 'The current password does not match the active one.',

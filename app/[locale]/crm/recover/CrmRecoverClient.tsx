@@ -38,10 +38,8 @@ export default function CrmRecoverClient({
   });
 
   const [foundUsername, setFoundUsername] = useState('');
-  const [foundPassword, setFoundPassword] = useState('');
   const [crmHref, setCrmHref] = useState(locale && locale !== 'en' ? `/${locale}/crm` : '/crm');
-  const [showFoundPassword, setShowFoundPassword] = useState(false);
-  const [copiedField, setCopiedField] = useState<'user' | 'pass' | null>(null);
+  const [copiedField, setCopiedField] = useState<'user' | null>(null);
 
   const [newUsername, setNewUsername] = useState('');
   const [newPassword, setNewPassword] = useState('');
@@ -68,7 +66,7 @@ export default function CrmRecoverClient({
     }
   }
 
-  async function copyText(value: string, which: 'user' | 'pass') {
+  async function copyText(value: string, which: 'user') {
     try {
       await navigator.clipboard.writeText(value);
       setCopiedField(which);
@@ -94,11 +92,10 @@ export default function CrmRecoverClient({
         ok?: boolean;
         error?: string;
         username?: string;
-        password?: string;
         crmHref?: string;
       };
 
-      if (!response.ok || !data.ok || !data.username || !data.password) {
+      if (!response.ok || !data.ok || !data.username) {
         if (data.error === 'used') {
           setTokenState('used');
         } else {
@@ -108,7 +105,6 @@ export default function CrmRecoverClient({
       }
 
       setFoundUsername(data.username);
-      setFoundPassword(data.password);
       setNewUsername(data.username);
       if (data.crmHref) setCrmHref(data.crmHref);
       setTokenState('unlocked');
@@ -145,8 +141,8 @@ export default function CrmRecoverClient({
       const response = await fetch('/api/crm/credentials', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
+        // Nessuna password attuale: vale il permesso dato dal link di recupero.
         body: JSON.stringify({
-          currentPassword: foundPassword,
           newUsername: newUsername.trim(),
           newPassword,
         }),
@@ -163,7 +159,6 @@ export default function CrmRecoverClient({
         return;
       }
       setFoundUsername(data.username || newUsername.trim());
-      setFoundPassword(newPassword);
       setNewPassword('');
       setConfirmPassword('');
       setSavedBanner(true);
@@ -249,36 +244,9 @@ export default function CrmRecoverClient({
                   </div>
                 </div>
 
-                <div className="border border-[#0A0A0C] bg-[#FFFFFF] p-3.5">
-                  <span className="block text-xs font-bold uppercase tracking-wider text-[#4B4D55]">
-                    {copy.activePasswordLabel}
-                  </span>
-                  <div className="mt-1.5 flex items-center justify-between gap-2">
-                    <code className="min-w-0 flex-1 break-all font-mono text-sm font-bold text-[#0A0A0C]">
-                      {showFoundPassword ? foundPassword : '••••••••••••••••'}
-                    </code>
-                    <button
-                      type="button"
-                      onClick={() => setShowFoundPassword((prev) => !prev)}
-                      aria-label={showFoundPassword ? copy.hidePassword : copy.showPassword}
-                      className="inline-flex h-11 w-11 shrink-0 items-center justify-center border border-[#0A0A0C] bg-[#FFFFFF] text-[#0A0A0C] hover:bg-[#EDEBE6]"
-                    >
-                      {showFoundPassword ? (
-                        <EyeOff className="h-4 w-4" aria-hidden="true" />
-                      ) : (
-                        <Eye className="h-4 w-4" aria-hidden="true" />
-                      )}
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => copyText(foundPassword, 'pass')}
-                      className="inline-flex h-11 shrink-0 items-center gap-1.5 border border-[#0A0A0C] bg-[#EDEBE6] px-3 text-xs font-bold text-[#0A0A0C] hover:bg-[#E0DDD6]"
-                    >
-                      <Copy className="h-3.5 w-3.5" aria-hidden="true" />
-                      {copiedField === 'pass' ? copy.copiedButton : copy.copyButton}
-                    </button>
-                  </div>
-                </div>
+                <p className="border border-[#0A0A0C] bg-[#FFFFFF] p-3.5 text-sm leading-6 text-[#0A0A0C]">
+                  {copy.passwordNotShownNote}
+                </p>
               </div>
 
               <a

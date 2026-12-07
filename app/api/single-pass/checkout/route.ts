@@ -451,22 +451,39 @@ export async function POST(request: Request) {
   const passwordSalt = existingMember?.passwordSalt;
   const passwordHash = existingMember?.passwordHash;
 
-  const member = await saveMember({
-    id: memberId,
-    email,
-    fullName,
-    whatsapp,
-    age,
-    ...(country ? { country } : existingMember?.country ? { country: existingMember.country } : {}),
-    spokenLanguages:
-      spokenLanguages.length > 0 ? spokenLanguages : existingMember?.spokenLanguages || ['Italiano'],
-    dietaryNotes: dietaryNotes || existingMember?.dietaryNotes,
-    ...(passwordSalt ? { passwordSalt } : {}),
-    ...(passwordHash ? { passwordHash } : {}),
-    orderIds: [...(existingMember?.orderIds || []), orderId],
-    createdAt: existingMember?.createdAt || nowIso,
-    updatedAt: nowIso,
-  });
+  // Chi non ha dimostrato di possedere l'email (sessione piena o password giusta)
+  // non può cambiare il profilo di un cliente esistente: i dati del modulo
+  // restano sull'ordine, il profilo riceve solo il nuovo ordine.
+  const provedOwnership =
+    Boolean(existingSession?.full && normalizeEmail(existingSession.email) === email) ||
+    Boolean(
+      password &&
+        existingMember?.passwordHash &&
+        existingMember.passwordSalt &&
+        verifyPassword(password, existingMember.passwordSalt, existingMember.passwordHash),
+    );
+  const member = existingMember && !provedOwnership
+    ? await saveMember({
+        ...existingMember,
+        orderIds: [...(existingMember.orderIds || []), orderId],
+        updatedAt: nowIso,
+      })
+    : await saveMember({
+        id: memberId,
+        email,
+        fullName,
+        whatsapp,
+        age,
+        ...(country ? { country } : existingMember?.country ? { country: existingMember.country } : {}),
+        spokenLanguages:
+          spokenLanguages.length > 0 ? spokenLanguages : existingMember?.spokenLanguages || ['Italiano'],
+        dietaryNotes: dietaryNotes || existingMember?.dietaryNotes,
+        ...(passwordSalt ? { passwordSalt } : {}),
+        ...(passwordHash ? { passwordHash } : {}),
+        orderIds: [...(existingMember?.orderIds || []), orderId],
+        createdAt: existingMember?.createdAt || nowIso,
+        updatedAt: nowIso,
+      });
 
   const order: SinglePassOrder = {
     id: orderId,
@@ -485,7 +502,7 @@ export async function POST(request: Request) {
       whatsapp,
       age,
       ...(country ? { country } : {}),
-      spokenLanguages: member.spokenLanguages,
+      spokenLanguages: spokenLanguages.length > 0 ? spokenLanguages : member.spokenLanguages,
       ...(dietaryNotes ? { dietaryNotes } : {}),
     },
     items: orderItems,

@@ -51,6 +51,39 @@ interface CrmCredentialsBlobDoc {
   encrypted: EncryptedSecretBox;
 }
 
+/** Impronta scrypt della password: dal 7 dic 2026 la password non si salva più cifrata (cioè recuperabile). */
+export interface CrmPasswordHash {
+  algo: 'scrypt';
+  salt: string;
+  hash: string;
+}
+
+interface CrmCredentialsBlobDocV2 {
+  version: 2;
+  passwordEpoch: number;
+  updatedAt: string;
+  updatedBy: string;
+  username: string;
+  password: CrmPasswordHash;
+}
+
+export function hashCrmPassword(password: string): CrmPasswordHash {
+  const salt = crypto.randomBytes(16);
+  const hash = crypto.scryptSync(password, salt, 64);
+  return { algo: 'scrypt', salt: salt.toString('base64url'), hash: hash.toString('base64url') };
+}
+
+export function verifyCrmPasswordHash(candidate: string, stored: CrmPasswordHash | undefined): boolean {
+  if (!stored || stored.algo !== 'scrypt' || !stored.salt || !stored.hash) return false;
+  try {
+    const expected = Buffer.from(stored.hash, 'base64url');
+    const actual = crypto.scryptSync(candidate, Buffer.from(stored.salt, 'base64url'), expected.length);
+    return expected.length > 0 && crypto.timingSafeEqual(actual, expected);
+  } catch {
+    return false;
+  }
+}
+
 interface RecoveryUsedMarker {
   version: 1;
   jti: string;
@@ -66,6 +99,12 @@ export function crmAuthBlobConfigured(): boolean {
 
 export function clearCrmAuthMemoryStoreForTests(): void {
   memoryAuthBlobs.clear();
+}
+
+/** Solo test: scrive un documento credenziali nel deposito in memoria (es. il vecchio formato cifrato). */
+export function writeCrmVaultDocForTests(doc: unknown): void {
+  if (crmAuthBlobConfigured()) throw new Error('solo con il deposito in memoria');
+  memoryAuthBlobs.set(CREDENTIALS_DOC_PATH, JSON.stringify(doc));
 }
 
 function deriveVaultEncryptionKey(): Buffer {
@@ -194,22 +233,39 @@ export function getAllowedCrmRecoveryEmails(): string[] {
   return Array.from(new Set([...DEFAULT_ADMIN_RECOVERY_EMAILS, ...extraRaw]));
 }
 
-export async function resolveActiveCrmCredentials(): Promise<{
+export type ActiveCrmCredentials = {
   username: string;
-  password: string;
   passwordEpoch: number;
   source: 'vault' | 'env';
-} | null> {
-  const doc = await readPrivateJson<CrmCredentialsBlobDoc>(CREDENTIALS_DOC_PATH);
+  /** Confronta una password con quella attiva senza mai restituirla. */
+  checkPassword: (candidate: string) => boolean;
+  /** true se il vault è ancora nel vecchio formato cifrato (va convertito in impronta). */
+  legacyEncrypted?: boolean;
+};
+
+export async function resolveActiveCrmCredentials(): Promise<ActiveCrmCredentials | null> {
+  const doc = await readPrivateJson<CrmCredentialsBlobDoc | CrmCredentialsBlobDocV2>(CREDENTIALS_DOC_PATH);
+  if (doc?.version === 2 && doc.username && doc.password?.hash) {
+    const epoch = Number.isInteger(doc.passwordEpoch) && doc.passwordEpoch >= 0 ? doc.passwordEpoch : 1;
+    const stored = doc.password;
+    return {
+      username: doc.username,
+      passwordEpoch: epoch,
+      source: 'vault',
+      checkPassword: (candidate) => verifyCrmPasswordHash(candidate, stored),
+    };
+  }
   if (doc?.version === 1 && doc.encrypted) {
     const decrypted = decryptCrmVaultSecret(doc.encrypted);
     if (decrypted) {
       const epoch = Number.isInteger(doc.passwordEpoch) && doc.passwordEpoch >= 0 ? doc.passwordEpoch : 1;
+      const legacyPassword = decrypted.password;
       return {
         username: decrypted.username,
-        password: decrypted.password,
         passwordEpoch: epoch,
         source: 'vault',
+        checkPassword: (candidate) => sha256Equal(candidate, legacyPassword),
+        legacyEncrypted: true,
       };
     }
   }
@@ -220,10 +276,28 @@ export async function resolveActiveCrmCredentials(): Promise<{
 
   return {
     username: envUser,
-    password: envPass,
     passwordEpoch: 0,
     source: 'env',
+    checkPassword: (candidate) => sha256Equal(candidate, envPass),
   };
+}
+
+async function writeHashedCredentials(
+  username: string,
+  password: string,
+  passwordEpoch: number,
+  actor: string,
+): Promise<void> {
+  const nowIso = new Date().toISOString();
+  const doc: CrmCredentialsBlobDocV2 = {
+    version: 2,
+    passwordEpoch,
+    updatedAt: nowIso,
+    updatedBy: actor,
+    username,
+    password: hashCrmPassword(password),
+  };
+  await writePrivateJson(CREDENTIALS_DOC_PATH, doc, true);
 }
 
 export async function verifyCrmCredentialsInput(
@@ -236,9 +310,19 @@ export async function verifyCrmCredentialsInput(
   }
   const cleanUser = username.trim();
   const userMatches = sha256Equal(cleanUser, active.username);
-  const passMatches = sha256Equal(password, active.password);
+  const passMatches = active.checkPassword(password);
+  const ok = userMatches && passMatches;
+  if (ok && active.legacyEncrypted) {
+    // Al primo accesso riuscito il vecchio vault cifrato diventa un'impronta,
+    // con la stessa epoca: le sessioni aperte restano valide.
+    try {
+      await writeHashedCredentials(active.username, password, active.passwordEpoch, 'migrazione-impronta');
+    } catch (err) {
+      console.error('[crm-auth] conversione del vault in impronta non riuscita', err);
+    }
+  }
   return {
-    ok: userMatches && passMatches,
+    ok,
     canonicalUsername: active.username,
     passwordEpoch: active.passwordEpoch,
     configured: true,
@@ -246,7 +330,8 @@ export async function verifyCrmCredentialsInput(
 }
 
 export async function updateCrmVaultCredentials(
-  currentPassword: string,
+  /** La password attuale, oppure il permesso dato da un link di recupero appena usato. */
+  currentPassword: string | { recoveryGrant: true },
   newUsername: string,
   newPassword: string,
   actor = 'admin',
@@ -258,7 +343,7 @@ export async function updateCrmVaultCredentials(
 }> {
   const active = await resolveActiveCrmCredentials();
   if (!active) return { ok: false, error: 'not_configured' };
-  if (!sha256Equal(currentPassword, active.password)) {
+  if (typeof currentPassword === 'string' && !active.checkPassword(currentPassword)) {
     return { ok: false, error: 'invalid_current' };
   }
   const cleanUsername = newUsername.trim();
@@ -270,20 +355,7 @@ export async function updateCrmVaultCredentials(
   }
 
   const nextEpoch = active.passwordEpoch + 1;
-  const nowIso = new Date().toISOString();
-  const encrypted = encryptCrmVaultSecret({
-    username: cleanUsername,
-    password: newPassword,
-    updatedAt: nowIso,
-    updatedBy: actor,
-  });
-  const doc: CrmCredentialsBlobDoc = {
-    version: 1,
-    passwordEpoch: nextEpoch,
-    updatedAt: nowIso,
-    encrypted,
-  };
-  await writePrivateJson(CREDENTIALS_DOC_PATH, doc, true);
+  await writeHashedCredentials(cleanUsername, newPassword, nextEpoch, actor);
   return { ok: true, username: cleanUsername, passwordEpoch: nextEpoch };
 }
 
@@ -405,6 +477,43 @@ export async function consumeCrmRecoveryChallenge(
   if (!claimed) return { ok: false, reason: 'used' };
 
   return { ok: true, email: verified.email };
+}
+
+// Permesso di recupero: dopo aver aperto un link di recupero valido si può
+// scegliere una password nuova senza conoscere quella vecchia. Vale 15 minuti,
+// solo per /api/crm/credentials, ed è legato all'epoca della password: appena
+// la password cambia non vale più.
+export const CRM_RECOVERY_GRANT_COOKIE = 'nlm_crm_recovery_grant';
+export const CRM_RECOVERY_GRANT_TTL_SECONDS = 15 * 60;
+
+function recoveryGrantSignature(payload: string, secret: string): string {
+  return crypto.createHmac('sha256', `crm-recovery-grant:${secret}`).update(payload).digest('base64url');
+}
+
+export function createCrmRecoveryGrant(
+  passwordEpoch: number,
+  secret: string,
+  nowSeconds = Math.floor(Date.now() / 1000),
+): string {
+  const payload = `${nowSeconds + CRM_RECOVERY_GRANT_TTL_SECONDS}.${passwordEpoch}.${crypto.randomBytes(8).toString('hex')}`;
+  return `${payload}.${recoveryGrantSignature(payload, secret)}`;
+}
+
+export function verifyCrmRecoveryGrant(
+  value: string | undefined,
+  passwordEpoch: number,
+  secret: string,
+  nowSeconds = Math.floor(Date.now() / 1000),
+): boolean {
+  if (!value || !secret) return false;
+  const parts = value.split('.');
+  if (parts.length !== 4) return false;
+  const payload = parts.slice(0, 3).join('.');
+  const expected = recoveryGrantSignature(payload, secret);
+  if (!sha256Equal(parts[3], expected)) return false;
+  const exp = Number(parts[0]);
+  const epoch = Number(parts[1]);
+  return Number.isFinite(exp) && exp > nowSeconds && epoch === passwordEpoch;
 }
 
 export function assertSameOriginRequest(request: Request): boolean {

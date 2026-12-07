@@ -5,7 +5,13 @@ import {
   sanitizeSinglePassLocale,
   sanitizeWhatsapp,
 } from '@/lib/single-pass/apiHelpers';
-import { clientIpHashFromRequest } from '@/lib/clientIp';
+import { clientIpFromRequest, clientIpHashFromRequest } from '@/lib/clientIp';
+import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
+
+// Un browser vero manda al massimo qualche decina di aggiornamenti mentre
+// compila il modulo: oltre 120 ogni 10 minuti dalla stessa connessione la
+// richiesta viene ignorata (il client non aspetta risposta).
+const cartSyncLimiter = createMemoryRateLimiter({ windowMs: 10 * 60 * 1000, maxPerKey: 120 });
 import {
   SINGLE_PASS_FEE_RATE,
   VENUE_BY_ID,
@@ -61,6 +67,9 @@ type CartSyncBody = {
 export async function POST(request: Request) {
   const originReject = checkOriginOrReject(request);
   if (originReject) return originReject;
+  if (!cartSyncLimiter.take(clientIpFromRequest(request))) {
+    return jsonError('Too many updates', 'TOO_MANY_ATTEMPTS', 429);
+  }
 
   let rawText = '';
   try {

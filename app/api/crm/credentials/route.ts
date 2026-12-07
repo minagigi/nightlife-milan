@@ -1,9 +1,12 @@
 import { cookies } from 'next/headers';
 import { NextResponse } from 'next/server';
 import {
+  CRM_RECOVERY_GRANT_COOKIE,
   assertSameOriginRequest,
+  resolveActiveCrmCredentials,
   updateCrmVaultCredentials,
   verifyActiveNodeCrmSession,
+  verifyCrmRecoveryGrant,
 } from '@/lib/crmAuthVault';
 import {
   CRM_SESSION_COOKIE,
@@ -44,8 +47,19 @@ export async function POST(request: Request) {
   const newUsername = String(body.newUsername || '').trim();
   const newPassword = String(body.newPassword || '');
 
+  // Senza password attuale serve il permesso lasciato da un link di recupero
+  // appena aperto (15 minuti, legato all'epoca della password).
+  let auth: string | { recoveryGrant: true } = currentPassword;
+  if (!currentPassword) {
+    const active = await resolveActiveCrmCredentials();
+    const grant = cookieStore.get(CRM_RECOVERY_GRANT_COOKIE)?.value;
+    if (active && verifyCrmRecoveryGrant(grant, active.passwordEpoch, sessionSecret)) {
+      auth = { recoveryGrant: true };
+    }
+  }
+
   const updated = await updateCrmVaultCredentials(
-    currentPassword,
+    auth,
     newUsername,
     newPassword,
     activeSession.username,
@@ -77,6 +91,13 @@ export async function POST(request: Request) {
     sameSite: 'lax',
     path: '/',
     maxAge: CRM_SESSION_TTL_SECONDS,
+  });
+  response.cookies.set(CRM_RECOVERY_GRANT_COOKIE, '', {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === 'production',
+    sameSite: 'strict',
+    path: '/api/crm/credentials',
+    maxAge: 0,
   });
   response.headers.set('Cache-Control', 'private, no-store');
   return response;

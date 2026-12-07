@@ -1,5 +1,12 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { recordEvent } from '@/lib/analyticsStore';
+import { clientIpFromRequest } from '@/lib/clientIp';
+import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
+
+// Ogni conversione è una scrittura sul Blob: una connessione non ne può
+// registrare più di 20 ogni 10 minuti, e un'istanza non più di 600.
+const perIpLimiter = createMemoryRateLimiter({ windowMs: 10 * 60 * 1000, maxPerKey: 20 });
+const instanceLimiter = createMemoryRateLimiter({ windowMs: 10 * 60 * 1000, maxPerKey: 600, maxKeys: 1 });
 
 export const runtime = 'nodejs';
 
@@ -56,6 +63,10 @@ export async function POST(request: NextRequest) {
       venue: typeof p.venue === 'string' ? p.venue.slice(0, 80) : undefined,
       event_slug: typeof p.event_slug === 'string' ? p.event_slug.slice(0, 120) : undefined,
     };
+
+    if (!perIpLimiter.take(clientIpFromRequest(request)) || !instanceLimiter.take('all')) {
+      return new NextResponse(null, { status: 204 });
+    }
 
     await recordEvent({ name: body.name, params, path: body.path?.slice(0, 200) });
   } catch {

@@ -87,7 +87,9 @@ test(
 
     const newActive = await resolveActiveCrmCredentials();
     assert.equal(newActive?.username, 'admin-new');
-    assert.equal(newActive?.password, 'new-strong-password-456');
+    assert.equal(newActive?.checkPassword('new-strong-password-456'), true);
+    assert.equal(newActive?.checkPassword('initial-password-123'), false);
+    assert.equal('password' in (newActive || {}), false);
     assert.equal(newActive?.source, 'vault');
 
     const newCookie = await createCrmSessionToken(
