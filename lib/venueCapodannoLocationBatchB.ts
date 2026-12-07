@@ -1647,7 +1647,7 @@ const ALL_B: Venue[] = [
         it: 'Casual.',
       },
       altTextImg: {
-        en: 'Tambourine in Seregno, the entrance with the lit sign dressed for New Year's Eve and the lounge with the orange wall, real photos of the venue and images recreated with AI from them.',
+        en: 'Tambourine in Seregno, the entrance with the lit sign dressed for New Year’s Eve and the lounge with the orange wall, real photos of the venue and images recreated with AI from them.',
         it: 'Tambourine a Seregno, l’ingresso con l’insegna accesa addobbato per Capodanno e il salotto con la parete arancione, foto reali del locale e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
