@@ -10653,35 +10653,35 @@
   },
   "the-beach-milano-04": {
     "club": "the-beach-milano",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\the-beach-milano\\thebeach_raw_03.jpg",
-    "raw_sha256": "4ba5079cf72be2793548be533dd98dfef3ed01a18d71ad2392f216af52251b11",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\08-giardino-pergola.jpg",
+    "raw_sha256": "2c73ff68fc3554a0d48fface2b0c1d878bcf7e38abb1cb86b051b242789be37b",
     "raw_size": [
-      1080,
-      1350
+      3000,
+      2000
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.953
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\pergola.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-beach-milano-04.webp": {
     "club": "the-beach-milano",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_verificate\\the-beach-milano\\thebeach_raw_03.jpg",
-    "raw_sha256": "4ba5079cf72be2793548be533dd98dfef3ed01a18d71ad2392f216af52251b11",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\the-beach-milano\\08-giardino-pergola.jpg",
+    "raw_sha256": "2c73ff68fc3554a0d48fface2b0c1d878bcf7e38abb1cb86b051b242789be37b",
     "raw_size": [
-      1080,
-      1350
+      3000,
+      2000
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\the-beach-milano-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.953
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-beach-milano\\pergola.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-beach-milano": {
     "club": "the-beach-milano",

@@ -9,6 +9,7 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-the-beach-milano': ['the-beach-milano-02', 'the-beach-milano-03', 'the-beach-milano-04'],
   'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
   'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03', 'super-g-cortina-01'],
   'capodanno-stk-milan': ['stk-milan-02', 'stk-milan-03', 'stk-milan-01'],
@@ -32,7 +33,6 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-super-g-cervinia': ['super-g-cervinia-01'],
   'capodanno-zelig-cabaret-milano': ['zelig-cabaret-03'],
   'capodanno-teatro-manzoni-carcano-milano': ['teatro-carcano-01', 'teatro-carcano-03'],
-  'capodanno-the-beach-milano': ['the-beach-milano-02', 'the-beach-milano-03'],
   'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03', 'qc-terme-milano-04'],
   'capodanno-teatro-alla-scala-milano': ['teatro-alla-scala-01', 'teatro-alla-scala-02', 'teatro-alla-scala-03', 'teatro-alla-scala-04'],
   'capodanno-serendepico-milano': ['serendepico-milano-03'],

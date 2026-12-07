@@ -246,6 +246,7 @@ const ALL_B: Venue[] = [
     gallery: [
       '/images/seo-events/master/the-beach-milano-02.webp',
       '/images/seo-events/master/the-beach-milano-03.webp',
+      '/images/seo-events/master/the-beach-milano-04.webp',
     ],
     isManaged: false,
     isPriority: false,
