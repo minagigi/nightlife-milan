@@ -7002,34 +7002,36 @@
     "mode": "wave0_verified_flow_4x5"
   },
   "noir-club-lissone": {
-    "club": "tom-the-ordinary-market",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\tom\\anstossen-an-der-beleuchteten-bar-des-tom-the-ordinary-market-mailand.webp",
-    "raw_sha256": "bebd587f4cbec455b02d99516a274005affc9c9c03e4a93c9dfb6ab8548d1488",
+    "club": "noir-lissone",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\rev\\noir-lissone-cover~r1.webp",
+    "raw_sha256": "853cc5ace4f300e4d2f12d8d1eceab5280613efeb434f4412f881b3fe20fe48f",
     "raw_size": [
-      1600,
-      1600
+      1080,
+      1350
     ],
     "centering": [
-      0.7,
+      0.5,
       0.5
     ],
-    "arch_sim": 0.867,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "generati\\noir-lissone\\sala-prive-ritocco.preframe.jpg",
+    "source_url": null,
+    "mode": "code_retouch_panel_from_r2_lottoB_20261207"
   },
   "noir-club-lissone.webp": {
-    "club": "tom-the-ordinary-market",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\axel-network-upgrade-taste-seo-20261121\\repo\\public\\media\\capodanno\\locali\\tom\\anstossen-an-der-beleuchteten-bar-des-tom-the-ordinary-market-mailand.webp",
-    "raw_sha256": "bebd587f4cbec455b02d99516a274005affc9c9c03e4a93c9dfb6ab8548d1488",
+    "club": "noir-lissone",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\rev\\noir-lissone-cover~r1.webp",
+    "raw_sha256": "853cc5ace4f300e4d2f12d8d1eceab5280613efeb434f4412f881b3fe20fe48f",
     "raw_size": [
-      1600,
-      1600
+      1080,
+      1350
     ],
     "centering": [
-      0.7,
+      0.5,
       0.5
     ],
-    "arch_sim": 0.867,
-    "mode": "wave0_verified_flow_4x5"
+    "preframed_4x5": "generati\\noir-lissone\\sala-prive-ritocco.preframe.jpg",
+    "source_url": null,
+    "mode": "code_retouch_panel_from_r2_lottoB_20261207"
   },
   "numberone-01": {
     "club": "numberone",
@@ -30515,5 +30517,69 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-lodi\\duomo-vera.preframe.jpg",
     "source_url": null,
     "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "noir-lissone-cover": {
+    "club": "noir-lissone",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\rev\\noir-lissone-cover~r1.webp",
+    "raw_sha256": "853cc5ace4f300e4d2f12d8d1eceab5280613efeb434f4412f881b3fe20fe48f",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "generati\\noir-lissone\\sala-prive-ritocco.preframe.jpg",
+    "source_url": null,
+    "mode": "code_retouch_panel_from_r2_lottoB_20261207"
+  },
+  "noir-lissone-cover.webp": {
+    "club": "noir-lissone",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\rev\\noir-lissone-cover~r1.webp",
+    "raw_sha256": "853cc5ace4f300e4d2f12d8d1eceab5280613efeb434f4412f881b3fe20fe48f",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "generati\\noir-lissone\\sala-prive-ritocco.preframe.jpg",
+    "source_url": null,
+    "mode": "code_retouch_panel_from_r2_lottoB_20261207"
+  },
+  "noir-club-lissone-card": {
+    "club": "noir-lissone",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\rev\\noir-lissone-cover~r1.webp",
+    "raw_sha256": "853cc5ace4f300e4d2f12d8d1eceab5280613efeb434f4412f881b3fe20fe48f",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "generati\\noir-lissone\\sala-prive-ritocco.preframe.jpg",
+    "source_url": null,
+    "mode": "code_retouch_panel_from_r2_lottoB_20261207"
+  },
+  "noir-club-lissone-card.webp": {
+    "club": "noir-lissone",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\rev\\noir-lissone-cover~r1.webp",
+    "raw_sha256": "853cc5ace4f300e4d2f12d8d1eceab5280613efeb434f4412f881b3fe20fe48f",
+    "raw_size": [
+      1080,
+      1350
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "generati\\noir-lissone\\sala-prive-ritocco.preframe.jpg",
+    "source_url": null,
+    "mode": "code_retouch_panel_from_r2_lottoB_20261207"
   }
 }

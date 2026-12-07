@@ -1324,8 +1324,8 @@ const ALL_B: Venue[] = [
         it: 'Curato; elegante per Capodanno.',
       },
       altTextImg: {
-        en: 'Noir Club in Lissone, club room with sofas, image recreated with AI from real photos of the venue.',
-        it: 'Noir Club a Lissone, sala club con i divani, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'Noir Club in Lissone, the raised privé with sofas, balloons and New Year’s Eve set-up, image recreated with AI from a real photo of the venue.',
+        it: 'Noir Club a Lissone, il privé su pedana con divanetti, palloncini e allestimento di Capodanno, immagine ricreata con IA da una foto reale del locale.',
       },
       insiderTip: {
         en: 'The guarded car park costs €3 and is not run by the club; the cloakroom is also €3. Some guides place Noir in Monza, but the address is in Lissone.',
@@ -1333,7 +1333,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/noir-club-lissone-card.webp',
-    gallery: master('noir-lissone', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2386,6 +2387,7 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-noir-club-lissone',
   'v-piazza-lodi',
   'v-piazza-sondrio',
   'v-piazza-duomo-milano',
