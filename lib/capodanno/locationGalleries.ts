@@ -12,7 +12,7 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-mantova-mascara-all-music-vanita': ['mascara-mantova-01', 'mascara-mantova-02', 'mascara-mantova-03'],
   'capodanno-the-beach-milano': ['the-beach-milano-02', 'the-beach-milano-03', 'the-beach-milano-04'],
   'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
-  'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03', 'super-g-cortina-01'],
+  'capodanno-super-g-cortina': ['super-g-cortina-03', 'super-g-cortina-01'],
   'capodanno-stk-milan': ['stk-milan-02', 'stk-milan-03', 'stk-milan-01'],
   'capodanno-palace-hotel-como': ['palace-hotel-como-01', 'palace-hotel-como-02', 'palace-hotel-como-04', 'palace-hotel-como-05'],
   'capodanno-molto-club-milano': [],

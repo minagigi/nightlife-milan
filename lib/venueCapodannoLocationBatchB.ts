@@ -603,7 +603,6 @@ const ALL_B: Venue[] = [
     image: '/images/venues/editorial/super-g-cortina-card.webp',
     gallery: [
       '/images/seo-events/master/super-g-cortina-01.webp',
-      '/images/seo-events/master/super-g-cortina-02.webp',
       '/images/seo-events/master/super-g-cortina-03.webp',
     ],
     isManaged: false,
