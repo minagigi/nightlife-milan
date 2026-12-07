@@ -351,8 +351,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual di giorno, elegante curato la sera.',
       },
       altTextImg: {
-        en: 'Camparino in Galleria in Milan, Art Nouveau bar facing the Duomo, real photo of the bar.',
-        it: 'Camparino in Galleria a Milano, bar Liberty davanti al Duomo, foto reale del bar.',
+        en: 'Camparino in Galleria in Milan, Art Nouveau bar facing the Duomo, real photos of the bar and images recreated with AI from them.',
+        it: 'Camparino in Galleria a Milano, bar Liberty davanti al Duomo, foto reali del bar e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
         en: 'Order a Campari Seltz standing at the ground-floor counter, with the Duomo façade outside the windows; for a seated cocktail upstairs book on camparino.com. M1 and M3 Duomo are a one-minute walk.',
