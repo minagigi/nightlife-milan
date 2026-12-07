@@ -172,6 +172,11 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-151': '/images/venues/mib-milano/mib-milano-interior-05.webp',
   'g-152': '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
   'g-153': '/images/venues/editorial/super-g-cortina-card.webp',
+  'g-154': '/images/guides-editorial/philipps-plein-dinnershow.webp',
+  'g-155': '/images/guides-editorial/voya-rooftop-20f.webp',
+  'g-156': '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
+  'g-157': '/images/guides-editorial/just-me-pavilion.webp',
+  'g-158': '/images/seo-events/master/super-g-cortina-03.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -343,6 +348,11 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-151': ['/images/venues/dazi-milano/dazi-milano-interior-01.webp', '/images/guides-editorial/repvblic-club.webp', '/images/guides-editorial/just-me-pavilion.webp', '/images/guides-editorial/voya-rooftop-20f.webp'],
   'g-152': ['/images/seo-events/master/blue-note-milano.webp', '/images/guides-editorial/terme-villa-gala.webp', '/images/guides-editorial/voya-rooftop-20f.webp', '/images/guides-editorial/bischeri-gala.webp'],
   'g-153': ['/images/seo-events/master/super-g-campiglio-01.webp', '/images/seo-events/master/super-g-cervinia-01.webp', '/images/seo-events/master/super-g-cortina-03.webp', '/images/seo-events/master/zangola-campiglio-05.webp'],
+  'g-154': ['/images/guides-editorial/philipps-plein-chandeliers.webp', '/images/guides-editorial/philipps-plein-monogram-bar.webp', '/images/guides-editorial/philipps-plein-bottle-parade.webp', '/images/guides-editorial/philipps-plein-terrace-statue.webp'],
+  'g-155': ['/images/seo-events/master/the-dome-milano.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp', '/images/seo-events/master/voya-rooftop-milan-drink-01.webp', '/images/venues/dazi-milano/dazi-milano-interior-01.webp'],
+  'g-156': ['/images/seo-events/master/voya-rooftop-milan-cucina-01.webp', '/images/seo-events/master/voya-rooftop-milan-drink-01.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp', '/images/guides-editorial/voya-rooftop-20f.webp'],
+  'g-157': ['/images/guides-editorial/just-me-vip-table.webp', '/images/guides-editorial/just-me-dancefloor.webp', '/images/seo-events/master/justme-garda-01.webp', '/images/seo-events/master/justme-garda-03.webp'],
+  'g-158': ['/images/seo-events/master/super-g-campiglio-01.webp', '/images/seo-events/master/super-g-cervinia-01.webp', '/images/seo-events/master/zangola-campiglio-05.webp', '/images/venues/editorial/super-g-cortina-card.webp'],
 };
 
 export function getGuideHeroImage114(guideId: string, fallback?: string): string {

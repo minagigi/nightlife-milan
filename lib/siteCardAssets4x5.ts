@@ -663,6 +663,9 @@ const VENUE_GUIDE_ID_MAP: Readonly<Record<string, string>> = {
   'g-40': 'v-super-club-milano',
   'g-126': 'v-philipps',
   'g-129': 'v-radio-rooftop-bar-milano',
+  'g-154': 'v-philipps',
+  'g-156': 'v-voya',
+  'g-157': 'v-justme',
 };
 
 const DISJOINT_EDITORIAL_GUIDE_POOL: readonly string[] = [

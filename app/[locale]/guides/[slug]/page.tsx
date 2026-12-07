@@ -106,6 +106,9 @@ const SINGLE_VENUE_GUIDE_RAW_SLUGS: Readonly<Record<string, string>> = {
   'g-125': 'carlsberg-ol-milano',
   'g-126': 'philipps-milano',
   'g-129': 'radio-rooftop-milan',
+  'g-154': 'philipps-milano',
+  'g-156': 'voya-rooftop-milan',
+  'g-157': 'just-me-milan',
 };
 
 const NYE_VERTICAL_GUIDE_IDS: ReadonlySet<string> = new Set([
@@ -124,6 +127,8 @@ const NYE_VERTICAL_GUIDE_IDS: ReadonlySet<string> = new Set([
   'g-130',
   'g-131',
   'g-133',
+  'g-155',
+  'g-158',
 ]);
 
 function resolvePrimaryVenueForGuide(guideId: string): Venue | undefined {
