@@ -484,6 +484,8 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: 'jazz-cafe-milano', id: 'v-jazz-cafe-milano', brandSlug: 'jazz-cafe', aliases: ["jazzcafe-milano", "jazz-cafe-corso-sempione"] },
   { canonicalSlug: 'juliette-cremona', id: 'v-juliette-cremona', brandSlug: 'juliette', aliases: ["juliette-96", "juliette-club"] },
   { canonicalSlug: 'live-club-trezzo', id: 'v-live-club-trezzo', brandSlug: 'live-club-trezzo', aliases: ["live-club", "live-club-trezzo-milano", "live-music-club-trezzo", "live-music-club"] },
+  { canonicalSlug: 'kosmo-livigno', id: 'v-kosmo-livigno', brandSlug: 'kosmo', aliases: ["kosmo-mottolino", "kosmo-taste-the-mountain"] },
+  { canonicalSlug: 'orsa-maggiore-lecco', id: 'v-orsa-maggiore-lecco', brandSlug: 'orsa-maggiore', aliases: ["orsa-maggiore", "orsa-maggiore-disco-club"] },
   { canonicalSlug: 'piazza-gae-aulenti-milano', id: 'v-piazza-gae-aulenti-milano', brandSlug: 'gae-aulenti', aliases: ["piazza-gae-aulenti"], publicPlace: true },
   { canonicalSlug: 'sheraton-milan-san-siro', id: 'v-sheraton-milan-san-siro', brandSlug: 'sheraton', aliases: ["sheraton-san-siro", "sheraton-milano-san-siro"] },
   { canonicalSlug: 'villa-fenaroli-rezzato', id: 'v-villa-fenaroli-rezzato', brandSlug: 'villa-fenaroli', aliases: ["villa-fenaroli", "villa-fenaroli-palace-hotel", "villa-borromeo-fenaroli"] },

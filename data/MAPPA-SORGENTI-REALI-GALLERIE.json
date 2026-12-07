@@ -25136,38 +25136,6 @@
     "source_url": "",
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
   },
-  "cascina-corten-milano-02": {
-    "club": "cascina-corten-milano",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
-    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
-    "raw_size": [
-      1280,
-      593
-    ],
-    "centering": [
-      0.8,
-      0.5
-    ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_04.jpg",
-    "source_url": "",
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
-  },
-  "cascina-corten-milano-02.webp": {
-    "club": "cascina-corten-milano",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
-    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
-    "raw_size": [
-      1280,
-      593
-    ],
-    "centering": [
-      0.8,
-      0.5
-    ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_04.jpg",
-    "source_url": "",
-    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
-  },
   "cascina-corten-milano-card": {
     "club": "cascina-corten-milano",
     "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
@@ -27913,5 +27881,197 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\vasca-interna-lago.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "cascina-corten-milano-01": {
+    "club": "cascina-corten-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
+    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
+    "raw_size": [
+      1280,
+      593
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "cascina-corten-milano-01.webp": {
+    "club": "cascina-corten-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\cascina-corten-milano\\02-sala-ristorante.jpg",
+    "raw_sha256": "e7b4474a79878832f0cee0f9d2d84ac64e38100ea6b4f89175f97ea78a8568d7",
+    "raw_size": [
+      1280,
+      593
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\cascina-corten-milano\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "kosmo-livigno-card": {
+    "club": "kosmo-livigno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\livigno-kosmo-mottolino\\02-sala-tavoli-terrazza.jpg",
+    "raw_sha256": "ccf53e008a39eee8dad7535eead4911b5e82e4e1a240addf4aa4be14f8caf4d6",
+    "raw_size": [
+      1000,
+      1000
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\livigno-kosmo-mottolino\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "kosmo-livigno-card.webp": {
+    "club": "kosmo-livigno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\livigno-kosmo-mottolino\\02-sala-tavoli-terrazza.jpg",
+    "raw_sha256": "ccf53e008a39eee8dad7535eead4911b5e82e4e1a240addf4aa4be14f8caf4d6",
+    "raw_size": [
+      1000,
+      1000
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\livigno-kosmo-mottolino\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "kosmo-livigno": {
+    "club": "kosmo-livigno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\livigno-kosmo-mottolino\\02-sala-tavoli-terrazza.jpg",
+    "raw_sha256": "ccf53e008a39eee8dad7535eead4911b5e82e4e1a240addf4aa4be14f8caf4d6",
+    "raw_size": [
+      1000,
+      1000
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\livigno-kosmo-mottolino\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "kosmo-livigno.webp": {
+    "club": "kosmo-livigno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\livigno-kosmo-mottolino\\02-sala-tavoli-terrazza.jpg",
+    "raw_sha256": "ccf53e008a39eee8dad7535eead4911b5e82e4e1a240addf4aa4be14f8caf4d6",
+    "raw_size": [
+      1000,
+      1000
+    ],
+    "centering": [
+      0.8,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\livigno-kosmo-mottolino\\pre_04.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A"
+  },
+  "orsa-maggiore-lecco-01": {
+    "club": "orsa-maggiore-lecco",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\orsa-maggiore-lecco\\04-lido-cabana.jpg",
+    "raw_sha256": "b9db1a736b0eb9bf1bc699fee310dfee43b773b656a47da7b9c843975958c32e",
+    "raw_size": [
+      2560,
+      1706
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "orsa-maggiore-lecco-01.webp": {
+    "club": "orsa-maggiore-lecco",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\orsa-maggiore-lecco\\04-lido-cabana.jpg",
+    "raw_sha256": "b9db1a736b0eb9bf1bc699fee310dfee43b773b656a47da7b9c843975958c32e",
+    "raw_size": [
+      2560,
+      1706
+    ],
+    "centering": [
+      0.4,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "orsa-maggiore-lecco-card": {
+    "club": "orsa-maggiore-lecco",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\orsa-maggiore-lecco\\05-ristorante-sala-vini.jpg",
+    "raw_sha256": "c0b9cef8a964cff705dd61359618982bd5843276d4c198d232779c0e9160f51a",
+    "raw_size": [
+      2000,
+      2500
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "orsa-maggiore-lecco-card.webp": {
+    "club": "orsa-maggiore-lecco",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\orsa-maggiore-lecco\\05-ristorante-sala-vini.jpg",
+    "raw_sha256": "c0b9cef8a964cff705dd61359618982bd5843276d4c198d232779c0e9160f51a",
+    "raw_size": [
+      2000,
+      2500
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "orsa-maggiore-lecco": {
+    "club": "orsa-maggiore-lecco",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\orsa-maggiore-lecco\\05-ristorante-sala-vini.jpg",
+    "raw_sha256": "c0b9cef8a964cff705dd61359618982bd5843276d4c198d232779c0e9160f51a",
+    "raw_size": [
+      2000,
+      2500
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "orsa-maggiore-lecco.webp": {
+    "club": "orsa-maggiore-lecco",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\orsa-maggiore-lecco\\05-ristorante-sala-vini.jpg",
+    "raw_sha256": "c0b9cef8a964cff705dd61359618982bd5843276d4c198d232779c0e9160f51a",
+    "raw_size": [
+      2000,
+      2500
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "",
+    "source_url": "",
+    "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   }
 }

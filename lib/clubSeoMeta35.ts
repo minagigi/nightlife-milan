@@ -442,6 +442,8 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-jazz-cafe-milano': 'Jazz Cafè Milano Corso Sempione',
   'v-juliette-cremona': 'Juliette Club Cremona',
   'v-live-club-trezzo': 'Live Music Club Trezzo sull’Adda',
+  'v-kosmo-livigno': 'Kosmo Taste the Mountain Livigno',
+  'v-orsa-maggiore-lecco': 'Orsa Maggiore Disco Club Lecco',
   'v-piazza-gae-aulenti-milano': 'Piazza Gae Aulenti Milano',
   'v-sheraton-milan-san-siro': 'Sheraton Milan San Siro',
   'v-villa-fenaroli-rezzato': 'Villa Fenaroli Palace Hotel Rezzato',
@@ -810,6 +812,14 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-live-club-trezzo': {
     en: 'Live Music Club Trezzo sull’Adda: Concerts and Parties | Nightlife Milan',
     it: 'Live Music Club Trezzo sull’Adda: concerti e feste | Nightlife Milan',
+  },
+  'v-kosmo-livigno': {
+    en: 'Kosmo Livigno: Restaurant at the Mottolino Gondola | Nightlife Milan',
+    it: 'Kosmo Livigno: ristorante alla cabinovia del Mottolino | Nightlife Milan',
+  },
+  'v-orsa-maggiore-lecco': {
+    en: 'Orsa Maggiore Lecco: Disco and Lake Restaurant | Nightlife Milan',
+    it: 'Orsa Maggiore Lecco: discoteca e ristorante sul lago | Nightlife Milan',
   },
   'v-piazza-gae-aulenti-milano': {
     en: 'Piazza Gae Aulenti Milan: Porta Nuova Square and Fountains | Nightlife Milan',

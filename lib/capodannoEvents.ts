@@ -1908,6 +1908,7 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'castello-sforzesco-milano': 'capodanno-castello-sforzesco-parco-sempione-milano',
   'castello-sforzesco-parco-sempione': 'capodanno-castello-sforzesco-parco-sempione-milano',
 
+
   'coco-beach-lonato': 'capodanno-lago-di-garda-sesto-senso-coco-beach',
   'coco-beach-club': 'capodanno-lago-di-garda-sesto-senso-coco-beach',
   'coco-beach-club-lonato': 'capodanno-lago-di-garda-sesto-senso-coco-beach',
@@ -1932,6 +1933,12 @@ const CLUB_SLUG_TO_CAPODANNO_SLUG: Record<string, string> = {
   'live-club': 'capodanno-live-club-trezzo-milano',
   'live-club-trezzo-milano': 'capodanno-live-club-trezzo-milano',
   'live-music-club-trezzo': 'capodanno-live-club-trezzo-milano',
+  'kosmo-livigno': 'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
+  'kosmo-mottolino': 'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
+  'kosmo-taste-the-mountain': 'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
+  'orsa-maggiore-lecco': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+  'orsa-maggiore': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+  'orsa-maggiore-disco-club': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
   'piazza-gae-aulenti-milano': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
   'piazza-gae-aulenti': 'capodanno-arco-della-pace-piazza-gae-aulenti-milano',
   'sheraton-milan-san-siro': 'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',

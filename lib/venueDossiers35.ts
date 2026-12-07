@@ -1097,6 +1097,8 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-jazz-cafe-milano': 'jazz-cafe-milano',
   'v-juliette-cremona': 'juliette-cremona',
   'v-live-club-trezzo': 'live-club-trezzo',
+  'v-kosmo-livigno': 'kosmo-livigno',
+  'v-orsa-maggiore-lecco': 'orsa-maggiore-lecco',
   'v-piazza-gae-aulenti-milano': 'piazza-gae-aulenti-milano',
   'v-sheraton-milan-san-siro': 'sheraton-milan-san-siro',
   'v-villa-fenaroli-rezzato': 'villa-fenaroli-rezzato',
