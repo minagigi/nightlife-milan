@@ -28073,5 +28073,585 @@
     "preframed_4x5": "",
     "source_url": "",
     "mode": "real_photo_grade_only_code_20261206_capodanno_A"
+  },
+  "zangola-campiglio-05": {
+    "club": "zangola-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\08-tramonto-dolomiti.jpg",
+    "raw_sha256": "eab37d9db336a76997188e25ce7c99084cfa62542d66b89617ebe4e63bb2edd3",
+    "raw_size": [
+      2861,
+      2189
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zangola-campiglio\\zangola-campiglio-05-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "zangola-campiglio-05.webp": {
+    "club": "zangola-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\08-tramonto-dolomiti.jpg",
+    "raw_sha256": "eab37d9db336a76997188e25ce7c99084cfa62542d66b89617ebe4e63bb2edd3",
+    "raw_size": [
+      2861,
+      2189
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zangola-campiglio\\zangola-campiglio-05-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "zangola-campiglio-cover": {
+    "club": "zangola-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.jpg",
+    "raw_sha256": "8d96217047401576f0185ba082b0f2e18fc55170dc29bd1964cb6d5dec02edb2",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.457,
+      0.62
+    ],
+    "crop_box": [
+      0,
+      590,
+      1560,
+      2540
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.preframe.jpg",
+    "source_url": null,
+    "mode": "ritaglio_fedele_foto_ufficiale_solo_taglio_grading_20261207_lottoB"
+  },
+  "zangola-campiglio-cover.webp": {
+    "club": "zangola-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.jpg",
+    "raw_sha256": "8d96217047401576f0185ba082b0f2e18fc55170dc29bd1964cb6d5dec02edb2",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.457,
+      0.62
+    ],
+    "crop_box": [
+      0,
+      590,
+      1560,
+      2540
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.preframe.jpg",
+    "source_url": null,
+    "mode": "ritaglio_fedele_foto_ufficiale_solo_taglio_grading_20261207_lottoB"
+  },
+  "zangola-madonna-di-campiglio": {
+    "club": "zangola-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.jpg",
+    "raw_sha256": "8d96217047401576f0185ba082b0f2e18fc55170dc29bd1964cb6d5dec02edb2",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.457,
+      0.62
+    ],
+    "crop_box": [
+      0,
+      590,
+      1560,
+      2540
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.preframe.jpg",
+    "source_url": null,
+    "mode": "ritaglio_fedele_foto_ufficiale_solo_taglio_grading_20261207_lottoB"
+  },
+  "zangola-madonna-di-campiglio.webp": {
+    "club": "zangola-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.jpg",
+    "raw_sha256": "8d96217047401576f0185ba082b0f2e18fc55170dc29bd1964cb6d5dec02edb2",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.457,
+      0.62
+    ],
+    "crop_box": [
+      0,
+      590,
+      1560,
+      2540
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.preframe.jpg",
+    "source_url": null,
+    "mode": "ritaglio_fedele_foto_ufficiale_solo_taglio_grading_20261207_lottoB"
+  },
+  "zangola-madonna-di-campiglio-card": {
+    "club": "zangola-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.jpg",
+    "raw_sha256": "8d96217047401576f0185ba082b0f2e18fc55170dc29bd1964cb6d5dec02edb2",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.457,
+      0.62
+    ],
+    "crop_box": [
+      0,
+      590,
+      1560,
+      2540
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.preframe.jpg",
+    "source_url": null,
+    "mode": "ritaglio_fedele_foto_ufficiale_solo_taglio_grading_20261207_lottoB"
+  },
+  "zangola-madonna-di-campiglio-card.webp": {
+    "club": "zangola-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.jpg",
+    "raw_sha256": "8d96217047401576f0185ba082b0f2e18fc55170dc29bd1964cb6d5dec02edb2",
+    "raw_size": [
+      1707,
+      2560
+    ],
+    "centering": [
+      0.457,
+      0.62
+    ],
+    "crop_box": [
+      0,
+      590,
+      1560,
+      2540
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\zangola-campiglio\\03-serata-1.preframe.jpg",
+    "source_url": null,
+    "mode": "ritaglio_fedele_foto_ufficiale_solo_taglio_grading_20261207_lottoB"
+  },
+  "qc-terme-bormio-bagni-vecchi-01": {
+    "club": "qc-terme-bormio-bagni-vecchi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-bormio-bagni-vecchi\\02-vista-bormio-dai-bagni-vecchi.jpg",
+    "raw_sha256": "413665ad2185e3fd9137bd3fad46c2c9a3892352b3f95ad7b2d6d6b8fe2bc3c7",
+    "raw_size": [
+      3840,
+      2307
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-bormio-bagni-vecchi\\qc-terme-bormio-bagni-vecchi-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "qc-terme-bormio-bagni-vecchi-01.webp": {
+    "club": "qc-terme-bormio-bagni-vecchi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-bormio-bagni-vecchi\\02-vista-bormio-dai-bagni-vecchi.jpg",
+    "raw_sha256": "413665ad2185e3fd9137bd3fad46c2c9a3892352b3f95ad7b2d6d6b8fe2bc3c7",
+    "raw_size": [
+      3840,
+      2307
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-bormio-bagni-vecchi\\qc-terme-bormio-bagni-vecchi-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "qc-terme-bormio-bagni-vecchi": {
+    "club": "qc-terme-bormio-bagni-vecchi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-bormio-bagni-vecchi\\02-vista-bormio-dai-bagni-vecchi.jpg",
+    "raw_sha256": "413665ad2185e3fd9137bd3fad46c2c9a3892352b3f95ad7b2d6d6b8fe2bc3c7",
+    "raw_size": [
+      3840,
+      2307
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-bormio-bagni-vecchi\\qc-terme-bormio-bagni-vecchi-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "qc-terme-bormio-bagni-vecchi.webp": {
+    "club": "qc-terme-bormio-bagni-vecchi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-bormio-bagni-vecchi\\02-vista-bormio-dai-bagni-vecchi.jpg",
+    "raw_sha256": "413665ad2185e3fd9137bd3fad46c2c9a3892352b3f95ad7b2d6d6b8fe2bc3c7",
+    "raw_size": [
+      3840,
+      2307
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-bormio-bagni-vecchi\\qc-terme-bormio-bagni-vecchi-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "qc-terme-bormio-bagni-vecchi-card": {
+    "club": "qc-terme-bormio-bagni-vecchi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-bormio-bagni-vecchi\\02-vista-bormio-dai-bagni-vecchi.jpg",
+    "raw_sha256": "413665ad2185e3fd9137bd3fad46c2c9a3892352b3f95ad7b2d6d6b8fe2bc3c7",
+    "raw_size": [
+      3840,
+      2307
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-bormio-bagni-vecchi\\qc-terme-bormio-bagni-vecchi-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "qc-terme-bormio-bagni-vecchi-card.webp": {
+    "club": "qc-terme-bormio-bagni-vecchi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\qc-terme-bormio-bagni-vecchi\\02-vista-bormio-dai-bagni-vecchi.jpg",
+    "raw_sha256": "413665ad2185e3fd9137bd3fad46c2c9a3892352b3f95ad7b2d6d6b8fe2bc3c7",
+    "raw_size": [
+      3840,
+      2307
+    ],
+    "centering": [
+      0.58,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\qc-terme-bormio-bagni-vecchi\\qc-terme-bormio-bagni-vecchi-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "shed-club-busto-01": {
+    "club": "shed-club-busto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\shed-club-busto\\05-pista-lampade-rosse.jpg",
+    "raw_sha256": "75a67b313a40a890bdae8b9acc4ebf129d2e0bca2b721c5c3c490aa43545a1e4",
+    "raw_size": [
+      1280,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.4
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\shed-club-busto\\shed-club-busto-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "shed-club-busto-01.webp": {
+    "club": "shed-club-busto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\shed-club-busto\\05-pista-lampade-rosse.jpg",
+    "raw_sha256": "75a67b313a40a890bdae8b9acc4ebf129d2e0bca2b721c5c3c490aa43545a1e4",
+    "raw_size": [
+      1280,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.4
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\shed-club-busto\\shed-club-busto-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "shed-club-busto-arsizio": {
+    "club": "shed-club-busto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\shed-club-busto\\05-pista-lampade-rosse.jpg",
+    "raw_sha256": "75a67b313a40a890bdae8b9acc4ebf129d2e0bca2b721c5c3c490aa43545a1e4",
+    "raw_size": [
+      1280,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.4
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\shed-club-busto\\shed-club-busto-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "shed-club-busto-arsizio.webp": {
+    "club": "shed-club-busto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\shed-club-busto\\05-pista-lampade-rosse.jpg",
+    "raw_sha256": "75a67b313a40a890bdae8b9acc4ebf129d2e0bca2b721c5c3c490aa43545a1e4",
+    "raw_size": [
+      1280,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.4
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\shed-club-busto\\shed-club-busto-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "shed-club-busto-arsizio-card": {
+    "club": "shed-club-busto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\shed-club-busto\\05-pista-lampade-rosse.jpg",
+    "raw_sha256": "75a67b313a40a890bdae8b9acc4ebf129d2e0bca2b721c5c3c490aa43545a1e4",
+    "raw_size": [
+      1280,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.4
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\shed-club-busto\\shed-club-busto-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "shed-club-busto-arsizio-card.webp": {
+    "club": "shed-club-busto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\shed-club-busto\\05-pista-lampade-rosse.jpg",
+    "raw_sha256": "75a67b313a40a890bdae8b9acc4ebf129d2e0bca2b721c5c3c490aa43545a1e4",
+    "raw_size": [
+      1280,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.4
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\shed-club-busto\\shed-club-busto-01-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "tempio-del-futuro-perduto-02": {
+    "club": "tempio-del-futuro-perduto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tempio-del-futuro-perduto\\fv-tempio-del-futuro-perduto-milano-02.jpg",
+    "raw_sha256": "849e764f41ade0e2779a1cf036d4c879779ac36499c79a4f80c6971356e9685f",
+    "raw_size": [
+      1280,
+      960
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tempio-del-futuro-perduto\\tempio-del-futuro-perduto-02-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "tempio-del-futuro-perduto-02.webp": {
+    "club": "tempio-del-futuro-perduto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tempio-del-futuro-perduto\\fv-tempio-del-futuro-perduto-milano-02.jpg",
+    "raw_sha256": "849e764f41ade0e2779a1cf036d4c879779ac36499c79a4f80c6971356e9685f",
+    "raw_size": [
+      1280,
+      960
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tempio-del-futuro-perduto\\tempio-del-futuro-perduto-02-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "tempio-del-futuro-perduto-milano": {
+    "club": "tempio-del-futuro-perduto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tempio-del-futuro-perduto\\fv-tempio-del-futuro-perduto-milano-02.jpg",
+    "raw_sha256": "849e764f41ade0e2779a1cf036d4c879779ac36499c79a4f80c6971356e9685f",
+    "raw_size": [
+      1280,
+      960
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tempio-del-futuro-perduto\\tempio-del-futuro-perduto-02-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "tempio-del-futuro-perduto-milano.webp": {
+    "club": "tempio-del-futuro-perduto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tempio-del-futuro-perduto\\fv-tempio-del-futuro-perduto-milano-02.jpg",
+    "raw_sha256": "849e764f41ade0e2779a1cf036d4c879779ac36499c79a4f80c6971356e9685f",
+    "raw_size": [
+      1280,
+      960
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tempio-del-futuro-perduto\\tempio-del-futuro-perduto-02-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "tempio-del-futuro-perduto-milano-card": {
+    "club": "tempio-del-futuro-perduto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tempio-del-futuro-perduto\\fv-tempio-del-futuro-perduto-milano-02.jpg",
+    "raw_sha256": "849e764f41ade0e2779a1cf036d4c879779ac36499c79a4f80c6971356e9685f",
+    "raw_size": [
+      1280,
+      960
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tempio-del-futuro-perduto\\tempio-del-futuro-perduto-02-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "tempio-del-futuro-perduto-milano-card.webp": {
+    "club": "tempio-del-futuro-perduto",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tempio-del-futuro-perduto\\fv-tempio-del-futuro-perduto-milano-02.jpg",
+    "raw_sha256": "849e764f41ade0e2779a1cf036d4c879779ac36499c79a4f80c6971356e9685f",
+    "raw_size": [
+      1280,
+      960
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tempio-del-futuro-perduto\\tempio-del-futuro-perduto-02-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "1930-milano-01": {
+    "club": "1930-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\1930-milano\\02-salotto-volta-mattoni-lampada.jpg",
+    "raw_sha256": "8021cfe4caab0ea490062690ad65ec4f7b271e92866f65ab5aeef8be03cd7391",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\1930-milano\\salotto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "1930-milano-01.webp": {
+    "club": "1930-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\1930-milano\\02-salotto-volta-mattoni-lampada.jpg",
+    "raw_sha256": "8021cfe4caab0ea490062690ad65ec4f7b271e92866f65ab5aeef8be03cd7391",
+    "raw_size": [
+      2500,
+      1667
+    ],
+    "centering": [
+      0.62,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\1930-milano\\salotto.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "1930-milano-cover": {
+    "club": "1930-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\1930-milano\\01-sala-bancone-marmo-volta-mattoni.jpg",
+    "raw_sha256": "2f4a342b1f31817019f95520c010763937f3f22b531c4eb9099b832cc9703557",
+    "raw_size": [
+      2188,
+      1459
+    ],
+    "centering": [
+      0.15,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\1930-milano\\bancone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "1930-milano-cover.webp": {
+    "club": "1930-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\1930-milano\\01-sala-bancone-marmo-volta-mattoni.jpg",
+    "raw_sha256": "2f4a342b1f31817019f95520c010763937f3f22b531c4eb9099b832cc9703557",
+    "raw_size": [
+      2188,
+      1459
+    ],
+    "centering": [
+      0.15,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\1930-milano\\bancone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "1930-milano": {
+    "club": "1930-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\1930-milano\\01-sala-bancone-marmo-volta-mattoni.jpg",
+    "raw_sha256": "2f4a342b1f31817019f95520c010763937f3f22b531c4eb9099b832cc9703557",
+    "raw_size": [
+      2188,
+      1459
+    ],
+    "centering": [
+      0.15,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\1930-milano\\bancone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "1930-milano.webp": {
+    "club": "1930-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\1930-milano\\01-sala-bancone-marmo-volta-mattoni.jpg",
+    "raw_sha256": "2f4a342b1f31817019f95520c010763937f3f22b531c4eb9099b832cc9703557",
+    "raw_size": [
+      2188,
+      1459
+    ],
+    "centering": [
+      0.15,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\1930-milano\\bancone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "1930-milano-card": {
+    "club": "1930-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\1930-milano\\01-sala-bancone-marmo-volta-mattoni.jpg",
+    "raw_sha256": "2f4a342b1f31817019f95520c010763937f3f22b531c4eb9099b832cc9703557",
+    "raw_size": [
+      2188,
+      1459
+    ],
+    "centering": [
+      0.15,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\1930-milano\\bancone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "1930-milano-card.webp": {
+    "club": "1930-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\1930-milano\\01-sala-bancone-marmo-volta-mattoni.jpg",
+    "raw_sha256": "2f4a342b1f31817019f95520c010763937f3f22b531c4eb9099b832cc9703557",
+    "raw_size": [
+      2188,
+      1459
+    ],
+    "centering": [
+      0.15,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\1930-milano\\bancone.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }

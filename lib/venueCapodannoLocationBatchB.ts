@@ -710,7 +710,9 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/zangola-madonna-di-campiglio-card.webp',
-    gallery: master('zangola-campiglio', 1),
+    gallery: [
+      '/images/seo-events/master/zangola-campiglio-05.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -812,8 +814,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual per le serate del club.',
       },
       altTextImg: {
-        en: 'Shed Club in Busto Arsizio, empty club room with round bar and ring lights, image recreated with AI from real photos of the club.',
-        it: 'Shed Club a Busto Arsizio, sala del club vuota con bancone rotondo e anelli di luce, immagine ricreata con IA dalle foto reali del club.',
+        en: 'Shed Club in Busto Arsizio, the dance floor packed under the red bell lamps and the blue light beams, real photo of a Shed night with evening grading.',
+        it: 'Shed Club a Busto Arsizio, la pista piena sotto le lampade rosse a campana e i fasci di luce blu, foto reale di una serata dello Shed con colori serali.',
       },
       insiderTip: {
         en: 'Last year New Year’s Eve was a dinner show at Shed Lounge & Restaurant at €90 per person: watch shedclub.it for the 2027 programme. The club nights are on Friday and Saturday.',
@@ -821,7 +823,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/shed-club-busto-arsizio-card.webp',
-    gallery: master('shed-club-busto', 1),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -973,7 +976,9 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/1930-milano-card.webp',
-    gallery: master('1930-milano', 0),
+    gallery: [
+      '/images/seo-events/master/1930-milano-01.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -1522,8 +1527,8 @@ const ALL_B: Venue[] = [
         it: 'Costume, accappatoio e ciabatte.',
       },
       altTextImg: {
-        en: 'QC Terme Bagni Vecchi above Bormio, outdoor stone pool and the valley, image recreated with AI from real photos of the venue.',
-        it: 'QC Terme Bagni Vecchi sopra Bormio, vasca esterna in pietra e la valle, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'QC Terme Bagni Vecchi above Bormio at blue hour, the lit stone pool below the chapel and the valley with the snowy peaks, real photo of the venue.',
+        it: 'QC Terme Bagni Vecchi sopra Bormio all’ora blu, la vasca in pietra illuminata sotto la chiesetta e la valle con le vette innevate, foto reale del locale.',
       },
       insiderTip: {
         en: 'A shuttle links Bagni Vecchi with Bagni Nuovi and the ski lifts. On Friday and Saturday it stays open until 22:00; hours for 31 December have not been published.',
@@ -1531,7 +1536,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/qc-terme-bormio-bagni-vecchi-card.webp',
-    gallery: master('qc-terme-bormio-bagni-vecchi', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -1670,8 +1676,8 @@ const ALL_B: Venue[] = [
         it: 'Casual.',
       },
       altTextImg: {
-        en: 'Tempio del Futuro Perduto in Milan, club room with lasers, image recreated with AI from real photos of the venue.',
-        it: 'Tempio del Futuro Perduto a Milano, sala club con i laser, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'Tempio del Futuro Perduto in Milan, the yellow former factory building with the entrance, real photo of the venue.',
+        it: 'Tempio del Futuro Perduto a Milano, l’edificio giallo dell’ex fabbrica con l’ingresso, foto reale del locale.',
       },
       insiderTip: {
         en: 'Register on the official site before you go: you cannot get in without it. For New Year’s Eve Xceed lists the “9 anni Tempio” party, paid at the door.',
@@ -1679,7 +1685,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/tempio-del-futuro-perduto-milano-card.webp',
-    gallery: master('tempio-del-futuro-perduto', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2335,6 +2342,11 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-1930-milano',
+  'v-tempio-del-futuro-perduto-milano',
+  'v-shed-club-busto-arsizio',
+  'v-qc-terme-bormio-bagni-vecchi',
+  'v-zangola-campiglio',
   'v-terme-di-sirmione',
   'v-piperita-milano',
   'v-mascara-mantova',

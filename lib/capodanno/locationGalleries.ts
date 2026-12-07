@@ -9,6 +9,11 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
+  'capodanno-tempio-del-futuro-perduto': [],
+  'capodanno-varese-shed-club-palace-grand-hotel': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03'],
+  'capodanno-qc-terme-bormio-bagni-nuovi-vecchi': [],
+  'capodanno-zangola-club-madonna-di-campiglio': ['zangola-campiglio-05'],
   'capodanno-terme-di-sirmione-aquaria-lago-di-garda': ['terme-sirmione-02', 'terme-sirmione-03', 'terme-sirmione-04'],
   'capodanno-piperita-milano': [],
   'capodanno-mantova-mascara-all-music-vanita': [],
@@ -20,10 +25,8 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-teatro-manzoni-carcano-milano': ['teatro-carcano-01', 'teatro-carcano-03'],
   'capodanno-stk-milan': ['stk-milan-02', 'stk-milan-03'],
   'capodanno-the-beach-milano': ['the-beach-milano-02', 'the-beach-milano-03'],
-  'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02'],
   'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03', 'qc-terme-milano-04'],
   'capodanno-teatro-alla-scala-milano': ['teatro-alla-scala-01', 'teatro-alla-scala-02', 'teatro-alla-scala-03', 'teatro-alla-scala-04'],
-  'capodanno-varese-shed-club-palace-grand-hotel': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03'],
   'capodanno-palace-hotel-como': ['palace-hotel-como-01'],
   'capodanno-serendepico-milano': ['serendepico-milano-03'],
   'capodanno-teatro-manzoni-milano': ['teatro-manzoni-03'],
@@ -50,7 +53,6 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-piazza-vittorio-veneto-citta-alta-bergamo',
   'capodanno-plastic-milano',
   'capodanno-q-club-milano',
-  'capodanno-qc-terme-bormio-bagni-nuovi-vecchi',
   'capodanno-qc-terme-san-pellegrino',
   'capodanno-rocket-club-milano-navigli',
   'capodanno-attico-tobago-milano',
@@ -60,7 +62,6 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-the-box-courmayeur',
   'capodanno-the-club-milano',
   'capodanno-the-sanctuary-milano',
-  'capodanno-zangola-club-madonna-di-campiglio',
   'capodanno-zoo-club-milano',
   // lotto B, riconciliazione 6 dic 2026: immagini RIFARE/TOGLIERE ancora in pagina e nessuna foto della location con OK
   'capodanno-magazzini-generali-milano',
@@ -82,7 +83,6 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-stessa-direzione-milano',
   'capodanno-stopesce-agrate-brianza',
   'capodanno-techno-elettronica-milano',
-  'capodanno-tempio-del-futuro-perduto',
   'capodanno-terrazza-gallia-excelsior-milano',
   'capodanno-tiky-klub-seriate-bergamo',
   'capodanno-tocqueville-13-milano',

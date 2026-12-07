@@ -1,7 +1,6 @@
 // Generato da B/flow/nascoste.py: non modificare a mano.
 // Schede del lotto B Capodanno ancora nascoste (in attesa delle foto approvate dal revisore).
 export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<string>([
-  '1930-milano',
   'atmosfera-tram-ristorante-milano',
   'attico-tobago-milano',
   'charlie-disco-club-aprica',
@@ -28,20 +27,16 @@ export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<st
   'piazza-vittorio-veneto-bergamo',
   'q-club-milano',
   'qc-terme-bormio-bagni-nuovi',
-  'qc-terme-bormio-bagni-vecchi',
   'qc-terme-san-pellegrino',
   'rocket-club-milano',
   'rotonda-della-besana-milano',
   'santeria-toscana-31-milano',
-  'shed-club-busto-arsizio',
   'sio-cafe-milano',
   'spirit-de-milan',
   'stopesce-agrate-brianza',
   'tambourine-seregno',
-  'tempio-del-futuro-perduto-milano',
   'the-box-courmayeur',
   'the-sanctuary-milano',
   'tunnel-club-milano',
-  'zangola-madonna-di-campiglio',
   'zoo-club-cinisello-balsamo',
 ]);
