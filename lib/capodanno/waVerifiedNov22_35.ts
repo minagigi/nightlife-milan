@@ -485,8 +485,8 @@ function buildCircusClosed(locale: string, d: WaNov22Dict): CapodannoLocalizedEv
       ? 'Brescia / Desenzano del Garda (BS) · Circus Beatclub Chiuso il 31/12'
       : 'Brescia / Desenzano del Garda (BS) · Circus Beatclub Closed Dec 31',
     description: isIt
-      ? 'Aggiornamento ufficiale Capodanno 2027 per Brescia e Desenzano: il Circus Beatclub Brescia ha confermato direttamente la chiusura per la notte di Capodanno (non prenotabile). Per l’Art Club Desenzano il listino 2027 è in attesa di pubblicazione. Alternative aperte confermate sul Lago di Garda e a Brescia: Coco Beach Club Lonato (da 15€ / Dinner Show 120€), JustMe Garda Lake e Villa Fenaroli (100€).'
-      : 'Official NYE 2027 update for Brescia and Desenzano: Circus Beatclub Brescia directly confirmed it is closed on New Year’s Eve (not bookable). Art Club Desenzano 2027 pricing is TBA. Confirmed open alternatives on Lake Garda and Brescia: Coco Beach Club Lonato (from €15 / €120 Gala), JustMe Garda Lake and Villa Fenaroli (€100).',
+      ? 'Aggiornamento ufficiale Capodanno 2027 per Brescia e Desenzano: il Circus Beatclub Brescia ha confermato direttamente la chiusura per la notte di Capodanno (non prenotabile). Per l’Art Club Desenzano il listino 2027 è in attesa di pubblicazione. Alternative aperte confermate sul Lago di Garda e a Brescia: Coco Beach Club Lonato (da 15€ / Dinner Show 120€) e JustMe Garda Lake.'
+      : 'Official NYE 2027 update for Brescia and Desenzano: Circus Beatclub Brescia directly confirmed it is closed on New Year’s Eve (not bookable). Art Club Desenzano 2027 pricing is TBA. Confirmed open alternatives on Lake Garda and Brescia: Coco Beach Club Lonato (from €15 / €120 Gala) and JustMe Garda Lake.',
     musicAndFormat: isIt
       ? 'Avviso Ufficiale: Circus Beatclub Brescia Chiuso il 31/12 · Art Club Desenzano in aggiornamento'
       : 'Official Notice: Circus Beatclub Brescia Closed Dec 31 · Art Club Desenzano TBA',
