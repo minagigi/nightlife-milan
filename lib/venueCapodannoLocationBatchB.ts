@@ -1964,8 +1964,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'Piazza del Duomo in Milan, the cathedral façade lit up at night. Photo by Nxr-at, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
-        it: 'Piazza del Duomo a Milano, la facciata del Duomo illuminata di notte. Foto di Nxr-at, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
+        en: 'Piazza del Duomo in Milan, the cathedral façade and the Madonnina lit up at night. Photo by Nxr-at, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'Piazza del Duomo a Milano, la facciata del Duomo con la Madonnina illuminata di notte. Foto di Nxr-at, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'Come by metro: M1 and M3 stop at Duomo, and the square is inside Area C with no parking. On 31 December 2025 the Christmas market closed at 18:00 and some metro stations had restrictions from 19:00, so check the City of Milan notices on the day.',
@@ -1973,7 +1973,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/piazza-duomo-milano-card.webp',
-    gallery: ["/images/seo-events/master/piazza-duomo-milano-01.webp", "/images/seo-events/master/piazza-duomo-milano-02.webp", "/images/seo-events/master/piazza-duomo-milano-03.webp", "/images/seo-events/master/piazza-duomo-milano-04.webp"],
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2304,7 +2305,7 @@ const ALL_B: Venue[] = [
     address: { streetAddress: 'Piazza Garibaldi', addressLocality: 'Sondrio', addressRegion: 'SO', postalCode: '23100', addressCountry: 'IT' },
     category: VenueCategory.LIVE_MUSIC_VENUE,
     isPublicPlace: true,
-    credito: { autore: 'Lantus', licenza: 'CC BY-SA 3.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/3.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Banca_Popolare_di_Sondrio_1871_20260422.jpg', modificata: true },
+    credito: { autore: 'Lantus', licenza: 'CC BY-SA 3.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/3.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Piazza_Garibaldi_Sondrio_mit_Banca_Popolare_20260422.jpg', modificata: true },
     coordinates: { latitude: 46.17, longitude: 9.8723 },
     zone: MilanZone.PORTA_VENEZIA,
     sameAs: [],
@@ -2319,8 +2320,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto in montagna.',
       },
       altTextImg: {
-        en: 'Piazza Garibaldi in Sondrio with the obelisk, the Banca Popolare di Sondrio and the mountains of Valtellina. Photo by Lantus, CC BY-SA 3.0, via Wikimedia Commons, cropped.',
-        it: 'Piazza Garibaldi a Sondrio con l’obelisco, la Banca Popolare di Sondrio e le montagne della Valtellina. Foto di Lantus, CC BY-SA 3.0, da Wikimedia Commons, ritagliata.',
+        en: 'The Banca Popolare di Sondrio building on Piazza Garibaldi. Photo by Lantus, CC BY-SA 3.0, via Wikimedia Commons, cropped.',
+        it: 'Il palazzo della Banca Popolare di Sondrio su piazza Garibaldi. Foto di Lantus, CC BY-SA 3.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'For New Year’s Eve 2024 the City of Sondrio reported large crowds in the square, with concerts from 22:30: arrive early. The station is about 8 minutes on foot; by car, park in the centre at Piazza Campello or Via Trieste.',
@@ -2328,7 +2329,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/piazza-sondrio-card.webp',
-    gallery: ["/images/seo-events/master/piazza-sondrio-01.webp", "/images/seo-events/master/piazza-sondrio-02.webp", "/images/seo-events/master/piazza-sondrio-03.webp", "/images/seo-events/master/piazza-sondrio-04.webp"],
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2343,7 +2345,7 @@ const ALL_B: Venue[] = [
     address: { streetAddress: 'Piazza della Vittoria', addressLocality: 'Lodi', addressRegion: 'LO', postalCode: '26900', addressCountry: 'IT' },
     category: VenueCategory.LIVE_MUSIC_VENUE,
     isPublicPlace: true,
-    credito: { autore: 'Arbalete', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Lodi_-_palazzo_Broletto_-_addobbi_natalizi_-_01.jpg', modificata: true },
+    credito: { autore: 'Moroguru', licenza: 'CC BY-SA 4.0', licenzaUrl: 'https://creativecommons.org/licenses/by-sa/4.0', fonteUrl: 'https://commons.wikimedia.org/wiki/File:Duomo_Lodi.jpg', modificata: true },
     coordinates: { latitude: 45.3141, longitude: 9.5033 },
     zone: MilanZone.PORTA_ROMANA,
     sameAs: [],
@@ -2358,8 +2360,8 @@ const ALL_B: Venue[] = [
         it: 'Abiti caldi da inverno e scarpe comode: è una piazza all’aperto.',
       },
       altTextImg: {
-        en: 'The Broletto of Lodi on Piazza della Vittoria with its Christmas lights, at night. Photo by Arbalete, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
-        it: 'Il Broletto di Lodi su piazza della Vittoria con le luminarie di Natale, di notte. Foto di Arbalete, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
+        en: 'The façade of Lodi Cathedral and its bell tower on Piazza della Vittoria, under a stormy sky. Photo by Moroguru, CC BY-SA 4.0, via Wikimedia Commons, cropped.',
+        it: 'La facciata del Duomo di Lodi e la torre campanaria su piazza della Vittoria, sotto un cielo di temporale. Foto di Moroguru, CC BY-SA 4.0, da Wikimedia Commons, ritagliata.',
       },
       insiderTip: {
         en: 'The square has had no New Year’s Eve event since 2019, but on 1 January 2026 the Infonote orchestra played at 15:45 in the Church of San Francesco. The station is about 10 minutes on foot; by car, use the Piazza Castello or Via Cavour car parks.',
@@ -2367,7 +2369,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/piazza-lodi-card.webp',
-    gallery: ["/images/seo-events/master/piazza-lodi-01.webp", "/images/seo-events/master/piazza-lodi-02.webp", "/images/seo-events/master/piazza-lodi-03.webp", "/images/seo-events/master/piazza-lodi-04.webp"],
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2383,6 +2386,9 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-piazza-lodi',
+  'v-piazza-sondrio',
+  'v-piazza-duomo-milano',
   'v-piazza-cremona',
   'v-piazza-vittorio-veneto-bergamo',
   'v-piazza-loggia-brescia',

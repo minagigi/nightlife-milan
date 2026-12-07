@@ -30227,5 +30227,293 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-cremona\\duomo-dai-portici-vera.preframe.jpg",
     "source_url": null,
     "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-duomo-milano-cover": {
+    "club": "piazza-duomo-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-duomo-milano\\11-commons.jpg",
+    "raw_sha256": "7b3ea6a55701928d1d612c092dfac5f17eb9e2178f714ab15cee772ee7fdf7cd",
+    "raw_size": [
+      4000,
+      3000
+    ],
+    "centering": [
+      0.527,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-duomo-milano\\duomo-facciata-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-duomo-milano-cover.webp": {
+    "club": "piazza-duomo-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-duomo-milano\\11-commons.jpg",
+    "raw_sha256": "7b3ea6a55701928d1d612c092dfac5f17eb9e2178f714ab15cee772ee7fdf7cd",
+    "raw_size": [
+      4000,
+      3000
+    ],
+    "centering": [
+      0.527,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-duomo-milano\\duomo-facciata-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-duomo-milano": {
+    "club": "piazza-duomo-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-duomo-milano\\11-commons.jpg",
+    "raw_sha256": "7b3ea6a55701928d1d612c092dfac5f17eb9e2178f714ab15cee772ee7fdf7cd",
+    "raw_size": [
+      4000,
+      3000
+    ],
+    "centering": [
+      0.527,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-duomo-milano\\duomo-facciata-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-duomo-milano.webp": {
+    "club": "piazza-duomo-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-duomo-milano\\11-commons.jpg",
+    "raw_sha256": "7b3ea6a55701928d1d612c092dfac5f17eb9e2178f714ab15cee772ee7fdf7cd",
+    "raw_size": [
+      4000,
+      3000
+    ],
+    "centering": [
+      0.527,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-duomo-milano\\duomo-facciata-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-duomo-milano-card": {
+    "club": "piazza-duomo-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-duomo-milano\\11-commons.jpg",
+    "raw_sha256": "7b3ea6a55701928d1d612c092dfac5f17eb9e2178f714ab15cee772ee7fdf7cd",
+    "raw_size": [
+      4000,
+      3000
+    ],
+    "centering": [
+      0.527,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-duomo-milano\\duomo-facciata-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-duomo-milano-card.webp": {
+    "club": "piazza-duomo-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-duomo-milano\\11-commons.jpg",
+    "raw_sha256": "7b3ea6a55701928d1d612c092dfac5f17eb9e2178f714ab15cee772ee7fdf7cd",
+    "raw_size": [
+      4000,
+      3000
+    ],
+    "centering": [
+      0.527,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-duomo-milano\\duomo-facciata-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-sondrio-cover": {
+    "club": "piazza-sondrio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-sondrio\\02-piazza-banca.jpg",
+    "raw_sha256": "27bb5c9af2ce5855717c60b75f5b59dca96abebd75ae2bdac2fcb961387db32d",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-sondrio\\garibaldi-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-sondrio-cover.webp": {
+    "club": "piazza-sondrio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-sondrio\\02-piazza-banca.jpg",
+    "raw_sha256": "27bb5c9af2ce5855717c60b75f5b59dca96abebd75ae2bdac2fcb961387db32d",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-sondrio\\garibaldi-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-sondrio": {
+    "club": "piazza-sondrio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-sondrio\\02-piazza-banca.jpg",
+    "raw_sha256": "27bb5c9af2ce5855717c60b75f5b59dca96abebd75ae2bdac2fcb961387db32d",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-sondrio\\garibaldi-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-sondrio.webp": {
+    "club": "piazza-sondrio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-sondrio\\02-piazza-banca.jpg",
+    "raw_sha256": "27bb5c9af2ce5855717c60b75f5b59dca96abebd75ae2bdac2fcb961387db32d",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-sondrio\\garibaldi-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-sondrio-card": {
+    "club": "piazza-sondrio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-sondrio\\02-piazza-banca.jpg",
+    "raw_sha256": "27bb5c9af2ce5855717c60b75f5b59dca96abebd75ae2bdac2fcb961387db32d",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-sondrio\\garibaldi-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-sondrio-card.webp": {
+    "club": "piazza-sondrio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-sondrio\\02-piazza-banca.jpg",
+    "raw_sha256": "27bb5c9af2ce5855717c60b75f5b59dca96abebd75ae2bdac2fcb961387db32d",
+    "raw_size": [
+      1920,
+      1080
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-sondrio\\garibaldi-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-lodi-cover": {
+    "club": "piazza-lodi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-lodi\\04-duomo-spalla.jpg",
+    "raw_sha256": "1973e40202b4412458a78e618821320877b18376ea063b482517618f3f703e03",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-lodi\\duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-lodi-cover.webp": {
+    "club": "piazza-lodi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-lodi\\04-duomo-spalla.jpg",
+    "raw_sha256": "1973e40202b4412458a78e618821320877b18376ea063b482517618f3f703e03",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-lodi\\duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-lodi": {
+    "club": "piazza-lodi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-lodi\\04-duomo-spalla.jpg",
+    "raw_sha256": "1973e40202b4412458a78e618821320877b18376ea063b482517618f3f703e03",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-lodi\\duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-lodi.webp": {
+    "club": "piazza-lodi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-lodi\\04-duomo-spalla.jpg",
+    "raw_sha256": "1973e40202b4412458a78e618821320877b18376ea063b482517618f3f703e03",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-lodi\\duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-lodi-card": {
+    "club": "piazza-lodi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-lodi\\04-duomo-spalla.jpg",
+    "raw_sha256": "1973e40202b4412458a78e618821320877b18376ea063b482517618f3f703e03",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-lodi\\duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "piazza-lodi-card.webp": {
+    "club": "piazza-lodi",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\piazza-lodi\\04-duomo-spalla.jpg",
+    "raw_sha256": "1973e40202b4412458a78e618821320877b18376ea063b482517618f3f703e03",
+    "raw_size": [
+      1920,
+      1440
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-lodi\\duomo-vera.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_no_grade_lottoB_20261207"
   }
 }
