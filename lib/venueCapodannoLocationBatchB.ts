@@ -1071,8 +1071,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual; più elegante per Capodanno.',
       },
       altTextImg: {
-        en: 'Le Rotonde in Garlasco, pools and lit bridge at night, image recreated with AI from real photos of the venue.',
-        it: 'Le Rotonde a Garlasco, piscine e ponte illuminato di notte, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'Le Rotonde in Garlasco, the lit bridge over the pools and the fountain at night, real photo of the venue with evening colour grading.',
+        it: 'Le Rotonde a Garlasco, il ponte illuminato sulle piscine e la fontana di notte, foto reale del locale con colori serali.',
       },
       insiderTip: {
         en: 'Tables and information on WhatsApp at +39 331 299 2776. Garlasco railway station is about 600 m away. Some listings give number 48, the general address of the complex: the club is at number 34.',
@@ -1080,7 +1080,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/le-rotonde-garlasco-card.webp',
-    gallery: master('le-rotonde-garlasco', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -1145,8 +1146,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual; più elegante per Capodanno.',
       },
       altTextImg: {
-        en: 'Mascara in Mantova, dance floor under the mirror ball, image recreated with AI from real photos of the venue.',
-        it: 'Mascara a Mantova, pista sotto la sfera a specchi, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'Mascara in Mantova, the entrance with the lit sign and the blue light columns at night, real photo of the venue with evening colour grading.',
+        it: 'Mascara a Mantova, l’ingresso con l’insegna accesa e le colonne di luce blu di notte, foto reale del locale con colori serali.',
       },
       insiderTip: {
         en: 'The December programme is on the official site, with nights on 4, 5, 25 and 31 December. For information call +39 0376 391467.',
@@ -1154,7 +1155,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/mascara-mantova-card.webp',
-    gallery: master('mascara-mantova', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -1404,8 +1406,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual; più elegante per Capodanno.',
       },
       altTextImg: {
-        en: 'Piperita in Milan, 1970s dining room with mirror ball, image recreated with AI from real photos of the venue.',
-        it: 'Piperita a Milano, sala anni ’70 con la sfera a specchi, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'Piperita in Milan, the aircraft-style bar with portholes and numbered panel, real photo of the venue with evening colour grading.',
+        it: 'Piperita a Milano, il bancone a fusoliera con gli oblò e il pannello numerato, foto reale del locale con colori serali.',
       },
       insiderTip: {
         en: 'The amatriciana is served until 02:00, handy after the countdown. Gruppo Tavola points to a car park nearby.',
@@ -1413,7 +1415,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/piperita-milano-card.webp',
-    gallery: master('piperita-milano', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2328,6 +2331,9 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-piperita-milano',
+  'v-mascara-mantova',
+  'v-le-rotonde-garlasco',
   'v-super-g-campiglio',
   'v-super-g-cervinia',
   'v-zelig-cabaret-milano',

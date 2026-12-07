@@ -9,6 +9,9 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-piperita-milano': [],
+  'capodanno-mantova-mascara-all-music-vanita': [],
+  'capodanno-pavia-le-rotonde-di-garlasco-oltrepo': [],
   'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03'],
   'capodanno-super-g-madonna-di-campiglio': ['super-g-campiglio-01'],
   'capodanno-super-g-cervinia': ['super-g-cervinia-01'],
@@ -31,14 +34,12 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
 /** Eventi senza foto vere della location ancora approvate: niente galleria, solo locandina. */
 export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<string>([
   // lotto B: foto di altri locali bocciate dal revisore (fase 1, 6 dic 2026)
-  'capodanno-mantova-mascara-all-music-vanita',
   'capodanno-molto-club-milano',
   'capodanno-movie-club-milano',
   'capodanno-nidaba-theatre-navigli',
   'capodanno-old-fashion-triennale',
   'capodanno-oneway-club-milano',
   'capodanno-ortodosso-justme-milano',
-  'capodanno-pavia-le-rotonde-di-garlasco-oltrepo',
   'capodanno-piazza-cavour-como-fuochi-lago',
   'capodanno-piazza-della-loggia-brescia',
   'capodanno-piazza-duomo-milano',
@@ -71,7 +72,6 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-new-york-lounge-milano',
   'capodanno-number-one-brescia',
   'capodanno-pineta-milano',
-  'capodanno-piperita-milano',
   'capodanno-play-club-milano',
   'capodanno-radio-rooftop-milano',
   'capodanno-repvblic-milano',
