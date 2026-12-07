@@ -9,6 +9,7 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-terme-di-sirmione-aquaria-lago-di-garda': ['terme-sirmione-02', 'terme-sirmione-03', 'terme-sirmione-04'],
   'capodanno-piperita-milano': [],
   'capodanno-mantova-mascara-all-music-vanita': [],
   'capodanno-pavia-le-rotonde-di-garlasco-oltrepo': [],
@@ -56,7 +57,6 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-santeria-toscana-31',
   'capodanno-sio-cafe-milano-bicocca',
   'capodanno-tambourine-seregno-brianza',
-  'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
   'capodanno-the-box-courmayeur',
   'capodanno-the-club-milano',
   'capodanno-the-sanctuary-milano',

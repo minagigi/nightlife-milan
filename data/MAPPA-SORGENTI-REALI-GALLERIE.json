@@ -27721,5 +27721,197 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piperita-milano\\piperita-milano-cover-codice.preframe.jpg",
     "source_url": null,
     "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "terme-sirmione-02": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-04.jpg",
+    "raw_sha256": "63e11106a8de414d72f14bd6474af1d04441e82ec6de827bceb8f52620c0d542",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\grotta-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "terme-sirmione-02.webp": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-04.jpg",
+    "raw_sha256": "63e11106a8de414d72f14bd6474af1d04441e82ec6de827bceb8f52620c0d542",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.5,
+      0.55
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\grotta-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "terme-sirmione-03": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-05.jpg",
+    "raw_sha256": "df922a3e4cc558a3d8bdd52e84a0d2f6c1d121bfe1432695d198a2c186e76d17",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\relax-camino.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "terme-sirmione-03.webp": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-05.jpg",
+    "raw_sha256": "df922a3e4cc558a3d8bdd52e84a0d2f6c1d121bfe1432695d198a2c186e76d17",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\relax-camino.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "terme-sirmione-04": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-03.jpg",
+    "raw_sha256": "67d10982fc10f269439057874e498bca2fd218ce951ea5e29ffb71bbd2a206f3",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\terme-sirmione-04-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "terme-sirmione-04.webp": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-03.jpg",
+    "raw_sha256": "67d10982fc10f269439057874e498bca2fd218ce951ea5e29ffb71bbd2a206f3",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\terme-sirmione-04-codice.preframe.jpg",
+    "source_url": null,
+    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "terme-sirmione-01": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-02.jpg",
+    "raw_sha256": "b35dd45af1d8dd1a3f42c7152896eec211df300cef21c2f4b5ae276e64371cf9",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\vasca-interna-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "terme-sirmione-01.webp": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-02.jpg",
+    "raw_sha256": "b35dd45af1d8dd1a3f42c7152896eec211df300cef21c2f4b5ae276e64371cf9",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\vasca-interna-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "terme-di-sirmione": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-02.jpg",
+    "raw_sha256": "b35dd45af1d8dd1a3f42c7152896eec211df300cef21c2f4b5ae276e64371cf9",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\vasca-interna-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "terme-di-sirmione.webp": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-02.jpg",
+    "raw_sha256": "b35dd45af1d8dd1a3f42c7152896eec211df300cef21c2f4b5ae276e64371cf9",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\vasca-interna-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "terme-di-sirmione-card": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-02.jpg",
+    "raw_sha256": "b35dd45af1d8dd1a3f42c7152896eec211df300cef21c2f4b5ae276e64371cf9",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\vasca-interna-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "terme-di-sirmione-card.webp": {
+    "club": "terme-sirmione",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\terme-sirmione\\fv-terme-di-sirmione-02.jpg",
+    "raw_sha256": "b35dd45af1d8dd1a3f42c7152896eec211df300cef21c2f4b5ae276e64371cf9",
+    "raw_size": [
+      1920,
+      1011
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\terme-sirmione\\vasca-interna-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }

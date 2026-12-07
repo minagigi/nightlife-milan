@@ -849,8 +849,8 @@ const ALL_B: Venue[] = [
         it: 'Costume da bagno; il kit di accoglienza termale è compreso.',
       },
       altTextImg: {
-        en: 'Terme di Sirmione, outdoor thermal pool in the lakeside garden at blue hour, image recreated with AI from real photos of the spa.',
-        it: 'Terme di Sirmione, piscina termale esterna nel giardino sul lago all’ora blu, immagine ricreata con IA dalle foto reali della spa.',
+        en: 'Terme di Sirmione, the indoor thermal pool with the glass wall onto Lake Garda, image recreated with AI from real photos of the spa.',
+        it: 'Terme di Sirmione, la piscina termale interna con la vetrata sul lago di Garda, immagine ricreata con IA dalle foto reali della spa.',
       },
       insiderTip: {
         en: 'Booking online is required. The old town of Sirmione is a limited traffic zone: leave the car outside and walk in past the Castello Scaligero. On Friday and Saturday the spa stays open until midnight.',
@@ -858,7 +858,11 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/terme-di-sirmione-card.webp',
-    gallery: master('terme-sirmione', 1),
+    gallery: [
+      '/images/seo-events/master/terme-sirmione-02.webp',
+      '/images/seo-events/master/terme-sirmione-03.webp',
+      '/images/seo-events/master/terme-sirmione-04.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2331,6 +2335,7 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-terme-di-sirmione',
   'v-piperita-milano',
   'v-mascara-mantova',
   'v-le-rotonde-garlasco',

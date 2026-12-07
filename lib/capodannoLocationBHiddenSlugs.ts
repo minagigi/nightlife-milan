@@ -39,7 +39,6 @@ export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<st
   'stopesce-agrate-brianza',
   'tambourine-seregno',
   'tempio-del-futuro-perduto-milano',
-  'terme-di-sirmione',
   'the-box-courmayeur',
   'the-sanctuary-milano',
   'tunnel-club-milano',
