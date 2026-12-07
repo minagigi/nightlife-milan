@@ -972,8 +972,8 @@ const ALL_B: Venue[] = [
         it: 'Curato; elegante per Capodanno.',
       },
       altTextImg: {
-        en: '1930 in Milan, marble counter under the brick vault, real photo of the venue.',
-        it: '1930 a Milano, bancone in marmo sotto la volta in mattoni, foto reale del locale.',
+        en: '1930 in Milan, marble counter under the brick vault, real photos of the venue and images recreated with AI from them.',
+        it: '1930 a Milano, bancone in marmo sotto la volta in mattoni, foto reali del locale e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
         en: 'Entry is for members only: you need the membership card and the password of the night. It is not a bar you can just walk into, so sort out access well before New Year’s Eve.',
@@ -1647,8 +1647,8 @@ const ALL_B: Venue[] = [
         it: 'Casual.',
       },
       altTextImg: {
-        en: 'Tambourine in Seregno, the lounge with the orange wall, the sofa and the old mirror, real photo of the venue with evening colour grading.',
-        it: 'Tambourine a Seregno, il salotto con la parete arancione, il divano e lo specchio antico, foto reale del locale con colori serali.',
+        en: 'Tambourine in Seregno, the entrance with the lit sign dressed for New Year's Eve and the lounge with the orange wall, real photos of the venue and images recreated with AI from them.',
+        it: 'Tambourine a Seregno, l’ingresso con l’insegna accesa addobbato per Capodanno e il salotto con la parete arancione, foto reali del locale e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
         en: 'Entry is for ARCI members: the 2025/26 card costs €12. On 6 December 2026 the calendar had no New Year’s Eve 2027 event yet, so check before you go.',
@@ -1657,6 +1657,7 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/tambourine-seregno-card.webp',
     gallery: [
+      '/images/seo-events/master/tambourine-seregno-01.webp',
     ],
     isManaged: false,
     isPriority: false,

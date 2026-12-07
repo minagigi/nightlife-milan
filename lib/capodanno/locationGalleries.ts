@@ -9,15 +9,15 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
+  'capodanno-tambourine-seregno-brianza': ['tambourine-seregno-01'],
   'capodanno-piperita-milano': ['piperita-milano-01'],
   'capodanno-mantova-mascara-all-music-vanita': ['mascara-mantova-01'],
   'capodanno-the-sanctuary-milano': [],
-  'capodanno-tambourine-seregno-brianza': [],
   'capodanno-qc-terme-san-pellegrino': [],
   'capodanno-stopesce-agrate-brianza': ['stopesce-agrate-01'],
   'capodanno-santeria-toscana-31': ['santeria-toscana-31-04'],
   'capodanno-masada-circolo-amelia-milano': [],
-  'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
   'capodanno-tempio-del-futuro-perduto': [],
   'capodanno-varese-shed-club-palace-grand-hotel': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03'],
   'capodanno-qc-terme-bormio-bagni-nuovi-vecchi': [],

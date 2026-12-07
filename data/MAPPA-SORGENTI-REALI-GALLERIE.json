@@ -9569,35 +9569,35 @@
   },
   "tambourine-seregno": {
     "club": "tambourine-seregno",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\02-esterno.jpg",
-    "raw_sha256": "9b771a8229892041b999116b44ae4877f26c10fd2ee5046487aa9882c39cc9a2",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\03-ingresso.jpg",
+    "raw_sha256": "8f8351551a244e1feaa303f13e482647474498e4c1adeb860fea654d8d25d4ac",
     "raw_size": [
       2000,
-      1334
+      1335
     ],
     "centering": [
       0.0,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\tambourine-seregno-01-codice.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\ingresso.preframe.jpg",
     "source_url": null,
-    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "tambourine-seregno.webp": {
     "club": "tambourine-seregno",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\02-esterno.jpg",
-    "raw_sha256": "9b771a8229892041b999116b44ae4877f26c10fd2ee5046487aa9882c39cc9a2",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\03-ingresso.jpg",
+    "raw_sha256": "8f8351551a244e1feaa303f13e482647474498e4c1adeb860fea654d8d25d4ac",
     "raw_size": [
       2000,
-      1334
+      1335
     ],
     "centering": [
       0.0,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\tambourine-seregno-01-codice.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\ingresso.preframe.jpg",
     "source_url": null,
-    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "teatro-manzoni-real-01": {
     "club": "teatro-manzoni",
@@ -29078,35 +29078,35 @@
   },
   "tambourine-seregno-card": {
     "club": "tambourine-seregno",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\02-esterno.jpg",
-    "raw_sha256": "9b771a8229892041b999116b44ae4877f26c10fd2ee5046487aa9882c39cc9a2",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\03-ingresso.jpg",
+    "raw_sha256": "8f8351551a244e1feaa303f13e482647474498e4c1adeb860fea654d8d25d4ac",
     "raw_size": [
       2000,
-      1334
+      1335
     ],
     "centering": [
       0.0,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\tambourine-seregno-01-codice.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\ingresso.preframe.jpg",
     "source_url": null,
-    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "tambourine-seregno-card.webp": {
     "club": "tambourine-seregno",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\02-esterno.jpg",
-    "raw_sha256": "9b771a8229892041b999116b44ae4877f26c10fd2ee5046487aa9882c39cc9a2",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\03-ingresso.jpg",
+    "raw_sha256": "8f8351551a244e1feaa303f13e482647474498e4c1adeb860fea654d8d25d4ac",
     "raw_size": [
       2000,
-      1334
+      1335
     ],
     "centering": [
       0.0,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\tambourine-seregno-01-codice.preframe.jpg",
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\ingresso.preframe.jpg",
     "source_url": null,
-    "mode": "real_photo_crop_grade_code_20261207_lottoB"
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "the-sanctuary-04": {
     "club": "the-sanctuary",
@@ -29233,6 +29233,38 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\mascara-mantova\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "tambourine-seregno-cover": {
+    "club": "tambourine-seregno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\03-ingresso.jpg",
+    "raw_sha256": "8f8351551a244e1feaa303f13e482647474498e4c1adeb860fea654d8d25d4ac",
+    "raw_size": [
+      2000,
+      1335
+    ],
+    "centering": [
+      0.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\ingresso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "tambourine-seregno-cover.webp": {
+    "club": "tambourine-seregno",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\tambourine-seregno\\03-ingresso.jpg",
+    "raw_sha256": "8f8351551a244e1feaa303f13e482647474498e4c1adeb860fea654d8d25d4ac",
+    "raw_size": [
+      2000,
+      1335
+    ],
+    "centering": [
+      0.0,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\ingresso.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
