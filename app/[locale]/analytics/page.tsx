@@ -15,6 +15,8 @@ import {
   UnifiedRefreshButton,
   UnifiedSitesTable,
 } from '@/components/analytics/UnifiedAnalyticsClient';
+import { notFound } from 'next/navigation';
+import { isAnalyticsRequestAuthorized } from '@/lib/analyticsServerAuth';
 import { saveXceedEntry, removeXceedEntry } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -199,6 +201,8 @@ export default async function AnalyticsPage({
   params: Promise<{ locale: string }>;
   searchParams: Promise<{ periodo?: string }>;
 }) {
+  if (!(await isAnalyticsRequestAuthorized())) notFound();
+
   const [{ locale }, sp] = await Promise.all([params, searchParams]);
   const period = normalizePeriod(sp?.periodo);
   const basePath = `/${locale || 'it'}/analytics`;

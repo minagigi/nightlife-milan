@@ -61,9 +61,9 @@ const locales: string[] = enabledLocaleCodes;
 const nonIndexedLocales = new Set(LOCALES.filter((l) => l.enabled && !l.indexed).map((l) => l.code as string));
 const localePrefixPattern = `(?:${locales.map((l) => `\\/${l}`).join('|')})?`;
 const eventDirGroup = ALL_EVENT_DIR_TOKENS.join('|');
-const analyticsRe = new RegExp(`^${localePrefixPattern}\\/analytics(\\/|$)`);
-const analyticsTypoRe = new RegExp(`^${localePrefixPattern}\\/analitycs(\\/|$)`);
-const crmRe = new RegExp(`^${localePrefixPattern}\\/crm(\\/|$)`);
+const analyticsRe = new RegExp(`^${localePrefixPattern}\\/analytics(\\/|$)`, 'i');
+const analyticsTypoRe = new RegExp(`^${localePrefixPattern}\\/analitycs(\\/|$)`, 'i');
+const crmRe = new RegExp(`^${localePrefixPattern}\\/crm(\\/|$)`, 'i');
 const localizedEventPageRe = new RegExp(`^\\/([^/]+)\\/(?:${eventDirGroup})\\/([^/]+)$`);
 const capodannoDirectRe = new RegExp(`^\\/(?:(?:${eventDirGroup})\\/)?(?:capodanno-202[67]|new-years-eve-202[67])\\/?$`, 'i');
 const capodannoNestedRe = new RegExp(`^\\/(?:${eventDirGroup})\\/(?:capodanno-202[67]|new-years-eve-202[67])\\/([^/]+)\\/?$`, 'i');
@@ -610,7 +610,7 @@ export async function middleware(request: NextRequest) {
   // Typo comune -> path canonico
   if (analyticsTypoRe.test(pathname)) {
     const url = request.nextUrl.clone();
-    url.pathname = pathname.replace('/analitycs', '/analytics');
+    url.pathname = pathname.replace(/\/analitycs/i, '/analytics');
     return NextResponse.redirect(url);
   }
 

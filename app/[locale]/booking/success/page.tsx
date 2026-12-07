@@ -12,6 +12,20 @@ export const metadata: Metadata = {
   },
 };
 
+// Serializza un oggetto per uno <script> inline: JSON.stringify impedisce di
+// uscire dalla stringa JS, l'escape di < > & e dei separatori di riga impedisce
+// di chiudere il tag </script> o di spezzare il codice.
+function toSafeInlineJson(value: unknown): string {
+  return JSON.stringify(value).replace(
+    /[<>&\u2028\u2029]/g,
+    (c) => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0'),
+  );
+}
+
+function firstParam(v: string | string[] | undefined): string {
+  return (Array.isArray(v) ? v[0] : v) || '';
+}
+
 export default async function BookingSuccessPage({
   params,
   searchParams,
@@ -23,9 +37,13 @@ export default async function BookingSuccessPage({
   const resolvedSearchParams = await searchParams;
   const isIt = locale === 'it';
   
-  const eventName = (resolvedSearchParams.event as string) || (tr(locale, 'Exclusive Event', 'Evento Esclusivo'));
-  const venueName = (resolvedSearchParams.venue as string) || 'Nightlife Milan';
-  const dateStr = (resolvedSearchParams.date as string) || new Date().toISOString().split('T')[0];
+  const eventName = firstParam(resolvedSearchParams.event).slice(0, 200) || (tr(locale, 'Exclusive Event', 'Evento Esclusivo'));
+  const venueName = firstParam(resolvedSearchParams.venue).slice(0, 200) || 'Nightlife Milan';
+  // Solo date AAAA-MM-GG valide: altro valore (o data inesistente) -> oggi.
+  const rawDate = firstParam(resolvedSearchParams.date);
+  const dateStr = /^\d{4}-\d{2}-\d{2}$/.test(rawDate) && !Number.isNaN(new Date(rawDate).getTime())
+    ? rawDate
+    : new Date().toISOString().split('T')[0];
   
   // Format Date
   const dateObj = new Date(dateStr);
@@ -47,19 +65,17 @@ export default async function BookingSuccessPage({
 
   return (
     <>
-      {/* Conversion Tracking Script (Mock) */}
+      {/* Conversion Tracking Script: i valori arrivano dall'URL, quindi vanno
+          serializzati come JSON con '<' neutralizzato (mai interpolati a mano). */}
       <script
         dangerouslySetInnerHTML={{
-          __html: `
-            // Google Analytics / Facebook Pixel Conversion Event
-            window.dataLayer = window.dataLayer || [];
-            window.dataLayer.push({
-              'event': 'booking_success',
-              'event_name': '${eventName.replace(/'/g, "\\'")}',
-              'venue_name': '${venueName.replace(/'/g, "\\'")}',
-              'booking_date': '${dateStr}'
-            });
-          `,
+          __html: `window.dataLayer = window.dataLayer || [];
+window.dataLayer.push(${toSafeInlineJson({
+            event: 'booking_success',
+            event_name: eventName,
+            venue_name: venueName,
+            booking_date: dateStr,
+          })});`,
         }}
       />
 

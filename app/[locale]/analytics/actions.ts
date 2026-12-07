@@ -1,21 +1,10 @@
 'use server';
 
 import { revalidatePath, revalidateTag } from 'next/cache';
-import { cookies, headers } from 'next/headers';
 import { upsertXceedEntry, deleteXceedEntry } from '@/lib/analyticsStore';
-import {
-  ANALYTICS_MASTER_COOKIE,
-  verifyAnalyticsMasterCookie,
-  verifyBasicAuthHeader,
-} from '@/lib/analyticsMasterAuth';
+import { isAnalyticsRequestAuthorized } from '@/lib/analyticsServerAuth';
 
-async function assertAnalyticsAuthorized(): Promise<boolean> {
-  const [ck, hd] = await Promise.all([cookies(), headers()]);
-  if (await verifyAnalyticsMasterCookie(ck.get(ANALYTICS_MASTER_COOKIE)?.value)) {
-    return true;
-  }
-  return verifyBasicAuthHeader(hd.get('authorization'));
-}
+const assertAnalyticsAuthorized = isAnalyticsRequestAuthorized;
 
 function numOrNull(formData: FormData, key: string): number | null {
   const v = String(formData.get(key) ?? '').trim();
