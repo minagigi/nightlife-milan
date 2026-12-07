@@ -57,7 +57,22 @@ export function buildPublicPlaceSchema(venue: Venue, locale: string, canonicalUr
     name,
     description,
     url: canonicalUrl,
-    ...(image ? { image: image.startsWith('http') ? image : `${baseUrl}${image}` } : {}),
+    ...(image
+      ? {
+          image: venue.credito
+            ? {
+                '@type': 'ImageObject',
+                url: image.startsWith('http') ? image : `${baseUrl}${image}`,
+                license: venue.credito.licenzaUrl,
+                acquireLicensePage: venue.credito.fonteUrl,
+                creditText: `${venue.credito.autore}, ${venue.credito.licenza}, Wikimedia Commons`,
+                creator: { '@type': 'Person', name: venue.credito.autore },
+              }
+            : image.startsWith('http')
+              ? image
+              : `${baseUrl}${image}`,
+        }
+      : {}),
     address: {
       '@type': 'PostalAddress',
       streetAddress: venue.address.streetAddress,
@@ -74,6 +89,34 @@ export function buildPublicPlaceSchema(venue: Venue, locale: string, canonicalUr
     publicAccess: true,
     inLanguage: locale,
   };
+}
+
+const CREDITO_COPY: Record<string, { foto: string; modificata: string }> = {
+  it: { foto: 'Foto', modificata: 'colori modificati' },
+  en: { foto: 'Photo', modificata: 'colours adjusted' },
+  de: { foto: 'Foto', modificata: 'Farben bearbeitet' },
+  fr: { foto: 'Photo', modificata: 'couleurs retouchées' },
+  es: { foto: 'Foto', modificata: 'colores retocados' },
+};
+
+/** Didascalia del credito della cover (foto di terzi con licenza che chiede l'attribuzione). */
+function CreditoCover({ venue, locale }: { venue: Venue; locale: string }) {
+  const c = venue.credito;
+  if (!c) return null;
+  const copy = CREDITO_COPY[locale] || CREDITO_COPY.en;
+  return (
+    <p data-credito-cover="true" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-2 text-xs text-[#A39B8D] leading-snug">
+      {copy.foto}:{' '}
+      <a href={c.fonteUrl} target="_blank" rel="noopener nofollow" className="underline hover:text-[#EAE3D5]">
+        {c.autore}
+      </a>
+      ,{' '}
+      <a href={c.licenzaUrl} target="_blank" rel="noopener license nofollow" className="underline hover:text-[#EAE3D5]">
+        {c.licenza}
+      </a>
+      , Wikimedia Commons{c.modificata ? `, ${copy.modificata}` : ''}
+    </p>
+  );
 }
 
 type Props = {
@@ -106,6 +149,8 @@ export default function PublicPlaceVenuePage({ venue, locale, allVenues, backLab
   const enhancedGallery = getEnhancedVenueGallery(venue);
   const rawGallery = enhancedGallery.filter((g) => g !== image);
   const gallery = rawGallery.length >= 4 ? rawGallery : enhancedGallery;
+  // Galleria fatta della sola cover: non si ripete la foto (le piazze con il solo credito della cover).
+  const showGallery = gallery.some((g) => g !== image);
   const altBase = getLocalizedText(venue.localizedContent.altTextImg, locale) || name;
 
   const lat = venue.coordinates?.latitude;
@@ -169,6 +214,7 @@ export default function PublicPlaceVenuePage({ venue, locale, allVenues, backLab
           </div>
         </div>
       </section>
+      <CreditoCover venue={venue} locale={locale} />
 
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-14">
         <section data-taste-reveal>
@@ -231,6 +277,7 @@ export default function PublicPlaceVenuePage({ venue, locale, allVenues, backLab
           </section>
         )}
 
+        {showGallery && (
         <section className="min-w-0">
           <h2 className="text-2xl font-serif font-bold text-white mb-6" data-taste-reveal>
             {name}: {copy.photosLabel}
@@ -251,6 +298,7 @@ export default function PublicPlaceVenuePage({ venue, locale, allVenues, backLab
             ))}
           </div>
         </section>
+        )}
 
         <section id="map-directions" className="scroll-mt-24">
           <h2 className="font-serif text-2xl font-bold text-white mb-4 flex items-center gap-2">

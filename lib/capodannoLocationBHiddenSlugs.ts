@@ -2,7 +2,6 @@
 // Schede del lotto B Capodanno ancora nascoste (in attesa delle foto approvate dal revisore).
 export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<string>([
   'atmosfera-tram-ristorante-milano',
-  'attico-tobago-milano',
   'charlie-disco-club-aprica',
   'mood-live-segrate',
   'movie-club-desio',

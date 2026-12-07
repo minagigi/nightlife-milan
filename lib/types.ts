@@ -97,6 +97,18 @@ export interface Venue {
    * di lib/i18n/localizedSlugs35.ts (slug localizzato senza il token tavoli-vip).
    */
   isPublicPlace?: boolean;
+  /**
+   * Credito della foto di copertina quando è di terzi con licenza che chiede l'attribuzione (es. Wikimedia
+   * Commons CC BY-SA): mostrato come didascalia sotto la cover e ripetuto in localizedContent.altTextImg.
+   * Le foto in pubblico dominio non lo hanno. `modificata`: colori modificati da noi (grading).
+   */
+  credito?: {
+    autore: string;
+    licenza: string;
+    licenzaUrl: string;
+    fonteUrl: string;
+    modificata?: boolean;
+  };
 }
 
 export interface Performer {

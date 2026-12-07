@@ -8866,36 +8866,36 @@
     "arch_sim": 0.991
   },
   "sali-milano": {
-    "club": "base-milano",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\base-milano\\base-milano_real_03.jpg",
-    "raw_sha256": "039b147703796450daf8d6469d64d12912237a9b9fb5c871588dcf01209c9ede",
+    "club": "attico-tobago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-04.jpg",
+    "raw_sha256": "3f1e2e3795c40b1195680e18bc092a11a4f110f3bccf506793c5e65aaad601be",
     "raw_size": [
-      1920,
-      1080
+      4000,
+      2666
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\base-milano-4.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.987
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\attico-tobago\\sala-lunga.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "sali-milano.webp": {
-    "club": "base-milano",
-    "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\base-milano\\base-milano_real_03.jpg",
-    "raw_sha256": "039b147703796450daf8d6469d64d12912237a9b9fb5c871588dcf01209c9ede",
+    "club": "attico-tobago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-04.jpg",
+    "raw_sha256": "3f1e2e3795c40b1195680e18bc092a11a4f110f3bccf506793c5e65aaad601be",
     "raw_size": [
-      1920,
-      1080
+      4000,
+      2666
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\base-milano-4.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.987
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\attico-tobago\\sala-lunga.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "santeria-paladini-8": {
     "club": "santeria",
@@ -29745,6 +29745,70 @@
       0.5
     ],
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\zoo-club-cinisello\\lounge-verde.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "attico-tobago-04": {
+    "club": "attico-tobago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-04.jpg",
+    "raw_sha256": "3f1e2e3795c40b1195680e18bc092a11a4f110f3bccf506793c5e65aaad601be",
+    "raw_size": [
+      4000,
+      2666
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\attico-tobago\\sala-lunga.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "attico-tobago-04.webp": {
+    "club": "attico-tobago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-04.jpg",
+    "raw_sha256": "3f1e2e3795c40b1195680e18bc092a11a4f110f3bccf506793c5e65aaad601be",
+    "raw_size": [
+      4000,
+      2666
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\attico-tobago\\sala-lunga.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "sali-milano-card": {
+    "club": "attico-tobago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-04.jpg",
+    "raw_sha256": "3f1e2e3795c40b1195680e18bc092a11a4f110f3bccf506793c5e65aaad601be",
+    "raw_size": [
+      4000,
+      2666
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\attico-tobago\\sala-lunga.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "sali-milano-card.webp": {
+    "club": "attico-tobago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-04.jpg",
+    "raw_sha256": "3f1e2e3795c40b1195680e18bc092a11a4f110f3bccf506793c5e65aaad601be",
+    "raw_size": [
+      4000,
+      2666
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\attico-tobago\\sala-lunga.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
