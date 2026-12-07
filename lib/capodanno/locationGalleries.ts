@@ -9,6 +9,7 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-attico-tobago-milano': ['attico-tobago-04'],
   'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03', 'qc-terme-milano-04'],
   'capodanno-varese-shed-club-palace-grand-hotel': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03', 'palace-grand-hotel-varese-01', 'palace-grand-hotel-varese-04', 'shed-club-busto-cover'],
   'capodanno-palace-grand-hotel-varese': ['palace-grand-hotel-varese-01', 'palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03', 'palace-grand-hotel-varese-04'],
@@ -61,7 +62,6 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-plastic-milano',
   'capodanno-q-club-milano',
   'capodanno-rocket-club-milano-navigli',
-  'capodanno-attico-tobago-milano',
   'capodanno-sio-cafe-milano-bicocca',
   'capodanno-the-box-courmayeur',
   'capodanno-the-club-milano',

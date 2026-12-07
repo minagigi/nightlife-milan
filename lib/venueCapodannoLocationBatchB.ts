@@ -1848,8 +1848,8 @@ const ALL_B: Venue[] = [
         it: 'Curato; elegante per Capodanno.',
       },
       altTextImg: {
-        en: 'Attico Tobago in Milan, the former SALI rooftop on the seventh floor: the long dining room with sofas and blue armchairs, image recreated with AI from a real photo of the venue.',
-        it: 'Attico Tobago a Milano, l’ex rooftop SALI al settimo piano: la sala lunga con divanetti e poltrone blu, immagine ricreata con IA da una foto reale del locale.',
+        en: 'Attico Tobago in Milan, the former SALI rooftop on the seventh floor: the long black marble table with cone lamps, image recreated with AI from a real photo of the venue.',
+        it: 'Attico Tobago a Milano, l’ex rooftop SALI al settimo piano: la lunga tavolata di marmo nero con le lampade a cono, immagine ricreata con IA da una foto reale del locale.',
       },
       insiderTip: {
         en: 'Older listings still use the name SALI: it is the same rooftop. Open Tuesday to Saturday from 18:00 or 19:00 to 01:00.',
@@ -1858,6 +1858,7 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/sali-milano-card.webp',
     gallery: [
+      '/images/seo-events/master/attico-tobago-04.webp',
     ],
     isManaged: false,
     isPriority: false,

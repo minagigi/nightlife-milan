@@ -8867,33 +8867,33 @@
   },
   "sali-milano": {
     "club": "attico-tobago",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-04.jpg",
-    "raw_sha256": "3f1e2e3795c40b1195680e18bc092a11a4f110f3bccf506793c5e65aaad601be",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-03.jpg",
+    "raw_sha256": "4c8dd2f47ade2bbc7219a50fbab4fb10d602d1f20d1ee5d71dd015eeb6347e88",
     "raw_size": [
       4000,
-      2666
+      2667
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\attico-tobago\\sala-lunga.preframe.jpg",
+    "preframed_4x5": "..\\generati\\attico-tobago\\tavolata-composito.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "sali-milano.webp": {
     "club": "attico-tobago",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-04.jpg",
-    "raw_sha256": "3f1e2e3795c40b1195680e18bc092a11a4f110f3bccf506793c5e65aaad601be",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-03.jpg",
+    "raw_sha256": "4c8dd2f47ade2bbc7219a50fbab4fb10d602d1f20d1ee5d71dd015eeb6347e88",
     "raw_size": [
       4000,
-      2666
+      2667
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\attico-tobago\\sala-lunga.preframe.jpg",
+    "preframed_4x5": "..\\generati\\attico-tobago\\tavolata-composito.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
@@ -29782,33 +29782,65 @@
   },
   "sali-milano-card": {
     "club": "attico-tobago",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-04.jpg",
-    "raw_sha256": "3f1e2e3795c40b1195680e18bc092a11a4f110f3bccf506793c5e65aaad601be",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-03.jpg",
+    "raw_sha256": "4c8dd2f47ade2bbc7219a50fbab4fb10d602d1f20d1ee5d71dd015eeb6347e88",
     "raw_size": [
       4000,
-      2666
+      2667
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\attico-tobago\\sala-lunga.preframe.jpg",
+    "preframed_4x5": "..\\generati\\attico-tobago\\tavolata-composito.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   },
   "sali-milano-card.webp": {
     "club": "attico-tobago",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-04.jpg",
-    "raw_sha256": "3f1e2e3795c40b1195680e18bc092a11a4f110f3bccf506793c5e65aaad601be",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-03.jpg",
+    "raw_sha256": "4c8dd2f47ade2bbc7219a50fbab4fb10d602d1f20d1ee5d71dd015eeb6347e88",
     "raw_size": [
       4000,
-      2666
+      2667
     ],
     "centering": [
       0.5,
       0.5
     ],
-    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\attico-tobago\\sala-lunga.preframe.jpg",
+    "preframed_4x5": "..\\generati\\attico-tobago\\tavolata-composito.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "attico-tobago-cover": {
+    "club": "attico-tobago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-03.jpg",
+    "raw_sha256": "4c8dd2f47ade2bbc7219a50fbab4fb10d602d1f20d1ee5d71dd015eeb6347e88",
+    "raw_size": [
+      4000,
+      2667
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "..\\generati\\attico-tobago\\tavolata-composito.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "attico-tobago-cover.webp": {
+    "club": "attico-tobago",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\attico-tobago\\fv-attico-tobago-milano-03.jpg",
+    "raw_sha256": "4c8dd2f47ade2bbc7219a50fbab4fb10d602d1f20d1ee5d71dd015eeb6347e88",
+    "raw_size": [
+      4000,
+      2667
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "..\\generati\\attico-tobago\\tavolata-composito.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
