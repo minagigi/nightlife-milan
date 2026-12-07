@@ -9,6 +9,7 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-molto-club-milano': [],
   'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
   'capodanno-tambourine-seregno-brianza': ['tambourine-seregno-01'],
   'capodanno-piperita-milano': ['piperita-milano-01'],
@@ -44,7 +45,6 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
 /** Eventi senza foto vere della location ancora approvate: niente galleria, solo locandina. */
 export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<string>([
   // lotto B: foto di altri locali bocciate dal revisore (fase 1, 6 dic 2026)
-  'capodanno-molto-club-milano',
   'capodanno-movie-club-milano',
   'capodanno-nidaba-theatre-navigli',
   'capodanno-old-fashion-triennale',

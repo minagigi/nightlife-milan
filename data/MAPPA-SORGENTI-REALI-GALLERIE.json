@@ -29267,5 +29267,101 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\tambourine-seregno\\ingresso.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "molto-club-cover": {
+    "club": "molto-club",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\molto-club\\02-pista-sala-notte.jpg",
+    "raw_sha256": "d6590e597ad1a6bd946c03a6b194f21d089da8ccc7523278af91cff007958411",
+    "raw_size": [
+      1440,
+      950
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\molto-club\\pista.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "molto-club-cover.webp": {
+    "club": "molto-club",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\molto-club\\02-pista-sala-notte.jpg",
+    "raw_sha256": "d6590e597ad1a6bd946c03a6b194f21d089da8ccc7523278af91cff007958411",
+    "raw_size": [
+      1440,
+      950
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\molto-club\\pista.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "molto-club-carate-brianza": {
+    "club": "molto-club",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\molto-club\\02-pista-sala-notte.jpg",
+    "raw_sha256": "d6590e597ad1a6bd946c03a6b194f21d089da8ccc7523278af91cff007958411",
+    "raw_size": [
+      1440,
+      950
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\molto-club\\pista.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "molto-club-carate-brianza.webp": {
+    "club": "molto-club",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\molto-club\\02-pista-sala-notte.jpg",
+    "raw_sha256": "d6590e597ad1a6bd946c03a6b194f21d089da8ccc7523278af91cff007958411",
+    "raw_size": [
+      1440,
+      950
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\molto-club\\pista.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "molto-club-carate-brianza-card": {
+    "club": "molto-club",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\molto-club\\02-pista-sala-notte.jpg",
+    "raw_sha256": "d6590e597ad1a6bd946c03a6b194f21d089da8ccc7523278af91cff007958411",
+    "raw_size": [
+      1440,
+      950
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\molto-club\\pista.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "molto-club-carate-brianza-card.webp": {
+    "club": "molto-club",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\molto-club\\02-pista-sala-notte.jpg",
+    "raw_sha256": "d6590e597ad1a6bd946c03a6b194f21d089da8ccc7523278af91cff007958411",
+    "raw_size": [
+      1440,
+      950
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\molto-club\\pista.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }

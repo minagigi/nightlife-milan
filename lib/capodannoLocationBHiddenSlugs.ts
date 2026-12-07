@@ -4,7 +4,6 @@ export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<st
   'atmosfera-tram-ristorante-milano',
   'attico-tobago-milano',
   'charlie-disco-club-aprica',
-  'molto-club-carate-brianza',
   'mood-live-segrate',
   'movie-club-desio',
   'nepentha-milano',

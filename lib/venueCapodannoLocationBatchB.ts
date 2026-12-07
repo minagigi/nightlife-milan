@@ -1200,8 +1200,8 @@ const ALL_B: Venue[] = [
         it: 'Dress code richiesto; curato per la show dinner.',
       },
       altTextImg: {
-        en: 'Molto Club in Carate Brianza, garden with gazebo and outdoor dance floor, image recreated with AI from real photos of the venue.',
-        it: 'Molto Club a Carate Brianza, giardino con gazebo e pista all’aperto, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'Molto Club in Carate Brianza, covered dance pavilion with the DJ booth, fairy lights and champagne, image recreated with AI from a real photo of the venue.',
+        it: 'Molto Club a Carate Brianza, padiglione coperto della pista con la consolle, lucine e champagne, immagine ricreata con IA da una foto reale del locale.',
       },
       insiderTip: {
         en: 'Molto is a summer club and there is no sign of a New Year’s Eve opening: check with the club before planning 31 December here.',
@@ -1209,7 +1209,8 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/molto-club-carate-brianza-card.webp',
-    gallery: master('molto-club', 0),
+    gallery: [
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -2353,6 +2354,7 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-molto-club-carate-brianza',
   'v-the-sanctuary-milano',
   'v-tambourine-seregno',
   'v-qc-terme-san-pellegrino',
