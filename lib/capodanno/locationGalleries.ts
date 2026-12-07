@@ -9,6 +9,7 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-palace-hotel-como': ['palace-hotel-como-01', 'palace-hotel-como-02', 'palace-hotel-como-04', 'palace-hotel-como-05'],
   'capodanno-molto-club-milano': [],
   'capodanno-speakeasy-cocktail-bar-milano-1930-backdoor43-camparino': ['camparino-galleria-01', 'camparino-galleria-02', '1930-milano-01'],
   'capodanno-tambourine-seregno-brianza': ['tambourine-seregno-01'],
@@ -34,7 +35,6 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-the-beach-milano': ['the-beach-milano-02', 'the-beach-milano-03'],
   'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03', 'qc-terme-milano-04'],
   'capodanno-teatro-alla-scala-milano': ['teatro-alla-scala-01', 'teatro-alla-scala-02', 'teatro-alla-scala-03', 'teatro-alla-scala-04'],
-  'capodanno-palace-hotel-como': ['palace-hotel-como-01'],
   'capodanno-serendepico-milano': ['serendepico-milano-03'],
   'capodanno-teatro-manzoni-milano': ['teatro-manzoni-03'],
   // ritagli fedeli delle foto ufficiali (pelledoca.org, qiclubbing.it/foto), OK del revisore 6 dic 2026 sera

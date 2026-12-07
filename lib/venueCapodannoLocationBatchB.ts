@@ -548,8 +548,8 @@ const ALL_B: Venue[] = [
         it: 'Elegante per la cena e il gala di Capodanno.',
       },
       altTextImg: {
-        en: 'Palace Hotel Como on the lakefront at dusk with the cathedral dome, real photo of the hotel.',
-        it: 'Palace Hotel Como sul lungolago al tramonto con la cupola del Duomo, foto reale dell’hotel.',
+        en: 'Palace Hotel Como on the lakefront at night with the cathedral dome, images recreated with AI from real photos of the hotel.',
+        it: 'Palace Hotel Como sul lungolago di sera con la cupola del Duomo, immagini ricreate con IA dalle foto reali dell’hotel.',
       },
       insiderTip: {
         en: 'The New Year’s Eve gala is sold out; the hotel group points to its other two lakefront hotels, Hotel Barchetta Excelsior and Albergo Terminus. From Milano Cadorna the Ferrovienord trains stop at Como Lago, a few minutes’ walk along the lakefront.',
@@ -559,6 +559,9 @@ const ALL_B: Venue[] = [
     image: '/images/venues/editorial/palace-hotel-como-card.webp',
     gallery: [
       '/images/seo-events/master/palace-hotel-como-01.webp',
+      '/images/seo-events/master/palace-hotel-como-02.webp',
+      '/images/seo-events/master/palace-hotel-como-04.webp',
+      '/images/seo-events/master/palace-hotel-como-05.webp',
     ],
     isManaged: false,
     isPriority: false,

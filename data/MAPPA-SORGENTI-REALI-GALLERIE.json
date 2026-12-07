@@ -29363,5 +29363,101 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\molto-club\\pista.preframe.jpg",
     "source_url": null,
     "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-02": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\07-hall.jpg",
+    "raw_sha256": "5186908a422a233711e558f3862ea4bcd732a87faeb1573e249d25416f301c6a",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\hall-c.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-02.webp": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\07-hall.jpg",
+    "raw_sha256": "5186908a422a233711e558f3862ea4bcd732a87faeb1573e249d25416f301c6a",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\hall-c.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-04": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\06-esterno-2.jpg",
+    "raw_sha256": "768d027c6fa0eebeaa5470115fcf13651fa0743cc9d59d09326b5a8c7cdfa357",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\portico.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-04.webp": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\06-esterno-2.jpg",
+    "raw_sha256": "768d027c6fa0eebeaa5470115fcf13651fa0743cc9d59d09326b5a8c7cdfa357",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\portico.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-05": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\02-vista-lago-1.jpg",
+    "raw_sha256": "a26ea1f9b5e7318cb0e1a027573a0dbf005d285add8fe4e36a7007d7006c5f09",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\camera-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "palace-hotel-como-05.webp": {
+    "club": "palace-hotel-como",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\palace-hotel-como\\02-vista-lago-1.jpg",
+    "raw_sha256": "a26ea1f9b5e7318cb0e1a027573a0dbf005d285add8fe4e36a7007d7006c5f09",
+    "raw_size": [
+      1024,
+      768
+    ],
+    "centering": [
+      0.38,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\palace-hotel-como\\camera-lago.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }
