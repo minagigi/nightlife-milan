@@ -11,6 +11,8 @@ import {
   resolveCrmSessionSecret,
   safeCrmRedirect,
 } from '@/lib/crmSession';
+import { clientIpFromRequest } from '@/lib/clientIp';
+import { crmLoginBlocked, recordCrmLoginFailure } from '@/lib/crmLoginThrottle';
 
 export const runtime = 'nodejs';
 
@@ -56,6 +58,23 @@ export async function POST(request: Request) {
   }
 
   const nextDest = safeCrmRedirect(rawNext, locale);
+  const clientIp = clientIpFromRequest(request);
+
+  // Prima del controllo della password: chi ha superato il limite non riceve
+  // nessuna risposta sulla correttezza, nemmeno con la password giusta.
+  if (await crmLoginBlocked(clientIp)) {
+    if (wantsJson) {
+      return NextResponse.json(
+        { ok: false, error: 'too_many' },
+        { status: 429, headers: { 'Cache-Control': 'private, no-store', 'Retry-After': '900' } },
+      );
+    }
+    const errorUrl = new URL(crmLoginPath(locale), request.url);
+    errorUrl.searchParams.set('error', 'too_many');
+    errorUrl.searchParams.set('next', nextDest);
+    return NextResponse.redirect(errorUrl, 303);
+  }
+
   const sessionSecret = resolveCrmSessionSecret();
   const check = await verifyCrmCredentialsInput(username, password);
 
@@ -72,6 +91,7 @@ export async function POST(request: Request) {
   }
 
   if (!check.ok) {
+    await recordCrmLoginFailure(clientIp);
     await new Promise((resolve) => setTimeout(resolve, 450));
     if (wantsJson) {
       return NextResponse.json(

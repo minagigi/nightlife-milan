@@ -5,6 +5,7 @@ import {
   sanitizeSinglePassLocale,
   sanitizeWhatsapp,
 } from '@/lib/single-pass/apiHelpers';
+import { clientIpHashFromRequest } from '@/lib/clientIp';
 import {
   SINGLE_PASS_FEE_RATE,
   VENUE_BY_ID,
@@ -171,6 +172,7 @@ export async function POST(request: Request) {
   } catch {
     ipCity = ipCityRaw.trim().slice(0, 80) || undefined;
   }
+  const clientIpHash = clientIpHashFromRequest(request);
   const ua = (request.headers.get('user-agent') || '').slice(0, 220);
   const deviceType: 'mobile' | 'desktop' = /mobile|iphone|android/i.test(ua) ? 'mobile' : 'desktop';
 
@@ -241,6 +243,7 @@ export async function POST(request: Request) {
       : [],
     ...(ipCountry ? { ipCountry } : {}),
     ...(ipCity ? { ipCity } : {}),
+    ...(clientIpHash ? { clientIpHash } : {}),
     deviceType,
   };
 

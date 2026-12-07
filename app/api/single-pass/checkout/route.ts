@@ -61,6 +61,7 @@ import type {
   SinglePassOrderItem,
   SinglePassSku,
 } from '@/lib/single-pass/types';
+import { clientIpHashFromRequest } from '@/lib/clientIp';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -413,6 +414,7 @@ export async function POST(request: Request) {
   ).slice(0, 12);
 
   const ua = request.headers.get('user-agent') || '';
+  const clientIpHash = clientIpHashFromRequest(request);
   const deviceType: 'mobile' | 'desktop' = /mobile|iphone|android|ipad/i.test(ua)
     ? 'mobile'
     : 'desktop';
@@ -435,6 +437,7 @@ export async function POST(request: Request) {
     ...(ipCountry ? { ipCountry } : {}),
     ...(ipCity ? { ipCity: decodeURIComponent(ipCity).slice(0, 80) } : {}),
     ...(ua ? { userAgent: ua.slice(0, 200) } : {}),
+    ...(clientIpHash ? { clientIpHash } : {}),
     deviceType,
     ...(rawAttr.browserLanguage ? { browserLanguage: String(rawAttr.browserLanguage).slice(0, 40) } : {}),
   };

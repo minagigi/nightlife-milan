@@ -324,6 +324,8 @@ export type OrderAttribution = {
   journeyPaths: string[];
   ipCountry?: string;
   ipCity?: string;
+  /** Impronta dell'IP del browser, scritta solo dal server (mai dal client). */
+  clientIpHash?: string;
   userAgent?: string;
   deviceType?: 'mobile' | 'desktop';
   browserLanguage?: string;

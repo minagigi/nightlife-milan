@@ -50,6 +50,7 @@ export default function CrmLoginClient({
   const [bannerError, setBannerError] = useState<string>(() => {
     if (initialError === 'credentials') return copy.invalidCredentials;
     if (initialError === 'configuration') return copy.configError;
+    if (initialError === 'too_many') return copy.tooManyAttempts;
     if (initialError === 'invalid_email') return copy.recoverEmailInvalid;
     return '';
   });
@@ -117,6 +118,8 @@ export default function CrmLoginClient({
       }
       if (data.error === 'configuration') {
         setBannerError(copy.configError);
+      } else if (data.error === 'too_many') {
+        setBannerError(copy.tooManyAttempts);
       } else {
         setBannerError(copy.invalidCredentials);
       }

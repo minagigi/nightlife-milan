@@ -28,6 +28,7 @@ export interface CrmAuthCopy {
   submittingLogin: string;
   invalidCredentials: string;
   configError: string;
+  tooManyAttempts: string;
   loggedOutBanner: string;
   passwordUpdatedBanner: string;
   forgotPrompt: string;
@@ -113,6 +114,7 @@ const IT_COPY: CrmAuthCopy = {
   submittingLogin: 'Verifica credenziali in corso...',
   invalidCredentials: 'Utente o password non corretti. Verifica i dati oppure usa la scheda Trova credenziali.',
   configError: 'La configurazione di sessione del CRM richiede verifica lato server.',
+  tooManyAttempts: 'Troppi tentativi sbagliati. Aspetta 15 minuti e riprova, oppure usa la scheda Trova credenziali.',
   loggedOutBanner: 'Hai chiuso correttamente la sessione del CRM.',
   passwordUpdatedBanner: 'Credenziali CRM aggiornate con successo.',
   forgotPrompt: 'Non ricordi utente o password del CRM?',
@@ -205,6 +207,7 @@ const EN_COPY: CrmAuthCopy = {
   submittingLogin: 'Verifying credentials...',
   invalidCredentials: 'Incorrect username or password. Double-check your details or open the Find credentials tab.',
   configError: 'CRM session configuration requires server-side verification.',
+  tooManyAttempts: 'Too many failed attempts. Wait 15 minutes and try again, or open the Find credentials tab.',
   loggedOutBanner: 'You have signed out of the CRM.',
   passwordUpdatedBanner: 'CRM credentials updated.',
   forgotPrompt: 'Lost your CRM username or password?',

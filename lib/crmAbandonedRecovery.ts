@@ -126,7 +126,8 @@ export type UnrecoverableReason =
   | 'window_7d_expired'
   | 'technical_test'
   | 'cancelled_or_opted_out'
-  | 'do_not_contact';
+  | 'do_not_contact'
+  | 'suspected_abuse';
 
 export const UNRECOVERABLE_REASON_META: Record<
   UnrecoverableReason,
@@ -161,6 +162,13 @@ export const UNRECOVERABLE_REASON_META: Record<
     shortIt: 'Oltre 7 giorni',
     badgeCls: 'bg-purple-400/90 text-[#050505]',
     descriptionIt: 'Superato il limite massimo di 7 giorni (168 ore) dall\'abbandono senza pagamento.',
+  },
+  suspected_abuse: {
+    labelIt: 'Contatti sospetti (stessa connessione)',
+    shortIt: 'Sospetto',
+    badgeCls: 'bg-red-700 text-white',
+    descriptionIt:
+      'Dalla stessa connessione sono arrivati carrelli o ordini con troppi contatti diversi: probabile inserimento di email o numeri altrui. Nessun recupero automatico; se è un cliente vero, scrivigli a mano.',
   },
   technical_test: {
     labelIt: 'Prova tecnica interna',
@@ -538,6 +546,41 @@ function stepWasProcessed(exec: RecoveryStepExecution | undefined): boolean {
   return stepWasDeliveredOrHandled(exec);
 }
 
+/**
+ * Oltre questo numero di contatti diversi dalla stessa connessione (impronta IP
+ * scritta dal server) i carrelli e gli ordini non ricevono recuperi automatici:
+ * chi inserisce in serie email o numeri di altre persone non deve poter far
+ * scrivere a sconosciuti dal sito o dal numero del Concierge.
+ */
+export const RECOVERY_MAX_CONTACTS_PER_CLIENT_IP = 3;
+
+export function findSuspiciousClientIpHashes(
+  records: ReadonlyArray<{
+    attribution?: { clientIpHash?: string } | null;
+    customer?: { email?: string; whatsapp?: string } | null;
+  }>,
+  maxContacts = RECOVERY_MAX_CONTACTS_PER_CLIENT_IP,
+): Set<string> {
+  const contactsByIp = new Map<string, Set<string>>();
+  for (const r of records) {
+    const ipHash = r.attribution?.clientIpHash;
+    if (!ipHash) continue;
+    const email = normalizeCustomerEmail(r.customer?.email || '');
+    const phone = normalizeWhatsappDigits(r.customer?.whatsapp);
+    if (!email && !phone) continue;
+    const set = contactsByIp.get(ipHash) || new Set<string>();
+    // Una persona = la sua email o il suo numero: chi corregge un refuso non va in sospetto
+    // finché resta entro la soglia.
+    set.add(email ? `e:${email}` : `p:${phone}`);
+    contactsByIp.set(ipHash, set);
+  }
+  const out = new Set<string>();
+  for (const [ipHash, set] of contactsByIp) {
+    if (set.size > maxContacts) out.add(ipHash);
+  }
+  return out;
+}
+
 export function classifyEcommerceRecovery(input: {
   orders: SinglePassOrder[];
   carts: AbandonedCartRecord[];
@@ -554,6 +597,7 @@ export function classifyEcommerceRecovery(input: {
   const nowMs = now.getTime();
   const nightlifeTodayIso = effectiveNightlifeDateInRome(now);
   const stateDoc = input.recoveryState || emptyRecoveryStateDoc(now.toISOString());
+  const suspiciousClientIps = findSuspiciousClientIpHashes([...input.orders, ...input.carts]);
 
   // 1. Build set of opted-out emails & phones
   const optedOutEmails = new Set<string>(
@@ -706,6 +750,8 @@ export function classifyEcommerceRecovery(input: {
       prelimReason = 'already_converted';
     } else if (facts.blocked !== 'none') {
       prelimReason = 'do_not_contact';
+    } else if (o.attribution?.clientIpHash && suspiciousClientIps.has(o.attribution.clientIpHash)) {
+      prelimReason = 'suspected_abuse';
     } else if (!validEmail && !validPhoneDigits) {
       prelimReason = 'missing_contact';
     } else if (
@@ -796,6 +842,8 @@ export function classifyEcommerceRecovery(input: {
       prelimReason = 'already_converted';
     } else if (facts.blocked !== 'none') {
       prelimReason = 'do_not_contact';
+    } else if (c.attribution?.clientIpHash && suspiciousClientIps.has(c.attribution.clientIpHash)) {
+      prelimReason = 'suspected_abuse';
     } else if (!validEmail && !validPhoneDigits) {
       prelimReason = 'missing_contact';
     } else if (flowState?.markedUnrecoverable || (!canSendEmail && !canSendWhatsapp)) {
@@ -910,6 +958,7 @@ export function classifyEcommerceRecovery(input: {
     technical_test: { count: 0, totalCents: 0 },
     cancelled_or_opted_out: { count: 0, totalCents: 0 },
     do_not_contact: { count: 0, totalCents: 0 },
+    suspected_abuse: { count: 0, totalCents: 0 },
   };
 
   const recoverableAbandoned: ClassifiedAbandonedEntry[] = [];

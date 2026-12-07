@@ -76,6 +76,7 @@ const ORDERED_UNRECOVERABLE_REASONS: readonly UnrecoverableReason[] = [
   'technical_test',
   'cancelled_or_opted_out',
   'do_not_contact',
+  'suspected_abuse',
 ] as const;
 
 export function CrmUnrecoverableBreakdownPanel({
