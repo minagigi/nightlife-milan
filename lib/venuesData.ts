@@ -385,7 +385,7 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
       altTextImg: { en: "Dazi Milano neoclassical tollhouse Piazza Sempione 1 Arco della Pace dinner show and cocktail bar", it: "Dazi Milano casello daziario neoclassico Piazza Sempione 1 Arco della Pace cena spettacolo e cocktail bar" },
       insiderTip: { en: "Book a terrace or glass-hall table facing Arco della Pace at sunset, then stay as the dining room transforms into a DJ lounge until 03:00.", it: "Prenota un tavolo vista Arco della Pace al tramonto e resta per il passaggio dalla cena gourmet al DJ set fino alle 03:00." }
     },
-    image: "/images/dazi-milano.webp",
+    image: "/images/seo-events/master/dazi-milano-interior-03.webp",
     isManaged: true,
     isPriority: true,
     isFeatured: false,

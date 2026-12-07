@@ -6214,36 +6214,38 @@
     "mode": "real_photo_grade_only_code_20261206_capodanno_A"
   },
   "loolapaloosa-milano": {
-    "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\terrazza-21.jpg",
-    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
+    "club": "v-loolapaloosa-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\loolapaloosa-milano\\02-bancone-bar-lungo-sala-divani-rossi.jpg",
+    "raw_sha256": "4136221e8413a7e0c4531543e9fabdc28651b800bd73286e919ee0bb84db6f0b",
     "raw_size": [
-      1920,
-      1280
+      1508,
+      1006
     ],
     "centering": [
-      0.5,
-      0.48
+      0.4,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-duomo-21-real-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.915
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\loolapaloosa-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota_7dic": "master sostituito con la copertina approvata dal revisore (la vecchia era una terrazza sul Duomo di un altro locale)"
   },
   "loolapaloosa-milano.webp": {
-    "club": "terrazza-duomo-21",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online\\terrazza-21.jpg",
-    "raw_sha256": "4aed1ebefb76c5c6b6cc714a2a5187b49a715290d5122b39acc6454a78de7887",
+    "club": "v-loolapaloosa-milano",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\sorgenti\\loolapaloosa-milano\\02-bancone-bar-lungo-sala-divani-rossi.jpg",
+    "raw_sha256": "4136221e8413a7e0c4531543e9fabdc28651b800bd73286e919ee0bb84db6f0b",
     "raw_size": [
-      1920,
-      1280
+      1508,
+      1006
     ],
     "centering": [
-      0.5,
-      0.48
+      0.4,
+      0.5
     ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\terrazza-duomo-21-real-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.915
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\A\\flow\\loolapaloosa-milano\\pre_cover.jpg",
+    "source_url": "",
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_capodanno_A",
+    "nota_7dic": "master sostituito con la copertina approvata dal revisore (la vecchia era una terrazza sul Duomo di un altro locale)"
   },
   "magazzini-generali-interior-01": {
     "club": "magazzini",
