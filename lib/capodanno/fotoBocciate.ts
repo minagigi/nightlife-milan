@@ -106,7 +106,6 @@ export const FOTO_MASTER_BOCCIATE: ReadonlySet<string> = new Set<string>([
   'terrazza-gallia-04',
   'terrazza-gallia-04',
   'the-beach-milano-01',
-  'the-beach-milano-04',
   'tiky-01',
   'tiky-01',
   'tiky-02',
