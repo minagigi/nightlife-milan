@@ -153,8 +153,8 @@ const ALL_B: Venue[] = [
         it: 'Casual o smart casual; un tocco di festa per Capodanno.',
       },
       altTextImg: {
-        en: 'Area Zelig cabaret in Milan, stage and tables, image recreated with AI from real photos of the venue.',
-        it: 'Cabaret Area Zelig di Milano, palco e tavolini, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'Area Zelig cabaret in Milan, stage and tables, real photos of the venue and images recreated with AI from them.',
+        it: 'Cabaret Area Zelig di Milano, palco e tavolini, foto reali del locale e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
         en: 'Use areazelig.it without “www”: the www address belongs to another company. On show nights the box office opens at 20:15; M1 Gorla is the nearest stop.',
@@ -234,8 +234,8 @@ const ALL_B: Venue[] = [
         it: 'Da smart casual a elegante; niente abbigliamento sportivo nelle serate evento.',
       },
       altTextImg: {
-        en: 'The Beach Milano club, MainRoom and garden with palm trees, image recreated with AI from real photos of the venue.',
-        it: 'Club The Beach Milano, MainRoom e giardino con palme, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'The Beach Milano club, MainRoom and garden with palm trees, real photos of the venue and images recreated with AI from them.',
+        it: 'Club The Beach Milano, MainRoom e giardino con palme, foto reali del locale e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
         en: 'The entrance is from Via Privata Taverna, with a large private car park for guests. For New Year’s Eve book the dinner in the MainRoom to keep your table for the party after midnight.',
@@ -274,8 +274,8 @@ const ALL_B: Venue[] = [
         it: 'Elegante curato.',
       },
       altTextImg: {
-        en: 'STK Milan steakhouse and lounge, violet-lit bar and dining room, image recreated with AI from real photos of the venue.',
-        it: 'Steakhouse e lounge STK Milano, bancone con luci viola e sala, immagine ricreata con IA dalle foto reali del locale.',
+        en: 'STK Milan steakhouse and lounge, violet-lit bar and dining room, real photos of the venue and images recreated with AI from them.',
+        it: 'Steakhouse e lounge STK Milano, bancone con luci viola e sala, foto reali del locale e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
         en: 'M3 Repubblica is right outside. After dinner the hotel’s 10th-floor rooftop is a separate venue: book both if you want the skyline at midnight.',
@@ -351,8 +351,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual di giorno, elegante curato la sera.',
       },
       altTextImg: {
-        en: 'Camparino in Galleria in Milan, Art Nouveau bar facing the Duomo, image recreated with AI from real photos of the bar.',
-        it: 'Camparino in Galleria a Milano, bar Liberty davanti al Duomo, immagine ricreata con IA dalle foto reali del bar.',
+        en: 'Camparino in Galleria in Milan, Art Nouveau bar facing the Duomo, real photo of the bar.',
+        it: 'Camparino in Galleria a Milano, bar Liberty davanti al Duomo, foto reale del bar.',
       },
       insiderTip: {
         en: 'Order a Campari Seltz standing at the ground-floor counter, with the Duomo façade outside the windows; for a seated cocktail upstairs book on camparino.com. M1 and M3 Duomo are a one-minute walk.',
@@ -391,8 +391,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual; cocktail chic per il cenone di Capodanno.',
       },
       altTextImg: {
-        en: 'Serendepico Milano, dining room and the Castello Sforzesco across Piazza Castello, image recreated with AI from real photos of the place.',
-        it: 'Serendepico Milano, sala interna e il Castello Sforzesco su Piazza Castello, immagine ricreata con IA dalle foto reali del luogo.',
+        en: 'Serendepico Milano, dining room and the Castello Sforzesco across Piazza Castello, real photo of the place.',
+        it: 'Serendepico Milano, sala interna e il Castello Sforzesco su Piazza Castello, foto reale del luogo.',
       },
       insiderTip: {
         en: 'When you book the New Year’s Eve dinner, say which menu you want: traditional, vegan or gluten-free. The table is yours until midnight, then the party starts. M1 Cairoli is two minutes away on foot.',
@@ -508,8 +508,8 @@ const ALL_B: Venue[] = [
         it: 'Elegante per cene ed eventi.',
       },
       altTextImg: {
-        en: 'Palace Grand Hotel Varese, Art Nouveau palace on Colle Campigli and its ballroom, image recreated with AI from real photos of the hotel.',
-        it: 'Palace Grand Hotel Varese, palazzo Liberty sul Colle Campigli e sala da ballo, immagine ricreata con IA dalle foto reali dell’hotel.',
+        en: 'Palace Grand Hotel Varese, Art Nouveau palace on Colle Campigli and its ballroom, real photo of the hotel.',
+        it: 'Palace Grand Hotel Varese, palazzo Liberty sul Colle Campigli e sala da ballo, foto reale dell’hotel.',
       },
       insiderTip: {
         en: 'Check the reopening date before planning: the hotel has announced restoration works until May 2027. Varese is reached by train from Milano Porta Garibaldi or Cadorna; from the station it is a short taxi ride up the hill.',
@@ -548,8 +548,8 @@ const ALL_B: Venue[] = [
         it: 'Elegante per la cena e il gala di Capodanno.',
       },
       altTextImg: {
-        en: 'Palace Hotel Como on the lakefront at dusk with the cathedral dome, image recreated with AI from real photos of the hotel.',
-        it: 'Palace Hotel Como sul lungolago al tramonto con la cupola del Duomo, immagine ricreata con IA dalle foto reali dell’hotel.',
+        en: 'Palace Hotel Como on the lakefront at dusk with the cathedral dome, real photo of the hotel.',
+        it: 'Palace Hotel Como sul lungolago al tramonto con la cupola del Duomo, foto reale dell’hotel.',
       },
       insiderTip: {
         en: 'The New Year’s Eve gala is sold out; the hotel group points to its other two lakefront hotels, Hotel Barchetta Excelsior and Albergo Terminus. From Milano Cadorna the Ferrovienord trains stop at Como Lago, a few minutes’ walk along the lakefront.',
@@ -587,8 +587,8 @@ const ALL_B: Venue[] = [
         it: 'Mountain chic: strati caldi per la terrazza, curato per la cena; gala alpino a Capodanno.',
       },
       altTextImg: {
-        en: 'Super G Faloria in Cortina, the mountain club lit at blue hour under the Dolomites, image recreated with AI from real photos of the place.',
-        it: 'Super G Faloria a Cortina, il mountain club illuminato all’ora blu sotto le Dolomiti, immagine ricreata con IA dalle foto reali del luogo.',
+        en: 'Super G Faloria in Cortina, the mountain club lit at blue hour under the Dolomites, real photos of the place and images recreated with AI from them.',
+        it: 'Super G Faloria a Cortina, il mountain club illuminato all’ora blu sotto le Dolomiti, foto reali del luogo e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
         en: 'You go up with the Faloria cable car from the centre of Cortina: on New Year’s Eve the return ticket is included and the evening runs from 20:30 to 02:00, with Lorenzo Zambianchi live, a DJ set and champagne at midnight. Drinks with dinner are extra.',
@@ -666,8 +666,8 @@ const ALL_B: Venue[] = [
         it: 'Tenuta da sci di giorno; caldo ma curato per il cenone di Capodanno in quota.',
       },
       altTextImg: {
-        en: 'Super G Cervinia at Plan Torrette with the Matterhorn behind the terrace, image recreated with AI from real photos of the place.',
-        it: 'Super G Cervinia a Plan Torrette con il Cervino dietro la terrazza, immagine ricreata con IA dalle foto reali del luogo.',
+        en: 'Super G Cervinia at Plan Torrette with the Matterhorn behind the terrace, real photos of the place and images recreated with AI from them.',
+        it: 'Super G Cervinia a Plan Torrette con il Cervino dietro la terrazza, foto reali del luogo e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
         en: 'In the daytime the only way up is on skis, from the Cervino Ski Paradise slopes. On New Year’s Eve the snowcat ride from Cretaz is part of the package and the evening starts at 19:30; parking is down in Breuil-Cervinia.',
@@ -744,8 +744,8 @@ const ALL_B: Venue[] = [
         it: 'Costume da bagno, ciabatte e accappatoio.',
       },
       altTextImg: {
-        en: 'QC Terme San Pellegrino, the Art Nouveau hall with the grand staircase and the stained-glass ceiling, image recreated with AI from real photos of the spa.',
-        it: 'QC Terme San Pellegrino, il salone Liberty con lo scalone e il soffitto a vetrate, immagine ricreata con IA dalle foto reali della spa.',
+        en: 'QC Terme San Pellegrino, the Art Nouveau hall with the grand staircase and the stained-glass ceiling, real photo of the spa.',
+        it: 'QC Terme San Pellegrino, il salone Liberty con lo scalone e il soffitto a vetrate, foto reale della spa.',
       },
       insiderTip: {
         en: 'Book an evening slot to see the façade lit with projections when you come out. From Milan take the A4 to Dalmine and then the Val Brembana road; plan about an hour and a quarter.',
@@ -857,8 +857,8 @@ const ALL_B: Venue[] = [
         it: 'Costume da bagno; il kit di accoglienza termale è compreso.',
       },
       altTextImg: {
-        en: 'Terme di Sirmione, the indoor thermal pool with the glass wall onto Lake Garda, image recreated with AI from real photos of the spa.',
-        it: 'Terme di Sirmione, la piscina termale interna con la vetrata sul lago di Garda, immagine ricreata con IA dalle foto reali della spa.',
+        en: 'Terme di Sirmione, the indoor thermal pool with the glass wall onto Lake Garda, real photo of the spa.',
+        it: 'Terme di Sirmione, la piscina termale interna con la vetrata sul lago di Garda, foto reale della spa.',
       },
       insiderTip: {
         en: 'Booking online is required. The old town of Sirmione is a limited traffic zone: leave the car outside and walk in past the Castello Scaligero. On Friday and Saturday the spa stays open until midnight.',
@@ -972,8 +972,8 @@ const ALL_B: Venue[] = [
         it: 'Curato; elegante per Capodanno.',
       },
       altTextImg: {
-        en: '1930 in Milan, marble counter under the brick vault, image recreated with AI from real photos of the venue.',
-        it: '1930 a Milano, bancone in marmo sotto la volta in mattoni, immagine ricreata con IA dalle foto reali del locale.',
+        en: '1930 in Milan, marble counter under the brick vault, real photo of the venue.',
+        it: '1930 a Milano, bancone in marmo sotto la volta in mattoni, foto reale del locale.',
       },
       insiderTip: {
         en: 'Entry is for members only: you need the membership card and the password of the night. It is not a bar you can just walk into, so sort out access well before New Year’s Eve.',
@@ -1161,8 +1161,8 @@ const ALL_B: Venue[] = [
         it: 'Smart casual; più elegante per Capodanno.',
       },
       altTextImg: {
-        en: 'Mascara in Mantova, the entrance with the lit sign and the blue light columns at night, real photo of the venue with evening colour grading.',
-        it: 'Mascara a Mantova, l’ingresso con l’insegna accesa e le colonne di luce blu di notte, foto reale del locale con colori serali.',
+        en: 'Mascara in Mantova, the entrance with the lit sign and the blue light columns at night, real photos of the venue and images recreated with AI from them.',
+        it: 'Mascara a Mantova, l’ingresso con l’insegna accesa e le colonne di luce blu di notte, foto reali del locale e immagini ricreate con IA a partire da queste.',
       },
       insiderTip: {
         en: 'The December programme is on the official site, with nights on 4, 5, 25 and 31 December. For information call +39 0376 391467.',
@@ -1171,6 +1171,7 @@ const ALL_B: Venue[] = [
     },
     image: '/images/venues/editorial/mascara-mantova-card.webp',
     gallery: [
+      '/images/seo-events/master/mascara-mantova-01.webp',
     ],
     isManaged: false,
     isPriority: false,

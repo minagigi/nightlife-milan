@@ -9,6 +9,7 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-mantova-mascara-all-music-vanita': ['mascara-mantova-01'],
   'capodanno-the-sanctuary-milano': [],
   'capodanno-tambourine-seregno-brianza': [],
   'capodanno-qc-terme-san-pellegrino': [],
@@ -22,7 +23,6 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-zangola-club-madonna-di-campiglio': ['zangola-campiglio-05'],
   'capodanno-terme-di-sirmione-aquaria-lago-di-garda': ['terme-sirmione-02', 'terme-sirmione-03', 'terme-sirmione-04'],
   'capodanno-piperita-milano': [],
-  'capodanno-mantova-mascara-all-music-vanita': [],
   'capodanno-pavia-le-rotonde-di-garlasco-oltrepo': [],
   'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03'],
   'capodanno-super-g-madonna-di-campiglio': ['super-g-campiglio-01'],

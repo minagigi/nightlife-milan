@@ -29201,5 +29201,37 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\the-sanctuary\\the-sanctuary-04-codice.preframe.jpg",
     "source_url": null,
     "mode": "real_photo_crop_grade_code_20261207_lottoB"
+  },
+  "mascara-mantova-01": {
+    "club": "mascara-mantova",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\mascara-mantova\\02-sala-principale-salotti.jpg",
+    "raw_sha256": "8368ed95bf2561fec1a060248577148f40e2dc84ef045b7717663a30234613e5",
+    "raw_size": [
+      1890,
+      1260
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\mascara-mantova\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "mascara-mantova-01.webp": {
+    "club": "mascara-mantova",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\mascara-mantova\\02-sala-principale-salotti.jpg",
+    "raw_sha256": "8368ed95bf2561fec1a060248577148f40e2dc84ef045b7717663a30234613e5",
+    "raw_size": [
+      1890,
+      1260
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\mascara-mantova\\sala.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }
