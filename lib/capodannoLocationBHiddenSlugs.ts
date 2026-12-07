@@ -40,8 +40,6 @@ export const CAPODANNO_LOCATION_B_HIDDEN_SLUGS: ReadonlySet<string> = new Set<st
   'sio-cafe-milano',
   'spirit-de-milan',
   'stopesce-agrate-brianza',
-  'super-g-campiglio',
-  'super-g-cervinia',
   'tambourine-seregno',
   'tempio-del-futuro-perduto-milano',
   'terme-di-sirmione',

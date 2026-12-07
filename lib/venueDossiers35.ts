@@ -112,7 +112,7 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
       '/images/neutri/attesa/partner-clubs-setai-club-bergamo.webp',
     ],
     'v-capogiro-bergamo': [
-      '/images/neutri/attesa/partner-clubs-capogiro-curno-bergamo.webp',
+      '/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp',
       '/images/seo-events/master/capogiro-01.webp',
       '/images/seo-events/master/capogiro-02.webp',
       '/images/seo-events/master/capogiro-03.webp',

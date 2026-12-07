@@ -27207,5 +27207,261 @@
     ],
     "source_url": "",
     "mode": "locandina_from_approved_cover_20261206_capodanno_A"
+  },
+  "super-g-cervinia-01": {
+    "club": "super-g-cervinia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cervinia\\07-pista-festa.jpg",
+    "raw_sha256": "739b8481dca0caf905593b16550e5f306c1943eb5997f27386b8398f421e4eeb",
+    "raw_size": [
+      1365,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cervinia\\chalet-cervino.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cervinia-01.webp": {
+    "club": "super-g-cervinia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cervinia\\07-pista-festa.jpg",
+    "raw_sha256": "739b8481dca0caf905593b16550e5f306c1943eb5997f27386b8398f421e4eeb",
+    "raw_size": [
+      1365,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cervinia\\chalet-cervino.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cervinia-cover": {
+    "club": "super-g-cervinia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cervinia\\03-arena-apres-ski.jpg",
+    "raw_sha256": "21300a8f4f079ca0c3cf06af22652ab858285aaee9087b8bc116e7d38045e23d",
+    "raw_size": [
+      2160,
+      1018
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cervinia\\arena-cervino.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cervinia-cover.webp": {
+    "club": "super-g-cervinia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cervinia\\03-arena-apres-ski.jpg",
+    "raw_sha256": "21300a8f4f079ca0c3cf06af22652ab858285aaee9087b8bc116e7d38045e23d",
+    "raw_size": [
+      2160,
+      1018
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cervinia\\arena-cervino.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cervinia": {
+    "club": "super-g-cervinia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cervinia\\03-arena-apres-ski.jpg",
+    "raw_sha256": "21300a8f4f079ca0c3cf06af22652ab858285aaee9087b8bc116e7d38045e23d",
+    "raw_size": [
+      2160,
+      1018
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cervinia\\arena-cervino.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cervinia.webp": {
+    "club": "super-g-cervinia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cervinia\\03-arena-apres-ski.jpg",
+    "raw_sha256": "21300a8f4f079ca0c3cf06af22652ab858285aaee9087b8bc116e7d38045e23d",
+    "raw_size": [
+      2160,
+      1018
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cervinia\\arena-cervino.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cervinia-card": {
+    "club": "super-g-cervinia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cervinia\\03-arena-apres-ski.jpg",
+    "raw_sha256": "21300a8f4f079ca0c3cf06af22652ab858285aaee9087b8bc116e7d38045e23d",
+    "raw_size": [
+      2160,
+      1018
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cervinia\\arena-cervino.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-cervinia-card.webp": {
+    "club": "super-g-cervinia",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-cervinia\\03-arena-apres-ski.jpg",
+    "raw_sha256": "21300a8f4f079ca0c3cf06af22652ab858285aaee9087b8bc116e7d38045e23d",
+    "raw_size": [
+      2160,
+      1018
+    ],
+    "centering": [
+      0.56,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-cervinia\\arena-cervino.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-campiglio-01": {
+    "club": "super-g-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-campiglio\\04-ristorante-meraviglioso.jpg",
+    "raw_sha256": "2428c8c06c5565ebcaa47ae6dffe63192d9e4b45854f26fa71bf55a55070fb54",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-campiglio\\meraviglioso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-campiglio-01.webp": {
+    "club": "super-g-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-campiglio\\04-ristorante-meraviglioso.jpg",
+    "raw_sha256": "2428c8c06c5565ebcaa47ae6dffe63192d9e4b45854f26fa71bf55a55070fb54",
+    "raw_size": [
+      2048,
+      1365
+    ],
+    "centering": [
+      0.45,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-campiglio\\meraviglioso.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-campiglio-cover": {
+    "club": "super-g-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-campiglio\\06-arena-3.jpg",
+    "raw_sha256": "84c499bccae5d62ba52c8b1a5725075c84bbc5d8c783ff771859e6892907b9c4",
+    "raw_size": [
+      2560,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-campiglio\\arena-valle.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-campiglio-cover.webp": {
+    "club": "super-g-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-campiglio\\06-arena-3.jpg",
+    "raw_sha256": "84c499bccae5d62ba52c8b1a5725075c84bbc5d8c783ff771859e6892907b9c4",
+    "raw_size": [
+      2560,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-campiglio\\arena-valle.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-campiglio": {
+    "club": "super-g-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-campiglio\\06-arena-3.jpg",
+    "raw_sha256": "84c499bccae5d62ba52c8b1a5725075c84bbc5d8c783ff771859e6892907b9c4",
+    "raw_size": [
+      2560,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-campiglio\\arena-valle.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-campiglio.webp": {
+    "club": "super-g-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-campiglio\\06-arena-3.jpg",
+    "raw_sha256": "84c499bccae5d62ba52c8b1a5725075c84bbc5d8c783ff771859e6892907b9c4",
+    "raw_size": [
+      2560,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-campiglio\\arena-valle.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-campiglio-card": {
+    "club": "super-g-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-campiglio\\06-arena-3.jpg",
+    "raw_sha256": "84c499bccae5d62ba52c8b1a5725075c84bbc5d8c783ff771859e6892907b9c4",
+    "raw_size": [
+      2560,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-campiglio\\arena-valle.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
+  },
+  "super-g-campiglio-card.webp": {
+    "club": "super-g-campiglio",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\sorgenti\\super-g-campiglio\\06-arena-3.jpg",
+    "raw_sha256": "84c499bccae5d62ba52c8b1a5725075c84bbc5d8c783ff771859e6892907b9c4",
+    "raw_size": [
+      2560,
+      1920
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\super-g-campiglio\\arena-valle.preframe.jpg",
+    "source_url": null,
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261206_lottoB"
   }
 }

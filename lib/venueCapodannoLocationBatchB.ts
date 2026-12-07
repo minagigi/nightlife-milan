@@ -623,8 +623,8 @@ const ALL_B: Venue[] = [
         it: 'Mountain chic; curato per la cena al Meraviglioso.',
       },
       altTextImg: {
-        en: 'Super G Campiglio arena in the snowy Piana di Nambino at blue hour, image recreated with AI from real photos of the place.',
-        it: 'Arena Super G Campiglio nella Piana di Nambino innevata all’ora blu, immagine ricreata con IA dalle foto reali del luogo.',
+        en: 'Super G Campiglio winter après-ski arena in the snowy Piana di Nambino, among firs, larches and snowy peaks, a real photo of the place.',
+        it: 'Arena après-ski invernale Super G Campiglio nella Piana di Nambino innevata, tra abeti, larici e cime innevate, foto vera del luogo.',
       },
       insiderTip: {
         en: 'The venue is in the Piana di Nambino, not on the Miramonti slope: set your navigator to Via Nambino. After the Dine & Dance (20:30 to 01:30) the party moves on to Zangola, 250 metres away. Bookings on +39 0465 898624.',
@@ -632,7 +632,9 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/super-g-campiglio-card.webp',
-    gallery: master('super-g-campiglio', 2),
+    gallery: [
+      '/images/seo-events/master/super-g-campiglio-01.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -669,7 +671,9 @@ const ALL_B: Venue[] = [
       },
     },
     image: '/images/venues/editorial/super-g-cervinia-card.webp',
-    gallery: master('super-g-cervinia', 1),
+    gallery: [
+      '/images/seo-events/master/super-g-cervinia-01.webp',
+    ],
     isManaged: false,
     isPriority: false,
     isFeatured: false,
@@ -697,8 +701,8 @@ const ALL_B: Venue[] = [
         it: 'Elegante da club alpino; a Capodanno solo maggiori di 21 anni, con selezione alla porta.',
       },
       altTextImg: {
-        en: 'Zangola in Madonna di Campiglio, the stone and timber building under snow at blue hour, image recreated with AI from real photos of the club.',
-        it: 'Zangola a Madonna di Campiglio, l’edificio in pietra e legno sotto la neve all’ora blu, immagine ricreata con IA dalle foto reali del club.',
+        en: 'Zangola in Madonna di Campiglio at dusk: the lit CAMPIGLIO sign above the stage, performers in white and the crowd in ski jackets, a real photo of a Zangola party.',
+        it: 'Zangola a Madonna di Campiglio al tramonto: l’insegna luminosa CAMPIGLIO sopra il palco, le performer in bianco e il pubblico in giacca da sci, foto vera di una serata dello Zangola.',
       },
       insiderTip: {
         en: 'On New Year’s Eve entry is from 01:30: standing entry €100 with one drink, VIP table €2,000 for up to 10 people. Have dinner at the Meraviglioso at Super G, 250 metres away, and walk over after midnight.',
@@ -2324,6 +2328,8 @@ void VenueCategory;
 
 /** Schede online: entrano solo quando copertina e almeno 3 foto di galleria hanno l'OK del revisore. */
 export const CAPODANNO_LOCATION_B_PUBBLICATE: ReadonlySet<string> = new Set<string>([
+  'v-super-g-campiglio',
+  'v-super-g-cervinia',
   'v-zelig-cabaret-milano',
   'v-stk-milan',
   'v-camparino-in-galleria-milano',

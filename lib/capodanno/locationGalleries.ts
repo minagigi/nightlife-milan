@@ -9,6 +9,9 @@
 
 /** Evento -> chiavi master (public/images/seo-events/master/<chiave>.webp) della sua location, approvate dal revisore. */
 export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly string[]>> = {
+  'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03'],
+  'capodanno-super-g-madonna-di-campiglio': ['super-g-campiglio-01'],
+  'capodanno-super-g-cervinia': ['super-g-cervinia-01'],
   'capodanno-zelig-cabaret-milano': ['zelig-cabaret-03'],
   'capodanno-teatro-manzoni-carcano-milano': ['teatro-carcano-01', 'teatro-carcano-03'],
   'capodanno-stk-milan': ['stk-milan-02', 'stk-milan-03'],
@@ -17,7 +20,6 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-qc-terme-milano-porta-romana': ['qc-terme-milano-01', 'qc-terme-milano-02', 'qc-terme-milano-03', 'qc-terme-milano-04'],
   'capodanno-teatro-alla-scala-milano': ['teatro-alla-scala-01', 'teatro-alla-scala-02', 'teatro-alla-scala-03', 'teatro-alla-scala-04'],
   'capodanno-varese-shed-club-palace-grand-hotel': ['palace-grand-hotel-varese-02', 'palace-grand-hotel-varese-03'],
-  'capodanno-super-g-cortina': ['super-g-cortina-02', 'super-g-cortina-03'],
   'capodanno-palace-hotel-como': ['palace-hotel-como-01'],
   'capodanno-serendepico-milano': ['serendepico-milano-03'],
   'capodanno-teatro-manzoni-milano': ['teatro-manzoni-03'],
@@ -52,8 +54,6 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-attico-tobago-milano',
   'capodanno-santeria-toscana-31',
   'capodanno-sio-cafe-milano-bicocca',
-  'capodanno-super-g-cervinia',
-  'capodanno-super-g-madonna-di-campiglio',
   'capodanno-tambourine-seregno-brianza',
   'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
   'capodanno-the-box-courmayeur',
