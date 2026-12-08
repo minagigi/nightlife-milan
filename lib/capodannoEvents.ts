@@ -352,8 +352,8 @@ const RAW_CAPODANNO_CATEGORY_PAGES: readonly CapodannoCategoryPageDef[] = [
     titleEn: 'Milan Techno, House & Electronic New Year’s Eve 2027: Amnesia, Gate, Super Club, Tempio, Tunnel & Bolgia',
     subtitleIt: 'Tutte le maratone elettroniche, i club underground e i festival indoor di San Silvestro tra Tech-House, Melodic Techno, Afro-House, Hard Techno e Minimal fino al mattino del 1° gennaio.',
     subtitleEn: 'All electronic music marathons, underground clubs, and indoor festivals for December 31st across Tech-House, Melodic Techno, Afro-House, Hard Techno, and Minimal running into January 1st morning.',
-    quickAnswerIt: 'La scena Techno ed Elettronica di Milano per Capodanno 2027 schiera: Amnesia Milano (Tech-House & Techno internazionale, 40–50€), Gate Milano (PERREO XL 20–50€), Super Club Tortona (Void Acoustics, 40–140€), Apophis Club a San Babila (50–70€), Dude Club (25–35€), Tempio del Futuro Perduto (maratona 15 ore, 15–40€), Tunnel Club in Via Sammartini (25–35€), Masada & Circolo Amelia (extended vinyl set fino al pomeriggio del 1° gennaio, 20–30€), Circolo Magnolia e il Bolgia sull’A4 Milano-Bergamo (35–60€; Fabrique e Volt Club chiusi il 31/12 / Sold Out).',
-    quickAnswerEn: 'Milan’s Techno and Electronic lineup for NYE 2027 features Amnesia Milan (€40–€50), Gate Milan (€20–€50), Super Club Tortona (Void Acoustics, €40–€140), Apophis Club (€50–€70), Dude Club (€25–€35), Tempio del Futuro Perduto (15-hour marathon, €15–€40), Tunnel Club (€25–€35), Masada & Circolo Amelia (vinyl marathon into Jan 1st, €20–€30), Circolo Magnolia, and Bolgia Bergamo (€35–€60; Fabrique and Volt Club closed Dec 31 / Sold Out).',
+    quickAnswerIt: 'La scena Techno ed Elettronica di Milano per Capodanno 2027 schiera: Amnesia Milano (Tech-House & Techno internazionale, 40–50€), Gate Milano (PERREO XL 20–50€), Super Club Tortona (Void Acoustics, 40–140€), Apophis Club a San Babila (50–70€), Dude Club (25–35€), Tempio del Futuro Perduto (maratona 15 ore, 15–40€), Tunnel Club in Via Sammartini (25–35€), Circolo Magnolia e il Bolgia sull’A4 Milano-Bergamo (35–60€; Masada Sold Out, Fabrique e Volt Club chiusi il 31/12).',
+    quickAnswerEn: 'Milan’s Techno and Electronic lineup for NYE 2027 features Amnesia Milan (€40–€50), Gate Milan (€20–€50), Super Club Tortona (Void Acoustics, €40–€140), Apophis Club (€50–€70), Dude Club (€25–€35), Tempio del Futuro Perduto (15-hour marathon, €15–€40), Tunnel Club (€25–€35), Circolo Magnolia, and Bolgia Bergamo (€35–€60; Masada sold out, Fabrique and Volt Club closed Dec 31).',
   },
   {
     slug: 'capodanno-latino-reggaeton-hiphop-milano',
@@ -1321,6 +1321,7 @@ export const CLOSED_CAPODANNO_SLUGS = new Set<string>([
 export const SOLDOUT_CAPODANNO_SLUGS = new Set<string>([
   'capodanno-palace-hotel-como',
   'capodanno-tram-storico-milano-atmosfera',
+  'capodanno-masada-circolo-amelia-milano',
 ]);
 
 export function isPartnerCapodannoSlug(slug: string): boolean {

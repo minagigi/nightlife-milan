@@ -211,8 +211,8 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     assert.ok(getT031OverrideContent(slug, 'it'), `${slug}: la nota «chiuso» resta per la scheda`);
   }
   assert.equal(CLOSED_CAPODANNO_SLUGS.size, 0);
-  const allExpectedSoldOut = ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera', ...expectedSoldOutFromClosed];
-  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 2); // Ceresio 7 ritirato dal lotto A
+  const allExpectedSoldOut = ['capodanno-palace-hotel-como', 'capodanno-tram-storico-milano-atmosfera', 'capodanno-masada-circolo-amelia-milano', ...expectedSoldOutFromClosed];
+  assert.equal(SOLDOUT_CAPODANNO_SLUGS.size, 3); // Ceresio 7 ritirato dal lotto A; Masada sold out dall'8 dic 2026
   const castlesCombo = getCapodannoEventBySlug('capodanno-in-castello-tolcinasco-malpaga-chignolo-po');
   assert.ok(castlesCombo);
   assert.equal(castlesCombo.priceFromEur, 0);

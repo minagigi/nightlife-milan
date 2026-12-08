@@ -1066,6 +1066,67 @@ export function getT031OverrideContent(
     };
   }
 
+  if (slug === 'capodanno-masada-circolo-amelia-milano') {
+    const soldOutTitle =
+      loc === 'it'
+        ? 'Masada Milano · Capodanno 2027 Esaurito (Sold Out)'
+        : loc === 'es'
+          ? 'Masada Milán · Nochevieja 2027 Agotada (Sold Out)'
+          : loc === 'fr'
+            ? 'Masada Milan · Nouvel An 2027 Complet (Sold Out)'
+            : loc === 'de'
+              ? 'Masada Mailand · Silvester 2027 Ausverkauft (Sold Out)'
+              : 'Masada Milan · NYE 2027 Sold Out';
+    return {
+      title: soldOutTitle,
+      subtitle: isIt
+        ? 'Viale Carlo Espinasse 41, 20156 Milano · Capodanno tutto esaurito · Alternative aperte: Gate Milano, Tempio del Futuro Perduto, Amnesia Milano'
+        : 'Viale Carlo Espinasse 41, 20156 Milan · New Year’s Eve fully sold out · Open alternatives: Gate Milano, Tempio del Futuro Perduto, Amnesia Milano',
+      description: isIt
+        ? 'Avviso di disponibilità Capodanno 2027: la notte di San Silvestro al Masada (Viale Carlo Espinasse 41, Milano) è tutta esaurita. Non ci sono più ingressi né tavoli per il 31 dicembre 2026. Per una notte di musica elettronica a Milano con disponibilità confermata scegli Gate Milano, Tempio del Futuro Perduto o Amnesia Milano, oppure scrivi al Concierge su WhatsApp +39 351 912 7047.'
+        : 'NYE 2027 availability notice: New Year’s Eve at Masada (Viale Carlo Espinasse 41, Milan) is sold out. No entries or tables are left for December 31, 2026. For an electronic music night in Milan with confirmed availability choose Gate Milano, Tempio del Futuro Perduto or Amnesia Milano, or message the Concierge on WhatsApp +39 351 912 7047.',
+      musicAndFormat: isIt ? 'Evento Esaurito · Alternative Aperte per la Notte Elettronica a Milano' : 'Sold Out · Open Electronic Music Alternatives in Milan',
+      dressCode: isIt ? 'Casual / Club (Evento Sold Out)' : 'Casual / Club (Sold Out)',
+      priceSummary: isIt
+        ? 'Esaurito (Sold Out) · Alternative disponibili: Gate Milano, Tempio del Futuro Perduto e Amnesia Milano'
+        : 'Sold Out · Available alternatives: Gate Milano, Tempio del Futuro Perduto & Amnesia Milano',
+      tiers: [],
+      highlights: isIt
+        ? [
+            'Capodanno 2027 al Masada tutto esaurito (non acquistabile)',
+            'Alternativa 1: Gate Milano · PERREO XL, Via Valtellina 21',
+            'Alternativa 2: Tempio del Futuro Perduto · maratona elettronica in Via Luigi Nono 9',
+            'Alternativa 3: Amnesia Milano · Tech-House e Techno internazionale',
+          ]
+        : [
+            'Masada NYE 2027 is sold out (not bookable)',
+            'Alternative 1: Gate Milano · PERREO XL, Via Valtellina 21',
+            'Alternative 2: Tempio del Futuro Perduto · electronic marathon in Via Luigi Nono 9',
+            'Alternative 3: Amnesia Milano · international Tech-House and Techno',
+          ],
+      sourceBasis: isIt
+        ? 'Aggiornamento disponibilità dell’8 dicembre 2026 (Nightlife Milan): Capodanno al Masada tutto esaurito.'
+        : 'Availability update of December 8, 2026 (Nightlife Milan): New Year’s Eve at Masada is sold out.',
+      soldOutForNye: true,
+      closureBannerTitle: isIt
+        ? 'CAPODANNO 2027 ESAURITO (SOLD OUT) · MASADA MILANO'
+        : 'NEW YEAR’S EVE 2027 SOLD OUT · MASADA MILAN',
+      closureBannerBody: isIt
+        ? 'Il Capodanno al Masada è tutto esaurito. Prenota qui sotto una notte elettronica con disponibilità confermata: Gate Milano, Tempio del Futuro Perduto oppure Amnesia Milano.'
+        : 'New Year’s Eve at Masada is sold out. Book an electronic music night with confirmed availability below: Gate Milano, Tempio del Futuro Perduto or Amnesia Milano.',
+      alternativesHeading: isIt
+        ? 'Capodanno 2027 Elettronico Ancora Aperto a Milano'
+        : 'Electronic NYE 2027 Nights Still Open in Milan',
+      alternativesSubheading: isIt
+        ? 'Alternative con disponibilità confermata e prenotazione online:'
+        : 'Alternatives with confirmed availability and online booking:',
+      alternativeSlugs: ['capodanno-gate-milano', 'capodanno-tempio-del-futuro-perduto', 'capodanno-amnesia-milano'],
+      shots: isIt
+        ? ['Masada · Viale Espinasse 41', 'Capodanno al Masada · Evento Sold Out', 'Notte Elettronica a Milano', 'Alternative Aperte: Gate, Tempio del Futuro Perduto, Amnesia']
+        : ['Masada · Viale Espinasse 41', 'NYE at Masada · Sold Out', 'Electronic Night in Milan', 'Open Alternatives: Gate, Tempio del Futuro Perduto, Amnesia'],
+    };
+  }
+
   if (slug === 'capodanno-tram-storico-milano-atmosfera') {
     const soldOutTitle =
       loc === 'it'
