@@ -4027,24 +4027,24 @@
       "is_city_or_regional_hub": true
     },
     "weekly-posters/bischeri-milano-weekly.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "revisione_ok_ref": "REVISIONE.jsonl#1763",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-bischeri-milano",
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa",
+      "evaluated_sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa",
+      "real_photo_source": "foto vera del locale nel repo (MAPPA-SORGENTI-REALI-GALLERIE)",
+      "real_photo_file": "public/images/seo-events/master/bischeri-milano-01.webp",
       "top_ui_safe_zone_clear": true,
-      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
-      "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad",
-      "evaluated_sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+      "locale_key": "capodanno-bischeri-milano",
+      "note": "8 dic 2026: settimanale su foto vera al posto della solo testo"
     },
     "weekly-posters/bobino-navigli-weekly.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "revisione_ok_ref": "REVISIONE.jsonl#1761",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-bobino-milano",
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d",
+      "evaluated_sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d",
+      "real_photo_source": "foto vera del locale nel repo (MAPPA-SORGENTI-REALI-GALLERIE)",
+      "real_photo_file": "public/images/seo-events/master/bobino-milano-live-01.webp",
       "top_ui_safe_zone_clear": true,
-      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
-      "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f",
-      "evaluated_sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+      "locale_key": "capodanno-bobino-milano",
+      "note": "8 dic 2026: settimanale su foto vera al posto della solo testo"
     },
     "weekly-posters/capogiro-bergamo-immacolata-7-dicembre.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -4330,14 +4330,14 @@
       "sha256": "1fb3011ccd4ab5ee00a0a5906e23bc6f57effd09911e55d3add922632762ce5c"
     },
     "weekly-posters/fabrique-resident-weekly.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "revisione_ok_ref": "REVISIONE.jsonl#1762",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-fabrique-milano",
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "6157db128f5f3436145e0dbd12f676b06396b4820053f78ebd868b7494ffb520",
+      "evaluated_sha256": "6157db128f5f3436145e0dbd12f676b06396b4820053f78ebd868b7494ffb520",
+      "real_photo_source": "foto vera del locale nel repo (MAPPA-SORGENTI-REALI-GALLERIE)",
+      "real_photo_file": "public/images/seo-events/master/fabrique-milano-03.webp",
       "top_ui_safe_zone_clear": true,
-      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
-      "sha256": "73dff1d36af1cc8d231d057534f80830e2862211f2254a860621cfaf42e69b35",
-      "evaluated_sha256": "73dff1d36af1cc8d231d057534f80830e2862211f2254a860621cfaf42e69b35"
+      "locale_key": "capodanno-fabrique-milano",
+      "note": "8 dic 2026: settimanale su foto vera al posto della solo testo"
     },
     "weekly-posters/gate-milano-resident-weekly.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -4466,14 +4466,14 @@
       "sha256": "a06e23891a4ee73cbbefb86ab2f7c8bdb327b34ccc7bd024d9af5aaf04d03df2"
     },
     "weekly-posters/loolapaloosa-resident-weekly.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "revisione_ok_ref": "REVISIONE.jsonl#1746",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-loolapaloosa-milano",
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "cb19a84004a98b59343a5a86edb80d4c1a718245d72774cb2cfcdedc5e79d045",
+      "evaluated_sha256": "cb19a84004a98b59343a5a86edb80d4c1a718245d72774cb2cfcdedc5e79d045",
+      "real_photo_source": "foto vera del locale nel repo (MAPPA-SORGENTI-REALI-GALLERIE)",
+      "real_photo_file": "public/images/guides-editorial/loolapaloosa-corso-como.webp",
       "top_ui_safe_zone_clear": true,
-      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
-      "sha256": "8826f8915f3953225868b1b86d8f1b03470bf17a7b82a4d02875586033de3303",
-      "evaluated_sha256": "8826f8915f3953225868b1b86d8f1b03470bf17a7b82a4d02875586033de3303"
+      "locale_key": "capodanno-loolapaloosa-milano",
+      "note": "8 dic 2026: settimanale su foto vera al posto della solo testo"
     },
     "weekly-posters/magazzini-20261203-entropia.webp": {
       "source_kind": "official_flyer",
@@ -7758,14 +7758,14 @@
       "is_city_or_regional_hub": false
     },
     "/images/seo-events/master/bobino-milano.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "revisione_ok_ref": "REVISIONE.jsonl#1778",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-bobino-milano",
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "93e8d5736659aae1b3d97602d715885763573466cdd081450d2a2cef3d2e8486",
+      "evaluated_sha256": "93e8d5736659aae1b3d97602d715885763573466cdd081450d2a2cef3d2e8486",
+      "real_photo_source": "foto vera del locale nel repo (MAPPA-SORGENTI-REALI-GALLERIE)",
+      "real_photo_file": "public/images/seo-events/master/bobino-milano-party-01.webp",
       "top_ui_safe_zone_clear": true,
-      "note": "7 dic 2026: locandina SOLO TESTO temporanea (lotto A), nessuna foto vera approvata adatta; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una",
-      "sha256": "3ec55d62b4b85564c6cd82b81ebdb45400a8b2f4e3f30dbe711571b60ebc2b09",
-      "evaluated_sha256": "3ec55d62b4b85564c6cd82b81ebdb45400a8b2f4e3f30dbe711571b60ebc2b09"
+      "locale_key": "capodanno-bobino-milano",
+      "note": "8 dic 2026: card partner su foto vera al posto della solo testo (lotto A del 7 dic)"
     },
     "capodanno-2027-posters/capodanno-molto-club-milano.webp": {
       "source_kind": "real_venue_photo_flyer",
