@@ -20,7 +20,16 @@ import { TERME_PILLAR_35 } from './i18n/pillarTerme35';
 import { CLUBBING_PILLAR_35 } from './i18n/pillarClubbing35';
 import { GSC_BATCH_20261122_LEX } from './i18n/pillarGuides20261122';
 import { GSC_BATCH_20261130_LEX } from './i18n/pillarGuides20261130';
+import { GSC_BATCH_20261206_S3_UI_35 } from './i18n/pillarGuides20261206S3';
+import {
+  GSC_BATCH_20261208_S3_POTENZIA_LEX,
+  stripGattopardoIntroClause,
+} from './i18n/pillarGuides20261208S3Potenzia';
 import { buildClosedVenuesHtml, buildPartner18MatrixHtml } from './guidesGscBatch20261124';
+import {
+  buildActivePartnerMatrixHtml as buildActivePartnerMatrixHtmlS3,
+  buildClosedVenuesHtml as buildClosedVenuesHtmlS3,
+} from './guidesGscBatch20261208S3';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from './capodanno/routes';
 import { MusicGenre, type FAQ, type Guide, type GuideSection, type LocalizedString } from './types';
 
@@ -39,17 +48,38 @@ function createLazyLocalizedString(getter: (locale: LocaleCode) => string): Loca
 }
 
 function sanitizeText(raw: string, locale?: LocaleCode): string {
+  const ui = (locale && GSC_BATCH_20261206_S3_UI_35[locale]) || GSC_BATCH_20261206_S3_UI_35.en;
   let base = (raw || '')
     .replace(/\u2014/g, '-')
     .replace(/\u2013/g, '-')
     .replace(/\u2605/g, '*')
     .replace(/[!\u00a1\uff01]/g, '.')
-    .replace(/\+20%/g, '20 percent')
+    .replace(/\+\s*20%/g, '(20%)')
+    .replace(/\+\s*15%/g, '(15%)')
+    .replace(
+      /\b20%\s*(?:de\s+)?(?:Concierge|Servizio|Servicio|Service|Serviço)[^.,;)\n]*/gi,
+      ui.fee20,
+    )
     .replace(/\bStripe\b/gi, 'Online Checkout')
-    .replace(/Roberto Cavalli/gi, 'Just Cavalli')
-    .replace(/Priv[eé] Cavalli/gi, 'VIP Lounge')
-    .replace(/diritti di prenotazione/gi, 'Servizio di Conciergerie e Transaction Fees')
-    .replace(/diritti d['’]agenzia/gi, 'commissioni');
+    .replace(/Roberto\s+Cavalli/gi, 'Just Cavalli')
+    .replace(/Priv[eéè]\s+Cavalli/gi, 'VIP Lounge')
+    .replace(/(?:Il\s+)?Gattopardo(?:\s+Milano)?/gi, '55 Milano')
+    .replace(/Гаттопардо/gi, '55 Milano')
+    .replace(/غاتوباردو/gi, '55 Milano')
+    .replace(/Terrazza\s+Duomo\s*21/gi, 'Voya Rooftop Milano')
+    .replace(/Terrazza\s*21/gi, 'Voya Rooftop Milano')
+    .replace(/Duomo\s*21(?!\d)/gi, 'Voya Rooftop Milano')
+    .replace(/\bMA\.RE\b/gi, 'Voya Rooftop Milano')
+    .replace(/Teatro\s+Lirico(?:\s+Giorgio\s+Gaber)?/gi, 'Rotonda della Besana')
+    .replace(/\bGiorgio\s+Gaber\b/gi, 'Rotonda della Besana')
+    .replace(/\bGaber\b/gi, 'Besana')
+    .replace(/Teatro\s+Nazionale/gi, 'Rotonda della Besana')
+    .replace(/Stage\s+Entertainment/gi, 'Nightlife Milan')
+    .replace(/diritti\s+di\s+prenotazione/gi, ui.fee20)
+    .replace(/diritti\s+d['’]agenzia/gi, ui.fee20)
+    .replace(/Open\s*Wine/gi, 'vino illimitato')
+    .replace(/\+39\s*335\s*529\s*0025/g, '+39 351 912 7047')
+    .replace(/Top\s+Player(?:\s+S\.?r\.?l\.?)?/gi, 'Nightlife Milan');
   if (locale === 'ro') {
     base = base
       .replace(/\u015f/g, 'ș')
@@ -221,6 +251,25 @@ function getGuideContextualLeads(key: BatchGuideKey, locale: LocaleCode): Contex
     };
   }
 
+  if (key === 'ber') {
+    const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
+    const f = `${lx.ber_disp} (${lx.bg_city} A4):`;
+    return {
+      sempione: `${f} ${ui.leadSempione}`,
+      garibaldi: `${f} ${ui.leadGaribaldi}`,
+      citylife: `${f} ${ui.leadCitylife}`,
+      fiftyfive: `${f} ${ui.leadFiftyfive}`,
+      navigli: `${f} ${ui.leadNavigli}`,
+      garda: `${f} ${ui.leadGarda}`,
+      dress: `${f} ${ui.leadDress}`,
+      male: `${f} ${ui.leadMale}`,
+      closed: `${f} ${ui.leadClosed}`,
+      concierge: `${f} ${ui.leadConcierge}`,
+      transit: `${f} ${ui.leadTransit}`,
+      terme: `${f} ${ui.leadTerme}`,
+    };
+  }
+
   const labelByKey: Record<BatchGuideKey, string> = {
     tec: `${lx.tec_disp} (${lx.city} · BGY/M4)`,
     bre: `${lx.bre_disp} (20121 ${lx.city})`,
@@ -289,11 +338,22 @@ function composeFaqs(
   baseFaqs: [string, string][],
   locale: LocaleCode,
 ): Array<{ question: string; answer: string }> {
-  const merged: Array<[string, string]> = [[firstQ, firstA], ...baseFaqs];
+  const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
+  const filtered = baseFaqs
+    .filter(([q, a]) => !/gattopardo|terrazza\s*21|duomo\s*21/i.test(`${q} ${a}`))
+    .map(([q, a]): [string, string] => [
+      q,
+      a.replace(/300 EUR/g, `300 EUR (360 EUR ${ui.online})`),
+    ]);
+  const merged: Array<[string, string]> = [[firstQ, firstA], ...filtered];
   return merged.slice(0, 6).map(([q, a]) => ({
     question: sanitizeText(q, locale),
     answer: sanitizeText(a, locale),
   }));
+}
+
+function clarifyVoya300(raw: string, onlineLabel: string): string {
+  return raw.replace(/300\s*EUR/g, `300 EUR (300 → 360 EUR ${onlineLabel})`);
 }
 
 function buildContextualSharedSections(
@@ -304,12 +364,15 @@ function buildContextualSharedSections(
   includeTermeSection3 = false,
 ): [string, string, string, string, string] {
   const cl = getGuideContextualLeads(key, locale);
+  const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tp = TERME_PILLAR_35[locale] || TERME_PILLAR_35.en;
+  const isBer = key === 'ber';
 
+  const intro0 = isBer ? stripGattopardoIntroClause(cp.intro[0]) : cp.intro[0];
   const s2 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
-<p>${escapeHtml(cl.sempione, locale)} ${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)}</p>
+<p>${escapeHtml(cl.sempione, locale)} ${escapeHtml(intro0, locale)} ${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[4], locale)}</h3>
 <p>${escapeHtml(cl.garibaldi, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[5], locale)}</h3>
@@ -325,10 +388,19 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).j
 ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
 </ul>`;
 
-  const s3 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cl.citylife, locale)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+  const s3LeadText = isBer
+    ? `${clarifyVoya300(cp.gattopardoCitylife.voyaDetail, ui.online)} ${ui.voyaS3Note}`
+    : `${cp.gattopardoCitylife.gattopardoDetail} ${cp.gattopardoCitylife.voyaDetail}`;
+  const s3Heading1 = isBer ? ui.s3VoyaH3 : cp.h3[6];
+  const fiftyFiveBody = (lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail).replace(
+    /(?:Il\s+)?Gattopardo/gi,
+    'Sempione',
+  );
+
+  const s3 = `<h3>${escapeHtml(s3Heading1, locale)}</h3>
+<p>${escapeHtml(cl.citylife, locale)} ${escapeHtml(s3LeadText, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(cl.fiftyfive, locale)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+<p>${escapeHtml(cl.fiftyfive, locale)} ${escapeHtml(fiftyFiveBody, locale)}</p>
 ${s3ThirdBlock}`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
@@ -341,8 +413,14 @@ ${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale)}</l
 </ul>
 ${zoneLinksHtml}`;
 
+  const dressClean = isBer
+    ? cp.doorPolicyAndClosed.dressCodeDetail.replace(/(?:Il\s+)?Gattopardo(?:\s*,\s*|\s*،\s*|\s+و\s*)/gi, '')
+    : cp.doorPolicyAndClosed.dressCodeDetail;
+  const closedTableHtml = isBer
+    ? buildClosedVenuesHtmlS3(locale)
+    : sanitizeText(buildClosedVenuesHtml(locale), locale);
   const s5 = `<h3>${escapeHtml(cp.h3[12], locale)}</h3>
-<p>${escapeHtml(cl.dress, locale)} ${escapeHtml(cp.doorPolicyAndClosed.dressCodeDetail, locale)}</p>
+<p>${escapeHtml(cl.dress, locale)} ${escapeHtml(dressClean, locale)}</p>
 <h3>${escapeHtml(cp.h3[13], locale)}</h3>
 <p>${escapeHtml(cl.male, locale)} ${escapeHtml(cp.doorPolicyAndClosed.allMaleBottleDetail, locale)}</p>
 <ul class="list-disc pl-6 space-y-2 my-4">
@@ -350,18 +428,23 @@ ${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c, locale)}</li>
 </ul>
 <h3>${escapeHtml(cp.h3[14], locale)}</h3>
 <p>${escapeHtml(cl.closed, locale)} ${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail, locale)}</p>
-${sanitizeText(buildClosedVenuesHtml(locale), locale)}`;
+${closedTableHtml}`;
 
+  const conciergeBody = isBer ? ui.s6FeeProtocol : cp.conciergeAndTransit.conciergeDetail;
+  const tableLeadClean = isBer ? cp.overview.tableLead.replace(/,\s*Il Gattopardo/gi, '') : cp.overview.tableLead;
+  const partnerMatrixHtml = isBer
+    ? buildActivePartnerMatrixHtmlS3(locale)
+    : sanitizeText(buildPartner18MatrixHtml(locale), locale);
   const s6 = `<h3>${escapeHtml(cp.h3[15], locale)}</h3>
-<p>${escapeHtml(cl.concierge, locale)} ${escapeHtml(cp.conciergeAndTransit.conciergeDetail, locale)}</p>
+<p>${escapeHtml(cl.concierge, locale)} ${escapeHtml(conciergeBody, locale)}</p>
 <ol class="list-decimal pl-6 space-y-2 my-4">
 ${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st, locale)}</li>`).join('\n')}
 </ol>
 <h3>${escapeHtml(cp.h3[16], locale)}</h3>
 <p>${escapeHtml(cl.transit, locale)} ${escapeHtml(cp.conciergeAndTransit.metroParkingDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[17], locale)}</h3>
-<p>${escapeHtml(cl.terme, locale)} ${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale)} ${escapeHtml(cp.overview.tableLead, locale)}</p>
-${sanitizeText(buildPartner18MatrixHtml(locale), locale)}
+<p>${escapeHtml(cl.terme, locale)} ${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale)} ${escapeHtml(tableLeadClean, locale)}</p>
+${partnerMatrixHtml}
 ${footerCtaHtml}`;
 
   return [s2, s3, s4, s5, s6];
@@ -601,16 +684,19 @@ ${eastMilanComparisonTable}
   return out;
 }
 
-// ─── 4. g-142 (NUOVA_GUIDA): CAPODANNO BERGAMO 2027 (SETAI, BOBADILLA & A4) ────
+// ─── 4. g-142 (POTENZIA 2026-12-08-s3): CAPODANNO BERGAMO & BRESCIA 2027 ────────
 function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
   const ck = `g-142:${locale}`;
   const hit = BATCH_20261130_CACHE.get(ck);
   if (hit) return hit;
 
   const lx = GSC_BATCH_20261130_LEX[locale] || GSC_BATCH_20261130_LEX.en;
+  const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
+  const pt = GSC_BATCH_20261208_S3_POTENZIA_LEX[locale] || GSC_BATCH_20261208_S3_POTENZIA_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
+  const lombardiaCat = capodannoCategoryPath('capodanno-lombardia', locale);
   const bobNye = capodannoEventPath('capodanno-bergamo-setai-club-bobadilla', locale);
   const setaiNye = capodannoEventPath('capodanno-setai-club-bergamo', locale);
   const capoNye = capodannoEventPath('capodanno-capogiro-curno-bergamo', locale);
@@ -618,6 +704,14 @@ function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
   const zeroNye = capodannoEventPath('capodanno-zero-club-bergamo', locale);
   const sirmNye = capodannoEventPath('capodanno-terme-di-sirmione-aquaria-lago-di-garda', locale);
   const qcSpNye = capodannoEventPath('capodanno-qc-terme-san-pellegrino', locale);
+  const qiBresciaNye = capodannoEventPath('capodanno-qi-clubbing-brescia', locale);
+  const num1BresciaNye = capodannoEventPath('capodanno-number-one-brescia', locale);
+  const fenaroliNye = capodannoEventPath('capodanno-in-villa-borromeo-fenaroli-reale', locale);
+  const cocoNye = capodannoEventPath('capodanno-lago-di-garda-sesto-senso-coco-beach', locale);
+  const gardaNye = capodannoEventPath('capodanno-justme-garda-lake', locale);
+  const piazzaBgNye = capodannoEventPath('capodanno-piazza-vittorio-veneto-citta-alta-bergamo', locale);
+  const piazzaBsNye = capodannoEventPath('capodanno-piazza-della-loggia-brescia', locale);
+  const stopesceNye = capodannoEventPath('capodanno-stopesce-agrate-brianza', locale);
   const a4Guide = guideUrl('g-111', locale);
   const bresciaGuide = guideUrl('g-130', locale);
   const termeGuide = guideUrl('g-117', locale);
@@ -626,11 +720,48 @@ function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
   const bergamoNyeVenuesTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
     [
-      ['Bobadilla Club Bergamo (Capodanno a Cortina)', 'Via Pascolo 34, Dalmine (BG) · A4 Dalmine', 'Served Gala Dinner (20:00) & Commercial/House Club', '140 EUR Gala · 25F/35M Entry · 120 EUR/5p Table', linkTag(bobNye, tl.statusConfirmed, locale)],
-      ['Setai Club Bergamo (Multi-Room Arena)', 'Località Portico 21, Orio al Serio (BG) · 4m BGY/A4', 'Juice Tech-House, Commercial, Urban & Countdown', 'Gala Dinner, Entry & VIP Privé via WhatsApp', linkTag(setaiNye, tl.statusConfirmed, locale)],
-      ['Capogiro Joyclub Bergamo (25+ Target)', 'Via Trento 14, Curno (BG) · 8m A4 / SS671', 'Singing Gala Dinner, Live Voice Bar & House Room', '20:30 Gala & VIP Tables via WhatsApp', linkTag(capoNye, tl.statusConfirmed, locale)],
-      ['Tiky Klub Seriate & Zero Club Bergamo', 'Via Nazionale 93 (Seriate) & Via Baschenis 9 (Centro)', 'Boutique House/Tech-House & Dual-Room Urban', '23:00-05:00 Countdown Entry & Console VIP', linkTag(tikyNye, tl.statusConfirmed, locale)],
-      ['Bolgia Osio Sopra & QC Terme San Pellegrino', 'Via Vaccarezza 8 (Osio) & Val Brembana (BG)', 'Electronic Arena (Early Dec Release) & Thermal Spa', 'TBA Waitlist (0 EUR; Sirmione 198 EUR Confirmed)', linkTag(qcSpNye, tl.statusTba, locale)],
+      [
+        `Bergamo & Brescia · ${lx.nye}`,
+        'A4 Bergamo · Franciacorta · Brescia · Garda',
+        pt.berRowHubDesc,
+        `${ui.exempt0} · ${ui.fee20}`,
+        linkTag(lombardiaCat, pt.lombardiaAnc, locale),
+      ],
+      [
+        'Bobadilla Club Bergamo (Capodanno a Cortina)',
+        'Via Pascolo 34, Dalmine (BG) · A4 Dalmine',
+        pt.berRowBobMusic,
+        pt.berRowBobRate,
+        linkTag(bobNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'Setai Club Bergamo (Orio al Serio)',
+        'Località Portico 21, Orio al Serio (BG) · 4m BGY/A4',
+        pt.berRowSetaiMusic,
+        pt.berRowSetaiRate,
+        linkTag(setaiNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'Capogiro Joyclub Bergamo (25+)',
+        'Via Trento 14, Curno (BG) · 8m A4 / SS671',
+        pt.berRowCapoMusic,
+        pt.berRowCapoRate,
+        linkTag(capoNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'Tiky Klub Seriate & Zero Club Bergamo',
+        'Via Nazionale 93 (Seriate) & Via Baschenis 9 (Centro)',
+        pt.berRowTikyMusic,
+        pt.berRowTikyRate,
+        linkTag(tikyNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'Bolgia Osio Sopra & QC Terme San Pellegrino',
+        'Via Vaccarezza 8 (Osio) & Val Brembana (BG)',
+        pt.berRowBolgiaMusic,
+        pt.berRowBolgiaRate,
+        linkTag(qcSpNye, tl.statusTba, locale),
+      ],
     ],
     locale,
     true,
@@ -639,25 +770,113 @@ function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
   const bergamoA4CorridorTable = makeTable(
     [tl.thFormula, tl.thDistrict, tl.thNye2027, tl.thStatus],
     [
-      ['Città Alta Panoramic Walk + Club Transfer', 'Venetian Walls & Piazza Matteotti -> Orio / Dalmine', '10-15 min Taxi/Car to Setai, Zero, Capogiro & Bobadilla', linkTag(zeroNye, tl.statusConfirmed, locale)],
-      ['A4 Westbound to Milan Top Partner Clubs (35 min)', 'Just Me (300/80) · Pineta (160/40) · Voya 20F (300/360)', 'Direct Highway Access + 24h Guarded Parking', linkTag(masterNye, tl.statusConfirmed, locale)],
-      ['A4 Eastbound to Franciacorta, Brescia & Garda', 'Terme di Sirmione Aquaria (198 EUR) & JustMe Garda', '30-45 min Drive Along A4 Autostrada Serenissima', linkTag(sirmNye, tl.statusConfirmed, locale)],
+      [
+        pt.berA4HubFormula,
+        'Bergamo · Franciacorta · Brescia · Garda',
+        pt.berA4HubNote,
+        linkTag(lombardiaCat, pt.lombardiaAnc, locale),
+      ],
+      [
+        pt.berA4CittaAlta,
+        'Città Alta & Piazza Vittorio Veneto -> Orio / Dalmine',
+        pt.berA4CittaAltaRate,
+        linkTag(zeroNye, tl.statusConfirmed, locale),
+      ],
+      [
+        pt.berA4WestFormula,
+        'StoPesce Agrate (99 → 118,80) · Just Me (300/80) · Voya 20F (300 → 360)',
+        pt.berA4WestRate,
+        linkTag(masterNye, tl.statusConfirmed, locale),
+      ],
+      [
+        pt.berA4EastFormula,
+        'Qi Erbusco · Number One · Villa Fenaroli · Terme Sirmione (198 EUR)',
+        pt.berA4EastRate,
+        linkTag(sirmNye, tl.statusConfirmed, locale),
+      ],
+    ],
+    locale,
+    true,
+  );
+
+  const bergamoBresciaClubsGalas2027Table = makeTable(
+    [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
+    [
+      [
+        `Hub Lombardia · Bergamo & Brescia`,
+        'A4 Bergamo · Franciacorta · Brescia · Garda',
+        pt.berRowHubDesc,
+        '0 - 198+ EUR',
+        linkTag(lombardiaCat, pt.lombardiaAnc, locale),
+      ],
+      [
+        'Qi Clubbing Franciacorta (Erbusco BS)',
+        "Via dell'Industria 83 · 2 min A4 Rovato",
+        pt.berT3Qi,
+        `WhatsApp +39 351 912 7047`,
+        linkTag(qiBresciaNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'Number One Corte Franca (BS)',
+        'Via Provinciale 1/B · Franciacorta / Iseo',
+        pt.berT3Num1,
+        `WhatsApp +39 351 912 7047`,
+        linkTag(num1BresciaNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'Villa Fenaroli Palace Hotel (Rezzato BS)',
+        'Via Giuseppe Mazzini 14, Rezzato (BS)',
+        pt.berT3Fenaroli,
+        `100 → 120 / 50 → 60 EUR (${ui.online})`,
+        linkTag(fenaroliNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'Coco Beach / Sesto Senso (Lonato BS)',
+        'Lonato del Garda (BS) · A4 Desenzano',
+        pt.berT3Coco,
+        `15-25 EUR ${ui.club} · 120-150 EUR ${ui.gala}`,
+        linkTag(cocoNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'JustMe Garda Lake (Lonato BS)',
+        'Via Lavagnone 13, Lonato del Garda (BS)',
+        pt.berT3Garda,
+        `20/70/130 → 24/84/156 EUR (${ui.online})`,
+        linkTag(gardaNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'StoPesce Agrate Brianza (A4 -> Milano)',
+        'Via Archimede 8, Agrate Brianza (MB)',
+        pt.berT3Stopesce,
+        `99 → 118,80 / 45 → 54 EUR (${ui.online})`,
+        linkTag(stopesceNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'Piazze Bergamo & Brescia (Loggia / Città Alta)',
+        'Piazza Vittorio Veneto (BG) & Piazza Loggia (BS)',
+        pt.berT3Piazze,
+        '0 EUR',
+        `${linkTag(piazzaBgNye, 'BG', locale)} · ${linkTag(piazzaBsNye, 'BS', locale)}`,
+      ],
     ],
     locale,
     true,
   );
 
   const s1 = `<h3>${escapeHtml(lx.ber_h3, locale)}</h3>
-<p>${escapeHtml(lx.ber_lead, locale)}</p>
-<p>${escapeHtml(lx.ber_deep, locale)}</p>
+<p>${escapeHtml(pt.ber_p1_pre, locale)} ${linkTag(lombardiaCat, pt.lombardiaAnc, locale)} ${escapeHtml(pt.ber_p1_post, locale)} ${escapeHtml(pt.ber_lead, locale)}</p>
+<p>${escapeHtml(pt.ber_deep, locale)}</p>
 <h3>${escapeHtml(cp.h3[0], locale)}</h3>
 ${bergamoNyeVenuesTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
 ${bergamoA4CorridorTable}
-<p>${linkTag(bobNye, 'Bobadilla NYE 2027', locale)} · ${linkTag(setaiNye, 'Setai Club Bergamo NYE', locale)} · ${linkTag(capoNye, 'Capogiro Curno NYE', locale)} · ${linkTag(tikyNye, 'Tiky Klub Seriate', locale)} · ${linkTag(zeroNye, 'Zero Club Bergamo', locale)} · ${linkTag(a4Guide, 'Bergamo to Milan A4 VIP Guide', locale)} · ${linkTag(bresciaGuide, 'Capodanno Brescia 2027', locale)} · ${linkTag(termeGuide, 'Thermal Spa NYE Guide', locale)}.</p>`;
+<h3>${escapeHtml(pt.ber_h3_t3, locale)}</h3>
+<p>${escapeHtml(pt.ber_p_t3, locale)}</p>
+${bergamoBresciaClubsGalas2027Table}
+<p>${linkTag(lombardiaCat, pt.lombardiaAnc, locale)} · ${linkTag(bobNye, 'Bobadilla 2027', locale)} · ${linkTag(setaiNye, 'Setai Bergamo', locale)} · ${linkTag(capoNye, 'Capogiro Curno', locale)} · ${linkTag(tikyNye, 'Tiky Seriate', locale)} · ${linkTag(zeroNye, 'Zero Bergamo', locale)} · ${linkTag(qiBresciaNye, 'Qi Erbusco', locale)} · ${linkTag(num1BresciaNye, 'Number One', locale)} · ${linkTag(a4Guide, pt.berAncA4Guide, locale)} · ${linkTag(bresciaGuide, pt.berAncBresciaGuide, locale)} · ${linkTag(termeGuide, pt.berAncTermeGuide, locale)}.</p>`;
 
-  const zoneLinks = `<p>${linkTag(a4Guide, 'Bergamo A4 Corridor', locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Porta Garibaldi & Centrale', locale)} · ${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(masterNye, 'All NYE 2027 Events', locale)}.</p>`;
-  const footerCta = `<p>${linkTag(bobNye, lx.ber_disp, locale)} · ${linkTag(masterNye, cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const zoneLinks = `<p>${linkTag(lombardiaCat, pt.lombardiaAnc, locale)} · ${linkTag(a4Guide, pt.berAncA4Guide, locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Porta Garibaldi & Centrale', locale)} · ${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(masterNye, pt.berAncAllNye, locale)}.</p>`;
+  const footerCta = `<p>${linkTag(lombardiaCat, pt.lombardiaAnc, locale)} · ${linkTag(masterNye, cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
   const [s2, s3, s4, s5, s6] = buildContextualSharedSections('ber', locale, zoneLinks, footerCta, true);
 
   const out: RenderedGuide = {
@@ -666,12 +885,12 @@ ${bergamoA4CorridorTable}
     sections: [
       { heading: sanitizeText(lx.ber_h2, locale), content: s1 },
       { heading: sanitizeText(cp.h2[1], locale), content: s2 },
-      { heading: sanitizeText(cp.h2[2], locale), content: s3 },
+      { heading: sanitizeText(ui.s3H2, locale), content: s3 },
       { heading: sanitizeText(cp.h2[3], locale), content: s4 },
       { heading: sanitizeText(cp.h2[4], locale), content: s5 },
       { heading: sanitizeText(cp.h2[5], locale), content: s6 },
     ],
-    faqs: composeFaqs(lx.ber_faq_q, lx.ber_faq_a, cp.faqs, locale),
+    faqs: composeFaqs(pt.ber_faq_q, pt.ber_faq_a, cp.faqs, locale),
   };
   BATCH_20261130_CACHE.set(ck, out);
   return out;
@@ -781,7 +1000,7 @@ function buildLazyGuide(
     relatedGenres: genres,
     author: 'Nightlife Milan Editorial Desk',
     datePublished,
-    dateModified: '2026-11-30',
+    dateModified: id === 'g-142' ? '2026-12-08' : '2026-11-30',
     image: heroImage,
   };
 }

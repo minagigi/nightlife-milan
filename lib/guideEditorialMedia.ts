@@ -22,6 +22,7 @@ import { getGsc20261207S1DisplayHeadline } from './guidesGscBatch20261207S1';
 import { getPartnerBoost20261207DisplayHeadline } from './guidesPartnerBoost20261207';
 import { getVertical5Clusters20261207DisplayHeadline } from './guidesVertical5Clusters20261207';
 import { getGsc20261208S1DisplayHeadline } from './guidesGscBatch20261208S1';
+import { getGsc20261208S3DisplayHeadline } from './guidesGscBatch20261208S3';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -315,6 +316,11 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const gsc20261208s3 = getGsc20261208S3DisplayHeadline(guideId, locale);
+  if (gsc20261208s3) {
+    return clampConciseHeadline(gsc20261208s3);
+  }
+
   const gsc20261208s1 = getGsc20261208S1DisplayHeadline(guideId, locale);
   if (gsc20261208s1) {
     return clampConciseHeadline(gsc20261208s1);
@@ -698,7 +704,7 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/bobino-milano-cena-01.webp": "a9c1e1e757974e07",
   "/images/seo-events/master/bobino-milano-live-01.webp": "e0a18f25153c3f2f",
   "/images/seo-events/master/bobino-milano-party-01.webp": "e0210f894967e74e",
-  "/images/seo-events/master/bobino-milano.webp": "e0070d8961678733",
+  "/images/seo-events/master/bobino-milano.webp": "e0070d8969678733",
   "/images/seo-events/master/capodanno-gran-gala-famiglie-flow-01.webp": "84d8189bcf0e0e0f",
   "/images/seo-events/master/capodanno-justme-milano-torre-branca.webp": "c49419194d0f0f0f",
   "/images/seo-events/master/capodanno-piazza-duomo-flow-01.webp": "030c220245468f9c",
@@ -1882,6 +1888,51 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/guides-editorial/the-club-brera.webp',
       '/images/guides-editorial/hollywood-corso-como.webp',
       '/images/guides-editorial/just-me-exterior.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-163': {
+    candidates: [
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/repvblic-vip-lounge.webp',
+      '/images/guides-editorial/philipps-plein-bottle-parade.webp',
+      '/images/guides-editorial/the-club-prive-console.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/armani-prive-lounge.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/venues/dazi-milano/dazi-milano-interior-01.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-164': {
+    candidates: [
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/repvblic-club.webp',
+      '/images/guides-editorial/gate-neon.webp',
+      '/images/seo-events/master/bobino-milano-party-01.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/pineta-dancefloor.webp',
+      '/images/guides-editorial/the-club-brera.webp',
+      '/images/seo-events/master/magazzini-generali-interior-01.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/guides-editorial/apollo-navigli.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-165': {
+    candidates: [
+      '/images/guides-editorial/armani-prive-lounge.webp',
+      '/images/guides-editorial/just-me-exterior.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/the-club-brera.webp',
+      '/images/guides-editorial/repvblic-vip-lounge.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/bischeri-gala.webp',
+      '/images/guides-editorial/hollywood-corso-como.webp',
+      '/images/guides-editorial/philipps-plein-mezzanine.webp',
     ],
     allowFaqPlate: true,
   },

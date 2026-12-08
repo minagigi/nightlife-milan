@@ -181,6 +181,9 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-160': '/images/guides-editorial/fiftyfive-loft.webp',
   'g-161': '/images/guides-editorial/the-club-dancefloor.webp',
   'g-162': '/images/guides-editorial/apollo-navigli.webp',
+  'g-163': '/images/guides-editorial/the-club-vip-bottles.webp',
+  'g-164': '/images/guides-editorial/just-me-pavilion.webp',
+  'g-165': '/images/guides-editorial/philipps-plein-chandeliers.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -380,6 +383,24 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/guides-editorial/gate-neon.webp',
     '/images/guides-editorial/loolapaloosa-corso-como.webp',
     '/images/seo-events/master/bobino-milano-party-01.webp',
+  ],
+  'g-163': [
+    '/images/guides-editorial/just-me-vip-table.webp',
+    '/images/guides-editorial/pineta-vip.webp',
+    '/images/guides-editorial/repvblic-vip-lounge.webp',
+    '/images/guides-editorial/philipps-plein-bottle-parade.webp',
+  ],
+  'g-164': [
+    '/images/guides-editorial/voya-rooftop-20f.webp',
+    '/images/guides-editorial/repvblic-club.webp',
+    '/images/guides-editorial/gate-neon.webp',
+    '/images/seo-events/master/bobino-milano-party-01.webp',
+  ],
+  'g-165': [
+    '/images/guides-editorial/armani-prive-lounge.webp',
+    '/images/guides-editorial/just-me-exterior.webp',
+    '/images/guides-editorial/voya-rooftop-20f.webp',
+    '/images/guides-editorial/the-club-brera.webp',
   ],
 };
 

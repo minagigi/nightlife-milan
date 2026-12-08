@@ -11,6 +11,15 @@ import { TERME_PILLAR_35 } from './i18n/pillarTerme35';
 import { CLUBBING_PILLAR_35 } from './i18n/pillarClubbing35';
 import { GSC_BATCH_20261122_LEX } from './i18n/pillarGuides20261122';
 import { GSC_BATCH_20261123_LEX } from './i18n/pillarGuides20261123';
+import { GSC_BATCH_20261206_S3_UI_35 } from './i18n/pillarGuides20261206S3';
+import {
+  GSC_BATCH_20261208_S3_POTENZIA_LEX,
+  stripGattopardoIntroClause,
+} from './i18n/pillarGuides20261208S3Potenzia';
+import {
+  buildActivePartnerMatrixHtml as buildActivePartnerMatrixHtmlS3,
+  buildClosedVenuesHtml as buildClosedVenuesHtmlS3,
+} from './guidesGscBatch20261208S3';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from './capodanno/routes';
 import { MusicGenre, type FAQ, type Guide, type GuideSection, type LocalizedString } from './types';
 
@@ -28,18 +37,54 @@ function createLazyLocalizedString(getter: (locale: LocaleCode) => string): Loca
   return obj;
 }
 
-function sanitizeText(raw: string): string {
-  return (raw || '')
+function sanitizeText(raw: string, locale?: LocaleCode, stripGattopardo = false): string {
+  const ui = (locale && GSC_BATCH_20261206_S3_UI_35[locale]) || GSC_BATCH_20261206_S3_UI_35.en;
+  let base = (raw || '')
     .replace(/\u2014/g, '-')
     .replace(/\u2013/g, '-')
     .replace(/\u2605/g, '*')
-    .replace(/!/g, '.')
-    .replace(/[şŞ]/g, (m) => (m === 'ş' ? 'ș' : 'Ș'))
-    .replace(/[ţŢ]/g, (m) => (m === 'ţ' ? 'ț' : 'Ț'));
+    .replace(/[!\u00a1\uff01]/g, '.')
+    .replace(/\+\s*20%/g, '(20%)')
+    .replace(/\+\s*15%/g, '(15%)')
+    .replace(
+      /\b20%\s*(?:de\s+)?(?:Concierge|Servizio|Servicio|Service|Serviço)[^.,;)\n]*/gi,
+      ui.fee20,
+    )
+    .replace(/\bStripe\b/gi, 'Online Checkout')
+    .replace(/Roberto\s+Cavalli/gi, 'Just Cavalli')
+    .replace(/Priv[eéè]\s+Cavalli/gi, 'VIP Lounge')
+    .replace(/Terrazza\s+Duomo\s*21/gi, 'Voya Rooftop Milano')
+    .replace(/Terrazza\s*21/gi, 'Voya Rooftop Milano')
+    .replace(/Duomo\s*21(?!\d)/gi, 'Voya Rooftop Milano')
+    .replace(/\bMA\.RE\b/gi, 'Voya Rooftop Milano')
+    .replace(/Teatro\s+Lirico(?:\s+Giorgio\s+Gaber)?/gi, 'Rotonda della Besana')
+    .replace(/\bGiorgio\s+Gaber\b/gi, 'Rotonda della Besana')
+    .replace(/\bGaber\b/gi, 'Besana')
+    .replace(/Teatro\s+Nazionale/gi, 'Rotonda della Besana')
+    .replace(/Stage\s+Entertainment/gi, 'Nightlife Milan')
+    .replace(/diritti\s+di\s+prenotazione/gi, ui.fee20)
+    .replace(/diritti\s+d['’]agenzia/gi, ui.fee20)
+    .replace(/Open\s*Wine/gi, 'vino illimitato')
+    .replace(/\+39\s*335\s*529\s*0025/g, '+39 351 912 7047')
+    .replace(/Top\s+Player(?:\s+S\.?r\.?l\.?)?/gi, 'Nightlife Milan');
+  if (stripGattopardo) {
+    base = base
+      .replace(/(?:Il\s+)?Gattopardo(?:\s+Milano)?/gi, '55 Milano')
+      .replace(/Гаттопардо/gi, '55 Milano')
+      .replace(/غاتوباردو/gi, '55 Milano');
+  }
+  if (locale === 'ro') {
+    base = base
+      .replace(/\u015f/g, 'ș')
+      .replace(/\u015e/g, 'Ș')
+      .replace(/\u0163/g, 'ț')
+      .replace(/\u0162/g, 'Ț');
+  }
+  return base;
 }
 
-function escapeHtml(text: string): string {
-  return sanitizeText(text)
+function escapeHtml(text: string, locale?: LocaleCode, stripGattopardo = false): string {
+  return sanitizeText(text, locale, stripGattopardo)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
@@ -60,8 +105,8 @@ function genreUrl(genreSlug: string, locale: LocaleCode): string {
   return `${localePrefix(locale)}/${getLocalizedDir35('genres', locale)}/${getLocalizedGenreSlug35(genreSlug, locale)}`;
 }
 
-function linkTag(href: string, label: string): string {
-  return `<a href="${escapeHtml(href)}" class="underline decoration-current/55 underline-offset-4 hover:opacity-75 transition-opacity">${escapeHtml(label)}</a>`;
+function linkTag(href: string, label: string, locale?: LocaleCode, stripGattopardo = false): string {
+  return `<a href="${escapeHtml(href, locale, stripGattopardo)}" class="underline decoration-current/55 underline-offset-4 hover:opacity-75 transition-opacity">${escapeHtml(label, locale, stripGattopardo)}</a>`;
 }
 
 interface RenderedGuide {
@@ -75,16 +120,16 @@ const BATCH_20261123_CACHE = new Map<string, RenderedGuide>();
 
 export function getGsc20261123DisplayHeadline(guideId: string, locale: LocaleCode): string | null {
   const lx = GSC_BATCH_20261123_LEX[locale] || GSC_BATCH_20261123_LEX.en;
-  if (guideId === 'g-30') return sanitizeText(`Gattopardo ${lx.city}`);
-  if (guideId === 'g-121') return sanitizeText(lx.piazze_disp);
+  if (guideId === 'g-30') return sanitizeText(`Gattopardo ${lx.city}`, locale);
+  if (guideId === 'g-121') return sanitizeText(lx.piazze_disp, locale, true);
   if (guideId === 'g-122') return 'Como 2027';
   if (guideId === 'g-123') return 'Varese 2027';
   if (guideId === 'g-124') return 'Mascara 2027';
   return null;
 }
 
-function makeTable(headers: string[], rows: string[][], rawLastCol = false): string {
-  const ths = headers.map((h) => `<th>${escapeHtml(h)}</th>`).join('');
+function makeTable(headers: string[], rows: string[][], rawLastCol = false, locale?: LocaleCode, stripGattopardo = false): string {
+  const ths = headers.map((h) => `<th>${escapeHtml(h, locale, stripGattopardo)}</th>`).join('');
   const trs = rows
     .map((r) => {
       const tds = r
@@ -93,7 +138,7 @@ function makeTable(headers: string[], rows: string[][], rawLastCol = false): str
             return `<td class="whitespace-nowrap">${cell}</td>`;
           }
           const cls = idx === 0 ? ' class="font-semibold"' : idx === 3 ? ' class="font-semibold whitespace-nowrap"' : '';
-          return `<td${cls}>${escapeHtml(cell)}</td>`;
+          return `<td${cls}>${escapeHtml(cell, locale, stripGattopardo)}</td>`;
         })
         .join('');
       return `<tr>${tds}</tr>`;
@@ -405,7 +450,27 @@ ${buildPartner18MatrixHtml(locale)}
   return out;
 }
 
-// ─── 2. g-121: CAPODANNO PIAZZA VARESE, PAVIA & CREMONA 2027 ────────────────────
+function clarifyVoya300(raw: string, onlineLabel: string): string {
+  return raw.replace(/300\s*EUR/g, `300 EUR (300 → 360 EUR ${onlineLabel})`);
+}
+
+function composeG121Faqs(baseFaqs: [string, string][], locale: LocaleCode): Array<{ question: string; answer: string }> {
+  const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
+  const pt = GSC_BATCH_20261208_S3_POTENZIA_LEX[locale] || GSC_BATCH_20261208_S3_POTENZIA_LEX.en;
+  const filtered = baseFaqs
+    .filter(([q, a]) => !/gattopardo|terrazza\s*21|duomo\s*21/i.test(`${q} ${a}`))
+    .map(([q, a]): [string, string] => [
+      q,
+      a.replace(/300 EUR/g, `300 EUR (360 EUR ${ui.online})`),
+    ]);
+  const topFaq: [string, string] = [pt.var_faq_q, pt.var_faq_a];
+  return [topFaq, ...filtered].slice(0, 6).map(([q, a]) => ({
+    question: sanitizeText(q, locale, true),
+    answer: sanitizeText(a, locale, true),
+  }));
+}
+
+// ─── 2. g-121 (POTENZIA 2026-12-08-s3): CAPODANNO VARESE, PAVIA, CREMONA & LA CANTINA PADERNO ──
 function renderPiazzaVaresePaviaCremonaGuide(locale: LocaleCode): RenderedGuide {
   const ck = `g-121:${locale}`;
   const hit = BATCH_20261123_CACHE.get(ck);
@@ -413,9 +478,15 @@ function renderPiazzaVaresePaviaCremonaGuide(locale: LocaleCode): RenderedGuide 
 
   const lx = GSC_BATCH_20261123_LEX[locale] || GSC_BATCH_20261123_LEX.en;
   const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
+  const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
+  const pt = GSC_BATCH_20261208_S3_POTENZIA_LEX[locale] || GSC_BATCH_20261208_S3_POTENZIA_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
+  const cantinaPadernoUrl = capodannoEventPath('capodanno-la-cantina-paderno', locale);
+  const noirLissoneUrl = capodannoEventPath('capodanno-monza-brianza-noir-club-parco-di-monza', locale);
+  const stopesceUrl = capodannoEventPath('capodanno-stopesce-agrate-brianza', locale);
+  const carlsbergUrl = capodannoEventPath('capodanno-carlsberg-ol-milano', locale);
   const piazzaUrl = capodannoEventPath('capodanno-piazza-varese-pavia-cremona', locale);
   const garlascoUrl = capodannoEventPath('capodanno-pavia-le-rotonde-di-garlasco-oltrepo', locale);
   const cremonaUrl = capodannoEventPath('capodanno-cremona-lodi-juliette-magika-castello-chignolo', locale);
@@ -423,110 +494,235 @@ function renderPiazzaVaresePaviaCremonaGuide(locale: LocaleCode): RenderedGuide 
   const barchettaUrl = capodannoEventPath('capodanno-hotel-barchetta-excelsior-como', locale);
   const voyaNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
   const justMeNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
-  const gattoNye = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
   const bischeriNye = capodannoEventPath('capodanno-bischeri-milano', locale);
   const lombardiaHub = capodannoCategoryPath('capodanno-lombardia', locale);
-  const piazzaHub = capodannoCategoryPath('capodanno-in-piazza-milano-lombardia', locale);
+  const piazzaHub = capodannoCategoryPath('capodanno-in-piazza', locale);
   const clubGuide = guideUrl('g-118', locale);
   const vareseGuide = guideUrl('g-123', locale);
 
   const squaresVsClubsTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
     [
-      ['Piazze Varese, Pavia & Cremona', 'Centri Storici (21:00 - 02:30)', 'Outdoor Countdown & Live Stage', '0 EUR (Free Public Square)', linkTag(piazzaUrl, tl.statusConfirmed)],
-      ['Le Rotonde di Garlasco (Pavia)', 'Via Leonardo da Vinci 48, Garlasco (20:00 - 07:00)', 'Multi-Room Clubbing & Grand Buffet', '15 / 25 / 30 EUR · Hotel 89 EUR', linkTag(garlascoUrl, tl.statusConfirmed)],
-      ['Cremona & Lodi · Juliette / Castello', 'Cremona & Lodi District (20:30 - 05:00)', 'Gala Dinner Show, Commercial & House', '40 EUR · Buffet 65-70 · Gala 130-140 EUR', linkTag(cremonaUrl, tl.statusConfirmed)],
-      ['Palace Grand Hotel Varese', 'Via Luciano Manara 11, Varese', 'Closed for Restoration until May 2027', '0 EUR (Closed)', linkTag(vareseClubUrl, tl.statusClosed)],
-      ['Hotel Barchetta Excelsior Como', 'Piazza Cavour 1, Como (20:30 - 00:30)', '5-Course DOCG Gala + Lake Fireworks', '175 EUR (87.50 EUR 5-12y)', linkTag(barchettaUrl, tl.statusConfirmed)],
-      ['Voya Rooftop Milano (20° Piano)', 'Viale Achille Papa 30 (A8 Exit Portello)', 'Panoramic Gala & Open-Bar Clubbing', '300 EUR All-Inclusive', linkTag(voyaNye, tl.statusConfirmed)],
-      ['Just Me Milano (ex Just Cavalli)', 'Parco Sempione · Torre Branca', 'Great Gatsby Gala & Clubbing 05:00', '80 / 300 EUR · VIP 600-5.000 EUR', linkTag(justMeNye, tl.statusConfirmed)],
-      ['Bischeri Milano (Sud / A7 Corridor)', 'Via Giuseppe Ripamonti, Milano Sud', 'Gala Dinner Show & Dancefloor', tl.bischeriRates, linkTag(bischeriNye, tl.statusConfirmed)],
+      [
+        'La Cantina Paderno (Paderno Dugnano MI)',
+        'Via Alessandro Volta 32 · Nord Milano / Milano-Meda',
+        pt.varSqCantinaMusic,
+        pt.varSqCantinaRate,
+        linkTag(cantinaPadernoUrl, pt.cantinaAnc, locale, true),
+      ],
+      [
+        'Piazze Varese, Pavia & Cremona',
+        'Giardini Estensi · Piazza Monte Grappa · Centri Storici',
+        pt.varSqPiazzeMusic,
+        pt.varSqPiazzeRate,
+        linkTag(piazzaUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Le Rotonde di Garlasco (Pavia)',
+        'Via Leonardo da Vinci 48, Garlasco (20:00 - 07:00)',
+        pt.varSqGarlascoMusic,
+        '15 / 25 / 30 EUR · Hotel 89 → 106,80 EUR',
+        linkTag(garlascoUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Cremona & Lodi · Juliette / Castello',
+        'Cremona & Lodi (20:30 - 05:00)',
+        pt.varSqCremonaMusic,
+        `40 EUR · ${ui.buffet} 65-70 · ${ui.gala} 130-140 EUR`,
+        linkTag(cremonaUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Palace Grand Hotel Varese',
+        'Via Luciano Manara 11, Varese',
+        pt.varSqPalaceMusic,
+        pt.varSqPalaceRate,
+        linkTag(vareseClubUrl, tl.statusClosed, locale, true),
+      ],
+      [
+        'Hotel Barchetta Excelsior Como',
+        'Piazza Cavour 1, Como (20:30 - 00:30)',
+        pt.varSqBarchettaMusic,
+        `175 EUR (${ui.kids512} 87,50 EUR)`,
+        linkTag(barchettaUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Voya Rooftop Milano (20° Piano)',
+        'Viale Achille Papa 30 (A8 Portello)',
+        pt.varSqVoyaMusic,
+        `300 → 360 EUR · u11 100 → 120 EUR (${ui.online})`,
+        linkTag(voyaNye, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Just Me Milano (ex Just Cavalli)',
+        'Parco Sempione · Torre Branca',
+        pt.varSqJmMusic,
+        `80 → 96 / 300 → 360 EUR · ${ui.vip} 600-5.000 EUR`,
+        linkTag(justMeNye, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Bischeri Milano (A7 / Navigli)',
+        'Viale Gorizia 8, Milano',
+        pt.varSqBischeriMusic,
+        `140 → 168 EUR ${ui.gala} · 40 → 48 EUR ${ui.club}`,
+        linkTag(bischeriNye, tl.statusConfirmed, locale, true),
+      ],
     ],
+    true,
+    locale,
+    true,
+  );
+
+  const vareseNordMilanoConfirmed2027Table = makeTable(
+    [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
+    [
+      [
+        'La Cantina Paderno (Nord Milano)',
+        'Via Alessandro Volta 32, Paderno Dugnano (MI)',
+        pt.varT2Cantina,
+        `60 EUR (${ui.waTransfer0}) · 72 EUR (${ui.online})`,
+        linkTag(cantinaPadernoUrl, pt.cantinaAnc, locale, true),
+      ],
+      [
+        'Piazze Varese, Pavia & Cremona',
+        'Giardini Estensi · Piazza Monte Grappa · Centri Storici',
+        pt.varT2Piazze,
+        '0 EUR',
+        linkTag(piazzaUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Shed Club Busto Arsizio & Palace Varese',
+        'Busto Arsizio / Via Manara 11, Varese',
+        pt.varT2ShedPalace,
+        'WhatsApp +39 351 912 7047',
+        linkTag(vareseClubUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Noir Club & Restaurant Lissone (MB)',
+        'Via Davide Guarenti 17, Lissone (MB)',
+        pt.varT2Noir,
+        `115 / 65 / 40 / 30 EUR`,
+        linkTag(noirLissoneUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Le Rotonde di Garlasco (Pavia)',
+        'Via Leonardo da Vinci 48, Garlasco (PV)',
+        pt.varT2Garlasco,
+        '15 / 25 / 30 EUR · Hotel 89 EUR',
+        linkTag(garlascoUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Voya Rooftop Milano 20° Piano (A8 Portello)',
+        'Viale Achille Papa 30, Milano',
+        pt.varT2Voya,
+        `300 → 360 / u11 100 → 120 EUR`,
+        linkTag(voyaNye, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Carlsberg ØL Milano (Famiglie)',
+        'Bastioni di Porta Nuova 9, Milano',
+        pt.varT2Carlsberg,
+        `75 → 90 / u12 40 → 48 EUR`,
+        linkTag(carlsbergUrl, tl.statusConfirmed, locale, true),
+      ],
+    ],
+    true,
+    locale,
     true,
   );
 
   const corridorTable = makeTable(
     [tl.thDistrict, tl.thVenue, tl.thWeeklyRef, tl.thDressCode],
     [
-      ['A8 Varese -> Milano Portello / Sempione', 'Voya Rooftop 20F · Il Gattopardo · Just Me · 55 Milano', '30 - 35 min (Zero ZTL Area C)', tl.dressBlackTie],
-      ['A7 Pavia / Garlasco -> Milano Sud / Navigli', 'Le Rotonde Garlasco (until 07:00) · Bobino · Bischeri · Magazzini', '25 - 35 min + M2 Assago/Famagosta', tl.dressSmartChic],
-      ['A1 / SS415 Cremona & Lodi -> Milano Est', 'Pelledoca · Magazzini Generali · REPVBLIC · Gate Milano', '40 - 50 min + Rogoredo / San Donato M3', tl.dressEveningElegance],
-      ['Trenord S5 / RE Varese - Pavia - Cremona', 'Porta Garibaldi · Cadorna · Rogoredo · Centrale', 'Night Bus NM1 / NM2 / NM3 + Garage 24h', tl.dressSmartChic],
+      ['A8 / Milano-Meda Varese -> Paderno / Portello / Sempione', 'La Cantina Paderno · Voya Rooftop 20F · 55 Milano · Just Me', pt.varCorrA8, tl.dressSmartChic],
+      ['A7 Pavia / Garlasco -> Milano Sud / Navigli', 'Le Rotonde Garlasco (07:00) · Bobino · Bischeri · Magazzini', pt.varCorrA7, tl.dressSmartChic],
+      ['A1 / SS415 Cremona & Lodi -> Milano Est / Agrate', 'StoPesce Agrate · Pelledoca · Magazzini · REPVBLIC · Gate', pt.varCorrA1, tl.dressEveningElegance],
+      ['Trenord S5 / RE Varese - Pavia - Cremona', 'Porta Garibaldi · Cadorna · Rogoredo · Centrale', pt.varCorrRail, tl.dressSmartChic],
     ],
+    false,
+    locale,
+    true,
   );
 
-  const s1 = `<h3>Varese, Pavia & Cremona · ${escapeHtml(lx.nye)} (21:00 - 02:30)</h3>
-<p>${escapeHtml(lx.pia_lead)}</p>
-<p>${escapeHtml(cp.intro[0])} ${escapeHtml(cp.intro[1])}</p>
-<h3>${escapeHtml(cp.h3[0])}</h3>
+  const intro0Clean = stripGattopardoIntroClause(cp.intro[0]);
+  const s1 = `<h3>${escapeHtml(pt.var_h3_s1, locale, true)}</h3>
+<p>${escapeHtml(pt.var_p1_pre, locale, true)} ${linkTag(cantinaPadernoUrl, pt.cantinaAnc, locale, true)} ${escapeHtml(pt.var_p1_post, locale, true)} ${escapeHtml(pt.var_pia_lead, locale, true)}</p>
+<p>${escapeHtml(intro0Clean, locale, true)} ${escapeHtml(cp.intro[1], locale, true)}</p>
+<h3>${escapeHtml(cp.h3[0], locale, true)}</h3>
 ${squaresVsClubsTable}
-<h3>${escapeHtml(cp.h3[1])}</h3>
+<h3>${escapeHtml(pt.var_h3_t2, locale, true)}</h3>
+<p>${escapeHtml(pt.var_p_t2, locale, true)}</p>
+${vareseNordMilanoConfirmed2027Table}
+<h3>${escapeHtml(cp.h3[1], locale, true)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
+${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale, true)}</li>`).join('\n')}
 </ul>
-<p>${linkTag(piazzaUrl, lx.piazze_disp)} · ${linkTag(garlascoUrl, 'Le Rotonde Garlasco 15-89 EUR')} · ${linkTag(cremonaUrl, 'Cremona & Lodi Gala')} · ${linkTag(piazzaHub, lx.nye)}.</p>`;
+<p>${linkTag(cantinaPadernoUrl, pt.cantinaAnc, locale, true)} · ${linkTag(piazzaUrl, lx.piazze_disp, locale, true)} · ${linkTag(garlascoUrl, 'Le Rotonde Garlasco 15-89 EUR', locale, true)} · ${linkTag(cremonaUrl, 'Cremona & Lodi', locale, true)} · ${linkTag(piazzaHub, pt.varAncPiazzaHub, locale, true)}.</p>`;
 
-  const s2 = `<h3>A8, A7 & A1 Highway Corridors + Trenord Rail Connections</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.metroParkingDetail)}</p>
-<h3>${escapeHtml(cp.h3[16])}</h3>
+  const voyaClean = `${clarifyVoya300(cp.gattopardoCitylife.voyaDetail, ui.online)} ${ui.voyaS3Note}`;
+  const s2 = `<h3>${escapeHtml(pt.var_h3_s2, locale, true)}</h3>
+<p>${escapeHtml(cp.conciergeAndTransit.metroParkingDetail, locale, true)}</p>
+<h3>${escapeHtml(cp.h3[16], locale, true)}</h3>
 ${corridorTable}
-<h3>${escapeHtml(cp.h3[6])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail)}</p>
-<p>${linkTag(vareseGuide, 'Varese & Shed Club 2027')} · ${linkTag(voyaNye, 'Voya Rooftop 20F')} · ${linkTag(gattoNye, 'Il Gattopardo 600 EUR')} · ${linkTag(lombardiaHub, 'Lombardia 2027')}.</p>`;
+<h3>${escapeHtml(ui.s3VoyaH3, locale, true)}</h3>
+<p>${escapeHtml(voyaClean, locale, true)}</p>
+<p>${linkTag(cantinaPadernoUrl, 'La Cantina Paderno 60 EUR', locale, true)} · ${linkTag(vareseGuide, pt.varAncVareseGuide, locale, true)} · ${linkTag(voyaNye, 'Voya Rooftop 20F', locale, true)} · ${linkTag(noirLissoneUrl, 'Noir Club Lissone', locale, true)} · ${linkTag(stopesceUrl, 'StoPesce Agrate 99 EUR', locale, true)} · ${linkTag(lombardiaHub, pt.lombardiaAnc, locale, true)}.</p>`;
 
-  const s3 = `<h3>${escapeHtml(cp.h3[3])}</h3>
-<p>${escapeHtml(cp.sempioneBreraComo.justMeLead)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead)}</p>
-<h3>${escapeHtml(cp.h3[4])}</h3>
-<p>${escapeHtml(cp.sempioneBreraComo.corsoComoLead)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)}</p>
-<h3>${escapeHtml(cp.h3[5])}</h3>
+  const fiftyFiveClean = (lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail).replace(/(?:Il\s+)?Gattopardo/gi, 'Sempione');
+  const s3 = `<h3>${escapeHtml(cp.h3[3], locale, true)}</h3>
+<p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale, true)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale, true)}</p>
+<h3>${escapeHtml(cp.h3[4], locale, true)}</h3>
+<p>${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale, true)} ${escapeHtml(fiftyFiveClean, locale, true)}</p>
+<h3>${escapeHtml(cp.h3[5], locale, true)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n')}
+${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale, true)}</li>`).join('\n')}
 </ul>`;
 
-  const s4 = `<h3>${escapeHtml(cp.h3[9])}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail)} ${escapeHtml(lx22.winter_aria || '')}</p>
-<h3>${escapeHtml(cp.h3[10])}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail)}</p>
-<h3>${escapeHtml(cp.h3[11])}</h3>
+  const s4 = `<h3>${escapeHtml(cp.h3[9], locale, true)}</h3>
+<p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale, true)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale, true)} ${escapeHtml(lx22.winter_aria || '', locale, true)}</p>
+<h3>${escapeHtml(cp.h3[10], locale, true)}</h3>
+<p>${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail, locale, true)}</p>
+<h3>${escapeHtml(cp.h3[11], locale, true)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n')}
+${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale, true)}</li>`).join('\n')}
 </ul>`;
 
-  const s5 = `<h3>${escapeHtml(cp.h3[12])}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.dressCodeDetail)}</p>
-<h3>${escapeHtml(cp.h3[13])}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.allMaleBottleDetail)}</p>
+  const dressClean = cp.doorPolicyAndClosed.dressCodeDetail.replace(/(?:Il\s+)?Gattopardo(?:\s*,\s*|\s*،\s*|\s+و\s*)/gi, '');
+  const s5 = `<h3>${escapeHtml(cp.h3[12], locale, true)}</h3>
+<p>${escapeHtml(dressClean, locale, true)}</p>
+<h3>${escapeHtml(cp.h3[13], locale, true)}</h3>
+<p>${escapeHtml(cp.doorPolicyAndClosed.allMaleBottleDetail, locale, true)}</p>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c)}</li>`).join('\n')}
+${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c, locale, true)}</li>`).join('\n')}
 </ul>
-<h3>${escapeHtml(cp.h3[14])}</h3>
-<p>${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail)}</p>
-${buildClosedVenuesHtml(locale)}`;
+<h3>${escapeHtml(cp.h3[14], locale, true)}</h3>
+<p>${escapeHtml(cp.doorPolicyAndClosed.closedAlertDetail, locale, true)}</p>
+${buildClosedVenuesHtmlS3(locale)}`;
 
-  const s6 = `<h3>${escapeHtml(cp.h3[15])}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.conciergeDetail)}</p>
+  const tableLeadClean = cp.overview.tableLead.replace(/,\s*Il Gattopardo/gi, '');
+  const s6 = `<h3>${escapeHtml(cp.h3[15], locale, true)}</h3>
+<p>${escapeHtml(ui.s6FeeProtocol, locale, true)}</p>
 <ol class="list-decimal pl-6 space-y-2 my-4">
-${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st)}</li>`).join('\n')}
+${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st, locale, true)}</li>`).join('\n')}
 </ol>
-<h3>${escapeHtml(cp.h3[2])}</h3>
-<p>${escapeHtml(cp.conciergeAndTransit.termeCrossLink)}</p>
-<h3>${escapeHtml(cp.h3[17])}</h3>
-<p>${escapeHtml(cp.overview.tableLead)} ${escapeHtml(cp.overview.venueSpecsSummary)}</p>
-${buildPartner18MatrixHtml(locale)}
-<p>${linkTag(clubGuide, lx22.cal_short)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+<h3>${escapeHtml(cp.h3[2], locale, true)}</h3>
+<p>${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale, true)}</p>
+<h3>${escapeHtml(cp.h3[17], locale, true)}</h3>
+<p>${escapeHtml(tableLeadClean, locale, true)} ${escapeHtml(cp.overview.venueSpecsSummary, locale, true)}</p>
+${buildActivePartnerMatrixHtmlS3(locale)}
+<p>${linkTag(cantinaPadernoUrl, pt.cantinaAnc, locale, true)} · ${linkTag(clubGuide, lx22.cal_short, locale, true)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta, locale, true)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale, true)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
 
   const out: RenderedGuide = {
-    title: sanitizeText(lx.pia_title),
-    excerpt: sanitizeText(lx.pia_exc),
+    title: sanitizeText(lx.pia_title, locale, true),
+    excerpt: sanitizeText(lx.pia_exc, locale, true),
     sections: [
-      { heading: sanitizeText(`1. Varese, Pavia & Cremona · ${lx.nye}`), content: s1 },
-      { heading: sanitizeText(cp.h2[2]), content: s2 },
-      { heading: sanitizeText(cp.h2[1]), content: s3 },
-      { heading: sanitizeText(cp.h2[3]), content: s4 },
-      { heading: sanitizeText(cp.h2[4]), content: s5 },
-      { heading: sanitizeText(cp.h2[5]), content: s6 },
+      { heading: sanitizeText(`1. ${pt.var_h3_s1}`, locale, true), content: s1 },
+      { heading: sanitizeText(ui.s3H2, locale, true), content: s2 },
+      { heading: sanitizeText(cp.h2[1], locale, true), content: s3 },
+      { heading: sanitizeText(cp.h2[3], locale, true), content: s4 },
+      { heading: sanitizeText(cp.h2[4], locale, true), content: s5 },
+      { heading: sanitizeText(cp.h2[5], locale, true), content: s6 },
     ],
-    faqs: cp.faqs.slice(0, 6).map(([q, a]) => ({ question: sanitizeText(q), answer: sanitizeText(a) })),
+    faqs: composeG121Faqs(cp.faqs, locale),
   };
   BATCH_20261123_CACHE.set(ck, out);
   return out;
@@ -953,7 +1149,7 @@ function buildLazyGuide(
     relatedGenres: genres,
     author: 'Nightlife Milan Editorial Desk',
     datePublished,
-    dateModified: '2026-11-23',
+    dateModified: id === 'g-121' ? '2026-12-08' : '2026-11-23',
     image: heroImage,
   };
 }

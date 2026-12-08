@@ -874,6 +874,30 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Silvester Studierende & Erasmus Mailand 2027: Clubs 20-50 EUR', shortName: 'Erasmus & Uni 2027', zone: 'Bocconi, Città Studi, Bovisa, Navigli, Isola & Corso Como' },
     pt: { name: 'Réveillon Universitários e Erasmus Milão 2027: Festas 20-50€', shortName: 'Erasmus & Uni 2027', zone: 'Bocconi, Città Studi, Bovisa, Navigli, Isola & Corso Como' },
   },
+  'g-163': {
+    en: { name: 'Milan NYE 2027 VIP Tables, Super Privé & Champagne Prices', shortName: 'VIP & Super Privé', zone: 'Parco Sempione, Brera, Corso Como, Repubblica & Piazza Affari' },
+    it: { name: 'Prezzi Tavoli VIP, Superprivé e Champagne Capodanno Milano 2027', shortName: 'Tavoli VIP & Privé', zone: 'Parco Sempione, Brera, Corso Como, Repubblica & Piazza Affari' },
+    es: { name: 'Precios Mesas VIP, Super Privé y Champagne Nochevieja Milán 2027', shortName: 'Mesas VIP 2027', zone: 'Parco Sempione, Brera, Corso Como, Repubblica & Piazza Affari' },
+    fr: { name: 'Tarifs Tables VIP, Super Privé et Champagne Réveillon Milan 2027', shortName: 'Tables VIP 2027', zone: 'Parco Sempione, Brera, Corso Como, Repubblica & Piazza Affari' },
+    de: { name: 'VIP-Tische, Super-Privé & Champagner Preise Silvester Mailand 2027', shortName: 'VIP-Tische 2027', zone: 'Parco Sempione, Brera, Corso Como, Repubblica & Piazza Affari' },
+    pt: { name: 'Preços Mesas VIP, Super Privé e Champagne Réveillon Milão 2027', shortName: 'Mesas VIP 2027', zone: 'Parco Sempione, Brera, Corso Como, Repubblica & Piazza Affari' },
+  },
+  'g-164': {
+    en: { name: 'Milan NYE 2027 Night Metro ATM, Taxis & 24h Parking Guide', shortName: 'Night Metro & Taxi', zone: 'M1-M5 Metro Network, Duomo, Garibaldi, Portello, Sempione & Navigli' },
+    it: { name: 'Orari Metro ATM Notturna, Taxi e Parcheggi Capodanno Milano 2027', shortName: 'Metro, Taxi & Auto', zone: 'Rete Metro M1-M5, Duomo, Garibaldi, Portello, Sempione & Navigli' },
+    es: { name: 'Horarios Metro ATM Nocturno, Taxis y Parkings Nochevieja Milán 2027', shortName: 'Metro y Taxis 2027', zone: 'Red Metro M1-M5, Duomo, Garibaldi, Portello, Sempione & Navigli' },
+    fr: { name: 'Horaires Métro ATM Nocturne, Taxis et Parkings Réveillon Milan 2027', shortName: 'Métro & Taxis 2027', zone: 'Réseau Métro M1-M5, Duomo, Garibaldi, Portello, Sempione & Navigli' },
+    de: { name: 'Nacht-Metro ATM, Taxis & 24h-Parkhäuser Silvester Mailand 2027', shortName: 'Metro & Taxi 2027', zone: 'Metro M1-M5, Duomo, Garibaldi, Portello, Sempione & Navigli' },
+    pt: { name: 'Horários Metrô ATM Noturno, Táxis e Estacionamento Milão 2027', shortName: 'Metrô e Táxis 2027', zone: 'Rede Metrô M1-M5, Duomo, Garibaldi, Portello, Sempione & Navigli' },
+  },
+  'g-165': {
+    en: { name: 'Milan NYE 2027 Club Dress Code, Outfits & Door Selection Guide', shortName: 'NYE Dress Code', zone: 'Parco Sempione, Brera, CityLife, Corso Como, Repubblica & Isola' },
+    it: { name: 'Dress Code e Abbigliamento Capodanno Club Milano 2027: Outfit', shortName: 'Dress Code 2027', zone: 'Parco Sempione, Brera, CityLife, Corso Como, Repubblica & Isola' },
+    es: { name: 'Dress Code y Vestimenta Nochevieja Clubes Milán 2027: Outfits', shortName: 'Dress Code 2027', zone: 'Parco Sempione, Brera, CityLife, Corso Como, Repubblica & Isola' },
+    fr: { name: 'Dress Code et Tenue Réveillon Clubs Milan 2027 : Sélection Porte', shortName: 'Dress Code 2027', zone: 'Parco Sempione, Brera, CityLife, Corso Como, Repubblica & Isola' },
+    de: { name: 'Dresscode & Outfits Silvester Clubs Mailand 2027: Einlassregeln', shortName: 'Dresscode 2027', zone: 'Parco Sempione, Brera, CityLife, Corso Como, Repubblica & Isola' },
+    pt: { name: 'Dress Code e Roupa Réveillon Baladas Milão 2027: Seleção Porta', shortName: 'Dress Code 2027', zone: 'Parco Sempione, Brera, CityLife, Corso Como, Repubblica & Isola' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {
