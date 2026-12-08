@@ -177,6 +177,10 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-156': '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
   'g-157': '/images/guides-editorial/just-me-pavilion.webp',
   'g-158': '/images/seo-events/master/super-g-cortina-03.webp',
+  'g-159': '/images/guides-editorial/just-me-exterior.webp',
+  'g-160': '/images/guides-editorial/fiftyfive-loft.webp',
+  'g-161': '/images/guides-editorial/the-club-dancefloor.webp',
+  'g-162': '/images/guides-editorial/apollo-navigli.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -353,6 +357,30 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-156': ['/images/seo-events/master/voya-rooftop-milan-cucina-01.webp', '/images/seo-events/master/voya-rooftop-milan-drink-01.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp', '/images/guides-editorial/voya-rooftop-20f.webp'],
   'g-157': ['/images/guides-editorial/just-me-vip-table.webp', '/images/guides-editorial/just-me-dancefloor.webp', '/images/seo-events/master/justme-garda-01.webp', '/images/seo-events/master/justme-garda-03.webp'],
   'g-158': ['/images/seo-events/master/super-g-campiglio-01.webp', '/images/seo-events/master/super-g-cervinia-01.webp', '/images/seo-events/master/zangola-campiglio-05.webp', '/images/venues/editorial/super-g-cortina-card.webp'],
+  'g-159': [
+    '/images/guides-editorial/just-me-pavilion.webp',
+    '/images/guides-editorial/just-me-vip-table.webp',
+    '/images/guides-editorial/just-me-dancefloor.webp',
+    '/images/events-gallery/just-me-saturday/just-me-milano-torre-branca-saturday-night.webp',
+  ],
+  'g-160': [
+    '/images/guides-editorial/pineta-vip.webp',
+    '/images/guides-editorial/bischeri-dinner.webp',
+    '/images/guides-editorial/tom-milano-dinner.webp',
+    '/images/seo-events/master/bobino-milano-cena-01.webp',
+  ],
+  'g-161': [
+    '/images/guides-editorial/repvblic-club.webp',
+    '/images/guides-editorial/pineta-dancefloor.webp',
+    '/images/guides-editorial/gate-neon.webp',
+    '/images/guides-editorial/the-club-lights.webp',
+  ],
+  'g-162': [
+    '/images/seo-events/master/magazzini-generali-interior-01.webp',
+    '/images/guides-editorial/gate-neon.webp',
+    '/images/guides-editorial/loolapaloosa-corso-como.webp',
+    '/images/seo-events/master/bobino-milano-party-01.webp',
+  ],
 };
 
 export function getGuideHeroImage114(guideId: string, fallback?: string): string {

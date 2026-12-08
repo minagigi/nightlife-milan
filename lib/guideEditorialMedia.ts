@@ -21,6 +21,7 @@ import { getGsc20261206S3DisplayHeadline } from './guidesGscBatch20261206S3';
 import { getGsc20261207S1DisplayHeadline } from './guidesGscBatch20261207S1';
 import { getPartnerBoost20261207DisplayHeadline } from './guidesPartnerBoost20261207';
 import { getVertical5Clusters20261207DisplayHeadline } from './guidesVertical5Clusters20261207';
+import { getGsc20261208S1DisplayHeadline } from './guidesGscBatch20261208S1';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -314,6 +315,11 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const gsc20261208s1 = getGsc20261208S1DisplayHeadline(guideId, locale);
+  if (gsc20261208s1) {
+    return clampConciseHeadline(gsc20261208s1);
+  }
+
   const vertical5Clusters20261207 = getVertical5Clusters20261207DisplayHeadline(guideId, locale);
   if (vertical5Clusters20261207) {
     return clampConciseHeadline(vertical5Clusters20261207);
@@ -1425,7 +1431,7 @@ const ROOFTOP_IDS = new Set([
 ]);
 const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128', 'g-150', 'g-153', 'g-158']);
 const DINNER_IDS = new Set([
-  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154',
+  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160',
 ]);
 const ELECTRONIC_IDS = new Set([
   'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139', 'g-148',
@@ -1816,6 +1822,66 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/seo-events/master/chalet-dei-rododendri-bormio-01.webp',
       '/images/venues/editorial/kosmo-livigno-card.webp',
       '/images/guides-editorial/palace-como-fireworks.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-159': {
+    candidates: [
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/just-me-dancefloor.webp',
+      '/images/events-gallery/just-me-saturday/just-me-milano-torre-branca-saturday-night.webp',
+      '/images/events-gallery/just-me-saturday/just-me-milano-aperitivo-buffet-saturday.webp',
+      '/images/events-gallery/just-me-saturday/just-me-milano-lounge-saturday-night.webp',
+      '/images/events-gallery/just-me-saturday/just-me-milano-dancefloor-saturday-night.webp',
+      '/images/seo-events/master/justme-garda-02.webp',
+      '/images/seo-events/master/justme-garda-03.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-160': {
+    candidates: [
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/bischeri-dinner.webp',
+      '/images/guides-editorial/tom-milano-dinner.webp',
+      '/images/seo-events/master/bobino-milano-cena-01.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/guides-editorial/bischeri-gala.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/the-club-vip-bottles.webp',
+      '/images/venues/dazi-milano/dazi-milano-interior-01.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-161': {
+    candidates: [
+      '/images/guides-editorial/repvblic-club.webp',
+      '/images/guides-editorial/pineta-dancefloor.webp',
+      '/images/guides-editorial/gate-neon.webp',
+      '/images/guides-editorial/the-club-lights.webp',
+      '/images/guides-editorial/the-club-prive-console.webp',
+      '/images/guides-editorial/just-me-dancefloor.webp',
+      '/images/guides-editorial/repvblic-vip-lounge.webp',
+      '/images/guides-editorial/hollywood-corso-como.webp',
+      '/images/seo-events/master/magazzini-generali-interior-01.webp',
+      '/images/seo-events/master/tocqueville-13-04.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-162': {
+    candidates: [
+      '/images/seo-events/master/magazzini-generali-interior-01.webp',
+      '/images/guides-editorial/gate-neon.webp',
+      '/images/guides-editorial/loolapaloosa-corso-como.webp',
+      '/images/seo-events/master/bobino-milano-party-01.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/pineta-dancefloor.webp',
+      '/images/guides-editorial/repvblic-club.webp',
+      '/images/guides-editorial/the-club-brera.webp',
+      '/images/guides-editorial/hollywood-corso-como.webp',
+      '/images/guides-editorial/just-me-exterior.webp',
     ],
     allowFaqPlate: true,
   },

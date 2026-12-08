@@ -11,6 +11,8 @@ import { TERME_PILLAR_35 } from './i18n/pillarTerme35';
 import { CLUBBING_PILLAR_35 } from './i18n/pillarClubbing35';
 import { REGGAETON_35_PACKS } from './i18n/reggaetonSeo35';
 import { GSC_BATCH_20261122_LEX } from './i18n/pillarGuides20261122';
+import { GSC_BATCH_20261206_S3_UI_35 } from './i18n/pillarGuides20261206S3';
+import { GSC_BATCH_20261208_S1_POTENZIA_LEX } from './i18n/pillarGuides20261208S1Potenzia';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from './capodanno/routes';
 import { MusicGenre, type FAQ, type Guide, type GuideSection, type LocalizedString } from './types';
 
@@ -28,22 +30,35 @@ function createLazyLocalizedString(getter: (locale: LocaleCode) => string): Loca
   return obj;
 }
 
-function sanitizeText(raw: string): string {
-  return (raw || '')
+function sanitizeText(raw: string, locale?: LocaleCode): string {
+  let base = (raw || '')
     .replace(/\u2014/g, '-')
     .replace(/\u2013/g, '-')
     .replace(/\u2605/g, '*')
-    .replace(/!/g, '.')
-    .replace(/[şŞ]/g, (m) => (m === 'ş' ? 'ș' : 'Ș'))
-    .replace(/[ţŢ]/g, (m) => (m === 'ţ' ? 'ț' : 'Ț'));
+    .replace(/[!\u00a1\uff01]/g, '.');
+  if (locale === 'ro') {
+    base = base
+      .replace(/[şŞ]/g, (m) => (m === 'ş' ? 'ș' : 'Ș'))
+      .replace(/[ţŢ]/g, (m) => (m === 'ţ' ? 'ț' : 'Ț'));
+  }
+  return base;
 }
 
-function escapeHtml(text: string): string {
-  return sanitizeText(text)
+function escapeHtml(text: string, locale?: LocaleCode): string {
+  return sanitizeText(text, locale)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
+}
+
+function clarifyVoya300(raw: string, onlineLabel: string): string {
+  return (raw || '')
+    .replace(/\(\s*300\s*(?:EUR|Euro|€)\s*\)/gi, `(300 → 360 EUR ${onlineLabel})`)
+    .replace(
+      /(?<![\d\u2013-])300\s*(?:EUR|Euro|€)(?!\s*(?:→|->|\(\s*360))/gi,
+      `300 → 360 EUR (${onlineLabel})`,
+    );
 }
 
 function guideUrl(id: string, locale: LocaleCode): string {
@@ -60,8 +75,8 @@ function genreUrl(genreSlug: string, locale: LocaleCode): string {
   return `${localePrefix(locale)}/${getLocalizedDir35('genres', locale)}/${getLocalizedGenreSlug35(genreSlug, locale)}`;
 }
 
-function linkTag(href: string, label: string): string {
-  return `<a href="${escapeHtml(href)}" class="underline decoration-current/55 underline-offset-4 hover:opacity-75 transition-opacity">${escapeHtml(label)}</a>`;
+function linkTag(href: string, label: string, locale?: LocaleCode): string {
+  return `<a href="${escapeHtml(href, locale)}" class="underline decoration-current/55 underline-offset-4 hover:opacity-75 transition-opacity">${escapeHtml(label, locale)}</a>`;
 }
 
 interface RenderedGuide {
@@ -75,16 +90,16 @@ const BATCH_CACHE = new Map<string, RenderedGuide>();
 
 export function getGsc20261122DisplayHeadline(guideId: string, locale: LocaleCode): string | null {
   const lx = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
-  if (guideId === 'g-119') return sanitizeText(`Reggaeton ${lx.city}`);
-  if (guideId === 'g-120') return sanitizeText(`Bormio 2027`);
-  if (guideId === 'g-weekly-calendar') return sanitizeText(locale === 'it' ? 'Serate 7/7' : `${lx.city} 7/7`);
+  if (guideId === 'g-119') return sanitizeText(`Reggaeton ${lx.city}`, locale);
+  if (guideId === 'g-120') return sanitizeText(`Bormio 2027`, locale);
+  if (guideId === 'g-weekly-calendar') return sanitizeText(locale === 'it' ? 'Serate 7/7' : `${lx.city} 7/7`, locale);
   if (guideId === 'g-37') return 'Loolapaloosa 2027';
-  if (guideId === 'g-38') return sanitizeText(`Bobino ${lx.city}`);
+  if (guideId === 'g-38') return sanitizeText(`Bobino ${lx.city}`, locale);
   return null;
 }
 
-function makeTable(headers: string[], rows: string[][], rawLastCol = false): string {
-  const ths = headers.map((h) => `<th>${escapeHtml(h)}</th>`).join('');
+function makeTable(headers: string[], rows: string[][], rawLastCol = false, locale?: LocaleCode): string {
+  const ths = headers.map((h) => `<th>${escapeHtml(h, locale)}</th>`).join('');
   const trs = rows
     .map((r) => {
       const tds = r
@@ -93,7 +108,7 @@ function makeTable(headers: string[], rows: string[][], rawLastCol = false): str
             return `<td class="whitespace-nowrap">${cell}</td>`;
           }
           const cls = idx === 0 ? ' class="font-semibold"' : idx === 3 ? ' class="font-semibold whitespace-nowrap"' : '';
-          return `<td${cls}>${escapeHtml(cell)}</td>`;
+          return `<td${cls}>${escapeHtml(cell, locale)}</td>`;
         })
         .join('');
       return `<tr>${tds}</tr>`;
@@ -243,7 +258,7 @@ function buildPartner18MatrixHtml(locale: LocaleCode): string {
       tl.statusConfirmed,
     ],
     [
-      linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), 'JustMe Garda Lake (Lonato / Sirmione)'),
+      linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), 'JustMe Garda Lake (Lonato / Sirmione)', locale),
       'Lago di Garda · Via Lavagnone 13, Lonato del Garda (BS)',
       'Resort Clubbing, Commercial & House',
       tl.dressSmartChic,
@@ -254,26 +269,27 @@ function buildPartner18MatrixHtml(locale: LocaleCode): string {
   const body = rows
     .map(
       ([venueHtml, district, music, dress, rates, status]) =>
-        `<tr><td class="font-semibold">${venueHtml}</td><td>${escapeHtml(district)}</td><td>${escapeHtml(music)}</td><td>${escapeHtml(dress)}</td><td class="whitespace-nowrap">${escapeHtml(rates)}</td><td class="font-semibold whitespace-nowrap">${escapeHtml(status)}</td></tr>`,
+        `<tr><td class="font-semibold">${venueHtml}</td><td>${escapeHtml(district, locale)}</td><td>${escapeHtml(music, locale)}</td><td>${escapeHtml(dress, locale)}</td><td class="whitespace-nowrap">${escapeHtml(rates, locale)}</td><td class="font-semibold whitespace-nowrap">${escapeHtml(status, locale)}</td></tr>`,
     )
     .join('\n');
-  return `<div class="taste-table-scroll"><table class="taste-data-table"><thead><tr><th>${escapeHtml(tl.thVenue)}</th><th>${escapeHtml(tl.thDistrict)}</th><th>${escapeHtml(tl.thMusic)}</th><th>${escapeHtml(tl.thDressCode)}</th><th>${escapeHtml(tl.thRates2027)}</th><th>${escapeHtml(tl.thStatus)}</th></tr></thead><tbody>\n${body}\n</tbody></table></div>`;
+  return `<div class="taste-table-scroll"><table class="taste-data-table"><thead><tr><th>${escapeHtml(tl.thVenue, locale)}</th><th>${escapeHtml(tl.thDistrict, locale)}</th><th>${escapeHtml(tl.thMusic, locale)}</th><th>${escapeHtml(tl.thDressCode, locale)}</th><th>${escapeHtml(tl.thRates2027, locale)}</th><th>${escapeHtml(tl.thStatus, locale)}</th></tr></thead><tbody>\n${body}\n</tbody></table></div>`;
 }
 
-function buildClosedVenuesHtml(locale: LocaleCode): string {
+function buildClosedVenuesHtml(locale: LocaleCode, clarifyVoya = false): string {
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
+  const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const links = [
     clubUrl('fabrique-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */,
     clubUrl('ceresio-7-milano', locale),
   ];
   const body = cp.doorPolicyAndClosed.closedRows
-    .map(
-      ([venue, status, alts], idx) =>
-        `<tr><td class="font-semibold">${linkTag(links[idx] || capodannoPath(locale), venue)}</td><td>${escapeHtml(status)}</td><td>${escapeHtml(alts)}</td></tr>`,
-    )
+    .map(([venue, status, alts], idx) => {
+      const cleanAlts = clarifyVoya ? clarifyVoya300(alts, ui.online) : alts;
+      return `<tr><td class="font-semibold">${linkTag(links[idx] || capodannoPath(locale), venue, locale)}</td><td>${escapeHtml(status, locale)}</td><td>${escapeHtml(cleanAlts, locale)}</td></tr>`;
+    })
     .join('\n');
-  return `<div class="taste-table-scroll"><table class="taste-data-table"><thead><tr><th>${escapeHtml(tl.thClosedVenue)}</th><th>${escapeHtml(tl.thClosedStatus)}</th><th>${escapeHtml(tl.thOpenAlt)}</th></tr></thead><tbody>\n${body}\n</tbody></table></div>`;
+  return `<div class="taste-table-scroll"><table class="taste-data-table"><thead><tr><th>${escapeHtml(tl.thClosedVenue, locale)}</th><th>${escapeHtml(tl.thClosedStatus, locale)}</th><th>${escapeHtml(tl.thOpenAlt, locale)}</th></tr></thead><tbody>\n${body}\n</tbody></table></div>`;
 }
 
 // ─── 1. g-119: SERATE REGGAETON, DEMBOW & PERREO MILANO 2026/2027 ──────────────
@@ -413,16 +429,168 @@ ${buildPartner18MatrixHtml(locale)}
 }
 
 // ─── 2. g-120: CAPODANNO BORMIO, MONTAGNA, VALTELLINA & TERME ALPINE 2027 ──────
+function buildBormioPartnerMatrixHtml(locale: LocaleCode): string {
+  const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
+  const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
+  const lxPot = GSC_BATCH_20261208_S1_POTENZIA_LEX[locale] || GSC_BATCH_20261208_S1_POTENZIA_LEX.en;
+  const tl = cp.tableLabels;
+  const rows: Array<[string, string, string, string, string, string]> = [
+    [
+      linkTag(capodannoEventPath('capodanno-justme-milano-torre-branca', locale), 'Just Me Milano (ex Just Cavalli)', locale),
+      'Parco Sempione · Viale Luigi Camoens 2 (Torre Branca)',
+      `House, Commercial & ${ui.gala} (7/7)`,
+      tl.dressSmartChic,
+      tl.justMeRates,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-pineta-milano', locale), 'Pineta Milano', locale),
+      'Porta Garibaldi / Cenisio · Via Messina 38',
+      'House, Commercial, Burlesque & Reggaeton',
+      tl.dressSmartChic,
+      tl.pinetaRates,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-voya-rooftop-milano', locale), 'Voya Rooftop Milano (85 m)', locale),
+      'Portello / CityLife · Viale Achille Papa 30',
+      ui.seafood6Course,
+      tl.dressBlackTie,
+      clarifyVoya300(tl.voyaRates, ui.online),
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-repvblic-milano', locale), 'REPVBLIC Milano', locale),
+      'Repubblica · Piazza della Repubblica 12',
+      'House, Hip-Hop & Commercial',
+      tl.dressEveningElegance,
+      tl.repvblicRates,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-55-milano', locale), '55 Milano (La Dolce Vita)', locale),
+      'Sempione · Via Piero della Francesca 55',
+      ui.loftDolceVita,
+      tl.dressSmartChic,
+      tl.fiftyFiveRates,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-carlsberg-ol-milano', locale), 'Carlsberg ØL Milano', locale),
+      'Porta Nuova · Bastioni di Porta Nuova 9',
+      ui.familyWelcome,
+      tl.dressSmartChic,
+      `75 → 90 EUR ${ui.adults} · 40 → 48 EUR ${ui.kidsU12} (${ui.online})`,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-stopesce-agrate-brianza', locale), 'StoPesce Agrate Brianza', locale),
+      'Agrate Brianza (MB) · Via Archimede 8 (A4)',
+      lxPot.stopesceFormat,
+      tl.dressSmartChic,
+      `99 → 118,80 EUR / 45 → 54 EUR (${ui.online})`,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-piperita-milano', locale), 'Piperita Milano', locale),
+      'Carrobbio / Duomo · Via San Sisto 3',
+      lxPot.piperitaFormat,
+      tl.dressSmartChic,
+      `140 → 168 EUR ${ui.gala} · 40 → 48 EUR ${ui.club} (${ui.online})`,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-bischeri-milano', locale), 'Bischeri Milano', locale),
+      'Navigli / Darsena · Viale Gorizia 8',
+      ui.tuscanGala,
+      tl.dressEveningElegance,
+      tl.bischeriRates,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-gate-milano', locale), 'Gate Milano (PERREO XL)', locale),
+      'Isola / Scalo Farini · Via Valtellina 21',
+      ui.reggaetonArena,
+      tl.dressUrbanChic,
+      tl.gateRates,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-magazzini-generali-milano', locale), 'Magazzini Generali Milano', locale),
+      'Ripamonti / Bocconi · Via Pietrasanta 16',
+      'We Love 2000 & Electronic',
+      tl.dressUrbanChic,
+      tl.magazziniRates,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-bobino-milano', locale), 'Bobino Milano', locale),
+      'Navigli / Porta Genova · Piazzale Stazione Genova 4',
+      'Bobino Legends & Revival',
+      tl.dressSmartChic,
+      tl.bobinoRates,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-the-club-milano', locale), 'The Club Milano (Brera)', locale),
+      'Brera / Moscova · Corso Garibaldi 97',
+      'House, Hip-Hop & Reggaeton',
+      tl.dressSmartChic,
+      tl.theClubRates,
+      tl.statusConfirmed,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-tocqueville-13-milano', locale), 'Tocqueville 13 Milano', locale),
+      'Corso Como · Via Alessio di Tocqueville 13',
+      'House, Hip-Hop & Reggaeton',
+      tl.dressSmartChic,
+      tl.tocquevilleRates,
+      tl.statusBenchmark,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-tom-the-ordinary-market-milano', locale), 'TOM. The Ordinary Market', locale),
+      'Darsena / Ticinese · Via Molino delle Armi 16',
+      'House, Nu-Disco & Bistro',
+      tl.dressEveningElegance,
+      tl.tomRates,
+      tl.statusTba,
+    ],
+    [
+      linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), 'JustMe Garda Lake (Lonato / Sirmione)', locale),
+      'Lonato del Garda (BS) · Via Lavagnone 13',
+      `${ui.gala}, ${ui.buffet} & ${ui.vip}`,
+      tl.dressSmartChic,
+      tl.gardaRates,
+      tl.statusConfirmed,
+    ],
+  ];
+  const body = rows
+    .map(
+      ([venueHtml, district, music, dress, rates, status]) =>
+        `<tr><td class="font-semibold">${venueHtml}</td><td>${escapeHtml(district, locale)}</td><td>${escapeHtml(music, locale)}</td><td>${escapeHtml(dress, locale)}</td><td class="whitespace-nowrap">${escapeHtml(rates, locale)}</td><td class="font-semibold whitespace-nowrap">${escapeHtml(status, locale)}</td></tr>`,
+    )
+    .join('\n');
+  return `<div class="taste-table-scroll"><table class="taste-data-table"><thead><tr><th>${escapeHtml(tl.thVenue, locale)}</th><th>${escapeHtml(tl.thDistrict, locale)}</th><th>${escapeHtml(tl.thMusic, locale)}</th><th>${escapeHtml(tl.thDressCode, locale)}</th><th>${escapeHtml(tl.thRates2027, locale)}</th><th>${escapeHtml(tl.thStatus, locale)}</th></tr></thead><tbody>\n${body}\n</tbody></table></div>`;
+}
+
 function renderBormioGuide(locale: LocaleCode): RenderedGuide {
   const ck = `g-120:${locale}`;
   const hit = BATCH_CACHE.get(ck);
   if (hit) return hit;
 
   const lx = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
+  const lxPot = GSC_BATCH_20261208_S1_POTENZIA_LEX[locale] || GSC_BATCH_20261208_S1_POTENZIA_LEX.en;
+  const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const tp = TERME_PILLAR_35[locale] || TERME_PILLAR_35.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const l = tp.labels;
 
+  const stopesceUrl = capodannoEventPath('capodanno-stopesce-agrate-brianza', locale);
+  const piperitaUrl = capodannoEventPath('capodanno-piperita-milano', locale);
+  const orchideeUrl = capodannoEventPath('capodanno-bormio-residence-le-orchidee', locale);
+  const campanacciUrl = capodannoEventPath('capodanno-chiesa-valmalenco-baita-campanacci', locale);
+  const apricaUrl = capodannoEventPath('capodanno-world-winter-week-aprica', locale);
+  const livignoUrl = capodannoEventPath('capodanno-livigno-valtellina-stalet-kosmo-mottolino', locale);
   const qcBoUrl = capodannoEventPath('capodanno-qc-terme-bormio-bagni-nuovi-vecchi', locale);
   const qcSpUrl = capodannoEventPath('capodanno-qc-terme-san-pellegrino', locale);
   const qcMiUrl = capodannoEventPath('capodanno-qc-terme-milano-porta-romana', locale);
@@ -441,108 +609,137 @@ function renderBormioGuide(locale: LocaleCode): RenderedGuide {
   const compTable = makeTable(
     [l.thSpa, l.thProvince, l.thStatus, l.thOfficialRate, l.thIncluded, l.thLink],
     [
-      ['QC Terme Bagni Nuovi & Bagni Vecchi', 'Bormio / Valdidentro (SO) · 1.400 m', l.statusTba, l.tbaLabel, l.rowQcBoIncl, linkTag(qcBoUrl, l.waitlistAction)],
-      ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · Lago di Garda', l.statusConfirmed, '198 EUR', l.rowSirmioneIncl, linkTag(sirmioneUrl, l.bookAction)],
-      ['QC Terme San Pellegrino', 'Val Brembana (BG) · Viale Vittoria 53', l.statusTba, l.tbaLabel, l.rowQcSpIncl, linkTag(qcSpUrl, l.waitlistAction)],
-      ['QC Termemilano Porta Romana', 'Milano (MI) · P.le Medaglie d\'Oro 2', l.statusTba, l.tbaLabel, l.rowQcMiIncl, linkTag(qcMiUrl, l.waitlistAction)],
-      ['JustMe Garda Lake (Club & Gala)', 'Lonato del Garda (BS) · Via Lavagnone 13', l.statusPartner, '20 / 70 / 130 EUR', tp.garda.highlights.slice(0, 2).join(' · '), linkTag(justMeGardaUrl, l.bookAction)],
-      ['Albergo Terminus Como (Lago)', 'Como (CO) · Lungo Lario Trieste 14', l.statusConfirmed, '240 EUR', l.rowTerminusIncl, linkTag(terminusUrl, l.bookAction)],
-      ['Hotel Barchetta Excelsior Como', 'Como (CO) · Piazza Cavour 1', l.statusConfirmed, '175 EUR', l.rowBarchettaIncl, linkTag(barchettaUrl, l.bookAction)],
-      ['Voya Rooftop Milano (20° Piano)', 'Milano (MI) · Viale Achille Papa 30', l.statusPartner, '300 EUR', l.rowVoyaIncl, linkTag(voyaUrl, l.bookAction)],
+      ['QC Terme Bagni Nuovi & Bagni Vecchi', 'Bormio / Valdidentro (SO) · 1.400 m', l.statusTba, l.tbaLabel, l.rowQcBoIncl, linkTag(qcBoUrl, l.waitlistAction, locale)],
+      ['Terme di Sirmione · Aquaria Thermal', 'Sirmione (BS) · Piazza Don A. Piatti 1', l.statusConfirmed, '198 EUR', l.rowSirmioneIncl, linkTag(sirmioneUrl, l.bookAction, locale)],
+      ['QC Terme San Pellegrino', 'Val Brembana (BG) · Viale Vittoria 53', l.statusTba, l.tbaLabel, l.rowQcSpIncl, linkTag(qcSpUrl, l.waitlistAction, locale)],
+      ['QC Termemilano Porta Romana', 'Milano (MI) · P.le Medaglie d\'Oro 2', l.statusTba, l.tbaLabel, l.rowQcMiIncl, linkTag(qcMiUrl, l.waitlistAction, locale)],
+      [`JustMe Garda Lake (${ui.club} & ${ui.gala})`, 'Lonato del Garda (BS) · Via Lavagnone 13', l.statusPartner, `20 / 70 / 130 EUR (24 / 84 / 156 EUR ${ui.online})`, tp.garda.highlights.slice(0, 2).join(' · '), linkTag(justMeGardaUrl, l.bookAction, locale)],
+      ['Albergo Terminus Como', 'Como (CO) · Lungo Lario Trieste 14', l.statusConfirmed, '240 EUR', l.rowTerminusIncl, linkTag(terminusUrl, l.bookAction, locale)],
+      ['Hotel Barchetta Excelsior Como', 'Como (CO) · Piazza Cavour 1', l.statusConfirmed, '175 EUR', l.rowBarchettaIncl, linkTag(barchettaUrl, l.bookAction, locale)],
+      ['Voya Rooftop Milano (85 m)', 'Milano (MI) · Viale Achille Papa 30', l.statusPartner, `300 → 360 EUR · ${lxPot.kidsU11} 100 → 120 EUR (${ui.online})`, l.rowVoyaIncl, linkTag(voyaUrl, l.bookAction, locale)],
+      ['StoPesce Agrate Brianza (MB)', 'Agrate Brianza (MB) · Via Archimede 8 (A4 / Valtellina)', l.statusConfirmed, `99 → 118,80 EUR / 45 → 54 EUR (${ui.online})`, lxPot.rowStopesceIncl, linkTag(stopesceUrl, l.bookAction, locale)],
     ],
     true,
+    locale,
+  );
+
+  const bormioBrianzaConfirmed2027Table = makeTable(
+    [lxPot.thDest, lxPot.thZone, lxPot.thRates, lxPot.thNote, lxPot.thAction],
+    [
+      [`StoPesce Agrate Brianza (${lxPot.glutenFreeTag})`, 'Agrate Brianza (MB) · Via Archimede 8 (A4)', `99 → 118,80 EUR / 45 → 54 EUR (${ui.online})`, lxPot.noteStopesce, linkTag(stopesceUrl, l.bookAction, locale)],
+      ['QC Terme Bagni Nuovi & Bagni Vecchi Bormio', 'Bormio / Valdidentro (SO)', l.tbaLabel, lxPot.noteQcBormio, linkTag(qcBoUrl, l.waitlistAction, locale)],
+      ['Terme di Sirmione · Aquaria Thermal SPA', 'Sirmione (BS) · Piazza Don A. Piatti 1', '198 EUR', lxPot.noteSirmione, linkTag(sirmioneUrl, l.bookAction, locale)],
+      [`Residence Le Orchidee Bormio (${lxPot.stay5Nights})`, 'Bormio (SO) · 28/12 - 02/01', `450 → 540 EUR (${ui.online})`, lxPot.noteOrchidee, linkTag(orchideeUrl, l.bookAction, locale)],
+      ['Baita Campanacci 2000m · Valmalenco', 'Alpe Palù · Chiesa in Valmalenco (SO)', `149 → 179 EUR (${ui.online})`, lxPot.noteCampanacci, linkTag(campanacciUrl, l.bookAction, locale)],
+      [`World Winter Week Aprica (${lxPot.stay5d4n})`, 'Aprica (SO · Valtellina)', '399 / 459 EUR (15%)', lxPot.noteAprica, linkTag(apricaUrl, l.bookAction, locale)],
+      ['Kosmo Mottolino & Stalet Carosello 3000', 'Livigno (SO · Alta Valtellina)', '230 / 280 / 350 EUR', lxPot.noteLivigno, linkTag(livignoUrl, l.bookAction, locale)],
+    ],
+    true,
+    locale,
   );
 
   const schedTable = makeTable(
     [l.thTime, l.thActivity, l.thNotes],
     tp.sirmione.scheduleRows,
+    false,
+    locale,
   );
 
   const bormioLead = lx.bormio_lead || tp.qcTerme.bormio;
   const ss38Note = lx.ss38_note || tp.logistics.transitComoValtellina;
 
-  const s1 = `<h3>${escapeHtml(tp.h3[4])}</h3>
-<p>${escapeHtml(bormioLead)}</p>
-<p>${escapeHtml(tp.qcTerme.bormio)} ${escapeHtml(tp.qcTerme.waitlistPolicy)}</p>
-<h3>${escapeHtml(tp.h3[5])}</h3>
+  const s1 = `<h3>${escapeHtml(tp.h3[4], locale)}</h3>
+<p>${escapeHtml(lxPot.p1Pre, locale)} ${linkTag(stopesceUrl, lxPot.p1Anchor, locale)} ${escapeHtml(lxPot.p1Post, locale)} ${escapeHtml(bormioLead, locale)}</p>
+<p>${escapeHtml(tp.qcTerme.bormio, locale)} ${escapeHtml(tp.qcTerme.waitlistPolicy, locale)}</p>
+<h3>${escapeHtml(tp.h3[5], locale)}</h3>
 ${compTable}
-<h3>${escapeHtml(tp.h3[3])}</h3>
+<h3>${escapeHtml(lxPot.h3Extra, locale)}</h3>
+<p>${escapeHtml(lxPot.ss36Lead, locale)}</p>
+${bormioBrianzaConfirmed2027Table}
+<h3>${escapeHtml(tp.h3[3], locale)}</h3>
 <ol class="list-decimal pl-6 space-y-2 my-4">
-${tp.qcTerme.waitlistProtocol.map((st) => `<li>${escapeHtml(st)}</li>`).join('\n')}
+${tp.qcTerme.waitlistProtocol.map((st) => `<li>${escapeHtml(st, locale)}</li>`).join('\n')}
 </ol>
-<p>${linkTag(qcBoUrl, tp.qcTerme.bormioCta)} · ${linkTag(qcSpUrl, tp.qcTerme.sanPellegrinoCta)} · ${linkTag(qcMiUrl, tp.qcTerme.milanoCta)}.</p>`;
+<p>${linkTag(stopesceUrl, lxPot.bor120_stopesce_anc, locale)} · ${linkTag(qcBoUrl, tp.qcTerme.bormioCta, locale)} · ${linkTag(qcSpUrl, tp.qcTerme.sanPellegrinoCta, locale)} · ${linkTag(qcMiUrl, tp.qcTerme.milanoCta, locale)}.</p>`;
 
-  const s2 = `<h3>${escapeHtml(tp.h3[0])}</h3>
-<p>${escapeHtml(tp.intro[0])} ${escapeHtml(tp.intro[1])}</p>
-<p>${escapeHtml(tp.sirmione.overview)} ${escapeHtml(tp.sirmione.packageDetail)}</p>
-<h3>${escapeHtml(tp.h3[1])}</h3>
+  const s2 = `<h3>${escapeHtml(tp.h3[0], locale)}</h3>
+<p>${escapeHtml(tp.intro[0], locale)} ${escapeHtml(tp.intro[1], locale)}</p>
+<p>${escapeHtml(tp.sirmione.overview, locale)} ${escapeHtml(tp.sirmione.packageDetail, locale)}</p>
+<h3>${escapeHtml(tp.h3[1], locale)}</h3>
 ${schedTable}
 <ul class="list-disc pl-6 space-y-2 my-4">
-${tp.sirmione.inclusions.map((inc) => `<li>${escapeHtml(inc)}</li>`).join('\n')}
+${tp.sirmione.inclusions.map((inc) => `<li>${escapeHtml(inc, locale)}</li>`).join('\n')}
 </ul>
-<h3>${escapeHtml(tp.h3[2])}</h3>
-<p>${escapeHtml(tp.sirmione.ritualsNote)} ${escapeHtml(tp.sirmione.etiquetteNote)}</p>
-<p>${linkTag(sirmioneUrl, tp.sirmione.ctaLabel)} · ${linkTag(termeGuideUrl, lx.bor_short)}.</p>`;
+<h3>${escapeHtml(tp.h3[2], locale)}</h3>
+<p>${escapeHtml(tp.sirmione.ritualsNote, locale)} ${escapeHtml(tp.sirmione.etiquetteNote, locale)}</p>
+<p>${linkTag(sirmioneUrl, tp.sirmione.ctaLabel, locale)} · ${linkTag(termeGuideUrl, lx.bor_short, locale)}.</p>`;
 
-  const s3 = `<h3>${escapeHtml(tp.h3[6])}</h3>
-<p>${escapeHtml(tp.garda.pairingLogic)}</p>
-<h3>${escapeHtml(tp.h3[7])}</h3>
-<p>${escapeHtml(tp.garda.justMeDetail)}</p>
+  const s3 = `<h3>${escapeHtml(tp.h3[6], locale)}</h3>
+<p>${escapeHtml(tp.garda.pairingLogic, locale)}</p>
+<h3>${escapeHtml(tp.h3[7], locale)}</h3>
+<p>${escapeHtml(tp.garda.justMeDetail, locale)}</p>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${tp.garda.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
+${tp.garda.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
 </ul>
-<h3>${escapeHtml(tp.h3[8])}</h3>
-<p>${escapeHtml(tp.garda.transferNote)}</p>
-<p>${linkTag(justMeGardaUrl, tp.garda.ctaLabel)} · ${linkTag(lombardiaCatUrl, lx.nye)}.</p>`;
+<h3>${escapeHtml(tp.h3[8], locale)}</h3>
+<p>${escapeHtml(tp.garda.transferNote, locale)}</p>
+<p>${linkTag(justMeGardaUrl, tp.garda.ctaLabel, locale)} · ${linkTag(lombardiaCatUrl, lx.nye, locale)}.</p>`;
 
-  const s4 = `<h3>${escapeHtml(tp.h3[9])}</h3>
-<p>${escapeHtml(tp.como.overview)} ${escapeHtml(tp.como.terminus)}</p>
-<h3>${escapeHtml(tp.h3[10])}</h3>
-<p>${escapeHtml(tp.como.barchetta)} ${escapeHtml(tp.como.palaceNote)}</p>
-<h3>${escapeHtml(tp.h3[11])}</h3>
+  const s4 = `<h3>${escapeHtml(tp.h3[9], locale)}</h3>
+<p>${escapeHtml(tp.como.overview, locale)} ${escapeHtml(tp.como.terminus, locale)}</p>
+<h3>${escapeHtml(tp.h3[10], locale)}</h3>
+<p>${escapeHtml(tp.como.barchetta, locale)} ${escapeHtml(tp.como.palaceNote, locale)}</p>
+<h3>${escapeHtml(tp.h3[11], locale)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${tp.como.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
+${tp.como.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
 </ul>
-<p>${linkTag(terminusUrl, tp.como.terminusCta)} · ${linkTag(barchettaUrl, tp.como.barchettaCta)} · ${linkTag(termeCatUrl, tp.logistics.categoryCta)}.</p>`;
+<p>${linkTag(terminusUrl, tp.como.terminusCta, locale)} · ${linkTag(barchettaUrl, tp.como.barchettaCta, locale)} · ${linkTag(termeCatUrl, tp.logistics.categoryCta, locale)}.</p>`;
 
-  const s5 = `<h3>${escapeHtml(tp.h3[12])}</h3>
-<p>${escapeHtml(tp.milanAlts.overview)} ${escapeHtml(tp.milanAlts.voya)}</p>
-<h3>${escapeHtml(tp.h3[13])}</h3>
-<p>${escapeHtml(tp.milanAlts.justMePineta)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)}</p>
-<h3>${escapeHtml(tp.h3[14])}</h3>
+  const milanAltHighlights = tp.milanAlts.highlights.map((h) => {
+    if (/zero agency surcharge/i.test(h)) {
+      return ui.s6FeeProtocol;
+    }
+    return clarifyVoya300(h, ui.online);
+  });
+
+  const s5 = `<h3>${escapeHtml(clarifyVoya300(tp.h3[12], ui.online), locale)}</h3>
+<p>${escapeHtml(tp.milanAlts.overview, locale)} ${escapeHtml(clarifyVoya300(tp.milanAlts.voya, ui.online), locale)} ${escapeHtml(ui.voyaS3Note, locale)}</p>
+<h3>${escapeHtml(tp.h3[13], locale)}</h3>
+<p>${escapeHtml(clarifyVoya300(tp.milanAlts.justMePineta, ui.online), locale)} ${escapeHtml(lxPot.bor120_s5_stopesce_piperita, locale)}</p>
+<h3>${escapeHtml(tp.h3[14], locale)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${tp.milanAlts.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
+${milanAltHighlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
 </ul>
-${buildClosedVenuesHtml(locale)}
-<p>${linkTag(voyaUrl, tp.milanAlts.voyaCta)} · ${linkTag(justMeMiUrl, tp.milanAlts.justMeCta)} · ${linkTag(pinetaUrl, tp.milanAlts.pinetaCta)} · ${linkTag(clubGuideUrl, tp.milanAlts.clubGuideCta)}.</p>`;
+${buildClosedVenuesHtml(locale, true)}
+<p>${linkTag(voyaUrl, clarifyVoya300(tp.milanAlts.voyaCta, ui.online), locale)} · ${linkTag(justMeMiUrl, tp.milanAlts.justMeCta, locale)} · ${linkTag(pinetaUrl, tp.milanAlts.pinetaCta, locale)} · ${linkTag(stopesceUrl, lxPot.bor120_stopesce_anc, locale)} · ${linkTag(piperitaUrl, lxPot.bor120_piperita_anc, locale)} · ${linkTag(clubGuideUrl, tp.milanAlts.clubGuideCta, locale)}.</p>`;
 
-  const s6 = `<h3>${escapeHtml(tp.h3[15])}</h3>
-<p>${escapeHtml(tp.logistics.bookingProtocol)}</p>
+  const s6 = `<h3>${escapeHtml(tp.h3[15], locale)}</h3>
+<p>${escapeHtml(tp.logistics.bookingProtocol, locale)} ${escapeHtml(ui.s6FeeProtocol, locale)}</p>
 <ol class="list-decimal pl-6 space-y-2 my-4">
-${tp.logistics.bookingSteps.map((st) => `<li>${escapeHtml(st)}</li>`).join('\n')}
+${tp.logistics.bookingSteps.map((st) => `<li>${escapeHtml(st, locale)}</li>`).join('\n')}
 </ol>
-<h3>${escapeHtml(tp.h3[16])}</h3>
-<p>${escapeHtml(ss38Note)} ${escapeHtml(tp.logistics.transitSirmione)}</p>
+<h3>${escapeHtml(tp.h3[16], locale)}</h3>
+<p>${escapeHtml(ss38Note, locale)} ${escapeHtml(tp.logistics.transitSirmione, locale)}</p>
 <ul class="list-disc pl-6 space-y-2 my-4">
-${tp.sirmione.packingList.map((pk) => `<li>${escapeHtml(pk)}</li>`).join('\n')}
+${tp.sirmione.packingList.map((pk) => `<li>${escapeHtml(pk, locale)}</li>`).join('\n')}
 </ul>
-<h3>${escapeHtml(tp.h3[17])}</h3>
-<p>${escapeHtml(tp.logistics.hubLinkNote)} ${escapeHtml(cp.overview.tableLead)}</p>
-${buildPartner18MatrixHtml(locale)}
-<p>${linkTag(capodannoPath(locale), tp.logistics.categoryCta)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(tp.logistics.whatsappCta)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+<h3>${escapeHtml(tp.h3[17], locale)}</h3>
+<p>${escapeHtml(tp.logistics.hubLinkNote, locale)} ${escapeHtml(cp.overview.tableLead.replace(/,\s*Il Gattopardo/gi, ''), locale)}</p>
+${buildBormioPartnerMatrixHtml(locale)}
+<p>${linkTag(capodannoPath(locale), tp.logistics.categoryCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(tp.logistics.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
 
   const out: RenderedGuide = {
-    title: sanitizeText(lx.bor_title),
-    excerpt: sanitizeText(lx.bor_exc),
+    title: sanitizeText(lx.bor_title, locale),
+    excerpt: sanitizeText(lx.bor_exc, locale),
     sections: [
-      { heading: sanitizeText(tp.h2[1]), content: s1 },
-      { heading: sanitizeText(tp.h2[0]), content: s2 },
-      { heading: sanitizeText(tp.h2[2]), content: s3 },
-      { heading: sanitizeText(tp.h2[3]), content: s4 },
-      { heading: sanitizeText(tp.h2[4]), content: s5 },
-      { heading: sanitizeText(tp.h2[5]), content: s6 },
+      { heading: sanitizeText(tp.h2[1], locale), content: s1 },
+      { heading: sanitizeText(tp.h2[0], locale), content: s2 },
+      { heading: sanitizeText(tp.h2[2], locale), content: s3 },
+      { heading: sanitizeText(tp.h2[3], locale), content: s4 },
+      { heading: sanitizeText(clarifyVoya300(tp.h2[4], ui.online), locale), content: s5 },
+      { heading: sanitizeText(tp.h2[5], locale), content: s6 },
     ],
-    faqs: tp.faqs.slice(0, 6).map(([q, a]) => ({ question: sanitizeText(q), answer: sanitizeText(a) })),
+    faqs: tp.faqs.slice(0, 6).map(([q, a]) => ({ question: sanitizeText(q, locale), answer: sanitizeText(a, locale) })),
   };
   BATCH_CACHE.set(ck, out);
   return out;
@@ -946,7 +1143,7 @@ function buildLazyGuide(
     relatedGenres: genres,
     author: 'Nightlife Milan Editorial Desk',
     datePublished,
-    dateModified: '2026-11-22',
+    dateModified: id === 'g-120' ? '2026-12-08' : '2026-11-22',
     image: heroImage,
   };
 }

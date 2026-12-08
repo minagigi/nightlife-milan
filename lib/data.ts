@@ -25,6 +25,7 @@ import { applyGscGuidesBatch20261206S3 } from '@/lib/guidesGscBatch20261206S3';
 import { applyGscGuidesBatch20261207S1 } from '@/lib/guidesGscBatch20261207S1';
 import { applyPartnerBoost20261207 } from '@/lib/guidesPartnerBoost20261207';
 import { applyVertical5Clusters20261207 } from '@/lib/guidesVertical5Clusters20261207';
+import { applyGscGuidesBatch20261208S1 } from '@/lib/guidesGscBatch20261208S1';
 import { renderVoyaNyeMenuEditorialHtml } from '@/lib/capodanno/voya35';
 import {
   TEMPORARILY_HIDDEN_VENUE_IDS,
@@ -2937,6 +2938,7 @@ applyGscGuidesBatch20261206S3(mockGuides);
 applyGscGuidesBatch20261207S1(mockGuides);
 applyPartnerBoost20261207(mockGuides);
 applyVertical5Clusters20261207(mockGuides);
+applyGscGuidesBatch20261208S1(mockGuides);
 populateGuideSlugs35(mockGuides);
 for (const g of mockGuides) {
   if (GUIDE_HERO_IMAGES_114[g.id]) {

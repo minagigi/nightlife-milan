@@ -842,6 +842,38 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Super G Cortina, Campiglio, Courmayeur & Cervinia: Silvester 2027 & VIP-Tische', shortName: 'Super G Alpen', zone: 'Cortina d’Ampezzo, Madonna di Campiglio, Courmayeur & Breuil-Cervinia' },
     pt: { name: 'Super G Cortina, Campiglio, Courmayeur e Cervinia: Réveillon 2027 e Mesas VIP', shortName: 'Super G Alpes', zone: 'Cortina d’Ampezzo, Madonna di Campiglio, Courmayeur e Breuil-Cervinia' },
   },
+  'g-159': {
+    en: { name: 'Orthodox New Year Milan Jan 13, 2027: Just Me Prices & VIP', shortName: 'Orthodox NYE 2027', zone: 'Parco Sempione · Torre Branca (Just Me Milano)' },
+    it: { name: 'Capodanno Ortodosso Milano 13 Gennaio 2027: Just Me e Prezzi', shortName: 'Capodanno Ortodosso', zone: 'Parco Sempione · Torre Branca (Just Me Milano)' },
+    es: { name: 'Año Nuevo Ortodoxo Milán 13 Enero 2027: Just Me y Precios', shortName: 'Año Nuevo Ortodoxo', zone: 'Parco Sempione · Torre Branca (Just Me Milano)' },
+    fr: { name: 'Nouvel An Orthodoxe Milan 13 Janvier 2027 : Just Me et Tarifs', shortName: 'Nouvel An Orthodoxe', zone: 'Parco Sempione · Torre Branca (Just Me Milano)' },
+    de: { name: 'Orthodoxes Neujahr Mailand 13. Jan 2027: Just Me Preise & VIP', shortName: 'Orthodoxes Neujahr', zone: 'Parco Sempione · Torre Branca (Just Me Milano)' },
+    pt: { name: 'Ano Novo Ortodoxo Milão 13 Jan 2027: Just Me Preços e VIP', shortName: 'Ano Novo Ortodoxo', zone: 'Parco Sempione · Torre Branca (Just Me Milano)' },
+  },
+  'g-160': {
+    en: { name: 'Milan NYE 2027 Royal Buffet & Unlimited Wine Dinner Guide', shortName: 'Royal Buffet 2027', zone: 'Sempione, Porta Garibaldi, Corso Como, Brera & Piazza Affari' },
+    it: { name: 'Capodanno Royal Buffet Milano 2027: Prezzi e Vino Illimitato', shortName: 'Royal Buffet 2027', zone: 'Sempione, Porta Garibaldi, Corso Como, Brera & Piazza Affari' },
+    es: { name: 'Nochevieja Royal Buffet Milán 2027: Precios y Vino Ilimitado', shortName: 'Royal Buffet 2027', zone: 'Sempione, Porta Garibaldi, Corso Como, Brera & Piazza Affari' },
+    fr: { name: 'Réveillon Royal Buffet Milan 2027 : Tarifs et Vin à Volonté', shortName: 'Royal Buffet 2027', zone: 'Sempione, Porta Garibaldi, Corso Como, Brera & Piazza Affari' },
+    de: { name: 'Silvester Royal Buffet Mailand 2027: Preise & Wein-Pakete', shortName: 'Royal Buffet 2027', zone: 'Sempione, Porta Garibaldi, Corso Como, Brera & Piazza Affari' },
+    pt: { name: 'Réveillon Royal Buffet Milão 2027: Preços e Vinho à Vontade', shortName: 'Royal Buffet 2027', zone: 'Sempione, Porta Garibaldi, Corso Como, Brera & Piazza Affari' },
+  },
+  'g-161': {
+    en: { name: 'Milan NYE 2027 After-Midnight Club Entry & Dance-Only Guide', shortName: 'After-Midnight NYE', zone: 'Parco Sempione, Repubblica, Porta Garibaldi, Brera, Navigli & Isola' },
+    it: { name: 'Capodanno Solo Ballo Dopo Mezzanotte Milano 2027: Ingressi', shortName: 'Solo Ballo 00:30', zone: 'Parco Sempione, Repubblica, Porta Garibaldi, Brera, Navigli & Isola' },
+    es: { name: 'Nochevieja Solo Baile Tras Medianoche Milán 2027: Entradas', shortName: 'Solo Baile 00:30', zone: 'Parco Sempione, Repubblica, Porta Garibaldi, Brera, Navigli & Isola' },
+    fr: { name: 'Réveillon Entrée Club Après Minuit Milan 2027 : Tarifs', shortName: 'Club Après Minuit', zone: 'Parco Sempione, Repubblica, Porta Garibaldi, Brera, Navigli & Isola' },
+    de: { name: 'Silvester Club-Eintritt Nach Mitternacht Mailand 2027: Tickets', shortName: 'Club Nach 00:00', zone: 'Parco Sempione, Repubblica, Porta Garibaldi, Brera, Navigli & Isola' },
+    pt: { name: 'Réveillon Só Balada Após Meia-Noite Milão 2027: Ingressos', shortName: 'Só Balada 00:30', zone: 'Parco Sempione, Repubblica, Porta Garibaldi, Brera, Navigli & Isola' },
+  },
+  'g-162': {
+    en: { name: 'Milan NYE 2027 University Students & Erasmus Party Guide', shortName: 'Erasmus & Uni 2027', zone: 'Bocconi, Città Studi, Bovisa, Navigli, Isola & Corso Como' },
+    it: { name: 'Capodanno Universitari ed Erasmus Milano 2027: Club 20-50 EUR', shortName: 'Erasmus & Uni 2027', zone: 'Bocconi, Città Studi, Bovisa, Navigli, Isola & Corso Como' },
+    es: { name: 'Nochevieja Universitarios y Erasmus Milán 2027: Clubes 20-50€', shortName: 'Erasmus & Uni 2027', zone: 'Bocconi, Città Studi, Bovisa, Navigli, Isola & Corso Como' },
+    fr: { name: 'Réveillon Étudiants et Erasmus Milan 2027 : Clubs 20-50 EUR', shortName: 'Erasmus & Uni 2027', zone: 'Bocconi, Città Studi, Bovisa, Navigli, Isola & Corso Como' },
+    de: { name: 'Silvester Studierende & Erasmus Mailand 2027: Clubs 20-50 EUR', shortName: 'Erasmus & Uni 2027', zone: 'Bocconi, Città Studi, Bovisa, Navigli, Isola & Corso Como' },
+    pt: { name: 'Réveillon Universitários e Erasmus Milão 2027: Festas 20-50€', shortName: 'Erasmus & Uni 2027', zone: 'Bocconi, Città Studi, Bovisa, Navigli, Isola & Corso Como' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {
