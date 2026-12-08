@@ -805,7 +805,7 @@ test('Strategia Carbon Capodanno 3x (2026-12-08-s3): g-163, g-164, g-165, g-142 
         `${gid} (${loc}) first <p> missing primary_money_route ${expectedHref}`,
       );
       const tables = sec1.match(/<table[\s\S]*?<\/table>/gi) || [];
-      assert.ok(tables.length >= 2, `${gid} (${loc}) expected >= 2 tables in section 1`);
+      assert.ok(tables.length >= 3, `${gid} (${loc}) expected >= 3 tables in section 1`);
       for (const tbl of tables) {
         assert.ok(
           tbl.includes(`href="${expectedHref}"`),

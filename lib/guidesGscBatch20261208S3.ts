@@ -21,6 +21,7 @@ import { CLUBBING_PILLAR_35 } from './i18n/pillarClubbing35';
 import { GSC_BATCH_20261122_LEX } from './i18n/pillarGuides20261122';
 import { GSC_BATCH_20261206_S3_UI_35 } from './i18n/pillarGuides20261206S3';
 import { GSC_BATCH_20261208_S3_LEX } from './i18n/pillarGuides20261208S3';
+import { GSC_BATCH_20261208_S3_ADDENDUM_LEX } from './i18n/pillarGuides20261208S3Addendum';
 import { stripGattopardoIntroClause } from './i18n/pillarGuides20261208S3Potenzia';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from './capodanno/routes';
 import { MusicGenre, type FAQ, type Guide, type GuideSection, type LocalizedString } from './types';
@@ -472,6 +473,7 @@ function renderVipTablesSuperPrive2027Guide(locale: LocaleCode): RenderedGuide {
   if (hit) return hit;
 
   const lx = GSC_BATCH_20261208_S3_LEX[locale] || GSC_BATCH_20261208_S3_LEX.en;
+  const ax = GSC_BATCH_20261208_S3_ADDENDUM_LEX[locale] || GSC_BATCH_20261208_S3_ADDENDUM_LEX.en;
   const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
@@ -583,6 +585,56 @@ function renderVipTablesSuperPrive2027Guide(locale: LocaleCode): RenderedGuide {
     true,
   );
 
+  const vipGroupSplitAndPayment2027Table = makeTable(
+    [tl.thVenue, ax.vip_t3_th2, ax.vip_t3_th3, ax.vip_t3_th4, tl.thStatus],
+    [
+      [
+        ax.vip_t3_r1_c1,
+        ax.vip_t3_r1_c2,
+        ax.vip_t3_r1_c3,
+        '240 - 5.000 EUR',
+        linkTag(discoCat, lx.vip_anc, locale),
+      ],
+      [
+        'Just Me Milano (Torre Branca)',
+        ax.vip_t3_r2_c2,
+        ax.vip_t3_r2_c3,
+        ax.vip_t3_r2_c4,
+        linkTag(jmUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        "Philipp's Milano · The Plein Hotel",
+        ax.vip_t3_r3_c2,
+        ax.vip_t3_r3_c3,
+        '1.000 - 2.500 EUR',
+        linkTag(philUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        'REPVBLIC Milano (Piazza Repubblica 12)',
+        ax.vip_t3_r4_c2,
+        ax.vip_t3_r4_c3,
+        '600/1.200 (0%) · 720/1.440 (20%)',
+        linkTag(repUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        'Pineta (18-29) · The Club · Tocqueville 13',
+        'Pineta 350-1.500 · Brera/Como 600-2.000 EUR',
+        ax.vip_t3_r5_c3,
+        ax.vip_t3_r2_c4,
+        linkTag(pinUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        'MIB Piazza Affari · Dazi · Piperita x4',
+        ax.vip_t3_r6_c2,
+        ax.vip_t3_r6_c3,
+        ax.vip_t3_r2_c4,
+        linkTag(mibUrl, tl.statusConfirmed, locale),
+      ],
+    ],
+    locale,
+    true,
+  );
+
   const s1 = `<h3>${escapeHtml(lx.vip_h3, locale)}</h3>
 <p>${escapeHtml(lx.vip_lead_pre, locale)} ${linkTag(discoCat, lx.vip_anc, locale)} ${escapeHtml(lx.vip_lead_post, locale)}</p>
 <p>${escapeHtml(lx.vip_deep, locale)}</p>
@@ -590,6 +642,9 @@ function renderVipTablesSuperPrive2027Guide(locale: LocaleCode): RenderedGuide {
 ${vipSuperprivePrices2027Table}
 <h3>${escapeHtml(lx.vip_h3_t2, locale)}</h3>
 ${champagneFormatsAndTiers2027Table}
+<h3>${escapeHtml(ax.vip_add_h3, locale)}</h3>
+<p>${escapeHtml(ax.vip_add_p1_pre, locale)} ${linkTag(discoCat, lx.vip_anc, locale)} ${escapeHtml(ax.vip_add_p1_post, locale)}</p>
+${vipGroupSplitAndPayment2027Table}
 <p>${linkTag(discoCat, lx.vip_anc, locale)} · ${linkTag(jmUrl, ui.ancJmTorreBranca, locale)} · ${linkTag(philUrl, ui.ancPlein350, locale)} · ${linkTag(repUrl, ui.ancRep45, locale)} · ${linkTag(pinUrl, ui.ancPineta40, locale)} · ${linkTag(hubUrl('/vip-tables', locale), lx.ancVipTablesHub, locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('parco-sempione', locale), zoneLabel('parco-sempione', 'Parco Sempione', locale), locale)} · ${linkTag(zoneUrl('brera', locale), zoneLabel('brera', 'Brera', locale), locale)} · ${linkTag(zoneUrl('corso-como', locale), zoneLabel('corso-como', 'Corso Como', locale), locale)} · ${linkTag(genreUrl('house', locale), genreLabel('house', 'House', locale), locale)} · ${linkTag(hubUrl('/vip-concierge', locale), ui.ancVipConcierge, locale)}.</p>`;
@@ -607,7 +662,7 @@ ${champagneFormatsAndTiers2027Table}
       { heading: sanitizeText(cp.h2[4], locale), content: s5 },
       { heading: sanitizeText(cp.h2[5], locale), content: s6 },
     ],
-    faqs: composeFaqs(lx.vip_faq_q, lx.vip_faq_a, cp.faqs, locale),
+    faqs: composeFaqs(lx.vip_faq_q, `${lx.vip_faq_a} ${ax.vip_add_faq_note}`, cp.faqs, locale),
   };
   BATCH_20261208_S3_CACHE.set(ck, out);
   return out;
@@ -620,6 +675,7 @@ function renderNightMetroTaxiParking2027Guide(locale: LocaleCode): RenderedGuide
   if (hit) return hit;
 
   const lx = GSC_BATCH_20261208_S3_LEX[locale] || GSC_BATCH_20261208_S3_LEX.en;
+  const ax = GSC_BATCH_20261208_S3_ADDENDUM_LEX[locale] || GSC_BATCH_20261208_S3_ADDENDUM_LEX.en;
   const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
@@ -723,6 +779,44 @@ function renderNightMetroTaxiParking2027Guide(locale: LocaleCode): RenderedGuide
     true,
   );
 
+  const nightReturn0200To0600MatrixTable = makeTable(
+    [ax.met_t3_th1, ax.met_t3_th2, ax.met_t3_th3, tl.thStatus],
+    [
+      [
+        ax.met_t3_r1_c1,
+        ax.met_t3_r1_c2,
+        ax.met_t3_r1_c3,
+        linkTag(masterNye, lx.met_anc, locale),
+      ],
+      [
+        ax.met_t3_r2_c1,
+        ax.met_t3_r2_c2,
+        'Voya Rooftop M5 Portello (300 → 360 EUR) · Pineta M5 Cenisio',
+        linkTag(voyaUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        ax.met_t3_r3_c1,
+        ax.met_t3_r3_c2,
+        'Carlsberg ØL M2 Moscova (75 → 90 / u12 40 → 48 EUR) · The Club · Bobino',
+        linkTag(carlUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        ax.met_t3_r4_c1,
+        ax.met_t3_r4_c2,
+        'Just Me Sempione · REPVBLIC Repubblica · MIB Piazza Affari',
+        linkTag(jmUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        ax.met_t3_r5_c1,
+        ax.met_t3_r5_c2,
+        'Portello/Accursio · Elvezia · XXV Aprile · Vittor Pisani · Pietrasanta',
+        linkTag(repUrl, tl.statusConfirmed, locale),
+      ],
+    ],
+    locale,
+    true,
+  );
+
   const s1 = `<h3>${escapeHtml(lx.met_h3, locale)}</h3>
 <p>${escapeHtml(lx.met_lead_pre, locale)} ${linkTag(masterNye, lx.met_anc, locale)} ${escapeHtml(lx.met_lead_post, locale)}</p>
 <p>${escapeHtml(lx.met_deep, locale)}</p>
@@ -730,6 +824,9 @@ function renderNightMetroTaxiParking2027Guide(locale: LocaleCode): RenderedGuide
 ${metroAtmAndClubStops2027Table}
 <h3>${escapeHtml(lx.met_h3_t2, locale)}</h3>
 ${parking24hAndTaxiStrategy2027Table}
+<h3>${escapeHtml(ax.met_add_h3, locale)}</h3>
+<p>${escapeHtml(ax.met_add_p1_pre, locale)} ${linkTag(masterNye, lx.met_anc, locale)} ${escapeHtml(ax.met_add_p1_post, locale)}</p>
+${nightReturn0200To0600MatrixTable}
 <p>${linkTag(masterNye, lx.met_anc, locale)} · ${linkTag(discoCat, lx.ancDiscoNye, locale)} · ${linkTag(voyaUrl, 'Voya Rooftop M5 Portello', locale)} · ${linkTag(carlUrl, 'Carlsberg ØL M2 Moscova', locale)} · ${linkTag(repUrl, ui.ancRep45, locale)} · ${linkTag(airportsGuide, lx.ancAirportsGuide, locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('parco-sempione', locale), zoneLabel('parco-sempione', 'Parco Sempione', locale), locale)} · ${linkTag(zoneUrl('corso-como', locale), zoneLabel('corso-como', 'Corso Como', locale), locale)} · ${linkTag(zoneUrl('navigli', locale), zoneLabel('navigli', 'Navigli', locale), locale)} · ${linkTag(genreUrl('commercial', locale), genreLabel('commercial', 'Commercial', locale), locale)} · ${linkTag(hubUrl('/vip-concierge', locale), ui.ancVipConcierge, locale)}.</p>`;
@@ -747,7 +844,7 @@ ${parking24hAndTaxiStrategy2027Table}
       { heading: sanitizeText(cp.h2[4], locale), content: s5 },
       { heading: sanitizeText(cp.h2[5], locale), content: s6 },
     ],
-    faqs: composeFaqs(lx.met_faq_q, lx.met_faq_a, cp.faqs, locale),
+    faqs: composeFaqs(lx.met_faq_q, `${lx.met_faq_a} ${ax.met_add_faq_note}`, cp.faqs, locale),
   };
   BATCH_20261208_S3_CACHE.set(ck, out);
   return out;
@@ -760,6 +857,7 @@ function renderClubDressCodeOutfits2027Guide(locale: LocaleCode): RenderedGuide 
   if (hit) return hit;
 
   const lx = GSC_BATCH_20261208_S3_LEX[locale] || GSC_BATCH_20261208_S3_LEX.en;
+  const ax = GSC_BATCH_20261208_S3_ADDENDUM_LEX[locale] || GSC_BATCH_20261208_S3_ADDENDUM_LEX.en;
   const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
@@ -863,6 +961,49 @@ function renderClubDressCodeOutfits2027Guide(locale: LocaleCode): RenderedGuide 
     true,
   );
 
+  const winterLayeringAgeIdCloakroom2027Table = makeTable(
+    [ax.drs_t3_th1, ax.drs_t3_th2, ax.drs_t3_th3, ax.drs_t3_th4, tl.thStatus],
+    [
+      [
+        ax.drs_t3_r1_c1,
+        ax.drs_t3_r1_c2,
+        ax.drs_t3_r1_c3,
+        ax.drs_t3_r1_c4,
+        linkTag(masterNye, lx.drs_anc, locale),
+      ],
+      [
+        ax.drs_t3_r2_c1,
+        ax.drs_t3_r2_c2,
+        ax.drs_t3_r2_c3,
+        ax.drs_t3_r2_c4,
+        linkTag(voyaUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        ax.drs_t3_r3_c1,
+        ax.drs_t3_r3_c2,
+        ax.drs_t3_r3_c3,
+        '40 → 48 / 160 → 192 EUR (20%)',
+        linkTag(pinUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        ax.drs_t3_r4_c1,
+        ax.drs_t3_r4_c2,
+        ax.drs_t3_r4_c3,
+        ax.drs_t3_r4_c4,
+        linkTag(repUrl, tl.statusConfirmed, locale),
+      ],
+      [
+        ax.drs_t3_r5_c1,
+        ax.drs_t3_r5_c2,
+        ax.drs_t3_r5_c3,
+        'Carlsberg 75→90 / u12 40→48 · Gate 20-50 EUR (0% Xceed)',
+        linkTag(carlUrl, tl.statusConfirmed, locale),
+      ],
+    ],
+    locale,
+    true,
+  );
+
   const s1 = `<h3>${escapeHtml(lx.drs_h3, locale)}</h3>
 <p>${escapeHtml(lx.drs_lead_pre, locale)} ${linkTag(masterNye, lx.drs_anc, locale)} ${escapeHtml(lx.drs_lead_post, locale)}</p>
 <p>${escapeHtml(lx.drs_deep, locale)}</p>
@@ -870,6 +1011,9 @@ function renderClubDressCodeOutfits2027Guide(locale: LocaleCode): RenderedGuide 
 ${clubDressCodeMatrix2027Table}
 <h3>${escapeHtml(lx.drs_h3_t2, locale)}</h3>
 ${outfitChecklistMenWomen2027Table}
+<h3>${escapeHtml(ax.drs_add_h3, locale)}</h3>
+<p>${escapeHtml(ax.drs_add_p1_pre, locale)} ${linkTag(masterNye, lx.drs_anc, locale)} ${escapeHtml(ax.drs_add_p1_post, locale)}</p>
+${winterLayeringAgeIdCloakroom2027Table}
 <p>${linkTag(masterNye, lx.drs_anc, locale)} · ${linkTag(doorPolicyUrl, lx.ancDoorPolicy, locale)} · ${linkTag(discoCat, lx.ancDiscoNye, locale)} · ${linkTag(jmUrl, ui.ancJmTorreBranca, locale)} · ${linkTag(pinUrl, ui.ancPineta40, locale)} · ${linkTag(carlUrl, 'Carlsberg ØL 75 / 40 EUR', locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('parco-sempione', locale), zoneLabel('parco-sempione', 'Parco Sempione', locale), locale)} · ${linkTag(zoneUrl('brera', locale), zoneLabel('brera', 'Brera', locale), locale)} · ${linkTag(zoneUrl('corso-como', locale), zoneLabel('corso-como', 'Corso Como', locale), locale)} · ${linkTag(zoneUrl('isola', locale), zoneLabel('isola', 'Isola', locale), locale)} · ${linkTag(doorPolicyUrl, lx.ancDoorPolicy, locale)}.</p>`;
@@ -887,7 +1031,7 @@ ${outfitChecklistMenWomen2027Table}
       { heading: sanitizeText(cp.h2[4], locale), content: s5 },
       { heading: sanitizeText(cp.h2[5], locale), content: s6 },
     ],
-    faqs: composeFaqs(lx.drs_faq_q, lx.drs_faq_a, cp.faqs, locale),
+    faqs: composeFaqs(lx.drs_faq_q, `${lx.drs_faq_a} ${ax.drs_add_faq_note}`, cp.faqs, locale),
   };
   BATCH_20261208_S3_CACHE.set(ck, out);
   return out;

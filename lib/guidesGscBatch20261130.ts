@@ -25,6 +25,7 @@ import {
   GSC_BATCH_20261208_S3_POTENZIA_LEX,
   stripGattopardoIntroClause,
 } from './i18n/pillarGuides20261208S3Potenzia';
+import { GSC_BATCH_20261208_S3_ADDENDUM_LEX } from './i18n/pillarGuides20261208S3Addendum';
 import { buildClosedVenuesHtml, buildPartner18MatrixHtml } from './guidesGscBatch20261124';
 import {
   buildActivePartnerMatrixHtml as buildActivePartnerMatrixHtmlS3,
@@ -693,6 +694,7 @@ function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
   const lx = GSC_BATCH_20261130_LEX[locale] || GSC_BATCH_20261130_LEX.en;
   const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const pt = GSC_BATCH_20261208_S3_POTENZIA_LEX[locale] || GSC_BATCH_20261208_S3_POTENZIA_LEX.en;
+  const ax = GSC_BATCH_20261208_S3_ADDENDUM_LEX[locale] || GSC_BATCH_20261208_S3_ADDENDUM_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
@@ -827,8 +829,8 @@ function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
         'Villa Fenaroli Palace Hotel (Rezzato BS)',
         'Via Giuseppe Mazzini 14, Rezzato (BS)',
         pt.berT3Fenaroli,
-        `100 → 120 / 50 → 60 EUR (${ui.online})`,
-        linkTag(fenaroliNye, tl.statusConfirmed, locale),
+        ax.berFenaroliPendingRate,
+        linkTag(fenaroliNye, tl.statusBenchmark, locale),
       ],
       [
         'Coco Beach / Sesto Senso (Lonato BS)',
@@ -863,6 +865,49 @@ function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
     true,
   );
 
+  const bergamoBresciaDinnerClubSchedule2027Table = makeTable(
+    [ax.ber_t4_th1, ax.ber_t4_th2, ax.ber_t4_th3, ax.ber_t4_th4, tl.thStatus],
+    [
+      [
+        ax.ber_t4_r1_c1,
+        ax.ber_t4_r1_c2,
+        ax.ber_t4_r1_c3,
+        ax.ber_t4_r1_c4,
+        linkTag(lombardiaCat, pt.lombardiaAnc, locale),
+      ],
+      [
+        'Bobadilla Club Dalmine (Capodanno a Cortina)',
+        'A4 Dalmine · 3 min',
+        ax.ber_t4_r2_c3,
+        ax.ber_t4_r2_c4,
+        linkTag(bobNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'Setai Orio BGY · Capogiro Curno (25+) · Tiky · Zero',
+        'A4 Bergamo / Seriate · 4-10 min',
+        ax.ber_t4_r3_c3,
+        ax.ber_t4_r3_c4,
+        linkTag(setaiNye, tl.statusConfirmed, locale),
+      ],
+      [
+        'Qi Erbusco · Number One · Villa Fenaroli Rezzato',
+        'A4 Rovato / Brescia Est',
+        ax.ber_t4_r4_c3,
+        ax.ber_t4_r4_c4,
+        linkTag(qiBresciaNye, tl.statusBenchmark, locale),
+      ],
+      [
+        'JustMe Garda Lake · Coco Beach · Terme di Sirmione',
+        'A4 Desenzano / Sirmione',
+        ax.ber_t4_r5_c3,
+        ax.ber_t4_r5_c4,
+        linkTag(gardaNye, tl.statusConfirmed, locale),
+      ],
+    ],
+    locale,
+    true,
+  );
+
   const s1 = `<h3>${escapeHtml(lx.ber_h3, locale)}</h3>
 <p>${escapeHtml(pt.ber_p1_pre, locale)} ${linkTag(lombardiaCat, pt.lombardiaAnc, locale)} ${escapeHtml(pt.ber_p1_post, locale)} ${escapeHtml(pt.ber_lead, locale)}</p>
 <p>${escapeHtml(pt.ber_deep, locale)}</p>
@@ -873,6 +918,9 @@ ${bergamoA4CorridorTable}
 <h3>${escapeHtml(pt.ber_h3_t3, locale)}</h3>
 <p>${escapeHtml(pt.ber_p_t3, locale)}</p>
 ${bergamoBresciaClubsGalas2027Table}
+<h3>${escapeHtml(ax.ber_add_h3, locale)}</h3>
+<p>${escapeHtml(ax.ber_add_p1_pre, locale)} ${linkTag(lombardiaCat, pt.lombardiaAnc, locale)} ${escapeHtml(ax.ber_add_p1_post, locale)}</p>
+${bergamoBresciaDinnerClubSchedule2027Table}
 <p>${linkTag(lombardiaCat, pt.lombardiaAnc, locale)} · ${linkTag(bobNye, 'Bobadilla 2027', locale)} · ${linkTag(setaiNye, 'Setai Bergamo', locale)} · ${linkTag(capoNye, 'Capogiro Curno', locale)} · ${linkTag(tikyNye, 'Tiky Seriate', locale)} · ${linkTag(zeroNye, 'Zero Bergamo', locale)} · ${linkTag(qiBresciaNye, 'Qi Erbusco', locale)} · ${linkTag(num1BresciaNye, 'Number One', locale)} · ${linkTag(a4Guide, pt.berAncA4Guide, locale)} · ${linkTag(bresciaGuide, pt.berAncBresciaGuide, locale)} · ${linkTag(termeGuide, pt.berAncTermeGuide, locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(lombardiaCat, pt.lombardiaAnc, locale)} · ${linkTag(a4Guide, pt.berAncA4Guide, locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Porta Garibaldi & Centrale', locale)} · ${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(masterNye, pt.berAncAllNye, locale)}.</p>`;
@@ -890,7 +938,7 @@ ${bergamoBresciaClubsGalas2027Table}
       { heading: sanitizeText(cp.h2[4], locale), content: s5 },
       { heading: sanitizeText(cp.h2[5], locale), content: s6 },
     ],
-    faqs: composeFaqs(pt.ber_faq_q, pt.ber_faq_a, cp.faqs, locale),
+    faqs: composeFaqs(pt.ber_faq_q, `${pt.ber_faq_a} ${ax.ber_add_faq_note}`, cp.faqs, locale),
   };
   BATCH_20261130_CACHE.set(ck, out);
   return out;

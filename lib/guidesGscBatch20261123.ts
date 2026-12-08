@@ -16,6 +16,7 @@ import {
   GSC_BATCH_20261208_S3_POTENZIA_LEX,
   stripGattopardoIntroClause,
 } from './i18n/pillarGuides20261208S3Potenzia';
+import { GSC_BATCH_20261208_S3_ADDENDUM_LEX } from './i18n/pillarGuides20261208S3Addendum';
 import {
   buildActivePartnerMatrixHtml as buildActivePartnerMatrixHtmlS3,
   buildClosedVenuesHtml as buildClosedVenuesHtmlS3,
@@ -457,13 +458,14 @@ function clarifyVoya300(raw: string, onlineLabel: string): string {
 function composeG121Faqs(baseFaqs: [string, string][], locale: LocaleCode): Array<{ question: string; answer: string }> {
   const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const pt = GSC_BATCH_20261208_S3_POTENZIA_LEX[locale] || GSC_BATCH_20261208_S3_POTENZIA_LEX.en;
+  const ax = GSC_BATCH_20261208_S3_ADDENDUM_LEX[locale] || GSC_BATCH_20261208_S3_ADDENDUM_LEX.en;
   const filtered = baseFaqs
     .filter(([q, a]) => !/gattopardo|terrazza\s*21|duomo\s*21/i.test(`${q} ${a}`))
     .map(([q, a]): [string, string] => [
       q,
       a.replace(/300 EUR/g, `300 EUR (360 EUR ${ui.online})`),
     ]);
-  const topFaq: [string, string] = [pt.var_faq_q, pt.var_faq_a];
+  const topFaq: [string, string] = [pt.var_faq_q, `${pt.var_faq_a} ${ax.var_add_faq_note}`];
   return [topFaq, ...filtered].slice(0, 6).map(([q, a]) => ({
     question: sanitizeText(q, locale, true),
     answer: sanitizeText(a, locale, true),
@@ -480,6 +482,7 @@ function renderPiazzaVaresePaviaCremonaGuide(locale: LocaleCode): RenderedGuide 
   const lx22 = GSC_BATCH_20261122_LEX[locale] || GSC_BATCH_20261122_LEX.en;
   const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const pt = GSC_BATCH_20261208_S3_POTENZIA_LEX[locale] || GSC_BATCH_20261208_S3_POTENZIA_LEX.en;
+  const ax = GSC_BATCH_20261208_S3_ADDENDUM_LEX[locale] || GSC_BATCH_20261208_S3_ADDENDUM_LEX.en;
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
@@ -643,6 +646,50 @@ function renderPiazzaVaresePaviaCremonaGuide(locale: LocaleCode): RenderedGuide 
     true,
   );
 
+  const vareseA8CantinaAndLakes2027Table = makeTable(
+    [ax.var_t3_th1, ax.var_t3_th2, ax.var_t3_th3, ax.var_t3_th4, tl.thStatus],
+    [
+      [
+        ax.var_t3_r1_c1,
+        'Via A. Volta 32, Paderno Dugnano (MI)',
+        ax.var_t3_r1_c3,
+        ax.var_t3_r1_c4,
+        linkTag(cantinaPadernoUrl, pt.cantinaAnc, locale, true),
+      ],
+      [
+        ax.var_t3_r2_c1,
+        ax.var_t3_r2_c2,
+        ax.var_t3_r2_c3,
+        '0 EUR',
+        linkTag(piazzaUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Shed Club Busto Arsizio & Noir Club Lissone',
+        'Busto Arsizio (VA) & Lissone (MB)',
+        ax.var_t3_r3_c3,
+        ax.var_t3_r3_c4,
+        linkTag(noirLissoneUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        ax.var_t3_r4_c1,
+        ax.var_t3_r4_c2,
+        ax.var_t3_r4_c3,
+        ax.var_t3_r4_c4,
+        linkTag(barchettaUrl, tl.statusConfirmed, locale, true),
+      ],
+      [
+        'Milano A8 Portello & Porta Nuova · Voya 20F & Carlsberg ØL',
+        ax.var_t3_r5_c2,
+        ax.var_t3_r5_c3,
+        'Voya 300→360 (u11 100→120) · Carlsberg 75→90 (u12 40→48) EUR',
+        linkTag(voyaNye, tl.statusConfirmed, locale, true),
+      ],
+    ],
+    true,
+    locale,
+    true,
+  );
+
   const intro0Clean = stripGattopardoIntroClause(cp.intro[0]);
   const s1 = `<h3>${escapeHtml(pt.var_h3_s1, locale, true)}</h3>
 <p>${escapeHtml(pt.var_p1_pre, locale, true)} ${linkTag(cantinaPadernoUrl, pt.cantinaAnc, locale, true)} ${escapeHtml(pt.var_p1_post, locale, true)} ${escapeHtml(pt.var_pia_lead, locale, true)}</p>
@@ -652,6 +699,9 @@ ${squaresVsClubsTable}
 <h3>${escapeHtml(pt.var_h3_t2, locale, true)}</h3>
 <p>${escapeHtml(pt.var_p_t2, locale, true)}</p>
 ${vareseNordMilanoConfirmed2027Table}
+<h3>${escapeHtml(ax.var_add_h3, locale, true)}</h3>
+<p>${escapeHtml(ax.var_add_p1_pre, locale, true)} ${linkTag(cantinaPadernoUrl, pt.cantinaAnc, locale, true)} ${escapeHtml(ax.var_add_p1_post, locale, true)}</p>
+${vareseA8CantinaAndLakes2027Table}
 <h3>${escapeHtml(cp.h3[1], locale, true)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale, true)}</li>`).join('\n')}
