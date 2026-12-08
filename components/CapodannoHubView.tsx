@@ -198,7 +198,7 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                   name: getCapodannoLocalizedEventTitle(ev, locale),
                   description: getCapodannoLocalizedEventContent(ev, locale).description,
                   startDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug) ? ev.startISO.slice(0, 10) : ev.startISO,
-                  endDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug) ? undefined : ev.endISO,
+                  endDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug) ? ev.endISO.slice(0, 10) : ev.endISO,
                   eventStatus: ev.closedForNye
                     ? 'https://schema.org/EventCancelled'
                     : 'https://schema.org/EventScheduled',
@@ -210,8 +210,9 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                     name: 'Nightlife Milan',
                     url: SITE_URL,
                   },
-                  performer: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug) ? undefined :
-                    ev.slug === 'capodanno-bischeri-milano'
+                  performer: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(ev.slug)
+                    ? { '@type': 'Organization', name: ev.venueName }
+                    : ev.slug === 'capodanno-bischeri-milano'
                       ? { '@type': 'Person', name: 'DJ Gigi Zeus' }
                       : ev.slug === 'capodanno-gate-milano'
                         ? { '@type': 'PerformingGroup', name: 'PERREO XL DJs' }

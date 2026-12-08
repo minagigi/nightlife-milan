@@ -231,7 +231,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
         name: title,
         description,
         startDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(event.slug) ? event.startISO.slice(0, 10) : event.startISO,
-        endDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(event.slug) ? undefined : event.endISO,
+        endDate: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(event.slug) ? event.endISO.slice(0, 10) : event.endISO,
         eventStatus: isClosedForNye
           ? 'https://schema.org/EventCancelled'
           : 'https://schema.org/EventScheduled',
@@ -253,8 +253,12 @@ export default function CapodannoDetailView({ locale, event }: Props) {
             addressCountry: 'IT',
           },
         },
-        performer: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(event.slug) ? undefined :
-          event.slug === 'capodanno-bischeri-milano'
+        performer: CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(event.slug)
+          ? {
+              '@type': 'Organization',
+              name: event.venueName,
+            }
+          : event.slug === 'capodanno-bischeri-milano'
             ? {
                 '@type': 'Person',
                 name: 'DJ Gigi Zeus',
