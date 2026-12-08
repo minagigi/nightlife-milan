@@ -1887,14 +1887,10 @@
       "note_revisione": "6 dic 2026: locandina rifatta sulla foto interna MIB approvata; OK del revisore dedicato (REVISIONE.jsonl riga 933)"
     },
     "capodanno-2027-posters/capodanno-new-york-lounge-milano.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "sha256": "80aba897ac3e15d4e85b397089fa0abc69bc71144c9a48f1ad13378d8417affe",
-      "evaluated_sha256": "80aba897ac3e15d4e85b397089fa0abc69bc71144c9a48f1ad13378d8417affe",
-      "revisione_ok_ref": "REVISIONE.jsonl#1353",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-new-york-lounge-milano",
-      "top_ui_safe_zone_clear": true,
-      "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
+      "source_kind": "official_flyer",
+      "verified_official_source": "https://www.instagram.com/p/DfZfqdRFB7z/ (@newyorkloungeofficial, 6 nov 2026: cenone 85 €, ingresso 35 €)",
+      "note": "8 dic 2026: locandina ufficiale Capodanno 2027 da Instagram, intera con lati nei suoi colori",
+      "sha256": "dbd1cf6307b2a7a3c94b884adbe54f7c3ed9e6bec8d4b0c1bf5b7594d36a2e4c"
     },
     "capodanno-2027-posters/capodanno-ortodosso-justme-milano.webp": {
       "source_kind": "official_flyer",
@@ -7079,14 +7075,12 @@
       "note": "7 dic 2026: foto vera del luogo migliorata al posto della solo testo nera; nessuna locandina ufficiale 31.12.2026 trovata"
     },
     "capodanno-2027-posters/capodanno-sio-cafe-milano-bicocca.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "sha256": "eedc7a7ea2337fe44b677d8943d4a3f0d4023dad0ec963972f4bb2767113a54e",
-      "evaluated_sha256": "eedc7a7ea2337fe44b677d8943d4a3f0d4023dad0ec963972f4bb2767113a54e",
-      "revisione_ok_ref": "REVISIONE.jsonl#1319",
-      "sostituire_quando_copertina_approvata": true,
+      "source_kind": "real_venue_photo_flyer",
+      "real_photo_source": "https://www.instagram.com/sio_cafe_milano/ (foto della consolle, 15 dic 2018)",
+      "real_photo_file": "D:/lavori-antigravity/capodanno-locandine-vere-20261207/fonti/sio-cafe-milano-bicocca/ig/sio-0.jpg",
       "locale_key": "capodanno-sio-cafe-milano-bicocca",
-      "top_ui_safe_zone_clear": true,
-      "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
+      "note": "8 dic 2026: foto vera del locale (account Instagram ufficiale, unica fonte) al posto della solo testo nera",
+      "sha256": "f04aa118035a7dc29fa902d6aab0112200dfe79ea10926ac57c04adac0f99c7f"
     },
     "capodanno-2027-posters/capodanno-spirit-de-milan.webp": {
       "source_kind": "real_venue_photo_flyer",
