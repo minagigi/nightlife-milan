@@ -106,7 +106,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant. Long trousers for men are mandatory.', 'House and Urban'),
     image: '/images/events/october-2026/249146-bbdee1490af9.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/monday-night-286/250223/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/monday-night-287/251336/channel/nightlifemilan-1',
     priority: 100
   },
   {
