@@ -7,4 +7,5 @@
  */
 export const CAPODANNO_END_TIME_UNKNOWN_SLUGS: ReadonlySet<string> = new Set([
   'capodanno-farinami-garden-sesto-san-giovanni',
+  'capodanno-money-club-milano',
 ]);

@@ -464,6 +464,7 @@ export function inferTargetAndOutfit(params: {
   if (s.includes('caciara') || s.includes('piperita') || s.includes('farinami') || s.includes('stessa-direzione') || s.includes('stessa direzione')) return { target: 'singles_friends', outfit: 'sequins_evening' };
   if (s.includes('la-cantina-paderno') || s.includes('cantina paderno') || s.includes('new-york-lounge') || s.includes('new york lounge')) return { target: 'singles_friends', outfit: 'smart_chic_aperitivo' };
   if (s.includes('noir-club') || s.includes('noir club') || s.includes('noir lissone') || s.includes('nepentha')) return { target: 'over30_adults', outfit: 'sequins_evening' };
+  if (s.includes('money-club') || s.includes('money club')) return { target: 'singles_friends', outfit: 'sequins_evening' };
   // CAPODANNOAMILANO_2027_TARGET_END
   if (s.includes('capogiro')) {
     return { target: 'over30_adults', outfit: 'sequins_evening' };
@@ -643,6 +644,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'piperita-milano': ['piperita-milano-01', 'piperita-milano-02', 'piperita-milano-03', 'piperita-milano-04'],
   'stopesce-agrate': ['stopesce-agrate-01', 'stopesce-agrate-02', 'stopesce-agrate-03', 'stopesce-agrate-04'],
   'la-cantina-paderno': ['la-cantina-paderno-01', 'la-cantina-paderno-02', 'la-cantina-paderno-03', 'la-cantina-paderno-04'],
+  'money-club-milano': ['money-club-milano-01', 'money-club-milano-02', 'money-club-milano-03', 'money-club-milano-04'],
   'farinami-garden': ['farinami-garden-01', 'farinami-garden-02', 'farinami-garden-03', 'farinami-garden-04'],
   'stessa-direzione': ['stessa-direzione-01', 'stessa-direzione-02', 'stessa-direzione-03', 'stessa-direzione-04'],
   'rotonda-besana': ['rotonda-besana-01', 'rotonda-besana-02', 'rotonda-besana-03', 'rotonda-besana-04'],
@@ -709,6 +711,7 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('stopesce') || s.includes('agrate')) return VENUE_MASTER_KEYS['stopesce-agrate'];
   if (s.includes('cantina-paderno') || s.includes('cantina paderno')) return VENUE_MASTER_KEYS['la-cantina-paderno'];
   if (s.includes('farinami')) return VENUE_MASTER_KEYS['farinami-garden'];
+  if (s.includes('money-club') || s.includes('money club')) return VENUE_MASTER_KEYS['money-club-milano'];
   if (s.includes('stessa-direzione') || s.includes('stessa direzione')) return VENUE_MASTER_KEYS['stessa-direzione'];
   if (s.includes('rotonda-della-besana') || s.includes('rotonda besana') || s.includes('rotonda bistro')) return VENUE_MASTER_KEYS['rotonda-besana'];
   if (s.includes('il-fortino') || s.includes('il fortino')) return VENUE_MASTER_KEYS['il-fortino-milano'];

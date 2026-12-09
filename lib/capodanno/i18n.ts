@@ -27,6 +27,7 @@ import {
 import { getApricaWinterWeekNyeContent } from '@/lib/capodanno/apricaWinterWeek35';
 import { getBergamoBresciaNyeContent } from '@/lib/capodanno/bergamoBresciaNye35';
 import { getCapodannoAMilanoEventContent35 } from '@/lib/capodanno/capodannoAMilanoNye35';
+import { getMoneyClubNyeContent } from '@/lib/capodanno/moneyClubNye35';
 import { getAlessandroMountainNyeContent } from '@/lib/capodanno/alessandroMountainNye35';
 import {
   buildFallbackLocalizedEventContent35,
@@ -696,6 +697,7 @@ function getOverrideEventContent(slug: string, locale: string): CapodannoLocaliz
   if (slug === 'capodanno-gate-milano') return getGateNyeContent(locale);
   if (slug === 'capodanno-tom-the-ordinary-market-milano') return getTomNyeContent(locale);
   if (slug === 'capodanno-terrazza-duomo-21') return getTerrazzaDuomo21NyeContent(locale);
+  if (slug === 'capodanno-money-club-milano') return getMoneyClubNyeContent(locale);
   const cam35 = getCapodannoAMilanoEventContent35(slug, locale);
   if (cam35) return cam35;
   const alessandroMtn = getAlessandroMountainNyeContent(slug, locale);

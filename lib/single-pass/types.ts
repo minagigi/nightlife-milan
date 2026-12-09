@@ -59,6 +59,7 @@ export type SinglePassVenueId =
   | 'stopesce-agrate'
   | 'la-cantina-paderno'
   | 'farinami-garden'
+  | 'money-club-milano'
   | 'stessa-direzione'
   | 'rotonda-besana'
   | 'il-fortino-milano'

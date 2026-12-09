@@ -246,6 +246,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/capodanno-2027-posters/capodanno-il-fortino-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-il-fortino-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-rotonda-della-besana-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-rotonda-della-besana-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-stessa-direzione-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-stessa-direzione-milano.webp",
+  "/images/events/capodanno-2027-posters/capodanno-money-club-milano.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-money-club-milano.webp",
   "/images/events/capodanno-2027-posters/capodanno-farinami-garden-sesto-san-giovanni.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-farinami-garden-sesto-san-giovanni.webp",
   "/images/events/capodanno-2027-posters/capodanno-la-cantina-paderno.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-la-cantina-paderno.webp",
   "/images/events/capodanno-2027-posters/capodanno-stopesce-agrate-brianza.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-stopesce-agrate-brianza.webp",

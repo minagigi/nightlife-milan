@@ -13857,6 +13857,134 @@
     "mode": "real_optical_4x5_venue_master",
     "arch_sim": 0.6744
   },
+  "money-club-milano-01": {
+    "club": "money-club-milano",
+    "raw_real_photo": "D:\\nightlife milan\\capodanno-money-club\\foto-locale\\money-club-milano-lounge.webp",
+    "raw_source_url": "https://www.moneyclubmilano.it/img/money-club-milano-lounge.webp",
+    "raw_sha256": "fe1efc8d1d969860e63d2b3e9a9002226865d483975651c504da33f95b15b5b7",
+    "raw_size": [
+      1464,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "upscale": "Real-ESRGAN x4plus + Lanczos isotropo"
+  },
+  "money-club-milano-01.webp": {
+    "club": "money-club-milano",
+    "raw_real_photo": "D:\\nightlife milan\\capodanno-money-club\\foto-locale\\money-club-milano-lounge.webp",
+    "raw_source_url": "https://www.moneyclubmilano.it/img/money-club-milano-lounge.webp",
+    "raw_sha256": "fe1efc8d1d969860e63d2b3e9a9002226865d483975651c504da33f95b15b5b7",
+    "raw_size": [
+      1464,
+      1280
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "upscale": "Real-ESRGAN x4plus + Lanczos isotropo"
+  },
+  "money-club-milano-02": {
+    "club": "money-club-milano",
+    "raw_real_photo": "D:\\nightlife milan\\capodanno-money-club\\foto-locale\\money-club-milano-piazza-coperta.webp",
+    "raw_source_url": "https://www.moneyclubmilano.it/img/money-club-milano-piazza-coperta.webp",
+    "raw_sha256": "5e203ad2da116e7da7d08889ae948e87e0a22002144b5bce34cd058658b9e840",
+    "raw_size": [
+      822,
+      808
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "upscale": "Real-ESRGAN x4plus + Lanczos isotropo"
+  },
+  "money-club-milano-02.webp": {
+    "club": "money-club-milano",
+    "raw_real_photo": "D:\\nightlife milan\\capodanno-money-club\\foto-locale\\money-club-milano-piazza-coperta.webp",
+    "raw_source_url": "https://www.moneyclubmilano.it/img/money-club-milano-piazza-coperta.webp",
+    "raw_sha256": "5e203ad2da116e7da7d08889ae948e87e0a22002144b5bce34cd058658b9e840",
+    "raw_size": [
+      822,
+      808
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "upscale": "Real-ESRGAN x4plus + Lanczos isotropo"
+  },
+  "money-club-milano-03": {
+    "club": "money-club-milano",
+    "raw_real_photo": "D:\\nightlife milan\\capodanno-money-club\\foto-locale\\money-club-milano-prive-eventi.webp",
+    "raw_source_url": "https://www.moneyclubmilano.it/img/money-club-milano-prive-eventi.webp",
+    "raw_sha256": "f0580806ca71d744ec73aae5c94d3e5615d1bc82b3c7257256888a3c16d3953d",
+    "raw_size": [
+      818,
+      1278
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "upscale": "Real-ESRGAN x4plus + Lanczos isotropo"
+  },
+  "money-club-milano-03.webp": {
+    "club": "money-club-milano",
+    "raw_real_photo": "D:\\nightlife milan\\capodanno-money-club\\foto-locale\\money-club-milano-prive-eventi.webp",
+    "raw_source_url": "https://www.moneyclubmilano.it/img/money-club-milano-prive-eventi.webp",
+    "raw_sha256": "f0580806ca71d744ec73aae5c94d3e5615d1bc82b3c7257256888a3c16d3953d",
+    "raw_size": [
+      818,
+      1278
+    ],
+    "centering": [
+      0.5,
+      0.45
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "upscale": "Real-ESRGAN x4plus + Lanczos isotropo"
+  },
+  "money-club-milano-04": {
+    "club": "money-club-milano",
+    "raw_real_photo": "D:\\nightlife milan\\capodanno-money-club\\foto-locale\\money-club-milano-sala-ristorante.webp",
+    "raw_source_url": "https://www.moneyclubmilano.it/img/money-club-milano-sala-ristorante.webp",
+    "raw_sha256": "fc619c82fb8e813e3104f7392c0628dd09591078ca863ea6d3d3456a33137d5b",
+    "raw_size": [
+      1700,
+      859
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "upscale": "Real-ESRGAN x4plus + Lanczos isotropo"
+  },
+  "money-club-milano-04.webp": {
+    "club": "money-club-milano",
+    "raw_real_photo": "D:\\nightlife milan\\capodanno-money-club\\foto-locale\\money-club-milano-sala-ristorante.webp",
+    "raw_source_url": "https://www.moneyclubmilano.it/img/money-club-milano-sala-ristorante.webp",
+    "raw_sha256": "fc619c82fb8e813e3104f7392c0628dd09591078ca863ea6d3d3456a33137d5b",
+    "raw_size": [
+      1700,
+      859
+    ],
+    "centering": [
+      0.55,
+      0.5
+    ],
+    "mode": "real_optical_4x5_venue_master",
+    "upscale": "Real-ESRGAN x4plus + Lanczos isotropo"
+  },
   "farinami-garden-01": {
     "club": "farinami-garden",
     "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\farinami-garden_real_01.jpg",

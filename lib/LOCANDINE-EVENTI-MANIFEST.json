@@ -1223,6 +1223,12 @@
       "note": "7 dic 2026: locandina ufficiale Menù di carne 110 €, pieno palco 1080x1214 + barra contatti NLM 136px, nessun contatto del locale stampato",
       "sha256": "b05016657b14795f58326cf70767a90a4ca957c84b0d1207391961d2f60ac923"
     },
+    "capodanno-2027-posters/capodanno-money-club-milano.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "official_club_or_xceed_flyer:money-club-milano-capodanno-2027-the-lights (locandina ufficiale inviata da Anthony Arzoni nel gruppo Capodanni, 7 dic 2026; stessa grafica sulla pagina Capodanno di moneyclubmilano.it)",
+      "note": "9 dic 2026: locandina ufficiale 9:16 intera nel palco 1080x1214 con lati nei suoi colori + barra contatti NLM 136px; artwork intatto, nessun contatto del locale stampato",
+      "sha256": "9dabec4a8a9148c468f91e9ba0efde105c0f3f17a1e7bf2737876b26a9cd62f0"
+    },
     "capodanno-2027-posters/capodanno-fiaccolata-maestri-di-sci-livigno-bormio-ponte-di-legno.webp": {
       "source_kind": "real_venue_photo_flyer",
       "sha256": "4fc02c427f3998d45a5ab914cf1bc0eaa1eedb148be7f6cdbd0fdf4f54ce51bb",
