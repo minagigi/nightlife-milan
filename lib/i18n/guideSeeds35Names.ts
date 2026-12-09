@@ -898,6 +898,38 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Dresscode & Outfits Silvester Clubs Mailand 2027: Einlassregeln', shortName: 'Dresscode 2027', zone: 'Parco Sempione, Brera, CityLife, Corso Como, Repubblica & Isola' },
     pt: { name: 'Dress Code e Roupa Réveillon Baladas Milão 2027: Seleção Porta', shortName: 'Dress Code 2027', zone: 'Parco Sempione, Brera, CityLife, Corso Como, Repubblica & Isola' },
   },
+  'g-166': {
+    en: { name: 'Milan NYE 2027 Last-Minute Tickets, VIP Tables & Availability', shortName: 'Last Minute 2027', zone: 'Parco Sempione, Porta Nuova, Corso Como, Brera, Repubblica & Navigli' },
+    it: { name: 'Capodanno Last Minute Milano 2027: Ultimi Biglietti e Tavoli', shortName: 'Last Minute 2027', zone: 'Parco Sempione, Porta Nuova, Corso Como, Brera, Repubblica & Navigli' },
+    es: { name: 'Nochevieja Última Hora Milán 2027: Últimas Entradas y Mesas', shortName: 'Última Hora 2027', zone: 'Parco Sempione, Porta Nuova, Corso Como, Brera, Repubblica & Navigli' },
+    fr: { name: 'Réveillon Dernière Minute Milan 2027 : Billets et Tables VIP', shortName: 'Dernière Minute', zone: 'Parco Sempione, Porta Nuova, Corso Como, Brera, Repubblica & Navigli' },
+    de: { name: 'Silvester Last Minute Mailand 2027: Letzte Tickets & VIP-Tische', shortName: 'Last Minute 2027', zone: 'Parco Sempione, Porta Nuova, Corso Como, Brera, Repubblica & Navigli' },
+    pt: { name: 'Réveillon Última Hora Milão 2027: Últimos Ingressos e Mesas', shortName: 'Última Hora 2027', zone: 'Parco Sempione, Porta Nuova, Corso Como, Brera, Repubblica & Navigli' },
+  },
+  'g-167': {
+    en: { name: 'Milan NYE 2027 Porta Nuova & Piazza Gae Aulenti Venues Guide', shortName: 'Porta Nuova 2027', zone: 'Piazza Gae Aulenti, Porta Nuova, Bastioni, Repubblica & Garibaldi' },
+    it: { name: 'Capodanno Porta Nuova e Piazza Gae Aulenti Milano 2027: Locali', shortName: 'Porta Nuova 2027', zone: 'Piazza Gae Aulenti, Porta Nuova, Bastioni, Repubblica & Garibaldi' },
+    es: { name: 'Nochevieja Porta Nuova y Piazza Gae Aulenti Milán 2027: Locales', shortName: 'Porta Nuova 2027', zone: 'Piazza Gae Aulenti, Porta Nuova, Bastioni, Repubblica & Garibaldi' },
+    fr: { name: 'Réveillon Porta Nuova et Piazza Gae Aulenti Milan 2027 : Clubs', shortName: 'Porta Nuova 2027', zone: 'Piazza Gae Aulenti, Porta Nuova, Bastioni, Repubblica & Garibaldi' },
+    de: { name: 'Silvester Porta Nuova & Piazza Gae Aulenti Mailand 2027: Clubs', shortName: 'Porta Nuova 2027', zone: 'Piazza Gae Aulenti, Porta Nuova, Bastioni, Repubblica & Garibaldi' },
+    pt: { name: 'Réveillon Porta Nuova e Piazza Gae Aulenti Milão 2027: Baladas', shortName: 'Porta Nuova 2027', zone: 'Piazza Gae Aulenti, Porta Nuova, Bastioni, Repubblica & Garibaldi' },
+  },
+  'g-168': {
+    en: { name: 'Milan NYE 2027 Corso Como & Porta Garibaldi Nightclubs Guide', shortName: 'Corso Como 2027', zone: 'Corso Como, Porta Garibaldi, Via Tocqueville, Moscova & Cenisio' },
+    it: { name: 'Capodanno Corso Como e Porta Garibaldi Milano 2027: Discoteche', shortName: 'Corso Como 2027', zone: 'Corso Como, Porta Garibaldi, Via Tocqueville, Moscova & Cenisio' },
+    es: { name: 'Nochevieja Corso Como y Porta Garibaldi Milán 2027: Discotecas', shortName: 'Corso Como 2027', zone: 'Corso Como, Porta Garibaldi, Via Tocqueville, Moscova & Cenisio' },
+    fr: { name: 'Réveillon Corso Como et Porta Garibaldi Milan 2027 : Clubs', shortName: 'Corso Como 2027', zone: 'Corso Como, Porta Garibaldi, Via Tocqueville, Moscova & Cenisio' },
+    de: { name: 'Silvester Corso Como & Porta Garibaldi Mailand 2027: Clubs', shortName: 'Corso Como 2027', zone: 'Corso Como, Porta Garibaldi, Via Tocqueville, Moscova & Cenisio' },
+    pt: { name: 'Réveillon Corso Como e Porta Garibaldi Milão 2027: Baladas', shortName: 'Corso Como 2027', zone: 'Corso Como, Porta Garibaldi, Via Tocqueville, Moscova & Cenisio' },
+  },
+  'g-169': {
+    en: { name: 'Milan NYE 2027 Brera & Moscova Gala Dinners & Clubs Guide', shortName: 'Brera & Moscova', zone: 'Brera, Moscova, Corso Garibaldi, Scala, Piazza Affari & Sempione' },
+    it: { name: 'Capodanno Brera e Moscova Milano 2027: Ristoranti, Cenoni e Club', shortName: 'Brera & Moscova', zone: 'Brera, Moscova, Corso Garibaldi, Scala, Piazza Affari & Sempione' },
+    es: { name: 'Nochevieja Brera y Moscova Milán 2027: Restaurantes y Clubes', shortName: 'Brera y Moscova', zone: 'Brera, Moscova, Corso Garibaldi, Scala, Piazza Affari & Sempione' },
+    fr: { name: 'Réveillon Brera et Moscova Milan 2027 : Dîners de Gala et Clubs', shortName: 'Brera & Moscova', zone: 'Brera, Moscova, Corso Garibaldi, Scala, Piazza Affari & Sempione' },
+    de: { name: 'Silvester Brera & Moscova Mailand 2027: Galadinner & Clubs', shortName: 'Brera & Moscova', zone: 'Brera, Moscova, Corso Garibaldi, Scala, Piazza Affari & Sempione' },
+    pt: { name: 'Réveillon Brera e Moscova Milão 2027: Ceias de Gala e Baladas', shortName: 'Brera e Moscova', zone: 'Brera, Moscova, Corso Garibaldi, Scala, Piazza Affari & Sempione' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {
