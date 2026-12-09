@@ -151,7 +151,7 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     soloAgeH3: '2. Pubblico internazionale, mini-gruppo WhatsApp dal 20 dicembre e trasporti',
     soloAgeBody: 'Dal 20 dicembre 2026 attiviamo i mini-gruppi WhatsApp divisi per locale e fascia d’età così conosci altri viaggiatori internazionali prima ancora di arrivare al club. Tutti i locali partner in città sono serviti dalle linee metro M1, M2, M5 e dai bus notturni ATM.',
     soloPayH3: '3. Pagamento online multivaluta, rateizzazione BNPL e condizioni trasparenti',
-    soloPayBody: 'Paghi direttamente online in EUR, USD, GBP o CHF anche a rate con Klarna, Scalapay, Affirm e Afterpay. Sugli acquisti tramite checkout del sito o link Concierge WhatsApp si applica il +20% Servizio di Conciergerie & Transaction Fees (15% sul pacchetto 5 giorni World Winter Week Aprica; nessun costo aggiuntivo tramite link affiliato Xceed o bonifico bancario).',
+    soloPayBody: 'Paghi direttamente online in EUR, USD, GBP o CHF anche a rate con Klarna, Scalapay, Affirm e Afterpay. Sugli acquisti tramite checkout del sito o link Concierge WhatsApp si applica il +20% Servizio di Conciergerie & Transaction Fees (15% sul pacchetto 5 giorni World Winter Week Aprica; nessun costo aggiuntivo tramite link affiliato Xceed).',
     singleGuideH2: 'Tavoli Condivisi per Single: Cena Conviviale e Tavolo VIP per Fascia d’Età',
     singleDinnerH3: '1. Tavoli condivisi per Gran Cenone, Cena Cantata e Royal Buffet dalle 20:30',
     singleDinnerBody: 'Niente sale anonime o etichette imbarazzanti: ti siedi a una vera tavolata conviviale nei locali simbolo della notte milanese (Pineta Cena Cantata Under 30, Just Me Gran Galà 30-49, Voya Rooftop 25-50, Bobino Legends, 55 Milano, Carlsberg Øl e Bischeri Over 50), composta dal nostro Concierge unendo ospiti della tua stessa fascia anagrafica.',
@@ -215,7 +215,7 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     ],
     feeFaq: [
       'Come funzionano pagamenti, rate Klarna/Scalapay e Servizio di Conciergerie?',
-      'Sugli acquisti tramite checkout interno di nightlifemilan.com (con Carta, Apple Pay, Google Pay, Klarna, Scalapay, Affirm e Afterpay) o tramite link di pagamento Concierge WhatsApp si applica il +20% Servizio di Conciergerie & Transaction Fees (15% solo per World Winter Week Aprica). Nessun costo aggiuntivo acquistando tramite link affiliato Xceed o bonifico bancario concordato su WhatsApp +39 351 912 7047.'
+      'Sugli acquisti tramite checkout interno di nightlifemilan.com (con Carta, Apple Pay, Google Pay, Klarna, Scalapay, Affirm e Afterpay) o tramite link di pagamento Concierge WhatsApp si applica il +20% Servizio di Conciergerie & Transaction Fees (15% solo per World Winter Week Aprica). Nessun costo aggiuntivo acquistando tramite link affiliato Xceed. Assistenza su WhatsApp +39 351 912 7047.'
     ],
   },
   en: {
@@ -262,7 +262,7 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     soloAgeH3: '2. English-speaking crowd, December 20 WhatsApp mini-group & metro access',
     soloAgeBody: 'Starting December 20, 2026, every verified solo guest joins the official WhatsApp mini-group for their chosen venue and age band so you meet fellow international travelers before stepping inside. Central partner venues connect directly via M1, M2, M5 metro lines and ATM night buses.',
     soloPayH3: '3. Multi-currency payment, BNPL installments & transparent fee policy',
-    soloPayBody: 'Pay online in EUR, USD, GBP, or CHF with Card, Apple Pay, Google Pay, Klarna, Affirm, Afterpay/Clearpay, or Scalapay. Checkout purchases on nightlifemilan.com and WhatsApp Concierge payment links carry a +20% Concierge Service & Transaction Fees (+15% on the 5-day Aprica World Winter Week package; no extra fee via official Xceed affiliate links or agreed bank transfer).',
+    soloPayBody: 'Pay online in EUR, USD, GBP, or CHF with Card, Apple Pay, Google Pay, Klarna, Affirm, Afterpay/Clearpay, or Scalapay. Checkout purchases on nightlifemilan.com and WhatsApp Concierge payment links carry a +20% Concierge Service & Transaction Fees (+15% on the 5-day Aprica World Winter Week package; no extra fee via official Xceed affiliate links).',
     singleGuideH2: 'Singles Shared Tables in Milan: Seated Dinner & VIP Bottle Service by Age Band',
     singleDinnerH3: '1. Shared Gala Dinners, Singing Dinner Shows & Royal Buffets from 20:30',
     singleDinnerBody: 'Forget awkward speed-dating halls: take your seat at an authentic convivial dinner table inside Milan’s most sought-after clubs (Pineta Under-30 Singing Dinner, Just Me Torre Branca Luxury Gala 30-49, Voya Rooftop 25-50, Bobino Legends, 55 Milano, Carlsberg Øl, and Bischeri Over 50), curated by homogeneous age brackets.',
@@ -326,7 +326,7 @@ export const EXPANSION_SEEDS_35: Readonly<Record<LocaleCode, ExpansionLocaleSeed
     ],
     feeFaq: [
       'How do multi-currency payments, Klarna/Affirm installments, and Concierge fees work?',
-      'Direct website checkouts on nightlifemilan.com (Card, Apple Pay, Google Pay, Klarna, Affirm, Afterpay/Clearpay, Scalapay) and WhatsApp Concierge payment links include a +20% Concierge Service & Transaction Fees (+15% on World Winter Week Aprica). No extra fee applies when purchasing via official Xceed affiliate links or agreed bank transfer on WhatsApp +39 351 912 7047.'
+      'Direct website checkouts on nightlifemilan.com (Card, Apple Pay, Google Pay, Klarna, Affirm, Afterpay/Clearpay, Scalapay) and WhatsApp Concierge payment links include a +20% Concierge Service & Transaction Fees (+15% on World Winter Week Aprica). No extra fee applies when purchasing via official Xceed affiliate links. Help on WhatsApp +39 351 912 7047.'
     ],
   },
   ...EXPANSION_LOCALES_TIER_A,

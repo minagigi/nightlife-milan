@@ -77,7 +77,7 @@ const GATE_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', 
       'Biglietti e Tavoli 31/12 tramite Concierge +39 351 912 7047 (prepagamento 100%)',
     ],
     sourceBasis:
-      'Tariffe confermate PERREO XL Capodanno 2027 al Gate Milano: biglietti per fascia oraria 20€–45€/50€ e tavoli fino a 10 ospiti 500€ Pista / 600€ Privé VIP. Acquisto diretto via Concierge WhatsApp +39 351 912 7047 (prepagamento 100% Carta / Online Card, bonifico o link).',
+      'Tariffe confermate PERREO XL Capodanno 2027 al Gate Milano: biglietti per fascia oraria 20€–45€/50€ e tavoli fino a 10 ospiti 500€ Pista / 600€ Privé VIP. Acquisto diretto via Concierge WhatsApp +39 351 912 7047 (prepagamento 100% Carta / Online Card o link).',
     pageCopy: {
       musicLabel: 'Genere e Format',
       tocPrices: '2. Biglietti a Fasce e Tavoli VIP Capodanno',
@@ -85,7 +85,7 @@ const GATE_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', 
       alertBody:
         'Per la notte di Capodanno al Gate Milano (PERREO XL) biglietti e tavoli Privé si prenotano direttamente con il Concierge Nightlife Milan su WhatsApp +39 351 912 7047 con prepagamento al 100%.',
       bookingSubtitle:
-        'Chiedi disponibilità su WhatsApp, completa il prepagamento via Carta / Online Card, bonifico o link e ricevi la conferma ufficiale per l’ingresso.',
+        'Chiedi disponibilità su WhatsApp, completa il prepagamento via Carta / Online Card o link e ricevi la conferma ufficiale per l’ingresso.',
       shots: [
         'Main Room e Palco Gate Milano',
         'Atmosfera Reggaeton e Bar Mezzanotte',
@@ -138,7 +138,7 @@ const GATE_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', 
       alertBody:
         'For New Year’s Eve at Gate Milano (PERREO XL), both tickets and VIP tables are booked directly through Nightlife Milan Concierge on WhatsApp +39 351 912 7047 with 100% prepayment.',
       bookingSubtitle:
-        'Check availability on WhatsApp, prepay 100% via Carta / Online Card, bank transfer, or payment link, and receive your booking confirmation.',
+        'Check availability on WhatsApp, prepay 100% via Carta / Online Card or payment link, and receive your booking confirmation.',
       shots: [
         'Gate Milano Main Room & Stage',
         'Reggaeton Energy & Midnight Bar',
@@ -191,7 +191,7 @@ const GATE_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', 
       alertBody:
         'Para Nochevieja en Gate Milano (PERREO XL) tanto entradas como mesas VIP se reservan directamente con el Concierge Nightlife Milan por WhatsApp +39 351 912 7047 con prepago al 100%.',
       bookingSubtitle:
-        'Consulta disponibilidad en WhatsApp, completa el prepago por Carta / Online Card, transferencia o enlace y recibe tu confirmación.',
+        'Consulta disponibilidad en WhatsApp, completa el prepago por Carta / Online Card o enlace y recibe tu confirmación.',
       shots: [
         'Sala Principal Gate Milano',
         'Ambiente Reggaetón y Barra Nocturna',
@@ -244,7 +244,7 @@ const GATE_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', 
       alertBody:
         'Pour la nuit du Réveillon à Gate Milano (PERREO XL), billets et tables VIP se réservent directement auprès du Concierge Nightlife Milan sur WhatsApp +39 351 912 7047 avec prépaiement 100%.',
       bookingSubtitle:
-        'Vérifiez la disponibilité sur WhatsApp, réglez à 100% par Carta / Online Card, virement ou lien et recevez votre confirmation.',
+        'Vérifiez la disponibilité sur WhatsApp, réglez à 100% par Carta / Online Card ou lien et recevez votre confirmation.',
       shots: [
         'Grande Salle & Scène Gate Milano',
         'Ambiance Reggaeton & Bar de Minuit',
@@ -297,7 +297,7 @@ const GATE_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', 
       alertBody:
         'Für Silvester im Gate Milano (PERREO XL) werden Tickets und VIP-Tische direkt über den Nightlife Milan Concierge per WhatsApp +39 351 912 7047 mit 100% Vorauszahlung gebucht.',
       bookingSubtitle:
-        'Verfügbarkeit per WhatsApp prüfen, 100% über Carta / Online Card, Überweisung oder Zahlungslink begleichen und Bestätigung erhalten.',
+        'Verfügbarkeit per WhatsApp prüfen, 100% über Carta / Online Card oder Zahlungslink begleichen und Bestätigung erhalten.',
       shots: [
         'Haupthalle & Bühne Gate Milano',
         'Reggaeton-Atmosphäre & Mitternachtsbar',
@@ -350,7 +350,7 @@ const GATE_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', 
       alertBody:
         'Para a noite de Réveillon no Gate Milano (PERREO XL), ingressos e mesas VIP são reservados diretamente com o Concierge Nightlife Milan pelo WhatsApp +39 351 912 7047 com pré-pagamento de 100%.',
       bookingSubtitle:
-        'Consulte a disponibilidade no WhatsApp, pague 100% via Carta / Online Card, transferência ou link e receba a confirmação.',
+        'Consulte a disponibilidade no WhatsApp, pague 100% via Carta / Online Card ou link e receba a confirmação.',
       shots: [
         'Salão Principal e Palco Gate Milano',
         'Clima Reggaeton e Bar da Virada',
@@ -403,7 +403,7 @@ const GATE_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', 
       alertBody:
         'Voor Oud & Nieuw bij Gate Milano (PERREO XL) worden zowel tickets als VIP-tafels rechtstreeks via Nightlife Milan Concierge op WhatsApp +39 351 912 7047 geboekt met 100% vooruitbetaling.',
       bookingSubtitle:
-        'Controleer beschikbaarheid op WhatsApp, betaal vooraf via Carta / Online Card, overschrijving of betaallink en ontvang je bevestiging.',
+        'Controleer beschikbaarheid op WhatsApp, betaal vooraf via Carta / Online Card of betaallink en ontvang je bevestiging.',
       shots: [
         'Hoofdzaal & Podium Gate Milano',
         'Reggaeton-sfeer & Middernachtbar',
@@ -560,7 +560,7 @@ const ALL_GATE_PACKS: Record<LocaleCode, GateLocalePack> = {
       alertTitle: '12月31日跨年夜官方礼宾预订',
       alertBody:
         'Gate Milano PERREO XL 跨年专场的门票及 VIP 卡座均须通过 Nightlife Milan 礼宾 WhatsApp +39 351 912 7047 全额预付预订。',
-      bookingSubtitle: '通过 WhatsApp 查询余位，使用 线上银行卡支付银行转账或付款链接完成100%预付并获取确认。',
+      bookingSubtitle: '通过 WhatsApp 查询余位，使用在线刷卡或付款链接完成100%预付并获取确认。',
       shots: ['Gate Milano 主厅舞台', 'Reggaeton 跨年吧台', '舞池及 Privé VIP 卡座区', 'Via Valtellina 俱乐部入口'],
     },
   ),
@@ -761,7 +761,7 @@ const ALL_GATE_PACKS: Record<LocaleCode, GateLocalePack> = {
       tocPrices: '2. Ticéid & Boird VIP',
       alertTitle: 'ÁIRITHINTÍ OIFIGIÚLA 31 NOLLAIG',
       alertBody: 'Chun ticéad nó bord VIP a chur in áirithe do Gate Milano (PERREO XL), scríobh ar WhatsApp +39 351 912 7047 le réamhíocaíocht 100%.',
-      bookingSubtitle: 'Fiafraigh ar WhatsApp agus íoc roimh ré le Online Card nó aistriú bainc.',
+      bookingSubtitle: 'Fiafraigh ar WhatsApp agus íoc roimh ré le Online Card nó nasc íocaíochta.',
       shots: ['Príomh-seomra Gate Milano', 'Atmaisféar Reggaeton', 'Boird Rince & VIP Privé', 'Bealach isteach Via Valtellina'],
     },
   ),

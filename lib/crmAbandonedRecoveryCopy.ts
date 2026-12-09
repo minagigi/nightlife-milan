@@ -89,7 +89,7 @@ function buildCopyPack(lang: 'it' | 'en' | 'fr' | 'de' | 'es', stepId: RecoveryS
       refLabel: 'Riferimento',
       conciergeBoxTitle: 'Serve aiuto su orari, tavolo o menù?',
       conciergeBoxBody:
-        'Puoi rispondere direttamente a questa email oppure scriverci su WhatsApp al +39 351 912 7047 (anche per variazioni alimentari o pagamento tramite bonifico istantaneo).',
+        'Puoi rispondere direttamente a questa email oppure scriverci su WhatsApp al +39 351 912 7047 (anche per variazioni alimentari o per ricevere il link di pagamento).',
       conciergeButtonLabel: 'Scrivi al Concierge su WhatsApp',
       fallbackLinkNote: 'Se il pulsante non si apre, usa questo link diretto:',
       unsubscribeNote: 'Ricevi questa comunicazione di servizio per una richiesta avviata su Nightlife Milan.',
@@ -120,7 +120,7 @@ function buildCopyPack(lang: 'it' | 'en' | 'fr' | 'de' | 'es', stepId: RecoveryS
         lead: (c) =>
           `la tua richiesta per ${c.venueSummary} risulta ancora in attesa di conferma. Ti scriviamo per sapere se avevi bisogno di chiarimenti prima di bloccare i posti.`,
         bodySecond: () =>
-          'Se viaggi in gruppo, vuoi segnalare intolleranze per la cucina o preferisci concordare il bonifico bancario diretto senza commissioni online, il nostro team su WhatsApp ti risponde in pochi minuti.',
+          'Se viaggi in gruppo, vuoi segnalare intolleranze per la cucina o preferisci ricevere il link di pagamento direttamente in chat, il nostro team su WhatsApp ti risponde in pochi minuti.',
         psNote: () =>
           'P.S. Anche se la sessione precedente era scaduta, il pulsante qui sopra apre subito una nuova sessione di pagamento valida.',
         whatsapp: (c, n) =>
@@ -168,7 +168,7 @@ function buildCopyPack(lang: 'it' | 'en' | 'fr' | 'de' | 'es', stepId: RecoveryS
       refLabel: 'Référence',
       conciergeBoxTitle: 'Une question sur les horaires, la table ou le menu ?',
       conciergeBoxBody:
-        'Répondez directement à cet e-mail ou écrivez-nous sur WhatsApp au +39 351 912 7047 pour toute précision ou pour régler par virement instantané.',
+        'Répondez directement à cet e-mail ou écrivez-nous sur WhatsApp au +39 351 912 7047 pour toute précision ou pour recevoir votre lien de paiement.',
       conciergeButtonLabel: 'Écrire au Concierge sur WhatsApp',
       fallbackLinkNote: 'Si le bouton ne s’ouvre pas, utilisez ce lien direct :',
       unsubscribeNote: 'Vous recevez ce message suite à une demande commencée sur Nightlife Milan.',
@@ -196,7 +196,7 @@ function buildCopyPack(lang: 'it' | 'en' | 'fr' | 'de' | 'es', stepId: RecoveryS
         lead: (c) =>
           `votre demande pour ${c.venueSummary} est toujours en attente. Nous voulions vérifier si vous aviez besoin d’informations complémentaires avant de bloquer vos places.`,
         bodySecond: () =>
-          'Notre équipe sur WhatsApp vous répond rapidement pour toute demande de groupe, d’allergies alimentaires ou de virement bancaire.',
+          'Notre équipe sur WhatsApp vous répond rapidement pour toute demande de groupe, d’allergies alimentaires ou de paiement.',
         psNote: () => 'P.-S. Le bouton ci-dessus génère automatiquement une nouvelle session de paiement valide.',
         whatsapp: (c, n) =>
           `${n ? `Bonjour ${n}, ` : 'Bonjour, '}je reviens vers vous depuis Nightlife Milan concernant ${c.packageSummary}. Aviez-vous une question sur l’entrée, la table ou le menu ? Pour confirmer directement : ${c.recoveryUrl}`,
@@ -269,7 +269,7 @@ function buildCopyPack(lang: 'it' | 'en' | 'fr' | 'de' | 'es', stepId: RecoveryS
         lead: (c) =>
           `Ihre Anfrage für ${c.venueSummary} ist noch offen. Geben Sie uns gern Bescheid, falls vor der Bestätigung noch Fragen zu Ablauf, Menü oder Gruppenplätzen bestehen.`,
         bodySecond: () =>
-          'Unser Concierge-Team antwortet Ihnen kurzfristig per E-Mail oder WhatsApp, auch falls Sie eine Direktüberweisung bevorzugen.',
+          'Unser Concierge-Team antwortet Ihnen kurzfristig per E-Mail oder WhatsApp, auch wenn Sie einen Zahlungslink wünschen.',
         psNote: () => 'P.S. Über den Button oben wird automatisch eine frische Zahlungssitzung geöffnet.',
         whatsapp: (c, n) =>
           `${n ? `Hallo ${n}, ` : 'Hallo, '}kurze Rückfrage von Nightlife Milan zu ${c.packageSummary}: Haben Sie noch Fragen zu Einlasszeit, Tisch oder Menü? Direktlink zur Bestätigung: ${c.recoveryUrl}`,
@@ -314,7 +314,7 @@ function buildCopyPack(lang: 'it' | 'en' | 'fr' | 'de' | 'es', stepId: RecoveryS
       refLabel: 'Referencia',
       conciergeBoxTitle: '¿Tienes dudas sobre horarios, mesa o menú?',
       conciergeBoxBody:
-        'Puedes responder a este correo o escribirnos por WhatsApp al +39 351 912 7047 para atención directa o pago por transferencia inmediata.',
+        'Puedes responder a este correo o escribirnos por WhatsApp al +39 351 912 7047 para atención directa o para recibir tu enlace de pago.',
       conciergeButtonLabel: 'Escribir al Concierge por WhatsApp',
       fallbackLinkNote: 'Si el botón no se abre, utiliza este enlace directo:',
       unsubscribeNote: 'Recibes este aviso por una solicitud iniciada en Nightlife Milan.',
@@ -342,7 +342,7 @@ function buildCopyPack(lang: 'it' | 'en' | 'fr' | 'de' | 'es', stepId: RecoveryS
         lead: (c) =>
           `tu solicitud para ${c.venueSummary} sigue pendiente de confirmación. Queríamos saber si tenías alguna consulta antes de asegurar tus plazas.`,
         bodySecond: () =>
-          'Nuestro equipo en WhatsApp te ayuda al momento con mesas de grupo, alergias alimentarias o transferencia bancaria directa.',
+          'Nuestro equipo en WhatsApp te ayuda al momento con mesas de grupo, alergias alimentarias o dudas sobre el pago.',
         psNote: () => 'P. D. El botón superior abre automáticamente una nueva sesión de pago activa.',
         whatsapp: (c, n) =>
           `${n ? `Hola ${n}, ` : 'Hola, '}te escribo de Nightlife Milan por tu solicitud para ${c.packageSummary}. ¿Tenías alguna duda sobre acceso, mesa o menú? Para confirmar directamente: ${c.recoveryUrl}`,
@@ -387,7 +387,7 @@ function buildCopyPack(lang: 'it' | 'en' | 'fr' | 'de' | 'es', stepId: RecoveryS
     refLabel: 'Reference',
     conciergeBoxTitle: 'Questions about entry time, VIP tables or menu?',
     conciergeBoxBody:
-      'Reply directly to this email or message our Milan Concierge on WhatsApp at +39 351 912 7047 (including dietary requests or direct bank transfer with zero online fees).',
+      'Reply directly to this email or message our Milan Concierge on WhatsApp at +39 351 912 7047 (including dietary requests or to receive your secure payment link).',
     conciergeButtonLabel: 'Message Concierge on WhatsApp',
     fallbackLinkNote: 'If the button above does not open, use this direct link:',
     unsubscribeNote: 'You are receiving this service reminder regarding a booking started on Nightlife Milan.',
@@ -417,7 +417,7 @@ function buildCopyPack(lang: 'it' | 'en' | 'fr' | 'de' | 'es', stepId: RecoveryS
       lead: (c) =>
         `your booking request for ${c.venueSummary} is still awaiting confirmation. We wanted to check whether you needed any details clarified before locking in your spots.`,
       bodySecond: () =>
-        'Whether you are organizing a group table, noting dietary preferences for the kitchen, or arranging an instant bank transfer, our WhatsApp Concierge replies within minutes.',
+        'Whether you are organizing a group table, noting dietary preferences for the kitchen, or requesting a secure payment link, our WhatsApp Concierge replies within minutes.',
       psNote: () =>
         'P.S. Even if an earlier payment window timed out, the button above automatically opens a fresh payment session.',
       whatsapp: (c, n) =>

@@ -986,7 +986,7 @@ function renderVipMilanSanSiroGuide(locale: LocaleCode): RenderedGuide {
       ['Late-Arrival VIP Table Hold (Until 01:00-01:30)', 'For 20:45 Serie A & Champions League Kickoffs', 'Guaranteed Booth Protection via WhatsApp Concierge', tl.dressSmartChic],
       ['Midweek Tue / Wed / Sun Night Fixtures', 'Just Me Torre Branca (7/7) & Hollywood Corso Como (7/7)', '250 - 1.500 EUR 100% Bottle Credit Open Every Night', tl.dressEveningElegance],
       ['Post-Match Attire Rule (No Jerseys / Scarves)', 'Smart Casual / Shirt Required at VIP Club Doors', 'Leave Stadium Merchandise in Car or Hotel Room', tl.dressBlackTie],
-      ['Transparent Partner Booking Channel', 'Official Xceed Link / Bank Transfer = 0% Extra Fee', '20 percent Concierge & Tx on Site Checkout / WA Link', tl.dressSmartChic],
+      ['Transparent Partner Booking Channel', 'Official Xceed Link = 0% Extra Fee', '20 percent Concierge & Tx on Site Checkout / WA Link', tl.dressSmartChic],
     ],
     locale,
   );

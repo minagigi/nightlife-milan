@@ -488,7 +488,7 @@ function renderNightclubTables2027Guide(locale: LocaleCode): RenderedGuide {
       ['Dancefloor Table (4 - 6 guests)', '200 - 400 EUR · Credited 100% in Bottles', tl.dressSmartChic, tl.statusConfirmed],
       ['Elevated Privé Booth (8 - 10 guests)', '500 - 1,000 EUR · Dedicated Hostess Service', tl.dressEveningElegance, tl.statusConfirmed],
       ['DJ-Console Super Privé (10 - 15 guests)', '900 - 2,500+ EUR · Skip-the-Line for the Whole Group', tl.dressBlackTie, tl.statusConfirmed],
-      ['Official Xceed Link or Bank Transfer', '0% Extra Cost on the Published Rate', tl.dressSmartChic, tl.statusConfirmed],
+      ['Official Xceed Link', '0% Extra Cost on the Published Rate', tl.dressSmartChic, tl.statusConfirmed],
       ['Site Checkout or WhatsApp Payment Link', '20 percent Conciergerie Service & Transaction Fees', tl.dressSmartChic, tl.statusConfirmed],
       ['Gattopardo Minimum Spend Model (NYE 2027)', tl.gattopardoRates, tl.dressBlackTie, tl.statusConfirmed],
     ],

@@ -14,7 +14,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "en": {
     "title": "New Year’s Eve 2027 at Money Club Milano · The Lights with DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Thursday, December 31, 2026",
-    "description": "New Year’s Eve 2027 “The Lights” at Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 in the World Join Center (M5 Portello, M1 Lotto), on Thursday, December 31, 2026. Francesco Giglio is on the decks with house and big hits. Four options: served dinner €150 per person, buffet €50 per person, party entry €40 and a table for 8 at €600. A sparkling wine toast at midnight is included for everyone. Times to be confirmed. Pay online on nightlifemilan.com (+20% Concierge Service & Transaction Fees, with Klarna, Scalapay, Affirm and Clearpay) or by 0%-fee bank transfer on WhatsApp +39 351 912 7047.",
+    "description": "New Year’s Eve 2027 “The Lights” at Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 in the World Join Center (M5 Portello, M1 Lotto), on Thursday, December 31, 2026. Francesco Giglio is on the decks with house and big hits. Four options: served dinner €150 per person, buffet €50 per person, party entry €40 and a table for 8 at €600. A sparkling wine toast at midnight is included for everyone. Times to be confirmed. Pay online on nightlifemilan.com (+20% Concierge Service & Transaction Fees, with Klarna, Scalapay, Affirm and Clearpay), also via a payment link on WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set by Francesco Giglio · house and big hits",
     "dressCode": "To be confirmed",
     "priceSummary": "Served dinner €150 · Buffet €50 · Party entry €40 · Table for 8 €600",
@@ -45,14 +45,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Thursday, December 31, 2026 · times to be confirmed",
       "DJ set by Francesco Giglio: house and big hits",
       "Served dinner €150 · Buffet €50 · Entry €40 · Table for 8 €600",
-      "Online payment (+20%) or 0%-fee bank transfer on WhatsApp +39 351 912 7047"
+      "Online payment (+20%) or payment link on WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Options, prices, menus and DJ from Money Club Milano’s official poster and price list for New Year’s Eve 2027 “The Lights”.",
     "scheduleHeading": "December 31 · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Booking & Payment Terms · Money Club Milano",
     "conditions": [
-      "Reservations at Money Club Milano (Viale Achille Papa 30, 20149 Milano) are confirmed with online payment on nightlifemilan.com (+20% Concierge Service & Transaction Fees, with Klarna, Scalapay, Affirm and Clearpay) or by 0%-fee bank transfer on WhatsApp +39 351 912 7047.",
+      "Reservations at Money Club Milano (Viale Achille Papa 30, 20149 Milano) are confirmed with online payment on nightlifemilan.com (+20% Concierge Service & Transaction Fees, with Klarna, Scalapay, Affirm and Clearpay) or via a payment link from the Concierge on WhatsApp +39 351 912 7047.",
       "Served dinner: add your menu choice (meat, fish or vegetarian) in the order notes or on WhatsApp. For allergies and large tables, message the concierge on WhatsApp +39 351 912 7047.",
       "Arrival times and dress code are still to be confirmed: we publish them as soon as the venue makes them official."
     ],
@@ -65,7 +65,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "How much is New Year’s Eve 2027 at Money Club Milano?",
-        "a": "Served dinner €150 per person, buffet €50 per person, party entry €40 with one drink, and a table for 8 at €600, all of it spent on food and drinks. Online checkout adds the Concierge Service & Transaction Fees (20%); a bank transfer arranged on WhatsApp +39 351 912 7047 carries no fee."
+        "a": "Served dinner €150 per person, buffet €50 per person, party entry €40 with one drink, and a table for 8 at €600, all of it spent on food and drinks. Online checkout adds the Concierge Service & Transaction Fees (20%); the same applies to payment links sent on WhatsApp +39 351 912 7047."
       },
       {
         "q": "What does the Money Club served dinner include?",
@@ -187,7 +187,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "it": {
     "title": "Capodanno 2027 al Money Club Milano · The Lights con DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Giovedì 31 dicembre 2026",
-    "description": "Capodanno 2027 «The Lights» al Lamborghini Money Club & Restaurant (Money Club Milano), in Viale Achille Papa 30 al World Join Center (M5 Portello, M1 Lotto), giovedì 31 dicembre 2026. In consolle Francesco Giglio con house e grandi successi. Quattro formule: cena servita 150 € a persona, buffet 50 € a persona, ingresso serata 40 € e tavolo per 8 persone 600 €. A mezzanotte brindisi di spumante incluso per tutti. Orari in aggiornamento. Pagamento online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, attivi Klarna, Scalapay, Affirm e Clearpay) oppure bonifico bancario a 0% commissioni su WhatsApp +39 351 912 7047.",
+    "description": "Capodanno 2027 «The Lights» al Lamborghini Money Club & Restaurant (Money Club Milano), in Viale Achille Papa 30 al World Join Center (M5 Portello, M1 Lotto), giovedì 31 dicembre 2026. In consolle Francesco Giglio con house e grandi successi. Quattro formule: cena servita 150 € a persona, buffet 50 € a persona, ingresso serata 40 € e tavolo per 8 persone 600 €. A mezzanotte brindisi di spumante incluso per tutti. Orari in aggiornamento. Pagamento online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, attivi Klarna, Scalapay, Affirm e Clearpay), anche con link di pagamento su WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set di Francesco Giglio · house e grandi successi",
     "dressCode": "In aggiornamento",
     "priceSummary": "Cena servita 150 € · Buffet 50 € · Ingresso serata 40 € · Tavolo per 8 persone 600 €",
@@ -218,14 +218,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Giovedì 31 dicembre 2026 · orari in aggiornamento",
       "DJ set di Francesco Giglio: house e grandi successi",
       "Cena servita 150 € · Buffet 50 € · Ingresso 40 € · Tavolo per 8 persone 600 €",
-      "Pagamento online (+20%) o bonifico a 0% commissioni su WhatsApp +39 351 912 7047"
+      "Pagamento online (+20%) o link di pagamento su WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Formule, prezzi, menù e DJ dalla locandina e dal listino ufficiali del Money Club Milano per il Capodanno 2027 «The Lights».",
     "scheduleHeading": "31 dicembre · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Prenotazione e pagamento · Money Club Milano",
     "conditions": [
-      "Prenotazioni al Money Club Milano (Viale Achille Papa 30, 20149 Milano) confermate con pagamento online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, attivi Klarna, Scalapay, Affirm e Clearpay) oppure con bonifico bancario a 0% commissioni su WhatsApp +39 351 912 7047.",
+      "Prenotazioni al Money Club Milano (Viale Achille Papa 30, 20149 Milano) confermate con pagamento online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, attivi Klarna, Scalapay, Affirm e Clearpay) oppure con il link di pagamento inviato dal Concierge su WhatsApp +39 351 912 7047.",
       "Cena servita: indica il menù scelto (carne, pesce o vegetariano) nelle note dell’ordine o su WhatsApp. Per allergie e tavolate scrivi al concierge su WhatsApp +39 351 912 7047.",
       "Orari di arrivo e dress code sono in aggiornamento: li pubblichiamo appena il locale li rende ufficiali."
     ],
@@ -238,7 +238,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Quanto costa il Capodanno 2027 al Money Club Milano?",
-        "a": "Cena servita 150 € a persona, buffet 50 € a persona, ingresso serata 40 € con un drink, tavolo per 8 persone 600 € interamente in consumazioni. Al checkout online si aggiunge il Servizio di Conciergerie & Transaction Fees (20%); con bonifico su WhatsApp +39 351 912 7047 nessuna commissione."
+        "a": "Cena servita 150 € a persona, buffet 50 € a persona, ingresso serata 40 € con un drink, tavolo per 8 persone 600 € interamente in consumazioni. Al checkout online si aggiunge il Servizio di Conciergerie & Transaction Fees (20%); lo stesso vale per il link di pagamento inviato su WhatsApp +39 351 912 7047."
       },
       {
         "q": "Cosa comprende la cena servita del Money Club?",
@@ -360,7 +360,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "es": {
     "title": "Nochevieja 2027 en Money Club Milano · The Lights con DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Jueves 31 de diciembre de 2026",
-    "description": "Nochevieja 2027 «The Lights» en Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, dentro del World Join Center (M5 Portello, M1 Lotto), el jueves 31 de diciembre de 2026. A los platos, Francesco Giglio con house y grandes éxitos. Cuatro opciones: cena servida 150 € por persona, bufé 50 € por persona, entrada a la fiesta 40 € y mesa para 8 personas 600 €. A medianoche, brindis con espumoso incluido para todos. Horarios por confirmar. Reserva confirmada mediante pago online en nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, también con Klarna, Scalapay, Affirm y Clearpay) o transferencia bancaria sin recargo (0%) en WhatsApp +39 351 912 7047.",
+    "description": "Nochevieja 2027 «The Lights» en Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, dentro del World Join Center (M5 Portello, M1 Lotto), el jueves 31 de diciembre de 2026. A los platos, Francesco Giglio con house y grandes éxitos. Cuatro opciones: cena servida 150 € por persona, bufé 50 € por persona, entrada a la fiesta 40 € y mesa para 8 personas 600 €. A medianoche, brindis con espumoso incluido para todos. Horarios por confirmar. Reserva confirmada mediante pago online en nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, también con Klarna, Scalapay, Affirm y Clearpay) o con el enlace de pago que envía el Concierge por WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set de Francesco Giglio · house y grandes éxitos",
     "dressCode": "Por confirmar",
     "priceSummary": "Cena servida 150 € · Bufé 50 € · Entrada a la fiesta 40 € · Mesa para 8 600 €",
@@ -391,14 +391,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Jueves 31 de diciembre de 2026 · horarios por confirmar",
       "DJ set de Francesco Giglio: house y grandes éxitos",
       "Cena servida 150 € · Bufé 50 € · Entrada 40 € · Mesa para 8 600 €",
-      "Pago online (+20%) o transferencia sin recargo (0%) en WhatsApp +39 351 912 7047"
+      "Pago online (+20%) o enlace de pago en WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Opciones, precios, menús y DJ tomados del cartel y la tarifa oficiales de Money Club Milano para la Nochevieja 2027 «The Lights».",
     "scheduleHeading": "31 de diciembre · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Condiciones de reserva y pago · Money Club Milano",
     "conditions": [
-      "Las reservas en Money Club Milano (Viale Achille Papa 30, 20149 Milano) se confirman mediante pago online en nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, también con Klarna, Scalapay, Affirm y Clearpay) o transferencia bancaria sin recargo (0%) en WhatsApp +39 351 912 7047.",
+      "Las reservas en Money Club Milano (Viale Achille Papa 30, 20149 Milano) se confirman mediante pago online en nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, también con Klarna, Scalapay, Affirm y Clearpay) o con el enlace de pago que envía el Concierge por WhatsApp +39 351 912 7047.",
       "Cena servida: indica tu menú (carne, pescado o vegetariano) en las notas del pedido o por WhatsApp. Para alergias o mesas grandes, escribe al concierge por WhatsApp +39 351 912 7047.",
       "Los horarios de llegada y el dress code están por confirmar: los publicaremos en cuanto el local los haga oficiales."
     ],
@@ -411,7 +411,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "¿Cuánto cuesta la Nochevieja 2027 en Money Club Milano?",
-        "a": "Cena servida 150 € por persona, bufé 50 € por persona, entrada a la fiesta 40 € con una consumición y mesa para 8 personas 600 €, todo canjeable en consumiciones. En el pago online se añade el Servizio di Conciergerie & Transaction Fees (20%); con transferencia gestionada por WhatsApp +39 351 912 7047 no hay recargo."
+        "a": "Cena servida 150 € por persona, bufé 50 € por persona, entrada a la fiesta 40 € con una consumición y mesa para 8 personas 600 €, todo canjeable en consumiciones. En el pago online se añade el Servizio di Conciergerie & Transaction Fees (20%); lo mismo se aplica al enlace de pago enviado por WhatsApp +39 351 912 7047."
       },
       {
         "q": "¿Qué incluye la cena servida de Money Club?",
@@ -533,7 +533,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "fr": {
     "title": "Réveillon du Nouvel An 2027 au Money Club Milano · The Lights avec DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Jeudi 31 décembre 2026",
-    "description": "Réveillon du Nouvel An 2027 « The Lights » au Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, au sein du World Join Center (M5 Portello, M1 Lotto), le jeudi 31 décembre 2026. Aux platines, Francesco Giglio entre house et grands tubes. Quatre formules : dîner servi 150 € par personne, buffet 50 € par personne, entrée soirée 40 € et table pour 8 personnes 600 €. À minuit, toast au mousseux offert à tous. Horaires à confirmer. Places bloquées par paiement en ligne sur nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, Klarna/Scalapay/Affirm/Clearpay inclus) ou virement bancaire sans frais (0%) via WhatsApp +39 351 912 7047.",
+    "description": "Réveillon du Nouvel An 2027 « The Lights » au Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, au sein du World Join Center (M5 Portello, M1 Lotto), le jeudi 31 décembre 2026. Aux platines, Francesco Giglio entre house et grands tubes. Quatre formules : dîner servi 150 € par personne, buffet 50 € par personne, entrée soirée 40 € et table pour 8 personnes 600 €. À minuit, toast au mousseux offert à tous. Horaires à confirmer. Places bloquées par paiement en ligne sur nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, Klarna/Scalapay/Affirm/Clearpay inclus) ou via le lien de paiement envoyé sur WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set de Francesco Giglio · house et grands tubes",
     "dressCode": "À confirmer",
     "priceSummary": "Dîner servi 150 € · Buffet 50 € · Entrée soirée 40 € · Table pour 8 600 €",
@@ -564,14 +564,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Jeudi 31 décembre 2026 · horaires à confirmer",
       "DJ set de Francesco Giglio : house et grands tubes",
       "Dîner servi 150 € · Buffet 50 € · Entrée 40 € · Table pour 8 600 €",
-      "Paiement en ligne (+20%) ou virement sans frais (0%) via WhatsApp +39 351 912 7047"
+      "Paiement en ligne (+20%) ou lien de paiement via WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Formules, tarifs, menus et DJ repris de l’affiche et de la grille tarifaire officielles du Money Club Milano pour le Réveillon 2027 « The Lights ».",
     "scheduleHeading": "31 décembre · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Conditions de réservation et de paiement · Money Club Milano",
     "conditions": [
-      "Les réservations au Money Club Milano (Viale Achille Papa 30, 20149 Milano) sont confirmées par paiement en ligne sur nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, Klarna/Scalapay/Affirm/Clearpay inclus) ou virement bancaire sans frais (0%) via WhatsApp +39 351 912 7047.",
+      "Les réservations au Money Club Milano (Viale Achille Papa 30, 20149 Milano) sont confirmées par paiement en ligne sur nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, Klarna/Scalapay/Affirm/Clearpay inclus) ou via le lien de paiement envoyé par le Concierge sur WhatsApp +39 351 912 7047.",
       "Dîner servi : précisez votre menu (viande, poisson ou végétarien) dans les notes de commande ou sur WhatsApp. Pour les allergies ou les grandes tablées, écrivez au concierge sur WhatsApp +39 351 912 7047.",
       "Les horaires d’arrivée et le dress code restent à confirmer : nous les publions dès que l’établissement les officialise."
     ],
@@ -584,7 +584,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Combien coûte le Réveillon 2027 au Money Club Milano ?",
-        "a": "Dîner servi 150 € par personne, buffet 50 € par personne, entrée soirée 40 € avec une boisson et table pour 8 personnes 600 €, entièrement à consommer. Le paiement en ligne ajoute le Servizio di Conciergerie & Transaction Fees (20%) ; un virement organisé via WhatsApp +39 351 912 7047 est sans frais."
+        "a": "Dîner servi 150 € par personne, buffet 50 € par personne, entrée soirée 40 € avec une boisson et table pour 8 personnes 600 €, entièrement à consommer. Le paiement en ligne ajoute le Servizio di Conciergerie & Transaction Fees (20%) ; il en va de même pour le lien de paiement envoyé via WhatsApp +39 351 912 7047."
       },
       {
         "q": "Que comprend le dîner servi du Money Club ?",
@@ -706,7 +706,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "de": {
     "title": "Silvester 2027 im Money Club Milano · The Lights mit DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Donnerstag, 31. Dezember 2026",
-    "description": "Silvester 2027 „The Lights“ im Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 im World Join Center (M5 Portello, M1 Lotto), am Donnerstag, 31. Dezember 2026. Am DJ-Pult steht Francesco Giglio mit House und großen Hits. Vier Optionen: gesetztes Dinner 150 € pro Person, Buffet 50 € pro Person, Party-Eintritt 40 € und Tisch für 8 Personen 600 €. Um Mitternacht gibt es für alle einen Sekt zum Anstoßen. Uhrzeiten folgen. Verbindliche Reservierung per Online-Checkout auf nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees inkl. Klarna, Scalapay, Affirm, Clearpay) oder per Überweisung mit 0% Aufschlag über WhatsApp +39 351 912 7047.",
+    "description": "Silvester 2027 „The Lights“ im Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 im World Join Center (M5 Portello, M1 Lotto), am Donnerstag, 31. Dezember 2026. Am DJ-Pult steht Francesco Giglio mit House und großen Hits. Vier Optionen: gesetztes Dinner 150 € pro Person, Buffet 50 € pro Person, Party-Eintritt 40 € und Tisch für 8 Personen 600 €. Um Mitternacht gibt es für alle einen Sekt zum Anstoßen. Uhrzeiten folgen. Verbindliche Reservierung per Online-Checkout auf nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees inkl. Klarna, Scalapay, Affirm, Clearpay); Fragen beantworten wir auf WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ-Set von Francesco Giglio · House und große Hits",
     "dressCode": "Folgt",
     "priceSummary": "Gesetztes Dinner 150 € · Buffet 50 € · Party-Eintritt 40 € · Tisch für 8 600 €",
@@ -737,14 +737,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Donnerstag, 31. Dezember 2026 · Uhrzeiten folgen",
       "DJ-Set von Francesco Giglio: House und große Hits",
       "Gesetztes Dinner 150 € · Buffet 50 € · Eintritt 40 € · Tisch für 8 600 €",
-      "Online-Zahlung (+20%) oder Überweisung mit 0% Aufschlag über WhatsApp +39 351 912 7047"
+      "Online-Zahlung (+20%) oder Zahlungslink über WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Optionen, Preise, Menüs und DJ laut offiziellem Plakat und Preisliste des Money Club Milano für Silvester 2027 „The Lights“.",
     "scheduleHeading": "31. Dezember · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Reservierungs- und Zahlungsbedingungen · Money Club Milano",
     "conditions": [
-      "Reservierungen im Money Club Milano (Viale Achille Papa 30, 20149 Milano) werden bestätigt per Online-Checkout auf nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees inkl. Klarna, Scalapay, Affirm, Clearpay) oder per Überweisung mit 0% Aufschlag über WhatsApp +39 351 912 7047.",
+      "Reservierungen im Money Club Milano (Viale Achille Papa 30, 20149 Milano) werden bestätigt per Online-Checkout auf nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees inkl. Klarna, Scalapay, Affirm, Clearpay); Fragen beantworten wir auf WhatsApp +39 351 912 7047.",
       "Gesetztes Dinner: Geben Sie Ihre Menüwahl (Fleisch, Fisch oder vegetarisch) in den Bestellnotizen oder per WhatsApp an. Bei Allergien oder großen Gruppen schreiben Sie dem Concierge per WhatsApp +39 351 912 7047.",
       "Einlasszeiten und Dresscode stehen noch nicht fest: Wir veröffentlichen sie, sobald die Location sie offiziell bekannt gibt."
     ],
@@ -757,7 +757,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Was kostet Silvester 2027 im Money Club Milano?",
-        "a": "Gesetztes Dinner 150 € pro Person, Buffet 50 € pro Person, Party-Eintritt 40 € mit einem Getränk und Tisch für 8 Personen 600 €, komplett in Verzehr umsetzbar. Beim Online-Checkout kommt die Servizio di Conciergerie & Transaction Fees (20%) hinzu; eine über WhatsApp +39 351 912 7047 vereinbarte Überweisung ist aufschlagfrei."
+        "a": "Gesetztes Dinner 150 € pro Person, Buffet 50 € pro Person, Party-Eintritt 40 € mit einem Getränk und Tisch für 8 Personen 600 €, komplett in Verzehr umsetzbar. Beim Online-Checkout kommt die Servizio di Conciergerie & Transaction Fees (20%) hinzu; dasselbe gilt für Zahlungslinks über WhatsApp +39 351 912 7047."
       },
       {
         "q": "Was ist im gesetzten Dinner des Money Club enthalten?",
@@ -879,7 +879,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "pt": {
     "title": "Réveillon 2027 no Money Club Milano · The Lights com DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Quinta-feira, 31 de dezembro de 2026",
-    "description": "Réveillon 2027 «The Lights» no Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, no World Join Center (M5 Portello, M1 Lotto), quinta-feira, 31 de dezembro de 2026. Nas pick-ups, Francesco Giglio com house e grandes sucessos. Quatro opções: jantar servido 150 € por pessoa, buffet 50 € por pessoa, entrada na festa 40 € e mesa para 8 pessoas 600 €. À meia-noite, brinde com espumante incluído para todos. Horários a confirmar. Reserva garantida via checkout online em nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, aceitando Klarna/Scalapay/Affirm/Clearpay) ou transferência bancária com 0% de taxa pelo WhatsApp +39 351 912 7047.",
+    "description": "Réveillon 2027 «The Lights» no Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, no World Join Center (M5 Portello, M1 Lotto), quinta-feira, 31 de dezembro de 2026. Nas pick-ups, Francesco Giglio com house e grandes sucessos. Quatro opções: jantar servido 150 € por pessoa, buffet 50 € por pessoa, entrada na festa 40 € e mesa para 8 pessoas 600 €. À meia-noite, brinde com espumante incluído para todos. Horários a confirmar. Reserva garantida via checkout online em nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, aceitando Klarna/Scalapay/Affirm/Clearpay) ou pelo link de pagamento enviado pelo Concierge no WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set de Francesco Giglio · house e grandes sucessos",
     "dressCode": "A confirmar",
     "priceSummary": "Jantar servido 150 € · Buffet 50 € · Entrada na festa 40 € · Mesa para 8 600 €",
@@ -910,14 +910,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Quinta-feira, 31 de dezembro de 2026 · horários a confirmar",
       "DJ set de Francesco Giglio: house e grandes sucessos",
       "Jantar servido 150 € · Buffet 50 € · Entrada 40 € · Mesa para 8 600 €",
-      "Pagamento online (+20%) ou transferência com 0% de taxa pelo WhatsApp +39 351 912 7047"
+      "Pagamento online (+20%) ou link de pagamento pelo WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Opções, preços, menus e DJ conforme o cartaz e a tabela de preços oficiais do Money Club Milano para o Réveillon 2027 «The Lights».",
     "scheduleHeading": "31 de dezembro · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Condições de reserva e pagamento · Money Club Milano",
     "conditions": [
-      "As reservas no Money Club Milano (Viale Achille Papa 30, 20149 Milano) são confirmadas via checkout online em nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, aceitando Klarna/Scalapay/Affirm/Clearpay) ou transferência bancária com 0% de taxa pelo WhatsApp +39 351 912 7047.",
+      "As reservas no Money Club Milano (Viale Achille Papa 30, 20149 Milano) são confirmadas via checkout online em nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, aceitando Klarna/Scalapay/Affirm/Clearpay) ou pelo link de pagamento enviado pelo Concierge no WhatsApp +39 351 912 7047.",
       "Jantar servido: indique o seu menu (carne, peixe ou vegetariano) nas observações do pedido ou pelo WhatsApp. Para alergias ou mesas grandes, escreva ao concierge no WhatsApp +39 351 912 7047.",
       "Os horários de chegada e o dress code ainda estão a confirmar: publicamos assim que a casa os oficializar."
     ],
@@ -930,7 +930,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Quanto custa o Réveillon 2027 no Money Club Milano?",
-        "a": "Jantar servido 150 € por pessoa, buffet 50 € por pessoa, entrada na festa 40 € com uma bebida e mesa para 8 pessoas 600 €, tudo convertido em consumo. No checkout online acresce o Servizio di Conciergerie & Transaction Fees (20%); com transferência combinada pelo WhatsApp +39 351 912 7047 não há taxa."
+        "a": "Jantar servido 150 € por pessoa, buffet 50 € por pessoa, entrada na festa 40 € com uma bebida e mesa para 8 pessoas 600 €, tudo convertido em consumo. No checkout online acresce o Servizio di Conciergerie & Transaction Fees (20%); o mesmo vale para o link de pagamento enviado pelo WhatsApp +39 351 912 7047."
       },
       {
         "q": "O que inclui o jantar servido do Money Club?",
@@ -1052,7 +1052,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "nl": {
     "title": "Oud en Nieuw 2027 in Money Club Milano · The Lights met DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Donderdag 31 december 2026",
-    "description": "Oud en Nieuw 2027 ‘The Lights’ in Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 in het World Join Center (M5 Portello, M1 Lotto), op donderdag 31 december 2026. Achter de draaitafels staat Francesco Giglio met house en grote hits. Vier opties: uitgeserveerd diner € 150 per persoon, buffet € 50 per persoon, toegang tot het feest € 40 en een tafel voor 8 personen € 600. Om middernacht proost iedereen met een glas bubbels, inbegrepen. Tijden volgen nog. Reservering via online checkout op nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees incl. Klarna/Scalapay/Affirm/Clearpay) of bankoverschrijving zonder toeslag (0%) via WhatsApp +39 351 912 7047.",
+    "description": "Oud en Nieuw 2027 ‘The Lights’ in Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 in het World Join Center (M5 Portello, M1 Lotto), op donderdag 31 december 2026. Achter de draaitafels staat Francesco Giglio met house en grote hits. Vier opties: uitgeserveerd diner € 150 per persoon, buffet € 50 per persoon, toegang tot het feest € 40 en een tafel voor 8 personen € 600. Om middernacht proost iedereen met een glas bubbels, inbegrepen. Tijden volgen nog. Reservering via online checkout op nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees incl. Klarna/Scalapay/Affirm/Clearpay) of via een betaallink van de Concierge op WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ-set van Francesco Giglio · house en grote hits",
     "dressCode": "Volgt nog",
     "priceSummary": "Uitgeserveerd diner € 150 · Buffet € 50 · Toegang feest € 40 · Tafel voor 8 € 600",
@@ -1083,14 +1083,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Donderdag 31 december 2026 · tijden volgen nog",
       "DJ-set van Francesco Giglio: house en grote hits",
       "Uitgeserveerd diner € 150 · Buffet € 50 · Toegang € 40 · Tafel voor 8 € 600",
-      "Online betalen (+20%) of bankoverschrijving zonder toeslag (0%) via WhatsApp +39 351 912 7047"
+      "Online betalen (+20%) of via betaallink op WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Opties, prijzen, menu’s en DJ volgens de officiële poster en prijslijst van Money Club Milano voor Oud en Nieuw 2027 ‘The Lights’.",
     "scheduleHeading": "31 december · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Reserverings- en betalingsvoorwaarden · Money Club Milano",
     "conditions": [
-      "Reserveringen bij Money Club Milano (Viale Achille Papa 30, 20149 Milano) worden bevestigd via online checkout op nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees incl. Klarna/Scalapay/Affirm/Clearpay) of bankoverschrijving zonder toeslag (0%) via WhatsApp +39 351 912 7047.",
+      "Reserveringen bij Money Club Milano (Viale Achille Papa 30, 20149 Milano) worden bevestigd via online checkout op nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees incl. Klarna/Scalapay/Affirm/Clearpay) of via een betaallink van de Concierge op WhatsApp +39 351 912 7047.",
       "Uitgeserveerd diner: geef je menukeuze (vlees, vis of vegetarisch) door in de opmerkingen bij je bestelling of via WhatsApp. Voor allergieën of grote tafels stuur je de concierge een WhatsApp op +39 351 912 7047.",
       "Aankomsttijden en dresscode moeten nog worden bevestigd: we publiceren ze zodra de locatie ze officieel maakt."
     ],
@@ -1103,7 +1103,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Wat kost Oud en Nieuw 2027 in Money Club Milano?",
-        "a": "Uitgeserveerd diner € 150 per persoon, buffet € 50 per persoon, toegang tot het feest € 40 met één drankje en een tafel voor 8 personen € 600, volledig te besteden aan eten en drinken. Bij de online checkout komt de Servizio di Conciergerie & Transaction Fees (20%) erbij; een bankoverschrijving via WhatsApp +39 351 912 7047 is zonder toeslag."
+        "a": "Uitgeserveerd diner € 150 per persoon, buffet € 50 per persoon, toegang tot het feest € 40 met één drankje en een tafel voor 8 personen € 600, volledig te besteden aan eten en drinken. Bij de online checkout komt de Servizio di Conciergerie & Transaction Fees (20%) erbij; hetzelfde geldt voor een betaallink via WhatsApp +39 351 912 7047."
       },
       {
         "q": "Wat zit er in het uitgeserveerde diner van Money Club?",
@@ -1225,7 +1225,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "ru": {
     "title": "Новый год 2027 в Money Club Milano · The Lights с DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Четверг, 31 декабря 2026",
-    "description": "Новый год 2027 «The Lights» в Lamborghini Money Club & Restaurant (Money Club Milano): Viale Achille Papa 30, комплекс World Join Center (M5 Portello, M1 Lotto), четверг, 31 декабря 2026. За пультом Francesco Giglio: хаус и большие хиты. Четыре формата: ужин с обслуживанием 150 € с человека, фуршет 50 € с человека, вход на вечеринку 40 € и стол на 8 человек 600 €. В полночь для всех бокал игристого. Время уточняется. Гарантированная бронь при оплате онлайн на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, доступны Klarna, Scalapay, Affirm и Clearpay) либо банковским переводом без наценки (0%) через WhatsApp +39 351 912 7047.",
+    "description": "Новый год 2027 «The Lights» в Lamborghini Money Club & Restaurant (Money Club Milano): Viale Achille Papa 30, комплекс World Join Center (M5 Portello, M1 Lotto), четверг, 31 декабря 2026. За пультом Francesco Giglio: хаус и большие хиты. Четыре формата: ужин с обслуживанием 150 € с человека, фуршет 50 € с человека, вход на вечеринку 40 € и стол на 8 человек 600 €. В полночь для всех бокал игристого. Время уточняется. Гарантированная бронь при оплате онлайн на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, доступны Klarna, Scalapay, Affirm и Clearpay) или по ссылке на оплату от консьержа в WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ-сет Francesco Giglio · хаус и большие хиты",
     "dressCode": "Уточняется",
     "priceSummary": "Ужин с обслуживанием 150 € · Фуршет 50 € · Вход на вечеринку 40 € · Стол на 8 600 €",
@@ -1256,14 +1256,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Четверг, 31 декабря 2026 · время уточняется",
       "DJ-сет Francesco Giglio: хаус и большие хиты",
       "Ужин с обслуживанием 150 € · Фуршет 50 € · Вход 40 € · Стол на 8 600 €",
-      "Оплата онлайн (+20%) или банковский перевод без наценки (0%) через WhatsApp +39 351 912 7047"
+      "Оплата онлайн (+20%) или по ссылке на оплату через WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Форматы, цены, меню и DJ взяты из официальной афиши и прайс-листа Money Club Milano на Новый год 2027 «The Lights».",
     "scheduleHeading": "31 декабря · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Условия бронирования и оплаты · Money Club Milano",
     "conditions": [
-      "Бронь в Money Club Milano (Viale Achille Papa 30, 20149 Milano) подтверждается при оплате онлайн на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, доступны Klarna, Scalapay, Affirm и Clearpay) либо банковским переводом без наценки (0%) через WhatsApp +39 351 912 7047.",
+      "Бронь в Money Club Milano (Viale Achille Papa 30, 20149 Milano) подтверждается при оплате онлайн на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, доступны Klarna, Scalapay, Affirm и Clearpay) либо по ссылке на оплату от консьержа в WhatsApp +39 351 912 7047.",
       "Ужин с обслуживанием: укажите выбранное меню (мясное, рыбное или вегетарианское) в комментарии к заказу или в WhatsApp. Об аллергиях или больших компаниях напишите консьержу в WhatsApp +39 351 912 7047.",
       "Время прибытия и дресс-код уточняются: опубликуем, как только заведение их объявит."
     ],
@@ -1276,7 +1276,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Сколько стоит Новый год 2027 в Money Club Milano?",
-        "a": "Ужин с обслуживанием 150 € с человека, фуршет 50 € с человека, вход на вечеринку 40 € с одним напитком и стол на 8 человек 600 €, вся сумма идёт в счёт заказа. При онлайн-оплате добавляется Servizio di Conciergerie & Transaction Fees (20%); при банковском переводе через WhatsApp +39 351 912 7047 наценки нет."
+        "a": "Ужин с обслуживанием 150 € с человека, фуршет 50 € с человека, вход на вечеринку 40 € с одним напитком и стол на 8 человек 600 €, вся сумма идёт в счёт заказа. При онлайн-оплате добавляется Servizio di Conciergerie & Transaction Fees (20%); для помощи с бронированием пишите нам в WhatsApp +39 351 912 7047."
       },
       {
         "q": "Что входит в ужин с обслуживанием в Money Club?",
@@ -1398,7 +1398,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "tr": {
     "title": "Money Club Milano’da Yılbaşı 2027 · DJ Francesco Giglio ile The Lights",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · 31 Aralık 2026 Perşembe",
-    "description": "Yılbaşı 2027 “The Lights” Lamborghini Money Club & Restaurant’ta (Money Club Milano): Viale Achille Papa 30, World Join Center (M5 Portello, M1 Lotto), 31 Aralık 2026 Perşembe. DJ kabininde house ve büyük hitlerle Francesco Giglio. Dört seçenek: servisli akşam yemeği kişi başı 150 €, açık büfe kişi başı 50 €, parti girişi 40 € ve 8 kişilik masa 600 €. Gece yarısı herkese köpüklü şarap kadehi dahil. Saatler netleşecek. Rezervasyonlar nightlifemilan.com üzerinden online ödeme (+%20 Servizio di Conciergerie & Transaction Fees, Klarna, Scalapay, Affirm ve Clearpay ile) veya WhatsApp +39 351 912 7047 üzerinden %0 ek ücretli banka havalesiyle kesinleşir.",
+    "description": "Yılbaşı 2027 “The Lights” Lamborghini Money Club & Restaurant’ta (Money Club Milano): Viale Achille Papa 30, World Join Center (M5 Portello, M1 Lotto), 31 Aralık 2026 Perşembe. DJ kabininde house ve büyük hitlerle Francesco Giglio. Dört seçenek: servisli akşam yemeği kişi başı 150 €, açık büfe kişi başı 50 €, parti girişi 40 € ve 8 kişilik masa 600 €. Gece yarısı herkese köpüklü şarap kadehi dahil. Saatler netleşecek. Rezervasyonlar nightlifemilan.com üzerinden online ödeme (+%20 Servizio di Conciergerie & Transaction Fees, Klarna, Scalapay, Affirm ve Clearpay ile) veya WhatsApp +39 351 912 7047 üzerinden Concierge’in gönderdiği ödeme linkiyle kesinleşir.",
     "musicAndFormat": "Francesco Giglio DJ seti · house ve büyük hitler",
     "dressCode": "Netleşecek",
     "priceSummary": "Servisli akşam yemeği 150 € · Açık büfe 50 € · Parti girişi 40 € · 8 kişilik masa 600 €",
@@ -1429,14 +1429,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "31 Aralık 2026 Perşembe · saatler netleşecek",
       "Francesco Giglio DJ seti: house ve büyük hitler",
       "Servisli akşam yemeği 150 € · Açık büfe 50 € · Giriş 40 € · 8 kişilik masa 600 €",
-      "Online ödeme (+%20) veya WhatsApp +39 351 912 7047 üzerinden %0 ek ücretli havale"
+      "Online ödeme veya WhatsApp +39 351 912 7047 üzerinden ödeme linki (+%20)"
     ],
     "sourceBasis": "Seçenekler, fiyatlar, menüler ve DJ bilgisi Money Club Milano’nun Yılbaşı 2027 “The Lights” resmi afişi ve fiyat listesinden alınmıştır.",
     "scheduleHeading": "31 Aralık · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Rezervasyon ve Ödeme Koşulları · Money Club Milano",
     "conditions": [
-      "Money Club Milano (Viale Achille Papa 30, 20149 Milano) rezervasyonları nightlifemilan.com üzerinden online ödeme (+%20 Servizio di Conciergerie & Transaction Fees, Klarna, Scalapay, Affirm ve Clearpay ile) veya WhatsApp +39 351 912 7047 üzerinden %0 ek ücretli banka havalesiyle kesinleşir.",
+      "Money Club Milano (Viale Achille Papa 30, 20149 Milano) rezervasyonları nightlifemilan.com üzerinden online ödeme (+%20 Servizio di Conciergerie & Transaction Fees, Klarna, Scalapay, Affirm ve Clearpay ile) veya WhatsApp +39 351 912 7047 üzerinden Concierge’in gönderdiği ödeme linkiyle kesinleşir.",
       "Servisli akşam yemeği: menü tercihinizi (et, balık veya vejetaryen) sipariş notlarına ya da WhatsApp’tan iletin. Alerji veya kalabalık masalar için concierge’e WhatsApp’tan yazın: +39 351 912 7047.",
       "Giriş saatleri ve dress code henüz netleşmedi: mekan resmi olarak açıklar açıklamaz yayınlıyoruz."
     ],
@@ -1449,7 +1449,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Money Club Milano’da Yılbaşı 2027 ne kadar?",
-        "a": "Servisli akşam yemeği kişi başı 150 €, açık büfe kişi başı 50 €, bir içecekli parti girişi 40 € ve tamamı yiyecek-içeceğe harcanan 8 kişilik masa 600 €. Online ödemede Servizio di Conciergerie & Transaction Fees (%20) eklenir; WhatsApp +39 351 912 7047 üzerinden ayarlanan banka havalesinde ek ücret yoktur."
+        "a": "Servisli akşam yemeği kişi başı 150 €, açık büfe kişi başı 50 €, bir içecekli parti girişi 40 € ve tamamı yiyecek-içeceğe harcanan 8 kişilik masa 600 €. Online ödemede Servizio di Conciergerie & Transaction Fees (%20) eklenir; WhatsApp +39 351 912 7047 üzerinden gönderilen ödeme linkleri için de aynısı geçerlidir."
       },
       {
         "q": "Money Club servisli akşam yemeğine neler dahil?",
@@ -1571,7 +1571,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "zh": {
     "title": "2027跨年之夜 · Money Club Milano · The Lights，DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · 2026年12月31日（周四）",
-    "description": "2027跨年之夜“The Lights”在 Lamborghini Money Club & Restaurant（Money Club Milano）举行：Viale Achille Papa 30，World Join Center 内（M5 Portello、M1 Lotto），2026年12月31日（周四）。Francesco Giglio 坐镇 DJ 台，带来 house 与热门金曲。四种方案：服务式晚宴每人150 €，自助餐每人50 €，派对入场40 €，8人桌600 €。零点为所有人提供起泡酒祝酒。时间待定。可通过 nightlifemilan.com 在线结账（+20% Servizio di Conciergerie & Transaction Fees，支持 Klarna、Scalapay、Affirm、Clearpay），或联系 WhatsApp +39 351 912 7047 安排 0% 手续费银行汇款锁定席位。",
+    "description": "2027跨年之夜“The Lights”在 Lamborghini Money Club & Restaurant（Money Club Milano）举行：Viale Achille Papa 30，World Join Center 内（M5 Portello、M1 Lotto），2026年12月31日（周四）。Francesco Giglio 坐镇 DJ 台，带来 house 与热门金曲。四种方案：服务式晚宴每人150 €，自助餐每人50 €，派对入场40 €，8人桌600 €。零点为所有人提供起泡酒祝酒。时间待定。可通过 nightlifemilan.com 在线结账（+20% Servizio di Conciergerie & Transaction Fees，支持 Klarna、Scalapay、Affirm、Clearpay），或联系 WhatsApp +39 351 912 7047 获取支付链接锁定席位。",
     "musicAndFormat": "Francesco Giglio DJ 现场 · house 与热门金曲",
     "dressCode": "待定",
     "priceSummary": "服务式晚宴 150 € · 自助餐 50 € · 派对入场 40 € · 8人桌 600 €",
@@ -1602,14 +1602,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "2026年12月31日（周四）· 时间待定",
       "Francesco Giglio DJ 现场：house 与热门金曲",
       "服务式晚宴 150 € · 自助餐 50 € · 入场 40 € · 8人桌 600 €",
-      "在线支付（+20%）或通过 WhatsApp +39 351 912 7047 安排 0% 手续费银行汇款"
+      "在线支付（+20%）或通过 WhatsApp +39 351 912 7047 获取支付链接"
     ],
     "sourceBasis": "方案、价格、菜单及 DJ 信息均来自 Money Club Milano 2027跨年之夜“The Lights”官方海报与价目表。",
     "scheduleHeading": "12月31日 · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "预订与付款条款 · Money Club Milano",
     "conditions": [
-      "Money Club Milano（Viale Achille Papa 30, 20149 Milano）的预订可通过 nightlifemilan.com 在线结账（+20% Servizio di Conciergerie & Transaction Fees，支持 Klarna、Scalapay、Affirm、Clearpay），或联系 WhatsApp +39 351 912 7047 安排 0% 手续费银行汇款确认。",
+      "Money Club Milano（Viale Achille Papa 30, 20149 Milano）的预订可通过 nightlifemilan.com 在线结账（+20% Servizio di Conciergerie & Transaction Fees，支持 Klarna、Scalapay、Affirm、Clearpay），或联系 WhatsApp +39 351 912 7047 获取礼宾付款链接确认。",
       "服务式晚宴：请在订单备注或 WhatsApp 中注明所选套餐（肉类、海鲜或素食）。如有过敏或多人订桌，请通过 WhatsApp +39 351 912 7047 联系礼宾。",
       "入场时间和着装要求待定：场地正式公布后我们将第一时间更新。"
     ],
@@ -1622,7 +1622,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Money Club Milano 2027跨年之夜多少钱？",
-        "a": "服务式晚宴每人150 €，自助餐每人50 €，派对入场40 €（含一杯饮品），8人桌600 €（全额抵扣餐饮消费）。在线结账另加 Servizio di Conciergerie & Transaction Fees（20%）；通过 WhatsApp +39 351 912 7047 安排银行汇款则无手续费。"
+        "a": "服务式晚宴每人150 €，自助餐每人50 €，派对入场40 €（含一杯饮品），8人桌600 €（全额抵扣餐饮消费）。在线结账另加 Servizio di Conciergerie & Transaction Fees（20%）；如需预订协助，请通过 WhatsApp +39 351 912 7047 联系我们。"
       },
       {
         "q": "Money Club 服务式晚宴包含什么？",
@@ -1744,7 +1744,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "ar": {
     "title": "ليلة رأس السنة 2027 في Money Club Milano · The Lights مع الدي جي Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · الخميس 31 ديسمبر 2026",
-    "description": "سهرة رأس السنة 2027 «The Lights» في Lamborghini Money Club & Restaurant (Money Club Milano)، Viale Achille Papa 30 داخل World Join Center (M5 Portello، M1 Lotto)، يوم الخميس 31 ديسمبر 2026. يتولى Francesco Giglio منصة الدي جي بموسيقى الهاوس وأشهر الأغاني. أربعة خيارات: عشاء مُقدَّم على الطاولة 150 € للشخص، بوفيه 50 € للشخص، دخول الحفلة 40 €، وطاولة لـ8 أشخاص 600 €. نخب النبيذ الفوار عند منتصف الليل مشمول للجميع. المواعيد قيد التحديث. الدفع الإلكتروني عبر nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees، مع إمكانية الدفع عبر Klarna و Scalapay و Affirm و Clearpay) أو عبر تحويل بنكي بدون عمولة (0%) من خلال WhatsApp +39 351 912 7047.",
+    "description": "سهرة رأس السنة 2027 «The Lights» في Lamborghini Money Club & Restaurant (Money Club Milano)، Viale Achille Papa 30 داخل World Join Center (M5 Portello، M1 Lotto)، يوم الخميس 31 ديسمبر 2026. يتولى Francesco Giglio منصة الدي جي بموسيقى الهاوس وأشهر الأغاني. أربعة خيارات: عشاء مُقدَّم على الطاولة 150 € للشخص، بوفيه 50 € للشخص، دخول الحفلة 40 €، وطاولة لـ8 أشخاص 600 €. نخب النبيذ الفوار عند منتصف الليل مشمول للجميع. المواعيد قيد التحديث. الدفع الإلكتروني عبر nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees، مع إمكانية الدفع عبر Klarna و Scalapay و Affirm و Clearpay) أو عبر رابط دفع يرسله الكونسيرج من خلال WhatsApp +39 351 912 7047.",
     "musicAndFormat": "دي جي سيت مع Francesco Giglio · هاوس وأشهر الأغاني",
     "dressCode": "قيد التحديث",
     "priceSummary": "عشاء مُقدَّم 150 € · بوفيه 50 € · دخول الحفلة 40 € · طاولة لـ8 أشخاص 600 €",
@@ -1775,14 +1775,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "الخميس 31 ديسمبر 2026 · المواعيد قيد التحديث",
       "دي جي سيت مع Francesco Giglio: هاوس وأشهر الأغاني",
       "عشاء مُقدَّم 150 € · بوفيه 50 € · دخول 40 € · طاولة لـ8 أشخاص 600 €",
-      "دفع إلكتروني (+20%) أو تحويل بنكي بدون عمولة (0%) عبر WhatsApp +39 351 912 7047"
+      "دفع إلكتروني (+20%) أو رابط دفع عبر WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "الخيارات والأسعار وقوائم الطعام والدي جي مأخوذة من الملصق الرسمي وقائمة الأسعار الرسمية لـ Money Club Milano لسهرة رأس السنة 2027 «The Lights».",
     "scheduleHeading": "31 ديسمبر · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "شروط الحجز وخيارات الدفع · Money Club Milano",
     "conditions": [
-      "يتم تأكيد الحجز في Money Club Milano (Viale Achille Papa 30, 20149 Milano) عبر الدفع الإلكتروني على nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees، مع Klarna و Scalapay و Affirm و Clearpay) أو عبر تحويل بنكي بدون عمولة (0%) من خلال WhatsApp +39 351 912 7047.",
+      "يتم تأكيد الحجز في Money Club Milano (Viale Achille Papa 30, 20149 Milano) عبر الدفع الإلكتروني على nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees، مع Klarna و Scalapay و Affirm و Clearpay) أو عبر رابط دفع يُرسل من خلال WhatsApp +39 351 912 7047.",
       "العشاء المُقدَّم: اذكر القائمة التي اخترتها (لحوم أو أسماك أو نباتية) في ملاحظات الطلب أو عبر WhatsApp. للحساسية الغذائية والمجموعات الكبيرة راسل الكونسيرج على WhatsApp +39 351 912 7047.",
       "مواعيد الوصول وقواعد اللباس قيد التحديث: ننشرها فور اعتمادها رسميًا من المكان."
     ],
@@ -1795,7 +1795,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "كم تكلفة سهرة رأس السنة 2027 في Money Club Milano؟",
-        "a": "عشاء مُقدَّم 150 € للشخص، بوفيه 50 € للشخص، دخول الحفلة 40 € مع مشروب واحد، وطاولة لـ8 أشخاص 600 € تُستخدم بالكامل في الطلبات. عند الدفع الإلكتروني تُضاف Servizio di Conciergerie & Transaction Fees (20%)، أما التحويل البنكي عبر WhatsApp +39 351 912 7047 فبدون أي عمولة."
+        "a": "عشاء مُقدَّم 150 € للشخص، بوفيه 50 € للشخص، دخول الحفلة 40 € مع مشروب واحد، وطاولة لـ8 أشخاص 600 € تُستخدم بالكامل في الطلبات. عند الدفع الإلكتروني تُضاف Servizio di Conciergerie & Transaction Fees (20%)، وللمساعدة في الحجز تواصل معنا عبر WhatsApp +39 351 912 7047."
       },
       {
         "q": "ماذا يشمل العشاء المُقدَّم في Money Club؟",
@@ -1917,7 +1917,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "bg": {
     "title": "Нова година 2027 в Money Club Milano · The Lights с DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · четвъртък, 31 декември 2026 г.",
-    "description": "Посрещане на Нова година 2027 „The Lights“ в Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 в World Join Center (M5 Portello, M1 Lotto), в четвъртък, 31 декември 2026 г. Зад пулта е Francesco Giglio с хаус и големи хитове. Четири варианта: сервирана вечеря 150 € на човек, бюфет 50 € на човек, вход за партито 40 € и маса за 8 души 600 €. Наздравицата с пенливо вино в полунощ е включена за всички. Часовете предстои да бъдат обявени. Плащане онлайн на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, с Klarna, Scalapay, Affirm и Clearpay) или банков превод без такси (0%) през WhatsApp +39 351 912 7047.",
+    "description": "Посрещане на Нова година 2027 „The Lights“ в Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 в World Join Center (M5 Portello, M1 Lotto), в четвъртък, 31 декември 2026 г. Зад пулта е Francesco Giglio с хаус и големи хитове. Четири варианта: сервирана вечеря 150 € на човек, бюфет 50 € на човек, вход за партито 40 € и маса за 8 души 600 €. Наздравицата с пенливо вино в полунощ е включена за всички. Часовете предстои да бъдат обявени. Плащане онлайн на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, с Klarna, Scalapay, Affirm и Clearpay) или с линк за плащане от консиержа в WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ сет на Francesco Giglio · хаус и големи хитове",
     "dressCode": "Предстои да бъде обявен",
     "priceSummary": "Сервирана вечеря 150 € · Бюфет 50 € · Вход за партито 40 € · Маса за 8 души 600 €",
@@ -1948,14 +1948,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Четвъртък, 31 декември 2026 г. · часовете предстои да бъдат обявени",
       "DJ сет на Francesco Giglio: хаус и големи хитове",
       "Сервирана вечеря 150 € · Бюфет 50 € · Вход 40 € · Маса за 8 души 600 €",
-      "Онлайн плащане (+20%) или банков превод без такси (0%) през WhatsApp +39 351 912 7047"
+      "Онлайн плащане (+20%) или линк за плащане през WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Вариантите, цените, менютата и DJ-ят са по официалния плакат и ценоразпис на Money Club Milano за Нова година 2027 „The Lights“.",
     "scheduleHeading": "31 декември · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Резервация и плащане · Money Club Milano",
     "conditions": [
-      "Резервациите в Money Club Milano (Viale Achille Papa 30, 20149 Milano) се потвърждават с онлайн плащане на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, с Klarna, Scalapay, Affirm и Clearpay) или с банков превод без такси (0%) през WhatsApp +39 351 912 7047.",
+      "Резервациите в Money Club Milano (Viale Achille Papa 30, 20149 Milano) се потвърждават с онлайн плащане на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, с Klarna, Scalapay, Affirm и Clearpay) или с линк за плащане, изпратен през WhatsApp +39 351 912 7047.",
       "Сервирана вечеря: посочете избраното меню (месно, рибно или вегетарианско) в бележките към поръчката или в WhatsApp. За алергии и големи компании пишете на консиержа в WhatsApp +39 351 912 7047.",
       "Часовете за пристигане и дрескодът предстои да бъдат обявени: ще ги публикуваме веднага щом заведението ги потвърди официално."
     ],
@@ -1968,7 +1968,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Колко струва Нова година 2027 в Money Club Milano?",
-        "a": "Сервирана вечеря 150 € на човек, бюфет 50 € на човек, вход за партито 40 € с една напитка и маса за 8 души 600 €, които изцяло се ползват за храна и напитки. При онлайн плащане се добавят Servizio di Conciergerie & Transaction Fees (20%); при банков превод, уговорен през WhatsApp +39 351 912 7047, няма такси."
+        "a": "Сервирана вечеря 150 € на човек, бюфет 50 € на човек, вход за партито 40 € с една напитка и маса за 8 души 600 €, които изцяло се ползват за храна и напитки. При онлайн плащане се добавят Servizio di Conciergerie & Transaction Fees (20%); за помощ при резервацията пишете ни в WhatsApp +39 351 912 7047."
       },
       {
         "q": "Какво включва сервираната вечеря в Money Club?",
@@ -2090,7 +2090,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "hr": {
     "title": "Doček Nove godine 2027 u Money Club Milano · The Lights, DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · četvrtak, 31. prosinca 2026.",
-    "description": "Doček Nove godine 2027 „The Lights“ u Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 u sklopu World Join Center (M5 Portello, M1 Lotto), u četvrtak, 31. prosinca 2026. Za DJ pultom je Francesco Giglio s house glazbom i velikim hitovima. Četiri opcije: servirana večera 150 € po osobi, švedski stol 50 € po osobi, ulaz na zabavu 40 € i stol za 8 osoba 600 €. Ponoćna zdravica s pjenušcem uključena je za sve. Satnica uskoro. Plaćanje online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili bankovnom uplatom s 0% naknade na WhatsApp +39 351 912 7047.",
+    "description": "Doček Nove godine 2027 „The Lights“ u Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 u sklopu World Join Center (M5 Portello, M1 Lotto), u četvrtak, 31. prosinca 2026. Za DJ pultom je Francesco Giglio s house glazbom i velikim hitovima. Četiri opcije: servirana večera 150 € po osobi, švedski stol 50 € po osobi, ulaz na zabavu 40 € i stol za 8 osoba 600 €. Ponoćna zdravica s pjenušcem uključena je za sve. Satnica uskoro. Plaćanje online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili linkom za plaćanje na WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set: Francesco Giglio · house i veliki hitovi",
     "dressCode": "Uskoro",
     "priceSummary": "Servirana večera 150 € · Švedski stol 50 € · Ulaz na zabavu 40 € · Stol za 8 osoba 600 €",
@@ -2121,14 +2121,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Četvrtak, 31. prosinca 2026. · satnica uskoro",
       "DJ set: Francesco Giglio, house i veliki hitovi",
       "Servirana večera 150 € · Švedski stol 50 € · Ulaz 40 € · Stol za 8 osoba 600 €",
-      "Online plaćanje (+20%) ili bankovna uplata s 0% naknade na WhatsApp +39 351 912 7047"
+      "Online plaćanje (+20%) ili link za plaćanje na WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Opcije, cijene, jelovnici i DJ prema službenom plakatu i cjeniku Money Club Milano za doček Nove godine 2027 „The Lights“.",
     "scheduleHeading": "31. prosinca · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Rezervacija i plaćanje · Money Club Milano",
     "conditions": [
-      "Rezervacije u Money Club Milano (Viale Achille Papa 30, 20149 Milano) potvrđuju se online plaćanjem na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili bankovnom uplatom s 0% naknade na WhatsApp +39 351 912 7047.",
+      "Rezervacije u Money Club Milano (Viale Achille Papa 30, 20149 Milano) potvrđuju se online plaćanjem na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili linkom za plaćanje od Conciergea na WhatsApp +39 351 912 7047.",
       "Servirana večera: odabrani meni (mesni, riblji ili vegetarijanski) navedite u napomeni uz narudžbu ili na WhatsApp. Za alergije i veća društva javite se conciergeu na WhatsApp +39 351 912 7047.",
       "Vrijeme dolaska i dress code bit će naknadno objavljeni: objavljujemo ih čim ih klub službeno potvrdi."
     ],
@@ -2141,7 +2141,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Koliko košta doček Nove godine 2027 u Money Club Milano?",
-        "a": "Servirana večera 150 € po osobi, švedski stol 50 € po osobi, ulaz na zabavu 40 € s jednim pićem i stol za 8 osoba 600 €, koji se u cijelosti troše na hranu i piće. Uz online plaćanje dodaje se Servizio di Conciergerie & Transaction Fees (20%); bankovna uplata dogovorena na WhatsApp +39 351 912 7047 je bez naknade."
+        "a": "Servirana večera 150 € po osobi, švedski stol 50 € po osobi, ulaz na zabavu 40 € s jednim pićem i stol za 8 osoba 600 €, koji se u cijelosti troše na hranu i piće. Uz online plaćanje dodaje se Servizio di Conciergerie & Transaction Fees (20%); isto vrijedi za link za plaćanje poslan na WhatsApp +39 351 912 7047."
       },
       {
         "q": "Što uključuje servirana večera u Money Club?",
@@ -2263,7 +2263,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "cs": {
     "title": "Silvestr 2027 v Money Club Milano · The Lights s DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · čtvrtek 31. prosince 2026",
-    "description": "Silvestr 2027 „The Lights“ v Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 v komplexu World Join Center (M5 Portello, M1 Lotto), ve čtvrtek 31. prosince 2026. Za pultem stojí Francesco Giglio s house a velkými hity. Čtyři varianty: servírovaná večeře 150 € za osobu, raut 50 € za osobu, vstup na párty 40 € a stůl pro 8 osob 600 €. Půlnoční přípitek sektem je v ceně pro všechny. Časy budou upřesněny. Platba online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, k dispozici Klarna, Scalapay, Affirm a Clearpay) nebo bezpoplatkovým bankovním převodem (0%) přes WhatsApp +39 351 912 7047.",
+    "description": "Silvestr 2027 „The Lights“ v Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 v komplexu World Join Center (M5 Portello, M1 Lotto), ve čtvrtek 31. prosince 2026. Za pultem stojí Francesco Giglio s house a velkými hity. Čtyři varianty: servírovaná večeře 150 € za osobu, raut 50 € za osobu, vstup na párty 40 € a stůl pro 8 osob 600 €. Půlnoční přípitek sektem je v ceně pro všechny. Časy budou upřesněny. Platba online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, k dispozici Klarna, Scalapay, Affirm a Clearpay) nebo platebním odkazem přes WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set: Francesco Giglio · house a velké hity",
     "dressCode": "Bude upřesněno",
     "priceSummary": "Servírovaná večeře 150 € · Raut 50 € · Vstup na párty 40 € · Stůl pro 8 osob 600 €",
@@ -2294,14 +2294,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Čtvrtek 31. prosince 2026 · časy budou upřesněny",
       "DJ set: Francesco Giglio, house a velké hity",
       "Servírovaná večeře 150 € · Raut 50 € · Vstup 40 € · Stůl pro 8 osob 600 €",
-      "Online platba (+20%) nebo bezpoplatkový bankovní převod (0%) přes WhatsApp +39 351 912 7047"
+      "Online platba (+20%) nebo platební odkaz přes WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Varianty, ceny, menu a DJ podle oficiálního plakátu a ceníku Money Club Milano pro Silvestr 2027 „The Lights“.",
     "scheduleHeading": "31. prosince · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Rezervace a platba · Money Club Milano",
     "conditions": [
-      "Rezervace v Money Club Milano (Viale Achille Papa 30, 20149 Milano) se potvrzují online platbou na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, k dispozici Klarna, Scalapay, Affirm a Clearpay) nebo bezpoplatkovým bankovním převodem (0%) přes WhatsApp +39 351 912 7047.",
+      "Rezervace v Money Club Milano (Viale Achille Papa 30, 20149 Milano) se potvrzují online platbou na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, k dispozici Klarna, Scalapay, Affirm a Clearpay) nebo platebním odkazem od Concierge přes WhatsApp +39 351 912 7047.",
       "Servírovaná večeře: zvolené menu (masové, rybí nebo vegetariánské) uveďte v poznámce k objednávce nebo na WhatsApp. Kvůli alergiím a větším skupinám napište concierge na WhatsApp +39 351 912 7047.",
       "Časy příchodu a dress code budou upřesněny: zveřejníme je, jakmile je podnik oficiálně potvrdí."
     ],
@@ -2314,7 +2314,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Kolik stojí Silvestr 2027 v Money Club Milano?",
-        "a": "Servírovaná večeře 150 € za osobu, raut 50 € za osobu, vstup na párty 40 € s jedním nápojem a stůl pro 8 osob 600 €, které se celé čerpají na jídlo a pití. K online platbě se připočítává Servizio di Conciergerie & Transaction Fees (20%); bankovní převod domluvený přes WhatsApp +39 351 912 7047 je bez poplatku."
+        "a": "Servírovaná večeře 150 € za osobu, raut 50 € za osobu, vstup na párty 40 € s jedním nápojem a stůl pro 8 osob 600 €, které se celé čerpají na jídlo a pití. K online platbě se připočítává Servizio di Conciergerie & Transaction Fees (20%); totéž platí pro platební odkaz zaslaný přes WhatsApp +39 351 912 7047."
       },
       {
         "q": "Co zahrnuje servírovaná večeře v Money Club?",
@@ -2436,7 +2436,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "da": {
     "title": "Nytårsaften 2027 på Money Club Milano · The Lights med DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · torsdag den 31. december 2026",
-    "description": "Nytårsaften 2027 »The Lights« på Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 i World Join Center (M5 Portello, M1 Lotto), torsdag den 31. december 2026. Francesco Giglio står bag pulten med house og store hits. Fire muligheder: serveret middag 150 € pr. person, buffet 50 € pr. person, adgang til festen 40 € og bord til 8 personer 600 €. Skålen i mousserende vin ved midnat er inkluderet for alle. Tidspunkter oplyses senere. Betal online på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm og Clearpay) eller med 0% bankoverførsel på WhatsApp +39 351 912 7047.",
+    "description": "Nytårsaften 2027 »The Lights« på Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 i World Join Center (M5 Portello, M1 Lotto), torsdag den 31. december 2026. Francesco Giglio står bag pulten med house og store hits. Fire muligheder: serveret middag 150 € pr. person, buffet 50 € pr. person, adgang til festen 40 € og bord til 8 personer 600 €. Skålen i mousserende vin ved midnat er inkluderet for alle. Tidspunkter oplyses senere. Betal online på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm og Clearpay) eller via betalingslink fra Concierge på WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ-sæt med Francesco Giglio · house og store hits",
     "dressCode": "Oplyses senere",
     "priceSummary": "Serveret middag 150 € · Buffet 50 € · Adgang til festen 40 € · Bord til 8 personer 600 €",
@@ -2467,14 +2467,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Torsdag den 31. december 2026 · tidspunkter oplyses senere",
       "DJ-sæt med Francesco Giglio: house og store hits",
       "Serveret middag 150 € · Buffet 50 € · Adgang 40 € · Bord til 8 personer 600 €",
-      "Online betaling (+20%) eller 0% bankoverførsel på WhatsApp +39 351 912 7047"
+      "Online betaling (+20%) eller betalingslink på WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Muligheder, priser, menuer og DJ er hentet fra den officielle plakat og prisliste fra Money Club Milano til nytårsaften 2027 »The Lights«.",
     "scheduleHeading": "31. december · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Booking og betaling · Money Club Milano",
     "conditions": [
-      "Reservationer på Money Club Milano (Viale Achille Papa 30, 20149 Milano) bekræftes via online betaling på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm og Clearpay) eller 0% bankoverførsel på WhatsApp +39 351 912 7047.",
+      "Reservationer på Money Club Milano (Viale Achille Papa 30, 20149 Milano) bekræftes via online betaling på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm og Clearpay) eller via betalingslink fra Concierge på WhatsApp +39 351 912 7047.",
       "Serveret middag: skriv den valgte menu (kød, fisk eller vegetar) i ordrebemærkningerne eller på WhatsApp. Ved allergier og store selskaber kan du skrive til concierge på WhatsApp +39 351 912 7047.",
       "Ankomsttider og dresscode oplyses senere: vi offentliggør dem, så snart stedet gør dem officielle."
     ],
@@ -2487,7 +2487,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Hvad koster nytårsaften 2027 på Money Club Milano?",
-        "a": "Serveret middag 150 € pr. person, buffet 50 € pr. person, adgang til festen 40 € med en drink og bord til 8 personer 600 €, som alt sammen bruges på mad og drikke. Ved online betaling lægges Servizio di Conciergerie & Transaction Fees (20%) oveni; en bankoverførsel aftalt på WhatsApp +39 351 912 7047 er uden gebyr."
+        "a": "Serveret middag 150 € pr. person, buffet 50 € pr. person, adgang til festen 40 € med en drink og bord til 8 personer 600 €, som alt sammen bruges på mad og drikke. Ved online betaling lægges Servizio di Conciergerie & Transaction Fees (20%) oveni; det samme gælder betalingslinks sendt via WhatsApp +39 351 912 7047."
       },
       {
         "q": "Hvad indeholder den serverede middag på Money Club?",
@@ -2609,7 +2609,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "et": {
     "title": "Aastavahetus 2027 Money Club Milanos · The Lights, DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · neljapäev, 31. detsember 2026",
-    "description": "Aastavahetus 2027 „The Lights“ kohas Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, World Join Centeris (M5 Portello, M1 Lotto), neljapäeval, 31. detsembril 2026. Puldis on Francesco Giglio, kes mängib house’i ja suuri hitte. Neli valikut: serveeritud õhtusöök 150 € inimese kohta, rootsi laud 50 € inimese kohta, peole sissepääs 40 € ja laud 8 inimesele 600 €. Kesköine vahuveinitoost on kõigile hinna sees. Kellaajad selguvad. Maksa veebis nightlifemilan.com lehel (+20% Servizio di Conciergerie & Transaction Fees, saadaval Klarna, Scalapay, Affirm ja Clearpay) või 0% pangaülekandega WhatsAppis +39 351 912 7047.",
+    "description": "Aastavahetus 2027 „The Lights“ kohas Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, World Join Centeris (M5 Portello, M1 Lotto), neljapäeval, 31. detsembril 2026. Puldis on Francesco Giglio, kes mängib house’i ja suuri hitte. Neli valikut: serveeritud õhtusöök 150 € inimese kohta, rootsi laud 50 € inimese kohta, peole sissepääs 40 € ja laud 8 inimesele 600 €. Kesköine vahuveinitoost on kõigile hinna sees. Kellaajad selguvad. Maksa veebis nightlifemilan.com lehel (+20% Servizio di Conciergerie & Transaction Fees, saadaval Klarna, Scalapay, Affirm ja Clearpay) või Concierge’i makselingiga WhatsAppis +39 351 912 7047.",
     "musicAndFormat": "DJ-set: Francesco Giglio · house ja suured hitid",
     "dressCode": "Selgub",
     "priceSummary": "Serveeritud õhtusöök 150 € · Rootsi laud 50 € · Peole sissepääs 40 € · Laud 8 inimesele 600 €",
@@ -2640,14 +2640,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Neljapäev, 31. detsember 2026 · kellaajad selguvad",
       "DJ-set: Francesco Giglio, house ja suured hitid",
       "Serveeritud õhtusöök 150 € · Rootsi laud 50 € · Sissepääs 40 € · Laud 8 inimesele 600 €",
-      "Veebimakse (+20%) või 0% pangaülekanne WhatsAppis +39 351 912 7047"
+      "Veebimakse (+20%) või makselink WhatsAppis +39 351 912 7047"
     ],
     "sourceBasis": "Valikud, hinnad, menüüd ja DJ pärinevad Money Club Milano ametlikult plakatilt ja hinnakirjast aastavahetuse 2027 „The Lights“ kohta.",
     "scheduleHeading": "31. detsember · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Broneerimine ja maksmine · Money Club Milano",
     "conditions": [
-      "Broneering kohas Money Club Milano (Viale Achille Papa 30, 20149 Milano) kinnitatakse veebimaksega nightlifemilan.com lehel (+20% Servizio di Conciergerie & Transaction Fees, saadaval Klarna, Scalapay, Affirm ja Clearpay) või 0% pangaülekandega WhatsAppis +39 351 912 7047.",
+      "Broneering kohas Money Club Milano (Viale Achille Papa 30, 20149 Milano) kinnitatakse veebimaksega nightlifemilan.com lehel (+20% Servizio di Conciergerie & Transaction Fees, saadaval Klarna, Scalapay, Affirm ja Clearpay) või Concierge’i makselingiga WhatsAppis +39 351 912 7047.",
       "Serveeritud õhtusöök: märgi valitud menüü (liha, kala või taimetoit) tellimuse märkustesse või kirjuta WhatsAppis. Allergiate ja suuremate seltskondade puhul kirjuta concierge’ile WhatsAppis +39 351 912 7047.",
       "Saabumisajad ja dress code selguvad: avaldame need kohe, kui koht need ametlikult kinnitab."
     ],
@@ -2660,7 +2660,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Kui palju maksab aastavahetus 2027 Money Club Milanos?",
-        "a": "Serveeritud õhtusöök 150 € inimese kohta, rootsi laud 50 € inimese kohta, peole sissepääs 40 € koos ühe joogiga ja laud 8 inimesele 600 €, mis kulub täies ulatuses söökide ja jookide peale. Veebimaksele lisandub Servizio di Conciergerie & Transaction Fees (20%); WhatsAppis +39 351 912 7047 kokku lepitud pangaülekanne on tasuta."
+        "a": "Serveeritud õhtusöök 150 € inimese kohta, rootsi laud 50 € inimese kohta, peole sissepääs 40 € koos ühe joogiga ja laud 8 inimesele 600 €, mis kulub täies ulatuses söökide ja jookide peale. Veebimaksele lisandub Servizio di Conciergerie & Transaction Fees (20%); sama kehtib WhatsAppis +39 351 912 7047 saadetud makselingile."
       },
       {
         "q": "Mida sisaldab Money Clubi serveeritud õhtusöök?",
@@ -2782,7 +2782,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "fi": {
     "title": "Uudenvuodenaatto 2027 Money Club Milanossa · The Lights, DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · torstai 31.12.2026",
-    "description": "Uudenvuodenaatto 2027 ”The Lights” kohteessa Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, World Join Center (M5 Portello, M1 Lotto), torstaina 31.12.2026. Dj-pöydän takana on Francesco Giglio, joka soittaa housea ja suuria hittejä. Neljä vaihtoehtoa: tarjoiltu illallinen 150 € hengeltä, buffet 50 € hengeltä, sisäänpääsy juhliin 40 € ja pöytä 8 hengelle 600 €. Keskiyön kuohuviinimalja sisältyy kaikille. Ajat tarkentuvat. Maksa verkossa osoitteessa nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, käytössä Klarna, Scalapay, Affirm ja Clearpay) tai kuluttomalla (0%) tilisiirrolla WhatsAppissa +39 351 912 7047.",
+    "description": "Uudenvuodenaatto 2027 ”The Lights” kohteessa Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, World Join Center (M5 Portello, M1 Lotto), torstaina 31.12.2026. Dj-pöydän takana on Francesco Giglio, joka soittaa housea ja suuria hittejä. Neljä vaihtoehtoa: tarjoiltu illallinen 150 € hengeltä, buffet 50 € hengeltä, sisäänpääsy juhliin 40 € ja pöytä 8 hengelle 600 €. Keskiyön kuohuviinimalja sisältyy kaikille. Ajat tarkentuvat. Maksa verkossa osoitteessa nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, käytössä Klarna, Scalapay, Affirm ja Clearpay) tai Conciergen lähettämällä maksulinkillä WhatsAppissa +39 351 912 7047.",
     "musicAndFormat": "DJ-setti: Francesco Giglio · housea ja suuria hittejä",
     "dressCode": "Tarkentuu",
     "priceSummary": "Tarjoiltu illallinen 150 € · Buffet 50 € · Sisäänpääsy juhliin 40 € · Pöytä 8 hengelle 600 €",
@@ -2813,14 +2813,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Torstai 31.12.2026 · ajat tarkentuvat",
       "DJ-setti: Francesco Giglio, housea ja suuria hittejä",
       "Tarjoiltu illallinen 150 € · Buffet 50 € · Sisäänpääsy 40 € · Pöytä 8 hengelle 600 €",
-      "Verkkomaksu (+20%) tai kuluton (0%) tilisiirto WhatsAppissa +39 351 912 7047"
+      "Verkkomaksu (+20%) tai maksulinkki WhatsAppissa +39 351 912 7047"
     ],
     "sourceBasis": "Vaihtoehdot, hinnat, menut ja DJ perustuvat Money Club Milano -klubin viralliseen julisteeseen ja hinnastoon uudenvuodenaatolle 2027 ”The Lights”.",
     "scheduleHeading": "31.12. · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Varaus ja maksu · Money Club Milano",
     "conditions": [
-      "Varaukset kohteeseen Money Club Milano (Viale Achille Papa 30, 20149 Milano) vahvistetaan verkkomaksulla osoitteessa nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, käytössä Klarna, Scalapay, Affirm ja Clearpay) tai kuluttomalla (0%) tilisiirrolla WhatsAppissa +39 351 912 7047.",
+      "Varaukset kohteeseen Money Club Milano (Viale Achille Papa 30, 20149 Milano) vahvistetaan verkkomaksulla osoitteessa nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, käytössä Klarna, Scalapay, Affirm ja Clearpay) tai Conciergen lähettämällä maksulinkillä WhatsAppissa +39 351 912 7047.",
       "Tarjoiltu illallinen: kerro valitsemasi menu (liha, kala tai kasvis) tilauksen lisätiedoissa tai WhatsAppissa. Allergioista ja isoista seurueista voit kirjoittaa conciergelle WhatsAppissa +39 351 912 7047.",
       "Saapumisajat ja pukeutumiskoodi tarkentuvat: julkaisemme ne heti, kun paikka vahvistaa ne virallisesti."
     ],
@@ -2833,7 +2833,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Paljonko uudenvuodenaatto 2027 maksaa Money Club Milanossa?",
-        "a": "Tarjoiltu illallinen 150 € hengeltä, buffet 50 € hengeltä, sisäänpääsy juhliin 40 € yhden juoman kera ja pöytä 8 hengelle 600 €, joka käytetään kokonaan ruokiin ja juomiin. Verkkomaksuun lisätään Servizio di Conciergerie & Transaction Fees (20%); WhatsAppissa +39 351 912 7047 sovittu tilisiirto on kuluton."
+        "a": "Tarjoiltu illallinen 150 € hengeltä, buffet 50 € hengeltä, sisäänpääsy juhliin 40 € yhden juoman kera ja pöytä 8 hengelle 600 €, joka käytetään kokonaan ruokiin ja juomiin. Verkkomaksuun lisätään Servizio di Conciergerie & Transaction Fees (20%); sama koskee WhatsAppissa +39 351 912 7047 lähetettyä maksulinkkiä."
       },
       {
         "q": "Mitä Money Clubin tarjoiltu illallinen sisältää?",
@@ -2955,7 +2955,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "el": {
     "title": "Πρωτοχρονιά 2027 στο Money Club Milano · The Lights με τον DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Πέμπτη 31 Δεκεμβρίου 2026",
-    "description": "Ρεβεγιόν Πρωτοχρονιάς 2027 «The Lights» στο Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 στο World Join Center (M5 Portello, M1 Lotto), την Πέμπτη 31 Δεκεμβρίου 2026. Στα decks ο Francesco Giglio με house και μεγάλες επιτυχίες. Τέσσερις επιλογές: σερβιριστό δείπνο 150 € το άτομο, μπουφές 50 € το άτομο, είσοδος στο πάρτι 40 € και τραπέζι για 8 άτομα 600 €. Η πρόποση με αφρώδες κρασί τα μεσάνυχτα περιλαμβάνεται για όλους. Οι ώρες θα ανακοινωθούν. Πληρωμή online στο nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή με τραπεζικό έμβασμα 0% μέσω WhatsApp +39 351 912 7047.",
+    "description": "Ρεβεγιόν Πρωτοχρονιάς 2027 «The Lights» στο Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 στο World Join Center (M5 Portello, M1 Lotto), την Πέμπτη 31 Δεκεμβρίου 2026. Στα decks ο Francesco Giglio με house και μεγάλες επιτυχίες. Τέσσερις επιλογές: σερβιριστό δείπνο 150 € το άτομο, μπουφές 50 € το άτομο, είσοδος στο πάρτι 40 € και τραπέζι για 8 άτομα 600 €. Η πρόποση με αφρώδες κρασί τα μεσάνυχτα περιλαμβάνεται για όλους. Οι ώρες θα ανακοινωθούν. Πληρωμή online στο nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή με σύνδεσμο πληρωμής μέσω WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set από τον Francesco Giglio · house και μεγάλες επιτυχίες",
     "dressCode": "Θα ανακοινωθεί",
     "priceSummary": "Σερβιριστό δείπνο 150 € · Μπουφές 50 € · Είσοδος στο πάρτι 40 € · Τραπέζι για 8 άτομα 600 €",
@@ -2986,14 +2986,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Πέμπτη 31 Δεκεμβρίου 2026 · οι ώρες θα ανακοινωθούν",
       "DJ set από τον Francesco Giglio: house και μεγάλες επιτυχίες",
       "Σερβιριστό δείπνο 150 € · Μπουφές 50 € · Είσοδος 40 € · Τραπέζι για 8 άτομα 600 €",
-      "Πληρωμή online (+20%) ή τραπεζικό έμβασμα 0% μέσω WhatsApp +39 351 912 7047"
+      "Πληρωμή online (+20%) ή σύνδεσμος πληρωμής μέσω WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Επιλογές, τιμές, μενού και DJ από την επίσημη αφίσα και τον τιμοκατάλογο του Money Club Milano για το ρεβεγιόν Πρωτοχρονιάς 2027 «The Lights».",
     "scheduleHeading": "31 Δεκεμβρίου · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Κράτηση και πληρωμή · Money Club Milano",
     "conditions": [
-      "Οι κρατήσεις στο Money Club Milano (Viale Achille Papa 30, 20149 Milano) κατοχυρώνονται με online πληρωμή στο nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή με τραπεζικό έμβασμα 0% μέσω WhatsApp +39 351 912 7047.",
+      "Οι κρατήσεις στο Money Club Milano (Viale Achille Papa 30, 20149 Milano) κατοχυρώνονται με online πληρωμή στο nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, με Klarna, Scalapay, Affirm και Clearpay) ή με σύνδεσμο πληρωμής από τον Concierge μέσω WhatsApp +39 351 912 7047.",
       "Σερβιριστό δείπνο: γράψτε το μενού που επιλέξατε (κρεατικό, ψαρικό ή χορτοφαγικό) στις σημειώσεις της παραγγελίας ή στο WhatsApp. Για αλλεργίες και μεγάλες παρέες στείλτε μήνυμα στον concierge στο WhatsApp +39 351 912 7047.",
       "Οι ώρες άφιξης και το dress code θα ανακοινωθούν: θα τα δημοσιεύσουμε μόλις το μαγαζί τα επιβεβαιώσει επίσημα."
     ],
@@ -3006,7 +3006,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Πόσο κοστίζει το ρεβεγιόν Πρωτοχρονιάς 2027 στο Money Club Milano;",
-        "a": "Σερβιριστό δείπνο 150 € το άτομο, μπουφές 50 € το άτομο, είσοδος στο πάρτι 40 € με ένα ποτό και τραπέζι για 8 άτομα 600 €, που αντιστοιχούν εξ ολοκλήρου σε φαγητό και ποτά. Στην online πληρωμή προστίθεται το Servizio di Conciergerie & Transaction Fees (20%). Με τραπεζικό έμβασμα μέσω WhatsApp +39 351 912 7047 δεν υπάρχει καμία χρέωση."
+        "a": "Σερβιριστό δείπνο 150 € το άτομο, μπουφές 50 € το άτομο, είσοδος στο πάρτι 40 € με ένα ποτό και τραπέζι για 8 άτομα 600 €, που αντιστοιχούν εξ ολοκλήρου σε φαγητό και ποτά. Στην online πληρωμή προστίθεται το Servizio di Conciergerie & Transaction Fees (20%). Το ίδιο ισχύει για τον σύνδεσμο πληρωμής μέσω WhatsApp +39 351 912 7047."
       },
       {
         "q": "Τι περιλαμβάνει το σερβιριστό δείπνο στο Money Club;",
@@ -3128,7 +3128,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "hu": {
     "title": "Szilveszter 2027 · Money Club Milano · The Lights, DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · 2026. december 31., csütörtök",
-    "description": "„The Lights” szilveszter 2027 a Money Club Milano helyszínén, a Lamborghini Money Club & Restaurant klubban: Viale Achille Papa 30, World Join Center (M5 Portello, M1 Lotto), 2026. december 31., csütörtök. A keverőpultnál Francesco Giglio áll, house zenével és nagy slágerekkel. Négy lehetőség: felszolgált vacsora 150 € fejenként, büfé 50 € fejenként, belépő a buliba 40 €, 8 fős asztal 600 €. Éjfélkor mindenkit pezsgős koccintás vár, ez benne van az árban. Az időpontokat később közöljük. Fizetés online a nightlifemilan.com oldalon (+20% Servizio di Conciergerie & Transaction Fees, Klarna, Scalapay, Affirm és Clearpay is elérhető) vagy 0%-os díjú banki utalással WhatsAppon: +39 351 912 7047.",
+    "description": "„The Lights” szilveszter 2027 a Money Club Milano helyszínén, a Lamborghini Money Club & Restaurant klubban: Viale Achille Papa 30, World Join Center (M5 Portello, M1 Lotto), 2026. december 31., csütörtök. A keverőpultnál Francesco Giglio áll, house zenével és nagy slágerekkel. Négy lehetőség: felszolgált vacsora 150 € fejenként, büfé 50 € fejenként, belépő a buliba 40 €, 8 fős asztal 600 €. Éjfélkor mindenkit pezsgős koccintás vár, ez benne van az árban. Az időpontokat később közöljük. Fizetés online a nightlifemilan.com oldalon (+20% Servizio di Conciergerie & Transaction Fees, Klarna, Scalapay, Affirm és Clearpay is elérhető) vagy a Concierge fizetési linkjével WhatsAppon: +39 351 912 7047.",
     "musicAndFormat": "Francesco Giglio DJ szettje · house és nagy slágerek",
     "dressCode": "Később közöljük",
     "priceSummary": "Felszolgált vacsora 150 € · Büfé 50 € · Belépő a buliba 40 € · 8 fős asztal 600 €",
@@ -3159,14 +3159,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "2026. december 31., csütörtök · az időpontokat később közöljük",
       "Francesco Giglio DJ szettje: house és nagy slágerek",
       "Felszolgált vacsora 150 € · Büfé 50 € · Belépő 40 € · 8 fős asztal 600 €",
-      "Online fizetés (+20%) vagy 0%-os díjú banki utalás WhatsAppon: +39 351 912 7047"
+      "Online fizetés (+20%) vagy fizetési link WhatsAppon: +39 351 912 7047"
     ],
     "sourceBasis": "A formulák, az árak, a menük és a DJ a Money Club Milano hivatalos plakátjáról és árlistájáról származnak („The Lights” szilveszter 2027).",
     "scheduleHeading": "December 31. · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Foglalási és fizetési feltételek · Money Club Milano",
     "conditions": [
-      "A Money Club Milano (Viale Achille Papa 30, 20149 Milano) foglalásai online fizetéssel válnak véglegessé a nightlifemilan.com oldalon (+20% Servizio di Conciergerie & Transaction Fees, Klarna, Scalapay, Affirm és Clearpay is elérhető), vagy 0%-os díjú banki utalással WhatsAppon: +39 351 912 7047.",
+      "A Money Club Milano (Viale Achille Papa 30, 20149 Milano) foglalásai online fizetéssel válnak véglegessé a nightlifemilan.com oldalon (+20% Servizio di Conciergerie & Transaction Fees, Klarna, Scalapay, Affirm és Clearpay is elérhető), vagy a Concierge fizetési linkjével WhatsAppon: +39 351 912 7047.",
       "Felszolgált vacsora: a választott menüt (húsos, halas vagy vegetáriánus) írd a rendelés megjegyzésébe, vagy küldd el WhatsAppon. Allergia vagy nagyobb társaság esetén írj a concierge-nek WhatsAppon: +39 351 912 7047.",
       "Az érkezési időpontokat és a dress code-ot később közöljük: amint a hely hivatalossá teszi őket, azonnal közzétesszük."
     ],
@@ -3179,7 +3179,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Mennyibe kerül a Money Club Milano 2027-es szilveszteri bulija?",
-        "a": "Felszolgált vacsora 150 € fejenként, büfé 50 € fejenként, belépő a buliba 40 € egy itallal, 8 fős asztal 600 €, amelyet teljes egészében ételre és italra lehet fordítani. Online fizetésnél hozzáadódik a Servizio di Conciergerie & Transaction Fees (20%); a WhatsAppon (+39 351 912 7047) egyeztetett banki utalásnak nincs díja."
+        "a": "Felszolgált vacsora 150 € fejenként, büfé 50 € fejenként, belépő a buliba 40 € egy itallal, 8 fős asztal 600 €, amelyet teljes egészében ételre és italra lehet fordítani. Online fizetésnél hozzáadódik a Servizio di Conciergerie & Transaction Fees (20%); ugyanez érvényes a WhatsAppon (+39 351 912 7047) küldött fizetési linkre."
       },
       {
         "q": "Mit tartalmaz a Money Club felszolgált vacsorája?",
@@ -3301,7 +3301,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "ga": {
     "title": "Oíche Chinn Bhliana 2027 ag Money Club Milano · The Lights le DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Déardaoin, 31 Nollaig 2026",
-    "description": "Oíche Chinn Bhliana 2027 “The Lights” ag Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 sa World Join Center (M5 Portello, M1 Lotto), Déardaoin, 31 Nollaig 2026. Beidh Francesco Giglio ag na deiceanna le house agus mórbhuillí. Ceithre rogha: dinnéar freastalaithe €150 an duine, buifé €50 an duine, cead isteach chuig an gcóisir €40 agus bord do 8 ar €600. Tá tósta fíona súilíneach ag meán oíche san áireamh do chách. Amanna le deimhniú. Íoc ar líne ar nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, le Klarna, Scalapay, Affirm agus Clearpay) nó trí aistriú bainc gan táille (0%) ar WhatsApp +39 351 912 7047.",
+    "description": "Oíche Chinn Bhliana 2027 “The Lights” ag Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 sa World Join Center (M5 Portello, M1 Lotto), Déardaoin, 31 Nollaig 2026. Beidh Francesco Giglio ag na deiceanna le house agus mórbhuillí. Ceithre rogha: dinnéar freastalaithe €150 an duine, buifé €50 an duine, cead isteach chuig an gcóisir €40 agus bord do 8 ar €600. Tá tósta fíona súilíneach ag meán oíche san áireamh do chách. Amanna le deimhniú. Íoc ar líne ar nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, le Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc íocaíochta ón Concierge ar WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set le Francesco Giglio · house agus mórbhuillí",
     "dressCode": "Le deimhniú",
     "priceSummary": "Dinnéar freastalaithe €150 · Buifé €50 · Cead isteach €40 · Bord do 8 €600",
@@ -3332,14 +3332,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Déardaoin, 31 Nollaig 2026 · amanna le deimhniú",
       "DJ set le Francesco Giglio: house agus mórbhuillí",
       "Dinnéar freastalaithe €150 · Buifé €50 · Cead isteach €40 · Bord do 8 €600",
-      "Íocaíocht ar líne (+20%) nó aistriú bainc gan táille (0%) ar WhatsApp +39 351 912 7047"
+      "Íocaíocht ar líne (+20%) nó nasc íocaíochta ar WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Roghanna, praghsanna, biachláir agus DJ ó phóstaer oifigiúil agus ó liosta praghsanna Money Club Milano d’Oíche Chinn Bhliana 2027 “The Lights”.",
     "scheduleHeading": "31 Nollaig · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Coinníollacha Áirithinte agus Íocaíochta · Money Club Milano",
     "conditions": [
-      "Deimhnítear áirithintí ag Money Club Milano (Viale Achille Papa 30, 20149 Milano) trí íocaíocht ar líne ar nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, le Klarna, Scalapay, Affirm agus Clearpay) nó trí aistriú bainc gan táille (0%) ar WhatsApp +39 351 912 7047.",
+      "Deimhnítear áirithintí ag Money Club Milano (Viale Achille Papa 30, 20149 Milano) trí íocaíocht ar líne ar nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, le Klarna, Scalapay, Affirm agus Clearpay) nó trí nasc íocaíochta ón Concierge ar WhatsApp +39 351 912 7047.",
       "Dinnéar freastalaithe: scríobh an biachlár atá uait (feoil, iasc nó feoilséantach) i nótaí an ordaithe nó ar WhatsApp. Maidir le hailléirgí agus grúpaí móra, seol teachtaireacht chuig an concierge ar WhatsApp +39 351 912 7047.",
       "Tá amanna teachta agus an cód gléasta le deimhniú fós: foilseoimid iad a luaithe a dhéanann an t-ionad oifigiúil iad."
     ],
@@ -3352,7 +3352,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Cé mhéad a chosnaíonn Oíche Chinn Bhliana 2027 ag Money Club Milano?",
-        "a": "Dinnéar freastalaithe €150 an duine, buifé €50 an duine, cead isteach chuig an gcóisir €40 le deoch amháin, agus bord do 8 ar €600, an tsuim ar fad le caitheamh ar bhia agus ar dheochanna. Cuirtear an Servizio di Conciergerie & Transaction Fees (20%) leis ag an tseiceáil amach ar líne; níl aon táille ar aistriú bainc a shocraítear ar WhatsApp +39 351 912 7047."
+        "a": "Dinnéar freastalaithe €150 an duine, buifé €50 an duine, cead isteach chuig an gcóisir €40 le deoch amháin, agus bord do 8 ar €600, an tsuim ar fad le caitheamh ar bhia agus ar dheochanna. Cuirtear an Servizio di Conciergerie & Transaction Fees (20%) leis ag an tseiceáil amach ar líne; baineann an rud céanna le naisc íocaíochta a sheoltar ar WhatsApp +39 351 912 7047."
       },
       {
         "q": "Cad atá san áireamh sa dinnéar freastalaithe ag Money Club?",
@@ -3474,7 +3474,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "lv": {
     "title": "Vecgada vakars 2027 Money Club Milano · The Lights ar DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Ceturtdiena, 2026. gada 31. decembris",
-    "description": "Vecgada vakars 2027 „The Lights” Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, World Join Center (M5 Portello, M1 Lotto), ceturtdien, 2026. gada 31. decembrī. Pie DJ pults Francesco Giglio ar house mūziku un lielākajiem hitiem. Četras iespējas: apkalpotas vakariņas 150 € personai, bufete 50 € personai, ieeja ballītē 40 € un galds 8 personām 600 €. Pusnaktī visiem cenā iekļauts tosts ar dzirkstošo vīnu. Laiki tiks precizēti. Maksājiet tiešsaistē nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, pieejami Klarna, Scalapay, Affirm un Clearpay) vai ar bankas pārskaitījumu bez komisijas (0%) WhatsApp +39 351 912 7047.",
+    "description": "Vecgada vakars 2027 „The Lights” Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, World Join Center (M5 Portello, M1 Lotto), ceturtdien, 2026. gada 31. decembrī. Pie DJ pults Francesco Giglio ar house mūziku un lielākajiem hitiem. Četras iespējas: apkalpotas vakariņas 150 € personai, bufete 50 € personai, ieeja ballītē 40 € un galds 8 personām 600 €. Pusnaktī visiem cenā iekļauts tosts ar dzirkstošo vīnu. Laiki tiks precizēti. Maksājiet tiešsaistē nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, pieejami Klarna, Scalapay, Affirm un Clearpay) vai ar Concierge maksājuma saiti WhatsApp +39 351 912 7047.",
     "musicAndFormat": "Francesco Giglio DJ sets · house un lielākie hiti",
     "dressCode": "Tiks precizēts",
     "priceSummary": "Apkalpotas vakariņas 150 € · Bufete 50 € · Ieeja ballītē 40 € · Galds 8 personām 600 €",
@@ -3505,14 +3505,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Ceturtdiena, 2026. gada 31. decembris · laiki tiks precizēti",
       "Francesco Giglio DJ sets: house un lielākie hiti",
       "Apkalpotas vakariņas 150 € · Bufete 50 € · Ieeja 40 € · Galds 8 personām 600 €",
-      "Tiešsaistes maksājums (+20%) vai bankas pārskaitījums bez komisijas (0%) WhatsApp +39 351 912 7047"
+      "Tiešsaistes maksājums (+20%) vai maksājuma saite WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Iespējas, cenas, ēdienkartes un DJ no Money Club Milano oficiālā plakāta un cenrāža Vecgada vakaram 2027 „The Lights”.",
     "scheduleHeading": "31. decembris · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Rezervācijas un apmaksas noteikumi · Money Club Milano",
     "conditions": [
-      "Rezervācijas Money Club Milano (Viale Achille Papa 30, 20149 Milano) tiek apstiprinātas ar tiešsaistes maksājumu nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, pieejami Klarna, Scalapay, Affirm un Clearpay) vai ar bankas pārskaitījumu bez komisijas (0%) WhatsApp +39 351 912 7047.",
+      "Rezervācijas Money Club Milano (Viale Achille Papa 30, 20149 Milano) tiek apstiprinātas ar tiešsaistes maksājumu nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, pieejami Klarna, Scalapay, Affirm un Clearpay) vai ar Concierge maksājuma saiti WhatsApp +39 351 912 7047.",
       "Apkalpotas vakariņas: izvēlēto ēdienkarti (gaļas, zivju vai veģetāro) norādiet pasūtījuma piezīmēs vai WhatsApp. Par alerģijām un lielām kompānijām rakstiet konsjeržam WhatsApp +39 351 912 7047.",
       "Ierašanās laiki un dress code vēl tiks precizēti: publicēsim tos, tiklīdz vieta tos oficiāli apstiprinās."
     ],
@@ -3525,7 +3525,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Cik maksā Vecgada vakars 2027 Money Club Milano?",
-        "a": "Apkalpotas vakariņas 150 € personai, bufete 50 € personai, ieeja ballītē 40 € ar vienu dzērienu un galds 8 personām 600 €, ko pilnībā var izmantot ēdieniem un dzērieniem. Maksājot tiešsaistē, tiek pieskaitīta Servizio di Conciergerie & Transaction Fees (20%); bankas pārskaitījumam, par ko vienojas WhatsApp +39 351 912 7047, komisijas nav."
+        "a": "Apkalpotas vakariņas 150 € personai, bufete 50 € personai, ieeja ballītē 40 € ar vienu dzērienu un galds 8 personām 600 €, ko pilnībā var izmantot ēdieniem un dzērieniem. Maksājot tiešsaistē, tiek pieskaitīta Servizio di Conciergerie & Transaction Fees (20%); tas pats attiecas uz maksājuma saiti, kas nosūtīta WhatsApp +39 351 912 7047."
       },
       {
         "q": "Kas ietilpst Money Club apkalpotajās vakariņās?",
@@ -3647,7 +3647,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "lt": {
     "title": "Naujųjų metų sutikimas 2027 Money Club Milano · The Lights su DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Ketvirtadienis, 2026 m. gruodžio 31 d.",
-    "description": "Naujųjų metų sutikimas 2027 „The Lights“ Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, World Join Center (M5 Portello, M1 Lotto), 2026 m. gruodžio 31 d., ketvirtadienį. Prie pulto Francesco Giglio su house muzika ir didžiaisiais hitais. Keturi pasirinkimai: aptarnaujama vakarienė 150 € asmeniui, švediškas stalas 50 € asmeniui, įėjimas į vakarėlį 40 € ir staliukas 8 asmenims už 600 €. Vidurnaktį visiems į kainą įskaičiuotas tostas su putojančiu vynu. Laikas bus patikslintas. Mokėkite internetu nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, galima rinktis Klarna, Scalapay, Affirm ir Clearpay) arba bankiniu pavedimu be mokesčio (0%) per WhatsApp +39 351 912 7047.",
+    "description": "Naujųjų metų sutikimas 2027 „The Lights“ Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, World Join Center (M5 Portello, M1 Lotto), 2026 m. gruodžio 31 d., ketvirtadienį. Prie pulto Francesco Giglio su house muzika ir didžiaisiais hitais. Keturi pasirinkimai: aptarnaujama vakarienė 150 € asmeniui, švediškas stalas 50 € asmeniui, įėjimas į vakarėlį 40 € ir staliukas 8 asmenims už 600 €. Vidurnaktį visiems į kainą įskaičiuotas tostas su putojančiu vynu. Laikas bus patikslintas. Mokėkite internetu nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, galima rinktis Klarna, Scalapay, Affirm ir Clearpay) arba Concierge mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
     "musicAndFormat": "Francesco Giglio DJ setas · house ir didieji hitai",
     "dressCode": "Bus patikslinta",
     "priceSummary": "Aptarnaujama vakarienė 150 € · Švediškas stalas 50 € · Įėjimas į vakarėlį 40 € · Staliukas 8 asmenims 600 €",
@@ -3678,14 +3678,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Ketvirtadienis, 2026 m. gruodžio 31 d. · laikas bus patikslintas",
       "Francesco Giglio DJ setas: house ir didieji hitai",
       "Aptarnaujama vakarienė 150 € · Švediškas stalas 50 € · Įėjimas 40 € · Staliukas 8 asmenims 600 €",
-      "Mokėjimas internetu (+20%) arba bankinis pavedimas be mokesčio (0%) per WhatsApp +39 351 912 7047"
+      "Mokėjimas internetu (+20%) arba mokėjimo nuoroda per WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Pasirinkimai, kainos, meniu ir DJ pagal oficialų Money Club Milano plakatą ir kainoraštį Naujųjų metų sutikimui 2027 „The Lights“.",
     "scheduleHeading": "Gruodžio 31 d. · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Rezervavimo ir mokėjimo sąlygos · Money Club Milano",
     "conditions": [
-      "Rezervacijos Money Club Milano (Viale Achille Papa 30, 20149 Milano) patvirtinamos apmokant internetu nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, galima rinktis Klarna, Scalapay, Affirm ir Clearpay) arba bankiniu pavedimu be mokesčio (0%) per WhatsApp +39 351 912 7047.",
+      "Rezervacijos Money Club Milano (Viale Achille Papa 30, 20149 Milano) patvirtinamos apmokant internetu nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, galima rinktis Klarna, Scalapay, Affirm ir Clearpay) arba Concierge mokėjimo nuoroda per WhatsApp +39 351 912 7047.",
       "Aptarnaujama vakarienė: pasirinktą meniu (mėsos, žuvies ar vegetarišką) nurodykite užsakymo pastabose arba per WhatsApp. Dėl alergijų ir didelių kompanijų rašykite konsjeržui per WhatsApp +39 351 912 7047.",
       "Atvykimo laikas ir aprangos kodas dar bus patikslinti: paskelbsime juos, kai tik vieta juos oficialiai patvirtins."
     ],
@@ -3698,7 +3698,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Kiek kainuoja Naujųjų metų sutikimas 2027 Money Club Milano?",
-        "a": "Aptarnaujama vakarienė 150 € asmeniui, švediškas stalas 50 € asmeniui, įėjimas į vakarėlį 40 € su vienu gėrimu, staliukas 8 asmenims 600 €, kurių visa suma skiriama maistui ir gėrimams. Mokant internetu pridedamas Servizio di Conciergerie & Transaction Fees (20%); bankiniam pavedimui, suderintam per WhatsApp +39 351 912 7047, mokestis netaikomas."
+        "a": "Aptarnaujama vakarienė 150 € asmeniui, švediškas stalas 50 € asmeniui, įėjimas į vakarėlį 40 € su vienu gėrimu, staliukas 8 asmenims 600 €, kurių visa suma skiriama maistui ir gėrimams. Mokant internetu pridedamas Servizio di Conciergerie & Transaction Fees (20%); tas pats galioja ir mokėjimo nuorodai, atsiųstai per WhatsApp +39 351 912 7047."
       },
       {
         "q": "Kas įeina į Money Club aptarnaujamą vakarienę?",
@@ -3820,7 +3820,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "mt": {
     "title": "Lejlet l-Ewwel tas-Sena 2027 f’Money Club Milano · The Lights ma’ DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Il-Ħamis, 31 ta’ Diċembru 2026",
-    "description": "Lejlet l-Ewwel tas-Sena 2027 “The Lights” f’Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 fil-World Join Center (M5 Portello, M1 Lotto), il-Ħamis, 31 ta’ Diċembru 2026. Fuq id-decks hemm Francesco Giglio, b’house u hits kbar. Erba’ għażliet: ikla servuta €150 għal kull persuna, buffet €50 għal kull persuna, dħul għall-festa €40 u mejda għal 8 persuni b’€600. F’nofsillejl hemm tost bl-inbid frizzanti inkluż għal kulħadd. Il-ħinijiet għad iridu jiġu kkonfermati. Ħallas online fuq nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, disponibbli wkoll Klarna, Scalapay, Affirm u Clearpay) jew bi trasferiment bankarju bla tariffa (0%) fuq WhatsApp +39 351 912 7047.",
+    "description": "Lejlet l-Ewwel tas-Sena 2027 “The Lights” f’Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 fil-World Join Center (M5 Portello, M1 Lotto), il-Ħamis, 31 ta’ Diċembru 2026. Fuq id-decks hemm Francesco Giglio, b’house u hits kbar. Erba’ għażliet: ikla servuta €150 għal kull persuna, buffet €50 għal kull persuna, dħul għall-festa €40 u mejda għal 8 persuni b’€600. F’nofsillejl hemm tost bl-inbid frizzanti inkluż għal kulħadd. Il-ħinijiet għad iridu jiġu kkonfermati. Ħallas online fuq nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, disponibbli wkoll Klarna, Scalapay, Affirm u Clearpay) jew permezz tal-link tal-ħlas mill-Concierge fuq WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set ta’ Francesco Giglio · house u hits kbar",
     "dressCode": "Għad irid jiġi kkonfermat",
     "priceSummary": "Ikla servuta €150 · Buffet €50 · Dħul għall-festa €40 · Mejda għal 8 €600",
@@ -3851,14 +3851,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Il-Ħamis, 31 ta’ Diċembru 2026 · il-ħinijiet għad iridu jiġu kkonfermati",
       "DJ set ta’ Francesco Giglio: house u hits kbar",
       "Ikla servuta €150 · Buffet €50 · Dħul €40 · Mejda għal 8 €600",
-      "Ħlas online (+20%) jew trasferiment bankarju bla tariffa (0%) fuq WhatsApp +39 351 912 7047"
+      "Ħlas online (+20%) jew link tal-ħlas fuq WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Għażliet, prezzijiet, menus u DJ mill-poster u l-lista tal-prezzijiet uffiċjali ta’ Money Club Milano għal-Lejlet l-Ewwel tas-Sena 2027 “The Lights”.",
     "scheduleHeading": "31 ta’ Diċembru · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Kundizzjonijiet ta’ Booking u Ħlas · Money Club Milano",
     "conditions": [
-      "Il-bookings f’Money Club Milano (Viale Achille Papa 30, 20149 Milano) jiġu kkonfermati b’ħlas online fuq nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, disponibbli wkoll Klarna, Scalapay, Affirm u Clearpay) jew bi trasferiment bankarju bla tariffa (0%) fuq WhatsApp +39 351 912 7047.",
+      "Il-bookings f’Money Club Milano (Viale Achille Papa 30, 20149 Milano) jiġu kkonfermati b’ħlas online fuq nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, disponibbli wkoll Klarna, Scalapay, Affirm u Clearpay) jew permezz tal-link tal-ħlas mill-Concierge fuq WhatsApp +39 351 912 7047.",
       "Ikla servuta: ikteb il-menu li għażilt (laħam, ħut jew veġetarjan) fin-noti tal-ordni jew fuq WhatsApp. Għal allerġiji u gruppi kbar, ikteb lill-concierge fuq WhatsApp +39 351 912 7047.",
       "Il-ħinijiet tal-wasla u d-dress code għad iridu jiġu kkonfermati: nippubblikawhom hekk kif il-post jagħmilhom uffiċjali."
     ],
@@ -3871,7 +3871,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Kemm jiswa l-Lejlet l-Ewwel tas-Sena 2027 f’Money Club Milano?",
-        "a": "Ikla servuta €150 għal kull persuna, buffet €50 għal kull persuna, dħul għall-festa €40 b’xarba waħda, u mejda għal 8 b’€600, li jintefqu kollha fuq ikel u xorb. Il-checkout online iżid is-Servizio di Conciergerie & Transaction Fees (20%); trasferiment bankarju miftiehem fuq WhatsApp +39 351 912 7047 m’għandu l-ebda tariffa."
+        "a": "Ikla servuta €150 għal kull persuna, buffet €50 għal kull persuna, dħul għall-festa €40 b’xarba waħda, u mejda għal 8 b’€600, li jintefqu kollha fuq ikel u xorb. Il-checkout online iżid is-Servizio di Conciergerie & Transaction Fees (20%); l-istess japplika għal-link tal-ħlas mibgħut fuq WhatsApp +39 351 912 7047."
       },
       {
         "q": "X’tinkludi l-ikla servuta ta’ Money Club?",
@@ -3993,7 +3993,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "pl": {
     "title": "Sylwester 2027 w Money Club Milano · The Lights, gra DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Czwartek, 31 grudnia 2026",
-    "description": "Sylwester 2027 „The Lights” w Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 w World Join Center (M5 Portello, M1 Lotto), w czwartek 31 grudnia 2026. Za konsoletą Francesco Giglio: house i wielkie przeboje. Cztery opcje: kolacja serwowana 150 € za osobę, bufet 50 € za osobę, wejście na imprezę 40 € i stolik dla 8 osób za 600 €. O północy toast winem musującym dla wszystkich w cenie. Godziny wkrótce. Płatność online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, dostępne Klarna, Scalapay, Affirm i Clearpay) lub przelewem bankowym bez prowizji (0%) przez WhatsApp +39 351 912 7047.",
+    "description": "Sylwester 2027 „The Lights” w Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 w World Join Center (M5 Portello, M1 Lotto), w czwartek 31 grudnia 2026. Za konsoletą Francesco Giglio: house i wielkie przeboje. Cztery opcje: kolacja serwowana 150 € za osobę, bufet 50 € za osobę, wejście na imprezę 40 € i stolik dla 8 osób za 600 €. O północy toast winem musującym dla wszystkich w cenie. Godziny wkrótce. Płatność online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, dostępne Klarna, Scalapay, Affirm i Clearpay) lub przez link do płatności na WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set Francesco Giglio · house i wielkie przeboje",
     "dressCode": "Wkrótce",
     "priceSummary": "Kolacja serwowana 150 € · Bufet 50 € · Wejście na imprezę 40 € · Stolik dla 8 osób 600 €",
@@ -4024,14 +4024,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Czwartek, 31 grudnia 2026 · godziny wkrótce",
       "DJ set Francesco Giglio: house i wielkie przeboje",
       "Kolacja serwowana 150 € · Bufet 50 € · Wejście 40 € · Stolik dla 8 osób 600 €",
-      "Płatność online (+20%) lub przelew bankowy bez prowizji (0%) przez WhatsApp +39 351 912 7047"
+      "Płatność online (+20%) lub link do płatności przez WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Opcje, ceny, menu i DJ na podstawie oficjalnego plakatu i cennika Money Club Milano na Sylwestra 2027 „The Lights”.",
     "scheduleHeading": "31 grudnia · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Warunki rezerwacji i płatności · Money Club Milano",
     "conditions": [
-      "Rezerwacje w Money Club Milano (Viale Achille Papa 30, 20149 Milano) potwierdzamy po płatności online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, dostępne Klarna, Scalapay, Affirm i Clearpay) lub po przelewie bankowym bez prowizji (0%) przez WhatsApp +39 351 912 7047.",
+      "Rezerwacje w Money Club Milano (Viale Achille Papa 30, 20149 Milano) potwierdzamy po płatności online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, dostępne Klarna, Scalapay, Affirm i Clearpay) lub po płatności przez link od Concierge na WhatsApp +39 351 912 7047.",
       "Kolacja serwowana: wybrane menu (mięsne, rybne lub wegetariańskie) wpisz w uwagach do zamówienia lub podaj na WhatsAppie. W sprawie alergii i większych grup napisz do concierge na WhatsApp +39 351 912 7047.",
       "Godziny przyjazdu i dress code podamy wkrótce: opublikujemy je, gdy tylko lokal oficjalnie je potwierdzi."
     ],
@@ -4044,7 +4044,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Ile kosztuje Sylwester 2027 w Money Club Milano?",
-        "a": "Kolacja serwowana 150 € za osobę, bufet 50 € za osobę, wejście na imprezę 40 € z jednym drinkiem, stolik dla 8 osób za 600 €, w całości do wykorzystania na jedzenie i napoje. Przy płatności online doliczana jest Servizio di Conciergerie & Transaction Fees (20%); przelew uzgodniony przez WhatsApp +39 351 912 7047 jest bez prowizji."
+        "a": "Kolacja serwowana 150 € za osobę, bufet 50 € za osobę, wejście na imprezę 40 € z jednym drinkiem, stolik dla 8 osób za 600 €, w całości do wykorzystania na jedzenie i napoje. Przy płatności online doliczana jest Servizio di Conciergerie & Transaction Fees (20%); to samo dotyczy linku do płatności wysłanego przez WhatsApp +39 351 912 7047."
       },
       {
         "q": "Co obejmuje kolacja serwowana w Money Club?",
@@ -4166,7 +4166,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "ro": {
     "title": "Revelion 2027 la Money Club Milano · The Lights cu DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Joi, 31 decembrie 2026",
-    "description": "Revelion 2027 „The Lights” la Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, în World Join Center (M5 Portello, M1 Lotto), joi, 31 decembrie 2026. La pupitru, Francesco Giglio, cu house și hituri mari. Patru variante: cină servită 150 € de persoană, bufet 50 € de persoană, intrare la petrecere 40 € și masă pentru 8 persoane la 600 €. La miezul nopții, toast cu vin spumant inclus pentru toți. Orele vor fi anunțate. Plată online pe nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, disponibile Klarna, Scalapay, Affirm și Clearpay) sau transfer bancar cu 0% comision prin WhatsApp +39 351 912 7047.",
+    "description": "Revelion 2027 „The Lights” la Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, în World Join Center (M5 Portello, M1 Lotto), joi, 31 decembrie 2026. La pupitru, Francesco Giglio, cu house și hituri mari. Patru variante: cină servită 150 € de persoană, bufet 50 € de persoană, intrare la petrecere 40 € și masă pentru 8 persoane la 600 €. La miezul nopții, toast cu vin spumant inclus pentru toți. Orele vor fi anunțate. Plată online pe nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, disponibile Klarna, Scalapay, Affirm și Clearpay) sau prin link de plată pe WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set Francesco Giglio · house și hituri mari",
     "dressCode": "Va fi anunțat",
     "priceSummary": "Cină servită 150 € · Bufet 50 € · Intrare la petrecere 40 € · Masă pentru 8 persoane 600 €",
@@ -4197,14 +4197,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Joi, 31 decembrie 2026 · orele vor fi anunțate",
       "DJ set Francesco Giglio: house și hituri mari",
       "Cină servită 150 € · Bufet 50 € · Intrare 40 € · Masă pentru 8 persoane 600 €",
-      "Plată online (+20%) sau transfer bancar cu 0% comision prin WhatsApp +39 351 912 7047"
+      "Plată online (+20%) sau link de plată prin WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Variantele, prețurile, meniurile și DJ-ul provin din afișul și lista de prețuri oficiale Money Club Milano pentru Revelionul 2027 „The Lights”.",
     "scheduleHeading": "31 decembrie · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Condiții de rezervare și plată · Money Club Milano",
     "conditions": [
-      "Rezervările la Money Club Milano (Viale Achille Papa 30, 20149 Milano) se confirmă prin plată online pe nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, disponibile Klarna, Scalapay, Affirm și Clearpay) sau cu transfer bancar cu 0% comision, pe WhatsApp +39 351 912 7047.",
+      "Rezervările la Money Club Milano (Viale Achille Papa 30, 20149 Milano) se confirmă prin plată online pe nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, disponibile Klarna, Scalapay, Affirm și Clearpay) sau prin linkul de plată trimis de Concierge pe WhatsApp +39 351 912 7047.",
       "Cină servită: menționează meniul ales (carne, pește sau vegetarian) în notele comenzii sau pe WhatsApp. Pentru alergii și grupuri mari, scrie-i concierge-ului pe WhatsApp +39 351 912 7047.",
       "Orele de sosire și dress code-ul vor fi anunțate: le publicăm imediat ce localul le face oficiale."
     ],
@@ -4217,7 +4217,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Cât costă Revelionul 2027 la Money Club Milano?",
-        "a": "Cină servită 150 € de persoană, bufet 50 € de persoană, intrare la petrecere 40 € cu o băutură, masă pentru 8 persoane 600 €, cu toată suma folosită pe mâncare și băuturi. La plata online se adaugă Servizio di Conciergerie & Transaction Fees (20%); transferul bancar stabilit pe WhatsApp +39 351 912 7047 nu are comision."
+        "a": "Cină servită 150 € de persoană, bufet 50 € de persoană, intrare la petrecere 40 € cu o băutură, masă pentru 8 persoane 600 €, cu toată suma folosită pe mâncare și băuturi. La plata online se adaugă Servizio di Conciergerie & Transaction Fees (20%); același lucru este valabil pentru linkul de plată trimis pe WhatsApp +39 351 912 7047."
       },
       {
         "q": "Ce include cina servită de la Money Club?",
@@ -4339,7 +4339,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "sk": {
     "title": "Silvester 2027 v Money Club Milano · The Lights, hrá DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · Štvrtok 31. decembra 2026",
-    "description": "Silvester 2027 „The Lights“ v Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 vo World Join Center (M5 Portello, M1 Lotto), štvrtok 31. decembra 2026. Za pultom Francesco Giglio s house hudbou a veľkými hitmi. Štyri možnosti: servírovaná večera 150 € na osobu, bufet 50 € na osobu, vstup na párty 40 € a stôl pre 8 osôb za 600 €. O polnoci prípitok šumivým vínom pre všetkých v cene. Časy upresníme. Platba online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, k dispozícii Klarna, Scalapay, Affirm a Clearpay) alebo bankovým prevodom s 0% poplatkom cez WhatsApp +39 351 912 7047.",
+    "description": "Silvester 2027 „The Lights“ v Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 vo World Join Center (M5 Portello, M1 Lotto), štvrtok 31. decembra 2026. Za pultom Francesco Giglio s house hudbou a veľkými hitmi. Štyri možnosti: servírovaná večera 150 € na osobu, bufet 50 € na osobu, vstup na párty 40 € a stôl pre 8 osôb za 600 €. O polnoci prípitok šumivým vínom pre všetkých v cene. Časy upresníme. Platba online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, k dispozícii Klarna, Scalapay, Affirm a Clearpay) alebo platobným odkazom cez WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set Francesco Giglio · house a veľké hity",
     "dressCode": "Upresníme",
     "priceSummary": "Servírovaná večera 150 € · Bufet 50 € · Vstup na párty 40 € · Stôl pre 8 osôb 600 €",
@@ -4370,14 +4370,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Štvrtok 31. decembra 2026 · časy upresníme",
       "DJ set Francesco Giglio: house a veľké hity",
       "Servírovaná večera 150 € · Bufet 50 € · Vstup 40 € · Stôl pre 8 osôb 600 €",
-      "Platba online (+20%) alebo bankový prevod s 0% poplatkom cez WhatsApp +39 351 912 7047"
+      "Platba online (+20%) alebo platobný odkaz cez WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Možnosti, ceny, menu a DJ podľa oficiálneho plagátu a cenníka Money Club Milano na Silvester 2027 „The Lights“.",
     "scheduleHeading": "31. decembra · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Podmienky rezervácie a platby · Money Club Milano",
     "conditions": [
-      "Rezervácie v Money Club Milano (Viale Achille Papa 30, 20149 Milano) potvrdzujeme po platbe online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, k dispozícii Klarna, Scalapay, Affirm a Clearpay) alebo po bankovom prevode s 0% poplatkom cez WhatsApp +39 351 912 7047.",
+      "Rezervácie v Money Club Milano (Viale Achille Papa 30, 20149 Milano) potvrdzujeme po platbe online na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, k dispozícii Klarna, Scalapay, Affirm a Clearpay) alebo po platbe cez platobný odkaz od Concierge na WhatsApp +39 351 912 7047.",
       "Servírovaná večera: zvolené menu (mäsové, rybie alebo vegetariánske) uveďte v poznámke k objednávke alebo na WhatsApp. Pri alergiách a väčších skupinách napíšte conciergeovi na WhatsApp +39 351 912 7047.",
       "Časy príchodu a dress code ešte upresníme: zverejníme ich hneď, ako ich podnik oficiálne potvrdí."
     ],
@@ -4390,7 +4390,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Koľko stojí Silvester 2027 v Money Club Milano?",
-        "a": "Servírovaná večera 150 € na osobu, bufet 50 € na osobu, vstup na párty 40 € s jedným drinkom a stôl pre 8 osôb za 600 €, pričom celá suma ide na jedlo a nápoje. Pri platbe online sa pripočítava Servizio di Conciergerie & Transaction Fees (20%); bankový prevod dohodnutý cez WhatsApp +39 351 912 7047 je bez poplatku."
+        "a": "Servírovaná večera 150 € na osobu, bufet 50 € na osobu, vstup na párty 40 € s jedným drinkom a stôl pre 8 osôb za 600 €, pričom celá suma ide na jedlo a nápoje. Pri platbe online sa pripočítava Servizio di Conciergerie & Transaction Fees (20%); to isté platí pre platobný odkaz zaslaný cez WhatsApp +39 351 912 7047."
       },
       {
         "q": "Čo zahŕňa servírovaná večera v Money Club?",
@@ -4512,7 +4512,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "sl": {
     "title": "Silvestrovo 2027 v Money Club Milano · The Lights, DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · četrtek, 31. december 2026",
-    "description": "Silvestrovo 2027 „The Lights“ v lokalu Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, v kompleksu World Join Center (M5 Portello, M1 Lotto), v četrtek, 31. decembra 2026. Za mešalno mizo bo Francesco Giglio s house glasbo in velikimi uspešnicami. Štiri možnosti: servirana večerja 150 € na osebo, bife 50 € na osebo, vstop na zabavo 40 € in miza za 8 oseb 600 €. Opolnoči je za vse vključena zdravica s penino. Urnik še ni potrjen. Plačilo na spletu na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, na voljo Klarna, Scalapay, Affirm in Clearpay) ali bančno nakazilo z 0% provizije prek WhatsAppa +39 351 912 7047.",
+    "description": "Silvestrovo 2027 „The Lights“ v lokalu Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, v kompleksu World Join Center (M5 Portello, M1 Lotto), v četrtek, 31. decembra 2026. Za mešalno mizo bo Francesco Giglio s house glasbo in velikimi uspešnicami. Štiri možnosti: servirana večerja 150 € na osebo, bife 50 € na osebo, vstop na zabavo 40 € in miza za 8 oseb 600 €. Opolnoči je za vse vključena zdravica s penino. Urnik še ni potrjen. Plačilo na spletu na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, na voljo Klarna, Scalapay, Affirm in Clearpay) ali plačilna povezava prek WhatsAppa +39 351 912 7047.",
     "musicAndFormat": "DJ set: Francesco Giglio · house in velike uspešnice",
     "dressCode": "Še ni potrjen",
     "priceSummary": "Servirana večerja 150 € · Bife 50 € · Vstop na zabavo 40 € · Miza za 8 oseb 600 €",
@@ -4543,14 +4543,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Četrtek, 31. december 2026 · urnik še ni potrjen",
       "DJ set: Francesco Giglio, house in velike uspešnice",
       "Servirana večerja 150 € · Bife 50 € · Vstop 40 € · Miza za 8 oseb 600 €",
-      "Spletno plačilo (+20%) ali bančno nakazilo z 0% provizije prek WhatsAppa +39 351 912 7047"
+      "Spletno plačilo (+20%) ali plačilna povezava prek WhatsAppa +39 351 912 7047"
     ],
     "sourceBasis": "Možnosti, cene, meniji in DJ so povzeti po uradnem plakatu in ceniku kluba Money Club Milano za silvestrovo 2027 „The Lights“.",
     "scheduleHeading": "31. december · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Rezervacija in plačilo · Money Club Milano",
     "conditions": [
-      "Rezervacije v klubu Money Club Milano (Viale Achille Papa 30, 20149 Milano) potrdite s spletnim plačilom na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, na voljo Klarna, Scalapay, Affirm in Clearpay) ali z bančnim nakazilom z 0% provizije prek WhatsAppa +39 351 912 7047.",
+      "Rezervacije v klubu Money Club Milano (Viale Achille Papa 30, 20149 Milano) potrdite s spletnim plačilom na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, na voljo Klarna, Scalapay, Affirm in Clearpay) ali s plačilno povezavo, ki jo Concierge pošlje prek WhatsAppa +39 351 912 7047.",
       "Servirana večerja: izbrani meni (mesni, ribji ali vegetarijanski) navedite v opombah k naročilu ali na WhatsAppu. Glede alergij in večjih omizij pišite concierge službi na WhatsApp +39 351 912 7047.",
       "Čas prihoda in dress code še nista potrjena: objavimo ju takoj, ko ju lokal uradno sporoči."
     ],
@@ -4563,7 +4563,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Koliko stane silvestrovo 2027 v Money Club Milano?",
-        "a": "Servirana večerja 150 € na osebo, bife 50 € na osebo, vstop na zabavo 40 € z eno pijačo in miza za 8 oseb 600 €, ki jih v celoti porabite za jedi in pijače. Pri spletnem plačilu se doda Servizio di Conciergerie & Transaction Fees (20%), z bančnim nakazilom prek WhatsAppa +39 351 912 7047 pa ni nobene provizije."
+        "a": "Servirana večerja 150 € na osebo, bife 50 € na osebo, vstop na zabavo 40 € z eno pijačo in miza za 8 oseb 600 €, ki jih v celoti porabite za jedi in pijače. Pri spletnem plačilu se doda Servizio di Conciergerie & Transaction Fees (20%), enako velja za plačilno povezavo prek WhatsAppa +39 351 912 7047."
       },
       {
         "q": "Kaj vključuje servirana večerja v Money Clubu?",
@@ -4685,7 +4685,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "sv": {
     "title": "Nyårsafton 2027 på Money Club Milano · The Lights med DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · torsdag 31 december 2026",
-    "description": "Nyårsafton 2027 ”The Lights” på Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 i World Join Center (M5 Portello, M1 Lotto), torsdag 31 december 2026. Francesco Giglio står bakom DJ-båset med house och stora hits. Fyra alternativ: serverad middag 150 € per person, buffé 50 € per person, entré till festen 40 € och bord för 8 personer 600 €. Ett skumpaglas för nyårsskålen vid midnatt ingår för alla. Tiderna bekräftas senare. Betala online på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm och Clearpay) eller med avgiftsfri (0%) banköverföring på WhatsApp +39 351 912 7047.",
+    "description": "Nyårsafton 2027 ”The Lights” på Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 i World Join Center (M5 Portello, M1 Lotto), torsdag 31 december 2026. Francesco Giglio står bakom DJ-båset med house och stora hits. Fyra alternativ: serverad middag 150 € per person, buffé 50 € per person, entré till festen 40 € och bord för 8 personer 600 €. Ett skumpaglas för nyårsskålen vid midnatt ingår för alla. Tiderna bekräftas senare. Betala online på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm och Clearpay) eller via betallänk från Concierge på WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ-set med Francesco Giglio · house och stora hits",
     "dressCode": "Bekräftas senare",
     "priceSummary": "Serverad middag 150 € · Buffé 50 € · Entré till festen 40 € · Bord för 8 personer 600 €",
@@ -4716,14 +4716,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Torsdag 31 december 2026 · tiderna bekräftas senare",
       "DJ-set med Francesco Giglio: house och stora hits",
       "Serverad middag 150 € · Buffé 50 € · Entré 40 € · Bord för 8 personer 600 €",
-      "Onlinebetalning (+20%) eller avgiftsfri (0%) banköverföring på WhatsApp +39 351 912 7047"
+      "Onlinebetalning (+20%) eller betallänk på WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Alternativ, priser, menyer och DJ enligt Money Club Milanos officiella affisch och prislista för nyårsafton 2027 ”The Lights”.",
     "scheduleHeading": "31 december · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Bokning och betalning · Money Club Milano",
     "conditions": [
-      "Bokningar på Money Club Milano (Viale Achille Papa 30, 20149 Milano) bekräftas via onlinebetalning på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm och Clearpay) eller avgiftsfri (0%) banköverföring på WhatsApp +39 351 912 7047.",
+      "Bokningar på Money Club Milano (Viale Achille Papa 30, 20149 Milano) bekräftas via onlinebetalning på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm och Clearpay) eller via betallänk från Concierge på WhatsApp +39 351 912 7047.",
       "Serverad middag: ange vilken meny ni valt (kött, fisk eller vegetarisk) i orderns kommentarsfält eller på WhatsApp. Vid allergier och större sällskap, skriv till conciergen på WhatsApp +39 351 912 7047.",
       "Ankomsttider och klädkod bekräftas senare: vi publicerar dem så snart klubben gör dem officiella."
     ],
@@ -4736,7 +4736,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Vad kostar nyårsafton 2027 på Money Club Milano?",
-        "a": "Serverad middag 150 € per person, buffé 50 € per person, entré till festen 40 € med en drink och bord för 8 personer 600 €, som i sin helhet går till mat och dryck. Vid onlinebetalning tillkommer Servizio di Conciergerie & Transaction Fees (20%); banköverföring via WhatsApp +39 351 912 7047 är helt avgiftsfri."
+        "a": "Serverad middag 150 € per person, buffé 50 € per person, entré till festen 40 € med en drink och bord för 8 personer 600 €, som i sin helhet går till mat och dryck. Vid onlinebetalning tillkommer Servizio di Conciergerie & Transaction Fees (20%); detsamma gäller betallänkar som skickas via WhatsApp +39 351 912 7047."
       },
       {
         "q": "Vad ingår i Money Clubs serverade middag?",
@@ -4858,7 +4858,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "no": {
     "title": "Nyttårsaften 2027 på Money Club Milano · The Lights med DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · torsdag 31. desember 2026",
-    "description": "Nyttårsaften 2027 «The Lights» på Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 i World Join Center (M5 Portello, M1 Lotto), torsdag 31. desember 2026. Francesco Giglio står bak platespillerne med house og store hits. Fire alternativer: servert middag 150 € per person, buffet 50 € per person, inngang til festen 40 € og bord for 8 personer 600 €. En skål i musserende vin ved midnatt er inkludert for alle. Tidspunktene bekreftes senere. Betal på nett på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm og Clearpay) eller med 0% bankoverføring på WhatsApp +39 351 912 7047.",
+    "description": "Nyttårsaften 2027 «The Lights» på Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 i World Join Center (M5 Portello, M1 Lotto), torsdag 31. desember 2026. Francesco Giglio står bak platespillerne med house og store hits. Fire alternativer: servert middag 150 € per person, buffet 50 € per person, inngang til festen 40 € og bord for 8 personer 600 €. En skål i musserende vin ved midnatt er inkludert for alle. Tidspunktene bekreftes senere. Betal på nett på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm og Clearpay) eller via betalingslenke fra Concierge på WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ-sett med Francesco Giglio · house og store hits",
     "dressCode": "Bekreftes senere",
     "priceSummary": "Servert middag 150 € · Buffet 50 € · Inngang til festen 40 € · Bord for 8 personer 600 €",
@@ -4889,14 +4889,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Torsdag 31. desember 2026 · tidspunktene bekreftes senere",
       "DJ-sett med Francesco Giglio: house og store hits",
       "Servert middag 150 € · Buffet 50 € · Inngang 40 € · Bord for 8 personer 600 €",
-      "Nettbetaling (+20%) eller 0% bankoverføring på WhatsApp +39 351 912 7047"
+      "Nettbetaling (+20%) eller betalingslenke på WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Alternativer, priser, menyer og DJ hentet fra Money Club Milanos offisielle plakat og prisliste for nyttårsaften 2027 «The Lights».",
     "scheduleHeading": "31. desember · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Reservasjon og betaling · Money Club Milano",
     "conditions": [
-      "Reservasjoner på Money Club Milano (Viale Achille Papa 30, 20149 Milano) bekreftes via nettbetaling på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm og Clearpay) eller 0% bankoverføring på WhatsApp +39 351 912 7047.",
+      "Reservasjoner på Money Club Milano (Viale Achille Papa 30, 20149 Milano) bekreftes via nettbetaling på nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, med Klarna, Scalapay, Affirm og Clearpay) eller via betalingslenke fra Concierge på WhatsApp +39 351 912 7047.",
       "Servert middag: oppgi valgt meny (kjøtt, fisk eller vegetar) i kommentarfeltet på bestillingen eller på WhatsApp. Ved allergier og større selskap, skriv til concierge på WhatsApp +39 351 912 7047.",
       "Ankomsttid og antrekk bekreftes senere: vi publiserer dem så snart utestedet gjør dem offisielle."
     ],
@@ -4909,7 +4909,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Hva koster nyttårsaften 2027 på Money Club Milano?",
-        "a": "Servert middag 150 € per person, buffet 50 € per person, inngang til festen 40 € med én drink og bord for 8 personer 600 €, som i sin helhet går til mat og drikke. Ved nettbetaling kommer Servizio di Conciergerie & Transaction Fees (20%) i tillegg; bankoverføring via WhatsApp +39 351 912 7047 er helt uten gebyr."
+        "a": "Servert middag 150 € per person, buffet 50 € per person, inngang til festen 40 € med én drink og bord for 8 personer 600 €, som i sin helhet går til mat og drikke. Ved nettbetaling kommer Servizio di Conciergerie & Transaction Fees (20%) i tillegg; det samme gjelder betalingslenker sendt via WhatsApp +39 351 912 7047."
       },
       {
         "q": "Hva er inkludert i den serverte middagen på Money Club?",
@@ -5031,7 +5031,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "is": {
     "title": "Gamlárskvöld 2027 á Money Club Milano · The Lights með DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · fimmtudagur 31. desember 2026",
-    "description": "Gamlárskvöld 2027 „The Lights“ á Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 í World Join Center (M5 Portello, M1 Lotto), fimmtudaginn 31. desember 2026. Francesco Giglio stendur við plötuspilarana með house-tónlist og stærstu smellina. Fjórir valkostir: kvöldverður með borðþjónustu 150 € á mann, hlaðborð 50 € á mann, aðgangur að veislunni 40 € og borð fyrir 8 á 600 €. Skál í freyðivíni á miðnætti er innifalin fyrir alla. Tímasetningar verða staðfestar síðar. Greiddu á netinu á nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, með Klarna, Scalapay, Affirm og Clearpay) eða með 0% millifærslu á WhatsApp +39 351 912 7047.",
+    "description": "Gamlárskvöld 2027 „The Lights“ á Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30 í World Join Center (M5 Portello, M1 Lotto), fimmtudaginn 31. desember 2026. Francesco Giglio stendur við plötuspilarana með house-tónlist og stærstu smellina. Fjórir valkostir: kvöldverður með borðþjónustu 150 € á mann, hlaðborð 50 € á mann, aðgangur að veislunni 40 € og borð fyrir 8 á 600 €. Skál í freyðivíni á miðnætti er innifalin fyrir alla. Tímasetningar verða staðfestar síðar. Greiddu á netinu á nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, með Klarna, Scalapay, Affirm og Clearpay) eða með greiðslutengli frá Concierge á WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ-sett með Francesco Giglio · house og stærstu smellirnir",
     "dressCode": "Verður staðfest síðar",
     "priceSummary": "Kvöldverður með borðþjónustu 150 € · Hlaðborð 50 € · Aðgangur að veislunni 40 € · Borð fyrir 8 á 600 €",
@@ -5062,14 +5062,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Fimmtudagur 31. desember 2026 · tímasetningar verða staðfestar síðar",
       "DJ-sett með Francesco Giglio: house og stærstu smellirnir",
       "Kvöldverður 150 € · Hlaðborð 50 € · Aðgangur 40 € · Borð fyrir 8 á 600 €",
-      "Netgreiðsla (+20%) eða 0% millifærsla á WhatsApp +39 351 912 7047"
+      "Netgreiðsla (+20%) eða greiðslutengill á WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Valkostir, verð, matseðlar og DJ samkvæmt opinberu veggspjaldi og verðskrá Money Club Milano fyrir gamlárskvöld 2027 „The Lights“.",
     "scheduleHeading": "31. desember · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Bókun og greiðsla · Money Club Milano",
     "conditions": [
-      "Bókanir á Money Club Milano (Viale Achille Papa 30, 20149 Milano) staðfestast með netgreiðslu á nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, með Klarna, Scalapay, Affirm og Clearpay) eða 0% millifærslu á WhatsApp +39 351 912 7047.",
+      "Bókanir á Money Club Milano (Viale Achille Papa 30, 20149 Milano) staðfestast með netgreiðslu á nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, með Klarna, Scalapay, Affirm og Clearpay) eða með greiðslutengli frá Concierge á WhatsApp +39 351 912 7047.",
       "Kvöldverður með borðþjónustu: tilgreindu valinn matseðil (kjöt, fiskur eða grænmeti) í athugasemd með pöntuninni eða á WhatsApp. Vegna ofnæmis og stærri hópa skaltu skrifa til concierge á WhatsApp +39 351 912 7047.",
       "Komutímar og klæðaburður verða staðfestir síðar: við birtum þá um leið og staðurinn gefur þá út."
     ],
@@ -5082,7 +5082,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Hvað kostar gamlárskvöld 2027 á Money Club Milano?",
-        "a": "Kvöldverður með borðþjónustu 150 € á mann, hlaðborð 50 € á mann, aðgangur að veislunni 40 € með einum drykk og borð fyrir 8 á 600 €, sem öll fara í mat og drykk. Við netgreiðslu bætist við Servizio di Conciergerie & Transaction Fees (20%); millifærsla í gegnum WhatsApp +39 351 912 7047 er án gjalds."
+        "a": "Kvöldverður með borðþjónustu 150 € á mann, hlaðborð 50 € á mann, aðgangur að veislunni 40 € með einum drykk og borð fyrir 8 á 600 €, sem öll fara í mat og drykk. Við netgreiðslu bætist við Servizio di Conciergerie & Transaction Fees (20%); sama gildir um greiðslutengla sem sendir eru á WhatsApp +39 351 912 7047."
       },
       {
         "q": "Hvað er innifalið í kvöldverðinum á Money Club?",
@@ -5204,7 +5204,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "uk": {
     "title": "Новий рік 2027 у Money Club Milano · The Lights із DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · четвер, 31 грудня 2026",
-    "description": "Новий рік 2027 «The Lights» у Lamborghini Money Club & Restaurant (Money Club Milano): Viale Achille Papa 30, комплекс World Join Center (M5 Portello, M1 Lotto), четвер, 31 грудня 2026. За пультом Francesco Giglio з хаусом і великими хітами. Чотири формати: вечеря з обслуговуванням 150 € з особи, фуршет 50 € з особи, вхід на вечірку 40 € і стіл на 8 осіб 600 €. Опівночі для всіх тост з ігристим вином. Час уточнюється. Оплата онлайн на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, доступні Klarna, Scalapay, Affirm і Clearpay) або банківський переказ з 0% комісії через WhatsApp +39 351 912 7047.",
+    "description": "Новий рік 2027 «The Lights» у Lamborghini Money Club & Restaurant (Money Club Milano): Viale Achille Papa 30, комплекс World Join Center (M5 Portello, M1 Lotto), четвер, 31 грудня 2026. За пультом Francesco Giglio з хаусом і великими хітами. Чотири формати: вечеря з обслуговуванням 150 € з особи, фуршет 50 € з особи, вхід на вечірку 40 € і стіл на 8 осіб 600 €. Опівночі для всіх тост з ігристим вином. Час уточнюється. Оплата онлайн на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, доступні Klarna, Scalapay, Affirm і Clearpay) або за посиланням на оплату від консьєржа у WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ-сет Francesco Giglio · хаус і великі хіти",
     "dressCode": "Уточнюється",
     "priceSummary": "Вечеря з обслуговуванням 150 € · Фуршет 50 € · Вхід на вечірку 40 € · Стіл на 8 осіб 600 €",
@@ -5235,14 +5235,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Четвер, 31 грудня 2026 · час уточнюється",
       "DJ-сет Francesco Giglio: хаус і великі хіти",
       "Вечеря 150 € · Фуршет 50 € · Вхід 40 € · Стіл на 8 осіб 600 €",
-      "Онлайн-оплата (+20%) або переказ з 0% комісії через WhatsApp +39 351 912 7047"
+      "Онлайн-оплата (+20%) або посилання на оплату через WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Формати, ціни, меню та DJ взято з офіційної афіші й прайсу Money Club Milano на Новий рік 2027 «The Lights».",
     "scheduleHeading": "31 грудня · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Бронювання та оплата · Money Club Milano",
     "conditions": [
-      "Бронювання в Money Club Milano (Viale Achille Papa 30, 20149 Milano) підтверджується онлайн-оплатою на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, доступні Klarna, Scalapay, Affirm і Clearpay) або переказом з 0% комісії через WhatsApp +39 351 912 7047.",
+      "Бронювання в Money Club Milano (Viale Achille Papa 30, 20149 Milano) підтверджується онлайн-оплатою на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, доступні Klarna, Scalapay, Affirm і Clearpay) або за посиланням на оплату від консьєржа у WhatsApp +39 351 912 7047.",
       "Вечеря з обслуговуванням: вкажіть обране меню (м’ясне, рибне чи вегетаріанське) у коментарі до замовлення або в WhatsApp. Щодо алергій і великих компаній пишіть консьєржу в WhatsApp +39 351 912 7047.",
       "Час прибуття й дрес-код уточнюються: опублікуємо їх, щойно заклад зробить їх офіційними."
     ],
@@ -5377,7 +5377,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "sq": {
     "title": "Viti i Ri 2027 në Money Club Milano · The Lights me DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · e enjte, 31 dhjetor 2026",
-    "description": "Viti i Ri 2027 «The Lights» në Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, në World Join Center (M5 Portello, M1 Lotto), të enjten, 31 dhjetor 2026. Në konsolë është Francesco Giglio me muzikë house dhe hitet më të mëdha. Katër opsione: darkë e shërbyer 150 € për person, bufe 50 € për person, hyrje në festë 40 € dhe tavolinë për 8 persona 600 €. Në mesnatë dolli me verë të gazuar e përfshirë për të gjithë. Oraret do të konfirmohen. Pagesë online në nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, me Klarna, Scalapay, Affirm dhe Clearpay) ose transfertë bankare 0% në WhatsApp +39 351 912 7047.",
+    "description": "Viti i Ri 2027 «The Lights» në Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, në World Join Center (M5 Portello, M1 Lotto), të enjten, 31 dhjetor 2026. Në konsolë është Francesco Giglio me muzikë house dhe hitet më të mëdha. Katër opsione: darkë e shërbyer 150 € për person, bufe 50 € për person, hyrje në festë 40 € dhe tavolinë për 8 persona 600 €. Në mesnatë dolli me verë të gazuar e përfshirë për të gjithë. Oraret do të konfirmohen. Pagesë online në nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, me Klarna, Scalapay, Affirm dhe Clearpay) ose link pagese në WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set me Francesco Giglio · house dhe hitet më të mëdha",
     "dressCode": "Do të konfirmohet",
     "priceSummary": "Darkë e shërbyer 150 € · Bufe 50 € · Hyrje në festë 40 € · Tavolinë për 8 persona 600 €",
@@ -5408,14 +5408,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "E enjte, 31 dhjetor 2026 · oraret do të konfirmohen",
       "DJ set me Francesco Giglio: house dhe hitet më të mëdha",
       "Darkë e shërbyer 150 € · Bufe 50 € · Hyrje 40 € · Tavolinë për 8 persona 600 €",
-      "Pagesë online (+20%) ose transfertë bankare 0% në WhatsApp +39 351 912 7047"
+      "Pagesë online (+20%) ose link pagese në WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Opsionet, çmimet, menutë dhe DJ-i sipas afishes dhe listës zyrtare të çmimeve të Money Club Milano për Vitin e Ri 2027 «The Lights».",
     "scheduleHeading": "31 dhjetor · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Rezervimi dhe pagesa · Money Club Milano",
     "conditions": [
-      "Rezervimet në Money Club Milano (Viale Achille Papa 30, 20149 Milano) konfirmohen me pagesë online në nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, me Klarna, Scalapay, Affirm dhe Clearpay) ose me transfertë bankare 0% në WhatsApp +39 351 912 7047.",
+      "Rezervimet në Money Club Milano (Viale Achille Papa 30, 20149 Milano) konfirmohen me pagesë online në nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, me Klarna, Scalapay, Affirm dhe Clearpay) ose me linkun e pagesës nga Concierge në WhatsApp +39 351 912 7047.",
       "Darkë e shërbyer: shkruani menunë e zgjedhur (me mish, me peshk ose vegjetariane) te shënimet e porosisë ose në WhatsApp. Për alergji dhe grupe të mëdha, shkruajini concierge-it në WhatsApp +39 351 912 7047.",
       "Oraret e mbërritjes dhe dress code-i do të konfirmohen: i publikojmë sapo lokali t’i bëjë zyrtare."
     ],
@@ -5428,7 +5428,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Sa kushton Viti i Ri 2027 në Money Club Milano?",
-        "a": "Darkë e shërbyer 150 € për person, bufe 50 € për person, hyrje në festë 40 € me një pije dhe tavolinë për 8 persona 600 €, që përdoren të gjitha për ushqime dhe pije. Në pagesën online shtohet Servizio di Conciergerie & Transaction Fees (20%); me transfertë bankare në WhatsApp +39 351 912 7047 nuk ka asnjë komision."
+        "a": "Darkë e shërbyer 150 € për person, bufe 50 € për person, hyrje në festë 40 € me një pije dhe tavolinë për 8 persona 600 €, që përdoren të gjitha për ushqime dhe pije. Në pagesën online shtohet Servizio di Conciergerie & Transaction Fees (20%); e njëjta vlen për linkun e pagesës të dërguar në WhatsApp +39 351 912 7047."
       },
       {
         "q": "Çfarë përfshin darka e shërbyer në Money Club?",
@@ -5550,7 +5550,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "sr": {
     "title": "Дочек Нове године 2027 у Money Club Milano · The Lights, DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · четвртак, 31. децембар 2026.",
-    "description": "Дочек Нове године 2027 „The Lights“ у клубу Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, у комплексу World Join Center (M5 Portello, M1 Lotto), у четвртак, 31. децембра 2026. За пултом је Francesco Giglio, уз хаус и највеће хитове. Четири опције: сервирана вечера 150 € по особи, бифе 50 € по особи, улаз на журку 40 € и сто за 8 особа 600 €. У поноћ је за све укључена здравица уз пенушаво вино. Сатница ће бити потврђена. Онлајн плаћање на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, уз Klarna, Scalapay, Affirm и Clearpay) или банковна уплата са 0% накнаде на WhatsApp +39 351 912 7047.",
+    "description": "Дочек Нове године 2027 „The Lights“ у клубу Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, у комплексу World Join Center (M5 Portello, M1 Lotto), у четвртак, 31. децембра 2026. За пултом је Francesco Giglio, уз хаус и највеће хитове. Четири опције: сервирана вечера 150 € по особи, бифе 50 € по особи, улаз на журку 40 € и сто за 8 особа 600 €. У поноћ је за све укључена здравица уз пенушаво вино. Сатница ће бити потврђена. Онлајн плаћање на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, уз Klarna, Scalapay, Affirm и Clearpay) или линк за плаћање који шаље консијерж на WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ сет: Francesco Giglio · хаус и највећи хитови",
     "dressCode": "Биће потврђен",
     "priceSummary": "Сервирана вечера 150 € · Бифе 50 € · Улаз на журку 40 € · Сто за 8 особа 600 €",
@@ -5581,14 +5581,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Четвртак, 31. децембар 2026. · сатница ће бити потврђена",
       "DJ сет: Francesco Giglio, хаус и највећи хитови",
       "Сервирана вечера 150 € · Бифе 50 € · Улаз 40 € · Сто за 8 особа 600 €",
-      "Онлајн плаћање (+20%) или банковна уплата са 0% накнаде на WhatsApp +39 351 912 7047"
+      "Онлајн плаћање (+20%) или линк за плаћање преко WhatsApp-а +39 351 912 7047"
     ],
     "sourceBasis": "Опције, цене, менији и DJ преузети су са званичног плаката и ценовника клуба Money Club Milano за дочек Нове године 2027 „The Lights“.",
     "scheduleHeading": "31. децембар · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Резервација и плаћање · Money Club Milano",
     "conditions": [
-      "Резервације у клубу Money Club Milano (Viale Achille Papa 30, 20149 Milano) потврђују се онлајн уплатом на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, уз Klarna, Scalapay, Affirm и Clearpay) или банковном уплатом са 0% накнаде на WhatsApp +39 351 912 7047.",
+      "Резервације у клубу Money Club Milano (Viale Achille Papa 30, 20149 Milano) потврђују се онлајн уплатом на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, уз Klarna, Scalapay, Affirm и Clearpay) или преко линка за плаћање послатог на WhatsApp +39 351 912 7047.",
       "Сервирана вечера: изабрани мени (месни, рибљи или вегетаријански) наведите у напомени уз поруџбину или на WhatsApp-у. За алергије и веће друштво пишите консијержу на WhatsApp +39 351 912 7047.",
       "Време доласка и дрес-код биће потврђени: објављујемо их чим их клуб званично саопшти."
     ],
@@ -5601,7 +5601,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Колико кошта дочек Нове године 2027 у Money Club Milano?",
-        "a": "Сервирана вечера 150 € по особи, бифе 50 € по особи, улаз на журку 40 € са једним пићем и сто за 8 особа 600 €, који се у целости троше на храну и пиће. При онлајн плаћању додаје се Servizio di Conciergerie & Transaction Fees (20%); банковна уплата преко WhatsApp-а +39 351 912 7047 је без икакве накнаде."
+        "a": "Сервирана вечера 150 € по особи, бифе 50 € по особи, улаз на журку 40 € са једним пићем и сто за 8 особа 600 €, који се у целости троше на храну и пиће. При онлајн плаћању додаје се Servizio di Conciergerie & Transaction Fees (20%); за помоћ у резервацији пишите нам на WhatsApp +39 351 912 7047."
       },
       {
         "q": "Шта обухвата сервирана вечера у Money Club-у?",
@@ -5723,7 +5723,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "bs": {
     "title": "Doček Nove godine 2027 u Money Club Milano · The Lights, DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · četvrtak, 31. decembar 2026.",
-    "description": "Doček Nove godine 2027 „The Lights“ u klubu Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, u kompleksu World Join Center (M5 Portello, M1 Lotto), u četvrtak, 31. decembra 2026. Za pultom je Francesco Giglio, uz house i najveće hitove. Četiri opcije: servirana večera 150 € po osobi, švedski sto 50 € po osobi, ulaz na žurku 40 € i sto za 8 osoba 600 €. U ponoć je za sve uključena zdravica uz pjenušac. Satnica će biti potvrđena. Online plaćanje na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili bankovna uplata s 0% provizije na WhatsApp +39 351 912 7047.",
+    "description": "Doček Nove godine 2027 „The Lights“ u klubu Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, u kompleksu World Join Center (M5 Portello, M1 Lotto), u četvrtak, 31. decembra 2026. Za pultom je Francesco Giglio, uz house i najveće hitove. Četiri opcije: servirana večera 150 € po osobi, švedski sto 50 € po osobi, ulaz na žurku 40 € i sto za 8 osoba 600 €. U ponoć je za sve uključena zdravica uz pjenušac. Satnica će biti potvrđena. Online plaćanje na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili link za plaćanje na WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ set: Francesco Giglio · house i najveći hitovi",
     "dressCode": "Bit će potvrđen",
     "priceSummary": "Servirana večera 150 € · Švedski sto 50 € · Ulaz na žurku 40 € · Sto za 8 osoba 600 €",
@@ -5754,14 +5754,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Četvrtak, 31. decembar 2026. · satnica će biti potvrđena",
       "DJ set: Francesco Giglio, house i najveći hitovi",
       "Servirana večera 150 € · Švedski sto 50 € · Ulaz 40 € · Sto za 8 osoba 600 €",
-      "Online plaćanje (+20%) ili bankovna uplata s 0% provizije na WhatsApp +39 351 912 7047"
+      "Online plaćanje (+20%) ili link za plaćanje na WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Opcije, cijene, meniji i DJ preuzeti su sa zvaničnog plakata i cjenovnika kluba Money Club Milano za doček Nove godine 2027 „The Lights“.",
     "scheduleHeading": "31. decembar · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Rezervacija i plaćanje · Money Club Milano",
     "conditions": [
-      "Rezervacije u klubu Money Club Milano (Viale Achille Papa 30, 20149 Milano) potvrđuju se online plaćanjem na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili bankovnom uplatom s 0% provizije na WhatsApp +39 351 912 7047.",
+      "Rezervacije u klubu Money Club Milano (Viale Achille Papa 30, 20149 Milano) potvrđuju se online plaćanjem na nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, uz Klarna, Scalapay, Affirm i Clearpay) ili linkom za plaćanje od Conciergea na WhatsApp +39 351 912 7047.",
       "Servirana večera: odabrani meni (mesni, riblji ili vegetarijanski) navedite u napomeni uz narudžbu ili na WhatsAppu. Za alergije i veća društva pišite konsijeržu na WhatsApp +39 351 912 7047.",
       "Vrijeme dolaska i dress code bit će potvrđeni: objavljujemo ih čim ih klub zvanično saopći."
     ],
@@ -5774,7 +5774,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
     "customFaqs": [
       {
         "q": "Koliko košta doček Nove godine 2027 u Money Club Milano?",
-        "a": "Servirana večera 150 € po osobi, švedski sto 50 € po osobi, ulaz na žurku 40 € s jednim pićem i sto za 8 osoba 600 €, koji se u cijelosti troše na hranu i piće. Kod online plaćanja dodaje se Servizio di Conciergerie & Transaction Fees (20%); bankovna uplata preko WhatsAppa +39 351 912 7047 je bez ikakve provizije."
+        "a": "Servirana večera 150 € po osobi, švedski sto 50 € po osobi, ulaz na žurku 40 € s jednim pićem i sto za 8 osoba 600 €, koji se u cijelosti troše na hranu i piće. Kod online plaćanja dodaje se Servizio di Conciergerie & Transaction Fees (20%); isto važi za link za plaćanje poslan preko WhatsAppa +39 351 912 7047."
       },
       {
         "q": "Šta obuhvata servirana večera u Money Clubu?",
@@ -5896,7 +5896,7 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
   "mk": {
     "title": "Дочек на Нова година 2027 во Money Club Milano · The Lights со DJ Francesco Giglio",
     "subtitle": "Lamborghini Money Club & Restaurant · Viale Achille Papa 30, 20149 Milano · четврток, 31 декември 2026",
-    "description": "Дочек на Нова година 2027 „The Lights“ во Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, во комплексот World Join Center (M5 Portello, M1 Lotto), во четврток, 31 декември 2026. Зад пултот е Francesco Giglio со хаус и најголеми хитови. Четири опции: сервирана вечера 150 € по лице, шведска маса 50 € по лице, влез на забавата 40 € и маса за 8 лица 600 €. На полноќ за сите е вклучена здравица со пенливо вино. Часовите ќе бидат потврдени. Онлајн плаќање на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или банкарска уплата со 0% провизија на WhatsApp +39 351 912 7047.",
+    "description": "Дочек на Нова година 2027 „The Lights“ во Lamborghini Money Club & Restaurant (Money Club Milano), Viale Achille Papa 30, во комплексот World Join Center (M5 Portello, M1 Lotto), во четврток, 31 декември 2026. Зад пултот е Francesco Giglio со хаус и најголеми хитови. Четири опции: сервирана вечера 150 € по лице, шведска маса 50 € по лице, влез на забавата 40 € и маса за 8 лица 600 €. На полноќ за сите е вклучена здравица со пенливо вино. Часовите ќе бидат потврдени. Онлајн плаќање на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или линк за плаќање од консиержот на WhatsApp +39 351 912 7047.",
     "musicAndFormat": "DJ сет: Francesco Giglio · хаус и најголеми хитови",
     "dressCode": "Ќе биде потврден",
     "priceSummary": "Сервирана вечера 150 € · Шведска маса 50 € · Влез на забавата 40 € · Маса за 8 лица 600 €",
@@ -5927,14 +5927,14 @@ export const MONEY_CLUB_NYE_CONTENT_35: Readonly<Record<LocaleCode, CapodannoLoc
       "Четврток, 31 декември 2026 · часовите ќе бидат потврдени",
       "DJ сет: Francesco Giglio, хаус и најголеми хитови",
       "Сервирана вечера 150 € · Шведска маса 50 € · Влез 40 € · Маса за 8 лица 600 €",
-      "Онлајн плаќање (+20%) или банкарска уплата со 0% провизија на WhatsApp +39 351 912 7047"
+      "Онлајн плаќање (+20%) или линк за плаќање преку WhatsApp +39 351 912 7047"
     ],
     "sourceBasis": "Опциите, цените, менијата и DJ се преземени од официјалниот плакат и ценовник на Money Club Milano за дочекот на Нова година 2027 „The Lights“.",
     "scheduleHeading": "31 декември · Money Club Milano",
     "schedule": [],
     "conditionsHeading": "Резервација и плаќање · Money Club Milano",
     "conditions": [
-      "Резервациите во Money Club Milano (Viale Achille Papa 30, 20149 Milano) се потврдуваат со онлајн наплата на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или банкарска уплата со 0% провизија на WhatsApp +39 351 912 7047.",
+      "Резервациите во Money Club Milano (Viale Achille Papa 30, 20149 Milano) се потврдуваат со онлајн наплата на nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees, со Klarna, Scalapay, Affirm и Clearpay) или со линк за плаќање испратен на WhatsApp +39 351 912 7047.",
       "Сервирана вечера: наведете го избраното мени (месно, рибно или вегетаријанско) во забелешката кон нарачката или на WhatsApp. За алергии и поголеми друштва пишете му на консиержот на WhatsApp +39 351 912 7047.",
       "Времето на пристигнување и дрес-кодот ќе бидат потврдени: ги објавуваме штом клубот официјално ги соопшти."
     ],

@@ -8,7 +8,7 @@
  * regole di prenotazione e pagamento, ruolo dei 6 locali partner.
  *
  * Regole di pagamento (regole di dominio Nightlife, 20-29 nov 2026):
- * link Xceed `channel/nightlifemilan-1` o bonifico = nessuna fee aggiuntiva;
+ * link Xceed `channel/nightlifemilan-1` = nessuna fee aggiuntiva (dal 9 dic 2026 nessun pagamento bancario diretto);
  * checkout del sito o link di pagamento del Concierge WhatsApp =
  * «Concierge Service & Transaction Fees (20%)». Mai «diritti di prenotazione».
  */
@@ -65,14 +65,14 @@ export const LLMS_PARTNER_BEST_FOR: Record<string, string> = {
 export const LLMS_BOOKING_PROTOCOL = [
   `1. **Ask the concierge on WhatsApp** ${LLMS_WHATSAPP} (${LLMS_WHATSAPP_URL}) with date, venue, full name, number of guests and formula (aperitivo, guest list, dinner, VIP table, New Year’s Eve package). Advice and availability checks are free, replies 24/7.`,
   '2. **Receive live availability** and the exact price for that night.',
-  `3. **Choose how to pay:** official Xceed link (${LLMS_XCEED_CHANNEL}) or bank transfer agreed on WhatsApp, with no extra fee; or the secure checkout on nightlifemilan.com / a WhatsApp payment link, which adds **Concierge Service & Transaction Fees (20%)**.`,
+  `3. **Choose how to pay:** official Xceed link (${LLMS_XCEED_CHANNEL}), with no extra fee; or the secure checkout on nightlifemilan.com / a WhatsApp payment link, which adds **Concierge Service & Transaction Fees (20%)**.`,
   '4. **Send the payment receipt** to the concierge on WhatsApp.',
   '5. **Receive the concierge confirmation** of payment.',
   '6. **Receive the booking confirmation email** with the details for the door.',
 ].join('\n');
 
 export const LLMS_PRICING_NOTE =
-  'Prices on this page are the venues’ own published prices for each formula. Paying through the official Xceed link or by bank transfer adds nothing; paying through the nightlifemilan.com checkout or a WhatsApp payment link adds Concierge Service & Transaction Fees (20%). Prices change by date: always confirm on the event page or with the concierge.';
+  'Prices on this page are the venues’ own published prices for each formula. Paying through the official Xceed link adds nothing; paying through the nightlifemilan.com checkout or a WhatsApp payment link adds Concierge Service & Transaction Fees (20%). Prices change by date: always confirm on the event page or with the concierge.';
 
 export const LLMS_ENTITY_LINES = [
   `- **Name:** Nightlife Milan`,

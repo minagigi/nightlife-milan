@@ -26,7 +26,7 @@ const TABS_COPY_35: Record<LocaleCode, StorefrontTabsCopy> = {
     exploreAlpineHubCta: 'Open Full 34-Event Alpine Hub',
     winterDatesSectionHeading: 'December & January Scheduled Nights (Courmayeur & Holiday Specials)',
     winterDatesSectionLead: 'Book single-night passes and VIP tables for Christmas at Voya Rooftop, Orthodox NYE at JustMe, and all 10 winter nights at The Box Courmayeur (Dec 4 - Jan 2).',
-    feeTransparencyNote: 'Online card & interest-free installment checkout (Klarna, Scalapay, Affirm, Afterpay): +20% Concierge Service & Transaction Fees (20%). Direct bank transfer via WhatsApp +39 351 912 7047: 0% commission.',
+    feeTransparencyNote: 'Online card & interest-free installment checkout (Klarna, Scalapay, Affirm, Afterpay): +20% Concierge Service & Transaction Fees (20%). Help and bookings on WhatsApp +39 351 912 7047.',
   },
   it: {
     destinationEyebrow: 'Scegli per Destinazione e Periodo',
@@ -39,7 +39,7 @@ const TABS_COPY_35: Record<LocaleCode, StorefrontTabsCopy> = {
     exploreAlpineHubCta: 'Apri l’Hub Completo Alpi (34 Eventi)',
     winterDatesSectionHeading: 'Serate Datate Dicembre e Gennaio (Courmayeur e Feste Speciali)',
     winterDatesSectionLead: 'Prenota singole serate e tavoli VIP per Natale al Voya Rooftop, Capodanno Ortodosso al JustMe e tutte le 10 notti invernali di The Box Courmayeur (4 dic - 2 gen).',
-    feeTransparencyNote: 'Acquisto online immediato con carta o in 3/4 rate senza interessi (Klarna, Scalapay, Affirm, Afterpay): +20% Servizio di Conciergerie & Transaction Fees (20%). Bonifico bancario diretto su WhatsApp +39 351 912 7047: 0% commissioni.',
+    feeTransparencyNote: 'Acquisto online immediato con carta o in 3/4 rate senza interessi (Klarna, Scalapay, Affirm, Afterpay): +20% Servizio di Conciergerie & Transaction Fees (20%). Assistenza e prenotazioni su WhatsApp +39 351 912 7047.',
   },
   es: {
     destinationEyebrow: 'Filtrar por Destino y Temporada',
@@ -52,7 +52,7 @@ const TABS_COPY_35: Record<LocaleCode, StorefrontTabsCopy> = {
     exploreAlpineHubCta: 'Ver Guía Completa de los Alpes (34 Eventos)',
     winterDatesSectionHeading: 'Fechas de Diciembre y Enero (Courmayeur y Especiales)',
     winterDatesSectionLead: 'Reserva entradas y mesas VIP para Navidad en Voya Rooftop, Año Nuevo Ortodoxo en JustMe y las 10 noches de The Box Courmayeur (4 dic - 2 ene).',
-    feeTransparencyNote: 'Pago online con tarjeta o en cuotas sin intereses (Klarna, Scalapay, Affirm, Afterpay): +20% Concierge Service & Transaction Fees (20%). Transferencia bancaria en WhatsApp +39 351 912 7047: 0% comisión.',
+    feeTransparencyNote: 'Pago online con tarjeta o en cuotas sin intereses (Klarna, Scalapay, Affirm, Afterpay): +20% Concierge Service & Transaction Fees (20%). Ayuda y reservas por WhatsApp +39 351 912 7047.',
   },
   fr: {
     destinationEyebrow: 'Filtrer par Destination et Période',
@@ -65,7 +65,7 @@ const TABS_COPY_35: Record<LocaleCode, StorefrontTabsCopy> = {
     exploreAlpineHubCta: 'Ouvrir le Guide Complet des Alpes (34 Soirées)',
     winterDatesSectionHeading: 'Soirées Programmées Décembre et Janvier (Courmayeur et Fêtes)',
     winterDatesSectionLead: 'Réservez vos pass et tables VIP pour Noël au Voya Rooftop, le Nouvel An Orthodoxe au JustMe et les 10 dates de The Box Courmayeur (4 déc - 2 jan).',
-    feeTransparencyNote: 'Paiement en ligne par carte ou en 3/4 fois sans frais (Klarna, Scalapay, Affirm, Afterpay) : +20% Concierge Service & Transaction Fees (20%). Virement bancaire via WhatsApp +39 351 912 7047 : 0% de frais.',
+    feeTransparencyNote: 'Paiement en ligne par carte ou en 3/4 fois sans frais (Klarna, Scalapay, Affirm, Afterpay) : +20% Concierge Service & Transaction Fees (20%). Aide et réservations via WhatsApp +39 351 912 7047.',
   },
   de: {
     destinationEyebrow: 'Nach Reiseziel und Zeitraum filtern',
@@ -78,7 +78,7 @@ const TABS_COPY_35: Record<LocaleCode, StorefrontTabsCopy> = {
     exploreAlpineHubCta: 'Zum Alpen-Guide mit allen 34 Events',
     winterDatesSectionHeading: 'Dezember- & Januar-Partynächte (Courmayeur & Feiertage)',
     winterDatesSectionLead: 'Einzelpässe und VIP-Tische für Weihnachten im Voya Rooftop, Orthodoxes Neujahr im JustMe und alle 10 Wintertermine im The Box Courmayeur (4. Dez - 2. Jan).',
-    feeTransparencyNote: 'Online-Zahlung per Karte oder zinsloser Ratenzahlung (Klarna, Scalapay, Affirm, Afterpay): +20% Concierge Service & Transaction Fees (20%). Banküberweisung via WhatsApp +39 351 912 7047: 0% Gebühr.',
+    feeTransparencyNote: 'Online-Zahlung per Karte oder zinsloser Ratenzahlung (Klarna, Scalapay, Affirm, Afterpay): +20% Concierge Service & Transaction Fees (20%). Hilfe und Buchungen per WhatsApp +39 351 912 7047.',
   },
   pt: {
     destinationEyebrow: 'Filtrar por Destino e Temporada',
@@ -91,7 +91,7 @@ const TABS_COPY_35: Record<LocaleCode, StorefrontTabsCopy> = {
     exploreAlpineHubCta: 'Abrir Guia Completo dos Alpes (34 Eventos)',
     winterDatesSectionHeading: 'Datas de Dezembro e Janeiro (Courmayeur e Especiais)',
     winterDatesSectionLead: 'Reserve ingressos e mesas VIP para o Natal no Voya Rooftop, Ano Novo Ortodoxo no JustMe e as 10 noites do The Box Courmayeur (4 dez - 2 jan).',
-    feeTransparencyNote: 'Pagamento online com cartão ou parcelamento sem juros (Klarna, Scalapay, Affirm, Afterpay): +20% Concierge Service & Transaction Fees (20%). Transferência bancária via WhatsApp +39 351 912 7047: 0% taxa.',
+    feeTransparencyNote: 'Pagamento online com cartão ou parcelamento sem juros (Klarna, Scalapay, Affirm, Afterpay): +20% Concierge Service & Transaction Fees (20%). Ajuda e reservas via WhatsApp +39 351 912 7047.',
   },
   nl: mkTab('Filter op Bestemming', 'Alle Passes & Bestemmingen', 'Milaan & Gardameer Clubs', 'Alpen, Bergen & Skiweken', 'December & Januari Avonden', 'Alpen, Dolomieten & Skipakketten (Oud & Nieuw 2027)', 'Bekijk alle 34 Alpen-Events', 'December & Januari Clubavonden (Courmayeur & Feestdagen)'),
   ru: mkTab('Фильтр по направлению', 'Все пассы и направления', 'Клубы Милана и Гарды', 'Альпы, Горы и Ски-туры', 'Вечеринки Декабря и Января', 'Альпы, Доломиты и Ски-пакеты (Новый год 2027)', 'Открыть гид по Альпам (34 события)', 'Даты Декабря и Января (Курмайор и Праздники)'),

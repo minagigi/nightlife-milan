@@ -338,7 +338,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'Voya Rooftop Milano (20F · 85 m)',
       'Portello / CityLife · Viale Achille Papa 30',
       ui.seafood6Course,
-      `300 EUR (360 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+      `300 EUR (360 EUR ${lx.online20Short})`,
       linkTag(capodannoEventPath('capodanno-voya-rooftop-milano', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -387,7 +387,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'Super G · Faloria Cortina d\'Ampezzo',
       'Monte Faloria · 32043 Cortina d\'Ampezzo (BL)',
       'Cable Car Gala, Live Show & DJ',
-      `300 EUR (360 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+      `300 EUR (360 EUR ${lx.online20Short})`,
       linkTag(capodannoEventPath('capodanno-super-g-cortina', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -401,7 +401,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'Super G · Meraviglioso Cervinia (2,450 m)',
       'Plan Torrette · 11021 Breuil-Cervinia (AO)',
       'Snowcat Ascent Gala & DJ Set',
-      `250 EUR (300 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+      `250 EUR (300 EUR ${lx.online20Short})`,
       linkTag(capodannoEventPath('capodanno-super-g-cervinia', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -422,7 +422,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'REPVBLIC Milano',
       'Repubblica · Piazza della Repubblica 12',
       'House, Hip-Hop & Commercial',
-      `45 EUR (${lx.bankTransfer0}) · 54 EUR (${lx.online20Short}) · ${ui.vip} 600 / 1.200 EUR`,
+      `45 → 54 EUR (${lx.online20Short}) · ${ui.vip} 600 / 1.200 EUR`,
       linkTag(capodannoEventPath('capodanno-repvblic-milano', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -684,14 +684,14 @@ function renderSuperGAllLocations2027Guide(locale: LocaleCode): RenderedPartnerG
       [
         'Super G · Faloria Cortina d\'Ampezzo',
         lx.sg_row_cortina,
-        `300 EUR (360 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+        `300 EUR (360 EUR ${lx.online20Short})`,
         `VIP 1.000 EUR (1.200 EUR ${lx.online20Short})`,
         `${linkTag(nyeCortina, lx.sg_cortina_anc, locale)} · ${linkTag(clubCortina, lx.sg_club_cortina_anc, locale)}`,
       ],
       [
         'Super G · Meraviglioso Madonna di Campiglio',
         lx.sg_row_campiglio,
-        `300 EUR (360 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+        `300 EUR (360 EUR ${lx.online20Short})`,
         `VIP 1.000 EUR (1.200 EUR ${lx.online20Short})`,
         `${linkTag(nyeCampiglio, lx.sg_campiglio_anc, locale)} · ${linkTag(clubCampiglio, 'Super G Campiglio', locale)}`,
       ],
@@ -705,7 +705,7 @@ function renderSuperGAllLocations2027Guide(locale: LocaleCode): RenderedPartnerG
       [
         'Super G · Meraviglioso Cervinia (2,450 m)',
         lx.sg_row_cervinia,
-        `250 EUR (300 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+        `250 EUR (300 EUR ${lx.online20Short})`,
         `VIP 1.000 EUR (1.200 EUR ${lx.online20Short})`,
         `${linkTag(nyeCervinia, lx.sg_cervinia_anc, locale)} · ${linkTag(clubCervinia, 'Super G Cervinia', locale)}`,
       ],
@@ -836,7 +836,7 @@ function renderPanoramicRooftopsNye2027Guide(
       [
         '#1 Voya Rooftop Milan · Torre WJC 20F (85 m)',
         lx.r87_row_voya,
-        `300 EUR (360 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+        `300 EUR (360 EUR ${lx.online20Short})`,
         `25/12: 100 EUR (120 EUR) · Sunset 19:00-23:30`,
         `${linkTag(voyaNye, lx.r87_voya_anc, locale)} · ${linkTag(voyaXmas, lx.voy_xmas_anc, locale)}`,
       ],
@@ -1018,7 +1018,7 @@ function buildJustMeAdditiveHtml(guideId: 'g-15' | 'g-147', locale: LocaleCode):
       [
         'Just Me Milano · Torre Branca (31/12/2026)',
         lx.jm_row_milano,
-        `300 EUR (360 EUR) · 80 EUR (96 EUR) (${lx.online20Short} · ${lx.bankTransfer0})`,
+        `300 EUR (360 EUR) · 80 EUR (96 EUR) (${lx.online20Short})`,
         linkTag(jmMilanoNye, 'Just Me Milano NYE 2027', locale),
       ],
       [
@@ -1065,13 +1065,13 @@ function buildPinetaAdditiveHtml(locale: LocaleCode): { p1Href: string; p1Html: 
       [
         'NYE PINETA 2027 · Gran Cenone Cantato',
         lx.pin_row_gala,
-        `160 EUR (192 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+        `160 EUR (192 EUR ${lx.online20Short})`,
         linkTag(pinNye, lx.pin_nye_anc, locale),
       ],
       [
         'NYE PINETA 2027 · Party & Royal Buffet',
         lx.pin_row_party,
-        `40 EUR (48 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+        `40 EUR (48 EUR ${lx.online20Short})`,
         linkTag(pinNye, 'NYE PINETA 2027 (40 EUR)', locale),
       ],
       [
@@ -1110,13 +1110,13 @@ function buildCarlsbergAdditiveHtml(locale: LocaleCode): { p1Href: string; p1Htm
       [
         'Carlsberg ØL Milano · Adults Gran Cenone',
         lx.carl_row_adults,
-        `75 EUR (90 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+        `75 EUR (90 EUR ${lx.online20Short})`,
         linkTag(carlNye, 'Carlsberg ØL NYE 2027 (75 EUR)', locale),
       ],
       [
         'Carlsberg ØL Milano · Children up to 12 Years',
         lx.carl_row_kids,
-        `40 EUR (48 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+        `40 EUR (48 EUR ${lx.online20Short})`,
         linkTag(famCat, lx.carl_fam_anc, locale),
       ],
       [
@@ -1150,7 +1150,7 @@ function buildVoyaAdditiveHtml(guideId: 'g-18' | 'g-32', locale: LocaleCode): { 
       [
         'Voya Rooftop Milan · NYE 2027 Gran Gala (20F)',
         lx.voy_row_nye,
-        `300 EUR (360 EUR ${lx.online20Short} · ${lx.bankTransfer0})`,
+        `300 EUR (360 EUR ${lx.online20Short})`,
         linkTag(voyNye, lx.r87_voya_anc, locale),
       ],
       [

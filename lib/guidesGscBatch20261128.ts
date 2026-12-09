@@ -326,7 +326,7 @@ function renderRhoFieraTerracesGuide(locale: LocaleCode): RenderedGuide {
       ['1. Post-Fair Skyline Aperitivo Terrace (19:00 - 22:30)', 'Reserved Lounge Sofas + Finger Food + Drink Tokens', '30 - 55 EUR / guest (10 - 80 exhibitors/buyers)', tl.dressSmartChic],
       ['2. Corporate Seated Dinner + Club Stay (20:30 - 04:00)', '3-4 Course Menu + DOCG Wines + VAT Invoice Available', '60 - 150 EUR / guest (55 Milano, Pineta, Carlsberg, Voya)', tl.dressEveningElegance],
       ['3. Executive VIP Bottle Terrace / Privé (from 23:00)', 'Dedicated Hostess, Fast-Track Entry & 100% Bottle Credit', '300 - 1.500 EUR per VIP table (6-12 guests)', tl.dressBlackTie],
-      ['4. Full / Semi-Private Terrace Buyout (50 - 150 pax)', 'Custom Branding, Private Bar, Microphone & DJ Set', 'Tailored Quote at 0% Partner Fee on WhatsApp', tl.dressEveningElegance],
+      ['4. Full / Semi-Private Terrace Buyout (50 - 150 pax)', 'Custom Branding, Private Bar, Microphone & DJ Set', 'Tailored Quote on WhatsApp', tl.dressEveningElegance],
     ],
     locale,
   );
