@@ -71,7 +71,6 @@ const BASE_FEATURED_CLUBS = ([
   { name: 'Tocqueville 13', zone: 'Corso Como · Via Tocqueville 13', slug: 'tocqueville-13-milano' },
   { name: 'TOM. The Ordinary Market', zone: 'Centro / Navigli · Via Molino 16', slug: 'tom-the-ordinary-market-milano' },
   { name: 'MIB Milano', zone: 'Duomo · Piazza Affari', slug: 'mib-milano' },
-  { name: 'Dazi Milano', zone: 'Arco della Pace · Piazza Sempione 1', slug: 'dazi-milano' },
   { name: 'I Bischeri Milano', zone: 'Darsena / Navigli · Viale Gorizia 8', slug: 'bischeri-milano' },
   { name: 'Gate Milano', zone: 'Isola / Farini · Via Valtellina 21', slug: 'gate-milano' },
   { name: 'Pelledoca Milano', zone: 'Forlanini · Viale Forlanini 121', slug: 'pelledoca-milano' },

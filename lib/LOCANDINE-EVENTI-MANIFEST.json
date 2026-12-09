@@ -1160,45 +1160,6 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false
     },
-    "capodanno-2027-posters/capodanno-dazi-milano-arco-della-pace.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-55-milano.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#0B090A",
-          "#B8292F",
-          "#EDE5D8"
-        ],
-        "visual_subject": "Monumental neoclassical tollhouse stone hall at Arco della Pace with double-height balustrade, subtle carmine architectural uplighting and black-tie dinner show",
-        "typography_archetype": "neoclassical-engraved-serif",
-        "layout_anchor": "architectural-center-bottom",
-        "notes": "Architettura neoclassica reale dei Caselli Daziari all'Arco della Pace con tipografia incisa sobria, zero stelline o tappeti rossi finti da clip-art"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "71ef4bbf666ef13c7a322a98fae36b3ec8af6915699b1a73e7c97a38c4072f0e",
-      "evaluated_sha256": "71ef4bbf666ef13c7a322a98fae36b3ec8af6915699b1a73e7c97a38c4072f0e",
-      "venue_or_hub_key": "dazi",
-      "raw_real_photo": "D:\\nightlife milan\\repo-pinterest\\public\\images\\venues\\dazi-milano\\dazi-milano-interior-06.webp",
-      "raw_sha256": "76af83e686e09121526964f7f3b50ea7cf0d117fd10ce8523e4143ef61647eaf",
-      "raw_size": [
-        1080,
-        1350
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.8737,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "capodanno-2027-posters/capodanno-encanto-club-latino-milano.webp": {
       "source_kind": "real_venue_photo_flyer",
       "sha256": "27498c40410167f6a4a56bb7025cd02f8c2780a91f8ecb51cbf945086c62d5a0",
@@ -4248,45 +4209,6 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false
     },
-    "weekly-posters/dazi-milano-weekly.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-55-milano.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#0B090A",
-          "#B8292F",
-          "#EDE5D8"
-        ],
-        "visual_subject": "Monumental neoclassical tollhouse stone hall at Arco della Pace with double-height balustrade, subtle carmine architectural uplighting and black-tie dinner show",
-        "typography_archetype": "neoclassical-engraved-serif",
-        "layout_anchor": "architectural-center-bottom",
-        "notes": "Architettura neoclassica reale dei Caselli Daziari all'Arco della Pace con tipografia incisa sobria, zero stelline o tappeti rossi finti da clip-art"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f",
-      "evaluated_sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f",
-      "venue_or_hub_key": "dazi",
-      "raw_real_photo": "D:\\nightlife milan\\repo-pinterest\\public\\images\\venues\\dazi-milano\\dazi-milano-interior-06.webp",
-      "raw_sha256": "76af83e686e09121526964f7f3b50ea7cf0d117fd10ce8523e4143ef61647eaf",
-      "raw_size": [
-        1080,
-        1350
-      ],
-      "centering": [
-        0.5,
-        0.48
-      ],
-      "arch_sim": 0.8584,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "weekly-posters/dock22-resident-weekly.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [
@@ -4637,7 +4559,7 @@
       "sha256": "ff20f5a059078d2dc6a5338a99b8b4851a01f548ce354d2500ba16fcae387d0c",
       "evaluated_sha256": "ff20f5a059078d2dc6a5338a99b8b4851a01f548ce354d2500ba16fcae387d0c",
       "venue_or_hub_key": "mib",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\sorgenti\\dazi_eventi_04.jpg",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
       "raw_sha256": "1384d1a6d8efc992ba76d6c97c1899278635ce2f0a1f98147ab2db8eeb208a45",
       "raw_size": [
         576,
@@ -4651,7 +4573,8 @@
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "is_city_or_regional_hub": false,
+      "note_sorgente_rigenerata": "9 dic 2026: la sorgente precedente ritraeva un locale non piu presente sul sito. Locandina rigenerata da materiale proprio del locale raffigurato."
     },
     "weekly-posters/mib-thursday-justice.webp": {
       "source_kind": "official_flyer",
@@ -4682,7 +4605,7 @@
       "sha256": "4b2ddfadc509e662c41b70cddcfc695089179662e1eb5f63692e11f66e326011",
       "evaluated_sha256": "4b2ddfadc509e662c41b70cddcfc695089179662e1eb5f63692e11f66e326011",
       "venue_or_hub_key": "mib",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\dazi_mixology_bar.jpg",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
       "raw_sha256": "693d48d115e8acac0f979c8492d5790ce2605c00e102520ef7b5f0c70ed1d3d4",
       "raw_size": [
         1024,
@@ -4696,7 +4619,8 @@
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "is_city_or_regional_hub": false,
+      "note_sorgente_rigenerata": "9 dic 2026: la sorgente precedente ritraeva un locale non piu presente sul sito. Locandina rigenerata da materiale proprio del locale raffigurato."
     },
     "weekly-posters/philipps-dinnershow.webp": {
       "source_kind": "club_dna_editorial_flyer",

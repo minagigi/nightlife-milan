@@ -34,7 +34,6 @@ const FOOTER_PARTNER_CLUBS_22: ReadonlyArray<{ id: string; label: string }> = [
   { id: 'v-tocqueville', label: 'Tocqueville 13' },
   { id: 'v-tom', label: 'TOM. The Ordinary Market' },
   { id: 'v-mibmilano', label: 'MIB Milano' },
-  { id: 'v-dazi', label: 'Dazi Milano' },
   { id: 'v-bischeri', label: 'I Bischeri Milano' },
   { id: 'v-gate', label: 'Gate Milano' },
   { id: 'v-pelledoca', label: 'Pelledoca Milano' },

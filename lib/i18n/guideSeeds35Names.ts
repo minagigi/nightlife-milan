@@ -771,12 +771,12 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     pt: { name: 'Mesas VIP em Baladas de Milão 2027: Preços Reais', shortName: 'Mesas VIP', zone: 'Sempione, Cenisio, Portello, San Siro & Corso Como' },
   },
   'g-145': {
-    en: { name: 'Best Aperitivo at Arco della Pace 2027: Dazi, Sempione & Tables', shortName: 'Arco Aperitivo', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
-    it: { name: 'Miglior Aperitivo Arco della Pace 2027: Dazi, Sempione e Tavoli', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
-    es: { name: 'Mejor Aperitivo en Arco della Pace 2027: Dazi y Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
-    fr: { name: 'Meilleur Aperitivo Arco della Pace 2027 : Dazi et Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
-    de: { name: 'Bester Aperitivo am Arco della Pace 2027: Dazi & Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
-    pt: { name: 'Melhor Aperitivo no Arco della Pace 2027: Dazi e Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    en: { name: 'Best Aperitivo at Arco della Pace 2027: 55 Milano, Sempione & Tables', shortName: 'Arco Aperitivo', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    it: { name: 'Miglior Aperitivo Arco della Pace 2027: 55 Milano, Sempione e Tavoli', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    es: { name: 'Mejor Aperitivo en Arco della Pace 2027: 55 Milano y Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    fr: { name: 'Meilleur Aperitivo Arco della Pace 2027 : 55 Milano et Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    de: { name: 'Bester Aperitivo am Arco della Pace 2027: 55 Milano & Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
+    pt: { name: 'Melhor Aperitivo no Arco della Pace 2027: 55 Milano e Sempione', shortName: 'Aperitivo Sempione', zone: 'Piazza Sempione, Corso Sempione, Via Canonica & Parco Sempione' },
   },
   'g-146': {
     en: { name: 'Milan NYE 2027 Complete Itinerary: Parties, Gala Dinners & Tickets', shortName: 'NYE Itinerary', zone: 'Parco Sempione, Porta Garibaldi, CityLife, Repubblica & Duomo' },

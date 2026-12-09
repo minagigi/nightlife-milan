@@ -336,13 +336,6 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
-      'Dazi Milano (Arco della Pace)',
-      'Parco Sempione · Piazza Sempione 1',
-      `${ui.gala} & ${ui.club}`,
-      `160 → 192 EUR ${ui.gala} · 40-50 → 48-60 EUR ${ui.club} (${ui.online}) · ${ui.vip} 250-320 EUR`,
-      linkTag(capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale), tl.statusConfirmed, locale),
-    ],
-    [
       'Gate Milano (PERREO XL)',
       'Isola / Scalo Farini · Via Valtellina 21',
       ui.reggaetonArena,
@@ -766,7 +759,6 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
   const clubUrl = capodannoEventPath('capodanno-the-club-milano', locale);
   const tocqUrl = capodannoEventPath('capodanno-tocqueville-13-milano', locale);
   const mibUrl = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
-  const daziUrl = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const gateUrl = capodannoEventPath('capodanno-gate-milano', locale);
   const pipUrl = capodannoEventPath('capodanno-piperita-milano', locale);
   const philUrl = capodannoEventPath('capodanno-philipps-milano', locale);
@@ -817,8 +809,8 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
         linkTag(clubUrl, tl.statusConfirmed, locale),
       ],
       [
-        'Tocqueville 13 · MIB · Dazi',
-        'Corso Como · Piazza Affari · Arco della Pace',
+        'Tocqueville 13 · MIB',
+        'Corso Como · Piazza Affari',
         lx.rowBalTocqMib,
         `35-50 EUR (42-60 EUR ${ui.online})`,
         linkTag(mibUrl, tl.statusConfirmed, locale),
@@ -853,7 +845,7 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
       [
         '00:15 - 01:15',
         lx.rowWavePeak,
-        `MIB / Dazi 40-50 · Piperita 00:30 40 EUR · Philipp's 70/100 EUR`,
+        `MIB 40-50 · Piperita 00:30 40 EUR · Philipp's 70/100 EUR`,
         linkTag(pipUrl, tl.statusConfirmed, locale),
       ],
       [
@@ -874,7 +866,7 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
 ${afterMidnightClubEntry2027Table}
 <h3>${escapeHtml(lx.bal_h3_t2, locale)}</h3>
 ${entryWaveTiming2027Table}
-<p>${linkTag(discoCat, lx.bal_anc, locale)} · ${linkTag(lowCat, lx.ancLowCostNye, locale)} · ${linkTag(ffUrl, ui.anc55From30, locale)} · ${linkTag(tocqUrl, 'Tocqueville 13 35-45 EUR', locale)} · ${linkTag(daziUrl, ui.ancDazi40, locale)} · ${linkTag(pipUrl, 'Piperita 00:30 40 EUR', locale)} · ${linkTag(philUrl, ui.ancPlein350, locale)}.</p>`;
+<p>${linkTag(discoCat, lx.bal_anc, locale)} · ${linkTag(lowCat, lx.ancLowCostNye, locale)} · ${linkTag(ffUrl, ui.anc55From30, locale)} · ${linkTag(tocqUrl, 'Tocqueville 13 35-45 EUR', locale)} · ${linkTag(mibUrl, ui.ancMib40, locale)} · ${linkTag(pipUrl, 'Piperita 00:30 40 EUR', locale)} · ${linkTag(philUrl, ui.ancPlein350, locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('brera', locale), zoneLabel('brera', 'Brera', locale), locale)} · ${linkTag(zoneUrl('isola', locale), zoneLabel('isola', 'Isola', locale), locale)} · ${linkTag(zoneUrl('navigli', locale), zoneLabel('navigli', 'Navigli', locale), locale)} · ${linkTag(genreUrl('house', locale), genreLabel('house', 'House', locale), locale)} · ${linkTag(hubUrl('/vip-tables', locale), ui.ancVipTables, locale)}.</p>`;
   const footerCta = buildFooterCta(discoCat, lx.bal_anc, capodannoPath(locale), lx.nye, locale);
@@ -917,7 +909,6 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
   const ffUrl = capodannoEventPath('capodanno-55-milano', locale);
   const tocqUrl = capodannoEventPath('capodanno-tocqueville-13-milano', locale);
   const pinUrl = capodannoEventPath('capodanno-pineta-milano', locale);
-  const daziUrl = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const mibUrl = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
   const repUrl = capodannoEventPath('capodanno-repvblic-milano', locale);
   const pipUrl = capodannoEventPath('capodanno-piperita-milano', locale);
@@ -968,11 +959,11 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
         linkTag(tocqUrl, tl.statusBenchmark, locale),
       ],
       [
-        'Pineta · Dazi · MIB Milano',
-        'Cenisio M5 · Arco della Pace · Piazza Affari',
-        lx.rowUniPinDazi,
+        'Pineta · MIB Milano',
+        'Cenisio M5 · Piazza Affari',
+        lx.rowUniPinMib,
         `40-50 EUR (48-60 EUR ${ui.online}) · ${ui.vip} 250-350 EUR`,
-        linkTag(daziUrl, tl.statusConfirmed, locale),
+        linkTag(mibUrl, tl.statusConfirmed, locale),
       ],
       [
         'REPVBLIC Milano & 4 Free Squares',

@@ -544,7 +544,6 @@ function renderMilanNye2027Guide(locale: LocaleCode): RenderedGuide {
   const tcNye = capodannoEventPath('capodanno-the-club-milano', locale);
   const tocqNye = capodannoEventPath('capodanno-tocqueville-13-milano', locale);
   const mibNye = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const gardaNye = capodannoEventPath('capodanno-justme-garda-lake', locale);
   const carlGuide = guideUrl('g-125', locale);
   const airportsGuide = guideUrl('g-115', locale);
@@ -560,7 +559,7 @@ function renderMilanNye2027Guide(locale: LocaleCode): RenderedGuide {
       ['4. REPVBLIC Milano (Piazza Repubblica 12)', 'Repubblica M3 · Porta Nuova District', 'VIP Bottle Tables 300 / 600 EUR (WhatsApp)', tl.dressEveningElegance, linkTag(repNye, 'WhatsApp 0%', locale)],
       ['5. 55 Milano (1.000 sqm Sempione Loft)', 'Via Piero della Francesca 55 (M5)', '160 EUR Gala · 100 Buffet · 30-50 Party', tl.dressEveningElegance, linkTag(fifNye, 'WhatsApp 0%', locale)],
       ['6. Carlsberg Øl Milano (Family NYE)', 'Bastioni di Porta Nuova 9 (M2 Moscova)', '75 EUR All-Inclusive DOCG Dinner + Party', tl.dressSmartChic, linkTag(carlGuide, tl.statusConfirmed, locale)],
-      ['7-13. Magazzini · Bobino · The Club · Tocqueville · TOM · MIB · Dazi', 'Ripamonti · Navigli · Brera · Como · Affari · Sempione', '30 - 160 EUR Entry/Gala · VIP 300-2.000 EUR', tl.dressEveningElegance, linkTag(tcNye, tl.statusConfirmed, locale)],
+      ['7-12. Magazzini · Bobino · The Club · Tocqueville · TOM · MIB', 'Ripamonti · Navigli · Brera · Como · Affari', '30 - 160 EUR Entry/Gala · VIP 300-2.000 EUR', tl.dressEveningElegance, linkTag(tcNye, tl.statusConfirmed, locale)],
       ['Lake & Finale: Orthodox NYE (Jan 13) & JustMe Garda Lake', 'Torre Branca (13/01) & Lonato / Sirmione (BS)', '20-198 EUR · Sirmione Spa 198 EUR Confirmed', tl.dressSmartChic, linkTag(gardaNye, tl.statusConfirmed, locale)],
     ],
     locale,
@@ -586,7 +585,7 @@ function renderMilanNye2027Guide(locale: LocaleCode): RenderedGuide {
 ${milanNyePriorityTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
 ${flyInLogisticsTable}
-<p>${linkTag(masterNye, lx.nye_disp, locale)} · ${linkTag(discoCat, 'NYE Nightclubs', locale)} · ${linkTag(rooftopCat, 'NYE Rooftops', locale)} · ${linkTag(famCat, 'Family NYE 75 EUR', locale)} · ${linkTag(airportsGuide, 'Linate & Malpensa Guide', locale)} · ${linkTag(capItGuide, 'Capodanno Milano 2027', locale)} · ${linkTag(magNye, 'Magazzini NYE', locale)} · ${linkTag(bobNye, 'Bobino NYE', locale)} · ${linkTag(tocqNye, 'Tocqueville NYE', locale)} · ${linkTag(mibNye, 'MIB NYE', locale)} · ${linkTag(daziNye, 'Dazi NYE', locale)}.</p>`;
+<p>${linkTag(masterNye, lx.nye_disp, locale)} · ${linkTag(discoCat, 'NYE Nightclubs', locale)} · ${linkTag(rooftopCat, 'NYE Rooftops', locale)} · ${linkTag(famCat, 'Family NYE 75 EUR', locale)} · ${linkTag(airportsGuide, 'Linate & Malpensa Guide', locale)} · ${linkTag(capItGuide, 'Capodanno Milano 2027', locale)} · ${linkTag(magNye, 'Magazzini NYE', locale)} · ${linkTag(bobNye, 'Bobino NYE', locale)} · ${linkTag(tocqNye, 'Tocqueville NYE', locale)} · ${linkTag(mibNye, 'MIB NYE', locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Porta Garibaldi & Corso Como', locale)} · ${linkTag(zoneUrl('duomo', locale), 'Duomo & Centro', locale)} · ${linkTag(zoneUrl('navigli', locale), 'Navigli & Darsena', locale)}.</p>`;
   const footerCta = `<p>${linkTag(masterNye, cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;

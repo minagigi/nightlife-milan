@@ -833,12 +833,6 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/venues/church-81/church-81-interior-05.webp": "1808383072c04340",
   "/images/venues/church-81/church-81-interior-06.webp": "060e310d1f780c0d",
   "/images/venues/church-81/church-81-interior-07.webp": "0f4d3d73e3793d0f",
-  "/images/venues/dazi-milano/dazi-milano-interior-01.webp": "0e332b2929490e0f",
-  "/images/venues/dazi-milano/dazi-milano-interior-02.webp": "f1f3eb55303830b9",
-  "/images/venues/dazi-milano/dazi-milano-interior-03.webp": "735a52531519193f",
-  "/images/venues/dazi-milano/dazi-milano-interior-04.webp": "1f295b5a2aec6260",
-  "/images/venues/dazi-milano/dazi-milano-interior-05.webp": "8f19312434254507",
-  "/images/venues/dazi-milano/dazi-milano-interior-06.webp": "f9f3f47c3a193818",
   "/images/venues/editorial/01-milano-nightclubs-rooftops.webp": "0ce0e266c84c0a43",
   "/images/venues/editorial/02-milano-vip-tables-bottle-service.webp": "9ec60ce464a6ac2d",
   "/images/venues/editorial/03-milano-dress-code-door-policy.webp": "044251f0303397d2",
@@ -1014,14 +1008,6 @@ const VENUE_PHOTO_CANDIDATES: Record<string, string[]> = {
     "/images/seo-events/master/fiftyfive-milano-interior-01.webp",
     "/images/seo-events/master/fiftyfive-milano-interior-07.webp",
     "/images/seo-events/master/fiftyfive-milano-lounge-01.webp"
-  ],
-  "dazi-milano": [
-    "/images/venues/dazi-milano/dazi-milano-interior-01.webp",
-    "/images/venues/dazi-milano/dazi-milano-interior-02.webp",
-    "/images/venues/dazi-milano/dazi-milano-interior-03.webp",
-    "/images/venues/dazi-milano/dazi-milano-interior-04.webp",
-    "/images/venues/dazi-milano/dazi-milano-interior-05.webp",
-    "/images/venues/dazi-milano/dazi-milano-interior-06.webp"
   ],
   "11-clubroom": [
     "/images/venues/11-clubroom/11-clubroom-interior-01.webp",
@@ -1225,12 +1211,6 @@ const GLOBAL_EDITORIAL_FALLBACK_SRCS: string[] = [
   "/images/seo-events/master/fiftyfive-milano-interior-01.webp",
   "/images/seo-events/master/fiftyfive-milano-interior-07.webp",
   "/images/seo-events/master/fiftyfive-milano-lounge-01.webp",
-  "/images/venues/dazi-milano/dazi-milano-interior-01.webp",
-  "/images/venues/dazi-milano/dazi-milano-interior-02.webp",
-  "/images/venues/dazi-milano/dazi-milano-interior-03.webp",
-  "/images/venues/dazi-milano/dazi-milano-interior-04.webp",
-  "/images/venues/dazi-milano/dazi-milano-interior-05.webp",
-  "/images/venues/dazi-milano/dazi-milano-interior-06.webp",
   "/images/venues/11-clubroom/11-clubroom-interior-01.webp",
   "/images/venues/11-clubroom/11-clubroom-interior-02.webp",
   "/images/venues/11-clubroom/11-clubroom-interior-03.webp",
@@ -1407,7 +1387,6 @@ function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
   if (src.includes('repvblic')) return plate(src, 'REPVBLIC Milano · Interni & Privé', 'Piazza della Repubblica 12');
   if (src.includes('aria-club')) return plate(src, 'Aria Club Milano · Interni & Garden', 'Piazzale dello Sport 14');
   if (src.includes('55-milano') || src.includes('fiftyfive')) return plate(src, '55 Milano · Loft & Dinner Show', 'Via Piero della Francesca 55');
-  if (src.includes('dazi-milano')) return plate(src, 'Dazi Milano · Arco della Pace', 'Piazza Sempione 1');
   if (src.includes('11-clubroom')) return plate(src, '11 Clubroom · Boutique Lounge', 'Via Alessio di Tocqueville 11');
   if (src.includes('church-81')) return plate(src, 'Church 81 · Location Monumentale', 'Milano');
   if (src.includes('gattopardo')) return plate(src, 'Il Gattopardo · Interni Monumentali', 'Via Piero della Francesca 47');
@@ -1424,7 +1403,6 @@ function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
   if (src.includes('tiky-klub')) return plate(src, 'Tiky Klub · House & Tech-House', 'Seriate · Bergamo');
   if (src.includes('zero-club')) return plate(src, 'Zero Club Bergamo · Dual-Room Club', 'Bergamo Centro');
   if (src.includes('amnesia')) return plate(src, 'Amnesia Milano · Sound System & Mainstage', 'Via Alfonso Gatto 14 · M4 Repetti');
-  if (src.includes('dazi-milano')) return plate(src, 'Dazi Milano · Caselli Daziari Arco della Pace', 'Piazza Sempione 1 · 20145');
   if (src.includes('justme-garda')) return plate(src, 'JustMe Garda Lake · Resort & Arena Lonato', 'Via Lavagnone 13 · Lago di Garda');
   if (src.includes('terrazza-gallia')) return plate(src, 'Terrazza Gallia Excelsior · Rooftop 5 Stelle', 'Piazza Duca d’Aosta 9 · Milano');
   if (src.includes('super-g-cortina')) return plate(src, 'Super G Cortina · Faloria Mountain Club', 'Cortina d’Ampezzo · Dolomiti');
@@ -1634,9 +1612,9 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
   },
   'g-145': {
     candidates: [
-      '/images/venues/dazi-milano/dazi-milano-interior-02.webp',
-      '/images/venues/dazi-milano/dazi-milano-interior-04.webp',
-      '/images/venues/dazi-milano/dazi-milano-interior-06.webp',
+      '/images/venues/55-milano/55-milano-interior-02.webp',
+      '/images/venues/55-milano/55-milano-interior-05.webp',
+      '/images/venues/just-me-milano/just-me-milano-aperitivo-01.webp',
       '/images/guides-editorial/fiftyfive-loft.webp',
       '/images/guides-editorial/just-me-pavilion.webp',
       '/images/guides-editorial/ceresio-pool-dusk.webp',
@@ -1722,7 +1700,7 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
   },
   'g-151': {
     candidates: [
-      '/images/venues/dazi-milano/dazi-milano-interior-01.webp',
+      '/images/venues/mib-milano/mib-milano-interior-06.webp',
       '/images/guides-editorial/repvblic-club.webp',
       '/images/guides-editorial/just-me-pavilion.webp',
       '/images/guides-editorial/voya-rooftop-20f.webp',
@@ -1782,7 +1760,7 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/seo-events/master/the-dome-milano.webp',
       '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
       '/images/seo-events/master/voya-rooftop-milan-drink-01.webp',
-      '/images/venues/dazi-milano/dazi-milano-interior-01.webp',
+      '/images/guides-editorial/radio-skyline-dusk.webp',
       '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
       '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp',
       '/images/guides-editorial/ceresio-pool-dusk.webp',
@@ -1863,7 +1841,7 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/guides-editorial/voya-rooftop-20f.webp',
       '/images/guides-editorial/just-me-pavilion.webp',
       '/images/guides-editorial/the-club-vip-bottles.webp',
-      '/images/venues/dazi-milano/dazi-milano-interior-01.webp',
+      '/images/guides-editorial/pineta-dancefloor.webp',
     ],
     allowFaqPlate: true,
   },
@@ -1908,7 +1886,7 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/guides-editorial/armani-prive-lounge.webp',
       '/images/guides-editorial/just-me-pavilion.webp',
       '/images/guides-editorial/fiftyfive-loft.webp',
-      '/images/venues/dazi-milano/dazi-milano-interior-01.webp',
+      '/images/guides-editorial/bischeri-dinner.webp',
     ],
     allowFaqPlate: true,
   },

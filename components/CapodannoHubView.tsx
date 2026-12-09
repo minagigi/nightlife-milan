@@ -76,7 +76,6 @@ const OFFICIAL_21_PARTNER_VENUES: ReadonlyArray<{
   { venueId: 'v-tocqueville', brandName: 'Tocqueville 13', capodannoSlug: 'capodanno-tocqueville-13-milano', district: 'Corso Como · Via Tocqueville 13' },
   { venueId: 'v-tom', brandName: 'TOM. The Ordinary Market', capodannoSlug: 'capodanno-tom-the-ordinary-market-milano', district: 'Centro / Navigli · Via Molino delle Armi 16' },
   { venueId: 'v-mibmilano', brandName: 'MIB Milano', capodannoSlug: 'capodanno-mib-milano-piazza-affari', district: 'Duomo / Piazza Affari · Via Gaetano Negri 10' },
-  { venueId: 'v-dazi', brandName: 'Dazi Milano', capodannoSlug: 'capodanno-dazi-milano-arco-della-pace', district: 'Arco della Pace · Piazza Sempione 1' },
   { venueId: 'v-bischeri', brandName: 'I Bischeri Milano', capodannoSlug: 'capodanno-bischeri-milano', district: 'Darsena / Navigli · Viale Gorizia 8' },
   { venueId: 'v-gate', brandName: 'Gate Milano', capodannoSlug: 'capodanno-gate-milano', district: 'Isola / Farini · Via Valtellina 21' },
   { venueId: 'v-pelledoca', brandName: 'Pelledoca Milano', capodannoSlug: 'capodanno-pelledoca-milano', district: 'Forlanini / Idroscalo · Viale Forlanini 121' },

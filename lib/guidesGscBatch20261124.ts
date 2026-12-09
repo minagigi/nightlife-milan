@@ -558,8 +558,6 @@ function renderArcoSempioneGuide(locale: LocaleCode): RenderedGuide {
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const tl = cp.tableLabels;
 
-  const daziClub = clubUrl('dazi-milano', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const justMeClub = clubUrl('just-me-milano', locale);
   const justMeNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
   const ffClub = clubUrl('55-milano', locale);
@@ -576,7 +574,6 @@ function renderArcoSempioneGuide(locale: LocaleCode): RenderedGuide {
   const sempioneMatrix = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
-      ['Dazi Milano (Casello Neoclassico)', 'Piazza Sempione 1 · Arco della Pace', '18-25 EUR Aperitivo · Dinner Show', '160 EUR Gala · 50 Toast · 40 Club · VIP 320 EUR', linkTag(daziNye, tl.statusConfirmed)],
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 · Torre Branca (4 min)', tl.justMeRates, '80 EUR Club · 300 EUR Gala · VIP 600-5.000 EUR', linkTag(justMeNye, tl.statusConfirmed)],
       ['55 Milano (1.000 mq Loft)', 'Via Piero della Francesca 55 (8 min)', tl.fiftyFiveRates, '30 EUR Club · 100 Buffet · 160 Gala · VIP 200-350 EUR', linkTag(ffNye, tl.statusConfirmed)],
       ['Il Gattopardo Milano (Ex Chiesa)', 'Via Piero della Francesca 47 (8 min)', '20-25 EUR · VIP 200-1.400 EUR', '600 EUR / pax Minimum Spend', linkTag(gattoNye, tl.statusConfirmed)],
@@ -593,18 +590,18 @@ function renderArcoSempioneGuide(locale: LocaleCode): RenderedGuide {
       ['19:30 - 22:30 · Royal Aperitivo + Tower Lift', 'Just Me Milano · Parco Sempione (7/7)', '20 - 30 EUR Reserved Table', tl.dressSmartChic],
       ['20:00 - 23:00 · 1.000 mq Loft Buffet & Dinner', '55 Milano · Via Piero della Francesca 55', '20 - 25 EUR Buffet / 50 - 70 EUR Dinner', tl.dressSmartChic],
       ['20:30 - 23:00 · Vaulted Church Gala Dinner', 'Il Gattopardo · Via Piero della Francesca 47', '45 - 65 EUR Seated / 20 - 25 EUR Aperitivo', tl.dressEveningElegance],
-      ['23:30 - 05:00 · VIP Bottle Table (100% Credit)', 'Just Me · Gattopardo · 55 Milano · Dazi', '200 - 1.500 EUR (6 - 10 pax Skip-Line)', tl.dressEveningElegance],
+      ['23:30 - 05:00 · VIP Bottle Table (100% Credit)', 'Just Me · Gattopardo · 55 Milano', '200 - 1.500 EUR (6 - 10 pax Skip-Line)', tl.dressEveningElegance],
     ],
   );
 
-  const s1 = `<h3>${escapeHtml(lx.arc_disp)} & Parco Sempione · Piazza Sempione 1 -> Via Piero della Francesca</h3>
+  const s1 = `<h3>${escapeHtml(lx.arc_disp)} & Parco Sempione · Arco della Pace -> Via Piero della Francesca</h3>
 <p>${escapeHtml(lx.arc_lead)}</p>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)}</p>
 <h3>${escapeHtml(cp.h3[3])}</h3>
 ${sempioneMatrix}
 <h3>${escapeHtml(cp.h3[6])}</h3>
 ${aperitivoWalkTable}
-<p>${linkTag(daziClub, 'Dazi Milano')} · ${linkTag(justMeClub, 'Just Me Milano')} · ${linkTag(ffClub, '55 Milano')} · ${linkTag(gattoClub, 'Il Gattopardo')} · ${linkTag(arcoZone, 'Zona Arco della Pace')} · ${linkTag(sempZone, 'Parco Sempione')}.</p>`;
+<p>${linkTag(justMeClub, 'Just Me Milano')} · ${linkTag(ffClub, '55 Milano')} · ${linkTag(gattoClub, 'Il Gattopardo')} · ${linkTag(arcoZone, 'Zona Arco della Pace')} · ${linkTag(sempZone, 'Parco Sempione')}.</p>`;
 
   const s2 = `<h3>CityLife, Portello M5 & Corso Como Connections from Sempione</h3>
 <p>${escapeHtml(cp.gattopardoCitylife.voyaDetail)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)}</p>
@@ -655,7 +652,7 @@ ${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st)}</li>`).join('\
 <h3>${escapeHtml(cp.h3[17])}</h3>
 <p>${escapeHtml(cp.conciergeAndTransit.termeCrossLink)} ${escapeHtml(cp.overview.tableLead)}</p>
 ${buildPartner18MatrixHtml(locale)}
-<p>${linkTag(daziNye, `Dazi ${lx.nye}`)} · ${linkTag(justMeNye, `Just Me ${lx.nye}`)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+<p>${linkTag(justMeNye, `Just Me ${lx.nye}`)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
 
   const out: RenderedGuide = {
     title: sanitizeText(lx.arc_title),

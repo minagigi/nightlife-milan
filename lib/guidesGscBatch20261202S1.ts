@@ -426,7 +426,6 @@ function renderJustMeCapodannoGuide(locale: LocaleCode): RenderedGuide {
   const cenoneCat = capodannoCategoryPath('capodanno-locali-cenone-milano', locale);
   const gatNye = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
   const fifNye = capodannoEventPath('capodanno-55-milano', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const arcoGuide = guideUrl('g-145', locale);
   const tablesGuide = guideUrl('g-144', locale);
 
@@ -436,7 +435,6 @@ function renderJustMeCapodannoGuide(locale: LocaleCode): RenderedGuide {
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 · Torre Branca', '20-30 EUR · VIP 320-5.000 EUR', '80 / 300 EUR · VIP 600-5.000 EUR', linkTag(jmNye, lx.jm_anc, locale)],
       ['55 Milano (FiftyFive Loft)', 'Via Piero della Francesca 55 · Sempione', '20-30 EUR · VIP 200-350 EUR', '160 / 100 / 30-50 EUR · VIP 350 EUR', linkTag(fifNye, tl.statusConfirmed, locale)],
       ['Il Gattopardo Milano', 'Via Piero della Francesca 47 · Ex Chiesa', '20+ EUR · VIP 300-1.200 EUR', tl.gattopardoRates, linkTag(gatNye, tl.statusConfirmed, locale)],
-      ['Dazi Milano (Arco della Pace)', 'Piazza Sempione 1 · Casello Daziario', 'Smart Elegant Aperitivo & DJ', '160 / 50 / 40 EUR · VIP 250-320 EUR', linkTag(daziNye, tl.statusConfirmed, locale)],
       ['JustMe Garda Lake (Partner Resort)', 'Via Lavagnone 13 · Lonato del Garda', 'Lake Garda Flagship Arena', tl.gardaRates, linkTag(jmGarda, tl.statusConfirmed, locale)],
     ],
     locale,
@@ -717,7 +715,6 @@ function renderFiftyFiveCapodannoGuide(locale: LocaleCode): RenderedGuide {
   const discoCat = capodannoCategoryPath('capodanno-discoteche-milano', locale);
   const jmNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
   const gattoNye = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const carlNye = capodannoEventPath('capodanno-carlsberg-ol-milano', locale);
   const arcoAperitivoGuide = guideUrl('g-145', locale);
   const dinnerGuide = guideUrl('g-60', locale);
@@ -728,7 +725,6 @@ function renderFiftyFiveCapodannoGuide(locale: LocaleCode): RenderedGuide {
       ['55 Milano (FiftyFive · La Dolce Vita)', 'Via Piero della Francesca 55 · M5 Gerusalemme', 'Apericena 20-30 EUR · Tables 200-350 EUR', '160 Gala · 100 Laid-Table Buffet · 30-50 Club · 350 VIP', linkTag(fifNye, lx.fif_anc, locale)],
       ['Carlsberg Øl Milano (Family Gala #6)', 'Bastioni di Porta Nuova 9 · M2 Moscova', 'Cena Cantata & Craft Brasserie', '75 EUR Adults · 40 EUR Kids U12 (Wine 1/4)', linkTag(carlNye, tl.statusConfirmed, locale)],
       ['Just Me Milano (Torre Branca)', 'Viale Luigi Camoens 2 · Parco Sempione', '20-30 EUR · VIP 320-5.000 EUR', '300 EUR Gala · 80 EUR Club · VIP 600-5.000 EUR', linkTag(jmNye, tl.statusConfirmed, locale)],
-      ['Dazi Milano (Arco della Pace)', 'Piazza Sempione 1 · Neoclassical Tollhouse', 'Gourmet Dinner, Mixology & DJ', '160 EUR Gala · 50 Toast · 40 Club · 250-320 VIP', linkTag(daziNye, tl.statusConfirmed, locale)],
       ['Il Gattopardo Milano', 'Via Piero della Francesca 47 · 300 m Walk', '20+ EUR · VIP 300-1.200 EUR', tl.gattopardoRates, linkTag(gattoNye, tl.statusConfirmed, locale)],
     ],
     locale,

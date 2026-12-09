@@ -185,7 +185,6 @@ function renderJustMeGuide(locale: LocaleCode): RenderedGuide {
   const jmGarda = capodannoEventPath('capodanno-justme-garda-lake', locale);
   const gatNye = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
   const fifNye = capodannoEventPath('capodanno-55-milano', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const sempZone = zoneUrl('parco-sempione', locale);
   const arcoGuide = guideUrl('g-102', locale);
   const clubGuide = guideUrl('g-118', locale);
@@ -211,7 +210,6 @@ function renderJustMeGuide(locale: LocaleCode): RenderedGuide {
       ['JustMe Garda Lake (Official Partner)', 'Via Lavagnone 13, Lonato del Garda (BS)', 'Lake Resort Clubbing', tl.gardaRates, linkTag(jmGarda, tl.statusConfirmed, locale)],
       ['Il Gattopardo Milano', 'Via Piero della Francesca 47 (Ex Chiesa)', '20+ EUR · VIP 300-1.200 EUR', tl.gattopardoRates, linkTag(gatNye, tl.statusConfirmed, locale)],
       ['55 Milano (1.000 sqm Loft)', 'Via Piero della Francesca 55 (Sempione)', '20-25 EUR · VIP 200-1.200 EUR', '30-50 / 100 / 160 EUR', linkTag(fifNye, tl.statusConfirmed, locale)],
-      ['Dazi Milano (Arco della Pace)', 'Piazza Sempione 1 (Casello Neoclassico)', '20-30 EUR · Cocktail & Club', '160 EUR Gala + Party', linkTag(daziNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,

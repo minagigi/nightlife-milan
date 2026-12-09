@@ -39,7 +39,7 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
   assert.equal(
     CAPODANNO_EVENTS.length,
-    141 - getTemporarilyHiddenCapodannoSlugs().size, // Battello Navigli e Circus/Art Club ritirati; BASE, Palace Varese, Ceresio 7 e 10 locali chiusi ritirati
+    140 - getTemporarilyHiddenCapodannoSlugs().size, // Battello Navigli e Circus/Art Club ritirati; BASE, Palace Varese, Ceresio 7 e 10 locali chiusi ritirati
     `Expected ${141 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
   );
   const expectedPartners = [
@@ -93,7 +93,6 @@ test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolea
     'terrazza-gallia',
     'the-beach',
     'zelig-cabaret',
-    'dazi-milano',
     'voya',
   ] as const;
   for (const vid of nonPartnerVenues) {
@@ -113,7 +112,7 @@ test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolea
       assert.equal(getSkuFeeRate(sku, 'venue'), 0.2, `Expected 20% checkout fee on ${sku.id}`);
     }
     // Verify unique localized SKU titles across all 35 locales for the 3 newly added non-partner venues
-    if (vid === 'terrazza-gallia' || vid === 'the-beach' || vid === 'zelig-cabaret' || vid === 'dazi-milano') {
+    if (vid === 'terrazza-gallia' || vid === 'the-beach' || vid === 'zelig-cabaret') {
       for (const loc of ALL_35_LOCALES) {
         const pack = SINGLE_PASS_COPY_35[loc];
         const skuTitles: string[] = skus.map((s) => localizeSinglePassSku(s, loc, pack, VENUE_BY_ID[vid].name).title);

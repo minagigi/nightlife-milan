@@ -1,6 +1,6 @@
 // Vertical 5 Clusters 2026-12-07 (35 native locales of ALL_35_LOCALES, zero EN fallback, zero cross-page <p> boilerplate):
 // - g-154: Philipp Plein Club · Philipp's Milano · The Plein Hotel (NYE 2027 350/100/70 EUR, 2p Gran Gala 1,000-2,500 EUR, Risotto 24K 40 EUR, Golden Crunch 250 EUR, VIP 1,000-10,000 EUR)
-// - g-155: Milan Heated Indoor Rooftops in Winter (Voya Rooftop 20F #1, The Dome 7F #2, Dazi Glass Pavilion; Gallia SOLD OUT, Ceresio 7 Closed; zero Terrazza 21 / MA.RE / Radio Rooftop / Gattopardo)
+// - g-155: Milan Heated Indoor Rooftops in Winter (Voya Rooftop 20F #1, The Dome 7F #2, 55 Milano Glazed Garden Terrace; Gallia SOLD OUT, Ceresio 7 Closed; zero Terrazza 21 / MA.RE / Radio Rooftop / Gattopardo)
 // - g-156: Voya Rooftop Milan 20th Floor (85 m) 3 Official Formulas: NYE 6-Course Gala (300/360 EUR, 20:00-05:00), Christmas in the Sky Dec 25 (100/120 EUR, 12:30) & Sunset Aperitivo (19:00-23:30)
 // - g-157: Just Me Milano Torre Branca 7/7 + NYE Milan (300/80 EUR) + JustMe Garda Lake (130/70 Gran Buffet/20 EUR) + Orthodox NYE Jan 13, 2027 (19:30 Silver 60 / Gold 80 / 23:30 Club 20 EUR)
 // - g-158: From Milan & MXP/LIN/BGY to All 4 Super G Alpine Clubs (Courmayeur + The Box, Plan Torrette Breuil-Cervinia 2,450 m, Madonna di Campiglio + Zangola 21+, Cortina Faloria 2,123 m; VIP 1,000/1,200 EUR & Official Listini)
@@ -321,7 +321,7 @@ export function getVertical5Clusters20261207DisplayHeadline(
 interface VerticalTablesLocalePack {
   floor20: string;
   floor7: string;
-  daziGlass: string;
+  ffGlass: string;
   sirmioneNye: string;
   trM3: string;
   trM5Portello: string;
@@ -360,7 +360,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   en: {
     floor20: '20th Floor',
     floor7: '7th Floor',
-    daziGlass: 'Heated neoclassical glass pavilion at Arco della Pace',
+    ffGlass: 'Heated 600 sqm glazed garden terrace at Sempione',
     sirmioneNye: 'Lake Garda thermal pools NYE until 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (night bus N25/N26) · Garage Manin & Piazza Repubblica underground parking',
     trM5Portello: 'ATM M5 Portello (6 min walk) · Piazza Gino Valle covered garage & Viale Papa taxi stand',
@@ -397,7 +397,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   it: {
     floor20: '20° Piano',
     floor7: '7° Piano',
-    daziGlass: 'Padiglione neoclassico vetrato e riscaldato all\'Arco della Pace',
+    ffGlass: 'Terrazza giardino vetrata e riscaldata di 600 mq al Sempione',
     sirmioneNye: 'Piscine termali sul Lago di Garda a Capodanno fino alle 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (bus notturni N25/N26) · Garage Manin e autosilo Piazza della Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min a piedi) · Autosilo coperto Piazza Gino Valle e posteggio taxi Viale Papa',
@@ -434,7 +434,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   es: {
     floor20: 'Planta 20',
     floor7: 'Planta 7',
-    daziGlass: 'Pabellón neoclásico acristalado y climatizado junto al Arco della Pace',
+    ffGlass: 'Terraza jardín acristalada y climatizada de 600 m2 en Sempione',
     sirmioneNye: 'Piscinas termales en el Lago de Garda en Nochevieja hasta las 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (autobús nocturno N25/N26) · Garaje Manin y parking subterráneo Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min a pie) · Garaje cubierto Piazza Gino Valle y parada de taxi Viale Papa',
@@ -471,7 +471,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   fr: {
     floor20: '20e Étage',
     floor7: '7e Étage',
-    daziGlass: 'Pavillon néoclassique vitré et chauffé à l\'Arco della Pace',
+    ffGlass: 'Terrasse jardin vitrée et chauffée de 600 m2 au Sempione',
     sirmioneNye: 'Bassins thermaux du Lac de Garde pour le Réveillon jusqu\'à 03h00',
     trM3: 'ATM M3 05h40 - 00h30 (bus de nuit N25/N26) · Garage Manin et parking souterrain Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min à pied) · Parking couvert Piazza Gino Valle et station taxi Viale Papa',
@@ -508,7 +508,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   de: {
     floor20: '20. Etage',
     floor7: '7. Etage',
-    daziGlass: 'Beheizter neoklassizistischer Glaspavillon am Arco della Pace',
+    ffGlass: 'Beheizte verglaste Gartenterrasse mit 600 qm am Sempione',
     sirmioneNye: 'Thermalbecken am Gardasee an Silvester bis 03:00 Uhr',
     trM3: 'ATM M3 05:40 - 00:30 Uhr (Nachtbus N25/N26) · Garage Manin & Tiefgarage Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 Gehminuten) · Tiefgarage Piazza Gino Valle & Taxistand Viale Papa',
@@ -545,7 +545,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   pt: {
     floor20: '20.º Andar',
     floor7: '7.º Andar',
-    daziGlass: 'Pavilhão neoclássico envidraçado e aquecido no Arco della Pace',
+    ffGlass: 'Terraço jardim envidraçado e aquecido de 600 m2 no Sempione',
     sirmioneNye: 'Piscinas termais no Lago de Garda no Réveillon até às 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (autocarro noturno N25/N26) · Garagem Manin e estacionamento Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min a pé) · Garagem coberta Piazza Gino Valle e praça de táxis Viale Papa',
@@ -582,7 +582,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   nl: {
     floor20: '20e Verdieping',
     floor7: '7e Verdieping',
-    daziGlass: 'Verwarmd neoklassiek glazen paviljoen bij de Arco della Pace',
+    ffGlass: 'Verwarmd beglaasd tuinterras van 600 m2 bij Sempione',
     sirmioneNye: 'Thermale baden aan het Gardameer tijdens Oud & Nieuw tot 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (nachtbus N25/N26) · Garage Manin & ondergrondse parking Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min lopen) · Overdekte garage Piazza Gino Valle & taxistandplaats Viale Papa',
@@ -619,7 +619,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   ru: {
     floor20: '20-й этаж',
     floor7: '7-й этаж',
-    daziGlass: 'Отапливаемый неоклассический стеклянный павильон у Арки Мира',
+    ffGlass: 'Отапливаемая остеклённая садовая терраса 600 кв. м в районе Семпионе',
     sirmioneNye: 'Термальные бассейны на озере Гарда в новогоднюю ночь до 03:00',
     trM3: 'Метро M3 05:40 - 00:30 (ночной автобус N25/N26) · Подземные паркинги Garage Manin и Piazza Repubblica',
     trM5Portello: 'Метро M5 Portello (6 мин пешком) · Крытый паркинг Piazza Gino Valle и стоянка такси Viale Papa',
@@ -656,7 +656,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   tr: {
     floor20: '20. Kat',
     floor7: '7. Kat',
-    daziGlass: 'Arco della Pace yanında ısıtmalı neoklasik cam pavyon',
+    ffGlass: 'Sempione’de 600 metrekare ısıtmalı cam bahçe terası',
     sirmioneNye: 'Garda Gölü termal havuzlarında 03:00\'e kadar yılba\u015fı',
     trM3: 'ATM M3 05:40 - 00:30 (N25/N26 gece otobüsü) · Garage Manin ve Piazza Repubblica yeraltı otoparkı',
     trM5Portello: 'ATM M5 Portello (6 dk yürüyü\u015f) · Piazza Gino Valle kapalı garajı ve Viale Papa taksi durağı',
@@ -693,7 +693,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   zh: {
     floor20: '20 层',
     floor7: '7 层',
-    daziGlass: '和平门旁新古典主义室内恒温玻璃展馆',
+    ffGlass: '塞姆皮奥内区 600 平方米恒温玻璃花园露台',
     sirmioneNye: '加尔达湖西尔苗内温泉跨年夜营业至 03:00',
     trM3: '地铁 M3 05:40 - 00:30 (夜间巴士 N25/N26) · Garage Manin 与共和国广场地下停车场',
     trM5Portello: '地铁 M5 Portello 站 (步行 6 分钟) · Piazza Gino Valle 室内车库与出租车候客区',
@@ -730,7 +730,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   ar: {
     floor20: 'الطابق 20',
     floor7: 'الطابق 7',
-    daziGlass: 'جناح زجاجي كلاسيكي مُدفأ عند قوس السلام Arco della Pace',
+    ffGlass: 'شرفة حديقة زجاجية مدفأة بمساحة 600 متر مربع في سيمبيونه',
     sirmioneNye: 'مسابح حرارية دافئة على بحيرة غاردا ليلة رأس السنة حتى 03:00',
     trM3: 'مترو M3 من 05:40 إلى 00:30 (حافلات ليلية N25/N26) · مرآب Manin وموقف Piazza Repubblica تحت الأرض',
     trM5Portello: 'مترو M5 Portello (6 دقائق سيراً) · مرآب Piazza Gino Valle المغطى وموقف تاكسي Viale Papa',
@@ -767,7 +767,7 @@ const VERTICAL_TABLES_A_35: Partial<Record<LocaleCode, VerticalTablesLocalePack>
   bg: {
     floor20: '20-и етаж',
     floor7: '7-и етаж',
-    daziGlass: 'Отопляем неокласически стъклен павилион до Арката на мира',
+    ffGlass: 'Отопляема остъклена градинска тераса от 600 кв. м в Семпионе',
     sirmioneNye: 'Термални басейни на езерото Гарда в новогодишната нощ до 03:00',
     trM3: 'Метро M3 05:40 - 00:30 (нощен автобус N25/N26) · Подземни гаражи Garage Manin и Piazza Repubblica',
     trM5Portello: 'Метро M5 Portello (6 мин пеша) · Покрит гараж Piazza Gino Valle и стоянка за таксита Viale Papa',
@@ -807,7 +807,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   hr: {
     floor20: '20. kat',
     floor7: '7. kat',
-    daziGlass: 'Grijani neoklasični stakleni paviljon kod Slavoluka mira',
+    ffGlass: 'Grijana ostakljena vrtna terasa od 600 m2 u Sempioneu',
     sirmioneNye: 'Termalni bazeni na jezeru Garda za Novu godinu do 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (noćni autobus N25/N26) · Podzemne garaže Garage Manin i Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min pješice) · Natkrivena garaža Piazza Gino Valle i taksi stajalište Viale Papa',
@@ -844,7 +844,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   cs: {
     floor20: '20. patro',
     floor7: '7. patro',
-    daziGlass: 'Vytápěný neoklasicistní skleněný pavilon u Oblouku míru',
+    ffGlass: 'Vytápěná prosklívaná zahradní terasa o 600 m2 v Sempione',
     sirmioneNye: 'Termální bazény u jezera Garda na Silvestra až do 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (noční autobus N25/N26) · Podzemní garáže Garage Manin a Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min pěšky) · Krytá garáž Piazza Gino Valle a stanoviště taxi Viale Papa',
@@ -881,7 +881,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   da: {
     floor20: '20. etage',
     floor7: '7. etage',
-    daziGlass: 'Opvarmet nyklassicistisk glaspavillon ved Arco della Pace',
+    ffGlass: 'Opvarmet glasinddaekket haveterrasse på 600 m2 ved Sempione',
     sirmioneNye: 'Termiske bassiner ved Gardasøen nytårsaften indtil kl. 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (natbus N25/N26) · Garage Manin & underjordisk parkering ved Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min. gang) · Overdækket p-hus Piazza Gino Valle & taxaholdeplads Viale Papa',
@@ -918,7 +918,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   et: {
     floor20: '20. korrus',
     floor7: '7. korrus',
-    daziGlass: 'Köetav neoklassitsistlik klaaspaviljon Arco della Pace juures',
+    ffGlass: 'Köetav klaasitud aiaterrass 600 m2 Sempione piirkonnas',
     sirmioneNye: 'Garda järve termaalbasseinid aastavahetusel kuni kl 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (ööbuss N25/N26) · Garage Manin ja Piazza Repubblica maa-alune parkla',
     trM5Portello: 'ATM M5 Portello (6 min jalutuskäik) · Piazza Gino Valle siseparkla ja Viale Papa taksopeatus',
@@ -955,7 +955,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   fi: {
     floor20: '20. kerros',
     floor7: '7. kerros',
-    daziGlass: 'Lämmitetty uusklassinen lasipaviljonki Arco della Pacella',
+    ffGlass: 'Lämmitetty lasitettu puutarhaterassi 600 m2 Sempionessa',
     sirmioneNye: 'Gardajärven lämpöaltaat uutenavuotena klo 03:00 asti',
     trM3: 'ATM M3 05:40 - 00:30 (yöbussi N25/N26) · Garage Manin ja Piazza Repubblican maanalainen pysäköinti',
     trM5Portello: 'ATM M5 Portello (6 min kävely) · Piazza Gino Vallen parkkihalli ja Viale Papan taksiasema',
@@ -992,7 +992,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   el: {
     floor20: '20ός Όροφος',
     floor7: '7ος Όροφος',
-    daziGlass: 'Θερμαινόμενο νεοκλασικό γυάλινο περίπτερο στην Αψίδα της Ειρήνης',
+    ffGlass: 'Θερμαινόμενη υαλόφρακτη κηποβεράντα 600 τ.μ. στο Sempione',
     sirmioneNye: 'Ιαματικές πισίνες στη Λίμνη Γκάρντα την Πρωτοχρονιά έως τις 03:00',
     trM3: 'Μετρό M3 05:40 - 00:30 (νυχτερινό λεωφορείο N25/N26) · Υπόγεια πάρκινγκ Garage Manin & Piazza Repubblica',
     trM5Portello: 'Μετρό M5 Portello (6 λεπτά πεζή) · Στεγασμένο πάρκινγκ Piazza Gino Valle & πιάτσα ταξί Viale Papa',
@@ -1029,7 +1029,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   hu: {
     floor20: '20. emelet',
     floor7: '7. emelet',
-    daziGlass: 'Fűtött neoklasszicista üvegpavilon az Arco della Pace lábánál',
+    ffGlass: 'Fűtött, üvegezett, 600 m2-es kertterasz a Sempione negyedben',
     sirmioneNye: 'Garda-tavi termálmedencék szilveszterkor 03:00 óráig',
     trM3: 'ATM M3 05:40 - 00:30 (éjszakai busz N25/N26) · Garage Manin és Piazza Repubblica mélygarázs',
     trM5Portello: 'ATM M5 Portello (6 perc séta) · Piazza Gino Valle fedett parkolóház és Viale Papa taxiállomás',
@@ -1066,7 +1066,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   ga: {
     floor20: '20ú hUrlár',
     floor7: '7ú hUrlár',
-    daziGlass: 'Pailliún gloine nuachlasaiceach téite ag Arco della Pace',
+    ffGlass: 'Ardán gairín gloinithe téite 600 m2 i Sempione',
     sirmioneNye: 'Linnte teirmeacha Loch Garda Oíche Chinn Bliana go dtí 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (bus oíche N25/N26) · Garáiste Manin & páirceáil faoi thalamh Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (siúlóid 6 nóim) · Garáiste clúdaithe Piazza Gino Valle & stad tacsaí Viale Papa',
@@ -1103,7 +1103,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   lv: {
     floor20: '20. stāvs',
     floor7: '7. stāvs',
-    daziGlass: 'Apsildāms neoklasicisma stikla paviljons pie Miera arkas (Arco della Pace)',
+    ffGlass: 'Apsildāma stiklota dārza terase 600 m2 Sempione',
     sirmioneNye: 'Garda ezera termālie baseini Vecgada vakarā līdz plkst. 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (nakts autobuss N25/N26) · Garage Manin un Piazza Repubblica pazemes stāvvieta',
     trM5Portello: 'ATM M5 Portello (6 min gājiens) · Piazza Gino Valle segtā stāvvieta un Viale Papa taksometru pietura',
@@ -1140,7 +1140,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   lt: {
     floor20: '20 aukštas',
     floor7: '7 aukštas',
-    daziGlass: 'Šildomas neoklasikinis stiklo paviljonas prie Taikos arkos (Arco della Pace)',
+    ffGlass: 'Šildoma įstiklinta sodo terasa 600 kv. m Sempione',
     sirmioneNye: 'Gardos ežero terminiai baseinai Naujųjų metų naktį iki 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (naktinis autobusas N25/N26) · Garage Manin ir Piazza Repubblica požeminė aikštelė',
     trM5Portello: 'ATM M5 Portello (6 min. pėsčiomis) · Dengta Piazza Gino Valle aikštelė ir Viale Papa taksi stotelė',
@@ -1177,7 +1177,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   mt: {
     floor20: 'L-20 Sular',
     floor7: 'Is-7 Sular',
-    daziGlass: 'Paviljun neoklassiku tal-ħġieġ imsaħħan ħdejn l-Arco della Pace',
+    ffGlass: 'Terrazzin tal-ġenna bil-ħġieġ imsħaħħan ta’ 600 m2 f’Sempione',
     sirmioneNye: 'Pixxini termali fil-Lag ta\' Garda fl-Ewwel tas-Sena sas-03:00',
     trM3: 'ATM M3 05:40 - 00:30 (xarabank ta\' billejl N25/N26) · Garage Manin u parkeġġ taħt l-art Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min mixi) · Garaxx imsaqqaf Piazza Gino Valle u waqfa tat-taxis Viale Papa',
@@ -1214,7 +1214,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   pl: {
     floor20: '20. piętro',
     floor7: '7. piętro',
-    daziGlass: 'Ogrzewany neoklasycystyczny szklany pawilon przy Łuku Pokoju',
+    ffGlass: 'Ogrzewany przeszklony taras ogrodowy 600 m2 przy Sempione',
     sirmioneNye: 'Baseny termalne nad jeziorem Garda w Sylwestra do godz. 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (autobus nocny N25/N26) · Garaże podziemne Garage Manin i Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min pieszo) · Kryty parking Piazza Gino Valle i postój taksówek Viale Papa',
@@ -1251,7 +1251,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   ro: {
     floor20: 'Etajul 20',
     floor7: 'Etajul 7',
-    daziGlass: 'Pavilion neoclasic vitrat și încălzit lângă Arco della Pace',
+    ffGlass: 'Terasă-grădină vitrată și încălzită de 600 m2 în Sempione',
     sirmioneNye: 'Piscine termale pe Lacul Garda de Revelion până la ora 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (autobuz de noapte N25/N26) · Parcări subterane Garage Manin și Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min pe jos) · Parcare acoperită Piazza Gino Valle și stație taxi Viale Papa',
@@ -1288,7 +1288,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   sk: {
     floor20: '20. poschodie',
     floor7: '7. poschodie',
-    daziGlass: 'Vyhrievaný neoklasicistický sklenený pavilón pri Oblúku mieru',
+    ffGlass: 'Vyhrievaná zasklená záhradná terasa 600 m2 v Sempione',
     sirmioneNye: 'Termálne bazény pri Gardskom jazere na Silvestra až do 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (nočný autobus N25/N26) · Podzemné garáže Garage Manin a Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min pešo) · Krytá garáž Piazza Gino Valle a stanovište taxíkov Viale Papa',
@@ -1325,7 +1325,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   sl: {
     floor20: '20. nadstropje',
     floor7: '7. nadstropje',
-    daziGlass: 'Ogrevan neoklasicistični stekleni paviljon pri Slavoloku miru',
+    ffGlass: 'Ogrevana zastekljena vrtna terasa 600 m2 pri Sempioneju',
     sirmioneNye: 'Termalni bazeni ob Gardskem jezeru na silvestrovo do 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (nočni avtobus N25/N26) · Podzemni garaži Garage Manin in Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min hoje) · Pokrita garaža Piazza Gino Valle in postajališče taksijev Viale Papa',
@@ -1362,7 +1362,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   sv: {
     floor20: 'Våning 20',
     floor7: 'Våning 7',
-    daziGlass: 'Uppvärmd nyklassicistisk glaspaviljong vid Arco della Pace',
+    ffGlass: 'Uppvärmd inglasad trädgårdsterrass på 600 kvm vid Sempione',
     sirmioneNye: 'Termiska pooler vid Gardasjön på nyårsafton till kl. 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (nattbuss N25/N26) · Garage Manin & underjordisk parkering vid Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min promenad) · Täckt p-hus Piazza Gino Valle & taxistation Viale Papa',
@@ -1399,7 +1399,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   no: {
     floor20: '20. etasje',
     floor7: '7. etasje',
-    daziGlass: 'Oppvarmet nyklassisistisk glasspaviljong ved Arco della Pace',
+    ffGlass: 'Oppvarmet innglasset hageterrasse på 600 kvm ved Sempione',
     sirmioneNye: 'Termiske bassenger ved Gardasjøen på nyttårsaften til kl. 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (nattbuss N25/N26) · Garage Manin & underjordisk parkering ved Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min gange) · Overbygd p-hus Piazza Gino Valle & taxiholdeplass Viale Papa',
@@ -1436,7 +1436,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   is: {
     floor20: '20. hæð',
     floor7: '7. hæð',
-    daziGlass: 'Upphitaður nýklassískur glerskáli við Friðarbogann (Arco della Pace)',
+    ffGlass: 'Upphituð glerjuð garðverönd 600 m2 við Sempione',
     sirmioneNye: 'Jarðböð við Gardavatn á gamlárskvöld til kl. 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (næturvagn N25/N26) · Bílakjallarar Garage Manin og Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 mín. ganga) · Yfirbyggt bílastæðahús Piazza Gino Valle og leigubílastöð Viale Papa',
@@ -1473,7 +1473,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   uk: {
     floor20: '20-й поверх',
     floor7: '7-й поверх',
-    daziGlass: 'Опалюваний неокласичний скляний павільйон біля Арки Миру',
+    ffGlass: 'Опалювана засклена садова тераса 600 кв. м у Семпіоне',
     sirmioneNye: 'Термальні басейни на озері Гарда в новорічну ніч до 03:00',
     trM3: 'Метро M3 05:40 - 00:30 (нічний автобус N25/N26) · Підземні паркінги Garage Manin і Piazza Repubblica',
     trM5Portello: 'Метро M5 Portello (6 хв пішки) · Критий паркінг Piazza Gino Valle і стоянка таксі Viale Papa',
@@ -1510,7 +1510,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   sq: {
     floor20: 'Kati i 20-të',
     floor7: 'Kati i 7-të',
-    daziGlass: 'Paviljon neoklasik prej qelqi me ngrohje pranë Harkut të Paqes',
+    ffGlass: 'Tarracë kopshti e xhamuar dhe me ngrohje 600 m2 në Sempione',
     sirmioneNye: 'Pishina termale në Liqenin e Gardës natën e Vitit të Ri deri në 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (autobus nate N25/N26) · Garazhet nëntokësore Garage Manin dhe Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min në këmbë) · Garazhi i mbuluar Piazza Gino Valle dhe stacioni i taksive Viale Papa',
@@ -1547,7 +1547,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   sr: {
     floor20: '20. sprat',
     floor7: '7. sprat',
-    daziGlass: 'Grejani neoklasični stakleni paviljon kod Slavoluka mira',
+    ffGlass: 'Grejana zastakljena baštenska terasa od 600 m2 u Sempioneu',
     sirmioneNye: 'Termalni bazeni na jezeru Garda u novogodišnjoj noći do 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (noćni autobus N25/N26) · Podzemne garaže Garage Manin i Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min pešice) · Pokrivena garaža Piazza Gino Valle i taksi stanica Viale Papa',
@@ -1584,7 +1584,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   bs: {
     floor20: '20. sprat',
     floor7: '7. sprat',
-    daziGlass: 'Grijani neoklasični stakleni paviljon kod Slavoluka mira',
+    ffGlass: 'Grijana zastakljena baštenska terasa od 600 m2 u Sempioneu',
     sirmioneNye: 'Termalni bazeni na jezeru Garda za Novu godinu do 03:00',
     trM3: 'ATM M3 05:40 - 00:30 (noćni autobus N25/N26) · Podzemne garaže Garage Manin i Piazza Repubblica',
     trM5Portello: 'ATM M5 Portello (6 min pješice) · Natkrivena garaža Piazza Gino Valle i taksi štand Viale Papa',
@@ -1621,7 +1621,7 @@ const VERTICAL_TABLES_BC_35: Partial<Record<LocaleCode, VerticalTablesLocalePack
   mk: {
     floor20: '20-ти кат',
     floor7: '7-ми кат',
-    daziGlass: 'Греен неокласичен стаклен павилјон кај Арката на мирот',
+    ffGlass: 'Греена застаклена градинска тераса од 600 м2 во Семпионе',
     sirmioneNye: 'Термални базени на езерото Гарда за Нова година до 03:00',
     trM3: 'Метро M3 05:40 - 00:30 (ноќен автобус N25/N26) · Подземни гаражи Garage Manin и Piazza Repubblica',
     trM5Portello: 'Метро M5 Portello (6 мин пеш) · Покриена гаража Piazza Gino Valle и такси станица Viale Papa',
@@ -1794,13 +1794,6 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
-      'Dazi Milano (Arco della Pace)',
-      'Parco Sempione · Piazza Sempione 1',
-      `${vt.daziGlass} · ${ui.gala} · ${ui.club}`,
-      `160 EUR (192 EUR) ${ui.gala} · 40 - 50 EUR (48 - 60 EUR) ${ui.club}`,
-      linkTag(capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale), tl.statusConfirmed, locale),
-    ],
-    [
       'Bischeri Milano',
       'Navigli / Darsena · Viale Gorizia 8',
       scrubSharedPlainText(ui.tuscanGala, locale),
@@ -1896,7 +1889,7 @@ function buildTransitMetroParkingTable(locale: LocaleCode): string {
     ],
     [
       'M1-M2 Cadorna / M5 Domodossola · Parco Sempione',
-      'Just Me Milano Torre Branca (Viale Camoens 2) · Dazi Milano · 55 Milano',
+      'Just Me Milano Torre Branca (Viale Camoens 2) · 55 Milano (Via Piero della Francesca 55)',
       vt.trCadorna,
       linkTag(venueUrl('just-me-milano', locale), 'Just Me Milano', locale),
     ],
@@ -2121,7 +2114,7 @@ function buildG155Tables(locale: LocaleCode): [string, string] {
   const domeNyeHref = capodannoEventPath('capodanno-the-dome-milano', locale);
   const g87Href = guideUrl('g-87', locale);
   const catRooftopHref = capodannoCategoryPath('capodanno-rooftop-milano', locale);
-  const daziClubHref = venueUrl('dazi-milano', locale);
+  const ffClubHref = venueUrl('55-milano', locale);
   const galliaNyeHref = capodannoEventPath('capodanno-terrazza-gallia-excelsior-milano', locale);
 
   const table1A = makeTable(
@@ -2156,11 +2149,11 @@ function buildG155Tables(locale: LocaleCode): [string, string] {
         `${linkTag(domeClubHref, gc.ancTertiary, locale)} · ${linkTag(domeNyeHref, pb.r87_dome_anc, locale)}`,
       ],
       [
-        'Dazi Milano · Arco della Pace (Piazza Sempione 1)',
-        `${vt.daziGlass} · ${ui.gala} · ${ui.club}`,
-        `160 EUR (192 EUR) ${ui.gala} · 40 - 50 EUR (48 - 60 EUR ${lx.online20Short})`,
-        '31/12/2026 · 20:30 - 05:00 · Parco Sempione',
-        linkTag(daziClubHref, 'Dazi Milano', locale),
+        '55 Milano · Sempione (Via Piero della Francesca 55)',
+        `${vt.ffGlass} · ${ui.gala} · ${ui.club}`,
+        `160 EUR (192 EUR) ${ui.gala} · 30 - 50 EUR (36 - 60 EUR ${lx.online20Short})`,
+        '31/12/2026 · 20:00 - 04:00 · M5 Gerusalemme',
+        linkTag(ffClubHref, '55 Milano', locale),
       ],
       [
         'Terrazza Gallia · Excelsior Hotel Gallia (Piazza Duca d\'Aosta 9)',
@@ -2203,10 +2196,10 @@ function buildG155Tables(locale: LocaleCode): [string, string] {
         linkTag(domeClubHref, gc.ancTertiary, locale),
       ],
       [
-        'Dazi Milano (Piazza Sempione 1)',
-        vt.daziGlass,
-        `${ui.gala} 160 EUR (192 EUR) · ${ui.club} 40 - 50 EUR (48 - 60 EUR ${lx.online20Short})`,
-        linkTag(daziClubHref, 'Dazi Milano', locale),
+        '55 Milano (Via Piero della Francesca 55)',
+        vt.ffGlass,
+        `${ui.gala} 160 EUR (192 EUR) · ${ui.club} 30 - 50 EUR (36 - 60 EUR ${lx.online20Short})`,
+        linkTag(ffClubHref, '55 Milano', locale),
       ],
       [
         'Voya Rooftop · Torre WJC & Piazza Gino Valle',

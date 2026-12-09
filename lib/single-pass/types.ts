@@ -46,7 +46,6 @@ export type SinglePassVenueId =
   | 'terrazza-gallia'
   | 'the-beach'
   | 'zelig-cabaret'
-  | 'dazi-milano'
   | '55-milano'
   | 'tom-milano'
   | 'carlsberg-ol'

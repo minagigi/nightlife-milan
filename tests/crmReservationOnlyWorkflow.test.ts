@@ -367,9 +367,9 @@ test('rejectReservationAndRefundOrder refunds 100% on Stripe, sends native-langu
     metadata: {
       whatsapp: '33612345678',
       cliente: 'Claire Dupont',
-      prodotto: 'Booking fee Dazi Milano',
+      prodotto: 'Booking fee 55 Milano',
       source: 'whatsapp_concierge',
-      locale: 'Dazi Milano',
+      locale: '55 Milano',
       evento: 'Aperitivo Arco della Pace',
       data_evento: futureDate,
       persone: '2',
@@ -479,8 +479,8 @@ test('rejectReservationAndRefundOrder refunds 100% on Stripe, sends native-langu
     assert.equal(resendCalls.length, 1, 'exactly 1 customer email sent');
     assert.deepEqual(resendCalls[0].to, ['claire.dupont@example.fr']);
     assert.equal(resendCalls[0].reply_to, 'concierge@nightlifemilan.com');
-    assert.match(resendCalls[0].subject, /Dazi Milano/);
-    assert.match(resendCalls[0].text, /malheureusement l'établissement \(Dazi Milano\) a refusé/i);
+    assert.match(resendCalls[0].subject, /55 Milano/);
+    assert.match(resendCalls[0].text, /malheureusement l'établissement \(55 Milano\) a refusé/i);
     assert.match(resendCalls[0].text, /remboursement intégral/);
 
     const updated = await getOrderById(order.id);

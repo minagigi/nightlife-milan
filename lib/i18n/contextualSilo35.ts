@@ -1413,7 +1413,6 @@ const OFFICIAL_PARTNER_CLUBS: readonly PartnerClubNode[] = ([
   { id: 'v-tocqueville', name: 'Tocqueville 13', zoneSlug: 'corso-como', zoneLabel: 'Corso Como · Porta Nuova', genreKey: 'techno' },
   { id: 'v-tom', name: 'TOM. The Ordinary Market', zoneSlug: 'navigli', zoneLabel: 'Via Molino delle Armi', genreKey: 'dinner' },
   { id: 'v-mibmilano', name: 'MIB Milano', zoneSlug: 'brera', zoneLabel: 'Piazza Affari · Duomo', genreKey: 'dinner' },
-  { id: 'v-dazi', name: 'Dazi Milano', zoneSlug: 'arco-della-pace', zoneLabel: 'Arco della Pace · Sempione', genreKey: 'dinner' },
   { id: 'v-terrazza21', name: 'Terrazza Duomo 21', zoneSlug: 'brera', zoneLabel: 'Piazza del Duomo', genreKey: 'rooftop' },
 ] satisfies readonly PartnerClubNode[]).filter((c) => !isTemporarilyHiddenVenueId(c.id));
 

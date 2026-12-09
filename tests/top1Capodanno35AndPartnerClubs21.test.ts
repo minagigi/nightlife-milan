@@ -26,7 +26,7 @@ import {
 } from '../lib/venueAuthority33';
 import { middleware } from '../middleware';
 
-const OFFICIAL_21_PARTNER_SPECS = ([
+const OFFICIAL_20_PARTNER_SPECS = ([
   { id: 'v-justme', stem: 'Just Me', capSlug: 'capodanno-justme-milano-torre-branca' },
   { id: 'v-pineta', stem: 'Pineta', capSlug: 'capodanno-pineta-milano' },
   { id: 'v-voya', stem: 'Voya Rooftop', capSlug: 'capodanno-voya-rooftop-milano' },
@@ -39,7 +39,6 @@ const OFFICIAL_21_PARTNER_SPECS = ([
   { id: 'v-tocqueville', stem: 'Tocqueville 13', capSlug: 'capodanno-tocqueville-13-milano' },
   { id: 'v-tom', stem: 'TOM. The Ordinary Market', capSlug: 'capodanno-tom-the-ordinary-market-milano' },
   { id: 'v-mibmilano', stem: 'MIB', capSlug: 'capodanno-mib-milano-piazza-affari' },
-  { id: 'v-dazi', stem: 'Dazi', capSlug: 'capodanno-dazi-milano-arco-della-pace' },
   { id: 'v-bischeri', stem: 'I Bischeri', capSlug: 'capodanno-bischeri-milano' },
   { id: 'v-gate', stem: 'Gate', capSlug: 'capodanno-gate-milano' },
   { id: 'v-pelledoca', stem: 'Pelledoca', capSlug: 'capodanno-pelledoca-milano' },
@@ -162,8 +161,8 @@ test('Deliverable A: /new-years-eve and duplicate mockEvents consolidate in 1-ho
   );
 });
 
-test('Deliverable B: all 21 Official Partner Venues rank-ready on bare brand name in 35 locales + Garda geo isolation', async () => {
-  for (const partner of OFFICIAL_21_PARTNER_SPECS) {
+test('Deliverable B: all 20 Official Partner Venues rank-ready on bare brand name in 35 locales + Garda geo isolation', async () => {
+  for (const partner of OFFICIAL_20_PARTNER_SPECS) {
     const venue = mockVenues.find((v) => v.id === partner.id);
     assert.ok(venue, `Missing partner venue ${partner.id} in mockVenues`);
     assert.equal(venue.isManaged, true, `${partner.id} must have isManaged: true`);

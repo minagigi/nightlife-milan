@@ -6,7 +6,7 @@ import { ALL_35_LOCALES } from '../lib/i18n/localizedSlugs35';
 import { CAPODANNO_EVENTS, getCapodannoEventBySlug } from '../lib/capodannoEvents';
 import { getCapodannoLocalizedEventContent } from '../lib/capodanno/i18n';
 import { CAPODANNO_END_TIME_UNKNOWN_SLUGS } from '../lib/capodanno/capodannoUnknownDetailsSlugs';
-import { CAPODANNO_HEAD_13_SLUGS } from '../lib/capodanno/partnerPrioritySlugs';
+import { CAPODANNO_HEAD_12_SLUGS } from '../lib/capodanno/partnerPrioritySlugs';
 import { selectMasterAssetKeys } from '../lib/seoEventImages';
 import { getSkuFeeRate, getSkusForVenue, getVenueIdByEventSlug } from '../lib/single-pass/catalog';
 
@@ -20,11 +20,11 @@ test('Capodanno 2027 Money Club Milano (The Lights): dati della locandina uffici
   assert.equal(ev!.priceFromEur, 40);
   assert.ok(CAPODANNO_END_TIME_UNKNOWN_SLUGS.has(SLUG), 'orari non dichiarati: schema con sola data');
 
-  // Posizione: tra gli altri eventi aperti, mai nei primi 13, prima di Ortodosso e Garda Lake
+  // Posizione: tra gli altri eventi aperti, mai nei primi 12, prima di Ortodosso e Garda Lake
   const order = CAPODANNO_EVENTS.map((e) => e.slug);
   const idx = order.indexOf(SLUG);
-  assert.ok(!CAPODANNO_HEAD_13_SLUGS.includes(SLUG));
-  assert.ok(idx > order.indexOf(CAPODANNO_HEAD_13_SLUGS[CAPODANNO_HEAD_13_SLUGS.length - 1]));
+  assert.ok(!CAPODANNO_HEAD_12_SLUGS.includes(SLUG));
+  assert.ok(idx > order.indexOf(CAPODANNO_HEAD_12_SLUGS[CAPODANNO_HEAD_12_SLUGS.length - 1]));
   assert.ok(idx < order.indexOf('capodanno-ortodosso-justme-milano'));
   assert.equal(order[order.length - 1], 'capodanno-justme-garda-lake');
 

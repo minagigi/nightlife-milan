@@ -29,6 +29,7 @@ import {
   resolveCapodannoEventBaseSlugByLocalizedSlug,
 } from '@/lib/capodanno/routes';
 import { getEventBatchProfile, getEventBatchSlug } from '@/lib/eventBatchProfiles';
+import { REMOVED_VENUE_CLUB_SLUGS, isRemovedVenueEventSlug } from '@/lib/removedVenues';
 import {
   isTemporarilyHiddenClubSlug,
   isTemporarilyHiddenEventSlug,
@@ -435,7 +436,6 @@ const CANONICAL_VENUE_BASES: Array<{
   { canonicalSlug: '11-clubroom', id: 'v-11clubroom', brandSlug: '11-clubroom', aliases: ['11clubroom', '11-clubroom-milano', 'eleven-clubroom', '11clubroom-milano'] },
   { canonicalSlug: 'gattopardo-milano', id: 'v-gattopardo', brandSlug: 'gattopardo', aliases: ['gattopardo', 'il-gattopardo', 'il-gattopardo-milano', 'il-gattopardo-milan'] },
   { canonicalSlug: 'mib-milano', id: 'v-mibmilano', brandSlug: 'mib', aliases: ['mib', 'mib-piazza-affari'] },
-  { canonicalSlug: 'dazi-milano', id: 'v-dazi', brandSlug: 'dazi', aliases: ['dazi', 'dazi-milan', 'dazi-arco-della-pace'] },
   { canonicalSlug: 'terrazza-21', id: 'v-terrazza21', brandSlug: 'terrazza-duomo-21', aliases: ['terrazza-duomo-21', 'terrazza-duomo-21-milano', 'duomo-21', 'duomo-21-milano'] },
   { canonicalSlug: 'ceresio-7-milano', id: 'v-ceresio-7', brandSlug: 'ceresio-7', aliases: ['ceresio-7'] },
   { canonicalSlug: 'apollo-club-milano', id: 'v-apollo', brandSlug: 'apollo-club', aliases: ['apollo', 'apollo-milano'] },
@@ -1056,6 +1056,8 @@ const LEGACY_UNLISTED_CLUB_SET: ReadonlySet<string> = new Set([
   'circolo-amelia', 'amelia-milano',
   'divina-milano', 'divina-club-milano', 'karma-milano', 'karma-borgo-milano',
   'fura-desenzano', 'sesto-senso-desenzano',
+  // 9 dic 2026: locale rimosso su diffida legale (lib/removedVenues.ts)
+  ...REMOVED_VENUE_CLUB_SLUGS,
 ]);
 
 export function resolveVenueSlug(slug: string): string {
@@ -1554,11 +1556,6 @@ const WEEKLY_EVENT_DEFS: Array<{ canonicalSlug: string; clubKey: string; day: st
   { canonicalSlug: '11clubroom-saturday-saturday-intimate-prive', clubKey: '11-clubroom', day: 'saturday', partyName: 'saturday-intimate-prive', shortAliases: ['11clubroom-saturday'] },
   { canonicalSlug: 'gattopardo-friday-friday-chandelier-gala', clubKey: 'gattopardo', day: 'friday', partyName: 'friday-chandelier-gala', shortAliases: ['gattopardo-friday'] },
   { canonicalSlug: 'gattopardo-saturday-saturday-grand-nave-party', clubKey: 'gattopardo', day: 'saturday', partyName: 'saturday-grand-nave-party', shortAliases: ['gattopardo-saturday'] },
-  { canonicalSlug: 'dazi-wednesday-wednesday-arco-aperitivo', clubKey: 'dazi', day: 'wednesday', partyName: 'wednesday-arco-aperitivo', shortAliases: ['dazi-wednesday'] },
-  { canonicalSlug: 'dazi-thursday-thursday-neoclassical-lounge', clubKey: 'dazi', day: 'thursday', partyName: 'thursday-neoclassical-lounge', shortAliases: ['dazi-thursday'] },
-  { canonicalSlug: 'dazi-friday-friday-sempione-dinner-dj', clubKey: 'dazi', day: 'friday', partyName: 'friday-sempione-dinner-dj', shortAliases: ['dazi-friday'] },
-  { canonicalSlug: 'dazi-saturday-saturday-arco-della-pace-night', clubKey: 'dazi', day: 'saturday', partyName: 'saturday-arco-della-pace-night', shortAliases: ['dazi-saturday'] },
-  { canonicalSlug: 'dazi-sunday-sunday-sunset-sempione', clubKey: 'dazi', day: 'sunday', partyName: 'sunday-sunset-sempione', shortAliases: ['dazi-sunday'] },
   { canonicalSlug: 'ceresio-7-tuesday-tuesday-skyline-mixology', clubKey: 'ceresio-7', day: 'tuesday', partyName: 'tuesday-skyline-mixology', shortAliases: ['ceresio-7-tuesday'] },
   { canonicalSlug: 'ceresio-7-wednesday-wednesday-rooftop-dining', clubKey: 'ceresio-7', day: 'wednesday', partyName: 'wednesday-rooftop-dining', shortAliases: ['ceresio-7-wednesday'] },
   { canonicalSlug: 'ceresio-7-thursday-thursday-fashion-aperitivo', clubKey: 'ceresio-7', day: 'thursday', partyName: 'thursday-fashion-aperitivo', shortAliases: ['ceresio-7-thursday'] },
@@ -2491,7 +2488,6 @@ const LEGACY_NYE_VENUE_TO_BASE: Readonly<Record<string, string>> = {
   'gate-milano': 'capodanno-gate-milano',
   'bobino-milano': 'capodanno-bobino-milano',
   'mib-milano': 'capodanno-mib-milano-piazza-affari',
-  'dazi-milano': 'capodanno-dazi-milano-arco-della-pace',
   '11-clubroom': 'capodanno-11clubroom-milano',
   'repvblic-milano': 'capodanno-repvblic-milano',
   'philipps-milano': 'capodanno-philipps-milano',
@@ -2575,7 +2571,6 @@ const ACTIVE_VENUE_EVENT_MATCHERS: ReadonlyArray<readonly [RegExp, string]> = [
   [/(?:^|-)(?:11-clubroom|11clubroom|eleven-clubroom)(?:-|$)/i, '11-clubroom'],
   [/(?:^|-)(?:gattopardo)(?:-|$)/i, 'gattopardo-milano'],
   [/(?:^|-)(?:mib-milano|mib)(?:-|$)/i, 'mib-milano'],
-  [/(?:^|-)(?:dazi-milano|dazi-milan|dazi-arco-della-pace|dazi)(?:-|$)/i, 'dazi-milano'],
   [/(?:^|-)(?:terrazza-21|terrazza21|terrazza-duomo)(?:-|$)/i, 'terrazza-21'],
   [/(?:^|-)(?:ceresio-7|ceresio)(?:-|$)/i, 'ceresio-7-milano'],
   [/(?:^|-)(?:apollo-club|apollo-milano|apollo)(?:-|$)/i, 'apollo-club-milano'],
@@ -2659,6 +2654,20 @@ export function resolveTemporarilyHiddenEventRedirect(
 
 export function resolveLegacyOrExpiredEventRedirect(rawSlug: string, targetLocale: LocaleCode): string | null {
   if (!rawSlug) return null;
+  // 9 dic 2026: evento di Capodanno, serate settimanali e date di un locale rimosso
+  // su diffida legale -> 308 di 1 hop verso la pagina equivalente, in tutte le 35 lingue
+  if (isRemovedVenueEventSlug(rawSlug) || isRemovedVenueEventSlug(sanitizeAsciiSlug(rawSlug))) {
+    const removedStripped = stripDatedPartyPrefix(sanitizeAsciiSlug(rawSlug) || rawSlug);
+    if (
+      removedStripped.includes('2027') ||
+      LEGACY_NYE_2027_RE.test(removedStripped) ||
+      LEGACY_NYE_PREFIX_START_RE.test(removedStripped)
+    ) {
+      return capodannoCategoryPath('capodanno-2027', targetLocale);
+    }
+    const removedHub = targetLocale === 'en' ? '/events' : `/${targetLocale}/events`;
+    return localizeInternalHref(removedHub, targetLocale);
+  }
   const hiddenDest = resolveTemporarilyHiddenEventRedirect(rawSlug, targetLocale);
   if (hiddenDest) return hiddenDest;
   const retiredNye = resolveRetiredCapodannoEventRedirect(rawSlug, targetLocale);

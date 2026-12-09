@@ -323,13 +323,6 @@ export function buildS1ActivePartnerMatrixHtml(locale: LocaleCode): string {
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
-      'Dazi Milano (Arco della Pace)',
-      'Parco Sempione · Piazza Sempione 1',
-      `${ui.gala} & ${ui.club}`,
-      `160 → 192 EUR ${ui.gala} · 40-50 → 48-60 EUR ${ui.club} (${ui.online}) · ${ui.vip} 250-320 EUR`,
-      linkTag(capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale), tl.statusConfirmed, locale),
-    ],
-    [
       'Pelledoca Milano',
       'Forlanini / Linate · Viale Enrico Forlanini 121',
       `${ui.gala} & ${ui.club}`,

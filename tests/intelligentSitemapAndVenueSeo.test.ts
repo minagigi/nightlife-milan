@@ -34,7 +34,8 @@ import { CAPODANNO_LOCATION_B_PUBBLICATE } from '../lib/venueCapodannoLocationBa
 import { capodannoLocationsVenueBatchA } from '../lib/venueCapodannoLocationsA';
 
 test('Pillar A: all active public venues (48 + Capodanno lotti A e B online) have full authority specs, SERP meta, FAQs, and rich Club schema', () => {
-  const totalVenues = 48 + capodannoLocationsVenueBatchA.length + CAPODANNO_LOCATION_B_PUBBLICATE.size;
+  // 47 e non 48: un locale rimosso su diffida il 9/12/2026
+  const totalVenues = 47 + capodannoLocationsVenueBatchA.length + CAPODANNO_LOCATION_B_PUBBLICATE.size;
   assert.equal(mockVenues.length, totalVenues - TEMPORARILY_HIDDEN_VENUE_IDS.size);
   assert.equal(Object.keys(VENUE_AUTHORITY_33).length, totalVenues);
   assert.equal(Object.keys(CLUB_SERP_35).length, 35);

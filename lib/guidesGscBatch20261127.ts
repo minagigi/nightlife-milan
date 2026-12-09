@@ -314,7 +314,6 @@ function renderCapodannoMilano2027Guide(locale: LocaleCode): RenderedGuide {
   const bobNye = capodannoEventPath('capodanno-bobino-milano', locale);
   const tcNye = capodannoEventPath('capodanno-the-club-milano', locale);
   const mibNye = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const gardaNye = capodannoEventPath('capodanno-justme-garda-lake', locale);
   const carlGuide = guideUrl('g-125', locale);
   const cenGuide = guideUrl('g-127', locale);
@@ -330,7 +329,7 @@ function renderCapodannoMilano2027Guide(locale: LocaleCode): RenderedGuide {
       ['55 Milano (La Dolce Vita Sempione)', 'Via Piero della Francesca 55 (M5)', '160 EUR Gala · 100 Buffet · 30-50 Party', tl.dressEveningElegance, linkTag(fifNye, 'WhatsApp 0%', locale)],
       ['Magazzini Generali & Bobino Navigli', 'Via Pietrasanta 16 & Stazione Genova 4', '35-120 EUR · VIP 400-750 EUR', tl.dressSmartChic, linkTag(magNye, tl.statusConfirmed, locale)],
       ['The Club Milano & Carlsberg Øl Famiglie', 'Corso Garibaldi 97 & Porta Nuova 9', 'The Club Party · Carlsberg 75 EUR DOCG', tl.dressSmartChic, linkTag(carlGuide, tl.statusConfirmed, locale)],
-      ['MIB Piazza Affari · Dazi · JustMe Garda', 'Cordusio · Arco della Pace · Lago di Garda', '20 - 160 EUR · VIP 250-2.000 EUR', tl.dressEveningElegance, linkTag(gardaNye, tl.statusConfirmed, locale)],
+      ['MIB Piazza Affari · JustMe Garda', 'Cordusio · Lago di Garda', '20 - 160 EUR · VIP 250-2.000 EUR', tl.dressEveningElegance, linkTag(gardaNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,
@@ -342,7 +341,7 @@ function renderCapodannoMilano2027Guide(locale: LocaleCode): RenderedGuide {
       ['After-Dinner Club Entry (23:00 / 00:30)', '20 - 80 EUR (1 Drink)', 'Gate (20-50) · JustMe Garda (20) · Bobino / MIB / 55 / Grace / Super (30-50) · Just Me (80)', 'M1 - M5 Night Metro & Garda'],
       ['Royal Standing Gala Buffet (20:30)', '40 - 100 EUR', 'Pineta (40) · JustMe Garda / MIB / Apollo / Grace / Super (70) · 55 Milano (100)', 'Garibaldi · Sempione · Navigli'],
       ['Family & Group All-Inclusive Dinner', '75 - 100 EUR', 'Carlsberg Øl Porta Nuova (75 EUR DOCG) · Villa Fenaroli Brescia (100 EUR / 50 Kids)', 'M2 Moscova / Garibaldi & Rezzato'],
-      ['Seated Gala Dinner + Midnight Club', '120 - 200 EUR', 'Bobino (120) · Il Marchese (150) · Pineta / 55 / MIB / Dazi (160) · Radio 10F (200)', 'Centro · Sempione · Porta Nuova'],
+      ['Seated Gala Dinner + Midnight Club', '120 - 200 EUR', 'Bobino (120) · Il Marchese (150) · Pineta / 55 / MIB (160) · Radio 10F (200)', 'Centro · Sempione · Porta Nuova'],
       ['5-Star Rooftop, Tower & Thermal Spa', '198 - 300 EUR', 'Voya Rooftop 20F (300) · Just Me (300) · Sirmione Spa (198)', 'CityLife · Sempione · Garda'],
     ],
     locale,
@@ -355,7 +354,7 @@ function renderCapodannoMilano2027Guide(locale: LocaleCode): RenderedGuide {
 ${nyePriorityTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
 ${budgetTiersTable}
-<p>${linkTag(masterNye, lx.cap_disp, locale)} · ${linkTag(discoCat, 'Discoteche 2027', locale)} · ${linkTag(cenoneCat, 'Cenoni 2027', locale)} · ${linkTag(rooftopCat, 'Rooftop 2027', locale)} · ${linkTag(famCat, 'Famiglie 75 EUR', locale)} · ${linkTag(bobNye, 'Bobino', locale)} · ${linkTag(tcNye, 'The Club', locale)} · ${linkTag(mibNye, 'MIB', locale)} · ${linkTag(daziNye, 'Dazi', locale)}.</p>`;
+<p>${linkTag(masterNye, lx.cap_disp, locale)} · ${linkTag(discoCat, 'Discoteche 2027', locale)} · ${linkTag(cenoneCat, 'Cenoni 2027', locale)} · ${linkTag(rooftopCat, 'Rooftop 2027', locale)} · ${linkTag(famCat, 'Famiglie 75 EUR', locale)} · ${linkTag(bobNye, 'Bobino', locale)} · ${linkTag(tcNye, 'The Club', locale)} · ${linkTag(mibNye, 'MIB', locale)}.</p>`;
 
   const s2 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)}</p>

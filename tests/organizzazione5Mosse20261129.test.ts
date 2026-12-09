@@ -8,7 +8,7 @@ import { getBrianzaWeekendCopy35 } from '../lib/brianza/weekendCopy35';
 import {
   CAPODANNO_ALPINE_MOUNTAIN_SLUGS,
   CAPODANNO_BRIANZA_HEAD_SLUGS,
-  CAPODANNO_HEAD_13_SLUGS,
+  CAPODANNO_HEAD_12_SLUGS,
   CAPODANNO_REMAINING_PARTNER_SLUGS,
   CAPODANNO_TAIL_2_SLUGS,
   getCapodannoEventBySlug,
@@ -38,14 +38,14 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('5 Architectural Moves (35 Locales): Capodanno 5 Contiguous Bands, Alps Hub, Single-Pass Tabs, Header/Home & Brianza/Clubs', () => {
   // 1. Mossa 1: 5 contiguous bands in Capodanno 2027 preserving 0..19 & slice(-2)
   const openNye = getCapodannoEventsForMode('capodanno-2027');
-  // 136 dal 6/12/2026: Plastic chiuso definitivamente (ultima serata 28/06/2025) esce dal hub
-  assert.ok(openNye.length >= 136, `Expected >= 136 open NYE events, got ${openNye.length}`);
+  // 135 dal 9/12/2026: Plastic chiuso (6/12) e un locale rimosso su diffida (9/12) escono dal hub
+  assert.ok(openNye.length >= 135, `Expected >= 135 open NYE events, got ${openNye.length}`);
   assert.deepEqual(
-    openNye.slice(0, 13).map((e) => e.slug),
-    [...CAPODANNO_HEAD_13_SLUGS],
+    openNye.slice(0, 12).map((e) => e.slug),
+    [...CAPODANNO_HEAD_12_SLUGS],
   );
   assert.deepEqual(
-    openNye.slice(13, 13 + CAPODANNO_REMAINING_PARTNER_SLUGS.length).map((e) => e.slug),
+    openNye.slice(12, 12 + CAPODANNO_REMAINING_PARTNER_SLUGS.length).map((e) => e.slug),
     [...CAPODANNO_REMAINING_PARTNER_SLUGS],
   );
   assert.deepEqual(
@@ -62,7 +62,7 @@ test('5 Architectural Moves (35 Locales): Capodanno 5 Contiguous Bands, Alps Hub
   }
   assert.deepEqual(
     clusterRuns,
-    ['head-13', 'milan-clubs', 'alpine-mountain', 'brianza-lombardia', 'special-tail'],
+    ['head-12', 'milan-clubs', 'alpine-mountain', 'brianza-lombardia', 'special-tail'],
     `Expected 5 contiguous clusters, got ${JSON.stringify(clusterRuns)}`,
   );
 

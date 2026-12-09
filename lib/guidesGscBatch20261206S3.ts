@@ -337,13 +337,6 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
-      'Dazi Milano (Arco della Pace)',
-      'Parco Sempione · Piazza Sempione 1',
-      `${ui.gala} & ${ui.club}`,
-      `160 → 192 EUR ${ui.gala} · 40-50 → 48-60 EUR ${ui.club} (${ui.online}) · ${ui.vip} 250-320 EUR`,
-      linkTag(capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale), tl.statusConfirmed, locale),
-    ],
-    [
       'Pelledoca Milano',
       'Forlanini / Linate · Viale Enrico Forlanini 121',
       `${ui.gala} & ${ui.club}`,
@@ -676,7 +669,7 @@ function renderEconomicoLowCost2027Guide(locale: LocaleCode): RenderedGuide {
   const nylNye = capodannoEventPath('capodanno-new-york-lounge-milano', locale);
   const tocNye = capodannoEventPath('capodanno-tocqueville-13-milano', locale);
   const pinNye = capodannoEventPath('capodanno-pineta-milano', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
+  const mibNye = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
   const repNye = capodannoEventPath('capodanno-repvblic-milano', locale);
   const carlNye = capodannoEventPath('capodanno-carlsberg-ol-milano', locale);
 
@@ -694,7 +687,7 @@ function renderEconomicoLowCost2027Guide(locale: LocaleCode): RenderedGuide {
       ['Bischeri Milano & New York Lounge', 'Viale Gorizia 8 & Zona Sud', `${ui.club} (2 drinks)`, `Bischeri 40 → 48 EUR (${ui.online}) · NY Lounge 35 EUR`, linkTag(bisNye, tl.statusConfirmed, locale)],
       ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13 · Corso Como', 'Hip-Hop, Reggaeton & House', `35 - 45 EUR ${ui.presale}`, linkTag(tocNye, tl.statusBenchmark, locale)],
       ['Pineta Milano (Moulin Rouge)', 'Via Messina 38 · M5 Cenisio', `20:30 ${ui.buffet} / 23:00 ${ui.club}`, `40 EUR (${ui.exempt0}) · 48 EUR (${ui.online})`, linkTag(pinNye, tl.statusConfirmed, locale)],
-      ['Dazi Milano & REPVBLIC Milano', 'Piazza Sempione 1 & Piazza Repubblica 12', `${ui.club} & House`, `Dazi 40/50 → 48/60 EUR (${ui.online}) · REPVBLIC 45 EUR (${ui.waTransfer0}) / 54 EUR (${ui.online})`, linkTag(repNye, tl.statusConfirmed, locale)],
+      ['REPVBLIC Milano', 'Piazza Repubblica 12 · M3 Repubblica', `${ui.club} & House`, `REPVBLIC 45 EUR (${ui.waTransfer0}) / 54 EUR (${ui.online})`, linkTag(repNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,
@@ -705,7 +698,7 @@ function renderEconomicoLowCost2027Guide(locale: LocaleCode): RenderedGuide {
     [
       [ui.freeSquares4, 'M1/M3 Duomo · M1 Cairoli · M2 Porta Genova · M5 Sempione', ui.municipalProgramTba, linkTag(piazzeCat, ui.ancPiazzeNye, locale)],
       [ui.xceedOfficialRow, 'Gate Milano & Xceed Partner Channels', ui.exempt0, linkTag(gateNye, tl.statusConfirmed, locale)],
-      [ui.bankTransferRow, 'WhatsApp +39 351 912 7047 (Dazi 250-320 EUR, Pineta 300 EUR)', ui.exempt0, linkTag(daziNye, tl.statusConfirmed, locale)],
+      [ui.bankTransferRow, 'WhatsApp +39 351 912 7047 (Pineta 300 EUR, MIB 300 EUR)', ui.exempt0, linkTag(mibNye, tl.statusConfirmed, locale)],
       [ui.directCheckoutRow, 'nightlifemilan.com & WhatsApp', ui.fee20Aprica, linkTag(lowCat, lx.low_anc, locale)],
       ['Carlsberg ØL Milano', 'Bastioni di Porta Nuova 9 · Corso Como', `40 → 48 EUR ${ui.kidsU12} · 75 → 90 EUR ${ui.adults} (${ui.online})`, linkTag(carlNye, tl.statusConfirmed, locale)],
       [ui.atmNightRow, 'M1, M2, M3, M4, M5 & NM1-NM4', ui.atmTicket220, linkTag(nylNye, tl.statusConfirmed, locale)],
@@ -721,7 +714,7 @@ function renderEconomicoLowCost2027Guide(locale: LocaleCode): RenderedGuide {
 ${under50Table}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
 ${squaresAndFeesTable}
-<p>${linkTag(lowCat, lx.low_anc, locale)} · ${linkTag(piazzeCat, ui.ancPiazzeNye, locale)} · ${linkTag(discoCat, cp.h2[0], locale)} · ${linkTag(pinNye, ui.ancPineta40, locale)} · ${linkTag(gateNye, ui.ancGate20, locale)} · ${linkTag(fifNye, ui.anc55From30, locale)} · ${linkTag(repNye, ui.ancRep45, locale)} · ${linkTag(daziNye, ui.ancDazi40, locale)}.</p>
+<p>${linkTag(lowCat, lx.low_anc, locale)} · ${linkTag(piazzeCat, ui.ancPiazzeNye, locale)} · ${linkTag(discoCat, cp.h2[0], locale)} · ${linkTag(pinNye, ui.ancPineta40, locale)} · ${linkTag(gateNye, ui.ancGate20, locale)} · ${linkTag(fifNye, ui.anc55From30, locale)} · ${linkTag(repNye, ui.ancRep45, locale)} · ${linkTag(mibNye, ui.ancMib40, locale)}.</p>
 <h3>${escapeHtml(pot35(locale).low_pot_h3, locale)}</h3>
 <p>${escapeHtml(pot35(locale).low_pot_p, locale)} ${linkTag(lowCat, lx.low_anc, locale)}.</p>`;
 

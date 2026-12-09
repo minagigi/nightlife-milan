@@ -8,7 +8,7 @@ export interface HumanCarouselCopy {
   playShort: string;
   thisWeekTitle: string;
   upcomingDatesTitle: string;
-  nyeTop13Title: string;
+  nyeTop12Title: string;
   nyeMoreBandPrefix: string;
   nyeMilanClubsTitle: string;
   nyeAlpineMountainTitle: string;
@@ -46,7 +46,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'This Week in Milan',
     upcomingDatesTitle: 'Upcoming Scheduled Nights',
-    nyeTop13Title: 'Top 13 Flagship New Year’s Eve Venues in Milan',
+    nyeTop12Title: 'Top 12 Flagship New Year’s Eve Venues in Milan',
     nyeMoreBandPrefix: 'More Confirmed New Year’s Eve Parties',
   },
   it: {
@@ -59,7 +59,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Questa Settimana a Milano',
     upcomingDatesTitle: 'Prossime Serate in Calendario',
-    nyeTop13Title: 'I 13 Capodanni Simbolo di Milano',
+    nyeTop12Title: 'I 12 Capodanni Simbolo di Milano',
     nyeMoreBandPrefix: 'Altri Eventi di Capodanno Confermati',
   },
   es: {
@@ -72,7 +72,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Esta Semana en Milán',
     upcomingDatesTitle: 'Próximas Noches en Calendario',
-    nyeTop13Title: 'Las 13 Fiestas Insignia de Nochevieja en Milán',
+    nyeTop12Title: 'Las 12 Fiestas Insignia de Nochevieja en Milán',
     nyeMoreBandPrefix: 'Más Eventos Confirmados de Nochevieja',
   },
   fr: {
@@ -85,7 +85,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Cette Semaine à Milan',
     upcomingDatesTitle: 'Prochaines Dates au Calendrier',
-    nyeTop13Title: 'Les 13 Réveillons Phares de Milan',
+    nyeTop12Title: 'Les 12 Réveillons Phares de Milan',
     nyeMoreBandPrefix: 'Autres Soirées du Nouvel An Confirmées',
   },
   de: {
@@ -98,7 +98,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Diese Woche in Mailand',
     upcomingDatesTitle: 'Kommende Termine im Kalender',
-    nyeTop13Title: 'Die 13 Top-Silvesterpartys in Mailand',
+    nyeTop12Title: 'Die 12 Top-Silvesterpartys in Mailand',
     nyeMoreBandPrefix: 'Weitere Bestätigte Silvester-Events',
   },
   pt: {
@@ -111,7 +111,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Esta Semana em Milão',
     upcomingDatesTitle: 'Próximas Noites na Agenda',
-    nyeTop13Title: 'Os 13 Réveillons de Destaque em Milão',
+    nyeTop12Title: 'Os 12 Réveillons de Destaque em Milão',
     nyeMoreBandPrefix: 'Mais Festas de Ano Novo Confirmadas',
   },
   nl: {
@@ -124,7 +124,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Deze Week in Milaan',
     upcomingDatesTitle: 'Komende Avonden op de Kalender',
-    nyeTop13Title: 'Top 13 Oud & Nieuw Feesten in Milaan',
+    nyeTop12Title: 'Top 12 Oud & Nieuw Feesten in Milaan',
     nyeMoreBandPrefix: 'Meer Bevestigde Oud & Nieuw Events',
   },
   ru: {
@@ -137,7 +137,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Авто',
     thisWeekTitle: 'На Этой Неделе в Милане',
     upcomingDatesTitle: 'Ближайшие Вечеринки в Календаре',
-    nyeTop13Title: '13 Главных Новогодних Вечеринок Милана',
+    nyeTop12Title: '12 Главных Новогодних Вечеринок Милана',
     nyeMoreBandPrefix: 'Другие Подтверждённые Новогодние События',
   },
   tr: {
@@ -150,7 +150,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Oto',
     thisWeekTitle: 'Milano’da Bu Hafta',
     upcomingDatesTitle: 'Takvimdeki Yaklaşan Geceler',
-    nyeTop13Title: 'Milano’nun Öne Çıkan 13 Yılbaşı Partisi',
+    nyeTop12Title: 'Milano’nun Öne Çıkan 12 Yılbaşı Partisi',
     nyeMoreBandPrefix: 'Onaylanmış Diğer Yılbaşı Etkinlikleri',
   },
   zh: {
@@ -163,7 +163,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: '自动',
     thisWeekTitle: '本周米兰派对',
     upcomingDatesTitle: '日历近期活动',
-    nyeTop13Title: '米兰13大精选跨年派对',
+    nyeTop12Title: '米兰12大精选跨年派对',
     nyeMoreBandPrefix: '更多已确认跨年活动',
   },
   ar: {
@@ -176,7 +176,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'تلقائي',
     thisWeekTitle: 'هذا الأسبوع في ميلانو',
     upcomingDatesTitle: 'السهرات القادمة في التقويم',
-    nyeTop13Title: 'أبرز 13 حفلة لرأس السنة في ميلانو',
+    nyeTop12Title: 'أبرز 12 حفلة لرأس السنة في ميلانو',
     nyeMoreBandPrefix: 'حفلات رأس السنة المؤكدة الأخرى',
   },
   bg: {
@@ -189,7 +189,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Авто',
     thisWeekTitle: 'Тази Седмица в Милано',
     upcomingDatesTitle: 'Предстоящи Вечери в Календара',
-    nyeTop13Title: 'Топ 13 Новогодишни Партита в Милано',
+    nyeTop12Title: 'Топ 12 Новогодишни Партита в Милано',
     nyeMoreBandPrefix: 'Още Потвърдени Новогодишни Събития',
   },
   hr: {
@@ -202,7 +202,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Ovaj Tjedan u Milanu',
     upcomingDatesTitle: 'Nadolazeće Večeri u Kalendaru',
-    nyeTop13Title: '13 Glavnih Novogodišnjih Zabava u Milanu',
+    nyeTop12Title: '12 Glavnih Novogodišnjih Zabava u Milanu',
     nyeMoreBandPrefix: 'Ostali Potvrđeni Dočeci Nove Godine',
   },
   cs: {
@@ -215,7 +215,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Tento Týden v Miláně',
     upcomingDatesTitle: 'Nadcházející Večery v Kalendáři',
-    nyeTop13Title: '13 Hlavních Silvestrovských Párty v Miláně',
+    nyeTop12Title: '12 Hlavních Silvestrovských Párty v Miláně',
     nyeMoreBandPrefix: 'Další Potvrzené Silvestrovské Akce',
   },
   da: {
@@ -228,7 +228,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Denne Uge i Milano',
     upcomingDatesTitle: 'Kommende Aftener i Kalenderen',
-    nyeTop13Title: 'Top 13 Nytårsfester i Milano',
+    nyeTop12Title: 'Top 12 Nytårsfester i Milano',
     nyeMoreBandPrefix: 'Flere Bekræftede Nytårsevents',
   },
   et: {
@@ -241,7 +241,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Sel Nädalal Milanos',
     upcomingDatesTitle: 'Tulevased Peod Kalendris',
-    nyeTop13Title: 'Milano 13 Esinduslikku Aastavahetuspidu',
+    nyeTop12Title: 'Milano 12 Esinduslikku Aastavahetuspidu',
     nyeMoreBandPrefix: 'Teised Kinnitatud Aastavahetuse Üritused',
   },
   fi: {
@@ -254,7 +254,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Tällä Viikolla Milanossa',
     upcomingDatesTitle: 'Tulevat Illat Kalenterissa',
-    nyeTop13Title: 'Milanon 13 Huippu-Uudenvuodenjuhlaa',
+    nyeTop12Title: 'Milanon 12 Huippu-Uudenvuodenjuhlaa',
     nyeMoreBandPrefix: 'Muut Vahvistetut Uudenvuoden Tapahtumat',
   },
   el: {
@@ -267,7 +267,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Αυτόμ.',
     thisWeekTitle: 'Αυτή την Εβδομάδα στο Μιλάνο',
     upcomingDatesTitle: 'Επόμενες Βραδιές στο Ημερολόγιο',
-    nyeTop13Title: 'Τα 13 Κορυφαία Ρεβεγιόν Πρωτοχρονιάς στο Μιλάνο',
+    nyeTop12Title: 'Τα 12 Κορυφαία Ρεβεγιόν Πρωτοχρονιάς στο Μιλάνο',
     nyeMoreBandPrefix: 'Περισσότερα Επιβεβαιωμένα Πάρτι Πρωτοχρονιάς',
   },
   hu: {
@@ -280,7 +280,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Ezen a Héten Milánóban',
     upcomingDatesTitle: 'Közelgő Esték a Naptárban',
-    nyeTop13Title: 'Milánó 13 Kiemelt Szilveszteri Bulija',
+    nyeTop12Title: 'Milánó 12 Kiemelt Szilveszteri Bulija',
     nyeMoreBandPrefix: 'További Megerősített Szilveszteri Események',
   },
   ga: {
@@ -293,7 +293,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Uath',
     thisWeekTitle: 'An tSeachtain Seo i Milano',
     upcomingDatesTitle: 'Oícheanta Romhainn sa Fhéilire',
-    nyeTop13Title: '13 Phríomhimeacht Oíche Chinn Bhliana i Milano',
+    nyeTop12Title: '12 Phríomhimeacht Oíche Chinn Bhliana i Milano',
     nyeMoreBandPrefix: 'Imeachtaí Deimhnithe Eile Oíche Chinn Bhliana',
   },
   lv: {
@@ -306,7 +306,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Šonedēļ Milānā',
     upcomingDatesTitle: 'Gaidāmie Vakari Kalendārā',
-    nyeTop13Title: 'Milānas 13 Galvenās Vecgada Ballītes',
+    nyeTop12Title: 'Milānas 12 Galvenās Vecgada Ballītes',
     nyeMoreBandPrefix: 'Citi Apstiprinātie Vecgada Pasākumi',
   },
   lt: {
@@ -319,7 +319,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Šią Savaitę Milane',
     upcomingDatesTitle: 'Artimiausi Vakarai Kalendoriuje',
-    nyeTop13Title: '13 Pagrindinių Naujųjų Metų Vakarėlių Milane',
+    nyeTop12Title: '12 Pagrindinių Naujųjų Metų Vakarėlių Milane',
     nyeMoreBandPrefix: 'Kiti Patvirtinti Naujametiniai Renginiai',
   },
   mt: {
@@ -332,7 +332,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Awto',
     thisWeekTitle: 'Din il-Ġimgħa f’Milan',
     upcomingDatesTitle: 'Serati li Ġejjin fil-Kalendarju',
-    nyeTop13Title: 'L-Aqwa 13-il Festa ta’ Lejliet l-Ewwel tas-Sena f’Milan',
+    nyeTop12Title: 'L-Aqwa 12-il Festa ta’ Lejliet l-Ewwel tas-Sena f’Milan',
     nyeMoreBandPrefix: 'Aktar Avvenimenti Konfermati tal-Ewwel tas-Sena',
   },
   pl: {
@@ -345,7 +345,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'W Tym Tygodniu w Mediolanie',
     upcomingDatesTitle: 'Nadchodzące Wieczory w Kalendarzu',
-    nyeTop13Title: '13 Flagowych Imprez Sylwestrowych w Mediolanie',
+    nyeTop12Title: '12 Flagowych Imprez Sylwestrowych w Mediolanie',
     nyeMoreBandPrefix: 'Pozostałe Potwierdzone Wydarzenia Sylwestrowe',
   },
   ro: {
@@ -358,7 +358,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Săptămâna Aceasta la Milano',
     upcomingDatesTitle: 'Următoarele Seri din Calendar',
-    nyeTop13Title: 'Cele 13 Petreceri de Revelion de Top din Milano',
+    nyeTop12Title: 'Cele 12 Petreceri de Revelion de Top din Milano',
     nyeMoreBandPrefix: 'Alte Evenimente de Revelion Confirmate',
   },
   sk: {
@@ -371,7 +371,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Tento Týždeň v Miláne',
     upcomingDatesTitle: 'Najbližšie Večery v Kalendári',
-    nyeTop13Title: '13 Hlavných Silvestrovských Párty v Miláne',
+    nyeTop12Title: '12 Hlavných Silvestrovských Párty v Miláne',
     nyeMoreBandPrefix: 'Ďalšie Potvrdené Silvestrovské Podujatia',
   },
   sl: {
@@ -384,7 +384,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Samod.',
     thisWeekTitle: 'Ta Teden v Milanu',
     upcomingDatesTitle: 'Prihajajoči Večeri na Koledarju',
-    nyeTop13Title: '13 Vodilnih Silvestrovanj v Milanu',
+    nyeTop12Title: '12 Vodilnih Silvestrovanj v Milanu',
     nyeMoreBandPrefix: 'Drugi Potrjeni Novoletni Dogodki',
   },
   sv: {
@@ -397,7 +397,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Denna Vecka i Milano',
     upcomingDatesTitle: 'Kommande Kvällar i Kalendern',
-    nyeTop13Title: 'Topp 13 Nyårsfester i Milano',
+    nyeTop12Title: 'Topp 12 Nyårsfester i Milano',
     nyeMoreBandPrefix: 'Fler Bekräftade Nyårsevent',
   },
   no: {
@@ -410,7 +410,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Denne Uken i Milano',
     upcomingDatesTitle: 'Kommende Kvelder i Kalenderen',
-    nyeTop13Title: 'Topp 13 Nyttårsfester i Milano',
+    nyeTop12Title: 'Topp 12 Nyttårsfester i Milano',
     nyeMoreBandPrefix: 'Flere Bekreftede Nyttårsarrangementer',
   },
   is: {
@@ -423,7 +423,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Sjálfv.',
     thisWeekTitle: 'Þessa Viku í Mílanó',
     upcomingDatesTitle: 'Framundan á Dagatalinu',
-    nyeTop13Title: '13 Helstu Gamlárskvöldin í Mílanó',
+    nyeTop12Title: '12 Helstu Gamlárskvöldin í Mílanó',
     nyeMoreBandPrefix: 'Fleiri Staðfestir Áramótaviðburðir',
   },
   uk: {
@@ -436,7 +436,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Авто',
     thisWeekTitle: 'Цього Тижня в Мілані',
     upcomingDatesTitle: 'Найближчі Вечірки в Календарі',
-    nyeTop13Title: '13 Головних Новорічних Вечірок Мілана',
+    nyeTop12Title: '12 Головних Новорічних Вечірок Мілана',
     nyeMoreBandPrefix: 'Інші Підтверджені Новорічні Події',
   },
   sq: {
@@ -449,7 +449,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Këtë Javë në Milano',
     upcomingDatesTitle: 'Mbrëmjet e Ardhshme në Kalendar',
-    nyeTop13Title: '13 Festat Kryesore të Vitit të Ri në Milano',
+    nyeTop12Title: '12 Festat Kryesore të Vitit të Ri në Milano',
     nyeMoreBandPrefix: 'Evente të Tjera të Konfirmuara për Vitin e Ri',
   },
   sr: {
@@ -462,7 +462,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Ауто',
     thisWeekTitle: 'Ове Недеље у Милану',
     upcomingDatesTitle: 'Предстојеће Вечери у Календару',
-    nyeTop13Title: '13 Главних Новогодишњих Журки у Милану',
+    nyeTop12Title: '12 Главних Новогодишњих Журки у Милану',
     nyeMoreBandPrefix: 'Остали Потврђени Новогодишњи Догађаји',
   },
   bs: {
@@ -475,7 +475,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Auto',
     thisWeekTitle: 'Ove Sedmice u Milanu',
     upcomingDatesTitle: 'Predstojeće Večeri u Kalendaru',
-    nyeTop13Title: '13 Glavnih Novogodišnjih Zabava u Milanu',
+    nyeTop12Title: '12 Glavnih Novogodišnjih Zabava u Milanu',
     nyeMoreBandPrefix: 'Ostali Potvrđeni Novogodišnji Događaji',
   },
   mk: {
@@ -488,7 +488,7 @@ const BASE_COPY_BY_LOCALE: Record<string, BaseHumanCarouselCopy> = {
     playShort: 'Авто',
     thisWeekTitle: 'Оваа Недела во Милано',
     upcomingDatesTitle: 'Претстојни Вечери во Календарот',
-    nyeTop13Title: '13 Главни Новогодишни Забави во Милано',
+    nyeTop12Title: '12 Главни Новогодишни Забави во Милано',
     nyeMoreBandPrefix: 'Други Потврдени Новогодишни Настани',
   },
 };
