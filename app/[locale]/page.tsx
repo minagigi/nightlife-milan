@@ -13,7 +13,7 @@ import V01HomeCarousels, {
   type V01PartnerClubSlide,
 } from '@/components/V01HomeCarousels';
 import {
-  CAPODANNO_HEAD_13_SLUGS,
+  CAPODANNO_HEAD_12_SLUGS,
   CAPODANNO_REMAINING_PARTNER_SLUGS,
   CAPODANNO_TAIL_2_SLUGS,
   getCapodannoEventBySlug,
@@ -328,7 +328,6 @@ const PARTNER_22_ORDER: readonly { kind: 'venue'; id: string }[] = ([
   { kind: 'venue', id: 'v-tocqueville' },
   { kind: 'venue', id: 'v-tom' },
   { kind: 'venue', id: 'v-mibmilano' },
-  { kind: 'venue', id: 'v-dazi' },
   { kind: 'venue', id: 'v-bischeri' },
   { kind: 'venue', id: 'v-gate' },
   { kind: 'venue', id: 'v-pelledoca' },
@@ -417,7 +416,7 @@ async function getCachedHomeLocaleBundle(locale: string, initialNow: Date): Prom
   }));
 
   const capodannoCarouselSlugs = [
-    ...CAPODANNO_HEAD_13_SLUGS,
+    ...CAPODANNO_HEAD_12_SLUGS,
     ...CAPODANNO_REMAINING_PARTNER_SLUGS,
     ...CAPODANNO_TAIL_2_SLUGS,
   ];

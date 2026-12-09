@@ -454,13 +454,6 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       linkTag(capodannoEventPath('capodanno-mib-milano-piazza-affari', locale), tl.statusConfirmed, locale),
     ],
     [
-      'Dazi Milano (Arco della Pace)',
-      'Parco Sempione · Piazza Sempione 1',
-      `${ui.gala} & ${ui.club}`,
-      `160 EUR (192 EUR) ${ui.gala} · 40-50 EUR (48-60 EUR) ${ui.club}`,
-      linkTag(capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale), tl.statusConfirmed, locale),
-    ],
-    [
       'Bischeri Milano',
       'Navigli / Darsena · Viale Gorizia 8',
       ui.tuscanGala,

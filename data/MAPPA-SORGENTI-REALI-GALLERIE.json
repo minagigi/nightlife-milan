@@ -4087,126 +4087,6 @@
     "mode": "google_flow_nb21_full_bleed_3x4",
     "arch_sim": 0.861
   },
-  "dazi-milano-interior-01": {
-    "club": "dazi",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\sorgenti\\dazi_eventi_04.jpg",
-    "raw_sha256": "1384d1a6d8efc992ba76d6c97c1899278635ce2f0a1f98147ab2db8eeb208a45",
-    "raw_size": [
-      576,
-      1024
-    ],
-    "centering": [
-      0.5,
-      0.65
-    ],
-    "arch_sim": 0.598,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "dazi-milano-interior-01.webp": {
-    "club": "dazi",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\sorgenti\\dazi_eventi_04.jpg",
-    "raw_sha256": "1384d1a6d8efc992ba76d6c97c1899278635ce2f0a1f98147ab2db8eeb208a45",
-    "raw_size": [
-      576,
-      1024
-    ],
-    "centering": [
-      0.5,
-      0.65
-    ],
-    "arch_sim": 0.598,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "dazi-milano-interior-02": {
-    "club": "dazi",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\dazi_mixology_bar.jpg",
-    "raw_sha256": "693d48d115e8acac0f979c8492d5790ce2605c00e102520ef7b5f0c70ed1d3d4",
-    "raw_size": [
-      1024,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.5
-    ],
-    "arch_sim": 0.524,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "dazi-milano-interior-02.webp": {
-    "club": "dazi",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\dazi_mixology_bar.jpg",
-    "raw_sha256": "693d48d115e8acac0f979c8492d5790ce2605c00e102520ef7b5f0c70ed1d3d4",
-    "raw_size": [
-      1024,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.5
-    ],
-    "arch_sim": 0.524,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "dazi-milano-interior-03": {
-    "club": "dazi",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\signorvino_enoteca.jpg",
-    "raw_sha256": "6cacf01761b3e9c1ec1bc1631202b7d339e7ee5ee8f7e718ffbbaeaf854c865e",
-    "raw_size": [
-      1024,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.5
-    ],
-    "arch_sim": 0.566,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "dazi-milano-interior-03.webp": {
-    "club": "dazi",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\signorvino_enoteca.jpg",
-    "raw_sha256": "6cacf01761b3e9c1ec1bc1631202b7d339e7ee5ee8f7e718ffbbaeaf854c865e",
-    "raw_size": [
-      1024,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.5
-    ],
-    "arch_sim": 0.566,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "dazi-milano-interior-04": {
-    "club": "dazi",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\signorvino_enoteca.jpg",
-    "raw_sha256": "6cacf01761b3e9c1ec1bc1631202b7d339e7ee5ee8f7e718ffbbaeaf854c865e",
-    "raw_size": [
-      1024,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.5
-    ],
-    "arch_sim": 0.527,
-    "mode": "wave0_verified_flow_4x5"
-  },
-  "dazi-milano-interior-04.webp": {
-    "club": "dazi",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\signorvino_enoteca.jpg",
-    "raw_sha256": "6cacf01761b3e9c1ec1bc1631202b7d339e7ee5ee8f7e718ffbbaeaf854c865e",
-    "raw_size": [
-      1024,
-      1280
-    ],
-    "centering": [
-      0.5,
-      0.5
-    ],
-    "arch_sim": 0.527,
-    "mode": "wave0_verified_flow_4x5"
-  },
   "department-184-2": {
     "club": "mib",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\mib\\sorgenti\\mib_17_sala_cena_tavoli_grigi.jpg",
@@ -11973,7 +11853,7 @@
   },
   "voya-rooftop-milan-drink-01": {
     "club": "voya",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\dazi_colonnato_notte.jpg",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
     "raw_sha256": "aa0bc607f9261aeeffec7951fcd8af3d871d82f75ac9d8afa94ed68677eed69d",
     "raw_size": [
       1024,
@@ -11984,11 +11864,12 @@
       0.5
     ],
     "arch_sim": 0.521,
-    "mode": "wave0_verified_flow_4x5"
+    "mode": "wave0_verified_flow_4x5",
+    "note_sorgente_rigenerata": "9 dic 2026: la sorgente precedente ritraeva un locale non piu presente sul sito. Locandina rigenerata da materiale proprio del locale raffigurato."
   },
   "voya-rooftop-milan-drink-01.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\dazi_colonnato_notte.jpg",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
     "raw_sha256": "aa0bc607f9261aeeffec7951fcd8af3d871d82f75ac9d8afa94ed68677eed69d",
     "raw_size": [
       1024,
@@ -11999,7 +11880,8 @@
       0.5
     ],
     "arch_sim": 0.521,
-    "mode": "wave0_verified_flow_4x5"
+    "mode": "wave0_verified_flow_4x5",
+    "note_sorgente_rigenerata": "9 dic 2026: la sorgente precedente ritraeva un locale non piu presente sul sito. Locandina rigenerata da materiale proprio del locale raffigurato."
   },
   "voya-rooftop-milan-interior-01": {
     "club": "voya",

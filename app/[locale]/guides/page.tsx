@@ -528,8 +528,8 @@ const GUIDE_META: Record<
     categoryIt: 'Miglior Aperitivo Arco della Pace & Sempione',
     readTimeEn: '11 min read',
     readTimeIt: '11 min di lettura',
-    badgeEn: 'Dazi Piazza Sempione 1 · 55 Milano · Just Me 7/7',
-    badgeIt: 'Dazi Piazza Sempione 1 · 55 Milano · Just Me 7/7',
+    badgeEn: '55 Milano Via P. della Francesca 55 · Just Me 7/7',
+    badgeIt: '55 Milano Via P. della Francesca 55 · Just Me 7/7',
   },
   'g-66': {
     categoryEn: 'Milan Fashion Week Women’s February 2027',

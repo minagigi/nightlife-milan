@@ -117,7 +117,6 @@ export default async function ClubsPage({
     'justme-garda': 'v-justme-garda',
     hollywood: 'v-hollywood',
     '11clubroom': 'v-11clubroom',
-    dazi: 'v-dazi',
     apollo: 'v-apollo',
     ceresio7: 'v-ceresio-7',
     theclub: 'v-theclub',

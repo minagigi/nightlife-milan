@@ -1,8 +1,8 @@
 /**
  * Canonical Capodanno 2027 display order across Nightlife Milan:
- *   0..12     -> CAPODANNO_HEAD_13_SLUGS (exact head 13 flagship venues)
- *   13..19    -> CAPODANNO_REMAINING_PARTNER_SLUGS (7 remaining partner clubs, opening Milan City band)
- *   20..K1-1  -> Open Milan City clubs, rooftops, restaurants & gala venues (city === 'Milano')
+ *   0..11     -> CAPODANNO_HEAD_12_SLUGS (exact head 12 flagship venues)
+ *   12..18    -> CAPODANNO_REMAINING_PARTNER_SLUGS (7 remaining partner clubs, opening Milan City band)
+ *   19..K1-1  -> Open Milan City clubs, rooftops, restaurants & gala venues (city === 'Milano')
  *   K1..K2-1  -> CAPODANNO_ALPINE_MOUNTAIN_SLUGS (Alps, Dolomites, Valtellina & Mountain Thermal Spas)
  *   K2..N-3   -> Monza & Brianza, Greater Milan Hinterland, Bergamo, Brescia, Lakes & Lombardy
  *   N-2-T..N-3 -> CAPODANNO_TAIL_OPEN_SLUGS (open events pinned at the end of the "others", rank 9000+)
@@ -12,13 +12,13 @@
  * Keep strictly distinct from PARTNER_CAPODANNO_SLUGS (which governs the 10 fee-exempt venues).
  */
 export type CapodannoHubCluster =
-  | 'head-13'
+  | 'head-12'
   | 'milan-clubs'
   | 'alpine-mountain'
   | 'brianza-lombardia'
   | 'special-tail';
 
-export const CAPODANNO_HEAD_13_SLUGS: readonly string[] = [
+export const CAPODANNO_HEAD_12_SLUGS: readonly string[] = [
   'capodanno-justme-milano-torre-branca',
   'capodanno-pineta-milano',
   'capodanno-voya-rooftop-milano',
@@ -31,7 +31,6 @@ export const CAPODANNO_HEAD_13_SLUGS: readonly string[] = [
   'capodanno-tocqueville-13-milano',
   'capodanno-tom-the-ordinary-market-milano',
   'capodanno-mib-milano-piazza-affari',
-  'capodanno-dazi-milano-arco-della-pace',
 ];
 
 import { isTemporarilyHiddenCapodannoSlug } from '@/lib/temporarilyHiddenVenues';
@@ -135,7 +134,7 @@ export const CAPODANNO_NON_PARTNER_PRIORITY_SLUGS: readonly string[] = [
 ];
 
 export const CAPODANNO_PARTNER_PRIORITY_SLUGS: readonly string[] = [
-  ...CAPODANNO_HEAD_13_SLUGS,
+  ...CAPODANNO_HEAD_12_SLUGS,
   ...CAPODANNO_REMAINING_PARTNER_SLUGS,
 ];
 
@@ -150,7 +149,7 @@ export function getCapodannoHubCluster(
   _province?: string,
   city?: string,
 ): CapodannoHubCluster {
-  if (CAPODANNO_HEAD_13_SLUGS.includes(slug)) return 'head-13';
+  if (CAPODANNO_HEAD_12_SLUGS.includes(slug)) return 'head-12';
   if (CAPODANNO_REMAINING_PARTNER_SLUGS.includes(slug)) return 'milan-clubs';
   if (CAPODANNO_TAIL_2_SLUGS.includes(slug)) return 'special-tail';
   if (CAPODANNO_ALPINE_MOUNTAIN_SLUGS.includes(slug)) {
@@ -186,7 +185,7 @@ export function getCapodannoPriorityRank(
   const tailOpenIdx = CAPODANNO_TAIL_OPEN_SLUGS.indexOf(slug);
   if (tailOpenIdx !== -1) return 9000 + tailOpenIdx;
 
-  const headIdx = CAPODANNO_HEAD_13_SLUGS.indexOf(slug);
+  const headIdx = CAPODANNO_HEAD_12_SLUGS.indexOf(slug);
   if (headIdx !== -1) return headIdx;
 
   const remPartnerIdx = CAPODANNO_REMAINING_PARTNER_SLUGS.indexOf(slug);

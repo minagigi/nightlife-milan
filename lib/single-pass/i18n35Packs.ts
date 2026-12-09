@@ -127,7 +127,6 @@ function makePackFromSeed(loc: string, cfg: LocaleSpSeed): SinglePassCopyPack {
     'terrazza-gallia': 'Terrazza Gallia 5★L',
     'the-beach': 'The Beach Milano',
     'zelig-cabaret': 'Area Zelig Cabaret',
-    'dazi-milano': 'Dazi Milano',
     'aprica-world-winter-week': 'World Winter Week Aprica',
     'club-event': `${w.eventsBreadcrumb} · Nightlife Milan`,
   };

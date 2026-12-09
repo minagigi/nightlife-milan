@@ -527,7 +527,6 @@ function renderFiftyFiveGuide(locale: LocaleCode): RenderedGuide {
   const gattoNye = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
   const justMeClub = clubUrl('just-me-milano', locale);
   const justMeNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const oldFashionClub = clubUrl('old-fashion-milan', locale);
   const pinetaClub = clubUrl('pineta-club-milano', locale);
   const sempioneZone = zoneUrl('arco-della-pace', locale);
@@ -554,7 +553,6 @@ function renderFiftyFiveGuide(locale: LocaleCode): RenderedGuide {
       ['55 Milano (FiftyFive Sempione)', 'Via Piero della Francesca 55 (M5 Gerusalemme 250 m)', tl.fiftyFiveRates, '160 / 100 / 30-50 EUR · Table 350 EUR', linkTag(fifNye, tl.statusConfirmed)],
       ['Il Gattopardo Milano (Deconsecrated Church)', 'Via Piero della Francesca 47 (8 min on foot)', tl.gattopardoRates, '600 EUR', linkTag(gattoNye, tl.statusConfirmed)],
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 (Torre Branca, 7/7)', tl.justMeRates, '80 / 300 EUR', linkTag(justMeNye, tl.statusConfirmed)],
-      ['Dazi Milano (Arco della Pace)', 'Piazza Sempione 1 (Neoclassical Tollhouses)', '20-25 EUR Aperitivo', '160 / 50 / 40 EUR', linkTag(daziNye, tl.statusConfirmed)],
       ['Pineta Milano', 'Via Messina 38 (M5 Cenisio, 3 min)', tl.pinetaRates, '40 / 160 EUR · VIP 300-1.500 EUR', linkTag(pinetaClub, tl.statusConfirmed)],
       ['Old Fashion Milano', 'Viale Emilio Alemagna 6 (Parco Sempione)', '20-30 EUR · VIP 300-800 EUR', 'Club Night (WhatsApp)', linkTag(oldFashionClub, tl.statusBenchmark)],
     ],
@@ -578,7 +576,7 @@ ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
 ${sempioneTable}
 <h3>${escapeHtml(cp.h3[4])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.pinetaClubLead)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead)}</p>
-<p>${linkTag(gattoClub, 'Il Gattopardo')} · ${linkTag(daziNye, `Dazi ${lx.nye}`)} · ${linkTag(cenaGuide, lx.cen_disp)}.</p>`;
+<p>${linkTag(gattoClub, 'Il Gattopardo')} · ${linkTag(cenaGuide, lx.cen_disp)}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[3])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead)}</p>

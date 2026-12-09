@@ -5,7 +5,7 @@ import { readOctoberHubCopy } from '@/lib/octoberEditorial';
 import { isEnabledLocale, localePrefix } from '@/lib/i18n/locales';
 import { capodannoCategoryPath, capodannoEventPath, capodannoPath } from '@/lib/capodanno/routes';
 import {
-  CAPODANNO_HEAD_13_SLUGS,
+  CAPODANNO_HEAD_12_SLUGS,
   OPEN_CAPODANNO_EVENTS_COUNT,
   getCapodannoEventBySlug,
 } from '@/lib/capodannoEvents';
@@ -130,7 +130,6 @@ export function HomeHalloweenAndCapodannoSections({
     'capodanno-tocqueville-13-milano': '10 · DINNER SHOW & 2 PIANI · CORSO COMO',
     'capodanno-tom-the-ordinary-market-milano': '11 · THE MIDNIGHT BALL · COLONNE',
     'capodanno-mib-milano-piazza-affari': '12 · GRAN GALÀ · PIAZZA AFFARI',
-    'capodanno-dazi-milano-arco-della-pace': '13 · RED CARPET · ARCO DELLA PACE',
   };
   const headRankBadgesEn: Record<string, string> = {
     'capodanno-justme-milano-torre-branca': '01 · GALA NIGHT · TORRE BRANCA',
@@ -145,10 +144,9 @@ export function HomeHalloweenAndCapodannoSections({
     'capodanno-tocqueville-13-milano': '10 · TWO-FLOOR DINNER SHOW · CORSO COMO',
     'capodanno-tom-the-ordinary-market-milano': '11 · THE MIDNIGHT BALL · COLONNE',
     'capodanno-mib-milano-piazza-affari': '12 · GRAND GALA · PIAZZA AFFARI',
-    'capodanno-dazi-milano-arco-della-pace': '13 · RED CARPET · ARCO DELLA PACE',
   };
 
-  const capodannoPriorityCards = CAPODANNO_HEAD_13_SLUGS.map((slug, idx) => {
+  const capodannoPriorityCards = CAPODANNO_HEAD_12_SLUGS.map((slug, idx) => {
     const ev = getCapodannoEventBySlug(slug);
     if (!ev) return null;
     const loc = getCapodannoLocalizedEventContent(ev, locale);
@@ -299,8 +297,8 @@ export function HomeHalloweenAndCapodannoSections({
               </p>
               <p className="mt-4 max-w-[48ch] font-sans text-base text-[#EAE3D5] leading-relaxed">
                 {isIt
-                  ? `In prima fila i 13 appuntamenti simbolo di Milano (Just Me, Pineta, Voya Rooftop 300€, REPVBLIC, 55 Milano, Magazzini Generali, Bobino, The Club, Carlsberg Øl per Famiglie 75€, Tocqueville 13, TOM., MIB e Dazi), seguiti da tutti i ${OPEN_CAPODANNO_EVENTS_COUNT} eventi aperti fino al Capodanno Ortodosso e Just Me Garda Lake.`
-                  : `Led by Milan’s 13 headline venues (Just Me, Pineta, Voya Rooftop €300, REPVBLIC, 55 Milano, Magazzini Generali, Bobino, The Club, Carlsberg Øl Family NYE €75, Tocqueville 13, TOM., MIB, and Dazi), followed by all ${OPEN_CAPODANNO_EVENTS_COUNT} open events through Orthodox NYE and Just Me Garda Lake.`}
+                  ? `In prima fila i 12 appuntamenti simbolo di Milano (Just Me, Pineta, Voya Rooftop 300€, REPVBLIC, 55 Milano, Carlsberg Øl per Famiglie 75€, Magazzini Generali, Bobino, The Club, Tocqueville 13, TOM. e MIB), seguiti da tutti i ${OPEN_CAPODANNO_EVENTS_COUNT} eventi aperti fino al Capodanno Ortodosso e Just Me Garda Lake.`
+                  : `Led by Milan’s 12 headline venues (Just Me, Pineta, Voya Rooftop €300, REPVBLIC, 55 Milano, Carlsberg Øl Family NYE €75, Magazzini Generali, Bobino, The Club, Tocqueville 13, TOM., and MIB), followed by all ${OPEN_CAPODANNO_EVENTS_COUNT} open events through Orthodox NYE and Just Me Garda Lake.`}
               </p>
             </div>
             <div className="flex flex-wrap gap-3 shrink-0">

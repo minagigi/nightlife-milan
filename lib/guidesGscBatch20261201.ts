@@ -216,7 +216,7 @@ function getGuideContextualLeads(key: BatchGuideKey, locale: LocaleCode): Contex
   const labelByKey: Record<BatchGuideKey, string> = {
     sil: `${lx.sil_disp} (${lx.city} MXP/LIN/BGY)`,
     tav: `${lx.tav_disp} (${lx.city})`,
-    arc: `${lx.arc_disp} (Piazza Sempione 1)`,
+    arc: `${lx.arc_disp} (Via Piero della Francesca 55)`,
     fas66: `${lx.fas_disp} (Quadrilatero ${lx.city})`,
     com100: `${lx.com_disp} (20154 ${lx.city})`,
   };
@@ -388,7 +388,6 @@ function renderInternationalNye2027Guide(locale: LocaleCode): RenderedGuide {
   const pinNye = capodannoEventPath('capodanno-pineta-milano', locale);
   const voyaNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
   const theClubNye = capodannoEventPath('capodanno-the-club-milano', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const voltNye = clubUrl('volt-club-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */;
   const hollyNye = capodannoEventPath('capodanno-hollywood-milano', locale);
 
@@ -411,7 +410,6 @@ function renderInternationalNye2027Guide(locale: LocaleCode): RenderedGuide {
       ['Pineta Milano (Crystal Hall)', 'Porta Garibaldi / Cenisio · Via Messina 38', tl.pinetaRates, linkTag(pinNye, tl.statusConfirmed, locale)],
       ['Voya Rooftop Milano (20th Floor)', 'Portello / CityLife · Viale Achille Papa 30', tl.voyaRates, linkTag(voyaNye, tl.statusConfirmed, locale)],
       ['The Club Milano (Brera)', 'Corso Garibaldi 97 · 20121 · M2 Moscova', tl.theClubRates, linkTag(theClubNye, tl.statusConfirmed, locale)],
-      ['Dazi Milano (Arco della Pace Tollhouse)', 'Piazza Sempione 1 · 20145 · 18+ · 20:00-05:00', 'Gala Dinner Show 160 EUR · Toast 23:30 50 EUR · After 00:00 40 EUR · Tables 250-320 EUR', linkTag(daziNye, tl.statusConfirmed, locale)],
       ['Volt Club & Fabrique (Both Closed Dec 31)', 'Via Molino delle Armi 16 & Mecenate District', '0 EUR · Closed on Dec 31, 2026', linkTag(voltNye, tl.statusClosed, locale)],
     ],
     locale,
@@ -539,11 +537,9 @@ function renderArcoDellaPaceAperitivoGuide(locale: LocaleCode): RenderedGuide {
 
   const aperitivoHub = hubUrl('/aperitivo', locale);
   const archZone = zoneUrl('arco-della-pace', locale);
-  const daziClub = clubUrl('dazi-milano', locale);
   const fifClub = clubUrl('55-milano', locale);
   const jmClub = clubUrl('just-me-milano', locale);
   const ceresioClub = clubUrl('ceresio-7-milano', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const fifNye = capodannoEventPath('capodanno-55-milano', locale);
   const archSquare = capodannoEventPath('capodanno-arco-della-pace-piazza-gae-aulenti-milano', locale);
   const dinnerGuide = guideUrl('g-60', locale);
@@ -551,7 +547,6 @@ function renderArcoDellaPaceAperitivoGuide(locale: LocaleCode): RenderedGuide {
   const aperitivoVenuesTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thWeeklyRef, tl.thStatus],
     [
-      ['Dazi Milano (Neoclassical Tollhouse)', 'Piazza Sempione 1 · 20145 · Facing the Arch', 'Gourmet Dinner, Signature Mixology & DJ Lounge to 03:00', 'Smart Elegant · Terrace & Glass-Hall Tables', linkTag(daziClub, tl.statusConfirmed, locale)],
       ['55 Milano (Apericena Done Properly)', 'Via Piero della Francesca 55 · M5 Gerusalemme', 'Sun Royal Apericena, Sat The Wall, Fri Dinner Show', 'Apericena 20 - 30 EUR · Tables from 200 EUR', linkTag(fifClub, tl.statusConfirmed, locale)],
       ['Just Me Milano (Torre Branca, Open 7/7)', 'Viale Luigi Camoens 2 · Inside Parco Sempione', 'House, Commercial, Hip-Hop & Garden Gazebo Privé', tl.justMeRates, linkTag(jmClub, tl.statusConfirmed, locale)],
       ['Ceresio 7 (Pool Terrace, 1.3 km)', 'Via Ceresio 7 · Isola / Monumentale', 'Aperitivo, Cocktail Bar & Skyline Dining', 'Aperitivo & Dinner on Reservation', linkTag(ceresioClub, tl.statusConfirmed, locale)],
@@ -566,7 +561,6 @@ function renderArcoDellaPaceAperitivoGuide(locale: LocaleCode): RenderedGuide {
     [
       ['Trams 1, 10 & 19 (Surface Access)', 'Corso Sempione & Via Canonica Stops', 'Direct Late-Evening Link to Cadorna & Duomo', linkTag(archZone, tl.statusConfirmed, locale)],
       ['Metro M5 Domodossola FN & Gerusalemme', 'About Ten Minutes on Foot to Piazza Sempione', 'Purple Line to Garibaldi, Portello & San Siro', linkTag(fifClub, tl.statusConfirmed, locale)],
-      ['Dazi Milano NYE 2027 Official Rates', 'Piazza Sempione 1 · 18+ · 20:00 - 05:00', 'Gala 160 EUR · Toast 50 EUR · After 40 EUR · Tables 250 - 320 EUR', linkTag(daziNye, tl.statusConfirmed, locale)],
       ['55 Milano Sempione NYE Reference', 'Via Piero della Francesca 55 · M5 Gerusalemme', tl.fiftyFiveRates, linkTag(fifNye, tl.statusConfirmed, locale)],
     ],
     locale,
@@ -580,10 +574,10 @@ function renderArcoDellaPaceAperitivoGuide(locale: LocaleCode): RenderedGuide {
 ${aperitivoVenuesTable}
 <h3>${escapeHtml(cp.h3[16], locale)}</h3>
 ${sempioneLogisticsTable}
-<p>${linkTag(aperitivoHub, lx.aperitivo, locale)} · ${linkTag(archZone, 'Arco della Pace District', locale)} · ${linkTag(daziClub, 'Dazi Milano', locale)} · ${linkTag(fifClub, '55 Milano', locale)} · ${linkTag(dinnerGuide, 'Milan Dinner Show Guide', locale)} · ${linkTag(clubsHubUrl(locale), 'All Milan Clubs', locale)}.</p>`;
+<p>${linkTag(aperitivoHub, lx.aperitivo, locale)} · ${linkTag(archZone, 'Arco della Pace District', locale)} · ${linkTag(fifClub, '55 Milano', locale)} · ${linkTag(dinnerGuide, 'Milan Dinner Show Guide', locale)} · ${linkTag(clubsHubUrl(locale), 'All Milan Clubs', locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(archZone, 'Arco della Pace & Sempione', locale)} · ${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(zoneUrl('isola', locale), 'Isola & Monumentale', locale)} · ${linkTag(zoneUrl('citylife-portello', locale), 'CityLife & Portello', locale)}.</p>`;
-  const footerCta = buildFooterCta(aperitivoHub, lx.arc_disp, daziClub, 'Dazi Milano', locale);
+  const footerCta = buildFooterCta(aperitivoHub, lx.arc_disp, fifClub, '55 Milano', locale);
   const [s2, s3, s4, s5, s6] = buildContextualSharedSections('arc', locale, zoneLinks, footerCta, false);
 
   const out: RenderedGuide = {
@@ -818,7 +812,7 @@ export function applyGscGuidesBatch20261201(guidesList: Guide[]): void {
       id: 'g-145',
       renderer: renderArcoDellaPaceAperitivoGuide,
       genres: [MusicGenre.COMMERCIAL, MusicGenre.HOUSE, MusicGenre.LIVE_MUSIC],
-      hero: '/images/venues/dazi-milano/dazi-milano-interior-01.webp',
+      hero: '/images/venues/55-milano/55-milano-sunday-royal-apericena-01.webp',
     },
   ];
 

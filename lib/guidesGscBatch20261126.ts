@@ -171,7 +171,6 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
   const gardaNye = capodannoEventPath('capodanno-justme-garda-lake', locale);
   const fenNye = capodannoEventPath('capodanno-in-villa-borromeo-fenaroli-reale', locale);
   const barchNye = capodannoEventPath('capodanno-hotel-barchetta-excelsior-como', locale);
-  const daziNye = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
   const marcNye = capodannoEventPath('capodanno-il-marchese-milano', locale);
 
   const proximityDinnerTable = makeTable(
@@ -183,7 +182,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
       ['JustMe Garda Lake (Official Partner)', 'Lonato / Desenzano (BS · Lago di Garda)', '130 EUR Gala · 70 Buffet · 20 Entry', tl.dressEveningElegance, linkTag(gardaNye, tl.statusConfirmed, locale)],
       ['Il Marchese Milano (Amaro Bar & DJ)', 'Scala / Brera · Via dei Bossi 3 (M1/M3)', '150 EUR Gala · 60 EUR 00:30', tl.dressEveningElegance, linkTag(marcNye, tl.statusConfirmed, locale)],
       ['Pineta Milano (Moulin Rouge Show)', 'Garibaldi · Via Messina 38 (M5 Cenisio)', '160 EUR Gala · 40 EUR Buffet', tl.dressSmartChic, linkTag(pinNye, tl.statusConfirmed, locale)],
-      ['55 Milano & Dazi Arco della Pace', 'Sempione · Via P. della Francesca 55 / P.za Sempione', '160 EUR Gala · 100 EUR Buffet', tl.dressEveningElegance, linkTag(fifNye, tl.statusConfirmed, locale)],
+      ['55 Milano (1.000 mq Loft)', 'Sempione · Via P. della Francesca 55', '160 EUR Gala · 100 EUR Buffet', tl.dressEveningElegance, linkTag(fifNye, tl.statusConfirmed, locale)],
       ['Hotel Barchetta Excelsior Como', 'Como · Piazza Cavour 1 (Lake Fireworks)', '175 EUR 5-Course DOCG Gala', tl.dressEveningElegance, linkTag(barchNye, tl.statusConfirmed, locale)],
       ['Just Me Milano (ex Just Cavalli)', 'Parco Sempione · Torre Branca (0% Fee)', '300 EUR Gatsby Gala · 80 Party', tl.dressBlackTie, linkTag(jmNye, tl.statusConfirmed, locale)],
       ['Voya Rooftop Milano (20F · 85 m)', 'CityLife · Viale Achille Papa 30 (M5 Portello)', '300 EUR (360 EUR Online)', tl.dressBlackTie, linkTag(voyaNye, tl.statusConfirmed, locale)],
@@ -196,7 +195,7 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
   const quadrantTransitTable = makeTable(
     [tl.thDistrict, tl.thVenue, tl.thWeeklyRef, tl.thNye2027],
     [
-      ['M5 Lilla · Sempione / Portello / Cenisio', 'Just Me · Voya 20F · Pineta · 55 Milano · Il Gattopardo · Dazi', '2-5 min walk from M5 stops', '40 - 300 EUR + VIP Booths'],
+      ['M5 Lilla · Sempione / Portello / Cenisio', 'Just Me · Voya 20F · Pineta · 55 Milano · Il Gattopardo', '2-5 min walk from M5 stops', '40 - 300 EUR + VIP Booths'],
       ['M2 / M3 · Porta Nuova / Brera / Scala', "Carlsberg Øl · Radio Rooftop · Philipp's · Il Marchese · The Club", 'M2 Moscova / Garibaldi & M3 Turati', '40 - 200 EUR + On Request'],
       ['M2 · Navigli / Sud-Est', 'Bobino · Bischeri · Pelledoca', 'Porta Genova / Forlanini', '120 - 140 EUR All-Night'],
       ['A4 / A8 / A9 / SS36 · 12 Provinces', 'JustMe Garda · Villa Fenaroli · Barchetta Como · Mascara Mantova', 'Free Private Parking Outside ZTL', '50 - 240 EUR Confirmed'],
@@ -228,7 +227,7 @@ ${proximityDinnerTable}
 <p>${escapeHtml(lx7.cenNote, locale)}</p>
 ${cenonePayTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
-<p>${linkTag(cenoneCat, lx.cen_disp, locale)} · ${linkTag(lombardiaCat, lx.lombardy, locale)} · ${linkTag(dinGuide, 'Cena Cantata Milano', locale)} · ${linkTag(carlGuide, 'Carlsberg Øl 75 / 40 EUR', locale)} · ${linkTag(voyaNye, 'Voya Rooftop 20F', locale)} · ${linkTag(daziNye, 'Dazi Arco della Pace', locale)} · ${linkTag(phGuide, "Philipp's Milano", locale)}.</p>`;
+<p>${linkTag(cenoneCat, lx.cen_disp, locale)} · ${linkTag(lombardiaCat, lx.lombardy, locale)} · ${linkTag(dinGuide, 'Cena Cantata Milano', locale)} · ${linkTag(carlGuide, 'Carlsberg Øl 75 / 40 EUR', locale)} · ${linkTag(voyaNye, 'Voya Rooftop 20F', locale)} · ${linkTag(phGuide, "Philipp's Milano", locale)}.</p>`;
 
   const s2 = `<h3>${escapeHtml(cp.h3[16], locale)}</h3>
 <p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)}</p>

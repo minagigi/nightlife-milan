@@ -5,7 +5,7 @@ import test from 'node:test';
 import { enabledLocaleCodes } from '../lib/i18n/locales';
 import {
   CAPODANNO_EVENTS,
-  CAPODANNO_HEAD_13_SLUGS,
+  CAPODANNO_HEAD_12_SLUGS,
   CAPODANNO_PARTNER_PRIORITY_SLUGS,
   CAPODANNO_TAIL_2_SLUGS,
   PARTNER_CAPODANNO_SLUGS,
@@ -25,7 +25,7 @@ import {
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
-const RAW_20_PARTNER_PRIORITY_SET = new Set<string>([
+const RAW_19_PARTNER_PRIORITY_SET = new Set<string>([
   'capodanno-justme-milano-torre-branca',
   'capodanno-pineta-milano',
   'capodanno-voya-rooftop-milano',
@@ -38,7 +38,6 @@ const RAW_20_PARTNER_PRIORITY_SET = new Set<string>([
   'capodanno-tocqueville-13-milano',
   'capodanno-tom-the-ordinary-market-milano',
   'capodanno-mib-milano-piazza-affari',
-  'capodanno-dazi-milano-arco-della-pace',
   'capodanno-bischeri-milano',
   'capodanno-gate-milano',
   'capodanno-pelledoca-milano',
@@ -48,12 +47,12 @@ const RAW_20_PARTNER_PRIORITY_SET = new Set<string>([
   'capodanno-il-gattopardo-milano',
 ]);
 
-test('Capodanno 2027 ordering places all 20 head+partner venues before non-partners and pins Ortodosso + Garda Lake to the tail', () => {
+test('Capodanno 2027 ordering places all 19 head+partner venues before non-partners and pins Ortodosso + Garda Lake to the tail', () => {
   const hiddenPartnerCount = [...getTemporarilyHiddenCapodannoSlugs()].filter((s) =>
-    RAW_20_PARTNER_PRIORITY_SET.has(s),
+    RAW_19_PARTNER_PRIORITY_SET.has(s),
   ).length;
-  const expectedPartnerCount = 20 - hiddenPartnerCount;
-  assert.equal(CAPODANNO_HEAD_13_SLUGS.length, 13);
+  const expectedPartnerCount = 19 - hiddenPartnerCount;
+  assert.equal(CAPODANNO_HEAD_12_SLUGS.length, 12);
   assert.equal(CAPODANNO_PARTNER_PRIORITY_SLUGS.length, expectedPartnerCount);
   assert.equal(CAPODANNO_PARTNER_PRIORITY_SLUGS[0], 'capodanno-justme-milano-torre-branca');
   assert.equal(CAPODANNO_PARTNER_PRIORITY_SLUGS[1], 'capodanno-pineta-milano');
@@ -70,10 +69,10 @@ test('Capodanno 2027 ordering places all 20 head+partner venues before non-partn
   const hubEvents = getCapodannoEventsForMode('capodanno-2027');
   const partnerSet = new Set<string>(CAPODANNO_PARTNER_PRIORITY_SLUGS);
   const firstNonPartnerIndex = hubEvents.findIndex((ev) => !partnerSet.has(ev.slug));
-  assert.ok(firstNonPartnerIndex >= CAPODANNO_PARTNER_PRIORITY_SLUGS.length, `Expected all 20 partners before first non-partner (got index ${firstNonPartnerIndex})`);
+  assert.ok(firstNonPartnerIndex >= CAPODANNO_PARTNER_PRIORITY_SLUGS.length, `Expected all 19 partners before first non-partner (got index ${firstNonPartnerIndex})`);
 
-  const first20Slugs = hubEvents.slice(0, CAPODANNO_PARTNER_PRIORITY_SLUGS.length).map((e) => e.slug);
-  assert.deepEqual(first20Slugs, [...CAPODANNO_PARTNER_PRIORITY_SLUGS]);
+  const first19Slugs = hubEvents.slice(0, CAPODANNO_PARTNER_PRIORITY_SLUGS.length).map((e) => e.slug);
+  assert.deepEqual(first19Slugs, [...CAPODANNO_PARTNER_PRIORITY_SLUGS]);
 
   // Verify tail 2 slugs sit at the end of the open hub
   const lastTwoHubSlugs = hubEvents.slice(-2).map((e) => e.slug);
@@ -119,11 +118,11 @@ test('GlobalSearch and OctoberEntry follow Capodanno partner-first priority with
   assert.ok(globalSearchSrc.includes('getCapodannoPriorityRank'), 'GlobalSearch must use shared getCapodannoPriorityRank ordering');
 
   const octoberEntrySrc = fs.readFileSync(path.join(REPO_ROOT, 'components', 'OctoberEntry.tsx'), 'utf8');
-  assert.ok(octoberEntrySrc.includes('CAPODANNO_HEAD_13_SLUGS'), 'OctoberEntry must render CAPODANNO_HEAD_13_SLUGS');
+  assert.ok(octoberEntrySrc.includes('CAPODANNO_HEAD_12_SLUGS'), 'OctoberEntry must render CAPODANNO_HEAD_12_SLUGS');
   assert.ok(octoberEntrySrc.includes('01 · GRAN GALÀ'), 'OctoberEntry missing 01 rank');
   assert.ok(octoberEntrySrc.includes('06 · CAPODANNO PER FAMIGLIE'), 'OctoberEntry missing 06 Carlsberg ØL rank');
   assert.ok(octoberEntrySrc.includes('07 · CASINO NIGHT'), 'OctoberEntry missing 07 Magazzini Generali rank');
-  assert.ok(octoberEntrySrc.includes('13 · RED CARPET'), 'OctoberEntry missing 13 Dazi rank');
+  assert.ok(octoberEntrySrc.includes('12 · GRAN GALÀ'), 'OctoberEntry missing 12 MIB Milano rank');
   const idxJustMe = octoberEntrySrc.indexOf("'capodanno-justme-milano-torre-branca'");
   const idxPineta = octoberEntrySrc.indexOf("'capodanno-pineta-milano'");
   const idxVoya = octoberEntrySrc.indexOf("'capodanno-voya-rooftop-milano'");

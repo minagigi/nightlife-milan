@@ -192,7 +192,7 @@ function renderDressCodeGuide(locale: LocaleCode): RenderedGuide {
       ['Just Me Milano (ex Just Cavalli · 7/7)', 'Parco Sempione · Viale Camoens 2 (Torre Branca)', tl.dressBlackTie, 'Collared Shirt, Tailored Trousers, Leather Shoes', linkTag(jmClub, '0% Partner', locale)],
       ['Voya Rooftop Milano (20F · 85 m)', 'Viale Achille Papa 30 (M5 Portello)', tl.dressEveningElegance, 'Cocktail Chic, Smart Jacket, Zero Sportswear', linkTag(voyaClub, tl.statusConfirmed, locale)],
       ['Pineta Milano · The Grace Club · 55 Milano', 'Via Messina 38 (M5) & Via P. della Francesca 55', tl.dressSmartChic, 'Shirt + Dark Leather Low-Tops Accepted w/ Blazer', linkTag(pinClub, '0% Partner', locale)],
-      ['REPVBLIC · Gattopardo · MIB · Dazi · The Club', 'Repubblica · Sempione · Affari · Brera / Como', tl.dressSmartChic, 'Smart Casual Chic · Balanced M/F or VIP Table', linkTag(repClub, 'WhatsApp 0%', locale)],
+      ['REPVBLIC · Gattopardo · MIB · The Club', 'Repubblica · Sempione · Affari · Brera / Como', tl.dressSmartChic, 'Smart Casual Chic · Balanced M/F or VIP Table', linkTag(repClub, 'WhatsApp 0%', locale)],
       ['Volt · Amnesia · Gate · Tunnel · Magazzini', 'Vetra M4 · Repetti · Isola M5 · Ripamonti', tl.dressUrbanChic, 'Curated Monochrome Black & Street-Luxury (18+/21+)', linkTag(voltClub, tl.statusConfirmed, locale)],
     ],
     locale,

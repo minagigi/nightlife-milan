@@ -105,8 +105,8 @@ test('Concierge Stripe session without order_id becomes a CRM order with what/ho
   assert.equal(buildExternalOrderFromStripe({ session: conciergeSession() })?.id, order.id);
 });
 
-test('a booking-fee-only concierge link is all concierge fee, never venue price (Dazi, 4 dic 2026)', () => {
-  const name = "DAZI · Booking fee – Tavolo d'appoggio Dazi Milano · domenica 06/12/2026";
+test('a booking-fee-only concierge link is all concierge fee, never venue price (55 Milano, 4 dic 2026)', () => {
+  const name = "55 MILANO · Booking fee – Tavolo d'appoggio 55 Milano · domenica 06/12/2026";
   const order = buildExternalOrderFromStripe({
     session: conciergeSession({
       amount_total: 3_000,

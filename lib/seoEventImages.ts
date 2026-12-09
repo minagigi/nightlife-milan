@@ -570,7 +570,6 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'palace-como': ['palace-como-real-01', 'palace-como-real-02', 'palace-como-real-03', 'palace-como-real-04'],
   'ceresio-7': ['ceresio-7-interior-01', 'ceresio-7-interior-02', 'ceresio-7-interior-03', 'ceresio-7-interior-06'],
   'mib': ['mib-milano-interior-01', 'mib-milano-interior-02', 'mib-milano-interior-03', 'mib-milano-interior-04'],
-  'dazi': ['dazi-milano-interior-01', 'dazi-milano-interior-02', 'dazi-milano-interior-03', 'dazi-milano-interior-04'],
   'church-81': ['church-81-interior-01', 'church-81-interior-02', 'church-81-interior-03', 'church-81-interior-04'],
   'carlsberg-ol': ['carlsberg-ol-01', 'carlsberg-ol-02', 'carlsberg-ol-03', 'carlsberg-ol-04'],
   'il-marchese': ['il-marchese-01', 'il-marchese-02', 'il-marchese-03', 'il-marchese-04'],
@@ -657,9 +656,9 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'aprica': ['capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-03', 'capodanno-aprica-www-flow-04'],
   'terme': ['capodanno-terme-milano-flow-01', 'terme-villa-gala-flow-01', 'terme-alpine-snow-flow-01', 'ceresio-7-interior-01'],
   'baita': ['capodanno-baita-neve-flow-01', 'capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-04'],
-  'tram': ['atmosfera-real-01', 'atmosfera-real-02', 'terrazza-duomo-21-real-01', 'dazi-milano-interior-04'],
-  'castello-villa': ['terme-villa-gala-flow-01', 'palace-varese-real-01', 'gattopardo-interior-01', 'dazi-milano-interior-01'],
-  'piazza': ['terrazza-duomo-21-real-01', 'terrazza-duomo-21-real-02', 'dazi-milano-interior-01', 'dazi-milano-interior-04'],
+  'tram': ['atmosfera-real-01', 'atmosfera-real-02', 'terrazza-duomo-21-real-01', 'capodanno-tram-storico-flow-01'],
+  'castello-villa': ['terme-villa-gala-flow-01', 'palace-varese-real-01', 'gattopardo-interior-01', 'castello-di-malpaga-01'],
+  'piazza': ['terrazza-duomo-21-real-01', 'terrazza-duomo-21-real-02', 'castello-sforzesco-milano-01', 'piazza-gae-aulenti-milano-01'],
   'rooftop-generic': ['voya-rooftop-milan-skyline-01', 'terrazza-duomo-21-real-01', 'ceresio-7-interior-01', 'radio-rooftop-real-01'],
   'dinner-show-generic': ['signorvino-gala-flow-01', 'bischeri-milano-01', 'fiftyfive-milano-cena-01', 'gattopardo-interior-02'],
 };
@@ -790,7 +789,6 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('palace-hotel-como') || s.includes('palace hotel como')) return VENUE_MASTER_KEYS['palace-como'];
   if (s.includes('ceresio')) return VENUE_MASTER_KEYS['ceresio-7'];
   if (s.includes('mib')) return VENUE_MASTER_KEYS['mib'];
-  if (s.includes('dazi')) return VENUE_MASTER_KEYS['dazi'];
   if (s.includes('church')) return VENUE_MASTER_KEYS['church-81'];
   if (s.includes('carlsberg')) return VENUE_MASTER_KEYS['carlsberg-ol'];
   if (s.includes('il-marchese') || s.includes('il marchese')) return VENUE_MASTER_KEYS['il-marchese'];

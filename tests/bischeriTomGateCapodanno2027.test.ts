@@ -36,8 +36,8 @@ const FORBIDDEN_THIRD_PARTY_RE = /331[\s\-]?478[\s\-]?8258|umberto-falcone|perre
 
 test('Capodanno 2027 catalog reconciled cleanly to 126 events (T-032 + WA Audit + Church 81 + Carlsberg Ol + Malpaga Sold Out)', () => {
   const hiddenCount = getTemporarilyHiddenCapodannoSlugs().size;
-  assert.equal(CAPODANNO_EVENT_BASE_SLUGS.length, 140 - hiddenCount); // BASE, Palace Varese, Ceresio 7, Principe di Savoia, Battello Navigli, Circus/Art Club e 10 locali chiusi il 31/12 ritirati
-  assert.equal(CAPODANNO_EVENTS.length, 141 - hiddenCount);
+  assert.equal(CAPODANNO_EVENT_BASE_SLUGS.length, 139 - hiddenCount); // BASE, Palace Varese, Ceresio 7, Principe di Savoia, Battello Navigli, Circus/Art Club e 10 locali chiusi il 31/12 ritirati
+  assert.equal(CAPODANNO_EVENTS.length, 140 - hiddenCount);
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-carlsberg-ol-milano'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-il-marchese-milano'));
   assert.ok(CAPODANNO_EVENT_BASE_SLUGS.includes('capodanno-frezza-milano-cascina-romana'));

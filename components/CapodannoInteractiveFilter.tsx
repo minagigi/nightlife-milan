@@ -118,7 +118,7 @@ export default function CapodannoInteractiveFilter({
   const catalogBands = useMemo(() => {
     if (activeSlug === 'capodanno-2027' && !hasActiveFilter && filtered.length > 20) {
       const clusterMeta: Record<CapodannoHubCluster, { key: string; heading: string }> = {
-        'head-13': { key: 'nye-head-13', heading: carouselCopy.nyeTop13Title },
+        'head-12': { key: 'nye-head-12', heading: carouselCopy.nyeTop12Title },
         'milan-clubs': { key: 'nye-milan-clubs', heading: carouselCopy.nyeMilanClubsTitle },
         'alpine-mountain': { key: 'nye-alpine-mountain', heading: carouselCopy.nyeAlpineMountainTitle },
         'brianza-lombardia': { key: 'nye-brianza-lombardia', heading: carouselCopy.nyeBrianzaLombardiaTitle },
@@ -163,7 +163,7 @@ export default function CapodannoInteractiveFilter({
     carouselCopy.nyeBrianzaLombardiaTitle,
     carouselCopy.nyeMilanClubsTitle,
     carouselCopy.nyeSpecialTailTitle,
-    carouselCopy.nyeTop13Title,
+    carouselCopy.nyeTop12Title,
     filtered,
     hasActiveFilter,
   ]);

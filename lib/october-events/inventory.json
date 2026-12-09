@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCheckedAt": "2026-12-08T05:00:20.000Z",
+  "sourceCheckedAt": "2026-12-09T05:00:25.000Z",
   "events": [
     {
       "id": "fabrique-fred-de-palma",
@@ -24735,8 +24735,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -24997,65 +24997,6 @@
       "shortName": "Thursday Night"
     },
     {
-      "id": "dazi-20261203",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Thu",
-      "startISO": "2026-12-03T19:30:00+01:00",
-      "endISO": "2026-12-04T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "fiftyfive-20261203",
       "sourceUrl": "https://nightlifemilan.com/clubs/55-milano",
       "sourceScope": "dated-calendar",
@@ -25243,8 +25184,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -25712,8 +25653,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -26043,65 +25984,6 @@
       "shortName": "Friday Night"
     },
     {
-      "id": "dazi-20261204",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Fri",
-      "startISO": "2026-12-04T19:30:00+01:00",
-      "endISO": "2026-12-05T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "fiftyfive-20261204",
       "sourceUrl": "https://nightlifemilan.com/clubs/55-milano",
       "sourceScope": "dated-calendar",
@@ -26342,8 +26224,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -27592,8 +27474,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -28181,65 +28063,6 @@
       "commercialCheckedAt": "2026-12-05T05:00:16.000Z"
     },
     {
-      "id": "dazi-20261205",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Sat",
-      "startISO": "2026-12-05T19:30:00+01:00",
-      "endISO": "2026-12-06T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "fiftyfive-20261205",
       "sourceUrl": "https://nightlifemilan.com/clubs/55-milano",
       "sourceScope": "dated-calendar",
@@ -28534,8 +28357,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -30128,8 +29951,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -30318,65 +30141,6 @@
       "commercialCheckedAt": "2026-12-06T09:43:31.000Z",
       "dressCodeDetail": "men-long-trousers",
       "shortName": "Sunday Night"
-    },
-    {
-      "id": "dazi-20261206",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Sun",
-      "startISO": "2026-12-06T19:30:00+01:00",
-      "endISO": "2026-12-07T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
       "id": "fiftyfive-20261206",
@@ -31401,8 +31165,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -31643,65 +31407,6 @@
       "startTimeKnown": true,
       "commercialCheckedAt": "2026-12-07T04:00:35.000Z",
       "dressCodeDetail": "men-long-trousers"
-    },
-    {
-      "id": "dazi-20261207",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Mon",
-      "startISO": "2026-12-07T19:30:00+01:00",
-      "endISO": "2026-12-08T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
       "id": "fiftyfive-20261207",
@@ -31996,8 +31701,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -33825,9 +33530,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/wednesday-night-230/250225 · owned affiliate HTML SHA-256 4f6526cb7060df486d25af22226ff0d410a4e55346b1f318a0fa7f3bb6378b53 · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-230/250225 · owned affiliate HTML SHA-256 8aae878a1375c1ebaf2981e337efbc351190bdd476502076b3104f61b91d2d4a · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "hollywood-20261209",
@@ -34041,8 +33746,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -34185,65 +33890,6 @@
         }
       ],
       "provenance": "https://voyarooftop.com/events/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
-      "id": "dazi-20261210",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Thu",
-      "startISO": "2026-12-10T19:30:00+01:00",
-      "endISO": "2026-12-11T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
       "halloween": false,
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
@@ -34435,8 +34081,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -34670,9 +34316,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/thursday-night-350/250227 · owned affiliate HTML SHA-256 d46fae4569c0b89a52e9b25f6e1c03d8da63326ddf85c69ec829deca64d2bc6b · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/thursday-night-350/250227 · owned affiliate HTML SHA-256 d46fae4569c0b89a52e9b25f6e1c03d8da63326ddf85c69ec829deca64d2bc6b · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "255375",
@@ -34765,10 +34411,10 @@
           "admissionUntil": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375 · owned affiliate HTML SHA-256 72ce20897d3d49c7aa77339ceafabc919539ec6eca564b218d0a7daae299927f · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/tr3ndy-society-thursday-night-10/255375 · owned affiliate HTML SHA-256 72ce20897d3d49c7aa77339ceafabc919539ec6eca564b218d0a7daae299927f · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z",
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -35047,8 +34693,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -35276,10 +34922,10 @@
           "url": "https://xceed.me/en/milano/event/friday-night-714/249132/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-714/249132 · owned affiliate HTML SHA-256 5756f5b3026f16e173704068ebf1173e843e8787d538504b6f2801943e1beec3 · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-714/249132 · owned affiliate HTML SHA-256 5756f5b3026f16e173704068ebf1173e843e8787d538504b6f2801943e1beec3 · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z",
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -35385,68 +35031,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/friday-night-729/250228 · owned affiliate HTML SHA-256 c034a9d21790e0dfdc2a6f9590f2d88213e58a0b7c3b071530f1be446d39b992 · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/friday-night-729/250228 · owned affiliate HTML SHA-256 f2ca1f6168e349bdfbd112c7e12ce3d792881cf1f98ed3fea0061562ab473ea1 · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z"
-    },
-    {
-      "id": "dazi-20261211",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Fri",
-      "startISO": "2026-12-11T19:30:00+01:00",
-      "endISO": "2026-12-12T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "fiftyfive-20261211",
@@ -35688,8 +35275,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -36057,9 +35644,9 @@
           "url": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328 · public HTML SHA-256 e2950d61691a6d130a3061c96047264063b37abefec992ca94943a7e361e9351 · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/bcco-blawan-uberkikz-fenim0re/236328 · public HTML SHA-256 be1c0591f2dcf03fd914f90b10ad1d699c3781b576d7e44e14574422f38acf71 · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z",
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z",
       "shortName": "BCCO · Blawan"
     },
     {
@@ -36770,8 +36357,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -36999,10 +36586,10 @@
           "url": "https://xceed.me/en/milano/event/saturday-night-782/249144/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-782/249144 · owned affiliate HTML SHA-256 244a3632d541563a25662e761bef14532e4b7d2effac6111cbb51d868fa5eb87 · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-782/249144 · owned affiliate HTML SHA-256 08d8ee9514e0a6975d31b4e49badd0fea6c7f037099b10eb663998b7bdf02ae5 · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z",
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z",
       "dressCodeDetail": "men-long-trousers"
     },
     {
@@ -37109,9 +36696,9 @@
           "admissionUntil": "22:00"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/saturday-night-788/250229 · owned affiliate HTML SHA-256 0662faa44b2dc564645448d89ba774103241e5fd14ca2991498298528616d19f · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/saturday-night-788/250229 · owned affiliate HTML SHA-256 5176a2bcb3cb59ec7b84bfe86f251c3ceb45a99d5c9a0830812dca08fba93ef2 · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "255183",
@@ -37216,68 +36803,9 @@
           "url": "https://xceed.me/en/milano/event/university-christmas-party-2/255183/channel/nightlifemilan-1"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-christmas-party-2/255183 · owned affiliate HTML SHA-256 b359f0d58cae38605c3c06e91efc6058ef02bfabd5a875f8c6b514169654ac56 · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-christmas-party-2/255183 · owned affiliate HTML SHA-256 b359f0d58cae38605c3c06e91efc6058ef02bfabd5a875f8c6b514169654ac56 · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z"
-    },
-    {
-      "id": "dazi-20261212",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Sat",
-      "startISO": "2026-12-12T19:30:00+01:00",
-      "endISO": "2026-12-13T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "fiftyfive-20261212",
@@ -37519,8 +37047,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -38050,10 +37578,10 @@
           "url": "https://xceed.me/en/milano/event/perreo-xl-25/240990"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/perreo-xl-25/240990 · public HTML SHA-256 333b0f996a16f97712775073ee34857201a3f9a0342ad540a993f12b9a3c7835 · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/perreo-xl-25/240990 · public HTML SHA-256 ba5b016693862c11134efce710dbef4f3641bf36f8f63af6f96b87fd2bd44dab · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "242145",
@@ -38154,10 +37682,10 @@
           "url": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145 · public HTML SHA-256 a860f0dbb49e9bd4dc5db5a96bd41cbd6d7e7a484cb9eafb68f9cad249a27359 · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/novocaine-beste-hira/242145 · public HTML SHA-256 79463b92fc2d6bb82c97361319fd0094cc5eebcf8a1f959420b966c4d77eb16c · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
       "startTimeKnown": true,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "alcatraz-20261212-party",
@@ -38814,8 +38342,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -38903,65 +38431,6 @@
       "halloween": false,
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z",
       "slug": ""
-    },
-    {
-      "id": "dazi-20261213",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Sun",
-      "startISO": "2026-12-13T19:30:00+01:00",
-      "endISO": "2026-12-14T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
       "id": "fiftyfive-20261213",
@@ -39152,9 +38621,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-214/250230 · owned affiliate HTML SHA-256 68a402b8ed14d0905d93846efcec999a978f676fed8764af0a6db5e8d79b4c8f · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-214/250230 · owned affiliate HTML SHA-256 32e7abe9f2fc00b6142894d7f6f461f4da4b063193fdc77ceb35f09a9e78e188 · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "hollywood-20261213",
@@ -39542,9 +39011,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/monday-night-287/251336 · owned affiliate HTML SHA-256 ca56faeba1c2cb716eca2ba7677dfc217cbefb26bd90edbabba294e1cbca1f26 · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/monday-night-287/251336 · owned affiliate HTML SHA-256 ca56faeba1c2cb716eca2ba7677dfc217cbefb26bd90edbabba294e1cbca1f26 · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "voya-20261215",
@@ -39974,9 +39443,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/university-party-60/251337 · owned affiliate HTML SHA-256 d5e40ffc5ce2f8553304395ad81d9de6cc870e18d066af6333843cac6ada694c · checked 2026-12-08T05:00:20.000Z",
+      "provenance": "https://xceed.me/en/milano/event/university-party-60/251337 · owned affiliate HTML SHA-256 d5e40ffc5ce2f8553304395ad81d9de6cc870e18d066af6333843cac6ada694c · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-08T05:00:20.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "incantami-signorvino-2026-12-16",
@@ -40184,6 +39653,15 @@
           "url": "https://xceed.me/en/milano/event/wednesday-night-232/251338/channel/nightlifemilan-1"
         },
         {
+          "name": "Aperitif + 1 Drink",
+          "price": 20,
+          "category": "ticket",
+          "availability": "available",
+          "url": "https://xceed.me/en/milano/event/wednesday-night-232/251338/channel/nightlifemilan-1",
+          "admissionFrom": "19:30",
+          "admissionUntil": "22:00"
+        },
+        {
           "name": "Club + 1 Drink",
           "price": 15,
           "category": "ticket",
@@ -40192,9 +39670,9 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/wednesday-night-232/251338 · owned affiliate HTML SHA-256 8f705ad2f22831897b007744e5ef75adec0e412baf71d5226218f3c166b05876 · checked 2026-12-07T04:00:35.000Z",
+      "provenance": "https://xceed.me/en/milano/event/wednesday-night-232/251338 · owned affiliate HTML SHA-256 70700f05c36f69cf82775f5b1dcdebf35ad78623e25e5fb732cc13bb12d3f879 · checked 2026-12-09T05:00:25.000Z",
       "halloween": false,
-      "commercialCheckedAt": "2026-12-07T04:00:35.000Z"
+      "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
     {
       "id": "fiftyfive-20261216",
@@ -40579,8 +40057,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -40817,65 +40295,6 @@
       "commercialCheckedAt": "2026-12-07T04:00:35.000Z"
     },
     {
-      "id": "dazi-20261217",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Thu",
-      "startISO": "2026-12-17T19:30:00+01:00",
-      "endISO": "2026-12-18T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "fiftyfive-20261217",
       "sourceUrl": "https://nightlifemilan.com/clubs/55-milano",
       "sourceScope": "dated-calendar",
@@ -41063,8 +40482,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -41540,8 +40959,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -41875,65 +41294,6 @@
       "commercialCheckedAt": "2026-12-07T04:00:35.000Z"
     },
     {
-      "id": "dazi-20261218",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Fri",
-      "startISO": "2026-12-18T19:30:00+01:00",
-      "endISO": "2026-12-19T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "fiftyfive-20261218",
       "sourceUrl": "https://nightlifemilan.com/clubs/55-milano",
       "sourceScope": "dated-calendar",
@@ -42173,8 +41533,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -43180,8 +42540,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -43512,65 +42872,6 @@
       "dressCodeDetail": "men-long-trousers"
     },
     {
-      "id": "dazi-20261219",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Sat",
-      "startISO": "2026-12-19T19:30:00+01:00",
-      "endISO": "2026-12-20T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "fiftyfive-20261219",
       "sourceUrl": "https://nightlifemilan.com/clubs/55-milano",
       "sourceScope": "dated-calendar",
@@ -43810,8 +43111,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -44851,8 +44152,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -45033,65 +44334,6 @@
       "halloween": false,
       "commercialCheckedAt": "2026-12-07T04:00:35.000Z",
       "dressCodeDetail": "men-long-trousers"
-    },
-    {
-      "id": "dazi-20261220",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Sun",
-      "startISO": "2026-12-20T19:30:00+01:00",
-      "endISO": "2026-12-21T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
       "id": "fiftyfive-20261220",
@@ -46844,8 +46086,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -47085,65 +46327,6 @@
       "dressCodeDetail": "men-long-trousers"
     },
     {
-      "id": "dazi-20261224",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Thu",
-      "startISO": "2026-12-24T19:30:00+01:00",
-      "endISO": "2026-12-25T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "fiftyfive-20261224",
       "sourceUrl": "https://nightlifemilan.com/clubs/55-milano",
       "sourceScope": "dated-calendar",
@@ -47331,8 +46514,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -47804,8 +46987,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -47996,65 +47179,6 @@
       "halloween": false,
       "commercialCheckedAt": "2026-12-07T04:00:35.000Z",
       "dressCodeDetail": "men-long-trousers"
-    },
-    {
-      "id": "dazi-20261225",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Fri",
-      "startISO": "2026-12-25T19:30:00+01:00",
-      "endISO": "2026-12-26T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
       "id": "fiftyfive-20261225",
@@ -48296,8 +47420,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -49494,8 +48618,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -49736,65 +48860,6 @@
       "halloween": false,
       "commercialCheckedAt": "2026-12-07T04:00:35.000Z",
       "dressCodeDetail": "men-long-trousers"
-    },
-    {
-      "id": "dazi-20261226",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Sat",
-      "startISO": "2026-12-26T19:30:00+01:00",
-      "endISO": "2026-12-27T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
       "id": "fiftyfive-20261226",
@@ -50095,8 +49160,8 @@
         "src": "/images/events/weekly-posters/bischeri-milano-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 53746,
-        "sha256": "4f210416a9f238f6ddaffba7fb1ae155fea1c7ca99a8517b03a04ff85d57c8ad"
+        "bytes": 261648,
+        "sha256": "f5d453ff1776defbe63a11ab1e71493efaf41ec2888daddca20256d52d58c2aa"
       },
       "age": "21+",
       "dressCode": "Smart Casual",
@@ -51235,8 +50300,8 @@
         "src": "/images/events/weekly-posters/bobino-navigli-weekly.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 58996,
-        "sha256": "7b44b7ce86de3903319aeec287f4907c89fa7dc91fadc0722adeb6ce7b023e7f"
+        "bytes": 266038,
+        "sha256": "93166f6e14aeb8f93ef0afb593a4fcd4ed35deb6489e9eaee82261e602cf140d"
       },
       "age": "23+",
       "dressCode": "Smart Casual",
@@ -51417,65 +50482,6 @@
       "halloween": false,
       "commercialCheckedAt": "2026-12-07T04:00:35.000Z",
       "dressCodeDetail": "men-long-trousers"
-    },
-    {
-      "id": "dazi-20261227",
-      "sourceUrl": "https://dazimilano.com/eventi/",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Arco della Pace Aperitivo, Dinner & DJ Set",
-      "shortName": "Dazi Sun",
-      "startISO": "2026-12-27T19:30:00+01:00",
-      "endISO": "2026-12-28T02:30:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-dazi",
-        "name": "Dazi Milano",
-        "address": "Piazza Sempione, 1, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Piazza Sempione, 1",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4757,
-        "longitude": 9.1724
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/dazi-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 174492,
-        "sha256": "3ccaa0373bec23ea3e2bd2ea37b0623d38aca1fd4857a5d33256c69229a3641f"
-      },
-      "age": "21+",
-      "dressCode": "Smart Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Lounge"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Arco della Pace",
-          "price": 15,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Reserved Lounge Table",
-          "price": 200,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://dazimilano.com/eventi/ · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
       "id": "fiftyfive-20261227",
