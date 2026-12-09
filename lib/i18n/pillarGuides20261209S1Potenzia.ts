@@ -427,7 +427,7 @@ export const GSC_BATCH_20261209_S1_POTENZIA_LEX: Record<LocaleCode, Gsc20261209S
   ar: {
     farinamiAnc: 'عشاء اللحوم ليلة رأس السنة Farinami Garden Sesto San Giovanni',
     com_p1_pre: 'للمقارنين بين رأس السنة 2027 في بحيرة ماجوري (ستريزا وأرونا وفيربانيا بخط Navigazione Laghi الشتوي العام دون رحلات عشاء خاصة مختلقة) وعشاءات بحيرة كومو يتوفر على بوابة شمال ميلانو خيار مؤكد في',
-    com_p1_post: '(Via Nino Bixio 1, Sesto San Giovanni MI قرب M1 Sesto Rondò): قائمة لحوم من 4 أطباق بسعر 120 EUR (تحويل 0% عبر واتساب +39 351 912 7047) أو 144 EUR أونلاين (20%)، مع تحديد المواعيد والمشروبات والموسيقى لاحقاً.',
+    com_p1_post: '(Via Nino Bixio 1, Sesto San Giovanni MI قرب M1 Sesto Rondò): قائمة لحوم من 4 أطباق بسعر 120 → 144 EUR أونلاين (20%) مع الحجز عبر واتساب +39 351 912 7047، مع تحديد المواعيد والمشروبات والموسيقى لاحقاً.',
     rowCavourName: 'ساحة كافور وكورنيش كومو',
     rowCavourProv: 'كومو (CO) · الواجهة البحرية (البرنامج قيد التحديث)',
     rowCavourIncl: 'نزهة مجانية على البحيرة (0 EUR · قيد التحديث)',
@@ -459,7 +459,7 @@ export const GSC_BATCH_20261209_S1_POTENZIA_LEX: Record<LocaleCode, Gsc20261209S
     ancBormio: 'رأس السنة بورميو 2027',
     ancCarlsberg: 'Carlsberg ØL ميلانو للعائلات',
     com_faq1_q: 'ما المؤكد لليلة رأس السنة 2027 في بحيرة ماجوري وكومو وFarinami Garden؟',
-    com_faq1_a: 'تعمل على بحيرة ماجوري عبارات Navigazione Laghi الشتوية العامة (0 EUR معلومات، بلا رحلات عشاء مختلقة). وفي كومو يتأكد Barchetta Excelsior (175 EUR، أطفال 5-12 87,50 EUR) وTerminus (240 EUR) بينما امتلأ Palace. وفي سيستو سان جوفاني يؤكد Farinami Garden قائمة اللحوم بسعر 120 EUR (تحويل 0% واتساب +39 351 912 7047) أو 144 EUR أونلاين (20%) والمواعيد قيد التحديد.',
+    com_faq1_a: 'تعمل على بحيرة ماجوري عبارات Navigazione Laghi الشتوية العامة (0 EUR معلومات، بلا رحلات عشاء مختلقة). وفي كومو يتأكد Barchetta Excelsior (175 EUR، أطفال 5-12 87,50 EUR) وTerminus (240 EUR) بينما امتلأ Palace. وفي سيستو سان جوفاني يؤكد Farinami Garden قائمة اللحوم بسعر 120 → 144 EUR أونلاين (20%) مع الحجز عبر واتساب +39 351 912 7047، والمواعيد قيد التحديد.',
   },
 
   bg: {

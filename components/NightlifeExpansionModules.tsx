@@ -2908,7 +2908,7 @@ export function NeighborhoodCommutePlanner({ locale }: { locale: string }) {
       {/* 6 Priority Clubs Commute Cards */}
       <HumanEventCarousel locale={locale} resetKey={origin.labelEn}>
         {origin.routes.map((route) => {
-          const waTransferMsg = isIt
+          const waChauffeurMsg = isIt
             ? `Ciao Concierge Nightlife Milan! Partiamo da "${origin.labelIt}" e vorremmo prenotare Tavolo VIP + eventuale Transfer NCC per ${route.name}.`
             : `Hi Nightlife Milan Concierge! We are departing from "${origin.labelEn}" and would like to book a VIP Table + optional Chauffeur Transfer to ${route.name}.`;
 

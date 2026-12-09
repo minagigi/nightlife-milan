@@ -380,7 +380,7 @@ function renderLastMinuteNye2027Guide(locale: LocaleCode): RenderedGuide {
         `REPVBLIC Milano (${lx.waOnly})`,
         'Piazza della Repubblica 12 · M3 Repubblica',
         lx.rowLstRep,
-        `45 EUR (${ui.waTransfer0}) · 54 EUR (${ui.online}) · ${ui.vip} 600/1.200 EUR`,
+        `45 EUR (${ui.listPriceLabel}) · 54 EUR (${ui.online}) · ${ui.vip} 600/1.200 EUR`,
         linkTag(repUrl, tl.statusConfirmed, locale),
       ],
       [
@@ -415,13 +415,13 @@ function renderLastMinuteNye2027Guide(locale: LocaleCode): RenderedGuide {
       [
         lx.t2LstR1W,
         lx.t2LstR1N,
-        `${ui.online} (20%) · ${ui.waTransfer0}`,
+        `${ui.online} (20%) · ${ui.listPriceLabel}`,
         linkTag(masterNye, lx.lst_anc, locale),
       ],
       [
         lx.t2LstR2W,
         lx.t2LstR2N,
-        `${ui.waTransfer0} · BNPL (${ui.online})`,
+        `${ui.listPriceLabel} · BNPL (${ui.online})`,
         linkTag(cenoneCat, lx.ancCenoneNye, locale),
       ],
       [
@@ -520,7 +520,7 @@ function renderPortaNuovaGaeAulenti2027Guide(locale: LocaleCode): RenderedGuide 
         'REPVBLIC Milano',
         'Piazza della Repubblica 12 (6 min Porta Nuova)',
         lx.rowGaeRep,
-        `45 EUR (${ui.waTransfer0}) · 54 EUR (${ui.online}) · ${ui.vip} 600/1.200 EUR`,
+        `45 EUR (${ui.listPriceLabel}) · 54 EUR (${ui.online}) · ${ui.vip} 600/1.200 EUR`,
         linkTag(repUrl, tl.statusConfirmed, locale),
       ],
       [
@@ -709,7 +709,7 @@ function renderCorsoComoGaribaldiClubs2027Guide(locale: LocaleCode): RenderedGui
         'Loolapaloosa & REPVBLIC Repubblica',
         'Corso Como 15 (TBA) & Piazza Repubblica 12',
         lx.rowComLoola,
-        `TBA · REPVBLIC 45 (${ui.waTransfer0}) / 54 EUR (${ui.online})`,
+        `TBA · REPVBLIC 45 (${ui.listPriceLabel}) / 54 EUR (${ui.online})`,
         linkTag(repUrl, tl.statusConfirmed, locale),
       ],
     ],

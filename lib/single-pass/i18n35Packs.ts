@@ -504,7 +504,7 @@ const SEEDS_33: Record<string, LocaleSpSeed> = {
     ageWord: 'العمر', targetAgeWord: 'الفئة العمرية', emailLbl: 'البريد الإلكتروني', waLbl: 'رقم الهاتف / واتساب',
     nameLbl: 'الاسم الكامل', passLbl: 'كلمة المرور', termsLbl: 'الشروط والأحكام', privLbl: 'الخصوصية', refLbl: 'الاسترداد',
     countryLbl: 'بلد الإقامة', langsLbl: 'اللغات المتحدثة', dietaryLbl: 'تفضيلات الطعام',
-    fxNoticeLbl: 'تحويل فوري وفق سعر الصرف الأوروبي الرسمي', currLbl: 'عملة الدفع',
+    fxNoticeLbl: 'احتساب فوري للعملة وفق سعر الصرف الأوروبي الرسمي', currLbl: 'عملة الدفع',
     emptyCartLbl: 'سلة التسوق فارغة', processingLbl: 'جارٍ تأكيد الدفع...', detailsStepLbl: 'بيانات الضيف',
     payStepLbl: 'دفع إلكتروني آمن', voucherLbl: 'عرض التذكرة والرمز', updateProfLbl: 'تحديث البيانات', totalChargedLbl: 'المبلغ الإجمالي',
     tierQualifiers: {

@@ -26,7 +26,11 @@ PATTERNS = [
     # 9 dic 2026, dopo il controllo online: "0%" scritto prima di un ${...wa...} e WhatsApp seguito da 0% o da "canali esenti" in ogni lingua
     r"(?<![\d.,])0\s*%\s*\$\{[^}]*wa", r"whats\s*app[^.;；。\n]{0,70}(?<![\d.,])0\s*%",
     r"whats\s*app[^.;；。\n]{0,60}(exempt|esent[ie]\b|exent[oa]s|sans frais|geb[üu]hrenfrei|lisatasuta|lisämaksut|avgiftsfri|gebyrfri|gjaldlaus|pa komision|ek ücretsiz|المعفاة|免附加费|零手续费)",
-    r"0\s*%\s*免",
+    r"0\s*%\s*免", r"(?<![\d.,])0\s*%\s*\(?WA\b", r"\bWA\s*\(?0\s*%", r"0\s*%\s*Xceed\s*/\s*WA",
+    r"تحويل", r"حوال[ةه]", r"banka\s+(?:transfer|havale)",r"Xceed[^.;；。\n]{0,60}(?:transfer|перевод|переказ|пренос|превод|prevod|prijenos|prenos|převod|overførsel|overføring|överföring|ülekan|siirto|trasferiment|aistriú|havale)",
+    # parole native per «trasferimento» accanto a un prezzo o a WA (45 EUR превод / WA převod 0%)
+    r"(?:\d\s*EUR\s*\(?|\bWA[\s-]*)(?:превод|пренос|трансфер|převod|prevod|prijenos|prenos|overførsel|overføring|överföring|ülekan|siirto|pārskait|pervedim|przelew|átutal|εμβ|έμβ|перевод|переказ|aistri|trasferiment|transfer|havale|bonific|virement|Überweis)\w*",
+    r"(?:превод|пренос|převod|prevod|prijenos|prenos|overførsel|overføring|överföring|ülekan|siirto|pārskait|pervedim|przelew|átutal|έμβασμα|перевод|переказ|aistriú|trasferiment|havale)\w*[\s-]*(?:WA\b|0\s*%)",
 ]
 RX = re.compile("|".join(PATTERNS), re.IGNORECASE)
 

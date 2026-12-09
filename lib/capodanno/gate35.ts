@@ -130,7 +130,7 @@ const GATE_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', 
       'NYE Bookings via Concierge +39 351 912 7047 (100% Prepayment)',
     ],
     sourceBasis:
-      'Confirmed PERREO XL NYE 2027 pricing at Gate Milano: timed releases €20–€45/€50 and tables up to 10 guests (€500 Main Floor, €600 VIP Privé). Book directly with WhatsApp Concierge +39 351 912 7047 via 100% Carta / Online Card, wire, or payment link.',
+      'Confirmed PERREO XL NYE 2027 pricing at Gate Milano: timed releases €20–€45/€50 and tables up to 10 guests (€500 Main Floor, €600 VIP Privé). Book directly with WhatsApp Concierge +39 351 912 7047 via 100% Carta / Online Card or payment link.',
     pageCopy: {
       musicLabel: 'Music & Format',
       tocPrices: '2. NYE Timed Tickets & VIP Tables',
@@ -456,7 +456,7 @@ const GATE_PACKS: Record<'it' | 'en' | 'es' | 'fr' | 'de' | 'pt' | 'nl' | 'ru', 
       alertBody:
         'На новогоднюю ночь в Gate Milano (PERREO XL) билеты и VIP-столы оформляются напрямую через консьержа Nightlife Milan в WhatsApp +39 351 912 7047 со 100% предоплатой.',
       bookingSubtitle:
-        'Уточните наличие мест в WhatsApp, оплатите 100% через Carta / Online Card, перевод или платёжную ссылку и получите подтверждение.',
+        'Уточните наличие мест в WhatsApp, оплатите 100% через Carta / Online Card или платёжную ссылку и получите подтверждение.',
       shots: [
         'Главный зал и сцена Gate Milano',
         'Реггетон-вечеринка и бар в полночь',
@@ -581,7 +581,7 @@ const ALL_GATE_PACKS: Record<LocaleCode, GateLocalePack> = {
       alertTitle: 'حجوزات رأس السنة الرسمية 31 ديسمبر',
       alertBody:
         'لليلة رأس السنة في Gate Milano (PERREO XL) يتم حجز التذاكر وطاولات VIP مباشرة عبر كونسيرج Nightlife Milan على واتساب +39 351 912 7047 بدفع مسبق 100%.',
-      bookingSubtitle: 'تحقق من التوفر عبر واتساب وأكمل الدفع المسبق عبر البطاقة البنكية أو التحويل لاستلام التأكيد.',
+      bookingSubtitle: 'تحقق من التوفر عبر واتساب وأكمل الدفع المسبق بالبطاقة عبر الإنترنت أو برابط الدفع لاستلام التأكيد.',
       shots: ['القاعة الرئيسية في Gate Milano', 'أجواء الريغيتون والبار', 'منطقة طاولات حلبة الرقص وVIP', 'مدخل Via Valtellina'],
     },
   ),
@@ -641,7 +641,7 @@ const ALL_GATE_PACKS: Record<LocaleCode, GateLocalePack> = {
       tocPrices: '2. Vstupenky dle času a VIP stoly',
       alertTitle: 'OFICIÁLNÍ SILVESTROVSKÉ REZERVACE 31. PROSINCE',
       alertBody: 'Na Silvestra v Gate Milano (PERREO XL) se vstupenky i VIP stoly rezervují přímo přes WhatsApp +39 351 912 7047 se 100% platbou předem.',
-      bookingSubtitle: 'Ověřte dostupnost na WhatsAppu a uhraďte 100% platební kartou online nebo převodem.',
+      bookingSubtitle: 'Ověřte dostupnost na WhatsAppu a uhraďte 100% platební kartou online nebo platebním odkazem.',
       shots: ['Hlavní sál Gate Milano', 'Reggaeton bar a atmosféra', 'Stoly na parketu a VIP Privé', 'Vstup Via Valtellina'],
     },
   ),

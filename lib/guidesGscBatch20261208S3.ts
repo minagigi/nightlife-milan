@@ -225,7 +225,7 @@ export function buildClosedVenuesHtml(locale: LocaleCode): string {
       'Fabrique Milano · Via Fantoli 9',
       `${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${getLocalizedVenueSlug35('fabrique-milano', locale)}`,
       tl.statusClosed,
-      `Gate Milano PERREO XL (20-50 EUR · 24-60 EUR ${ui.online}), Magazzini Generali (30 EUR), REPVBLIC (45 EUR ${ui.waTransfer0} · 54 EUR ${ui.online})`,
+      `Gate Milano PERREO XL (20-50 EUR · 24-60 EUR ${ui.online}), Magazzini Generali (30 EUR), REPVBLIC (45 EUR ${ui.listPriceLabel} · 54 EUR ${ui.online})`,
     ],
     [
       'Ceresio 7 Milano · Via Ceresio 7',
@@ -274,7 +274,7 @@ export function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'REPVBLIC Milano',
       'Repubblica · Piazza della Repubblica 12',
       'House, Hip-Hop & Commercial',
-      `45 EUR (${ui.waTransfer0}) · 54 EUR (${ui.online}) · ${ui.vip} 600 / 1.200 EUR`,
+      `45 EUR (${ui.listPriceLabel}) · 54 EUR (${ui.online}) · ${ui.vip} 600 / 1.200 EUR`,
       linkTag(capodannoEventPath('capodanno-repvblic-milano', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -531,7 +531,7 @@ function renderVipTablesSuperPrive2027Guide(locale: LocaleCode): RenderedGuide {
         'REPVBLIC Milano',
         'Piazza della Repubblica 12 · M3 Repubblica',
         lx.rowVipRep,
-        `600 / 1.200 EUR (${ui.waTransfer0})`,
+        `600 / 1.200 EUR (${ui.listPriceLabel})`,
         linkTag(repUrl, tl.statusConfirmed, locale),
       ],
       [
@@ -559,7 +559,7 @@ function renderVipTablesSuperPrive2027Guide(locale: LocaleCode): RenderedGuide {
       [
         `1. ${lx.vip_disp} · Floor / Dehor`,
         lx.rowTierFloor,
-        `240 - 600 EUR (${ui.waTransfer0} / ${ui.online} (20%))`,
+        `240 - 600 EUR (${ui.listPriceLabel} / ${ui.online} (20%))`,
         linkTag(discoCat, lx.vip_anc, locale),
       ],
       [
@@ -613,7 +613,7 @@ function renderVipTablesSuperPrive2027Guide(locale: LocaleCode): RenderedGuide {
         'REPVBLIC Milano (Piazza Repubblica 12)',
         ax.vip_t3_r4_c2,
         ax.vip_t3_r4_c3,
-        '600/1.200 (0%) · 720/1.440 (20%)',
+        '600/1.200 → 720/1.440 EUR (20%)',
         linkTag(repUrl, tl.statusConfirmed, locale),
       ],
       [

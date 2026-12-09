@@ -227,7 +227,7 @@ function buildClosedVenuesHtml(locale: LocaleCode): string {
       'Fabrique Milano · Via Fantoli 9',
       `${localePrefix(locale)}/${getLocalizedDir35('clubs', locale)}/${getLocalizedVenueSlug35('fabrique-milano', locale)}`,
       tl.statusClosed,
-      `Gate Milano PERREO XL (20-50 EUR · 24-60 EUR ${ui.online}), Magazzini Generali (30 EUR), REPVBLIC (45 EUR ${ui.waTransfer0} · 54 EUR ${ui.online})`,
+      `Gate Milano PERREO XL (20-50 EUR · 24-60 EUR ${ui.online}), Magazzini Generali (30 EUR), REPVBLIC (45 EUR ${ui.listPriceLabel} · 54 EUR ${ui.online})`,
     ],
     [
       'Ceresio 7 Milano · Via Ceresio 7',
@@ -276,7 +276,7 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'REPVBLIC Milano',
       'Repubblica · Piazza della Repubblica 12',
       'House, Hip-Hop & Commercial',
-      `45 EUR (${ui.waTransfer0}) · 54 EUR (${ui.online}) · ${ui.vip} 600 / 1.200 EUR`,
+      `45 EUR (${ui.listPriceLabel}) · 54 EUR (${ui.online}) · ${ui.vip} 600 / 1.200 EUR`,
       linkTag(capodannoEventPath('capodanno-repvblic-milano', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -487,25 +487,25 @@ function renderOrthodoxNye2027Guide(locale: LocaleCode): RenderedGuide {
       [
         'Just Me Milano · Gold Seafood Gala (13/01/2027)',
         lx.rowOrtGold,
-        `80 EUR (0% Xceed #251019 / ${ui.waTransfer0}) · 96 EUR (${ui.online} (20%))`,
+        `80 EUR (0% Xceed #251019 / ${ui.listPriceLabel}) · 96 EUR (${ui.online} (20%))`,
         linkTag(ortUrl, lx.ort_anc, locale),
       ],
       [
         'Just Me Milano · Silver Gala Dinner (13/01/2027)',
         lx.rowOrtSilver,
-        `60 EUR (0% Xceed #251019 / ${ui.waTransfer0}) · 72 EUR (${ui.online} (20%))`,
+        `60 EUR (0% Xceed #251019 / ${ui.listPriceLabel}) · 72 EUR (${ui.online} (20%))`,
         linkTag(ortUrl, tl.statusConfirmed, locale),
       ],
       [
         'Just Me Milano · Club Entry (13/01/2027)',
         lx.rowOrtClub,
-        `20 EUR (0% Xceed #251019 / ${ui.waTransfer0}) · 24 EUR (${ui.online} (20%))`,
+        `20 EUR (0% Xceed #251019 / ${ui.listPriceLabel}) · 24 EUR (${ui.online} (20%))`,
         linkTag(ortUrl, tl.statusConfirmed, locale),
       ],
       [
         'Just Me Milano · VIP Tables & Bottle Service',
         lx.rowOrtVip,
-        `WhatsApp +39 351 912 7047 (${ui.waTransfer0} / ${ui.online} (20%))`,
+        `WhatsApp +39 351 912 7047 (${ui.listPriceLabel} / ${ui.online} (20%))`,
         linkTag(ortUrl, tl.statusConfirmed, locale),
       ],
     ],
@@ -791,7 +791,7 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
         'REPVBLIC Milano',
         'Piazza della Repubblica 12 · M3 Repubblica',
         lx.rowBalRep,
-        `45 EUR (${ui.waTransfer0}) · 54 EUR (${ui.online})`,
+        `45 EUR (${ui.listPriceLabel}) · 54 EUR (${ui.online})`,
         linkTag(repUrl, tl.statusConfirmed, locale),
       ],
       [
@@ -982,7 +982,7 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
     [
       [
         `${lx.city} · ${lx.uni_disp}`,
-        'Klarna · Scalapay · Affirm · Clearpay (20%) · 0% Xceed / WA',
+        'Klarna · Scalapay · Affirm · Clearpay (20%) · 0% Xceed',
         '20 - 60 EUR',
         linkTag(lowCat, lx.uni_anc, locale),
       ],

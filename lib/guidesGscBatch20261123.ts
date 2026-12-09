@@ -583,7 +583,7 @@ function renderPiazzaVaresePaviaCremonaGuide(locale: LocaleCode): RenderedGuide 
         'La Cantina Paderno (Nord Milano)',
         'Via Alessandro Volta 32, Paderno Dugnano (MI)',
         pt.varT2Cantina,
-        `60 EUR (${ui.waTransfer0}) · 72 EUR (${ui.online})`,
+        `60 EUR (${ui.listPriceLabel}) · 72 EUR (${ui.online})`,
         linkTag(cantinaPadernoUrl, pt.cantinaAnc, locale, true),
       ],
       [
@@ -838,7 +838,7 @@ function renderPiazzaCavourComoGuide(locale: LocaleCode): RenderedGuide {
       ['Terme di Sirmione · Aquaria Thermal', px.rowSirmioneProv, l.statusConfirmed, '198 EUR', l.rowSirmioneIncl, linkTag(sirmioneUrl, l.bookAction, locale, true)],
       ['QC Terme (Milano / S. Pellegrino / Bormio)', px.rowQcProv, l.statusTba, l.tbaLabel, l.rowQcMiIncl, linkTag(qcMiUrl, l.waitlistAction, locale, true)],
       ['Voya Rooftop Milano (20° Piano)', px.rowVoyaProv, l.statusPartner, `300 → 360 EUR · u11 100 → 120 EUR (${ui.online})`, l.rowVoyaIncl, linkTag(voyaUrl, l.bookAction, locale, true)],
-      ['Farinami Garden · Sesto San Giovanni', 'Sesto San Giovanni (MI) · Via Nino Bixio 1 (M1 Sesto Rondò)', l.statusConfirmed, `120 EUR (${ui.waTransfer0}) · 144 EUR (${ui.online})`, px.rowFarinamiIncl, linkTag(farinamiUrl, px.farinamiAnc, locale, true)],
+      ['Farinami Garden · Sesto San Giovanni', 'Sesto San Giovanni (MI) · Via Nino Bixio 1 (M1 Sesto Rondò)', l.statusConfirmed, `120 EUR (${ui.listPriceLabel}) · 144 EUR (${ui.online})`, px.rowFarinamiIncl, linkTag(farinamiUrl, px.farinamiAnc, locale, true)],
     ],
     true,
     locale,
@@ -852,7 +852,7 @@ function renderPiazzaCavourComoGuide(locale: LocaleCode): RenderedGuide {
         'Farinami Garden Sesto San Giovanni',
         'Via Nino Bixio 1, Sesto San Giovanni (MI) · M1 Sesto Rondò',
         px.t2FarinamiFormula,
-        `120 EUR (${ui.waTransfer0}) · 144 EUR (${ui.online})`,
+        `120 EUR (${ui.listPriceLabel}) · 144 EUR (${ui.online})`,
         linkTag(farinamiUrl, px.farinamiAnc, locale, true),
       ],
       [

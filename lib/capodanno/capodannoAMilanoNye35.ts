@@ -909,8 +909,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Noir Club & Restaurant Lissone في Via Davide Guarenti 17, 20851 Lissone (MB) (Lissone · Monza e Brianza)، وتقام الفعالية في الموعد 20:00 - 05:30."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ]
     },
@@ -3810,8 +3810,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Nepentha Club Milano في Piazza Armando Diaz 1, 20123 Milano (Piazza Diaz · Duomo Centro)، وتقام الفعالية في الموعد 20:30 - 05:00."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · Nepentha Club Milano",
@@ -7080,8 +7080,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Caciara Milano في Via Alessandro Tadino 5, 20124 Milano (Porta Venezia · Via Tadino)، وتقام الفعالية في الموعد 21:00 - 04:00."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · Caciara Milano",
@@ -10272,8 +10272,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Piperita Milano في Via San Sisto 3, 20123 Milano (Via San Sisto · Carrobbio / Duomo)، وتقام الفعالية في الموعد 20:00 - 04:00."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · Piperita Milano",
@@ -13542,8 +13542,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع StoPesce Agrate Brianza في Via Archimede 8, 20864 Agrate Brianza (MB) (Agrate Brianza · Monza e Brianza)، وتقام الفعالية في الموعد 20:30 - 02:30."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · StoPesce Agrate Brianza",
@@ -16562,8 +16562,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع La Cantina Paderno في Via Alessandro Volta 32, 20037 Paderno Dugnano (MI) (Paderno Dugnano · Nord Milano)، وتقام الفعالية في الموعد 20:30 - 04:00."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · La Cantina Paderno",
@@ -21935,8 +21935,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Stessa Direzione Milano في Via Privata Giampietrino 1, 20156 Milano (Bovisa / Certosa · Via Giampietrino)، وتقام الفعالية في الموعد 20:30 - 03:30."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · Stessa Direzione Milano",
@@ -24851,8 +24851,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Rotonda della Besana · Besana Bistrot في Via Enrico Besana 12, 20122 Milano (Cinque Giornate / Centro · Via Enrico Besana)، وتقام الفعالية في الموعد 20:30 - 03:30."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · Rotonda della Besana · Besana Bistrot",
@@ -27723,8 +27723,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Il Fortino Milano في Viale Bligny 44, 20136 Milano (Porta Romana / Bocconi · Viale Bligny)، وتقام الفعالية في الموعد 21:00 - 02:30."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · Il Fortino Milano",
@@ -30679,8 +30679,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Serendepico Milano في Piazza Castello 1, 20121 Milano (Piazza Castello 1 · Fronte Castello Sforzesco)، وتقام الفعالية في الموعد 20:30 - 04:30."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · Serendepico Milano",
@@ -33949,8 +33949,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Hierbas Milano في Via Luca Beltrami 1, 20121 Milano (Via Luca Beltrami 1 · Cairoli / Castello)، وتقام الفعالية في الموعد 20:30 - 04:00."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · Hierbas Milano",
@@ -37071,8 +37071,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع New York Lounge Milano في Via Fabio Filzi 33, 20124 Milano (Repubblica / Stazione Centrale · Via Fabio Filzi)، وتقام الفعالية في الموعد 21:00 - 03:30."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · New York Lounge Milano",
@@ -40263,8 +40263,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Agriturismo Dolce Luna Milano في Via Gaetano Airaghi 131, 20153 Milano (Parco Agricolo Sud · Via Airaghi (Ovest Milano))، وتقام الفعالية في الموعد 20:30 - 02:30."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · Agriturismo Dolce Luna Milano",
@@ -43533,8 +43533,8 @@ const CAPODANNO_AMILANO_NYE_35: Readonly<Record<CapodannoAMilanoNyeSlug, Readonl
           "a": "يقع Cascina Corten Milano في Via Pier Paolo Pasolini 3, 20151 Milano (Cascina Merlata / Nord-Ovest · Via Pasolini)، وتقام الفعالية في الموعد 20:30 - 03:00."
         },
         {
-          "q": "كيف يعمل الدفع الإلكتروني (+20%) والتحويل البنكي (0%)؟",
-          "a": "الدفع المباشر عبر nightlifemilan.com يضيف +20% مقابل Servizio di Conciergerie & Transaction Fees، بينما التحويل البنكي عبر واتساب +39 351 912 7047 يتم برسوم 0%."
+          "q": "كيف يعمل الدفع الإلكتروني؟",
+          "a": "يتم الدفع إلكترونياً على nightlifemilan.com أو عبر رابط دفع يرسله الكونسيرج على واتساب +39 351 912 7047، ويشمل Servizio di Conciergerie & Transaction Fees (20%)."
         }
       ],
       "menusHeading": "قائمة عشاء رأس السنة الرسمية 2027 · Cascina Corten Milano",
