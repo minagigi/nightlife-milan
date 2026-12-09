@@ -148,7 +148,7 @@ function mkTab(
     winterDatesSectionLead:
       'Voya Rooftop (25.12.2026) · JustMe Milano (13.01.2027) · The Box Courmayeur (04.12.2026 - 02.01.2027).',
     feeTransparencyNote:
-      '/single-pass (Klarna, Scalapay, Affirm, Afterpay): +20% Concierge Service & Transaction Fees (20%). WhatsApp +39 351 912 7047: 0%.',
+      '/single-pass (Klarna, Scalapay, Affirm, Afterpay): +20% Concierge Service & Transaction Fees (20%). WhatsApp +39 351 912 7047.',
   };
 }
 

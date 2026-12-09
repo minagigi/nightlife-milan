@@ -282,7 +282,7 @@ export default async function BottlePricesPage({ params }: Props) {
           <div className="p-5 rounded-xl border border-champagne/20 bg-champagne/[0.04] mb-8 max-w-2xl">
             <p className="font-sans text-champagne/60 text-[9px] tracking-[0.3em] uppercase mb-3">Quick Answer</p>
             <p className="font-sans text-white/70 text-sm leading-relaxed">
-              {tr(locale, 'Standard bottle in Milan: €120–200. Entry champagne (Moët): €200–350. Dom Pérignon: €500–900. VIP table from €200 (Play Club) to €1000+ (Armani Privé). Free service, quote in 10 min: WhatsApp +39 351 912 7047.', 'Bottiglia standard a Milano: €120–200. Champagne entry (Moët): €200–350. Dom Pérignon: €500–900. Tavolo VIP da €200 (Play Club) a €1000+ (Armani Privé). Servizio gratuito, preventivo in 10 min: WhatsApp +39 351 912 7047.')}
+              {tr(locale, 'Standard bottle in Milan: €120–200. Entry champagne (Moët): €200–350. Dom Pérignon: €500–900. VIP table from €200 (Play Club) to €1000+ (Armani Privé). Quote in 10 min: WhatsApp +39 351 912 7047.', 'Bottiglia standard a Milano: €120–200. Champagne entry (Moët): €200–350. Dom Pérignon: €500–900. Tavolo VIP da €200 (Play Club) a €1000+ (Armani Privé). Preventivo in 10 min: WhatsApp +39 351 912 7047.')}
             </p>
           </div>
 
@@ -443,7 +443,7 @@ export default async function BottlePricesPage({ params }: Props) {
               {tr(locale, 'Get a Custom Quote', 'Preventivo Personalizzato')}
             </h2>
             <p className="text-white/40 mb-6 text-sm font-light max-w-xl mx-auto">
-              {tr(locale, 'Tell us the venue, date and group size. Reply with exact quote in 10 minutes. Free.', 'Dicci il locale, la data e il numero di persone. Risposta con preventivo preciso in 10 minuti. Gratis.')}
+              {tr(locale, 'Tell us the venue, date and group size. Reply with exact quote in 10 minutes.', 'Dicci il locale, la data e il numero di persone. Risposta con preventivo preciso in 10 minuti.')}
             </p>
             <a
               href={getConciergeBookingUrl(locale, 'Bottle Price List', `${lp}/bottle-prices`)}

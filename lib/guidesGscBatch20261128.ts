@@ -192,7 +192,7 @@ function renderDressCodeGuide(locale: LocaleCode): RenderedGuide {
       ['Just Me Milano (ex Just Cavalli · 7/7)', 'Parco Sempione · Viale Camoens 2 (Torre Branca)', tl.dressBlackTie, 'Collared Shirt, Tailored Trousers, Leather Shoes', linkTag(jmClub, '0% Partner', locale)],
       ['Voya Rooftop Milano (20F · 85 m)', 'Viale Achille Papa 30 (M5 Portello)', tl.dressEveningElegance, 'Cocktail Chic, Smart Jacket, Zero Sportswear', linkTag(voyaClub, tl.statusConfirmed, locale)],
       ['Pineta Milano · The Grace Club · 55 Milano', 'Via Messina 38 (M5) & Via P. della Francesca 55', tl.dressSmartChic, 'Shirt + Dark Leather Low-Tops Accepted w/ Blazer', linkTag(pinClub, '0% Partner', locale)],
-      ['REPVBLIC · Gattopardo · MIB · The Club', 'Repubblica · Sempione · Affari · Brera / Como', tl.dressSmartChic, 'Smart Casual Chic · Balanced M/F or VIP Table', linkTag(repClub, 'WhatsApp 0%', locale)],
+      ['REPVBLIC · Gattopardo · MIB · The Club', 'Repubblica · Sempione · Affari · Brera / Como', tl.dressSmartChic, 'Smart Casual Chic · Balanced M/F or VIP Table', linkTag(repClub, 'WhatsApp', locale)],
       ['Volt · Amnesia · Gate · Tunnel · Magazzini', 'Vetra M4 · Repetti · Isola M5 · Ripamonti', tl.dressUrbanChic, 'Curated Monochrome Black & Street-Luxury (18+/21+)', linkTag(voltClub, tl.statusConfirmed, locale)],
     ],
     locale,
@@ -310,7 +310,7 @@ function renderRhoFieraTerracesGuide(locale: LocaleCode): RenderedGuide {
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thDressCode, tl.thStatus],
     [
       ['Voya Rooftop 20° Piano (85 m Sky Terrace)', 'Viale Achille Papa 30 · M1->M5 Portello (12 min)', tl.voyaRates, tl.dressBlackTie, linkTag(voyaClub, tl.statusConfirmed, locale)],
-      ['55 Milano (1.000 sqm Loft + Open Terrace)', 'Via P. della Francesca 55 · M1->M5 Gerusalemme (15 min)', tl.fiftyFiveRates, tl.dressSmartChic, linkTag(fifClub, 'WhatsApp 0%', locale)],
+      ['55 Milano (1.000 sqm Loft + Open Terrace)', 'Via P. della Francesca 55 · M1->M5 Gerusalemme (15 min)', tl.fiftyFiveRates, tl.dressSmartChic, linkTag(fifClub, 'WhatsApp', locale)],
       ['Just Me Milano (Torre Branca Garden & Dome)', 'Parco Sempione · M1 Cadorna / Lotto (16 min · 7/7)', tl.justMeRates, tl.dressBlackTie, linkTag(jmClub, '0% Partner', locale)],
       ['Pineta Milano & The Grace Club (Dinner Show)', 'Via Messina 38 · M1->M5 Cenisio (17 min)', tl.pinetaRates, tl.dressSmartChic, linkTag(pinClub, '0% Partner', locale)],
       ['Radio Rooftop 10F & Carlsberg Øl Porta Nuova', 'Via Marco Polo 18 & Bastioni P.ta Nuova 9 (20 min)', 'Skyline Tapas · 75 EUR Corporate Dinner', tl.dressEveningElegance, linkTag(radioGuide, tl.statusConfirmed, locale)],

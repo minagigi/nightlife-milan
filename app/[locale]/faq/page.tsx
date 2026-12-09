@@ -71,11 +71,11 @@ export default async function FAQPage({ params }: Props) {
       faqs: [
         {
           q: tr(locale, 'How do I book a VIP table in Milan?', 'Come si prenota un tavolo VIP a Milano?'),
-          a: tr(locale, 'The fastest way is WhatsApp at +39 351 912 7047. Tell us the venue, date, group size and budget. Reply guaranteed in 10 minutes. The service is completely free — we earn a commission from the venue, not from you.', 'Il modo più rapido è WhatsApp al +39 351 912 7047. Dicci il locale, la data, il numero di persone e il budget. Risposta garantita in 10 minuti. Il servizio è completamente gratuito — guadagniamo una commissione dal locale, non da te.'),
+          a: tr(locale, 'The fastest way is WhatsApp at +39 351 912 7047. Tell us the venue, date, group size and budget. Reply guaranteed in 10 minutes. Advice is free; online payments include Concierge Service & Transaction Fees (20%).', 'Il modo più rapido è WhatsApp al +39 351 912 7047. Dicci il locale, la data, il numero di persone e il budget. Risposta garantita in 10 minuti. La consulenza è gratuita; i pagamenti online includono Servizio di Conciergerie & Transaction Fees (20%).'),
         },
         {
           q: tr(locale, 'How much does a booking through Nightlife Milan cost?', 'Quanto costa una prenotazione tramite Nightlife Milan?'),
-          a: tr(locale, '100% free. We add no extra costs on top of the venue\'s price. We earn a commission from the club when you bring your group — you pay nothing extra.', 'Il nostro servizio è gratuito al 100%. Non aggiungiamo costi extra rispetto al prezzo concordato con il locale. Guadagniamo una commissione dal club quando porti il tuo gruppo — tu non paghi nulla di più.'),
+          a: tr(locale, 'Advice on WhatsApp is free. Bookings are paid online (site checkout or payment link) and include Concierge Service & Transaction Fees (20%). Xceed tickets for Just Me, Pineta, Aria and JustMe Garda are the only 0% option.', 'La consulenza su WhatsApp è gratuita. Le prenotazioni si pagano online (checkout sul sito o link di pagamento) e includono Servizio di Conciergerie & Transaction Fees (20%). I biglietti Xceed per Just Me, Pineta, Aria e JustMe Garda sono l\'unica opzione allo 0%.'),
         },
         {
           q: tr(locale, 'What is the difference between guestlist and VIP table?', 'Qual è la differenza tra guestlist e tavolo VIP?'),
@@ -213,7 +213,7 @@ export default async function FAQPage({ params }: Props) {
           <div className="p-5 rounded-xl border border-champagne/20 bg-champagne/[0.04] mb-12">
             <p className="font-sans text-champagne/60 text-[9px] tracking-[0.3em] uppercase mb-3">{tr(locale, 'Quick Answer', 'Risposta Rapida')}</p>
             <p className="font-sans text-white/70 text-sm leading-relaxed">
-              {tr(locale, 'To book: WhatsApp +39 351 912 7047 (reply in 10 min, free service). Dress code: elegant mandatory for luxury clubs, no technical sneakers. Min age: 18 (21+ for top venues). Hours: aperitivo from 19:00, clubs from 22:30-23:30, closing at 5:00-6:00 AM.', 'Per prenotare: WhatsApp +39 351 912 7047 (risposta in 10 min, servizio gratuito). Dress code: elegante obbligatorio per i club di lusso, no sneakers tecniche. Età minima: 18 anni (21+ per i locali top). Orari: aperitivo dalle 19:00, club dalle 22:30-23:30, chiusura alle 5:00-6:00.')}
+              {tr(locale, 'To book: WhatsApp +39 351 912 7047 (reply in 10 min). Dress code: elegant mandatory for luxury clubs, no technical sneakers. Min age: 18 (21+ for top venues). Hours: aperitivo from 19:00, clubs from 22:30-23:30, closing at 5:00-6:00 AM.', 'Per prenotare: WhatsApp +39 351 912 7047 (risposta in 10 min). Dress code: elegante obbligatorio per i club di lusso, no sneakers tecniche. Età minima: 18 anni (21+ per i locali top). Orari: aperitivo dalle 19:00, club dalle 22:30-23:30, chiusura alle 5:00-6:00.')}
             </p>
           </div>
 

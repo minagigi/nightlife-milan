@@ -456,7 +456,7 @@ function renderRadioRooftopGuide(locale: LocaleCode): RenderedGuide {
       ['Radio Rooftop Milano (10° Piano)', 'Via Marco Polo 18 (ME Milan Il Duca)', 'Skyline Tapas & Deep House Lounge', '200 EUR F&B (130+70) / 200 Drinks', linkTag(radNye, tl.statusConfirmed, locale)],
       ['Voya Rooftop Milano (20° Piano · 85m)', 'Viale Achille Papa 30 (CityLife M5)', 'Panoramic Dining & VIP 300-500+ EUR', '300 EUR 6-Course (360 Online)', linkTag(voyaNye, tl.statusConfirmed, locale)],
       ['Just Me Milano · Torre Branca Dome', 'Viale Luigi Camoens 2 (Parco Sempione)', 'Open 7/7 · VIP 320-1.000 EUR', '80 EUR Party · 300 EUR Gatsby Gala', linkTag(jmNye, tl.statusConfirmed, locale)],
-      ['REPVBLIC Milano (200 m Walk)', 'Piazza della Repubblica 12 (M3)', 'VIP 300 / 600 EUR (WhatsApp 0% Fee)', '45 EUR · VIP 600 / 1.200 EUR', linkTag(repNye, tl.statusConfirmed, locale)],
+      ['REPVBLIC Milano (200 m Walk)', 'Piazza della Repubblica 12 (M3)', 'VIP 300 / 600 EUR (WhatsApp)', '45 EUR · VIP 600 / 1.200 EUR', linkTag(repNye, tl.statusConfirmed, locale)],
       ['Ceresio 7 Milano (Holiday Closure)', 'Via Ceresio 7 (Porta Volta)', 'Closed Dec 31 - Jan 3 (Reopens Jan 4)', '0 EUR (Closed)', linkTag(cerNye, tl.statusClosed, locale)],
     ],
     locale,

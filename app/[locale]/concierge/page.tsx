@@ -162,8 +162,8 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
       q: tr(locale, 'Is the Milan nightlife concierge service free?', 'Il servizio Concierge Nightlife Milan è davvero gratuito?'),
       a: tr(
         locale,
-        'Yes. Our concierge assistance is 100% free for guests with zero agency markup: you pay the official minimum spend or guest-list entry directly at the club cashier.',
-        'Sì. L’assistenza concierge è 100% gratuita e senza alcun sovrapprezzo di agenzia: paghi il minimum spend ufficiale o l’ingresso ridotto direttamente alla cassa del locale.'
+        'Advice on WhatsApp is free. Bookings are paid online (site checkout or payment link) and include Concierge Service & Transaction Fees (20%). Xceed tickets for Just Me, Pineta, Aria and JustMe Garda are the only 0% option.',
+        'La consulenza su WhatsApp è gratuita. Le prenotazioni si pagano online (checkout sul sito o link di pagamento) e includono Servizio di Conciergerie & Transaction Fees (20%). I biglietti Xceed per Just Me, Pineta, Aria e JustMe Garda sono l\'unica opzione allo 0%.'
       ),
     },
     {
@@ -198,8 +198,8 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
     name: tr(locale, 'Milan Nightlife Concierge Service', 'Servizio Concierge Vita Notturna Milano'),
     description: tr(
       locale,
-      'Official WhatsApp concierge desk for VIP table reservations, nominal guest lists, bottle service menus, and nightlife planning in Milan. Free service for guests.',
-      'Desk WhatsApp ufficiale per prenotazione tavoli VIP, liste nominali, listini bottiglie e organizzazione serate a Milano. Servizio gratuito per gli ospiti.'
+      'Official WhatsApp concierge desk for VIP table reservations, nominal guest lists, bottle service menus, and nightlife planning in Milan.',
+      'Desk WhatsApp ufficiale per prenotazione tavoli VIP, liste nominali, listini bottiglie e organizzazione serate a Milano.'
     ),
     provider: {
       '@type': 'Organization',
@@ -225,12 +225,6 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
       addressCountry: 'IT',
     },
     serviceType: 'Nightlife Concierge',
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'EUR',
-      description: 'Free concierge service with zero agency booking fees',
-    },
   };
 
   const faqSchema = {

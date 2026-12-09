@@ -354,7 +354,7 @@ function buildLocalizedPack(L: NativePackInput): Gsc20261208S3PotenziaLexicon {
     var_faq_q: L.var_faq_q,
     var_faq_a: L.var_faq_a,
     varSqCantinaMusic: `${L.buffetWord} + ${L.drinkBottleWord} + DJ Set 360° (20:30-04:00 · ${L.parkingWord})`,
-    varSqCantinaRate: `60 EUR (0% ${L.waWord}) · 72 EUR (${L.onlineWord} (20%)) · 50 EUR ${L.soldOutWord}`,
+    varSqCantinaRate: `60 EUR · 72 EUR ${L.onlineWord} (20%) · 50 EUR ${L.soldOutWord}`,
     varSqPiazzeMusic: `${L.freeSqWord} (21:00-02:30)`,
     varSqPiazzeRate: `0 EUR (${L.freeSqWord})`,
     varSqGarlascoMusic: `${L.clubWord} & ${L.buffetWord} (20:00-07:00)`,

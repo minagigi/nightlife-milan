@@ -11,6 +11,7 @@ import importlib.util
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -26,6 +27,7 @@ TAG = re.compile(r"<script(?![^>]*application/ld\+json)[^>]*>.*?</script>|<style
 
 
 def get(url, timeout=40):
+    url = urllib.parse.quote(url, safe=":/?&=%#@+,;~!$'()*")
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.status, r.read().decode("utf-8", "ignore")

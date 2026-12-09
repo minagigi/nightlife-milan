@@ -413,13 +413,13 @@ export default async function ThisWeekPage({ params }: Props) {
             </div>
             <div className="p-6 rounded-lg border border-white/8 bg-white/[0.02]">
               <h3 className="font-sans text-champagne text-xs font-bold tracking-widest uppercase mb-3">
-                {tr(locale, 'Free Service', 'Servizio Gratuito')}
+                {tr(locale, 'Free Advice', 'Consulenza Gratuita')}
               </h3>
               <p className="font-sans text-white/50 text-sm leading-relaxed">
                 {tr(
                   locale,
-                  'Our concierge service is completely free. You pay the official venue price directly at the door.',
-                  'Il nostro servizio di concierge è completamente gratuito. Paghi il listino ufficiale direttamente alla cassa del locale.',
+                  'Advice on WhatsApp is free. Bookings are paid online and include Concierge Service & Transaction Fees (20%).',
+                  'La consulenza su WhatsApp è gratuita. Le prenotazioni si pagano online e includono Servizio di Conciergerie & Transaction Fees (20%).',
                 )}
               </p>
             </div>

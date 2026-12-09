@@ -23,6 +23,10 @@ PATTERNS = [
     r"уплат\w*\s+на\s+рачун", r"перевод\w*\s+на\s+(сч|карт)", r"pervedim", r"nakazil", r"transferim\w*\s+bankar",
     r"\bEFT\b", r"\b(by|via|per)\s+(instant\s+|direct\s+)?transfer\b", r"instant\s+transfer", r"direct\s+transfer",
     r"versamento", r"bainc\b", r"uplat\w*\s+na\s+(ra[čc]un|[úu][čc]et)", r"(?<![\d.,])0\s*%[^.;；。\n]{0,40}whatsapp", r"(?<![\d.,])0\s*%[^.;；。\n]{0,25}transf", r"transf\w*\s*(WA|0\s*%)", r"\bWA\s+transf",
+    # 9 dic 2026, dopo il controllo online: "0%" scritto prima di un ${...wa...} e WhatsApp seguito da 0% o da "canali esenti" in ogni lingua
+    r"(?<![\d.,])0\s*%\s*\$\{[^}]*wa", r"whats\s*app[^.;；。\n]{0,70}(?<![\d.,])0\s*%",
+    r"whats\s*app[^.;；。\n]{0,60}(exempt|esent[ie]\b|exent[oa]s|sans frais|geb[üu]hrenfrei|lisatasuta|lisämaksut|avgiftsfri|gebyrfri|gjaldlaus|pa komision|ek ücretsiz|المعفاة|免附加费|零手续费)",
+    r"0\s*%\s*免",
 ]
 RX = re.compile("|".join(PATTERNS), re.IGNORECASE)
 

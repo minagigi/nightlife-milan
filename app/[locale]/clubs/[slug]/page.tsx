@@ -1319,13 +1319,13 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
       nearestMetro: 'M5 Purple Line Cenisio (180 m, 3 min walk) or Tram 12 & 14 right outside Via Messina 38',
       pricingTable: [
         { zone: 'Singing Aperitivo / Royal Buffet (from 20:30)', price: '€15 - €25 / person', details: 'Reserved table beneath the crystal chandeliers, gourmet buffet, 1 drink & live vocal show' },
-        { zone: 'Club Entry via Official Xceed / Guestlist', price: 'From €15 - €20 w/ drink', details: 'Direct zero-fee fast-pass on Xceed (nightlifemilan-1) or WhatsApp accreditation' },
+        { zone: 'Club Entry via Official Xceed / Guestlist', price: 'From €15 - €20 w/ drink', details: 'Direct zero-fee fast-pass on Xceed (nightlifemilan-1); guestlist help on WhatsApp' },
         { zone: 'Main Room & Elevated Privé VIP Tables', price: '€300 - €900 (6-10 guests)', details: '100% bottle spending credit with skip-the-line hostess admission' },
         { zone: 'Moulin Rouge NYE 2027 (Dec 31 · 20:30-05:00)', price: '€40 Buffet/Club · €160 Gala', details: 'Official partner rates: €40 Royal Buffet, €40 Club, €160 Gala (wine 1/3), VIP Tables €300-€1,500' },
       ],
       insiderTips: [
         'Pineta is Milan’s top venue when your group wants both an electric Italian singing dinner at 20:30 and two full dancefloors (Commercial/House + Reggaeton/Hip-Hop) till 05:00.',
-        'Book directly via our official Xceed partner link or WhatsApp (+39 351 912 7047) with 0% agency markup.',
+        'Book tickets directly via our official Xceed partner link (nightlifemilan-1) with 0% agency markup. For tables and help, message us on WhatsApp (+39 351 912 7047).',
       ],
       faqs: [
         {
@@ -1339,12 +1339,12 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
       ],
     },
     it: {
-      tagline: 'Scelta Top N.2 Partner | Aperitivo e Cena Cantata sotto i Lampadari di Cristallo, Doppia Sala House/Urban e Zero Commissioni (Via Messina 38)',
+      tagline: 'Scelta Top N.2 Partner | Aperitivo e Cena Cantata sotto i Lampadari di Cristallo, Doppia Sala House/Urban e Biglietti Xceed a Zero Commissioni (Via Messina 38)',
       highlights: [
         'Salone monumentale in Via Messina 38 (Porta Garibaldi / M5 Cenisio) illuminato da iconici lampadari di cristallo',
         'Celebre Aperitivo Cantato e Cena Spettacolo ogni Venerdì e Sabato dalle 20:30 prima della discoteca',
         'Doppia anima musicale: Main Room (Vocal House, Commerciale e Hit Cantate) + Urban Room (Hip-Hop, Reggaeton e Tr3ndy Society)',
-        'Capodanno 2027 Moulin Rouge Partner Ufficiale: Buffet 40€, Solo Club 40€, Cena di Gala 160€ e Tavoli VIP 300-1.500€ a zero commissioni',
+        'Capodanno 2027 Moulin Rouge Partner Ufficiale: Buffet 40€, Solo Club 40€, Cena di Gala 160€ e Tavoli VIP 300-1.500€',
       ],
       musicStyle: 'Aperitivo e Cena Cantata Italiana (20:30-23:30) · Vocal House, Commerciale, Reggaeton e Hip-Hop (23:30-05:00)',
       crowdProfile: '20-42 anni | Pubblico milanese elegante, compleanni, feste di laurea, addii al nubilato e tavoli VIP',
@@ -1352,13 +1352,13 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
       nearestMetro: 'M5 Lilla Cenisio (180 m, 3 min a piedi) oppure Tram 12 e 14 davanti a Via Messina 38',
       pricingTable: [
         { zone: 'Aperitivo Cantato & Tavolo Riservato (dalle 20:30)', price: '15€ - 25€ / persona', details: 'Tavolo d’appoggio sotto i lampadari di cristallo, royal buffet, 1 drink e show cantato' },
-        { zone: 'Ingresso Club Ufficiale Xceed / Lista', price: 'Da 15€ - 20€ con drink', details: 'Salta-fila ufficiale a zero commissioni su Xceed (nightlifemilan-1) o WhatsApp' },
+        { zone: 'Ingresso Club Ufficiale Xceed / Lista', price: 'Da 15€ - 20€ con drink', details: 'Salta-fila ufficiale a zero commissioni su Xceed (nightlifemilan-1); lista con assistenza su WhatsApp' },
         { zone: 'Tavoli VIP Pista & Privé Rialzato', price: '300€ - 900€ (6-10 ospiti)', details: '100% credito in bottiglie con accoglienza prioritaria hostess' },
         { zone: 'Capodanno 2027 Moulin Rouge (31/12 · 20:30-05:00)', price: '40€ Buffet/Club · 160€ Gala', details: 'Tariffe partner: Royal Buffet 40€, Club 40€, Gala 160€ (vino 1/3), Tavoli VIP 300-1.500€' },
       ],
       insiderTips: [
         'Il Pineta è la scelta n.1 a Milano quando il gruppo vuole unire l’energia della cena cantata italiana alle 20:30 e due vere piste da ballo (House/Commerciale + Urban/Reggaeton) fino alle 05:00.',
-        'Prenotando tramite il canale ufficiale Nightlife Milan (Xceed o WhatsApp +39 351 912 7047) paghi il listino puro del locale con 0% commissioni.',
+        'Comprando i biglietti sul link ufficiale Xceed di Nightlife Milan (nightlifemilan-1) paghi il listino puro del locale con 0% commissioni. Per tavoli e assistenza scrivici su WhatsApp +39 351 912 7047.',
       ],
       faqs: [
         {

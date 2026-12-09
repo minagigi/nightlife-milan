@@ -144,7 +144,7 @@ export default function BookingForm({ lang, prefilledDate, venueName, eventName 
         </button>
 
         <p className="text-center text-white/40 text-xs">
-          {eventText(lang, 'We reply in under 10 minutes · Free service', 'Ti risponderemo in meno di 10 minuti · Servizio gratuito', 'Respondemos em menos de 10 minutos · Serviço gratuito')}
+          {eventText(lang, 'We reply in under 10 minutes', 'Ti risponderemo in meno di 10 minuti', 'Respondemos em menos de 10 minutos')}
         </p>
       </div>
     </form>

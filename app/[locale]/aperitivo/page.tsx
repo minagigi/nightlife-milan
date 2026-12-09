@@ -127,7 +127,7 @@ const tips = [
   },
   {
     title: 'Book in advance?',
-    body: 'For Friday and Saturday, always book. Weekday aperitivo is walk-in friendly. Our concierge can reserve your table at no extra cost.',
+    body: 'For Friday and Saturday, always book. Weekday aperitivo is walk-in friendly. Our concierge can reserve your table.',
   },
 ];
 
@@ -238,7 +238,7 @@ export default async function AperitivoPage({ params }: { params: Promise<{ loca
             <p className="font-sans text-champagne/60 text-[9px] tracking-[0.3em] uppercase mb-3">{tr(locale, 'Quick Answer')}</p>
             <p
               className="font-sans text-white/70 text-sm leading-relaxed"
-              dangerouslySetInnerHTML={{ __html: tr(locale, 'Aperitivo in Milan runs <strong class="text-white">18:00–21:00</strong>. Arrive by <strong class="text-white">18:30</strong> on weekends to get a table. Top spots: <strong class="text-white">Pineta</strong> (Via Messina 38, from €15), <strong class="text-white">Voya Rooftop</strong> (20th floor, from €20), Navigli canal bars (from €10). Book Friday and Saturday via <strong class="text-white">WhatsApp +39 351 912 7047</strong> — free, reply in 10 min.') }}
+              dangerouslySetInnerHTML={{ __html: tr(locale, 'Aperitivo in Milan runs <strong class="text-white">18:00–21:00</strong>. Arrive by <strong class="text-white">18:30</strong> on weekends to get a table. Top spots: <strong class="text-white">Pineta</strong> (Via Messina 38, from €15), <strong class="text-white">Voya Rooftop</strong> (20th floor, from €20), Navigli canal bars (from €10). Book Friday and Saturday via <strong class="text-white">WhatsApp +39 351 912 7047</strong> — reply in 10 min.') }}
             />
           </div>
 
