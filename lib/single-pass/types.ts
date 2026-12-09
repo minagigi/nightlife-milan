@@ -59,6 +59,7 @@ export type SinglePassVenueId =
   | 'la-cantina-paderno'
   | 'farinami-garden'
   | 'money-club-milano'
+  | 'autodromo-monza'
   | 'stessa-direzione'
   | 'rotonda-besana'
   | 'il-fortino-milano'
@@ -128,6 +129,8 @@ export type SinglePassSku = {
   descriptionEn: string;
   arrivalTime: string;
   basePriceCents: number;
+  /** Prezzo a data: fino a untilISO (escluso) vale basePriceCents della fase; dopo l'ultima fase vale basePriceCents dello SKU. */
+  priceSchedule?: ReadonlyArray<{ untilISO: string; basePriceCents: number }>;
   feeRate?: number;
   guestsPerUnit: number;
   genderPolicy: 'equal';

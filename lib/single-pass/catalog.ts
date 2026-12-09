@@ -100,6 +100,7 @@ export const CONFIRMED_CAPODANNO_SLUGS = new Set<string>([
   'capodanno-la-cantina-paderno',
   'capodanno-farinami-garden-sesto-san-giovanni',
   'capodanno-money-club-milano',
+  'capodanno-autodromo-monza',
   'capodanno-stessa-direzione-milano',
   'capodanno-rotonda-della-besana-milano',
   'capodanno-il-fortino-milano',
@@ -1341,6 +1342,27 @@ const RAW_SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
     "dressCodeIt": "In aggiornamento",
     "dressCodeEn": "To be confirmed",
     "posterSrc": "/images/events/capodanno-2027-posters/capodanno-money-club-milano.webp"
+  },
+  {
+    "id": "autodromo-monza",
+    "eventSlug": "capodanno-autodromo-monza",
+    "partner": false,
+    "name": "Capodanno in Autodromo 2027 · Autodromo Nazionale Monza",
+    "taglineIt": "Gran Gala di Capodanno all'Hospitality Building · cena con spettacolo, brindisi e party su due stage",
+    "taglineEn": "New Year’s Grand Gala at the Hospitality Building · dinner with show, toast and party on two stages",
+    "district": "Parco di Monza · Biassono (MB)",
+    "address": "Via Santa Maria delle Selve 17, 20853 Biassono (MB)",
+    "hours": "19:30 – 04:30",
+    "ageBandLabelIt": "Gala di Capodanno all'Autodromo Nazionale Monza, solo maggiorenni",
+    "ageBandLabelEn": "New Year’s gala at Autodromo Nazionale Monza, adults only",
+    "recommendedMinAge": 18,
+    "recommendedMaxAge": 65,
+    "strictMaxAge": null,
+    "musicIt": "Nuel b2b Trevor, Andrea Scaranna, Twenty Six · party a cura di Pictura × GetBusy",
+    "musicEn": "Nuel b2b Trevor, Andrea Scaranna, Twenty Six · party curated by Pictura × GetBusy",
+    "dressCodeIt": "Elegante, selezione all'ingresso",
+    "dressCodeEn": "Elegant, door selection",
+    "posterSrc": "/images/events/capodanno-2027-posters/capodanno-autodromo-monza.webp"
   },
   {
     "id": "stessa-direzione",
@@ -4964,6 +4986,76 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     "confirmed": true
   },
   {
+    "id": "autodromo-monza-gran-cenone",
+    "venueId": "autodromo-monza",
+    "category": "gala-dinner",
+    "featured": true,
+    "titleIt": "Capodanno in Autodromo 2027 · Gran Cenone con spettacolo & Party",
+    "titleEn": "Capodanno in Autodromo 2027 · Gala Dinner with Show & Party",
+    "descriptionIt": "Dalle 19:30 al primo piano dell'Hospitality Building: Gran Cenone di gala servito al tavolo con spettacolo, acqua, caffè, una bottiglia di vino ogni due ospiti e un drink; a mezzanotte lenticchie e cotechino, poi il party al secondo piano. Early bird 170 € fino al 12/12/2026, poi 180 €. Pagamento solo con carta su nightlifemilan.com, +20% Servizio di Conciergerie & Transaction Fees calcolato al checkout; anche con link di pagamento su WhatsApp +39 351 912 7047.",
+    "descriptionEn": "From 7:30 pm on the first floor of the Hospitality Building: served gala dinner with a show, water, coffee, one bottle of wine for every two guests and one drink; lentils and cotechino at midnight, then the party on the second floor. Early bird €170 until 12/12/2026, then €180. Card payment only on nightlifemilan.com, +20% Concierge Service & Transaction Fees at checkout; also via a payment link on WhatsApp +39 351 912 7047.",
+    "arrivalTime": "19:30",
+    "basePriceCents": 18000,
+    "priceSchedule": [
+      {
+        "untilISO": "2026-12-13T00:00:00+01:00",
+        "basePriceCents": 17000
+      }
+    ],
+    "requiresDietary": false,
+    "guestsPerUnit": 1,
+    "genderPolicy": "equal",
+    "maxQuantityPerOrder": 16,
+    "eventDateLabel": "2026-12-31",
+    "confirmed": true
+  },
+  {
+    "id": "autodromo-monza-brindisi-party",
+    "venueId": "autodromo-monza",
+    "category": "club-entry",
+    "featured": false,
+    "titleIt": "Capodanno in Autodromo 2027 · Brindisi e Party di Capodanno",
+    "titleEn": "Capodanno in Autodromo 2027 · New Year’s Toast & Party",
+    "descriptionIt": "Dalle 23:00 al secondo piano: un drink, flûte di spumante, panettone, lenticchie e cotechino a mezzanotte, countdown al coperto e party su due stage. Early bird 70 € fino al 12/12/2026, poi 90 €. Pagamento solo con carta su nightlifemilan.com, +20% Servizio di Conciergerie & Transaction Fees calcolato al checkout; anche con link di pagamento su WhatsApp +39 351 912 7047.",
+    "descriptionEn": "From 11 pm on the second floor: one drink, a flute of sparkling wine, panettone, lentils and cotechino at midnight, an indoor countdown and the party on two stages. Early bird €70 until 12/12/2026, then €90. Card payment only on nightlifemilan.com, +20% Concierge Service & Transaction Fees at checkout; also via a payment link on WhatsApp +39 351 912 7047.",
+    "arrivalTime": "23:00",
+    "basePriceCents": 9000,
+    "priceSchedule": [
+      {
+        "untilISO": "2026-12-13T00:00:00+01:00",
+        "basePriceCents": 7000
+      }
+    ],
+    "guestsPerUnit": 1,
+    "genderPolicy": "equal",
+    "maxQuantityPerOrder": 16,
+    "eventDateLabel": "2026-12-31",
+    "confirmed": true
+  },
+  {
+    "id": "autodromo-monza-party-drink",
+    "venueId": "autodromo-monza",
+    "category": "club-entry",
+    "featured": false,
+    "titleIt": "Capodanno in Autodromo 2027 · Party di Capodanno con una consumazione",
+    "titleEn": "Capodanno in Autodromo 2027 · New Year’s Party with One Drink",
+    "descriptionIt": "Dalle 00:30: ingresso al party con guest DJ e performer su due stage e un drink incluso, fino alle 04:00. Early bird 55 € fino al 12/12/2026, poi 65 €. Pagamento solo con carta su nightlifemilan.com, +20% Servizio di Conciergerie & Transaction Fees calcolato al checkout; anche con link di pagamento su WhatsApp +39 351 912 7047.",
+    "descriptionEn": "From 12:30 am: entry to the party with guest DJs and performers on two stages and one drink included, until 4 am. Early bird €55 until 12/12/2026, then €65. Card payment only on nightlifemilan.com, +20% Concierge Service & Transaction Fees at checkout; also via a payment link on WhatsApp +39 351 912 7047.",
+    "arrivalTime": "00:30",
+    "basePriceCents": 6500,
+    "priceSchedule": [
+      {
+        "untilISO": "2026-12-13T00:00:00+01:00",
+        "basePriceCents": 5500
+      }
+    ],
+    "guestsPerUnit": 1,
+    "genderPolicy": "equal",
+    "maxQuantityPerOrder": 16,
+    "eventDateLabel": "2026-12-31",
+    "confirmed": true
+  },
+  {
     "id": "stessa-direzione-cenone-90",
     "venueId": "stessa-direzione",
     "category": "gala-dinner",
@@ -5708,6 +5800,39 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
   },
 ];
 
+
+/**
+ * Prezzi a data (9 dic 2026, Capodanno in Autodromo 2027: early bird fino al 12/12 23:59, poi prezzo pieno).
+ * basePriceCents diventa un getter che legge l'ora corrente: checkout, carrello, API e schede leggono
+ * sempre il prezzo della fase in corso senza toccare chi lo usa.
+ */
+const SCHEDULED_FINAL_PRICE_CENTS = new WeakMap<object, number>();
+
+export function resolveScheduledBasePriceCents(
+  sku: Pick<SinglePassSku, 'priceSchedule'> & { basePriceCents: number },
+  nowMs: number = Date.now(),
+): number {
+  const phases = sku.priceSchedule;
+  const finalCents = SCHEDULED_FINAL_PRICE_CENTS.get(sku) ?? sku.basePriceCents;
+  if (!phases || phases.length === 0) return finalCents;
+  for (const phase of phases) {
+    if (nowMs < Date.parse(phase.untilISO)) return phase.basePriceCents;
+  }
+  return finalCents;
+}
+
+for (const sku of SINGLE_PASS_SKUS) {
+  if (!sku.priceSchedule || sku.priceSchedule.length === 0) continue;
+  const finalCents = sku.basePriceCents;
+  const phases = sku.priceSchedule;
+  SCHEDULED_FINAL_PRICE_CENTS.set(sku, finalCents);
+  Object.defineProperty(sku, 'basePriceCents', {
+    enumerable: true,
+    configurable: false,
+    get: () => resolveScheduledBasePriceCents({ basePriceCents: finalCents, priceSchedule: phases }),
+  });
+}
+
 export const SKU_BY_ID = new Map<string, SinglePassSku>(SINGLE_PASS_SKUS.map((s) => [s.id, s]));
 
 export const STOREFRONT_VENUE_ID_SET = new Set<SinglePassVenueId>(
@@ -5885,6 +6010,7 @@ const EVENT_SLUG_TO_VENUE_ID: Record<string, SinglePassVenueId> = {
   'capodanno-la-cantina-paderno': 'la-cantina-paderno',
   'capodanno-farinami-garden-sesto-san-giovanni': 'farinami-garden',
   'capodanno-money-club-milano': 'money-club-milano',
+  'capodanno-autodromo-monza': 'autodromo-monza',
   'capodanno-stessa-direzione-milano': 'stessa-direzione',
   'capodanno-rotonda-della-besana-milano': 'rotonda-besana',
   'capodanno-il-fortino-milano': 'il-fortino-milano',

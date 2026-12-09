@@ -27,6 +27,7 @@ import { getApricaWinterWeekNyeContent } from '@/lib/capodanno/apricaWinterWeek3
 import { getBergamoBresciaNyeContent } from '@/lib/capodanno/bergamoBresciaNye35';
 import { getCapodannoAMilanoEventContent35 } from '@/lib/capodanno/capodannoAMilanoNye35';
 import { getMoneyClubNyeContent } from '@/lib/capodanno/moneyClubNye35';
+import { getAutodromoMonzaNyeContent } from '@/lib/capodanno/autodromoMonzaNye35';
 import { getAlessandroMountainNyeContent } from '@/lib/capodanno/alessandroMountainNye35';
 import {
   buildFallbackLocalizedEventContent35,
@@ -696,6 +697,9 @@ function getOverrideEventContent(slug: string, locale: string): CapodannoLocaliz
   if (slug === 'capodanno-tom-the-ordinary-market-milano') return getTomNyeContent(locale);
   if (slug === 'capodanno-terrazza-duomo-21') return getTerrazzaDuomo21NyeContent(locale);
   if (slug === 'capodanno-money-club-milano') return getMoneyClubNyeContent(locale);
+  if (slug === 'capodanno-autodromo-monza') {
+    return { ...getAutodromoMonzaNyeContent(locale), programImageSrc: '/images/events/capodanno-2027-posters/capodanno-autodromo-monza-locandina-ufficiale.webp' };
+  }
   const cam35 = getCapodannoAMilanoEventContent35(slug, locale);
   if (cam35) return cam35;
   const alessandroMtn = getAlessandroMountainNyeContent(slug, locale);

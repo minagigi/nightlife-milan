@@ -30687,5 +30687,133 @@
     "preframed_4x5": "C:\\D_Worker_Mirror\\lavori\\capodanno-location-immagini-20261206\\B\\generati\\piazza-varese\\torre-civica-vera.preframe.jpg",
     "source_url": null,
     "mode": "real_photo_crop_no_grade_lottoB_20261207"
+  },
+  "autodromo-monza-01": {
+    "club": "autodromo-monza",
+    "raw_real_photo": "D:\\nightlife milan\\eventi-esterni\\capodanno-autodromo-2027\\flow\\sorgenti\\ref-int-5.6.jpg",
+    "raw_source": "fotogramma del video promozionale ufficiale (materiali Sinapps Events, 9 dic 2026), scritte tagliate",
+    "raw_sha256": "b6939124fdff25e7a73db4c068a2d913a0a4475506b0591fca0b15ba3ee42f12",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261209_autodromo",
+    "note": "nessun logo, insegna o cartello dell'Autodromo (ritocco sfocatura sui possibili emblemi), guardata con Read"
+  },
+  "autodromo-monza-01.webp": {
+    "club": "autodromo-monza",
+    "raw_real_photo": "D:\\nightlife milan\\eventi-esterni\\capodanno-autodromo-2027\\flow\\sorgenti\\ref-int-5.6.jpg",
+    "raw_source": "fotogramma del video promozionale ufficiale (materiali Sinapps Events, 9 dic 2026), scritte tagliate",
+    "raw_sha256": "b6939124fdff25e7a73db4c068a2d913a0a4475506b0591fca0b15ba3ee42f12",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261209_autodromo",
+    "note": "nessun logo, insegna o cartello dell'Autodromo (ritocco sfocatura sui possibili emblemi), guardata con Read"
+  },
+  "autodromo-monza-02": {
+    "club": "autodromo-monza",
+    "raw_real_photo": "D:\\nightlife milan\\eventi-esterni\\capodanno-autodromo-2027\\flow\\sorgenti\\ref-int-2.4.jpg",
+    "raw_source": "fotogramma del video promozionale ufficiale (materiali Sinapps Events, 9 dic 2026), scritte tagliate",
+    "raw_sha256": "52b5b5a677cc556e16551356a63e4ced470deca001be4e33eaf6dcb5cdc160e0",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261209_autodromo",
+    "note": "nessun logo, insegna o cartello dell'Autodromo (ritocco sfocatura sui possibili emblemi), guardata con Read"
+  },
+  "autodromo-monza-02.webp": {
+    "club": "autodromo-monza",
+    "raw_real_photo": "D:\\nightlife milan\\eventi-esterni\\capodanno-autodromo-2027\\flow\\sorgenti\\ref-int-2.4.jpg",
+    "raw_source": "fotogramma del video promozionale ufficiale (materiali Sinapps Events, 9 dic 2026), scritte tagliate",
+    "raw_sha256": "52b5b5a677cc556e16551356a63e4ced470deca001be4e33eaf6dcb5cdc160e0",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261209_autodromo",
+    "note": "nessun logo, insegna o cartello dell'Autodromo (ritocco sfocatura sui possibili emblemi), guardata con Read"
+  },
+  "autodromo-monza-03": {
+    "club": "autodromo-monza",
+    "raw_real_photo": "D:\\nightlife milan\\eventi-esterni\\capodanno-autodromo-2027\\flow\\sorgenti\\ref-int-11.6.jpg",
+    "raw_source": "fotogramma del video promozionale ufficiale (materiali Sinapps Events, 9 dic 2026), scritte tagliate",
+    "raw_sha256": "0f5470570c8e2266f40f08b199d0589179497b6980b123031b1dcf1059aa21c0",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261209_autodromo",
+    "note": "nessun logo, insegna o cartello dell'Autodromo (ritocco sfocatura sui possibili emblemi), guardata con Read"
+  },
+  "autodromo-monza-03.webp": {
+    "club": "autodromo-monza",
+    "raw_real_photo": "D:\\nightlife milan\\eventi-esterni\\capodanno-autodromo-2027\\flow\\sorgenti\\ref-int-11.6.jpg",
+    "raw_source": "fotogramma del video promozionale ufficiale (materiali Sinapps Events, 9 dic 2026), scritte tagliate",
+    "raw_sha256": "0f5470570c8e2266f40f08b199d0589179497b6980b123031b1dcf1059aa21c0",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261209_autodromo",
+    "note": "nessun logo, insegna o cartello dell'Autodromo (ritocco sfocatura sui possibili emblemi), guardata con Read"
+  },
+  "autodromo-monza-04": {
+    "club": "autodromo-monza",
+    "raw_real_photo": "D:\\nightlife milan\\eventi-esterni\\capodanno-autodromo-2027\\flow\\sorgenti\\ref-pitlane-3x4.jpg",
+    "raw_source": "Wikimedia Commons Monza pitlane.jpg, CC BY 2.0, Gian Luca Sgaggero",
+    "raw_sha256": "1ec3978c9c3269964ca692aef452616ed1cf24e19c40bf711dee19cf141145fa",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261209_autodromo",
+    "note": "nessun logo, insegna o cartello dell'Autodromo (ritocco sfocatura sui possibili emblemi), guardata con Read"
+  },
+  "autodromo-monza-04.webp": {
+    "club": "autodromo-monza",
+    "raw_real_photo": "D:\\nightlife milan\\eventi-esterni\\capodanno-autodromo-2027\\flow\\sorgenti\\ref-pitlane-3x4.jpg",
+    "raw_source": "Wikimedia Commons Monza pitlane.jpg, CC BY 2.0, Gian Luca Sgaggero",
+    "raw_sha256": "1ec3978c9c3269964ca692aef452616ed1cf24e19c40bf711dee19cf141145fa",
+    "raw_size": [
+      1200,
+      1600
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_2_1_4x5_from_real_photo_20261209_autodromo",
+    "note": "nessun logo, insegna o cartello dell'Autodromo (ritocco sfocatura sui possibili emblemi), guardata con Read"
   }
 }

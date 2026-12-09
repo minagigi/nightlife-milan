@@ -1190,6 +1190,18 @@
       "note": "9 dic 2026: locandina ufficiale 9:16 intera nel palco 1080x1214 con lati nei suoi colori + barra contatti NLM 136px; artwork intatto, nessun contatto del locale stampato",
       "sha256": "9dabec4a8a9148c468f91e9ba0efde105c0f3f17a1e7bf2737876b26a9cd62f0"
     },
+    "capodanno-2027-posters/capodanno-autodromo-monza.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "official_club_or_xceed_flyer:capodanno-in-autodromo-monza-2027 (materiali ufficiali inviati da Lorenzo Venuto, Sinapps Events, 9 dic 2026)",
+      "note": "9 dic 2026: card ufficiale 4:5 1080x1350 (NYE Pictura x GetBusy, line up e orari) con bagliore rosso del casco sul fondo ai lati (Gate 8) + barra contatti NLM; nessun logo dell'Autodromo, nessun contatto dell'organizzatore",
+      "sha256": "7c889eabfe6bcfec5649d518695e67a36c98f70377e20a07ee0697ae6e4f7ea9"
+    },
+    "capodanno-2027-posters/capodanno-autodromo-monza-locandina-ufficiale.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "official_club_or_xceed_flyer:capodanno-in-autodromo-monza-2027 (materiali ufficiali inviati da Lorenzo Venuto, Sinapps Events, 9 dic 2026)",
+      "note": "9 dic 2026: locandina ufficiale Gran Gala 4:5 1080x1350 tagliata sopra la fascia partner (logo Autodromo escluso), QR verso la nostra pagina IT + barra contatti NLM",
+      "sha256": "91ba206b76216cf00364c4bd790104d3dcc65a26fef8f6e464374136a9b104c7"
+    },
     "capodanno-2027-posters/capodanno-fiaccolata-maestri-di-sci-livigno-bormio-ponte-di-legno.webp": {
       "source_kind": "real_venue_photo_flyer",
       "sha256": "4fc02c427f3998d45a5ab914cf1bc0eaa1eedb148be7f6cdbd0fdf4f54ce51bb",
