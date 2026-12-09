@@ -169,12 +169,12 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
     venuesIt: 'JustMe Milano · Viale Luigi Camoens 2 (Parco Sempione · Torre Branca)',
     venuesEn: 'JustMe Milano · Viale Luigi Camoens 2 (Parco Sempione · Torre Branca)',
     descIt:
-      'Mercoledì 13 gennaio 2027 dalle 19:30 alle 05:00 con Guest Star DJ Nazar Radchuk: Cena Servita Silver 60€, Cena Gold Pesce 80€, Club + 1 Drink 20€ (Xceed 251019) e concorso miglior look premio 1 settimana in residence 4* in montagna.',
+      'Mercoledì 13 gennaio 2027 dalle 19:30 alle 05:00 con Guest Star DJ Nazar Radchuk: Cena Servita Silver 60€, Cena Gold Pesce 80€, Club + 1 Drink 20€ e concorso miglior look premio 1 settimana in residence 4* in montagna.',
     descEn:
-      'Wednesday Jan 13, 2027 (19:30–05:00) with Guest Star DJ Nazar Radchuk: Silver Dinner €60, Gold Seafood Dinner €80, Club + 1 Drink €20 (Xceed 251019), and Best Look contest winning a 1-week 4-star mountain residence stay.',
+      'Wednesday Jan 13, 2027 (19:30–05:00) with Guest Star DJ Nazar Radchuk: Silver Dinner €60, Gold Seafood Dinner €80, Club + 1 Drink €20, and Best Look contest winning a 1-week 4-star mountain residence stay.',
     linkKind: 'orthodox-nye',
-    linkLabelIt: 'Menu 60€/80€ & Pass Xceed 20€ →',
-    linkLabelEn: '€60/€80 Menus & €20 Xceed Pass →',
+    linkLabelIt: 'Menu 60€/80€ & Pass Club 20€ →',
+    linkLabelEn: '€60/€80 Menus & €20 Club Pass →',
   },
   {
     badgeIt: '31 Dicembre · Gran Galà',
@@ -184,9 +184,9 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
     venuesIt: '1. Just Me Torre Branca · 2. Pineta Club · 3. Aria Club · 4. 55 Milano · 5. Voya Rooftop 20° Piano · 6. Repvblic',
     venuesEn: '1. Just Me Torre Branca · 2. Pineta Club · 3. Aria Club · 4. 55 Milano · 5. Voya Rooftop 20th Floor · 6. Repvblic',
     descIt:
-      'La notte più richiesta dell’anno: Pineta Moulin Rouge (Royal Buffet 40€, Solo Disco 40€, Gala Servito 160€, VIP 300€–1.500€ · Xceed nightlifemilan-1), REPVBLIC (Early Bird 45€, Tavoli 600€–1.200€), Voya Rooftop 20° Piano (300€ menu 6 portate + DJ set, Servizio di Conciergerie & Transaction Fees calcolato al checkout online), Just Me, Aria Club e 55 Milano.',
+      'La notte più richiesta dell’anno: Pineta Moulin Rouge (Royal Buffet 40€, Solo Disco 40€, Gala Servito 160€, VIP 300€–1.500€ · carta su nightlifemilan.com), REPVBLIC (Early Bird 45€, Tavoli 600€–1.200€), Voya Rooftop 20° Piano (300€ menu 6 portate + DJ set, Servizio di Conciergerie & Transaction Fees calcolato al checkout online), Just Me, Aria Club e 55 Milano.',
     descEn:
-      'Milan’s flagship December 31 celebration: Pineta Moulin Rouge (Royal Buffet €40, Club €40, Seated Gala €160, VIP €300–€1,500 · Xceed nightlifemilan-1), REPVBLIC (Early Bird €45, Tables €600–€1,200), Voya Rooftop 20th Floor (€300 6-course Gala + DJ Set, Concierge Service & Transaction Fees calculated at checkout), Just Me, Aria Club & 55 Milano.',
+      'Milan’s flagship December 31 celebration: Pineta Moulin Rouge (Royal Buffet €40, Club €40, Seated Gala €160, VIP €300–€1,500 · by card on nightlifemilan.com), REPVBLIC (Early Bird €45, Tables €600–€1,200), Voya Rooftop 20th Floor (€300 6-course Gala + DJ Set, Concierge Service & Transaction Fees calculated at checkout), Just Me, Aria Club & 55 Milano.',
     linkKind: 'capodanno-2027',
     linkLabelIt: 'Tutti gli Eventi Capodanno 2027 →',
     linkLabelEn: 'All NYE 2027 Events →',

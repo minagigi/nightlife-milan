@@ -351,7 +351,7 @@ function renderLastMinuteNye2027Guide(locale: LocaleCode): RenderedGuide {
       [
         `${lx.lst_disp} · ${lx.city} ${lx.nye}`,
         ui.hubAllDistricts,
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         '20 - 5.000 EUR',
         linkTag(masterNye, lx.lst_anc, locale),
       ],
@@ -505,7 +505,7 @@ function renderPortaNuovaGaeAulenti2027Guide(locale: LocaleCode): RenderedGuide 
       [
         `${lx.gae_disp} · Gae Aulenti`,
         'M2/M5 Garibaldi · M2 Moscova · M3 Repubblica',
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         '0 - 350 EUR',
         linkTag(masterNye, lx.gae_anc, locale),
       ],
@@ -569,7 +569,7 @@ function renderPortaNuovaGaeAulenti2027Guide(locale: LocaleCode): RenderedGuide 
       [
         lx.t2GaeR1A,
         lx.t2GaeR1N,
-        `0 - 350 EUR · ${ui.exempt0}`,
+        `0 - 350 EUR · ${ui.fee20}`,
         linkTag(masterNye, lx.gae_anc, locale),
       ],
       [
@@ -659,7 +659,7 @@ function renderCorsoComoGaribaldiClubs2027Guide(locale: LocaleCode): RenderedGui
       [
         `${lx.com_disp} · Garibaldi`,
         'M2/M5 Garibaldi · M2 Moscova · M5 Cenisio',
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         '20 - 2.000 EUR',
         linkTag(discoCat, lx.com_anc, locale),
       ],
@@ -813,7 +813,7 @@ function renderBreraMoscovaDinnersClubs2027Guide(locale: LocaleCode): RenderedGu
       [
         `${lx.bre_disp} · ${lx.nye}`,
         'M2 Moscova · M2 Lanza · M1/M3 Duomo',
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         '40 - 350 EUR',
         linkTag(cenoneCat, lx.bre_anc, locale),
       ],
@@ -877,7 +877,7 @@ function renderBreraMoscovaDinnersClubs2027Guide(locale: LocaleCode): RenderedGu
       [
         lx.t2BreR1F,
         lx.t2BreR1T,
-        `40 - 350 EUR · ${ui.exempt0}`,
+        `40 - 350 EUR · ${ui.fee20}`,
         linkTag(cenoneCat, lx.bre_anc, locale),
       ],
       [

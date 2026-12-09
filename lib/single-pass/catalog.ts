@@ -1,6 +1,10 @@
 import { getCapodannoOfficialPosterSrc } from '@/lib/seoEventImages';
 import { OCTOBER_EVENTS_INVENTORY } from '@/lib/octoberEvents';
 import {
+  isCapodannoOnlyCardName,
+  isCapodannoOnlyCardSaleISO,
+} from '@/lib/capodanno/noThirdPartyTickets';
+import {
   isTemporarilyHiddenEventRecord,
   isTemporarilyHiddenSinglePassVenueId,
 } from '@/lib/temporarilyHiddenVenues';
@@ -5767,14 +5771,15 @@ export const XCEED_ONLY_TICKET_INVENTORY_VENUE_IDS = new Set<string>([
   'v-aria',
 ]);
 
-const CAPODANNO_EVENT_NAME_RE = /capodanno|\bnye\b|new\s*year|silvester|r[ée]veillon|nochevieja/i;
-
 export function isCapodannoInventoryEvent(
   event: Pick<OctoberEventRecord, 'startISO' | 'officialName'> & { id?: string },
 ): boolean {
-  const day = (event.startISO || '').slice(5, 10);
-  if (day === '12-31') return true;
-  return CAPODANNO_EVENT_NAME_RE.test(`${event.officialName || ''} ${event.id || ''}`);
+  // Una sola definizione di «Capodanno» in tutto il sito (lib/capodanno/noThirdPartyTickets.ts).
+  if ((event.startISO || '').slice(5, 10) === '12-31') return true;
+  return (
+    isCapodannoOnlyCardSaleISO(event.startISO) ||
+    isCapodannoOnlyCardName(`${event.officialName || ''} ${event.id || ''}`)
+  );
 }
 
 export function isXceedOnlyTicketOffer(
@@ -5975,10 +5980,13 @@ export function isConfirmedUpcomingInventoryEvent(
   if (isTemporarilyHiddenEventRecord(event)) return false;
   if (isDirectCheckoutExcludedInventoryVenue(event)) return false;
   if (event.excluded || event.sourceConflict) return false;
+  // Capodanno: non si passa piu' da biglietterie di terzi, quindi lo stato del loro
+  // link non dice nulla sulla vendita; il nostro checkout a carta resta aperto.
   if (
     event.affiliateStatus !== 'verified' &&
     event.venue?.id !== 'v-gate' &&
-    event.venue?.id !== 'v-the-box-courmayeur'
+    event.venue?.id !== 'v-the-box-courmayeur' &&
+    !isCapodannoInventoryEvent(event)
   ) {
     return false;
   }

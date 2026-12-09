@@ -726,7 +726,7 @@ function renderCapodannoBergamo2027Guide(locale: LocaleCode): RenderedGuide {
         `Bergamo & Brescia · ${lx.nye}`,
         'A4 Bergamo · Franciacorta · Brescia · Garda',
         pt.berRowHubDesc,
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         linkTag(lombardiaCat, pt.lombardiaAnc, locale),
       ],
       [

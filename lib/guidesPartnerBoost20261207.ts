@@ -429,7 +429,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'Gate Milano',
       'Isola / Scalo Farini · Via Valtellina 21',
       ui.reggaetonArena,
-      `20-50 EUR (${lx.xceed0}) · 24-60 EUR (${lx.online20Short}) · ${ui.vip} 500-600 EUR`,
+      `24-60 EUR (${lx.online20Short}) · ${ui.vip} 500-600 EUR`,
       linkTag(capodannoEventPath('capodanno-gate-milano', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -540,7 +540,7 @@ function buildItineraryTimelineTable(locale: LocaleCode): string {
     [ui.itinBuffet, 'Pineta Milano (40 EUR) · Voya Sunset & Welcome', `40 EUR (48 EUR ${lx.online20Short})`, linkTag(capodannoEventPath('capodanno-pineta-milano', locale), tl.statusConfirmed, locale)],
     [ui.itinCenone, 'Voya 20F (300 EUR) · The Dome 7F (300 EUR) · Just Me (300 EUR)', `75 - 350 EUR (${lx.fee20Label})`, linkTag(capodannoEventPath('capodanno-voya-rooftop-milano', locale), lx.r87_voya_anc, locale)],
     [ui.itinSquares, 'Piazza Duomo · Castello Sforzesco · Darsena · Arco della Pace', ui.municipalProgramTba, linkTag(capodannoCategoryPath('capodanno-in-piazza', locale), ui.ancPiazzeNye, locale)],
-    [ui.itinCountdown, 'Voya 85 m Fireworks · Pineta · Just Me · Philipp\'s · Gate', `20 - 100 EUR (${lx.xceed0} / ${lx.online20Short})`, linkTag(capodannoCategoryPath('capodanno-rooftop-milano', locale), lx.r87_cat_anc, locale)],
+    [ui.itinCountdown, 'Voya 85 m Fireworks · Pineta · Just Me · Philipp\'s · Gate', `20 - 100 EUR (${lx.online20Short})`, linkTag(capodannoCategoryPath('capodanno-rooftop-milano', locale), lx.r87_cat_anc, locale)],
     [ui.itinTerme, 'Terme di Sirmione Aquaria & Alpine Chalets', '198 EUR - 300 EUR', linkTag(capodannoCategoryPath('capodanno-terme-spa-baita-montagna', locale), lx.sg_cat_anc, locale)],
   ];
   return makeTable([lx.thFormula, lx.thDestination, lx.thNye2027Rates, lx.thBooking], rows, locale, true);
@@ -851,7 +851,7 @@ function renderPanoramicRooftopsNye2027Guide(
         'Just Me Milano · Torre Branca Glass Dome',
         'Parco Sempione · 108 m illuminated Torre Branca view',
         `300 EUR (360 EUR) ${ui.gala} · 80 EUR (96 EUR) ${ui.club}`,
-        `13/01: 20 / 60 / 80 EUR · ${lx.xceed0}`,
+        `13/01: 20 / 60 / 80 EUR · ${lx.fee20Label}`,
         linkTag(justMeNye, 'Just Me Torre Branca NYE 2027', locale),
       ],
       [
@@ -1202,7 +1202,7 @@ function buildTechnoAdditiveHtml(locale: LocaleCode): { p1Href: string; p1Html: 
       [
         'Gate Milano',
         lx.tec_row_gate,
-        `20-50 EUR (${lx.xceed0}) · 24-60 EUR (${lx.online20Short}) · VIP 500-600 EUR`,
+        `24-60 EUR (${lx.online20Short}) · VIP 500-600 EUR`,
         linkTag(gateNye, 'Gate Milano NYE 2027', locale),
       ],
       [

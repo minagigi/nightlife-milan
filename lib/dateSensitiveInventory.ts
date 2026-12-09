@@ -21,6 +21,7 @@ import {
 } from './just-singing-rain/justme35';
 import { christmasVoyaSlug, getChristmasVoyaContent } from './christmas/voya35';
 import { AXEL_GROUP_DATED_EVENTS, getAxelGroupEventLocalized } from './axel-group-events/events35';
+import { isCapodannoOnlyCardSaleISO } from './capodanno/noThirdPartyTickets';
 
 export type DateSensitiveEventPresentation = {
   id: string;
@@ -97,6 +98,21 @@ export async function getOctoberDateSensitivePresentations(locale: string, venue
             : null;
         const normalizedVenueId = normVenueId(event.venue.id);
         let displayPrice = lowestVerifiedTicket;
+        // Capodanno: i biglietti non hanno piu' un link di terzi "verificato", ma il prezzo si
+        // mostra comunque, perche' la serata si compra con carta sul nostro sito (9 dic 2026).
+        if (displayPrice === null && isCapodannoOnlyCardSaleISO(event.startISO)) {
+          displayPrice = event.offers
+            .filter(
+              (offer) =>
+                (offer.category === 'ticket' || offer.category === 'guestlist') &&
+                !offer.audience &&
+                offer.availability === 'available' &&
+                typeof offer.price === 'number' &&
+                offer.price > 0,
+            )
+            .map((offer) => offer.price as number)
+            .sort((a, b) => a - b)[0] ?? null;
+        }
         if (displayPrice === null && normalizedVenueId === 'v-55milano' && event.affiliateStatus === 'unavailable') {
           const paidTickets = event.offers
             .filter((offer) => offer.category === 'ticket' && offer.availability === 'available' && typeof offer.price === 'number' && offer.price > 0)

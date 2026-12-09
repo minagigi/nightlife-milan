@@ -3,12 +3,20 @@ import inventory from '@/lib/october-events/inventory.json';
 import { getOctoberEventCopy, getOctoberEventSlug } from '@/lib/october-events/copy';
 import { enabledLocaleCodes, type LocaleCode } from '@/lib/i18n/locales';
 import { isTemporarilyHiddenEventRecord } from '@/lib/temporarilyHiddenVenues';
+import { stripCapodannoThirdPartyTicketing } from '@/lib/capodanno/noThirdPartyTickets';
 import type { OctoberEventRecord, OctoberInventory } from '@/lib/october-events/types';
 
 const OCTOBER_START = Date.parse('2026-10-01T00:00:00+02:00');
 const NOVEMBER_START = Date.parse('2028-01-02T00:00:00+01:00');
 
-export const OCTOBER_EVENTS_INVENTORY = inventory as OctoberInventory;
+// Capodanno: la biglietteria di terzi non entra nemmeno nei dati, cosi' nessun consumatore
+// (pagine, calendari, feed, catalogo del checkout) puo' ripubblicare un link del 31/12
+// del Capodanno Ortodosso anche quando il cron Xceed riscrive inventory.json.
+const RAW_OCTOBER_INVENTORY = inventory as OctoberInventory;
+export const OCTOBER_EVENTS_INVENTORY: OctoberInventory = {
+  ...RAW_OCTOBER_INVENTORY,
+  events: (RAW_OCTOBER_INVENTORY.events || []).map(stripCapodannoThirdPartyTicketing),
+};
 
 // 3 dic 2026: Voya Rooftop senza limite di eta (decisione di Luigi), anche per le date importate da Xceed.
 function openAgeVoya<T extends OctoberEventRecord>(event: T): T {
@@ -74,7 +82,7 @@ function validateInventory(source: OctoberInventory): readonly OctoberEventRecor
 
   const seenIds = new Set<string>();
   const seenSources = new Set<string>();
-  return source.events.map(assertOccurrence).map(openAgeVoya).sort((a, b) => Date.parse(a.startISO) - Date.parse(b.startISO) || a.id.localeCompare(b.id)).filter((event) => {
+  return source.events.map(assertOccurrence).map(stripCapodannoThirdPartyTicketing).map(openAgeVoya).sort((a, b) => Date.parse(a.startISO) - Date.parse(b.startISO) || a.id.localeCompare(b.id)).filter((event) => {
     if (seenIds.has(event.id)) throw new Error(`Duplicate October event id: ${event.id}`);
     const sourceKey=event.sourceScope==='dated-calendar'?`${event.sourceUrl}|${event.venue.id}|${event.startISO}`:event.sourceUrl;
     if (seenSources.has(sourceKey)) throw new Error(`Duplicate October source occurrence: ${sourceKey}`);

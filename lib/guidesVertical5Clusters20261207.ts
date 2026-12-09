@@ -1769,7 +1769,7 @@ function buildCleanPartnerMatrixTable(locale: LocaleCode): string {
       'Gate Milano',
       'Isola / Scalo Farini · Via Valtellina 21',
       scrubSharedPlainText(ui.reggaetonArena, locale),
-      `20 - 50 EUR (${lx.xceedOfficial}) · 24 - 60 EUR (${lx.online20Short}) · ${ui.vip} 500 - 600 EUR`,
+      `24 - 60 EUR (${lx.online20Short}) · ${ui.vip} 500 - 600 EUR`,
       linkTag(capodannoEventPath('capodanno-gate-milano', locale), tl.statusConfirmed, locale),
     ],
     [
@@ -2401,7 +2401,7 @@ function buildG157Tables(locale: LocaleCode): [string, string] {
       [
         '13/01/2027 · 19:30 & 23:30',
         `${orth.silverMenuTitle} (60 EUR) · ${orth.goldMenuTitle} (80 EUR) · ${ui.club} (20 EUR)`,
-        `${pb.jm_row_orthodox} · Xceed #251019`,
+        `${pb.jm_row_orthodox} `,
         linkTag(orthodoxHref, gc.ancTertiary, locale),
       ],
       [

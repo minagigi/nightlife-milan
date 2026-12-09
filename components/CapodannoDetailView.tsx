@@ -223,7 +223,8 @@ export default function CapodannoDetailView({ locale, event }: Props) {
     ? 'https://schema.org/SoldOut'
     : 'https://schema.org/InStock';
 
-  const schemaOfferUrl = event.xceedUrl || `${SITE_URL}${canonicalPath}`;
+  // Capodanno: l'offerta si acquista solo con carta sul nostro sito (9 dic 2026).
+  const schemaOfferUrl = `${SITE_URL}${canonicalPath}`;
 
   const eventSchemaNode: Record<string, unknown> = hasNumericNyeOffer
     ? {
@@ -839,7 +840,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                   <SinglePassVenueModule locale={locale} venueId={singlePassVenueId} />
                 ) : null}
 
-                {/* Dark Action Plinth for WhatsApp Concierge & Xceed Priority */}
+                {/* Dark Action Plinth: Concierge WhatsApp (il pagamento con carta sta nel modulo sopra) */}
                 <div
                   id="prenota-concierge"
                   className="bg-[#050505] p-6 text-[#F6F1E7] sm:p-8"
@@ -867,17 +868,6 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                     >
                       WhatsApp {SITE_CONTACT.whatsapp.number}
                     </a>
-                    {event.xceedUrl ? (
-                      <a
-                        href={event.xceedUrl}
-                        target="_blank"
-                        rel="sponsored noopener noreferrer"
-                        data-event-cta-kind="admission"
-                        className="inline-flex min-h-[48px] items-center justify-center bg-[#EAE3D5] px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#F6F1E7]"
-                      >
-                        {scarcity.xceedPriorityCta}
-                      </a>
-                    ) : null}
                     <a
                       href="mailto:concierge@nightlifemilan.com"
                       className="inline-flex min-h-[48px] items-center justify-center border border-[#EAE3D5]/32 bg-[#141311] px-5 py-3 text-sm font-semibold text-[#F6F1E7] transition hover:border-[#EAE3D5]"

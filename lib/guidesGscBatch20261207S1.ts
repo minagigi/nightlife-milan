@@ -487,7 +487,7 @@ function renderBaitaMotoslittaTermeMontagna2027Guide(locale: LocaleCode): Render
   const alpineChaletMatrix = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
-      [`${lx.bai_disp} · ${lx.nye}`, 'Valtellina · Livigno · Bormio · Aprica · Sirmione', `${ui.exempt0} · ${ui.fee20Aprica}`, '0 EUR - 450 EUR', linkTag(mountCat, lx.bai_anc, locale)],
+      [`${lx.bai_disp} · ${lx.nye}`, 'Valtellina · Livigno · Bormio · Aprica · Sirmione', `${ui.fee20Aprica}`, '0 EUR - 450 EUR', linkTag(mountCat, lx.bai_anc, locale)],
       ['Baita Campanacci 2000m (OneShot)', 'Alpe Palù · Chiesa in Valmalenco (SO)', lx.rowCampanacci, `149 EUR (${ui.waTransfer0}) · 179 EUR (${ui.online})`, linkTag(campanacciUrl, tl.statusConfirmed, locale)],
       ['World Winter Week Aprica', 'Corso Roma · Aprica (SO · Valtellina)', lx.rowAprica5d, '399 EUR Gold / 459 EUR Platinum (15%)', linkTag(apricaUrl, tl.statusConfirmed, locale)],
       ['Residence Le Orchidee Bormio', 'Via Funivia · Bormio (SO)', lx.rowBormioOrch, `450 EUR (${ui.waTransfer0}) · 540 EUR (${ui.online})`, linkTag(bormioOrchUrl, tl.statusConfirmed, locale)],
@@ -590,7 +590,7 @@ function renderPiazzaDuomoConcertiClub2027Guide(locale: LocaleCode): RenderedGui
   const duomoWalkableClubsTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
-      [`${lx.city} · ${lx.duo_disp}`, 'Duomo, Affari, Scala, Repubblica & Sempione', `${ui.exempt0} · ${ui.fee20}`, `40 EUR - 5.000 EUR ${ui.vip}`, linkTag(piazzaCat, lx.duo_anc, locale)],
+      [`${lx.city} · ${lx.duo_disp}`, 'Duomo, Affari, Scala, Repubblica & Sempione', `${ui.fee20}`, `40 EUR - 5.000 EUR ${ui.vip}`, linkTag(piazzaCat, lx.duo_anc, locale)],
       ['MIB Milano (Piazza Affari)', 'Via Gaetano Negri 10 · Cordusio / Duomo', lx.rowMibWalk, `40-50 → 48-60 EUR ${ui.club} · 160 → 192 EUR ${ui.gala} (${ui.online}) · ${ui.vip} 250-1.200 EUR`, linkTag(mibUrl, tl.statusConfirmed, locale)],
       ['Nepentha Club & The Dome (7F)', 'Piazza Diaz 1 & Via Mazzini 2 · Duomo', lx.rowNepenthaDome, `Nepentha 90 → 108 EUR (${ui.online}) · The Dome 300 EUR`, linkTag(nepenthaUrl, tl.statusConfirmed, locale)],
       ['Il Marchese Milano (La Scala)', 'Via dei Bossi 3 · Scala / Cordusio', lx.rowMarcheseScala, `150 → 180 EUR ${ui.gala} · 60 → 72 EUR 00:30 (${ui.online})`, linkTag(marcheseUrl, tl.statusConfirmed, locale)],
@@ -668,7 +668,7 @@ function renderSpecialeInsolitoMilano2027Guide(locale: LocaleCode): RenderedGuid
   const specialConfirmedTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
-      [`${lx.spe_disp} · ${lx.nye}`, ui.hubAllDistricts, `${ui.exempt0} · ${ui.fee20Aprica}`, '40 EUR - 350 EUR', linkTag(specCat, lx.spe_anc, locale)],
+      [`${lx.spe_disp} · ${lx.nye}`, ui.hubAllDistricts, `${ui.fee20Aprica}`, '40 EUR - 350 EUR', linkTag(specCat, lx.spe_anc, locale)],
       ['Rotonda della Besana · Besana Bistrot', 'Via Enrico Besana 12 · Porta Romana', lx.rowBesanaDome, `190 → 228 EUR (${ui.online})`, linkTag(besanaUrl, tl.statusConfirmed, locale)],
       ['Terrazza Gallia · Excelsior Gallia (5*L)', 'Piazza Duca d’Aosta 9 · Centrale', ui.cereaRooftop, `135 / 165 / 195-225 EUR · 60-90 EUR ${ui.kidsU12} (162-270 EUR ${ui.online})`, linkTag(galliaUrl, tl.statusConfirmed, locale)],
       ['Jazz Cafe Milano (Orient Express)', 'Corso Sempione 8 · Arco della Pace', lx.rowJazzOrient, `170 → 204 EUR ${ui.gala} · 40 → 48 EUR 00:00 (${ui.online})`, linkTag(jazzUrl, tl.statusConfirmed, locale)],

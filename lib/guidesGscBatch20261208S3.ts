@@ -495,7 +495,7 @@ function renderVipTablesSuperPrive2027Guide(locale: LocaleCode): RenderedGuide {
       [
         `${lx.vip_disp} · ${lx.nye}`,
         ui.hubAllDistricts,
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         '200 - 5.000 EUR',
         linkTag(discoCat, lx.vip_anc, locale),
       ],
@@ -878,7 +878,7 @@ function renderClubDressCodeOutfits2027Guide(locale: LocaleCode): RenderedGuide 
       [
         `${lx.drs_disp} · ${lx.nye}`,
         ui.hubAllDistricts,
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         '20 - 350 EUR',
         linkTag(masterNye, lx.drs_anc, locale),
       ],

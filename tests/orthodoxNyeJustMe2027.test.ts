@@ -13,18 +13,18 @@ import {
 } from '../lib/i18n/localizedSlugs35';
 import {
   getOrthodoxNyeJustMeContent,
-  ORTHODOX_NYE_JUSTME_AFFILIATE_URL,
   ORTHODOX_NYE_JUSTME_FLOW_ASSET_KEYS,
   ORTHODOX_NYE_JUSTME_GOLD_MENU_SRC,
   ORTHODOX_NYE_JUSTME_POSTER_SRC,
   ORTHODOX_NYE_JUSTME_SILVER_MENU_SRC,
   ORTHODOX_NYE_JUSTME_SLUGS_35,
-  ORTHODOX_NYE_JUSTME_XCEED_ID,
-  ORTHODOX_NYE_JUSTME_XCEED_RAW_SLUG,
+  ORTHODOX_NYE_JUSTME_EVENT_ID,
+  ORTHODOX_NYE_JUSTME_IMPORT_RAW_SLUG,
   orthodoxNyeJustMePath,
   orthodoxNyeJustMeSlug,
   resolveOrthodoxNyeJustMeSlug,
 } from '../lib/orthodox-nye/justme35';
+import { getOctoberEventById } from '../lib/octoberEvents';
 import { buildEventsSitemapEntries } from '../lib/sitemapBuilder';
 
 const REPO_ROOT = path.resolve(__dirname, '..');
@@ -119,7 +119,7 @@ test('Orthodox NYE 2027 @ JustMe Milano has 35 unique slugs, clean redirects, an
     assert.equal(resolveOrthodoxNyeJustMeSlug(canonSlug), true, `Unresolved slug for ${loc}`);
     assert.equal(resolveEventSlugToCanonical(canonSlug, loc), canonSlug);
     assert.equal(
-      resolveEventSlugToCanonical(ORTHODOX_NYE_JUSTME_XCEED_RAW_SLUG, loc),
+      resolveEventSlugToCanonical(ORTHODOX_NYE_JUSTME_IMPORT_RAW_SLUG, loc),
       canonSlug,
     );
     assert.equal(getLocalizedEventSlug35(ORTHODOX_NYE_JUSTME_SLUGS_35.en, loc), canonSlug);
@@ -131,12 +131,12 @@ test('Orthodox NYE 2027 @ JustMe Milano has 35 unique slugs, clean redirects, an
     );
 
     assert.equal(
-      resolveLegacyOrExpiredEventRedirect(ORTHODOX_NYE_JUSTME_XCEED_RAW_SLUG, loc),
+      resolveLegacyOrExpiredEventRedirect(ORTHODOX_NYE_JUSTME_IMPORT_RAW_SLUG, loc),
       null,
       `Raw Xceed slug is handled by EventPage permanentRedirect for ${loc}`,
     );
-    assert.equal(resolveOrthodoxNyeJustMeSlug(ORTHODOX_NYE_JUSTME_XCEED_RAW_SLUG), true);
-    assert.notEqual(ORTHODOX_NYE_JUSTME_XCEED_RAW_SLUG, canonSlug);
+    assert.equal(resolveOrthodoxNyeJustMeSlug(ORTHODOX_NYE_JUSTME_IMPORT_RAW_SLUG), true);
+    assert.notEqual(ORTHODOX_NYE_JUSTME_IMPORT_RAW_SLUG, canonSlug);
   }
 });
 
@@ -205,10 +205,6 @@ test('Orthodox NYE 2027 @ JustMe Milano meets SEO metadata, pricing, menus, >=16
 });
 
 test('Orthodox NYE 2027 @ JustMe Milano is properly linked in sitemap, Dec 31 JustMe banner, inventory.json, and <=300KB WebP assets', () => {
-  assert.equal(
-    ORTHODOX_NYE_JUSTME_AFFILIATE_URL,
-    `https://xceed.me/en/milano/event/il-ritorno-di-cappuccetto-rosso/${ORTHODOX_NYE_JUSTME_XCEED_ID}/channel/nightlifemilan-1`,
-  );
 
   const sitemapUrls = new Set(buildEventsSitemapEntries().map((entry) => entry.url));
   for (const loc of enabledLocaleCodes) {
@@ -216,7 +212,7 @@ test('Orthodox NYE 2027 @ JustMe Milano is properly linked in sitemap, Dec 31 Ju
     assert.ok(sitemapUrls.has(full), `Missing sitemap URL for ${loc}: ${full}`);
   }
   assert.equal(
-    sitemapUrls.has(`https://nightlifemilan.com/events/${ORTHODOX_NYE_JUSTME_XCEED_RAW_SLUG}`),
+    sitemapUrls.has(`https://nightlifemilan.com/events/${ORTHODOX_NYE_JUSTME_IMPORT_RAW_SLUG}`),
     false,
     'Raw Xceed slug must not remain in sitemap alongside canonical 35-locale URLs',
   );
@@ -230,11 +226,18 @@ test('Orthodox NYE 2027 @ JustMe Milano is properly linked in sitemap, Dec 31 Ju
 
   const invRaw = fs.readFileSync(path.join(REPO_ROOT, 'lib/october-events/inventory.json'), 'utf8');
   const inv = JSON.parse(invRaw) as {
-    events: Array<{ id: string; affiliateUrl: string; offers: Array<{ price: number | null }> }>;
+    events: Array<{ id: string; affiliateUrl: string | null; offers: Array<{ price: number | null }> }>;
   };
-  const ev = inv.events.find((item) => item.id === ORTHODOX_NYE_JUSTME_XCEED_ID);
+  const ev = inv.events.find((item) => item.id === ORTHODOX_NYE_JUSTME_EVENT_ID);
   assert.ok(ev, 'Missing event 251019 in inventory.json');
-  assert.equal(ev.affiliateUrl, ORTHODOX_NYE_JUSTME_AFFILIATE_URL);
+  // 9 dic 2026: su un Capodanno nessun link di biglietteria di terzi esce dai dati caricati,
+  // qualunque cosa riscriva inventory.json.
+  assert.equal(ev.affiliateUrl, null);
+  assert.equal(getOctoberEventById(ORTHODOX_NYE_JUSTME_EVENT_ID)?.affiliateUrl ?? null, null);
+  assert.equal(
+    (getOctoberEventById(ORTHODOX_NYE_JUSTME_EVENT_ID)?.offers ?? []).some((o) => o.url !== null),
+    false,
+  );
   const prices = new Set(ev.offers.map((o) => o.price));
   for (const p of [20, 60, 80]) {
     assert.ok(prices.has(p), `Missing price €${p} in inventory 251019`);

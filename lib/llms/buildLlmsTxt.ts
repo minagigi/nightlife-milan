@@ -859,7 +859,6 @@ function topicBlocks(m: Model, l: string, topic: LlmsTopic): string[] {
           ...tiers.map((t) => `- ${oneLine(t.label)}: ${oneLine(t.price)}${t.details ? ` (${oneLine(t.details)})` : ''}`),
           music ? `- ${llmsT(l, 'label_music')}: ${clipSentence(oneLine(music), 400)}` : '',
           dress ? `- ${llmsT(l, 'label_dress')}: ${oneLine(dress)}` : '',
-          c.xceedUrl ? `- ${llmsT(l, 'label_tickets')}: ${c.xceedUrl}` : '',
         ].filter(Boolean).join('\n');
       });
       return [...priorityBlocks, ...eventBlocks];

@@ -505,7 +505,7 @@ function renderReveillonMilao2027Guide(locale: LocaleCode): RenderedGuide {
       [ui.itinBuffet, 'Parco Sempione (Torre Branca) & Via Messina 38', `Pineta 40 → 48 EUR · 55 Milano 100 → 120 EUR (${ui.online})`, linkTag(pinNye, tl.statusConfirmed, locale)],
       [ui.itinCenone, 'Torre Branca, Voya 85 m, Pineta, 55, Bischeri, Carlsberg ØL', `Carlsberg 75/40 → 90/48 EUR · Pineta/55 160 → 192 EUR · Voya/Just Me 300 → 360 EUR (${ui.online})`, linkTag(voyNye, tl.statusConfirmed, locale)],
       [ui.itinSquares, 'Piazza Duomo, Castello, Darsena, Arco & REPVBLIC', `0 EUR · 30-45 → 36-54 EUR (${ui.online})`, linkTag(repNye, tl.statusConfirmed, locale)],
-      [ui.itinCountdown, 'Just Me, Pineta, Gate, 55, Magazzini, The Club', `${ui.vip} 300 - 5.000 EUR (${ui.exempt0}; ${ui.fee20})`, linkTag(jmNye, tl.statusConfirmed, locale)],
+      [ui.itinCountdown, 'Just Me, Pineta, Gate, 55, Magazzini, The Club', `${ui.vip} 300 - 5.000 EUR (${ui.fee20})`, linkTag(jmNye, tl.statusConfirmed, locale)],
       [ui.itinTerme, 'Sirmione & Lombardia', `198 EUR Sirmione (19:00-03:00) · QC Terme ${tp.labels.tbaLabel}`, linkTag(sirmioneNye, tl.statusConfirmed, locale)],
     ],
     locale,
@@ -515,14 +515,14 @@ function renderReveillonMilao2027Guide(locale: LocaleCode): RenderedGuide {
   const priorityVenuesTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
-      [`${lx.city} · ${lx.nye}`, ui.hubAllDistricts, `${ui.exempt0} · ${ui.fee20}`, `10 EUR - 5.000 EUR ${ui.vip}`, linkTag(hubNye, lx.hub_anc, locale)],
+      [`${lx.city} · ${lx.nye}`, ui.hubAllDistricts, `${ui.fee20}`, `10 EUR - 5.000 EUR ${ui.vip}`, linkTag(hubNye, lx.hub_anc, locale)],
       ['#1 Just Me Milano (Torre Branca)', 'Viale Luigi Camoens 2 · Sempione', 'The Great Gatsby · Torre Branca', `300 → 360 EUR ${ui.gala} · 80 → 96 EUR ${ui.club} (${ui.online}) · ${ui.vip} 600-5.000 EUR`, linkTag(jmNye, tl.statusConfirmed, locale)],
       ['#2 Pineta Milano (Moulin Rouge)', 'Via Messina 38 · M5 Cenisio', 'Burlesque · House & Urban', `40 → 48 EUR ${ui.buffet}/${ui.club} · 160 → 192 EUR ${ui.gala} (${ui.online}) · ${ui.vip} 300-1.500 EUR`, linkTag(pinNye, tl.statusConfirmed, locale)],
       ['#3 Voya Rooftop Milano (85 m)', 'Viale Achille Papa 30 · Portello', ui.seafood6Course, `300 → 360 EUR (${ui.online})`, linkTag(voyNye, tl.statusConfirmed, locale)],
       ['#4 REPVBLIC Milano', 'Piazza della Repubblica 12 · M3', 'House, Hip-Hop & Commercial', `45 → 54 EUR (${ui.online}) · ${ui.vip} 600 / 1.200 EUR`, linkTag(repNye, tl.statusConfirmed, locale)],
       ['#5 55 Milano (La Dolce Vita)', 'Via Piero della Francesca 55 · Sempione', ui.loftDolceVita, `160 → 192 EUR ${ui.gala} · 100 → 120 EUR ${ui.buffet} · 30-50 → 36-60 EUR ${ui.club} (${ui.online})`, linkTag(fifNye, tl.statusConfirmed, locale)],
       ['#6 Carlsberg ØL Milano', 'Bastioni di Porta Nuova 9 · Corso Como', ui.familyWelcome, `75 → 90 EUR ${ui.adults} · 40 → 48 EUR ${ui.kidsU12} (${ui.online})`, linkTag(carlNye, tl.statusConfirmed, locale)],
-      ['Bischeri Milano & Gate Milano (PERREO XL)', 'Viale Gorizia 8 & Via Valtellina 21', `${ui.tuscanGala} · ${ui.reggaetonArena}`, `Bischeri 140 → 168 / 40 → 48 EUR (${ui.online}) · Gate 20-50 EUR (0% Xceed / 24-54 EUR ${ui.online})`, linkTag(bisNye, tl.statusConfirmed, locale)],
+      ['Bischeri Milano & Gate Milano (PERREO XL)', 'Viale Gorizia 8 & Via Valtellina 21', `${ui.tuscanGala} · ${ui.reggaetonArena}`, `Bischeri 140 → 168 / 40 → 48 EUR (${ui.online}) · Gate 20-50 EUR (24-54 EUR ${ui.online})`, linkTag(bisNye, tl.statusConfirmed, locale)],
     ],
     locale,
     true,
@@ -586,9 +586,9 @@ function renderJustMeGardaLake2027Guide(locale: LocaleCode): RenderedGuide {
   const gardaTiersTable = makeTable(
     [tl.thFormula, tl.thDistrict, tl.thNye2027, tl.thStatus],
     [
-      [`${ui.club} (22:30)`, 'JustMe Garda Lake · Via Lavagnone 13, Lonato (BS)', `20 EUR (${ui.exempt0}) · 24 EUR (${ui.online}) · ${ui.toConfirm}`, linkTag(garNye, lx.gar_anc, locale)],
-      [`${ui.buffet} (20:30)`, 'JustMe Garda Lake · Just Me in Rouge', `70 EUR (${ui.exempt0}) · 84 EUR (${ui.online}) · ${ui.toConfirm}`, linkTag(garNye, tl.statusConfirmed, locale)],
-      [`${ui.gala} (20:30)`, 'JustMe Garda Lake · Via Lavagnone 13', `130 EUR (${ui.exempt0}) · 156 EUR (${ui.online}) · ${ui.toConfirm}`, linkTag(garNye, tl.statusConfirmed, locale)],
+      [`${ui.club} (22:30)`, 'JustMe Garda Lake · Via Lavagnone 13, Lonato (BS)', `24 EUR (${ui.online}) · ${ui.toConfirm}`, linkTag(garNye, lx.gar_anc, locale)],
+      [`${ui.buffet} (20:30)`, 'JustMe Garda Lake · Just Me in Rouge', `84 EUR (${ui.online}) · ${ui.toConfirm}`, linkTag(garNye, tl.statusConfirmed, locale)],
+      [`${ui.gala} (20:30)`, 'JustMe Garda Lake · Via Lavagnone 13', `156 EUR (${ui.online}) · ${ui.toConfirm}`, linkTag(garNye, tl.statusConfirmed, locale)],
       [`${ui.vip} · Terrace`, 'JustMe Garda Lake · Lonato (BS)', `440 → 528 EUR (${ui.online})`, linkTag(garNye, tl.statusConfirmed, locale)],
       [`${ui.vip} · Dance Floor`, 'JustMe Garda Lake · Lonato (BS)', `500 → 600 EUR (${ui.online})`, linkTag(garNye, tl.statusConfirmed, locale)],
       [`${ui.vip} · Privé Ploom & Stool`, 'JustMe Garda Lake · Lonato (BS)', `700 / 800 → 840 / 960 EUR (${ui.online})`, linkTag(garNye, tl.statusConfirmed, locale)],
@@ -676,9 +676,9 @@ function renderEconomicoLowCost2027Guide(locale: LocaleCode): RenderedGuide {
   const under50Table = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus],
     [
-      [`${lx.city} <= 50 EUR · ${lx.nye}`, 'M1, M2, M3, M4, M5', `${ui.buffet}, ${ui.club} & ${ui.presale}`, `0 - 50 EUR (${ui.exempt0}) · ${ui.fee20} (${ui.online})`, linkTag(lowCat, lx.low_anc, locale)],
+      [`${lx.city} <= 50 EUR · ${lx.nye}`, 'M1, M2, M3, M4, M5', `${ui.buffet}, ${ui.club} & ${ui.presale}`, `0 - 50 EUR · ${ui.fee20} (${ui.online})`, linkTag(lowCat, lx.low_anc, locale)],
       ['Tempio del Futuro Perduto', 'Monumentale / Cenisio · Via Luigi Nono 9', 'Techno & Electronic (22:00-13:00)', `10 / 15 / 20 EUR (15 → 18 EUR ${ui.online})`, linkTag(tempioNye, tl.statusConfirmed, locale)],
-      ['Gate Milano (PERREO XL)', 'Isola / Scalo Farini · Via Valtellina 21', `${ui.reggaetonArena} (23:00-05:00)`, `20 / 25 / 35 / 45-50 EUR (0% Xceed · 24-54 EUR ${ui.online})`, linkTag(gateNye, tl.statusConfirmed, locale)],
+      ['Gate Milano (PERREO XL)', 'Isola / Scalo Farini · Via Valtellina 21', `${ui.reggaetonArena} (23:00-05:00)`, `20 / 25 / 35 / 45-50 EUR (24-54 EUR ${ui.online})`, linkTag(gateNye, tl.statusConfirmed, locale)],
       ['Black Hole Milano', 'Viale Umbria 118 · Porta Vittoria', 'Rock, Alternative & Club', `20 - 25 EUR ${ui.presale}`, linkTag(blackNye, tl.statusConfirmed, locale)],
       ['Alcatraz Milano', 'Via Valtellina 25 · Farini / Isola', 'Commercial, 90s/2000s, Reggaeton & Rock', `25 EUR ${ui.presale}`, linkTag(alcaNye, tl.statusConfirmed, locale)],
       ['The Beach Milano', 'Via Corelli 62 · Forlanini', `${ui.club} (00:15 / 23:30)`, `25 / 30 / 40 / 50 EUR ${ui.presale}`, linkTag(beachNye, tl.statusConfirmed, locale)],
@@ -686,7 +686,7 @@ function renderEconomicoLowCost2027Guide(locale: LocaleCode): RenderedGuide {
       ['Magazzini Generali (We Love 2000)', 'Via Pietrasanta 16 · Ripamonti', '2000s & Dance (23:00)', `30 EUR ${ui.club}`, linkTag(magNye, tl.statusConfirmed, locale)],
       ['Bischeri Milano & New York Lounge', 'Viale Gorizia 8 & Zona Sud', `${ui.club} (2 drinks)`, `Bischeri 40 → 48 EUR (${ui.online}) · NY Lounge 35 EUR`, linkTag(bisNye, tl.statusConfirmed, locale)],
       ['Tocqueville 13 Milano', 'Via Alessio di Tocqueville 13 · Corso Como', 'Hip-Hop, Reggaeton & House', `35 - 45 EUR ${ui.presale}`, linkTag(tocNye, tl.statusBenchmark, locale)],
-      ['Pineta Milano (Moulin Rouge)', 'Via Messina 38 · M5 Cenisio', `20:30 ${ui.buffet} / 23:00 ${ui.club}`, `40 EUR (${ui.exempt0}) · 48 EUR (${ui.online})`, linkTag(pinNye, tl.statusConfirmed, locale)],
+      ['Pineta Milano (Moulin Rouge)', 'Via Messina 38 · M5 Cenisio', `20:30 ${ui.buffet} / 23:00 ${ui.club}`, `48 EUR (${ui.online})`, linkTag(pinNye, tl.statusConfirmed, locale)],
       ['REPVBLIC Milano', 'Piazza Repubblica 12 · M3 Repubblica', `${ui.club} & House`, `REPVBLIC 45 → 54 EUR (${ui.online})`, linkTag(repNye, tl.statusConfirmed, locale)],
     ],
     locale,
@@ -697,7 +697,6 @@ function renderEconomicoLowCost2027Guide(locale: LocaleCode): RenderedGuide {
     [tl.thFormula, tl.thDistrict, tl.thNye2027, tl.thStatus],
     [
       [ui.freeSquares4, 'M1/M3 Duomo · M1 Cairoli · M2 Porta Genova · M5 Sempione', ui.municipalProgramTba, linkTag(piazzeCat, ui.ancPiazzeNye, locale)],
-      [ui.xceedOfficialRow, 'Gate Milano & Xceed Partner Channels', ui.exempt0, linkTag(gateNye, tl.statusConfirmed, locale)],
       [ui.directCheckoutRow, 'nightlifemilan.com & WhatsApp', ui.fee20Aprica, linkTag(lowCat, lx.low_anc, locale)],
       ['Carlsberg ØL Milano', 'Bastioni di Porta Nuova 9 · Corso Como', `40 → 48 EUR ${ui.kidsU12} · 75 → 90 EUR ${ui.adults} (${ui.online})`, linkTag(carlNye, tl.statusConfirmed, locale)],
       [ui.atmNightRow, 'M1, M2, M3, M4, M5 & NM1-NM4', ui.atmTicket220, linkTag(nylNye, tl.statusConfirmed, locale)],
@@ -776,7 +775,7 @@ function renderHotel5StelleVilleCastelli2027Guide(locale: LocaleCode): RenderedG
   const luxuryConfirmedTable = makeTable(
     [tl.thVenue, tl.thDistrict, tl.thWeeklyRef, tl.thNye2027, tl.thStatus],
     [
-      [`${lx.lux_disp} · ${lx.nye}`, ui.hubAllDistricts, ui.luxuryAuditLead, `100 EUR - 2.500 EUR (${ui.exempt0} · ${ui.fee20})`, linkTag(luxCat, lx.lux_anc, locale)],
+      [`${lx.lux_disp} · ${lx.nye}`, ui.hubAllDistricts, ui.luxuryAuditLead, `100 EUR - 2.500 EUR (${ui.fee20})`, linkTag(luxCat, lx.lux_anc, locale)],
       ['Philipp’s · The Plein Hotel (5*L)', 'Via Daniele Manin 21 · Turati', ui.hauteCoutureGala, `350 → 420 EUR ${ui.gala} · 70/100 → 84/120 EUR ${ui.club} (${ui.online}) · 1.000-2.500 EUR x2`, linkTag(pleinNye, tl.statusConfirmed, locale)],
       ['Voya Rooftop Milano (85 m)', 'Viale Achille Papa 30 · Portello', ui.seafood6Course, `300 → 360 EUR (${ui.online})`, linkTag(voyNye, tl.statusConfirmed, locale)],
       ['Terrazza Gallia · Excelsior Gallia (5*L)', 'Piazza Duca d’Aosta 9 · Centrale', ui.cereaRooftop, `135 / 165 / 195-225 EUR · 60-90 EUR ${ui.kidsU12}`, linkTag(galliaNye, ui.soldOut, locale)],

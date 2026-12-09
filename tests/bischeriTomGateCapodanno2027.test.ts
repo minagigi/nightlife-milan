@@ -71,7 +71,6 @@ test('capodanno-bischeri-milano has confirmed 140€ Terra/Mare menus, 40€ dop
   assert.equal(ev.hours, '20:30 – 05:00');
   assert.equal(ev.startISO, '2026-12-31T20:30:00+01:00');
   assert.equal(ev.endISO, '2027-01-01T05:00:00+01:00');
-  assert.equal(ev.xceedUrl, undefined);
   assert.match(ev.address, /Viale Gorizia 8/i);
   assert.equal(getCapodannoEventForClub('bischeri-milano')?.slug, 'capodanno-bischeri-milano');
 
@@ -121,7 +120,6 @@ test('capodanno-gate-milano (PERREO XL) is party-only across 35 locales with zer
   assert.equal(ev.hours, '23:00 – 05:00');
   assert.equal(ev.startISO, '2026-12-31T23:00:00+01:00');
   assert.equal(ev.endISO, '2027-01-01T05:00:00+01:00');
-  assert.equal(ev.xceedUrl, undefined);
   assert.match(ev.address, /Via Valtellina 21/i);
   assert.deepEqual(ev.formulas, ['dopocena', 'tavolo-vip']);
   assert.ok(!ev.subCategories.includes('capodanno-locali-cenone-milano'));
@@ -164,7 +162,6 @@ test('capodanno-tom-the-ordinary-market-milano resolves cleanly with The Midnigh
   assert.equal(ev.partner, true);
   assert.equal(getVenueIdByEventSlug('capodanno-tom-the-ordinary-market-milano'), 'tom-milano');
   assert.equal(ev.hours, '20:30 – 05:00');
-  assert.equal(ev.xceedUrl, undefined);
   assert.match(ev.address, /Via Molino delle Armi 16/i);
   assert.equal(getCapodannoEventForClub('tom-milano')?.slug, 'capodanno-tom-the-ordinary-market-milano');
 

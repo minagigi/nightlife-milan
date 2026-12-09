@@ -17,15 +17,12 @@ import { buildEventsSitemapEntries } from '../lib/sitemapBuilder';
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
-test('Pineta NYE 2027 has €40 buffet & club entry, €160 Gala, 6 VIP tables, and Xceed link across all 35 locales', () => {
+test('Pineta NYE 2027 has €40 buffet & club entry, €160 Gala, 6 VIP tables, and no third-party ticketing across all 35 locales', () => {
   const ev = getCapodannoEventBySlug('capodanno-pineta-milano');
   assert.ok(ev, 'Missing capodanno-pineta-milano event');
   assert.equal(ev.priceFromEur, 40);
   assert.equal(ev.hours, '20:30 – 05:00');
-  assert.equal(
-    ev.xceedUrl,
-    'https://xceed.me/en/milano/event/capodanno-2027-moulin-rouge-pineta-club-milano/252170/channel/nightlifemilan-1',
-  );
+  assert.equal('xceedUrl' in ev, false);
   assert.equal(ev.tiersIt.length, 9);
   assert.equal(ev.tiersEn.length, 9);
 

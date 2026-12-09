@@ -1704,8 +1704,8 @@ const ALL_B: Venue[] = [
         it: 'Tempio del Futuro Perduto a Milano, l’edificio giallo dell’ex fabbrica con l’ingresso, foto reale del locale.',
       },
       insiderTip: {
-        en: 'Register on the official site before you go: you cannot get in without it. For New Year’s Eve Xceed lists the “9 anni Tempio” party, paid at the door.',
-        it: 'Registrati sul sito ufficiale prima di andare: senza registrazione non si entra. Per Capodanno Xceed segnala la festa «9 anni Tempio», con pagamento alla porta.',
+        en: 'Register on the official site before you go: you cannot get in without it. For New Year’s Eve lists the “9 anni Tempio” party, paid at the door.',
+        it: 'Registrati sul sito ufficiale prima di andare: senza registrazione non si entra. Per Capodanno segnala la festa «9 anni Tempio», con pagamento alla porta.',
       },
     },
     image: '/images/venues/editorial/tempio-del-futuro-perduto-milano-card.webp',

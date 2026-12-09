@@ -1049,11 +1049,11 @@ const CAPODANNO_FLAGSHIP_EVENTS_FALLBACK = [
     address: 'Via Messina 38 · Corso Como / Garibaldi',
     image: '/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp',
     priceFromEur: 40,
-    titleIt: 'Capodanno 2027 Moulin Rouge Pineta Club Milano · Da 40€ (Xceed & Gala 160€)',
-    titleEn: 'NYE 2027 Moulin Rouge Pineta Club Milan · From €40 (Xceed & Gala €160)',
+    titleIt: 'Capodanno 2027 Moulin Rouge Pineta Club Milano · Da 40€ (Gala 160€)',
+    titleEn: 'NYE 2027 Moulin Rouge Pineta Club Milan · From €40 (Gala €160)',
     summaryIt: 'Royal Buffet 40€ · Solo Disco 40€ · Cena di Gala Servita 160€ · Tavoli VIP 300–1.500€ · 20:30–05:00',
     summaryEn: 'Royal Buffet €40 · Club Entry €40 · Seated Gala €160 · VIP Tables €300–€1,500 · 20:30–05:00',
-    searchTerms: 'capodanno pineta club moulin rouge via messina 38 royal buffet 40 gala 160 xceed reggaeton',
+    searchTerms: 'capodanno pineta club moulin rouge via messina 38 royal buffet 40 gala 160 reggaeton',
   },
   {
     slug: 'capodanno-voya-rooftop-milano',
@@ -1194,8 +1194,8 @@ const CAPODANNO_FLAGSHIP_EVENTS_FALLBACK = [
     priceFromEur: 20,
     titleIt: 'Capodanno Ortodosso 2027 al JustMe Milano · Il ritorno di Cappuccetto Rosso (13/01)',
     titleEn: 'Orthodox New Year 2027 at JustMe Milan · Return of Little Red Riding Hood (Jan 13)',
-    summaryIt: '13 Gennaio 2027 · Club + 1 Drink 20€ · Cena Silver 60€ · Cena Gold 80€ · Xceed',
-    summaryEn: 'Jan 13, 2027 · Club + 1 Drink €20 · Silver Dinner €60 · Gold Dinner €80 · Xceed',
+    summaryIt: '13 Gennaio 2027 · Club + 1 Drink 20€ · Cena Silver 60€ · Cena Gold 80€',
+    summaryEn: 'Jan 13, 2027 · Club + 1 Drink €20 · Silver Dinner €60 · Gold Dinner €80',
     searchTerms: 'capodanno ortodosso orthodox new year staryj novyj god 13 gennaio justme nazar radchuk',
   },
   {
@@ -1209,7 +1209,7 @@ const CAPODANNO_FLAGSHIP_EVENTS_FALLBACK = [
     titleEn: 'NYE 2027 JustMe Garda Lake · Just Me in Rouge Dinner & Dance',
     summaryIt: 'Ticket da 20€ · Royal Buffet 70€ · Gran Cenone 130€ · Tavoli VIP da 440€',
     summaryEn: 'Ticket from €20 · Royal Buffet €70 · Gala Dinner €130 · VIP Tables from €440',
-    searchTerms: 'capodanno just me garda lake lago di garda desenzano lonato rouge xceed',
+    searchTerms: 'capodanno just me garda lake lago di garda desenzano lonato rouge ',
   },
 ] as const;
 
@@ -1599,7 +1599,7 @@ export default function GlobalSearch({
       )
       .slice(0, activeTab === 'capodanno' ? rawCapodannoList.length : 6);
 
-    // 3. Upcoming Calendar Events (Featured Masters + Xceed Dated Inventory)
+    // 3. Upcoming Calendar Events (Featured Masters + Dated Partner Inventory)
     const todayKey = romeDayKey(new Date());
     const featuredItems = searchableFeaturedEvents
       .filter((e) => romeDayKey(e.dateISO) >= todayKey)
@@ -1623,7 +1623,7 @@ export default function GlobalSearch({
         };
       });
 
-    const xceedItems = (octoberCatalog || [])
+    const datedItems = (octoberCatalog || [])
       .filter((ev) => ev.id !== '251019' && ev.id !== '249169' && ev.id !== '249216' && ev.id !== '249217' && romeDayKey(ev.startISO) >= todayKey)
       .map((ev) => {
         const title = `${ev.shortName || ev.officialName} · ${ev.venue.name}`;
@@ -1810,7 +1810,7 @@ export default function GlobalSearch({
       ...(romeDayKey('2026-12-25') >= todayKey ? [voyaChristmasItem] : []),
       ...axelGroupSearchItems,
       ...featuredItems,
-      ...xceedItems,
+      ...datedItems,
     ]
       .filter((item) => item.score > 0)
       .sort((a, b) => (b.score !== a.score ? b.score - a.score : Date.parse(a.dateISO) - Date.parse(b.dateISO)))

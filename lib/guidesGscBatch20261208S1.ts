@@ -617,7 +617,7 @@ function renderRoyalBuffet2027Guide(locale: LocaleCode): RenderedGuide {
       [
         `${lx.buf_disp} · ${lx.nye}`,
         ui.hubAllDistricts,
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         `40 - 100 EUR ${ui.buffet} · 160 EUR ${ui.gala}`,
         linkTag(cenoneCat, lx.buf_anc, locale),
       ],
@@ -681,7 +681,7 @@ function renderRoyalBuffet2027Guide(locale: LocaleCode): RenderedGuide {
       [
         lx.buf_disp,
         `${lx.city} · ${lx.nye}`,
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         linkTag(cenoneCat, lx.buf_anc, locale),
       ],
       [
@@ -769,7 +769,7 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
       [
         `${lx.bal_disp} · ${lx.nye}`,
         ui.hubAllDistricts,
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         `20 - 100 EUR ${ui.club}`,
         linkTag(discoCat, lx.bal_anc, locale),
       ],
@@ -833,7 +833,7 @@ function renderAfterMidnight2027Guide(locale: LocaleCode): RenderedGuide {
       [
         '23:00 - 05:00',
         `${lx.bal_disp} · ${lx.city}`,
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         linkTag(discoCat, lx.bal_anc, locale),
       ],
       [
@@ -919,7 +919,7 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
       [
         `${lx.uni_disp} · ${lx.nye}`,
         'Bocconi · Politecnico · Cattolica · Statale · IULM · Bicocca',
-        `${ui.exempt0} · ${ui.fee20}`,
+        `${ui.fee20}`,
         '0 EUR - 60 EUR',
         linkTag(lowCat, lx.uni_anc, locale),
       ],

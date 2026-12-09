@@ -150,7 +150,8 @@ test('Pillar C: Capodanno Just Me Lago di Garda (250310) + Ritmo x Gate 0 (25184
   const capGarda = getCapodannoEventBySlug('capodanno-justme-garda-lake');
   assert.ok(capGarda, 'capodanno-justme-garda-lake must exist in CAPODANNO_EVENTS');
   assert.match(capGarda.city, /Lonato del Garda/);
-  assert.match(capGarda.xceedUrl || '', /250310\/channel\/nightlifemilan-1/);
+  // 9 dic 2026: nessun link di biglietteria di terzi su un Capodanno.
+  assert.equal('xceedUrl' in capGarda, false);
 
   for (const locale of enabledLocaleCodes) {
     const p = capodannoEventPath('capodanno-justme-garda-lake', locale);

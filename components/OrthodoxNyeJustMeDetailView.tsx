@@ -17,7 +17,6 @@ import { getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import {
   getOrthodoxNyeJustMeContent,
-  ORTHODOX_NYE_JUSTME_AFFILIATE_URL,
   ORTHODOX_NYE_JUSTME_FLOW_ASSET_KEYS,
   ORTHODOX_NYE_JUSTME_GOLD_MENU_SRC,
   ORTHODOX_NYE_JUSTME_POSTER_SRC,
@@ -148,11 +147,11 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
       '@type': 'Organization',
       name: 'Nightlife Milan',
       url: baseUrl,
-      sameAs: ['https://wa.me/393519127047', ORTHODOX_NYE_JUSTME_AFFILIATE_URL],
+      sameAs: ['https://wa.me/393519127047'],
     },
     offers: {
       '@type': 'AggregateOffer',
-      url: ORTHODOX_NYE_JUSTME_AFFILIATE_URL,
+      url: `${fullCanonicalUrl}#official-tickets-ecommerce`,
       priceCurrency: 'EUR',
       lowPrice: 20,
       highPrice: 80,
@@ -167,7 +166,7 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
           priceCurrency: 'EUR',
           availability: 'https://schema.org/InStock',
           validFrom: '2026-11-15T00:00:00+01:00',
-          url: ORTHODOX_NYE_JUSTME_AFFILIATE_URL,
+          url: `${fullCanonicalUrl}#official-tickets-ecommerce`,
         },
         {
           '@type': 'Offer',
@@ -176,7 +175,7 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
           priceCurrency: 'EUR',
           availability: 'https://schema.org/InStock',
           validFrom: '2026-11-15T00:00:00+01:00',
-          url: ORTHODOX_NYE_JUSTME_AFFILIATE_URL,
+          url: `${fullCanonicalUrl}#official-tickets-ecommerce`,
         },
         {
           '@type': 'Offer',
@@ -185,7 +184,7 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
           priceCurrency: 'EUR',
           availability: 'https://schema.org/InStock',
           validFrom: '2026-11-15T00:00:00+01:00',
-          url: ORTHODOX_NYE_JUSTME_AFFILIATE_URL,
+          url: `${fullCanonicalUrl}#official-tickets-ecommerce`,
         },
       ],
     },
@@ -276,12 +275,10 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
               {/* Primary Action Bar */}
               <div className="flex flex-wrap gap-3 pt-1">
                 <a
-                  href={ORTHODOX_NYE_JUSTME_AFFILIATE_URL}
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
+                  href="#official-tickets-ecommerce"
                   className="inline-flex min-h-[48px] items-center justify-center bg-[#C9A84C] px-6 py-3 text-sm font-bold uppercase tracking-wider text-[#050505] transition hover:bg-[#DFBE63]"
                 >
-                  {c.xceedCtaLabel} →
+                  {c.ticketsCtaLabel} →
                 </a>
                 <a
                   href={whatsappGeneralHref}
@@ -476,9 +473,7 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
                 </div>
                 <div className="mt-6 pt-4">
                   <a
-                    href={ORTHODOX_NYE_JUSTME_AFFILIATE_URL}
-                    target="_blank"
-                    rel="noopener noreferrer sponsored"
+                    href="#official-tickets-ecommerce"
                     className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#C9A84C] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition hover:bg-[#DFBE63]"
                   >
                     {c.silverMenuTitle} · {c.silverMenuPrice} →
@@ -523,9 +518,7 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
                 </div>
                 <div className="mt-6 pt-4">
                   <a
-                    href={ORTHODOX_NYE_JUSTME_AFFILIATE_URL}
-                    target="_blank"
-                    rel="noopener noreferrer sponsored"
+                    href="#official-tickets-ecommerce"
                     className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#C9A84C] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] transition hover:bg-[#DFBE63]"
                   >
                     {c.goldMenuTitle} · {c.goldMenuPrice} →
@@ -572,14 +565,12 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
                 </div>
 
                 <div className="mt-6 bg-[#050505] p-1.5">
-                  {tier.action === 'xceed' ? (
+                  {tier.action === 'tickets' ? (
                     <a
-                      href={ORTHODOX_NYE_JUSTME_AFFILIATE_URL}
-                      target="_blank"
-                      rel="noopener noreferrer sponsored"
+                      href="#official-tickets-ecommerce"
                       className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#EAE3D5] px-4 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#F6F1E7]"
                     >
-                      {c.xceedCtaLabel}
+                      {c.ticketsCtaLabel}
                     </a>
                   ) : (
                     <a
@@ -744,12 +735,10 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
 
           <div className="flex flex-wrap gap-3 pt-2">
             <a
-              href={ORTHODOX_NYE_JUSTME_AFFILIATE_URL}
-              target="_blank"
-              rel="noopener noreferrer sponsored"
+              href="#official-tickets-ecommerce"
               className="inline-flex min-h-[44px] items-center bg-[#C9A84C] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#050505] hover:bg-[#DFBE63]"
             >
-              {c.xceedCtaLabel}
+              {c.ticketsCtaLabel}
             </a>
             <a
               href={`mailto:${SITE_CONTACT.email}`}
