@@ -38,7 +38,7 @@ import { localePrefix } from '@/lib/i18n/locales';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 import { getCapodannoLastTables, getLastTablesNyeLabel35 } from '@/lib/capodanno/lastTablesNye35';
 import {
-  SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG,
+  getSoldOutPricesVisibleAlternativeSlug,
   isSoldOutPricesVisibleNye,
 } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import {
@@ -126,10 +126,10 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const isClosedForNye = Boolean(event.closedForNye || localized.closedForNye);
   const isSoldOutForNye = Boolean(event.soldOutForNye || localized.soldOutForNye);
   const isUnavailableForNye = isClosedForNye || isSoldOutForNye;
-  // Sold out col listino in vista (Terrazza Gallia): badge SOLD OUT, prezzi visibili, niente acquisto online.
+  // Sold out col listino in vista (Terrazza Gallia, QC Terme): badge SOLD OUT, prezzi visibili, niente acquisto online.
   const isSoldOutPricesVisible = !isUnavailableForNye && isSoldOutPricesVisibleNye(event.slug);
   const soldOutAlternative = isSoldOutPricesVisible
-    ? getCapodannoEventBySlug(SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG)
+    ? getCapodannoEventBySlug(getSoldOutPricesVisibleAlternativeSlug(event.slug))
     : undefined;
   const lastTablesForNye =
     isUnavailableForNye || isSoldOutPricesVisible ? undefined : getCapodannoLastTables(event.slug);
