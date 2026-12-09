@@ -85,7 +85,7 @@ export const EXPANSION_LOCALES_TIER_A: Readonly<Record<TierALocaleCode, Expansio
     honeyFaq2: ['¿Qué destinos fuera de Milán incluye la selección de Luna de Miel?', 'Incluye Montaña y Alpes (Super G Campiglio/Cortina/Cervinia, Courmayeur, Aprica, Bormio, Baita Campanacci Valmalenco, Livigno), Brescia (Termas de Sirmione 198€, JustMe Garda, Franciacorta) y Bérgamo (Bobadilla/Setai, Capogiro y lista San Pellegrino).'],
     socialFaq1: ['Somos 2 personas (pareja o amigos): ¿nos sentaremos juntos toda la noche?', 'Por supuesto. Al elegir Social Table Dúo (2 plazas en el mismo pedido) asignamos ambos puestos en la misma mesa compartida de cena o reservado VIP con otros dúos de vuestra edad.'],
     socialFaq2: ['¿Cuánto ahorramos en pareja o dúo con Social Table frente a una mesa VIP entera?', 'En lugar de asumir entre dos un consumo mínimo de 600€ a 1.500€, pagáis únicamente vuestras 2 cuotas individuales con cena o botellas incluidas.'],
-    feeFaq: ['¿Cómo funcionan los pagos con Klarna/Scalapay y el servicio de Conciergerie?', 'Las compras en el checkout de nightlifemilan.com y enlaces de pago Concierge por WhatsApp incluyen +20% de Concierge Service & Transaction Fees (+15% en Aprica World Winter Week). adicional mediante enlace afiliado. Ayuda en WhatsApp +39 351 912 7047.'],
+    feeFaq: ['¿Cómo funcionan los pagos con Klarna/Scalapay y el servicio de Conciergerie?', 'Las compras en el checkout de nightlifemilan.com y enlaces de pago Concierge por WhatsApp incluyen +20% de Concierge Service & Transaction Fees (+15% en Aprica World Winter Week). Ayuda en WhatsApp +39 351 912 7047.'],
   },
   fr: {
     slugSolo: 'nouvel-an-solo-traveler-voyager-seul-milan-2027',
@@ -337,7 +337,7 @@ export const EXPANSION_LOCALES_TIER_A: Readonly<Record<TierALocaleCode, Expansio
     honeyFaq2: ['Que destinos fora de Milão posso incluir na Lua de Mel de Ano Novo?', 'Pode reservar nos Alpes (Super G Campiglio/Cortina/Cervinia, Courmayeur, Aprica, Bormio, Baita Campanacci Valmalenco, Livigno), Brescia (Termas de Sirmione 198 €, JustMe Garda, Franciacorta) e Bérgamo (Bobadilla/Setai, Capogiro, lista San Pellegrino).'],
     socialFaq1: ['Somos 2 pessoas (casal ou amigos): ficamos garantidamente na mesma mesa?', 'Sim. Selecionando Social Table Duo (2 lugares no mesmo pedido) ambos os lugares ficam reservados na mesma mesa partilhada.'],
     socialFaq2: ['Qual a vantagem do Social Table a 2 face a uma mesa VIP privada?', 'Em vez de pagarem a dois um mínimo de 600 € a 1.500 €, pagam apenas as vossas 2 quotas individuais com jantar ou garrafas incluídas.'],
-    feeFaq: ['Como funcionam os pagamentos com Klarna/Scalapay e o serviço de Conciergerie?', 'Compras no checkout de nightlifemilan.com e links Concierge WhatsApp incluem +20% de Concierge Service & Transaction Fees (+15% em Aprica World Winter Week). Sem custo adicional através de link afiliado. Suporte no WhatsApp +39 351 912 7047.'],
+    feeFaq: ['Como funcionam os pagamentos com Klarna/Scalapay e o serviço de Conciergerie?', 'Compras no checkout de nightlifemilan.com e links Concierge WhatsApp incluem +20% de Concierge Service & Transaction Fees (+15% em Aprica World Winter Week). Suporte no WhatsApp +39 351 912 7047.'],
   },
   nl: {
     slugSolo: 'oud-en-nieuw-solo-traveler-alleen-milaan-2027',
@@ -757,6 +757,6 @@ export const EXPANSION_LOCALES_TIER_A: Readonly<Record<TierALocaleCode, Expansio
     honeyFaq2: ['ما الوجهات المتاحة خارج ميلانو لقضاء شهر العسل في رأس السنة؟', 'تشمل جبال الألب (Super G كامبيليو/كورتينا/تشيرفينيا، كورمايور، أبريكا، بورميو، شاليه فالمالينكو، ليفينيو)، بريشيا (حمامات سيرميوني 198 يورو، JustMe غاردا، فرانشاكورتا) وبيرغامو.'],
     socialFaq1: ['نحن شخصان (زوجان أو صديقان): هل نضمن الجلوس معاً طوال السهرة؟', 'بكل تأكيد. اختيار Social Table Duo (مقعدان في نفس الطلب) يخصص المقعدين معاً على نفس طاولة العشاء أو طاولة VIP.'],
     socialFaq2: ['ما ميزة Social Table لشخصين مقارنة بحجز طاولة VIP خاصة كاملة؟', 'بدلاً من تحمل حد أدنى بين 600 و1500 يورو لشخصين فقط، تدفعان حصة مقعدين فرديين فقط شاملة العشاء أو المشروبات.'],
-    feeFaq: ['كيف تعمل خيارات التقسيط ورسوم خدمة الكونسيرج؟', 'تتضمن عمليات الدفع المباشرة على nightlifemilan.com وروابط كونسيرج واتساب +20% Concierge Service & Transaction Fees (+15% لباقة أبريكا). لا توجد رسوم إضافية عند الشراء الرسمي أو التحويل البنكي عبر واتساب +39 351 912 7047.'],
+    feeFaq: ['كيف تعمل خيارات التقسيط ورسوم خدمة الكونسيرج؟', 'تتضمن عمليات الدفع المباشرة على nightlifemilan.com وروابط الدفع التي يرسلها كونسيرج واتساب رسوم Concierge Service & Transaction Fees (20%)، و15% لباقة أبريكا. للمساعدة في الحجز: واتساب +39 351 912 7047.'],
   },
 };

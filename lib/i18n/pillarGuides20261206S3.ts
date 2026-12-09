@@ -585,7 +585,7 @@ export const GSC_BATCH_20261206_S3_LEX: Record<LocaleCode, Gsc20261206S3Lexicon>
     lux_faq_q: '米兰及周边哪些五星级酒店、别墅和城堡仍有2027跨年确认席位？',
     lux_faq_a: '已确认席位包括 The Plein Hotel Philipp\'s（晚宴 350 EUR；派对 70/100 EUR）、Terrazza Gallia (135-225 EUR)、Voya 20层（300 EUR；线上 360 EUR）、Sheraton San Siro (150 EUR)、Rotonda della Besana (190 EUR)、Terminus Como (240 EUR)、Barchetta Como (175 EUR) 与 Villa Fenaroli (100 EUR)。WhatsApp +39 351 912 7047。',
     qct_p1_add: '关于 2026/2027 搜索词说明 (qc terme capodanno 2026 / 2027)：2026年12月31日跨年夜迎接的是2027新年；QC Termemilano Porta Romana、San Pellegrino 与 Bormio 官方跨年票价尚未公布，可通过 WhatsApp +39 351 912 7047 免费登记候补名单（绝无虚构价格），西尔苗内 Terme di Sirmione Aquaria 已确认 198 EUR 营业至 03:00，而在布雷西亚-弗朗恰科塔-加尔达湖沿线还可搭配',
-    qct_fee_note: 'nightlifemilan.com 费用透明说明：通过官方 Xceed 合作链接 (nightlifemilan-1) 无任何附加费；通过网站内部结账或 WhatsApp 支付链接付款适用 Concierge Service & Transaction Fees (20%, Aprica 15%；例如 Voya 300 EUR / 线上 360 EUR，Carlsberg OL 家庭跨年成人 75 EUR / 90 EUR、12岁以下儿童 40 EUR / 48 EUR）。官方联络：WhatsApp +39 351 912 7047 与 concierge@nightlifemilan.com。',
+    qct_fee_note: 'nightlifemilan.com 费用透明说明：通过网站内部结账或 WhatsApp 支付链接付款适用 Concierge Service & Transaction Fees (20%, Aprica 15%；例如 Voya 300 EUR / 线上 360 EUR，Carlsberg OL 家庭跨年成人 75 EUR / 90 EUR、12岁以下儿童 40 EUR / 48 EUR）。官方联络：WhatsApp +39 351 912 7047 与 concierge@nightlifemilan.com。',
     qct_h3_extra: 'QC Terme 2026/2027 最新状态、付款规则与布雷西亚-弗朗恰科塔联动',
     qct_row_num1_incl: '弗朗恰科塔多舞池跨年音乐节 (22:00 - 05:30) · 预售票与 VIP Privé 卡座请洽 WhatsApp +39 351 912 7047',
   },
@@ -609,7 +609,7 @@ export const GSC_BATCH_20261206_S3_LEX: Record<LocaleCode, Gsc20261206S3Lexicon>
     rev_lead_post: 'بما يشمل Just Me Torre Branca (عشاء 300 EUR / نادي 80 EUR)، وPineta Moulin Rouge (بوفيه أو نادي 40 EUR / عشاء 160 EUR)، وVoya Rooftop الطابق 20 (300 EUR قائمة بحرية من 6 أطباق، 360 EUR عبر الموقع)، وREPVBLIC (تذكرة مبكرة 45 EUR عبر واتساب)، و55 Milano (عشاء 160 EUR / بوفيه بمقعد مضمون 100 EUR / نادي 30-50 EUR)، وCarlsberg OL للعائلات (75 EUR للكبار و40 EUR للأطفال حتى 12 سنة).',
     rev_deep: 'يصل قطار Malpensa Express إلى Cadorna وCentrale في 37 دقيقة، ويتصل مطار ليناتي بخط المترو الأزرق M4 ومطار بيرغامو BGY بحافلات 50 دقيقة، بينما تفتح أربع ساحات كبرى مجاناً. أما الدفع المباشر عبر الموقع وروابط واتساب فيشمل Concierge Service & Transaction Fees (20%, Aprica 15%). واتساب +39 351 912 7047.',
     rev_faq_q: 'كيف يحجز المسافرون الدوليون عشاء وتذاكر وطاولات VIP لرأس السنة 2027 في ميلانو؟',
-    rev_faq_a: 'قارن التذاكر المسبقة بين 30-45 EUR وحفلات العشاء بين 160-300 EUR وطاولات VIP بين 300-5.000 EUR مباشرة عبر واتساب +39 351 912 7047 (دون رسوم إضافية عبر التحويل البنكي؛ وتُطبق Concierge Service & Transaction Fees (20%) عند الدفع عبر الموقع).',
+    rev_faq_a: 'قارن التذاكر المسبقة بين 30-45 EUR وحفلات العشاء بين 160-300 EUR وطاولات VIP بين 300-5.000 EUR، واحجز بمساعدة واتساب +39 351 912 7047 (تُطبق Concierge Service & Transaction Fees (20%) عند الدفع عبر الموقع أو عبر رابط الدفع على واتساب).',
     gar_title: 'دليل: رأس السنة JustMe Garda Lake 2027 العشاء وطاولات VIP',
     gar_exc: 'رأس السنة JustMe Garda Lake 2027 (لوناتو، Via Lavagnone 13): دخول من 20€، بوفيه 70€، عشاء 130€ وطاولات VIP 440-2000€. WA +39 351 912 7047.',
     gar_h2: '1. رأس السنة JustMe Garda Lake 2027 Just Me in Rouge: الأسعار',
@@ -978,7 +978,7 @@ export const GSC_BATCH_20261206_S3_LEX: Record<LocaleCode, Gsc20261206S3Lexicon>
     rev_h3: 'Ωρολόγιο 31ης Δεκεμβρίου (19:30-05:30), Αεροδρόμια & Συνεργάτες',
     rev_lead_pre: 'Οι διεθνείς ταξιδιώτες που φτάνουν στη Λομβαρδία για τις 31 Δεκεμβρίου 2026 βρίσκουν όλα τα επιβεβαιωμένα ρεβεγιόν, πάρτι και VIP τραπέζια στον',
     rev_lead_post: 'από τις 19:30 έως τις 05:30: Just Me Torre Branca (Δείπνο 300 EUR / Κλαμπ 80 EUR), Pineta Moulin Rouge (Μπουφές ή Κλαμπ 40 EUR / Gala 160 EUR), Voya Rooftop 20ός όροφος (300 EUR θαλασσινό μενού 6 πιάτων, 360 EUR online), REPVBLIC (Early Bird 45 EUR μέσω WhatsApp), 55 Milano (Gala 160 EUR / καθιστός Μπουφές 100 EUR / Κλαμπ 30-50 EUR) και οικογενειακό Carlsberg OL (75 EUR ενήλικες, 40 EUR παιδιά έως 12).',
-    rev_deep: 'Το Malpensa Express συνδέει Cadorna και Centrale σε 37 λεπτά, το Linate εξυπηρετείται από τη μπλε γραμμή M4 και το Bergamo BGY απέχει 50 λεπτά με λεωφορείο, ενώ τέσσερις πλατείες έχουν ελεύθερη είσοδο. Χωρίς επιβάρυνση μέσω επίσημων συνδέσμων ή τραπεζικού εμβάσματος· η απευθείας πληρωμή στον ιστότοπο και μέσω WhatsApp περιλαμβάνει Concierge Service & Transaction Fees (20%, Aprica 15%). WhatsApp +39 351 912 7047.',
+    rev_deep: 'Το Malpensa Express συνδέει Cadorna και Centrale σε 37 λεπτά, το Linate εξυπηρετείται από τη μπλε γραμμή M4 και το Bergamo BGY απέχει 50 λεπτά με λεωφορείο, ενώ τέσσερις πλατείες έχουν ελεύθερη είσοδο. Η απευθείας πληρωμή στον ιστότοπο και μέσω WhatsApp περιλαμβάνει Concierge Service & Transaction Fees (20%, Aprica 15%). WhatsApp +39 351 912 7047.',
     rev_faq_q: 'Πώς κάνουν κράτηση οι ξένοι επισκέπτες για ρεβεγιόν, εισιτήρια και VIP τραπέζια στο Μιλάνο 2027;',
     rev_faq_a: 'Συγκρίνετε προπώληση 30-45 EUR, δείπνα γκαλά 160-300 EUR και VIP τραπέζια 300-5.000 EUR στο WhatsApp +39 351 912 7047 (χωρίς χρέωση ή εμβάσματος· Concierge Service & Transaction Fees (20%) στο online checkout).',
     gar_title: 'Οδηγός: JustMe Garda Lake Πρωτοχρονιά 2027 Δείπνο & VIP',
@@ -1005,7 +1005,7 @@ export const GSC_BATCH_20261206_S3_LEX: Record<LocaleCode, Gsc20261206S3Lexicon>
     lux_h3: 'The Plein Hotel, Terrazza Gallia, Λίμνη Κόμο & Ιστορικές Βίλες',
     lux_lead_pre: 'Για όσους αναζητούν ξενοδοχεία πέντε αστέρων, ιστορικές βίλες και κάστρα στις 31 Δεκεμβρίου 2026, ο επαληθευμένος οδηγός για',
     lux_lead_post: 'περιλαμβάνει το Philipp\'s στο The Plein Hotel (δείπνο 350 EUR, κλαμπ 70/100 EUR, Gran Gala 2 ατόμων 1.000-2.500 EUR), Terrazza Gallia Excelsior (Lounge 135 EUR, μπαρ με Pommery 1/2 165 EUR, εστιατόριο 195/225 EUR, παιδιά U12 60-90 EUR), Rotonda della Besana (190 EUR), Sheraton San Siro (150 EUR), Albergo Terminus Como (240 EUR), Hotel Barchetta Como (175 EUR· παιδιά 5-12 ετών 87,50 EUR) και Villa Fenaroli Rezzato (100 EUR ενήλικες, 50 EUR παιδιά 3-10).',
-    lux_deep: 'Επίσημη ενημέρωση διαθεσιμότητας: το Hotel Principe di Savoia είναι κλειστό στις 31 Δεκεμβρίου (κλειστό για ανακαίνιση από 28 Δεκεμβρίου 2026, επαναλειτουργία το 2029) και το Palace Grand Hotel Varese παραμένει κλειστό λόγω ανακαίνισης έως τον Μάιο του 2027· το Castello di Malpaga είναι κλειστό την Παραμονή Πρωτοχρονιάς· τα Palace Hotel Como και Villa Lario είναι εξαντλημένα (Sold Out), ενώ Tolcinasco και Chignolo Po αναμένουν τιμοκατάλογο. χωρίς προμήθεια· online ή μέσω συνδέσμου WhatsApp ισχύουν Concierge Service & Transaction Fees (20%, Aprica 15%). WhatsApp +39 351 912 7047.',
+    lux_deep: 'Επίσημη ενημέρωση διαθεσιμότητας: το Hotel Principe di Savoia είναι κλειστό στις 31 Δεκεμβρίου (κλειστό για ανακαίνιση από 28 Δεκεμβρίου 2026, επαναλειτουργία το 2029) και το Palace Grand Hotel Varese παραμένει κλειστό λόγω ανακαίνισης έως τον Μάιο του 2027· το Castello di Malpaga είναι κλειστό την Παραμονή Πρωτοχρονιάς· τα Palace Hotel Como και Villa Lario είναι εξαντλημένα (Sold Out), ενώ Tolcinasco και Chignolo Po αναμένουν τιμοκατάλογο. Online ή μέσω συνδέσμου WhatsApp ισχύουν Concierge Service & Transaction Fees (20%, Aprica 15%). WhatsApp +39 351 912 7047.',
     lux_faq_q: 'Ποια ξενοδοχεία 5 αστέρων, βίλες και κάστρα κοντά στο Μιλάνο έχουν επιβεβαιωμένες θέσεις για το 2027;',
     lux_faq_a: 'Επιβεβαιωμένες θέσεις προσφέρουν τα Philipp\'s στο Plein Hotel (350 EUR δείπνο· 70/100 EUR κλαμπ), Terrazza Gallia (135-225 EUR), Voya 20ός όροφος (300 EUR· 360 EUR online), Sheraton San Siro (150 EUR), Rotonda della Besana (190 EUR), Terminus Como (240 EUR), Barchetta Como (175 EUR) και Villa Fenaroli (100 EUR). WhatsApp +39 351 912 7047.',
     qct_p1_add: 'Σημείωση για τις αναζητήσεις 2026/2027 (qc terme capodanno 2026 / 2027): η βραδιά της 31ης Δεκεμβρίου 2026 γιορτάζει την έλευση του 2027· τα QC Termemilano Porta Romana, San Pellegrino και Bormio δεν έχουν δημοσιεύσει ακόμη επίσημο τιμοκατάλογο και διαθέτουν δωρεάν λίστα αναμονής στο WhatsApp +39 351 912 7047 (μηδέν επινοημένες τιμές), οι Terme di Sirmione Aquaria είναι επιβεβαιωμένες στα 198 EUR έως τις 03:00, ενώ στον άξονα Μπρέσια-Franciacorta-Γκάρντα ξεχωρίζει και το',
@@ -1920,7 +1920,7 @@ export const GSC_BATCH_20261206_S3_LEX: Record<LocaleCode, Gsc20261206S3Lexicon>
 export interface Gsc20261206S3UiPack {
   online: string;
   exempt0: string;
-  waTransfer0: string;
+  listPriceLabel: string;
   fee20: string;
   fee20Aprica: string;
   adults: string;
@@ -2017,7 +2017,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "en": {
     online: "online checkout",
     exempt0: "0% extra via Xceed nightlifemilan-1",
-    waTransfer0: "WA payment link",
+    listPriceLabel: "list price",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "adults",
@@ -2112,7 +2112,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "it": {
     online: "checkout online",
     exempt0: "0% extra su Xceed nightlifemilan-1",
-    waTransfer0: "link di pagamento WA",
+    listPriceLabel: "prezzo di listino",
     fee20: "Servizio di Conciergerie & Transaction Fees (20%)",
     fee20Aprica: "Servizio di Conciergerie & Transaction Fees (20%, Aprica 15%)",
     adults: "adulti",
@@ -2207,7 +2207,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "es": {
     online: "pago online",
     exempt0: "0% extra en Xceed nightlifemilan-1",
-    waTransfer0: "enlace de pago WA",
+    listPriceLabel: "precio de lista",
     fee20: "Servicio de Conciergerie & Transaction Fees (20%)",
     fee20Aprica: "Servicio de Conciergerie & Transaction Fees (20%, Aprica 15%)",
     adults: "adultos",
@@ -2302,7 +2302,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "fr": {
     online: "paiement en ligne",
     exempt0: "0% de frais via Xceed nightlifemilan-1",
-    waTransfer0: "lien de paiement WA",
+    listPriceLabel: "prix catalogue",
     fee20: "Service de Conciergerie & Transaction Fees (20%)",
     fee20Aprica: "Service de Conciergerie & Transaction Fees (20%, Aprica 15%)",
     adults: "adultes",
@@ -2397,7 +2397,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "de": {
     online: "Online-Kasse",
     exempt0: "0% Aufpreis über Xceed nightlifemilan-1",
-    waTransfer0: "WA-Zahlungslink",
+    listPriceLabel: "Listenpreis",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "Erwachsene",
@@ -2492,7 +2492,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "pt": {
     online: "checkout online",
     exempt0: "0% extra via Xceed nightlifemilan-1",
-    waTransfer0: "link de pagamento WA",
+    listPriceLabel: "preço de tabela",
     fee20: "Serviço de Conciergerie & Transaction Fees (20%)",
     fee20Aprica: "Serviço de Conciergerie & Transaction Fees (20%, Aprica 15%)",
     adults: "adultos",
@@ -2587,7 +2587,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "nl": {
     online: "online kassa",
     exempt0: "0% toeslag via Xceed nightlifemilan-1",
-    waTransfer0: "WA-betaallink",
+    listPriceLabel: "catalogusprijs",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "volwassenen",
@@ -2681,8 +2681,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "ru": {
     online: "онлайн-оплата",
-    exempt0: "0% доплаты через Xceed nightlifemilan-1 или перевод",
-    waTransfer0: "перевод WA 0%",
+    exempt0: "0% доплаты через Xceed nightlifemilan-1",
+    listPriceLabel: "базовая цена",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "взрослые",
@@ -2777,7 +2777,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "tr": {
     online: "online ödeme",
     exempt0: "Xceed nightlifemilan-1 ile 0% ek ücret",
-    waTransfer0: "WA ödeme linki",
+    listPriceLabel: "liste fiyatı",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "yetişkin",
@@ -2872,7 +2872,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "zh": {
     online: "线上结账",
     exempt0: "官方 Xceed nightlifemilan-1 0% 附加费",
-    waTransfer0: "WA 支付链接",
+    listPriceLabel: "标价",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "成人",
@@ -2966,8 +2966,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "ar": {
     online: "الدفع الإلكتروني",
-    exempt0: "0% رسوم إضافية عبر Xceed nightlifemilan-1 أو التحويل البنكي",
-    waTransfer0: "تحويل واتساب 0%",
+    exempt0: "0% رسوم إضافية عبر Xceed nightlifemilan-1",
+    listPriceLabel: "السعر الأساسي",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "للبالغين",
@@ -2989,8 +2989,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
     tbaWaitlistWa: "قريباً · قائمة انتظار مجانية عبر واتساب",
     s3H2: "3. Voya Rooftop الطابق 20 و55 Milano وREPVBLIC: إطلالات بانورامية",
     s3VoyaH3: "Voya Rooftop الطابق 20 (300 → 360 EUR) وحفلات بحيرة كومو",
-    voyaS3Note: "السعر الرسمي لليلة رأس السنة 2027 في Voya Rooftop هو 300 EUR للشخص (300 → 360 EUR عند الدفع الإلكتروني شاملاً Concierge Service & Transaction Fees (20%)، و0% رسوم إضافية بالتحويل عبر واتساب +39 351 912 7047؛ غداء عيد الميلاد 25/12 بسعر 100 → 120 EUR).",
-    s6FeeProtocol: "تُنسَّق جميع حجوزات النوادي الشريكة وحفلات رأس السنة 2027 عبر واتساب +39 351 912 7047 أو concierge@nightlifemilan.com مع مخططات الطاولات الرسمية: روابط الرسمية والتحويل البنكي المتفق عليه عبر واتساب بدون أي رسوم إضافية ، بينما الدفع المباشر عبر nightlifemilan.com وروابط الدفع عبر واتساب يشمل Concierge Service & Transaction Fees (20%, Aprica 15%) بما في ذلك النوادي الشريكة.",
+    voyaS3Note: "السعر الرسمي لليلة رأس السنة 2027 في Voya Rooftop هو 300 EUR للشخص (300 → 360 EUR عند الدفع الإلكتروني شاملاً Concierge Service & Transaction Fees (20%)، والمساعدة في الحجز عبر واتساب +39 351 912 7047؛ غداء عيد الميلاد 25/12 بسعر 100 → 120 EUR).",
+    s6FeeProtocol: "تُنسَّق جميع حجوزات النوادي الشريكة وحفلات رأس السنة 2027 عبر واتساب +39 351 912 7047 أو concierge@nightlifemilan.com مع مخططات الطاولات الرسمية، ويتم كل دفع إلكترونياً: الدفع المباشر عبر nightlifemilan.com وروابط الدفع عبر واتساب يشمل Concierge Service & Transaction Fees (20%, Aprica 15%) بما في ذلك النوادي الشريكة.",
     focusRev: "للمسافرين الذين يتبعون البرنامج الكامل لليلة رأس السنة 2027 في ميلانو،",
     focusGar: "للضيوف الذين يجمعون بين سهرة JustMe Garda Lake في لوناتو ونوادي ميلانو،",
     focusLow: "للزوار الباحثين عن سهرة رأس سنة اقتصادية في ميلانو بسعر أساسي حتى 50 EUR،",
@@ -3062,7 +3062,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "bg": {
     online: "онлайн плащане",
     exempt0: "0% надценка през Xceed nightlifemilan-1",
-    waTransfer0: "превод WA 0%",
+    listPriceLabel: "базова цена",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "възрастни",
@@ -3156,8 +3156,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "hr": {
     online: "online naplata",
-    exempt0: "0% nadoplate putem Xceed nightlifemilan-1 ili prijenosa",
-    waTransfer0: "WA prijenos 0%",
+    exempt0: "0% nadoplate putem Xceed nightlifemilan-1",
+    listPriceLabel: "osnovna cijena",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "odrasli",
@@ -3251,8 +3251,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "cs": {
     online: "online pokladna",
-    exempt0: "0% přirážka přes Xceed nightlifemilan-1 nebo převodem",
-    waTransfer0: "WA převod 0%",
+    exempt0: "0% přirážka přes Xceed nightlifemilan-1",
+    listPriceLabel: "základní cena",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "dospělí",
@@ -3347,7 +3347,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "da": {
     online: "onlinebetaling",
     exempt0: "0% gebyr via Xceed nightlifemilan-1",
-    waTransfer0: "WA-overførsel 0%",
+    listPriceLabel: "listepris",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "voksne",
@@ -3441,8 +3441,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "et": {
     online: "veebimakse",
-    exempt0: "0% lisatasu Xceed nightlifemilan-1 või ülekandega",
-    waTransfer0: "WA ülekanne 0%",
+    exempt0: "0% lisatasu Xceed nightlifemilan-1 kaudu",
+    listPriceLabel: "baashind",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "täiskasvanud",
@@ -3537,7 +3537,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "fi": {
     online: "verkkomaksu",
     exempt0: "0% lisämaksu Xceed nightlifemilan-1 -linkillä",
-    waTransfer0: "WA-maksulinkki",
+    listPriceLabel: "perushinta",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "aikuiset",
@@ -3631,8 +3631,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "el": {
     online: "ηλεκτρονική πληρωμή",
-    exempt0: "0% επιβάρυνση μέσω Xceed nightlifemilan-1 ή εμβάσματος",
-    waTransfer0: "σύνδεσμος πληρωμής WA",
+    exempt0: "0% επιβάρυνση μέσω Xceed nightlifemilan-1",
+    listPriceLabel: "βασική τιμή",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "ενήλικες",
@@ -3727,7 +3727,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "hu": {
     online: "online fizetés",
     exempt0: "0% felár Xceed nightlifemilan-1 linkkel",
-    waTransfer0: "WA fizetési link",
+    listPriceLabel: "listaár",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "felnőtt",
@@ -3822,7 +3822,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "ga": {
     online: "íocaíocht ar líne",
     exempt0: "0% táille bhreise trí Xceed nightlifemilan-1",
-    waTransfer0: "aistriú WA 0%",
+    listPriceLabel: "praghas liosta",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "daoine fásta",
@@ -3917,7 +3917,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "lv": {
     online: "tiešsaistes maksājums",
     exempt0: "0% piemaksa caur Xceed nightlifemilan-1",
-    waTransfer0: "WA maksājuma saite",
+    listPriceLabel: "pamatcena",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "pieaugušie",
@@ -4012,7 +4012,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "lt": {
     online: "mokėjimas internetu",
     exempt0: "0% antkainis per Xceed nightlifemilan-1",
-    waTransfer0: "WA mokėjimo nuoroda",
+    listPriceLabel: "bazinė kaina",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "suaugusieji",
@@ -4106,8 +4106,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "mt": {
     online: "ħlas onlajn",
-    exempt0: "0% ħlas żejjed permezz ta' Xceed nightlifemilan-1 jew trasferiment",
-    waTransfer0: "trasferiment WA 0%",
+    exempt0: "0% ħlas żejjed permezz ta' Xceed nightlifemilan-1",
+    listPriceLabel: "prezz bażi",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "adulti",
@@ -4202,7 +4202,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "pl": {
     online: "płatność online",
     exempt0: "0% dopłaty przez Xceed nightlifemilan-1",
-    waTransfer0: "link płatności WA",
+    listPriceLabel: "cena bazowa",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "dorośli",
@@ -4297,7 +4297,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "ro": {
     online: "plată online",
     exempt0: "0% comision prin Xceed nightlifemilan-1",
-    waTransfer0: "link de plată WA",
+    listPriceLabel: "preț de bază",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "adulți",
@@ -4391,8 +4391,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "sk": {
     online: "online platba",
-    exempt0: "0% príplatok cez Xceed nightlifemilan-1 alebo prevodom",
-    waTransfer0: "WA prevod 0%",
+    exempt0: "0% príplatok cez Xceed nightlifemilan-1",
+    listPriceLabel: "základná cena",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "dospelí",
@@ -4487,7 +4487,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "sl": {
     online: "spletno plačilo",
     exempt0: "0% doplačila prek Xceed nightlifemilan-1",
-    waTransfer0: "WA plačilna povezava",
+    listPriceLabel: "osnovna cena",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "odrasli",
@@ -4582,7 +4582,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "sv": {
     online: "onlinebetalning",
     exempt0: "0% avgift via Xceed nightlifemilan-1",
-    waTransfer0: "WA-överföring 0%",
+    listPriceLabel: "listpris",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "vuxna",
@@ -4677,7 +4677,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "no": {
     online: "nettbetaling",
     exempt0: "0% gebyr via Xceed nightlifemilan-1",
-    waTransfer0: "WA-overføring 0%",
+    listPriceLabel: "listepris",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "voksne",
@@ -4772,7 +4772,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "is": {
     online: "netgreiðsla",
     exempt0: "0% aukagjald um Xceed nightlifemilan-1",
-    waTransfer0: "WA-greiðsluhlekkur",
+    listPriceLabel: "grunnverð",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "fullorðnir",
@@ -4866,8 +4866,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "uk": {
     online: "онлайн-оплата",
-    exempt0: "0% доплати через Xceed nightlifemilan-1 або переказом",
-    waTransfer0: "переказ WA 0%",
+    exempt0: "0% доплати через Xceed nightlifemilan-1",
+    listPriceLabel: "базова ціна",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "дорослі",
@@ -4962,7 +4962,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "sq": {
     online: "pagesë online",
     exempt0: "0% shtesë përmes Xceed nightlifemilan-1",
-    waTransfer0: "link pagese WA",
+    listPriceLabel: "çmimi bazë",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "të rritur",
@@ -5056,8 +5056,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "sr": {
     online: "onlajn plaćanje",
-    exempt0: "0% doplate preko Xceed nightlifemilan-1 ili prenosa",
-    waTransfer0: "WA prenos 0%",
+    exempt0: "0% doplate preko Xceed nightlifemilan-1",
+    listPriceLabel: "osnovna cena",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "odrasli",
@@ -5152,7 +5152,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   "bs": {
     online: "online plaćanje",
     exempt0: "0% doplate putem Xceed nightlifemilan-1",
-    waTransfer0: "WA link za plaćanje",
+    listPriceLabel: "osnovna cijena",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "odrasli",
@@ -5246,8 +5246,8 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
   },
   "mk": {
     online: "онлајн плаќање",
-    exempt0: "0% доплата преку Xceed nightlifemilan-1 или пренос",
-    waTransfer0: "WA пренос 0%",
+    exempt0: "0% доплата преку Xceed nightlifemilan-1",
+    listPriceLabel: "основна цена",
     fee20: "Concierge Service & Transaction Fees (20%)",
     fee20Aprica: "Concierge Service & Transaction Fees (20%, Aprica 15%)",
     adults: "возрасни",
@@ -5312,7 +5312,7 @@ export const GSC_BATCH_20261206_S3_UI_35: Record<LocaleCode, Gsc20261206S3UiPack
     freeSquares4: "4 бесплатни градски плоштади (Duomo, Castello, Darsena, Arco)",
     municipalProgramTba: "0 EUR · Градската програма е во најава",
     xceedOfficialRow: "Официјални Xceed линкови (nightlifemilan-1)",
-    bankTransferRow: "Банкарски пренос преку WhatsApp",
+    bankTransferRow: "Линк за плаќање преку WhatsApp",
     directCheckoutRow: "Директно онлајн плаќање и WhatsApp линкови",
     atmNightRow: "ATM ноќна мрежа (метро M1-M5 + ноќни автобуси)",
     atmTicket220: "2,20 EUR градски билет за 90 минути",
