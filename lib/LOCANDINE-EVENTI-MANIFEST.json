@@ -7724,6 +7724,12 @@
       "verified_official_source": "official_club_or_xceed_flyer:capodanno-stopesce-agrate-brianza-2027 (locandina ufficiale Sto'Cenone, scheda evento capodannoamilano.net, 10 dic 2026)",
       "note": "10 dic 2026: locandina ufficiale Sto'Cenone 100% senza glutine (menu adulti, menu bimbi, 99/45 EUR, musica con DJ set, bollo AiC) centrata su 1080x1350 con fondo ricavato dalla locandina stessa + barra contatti NLM; nessun contatto o link di terzi sulla locandina",
       "sha256": "83b99b235eb74e1e9ec0d3fa5a9a862a4a04163bd6077b198e720e74ddb1ddeb"
+    },
+    "october-2026/250230-sunday-mcpao-13dic.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "WhatsApp group COMUNICATI & FLYER (120363424620006482@g.us), official Just Me Milano flyer received 2026-12-10T22:38Z, burst comf_525c1b60a569",
+      "sha256": "2a6ea433c84322a7c2d555709276a60fbab643536bf539fdf37155ab91a19af2",
+      "evaluated_sha256": "2a6ea433c84322a7c2d555709276a60fbab643536bf539fdf37155ab91a19af2"
     }
   }
 }

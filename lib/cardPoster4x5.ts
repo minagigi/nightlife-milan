@@ -13,6 +13,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/october-2026/249246-friday-gallucci-04dic.webp": "/images/events/cards-4x5/october-2026/249246-friday-gallucci-04dic.webp",
   "/images/events/october-2026/249247-saturday-piacente-05dic.webp": "/images/events/cards-4x5/october-2026/249247-saturday-piacente-05dic.webp",
   "/images/events/october-2026/249249-sunday-uptown-06dic.webp": "/images/events/cards-4x5/october-2026/249249-sunday-uptown-06dic.webp",
+  "/images/events/october-2026/250230-sunday-mcpao-13dic.webp": "/images/events/cards-4x5/october-2026/250230-sunday-mcpao-13dic.webp",
   "/images/events/october-2026/249130-pineta-fri-dec.webp": "/images/events/cards-4x5/october-2026/249130-pineta-fri-dec.webp",
   "/images/events/october-2026/249139-pineta-sat-05dic.webp": "/images/events/cards-4x5/october-2026/249139-pineta-sat-05dic.webp",
   "/images/events/october-2026/250224-university-dec.webp": "/images/events/cards-4x5/october-2026/250224-university-dec.webp",

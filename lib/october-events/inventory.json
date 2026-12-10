@@ -38541,8 +38541,8 @@
       "sourceScope": "dated-calendar",
       "affiliateUrl": "https://xceed.me/en/milano/event/sunday-night-214/250230/channel/nightlifemilan-1",
       "affiliateStatus": "verified",
-      "officialName": "Sunday Night",
-      "shortName": "Sunday Night",
+      "officialName": "Sunday Night · MC PAO Showcase",
+      "shortName": "MC PAO Showcase",
       "startISO": "2026-12-13T23:30:00+01:00",
       "endISO": "2026-12-14T05:00:00+01:00",
       "startTimeKnown": true,
@@ -38562,20 +38562,33 @@
         "longitude": 9.1735598
       },
       "image": {
-        "src": "/images/events/october-2026/250230-partner-xceed.webp",
+        "src": "/images/events/october-2026/250230-sunday-mcpao-13dic.webp",
         "width": 1080,
         "height": 1350,
-        "bytes": 136572,
-        "sha256": "cbf49fdca52dba68fa0578613114dd092f2ae4e373cf1c74a29fbccad04425d6"
+        "bytes": 195560,
+        "sha256": "2a6ea433c84322a7c2d555709276a60fbab643536bf539fdf37155ab91a19af2"
       },
       "age": "21+",
       "dressCode": "Elegant",
       "genres": [
+        "Hip-hop",
         "House",
-        "Commercial",
         "Hits"
       ],
-      "performers": [],
+      "performers": [
+        {
+          "name": "MC PAO"
+        },
+        {
+          "name": "Vrai Riche pour Toujours"
+        },
+        {
+          "name": "Magnum"
+        },
+        {
+          "name": "Tractopelle Musik"
+        }
+      ],
       "offers": [
         {
           "name": "Dehor Table",
@@ -38621,7 +38634,7 @@
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-214/250230 · owned affiliate HTML SHA-256 32e7abe9f2fc00b6142894d7f6f461f4da4b063193fdc77ceb35f09a9e78e188 · checked 2026-12-09T05:00:25.000Z",
+      "provenance": "https://xceed.me/en/milano/event/sunday-night-214/250230 · owned affiliate HTML SHA-256 32e7abe9f2fc00b6142894d7f6f461f4da4b063193fdc77ceb35f09a9e78e188 · checked 2026-12-09T05:00:25.000Z · official flyer from WhatsApp group COMUNICATI & FLYER (2026-12-10T22:38Z, burst comf_525c1b60a569): lineup MC PAO Showcase, Vrai Riche pour Toujours, Magnum, Tractopelle Musik, Uptown Nights × Epasuka Milano",
       "halloween": false,
       "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },
