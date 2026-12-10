@@ -13591,33 +13591,35 @@
   },
   "stopesce-agrate-04": {
     "club": "stopesce-agrate",
-    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_clean_03.jpg",
-    "raw_sha256": "9c42055c47346556167a98efb41fe2400f92bf2ae7855ae4893589ccc5c4bd03",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\nightlife milan\\eventi-esterni\\capodanno-stopesce-agrate-2027\\sorgenti\\immagini\\STOPESCE4.jpg",
+    "raw_sha256": "47de3b329ed74e3f78c4d06e24e5e2acaae57f7750ef2e5414a2ef34f1dcc8f3",
     "raw_size": [
-      4288,
-      2848
+      1365,
+      1706
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
+    "source_url": "https://www.capodannoamilano.net/wp-content/uploads/2026/11/STOPESCE4.jpg",
     "mode": "real_optical_4x5_venue_master",
-    "arch_sim": 0.6431
+    "note": "10 dic 2026: foto vera della sala interna di StoPesce Agrate (marchio sul timpano), dalla galleria ufficiale della scheda evento; ritaglio 4:5 centrato, nessun'altra modifica. Sostituisce la 04 bocciata il 6 dic."
   },
   "stopesce-agrate-04.webp": {
     "club": "stopesce-agrate",
-    "raw_real_photo": "c:\\AUTOUPDATE\\CAPODANNO\\import-capodannoamilano-20261129\\sorgenti_ottiche_reali\\stopesce-agrate_clean_03.jpg",
-    "raw_sha256": "9c42055c47346556167a98efb41fe2400f92bf2ae7855ae4893589ccc5c4bd03",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\nightlife milan\\eventi-esterni\\capodanno-stopesce-agrate-2027\\sorgenti\\immagini\\STOPESCE4.jpg",
+    "raw_sha256": "47de3b329ed74e3f78c4d06e24e5e2acaae57f7750ef2e5414a2ef34f1dcc8f3",
     "raw_size": [
-      4288,
-      2848
+      1365,
+      1706
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
+    "source_url": "https://www.capodannoamilano.net/wp-content/uploads/2026/11/STOPESCE4.jpg",
     "mode": "real_optical_4x5_venue_master",
-    "arch_sim": 0.6431
+    "note": "10 dic 2026: foto vera della sala interna di StoPesce Agrate (marchio sul timpano), dalla galleria ufficiale della scheda evento; ritaglio 4:5 centrato, nessun'altra modifica. Sostituisce la 04 bocciata il 6 dic."
   },
   "la-cantina-paderno-01": {
     "club": "la-cantina-paderno",

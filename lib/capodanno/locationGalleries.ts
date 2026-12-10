@@ -24,7 +24,7 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   'capodanno-piperita-milano': ['piperita-milano-01'],
   'capodanno-the-sanctuary-milano': [],
   'capodanno-qc-terme-san-pellegrino': [],
-  'capodanno-stopesce-agrate-brianza': ['stopesce-agrate-01'],
+  'capodanno-stopesce-agrate-brianza': ['stopesce-agrate-01', 'stopesce-agrate-04'],
   'capodanno-santeria-toscana-31': ['santeria-toscana-31-01', 'santeria-toscana-31-04'],
   'capodanno-masada-circolo-amelia-milano': [],
   'capodanno-tempio-del-futuro-perduto': [],

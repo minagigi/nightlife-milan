@@ -7718,6 +7718,12 @@
       "real_photo_file": "public/images/venues/editorial/palace-grand-hotel-varese-card.webp",
       "locale_key": "capodanno-palace-grand-hotel-varese",
       "note": "7 dic 2026: registrata nel manifest; foto vera del salone, hotel chiuso per restauro"
+    },
+    "capodanno-2027-posters/capodanno-stopesce-agrate-brianza-locandina-ufficiale.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "official_club_or_xceed_flyer:capodanno-stopesce-agrate-brianza-2027 (locandina ufficiale Sto'Cenone, scheda evento capodannoamilano.net, 10 dic 2026)",
+      "note": "10 dic 2026: locandina ufficiale Sto'Cenone 100% senza glutine (menu adulti, menu bimbi, 99/45 EUR, musica con DJ set, bollo AiC) centrata su 1080x1350 con fondo ricavato dalla locandina stessa + barra contatti NLM; nessun contatto o link di terzi sulla locandina",
+      "sha256": "83b99b235eb74e1e9ec0d3fa5a9a862a4a04163bd6077b198e720e74ddb1ddeb"
     }
   }
 }

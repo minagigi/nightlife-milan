@@ -701,7 +701,12 @@ function getOverrideEventContent(slug: string, locale: string): CapodannoLocaliz
     return { ...getAutodromoMonzaNyeContent(locale), programImageSrc: '/images/events/capodanno-2027-posters/capodanno-autodromo-monza-locandina-ufficiale.webp' };
   }
   const cam35 = getCapodannoAMilanoEventContent35(slug, locale);
-  if (cam35) return cam35;
+  if (cam35) {
+    if (slug === 'capodanno-stopesce-agrate-brianza') {
+      return { ...cam35, programImageSrc: '/images/events/capodanno-2027-posters/capodanno-stopesce-agrate-brianza-locandina-ufficiale.webp' };
+    }
+    return cam35;
+  }
   const alessandroMtn = getAlessandroMountainNyeContent(slug, locale);
   if (alessandroMtn) return alessandroMtn;
   const bgBs = getBergamoBresciaNyeContent(slug, locale);

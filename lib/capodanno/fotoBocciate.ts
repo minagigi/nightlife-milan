@@ -85,7 +85,6 @@ export const FOTO_MASTER_BOCCIATE: ReadonlySet<string> = new Set<string>([
   'spirit-de-milan-03',
   'spirit-de-milan-04',
   'stessa-direzione-03',
-  'stopesce-agrate-04',
   'teatro-manzoni-real-02',
   'teatro-manzoni-real-03',
   'teatro-manzoni-real-04',
