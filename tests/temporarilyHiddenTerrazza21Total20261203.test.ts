@@ -111,7 +111,7 @@ test('Terrazza Duomo 21 (v-terrazza21, Capodanno & MA.RE, weekly/dated/past even
     OCTOBER_EVENTS_INVENTORY.events.filter((e) => e.venue.id === 'v-terrazza21').length,
     13,
   );
-  assert.equal(allGuidesIncludingTemporarilyHidden.length, 169);
+  assert.equal(allGuidesIncludingTemporarilyHidden.length, 173);
   assert.ok(allGuidesIncludingTemporarilyHidden.some((g) => g.id === 'g-32'));
 
   // 2. Other "Terrazza" venues (Terrazza Gallia, Terrazza Aperol, Terrazza Triennale) remain 100% active
@@ -144,7 +144,7 @@ test('Terrazza Duomo 21 (v-terrazza21, Capodanno & MA.RE, weekly/dated/past even
   const calEvents = await getAllCalendarEvents();
   assert.equal(calEvents.some((i) => i.event.venueId === 'v-terrazza21'), false);
 
-  assert.equal(mockGuides.length, 169);
+  assert.equal(mockGuides.length, 173);
   assert.equal(mockGuides.some((g) => g.id === 'g-32'), true);
   assert.equal(getGuideBySlug(getExistingGuideSlug35('g-32', 'it'), 'it')?.id, 'g-32');
   assert.equal(getGuideBySlug('terrazza-duomo-21-milan-vip-tables-dress-code-guide', 'en'), undefined);

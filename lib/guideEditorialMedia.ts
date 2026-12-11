@@ -24,6 +24,7 @@ import { getVertical5Clusters20261207DisplayHeadline } from './guidesVertical5Cl
 import { getGsc20261208S1DisplayHeadline } from './guidesGscBatch20261208S1';
 import { getGsc20261208S3DisplayHeadline } from './guidesGscBatch20261208S3';
 import { getGsc20261209S1DisplayHeadline } from './guidesGscBatch20261209S1';
+import { getGsc20261211PersonasDisplayHeadline } from './guidesGscBatch20261211Personas';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -317,6 +318,11 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const gsc20261211personas = getGsc20261211PersonasDisplayHeadline(guideId, locale);
+  if (gsc20261211personas) {
+    return clampConciseHeadline(gsc20261211personas);
+  }
+
   const gsc20261209s1 = getGsc20261209S1DisplayHeadline(guideId, locale);
   if (gsc20261209s1) {
     return clampConciseHeadline(gsc20261209s1);
@@ -778,7 +784,7 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/v-amnesia-2.webp": "a4b0ba0713bd230c",
   "/images/seo-events/master/v-fabrique-2.webp": "167c2c9af2c68e8c",
   "/images/seo-events/master/voya-rooftop-milan-cucina-01.webp": "0ee065e3c248dc1b",
-  "/images/seo-events/master/voya-rooftop-milan-drink-01.webp": "300c0f0f1e9274cc",
+  "/images/seo-events/master/voya-rooftop-milan-drink-01.webp": "0ee065e3c248dc1b",
   "/images/seo-events/master/zoo-club-cinisello.webp": "26070bcaca8a960f",
   "/images/terrazza-duomo-21.webp": "80808c9ac68f0f07",
   "/images/the-club-milano.webp": "ccccccdafadac2e2",
@@ -1376,6 +1382,14 @@ const CAPTION_BY_SRC: Record<string, { caption: string; district: string }> = {
   '/images/guides-editorial/barchetta-como-dining.webp': { caption: 'Hotel Barchetta Excelsior · Cenone Vista Lago', district: 'Piazza Cavour 1, Como' },
   '/images/guides-editorial/palace-como-fireworks.webp': { caption: 'Capodanno sul Lago · Fuochi & Gran Galà', district: 'Como & Garda' },
   '/images/venues/editorial/03-milano-dress-code-door-policy.webp': { caption: 'Dress Code & Selezione Ingresso Milano', district: 'Guida Concierge' },
+  '/images/venues/editorial/05-milano-hinterland-monza-lombardia.webp': { caption: 'Monza, Brianza & Gran Gala in Autodromo', district: 'Parco di Monza · Lombardia' },
+  '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp': { caption: 'Voya Rooftop · Fine Dining 6 Portate Vista Skyline', district: '20° Piano · Portello / CityLife' },
+  '/images/seo-events/master/tocqueville-13-04.webp': { caption: 'Tocqueville 13 · Dancefloor & Social Lounge', district: 'Via Alessio di Tocqueville 13 · Corso Como' },
+  '/images/seo-events/master/bobino-milano-cena-01.webp': { caption: 'Bobino Milano · Sala Dinner & Convivial Lounge', district: 'Piazzale Stazione Genova 4 · Navigli' },
+  '/images/seo-events/master/bobino-milano-live-01.webp': { caption: 'Bobino Milano · Live Stage & Dinner Show', district: 'Porta Genova · Navigli' },
+  '/images/seo-events/master/bobino-milano-party-01.webp': { caption: 'Bobino Milano · Dancefloor & After-Dinner Party', district: 'Porta Genova · Navigli' },
+  '/images/seo-events/master/chalet-dei-rododendri-bormio-01.webp': { caption: 'Chalet dei Rododendri · Cenone Romantico in Quota', district: 'Bormio · Alta Valtellina' },
+  '/images/seo-events/master/mib-milano-interior-01.webp': { caption: 'MIB Milano · Main Hall & Royal Buffet', district: 'Via Gaetano Negri 10 · Piazza Affari' },
 };
 
 function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
@@ -1417,11 +1431,11 @@ function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
 }
 
 const ROOFTOP_IDS = new Set([
-  'g-rooftops-milan', 'g-8', 'g-18', 'g-32', 'g-33', 'g-39', 'g-50', 'g-51', 'g-73', 'g-75', 'g-76', 'g-81', 'g-87', 'g-93', 'g-129', 'g-155', 'g-156',
+  'g-rooftops-milan', 'g-8', 'g-18', 'g-32', 'g-33', 'g-39', 'g-50', 'g-51', 'g-73', 'g-75', 'g-76', 'g-81', 'g-87', 'g-93', 'g-129', 'g-155', 'g-156', 'g-172',
 ]);
 const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128', 'g-150', 'g-153', 'g-158']);
 const DINNER_IDS = new Set([
-  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169',
+  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169', 'g-170', 'g-173',
 ]);
 const ELECTRONIC_IDS = new Set([
   'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139', 'g-148',
@@ -1759,7 +1773,7 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
     candidates: [
       '/images/seo-events/master/the-dome-milano.webp',
       '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
-      '/images/seo-events/master/voya-rooftop-milan-drink-01.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-07.webp',
       '/images/guides-editorial/radio-skyline-dusk.webp',
       '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
       '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp',
@@ -1773,7 +1787,7 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
   'g-156': {
     candidates: [
       '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
-      '/images/seo-events/master/voya-rooftop-milan-drink-01.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-07.webp',
       '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp',
       '/images/guides-editorial/voya-rooftop-20f.webp',
       '/images/seo-events/master/the-dome-milano.webp',
@@ -1977,6 +1991,66 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/guides-editorial/fiftyfive-loft.webp',
       '/images/guides-editorial/hollywood-corso-como.webp',
       '/images/seo-events/master/bobino-milano-cena-01.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-170': {
+    candidates: [
+      '/images/seo-events/master/carlsberg-ol-02.webp',
+      '/images/seo-events/master/carlsberg-ol-03.webp',
+      '/images/seo-events/master/carlsberg-ol-04.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/guides-editorial/barchetta-como-dining.webp',
+      '/images/guides-editorial/bischeri-dinner.webp',
+      '/images/seo-events/master/bobino-milano-cena-01.webp',
+      '/images/guides-editorial/terme-villa-gala.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/palace-como-fireworks.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-171': {
+    candidates: [
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/repvblic-vip-lounge.webp',
+      '/images/seo-events/master/bobino-milano-party-01.webp',
+      '/images/seo-events/master/mib-milano-interior-01.webp',
+      '/images/seo-events/master/tocqueville-13-04.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+      '/images/guides-editorial/the-club-brera.webp',
+      '/images/guides-editorial/hollywood-corso-como.webp',
+      '/images/guides-editorial/loolapaloosa-corso-como.webp',
+      '/images/guides-editorial/pineta-dancefloor.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-172': {
+    candidates: [
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/terme-villa-gala.webp',
+      '/images/guides-editorial/just-me-pavilion.webp',
+      '/images/guides-editorial/philipps-plein-chandeliers.webp',
+      '/images/guides-editorial/radio-skyline-dusk.webp',
+      '/images/guides-editorial/barchetta-como-dining.webp',
+      '/images/guides-editorial/palace-como-fireworks.webp',
+      '/images/seo-events/master/chalet-dei-rododendri-bormio-01.webp',
+      '/images/guides-editorial/bischeri-gala.webp',
+      '/images/guides-editorial/ceresio-pool-dusk.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-173': {
+    candidates: [
+      '/images/guides-editorial/philipps-plein-dinnershow.webp',
+      '/images/guides-editorial/bischeri-gala.webp',
+      '/images/guides-editorial/just-me-exterior.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/seo-events/master/mib-milano-interior-01.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/repvblic-club.webp',
+      '/images/seo-events/master/bobino-milano-live-01.webp',
     ],
     allowFaqPlate: true,
   },

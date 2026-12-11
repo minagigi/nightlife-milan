@@ -338,7 +338,7 @@ export function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
       'Parco Sempione · Piazza Sempione 1',
       `${ui.gala} & ${ui.club}`,
       `160 → 192 EUR ${ui.gala} · 40-50 → 48-60 EUR ${ui.club} (${ui.online}) · ${ui.vip} 250-320 EUR`,
-      linkTag(capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale), tl.statusConfirmed, locale),
+      linkTag(capodannoEventPath('capodanno-arco-della-pace-piazza-gae-aulenti-milano', locale), tl.statusConfirmed, locale),
     ],
     [
       'Gate Milano (PERREO XL)',
@@ -486,7 +486,7 @@ function renderVipTablesSuperPrive2027Guide(locale: LocaleCode): RenderedGuide {
   const pinUrl = capodannoEventPath('capodanno-pineta-milano', locale);
   const repUrl = capodannoEventPath('capodanno-repvblic-milano', locale);
   const mibUrl = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
-  const daziUrl = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
+  const daziUrl = capodannoEventPath('capodanno-arco-della-pace-piazza-gae-aulenti-milano', locale);
   const voyaUrl = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
 
   const vipSuperprivePrices2027Table = makeTable(

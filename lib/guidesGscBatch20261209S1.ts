@@ -805,7 +805,7 @@ function renderBreraMoscovaDinnersClubs2027Guide(locale: LocaleCode): RenderedGu
   const mibUrl = capodannoEventPath('capodanno-mib-milano-piazza-affari', locale);
   const piperitaUrl = capodannoEventPath('capodanno-piperita-milano', locale);
   const jmUrl = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
-  const daziUrl = capodannoEventPath('capodanno-dazi-milano-arco-della-pace', locale);
+  const daziUrl = capodannoEventPath('capodanno-arco-della-pace-piazza-gae-aulenti-milano', locale);
 
   const breraMoscovaDinnerClubs2027Table = makeTable(
     [tl.thVenue, tl.thDistrict, lx.thGuideNote, tl.thNye2027, tl.thStatus],

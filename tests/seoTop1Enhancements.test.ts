@@ -39,8 +39,8 @@ test('generateClubSchema emits ReserveAction potentialAction and never aggregate
 });
 
 test('mockGuides preserves all active guides (g-115, g-116, g-117 & g-118 included) across all 35 locales without em-dash', () => {
-  assert.equal(allGuidesIncludingTemporarilyHidden.length, 169);
-  assert.equal(mockGuides.length, 169 - getTemporarilyHiddenGuideIds().size);
+  assert.equal(allGuidesIncludingTemporarilyHidden.length, 173);
+  assert.equal(mockGuides.length, 173 - getTemporarilyHiddenGuideIds().size);
   const geoIds = new Set(mockGuides.map((g) => g.id));
   assert.ok(geoIds.has('g-115'));
   assert.ok(geoIds.has('g-116'));

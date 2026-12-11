@@ -188,6 +188,10 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-167': '/images/guides-editorial/voya-rooftop-20f.webp',
   'g-168': '/images/guides-editorial/hollywood-corso-como.webp',
   'g-169': '/images/guides-editorial/the-club-brera.webp',
+  'g-170': '/images/seo-events/master/carlsberg-ol-01.webp',
+  'g-171': '/images/guides-editorial/pineta-vip.webp',
+  'g-172': '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+  'g-173': '/images/venues/editorial/05-milano-hinterland-monza-lombardia.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -360,8 +364,8 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   'g-152': ['/images/seo-events/master/blue-note-milano.webp', '/images/guides-editorial/terme-villa-gala.webp', '/images/guides-editorial/voya-rooftop-20f.webp', '/images/guides-editorial/bischeri-gala.webp'],
   'g-153': ['/images/seo-events/master/super-g-campiglio-01.webp', '/images/seo-events/master/super-g-cervinia-01.webp', '/images/seo-events/master/super-g-cortina-03.webp', '/images/seo-events/master/zangola-campiglio-05.webp'],
   'g-154': ['/images/guides-editorial/philipps-plein-chandeliers.webp', '/images/guides-editorial/philipps-plein-monogram-bar.webp', '/images/guides-editorial/philipps-plein-bottle-parade.webp', '/images/guides-editorial/philipps-plein-terrace-statue.webp'],
-  'g-155': ['/images/seo-events/master/the-dome-milano.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp', '/images/seo-events/master/voya-rooftop-milan-drink-01.webp', '/images/guides-editorial/ceresio-pool-dusk.webp'],
-  'g-156': ['/images/seo-events/master/voya-rooftop-milan-cucina-01.webp', '/images/seo-events/master/voya-rooftop-milan-drink-01.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp', '/images/guides-editorial/voya-rooftop-20f.webp'],
+  'g-155': ['/images/seo-events/master/the-dome-milano.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-07.webp', '/images/guides-editorial/ceresio-pool-dusk.webp'],
+  'g-156': ['/images/seo-events/master/voya-rooftop-milan-cucina-01.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-07.webp', '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp', '/images/guides-editorial/voya-rooftop-20f.webp'],
   'g-157': ['/images/guides-editorial/just-me-vip-table.webp', '/images/guides-editorial/just-me-dancefloor.webp', '/images/seo-events/master/justme-garda-01.webp', '/images/seo-events/master/justme-garda-03.webp'],
   'g-158': ['/images/seo-events/master/super-g-campiglio-01.webp', '/images/seo-events/master/super-g-cervinia-01.webp', '/images/seo-events/master/zangola-campiglio-05.webp', '/images/venues/editorial/super-g-cortina-card.webp'],
   'g-159': [
@@ -429,6 +433,30 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
     '/images/guides-editorial/philipps-plein-chandeliers.webp',
     '/images/guides-editorial/armani-prive-lounge.webp',
+  ],
+  'g-170': [
+    '/images/seo-events/master/carlsberg-ol-02.webp',
+    '/images/seo-events/master/carlsberg-ol-03.webp',
+    '/images/seo-events/master/carlsberg-ol-04.webp',
+    '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+  ],
+  'g-171': [
+    '/images/guides-editorial/fiftyfive-loft.webp',
+    '/images/guides-editorial/repvblic-vip-lounge.webp',
+    '/images/seo-events/master/bobino-milano-party-01.webp',
+    '/images/seo-events/master/mib-milano-interior-01.webp',
+  ],
+  'g-172': [
+    '/images/guides-editorial/voya-rooftop-20f.webp',
+    '/images/guides-editorial/terme-villa-gala.webp',
+    '/images/guides-editorial/just-me-pavilion.webp',
+    '/images/guides-editorial/philipps-plein-chandeliers.webp',
+  ],
+  'g-173': [
+    '/images/guides-editorial/philipps-plein-dinnershow.webp',
+    '/images/guides-editorial/bischeri-gala.webp',
+    '/images/guides-editorial/just-me-exterior.webp',
+    '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
   ],
 };
 
