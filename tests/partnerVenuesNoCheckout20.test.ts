@@ -101,7 +101,7 @@ test('Upcoming verified Xceed inventory events for Just Me & Pineta unlock +20% 
 test('/single-pass storefront stays at 8 venues with +20% fee and past events stay disabled', () => {
   assert.deepEqual(
     STOREFRONT_VENUES.map((v) => v.id),
-    ['gate', 'pineta', 'repvblic', 'justme', 'bischeri', 'bobino', 'voya', 'justme-garda'],
+    ['pineta', 'repvblic', 'justme', 'bischeri', 'bobino', 'voya', 'justme-garda', 'gate'],
   );
   assert.equal(SINGLE_PASS_ONLY_VENUE_IDS.size, 0);
 

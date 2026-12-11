@@ -1710,17 +1710,22 @@ export const VENUE_BY_ID: Record<SinglePassVenueId, SinglePassVenueSpec> = Objec
   RAW_SINGLE_PASS_VENUES.map((v) => [v.id, v]),
 ) as Record<SinglePassVenueId, SinglePassVenueSpec>;
 
-export const STOREFRONT_VENUES: readonly SinglePassVenueSpec[] = SINGLE_PASS_VENUES.filter(
-  (v) =>
-    v.id === 'gate' ||
-    v.id === 'pineta' ||
-    v.id === 'repvblic' ||
-    v.id === 'justme' ||
-    v.id === 'bischeri' ||
-    v.id === 'bobino' ||
-    v.id === 'voya' ||
-    v.id === 'justme-garda',
-);
+// Ordine di vendita dei Single Pass di Milano: PERREO XL @ Gate Milano resta
+// in fondo alla lista (decisione dell'utente, 11 dic 2026).
+const MILAN_STOREFRONT_ORDER: readonly SinglePassVenueId[] = [
+  'pineta',
+  'repvblic',
+  'justme',
+  'bischeri',
+  'bobino',
+  'voya',
+  'justme-garda',
+  'gate',
+];
+
+export const STOREFRONT_VENUES: readonly SinglePassVenueSpec[] = MILAN_STOREFRONT_ORDER
+  .map((id) => SINGLE_PASS_VENUES.find((v) => v.id === id))
+  .filter((v): v is SinglePassVenueSpec => Boolean(v));
 
 const ALPINE_STOREFRONT_ORDER: readonly SinglePassVenueId[] = [
   'the-box-courmayeur',
