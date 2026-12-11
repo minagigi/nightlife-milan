@@ -47,6 +47,11 @@ import {
   orderHeadline,
 } from '@/lib/crmFulfillment';
 import {
+  AUTO_DISPATCH_SKIP_LABELS,
+  decideAutoDispatch,
+  type AutoDispatchSkipReason,
+} from '@/lib/crmAutoDispatch';
+import {
   customerIdForOrder,
   customerIdForIdentity,
   isCustomerId,
@@ -58,6 +63,7 @@ import {
   renderTemplate,
   templateLangForLocale,
   type CrmTemplateKind,
+  type CrmTemplateLang,
 } from '@/lib/crmMessageTemplates';
 import { resolveCustomerRecoveryLocale } from '@/lib/crmRecoveryLocale';
 import {
@@ -209,6 +215,12 @@ export async function updateOrderFulfillment(
   });
   if (prev?.status !== status) {
     await logActivity(groupCustomerId, 'stato', `Ordine ${orderId}: stato biglietto "${status.replace(/_/g, ' ')}"`, orderId);
+    // Biglietto segnato acquistato (o prenotazione confermata): la conferma al cliente parte da sé
+    // e porta l'ordine a «confermato ed evaso». Regola di Luigi, 11 dic 2026.
+    if (status === 'acquistato_da_inviare' || status === 'prenotazione_confermata') {
+      const esito = await autoDispatchOrderConfirmation(groupCustomerId, orderId);
+      if (esito.sent) return (await getOrderById(orderId)) || saved;
+    }
   }
   return saved;
 }
@@ -245,7 +257,9 @@ export async function setOrderWorkMode(
 
 /**
  * Conferma l'avvenuto lavoro fatto per un ordine di sola prenotazione.
- * REGOLA TASSATIVA: non invia alcuna notifica (né Email né WhatsApp) al cliente finale.
+ * Dall'11 dic 2026 (regola di Luigi) il cliente riceve anche qui la conferma automatica
+ * via email e WhatsApp, con i documenti dell'ordine allegati: il lavoro per cui ha pagato è fatto.
+ * La vecchia regola «nessuna notifica al cliente» per le sole prenotazioni non vale più.
  */
 export async function confirmReservationDoneOrder(
   groupCustomerId: string,
@@ -280,10 +294,14 @@ export async function confirmReservationDoneOrder(
     p.activity.unshift({
       at: nowIso,
       kind: 'prenotazione',
-      text: `Prenotazione confermata al locale per ${order.id} (nessuna notifica inviata al cliente)`,
+      text: `Prenotazione confermata al locale per ${order.id}`,
       orderId: order.id,
     });
   });
+  const conferma = await autoDispatchOrderConfirmation(effectiveCustomerId, order.id);
+  if (conferma.sent) {
+    return { ok: true, order: (await getOrderById(order.id)) || saved };
+  }
   return { ok: true, order: saved };
 }
 
@@ -619,6 +637,11 @@ function escapeHtml(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 }
 
+/** Testo in alfabeto arabo: l'email va impaginata da destra a sinistra. */
+function isRtlText(text: string): boolean {
+  return /[\u0600-\u06FF\u0750-\u077F]/.test(text);
+}
+
 function emailHtml(body: string, links: Array<{ label: string; url: string }>): string {
   const paragraphs = body
     .split('\n')
@@ -630,7 +653,10 @@ function emailHtml(body: string, links: Array<{ label: string; url: string }>): 
         `<p style="margin:10px 0"><a href="${l.url}" style="display:inline-block;background:#D9381E;color:#FFFFFF;padding:12px 18px;text-decoration:none;font-weight:bold">${escapeHtml(l.label)}</a></p>`,
     )
     .join('');
-  return `<div style="font-family:Figtree,Arial,sans-serif;font-size:16px;line-height:1.6;color:#0A0A0C;background:#EDEBE6;padding:24px"><div style="max-width:560px;margin:0 auto;background:#FFFFFF;padding:24px">${paragraphs}${buttons}</div></div>`;
+  const rtl = isRtlText(body);
+  const dir = rtl ? ' dir="rtl"' : '';
+  const align = rtl ? ';text-align:right' : '';
+  return `<div${dir} style="font-family:Figtree,Arial,sans-serif;font-size:16px;line-height:1.6;color:#0A0A0C;background:#EDEBE6;padding:24px${align}"><div style="max-width:560px;margin:0 auto;background:#FFFFFF;padding:24px">${paragraphs}${buttons}</div></div>`;
 }
 
 export type SendCommunicationInput = {
@@ -772,6 +798,139 @@ export async function sendCustomerCommunication(
     });
   }
   return { ok: delivered, outcome, ...(error ? { error } : {}) };
+}
+
+/**
+ * Conferma automatica al cliente appena un ordine viene segnato come biglietto acquistato
+ * (o prenotazione confermata): email con i documenti in allegato + messaggio WhatsApp dal
+ * Concierge, poi stato «inviato al cliente» e lavorazione «confermato ed evaso».
+ * Regola di Luigi, 11 dic 2026. Non invia due volte: `fulfillment.autoDispatchAt` fa da sigillo.
+ */
+export type AutoDispatchResult = {
+  sent: boolean;
+  skipped?: AutoDispatchSkipReason;
+  lang?: CrmTemplateLang;
+  email?: CrmCommunication['outcome'];
+  whatsapp?: CrmCommunication['outcome'];
+  error?: string;
+};
+
+async function markOrderConfirmedAndFulfilled(
+  customerId: string,
+  order: SinglePassOrder,
+  lang: CrmTemplateLang,
+): Promise<void> {
+  const nowIso = new Date().toISOString();
+  const fresh = (await getOrderById(order.id)) || order;
+  // Una sola prenotazione resta «prenotazione confermata» (il lavoro era la prenotazione, non l'invio
+  // di un biglietto): cambia solo la lavorazione del cliente, che diventa confermato ed evaso.
+  const statoFinale: OrderFulfillmentStatus =
+    fresh.fulfillment?.status === 'prenotazione_confermata' ? 'prenotazione_confermata' : 'inviato_cliente';
+  await saveOrder({
+    ...fresh,
+    fulfillment: {
+      ...(fresh.fulfillment || { status: statoFinale, updatedAt: nowIso }),
+      status: statoFinale,
+      sentToCustomerAt: fresh.fulfillment?.sentToCustomerAt || nowIso,
+      confirmedDoneAt: fresh.fulfillment?.confirmedDoneAt || nowIso,
+      autoDispatchAt: fresh.fulfillment?.autoDispatchAt || nowIso,
+      autoDispatchLang: lang,
+      autoDispatchError: null,
+      updatedAt: nowIso,
+    },
+    updatedAt: nowIso,
+  });
+  await updateCustomerProfile(customerId, (p) => {
+    p.leadStage = 'confermato_evaso';
+    p.leadStageManual = false;
+    p.leadStageUpdatedAt = nowIso;
+    p.activity.unshift({
+      at: nowIso,
+      kind: 'conferma',
+      text: `Conferma automatica inviata al cliente per ${order.id} (email + WhatsApp): confermato ed evaso`,
+      orderId: order.id,
+    });
+  });
+}
+
+async function noteAutoDispatchProblem(order: SinglePassOrder, problema: string): Promise<void> {
+  const nowIso = new Date().toISOString();
+  const fresh = (await getOrderById(order.id)) || order;
+  await saveOrder({
+    ...fresh,
+    fulfillment: {
+      ...(fresh.fulfillment || { status: 'acquistato_da_inviare', updatedAt: nowIso }),
+      autoDispatchError: problema.slice(0, 300),
+      updatedAt: nowIso,
+    },
+    updatedAt: nowIso,
+  });
+}
+
+export async function autoDispatchOrderConfirmation(
+  groupCustomerId: string,
+  orderId: string,
+): Promise<AutoDispatchResult> {
+  const order = await getOrderById(orderId);
+  if (!order) return { sent: false, error: 'Ordine non trovato' };
+  const customerId = isCustomerId(groupCustomerId) ? groupCustomerId : customerIdForOrder(order);
+  const { customer } = await loadCustomer360(customerId);
+  const status = order.fulfillment?.status || effectiveFulfillmentStatus(order) || 'da_acquistare';
+  const decision = decideAutoDispatch(order, status, customer?.language);
+  if (!decision.send) {
+    if (decision.reason === 'senza_documenti') {
+      await noteAutoDispatchProblem(order, AUTO_DISPATCH_SKIP_LABELS.senza_documenti);
+    }
+    return { sent: false, skipped: decision.reason };
+  }
+
+  const values = templateValuesForOrder(order, customer?.fullName || order.customer.fullName || '');
+  const { subject, body } = renderTemplate(decision.kind, decision.lang, values);
+
+  const email = await sendCustomerCommunication({
+    customerId,
+    orderId: order.id,
+    channel: 'email',
+    template: decision.kind,
+    subject,
+    body,
+    docIds: decision.docIds,
+    markSent: false,
+  });
+  const whatsapp = await sendCustomerCommunication({
+    customerId,
+    orderId: order.id,
+    channel: 'whatsapp',
+    template: decision.kind,
+    subject,
+    body,
+    docIds: decision.docIds,
+    markSent: false,
+  });
+
+  // L'email è la consegna che conta: senza di lei non si dichiara evaso.
+  // Un cliente senza numero valido non blocca la chiusura; un errore vero sì.
+  const emailOk = email.outcome === 'sent' || email.outcome === 'queued';
+  const waOk = whatsapp.ok || /Nessun numero WhatsApp valido/i.test(whatsapp.error || '');
+  if (emailOk && waOk) {
+    await markOrderConfirmedAndFulfilled(customerId, order, decision.lang);
+    return { sent: true, lang: decision.lang, email: email.outcome, whatsapp: whatsapp.outcome };
+  }
+
+  const problema = [
+    emailOk ? '' : `email: ${email.error || email.outcome}`,
+    waOk ? '' : `WhatsApp: ${whatsapp.error || whatsapp.outcome}`,
+  ]
+    .filter(Boolean)
+    .join(' · ');
+  await noteAutoDispatchProblem(order, `Conferma automatica non completata (${problema})`);
+  return {
+    sent: false,
+    lang: decision.lang,
+    email: email.outcome,
+    whatsapp: whatsapp.outcome,
+    error: problema,
+  };
 }
 
 /** Esito della coda WhatsApp riportato da crm_sync.py nello storico invii del cliente. */

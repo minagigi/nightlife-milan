@@ -229,6 +229,12 @@ export type OrderFulfillmentDetails = {
   rejectionEmailError?: string | null;
   rejectionReasonNote?: string;
   operatorNotes?: string;
+  /** Conferma automatica al cliente (email + WhatsApp) partita quando il biglietto è stato segnato acquistato. */
+  autoDispatchAt?: string | null;
+  /** Lingua usata per la conferma automatica. */
+  autoDispatchLang?: string | null;
+  /** Perché la conferma automatica non è partita: lo vede l'operatore nella scheda cliente. */
+  autoDispatchError?: string | null;
   updatedAt: string;
 };
 

@@ -2,7 +2,7 @@
 // Segnaposto: {nome} {evento} {locale} {data} {orario} {persone} {lista} {ordine} {importo} {documenti}.
 
 export type CrmTemplateKind = 'biglietti' | 'tavolo' | 'rifiuto_location' | 'segnalazione' | 'libero';
-export type CrmTemplateLang = 'it' | 'en' | 'fr' | 'de' | 'es';
+export type CrmTemplateLang = 'it' | 'en' | 'fr' | 'de' | 'es' | 'pt' | 'ru' | 'ar' | 'ro';
 
 export const TEMPLATE_KINDS: Array<{ id: CrmTemplateKind; label: string }> = [
   { id: 'biglietti', label: 'Invio biglietti e dettagli ingresso' },
@@ -18,7 +18,18 @@ export const TEMPLATE_LANGS: Array<{ id: CrmTemplateLang; label: string }> = [
   { id: 'fr', label: 'Français' },
   { id: 'de', label: 'Deutsch' },
   { id: 'es', label: 'Español' },
+  { id: 'pt', label: 'Português' },
+  { id: 'ru', label: 'Русский' },
+  { id: 'ar', label: 'العربية' },
+  { id: 'ro', label: 'Română' },
 ];
+
+/** Lingue scritte da destra a sinistra: l'email va impaginata con dir="rtl". */
+export const RTL_TEMPLATE_LANGS: ReadonlySet<CrmTemplateLang> = new Set<CrmTemplateLang>(['ar']);
+
+export function isRtlTemplateLang(lang: CrmTemplateLang): boolean {
+  return RTL_TEMPLATE_LANGS.has(lang);
+}
 
 const WA = '+39 351 912 7047';
 
@@ -133,6 +144,94 @@ const TEMPLATES: Record<CrmTemplateLang, Record<CrmTemplateKind, Template>> = {
     libero: {
       subject: 'Nightlife Milan · {evento}',
       body: `Hola {nome}:\n\n[escribe aquí tu mensaje]\n\nNightlife Milan Concierge`,
+    },
+  },
+  pt: {
+    biglietti: {
+      subject: 'Os seus bilhetes para {evento} · {data}',
+      body: `Olá {nome},\naqui estão os documentos da sua reserva no {locale} para {evento}, {data}.\n\nEntrada: {orario}\nPessoas: {persone}\nNome na lista ou na mesa: {lista}\n\nOs bilhetes seguem em anexo e também neste link: {documenti}\n\nBasta mostrá-los à entrada no telemóvel, não precisa de os imprimir. Para qualquer coisa, escreva-nos no WhatsApp ${WA}.\n\nAté breve,\nNightlife Milan Concierge`,
+    },
+    tavolo: {
+      subject: 'Mesa confirmada: {locale}, {data}',
+      body: `Olá {nome},\na sua mesa no {locale} para {evento} está confirmada.\n\nData: {data}\nChegada: {orario}\nPessoas: {persone}\nNome da mesa: {lista}\n\nIndique este nome à entrada e a equipa acompanha-o até à mesa. Se a hora de chegada ou o número de pessoas mudar, escreva-nos no WhatsApp ${WA}.\n\nAté breve,\nNightlife Milan Concierge`,
+    },
+    rifiuto_location: {
+      subject: 'Atualização sobre a sua reserva no {locale} ({data})',
+      body: `Olá {nome},\ninfelizmente o espaço ({locale}) recusou o pedido de reserva para {evento} ({data}), pelo que não nos é possível confirmar os lugares pedidos.\n\nJá tratámos do reembolso integral do valor cobrado ({importo}) no mesmo método de pagamento que utilizou. Consoante o banco, o crédito costuma aparecer no extrato em poucos dias úteis.\n\nLamentamos o incómodo. Se quiser considerar outro espaço para a mesma noite, responda a este e-mail ou escreva-nos no WhatsApp ${WA}.\n\nCom os melhores cumprimentos,\nNightlife Milan Concierge`,
+    },
+    segnalazione: {
+      subject: 'Informação importante sobre a sua reserva {ordine}',
+      body: `Olá {nome},\nescrevemos com uma informação importante sobre a sua reserva para {evento} ({data}):\n\n[escreva aqui a informação]\n\nSe tiver dúvidas, responda a esta mensagem ou escreva-nos no WhatsApp ${WA}.\n\nNightlife Milan Concierge`,
+    },
+    libero: {
+      subject: 'Nightlife Milan · {evento}',
+      body: `Olá {nome},\n\n[escreva aqui a mensagem]\n\nNightlife Milan Concierge`,
+    },
+  },
+  ru: {
+    biglietti: {
+      subject: 'Ваши билеты на {evento} · {data}',
+      body: `Здравствуйте, {nome},\nприсылаем документы по вашему бронированию в {locale} на {evento}, {data}.\n\nВход: {orario}\nГостей: {persone}\nИмя в списке или за столом: {lista}\n\nБилеты во вложении и по ссылке: {documenti}\n\nПокажите их на входе с телефона, распечатывать не нужно. По любым вопросам пишите нам в WhatsApp: ${WA}.\n\nДо встречи,\nNightlife Milan Concierge`,
+    },
+    tavolo: {
+      subject: 'Стол подтверждён: {locale}, {data}',
+      body: `Здравствуйте, {nome},\nваш стол в {locale} на {evento} подтверждён.\n\nДата: {data}\nПриезд: {orario}\nГостей: {persone}\nИмя за столом: {lista}\n\nНазовите это имя на входе, и персонал проводит вас к столу. Если изменится время приезда или число гостей, напишите нам в WhatsApp: ${WA}.\n\nДо встречи,\nNightlife Milan Concierge`,
+    },
+    rifiuto_location: {
+      subject: 'Новости по вашему бронированию в {locale} ({data})',
+      body: `Здравствуйте, {nome},\nк сожалению, заведение ({locale}) отклонило запрос на бронирование для {evento} ({data}), поэтому подтвердить запрошенные места мы не можем.\n\nМы уже оформили полный возврат полученной суммы ({importo}) на тот же способ оплаты. В зависимости от банка деньги обычно поступают в течение нескольких рабочих дней.\n\nПриносим извинения за неудобство. Если хотите рассмотреть другое заведение на тот же вечер, ответьте на это письмо или напишите нам в WhatsApp: ${WA}.\n\nС уважением,\nNightlife Milan Concierge`,
+    },
+    segnalazione: {
+      subject: 'Важное сообщение по вашему бронированию {ordine}',
+      body: `Здравствуйте, {nome},\nпишем с важной информацией по вашему бронированию на {evento} ({data}):\n\n[напишите здесь сообщение]\n\nЕсли есть вопросы, ответьте на это сообщение или напишите нам в WhatsApp: ${WA}.\n\nNightlife Milan Concierge`,
+    },
+    libero: {
+      subject: 'Nightlife Milan · {evento}',
+      body: `Здравствуйте, {nome},\n\n[напишите здесь сообщение]\n\nNightlife Milan Concierge`,
+    },
+  },
+  ar: {
+    biglietti: {
+      subject: 'تذاكرك لـ {evento} · {data}',
+      body: `مرحبًا {nome},\nنرسل لك مستندات حجزك في {locale} لـ {evento} بتاريخ {data}.\n\nالدخول: {orario}\nعدد الأشخاص: {persone}\nالاسم في القائمة أو على الطاولة: {lista}\n\nالتذاكر مرفقة وكذلك على هذا الرابط: {documenti}\n\nاعرضها عند المدخل من هاتفك، لا حاجة إلى طباعتها. لأي استفسار اكتب لنا على واتساب ${WA}.\n\nإلى اللقاء،\nNightlife Milan Concierge`,
+    },
+    tavolo: {
+      subject: 'تم تأكيد الطاولة: {locale}، {data}',
+      body: `مرحبًا {nome},\nتم تأكيد طاولتك في {locale} لـ {evento}.\n\nالتاريخ: {data}\nالوصول: {orario}\nعدد الأشخاص: {persone}\nالاسم على الطاولة: {lista}\n\nاذكر هذا الاسم عند المدخل وسيرافقك الفريق إلى طاولتك. إذا تغيّر وقت الوصول أو عدد الأشخاص اكتب لنا على واتساب ${WA}.\n\nإلى اللقاء،\nNightlife Milan Concierge`,
+    },
+    rifiuto_location: {
+      subject: 'تحديث بخصوص حجزك في {locale} ({data})',
+      body: `مرحبًا {nome},\nللأسف رفض المكان ({locale}) طلب الحجز لـ {evento} ({data})، لذلك لا يمكننا تأكيد الأماكن المطلوبة.\n\nلقد أصدرنا بالفعل استردادًا كاملًا للمبلغ المدفوع ({importo}) إلى نفس وسيلة الدفع التي استخدمتها. وحسب البنك، يظهر المبلغ عادةً في الحساب خلال أيام عمل قليلة.\n\nنأسف للإزعاج. إذا رغبت في مكان آخر للسهرة نفسها، فاكتب ردًا على هذه الرسالة أو راسلنا على واتساب ${WA}.\n\nمع التحيات،\nNightlife Milan Concierge`,
+    },
+    segnalazione: {
+      subject: 'تحديث مهم بخصوص حجزك {ordine}',
+      body: `مرحبًا {nome},\nنكتب إليك بتحديث مهم بخصوص حجزك لـ {evento} ({data}):\n\n[اكتب التحديث هنا]\n\nإذا كان لديك أي سؤال فاكتب ردًا على هذه الرسالة أو راسلنا على واتساب ${WA}.\n\nNightlife Milan Concierge`,
+    },
+    libero: {
+      subject: 'Nightlife Milan · {evento}',
+      body: `مرحبًا {nome},\n\n[اكتب الرسالة هنا]\n\nNightlife Milan Concierge`,
+    },
+  },
+  ro: {
+    biglietti: {
+      subject: 'Biletele tale pentru {evento} · {data}',
+      body: `Bună {nome},\nîți trimitem documentele rezervării tale la {locale} pentru {evento}, {data}.\n\nIntrare: {orario}\nPersoane: {persone}\nNumele pe listă sau la masă: {lista}\n\nBiletele sunt atașate și disponibile și la acest link: {documenti}\n\nArată-le la intrare de pe telefon, nu trebuie printate. Pentru orice întrebare scrie-ne pe WhatsApp la ${WA}.\n\nPe curând,\nNightlife Milan Concierge`,
+    },
+    tavolo: {
+      subject: 'Masă confirmată: {locale}, {data}',
+      body: `Bună {nome},\nmasa ta la {locale} pentru {evento} este confirmată.\n\nData: {data}\nSosire: {orario}\nPersoane: {persone}\nNumele la masă: {lista}\n\nSpune numele de mai sus la intrare și echipa te conduce la masă. Dacă se schimbă ora sosirii sau numărul de persoane, scrie-ne pe WhatsApp la ${WA}.\n\nPe curând,\nNightlife Milan Concierge`,
+    },
+    rifiuto_location: {
+      subject: 'Veste despre rezervarea ta la {locale} ({data})',
+      body: `Bună {nome},\ndin păcate locația ({locale}) a refuzat cererea de rezervare pentru {evento} ({data}), așa că nu putem confirma locurile cerute.\n\nAm dispus deja rambursarea integrală a sumei încasate ({importo}) pe aceeași metodă de plată folosită. În funcție de bancă, suma apare de obicei în cont în câteva zile lucrătoare.\n\nNe pare rău pentru neplăcere. Dacă vrei să vedem altă locație pentru aceeași seară, răspunde la acest e-mail sau scrie-ne pe WhatsApp la ${WA}.\n\nCu stimă,\nNightlife Milan Concierge`,
+    },
+    segnalazione: {
+      subject: 'Informație importantă despre rezervarea {ordine}',
+      body: `Bună {nome},\nîți scriem cu o informație importantă despre rezervarea ta pentru {evento} ({data}):\n\n[scrie aici informația]\n\nDacă ai întrebări, răspunde la acest mesaj sau scrie-ne pe WhatsApp la ${WA}.\n\nNightlife Milan Concierge`,
+    },
+    libero: {
+      subject: 'Nightlife Milan · {evento}',
+      body: `Bună {nome},\n\n[scrie aici mesajul]\n\nNightlife Milan Concierge`,
     },
   },
 };

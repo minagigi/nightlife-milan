@@ -282,7 +282,9 @@ test('isReservationOnlyOrder accurately distinguishes reservation-only fees from
   assert.equal(isReservationOnlyOrder(toggledBack), false);
 });
 
-test('confirmReservationDoneOrder marks work done with ZERO notifications to end customer (explosive side-effect guard)', async () => {
+// Dall'11 dic 2026 la conferma al cliente parte da sé, ma solo se c'è un documento da mandare:
+// su un ordine senza documenti la conferma resta ferma e nulla esce verso l'esterno.
+test('confirmReservationDoneOrder su ordine senza documenti: lavoro fatto e zero notifiche (guardia sugli effetti)', async () => {
   clearMemoryStoreForTests();
   const order = buildExternalOrderFromStripe({ session: makeStripeSession({ id: 'cs_live_confirm_silent' }) })!;
   await saveOrder(order);
@@ -302,7 +304,7 @@ test('confirmReservationDoneOrder marks work done with ZERO notifications to end
       operatorNotes: 'Confermata prenotazione a nome Giulia Bianchi (4 pax)',
     });
     assert.equal(res.ok, true);
-    assert.equal(fetchCalls, 0, 'zero external HTTP/email calls allowed on positive confirmation');
+    assert.equal(fetchCalls, 0, 'senza documenti non esce nessuna email né chiamata esterna');
 
     const stored = await getOrderById(order.id);
     assert.ok(stored);
@@ -317,6 +319,11 @@ test('confirmReservationDoneOrder marks work done with ZERO notifications to end
     const profile = await readCustomerProfile(custId);
     assert.ok(profile);
     assert.equal(profile.communications.length, 0, 'zero customer communications recorded');
+    assert.equal(
+      stored.fulfillment?.autoDispatchAt ?? null,
+      null,
+      'la conferma automatica non risulta inviata',
+    );
     assert.equal(effectiveLeadStage(profile, [stored]), 'confermato_evaso');
 
     const waQueued = await leaseWhatsappOutbox(10);
@@ -343,7 +350,7 @@ test('confirmReservationDoneOrder marks work done with ZERO notifications to end
       profile,
     );
     assert.equal(
-      timeline.some((t) => t.kind === 'prenotazione' && t.text.includes('nessuna notifica')),
+      timeline.some((t) => t.kind === 'prenotazione' && t.text.includes('Prenotazione confermata al locale')),
       true,
     );
   } finally {

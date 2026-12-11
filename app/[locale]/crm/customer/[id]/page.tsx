@@ -356,7 +356,10 @@ function OrderCard({
           {isResOnly && fStatus === 'prenotazione_confermata' && (
             <div className="c360-card" style={{ background: '#dcfce7', borderColor: '#22c55e' }}>
               <p style={{ margin: 0, fontWeight: 600, color: '#14532d' }}>
-                ✓ Lavoro fatto confermato il {dateTime(order.fulfillment?.confirmedDoneAt)}. Nessuna notifica è stata inviata al cliente finale.
+                ✓ Lavoro fatto confermato il {dateTime(order.fulfillment?.confirmedDoneAt)}.
+                {order.fulfillment?.autoDispatchAt
+                  ? ` Conferma inviata al cliente il ${dateTime(order.fulfillment.autoDispatchAt)} (email + WhatsApp): confermato ed evaso.`
+                  : ' Conferma al cliente non ancora inviata.'}
               </p>
               {order.fulfillment?.operatorNotes && (
                 <p className="c360-muted" style={{ margin: '6px 0 0' }}>
@@ -485,6 +488,16 @@ function OrderCard({
       {order.status === 'paid' || order.paidAt ? (
         <details open={!isResOnly && (fStatus === 'da_acquistare' || fStatus === 'acquistato_da_inviare')}>
           <summary>Gestione acquisto biglietto e margine</summary>
+          {order.fulfillment?.autoDispatchAt ? (
+            <p className="c360-muted" style={{ margin: '10px 0 0', color: '#14532d' }}>
+              ✓ Conferma automatica inviata al cliente il {dateTime(order.fulfillment.autoDispatchAt)} in{' '}
+              {order.fulfillment.autoDispatchLang || 'en'} (email + WhatsApp): confermato ed evaso.
+            </p>
+          ) : order.fulfillment?.autoDispatchError ? (
+            <p style={{ margin: '10px 0 0', fontWeight: 600, color: '#b52d16' }}>
+              ⚠ {order.fulfillment.autoDispatchError}
+            </p>
+          ) : null}
           <form action={saveFulfillmentAction} className="c360-form-grid" style={{ marginTop: 10 }}>
             <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
             <input type="hidden" name="orderId" value={order.id} />
