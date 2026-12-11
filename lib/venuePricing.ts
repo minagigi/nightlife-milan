@@ -56,7 +56,6 @@ export const venuePricing: VenuePricing[] = [
   { venueId: 'v-11clubroom' },
   { venueId: 'v-church81' },
   { venueId: 'v-mibmilano' },
-  { venueId: 'v-gattopardo' },
   { venueId: 'v-terrazza21' },
   { venueId: 'v-magazzini' },
   { venueId: 'v-armani-prive' },

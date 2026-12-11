@@ -64,10 +64,6 @@ export default function WeeklyProgram({ venueId, venueName, locale }: WeeklyProg
       { day: tr(locale, 'Thu', 'Giovedì'), event: 'Dinner Show' },
       { day: tr(locale, 'Fri', 'Venerdì'), event: 'Corporate Night' },
     ],
-    'v-gattopardo': [
-      { day: tr(locale, 'Fri', 'Venerdì'), event: 'Classic Elegance' },
-      { day: tr(locale, 'Sat', 'Sabato'), event: 'Exclusive Night' },
-    ],
     'v-terrazza21': [
       { day: tr(locale, 'Daily', 'Tutti i giorni'), event: 'Sunset Aperitivo' },
     ],

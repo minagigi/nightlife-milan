@@ -43,7 +43,6 @@ test('Partner & non-partner venues with verified prices enable internal checkout
     ['capodanno-bischeri-milano', 'bischeri'],
     ['capodanno-gate-milano', 'gate'],
     ['capodanno-tom-the-ordinary-market-milano', 'tom-milano'],
-    ['capodanno-il-gattopardo-milano', 'il-gattopardo'],
   ] as const).filter(([slug]) => !isTemporarilyHiddenCapodannoSlug(slug));
 
   for (const [slug, expectedVid] of verifiedPartnerCheckouts) {

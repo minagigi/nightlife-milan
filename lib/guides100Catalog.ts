@@ -1592,7 +1592,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "just-me-milan",
       "old-fashion-milan",
       "55-milano",
-      "gattopardo-milano",
       "pineta-milan",
       "aria-club-milan"
     ],
@@ -1870,7 +1869,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     ],
     "relatedVenues": [
       "55-milano",
-      "gattopardo-milano",
       "just-me-milan",
       "old-fashion-milan",
       "voya-rooftop-milan",
@@ -2610,75 +2608,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     }
   },
   {
-    "id": "g-30",
-    "cluster": "venue",
-    "slugKey": "il-gattopardo-milan",
-    "venueSlug": "gattopardo-milano",
-    "name": "Il Gattopardo Milano (Chiesa Sconsacrata)",
-    "shortName": "Il Gattopardo",
-    "zone": "Corso Sempione & Piero della Francesca",
-    "address": "Via Piero della Francesca 47, 20154 Milano MI",
-    "hours": "20:00 – 04:30 (Tue, Fri, Sat & University/Corporate Events)",
-    "age": "20+ Women / 22+ Men",
-    "metro": "M5 Gerusalemme / Domodossola FN (200m walk)",
-    "parking": "Via Piero della Francesca / Via Losanna 24h garage",
-    "aperitivoPrice": "20€–25€ Royal Aperitivo / 45€–65€ Gala Dinner under the Vaults",
-    "listPrice": "15€–20€ Accredited Guestlist (23:00–00:45)",
-    "pistaPrice": "200€–300€ (up to 6–8 guests, 100% bottle credit)",
-    "privePrice": "400€–650€ (up to 8–10 guests, Altar & Balcony Privé)",
-    "consolePrice": "750€–1.400€+ (10–15 guests, Crystal Chandelier Stage)",
-    "image": "/images/venues/gattopardo/gattopardo-interior-01.webp",
-    "inlineImages": [
-      "/images/pillars/events-special-03.webp",
-      "/images/pillars/aperitivo-04.webp"
-    ],
-    "relatedVenues": [
-      "gattopardo-milano",
-      "55-milano",
-      "just-me-milan",
-      "old-fashion-milan",
-      "the-grace-club-milan",
-      "pineta-milan"
-    ],
-    "slugs35": {
-      "en": "il-gattopardo-milan-vip-tables-dress-code-guide",
-      "it": "guida-il-gattopardo-milano-tavoli-vip-dress-code",
-      "es": "guia-il-gattopardo-milan-mesas-vip-dress-code",
-      "fr": "guide-il-gattopardo-milan-tables-vip-dress-code",
-      "de": "guide-il-gattopardo-mailand-vip-tische-dresscode",
-      "pt": "guia-il-gattopardo-milao-mesas-vip-dress-code",
-      "nl": "gids-il-gattopardo-milaan-vip-tafels-dresscode",
-      "ru": "gid-il-gattopardo-milan-vip-stoly-dress-kod",
-      "tr": "rehber-il-gattopardo-milano-vip-masa",
-      "zh": "zhinan-il-gattopardo-milan-vip-kazuo-zhuozhuang",
-      "ar": "dalil-il-gattopardo-milano-tawilat-vip",
-      "bg": "gajd-il-gattopardo-milano-vip-masi",
-      "hr": "vodic-il-gattopardo-milano-vip-stolovi",
-      "cs": "pruvodce-il-gattopardo-milan-vip-stoly",
-      "da": "guide-il-gattopardo-milano-vip-borde",
-      "et": "teejuht-il-gattopardo-milano-vip-lauad",
-      "fi": "opas-il-gattopardo-milano-vip-poydat",
-      "el": "odigos-il-gattopardo-milano-trapezia-vip",
-      "hu": "utmutato-il-gattopardo-milano-vip-asztalok",
-      "ga": "treoir-il-gattopardo-milano-boird-vip",
-      "lv": "celvedis-il-gattopardo-milana-vip-galdini",
-      "lt": "gidas-il-gattopardo-milanas-vip-staliukai",
-      "mt": "gwida-il-gattopardo-milan-imwejjed-vip",
-      "pl": "przewodnik-il-gattopardo-mediolan-stoliki-vip",
-      "ro": "ghid-il-gattopardo-milano-mese-vip",
-      "sk": "sprievodca-il-gattopardo-milano-vip-stoly",
-      "sl": "vodnik-il-gattopardo-milano-vip-mize",
-      "sv": "guide-il-gattopardo-milano-vip-bord",
-      "no": "guide-il-gattopardo-milano-vip-bord",
-      "is": "handbok-il-gattopardo-milano-vip-bord",
-      "uk": "putivnyk-il-gattopardo-milan-vip-stoly",
-      "sq": "udhezues-il-gattopardo-milano-tavolina-vip",
-      "sr": "vodic-il-gattopardo-milano-vip-stolovi",
-      "bs": "vodic-il-gattopardo-milano-vip-stolovi",
-      "mk": "vodic-il-gattopardo-milano-vip-masi"
-    }
-  },
-  {
     "id": "g-31",
     "cluster": "venue",
     "slugKey": "mib-milan",
@@ -3055,7 +2984,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "church-81-milan",
       "aria-club-milan",
       "voya-rooftop-milan",
-      "gattopardo-milano",
       "55-milano",
       "just-me-milan"
     ],
@@ -3266,7 +3194,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "old-fashion-milan",
       "just-me-milan",
       "55-milano",
-      "gattopardo-milano",
       "aria-club-milan",
       "pineta-milan"
     ],
@@ -3333,7 +3260,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "the-grace-club-milan",
       "pineta-milan",
-      "gattopardo-milano",
       "55-milano",
       "tocqueville-13-milan",
       "just-me-milan"
@@ -3383,7 +3309,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa di Laurea Università Bocconi Milano (Aperitivo, Cena Cantata & Tavoli VIP)",
     "shortName": "Laurea Bocconi",
     "zone": "Porta Romana, Parco Sempione & Corso Como",
-    "address": "Via Roberto Sarfatti 25 → Top Club Milano (Just Me, 55 Milano, Pineta, Voya, Gattopardo)",
+    "address": "Via Roberto Sarfatti 25 → Top Club Milano (Just Me, 55 Milano, Pineta, Voya)",
     "hours": "19:30 – 05:00 (Aperitivo + Clubbing All-In-One)",
     "age": "21+ University Graduates, Family & Friends",
     "metro": "M3 Crocetta / Porta Romana + Tram 9 direct to Navigli/Porta Genova & M5 Sempione",
@@ -3401,7 +3327,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "just-me-milan",
       "55-milano",
-      "gattopardo-milano",
       "pineta-milan",
       "voya-rooftop-milan",
       "magazzini-generali-milan"
@@ -3451,7 +3376,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa di Laurea Università Cattolica Milano (Sant’Ambrogio, Sempione & Rooftop)",
     "shortName": "Laurea Cattolica",
     "zone": "Sant’Ambrogio, Parco Sempione & Duomo",
-    "address": "Largo Agostino Gemelli 1 → Just Me, 55 Milano, Il Gattopardo, MIB, Voya Rooftop",
+    "address": "Largo Agostino Gemelli 1 → Just Me, 55 Milano, MIB, Voya Rooftop",
     "hours": "19:00 – 05:00 (Proclamation Toast, Royal Aperitivo & VIP Privé)",
     "age": "21+ Graduates, Parents & Friends",
     "metro": "M2/M4 Sant’Ambrogio → 5 min to Parco Sempione (Cadorna) or Duomo",
@@ -3470,7 +3395,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "just-me-milan",
       "55-milano",
-      "gattopardo-milano",
       "mib-milan",
       "old-fashion-milan",
       "voya-rooftop-milan"
@@ -3540,7 +3464,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "voya-rooftop-milan",
       "just-me-milan",
       "55-milano",
-      "gattopardo-milano",
       "pineta-milan"
     ],
     "slugs35": {
@@ -3608,7 +3531,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "voya-rooftop-milan",
       "just-me-milan",
       "pineta-milan",
-      "gattopardo-milano",
       "alcatraz-milan"
     ],
     "slugs35": {
@@ -3676,7 +3598,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "the-grace-club-milan",
       "voya-rooftop-milan",
       "55-milano",
-      "gattopardo-milano",
       "alcatraz-milan"
     ],
     "slugs35": {
@@ -3793,7 +3714,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa di Compleanno 18 Anni in Discoteca a Milano (Diciottesimo Esclusivo, Torta & Privé)",
     "shortName": "Compleanno 18 Anni",
     "zone": "Parco Sempione, Isola, Porta Romana & San Siro",
-    "address": "Old Fashion, Alcatraz, Magazzini Generali, Aria Club, 55 Milano, Il Gattopardo",
+    "address": "Old Fashion, Alcatraz, Magazzini Generali, Aria Club, 55 Milano",
     "hours": "20:00 – 05:00 (Aperitivo Dinner + Midnight Cake & Sparklers + DJ Set)",
     "age": "18+ Verified Celebration Formula",
     "metro": "M1/M2 Cadorna, M3 Maciachini/Lodi, M5 San Siro/Gerusalemme",
@@ -3814,7 +3735,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "magazzini-generali-milan",
       "aria-club-milan",
       "55-milano",
-      "gattopardo-milano"
     ],
     "slugs35": {
       "en": "18th-birthday-party-milan-vip-guide",
@@ -4270,7 +4190,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa Congiunta Addio al Celibato e Nubilato a Milano (Cena Spettacolo & Doppio Tavolo VIP)",
     "shortName": "Celibato + Nubilato Congiunto",
     "zone": "Corso Como, Sempione & CityLife",
-    "address": "Pineta, Just Me, Voya Rooftop, 55 Milano, Il Gattopardo, Tocqueville 13",
+    "address": "Pineta, Just Me, Voya Rooftop, 55 Milano, Tocqueville 13",
     "hours": "20:00 – 05:00",
     "age": "23+ Mixed Groom & Bride Group",
     "metro": "M5 Cenisio/Portello/Gerusalemme, M2 Garibaldi, M1 Cadorna",
@@ -4291,7 +4211,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "just-me-milan",
       "voya-rooftop-milan",
       "55-milano",
-      "gattopardo-milano",
       "tocqueville-13-milan"
     ],
     "slugs35": {
@@ -4406,7 +4325,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa a Sorpresa in Discoteca e sui Rooftop a Milano (Regia Segreta Nightlife Milan Concierge, Torta & Privé)",
     "shortName": "Festa a Sorpresa",
     "zone": "CityLife, Sempione, Corso Como & Duomo",
-    "address": "Voya Rooftop, 55 Milano, Just Me, Pineta, Il Gattopardo",
+    "address": "Voya Rooftop, 55 Milano, Just Me, Pineta",
     "hours": "19:30 – 05:00 (Staggered Guest Arrival at 19:45 + Guest of Honor Arrival at 20:15)",
     "age": "18+ / 21+ / 30+",
     "metro": "All Metro Lines M1/M2/M3/M4/M5",
@@ -4426,7 +4345,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "55-milano",
       "just-me-milan",
       "pineta-milan",
-      "gattopardo-milano"
     ],
     "slugs35": {
       "en": "surprise-party-club-rooftop-milan-vip-guide",
@@ -4473,7 +4391,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Eventi Aziendali e Feste Società nei Club e Rooftop di Milano (Fattura IVA, Open Bar & Buyout)",
     "shortName": "Evento Aziendale & Festa Società",
     "zone": "Piazza Affari, CityLife, Sempione, Corso Como & Porta Volta",
-    "address": "Voya Rooftop, 55 Milano, Il Gattopardo, MIB Piazza Affari, Ceresio 7, Just Me, Pineta",
+    "address": "Voya Rooftop, 55 Milano, MIB Piazza Affari, Ceresio 7, Just Me, Pineta",
     "hours": "18:30 – 04:00 (Corporate Cocktail, Seated Gala, Award Show & DJ Party)",
     "age": "Corporate Teams, Executives & International Clients",
     "metro": "M1 Cordusio/Duomo, M5 Portello/Monumentale/Gerusalemme, M2 Garibaldi",
@@ -4493,7 +4411,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "voya-rooftop-milan",
       "55-milano",
-      "gattopardo-milano",
       "mib-milan",
       "ceresio-7-milan",
       "just-me-milan"
@@ -4681,7 +4598,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Cena Spettacolo e Cena Cantata a Milano: I 10 Migliori Locali dove Cenare e Ballare",
     "shortName": "Cena Spettacolo & Cena Cantata",
     "zone": "Corso Como, Parco Sempione, Piazza Affari & San Siro",
-    "address": "Pineta, Tocqueville 13, Just Me, The Grace Club, Il Gattopardo, MIB, 55 Milano, Church 81",
+    "address": "Pineta, Tocqueville 13, Just Me, The Grace Club, MIB, 55 Milano, Church 81",
     "hours": "20:30 – 05:00 (20:30 Seated Dinner & Live Show → 23:30 Nightclub Without Moving)",
     "age": "21+ / 25+ Birthday, Hen/Stag, Graduation & Corporate Groups",
     "metro": "M5 Cenisio/Gerusalemme, M2 Garibaldi, M1 Cadorna/Cordusio",
@@ -4701,7 +4618,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "tocqueville-13-milan",
       "just-me-milan",
       "the-grace-club-milan",
-      "gattopardo-milano",
       "mib-milan"
     ],
     "slugs35": {
@@ -5576,7 +5492,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "BIT Borsa Internazionale del Turismo Milano: Eventi Networking Serali, Cene e Rooftop",
     "shortName": "BIT Fiera Turismo Milano",
     "zone": "Allianz MiCo Portello (M5) / Rho Fiera (M1) → CityLife, Sempione & Duomo",
-    "address": "Voya Rooftop (400m from MiCo Portello), 55 Milano, Il Gattopardo, Just Me, MIB",
+    "address": "Voya Rooftop (400m from MiCo Portello), 55 Milano, Just Me, MIB",
     "hours": "18:30 – 04:00",
     "age": "Tourism Boards, Hospitality Executives, Airlines & Tour Operators",
     "metro": "M5 Portello / Tre Torri & M1 Lotto / Cadorna / Duomo",
@@ -5596,7 +5512,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "voya-rooftop-milan",
       "55-milano",
-      "gattopardo-milano",
       "just-me-milan",
       "mib-milan"
     ],
@@ -5715,7 +5630,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Lineapelle Fiera Milano Rho: Dove Organizzare Cene Aziendali, Aperitivi e Tavoli VIP",
     "shortName": "Lineapelle Milano",
     "zone": "Rho Fiera M1 → Sempione, Portello, Corso Como & Piazza Affari",
-    "address": "55 Milano, Voya Rooftop, Just Me, Pineta, Il Gattopardo, MIB Piazza Affari, Ceresio 7",
+    "address": "55 Milano, Voya Rooftop, Just Me, Pineta, MIB Piazza Affari, Ceresio 7",
     "hours": "19:00 – 04:30",
     "age": "25+ International Tannery, Luxury Supply Chain & Fashion Executives",
     "metro": "M1 Rho Fiera → Lotto (M5 change to Portello/Gerusalemme/Cenisio) or Cadorna/Cordusio",
@@ -5736,7 +5651,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "voya-rooftop-milan",
       "just-me-milan",
       "pineta-milan",
-      "gattopardo-milano",
       "mib-milan"
     ],
     "slugs35": {
@@ -6127,7 +6041,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Milano Wine Week: Degustazioni sui Rooftop Panoramici, Cene Cantate e Club Esclusivi",
     "shortName": "Milano Wine Week",
     "zone": "Duomo, Porta Volta, CityLife, Sempione & Corso Como",
-    "address": "Ceresio 7, Voya Rooftop, 55 Milano, Just Me, Pineta, Il Gattopardo, MIB",
+    "address": "Ceresio 7, Voya Rooftop, 55 Milano, Just Me, Pineta, MIB",
     "hours": "18:30 Sunset Tasting – 04:30 Nightclub & Champagne Privé",
     "age": "23+ Wine Lovers, Sommeliers, Producers & Elegant Crowd",
     "metro": "M1/M3 Duomo, M5 Monumentale/Portello/Gerusalemme/Cenisio",
@@ -6264,10 +6178,10 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Eventi Networking Allianz MiCo Portello & CityLife: Rooftop e Club a Pochi Minuti a Piedi o M5",
     "shortName": "Post-Congresso Allianz MiCo (M5)",
     "zone": "Portello, CityLife, Sempione & Corso Como (Asse M5 Lilla)",
-    "address": "Voya Rooftop (Via Achille Papa 30 — 5 min from MiCo), 55 Milano, Il Gattopardo, Pineta, Just Me",
+    "address": "Voya Rooftop (Via Achille Papa 30 — 5 min from MiCo), 55 Milano, Pineta, Just Me",
     "hours": "18:00 Congress End – 04:00 Networking Cocktail, Gala Dinner & Club",
     "age": "Medical, Tech, Finance & International Congress Delegates",
-    "metro": "Walk 400m from Allianz MiCo Gate to Voya Rooftop or take M5 Portello 2 stops to Gerusalemme (55 Milano / Gattopardo)",
+    "metro": "Walk 400m from Allianz MiCo Gate to Voya Rooftop or take M5 Portello 2 stops to Gerusalemme (55 Milano)",
     "parking": "Portello & Sempione 24h underground garages",
     "aperitivoPrice": "25€–60€/person Panoramic Rooftop Cocktail or Vaulted Gala Dinner (VAT Invoice)",
     "listPrice": "Congress Delegate Fast-Track Entry",
@@ -6283,7 +6197,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "voya-rooftop-milan",
       "55-milano",
-      "gattopardo-milano",
       "pineta-milan",
       "the-grace-club-milan",
       "just-me-milan"
@@ -6401,7 +6314,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Luxury Brand Gala Dinner & Affitto Esclusivo (Full Buyout) di Rooftop e Club a Milano",
     "shortName": "Luxury Gala Dinner & Buyout",
     "zone": "Duomo, Porta Volta, Sempione, Brera & Corso Como",
-    "address": "Il Gattopardo (Deconsecrated Church), Ceresio 7, Just Me, Voya Rooftop, 55 Milano, Pineta",
+    "address": "Ceresio 7, Just Me, Voya Rooftop, 55 Milano, Pineta",
     "hours": "19:00 Red Carpet Arrival – 04:00 Private Gala & Afterparty",
     "age": "C-Suite Executives, Luxury Maisons, Banks & Law Firms (50–800 Guests)",
     "metro": "Private Chauffeur Fleet + Central Metro Access",
@@ -6418,7 +6331,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/aperitivo-01.webp"
     ],
     "relatedVenues": [
-      "gattopardo-milano",
       "ceresio-7-milan",
       "just-me-milan",
       "voya-rooftop-milan",
@@ -6469,7 +6381,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Capodanno in Discoteca a Milano (31 Dicembre): Prezzi Cenone, Ingressi e Tavoli VIP",
     "shortName": "Capodanno in Discoteca Milano",
     "zone": "Parco Sempione, Corso Como, San Siro, CityLife & Duomo",
-    "address": "Just Me, Pineta, Aria Club, Voya Rooftop, 55 Milano, Il Gattopardo, Tocqueville 13, Alcatraz, Fabrique",
+    "address": "Just Me, Pineta, Aria Club, Voya Rooftop, 55 Milano, Tocqueville 13, Alcatraz, Fabrique",
     "hours": "20:30 NYE Gala Dinner / 21:00 Royal Buffet – 06:00 AM Sunrise Party",
     "age": "20+ / 23+ New Year’s Eve Celebration",
     "metro": "Extended ATM NYE Metro Service + Night Buses + Pre-Booked Chauffeur Vans",
@@ -6491,7 +6403,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "aria-club-milan",
       "voya-rooftop-milan",
       "55-milano",
-      "gattopardo-milano"
     ],
     "slugs35": {
       "en": "new-years-eve-clubs-milan-december-31-vip-guide",
@@ -6606,7 +6517,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Capodanno Cenone Cantato e Dinner Show a Milano: Dove Cenare Cantando e Ballare fino all’Alba",
     "shortName": "Capodanno Cenone Cantato",
     "zone": "Corso Como, Parco Sempione & Piazza Affari",
-    "address": "Pineta Luxury Hall, Tocqueville 13, Just Me, The Grace Club, Il Gattopardo, MIB Piazza Affari, 55 Milano",
+    "address": "Pineta Luxury Hall, Tocqueville 13, Just Me, The Grace Club, MIB Piazza Affari, 55 Milano",
     "hours": "20:30 NYE Singing Dinner Show → 00:00 Countdown → 05:30 Nightclub",
     "age": "23+ Groups of Friends, Couples & Celebrations",
     "metro": "M5 Cenisio/Gerusalemme, M2 Garibaldi, M1 Cadorna/Cordusio",
@@ -6626,7 +6537,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "tocqueville-13-milan",
       "just-me-milan",
       "the-grace-club-milan",
-      "gattopardo-milano",
       "mib-milan"
     ],
     "slugs35": {
@@ -6674,7 +6584,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Halloween a Milano (31 Ottobre): Le Migliori Feste in Discoteca, Cena Spettacolo e Tavoli VIP",
     "shortName": "Halloween nei Club di Milano",
     "zone": "Parco Sempione, Corso Como, San Siro, Isola & Mecenate",
-    "address": "Just Me, Il Gattopardo (Deconsecrated Church!), Pineta, Aria Club, Voya Rooftop, Alcatraz, Fabrique, Old Fashion",
+    "address": "Just Me, Pineta, Aria Club, Voya Rooftop, Alcatraz, Fabrique, Old Fashion",
     "hours": "20:00 Halloween Dinner Show – 05:30 Monster Clubbing Night",
     "age": "18+ / 21+ / 23+ (Elegant Costume or Total Black Dress Code)",
     "metro": "All Metro Lines M1/M2/M3/M4/M5 + Night Buses (Nov 1 is a Public Holiday!)",
@@ -6690,7 +6600,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/football-afterparties-01.webp"
     ],
     "relatedVenues": [
-      "gattopardo-milano",
       "just-me-milan",
       "pineta-milan",
       "aria-club-milan",
@@ -6742,7 +6651,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Cene Aziendali di Natale a Milano (Dicembre): Rooftop, Chiese Sconsacrate, Cena Cantata & Open Bar",
     "shortName": "Cene Aziendali di Natale",
     "zone": "Piazza Affari, Sempione, CityLife, Corso Como & Porta Volta",
-    "address": "Il Gattopardo, 55 Milano, Voya Rooftop, MIB Piazza Affari, Pineta, Ceresio 7, Just Me",
+    "address": "55 Milano, Voya Rooftop, MIB Piazza Affari, Pineta, Ceresio 7, Just Me",
     "hours": "19:00 Christmas Toast – 03:30 Corporate DJ Party",
     "age": "Companies from 10 to 800 Employees (Full VAT Invoice)",
     "metro": "M1 Cordusio/Duomo/Cadorna, M5 Portello/Gerusalemme/Cenisio/Monumentale",
@@ -6759,7 +6668,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "/images/pillars/aperitivo-01.webp",
     ],
     "relatedVenues": [
-      "gattopardo-milano",
       "55-milano",
       "voya-rooftop-milan",
       "mib-milan",
@@ -6811,7 +6719,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Kick-Off Aziendale di Gennaio e Convention Party nei Rooftop e Club di Milano",
     "shortName": "Kick-Off Aziendale Gennaio",
     "zone": "CityLife/Portello, Piazza Affari, Sempione & Duomo",
-    "address": "Voya Rooftop, 55 Milano, Il Gattopardo, MIB Milano, Just Me, Pineta",
+    "address": "Voya Rooftop, 55 Milano, MIB Milano, Just Me, Pineta",
     "hours": "18:30 Presentation & Awards – 03:00 Networking & DJ Set",
     "age": "Sales Networks, Corporate Teams & International Partners",
     "metro": "M5 Portello/Gerusalemme, M1 Cordusio/Duomo",
@@ -6830,7 +6738,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "voya-rooftop-milan",
       "55-milano",
-      "gattopardo-milano",
       "mib-milan",
       "just-me-milan"
     ],
@@ -7014,7 +6921,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Carnevale Ambrosiano a Milano (Venerdì e Sabato Grasso): Feste in Maschera e Tavoli VIP",
     "shortName": "Carnevale Ambrosiano Milano",
     "zone": "Parco Sempione, Corso Como, San Siro, Duomo & Isola",
-    "address": "Just Me, Pineta, Il Gattopardo, Aria Club, Voya Rooftop, 55 Milano, Alcatraz, Old Fashion",
+    "address": "Just Me, Pineta, Aria Club, Voya Rooftop, 55 Milano, Alcatraz, Old Fashion",
     "hours": "20:00 Masked Dinner Show – 05:00 Sabato Grasso Ambrosiano (4 Days After Regular Mardi Gras!)",
     "age": "18+ / 21+ / 25+ Venetian Mask & Theme Party Crowd",
     "metro": "All Metro Lines M1/M2/M3/M4/M5",
@@ -7032,7 +6939,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "just-me-milan",
       "pineta-milan",
-      "gattopardo-milano",
       "aria-club-milan",
       "voya-rooftop-milan",
       "alcatraz-milan"
@@ -7082,7 +6988,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Festa della Donna 8 Marzo a Milano: Cena Cantata, Spettacolo, Rooftop e Tavoli VIP per Ragazze",
     "shortName": "Festa della Donna 8 Marzo",
     "zone": "Corso Como, Parco Sempione, CityLife & Duomo",
-    "address": "Pineta, Just Me, Voya Rooftop, Tocqueville 13, The Grace Club, 55 Milano, Il Gattopardo, MIB",
+    "address": "Pineta, Just Me, Voya Rooftop, Tocqueville 13, The Grace Club, 55 Milano, MIB",
     "hours": "20:00 Ladies Singing Dinner Show – 05:00 Nightclub Party",
     "age": "20+ Women’s Groups & Friends",
     "metro": "M5 Cenisio/Portello/Gerusalemme, M2 Garibaldi, M1 Cadorna/Duomo + Limousine Tour",
@@ -7567,12 +7473,12 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Guida Nightlife Parco Sempione, Arco della Pace & Corso Sempione: Giardini, Aperitivo e Club",
     "shortName": "Parco Sempione & Arco della Pace",
     "zone": "Parco Sempione, Arco della Pace & Via Piero della Francesca",
-    "address": "Just Me (Torre Branca), Old Fashion (Triennale), 55 Milano, Il Gattopardo (Via Piero della Francesca)",
+    "address": "Just Me (Torre Branca), Old Fashion (Triennale), 55 Milano (Via Piero della Francesca 55)",
     "hours": "19:00 Arco della Pace & Royal Aperitivo – 05:00 Park Nightclubs",
     "age": "20+ / 23+ Milan’s #1 Green & Architectural Nightlife Hub",
     "metro": "M1/M2 Cadorna FN, M5 Domodossola/Gerusalemme/Tre Torri + Tram 1 & 10",
     "parking": "Viale Alemagna, Piazza Castello & Via Piero della Francesca 24h parking",
-    "aperitivoPrice": "20€–25€ Royal Aperitivo Table (Just Me, 55 Milano, Old Fashion, Gattopardo)",
+    "aperitivoPrice": "20€–25€ Royal Aperitivo Table (Just Me, 55 Milano, Old Fashion)",
     "listPrice": "15€–30€ Accredited Guestlist",
     "pistaPrice": "220€–400€ (6–8 guests, 100% bottle credit)",
     "privePrice": "400€–1.000€ (8–10 guests, Park & Cathedral Vault Privé)",
@@ -7588,7 +7494,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
       "just-me-milan",
       "old-fashion-milan",
       "55-milano",
-      "gattopardo-milano",
       "voya-rooftop-milan",
       "pineta-milan"
     ],
@@ -7913,7 +7818,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "name": "Guida Nightlife CityLife, Portello & Tre Torri: Rooftop al 20° Piano, Aperitivo e Club M5",
     "shortName": "CityLife & Portello",
     "zone": "CityLife, Portello, Tre Torri & Corso Sempione",
-    "address": "Voya Rooftop (Via Achille Papa 30 — 20th Floor), 55 Milano, Il Gattopardo, Aria Club, Just Me",
+    "address": "Voya Rooftop (Via Achille Papa 30 — 20th Floor), 55 Milano, Aria Club, Just Me",
     "hours": "19:00 Sunset Skyline Aperitivo – 04:30 Rooftop & Clubbing",
     "age": "21+ / 25+ Modern Business, Congress & Luxury Crowd",
     "metro": "M5 Lilla Portello / Tre Torri / Domodossola / Gerusalemme + M1 Amendola / Lotto",
@@ -7932,7 +7837,6 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "relatedVenues": [
       "voya-rooftop-milan",
       "55-milano",
-      "gattopardo-milano",
       "aria-club-milan",
       "just-me-milan",
       "church-81-milan"
@@ -8126,7 +8030,7 @@ export const GUIDE_100_SEEDS: GuideSeed100[] = [
     "age": "20+ / 25+ Monza & Brianza Groups",
     "metro": "Direct S-Trains to Porta Garibaldi FS (12 min from Monza) + M5 Lilla Bignami",
     "parking": "Zero ZTL / Area C Off at Night! Direct 24h guarded parking in Via Messina, Via Achille Papa & Piazzale dello Sport",
-    "aperitivoPrice": "20€–25€ Royal Aperitivo / 40€–70€ Singing Dinner Show (Pineta, Grace, Tocqueville, Gattopardo)",
+    "aperitivoPrice": "20€–25€ Royal Aperitivo / 40€–70€ Singing Dinner Show (Pineta, Grace, Tocqueville)",
     "listPrice": "15€–25€ Accredited Guestlist via Nightlife Milan Concierge WhatsApp",
     "pistaPrice": "250€–400€ (6–8 guests, 100% bottle credit + guaranteed entry for Brianza groups)",
     "privePrice": "500€–950€ (8–10 guests, Elevated Privé)",
@@ -8695,7 +8599,7 @@ function renderEnGuide(seed: GuideSeed100) {
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">#3 Priority</td><td class="p-3">Aria Club Milano (Piazzale dello Sport 14 - San Siro)</td><td class="p-3">150m from San Siro Stadium, huge summer garden & indoor arena</td><td class="p-3">250€ Pista / 500€+ Privé</td></tr>
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">#4 Priority</td><td class="p-3">55 Milano (Via Piero della Francesca 55 - Sempione)</td><td class="p-3">1,000m² loft & terrace, #1 for graduations, birthdays & aperitivo</td><td class="p-3">200€ Pista / 350€+ Privé</td></tr>
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">#5 Priority</td><td class="p-3">Voya Rooftop Milano (Via Achille Papa 30 - Portello M5)</td><td class="p-3">20th-floor 360° panoramic sky club, 3 M5 stops from San Siro</td><td class="p-3">300€ Pista / 500€+ Privé</td></tr>
-<tr class="border-t border-white/10"><td class="p-3 font-semibold">#6 Priority</td><td class="p-3">Repvblic / Tocqueville 13 / Armani Privé / Gattopardo</td><td class="p-3">Fashion Week runway crowd, deconsecrated church & Corso Como icons</td><td class="p-3">300€–500€ Pista / 600€+ Privé</td></tr>
+<tr class="border-t border-white/10"><td class="p-3 font-semibold">#6 Priority</td><td class="p-3">Repvblic / Tocqueville 13 / Armani Privé / </td><td class="p-3">Fashion Week runway crowd, deconsecrated church & Corso Como icons</td><td class="p-3">300€–500€ Pista / 600€+ Privé</td></tr>
 </tbody></table></div>`;
 
   const faqs = [
@@ -8822,7 +8726,7 @@ function renderItGuide(seed: GuideSeed100) {
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">#3</td><td class="p-3">Aria Club Milano (Piazzale dello Sport 14 - San Siro)</td><td class="p-3">A 150 metri dallo Stadio San Siro, immenso giardino e sala club</td><td class="p-3">250€ Pista / 500€+ Privé</td></tr>
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">#4</td><td class="p-3">55 Milano (Via Piero della Francesca 55 - Sempione)</td><td class="p-3">1.000m² di loft e terrazza, #1 per lauree, compleanni e aperitivi</td><td class="p-3">200€ Pista / 350€+ Privé</td></tr>
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">#5</td><td class="p-3">Voya Rooftop Milano (Via Achille Papa 30 - Portello M5)</td><td class="p-3">Sky club panoramico al 20° piano, a 3 fermate M5 da San Siro</td><td class="p-3">300€ Pista / 500€+ Privé</td></tr>
-<tr class="border-t border-white/10"><td class="p-3 font-semibold">#6</td><td class="p-3">Repvblic / Tocqueville 13 / Armani Privé / Gattopardo</td><td class="p-3">Clientela sfilate, chiesa sconsacrata monumentale e icone di Corso Como</td><td class="p-3">300€–500€ Pista / 600€+ Privé</td></tr>
+<tr class="border-t border-white/10"><td class="p-3 font-semibold">#6</td><td class="p-3">Repvblic / Tocqueville 13 / Armani Privé / </td><td class="p-3">Clientela sfilate, chiesa sconsacrata monumentale e icone di Corso Como</td><td class="p-3">300€–500€ Pista / 600€+ Privé</td></tr>
 </tbody></table></div>`;
 
   const faqs = [
@@ -8971,7 +8875,7 @@ function renderCompactGuide(seed: GuideSeed100, locale: LocaleCode, d: CompactLa
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">#3</td><td class="p-3">Aria Club Milano (150m San Siro)</td><td class="p-3">San Siro - Piazzale dello Sport 14 (M5 San Siro)</td><td class="p-3">250€–320€ / 500€–1.800€+</td></tr>
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">#4</td><td class="p-3">55 Milano (1.000m² Loft & Terrace)</td><td class="p-3">Corso Sempione - Via Piero della Francesca 55 (M5)</td><td class="p-3">200€–300€ / 350€–1.200€+</td></tr>
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">#5</td><td class="p-3">Voya Rooftop Milano (20° Piano M5)</td><td class="p-3">Portello / CityLife - Via Achille Papa 30 (M5 Portello)</td><td class="p-3">300€–350€ / 500€–1.800€+</td></tr>
-<tr class="border-t border-white/10"><td class="p-3 font-semibold">#6</td><td class="p-3">Repvblic / Tocqueville 13 / Armani Privé / Gattopardo</td><td class="p-3">Piazza Repubblica 12 / Via Tocqueville 13 / Via Pisoni 1 / Piero della Francesca 47</td><td class="p-3">300€–500€ / 600€–3.000€+</td></tr>
+<tr class="border-t border-white/10"><td class="p-3 font-semibold">#6</td><td class="p-3">Repvblic / Tocqueville 13 / Armani Privé</td><td class="p-3">Piazza Repubblica 12 / Via Tocqueville 13 / Via Pisoni 1</td><td class="p-3">300€–500€ / 600€–3.000€+</td></tr>
 </tbody></table></div>
 <p>${d.intro} ${d.pricesNote} ${d.doorNote} ${d.logisticsNote} ${d.conciergeNote}</p>`;
 

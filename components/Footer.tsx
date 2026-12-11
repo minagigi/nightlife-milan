@@ -40,7 +40,6 @@ const FOOTER_PARTNER_CLUBS_22: ReadonlyArray<{ id: string; label: string }> = [
   { id: 'v-aria', label: 'Aria Club Milano' },
   { id: 'v-hollywood', label: 'Hollywood Milano' },
   { id: 'v-11clubroom', label: '11Clubroom' },
-  { id: 'v-gattopardo', label: 'Il Gattopardo' },
   { id: 'v-justme-garda', label: 'JustMe Garda Lake' },
   { id: 'v-terrazza21', label: 'Terrazza Duomo 21' },
 ].filter((club) => !isTemporarilyHiddenVenueId(club.id));

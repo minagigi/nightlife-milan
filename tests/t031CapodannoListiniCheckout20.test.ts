@@ -39,7 +39,7 @@ const REPO_ROOT = path.resolve(__dirname, '..');
 test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolean; partners = 0% direct, non-partners = 20% at checkout', () => {
   assert.equal(
     CAPODANNO_EVENTS.length,
-    140 - getTemporarilyHiddenCapodannoSlugs().size, // Battello Navigli e Circus/Art Club ritirati; BASE, Palace Varese, Ceresio 7 e 10 locali chiusi ritirati
+    139 - getTemporarilyHiddenCapodannoSlugs().size, // Battello Navigli e Circus/Art Club ritirati; BASE, Palace Varese, Ceresio 7 e 10 locali chiusi ritirati
     `Expected ${141 - getTemporarilyHiddenCapodannoSlugs().size} events, got ${CAPODANNO_EVENTS.length}`,
   );
   const expectedPartners = [
@@ -49,7 +49,6 @@ test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolea
     'capodanno-aria-club-milano',
     'capodanno-55-milano',
     'capodanno-repvblic-milano',
-    'capodanno-il-gattopardo-milano',
     'capodanno-bischeri-milano',
     'capodanno-gate-milano',
     'capodanno-tom-the-ordinary-market-milano',
@@ -126,7 +125,7 @@ test('T-031, T-032 & WA Audit: Every Capodanno venue has explicit partner boolea
   }
 
   // Partner venues also apply +20% Concierge & Transaction Fees at internal checkout (29 Nov 2026 rule; 0% only via Xceed or bank transfer)
-  for (const vid of ['gate', 'pineta', 'repvblic', 'justme', 'bischeri', 'justme-garda', '55-milano', 'tom-milano', 'carlsberg-ol', 'il-gattopardo'] as const) {
+  for (const vid of ['gate', 'pineta', 'repvblic', 'justme', 'bischeri', 'justme-garda', '55-milano', 'tom-milano', 'carlsberg-ol'] as const) {
     assert.equal(isPartnerVenueId(vid), true, `Expected partner=true for ${vid}`);
     const directSkus = SINGLE_PASS_SKUS.filter((s) => s.venueId === vid);
     assert.ok(directSkus.length >= 1, `Expected direct SKUs for partner ${vid}`);

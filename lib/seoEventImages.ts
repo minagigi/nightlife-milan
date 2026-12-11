@@ -525,7 +525,7 @@ export function inferTargetAndOutfit(params: {
   if (s.includes('techno') || s.includes('amnesia') || s.includes('volt') || s.includes('gate') || s.includes('tempio') || s.includes('tunnel') || s.includes('masada') || s.includes('amelia') || s.includes('bolgia') || s.includes('duro') || s.includes('apophis')) {
     return { target: 'young_clubbers', outfit: 'techno_blackwear' };
   }
-  if (s.includes('over-30') || s.includes('over-40') || s.includes('bobino') || s.includes('55-milano') || s.includes('55 milano') || s.includes('55-club') || s.includes('55 club') || s.includes('nepentha') || s.includes('blue-note') || s.includes('spirit-de-milan') || s.includes('gattopardo') || s.includes('mib')) {
+  if (s.includes('over-30') || s.includes('over-40') || s.includes('bobino') || s.includes('55-milano') || s.includes('55 milano') || s.includes('55-club') || s.includes('55 club') || s.includes('nepentha') || s.includes('blue-note') || s.includes('spirit-de-milan') || s.includes('mib')) {
     return { target: 'over30_adults', outfit: 'sequins_evening' };
   }
   return { target: 'singles_friends', outfit: 'sequins_evening' };
@@ -561,7 +561,6 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'bischeri': ['bischeri-milano-01', 'bischeri-milano-02', 'bischeri-milano-03', 'bischeri-milano-04'],
   'tom-the-ordinary-market': ['tom-milano-01', 'tom-milano-02', 'tom-milano-03', 'tom-milano-04'],
   'gate': ['gate-s02-architecture', 'gate-s04-tickets-aperitivo', 'gate-s05-vip-table-bottle', 'gate-s07-getting-there-exterior'],
-  'gattopardo': ['gattopardo-interior-01', 'gattopardo-interior-02', 'gattopardo-interior-03', 'gattopardo-interior-04'],
   'apollo': ['apollo-milano-interior-01', 'apollo-milano-interior-02', 'apollo-milano-interior-03', 'apollo-milano-interior-04'],
   'terrazza-duomo-21': ['terrazza-duomo-21-real-01', 'terrazza-duomo-21-real-02', 'terrazza-mare-5f-real-03', 'terrazza-mare-5f-real-04'],
   'stk-milan': ['stk-milan-real-01', 'stk-milan-real-02', 'stk-milan-real-03', 'stk-milan-real-04'],
@@ -657,10 +656,10 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'terme': ['capodanno-terme-milano-flow-01', 'terme-villa-gala-flow-01', 'terme-alpine-snow-flow-01', 'ceresio-7-interior-01'],
   'baita': ['capodanno-baita-neve-flow-01', 'capodanno-aprica-www-flow-01', 'capodanno-aprica-www-flow-02', 'capodanno-aprica-www-flow-04'],
   'tram': ['atmosfera-real-01', 'atmosfera-real-02', 'terrazza-duomo-21-real-01', 'capodanno-tram-storico-flow-01'],
-  'castello-villa': ['terme-villa-gala-flow-01', 'palace-varese-real-01', 'gattopardo-interior-01', 'castello-di-malpaga-01'],
+  'castello-villa': ['terme-villa-gala-flow-01', 'palace-varese-real-01', 'castello-sforzesco-milano-01', 'castello-di-malpaga-01'],
   'piazza': ['terrazza-duomo-21-real-01', 'terrazza-duomo-21-real-02', 'castello-sforzesco-milano-01', 'piazza-gae-aulenti-milano-01'],
   'rooftop-generic': ['voya-rooftop-milan-skyline-01', 'terrazza-duomo-21-real-01', 'ceresio-7-interior-01', 'radio-rooftop-real-01'],
-  'dinner-show-generic': ['signorvino-gala-flow-01', 'bischeri-milano-01', 'fiftyfive-milano-cena-01', 'gattopardo-interior-02'],
+  'dinner-show-generic': ['signorvino-gala-flow-01', 'bischeri-milano-01', 'fiftyfive-milano-cena-01', 'tom-milano-01'],
 };
 
 export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug = ''): [string, string, string, string] {
@@ -780,7 +779,6 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('repvblic')) return VENUE_MASTER_KEYS['repvblic'];
   if (s.includes('bischeri')) return VENUE_MASTER_KEYS['bischeri'];
   if (s.includes('tom-the-ordinary-market') || s.includes('tom-milano') || s.includes('ordinary-market')) return VENUE_MASTER_KEYS['tom-the-ordinary-market'];
-  if (s.includes('gattopardo')) return VENUE_MASTER_KEYS['gattopardo'];
   if (s.includes('apollo')) return VENUE_MASTER_KEYS['apollo'];
   if (s.includes('terrazza-duomo') || s.includes('terrazza-21') || s.includes('terrazza-mare')) return VENUE_MASTER_KEYS['terrazza-duomo-21'];
   if (s.includes('stk-milan') || s.includes('stk milan')) return VENUE_MASTER_KEYS['stk-milan'];

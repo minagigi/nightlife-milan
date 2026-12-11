@@ -210,9 +210,9 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).j
   const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>`;
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)}</p>
@@ -336,9 +336,9 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).j
   const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>`;
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)}</p>
@@ -403,7 +403,8 @@ function buildLazyGuide(
     heading: createLazyLocalizedString((loc) => renderer(loc).sections[idx].heading),
     content: createLazyLocalizedString((loc) => renderer(loc).sections[idx].content),
   }));
-  const faqs: FAQ[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  const quanteFaq = renderer('en').faqs.length;
+  const faqs: FAQ[] = Array.from({ length: quanteFaq }, (_, idx) => ({
     question: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].question),
     answer: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].answer),
   }));

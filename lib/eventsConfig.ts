@@ -2063,52 +2063,6 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     priority: 80
   },
   {
-    id: "gattopardo-friday-friday-chandelier-gala",
-    clubSlug: "gattopardo",
-    clubName: "Il Gattopardo Milano",
-    day: "friday",
-    dayOfWeek: 5,
-    eventSlug: "friday-chandelier-gala",
-    name: "Friday Chandelier Aperitivo & Club Gala",
-    genres: ["House", "Commercial", "Dinner Show"],
-    target: "21+, Sempione Elegant & University Gala Crowd",
-    description: {
-      en: "Friday program at Il Gattopardo Milano (Via Piero della Francesca 47, Sempione, Milan): Friday Chandelier Aperitivo & Club Gala. Official Milan guest list, dinner reservations, and VIP table concierge via WhatsApp +39 351 912 7047.",
-      it: "Appuntamento del venerdì da Il Gattopardo Milano (Via Piero della Francesca 47, Sempione, Milan): Friday Chandelier Aperitivo & Club Gala. Prenotazione tavoli VIP, cena e accrediti ufficiali a Milano tramite Concierge WhatsApp +39 351 912 7047."
-    },
-    pricing: {"aperitif": "From €15", "club": "From €20", "tables": "Chandelier Privé from €350"},
-    dressCode: {
-      en: "Strictly Elegant (collared shirt required for men).",
-      it: "Rigorosamente Elegante (camicia obbligatoria per gli uomini)."
-    },
-    faqs: defaultFaqs("Il Gattopardo Milano", "Via Piero della Francesca 47, Sempione, Milan", "21+", "Strictly Elegant (collared shirt required for men).", "House, Commercial, Dinner Show"),
-    image: "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-    priority: 81
-  },
-  {
-    id: "gattopardo-saturday-saturday-grand-nave-party",
-    clubSlug: "gattopardo",
-    clubName: "Il Gattopardo Milano",
-    day: "saturday",
-    dayOfWeek: 6,
-    eventSlug: "saturday-grand-nave-party",
-    name: "Saturday Grand Nave House & Commercial Party",
-    genres: ["House", "Commercial", "Dinner Show"],
-    target: "21+, Sempione Elegant & University Gala Crowd",
-    description: {
-      en: "Saturday program at Il Gattopardo Milano (Via Piero della Francesca 47, Sempione, Milan): Saturday Grand Nave House & Commercial Party. Official Milan guest list, dinner reservations, and VIP table concierge via WhatsApp +39 351 912 7047.",
-      it: "Appuntamento del sabato da Il Gattopardo Milano (Via Piero della Francesca 47, Sempione, Milan): Saturday Grand Nave House & Commercial Party. Prenotazione tavoli VIP, cena e accrediti ufficiali a Milano tramite Concierge WhatsApp +39 351 912 7047."
-    },
-    pricing: {"aperitif": "From €15", "club": "From €20", "tables": "Chandelier Privé from €350"},
-    dressCode: {
-      en: "Strictly Elegant (collared shirt required for men).",
-      it: "Rigorosamente Elegante (camicia obbligatoria per gli uomini)."
-    },
-    faqs: defaultFaqs("Il Gattopardo Milano", "Via Piero della Francesca 47, Sempione, Milan", "21+", "Strictly Elegant (collared shirt required for men).", "House, Commercial, Dinner Show"),
-    image: "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-    priority: 81
-  },
-  {
     id: "ceresio-7-tuesday-tuesday-skyline-mixology",
     clubSlug: "ceresio-7",
     clubName: "Ceresio 7 Pools & Restaurant",

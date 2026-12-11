@@ -363,47 +363,6 @@ const ALL_RAW_VENUES_DATA: Venue[] = [
     ]
   },
   {
-    id: "v-gattopardo",
-    slugs: { en: "gattopardo-milano", it: "gattopardo-milano" },
-    address: {
-      streetAddress: "Via Piero della Francesca, 47",
-      addressLocality: "Milano",
-      postalCode: "20154",
-      addressCountry: "IT"
-    },
-    coordinates: { latitude: 45.4830, longitude: 9.1680 },
-    category: VenueCategory.CLUB,
-    zone: MilanZone.SEMPIONE,
-    sameAs: ["https://instagram.com/ilgattopardomilano"],
-    localizedContent: {
-      name: { en: "Gattopardo", it: "Gattopardo" },
-      description: {
-        en: "A deconsecrated church on Via Piero della Francesca, now Milan's most composed club. Stone arches, warm light, tables under the vault. Chic crowd, real selection at the door.",
-        it: "Una chiesa sconsacrata in Via Piero della Francesca, oggi il club più composto di Milano. Archi di pietra, luce calda, tavoli sotto la volta. Crowd chic, selezione vera all'ingresso."
-      },
-      dressCode: { en: "Strictly Elegant (Collar required for men)", it: "Rigorosamente Elegante (Camicia obbligatoria per gli uomini)" },
-      altTextImg: { en: "Gattopardo Chandelier", it: "Lampadario del Gattopardo" },
-      insiderTip: { en: "Dress the part: this is the one room where elegance isn't optional.", it: "Vestiti all'altezza: è l'unica sala dove l'eleganza non è opzionale." }
-    },
-    image: "/images/gattopardo-milano.webp",
-    isManaged: true,
-    isPriority: true,
-    isFeatured: false,
-    priorityScore: 40,
-    ageRange: "25-50",
-    priceRange: "$$$",
-    tags: ["Church Club", "Elite", "Classic"],
-    gallery: [
-      "/images/venues/gattopardo/gattopardo-interior-01.webp",
-      "/images/venues/gattopardo/gattopardo-interior-02.webp",
-      "/images/venues/gattopardo/gattopardo-interior-03.webp",
-      "/images/venues/gattopardo/gattopardo-interior-04.webp",
-      "/images/venues/gattopardo/gattopardo-interior-05.webp",
-      "/images/venues/gattopardo/gattopardo-interior-06.webp",
-      "/images/venues/gattopardo/gattopardo-interior-07.webp",
-    ]
-  },
-  {
     id: "v-terrazza21",
     slugs: { en: "terrazza-21", it: "terrazza-21" },
     address: {
@@ -1211,7 +1170,6 @@ const OFFICIAL_PARTNER_IDS = new Set<string>([
   'v-aria',
   'v-hollywood',
   'v-11clubroom',
-  'v-gattopardo',
   'v-justme-garda',
 ]);
 

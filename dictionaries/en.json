@@ -386,32 +386,6 @@
       "music": "Commercial, Dinner Show",
       "events": []
     },
-    "gattopardo": {
-      "subtitle": "Milanese elegance in a deconsecrated church.",
-      "description": "Set inside a deconsecrated church, Il Gattopardo is one of Milan's most iconic and breathtaking venues. Under the glow of a massive, spectacular chandelier, the elite crowd dances to house and commercial gold hits. It's a symbol of Milanese elegance and exclusive nightlife, offering an unforgettable clubbing experience.",
-      "insiderTip": "The venue is famous for its stunning chandelier. Dress elegantly, as the door policy is very strict.",
-      "location": "Sempione / Piero della Francesca",
-      "target": "Elite, Elegant",
-      "dressCode": "Elegant / Chic",
-      "music": "House, Commercial Gold",
-      "events": [
-        {
-          "day": "WED",
-          "title": "Dinner Show",
-          "description": "Wednesday dinner show."
-        },
-        {
-          "day": "FRI",
-          "title": "Weekend Elegance",
-          "description": "Friday elegant night."
-        },
-        {
-          "day": "SAT",
-          "title": "Weekend Elegance",
-          "description": "Saturday elegant night."
-        }
-      ]
-    },
     "terrazza21": {
       "subtitle": "Breathtaking view directly overlooking the Milan Duomo.",
       "description": "Terrazza 21 offers an unparalleled, breathtaking view directly overlooking the magnificent Milan Duomo. This elite lounge is the ultimate destination for a sophisticated aperitivo or a late-night drink accompanied by deep house beats. It attracts a mix of international tourists and local elite seeking a premium, scenic experience right in the heart of the city.",

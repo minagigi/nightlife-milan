@@ -386,32 +386,6 @@
       "music": "Commerciale, Dinner Show",
       "events": []
     },
-    "gattopardo": {
-      "subtitle": "Eleganza milanese in una chiesa sconsacrata.",
-      "description": "Situato all'interno di una chiesa sconsacrata, Il Gattopardo è uno dei locali più iconici e mozzafiato di Milano. Sotto la luce di un enorme e spettacolare lampadario di cristallo, il pubblico d'élite balla al ritmo di successi house e commerciali. È un simbolo dell'eleganza milanese e della vita notturna esclusiva, offrendo un'esperienza di clubbing indimenticabile.",
-      "insiderTip": "Il locale è famoso per il suo splendido lampadario. Vestiti in modo elegante, poiché la politica all'ingresso è molto severa.",
-      "location": "Sempione / Piero della Francesca",
-      "target": "Elite, Elegante",
-      "dressCode": "Elegante / Chic",
-      "music": "House, Commercial Gold",
-      "events": [
-        {
-          "day": "MER",
-          "title": "Dinner Show",
-          "description": "Mercoledì dinner show."
-        },
-        {
-          "day": "VEN",
-          "title": "Eleganza del Weekend",
-          "description": "Venerdì serata elegante."
-        },
-        {
-          "day": "SAB",
-          "title": "Eleganza del Weekend",
-          "description": "Sabato serata elegante."
-        }
-      ]
-    },
     "terrazza21": {
       "subtitle": "Vista mozzafiato che si affaccia direttamente sul Duomo di Milano.",
       "description": "Terrazza 21 offre una vista impareggiabile e mozzafiato che si affaccia direttamente sul magnifico Duomo di Milano. Questa lounge d'élite è la destinazione finale per un aperitivo sofisticato o un drink a tarda notte accompagnato da ritmi deep house. Attrae un mix di turisti internazionali e l'élite locale in cerca di un'esperienza premium e panoramica proprio nel cuore della città.",

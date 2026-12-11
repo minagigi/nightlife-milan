@@ -39,12 +39,6 @@ Interior of an exclusive Milan nightclub set beneath the illuminated steel pilla
 ```
 + STYLE SUFFIX.
 
-**P2 — Card Gattopardo** · 3:4 · `public/images/gattopardo-milano`
-```
-A deconsecrated gothic church transformed into Milan's most elegant nightclub, soaring stone arches and vaulted ceiling, warm candle-like uplighting on the columns, intimate bottle-service tables with ivory linens, mysterious refined ambience
-```
-+ STYLE SUFFIX.
-
 **P3 — Interno Voya Rooftop** · 4:3 · `public/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-01`
 ```
 A 20th-floor rooftop cocktail lounge in Milan at dusk, panoramic city skyline through floor-to-ceiling glass, warm brass and walnut bar, marble counter with champagne, soft golden hour light blending with interior amber glow, elegant silhouettes
@@ -72,7 +66,6 @@ A refined Milanese aperitivo scene at golden hour, marble bar top with Negroni a
 | `voya-rooftop-milan` *(feat)* | rooftop skybar on the 20th floor in Isola Milan at blue hour, panoramic skyline through glass, brass-and-walnut bar, marble counter, champagne, warm amber interior glow |
 | `55-milano` *(feat)* | upscale Milan apericena venue, elegant dining-meets-club room, candle-warm tables with abundant refined buffet softly blurred, brushed-brass and ivory tones, intimate festive mood |
 | `armani-prive-milano` | ultra-exclusive Milan fashion-district nightclub, minimalist sleek dark interior, polished black marble, single champagne-gold light line, pristine restrained luxury, a lone elegant silhouette |
-| `gattopardo-milano` | vedi P2 |
 | `the-club-milano` | high-energy upscale Milan commercial-music club, sleek dark dancefloor, warm amber and champagne lighting, marble VIP tables, dynamic elegant silhouettes |
 | `play-club-milano` | contemporary Milan hip-hop and afrobeats club, warm moody lighting, brushed-brass accents, intimate dark room with champagne-gold glow, stylish silhouettes |
 | `volt-club-milano` | refined underground techno club in Milan, raw concrete softened by warm amber wash, minimalist industrial-luxe, subtle champagne-gold haze, silhouettes on a dark dancefloor |
@@ -109,7 +102,7 @@ A refined Milanese aperitivo scene at golden hour, marble bar top with Negroni a
 | `rooftop-luxury` | generico rooftop | 16:9 | a luxurious Milan rooftop lounge at dusk, marble and brass, skyline, warm light, elegant silhouettes |
 | `aperitivo-milan-navigli-evening` | (vedi sopra) | — | — |
 
-> NOTA zone che riusano immagini di LOCALI (corso-como→pineta, nolo→volt, lambrate→gattopardo,
+> NOTA zone che riusano immagini di LOCALI (corso-como→pineta, nolo→volt,
 > ripamonti→magazzini): si aggiornano automaticamente quando rigeneri il file del locale in §4.
 > Se vuoi immagini "da quartiere" dedicate, è un task separato (cambiare i `image:` in mockZones).
 > File `mag-cafe`: verifica se è ancora referenziato; se non lo è, IGNORALO.
@@ -119,7 +112,7 @@ A refined Milanese aperitivo scene at golden hour, marble bar top with Negroni a
 > Prompt = `{CORE del locale §4}` + `, {ANGLE}` + `, {STYLE SUFFIX}`.
 
 `{venueDir}`: 11-clubroom, 55-milano, apollo-milano, armani-prive-milano, ceresio-7,
-church-81, gattopardo, hollywood, just-me-milano, magazzini-generali, mib-milano,
+church-81, hollywood, just-me-milano, magazzini-generali, mib-milano,
 pineta-milano, play-club-milano, repvblic-milano, terrazza-21, the-club-milano,
 volt-club-milano, voya-rooftop-milan.
 

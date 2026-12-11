@@ -82,7 +82,6 @@ const OFFICIAL_21_PARTNER_VENUES: ReadonlyArray<{
   { venueId: 'v-aria', brandName: 'Aria Club Milano', capodannoSlug: 'capodanno-aria-club-milano', district: 'San Siro · Piazzale dello Sport 14' },
   { venueId: 'v-hollywood', brandName: 'Hollywood Milano', capodannoSlug: 'capodanno-hollywood-milano', district: 'Corso Como 15' },
   { venueId: 'v-11clubroom', brandName: '11Clubroom', capodannoSlug: 'capodanno-11clubroom-milano', district: 'Corso Como · Via Tocqueville 11' },
-  { venueId: 'v-gattopardo', brandName: 'Il Gattopardo', capodannoSlug: 'capodanno-il-gattopardo-milano', district: 'Sempione · Via Piero della Francesca 47' },
   { venueId: 'v-justme-garda', brandName: 'JustMe Garda Lake', capodannoSlug: 'capodanno-justme-garda-lake', district: 'Lago di Garda · Lonato del Garda (BS)' },
 ].filter((p) => !isTemporarilyHiddenVenueId(p.venueId));
 

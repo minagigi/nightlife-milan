@@ -98,7 +98,7 @@ test('no stale Mecenate/Fantoli/Dinner Show strings remain on REPVBLIC cards acr
       // Only inspect lines inside the same object/bullet before the next entry opens
       const slice: string[] = [lines[i]];
       for (let j = i + 1; j < Math.min(lines.length, i + 6); j += 1) {
-        if (/^\s*\{|\bname\s*:|\bv-armani|\bv-gattopardo|\bv-pineta|\bv-justme|\bv-55milano|\bfabrique\b/i.test(lines[j])) break;
+        if (/^\s*\{|\bname\s*:|\bv-armani|\bv-pineta|\bv-justme|\bv-55milano|\bfabrique\b/i.test(lines[j])) break;
         slice.push(lines[j]);
       }
       const nearby = slice.join(' ');

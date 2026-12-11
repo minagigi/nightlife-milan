@@ -611,7 +611,6 @@ export default async function GuidesPage({
     'g-103',
     'g-45',
     'g-40',
-    'g-30',
     'g-san-siro-football-afterparties',
     'g-concert-afterparties-milan',
     'g-bachelor-bachelorette-vip-milan',

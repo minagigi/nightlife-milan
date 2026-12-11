@@ -40,6 +40,7 @@ import {
   resolveDistinctGuidePageMedia,
 } from '../lib/guideEditorialMedia';
 import { getLocalizedText } from '../lib/seo';
+import { REMOVED_VENUE_TEXT_RE } from '../lib/removedVenues';
 
 const REPO_ROOT = path.resolve(__dirname, '..');
 
@@ -113,9 +114,11 @@ test('Terme di Sirmione confirms 198 EUR, non-partner status, JustMe Garda Lake 
 });
 
 test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections, >= 18 H3, 0 inner H2, 6 FAQs, clean limits & images <= 300 KB across all 35 locales', () => {
-  const expectedActiveGuides = 162 - getTemporarilyHiddenGuideIds().size;
+  const expectedActiveGuides = 168 - getTemporarilyHiddenGuideIds().size; // 10 dic 2026: un locale rimosso dal sito
   assert.equal(mockGuides.length, expectedActiveGuides, `Expected ${expectedActiveGuides} total active guides, got ${mockGuides.length}`);
 
+  // Dopo la rimozione del locale di Via Piero della Francesca 47 queste guide hanno 5 FAQ invece di 6.
+  const GUIDE_CON_CINQUE_FAQ = new Set(['g-37', 'g-38', 'g-118', 'g-123', 'g-124', 'g-weekly-calendar']);
   for (const id of ([
     'g-117',
     'g-118',
@@ -126,7 +129,6 @@ test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections,
     'g-123',
     'g-124',
     'g-weekly-calendar',
-    'g-30',
     'g-37',
     'g-38',
     'g-24',
@@ -194,11 +196,20 @@ test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections,
     'g-160',
     'g-161',
     'g-162',
+    'g-163',
+    'g-164',
+    'g-165',
+    'g-166',
+    'g-167',
+    'g-168',
+    'g-169',
   ] as const).filter((id) => !isTemporarilyHiddenGuideId(id))) {
     const guide = mockGuides.find((g) => g.id === id);
     assert.ok(guide, `Missing guide ${id}`);
     assert.equal(guide.sections.length, 6, `${id} must have 6 sections`);
-    assert.equal(guide.faqs?.length, 6, `${id} must have 6 FAQs`);
+    // Guide con 5 FAQ: la sesta riguardava il locale di Via Piero della Francesca 47, rimosso dal sito
+    const faqAttese = GUIDE_CON_CINQUE_FAQ.has(id) ? 5 : 6;
+    assert.equal(guide.faqs?.length, faqAttese, `${id} must have ${faqAttese} FAQs`);
 
     const hero = GUIDE_HERO_IMAGES_114[id];
     const inlines = GUIDE_INLINE_IMAGES_114[id];
@@ -266,7 +277,7 @@ test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections,
   }
 });
 
-test('Reggaeton 35L, Just Me (ex Just Cavalli, zero Roberto Cavalli), Gattopardo, and closed Fabrique alternatives work across 35 locales', () => {
+test('Reggaeton 35L, Just Me (ex Just Cavalli, zero Roberto Cavalli) and closed Fabrique alternatives work across 35 locales', () => {
   assert.ok(REGGAETON_PARTNER_VENUES.length >= 6);
   for (const loc of ALL_35_LOCALES) {
     const pack = REGGAETON_35_PACKS[loc];
@@ -278,23 +289,13 @@ test('Reggaeton 35L, Just Me (ex Just Cavalli, zero Roberto Cavalli), Gattopardo
 
   const justMe = mockVenues.find((v) => v.id === 'v-justme');
   assert.ok(justMe, 'Missing v-justme venue');
-  if (isTemporarilyHiddenVenueId('v-gattopardo')) {
-    assert.equal(mockVenues.some((v) => v.id === 'v-gattopardo'), false);
-  }
-  const gattopardo = getRawVenueByIdIncludingHidden('v-gattopardo');
-  assert.ok(gattopardo, 'Missing raw v-gattopardo venue');
 
   for (const loc of ALL_35_LOCALES) {
     const jmName = justMe.localizedContent.name[loc] || justMe.localizedContent.name.en;
     const jmRaw = justMe.localizedContent.description[loc] || justMe.localizedContent.description.en;
-    const gpName = gattopardo.localizedContent.name[loc] || gattopardo.localizedContent.name.en;
-    const gpRaw = gattopardo.localizedContent.description[loc] || gattopardo.localizedContent.description.en;
     const jmTitle = buildClubHighCtrTitle(justMe, loc, jmName);
     const jmDesc = buildClubHighCtrDescription(justMe, loc, jmName, jmRaw);
-    const gpTitle = buildClubHighCtrTitle(gattopardo, loc, gpName);
-    const gpDesc = buildClubHighCtrDescription(gattopardo, loc, gpName, gpRaw);
     assert.ok(jmTitle.length > 10 && jmDesc.length > 30, `Missing JustMe SEO meta for ${loc}`);
-    assert.ok(gpTitle.length > 10 && gpDesc.length > 30, `Missing Gattopardo SEO meta for ${loc}`);
     assert.ok(!/Roberto Cavalli|Privé Cavalli/i.test(`${jmTitle} ${jmDesc}`), `JustMe (${loc}) leaked Roberto Cavalli`);
   }
 
@@ -361,7 +362,7 @@ test('PILLAR_HEADLINE_35 & buildTasteExplorerData preserve SEO headlines, honest
     }
   }
 
-  const expectedPartnerExplorerCount = isTemporarilyHiddenVenueId('v-gattopardo') ? 18 : 19;
+  const expectedPartnerExplorerCount = 18;
   for (const loc of ALL_35_LOCALES) {
     const clubExp = buildTasteExplorerData('clubbing', loc, `https://nightlifemilan.com/${loc}/guides/test`);
     assert.equal(clubExp.items.length, expectedPartnerExplorerCount, `Expected ${expectedPartnerExplorerCount} partner clubs for ${loc}`);
@@ -414,7 +415,6 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     'g-123',
     'g-124',
     'g-weekly-calendar',
-    'g-30',
     'g-37',
     'g-38',
     'g-rooftops-milan',
@@ -480,6 +480,13 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     'g-156',
     'g-157',
     'g-158',
+    'g-163',
+    'g-164',
+    'g-165',
+    'g-166',
+    'g-167',
+    'g-168',
+    'g-169',
   ] as const) {
     const hero = GUIDE_HERO_IMAGES_114[gid];
     const inlines = GUIDE_INLINE_IMAGES_114[gid] || [];
@@ -493,7 +500,8 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
   }
 
   // All 28 Explorer items (9 Terme + 19 Partner Clubs) have valid curated photos on disk
-  assert.equal(Object.keys(EXPLORER_VENUE_PHOTOS).length, 28);
+  // 27 locali dopo la rimozione di quello di Via Piero della Francesca 47
+  assert.equal(Object.keys(EXPLORER_VENUE_PHOTOS).length, 27);
   for (const mode of ['terme', 'clubbing'] as const) {
     const exp = buildTasteExplorerData(mode, 'it', 'https://nightlifemilan.com/it/guides/test');
     for (const item of exp.items) {
@@ -744,9 +752,9 @@ test('Strategia Carbon Capodanno 3x (2026-12-08-s1): g-159, g-160, g-161, g-162 
         `${gid} (${loc}) has non-canonical pre-posed 20% fee label`,
       );
       assert.equal(
-        /gattopardo|Гаттопардо|غاتوباردو/i.test(`${fullHtml}\n${faqsTxt}`),
+        REMOVED_VENUE_TEXT_RE.test(`${fullHtml}\n${faqsTxt}`),
         false,
-        `${gid} (${loc}) leaked hidden venue Gattopardo`,
+        `${gid} (${loc}) leaked removed venue`,
       );
 
       const pMatches = fullHtml.match(/<p>([\s\S]*?)<\/p>/gi) || [];
@@ -759,6 +767,162 @@ test('Strategia Carbon Capodanno 3x (2026-12-08-s1): g-159, g-160, g-161, g-162 
     }
     for (const [txt, cnt] of pCounts.entries()) {
       assert.ok(cnt < 3, `Wave 2026-12-08-s1 cross-page <p> boilerplate (${cnt}x in ${loc}): ${txt.slice(0, 90)}`);
+    }
+  }
+
+  for (const href of allInternalHrefs) {
+    const req = new NextRequest(`https://nightlifemilan.com${href}`, {
+      headers: {
+        'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)',
+      },
+    });
+    const res = await middleware(req);
+    assert.equal(res.status, 200, `Internal link ${href} did not return 200 OK (got ${res.status} -> ${res.headers.get('location')})`);
+    assert.equal(res.headers.get('location'), null, `Internal link ${href} redirected to ${res.headers.get('location')}`);
+  }
+});
+
+test('Strategia Carbon Capodanno 3x (2026-12-08-s3): g-163, g-164, g-165, g-142 & g-121 include exact primary_money_route link in paragraph 1 & tables across all 35 locales with zero cross-page <p> boilerplate, zero 308/307 internal redirects & full 35-locale parity', async () => {
+  const allInternalHrefs = new Set<string>();
+  const englishLeakRe =
+    /CityLife 20th Floor Skyline|Evening Dress Code &amp; Door Policy|Dec 31, 2026 Verified Closed Venues|New Year's Day Thermal Spa Escapes|Rooftop NYE 2027|International NYE Guide|Free Public Squares Milan NYE|0 EUR Waitlist|\(90\/48 Online\)|\(360 Online\)|Sold Out \(Official Castle Notice\)|TBA · Waitlist via Concierge WhatsApp|Served Gala Dinner \(20:00\)|TBA Waitlist \(0 EUR|Città Alta Panoramic Walk|Direct Highway Access|0 EUR \(Free Public Square\)|Closed for Restoration until May 2027|300 EUR All-Inclusive|30 - 35 min \(Zero ZTL Area C\)/i;
+
+  for (const loc of ALL_35_LOCALES) {
+    const waveTargets: Array<[string, string]> = [
+      ['g-163', capodannoCategoryPath('capodanno-discoteche-milano', loc)],
+      ['g-164', capodannoCategoryPath('capodanno-2027', loc)],
+      ['g-165', capodannoCategoryPath('capodanno-2027', loc)],
+      ['g-142', capodannoCategoryPath('capodanno-lombardia', loc)],
+      ['g-121', capodannoEventPath('capodanno-la-cantina-paderno', loc)],
+    ];
+    const pCounts = new Map<string, number>();
+    for (const [gid, expectedHref] of waveTargets) {
+      const guide = mockGuides.find((g) => g.id === gid);
+      assert.ok(guide, `Missing guide ${gid}`);
+      const sec1 = guide.sections[0].content[loc] || '';
+      const firstPMatch = sec1.match(/<p>([\s\S]*?)<\/p>/i);
+      assert.ok(firstPMatch, `${gid} (${loc}) missing first <p> in section 1`);
+      assert.ok(
+        firstPMatch[1].includes(`href="${expectedHref}"`),
+        `${gid} (${loc}) first <p> missing primary_money_route ${expectedHref}`,
+      );
+      const tables = sec1.match(/<table[\s\S]*?<\/table>/gi) || [];
+      assert.ok(tables.length >= 3, `${gid} (${loc}) expected >= 3 tables in section 1`);
+      for (const tbl of tables) {
+        assert.ok(
+          tbl.includes(`href="${expectedHref}"`),
+          `${gid} (${loc}) table missing primary_money_route ${expectedHref}`,
+        );
+      }
+
+      const fullHtml = guide.sections.map((s) => s.content[loc] || '').join('\n');
+      const faqsTxt = (guide.faqs || []).map((f) => `${f.question[loc]} ${f.answer[loc]}`).join('\n');
+      for (const m of fullHtml.matchAll(/href="([^"]+)"/g)) {
+        if (m[1].startsWith('/')) allInternalHrefs.add(m[1]);
+      }
+      if (loc !== 'en') {
+        assert.equal(englishLeakRe.test(fullHtml), false, `${gid} (${loc}) leaked hardcoded English label`);
+      }
+      assert.equal(
+        /20%\s*(?:de\s+)?(?:Concierge|Servizio|Servicio|Service|Serviço)/i.test(`${fullHtml}\n${faqsTxt}`),
+        false,
+        `${gid} (${loc}) has non-canonical pre-posed 20% fee label`,
+      );
+      assert.equal(REMOVED_VENUE_TEXT_RE.test(`${fullHtml}\n${faqsTxt}`), false, `${gid} (${loc}) leaked removed venue`);
+      assert.equal(
+        /terrazza\s+duomo\s*21|terrazza\s*21|duomo\s*21(?!\d)/i.test(`${fullHtml}\n${faqsTxt}`),
+        false,
+        `${gid} (${loc}) leaked hidden venue Terrazza 21`,
+      );
+
+      const pMatches = fullHtml.match(/<p>([\s\S]*?)<\/p>/gi) || [];
+      for (const rawP of pMatches) {
+        const plain = stripTags(rawP);
+        if (plain.length >= 320) {
+          pCounts.set(plain, (pCounts.get(plain) || 0) + 1);
+        }
+      }
+    }
+    for (const [txt, cnt] of pCounts.entries()) {
+      assert.ok(cnt < 3, `Wave 2026-12-08-s3 cross-page <p> boilerplate (${cnt}x in ${loc}): ${txt.slice(0, 90)}`);
+    }
+  }
+
+  for (const href of allInternalHrefs) {
+    const req = new NextRequest(`https://nightlifemilan.com${href}`, {
+      headers: {
+        'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)',
+      },
+    });
+    const res = await middleware(req);
+    assert.equal(res.status, 200, `Internal link ${href} did not return 200 OK (got ${res.status} -> ${res.headers.get('location')})`);
+    assert.equal(res.headers.get('location'), null, `Internal link ${href} redirected to ${res.headers.get('location')}`);
+  }
+});
+
+test('Strategia Carbon Capodanno 3x (2026-12-09-s1): g-166, g-167, g-168, g-169 & g-122 include exact primary_money_route link in paragraph 1 & all tables of s1 across all 35 locales with zero cross-page <p> boilerplate, zero 308/307 internal redirects & full 35-locale parity', async () => {
+  const allInternalHrefs = new Set<string>();
+  const englishLeakRe =
+    /CityLife 20th Floor Skyline|Evening Dress Code &amp; Door Policy|Dec 31, 2026 Verified Closed Venues|New Year's Day Thermal Spa Escapes|Rooftop NYE 2027|International NYE Guide|Free Public Squares Milan NYE|0 EUR Waitlist|\(90\/48 Online\)|\(360 Online\)|Free Waterfront Midnight Fireworks|Public Winter Timetable|Como \/ Garda \/ Maggiore Public Ferry|MI · BG · SO Official Waitlist|until 03:00|A9 Exit/i;
+
+  for (const loc of ALL_35_LOCALES) {
+    const waveTargets: Array<[string, string]> = [
+      ['g-166', capodannoCategoryPath('capodanno-2027', loc)],
+      ['g-167', capodannoCategoryPath('capodanno-2027', loc)],
+      ['g-168', capodannoCategoryPath('capodanno-discoteche-milano', loc)],
+      ['g-169', capodannoCategoryPath('capodanno-locali-cenone-milano', loc)],
+      ['g-122', capodannoEventPath('capodanno-farinami-garden-sesto-san-giovanni', loc)],
+    ];
+    const pCounts = new Map<string, number>();
+    for (const [gid, expectedHref] of waveTargets) {
+      const guide = mockGuides.find((g) => g.id === gid);
+      assert.ok(guide, `Missing guide ${gid}`);
+      const sec1 = guide.sections[0].content[loc] || '';
+      const firstPMatch = sec1.match(/<p>([\s\S]*?)<\/p>/i);
+      assert.ok(firstPMatch, `${gid} (${loc}) missing first <p> in section 1`);
+      assert.ok(
+        firstPMatch[1].includes(`href="${expectedHref}"`),
+        `${gid} (${loc}) first <p> missing primary_money_route ${expectedHref}`,
+      );
+      const tables = sec1.match(/<table[\s\S]*?<\/table>/gi) || [];
+      assert.ok(tables.length >= 2, `${gid} (${loc}) expected >= 2 tables in section 1`);
+      for (const tbl of tables) {
+        assert.ok(
+          tbl.includes(`href="${expectedHref}"`),
+          `${gid} (${loc}) table missing primary_money_route ${expectedHref}`,
+        );
+      }
+
+      const fullHtml = guide.sections.map((s) => s.content[loc] || '').join('\n');
+      const faqsTxt = (guide.faqs || []).map((f) => `${f.question[loc]} ${f.answer[loc]}`).join('\n');
+      for (const m of fullHtml.matchAll(/href="([^"]+)"/g)) {
+        if (m[1].startsWith('/')) allInternalHrefs.add(m[1]);
+      }
+      if (loc !== 'en') {
+        assert.equal(englishLeakRe.test(fullHtml), false, `${gid} (${loc}) leaked hardcoded English label`);
+      }
+      assert.equal(
+        /20%\s*(?:de\s+)?(?:Concierge|Servizio|Servicio|Service|Serviço)/i.test(`${fullHtml}\n${faqsTxt}`),
+        false,
+        `${gid} (${loc}) has non-canonical pre-posed 20% fee label`,
+      );
+      assert.equal(REMOVED_VENUE_TEXT_RE.test(`${fullHtml}\n${faqsTxt}`), false, `${gid} (${loc}) leaked removed venue`);
+      assert.equal(
+        /terrazza\s+duomo\s*21|terrazza\s*21|duomo\s*21(?!\d)|teatro\s+lirico|giorgio\s+gaber|teatro\s+nazionale|stage\s+entertainment/i.test(`${fullHtml}\n${faqsTxt}`),
+        false,
+        `${gid} (${loc}) leaked hidden or forbidden venue`,
+      );
+
+      const pMatches = fullHtml.match(/<p>([\s\S]*?)<\/p>/gi) || [];
+      for (const rawP of pMatches) {
+        const plain = stripTags(rawP);
+        if (plain.length >= 320) {
+          pCounts.set(plain, (pCounts.get(plain) || 0) + 1);
+        }
+      }
+    }
+    for (const [txt, cnt] of pCounts.entries()) {
+      assert.ok(cnt < 3, `Wave 2026-12-09-s1 cross-page <p> boilerplate (${cnt}x in ${loc}): ${txt.slice(0, 90)}`);
     }
   }
 

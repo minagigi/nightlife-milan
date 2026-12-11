@@ -8,7 +8,6 @@
  */
 
 export const TEMPORARILY_HIDDEN_VENUE_IDS: ReadonlySet<string> = new Set<string>([
-  'v-gattopardo',
   'v-terrazza21',
 ]);
 
@@ -28,20 +27,6 @@ interface HiddenVenueDescriptor {
 }
 
 const HIDDEN_VENUE_DESCRIPTORS: Readonly<Record<string, HiddenVenueDescriptor>> = {
-  'v-gattopardo': {
-    venueId: 'v-gattopardo',
-    singlePassVenueIds: ['il-gattopardo'],
-    capodannoSlugs: ['capodanno-il-gattopardo-milano'],
-    clubAliases: [
-      'gattopardo-milano',
-      'gattopardo',
-      'il-gattopardo',
-      'il-gattopardo-milano',
-      'il-gattopardo-milan',
-    ],
-    slugSegmentPattern: /(?:^|-)(?:il-)?gattopardo(?:-|$)/i,
-    namePattern: /\bgattopardo\b/i,
-  },
   'v-terrazza21': {
     venueId: 'v-terrazza21',
     singlePassVenueIds: ['terrazza-duomo-21'],
@@ -217,19 +202,16 @@ export function isTemporarilyHiddenEventRecord(
 }
 
 /**
- * Dynamically removes "Terrazza Duomo 21" and "Il Gattopardo" (across all 35 localized
+ * Dynamically removes "Terrazza Duomo 21" (across all 35 localized
  * conjunctions and punctuation scripts) from the V01 partnerClubs subtitle when hidden.
  */
 export function cleanPartnerClubsSubtitle35(subtitle: string): string {
   if (!subtitle) return subtitle;
   let out = subtitle;
-  if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) {
-    out = out.replace(/Terrazza Duomo 21\s+\S+\s+Il Gattopardo([.。])/gu, 'Terrazza Duomo 21$1');
-  }
   if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')) {
     out = out
       .replace(/[,，、،]\s*[^,，、،.。)]*?Terrazza Duomo 21([.。])/gu, '$1')
-      .replace(/Terrazza Duomo 21\s+\S+\s+(?=Il Gattopardo)/gu, '');
+      .replace(/Terrazza Duomo 21\s+\S+\s+(?=[A-Z])/gu, '');
   }
   return out;
 }

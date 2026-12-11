@@ -42,7 +42,6 @@ const MEGA_FEATURED_CLUBS = ([
   { name: 'Aria Club Milano', zone: 'San Siro · Piazzale dello Sport 14', slug: 'aria-club-milano' },
   { name: 'Hollywood Milano', zone: 'Corso Como 15', slug: 'hollywood-club-milano' },
   { name: '11Clubroom', zone: 'Corso Como · Via Tocqueville 11', slug: '11-clubroom' },
-  { name: 'Il Gattopardo', zone: 'Sempione · Ex Chiesa', slug: 'gattopardo-milano' },
   { name: 'JustMe Garda Lake', zone: 'Lago di Garda · Lonato del Garda', slug: 'justme-garda-lake' },
   { name: 'Terrazza Duomo 21', zone: 'Piazza del Duomo 21', slug: 'terrazza-21' },
 ] as const).filter((club) => !isTemporarilyHiddenClubSlug(club.slug));

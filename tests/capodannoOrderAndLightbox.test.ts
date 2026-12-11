@@ -44,14 +44,13 @@ const RAW_19_PARTNER_PRIORITY_SET = new Set<string>([
   'capodanno-aria-club-milano',
   'capodanno-hollywood-milano',
   'capodanno-11clubroom-milano',
-  'capodanno-il-gattopardo-milano',
 ]);
 
-test('Capodanno 2027 ordering places all 19 head+partner venues before non-partners and pins Ortodosso + Garda Lake to the tail', () => {
+test('Capodanno 2027 ordering places all 18 head+partner venues before non-partners and pins Ortodosso + Garda Lake to the tail', () => {
   const hiddenPartnerCount = [...getTemporarilyHiddenCapodannoSlugs()].filter((s) =>
     RAW_19_PARTNER_PRIORITY_SET.has(s),
   ).length;
-  const expectedPartnerCount = 19 - hiddenPartnerCount;
+  const expectedPartnerCount = 18 - hiddenPartnerCount; // 10 dic 2026: un locale partner rimosso dal sito
   assert.equal(CAPODANNO_HEAD_12_SLUGS.length, 12);
   assert.equal(CAPODANNO_PARTNER_PRIORITY_SLUGS.length, expectedPartnerCount);
   assert.equal(CAPODANNO_PARTNER_PRIORITY_SLUGS[0], 'capodanno-justme-milano-torre-branca');
@@ -69,7 +68,7 @@ test('Capodanno 2027 ordering places all 19 head+partner venues before non-partn
   const hubEvents = getCapodannoEventsForMode('capodanno-2027');
   const partnerSet = new Set<string>(CAPODANNO_PARTNER_PRIORITY_SLUGS);
   const firstNonPartnerIndex = hubEvents.findIndex((ev) => !partnerSet.has(ev.slug));
-  assert.ok(firstNonPartnerIndex >= CAPODANNO_PARTNER_PRIORITY_SLUGS.length, `Expected all 19 partners before first non-partner (got index ${firstNonPartnerIndex})`);
+  assert.ok(firstNonPartnerIndex >= CAPODANNO_PARTNER_PRIORITY_SLUGS.length, `Expected all 18 partners before first non-partner (got index ${firstNonPartnerIndex})`);
 
   const first19Slugs = hubEvents.slice(0, CAPODANNO_PARTNER_PRIORITY_SLUGS.length).map((e) => e.slug);
   assert.deepEqual(first19Slugs, [...CAPODANNO_PARTNER_PRIORITY_SLUGS]);
@@ -109,7 +108,7 @@ test('Capodanno 2027 ordering places all 19 head+partner venues before non-partn
   assert.equal(getCapodannoPriorityRank('capodanno-justme-garda-lake', 'capodanno-2027'), 9999);
 
   // Fee-exemption set has 10 partner slugs (Voya removed 24 Nov 2026: applies +20% Booking & Transaction Fees)
-  assert.equal(PARTNER_CAPODANNO_SLUGS.size, 10);
+  assert.equal(PARTNER_CAPODANNO_SLUGS.size, 9); // 10 dic 2026: un locale rimosso dal sito
   assert.equal(PARTNER_CAPODANNO_SLUGS.has('capodanno-voya-rooftop-milano'), false);
 });
 

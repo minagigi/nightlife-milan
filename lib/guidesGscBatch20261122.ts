@@ -250,14 +250,6 @@ function buildPartner18MatrixHtml(locale: LocaleCode): string {
       tl.statusTba,
     ],
     [
-      `${linkTag(clubUrl('il-gattopardo-milan', locale), 'Il Gattopardo Milano')} · ${linkTag(capodannoEventPath('capodanno-il-gattopardo-milano', locale), 'NYE 2027')}`,
-      'Sempione · Via Piero della Francesca 47 (Ex Chiesa)',
-      'House, Vocal & Commercial Deluxe',
-      tl.dressBlackTie,
-      tl.gattopardoRates,
-      tl.statusConfirmed,
-    ],
-    [
       linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), 'JustMe Garda Lake (Lonato / Sirmione)', locale),
       'Lago di Garda · Via Lavagnone 13, Lonato del Garda (BS)',
       'Resort Clubbing, Commercial & House',
@@ -335,11 +327,11 @@ function renderReggaetonGuide(locale: LocaleCode): RenderedGuide {
 
   const tierTable = makeTable(
     [tl.thFormula, tl.thWeeklyRef, tl.thNye2027, tl.thDressCode],
-    cp.gattopardoCitylife.tierRows,
+    cp.citylifeSempione.tierRows,
   );
 
   const winterNote = lx.winter_aria || cp.reggaetonNavigliSanSiro.gateAriaDetail;
-  const repNote = lx.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail;
+  const repNote = lx.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail;
 
   const s1 = `<h3>${escapeHtml( rp.boxTitle )}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail)} ${escapeHtml(rp.nyeFaqA)}</p>
@@ -350,7 +342,7 @@ ${mainTable}
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n')}
 </ul>
-<p>${linkTag(regHub, rp.guideCta)} · ${linkTag(gateNye, rp.nyeCta)} · ${linkTag(latinNye, lx.nye)}.</p>`;
+<p>${linkTag(regHub, rp.guideCta)} · ${linkTag(latinNye, lx.nye)}.</p>`;
 
   const s2 = `<h3>${escapeHtml(cp.h3[9])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.pinetaClubLead)}</p>
@@ -367,7 +359,7 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n'
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead)}</p>
 <h3>${escapeHtml(cp.h3[7])}</h3>
 <p>${escapeHtml(repNote)}</p>
-<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[8])}</h3>
 ${tierTable}
 <p>${linkTag(justMeUrl, cp.sempioneBreraComo.ctas.justMeClub)} · ${linkTag(fiftyFiveUrl, '55 Milano')} · ${linkTag(repUrl, 'REPVBLIC Milano')}.</p>`;
@@ -376,7 +368,7 @@ ${tierTable}
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail)}</p>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail)}</p>
 <h3>${escapeHtml(cp.h3[6])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[11])}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
@@ -724,7 +716,7 @@ ${tp.logistics.bookingSteps.map((st) => `<li>${escapeHtml(st, locale)}</li>`).jo
 ${tp.sirmione.packingList.map((pk) => `<li>${escapeHtml(pk, locale)}</li>`).join('\n')}
 </ul>
 <h3>${escapeHtml(tp.h3[17], locale)}</h3>
-<p>${escapeHtml(tp.logistics.hubLinkNote, locale)} ${escapeHtml(cp.overview.tableLead.replace(/,\s*Il Gattopardo/gi, ''), locale)}</p>
+<p>${escapeHtml(tp.logistics.hubLinkNote, locale)} ${escapeHtml(cp.overview.tableLead, locale)}</p>
 ${buildBormioPartnerMatrixHtml(locale)}
 <p>${linkTag(capodannoPath(locale), tp.logistics.categoryCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(tp.logistics.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
 
@@ -763,7 +755,6 @@ function renderWeeklyCalendarGuide(locale: LocaleCode): RenderedGuide {
   const theClubUrl = clubUrl('the-club-milan', locale);
   const hollyUrl = clubUrl('hollywood-milan', locale);
   const tocqUrl = clubUrl('tocqueville-13-milan', locale);
-  const gattoUrl = clubUrl('il-gattopardo-milan', locale);
   const bobinoGuide = guideUrl('g-38', locale);
   const loolaGuide = guideUrl('g-37', locale);
   const regGuide = guideUrl('g-119', locale);
@@ -777,7 +768,7 @@ function renderWeeklyCalendarGuide(locale: LocaleCode): RenderedGuide {
       [lx.tue, 'The Club · Tocqueville 13 · Loolapaloosa · Just Me', 'Brera / Moscova · Corso Como', '15-25 EUR · VIP 250-320 EUR', linkTag(theClubUrl, tl.statusConfirmed)],
       [lx.wed, 'Bobino · The Club · Hollywood · Just Me', 'Navigli M2 · Moscova · Sempione', '18-25 EUR · VIP 180-320 EUR', linkTag(bobinoGuide, tl.statusConfirmed)],
       [lx.thu, '55 Milano · REPVBLIC · Pineta · Just Me', 'Sempione · Repubblica · Cenisio', '20-35 EUR · VIP 250-600 EUR', linkTag(fiftyFiveUrl, tl.statusConfirmed)],
-      [lx.fri, 'Pineta · Voya 20F · Il Gattopardo · Just Me · REPVBLIC', 'Garibaldi · CityLife · Sempione', '20-50 EUR · VIP 300-1.500 EUR', linkTag(pinetaUrl, tl.statusConfirmed)],
+      [lx.fri, 'Pineta · Voya 20F · Just Me · REPVBLIC', 'Garibaldi · CityLife · Sempione', '20-50 EUR · VIP 300-1.500 EUR', linkTag(pinetaUrl, tl.statusConfirmed)],
       [lx.sat, 'Just Me · Pineta · Gate Perreo XL · Voya · 55 · Bobino', 'Tutta Milano (18 Partner)', '20-50 EUR · VIP 300-2.500 EUR', linkTag(gateNye, tl.statusConfirmed)],
       [lx.sun, 'Just Me Sunday · Bobino · 55 Milano · Loolapaloosa', 'Sempione · Navigli · Corso Como', '15-25 EUR · VIP 200-320 EUR', linkTag(loolaGuide, tl.statusConfirmed)],
     ],
@@ -786,7 +777,7 @@ function renderWeeklyCalendarGuide(locale: LocaleCode): RenderedGuide {
 
   const tierTable = makeTable(
     [tl.thFormula, tl.thWeeklyRef, tl.thNye2027, tl.thDressCode],
-    cp.gattopardoCitylife.tierRows,
+    cp.citylifeSempione.tierRows,
   );
 
   const s1 = `<h3>${escapeHtml(cp.h3[0])}</h3>
@@ -811,12 +802,12 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n'
 <p>${linkTag(justMeUrl, 'Just Me 7/7')} · ${linkTag(theClubUrl, 'The Club')} · ${linkTag(tocqUrl, 'Tocqueville 13')} · ${linkTag(hollyUrl, 'Hollywood')} · ${linkTag(loolaGuide, 'Loolapaloosa')}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[6])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[7])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail)} ${escapeHtml(lx.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail)} ${escapeHtml(lx.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail)}</p>
 <h3>${escapeHtml(cp.h3[8])}</h3>
 ${tierTable}
-<p>${linkTag(pinetaUrl, 'Pineta Milano')} · ${linkTag(voyaUrl, 'Voya Rooftop')} · ${linkTag(repUrl, 'REPVBLIC')} · ${linkTag(fiftyFiveUrl, '55 Milano')} · ${linkTag(gattoUrl, 'Il Gattopardo')}.</p>`;
+<p>${linkTag(pinetaUrl, 'Pineta Milano')} · ${linkTag(voyaUrl, 'Voya Rooftop')} · ${linkTag(repUrl, 'REPVBLIC')} · ${linkTag(fiftyFiveUrl, '55 Milano')}.</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[9])}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail)} ${escapeHtml(lx.winter_aria || '')}</p>
@@ -934,9 +925,9 @@ ${circuitTable}
 <p>${linkTag(hollyUrl, 'Hollywood')} · ${linkTag(tocqUrl, 'Tocqueville 13')} · ${linkTag(elevenUrl, '11 Clubroom')} · ${linkTag(theClubUrl, 'The Club')} · ${linkTag(justMeUrl, 'Just Me')}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[6])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail)} ${escapeHtml(lx.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail)} ${escapeHtml(lx.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail)}</p>
 <h3>${escapeHtml(cp.h3[7])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[8])}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
@@ -1062,9 +1053,9 @@ ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
   const s3 = `<h3>${escapeHtml(cp.h3[3])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead)}</p>
 <h3>${escapeHtml(cp.h3[6])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[7])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail)} ${escapeHtml(lx.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail)} ${escapeHtml(lx.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail)}</p>
 <p>${linkTag(justMeUrl, 'Just Me')} · ${linkTag(pinetaUrl, 'Pineta')} · ${linkTag(voyaUrl, 'Voya Rooftop')}.</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[4])}</h3>
@@ -1129,7 +1120,8 @@ function buildLazyGuide(
     heading: createLazyLocalizedString((loc) => renderer(loc).sections[idx].heading),
     content: createLazyLocalizedString((loc) => renderer(loc).sections[idx].content),
   }));
-  const faqs: FAQ[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  const quanteFaq = renderer('en').faqs.length;
+  const faqs: FAQ[] = Array.from({ length: quanteFaq }, (_, idx) => ({
     question: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].question),
     answer: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].answer),
   }));

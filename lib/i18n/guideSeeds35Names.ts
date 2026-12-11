@@ -935,7 +935,6 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {
   'g-15': { en: 'Just Me Milano (Torre Branca Luxury Club)' },
   'g-17': { en: 'Aria Club Milano (San Siro Garden & Main Room)' },
-  'g-30': { en: 'Il Gattopardo Milano (Historic Deconsecrated Church Club)' },
   'g-31': { en: 'MIB Milano (Music In Business - Piazza Affari)' },
 };
 

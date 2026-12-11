@@ -1145,7 +1145,7 @@ const ZONES_BASE: Record<string, ZoneBaseMeta> = {
     pricesEn: 'Royal Aperitivo €20-€25 · Graduations €200+ · VIP tables €250-€1,500',
     pricesIt: 'Royal Aperitivo €20-€25 · Lauree €200+ · Tavoli VIP €250-€1.500',
     dressEn: 'Smart Glamour & Cocktail Attire', dressIt: 'Smart Glamour & Abbigliamento Cocktail',
-    topClubs: ['Just Me Milano', '55 Milano', 'Old Fashion Milano', 'Il Gattopardo'],
+    topClubs: ['Just Me Milano', '55 Milano', 'Old Fashion Milano'],
   },
   ripamonti: {
     nameEn: 'Ripamonti & Mecenate', nameIt: 'Ripamonti & Mecenate', vibeEn: 'Warehouse Techno & Live Arenas', vibeIt: 'Warehouse Techno & Grandi Eventi',
@@ -1185,7 +1185,7 @@ const ZONES_BASE: Record<string, ZoneBaseMeta> = {
     pricesEn: 'Royal Aperitivo €20-€25 · Guest list €25-€35 · VIP tables €350-€5,000+',
     pricesIt: 'Royal Aperitivo €20-€25 · Lista €25-€35 · Tavoli VIP €350-€5.000+',
     dressEn: 'Strictly Elegant / Smart Glamour (Zero Sportswear)', dressIt: 'Rigorosamente Elegante / Smart Glamour',
-    topClubs: ['Just Me Milano (Open 7/7)', '55 Milano', 'Old Fashion Milano', 'Il Gattopardo'],
+    topClubs: ['Just Me Milano (Open 7/7)', '55 Milano', 'Old Fashion Milano'],
   },
   'duomo-san-babila': {
     nameEn: 'Duomo & San Babila', nameIt: 'Duomo & San Babila (M4 Linate)', vibeEn: 'Cathedral Rooftops & 12-Min Linate Link', vibeIt: 'Terrazze sul Duomo & Diretta M4 Linate',
@@ -1237,7 +1237,7 @@ const GENRES_BASE: Record<string, GenreBaseMeta> = {
   'afro-house': {
     nameEn: 'Afro-House & Tribal', nameIt: 'Afro-House & Melodic Tribal',
     subtitleEn: 'Skyline Sunset Grooves & Organic Percussion', subtitleIt: 'Percussioni Organiche & Tramonti Skyline',
-    topClubs: ['Just Me Milano', 'Voya Rooftop Milan', 'Aria Club Milano', 'Il Gattopardo'],
+    topClubs: ['Just Me Milano', 'Voya Rooftop Milan', 'Aria Club Milano'],
   },
   'hip-hop': {
     nameEn: 'Hip-Hop, Trap & R&B', nameIt: 'Hip-Hop, Trap & Afrobeats',
@@ -1257,7 +1257,7 @@ const GENRES_BASE: Record<string, GenreBaseMeta> = {
   'dinner-show': {
     nameEn: 'Dinner Show & Singing Aperitivo', nameIt: 'Dinner Show & Aperitivo Cantato',
     subtitleEn: 'Live Performers, Italian Classics & Table Shows', subtitleIt: 'Cene Spettacolo, Cantato Italiano & Show ai Tavoli',
-    topClubs: ['Pineta Milano', '55 Milano', 'Just Me Milano', 'Il Gattopardo', 'Voya Rooftop Milan'],
+    topClubs: ['Pineta Milano', '55 Milano', 'Just Me Milano', 'Voya Rooftop Milan'],
   },
   edm: {
     nameEn: 'EDM & Mainstage', nameIt: 'EDM & Big Room Mainstage',

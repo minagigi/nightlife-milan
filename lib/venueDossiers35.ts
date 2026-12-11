@@ -134,7 +134,7 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
   if (map[venue.id]) return map[venue.id];
   if (venue.gallery && venue.gallery.length >= 5) return venue.gallery;
   // Solo foto del locale stesso: mai riempire la galleria con foto di altri locali (6 dic 2026, The Beach mostrava
-  // Gattopardo, The Club, Play Club, 11 Clubroom e Church 81 come se fossero suoi).
+  // altri locali: The Club, Play Club, 11 Clubroom e Church 81 come se fossero suoi).
   return Array.from(new Set([...(venue.gallery || []), ...(venue.image ? [venue.image] : [])])).filter(
     (item): item is string => Boolean(item),
   );
@@ -1045,7 +1045,6 @@ const VENUE_WORD_TO_CLUB_SLUG: Record<string, string> = {
   'v-11clubroom': '11-clubroom',
   'v-church81': 'church-81',
   'v-mibmilano': 'mib-milano',
-  'v-gattopardo': 'gattopardo-milano',
   'v-terrazza21': 'terrazza-21',
   'v-magazzini': 'magazzini-generali-milano',
   'v-armani-prive': 'armani-prive-milano',

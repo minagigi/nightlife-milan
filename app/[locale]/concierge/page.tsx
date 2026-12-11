@@ -484,7 +484,7 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
               ))}
             </div>
             <div className="flex flex-wrap gap-2">
-              {['Just Me', 'Pineta Club', 'Voya Rooftop', 'Repvblic', '55 Milano', 'Carlsberg ØL', 'Magazzini Generali', 'Bobino', 'The Club', 'Tocqueville 13', 'TOM.', 'MIB Milano', 'Hollywood', 'Gattopardo', 'Terrazza Duomo 21']
+              {['Just Me', 'Pineta Club', 'Voya Rooftop', 'Repvblic', '55 Milano', 'Carlsberg ØL', 'Magazzini Generali', 'Bobino', 'The Club', 'Tocqueville 13', 'TOM.', 'MIB Milano', 'Hollywood', 'Terrazza Duomo 21']
                 .filter((v) => !isTemporarilyHiddenVenueName(v))
                 .map((v) => (
                 <span key={v} className="px-3.5 py-1.5 border border-[#F6F1E7]/14 bg-[#0B0A09] text-[#E4DDD0] text-xs font-mono tracking-wider">

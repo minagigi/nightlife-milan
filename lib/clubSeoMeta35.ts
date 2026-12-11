@@ -387,7 +387,6 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-aria': 'Aria Club Milano',
   'v-hollywood': 'Hollywood Milano',
   'v-11clubroom': '11Clubroom',
-  'v-gattopardo': 'Il Gattopardo',
   'v-justme-garda': 'JustMe Garda Lake',
   'v-terrazza21': 'Terrazza Duomo 21',
   'v-philipps': "Philipp's Milano",
@@ -530,7 +529,6 @@ const CONFIRMED_MIN_VIP_EUR: Readonly<Record<string, number>> = {
   'v-11clubroom': 300,
   'v-church81': 200,
   'v-mibmilano': 250,
-  'v-gattopardo': 300,
   'v-terrazza21': 250,
   'v-theclub': 250,
   'v-magazzini': 300,
@@ -585,10 +583,6 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-mibmilano': {
     en: 'MIB Milan Piazza Affari: Dinner Show, Events & VIP Tables',
     it: 'MIB Milano Piazza Affari: Cena Cantata, Serate e Tavoli VIP',
-  },
-  'v-gattopardo': {
-    en: 'Il Gattopardo Milan: Entry Prices, Dress Code & VIP Tables',
-    it: 'Il Gattopardo Milano: Prezzi Entrata, Dress Code e Tavoli',
   },
   'v-terrazza21': {
     en: 'Terrazza Duomo 21 Milan: Piazza Duomo Aperitivo & DJ Sets',
@@ -1191,9 +1185,6 @@ export function buildClubHighCtrDescription(
     if (venue.id === 'v-justme') {
       return 'Just Me Milano (ex Just Cavalli, Torre Branca): aperto 7/7. Dress code camicia/blazer, aperitivo 20-35€, tavoli da 320€. WhatsApp +39 351 912 7047.';
     }
-    if (venue.id === 'v-gattopardo') {
-      return 'Il Gattopardo Milano (ex chiesa Via Piero della Francesca 47): prezzi entrata da 20€, dress code camicia, tavoli VIP 300-1.200€. WhatsApp +39 351 912 7047.';
-    }
     if (venue.id === 'v-aria') {
       return 'Aria Club Milano (Piazzale dello Sport 14, a 150m da San Siro): dopo-partita, aperitivo e Tavoli VIP da 250€. WhatsApp +39 351 912 7047.';
     }
@@ -1242,9 +1233,6 @@ export function buildClubHighCtrDescription(
   if (loc === 'en') {
     if (venue.id === 'v-justme') {
       return 'Just Me Milan (ex Just Cavalli, Torre Branca): open 7/7. Smart dress code, aperitivo €20-35, VIP tables from €320. Book via WhatsApp +39 351 912 7047.';
-    }
-    if (venue.id === 'v-gattopardo') {
-      return 'Il Gattopardo Milan (deconsecrated church, Sempione): entry from €20, strict dress code, VIP tables €300-€1,200. Book via WhatsApp +39 351 912 7047.';
     }
     if (venue.id === 'v-aria') {
       return 'Aria Club Milan (150m from San Siro Stadium): football afterparties, aperitivo & VIP tables from €250. Book via WhatsApp +39 351 912 7047.';

@@ -26248,65 +26248,6 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
-      "id": "gattopardo-20261204",
-      "sourceUrl": "https://nightlifemilan.com/clubs/il-gattopardo",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Chandelier Aperitivo Show & Club Night",
-      "shortName": "Gattopardo Fri",
-      "startISO": "2026-12-04T20:30:00+01:00",
-      "endISO": "2026-12-05T05:00:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-gattopardo",
-        "name": "Il Gattopardo Milano",
-        "address": "Via Piero della Francesca, 47, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Via Piero della Francesca, 47",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4826,
-        "longitude": 9.1645
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 120250,
-        "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39"
-      },
-      "age": "21+",
-      "dressCode": "Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Live Music"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Show + Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Chandelier VIP Table",
-          "price": 250,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://nightlifemilan.com/clubs/il-gattopardo · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "mib-20261204-billions",
       "sourceUrl": "https://mibmilano.it/",
       "sourceScope": "dated-calendar",
@@ -28377,65 +28318,6 @@
         }
       ],
       "provenance": "https://nightlifemilan.com/clubs/i-bischeri · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
-      "id": "gattopardo-20261205",
-      "sourceUrl": "https://nightlifemilan.com/clubs/il-gattopardo",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Chandelier Aperitivo Show & Club Night",
-      "shortName": "Gattopardo Sat",
-      "startISO": "2026-12-05T20:30:00+01:00",
-      "endISO": "2026-12-06T05:00:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-gattopardo",
-        "name": "Il Gattopardo Milano",
-        "address": "Via Piero della Francesca, 47, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Via Piero della Francesca, 47",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4826,
-        "longitude": 9.1645
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 120250,
-        "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39"
-      },
-      "age": "21+",
-      "dressCode": "Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Live Music"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Show + Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Chandelier VIP Table",
-          "price": 250,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://nightlifemilan.com/clubs/il-gattopardo · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
       "halloween": false,
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
@@ -31721,65 +31603,6 @@
         }
       ],
       "provenance": "https://nightlifemilan.com/clubs/i-bischeri · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
-      "id": "gattopardo-20261207",
-      "sourceUrl": "https://nightlifemilan.com/clubs/il-gattopardo",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Chandelier Aperitivo Show & Club Night",
-      "shortName": "Gattopardo Mon",
-      "startISO": "2026-12-07T20:30:00+01:00",
-      "endISO": "2026-12-08T05:00:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-gattopardo",
-        "name": "Il Gattopardo Milano",
-        "address": "Via Piero della Francesca, 47, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Via Piero della Francesca, 47",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4826,
-        "longitude": 9.1645
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 120250,
-        "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39"
-      },
-      "age": "21+",
-      "dressCode": "Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Live Music"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Show + Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Chandelier VIP Table",
-          "price": 250,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://nightlifemilan.com/clubs/il-gattopardo · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
       "halloween": false,
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
@@ -35299,65 +35122,6 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
-      "id": "gattopardo-20261211",
-      "sourceUrl": "https://nightlifemilan.com/clubs/il-gattopardo",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Chandelier Aperitivo Show & Club Night",
-      "shortName": "Gattopardo Fri",
-      "startISO": "2026-12-11T20:30:00+01:00",
-      "endISO": "2026-12-12T05:00:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-gattopardo",
-        "name": "Il Gattopardo Milano",
-        "address": "Via Piero della Francesca, 47, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Via Piero della Francesca, 47",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4826,
-        "longitude": 9.1645
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 120250,
-        "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39"
-      },
-      "age": "21+",
-      "dressCode": "Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Live Music"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Show + Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Chandelier VIP Table",
-          "price": 250,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://nightlifemilan.com/clubs/il-gattopardo · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "mib-20261211-billions",
       "sourceUrl": "https://mibmilano.it/",
       "sourceScope": "dated-calendar",
@@ -37067,65 +36831,6 @@
         }
       ],
       "provenance": "https://nightlifemilan.com/clubs/i-bischeri · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
-      "id": "gattopardo-20261212",
-      "sourceUrl": "https://nightlifemilan.com/clubs/il-gattopardo",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Chandelier Aperitivo Show & Club Night",
-      "shortName": "Gattopardo Sat",
-      "startISO": "2026-12-12T20:30:00+01:00",
-      "endISO": "2026-12-13T05:00:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-gattopardo",
-        "name": "Il Gattopardo Milano",
-        "address": "Via Piero della Francesca, 47, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Via Piero della Francesca, 47",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4826,
-        "longitude": 9.1645
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 120250,
-        "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39"
-      },
-      "age": "21+",
-      "dressCode": "Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Live Music"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Show + Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Chandelier VIP Table",
-          "price": 250,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://nightlifemilan.com/clubs/il-gattopardo · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
       "halloween": false,
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
@@ -41557,65 +41262,6 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
-      "id": "gattopardo-20261218",
-      "sourceUrl": "https://nightlifemilan.com/clubs/il-gattopardo",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Chandelier Aperitivo Show & Club Night",
-      "shortName": "Gattopardo Fri",
-      "startISO": "2026-12-18T20:30:00+01:00",
-      "endISO": "2026-12-19T05:00:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-gattopardo",
-        "name": "Il Gattopardo Milano",
-        "address": "Via Piero della Francesca, 47, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Via Piero della Francesca, 47",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4826,
-        "longitude": 9.1645
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 120250,
-        "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39"
-      },
-      "age": "21+",
-      "dressCode": "Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Live Music"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Show + Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Chandelier VIP Table",
-          "price": 250,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://nightlifemilan.com/clubs/il-gattopardo · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "mib-20261218-billions",
       "sourceUrl": "https://mibmilano.it/",
       "sourceScope": "dated-calendar",
@@ -43131,65 +42777,6 @@
         }
       ],
       "provenance": "https://nightlifemilan.com/clubs/i-bischeri · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
-      "id": "gattopardo-20261219",
-      "sourceUrl": "https://nightlifemilan.com/clubs/il-gattopardo",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Chandelier Aperitivo Show & Club Night",
-      "shortName": "Gattopardo Sat",
-      "startISO": "2026-12-19T20:30:00+01:00",
-      "endISO": "2026-12-20T05:00:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-gattopardo",
-        "name": "Il Gattopardo Milano",
-        "address": "Via Piero della Francesca, 47, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Via Piero della Francesca, 47",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4826,
-        "longitude": 9.1645
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 120250,
-        "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39"
-      },
-      "age": "21+",
-      "dressCode": "Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Live Music"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Show + Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Chandelier VIP Table",
-          "price": 250,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://nightlifemilan.com/clubs/il-gattopardo · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
       "halloween": false,
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
@@ -47444,65 +47031,6 @@
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },
     {
-      "id": "gattopardo-20261225",
-      "sourceUrl": "https://nightlifemilan.com/clubs/il-gattopardo",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Chandelier Aperitivo Show & Club Night",
-      "shortName": "Gattopardo Fri",
-      "startISO": "2026-12-25T20:30:00+01:00",
-      "endISO": "2026-12-26T05:00:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-gattopardo",
-        "name": "Il Gattopardo Milano",
-        "address": "Via Piero della Francesca, 47, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Via Piero della Francesca, 47",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4826,
-        "longitude": 9.1645
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 120250,
-        "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39"
-      },
-      "age": "21+",
-      "dressCode": "Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Live Music"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Show + Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Chandelier VIP Table",
-          "price": 250,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://nightlifemilan.com/clubs/il-gattopardo · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
       "id": "mib-20261225-billions",
       "sourceUrl": "https://mibmilano.it/",
       "sourceScope": "dated-calendar",
@@ -49180,65 +48708,6 @@
         }
       ],
       "provenance": "https://nightlifemilan.com/clubs/i-bischeri · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
-      "halloween": false,
-      "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
-    },
-    {
-      "id": "gattopardo-20261226",
-      "sourceUrl": "https://nightlifemilan.com/clubs/il-gattopardo",
-      "sourceScope": "dated-calendar",
-      "affiliateUrl": null,
-      "affiliateStatus": "unavailable",
-      "officialName": "Chandelier Aperitivo Show & Club Night",
-      "shortName": "Gattopardo Sat",
-      "startISO": "2026-12-26T20:30:00+01:00",
-      "endISO": "2026-12-27T05:00:00+01:00",
-      "startTimeKnown": true,
-      "venue": {
-        "id": "v-gattopardo",
-        "name": "Il Gattopardo Milano",
-        "address": "Via Piero della Francesca, 47, 20154 Milano, IT",
-        "structuredAddress": {
-          "streetAddress": "Via Piero della Francesca, 47",
-          "addressLocality": "Milano",
-          "addressCountry": "IT",
-          "postalCode": "20154"
-        },
-        "latitude": 45.4826,
-        "longitude": 9.1645
-      },
-      "image": {
-        "src": "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-        "width": 1080,
-        "height": 1350,
-        "bytes": 120250,
-        "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39"
-      },
-      "age": "21+",
-      "dressCode": "Elegant",
-      "genres": [
-        "House",
-        "Hits",
-        "Live Music"
-      ],
-      "performers": [],
-      "offers": [
-        {
-          "name": "Aperitivo Show + Drink",
-          "price": 20,
-          "category": "ticket",
-          "availability": "available",
-          "url": null
-        },
-        {
-          "name": "Chandelier VIP Table",
-          "price": 250,
-          "category": "table",
-          "availability": "available",
-          "url": null
-        }
-      ],
-      "provenance": "https://nightlifemilan.com/clubs/il-gattopardo · verified December 2026 partner schedule · checked 2026-11-27T20:30:00.000Z",
       "halloween": false,
       "commercialCheckedAt": "2026-11-27T20:30:00.000Z"
     },

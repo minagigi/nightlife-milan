@@ -122,7 +122,6 @@ export default async function ClubsPage({
     theclub: 'v-theclub',
     church81: 'v-church81',
     mibmilano: 'v-mibmilano',
-    gattopardo: 'v-gattopardo',
     armani: 'v-armani-prive',
     philipps: 'v-philipps',
     terrazza21: 'v-terrazza21',

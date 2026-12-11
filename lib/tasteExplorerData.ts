@@ -1141,18 +1141,6 @@ export function buildTasteExplorerData(
       nyeSlug: 'capodanno-tom-the-ordinary-market-milano',
       filters: ['all', 'house'],
     },
-    {
-      id: 'gattopardo',
-      name: 'Il Gattopardo Milano',
-      district: 'Sempione · Via Piero della Francesca 47',
-      music: 'House, Vocal & Commercial Deluxe',
-      dress: clean(tl.dressBlackTie),
-      rate: clean(tl.gattopardoRates),
-      status: clean(tl.statusConfirmed),
-      nyeSlug: 'capodanno-il-gattopardo-milano',
-      clubSlug: 'gattopardo-milano',
-      filters: ['all', 'house', 'dinner-show', 'nye-open'],
-    },
   ];
   const clubSpecs = rawClubSpecs.filter((sp) => !isTemporarilyHiddenClubSlug(sp.clubSlug || sp.id));
 

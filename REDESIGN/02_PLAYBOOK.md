@@ -310,10 +310,9 @@ Esegui ToolSearch:
 ### Task 3.1 — Controlla il budget
 Chiama `account_balance`. Annota il saldo. Se molto basso, FERMATI e avvisa l'utente.
 
-### Task 3.2 — PILOTA (4 immagini, poi STOP)
-Genera SOLO queste 4 (prompt completi in `03_IMAGE_PROMPTS.md` §Pilota):
+### Task 3.2 — PILOTA (3 immagini, poi STOP)
+Genera SOLO queste 3 (prompt completi in `03_IMAGE_PROMPTS.md` §Pilota):
 1. Hero — Just Me Milano
-2. Card locale — Gattopardo
 3. Interno gallery — Voya Rooftop
 4. Hero di pagina — /aperitivo
 

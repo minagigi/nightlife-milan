@@ -173,7 +173,7 @@ function scrubExistingGuideHtml(rawHtml: string, locale: LocaleCode): string {
   // Remove <tr> rows referencing forbidden or retired venues in touched guides.
   html = html.replace(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi, (row) => {
     if (
-      /gattopardo|гаттопардо|غاتوباردو|radio[\s-]*rooftop|terrazza[\s-]*duomo[\s-]*21|terrazza[\s-]*21|\bma\.re\b|teatro[\s-]*lirico|\bgaber\b|teatro[\s-]*nazionale/i.test(
+      /radio[\s-]*rooftop|terrazza[\s-]*duomo[\s-]*21|terrazza[\s-]*21|\bma\.re\b|teatro[\s-]*lirico|\bgaber\b|teatro[\s-]*nazionale/i.test(
         row,
       )
     ) {
@@ -190,7 +190,7 @@ function scrubExistingGuideHtml(rawHtml: string, locale: LocaleCode): string {
     /(?:\s*[·,|]\s*)?<a\b[^>]*>(?:(?!<\/a>)[\s\S])*?<\/a>/gi,
     (anchorChunk) => {
       if (
-        /gattopardo|гаттопардо|غاتوباردو|radio[\s-]*rooftop|terrazza[\s-]*duomo[\s-]*21|terrazza[\s-]*21|\bma\.re\b|teatro[\s-]*lirico|\bgaber\b|teatro[\s-]*nazionale|rooftop-aperitivo-radio-milan/i.test(
+        /radio[\s-]*rooftop|terrazza[\s-]*duomo[\s-]*21|terrazza[\s-]*21|\bma\.re\b|teatro[\s-]*lirico|\bgaber\b|teatro[\s-]*nazionale|rooftop-aperitivo-radio-milan/i.test(
           anchorChunk,
         )
       ) {
@@ -203,10 +203,6 @@ function scrubExistingGuideHtml(rawHtml: string, locale: LocaleCode): string {
   // Scrub inline text occurrences of forbidden names, tel: links, and Villa Fenaroli 100.
   html = html
     .replace(/href="tel:[^"]*"/gi, `href="${WA_LINK}"`)
-    .replace(/Il\s+Gattopardo(?:\s+Milano)?/gi, '55 Milano')
-    .replace(/Gattopardo/gi, '55 Milano')
-    .replace(/Гаттопардо/gi, '55 Milano')
-    .replace(/غاتوباردو/gi, '55 Milano')
     .replace(/Radio\s+Rooftop(?:\s+Milan(?:o)?)?/gi, 'The Dome Milano')
     .replace(/Terrazza\s+Duomo\s*21/gi, 'The Dome Milano')
     .replace(/Terrazza\s*21/gi, 'The Dome Milano')
@@ -224,10 +220,6 @@ function scrubExistingPlainText(rawText: string, locale: LocaleCode): string {
   const cleaned = dedupe55Milano(
     scrubFenaroliRetiredPrices(
       (rawText || '')
-        .replace(/Il\s+Gattopardo(?:\s+Milano)?/gi, '55 Milano')
-        .replace(/Gattopardo/gi, '55 Milano')
-        .replace(/Гаттопардо/gi, '55 Milano')
-        .replace(/غاتوباردو/gi, '55 Milano')
         .replace(/Radio\s+Rooftop(?:\s+Milan(?:o)?)?/gi, 'The Dome Milano')
         .replace(/Terrazza\s+Duomo\s*21/gi, 'The Dome Milano')
         .replace(/Terrazza\s*21/gi, 'The Dome Milano')
@@ -565,7 +557,7 @@ function buildSharedPartnerSections(
   const focus = key === 'sg153' ? lx.sg_focus : lx.r87_focus;
 
   const fiftyFiveClean = scrubExistingPlainText(
-    lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail,
+    lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail,
     locale,
   );
   const sempioneClean = scrubExistingPlainText(cp.intro[0], locale);
@@ -641,7 +633,7 @@ function composeSixFaqs(
   const cp = CLUBBING_PILLAR_35[locale] || CLUBBING_PILLAR_35.en;
   const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const fallbackPairs = cp.faqs
-    .filter(([q, a]) => !/gattopardo|radio\s*rooftop|terrazza\s*21|ma\.re/i.test(`${q} ${a}`))
+    .filter(([q, a]) => !/radio\s*rooftop|terrazza\s*21|ma\.re/i.test(`${q} ${a}`))
     .map(([q, a]): [string, string] => [
       scrubExistingPlainText(q, locale),
       scrubExistingPlainText(a.replace(/300\s*EUR/g, `300 EUR (360 EUR ${ui.online})`), locale),
@@ -899,13 +891,13 @@ ${itineraryTable}`;
 <p>${escapeHtml(lx.r87_p_soldout_deep, locale)} ${linkTag(galliaNye, lx.r87_gallia_anc, locale)} · ${linkTag(justMeNye, 'Just Me Milano Torre Branca', locale)}.</p>`;
 
   const voyaExpanded = scrubExistingPlainText(
-    cp.gattopardoCitylife.voyaDetail.replace(/300\s*EUR/g, `300 EUR (360 EUR ${lx.online20Short})`),
+    cp.citylifeSempione.voyaDetail.replace(/300\s*EUR/g, `300 EUR (360 EUR ${lx.online20Short})`),
     locale,
   );
   const s3 = `<h3>${escapeHtml(ui.s3VoyaH3, locale)}</h3>
 <p>${escapeHtml(`${lx.r87_focus} ${ui.leadCitylife}`, locale)} ${escapeHtml(voyaExpanded, locale)} ${escapeHtml(scrubExistingPlainText(ui.voyaS3Note, locale), locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(`${lx.r87_focus} ${ui.leadFiftyfive}`, locale)} ${escapeHtml(scrubExistingPlainText(cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale), locale)}</p>
+<p>${escapeHtml(`${lx.r87_focus} ${ui.leadFiftyfive}`, locale)} ${escapeHtml(scrubExistingPlainText(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale), locale)}</p>
 <h3>${escapeHtml(cp.h3[2], locale)}</h3>
 ${buildCleanPartnerMatrixTable(locale)}`;
 
@@ -1312,7 +1304,7 @@ function applyAdditiveUpgradeToExistingGuide(guide: Guide, guideId: AdditiveGuid
     question: createLazyLocalizedString((loc) => {
       const rawQ = faqItem.question?.[loc] || faqItem.question?.en || '';
       const rawA = faqItem.answer?.[loc] || faqItem.answer?.en || '';
-      if (/gattopardo|radio\s*rooftop|terrazza\s*21|ma\.re/i.test(`${rawQ} ${rawA}`)) {
+      if (/radio\s*rooftop|terrazza\s*21|ma\.re/i.test(`${rawQ} ${rawA}`)) {
         return sanitizePartnerText(buildAdditiveSpec(guideId, loc).cleanFaq[0], loc);
       }
       return scrubExistingPlainText(rawQ, loc);
@@ -1320,7 +1312,7 @@ function applyAdditiveUpgradeToExistingGuide(guide: Guide, guideId: AdditiveGuid
     answer: createLazyLocalizedString((loc) => {
       const rawQ = faqItem.question?.[loc] || faqItem.question?.en || '';
       const rawA = faqItem.answer?.[loc] || faqItem.answer?.en || '';
-      if (/gattopardo|radio\s*rooftop|terrazza\s*21|ma\.re/i.test(`${rawQ} ${rawA}`)) {
+      if (/radio\s*rooftop|terrazza\s*21|ma\.re/i.test(`${rawQ} ${rawA}`)) {
         return sanitizePartnerText(buildAdditiveSpec(guideId, loc).cleanFaq[1], loc);
       }
       return scrubExistingPlainText(rawA, loc);

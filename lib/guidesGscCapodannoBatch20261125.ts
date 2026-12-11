@@ -183,7 +183,6 @@ function renderJustMeGuide(locale: LocaleCode): RenderedGuide {
   const jmNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
   const jmOrthodox = orthodoxNyeJustMePath(locale);
   const jmGarda = capodannoEventPath('capodanno-justme-garda-lake', locale);
-  const gatNye = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
   const fifNye = capodannoEventPath('capodanno-55-milano', locale);
   const sempZone = zoneUrl('parco-sempione', locale);
   const arcoGuide = guideUrl('g-102', locale);
@@ -208,7 +207,6 @@ function renderJustMeGuide(locale: LocaleCode): RenderedGuide {
     [
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 (Torre Branca)', '20-30 EUR · VIP 320-1.000 EUR', '80 / 300 EUR · VIP 600-5.000 EUR', linkTag(jmNye, tl.statusConfirmed, locale)],
       ['JustMe Garda Lake (Official Partner)', 'Via Lavagnone 13, Lonato del Garda (BS)', 'Lake Resort Clubbing', tl.gardaRates, linkTag(jmGarda, tl.statusConfirmed, locale)],
-      ['Il Gattopardo Milano', 'Via Piero della Francesca 47 (Ex Chiesa)', '20+ EUR · VIP 300-1.200 EUR', tl.gattopardoRates, linkTag(gatNye, tl.statusConfirmed, locale)],
       ['55 Milano (1.000 sqm Loft)', 'Via Piero della Francesca 55 (Sempione)', '20-25 EUR · VIP 200-1.200 EUR', '30-50 / 100 / 160 EUR', linkTag(fifNye, tl.statusConfirmed, locale)],
     ],
     locale,
@@ -237,9 +235,9 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).j
   const s3 = `<h3>${escapeHtml(cp.h3[4], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>`;
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)}</p>
@@ -360,9 +358,9 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).j
   const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>`;
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)}</p>
@@ -483,11 +481,11 @@ ${voyMatrix}
 <p>${linkTag(voyNye, `Voya Rooftop ${lx.nye}`, locale)} · ${linkTag(voyXmas, 'Voya Christmas 25/12 (100 EUR)', locale)} · ${linkTag(voyClub, `Voya Rooftop ${lx.city}`, locale)} · ${linkTag(rooftopNyeCat, 'Rooftop NYE 2027 Hub', locale)}.</p>`;
 
   const s2 = `<h3>CityLife, Portello &amp; Milan Panoramic Rooftop Comparison</h3>
-<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
 ${skylineTable}
 <h3>${escapeHtml(cp.h3[8], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail, locale)} ${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 <p>${linkTag(rooftopGuide, 'Best Rooftops Milan', locale)} · ${linkTag(duomoVoyaGuide, (ROOFTOP_DUOMO_VOYA_35[locale] || ROOFTOP_DUOMO_VOYA_35.en).disp, locale)}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
@@ -610,7 +608,7 @@ ${carlDinnerComparison}
   const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
@@ -731,11 +729,11 @@ ${ev.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
 <p>${linkTag(repNye, `REPVBLIC ${lx.nye}`, locale)} · ${linkTag(repClub, `REPVBLIC ${lx.city}`, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">WhatsApp +39 351 912 7047</a>.</p>`;
 
   const s2Raw = `<h3>Piazza della Repubblica, Porta Nuova &amp; International District</h3>
-<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)} ${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
 ${repubblicaTable}
 <h3>${escapeHtml(cp.h3[8], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <p>${linkTag(carlGuide, 'Carlsberg Øl 75 / 40 EUR', locale)} · ${linkTag(regGuide, lx22.reg_short, locale)} · ${linkTag(clubGuide, lx22.cal_short, locale)}.</p>`;
 
   const s3Raw = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
@@ -813,7 +811,8 @@ function buildLazyGuide(
     heading: createLazyLocalizedString((loc) => renderer(loc).sections[idx].heading),
     content: createLazyLocalizedString((loc) => renderer(loc).sections[idx].content),
   }));
-  const faqs: FAQ[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  const quanteFaq = renderer('en').faqs.length;
+  const faqs: FAQ[] = Array.from({ length: quanteFaq }, (_, idx) => ({
     question: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].question),
     answer: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].answer),
   }));

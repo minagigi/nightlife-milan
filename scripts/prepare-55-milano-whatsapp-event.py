@@ -60,7 +60,7 @@ POSITIVE_55_RE = re.compile(
 COMPETING_VENUE_RE = re.compile(
     r"(?<![a-z0-9])(?:"
     r"pineta|aria\s*club|just\s*me|justme|repvblic|republic\s*milano|"
-    r"voya|play\s*club|gattopardo|volt|amnesia"
+    r"voya|play\s*club|volt|amnesia"
     r")(?![a-z0-9])",
     re.IGNORECASE,
 )

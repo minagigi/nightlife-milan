@@ -42,7 +42,6 @@ export const CAPODANNO_REMAINING_PARTNER_SLUGS: readonly string[] = [
   'capodanno-aria-club-milano',
   'capodanno-hollywood-milano',
   'capodanno-11clubroom-milano',
-  'capodanno-il-gattopardo-milano',
 ].filter((slug) => !isTemporarilyHiddenCapodannoSlug(slug));
 
 export const CAPODANNO_TAIL_2_SLUGS: readonly string[] = [

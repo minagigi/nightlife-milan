@@ -332,16 +332,16 @@
     "size": 276892
   },
   "zone-01.webp": {
-    "src": "D:\\Antigravity\\Repos\\nightlife-milan\\public\\images\\seo-events\\master\\gattopardo-interior-02.webp",
-    "size": 168974
+    "src": "public\\images\\guides-editorial\\just-me-pavilion.webp",
+    "size": 264628
   },
   "zone-02.webp": {
-    "src": "D:\\Antigravity\\Repos\\nightlife-milan\\public\\images\\seo-events\\master\\gattopardo-interior-03.webp",
-    "size": 163104
+    "src": "public\\images\\guides-editorial\\the-club-brera.webp",
+    "size": 282446
   },
   "zone-03.webp": {
-    "src": "D:\\Antigravity\\Repos\\nightlife-milan\\public\\images\\seo-events\\master\\gattopardo-interior-04.webp",
-    "size": 190726
+    "src": "public\\images\\guides-editorial\\aria-garden.webp",
+    "size": 263518
   },
   "zone-04.webp": {
     "src": "D:\\Antigravity\\Repos\\nightlife-milan\\public\\images\\seo-events\\master\\hollywood-interior-01.webp",
@@ -1024,16 +1024,8 @@
     "size": 33200
   },
   "mfw-04.webp": {
-    "src": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_gattopardo-interior-02.jpg",
-    "size": 32650
-  },
-  "mfw-05.webp": {
-    "src": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_gattopardo-interior-03.jpg",
-    "size": 51956
-  },
-  "mfw-06.webp": {
-    "src": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_gattopardo-interior-04.jpg",
-    "size": 48824
+    "src": "public\\images\\guides-editorial\\armani-prive-lounge.webp",
+    "size": 124578
   },
   "mfw-cal-01.webp": {
     "src": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti\\src_hollywood-interior-02.jpg",
@@ -1440,12 +1432,12 @@
     "size": 111852
   },
   "intent-18plus-hero.webp": {
-    "src": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\gattopardo-extra-02.jpg",
-    "size": 165462
+    "src": "public\\images\\guides-editorial\\pineta-dancefloor.webp",
+    "size": 153234
   },
   "intent-18plus-01.webp": {
-    "src": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\gattopardo-extra-03.jpg",
-    "size": 115654
+    "src": "public\\images\\guides-editorial\\aria-dancefloor.webp",
+    "size": 276784
   },
   "intent-18plus-02.webp": {
     "src": "C:\\Users\\minag\\Desktop\\NIGHTLIFEMILAN.COM\\LOCALI-MILANO-FLOW\\sorgenti_online_4b\\hollywood-extra-01.jpg",

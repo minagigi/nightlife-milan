@@ -57,9 +57,6 @@ function sanitizeText(raw: string, locale?: LocaleCode): string {
     .replace(/\bStripe\b/gi, 'Online Checkout')
     .replace(/Roberto\s+Cavalli/gi, 'Just Cavalli')
     .replace(/Priv[eéè]\s+Cavalli/gi, 'VIP Lounge')
-    .replace(/(?:Il\s+)?Gattopardo(?:\s+Milano)?/gi, '55 Milano')
-    .replace(/Гаттопардо/gi, '55 Milano')
-    .replace(/غاتوباردو/gi, '55 Milano')
     .replace(/Terrazza\s+Duomo\s*21/gi, 'Voya Rooftop Milano')
     .replace(/Terrazza\s*21/gi, 'Voya Rooftop Milano')
     .replace(/Duomo\s*21(?!\d)/gi, 'Voya Rooftop Milano')
@@ -368,7 +365,7 @@ function composeFaqs(
 ): Array<{ question: string; answer: string }> {
   const ui = GSC_BATCH_20261206_S3_UI_35[locale] || GSC_BATCH_20261206_S3_UI_35.en;
   const filtered = baseFaqs
-    .filter(([q, a]) => !/gattopardo|terrazza\s*21|duomo\s*21/i.test(`${q} ${a}`))
+    .filter(([q, a]) => !/terrazza\s*21|duomo\s*21/i.test(`${q} ${a}`))
     .map(([q, a]): [string, string] => [
       q,
       a.replace(/300 EUR/g, `300 EUR (360 EUR ${ui.online})`),
@@ -404,7 +401,7 @@ function buildContextualSharedSections(
   const tp = TERME_PILLAR_35[locale] || TERME_PILLAR_35.en;
 
   const s2 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
-<p>${escapeHtml(cl.sempione, locale)} ${escapeHtml(cp.intro[0].replace(/Il Gattopardo[^,;.]*[,;]?/gi, ''), locale)} ${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)}</p>
+<p>${escapeHtml(cl.sempione, locale)} ${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[4], locale)}</h3>
 <p>${escapeHtml(cl.garibaldi, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[5], locale)}</h3>
@@ -412,8 +409,8 @@ function buildContextualSharedSections(
 ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
 </ul>`;
 
-  const voyaExpanded = clarifyVoya300(cp.gattopardoCitylife.voyaDetail, ui.online);
-  const fiftyFiveClean = (lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail).replace(/(?:Il\s+)?Gattopardo/gi, 'Sempione');
+  const voyaExpanded = clarifyVoya300(cp.citylifeSempione.voyaDetail, ui.online);
+  const fiftyFiveClean = (lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail);
 
   const s3 = `<h3>${escapeHtml(ui.s3VoyaH3, locale)}</h3>
 <p>${escapeHtml(cl.citylife, locale)} ${escapeHtml(voyaExpanded, locale)} ${escapeHtml(ui.voyaS3Note, locale)} ${escapeHtml(tp.como.overview, locale)}</p>
@@ -434,7 +431,7 @@ ${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale)}</l
 </ul>
 ${zoneLinksHtml}`;
 
-  const dressClean = cp.doorPolicyAndClosed.dressCodeDetail.replace(/(?:Il\s+)?Gattopardo(?:\s*,\s*|\s*،\s*|\s+و\s*)/gi, '');
+  const dressClean = cp.doorPolicyAndClosed.dressCodeDetail;
   const s5 = `<h3>${escapeHtml(cp.h3[12], locale)}</h3>
 <p>${escapeHtml(cl.dress, locale)} ${escapeHtml(dressClean, locale)}</p>
 <h3>${escapeHtml(cp.h3[13], locale)}</h3>
@@ -454,7 +451,7 @@ ${cp.conciergeAndTransit.steps.map((st) => `<li>${escapeHtml(st, locale)}</li>`)
 <h3>${escapeHtml(cp.h3[16], locale)}</h3>
 <p>${escapeHtml(cl.transit, locale)} ${escapeHtml(cp.conciergeAndTransit.metroParkingDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[17], locale)}</h3>
-<p>${escapeHtml(cl.terme, locale)} ${escapeHtml(tp.logistics.transitComoValtellina, locale)} ${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale)} ${escapeHtml(cp.overview.tableLead.replace(/,\s*Il Gattopardo/gi, ''), locale)}</p>
+<p>${escapeHtml(cl.terme, locale)} ${escapeHtml(tp.logistics.transitComoValtellina, locale)} ${escapeHtml(cp.conciergeAndTransit.termeCrossLink, locale)} ${escapeHtml(cp.overview.tableLead, locale)}</p>
 ${buildActivePartnerMatrixHtml(locale)}
 ${footerCtaHtml}`;
 
@@ -1022,7 +1019,7 @@ function renderUniversityErasmus2027Guide(locale: LocaleCode): RenderedGuide {
 ${universityErasmusParties2027Table}
 <h3>${escapeHtml(lx.uni_h3_t2, locale)}</h3>
 ${campusToClubTransitAndGroupSplitTable}
-<p>${linkTag(lowCat, lx.uni_anc, locale)} · ${linkTag(discoCat, lx.ancDiscoNye, locale)} · ${linkTag(piazzaCat, ui.ancPiazzeNye, locale)} · ${linkTag(gateUrl, ui.ancGate20, locale)} · ${linkTag(repUrl, ui.ancRep45, locale)} · ${linkTag(pipUrl, 'Piperita 00:30 40 EUR', locale)}.</p>`;
+<p>${linkTag(lowCat, lx.uni_anc, locale)} · ${linkTag(discoCat, lx.ancDiscoNye, locale)} · ${linkTag(piazzaCat, ui.ancPiazzeNye, locale)} · ${linkTag(repUrl, ui.ancRep45, locale)} · ${linkTag(pipUrl, 'Piperita 00:30 40 EUR', locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('navigli', locale), zoneLabel('navigli', 'Navigli', locale), locale)} · ${linkTag(zoneUrl('isola', locale), zoneLabel('isola', 'Isola', locale), locale)} · ${linkTag(zoneUrl('corso-como', locale), zoneLabel('corso-como', 'Corso Como', locale), locale)} · ${linkTag(genreUrl('reggaeton', locale), genreLabel('reggaeton', 'Reggaeton', locale), locale)} · ${linkTag(hubUrl('/vip-concierge', locale), ui.ancVipConcierge, locale)}.</p>`;
   const footerCta = buildFooterCta(lowCat, lx.uni_anc, capodannoPath(locale), lx.nye, locale);
@@ -1058,7 +1055,8 @@ function buildLazyGuide(
     heading: createLazyLocalizedString((loc) => renderer(loc).sections[idx].heading),
     content: createLazyLocalizedString((loc) => renderer(loc).sections[idx].content),
   }));
-  const faqs: FAQ[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  const quanteFaq = renderer('en').faqs.length;
+  const faqs: FAQ[] = Array.from({ length: quanteFaq }, (_, idx) => ({
     question: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].question),
     answer: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].answer),
   }));

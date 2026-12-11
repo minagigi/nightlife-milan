@@ -243,14 +243,6 @@ export function buildPartner18MatrixHtml(locale: LocaleCode): string {
       tl.statusTba,
     ],
     [
-      `${linkTag(clubUrl('gattopardo-milano', locale), 'Il Gattopardo Milano')} · ${linkTag(capodannoEventPath('capodanno-il-gattopardo-milano', locale), 'NYE 2027')}`,
-      'Sempione · Via Piero della Francesca 47 (Ex Chiesa)',
-      'House, Vocal & Commercial Deluxe',
-      tl.dressBlackTie,
-      tl.gattopardoRates,
-      tl.statusConfirmed,
-    ],
-    [
       linkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), 'JustMe Garda Lake (Lonato / Sirmione)'),
       'Lago di Garda · Via Lavagnone 13, Lonato del Garda (BS)',
       'Resort Clubbing, Commercial & House',
@@ -359,12 +351,12 @@ ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
 ${fariniTable}
 <h3>${escapeHtml(cp.h3[4])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.pinetaClubLead)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead)}</p>
-<p>${linkTag(gateNye, 'Gate Milano PERREO XL')} · ${linkTag(pinetaClub, 'Pineta Milano')} · ${linkTag(regGuide, lx22.reg_short)} · ${linkTag(clubGuide, lx22.cal_short)}.</p>`;
+<p>${linkTag(pinetaClub, 'Pineta Milano')} · ${linkTag(regGuide, lx22.reg_short)} · ${linkTag(clubGuide, lx22.cal_short)}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[3])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead)}</p>
 <h3>${escapeHtml(cp.h3[6])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail)} ${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[5])}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n')}
@@ -373,7 +365,7 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n'
   const s4 = `<h3>${escapeHtml(cp.h3[10])}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gardaTomDetail)}</p>
 <h3>${escapeHtml(cp.h3[7])}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)}</p>
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail)}</p>
 <h3>${escapeHtml(cp.h3[11])}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n')}
@@ -486,7 +478,7 @@ ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
 <h3>${escapeHtml(cp.h3[10])}</h3>
 ${electronicCircuit}
 <h3>${escapeHtml(cp.h3[7])}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)}</p>
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail)}</p>
 <p>${linkTag(bobinoClub, 'Bobino Milano')} · ${linkTag(bobinoGuide, lx22.bob_short)} · ${linkTag(repClub, 'REPVBLIC Milano')} · ${linkTag(clubGuide, lx22.cal_short)}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[3])}</h3>
@@ -499,7 +491,7 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n'
 </ul>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[6])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail)} ${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[9])}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail)} ${escapeHtml(lx22.winter_aria || '')}</p>
 <h3>${escapeHtml(cp.h3[11])}</h3>
@@ -562,8 +554,6 @@ function renderArcoSempioneGuide(locale: LocaleCode): RenderedGuide {
   const justMeNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
   const ffClub = clubUrl('55-milano', locale);
   const ffNye = capodannoEventPath('capodanno-55-milano', locale);
-  const gattoClub = clubUrl('gattopardo-milano', locale);
-  const gattoNye = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
   const voyaClub = clubUrl('voya-rooftop-milan', locale);
   const voyaNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
   const arcoZone = zoneUrl('arco-della-pace', locale);
@@ -576,7 +566,6 @@ function renderArcoSempioneGuide(locale: LocaleCode): RenderedGuide {
     [
       ['Just Me Milano (ex Just Cavalli)', 'Viale Luigi Camoens 2 · Torre Branca (4 min)', tl.justMeRates, '80 EUR Club · 300 EUR Gala · VIP 600-5.000 EUR', linkTag(justMeNye, tl.statusConfirmed)],
       ['55 Milano (1.000 mq Loft)', 'Via Piero della Francesca 55 (8 min)', tl.fiftyFiveRates, '30 EUR Club · 100 Buffet · 160 Gala · VIP 200-350 EUR', linkTag(ffNye, tl.statusConfirmed)],
-      ['Il Gattopardo Milano (Ex Chiesa)', 'Via Piero della Francesca 47 (8 min)', '20-25 EUR · VIP 200-1.400 EUR', '600 EUR / pax Minimum Spend', linkTag(gattoNye, tl.statusConfirmed)],
       ['Voya Rooftop Milano (20° Piano)', 'Viale Achille Papa 30 (M5 Portello · 5 min)', tl.voyaRates, '300 EUR Base (360 EUR Booking Fees Incl.)', linkTag(voyaNye, tl.statusConfirmed)],
       ['Arco della Pace & Castello Square', 'Piazza Sempione / Castello Sforzesco', 'Outdoor Pedestrian Promenade', '0 EUR · free public celebration, city programme not announced yet', linkTag(capodannoEventPath('capodanno-arco-della-pace-piazza-gae-aulenti-milano', locale), tl.statusConfirmed)],
     ],
@@ -589,29 +578,27 @@ function renderArcoSempioneGuide(locale: LocaleCode): RenderedGuide {
       ['19:00 - 21:30 · Sunset Cocktail & Tagliere', 'Piazza Sempione & Via Cagnola Terraces', '15 - 22 EUR (1 Signature Drink + Platter)', tl.dressSmartChic],
       ['19:30 - 22:30 · Royal Aperitivo + Tower Lift', 'Just Me Milano · Parco Sempione (7/7)', '20 - 30 EUR Reserved Table', tl.dressSmartChic],
       ['20:00 - 23:00 · 1.000 mq Loft Buffet & Dinner', '55 Milano · Via Piero della Francesca 55', '20 - 25 EUR Buffet / 50 - 70 EUR Dinner', tl.dressSmartChic],
-      ['20:30 - 23:00 · Vaulted Church Gala Dinner', 'Il Gattopardo · Via Piero della Francesca 47', '45 - 65 EUR Seated / 20 - 25 EUR Aperitivo', tl.dressEveningElegance],
-      ['23:30 - 05:00 · VIP Bottle Table (100% Credit)', 'Just Me · Gattopardo · 55 Milano', '200 - 1.500 EUR (6 - 10 pax Skip-Line)', tl.dressEveningElegance],
     ],
   );
 
   const s1 = `<h3>${escapeHtml(lx.arc_disp)} & Parco Sempione · Arco della Pace -> Via Piero della Francesca</h3>
 <p>${escapeHtml(lx.arc_lead)}</p>
-<p>${escapeHtml(cp.sempioneBreraComo.justMeLead)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)}</p>
+<p>${escapeHtml(cp.sempioneBreraComo.justMeLead)} ${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[3])}</h3>
 ${sempioneMatrix}
 <h3>${escapeHtml(cp.h3[6])}</h3>
 ${aperitivoWalkTable}
-<p>${linkTag(justMeClub, 'Just Me Milano')} · ${linkTag(ffClub, '55 Milano')} · ${linkTag(gattoClub, 'Il Gattopardo')} · ${linkTag(arcoZone, 'Zona Arco della Pace')} · ${linkTag(sempZone, 'Parco Sempione')}.</p>`;
+<p>${linkTag(justMeClub, 'Just Me Milano')} · ${linkTag(ffClub, '55 Milano')} · ${linkTag(arcoZone, 'Zona Arco della Pace')} · ${linkTag(sempZone, 'Parco Sempione')}.</p>`;
 
   const s2 = `<h3>CityLife, Portello M5 & Corso Como Connections from Sempione</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail)} ${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail)}</p>
 <h3>${escapeHtml(cp.h3[7])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.pinetaClubLead)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead)}</p>
 <h3>${escapeHtml(cp.h3[5])}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n')}
 </ul>
-<p>${linkTag(voyaClub, 'Voya Rooftop 20F')} · ${linkTag(gattoGuide, `Il Gattopardo ${lx.city}`)} · ${linkTag(justMeGuide, 'Just Me Guide')}.</p>`;
+<p>${linkTag(voyaClub, 'Voya Rooftop 20F')} · ${linkTag(gattoGuide, `Il ${lx.city}`)} · ${linkTag(justMeGuide, 'Just Me Guide')}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[0])}</h3>
 <p>${escapeHtml(cp.intro[0])} ${escapeHtml(cp.intro[1])}</p>
@@ -691,7 +678,6 @@ function renderArmaniPriveGuide(locale: LocaleCode): RenderedGuide {
   const voyaClub = clubUrl('voya-rooftop-milan', locale);
   const voyaNye = capodannoEventPath('capodanno-voya-rooftop-milano', locale);
   const justMeNye = capodannoEventPath('capodanno-justme-milano-torre-branca', locale);
-  const gattoNye = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
   const breraZone = zoneUrl('brera', locale);
   const mfwGuide = guideUrl('g-mfw-fuorisalone-f1', locale);
   const dressGuide = guideUrl('g-dress-code', locale);
@@ -717,7 +703,6 @@ function renderArmaniPriveGuide(locale: LocaleCode): RenderedGuide {
       ['The Club Milano (Partner)', 'Corso Garibaldi 97 (Brera / Moscova)', tl.theClubRates, tl.theClubRates, linkTag(theClubNye, tl.statusConfirmed)],
       ['Voya Rooftop Milano (20° Piano)', 'Viale Achille Papa 30 (Panoramic Gala)', tl.voyaRates, '300 EUR Base (360 EUR Fees Incl.)', linkTag(voyaNye, tl.statusConfirmed)],
       ['Just Me Milano (ex Just Cavalli)', 'Parco Sempione · Torre Branca', tl.justMeRates, '80 / 300 EUR · VIP 600-5.000 EUR', linkTag(justMeNye, tl.statusConfirmed)],
-      ['Il Gattopardo Milano (Ex Chiesa)', 'Via Piero della Francesca 47', '20-25 EUR · VIP 200-1.400 EUR', '600 EUR / pax Minimum Spend', linkTag(gattoNye, tl.statusConfirmed)],
     ],
     true,
   );
@@ -734,7 +719,7 @@ ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
 <p>${linkTag(armClub, 'Armani Privé Milano')} · ${linkTag(armNye, `Armani Privé ${lx.nye}`)} · ${linkTag(breraZone, 'Brera & Montenapoleone')} · ${linkTag(mfwGuide, 'Fashion Week & Fuorisalone')}.</p>`;
 
   const s2 = `<h3>Quadrilatero, Repubblica, Brera & 20th-Floor Luxury Partner Alternatives</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail)}</p>
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail)} ${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[7])}</h3>
 ${luxuryCircuit}
 <h3>${escapeHtml(cp.h3[4])}</h3>
@@ -742,7 +727,7 @@ ${luxuryCircuit}
 <p>${linkTag(repClub, 'REPVBLIC Milano')} · ${linkTag(theClub, 'The Club Brera')} · ${linkTag(voyaClub, 'Voya Rooftop 20F')} · ${linkTag(dressGuide, 'Milan Club Dress Code')}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[3])}</h3>
-<p>${escapeHtml(cp.sempioneBreraComo.justMeLead)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)}</p>
+<p>${escapeHtml(cp.sempioneBreraComo.justMeLead)} ${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[5])}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('\n')}
@@ -817,8 +802,6 @@ function renderChurch81Guide(locale: LocaleCode): RenderedGuide {
   const bobinoNye = capodannoEventPath('capodanno-bobino-milano', locale);
   const magClub = clubUrl('magazzini-generali-milano', locale);
   const magNye = capodannoEventPath('capodanno-magazzini-generali-milano', locale);
-  const gattoClub = clubUrl('gattopardo-milano', locale);
-  const gattoNye = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
   const dinnerHub = capodannoCategoryPath('capodanno-locali-cenone-milano', locale);
   const gattoGuide = guideUrl('g-30', locale);
   const privateGuide = guideUrl('g-private-parties', locale);
@@ -844,7 +827,6 @@ function renderChurch81Guide(locale: LocaleCode): RenderedGuide {
       ['Bischeri Milano (Partner)', 'Via Giuseppe Ripamonti (Milano Sud)', 'Gala Dinner Show, Commercial & Disco', tl.bischeriRates, linkTag(bischeriNye, tl.statusConfirmed)],
       ['Bobino Milano (Partner)', 'Piazzale Stazione Genova 4 (M2 Navigli)', 'Aperitivo Show, Revival & Club 30+', tl.bobinoRates, linkTag(bobinoNye, tl.statusConfirmed)],
       ['Magazzini Generali (Partner)', 'Via Pietrasanta 16 (Ripamonti)', 'We Love 2000, Club Hits & Electronic', '35 / 80 EUR · VIP 400-750 EUR', linkTag(magNye, tl.statusConfirmed)],
-      ['Il Gattopardo Milano (Ex Chiesa)', 'Via Piero della Francesca 47 (Sempione)', 'Monumental Chandelier & VIP Vaults', '600 EUR / pax Minimum Spend', linkTag(gattoNye, tl.statusConfirmed)],
     ],
     true,
   );
@@ -861,12 +843,12 @@ ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('\n')}
 <p>${linkTag(chuClub, `Church 81 ${lx.city}`)} · ${linkTag(chuNye, 'Eyes Wide Shut 90 EUR')} · ${linkTag(dinnerHub, lx.nye)} · ${linkTag(privateGuide, 'Private Parties & Graduations')}.</p>`;
 
   const s2 = `<h3>Navigli Sud, Ripamonti & Architectural Ex-Church Venues in ${escapeHtml(lx.city)}</h3>
-<p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail)}</p>
+<p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail)} ${escapeHtml(cp.citylifeSempione.voyaDetail)}</p>
 <h3>${escapeHtml(cp.h3[10])}</h3>
 ${southVaultsCircuit}
 <h3>${escapeHtml(cp.h3[6])}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail)}</p>
-<p>${linkTag(bischeriNye, 'Bischeri Milano')} · ${linkTag(bobinoClub, 'Bobino Milano')} · ${linkTag(magClub, 'Magazzini Generali')} · ${linkTag(gattoClub, 'Il Gattopardo')} · ${linkTag(gattoGuide, 'Guida Gattopardo')}.</p>`;
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail)} ${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail)}</p>
+<p>${linkTag(bischeriNye, 'Bischeri Milano')} · ${linkTag(bobinoClub, 'Bobino Milano')} · ${linkTag(magClub, 'Magazzini Generali')}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[3])}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead)}</p>
@@ -939,7 +921,8 @@ function buildLazyGuide(
     heading: createLazyLocalizedString((loc) => renderer(loc).sections[idx].heading),
     content: createLazyLocalizedString((loc) => renderer(loc).sections[idx].content),
   }));
-  const faqs: FAQ[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  const quanteFaq = renderer('en').faqs.length;
+  const faqs: FAQ[] = Array.from({ length: quanteFaq }, (_, idx) => ({
     question: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].question),
     answer: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].answer),
   }));

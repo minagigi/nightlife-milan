@@ -4149,7 +4149,7 @@
   },
   "dopo-space-1": {
     "club": "mib",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-arco-della-pace-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
     "raw_sha256": "565ade4719d89974af6294a7dbe807b9e2e6147ccce08ff85a74b5f6ff690572",
     "raw_size": [
       1024,
@@ -4164,7 +4164,7 @@
   },
   "dopo-space-1.webp": {
     "club": "mib",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-arco-della-pace-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
     "raw_sha256": "565ade4719d89974af6294a7dbe807b9e2e6147ccce08ff85a74b5f6ff690572",
     "raw_size": [
       1024,
@@ -5122,134 +5122,6 @@
     ],
     "arch_sim": 0.967,
     "mode": "wave0_verified_flow_4x5"
-  },
-  "gattopardo-interior-01": {
-    "club": "gattopardo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_01_sala_lampadario_bancone.jpg",
-    "raw_sha256": "f20866c34858fb6d70347b4559114420aea51af500ba54e3f16390017898ccca",
-    "raw_size": [
-      2048,
-      1536
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\gattopardo-interior-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.946
-  },
-  "gattopardo-interior-01.webp": {
-    "club": "gattopardo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_01_sala_lampadario_bancone.jpg",
-    "raw_sha256": "f20866c34858fb6d70347b4559114420aea51af500ba54e3f16390017898ccca",
-    "raw_size": [
-      2048,
-      1536
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\gattopardo-interior-01.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.946
-  },
-  "gattopardo-interior-02": {
-    "club": "gattopardo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_02_cupola_lampadario_balconate.jpg",
-    "raw_sha256": "47858c72bded2106872e9a62e21730877552d1ef03f8dd380ef9b0f8fbae71e8",
-    "raw_size": [
-      1280,
-      720
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\gattopardo-interior-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.487
-  },
-  "gattopardo-interior-02.webp": {
-    "club": "gattopardo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_02_cupola_lampadario_balconate.jpg",
-    "raw_sha256": "47858c72bded2106872e9a62e21730877552d1ef03f8dd380ef9b0f8fbae71e8",
-    "raw_size": [
-      1280,
-      720
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\gattopardo-interior-02.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.487
-  },
-  "gattopardo-interior-03": {
-    "club": "gattopardo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_04_salotto_divani_tavolini.jpg",
-    "raw_sha256": "2c190614ef157dd1dc4dd51d748f8b3b281a56b5223d11ed97a2e565f3962779",
-    "raw_size": [
-      2048,
-      1536
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\gattopardo-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.974
-  },
-  "gattopardo-interior-03.webp": {
-    "club": "gattopardo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_04_salotto_divani_tavolini.jpg",
-    "raw_sha256": "2c190614ef157dd1dc4dd51d748f8b3b281a56b5223d11ed97a2e565f3962779",
-    "raw_size": [
-      2048,
-      1536
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\gattopardo-interior-03.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.974
-  },
-  "gattopardo-interior-04": {
-    "club": "gattopardo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_05_bancone_bar_cristalli.jpg",
-    "raw_sha256": "1f6cc97be820f33ad19e4ecd2440b0512fd8ed0c8a131f4e48578d9f23b53070",
-    "raw_size": [
-      1600,
-      1200
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\gattopardo-interior-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.591
-  },
-  "gattopardo-interior-04.webp": {
-    "club": "gattopardo",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_05_bancone_bar_cristalli.jpg",
-    "raw_sha256": "1f6cc97be820f33ad19e4ecd2440b0512fd8ed0c8a131f4e48578d9f23b53070",
-    "raw_size": [
-      1600,
-      1200
-    ],
-    "centering": [
-      0.5,
-      0.48
-    ],
-    "preframed_4x5": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\preframes_3x4\\gattopardo-interior-04.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.591
   },
   "hollywood-interior-01": {
     "club": "hollywood-milano",
@@ -6445,7 +6317,7 @@
   },
   "mib-milano-interior-03": {
     "club": "mib",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-arco-della-pace-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
     "raw_sha256": "565ade4719d89974af6294a7dbe807b9e2e6147ccce08ff85a74b5f6ff690572",
     "raw_size": [
       1024,
@@ -6460,7 +6332,7 @@
   },
   "mib-milano-interior-03.webp": {
     "club": "mib",
-    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
+    "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-arco-della-pace-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
     "raw_sha256": "565ade4719d89974af6294a7dbe807b9e2e6147ccce08ff85a74b5f6ff690572",
     "raw_size": [
       1024,

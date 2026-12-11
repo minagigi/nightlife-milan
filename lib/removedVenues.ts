@@ -26,6 +26,8 @@ export const REMOVED_VENUE_CLUB_SLUGS: readonly string[] = [
   'dazi',
   'dazi-arco-della-pace',
   'dazi-piazza-sempione',
+  'gattopardo',
+  'il-gattopardo',
 ];
 
 /**
@@ -36,9 +38,36 @@ export const REMOVED_VENUE_CLUB_SLUGS: readonly string[] = [
  * dell'evento di Capodanno (capodanno-dazi-..., nye-dazi-..., ...).
  * Nessun altro slug del catalogo contiene questo token.
  */
-const REMOVED_VENUE_EVENT_TOKEN_RE = /(?:^|-)dazi(?:-|$)/i;
+const REMOVED_VENUE_EVENT_TOKEN_RE = /(?:^|-)(?:dazi|gattopardo)(?:-|$)/i;
 
 export function isRemovedVenueEventSlug(slug: string | null | undefined): boolean {
   if (!slug) return false;
   return REMOVED_VENUE_EVENT_TOKEN_RE.test(slug.trim().toLowerCase());
 }
+
+
+/**
+ * 10 dicembre 2026 - secondo locale della zona Arco della Pace rimosso dal sito:
+ * scheda, evento di Capodanno, serate settimanali, guida dedicata (g-30),
+ * immagini e citazioni nelle guide non esistono piu' nel codice. I vecchi
+ * indirizzi continuano ad arrivare da Google, quindi il nome resta soltanto qui,
+ * per riconoscerli e rispondere con un 308:
+ *
+ * - la scheda e le serate passano da REMOVED_VENUE_CLUB_SLUGS e dal token di
+ *   evento qui sopra (hub /clubs e hub Capodanno localizzati);
+ * - i 35 indirizzi della guida dedicata vanno sulla guida di 55 Milano (g-19),
+ *   il locale piu' vicino per zona e per tipo di serata.
+ */
+export const REMOVED_GUIDE_REDIRECT_ID = 'g-19';
+
+const REMOVED_GUIDE_SLUG_RE = /gattopardo/i;
+
+export function isRemovedVenueGuideSlug(slug: string | null | undefined): boolean {
+  if (!slug) return false;
+  return REMOVED_GUIDE_SLUG_RE.test(slug.trim().toLowerCase());
+}
+
+/**
+ * Solo per i controlli automatici: nessun testo pubblicato deve contenere il nome.
+ */
+export const REMOVED_VENUE_TEXT_RE = /gattopardo|Гаттопардо|غاتوباردو/i;

@@ -21,7 +21,6 @@ export const LLMS_XCEED_CHANNEL = 'https://xceed.me/en/milano/channel/nightlifem
 
 /** Nomi che non devono mai comparire nei due file (regole dell'utente). */
 export const LLMS_FORBIDDEN_PATTERNS: readonly RegExp[] = [
-  /gattopardo/i, // locale nascosto dal 2 dic 2026
   /terrazza\s*(duomo\s*)?21|terrazza21/i, // richiesta della struttura del 4 dic 2026
   /\bma\.re\b/i,
   /teatro\s+lirico|giorgio\s+gaber|teatro\s+nazionale/i, // diffida del 22 nov 2026

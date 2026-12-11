@@ -7,7 +7,6 @@ const venueToFolder = {
   'v-pineta':      'pineta-milano',
   'v-magazzini':   'magazzini-generali',
   'v-volt':        'volt-club-milano',
-  'v-gattopardo':  'gattopardo',
   'v-armani-prive':'armani-prive-milano',
   'v-hollywood':   'hollywood',
   'v-mibmilano':   'mib-milano',

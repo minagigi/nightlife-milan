@@ -1409,45 +1409,6 @@
       "critic_verified": true,
       "evaluated_sha256": "2b4b1907546988c8606e5458daa9326e9bbd9b8b38fa794ef34eba2ae707dbe9"
     },
-    "capodanno-2027-posters/capodanno-il-gattopardo-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "22f40d5ab78320fa974a1fc5f9f3bd6a1286857e887296e6faff0f4fb01cdacb",
-      "evaluated_sha256": "22f40d5ab78320fa974a1fc5f9f3bd6a1286857e887296e6faff0f4fb01cdacb",
-      "venue_or_hub_key": "gattopardo",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_01_sala_lampadario_bancone.jpg",
-      "raw_sha256": "f20866c34858fb6d70347b4559114420aea51af500ba54e3f16390017898ccca",
-      "raw_size": [
-        2048,
-        1536
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.6375,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "capodanno-2027-posters/capodanno-il-marchese-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [
@@ -4295,45 +4256,6 @@
       "top_ui_safe_zone_clear": true,
       "is_city_or_regional_hub": false
     },
-    "weekly-posters/gattopardo-milano-weekly.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39",
-      "evaluated_sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39",
-      "venue_or_hub_key": "gattopardo",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_04_salotto_divani_tavolini.jpg",
-      "raw_sha256": "2c190614ef157dd1dc4dd51d748f8b3b281a56b5223d11ed97a2e565f3962779",
-      "raw_size": [
-        2048,
-        1536
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7482,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
-    },
     "weekly-posters/hollywood-milano-weekly.webp": {
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [
@@ -4513,7 +4435,7 @@
       "sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
       "evaluated_sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
       "venue_or_hub_key": "mib",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-arco-della-pace-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
       "raw_sha256": "565ade4719d89974af6294a7dbe807b9e2e6147ccce08ff85a74b5f6ff690572",
       "raw_size": [
         1024,
@@ -4553,7 +4475,7 @@
       "sha256": "ff20f5a059078d2dc6a5338a99b8b4851a01f548ce354d2500ba16fcae387d0c",
       "evaluated_sha256": "ff20f5a059078d2dc6a5338a99b8b4851a01f548ce354d2500ba16fcae387d0c",
       "venue_or_hub_key": "mib",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-arco-della-pace-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
       "raw_sha256": "1384d1a6d8efc992ba76d6c97c1899278635ce2f0a1f98147ab2db8eeb208a45",
       "raw_size": [
         576,
@@ -4599,7 +4521,7 @@
       "sha256": "4b2ddfadc509e662c41b70cddcfc695089179662e1eb5f63692e11f66e326011",
       "evaluated_sha256": "4b2ddfadc509e662c41b70cddcfc695089179662e1eb5f63692e11f66e326011",
       "venue_or_hub_key": "mib",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-arco-della-pace-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
       "raw_sha256": "693d48d115e8acac0f979c8492d5790ce2605c00e102520ef7b5f0c70ed1d3d4",
       "raw_size": [
         1024,

@@ -45,7 +45,6 @@ const OFFICIAL_20_PARTNER_SPECS = ([
   { id: 'v-aria', stem: 'Aria Club', capSlug: 'capodanno-aria-club-milano' },
   { id: 'v-hollywood', stem: 'Hollywood', capSlug: 'capodanno-hollywood-milano' },
   { id: 'v-11clubroom', stem: '11Clubroom', capSlug: 'capodanno-11clubroom-milano' },
-  { id: 'v-gattopardo', stem: 'Il Gattopardo', capSlug: 'capodanno-il-gattopardo-milano' },
   { id: 'v-justme-garda', stem: 'JustMe Garda Lake', capSlug: 'capodanno-justme-garda-lake' },
 ] as const).filter((p) => !isTemporarilyHiddenVenueId(p.id));
 

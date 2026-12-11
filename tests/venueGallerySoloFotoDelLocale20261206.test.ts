@@ -5,7 +5,6 @@ import { getEnhancedVenueGallery } from '../lib/venueDossiers35';
 
 // Foto che prima riempivano le gallerie corte di qualsiasi locale (6 dic 2026, The Beach mostrava foto di altri club).
 const RIEMPITIVI = [
-  '/images/venues/gattopardo/gattopardo-interior-01.webp',
   '/images/venues/the-club-milano/the-club-milano-interior-01.webp',
   '/images/venues/play-club-milano/play-club-milano-interior-01.webp',
   '/images/venues/11-clubroom/11-clubroom-interior-01.webp',
@@ -28,6 +27,6 @@ test('Foto & Atmosfera: la galleria di una scheda contiene solo foto del locale 
   }
   const beach = allVenuesIncludingTemporarilyHidden.find((v) => v.id === 'v-the-beach-milano');
   if (beach) {
-    for (const src of getEnhancedVenueGallery(beach)) assert.doesNotMatch(src, /gattopardo|the-club-milano|play-club|11-clubroom|church-81/);
+    for (const src of getEnhancedVenueGallery(beach)) assert.doesNotMatch(src, /the-club-milano|play-club|11-clubroom|church-81/);
   }
 });

@@ -158,10 +158,7 @@ export const EXPLORER_VENUE_PHOTOS: Record<string, { src: string; caption: strin
     src: '/images/guides-editorial/bischeri-dinner.webp',
     caption: 'TOM. The Ordinary Market · Darsena',
   },
-  gattopardo: {
-    src: '/images/guides-editorial/gattopardo-nave.webp',
-    caption: 'Il Gattopardo · Chiesa Sconsacrata',
-  },
+
 };
 
 const SEED_BY_ID = new Map(GUIDE_100_SEEDS.map((s) => [s.id, s]));
@@ -473,7 +470,6 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/events-gallery/just-me-saturday/just-me-milano-lounge-saturday-night.webp": "1c1c9eb9b48e9341",
   "/images/events-gallery/just-me-saturday/just-me-milano-torre-branca-saturday-night.webp": "0206060e82c20606",
   "/images/events/curated/aperitivi-milano-pineta-scene-v2.webp": "e1e1e333672786d4",
-  "/images/gattopardo-milano.webp": "1f07030ecc82266e",
   "/images/guides-editorial/apollo-navigli.webp": "9209beaf0ccc0c74",
   "/images/guides-editorial/aria-dancefloor.webp": "0c8ca5ad9c357148",
   "/images/guides-editorial/aria-garden.webp": "4d6c1d0f1f336520",
@@ -485,7 +481,6 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/guides-editorial/ceresio-pool-dusk.webp": "7f3d7d7bb3c51c3c",
   "/images/guides-editorial/fiftyfive-loft.webp": "03e6e2248a953113",
   "/images/guides-editorial/gate-neon.webp": "e1e1c1e7c7c3c3c3",
-  "/images/guides-editorial/gattopardo-nave.webp": "cafae3735a4a5373",
   "/images/guides-editorial/hollywood-corso-como.webp": "3c382db4484c3f39",
   "/images/guides-editorial/loolapaloosa-corso-como.webp": "70fcfc48484dcdcd",
   "/images/guides-editorial/just-me-dancefloor.webp": "ecac6ec9e121343a",
@@ -636,18 +631,18 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/pillars/guide-inline-14-b.webp": "fef0d4d8f153a343",
   "/images/pillars/guide-inline-14-c.webp": "3185cd2f0e0f0f0f",
   "/images/pillars/guide-inline-14-d.webp": "7c7b7713692d2524",
-  "/images/pillars/intent-18plus-01.webp": "3702071375630f07",
+  "/images/pillars/intent-18plus-01.webp": "0c8ca5ad9c357148",
   "/images/pillars/intent-18plus-02.webp": "93b3bbc71357270f",
   "/images/pillars/intent-18plus-03.webp": "b090303d0d3c2f2c",
   "/images/pillars/intent-18plus-04.webp": "3353539f97526e4a",
-  "/images/pillars/intent-18plus-hero.webp": "4d4d0f0f8a933335",
+  "/images/pillars/intent-18plus-hero.webp": "1f8f8fe65666eaff",
   "/images/pillars/intent-21plus-02.webp": "c70f17969fb3270f",
   "/images/pillars/intent-21plus-04.webp": "0f4d0f0f8e8e33a3",
   "/images/pillars/intent-international-02.webp": "0d1d0d0c39393c09",
   "/images/pillars/mfw-01.webp": "0243037f7766e668",
   "/images/pillars/mfw-02.webp": "3f295d2ca512334f",
   "/images/pillars/mfw-03.webp": "09e0f59e399d9f1f",
-  "/images/pillars/mfw-04.webp": "23ec743633737333",
+  "/images/pillars/mfw-04.webp": "c36ecec8ccd713cb",
   "/images/pillars/private-parties-04.webp": "ecc4c4c8a0129b3e",
   "/images/pillars/rooftops-01.webp": "362e0f878d9d3c36",
   "/images/pillars/rooftops-02.webp": "13372b2a3ab3ae69",
@@ -853,13 +848,6 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/venues/editorial/terrazza-gallia-milano.webp": "060f1f36d2d01d58",
   "/images/venues/editorial/the-roof-milano-card.webp": "dcf0c0c4d1c5640c",
   "/images/venues/editorial/the-roof-milano.webp": "dcf0c0c4d1c5640c",
-  "/images/venues/gattopardo/gattopardo-interior-01.webp": "1f07030ecc82266e",
-  "/images/venues/gattopardo/gattopardo-interior-02.webp": "8f0f0d0f57b32607",
-  "/images/venues/gattopardo/gattopardo-interior-03.webp": "23337f5c0d141f98",
-  "/images/venues/gattopardo/gattopardo-interior-04.webp": "0f0303076d170707",
-  "/images/venues/gattopardo/gattopardo-interior-05.webp": "cafae3735a4a5373",
-  "/images/venues/gattopardo/gattopardo-interior-06.webp": "0b0b010d4f218333",
-  "/images/venues/gattopardo/gattopardo-interior-07.webp": "cb07060e035bb113",
   "/images/venues/hollywood/hollywood-interior-01.webp": "3fabefff531a9099",
   "/images/venues/hollywood/hollywood-interior-02.webp": "5f0f07032d4d0c4e",
   "/images/venues/hollywood/hollywood-interior-03.webp": "8c8e89098f4e2424",
@@ -1033,13 +1021,7 @@ const VENUE_PHOTO_CANDIDATES: Record<string, string[]> = {
     "/images/venues/church-81/church-81-interior-03.webp",
     "/images/venues/church-81/church-81-interior-04.webp"
   ],
-  "gattopardo-milano": [
-    "/images/guides-editorial/gattopardo-nave.webp",
-    "/images/venues/gattopardo/gattopardo-interior-01.webp",
-    "/images/venues/gattopardo/gattopardo-interior-02.webp",
-    "/images/venues/gattopardo/gattopardo-interior-03.webp",
-    "/images/venues/gattopardo/gattopardo-interior-04.webp"
-  ],
+
   "mib-milano": [
     "/images/venues/mib-milano/mib-milano-interior-01.webp",
     "/images/venues/mib-milano/mib-milano-interior-05.webp",
@@ -1147,7 +1129,6 @@ const GLOBAL_EDITORIAL_FALLBACK_SRCS: string[] = [
   "/images/guides-editorial/ceresio-pool-dusk.webp",
   "/images/guides-editorial/fiftyfive-loft.webp",
   "/images/guides-editorial/gate-neon.webp",
-  "/images/guides-editorial/gattopardo-nave.webp",
   "/images/guides-editorial/hollywood-corso-como.webp",
   "/images/guides-editorial/just-me-dancefloor.webp",
   "/images/guides-editorial/just-me-exterior.webp",
@@ -1222,10 +1203,6 @@ const GLOBAL_EDITORIAL_FALLBACK_SRCS: string[] = [
   "/images/venues/church-81/church-81-interior-02.webp",
   "/images/venues/church-81/church-81-interior-03.webp",
   "/images/venues/church-81/church-81-interior-04.webp",
-  "/images/venues/gattopardo/gattopardo-interior-01.webp",
-  "/images/venues/gattopardo/gattopardo-interior-02.webp",
-  "/images/venues/gattopardo/gattopardo-interior-03.webp",
-  "/images/venues/gattopardo/gattopardo-interior-04.webp",
   "/images/venues/mib-milano/mib-milano-interior-01.webp",
   "/images/venues/mib-milano/mib-milano-interior-05.webp",
   "/images/venues/mib-milano/mib-milano-interior-06.webp",
@@ -1339,7 +1316,6 @@ const CAPTION_BY_SRC: Record<string, { caption: string; district: string }> = {
   '/images/seo-events/master/carlsberg-ol-03.webp': { caption: 'Carlsberg Øl Milano · Tavola a Lume di Candela', district: 'Bastioni di Porta Nuova 9' },
   '/images/guides-editorial/carlsberg-ol-stage-candles.webp': { caption: 'Carlsberg Øl Milano · Calici & Cena Cantata', district: 'Bastioni di Porta Nuova 9' },
   '/images/seo-events/master/carlsberg-ol-04.webp': { caption: 'Carlsberg Øl Milano · Corte Storica Porta Nuova', district: 'M2 Moscova / Garibaldi' },
-  '/images/guides-editorial/gattopardo-nave.webp': { caption: 'Il Gattopardo Milano · Navata Monumentale 1901', district: 'Via Piero della Francesca 47' },
   '/images/guides-editorial/aria-garden.webp': { caption: 'Aria Club Milano · Arena Parco San Siro', district: 'Piazzale dello Sport 14' },
   '/images/guides-editorial/aria-dancefloor.webp': { caption: 'Aria Club Milano · Main Stage & Consolle', district: 'San Siro' },
   '/images/guides-editorial/fiftyfive-loft.webp': { caption: '55 Milano · Loft Industriale 1.000 mq', district: 'Via Piero della Francesca 55' },
@@ -1389,7 +1365,6 @@ function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
   if (src.includes('55-milano') || src.includes('fiftyfive')) return plate(src, '55 Milano · Loft & Dinner Show', 'Via Piero della Francesca 55');
   if (src.includes('11-clubroom')) return plate(src, '11 Clubroom · Boutique Lounge', 'Via Alessio di Tocqueville 11');
   if (src.includes('church-81')) return plate(src, 'Church 81 · Location Monumentale', 'Milano');
-  if (src.includes('gattopardo')) return plate(src, 'Il Gattopardo · Interni Monumentali', 'Via Piero della Francesca 47');
   if (src.includes('mib-milano')) return plate(src, 'MIB Milano · Piazza Affari', 'Centro Storico');
   if (src.includes('armani-prive')) return plate(src, 'Armani/Privé · Interni Quadrilatero', 'Via Gastone Pisoni 1');
   if (src.includes('hollywood')) return plate(src, 'Hollywood Milano · Dancefloor & Privé', 'Corso Como 15');
@@ -1421,7 +1396,7 @@ const ROOFTOP_IDS = new Set([
 ]);
 const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128', 'g-150', 'g-153', 'g-158']);
 const DINNER_IDS = new Set([
-  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169',
+  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169',
 ]);
 const ELECTRONIC_IDS = new Set([
   'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139', 'g-148',
@@ -1503,16 +1478,7 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
     ],
     allowFaqPlate: false,
   },
-  'g-30': {
-    candidates: [
-      ...VENUE_PHOTO_CANDIDATES['gattopardo-milano'],
-      '/images/guides-editorial/fiftyfive-loft.webp',
-      '/images/guides-editorial/bischeri-gala.webp',
-      '/images/guides-editorial/pineta-vip.webp',
-      '/images/venues/editorial/03-milano-dress-code-door-policy.webp',
-    ],
-    allowFaqPlate: false,
-  },
+
   'g-32': {
     candidates: [
       ...VENUE_PHOTO_CANDIDATES['voya-rooftop-milan'],
@@ -1558,7 +1524,6 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
   'g-36': {
     candidates: [
       ...VENUE_PHOTO_CANDIDATES['church-81'],
-      '/images/guides-editorial/gattopardo-nave.webp',
       '/images/guides-editorial/bischeri-dinner.webp',
       '/images/guides-editorial/bischeri-gala.webp',
       '/images/guides-editorial/tom-milano-dinner.webp',
@@ -1991,7 +1956,6 @@ const THEME_CANDIDATES = {
     '/images/guides-editorial/voya-rooftop-20f.webp',
     '/images/guides-editorial/ceresio-pool-dusk.webp',
     '/images/guides-editorial/just-me-vip-table.webp',
-    '/images/guides-editorial/gattopardo-nave.webp',
   ],
   rooftop: [
     '/images/guides-editorial/ceresio-pool-dusk.webp',
@@ -2006,7 +1970,6 @@ const THEME_CANDIDATES = {
   dinner: [
     '/images/guides-editorial/bischeri-gala.webp',
     '/images/guides-editorial/fiftyfive-loft.webp',
-    '/images/guides-editorial/gattopardo-nave.webp',
     '/images/guides-editorial/tom-milano-dinner.webp',
     '/images/guides-editorial/bischeri-dinner.webp',
     '/images/guides-editorial/pineta-vip.webp',
@@ -2031,7 +1994,6 @@ const THEME_CANDIDATES = {
   ],
   clubbing: [
     '/images/guides-editorial/just-me-pavilion.webp',
-    '/images/guides-editorial/gattopardo-nave.webp',
     '/images/guides-editorial/voya-rooftop-20f.webp',
     '/images/guides-editorial/aria-garden.webp',
     '/images/guides-editorial/just-me-vip-table.webp',
@@ -2138,7 +2100,6 @@ const EXPLORER_ITEM_VENUE_POOL_MAP: Record<string, string[]> = {
   repvblic: VENUE_PHOTO_CANDIDATES['repvblic-milano'],
   aria: VENUE_PHOTO_CANDIDATES['aria-club-milano'],
   '55-milano': VENUE_PHOTO_CANDIDATES['55-milano'],
-  gattopardo: VENUE_PHOTO_CANDIDATES['gattopardo-milano'],
   'the-club': VENUE_PHOTO_CANDIDATES['the-club-milano'],
   hollywood: VENUE_PHOTO_CANDIDATES['hollywood-club-milano'],
   '11clubroom': VENUE_PHOTO_CANDIDATES['11-clubroom'],
@@ -2234,7 +2195,6 @@ export function resolveDistinctGuidePageMedia(
 const CARD_COVER_POOL = [
   '/images/guides-editorial/just-me-pavilion.webp',
   '/images/guides-editorial/ceresio-pool-dusk.webp',
-  '/images/guides-editorial/gattopardo-nave.webp',
   '/images/guides-editorial/voya-rooftop-20f.webp',
   '/images/guides-editorial/aria-garden.webp',
   '/images/guides-editorial/bischeri-gala.webp',

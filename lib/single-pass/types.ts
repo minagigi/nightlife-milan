@@ -49,7 +49,6 @@ export type SinglePassVenueId =
   | '55-milano'
   | 'tom-milano'
   | 'carlsberg-ol'
-  | 'il-gattopardo'
   | 'aprica-world-winter-week'
   | 'noir-lissone'
   | 'nepentha-milano'

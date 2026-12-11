@@ -64,7 +64,7 @@ test('main files (every language): languages, partners in order, every venue, ev
     pos.forEach((p, i) => assert.ok(p > 0, `${l}: missing partner ${order[i]}`));
     assert.deepEqual([...pos].sort((a, b) => a - b), pos, l);
     for (const v of mockVenues) {
-      if (/gattopardo|terrazza/i.test(v.slugs.en)) continue;
+      if (/terrazza/i.test(v.slugs.en)) continue;
       assert.ok(text.includes(venueUrl(v.slugs.en)), `${l}: missing venue ${v.slugs.en}`);
     }
     for (const c of CAPODANNO_EVENTS) assert.ok(text.includes(`${SITE}${capodannoEventPath(c.slug, l)}`), `${l}: missing NYE ${c.slug}`);

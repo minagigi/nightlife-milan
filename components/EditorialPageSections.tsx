@@ -561,7 +561,6 @@ export default function EditorialPageSections({ locale, path }: Props) {
           { name: '5. Voya Rooftop Milan (20° Piano)', venueId: 'v-voya', desc: 'Viale Achille Papa 30 · Sky Lounge panoramico a 85m d’altezza con vetrate 360° aperto tutto l’anno' },
           { name: '6. Repvblic Milano', venueId: 'v-repvblic', desc: 'Piazza della Repubblica 12 · Boutique club d’élite casa del celebre Dirty Monday e dei weekend House/Urban' },
           { name: 'Armani Privé Milano', venueId: 'v-armani-prive', desc: 'Via Gastone Pisoni 1 · Il boutique club di Giorgio Armani sotto Nobu Milano nel Quadrilatero della Moda' },
-          { name: 'Il Gattopardo Milano', venueId: 'v-gattopardo', desc: 'Via Piero della Francesca 47 (Sempione) · Chiesa sconsacrata monumentale, Dinner Show & Clubbing' },
           { name: '11Clubroom Milano', venueId: 'v-11clubroom', desc: 'Via Alessio di Tocqueville 11 · Salotto internazionale R&B, Hip-Hop & Afro House in Corso Como' },
           { name: 'Tocqueville 13 Milano', venueId: 'v-tocqueville', desc: 'Via Alessio di Tocqueville 13 · Superclub su 2 livelli con Singing Dinner Show & Console LED' },
           { name: 'Hollywood Rythmoteque', venueId: 'v-hollywood', desc: 'Corso Como 15 · Icona storica aperta 7 sere su 7 tra model night e feste internazionali' },
@@ -584,7 +583,6 @@ export default function EditorialPageSections({ locale, path }: Props) {
       {
         title: '3. Dinner Show, Cene Cantate, Aperitivi & Cocktail Club',
         items: [
-          { name: 'Il Gattopardo Milano', venueId: 'v-gattopardo', desc: 'Via Piero della Francesca 47 · Chiesa sconsacrata di inizio ’900 con lampadario monumentale, dinner show e club' },
           { name: 'MIB Milano (Piazza Affari)', venueId: 'v-mibmilano', desc: 'Via Gaetano Negri 10 · Live Dinner Show cantato e discoteca di fronte a Palazzo Mezzanotte (Duomo)' },
           { name: 'Church 81 Milano', venueId: 'v-church81', desc: 'Via Enrico Pestalozzi 10 (Navigli) · Cena spettacolo scenografica e tavoli bottiglia da 200€' },
           { name: 'Loolapaloosa Corso Como', venueId: 'v-loolapaloosa', desc: 'Corso Como 15 · Dal Royal Aperitivo delle 19:00 al party cantato sul bancone fino alle 04:30' },
@@ -622,7 +620,6 @@ export default function EditorialPageSections({ locale, path }: Props) {
           { name: '5. Voya Rooftop Milan (20th Floor)', venueId: 'v-voya', desc: 'Viale Achille Papa 30 · Panoramic 85m sky lounge with 360-degree glass walls open year-round' },
           { name: '6. Repvblic Milan', venueId: 'v-repvblic', desc: 'Piazza della Repubblica 12 · Boutique dark-luxury club home to Dirty Monday and House/Urban weekends' },
           { name: 'Armani Privé Milan', venueId: 'v-armani-prive', desc: 'Via Gastone Pisoni 1 · Giorgio Armani’s ultra-exclusive boutique club beneath Nobu Milano' },
-          { name: 'Il Gattopardo Milan', venueId: 'v-gattopardo', desc: 'Via Piero della Francesca 47 (Sempione) · Iconic deconsecrated church, luxury Dinner Show & Club' },
           { name: '11Clubroom Milan', venueId: 'v-11clubroom', desc: 'Via Alessio di Tocqueville 11 · International R&B, Hip-Hop & Afro House velvet lounge off Corso Como' },
           { name: 'Tocqueville 13 Milan', venueId: 'v-tocqueville', desc: 'Via Alessio di Tocqueville 13 · Two-level superclub with Singing Dinner Show & 360° LED Console' },
           { name: 'Hollywood Rythmoteque', venueId: 'v-hollywood', desc: 'Corso Como 15 · Iconic celebrity & model club open 7 nights a week since 1986' },
@@ -645,7 +642,6 @@ export default function EditorialPageSections({ locale, path }: Props) {
       {
         title: '3. Singing Dinner Shows, Aperitivo Gardens & Party Bars',
         items: [
-          { name: 'Il Gattopardo Milan', venueId: 'v-gattopardo', desc: 'Via Piero della Francesca 47 · Early-1900s deconsecrated church with giant crystal chandelier & dinner show' },
           { name: 'MIB Milan (Piazza Affari)', venueId: 'v-mibmilano', desc: 'Via Gaetano Negri 10 · Live singing dinner show & nightclub facing the Italian Stock Exchange near Duomo' },
           { name: 'Church 81 Milan', venueId: 'v-church81', desc: 'Via Enrico Pestalozzi 10 (Navigli) · Gothic-vault theatrical dinner show & accessible €200+ VIP tables' },
           { name: 'Loolapaloosa Corso Como', venueId: 'v-loolapaloosa', desc: 'Corso Como 15 · From 19:00 aperitivo to legendary bar-top dancing until 04:30 AM' },

@@ -32,14 +32,11 @@ export interface ClubbingLocalePack {
       tocquevilleNye: string;
     };
   };
-  gattopardoCitylife: {
-    gattopardoDetail: string;
+  citylifeSempione: {
     voyaDetail: string;
     fiftyFiveRepvblicDetail: string;
     tierRows: [string, string, string, string][];
     ctas: {
-      gattopardoClub: string;
-      gattopardoNye: string;
       voyaClub: string;
       repvblicNye: string;
       fiftyFiveNye: string;
@@ -110,7 +107,6 @@ export interface ClubbingLocalePack {
     elevenRates: string;
     tocquevilleRates: string;
     tomRates: string;
-    gattopardoRates: string;
     gardaRates: string;
     dressSmartChic: string;
     dressBlackTie: string;

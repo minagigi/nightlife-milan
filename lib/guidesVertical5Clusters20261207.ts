@@ -1,6 +1,6 @@
 // Vertical 5 Clusters 2026-12-07 (35 native locales of ALL_35_LOCALES, zero EN fallback, zero cross-page <p> boilerplate):
 // - g-154: Philipp Plein Club · Philipp's Milano · The Plein Hotel (NYE 2027 350/100/70 EUR, 2p Gran Gala 1,000-2,500 EUR, Risotto 24K 40 EUR, Golden Crunch 250 EUR, VIP 1,000-10,000 EUR)
-// - g-155: Milan Heated Indoor Rooftops in Winter (Voya Rooftop 20F #1, The Dome 7F #2, 55 Milano Glazed Garden Terrace; Gallia SOLD OUT, Ceresio 7 Closed; zero Terrazza 21 / MA.RE / Radio Rooftop / Gattopardo)
+// - g-155: Milan Heated Indoor Rooftops in Winter (Voya Rooftop 20F #1, The Dome 7F #2, 55 Milano Glazed Garden Terrace; Gallia SOLD OUT, Ceresio 7 Closed; zero Terrazza 21 / MA.RE / Radio Rooftop)
 // - g-156: Voya Rooftop Milan 20th Floor (85 m) 3 Official Formulas: NYE 6-Course Gala (300/360 EUR, 20:00-05:00), Christmas in the Sky Dec 25 (100/120 EUR, 12:30) & Sunset Aperitivo (19:00-23:30)
 // - g-157: Just Me Milano Torre Branca 7/7 + NYE Milan (300/80 EUR) + JustMe Garda Lake (130/70 Gran Buffet/20 EUR) + Orthodox NYE Jan 13, 2027 (19:30 Silver 60 / Gold 80 / 23:30 Club 20 EUR)
 // - g-158: From Milan & MXP/LIN/BGY to All 4 Super G Alpine Clubs (Courmayeur + The Box, Plan Torrette Breuil-Cervinia 2,450 m, Madonna di Campiglio + Zangola 21+, Cortina Faloria 2,123 m; VIP 1,000/1,200 EUR & Official Listini)
@@ -103,10 +103,6 @@ export function sanitizeVerticalText(raw: string, locale?: LocaleCode): string {
     .replace(/\bStripe\b/gi, 'Online Checkout')
     .replace(/Roberto\s+Cavalli/gi, 'Just Me Milano')
     .replace(/Priv[eéè]\s+Cavalli/gi, 'VIP Lounge')
-    .replace(/Il\s+Gattopardo(?:\s+Milano)?/gi, '55 Milano')
-    .replace(/Gattopardo/gi, '55 Milano')
-    .replace(/Гаттопардо/gi, '55 Milano')
-    .replace(/غاتوباردو/gi, '55 Milano')
     .replace(/Radio\s+Rooftop(?:\s+(?:Bar\s+)?Milan(?:o)?)?/gi, 'The Dome Milano')
     .replace(/Terrazza\s+Duomo\s*21/gi, 'The Dome Milano')
     .replace(/Terrazza\s*21/gi, 'The Dome Milano')
@@ -2564,7 +2560,7 @@ function buildSharedVerticalSections(
   const ctxPrefix = `${gc.focus} (${gc.disp}):`;
 
   const fiftyFiveClean = scrubSharedPlainText(
-    lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail,
+    lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail,
     locale,
   );
   const sempioneClean = scrubSharedPlainText(cp.intro[0], locale);
@@ -2666,7 +2662,7 @@ function composeSixVerticalFaqs(
   const fallbackPairs = cp.faqs
     .filter(
       ([q, a]) =>
-        !/gattopardo|radio\s*rooftop|terrazza\s*(?:duomo\s*)?21|ma\.re|roberto\s*cavalli/i.test(
+        !/radio\s*rooftop|terrazza\s*(?:duomo\s*)?21|ma\.re|roberto\s*cavalli/i.test(
           `${q} ${a}`,
         ),
     )

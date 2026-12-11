@@ -120,10 +120,6 @@ const venueTitles: Record<string, { en: string; it: string }> = {
     en: 'MIB Milan | Dinner Show, VIP Tables & Booking 2026/2027 | Piazza Affari',
     it: 'MIB Milano | Dinner Show, Tavoli VIP & Prenotazioni 2026/2027 | Piazza Affari',
   },
-  'v-gattopardo': {
-    en: 'Gattopardo Milan | Deconsecrated Church Club, Table Prices & Nights 2026/2027',
-    it: 'Gattopardo Milano | Club in Ex Chiesa, Prezzi Tavoli & Serate 2026/2027',
-  },
   'v-terrazza21': {
     en: 'Terrazza Duomo 21 Milan | Duomo View Aperitivo & Rooftop Reservations 2026/2027',
     it: 'Terrazza Duomo 21 Milano | Aperitivo Vista Duomo & Prenotazioni Rooftop 2026/2027',
@@ -242,10 +238,6 @@ const venueKeywords: Record<string, { en: string[]; it: string[] }> = {
   'v-mibmilano': {
     en: ['mib milan', 'mib milano dinner show', 'mib milan vip table', 'piazza affari nightclub milan', 'mib milan prices 2026', 'dinner show duomo milan'],
     it: ['mib milano', 'mib dinner show', 'tavolo vip mib milano', 'discoteca piazza affari milano', 'prezzi mib 2026', 'cena spettacolo centro milano'],
-  },
-  'v-gattopardo': {
-    en: ['gattopardo milan', 'gattopardo club church milan', 'gattopardo table prices', 'gattopardo piero della francesca', 'ex church nightclub milan', 'gattopardo dress code'],
-    it: ['gattopardo milano', 'gattopardo club chiesa milano', 'prezzi tavoli gattopardo', 'gattopardo piero della francesca', 'discoteca ex chiesa milano', 'gattopardo dress code'],
   },
   'v-terrazza21': {
     en: ['terrazza duomo 21 milan', 'terrazza 21 duomo view', 'terrazza 21 aperitivo milan', 'rooftop bar duomo milan 2026', 'terrazza 21 booking', 'milan cathedral rooftop bar'],
@@ -950,76 +942,6 @@ const clubContent: Record<string, { en: ClubEditorialData; it: ClubEditorialData
       ],
     },
   },
-  'v-gattopardo': {
-    en: {
-      tagline: 'Deconsecrated Church Club in Sempione | Royal Aperitivo, Dinner Show & Chandelier VIP Tables',
-      highlights: [
-        'Housed inside a historic early-1900s deconsecrated church at Via Piero della Francesca 47 crowned by a monumental crystal chandelier',
-        'Two-level VIP table architecture: main nave dancefloor beneath the arches and elevated apse mezzanine privé',
-        'Weekly aperitivo & club formats every Friday and Saturday plus university / corporate private events',
-        'Confirmed New Year’s Eve 2027 VIP tables from €600 per person minimum spend (100% bottle spending credit inside the venue)',
-      ],
-      musicStyle: 'Theatrical Dinner Show, Vocal House, Commercial Dance & 90s/2000s Sing-Along Anthems',
-      crowdProfile: '23-45 | Smart Milanese locals, university graduates, international guests & upscale group celebrations',
-      bestNights: 'Friday & Saturday Theatrical Aperitivo (20:00), Dinner Show & Clubbing + New Year’s Eve Dec 31 Gala (22:30-05:00)',
-      nearestMetro: 'M5 Purple Line Gerusalemme or Domodossola FN (3 min walk to Via Piero della Francesca 47)',
-      pricingTable: [
-        { zone: 'Royal Aperitivo Buffet (from 20:00)', price: '€20 - €25 / person', details: 'Reserved table for aperitivo beneath the frescoed church arches with 1 drink included' },
-        { zone: 'Evening Club Admission (Guestlist / Door)', price: 'From €20 / €28 - €33', details: 'Weekend club entry with 1 drink included via nominal concierge accreditation' },
-        { zone: 'Main Nave Dancefloor VIP Table', price: '€300 - €500 (5-8 guests)', details: '100% minimum spending credit in bottles directly under the central crystal chandelier' },
-        { zone: 'Elevated Apse Mezzanine Privé', price: '€600 - €1,200 (8-12 guests)', details: 'Panoramic mezzanine VIP tables overlooking the entire deconsecrated nave' },
-        { zone: 'New Year’s Eve 2027 (Dec 31 · 22:30-05:00)', price: '€600 / person min. spend', details: '100% prepayment covering priority entry and full venue bottle spending credit' },
-      ],
-      insiderTips: [
-        'Door policy is strictly sartorial at Il Gattopardo: collared shirt recommended for men, no sportswear, hoodies, or ripped denim.',
-        'For graduation parties or groups of 8-20 friends, combine the 20:00 Royal Aperitivo table with an Elevated Mezzanine Privé upgrade before 23:30.',
-      ],
-      faqs: [
-        {
-          q: 'How much are entry prices and VIP tables at Il Gattopardo Milan?',
-          a: 'Weekly Royal Aperitivo starts at €20-€25 and club admission starts from €20; weekend Main Nave VIP tables run €300-€500 while Mezzanine Privé tables range €600-€1,200 (all 100% bottle credit). On New Year’s Eve (Dec 31), VIP tables are €600 per person minimum spend.',
-        },
-        {
-          q: 'What is the dress code for Il Gattopardo Milan?',
-          a: 'Smart Evening / Collared Chic: men are expected to wear a collared shirt or smart jacket with leather shoes or clean dress sneakers; athletic wear and shorts are refused at the door.',
-        },
-      ],
-    },
-    it: {
-      tagline: 'Discoteca in Ex Chiesa Sconsacrata (Sempione) | Royal Aperitivo, Dinner Show & Tavoli sotto il Lampadario',
-      highlights: [
-        'Ospitato in una suggestiva chiesa sconsacrata di inizio Novecento in Via Piero della Francesca 47 con lampadario monumentale di cristallo',
-        'Due livelli per i tavoli VIP: navata centrale in pista e balconata rialzata nell’abside',
-        'Programmazione settimanale ogni Venerdì e Sabato tra aperitivo, dinner show e club fino alle 04:30',
-        'Capodanno 2027 confermato: tavoli VIP ufficiali da 600€ a persona di minimum spending',
-      ],
-      musicStyle: 'Dinner Show Scenografico, Vocal House, Commercial Dance e Hit Cantate 90/2000',
-      crowdProfile: '23-45 anni | Pubblico milanese curato, feste di laurea, compleanni eleganti e clientela internazionale',
-      bestNights: 'Venerdì e Sabato (Aperitivo dalle 20:00, Cena Spettacolo e Club) + Capodanno 31 Dicembre (22:30-05:00)',
-      nearestMetro: 'M5 Lilla Gerusalemme o Domodossola FN (3 minuti a piedi da Via Piero della Francesca 47)',
-      pricingTable: [
-        { zone: 'Royal Aperitivo & Tavolo d’Appoggio (dalle 20:00)', price: '20€ - 25€ / persona', details: 'Tavolo riservato sotto le volte affrescate con buffet curato e 1 drink incluso' },
-        { zone: 'Ingresso Serata / Dopocena (Lista o Porta)', price: 'Da 20€ / 28€ - 33€', details: 'Accesso discoteca nel weekend con accredito nominale via Concierge' },
-        { zone: 'Tavolo VIP Navata Centrale (Pista)', price: '300€ - 500€ (5-8 ospiti)', details: '100% credito spendibile al tavolo direttamente sotto il grande lampadario di cristallo' },
-        { zone: 'Tavolo Balconata Privé Abside', price: '600€ - 1.200€ (8-12 ospiti)', details: 'Area panoramica rialzata con vista privilegiata su tutta la navata centrale' },
-        { zone: 'Capodanno 2027 (31 Dicembre · 22:30-05:00)', price: '600€ a persona min. spending', details: 'Prepagamento 100% comprensivo di booking, ingresso prioritario e credito al tavolo' },
-      ],
-      insiderTips: [
-        'Il dress code al Gattopardo è elegante con selezione curata: camicia con colletto per gli uomini, scarpe curate e niente abbigliamento sportivo.',
-        'Per feste di laurea o gruppi da 8 a 20 ospiti, prenota il tavolo dalle 20:30 per l’aperitivo in navata mantenendo l’opzione bottiglia per il dopocena.',
-      ],
-      faqs: [
-        {
-          q: 'Quanto costano ingresso e tavoli VIP al Gattopardo Milano?',
-          a: 'Nel weekend il Royal Aperitivo parte da 20-25€ e l’ingresso club da 20€; i tavoli in navata partono da 300-500€ mentre la Balconata Privé va da 600€ a 1.200€ spendibili in bottiglie. Per Capodanno 2027 il listino ufficiale partner è 600€ a persona di minimum spending.',
-        },
-        {
-          q: 'Qual è il dress code richiesto al Gattopardo Milano?',
-          a: 'Elegante / Smart Chic rigoroso: per uomo è consigliata camicia con colletto (niente felpe sportive, tute o jeans troppo strappati). La prenotazione nominale su WhatsApp +39 351 912 7047 accelera l’ingresso.',
-        },
-      ],
-    },
-  },
   'v-philipps': {
     en: {
       tagline: "Haute-Couture Restaurant, The Philipp's Show & Midnight Luxury Club Inside The Plein Hotel (Via Daniele Manin 21)",
@@ -1563,7 +1485,6 @@ export default async function ClubPage({ params }: Props) {
     'v-11clubroom': '11clubroom',
     'v-church81': 'church81',
     'v-mibmilano': 'mibmilano',
-    'v-gattopardo': 'gattopardo',
     'v-terrazza21': 'terrazza21',
     'v-theclub': 'theclub'
   };
@@ -1645,7 +1566,7 @@ export default async function ClubPage({ params }: Props) {
 
   const isWhatsAppOnlyVenue = [
     'v-voya', 'v-55milano', 'v-repvblic', 'v-11clubroom', 'v-church81', 'v-mibmilano',
-    'v-gattopardo', 'v-terrazza21', 'v-theclub', 'v-tocqueville', 'v-alcatraz', 'v-fabrique', 'v-amnesia',
+    'v-terrazza21', 'v-theclub', 'v-tocqueville', 'v-alcatraz', 'v-fabrique', 'v-amnesia',
     'v-bobino', 'v-magazzini', 'v-hollywood', 'v-carlsbergol', 'v-tom', 'v-bischeri', 'v-pelledoca',
   ].includes(venue.id);
 
@@ -1700,7 +1621,6 @@ export default async function ClubPage({ params }: Props) {
     'v-voya': 'citylife-portello',
     'v-justme': 'parco-sempione',
     'v-55milano': 'parco-sempione',
-    'v-gattopardo': 'parco-sempione',
     'v-pineta': 'corso-como',
     'v-repvblic': 'corso-como',
     'v-tocqueville': 'corso-como',

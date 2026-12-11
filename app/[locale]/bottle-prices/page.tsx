@@ -148,17 +148,6 @@ const bottleData: Record<string, {
     bestForIt: 'Quadrilatero della Moda, serate VIP',
     tier: 'luxury',
   },
-  'v-gattopardo': {
-    standardBottle: '€160-200',
-    premiumBottle: '€250-350',
-    champagneEntry: '€250-350',
-    champagnePremium: '€500-900',
-    tableMinWeekday: '€400',
-    tableMinWeekend: '€600',
-    bestFor: 'Deconsecrated church setting, gala & commercial nights',
-    bestForIt: 'Chiesa sconsacrata monumentale, serate eleganti',
-    tier: 'luxury',
-  },
   'v-playclub': {
     standardBottle: '€120-160',
     premiumBottle: '€200-280',
@@ -199,7 +188,7 @@ export default async function BottlePricesPage({ params }: Props) {
   const isIt = locale === 'it';
   const lp = localePrefix(locale);
 
-  const venueOrder = ['v-justme', 'v-pineta', 'v-aria', 'v-55milano', 'v-voya', 'v-repvblic', 'v-armani-prive', 'v-gattopardo', 'v-playclub', 'v-hollywood'];
+  const venueOrder = ['v-justme', 'v-pineta', 'v-aria', 'v-55milano', 'v-voya', 'v-repvblic', 'v-armani-prive', 'v-playclub', 'v-hollywood'];
   const venuesWithPrices = mockVenues
     .filter(v => bottleData[v.id])
     .sort((a, b) => venueOrder.indexOf(a.id) - venueOrder.indexOf(b.id));

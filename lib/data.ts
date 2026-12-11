@@ -26,6 +26,8 @@ import { applyGscGuidesBatch20261207S1 } from '@/lib/guidesGscBatch20261207S1';
 import { applyPartnerBoost20261207 } from '@/lib/guidesPartnerBoost20261207';
 import { applyVertical5Clusters20261207 } from '@/lib/guidesVertical5Clusters20261207';
 import { applyGscGuidesBatch20261208S1 } from '@/lib/guidesGscBatch20261208S1';
+import { applyGscGuidesBatch20261208S3 } from '@/lib/guidesGscBatch20261208S3';
+import { applyGscGuidesBatch20261209S1 } from '@/lib/guidesGscBatch20261209S1';
 import { renderVoyaNyeMenuEditorialHtml } from '@/lib/capodanno/voya35';
 import {
   TEMPORARILY_HIDDEN_VENUE_IDS,
@@ -293,20 +295,20 @@ export const mockZones: Zone[] = [
     name: 'CityLife, Portello & Sempione Nord',
     vibe: 'Skyline Rooftops & Dinner Show Institutions',
     description: {
-      en: 'Futuristic towers meet historic converted tram depots along Via Piero della Francesca. Home to #4 Priority 55 Milano (1,000 sqm Apericena & Dinner Show), #5 Priority Voya Rooftop (20th floor skyline lounge), and Gattopardo.',
-      it: 'I grattacieli futuristici incontrano gli storici depositi di Via Piero della Francesca. Casa del #4 Priorità 55 Milano (1.000 mq di Apericena e Dinner Show), del #5 Priorità Voya Rooftop (20° piano vista skyline) e del Gattopardo.'
+      en: 'Futuristic towers meet historic converted tram depots along Via Piero della Francesca. Home to #4 Priority 55 Milano (1,000 sqm Apericena & Dinner Show), #5 Priority Voya Rooftop (20th floor skyline lounge).',
+      it: 'I grattacieli futuristici incontrano gli storici depositi di Via Piero della Francesca. Casa del #4 Priorità 55 Milano (1.000 mq di Apericena e Dinner Show), del #5 Priorità Voya Rooftop (20° piano vista skyline).'
     },
     image: '/images/pillars/zone-13.webp',
     stats: '5 Clubs, 4 Sky Lounges',
     slug: 'citylife-portello',
-    tags: ['#VoyaRooftop', '#55Milano', '#Gattopardo', '#DinnerShow'],
+    tags: ['#VoyaRooftop', '#55Milano', '#DinnerShow'],
     metaTitle: {
       en: 'CityLife, Portello & Piero della Francesca Nightlife | Milan 2026/2027',
       it: 'Locali CityLife, Portello e Via Piero della Francesca | Guida 2026/2027'
     },
     metaDescription: {
-      en: 'Guide to CityLife, Portello and Via Piero della Francesca nightlife: Voya Rooftop 20th floor, 55 Milano XXL Apericena & Dinner Show, and Gattopardo.',
-      it: 'Guida ai locali di CityLife, Portello e Via Piero della Francesca: Voya Rooftop al 20° piano, 55 Milano Apericena XL & Dinner Show e Gattopardo.'
+      en: 'Guide to CityLife, Portello and Via Piero della Francesca nightlife: Voya Rooftop 20th floor, 55 Milano XXL Apericena & Dinner Show.',
+      it: 'Guida ai locali di CityLife, Portello e Via Piero della Francesca: Voya Rooftop al 20° piano, 55 Milano Apericena XL & Dinner Show.'
     }
   },
   {
@@ -335,23 +337,6 @@ export const mockZones: Zone[] = [
 // Mock Data for Venues
 import { venuesData, allVenuesIncludingTemporarilyHidden } from './venuesData';
 
-if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-gattopardo')) {
-  for (const z of mockZones) {
-    if (z.id === MilanZone.CITY_LIFE) {
-      z.tags = z.tags.filter((tag) => !/gattopardo/i.test(tag));
-      z.description.en = z.description.en.replace(/,\s*and Gattopardo\./g, '.');
-      if (z.description.it) {
-        z.description.it = z.description.it.replace(/\s+e del Gattopardo\./g, '.');
-      }
-      if (z.metaDescription) {
-        z.metaDescription.en = z.metaDescription.en.replace(/,\s*and Gattopardo\./g, '.');
-        if (z.metaDescription.it) {
-          z.metaDescription.it = z.metaDescription.it.replace(/\s+e Gattopardo\./g, '.');
-        }
-      }
-    }
-  }
-}
 
 if (TEMPORARILY_HIDDEN_VENUE_IDS.has('v-terrazza21')) {
   for (const z of mockZones) {
@@ -672,42 +657,6 @@ const RAW_MOCK_EVENTS: Event[] = [
       slug: { en: "volt-saturday-techno-20-06-2026", it: "volt-sabato-techno-20-06-2026" }
     },
     image: "/images/events/weekly-posters/volt-club-resident-weekly.webp",
-  },
-
-  // ─── GATTOPARDO ────────────────────────────────────────────────────────────
-  {
-    id: "e-gattopardo-0606",
-    venueId: "v-gattopardo",
-    genre: [MusicGenre.HOUSE, MusicGenre.COMMERCIAL],
-    dateISO: "2026-11-21T22:00:00+02:00",
-    endDateISO: "2026-11-22T04:00:00+02:00",
-    pricing: { entry: 28, currency: "EUR", tableMinSpend: 500 },
-    localizedContent: {
-      title: { en: "Saturday at Gattopardo", it: "Sabato al Gattopardo" },
-      shortDescription: {
-        en: "An exclusive Saturday in Milan's most beautiful ex-church venue. House and dance music under the crystal chandelier. Collar required for men.",
-        it: "Un sabato esclusivo nel più bel locale in ex chiesa di Milano. Musica house e dance sotto il lampadario di cristallo. Camicia obbligatoria per gli uomini."
-      },
-      slug: { en: "gattopardo-saturday-06-06-2026", it: "gattopardo-sabato-06-06-2026" }
-    },
-    image: "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
-  },
-  {
-    id: "e-gattopardo-0612",
-    venueId: "v-gattopardo",
-    genre: [MusicGenre.HOUSE, MusicGenre.COMMERCIAL],
-    dateISO: "2026-11-28T22:00:00+02:00",
-    endDateISO: "2026-11-29T04:00:00+02:00",
-    pricing: { entry: 33, currency: "EUR", tableMinSpend: 500 },
-    localizedContent: {
-      title: { en: "Friday at Gattopardo", it: "Venerdì al Gattopardo" },
-      shortDescription: {
-        en: "Gattopardo's Friday night. Impeccably dressed crowd, velvet interiors, and house music at Via Piero della Francesca 47. Collar required for men.",
-        it: "Il venerdì al Gattopardo. Pubblico impeccabilmente vestito, interni in velluto e musica house in Via Piero della Francesca 47. Camicia obbligatoria."
-      },
-      slug: { en: "gattopardo-friday-12-06-2026", it: "gattopardo-venerdi-12-06-2026" }
-    },
-    image: "/images/events/weekly-posters/gattopardo-milano-weekly.webp",
   },
 
   // ─── ARMANI PRIVÉ ──────────────────────────────────────────────────────────
@@ -1812,8 +1761,8 @@ export const mockGuides: Guide[] = [
           it: "2. Dress Code per Categoria di Locale: Luxury, Corso Como, Rooftop e Techno"
         },
         content: {
-          en: "<p>Not every Milan club requires the same uniform. Match your outfit to the venue's specific aesthetic:</p><ul><li><strong>Tier 1 — Haute Couture & Luxury Flagships (Just Me Milano, Armani/Privé, Gattopardo):</strong> Strictly Elegant. Men must wear a collared shirt (white, black, or dark silk/cotton), blazer or tailored jacket, formal trousers or dark tailored chinos, and leather dress shoes. Women wear cocktail dresses, tailored jumpsuits, or evening separates with heels or dressy flats. Zero running sneakers, zero hoodies, zero caps.</li><li><strong>Tier 2 — Dinner Show, Corso Como & Garden Clubs (Pineta Club, Aria Club, 55 Milano, Tocqueville 13, 11Clubroom, Hollywood):</strong> Smart Chic & Glamour. Men can wear a collared shirt or a fine-knit cashmere/merino polo under a jacket with dark slim trousers and minimalist leather shoes. Women opt for chic two-piece sets, mini/midi dresses, or leather blazer combinations.</li><li><strong>Tier 3 — Panoramic Rooftops (Voya Rooftop 20th Floor, Ceresio 7):</strong> Smart Elegant Aperitivo. Linen or cotton shirts in warm months, turtleneck + blazer in autumn/winter. Clean minimalist leather sneakers (e.g., Common Projects) are tolerated at sunset aperitivo, though loafers remain superior after 22:30.</li><li><strong>Tier 4 — Underground Techno & Warehouses (Volt Club, Magazzini Generali, Amnesia, Fabrique):</strong> Total Black & Minimal Streetwear. Monochrome black T-shirts, cargo or wide-leg dark trousers, combat boots or dark sneakers built for 6 hours of dancing. Avoid formal suits here—they look out of place.</li></ul>",
-          it: "<p>Non tutte le discoteche di Milano richiedono la stessa divisa. Adatta il tuo outfit all'estetica specifica del locale:</p><ul><li><strong>Fascia 1 — Luxury Flagship & Alta Moda (Just Me Milano, Armani/Privé, Gattopardo):</strong> Rigorosamente Elegante. Per l'uomo sono obbligatori camicia con colletto (bianca, nera o scura), blazer o giacca sartoriale, pantalone elegante e scarpa in pelle o mocassino. Per la donna abito da cocktail, tailleur pantalone o jumpsuit elegante con tacco o stivale curato. Vietate sneakers sportive, felpe e cappellini.</li><li><strong>Fascia 2 — Dinner Show, Corso Como & Garden Club (Pineta Club, Aria Club, 55 Milano, Tocqueville 13, 11Clubroom, Hollywood):</strong> Smart Chic & Glamour. L'uomo entra perfettamente con camicia o polo in maglia fine sotto la giacca, jeans scuri privi di strappi e calzature in pelle pulite.</li><li><strong>Fascia 3 — Rooftop Panoramici (Voya Rooftop 20° Piano, Ceresio 7):</strong> Smart Elegant da Terrazza. Camicia o dolcevita sartoriale con giacca in autunno/inverno; ammesse sneakers minimaliste in pelle liscia durante l'aperitivo al tramonto, ma il mocassino resta preferito nel dopocena.</li><li><strong>Fascia 4 — Techno & Warehouse (Volt Club, Magazzini Generali, Amnesia, Fabrique):</strong> Total Black & Minimal Clubwear. T-shirt nera, pantaloni scuri comodi e sneakers scure o stivali per ballare fino all'alba.</li></ul>"
+          en: "<p>Not every Milan club requires the same uniform. Match your outfit to the venue's specific aesthetic:</p><ul><li><strong>Tier 1 — Haute Couture & Luxury Flagships (Just Me Milano, Armani/Privé):</strong> Strictly Elegant. Men must wear a collared shirt (white, black, or dark silk/cotton), blazer or tailored jacket, formal trousers or dark tailored chinos, and leather dress shoes. Women wear cocktail dresses, tailored jumpsuits, or evening separates with heels or dressy flats. Zero running sneakers, zero hoodies, zero caps.</li><li><strong>Tier 2 — Dinner Show, Corso Como & Garden Clubs (Pineta Club, Aria Club, 55 Milano, Tocqueville 13, 11Clubroom, Hollywood):</strong> Smart Chic & Glamour. Men can wear a collared shirt or a fine-knit cashmere/merino polo under a jacket with dark slim trousers and minimalist leather shoes. Women opt for chic two-piece sets, mini/midi dresses, or leather blazer combinations.</li><li><strong>Tier 3 — Panoramic Rooftops (Voya Rooftop 20th Floor, Ceresio 7):</strong> Smart Elegant Aperitivo. Linen or cotton shirts in warm months, turtleneck + blazer in autumn/winter. Clean minimalist leather sneakers (e.g., Common Projects) are tolerated at sunset aperitivo, though loafers remain superior after 22:30.</li><li><strong>Tier 4 — Underground Techno & Warehouses (Volt Club, Magazzini Generali, Amnesia, Fabrique):</strong> Total Black & Minimal Streetwear. Monochrome black T-shirts, cargo or wide-leg dark trousers, combat boots or dark sneakers built for 6 hours of dancing. Avoid formal suits here—they look out of place.</li></ul>",
+          it: "<p>Non tutte le discoteche di Milano richiedono la stessa divisa. Adatta il tuo outfit all'estetica specifica del locale:</p><ul><li><strong>Fascia 1 — Luxury Flagship & Alta Moda (Just Me Milano, Armani/Privé):</strong> Rigorosamente Elegante. Per l'uomo sono obbligatori camicia con colletto (bianca, nera o scura), blazer o giacca sartoriale, pantalone elegante e scarpa in pelle o mocassino. Per la donna abito da cocktail, tailleur pantalone o jumpsuit elegante con tacco o stivale curato. Vietate sneakers sportive, felpe e cappellini.</li><li><strong>Fascia 2 — Dinner Show, Corso Como & Garden Club (Pineta Club, Aria Club, 55 Milano, Tocqueville 13, 11Clubroom, Hollywood):</strong> Smart Chic & Glamour. L'uomo entra perfettamente con camicia o polo in maglia fine sotto la giacca, jeans scuri privi di strappi e calzature in pelle pulite.</li><li><strong>Fascia 3 — Rooftop Panoramici (Voya Rooftop 20° Piano, Ceresio 7):</strong> Smart Elegant da Terrazza. Camicia o dolcevita sartoriale con giacca in autunno/inverno; ammesse sneakers minimaliste in pelle liscia durante l'aperitivo al tramonto, ma il mocassino resta preferito nel dopocena.</li><li><strong>Fascia 4 — Techno & Warehouse (Volt Club, Magazzini Generali, Amnesia, Fabrique):</strong> Total Black & Minimal Clubwear. T-shirt nera, pantaloni scuri comodi e sneakers scure o stivali per ballare fino all'alba.</li></ul>"
         }
       },
       {
@@ -1823,8 +1772,8 @@ export const mockGuides: Guide[] = [
           it: "3. I 7 Capi che Fanno Rimbalzare Immediatamente alla Porta (Anche con Prenotazione)"
         },
         content: {
-          en: "<p>Even guests holding a confirmed VIP Table can be denied entry if they violate safety or dress standards. Never wear:</p><ol><li><strong>Running, gym, or neon-soled sneakers</strong> (Nike Shox/TN, bulky running shoes) at luxury clubs.</li><li><strong>Ripped, distressed, or acid-wash baggy jeans</strong> at Just Me, Armani/Privé, Pineta, or Gattopardo.</li><li><strong>Tracksuits, joggers, hoodies, or sportswear jerseys</strong> (including designer tracksuits).</li><li><strong>Baseball caps, beanies, or bucket hats</strong> inside the club.</li><li><strong>Flip-flops, open sandals for men, or shorts</strong> (even in July/August).</li><li><strong>Crossbody nylon street bags / chest rigs</strong> at formal clubs (they trigger security rejection).</li><li><strong>Heavy intoxication at arrival:</strong> Milan bouncers refuse anyone visibly drunk at the door.</li></ol>",
-          it: "<p>Anche chi possiede una prenotazione Tavolo VIP può vedersi rifiutare l'accesso se viola il decoro del locale. Non indossare mai:</p><ol><li><strong>Sneakers da running, palestra o con bolle d'aria fluo</strong> (es. Nike TN/Shox) nei club eleganti.</li><li><strong>Jeans strappati, bucati o lavaggi acidi baggy</strong> da Just Me, Armani/Privé, Pineta o Gattopardo.</li><li><strong>Tute sportive, pantaloni jogger in felpa o felpe col cappuccio</strong> (anche se di alta moda).</li><li><strong>Cappellini con visiera o berretti</strong> all'interno del locale.</li><li><strong>Pantaloncini corti da uomo o infradito</strong> (vietati anche in piena estate).</li><li><strong>Marsupi a tracolla sul petto in nylon</strong> nei club luxury (vengono bloccati sistematicamente dalla sicurezza).</li><li><strong>Stato di alterazione all'arrivo:</strong> presentarsi già alticci al cordone comporta il rimbalzo immediato.</li></ol>"
+          en: "<p>Even guests holding a confirmed VIP Table can be denied entry if they violate safety or dress standards. Never wear:</p><ol><li><strong>Running, gym, or neon-soled sneakers</strong> (Nike Shox/TN, bulky running shoes) at luxury clubs.</li><li><strong>Ripped, distressed, or acid-wash baggy jeans</strong> at Just Me, Armani/Privé or Pineta.</li><li><strong>Tracksuits, joggers, hoodies, or sportswear jerseys</strong> (including designer tracksuits).</li><li><strong>Baseball caps, beanies, or bucket hats</strong> inside the club.</li><li><strong>Flip-flops, open sandals for men, or shorts</strong> (even in July/August).</li><li><strong>Crossbody nylon street bags / chest rigs</strong> at formal clubs (they trigger security rejection).</li><li><strong>Heavy intoxication at arrival:</strong> Milan bouncers refuse anyone visibly drunk at the door.</li></ol>",
+          it: "<p>Anche chi possiede una prenotazione Tavolo VIP può vedersi rifiutare l'accesso se viola il decoro del locale. Non indossare mai:</p><ol><li><strong>Sneakers da running, palestra o con bolle d'aria fluo</strong> (es. Nike TN/Shox) nei club eleganti.</li><li><strong>Jeans strappati, bucati o lavaggi acidi baggy</strong> da Just Me, Armani/Privé o Pineta.</li><li><strong>Tute sportive, pantaloni jogger in felpa o felpe col cappuccio</strong> (anche se di alta moda).</li><li><strong>Cappellini con visiera o berretti</strong> all'interno del locale.</li><li><strong>Pantaloncini corti da uomo o infradito</strong> (vietati anche in piena estate).</li><li><strong>Marsupi a tracolla sul petto in nylon</strong> nei club luxury (vengono bloccati sistematicamente dalla sicurezza).</li><li><strong>Stato di alterazione all'arrivo:</strong> presentarsi già alticci al cordone comporta il rimbalzo immediato.</li></ol>"
         }
       },
       {
@@ -1854,8 +1803,8 @@ export const mockGuides: Guide[] = [
       {
         question: { en: "Can I wear sneakers to a club in Milan?", it: "Posso indossare le sneakers in discoteca a Milano?" },
         answer: {
-          en: "At luxury clubs like Just Me, Armani/Privé, and Gattopardo, athletic or running sneakers are strictly banned—wear leather loafers, Derby shoes, or Chelsea boots. At smart-chic venues (Pineta, Aria, 55 Milano, Play Club) clean monochrome leather fashion sneakers are accepted if paired with a collared shirt and dark trousers. At techno clubs (Volt, Magazzini Generali), dark sneakers are standard.",
-          it: "Nei club di lusso come Just Me, Armani/Privé e Gattopardo le sneakers sportive o da running sono vietate: indossa mocassini, scarpe stringate o stivaletti Chelsea in pelle. Nei locali smart-chic (Pineta, Aria, 55 Milano, Play Club) sono ammesse sneakers minimaliste in pelle scura o bianca pulitissima se abbinate a camicia e pantalone lungo. Nei club techno (Volt, Magazzini Generali) le sneakers scure sono la norma."
+          en: "At luxury clubs like Just Me and Armani/Privé, athletic or running sneakers are strictly banned—wear leather loafers, Derby shoes, or Chelsea boots. At smart-chic venues (Pineta, Aria, 55 Milano, Play Club) clean monochrome leather fashion sneakers are accepted if paired with a collared shirt and dark trousers. At techno clubs (Volt, Magazzini Generali), dark sneakers are standard.",
+          it: "Nei club di lusso come Just Me e Armani/Privé le sneakers sportive o da running sono vietate: indossa mocassini, scarpe stringate o stivaletti Chelsea in pelle. Nei locali smart-chic (Pineta, Aria, 55 Milano, Play Club) sono ammesse sneakers minimaliste in pelle scura o bianca pulitissima se abbinate a camicia e pantalone lungo. Nei club techno (Volt, Magazzini Generali) le sneakers scure sono la norma."
         }
       },
       {
@@ -1986,8 +1935,8 @@ export const mockGuides: Guide[] = [
           it: "2. Tavolo Pista vs Balconata Privé vs Super Privé Console DJ: Quale Scegliere?"
         },
         content: {
-          en: "<ul><li><strong>Dancefloor Table (Tavolo Pista — €250 to €500):</strong> Located around the main dancefloor perimeter. Maximum energy, immediate contact with the crowd, lowest per-person cost (€35–€65/person). Best at <em>Pineta, Aria Club, 55 Milano, Play Club, Repvblic</em>.</li><li><strong>Elevated Privé / Balcony (Tavolo Privé — €500 to €1,200):</strong> Roped-off elevated area with plush banquettes, private security guard checking wristbands, and clearer sightlines. Best at <em>Just Me (Privé Branca), Aria Club (Privé Aria), Voya Rooftop (Window VIP), Gattopardo</em>.</li><li><strong>DJ Console Super Privé (€1,200 to €5,000+):</strong> Directly beside or behind the DJ booth. Where celebrities, footballers, fashion designers, and international VIPs sit. Includes custom sparkler bottle parades for Dom Pérignon, Cristal, Armand de Brignac, and Clase Azul.</li></ul>",
-          it: "<ul><li><strong>Tavolo Pista (€250 – €500):</strong> Posizionato a bordo pista centrale. Massima energia, contatto diretto con la festa e quota a persona super accessibile (35–65€/persona). Ideale da <em>Pineta, Aria Club, 55 Milano, Play Club, Repvblic</em>.</li><li><strong>Tavolo Privé Rialzato / Balconata (€500 – €1.200):</strong> Area rialzata delimitata da cordone con bodyguard dedicato al controllo braccialetti, divani più ampi e vista panoramica sulla sala. Perfetto da <em>Just Me (Privé Branca), Aria Club (Privé Aria), Voya Rooftop (Tavolo Vetrata) e Gattopardo</em>.</li><li><strong>Super Privé Console DJ (€1.200 – €5.000+):</strong> A fianco o dietro la console del DJ. È il palco scelto da calciatori, stilisti, ospiti internazionali e chi desidera bottle show con Dom Pérignon, Cristal, Armand de Brignac e Clase Azul.</li></ul>"
+          en: "<ul><li><strong>Dancefloor Table (Tavolo Pista — €250 to €500):</strong> Located around the main dancefloor perimeter. Maximum energy, immediate contact with the crowd, lowest per-person cost (€35–€65/person). Best at <em>Pineta, Aria Club, 55 Milano, Play Club, Repvblic</em>.</li><li><strong>Elevated Privé / Balcony (Tavolo Privé — €500 to €1,200):</strong> Roped-off elevated area with plush banquettes, private security guard checking wristbands, and clearer sightlines. Best at <em>Just Me (Privé Branca), Aria Club (Privé Aria), Voya Rooftop (Window VIP)</em>.</li><li><strong>DJ Console Super Privé (€1,200 to €5,000+):</strong> Directly beside or behind the DJ booth. Where celebrities, footballers, fashion designers, and international VIPs sit. Includes custom sparkler bottle parades for Dom Pérignon, Cristal, Armand de Brignac, and Clase Azul.</li></ul>",
+          it: "<ul><li><strong>Tavolo Pista (€250 – €500):</strong> Posizionato a bordo pista centrale. Massima energia, contatto diretto con la festa e quota a persona super accessibile (35–65€/persona). Ideale da <em>Pineta, Aria Club, 55 Milano, Play Club, Repvblic</em>.</li><li><strong>Tavolo Privé Rialzato / Balconata (€500 – €1.200):</strong> Area rialzata delimitata da cordone con bodyguard dedicato al controllo braccialetti, divani più ampi e vista panoramica sulla sala. Perfetto da <em>Just Me (Privé Branca), Aria Club (Privé Aria), Voya Rooftop (Tavolo Vetrata)</em>.</li><li><strong>Super Privé Console DJ (€1.200 – €5.000+):</strong> A fianco o dietro la console del DJ. È il palco scelto da calciatori, stilisti, ospiti internazionali e chi desidera bottle show con Dom Pérignon, Cristal, Armand de Brignac e Clase Azul.</li></ul>"
         }
       },
       {
@@ -2172,8 +2121,8 @@ export const mockGuides: Guide[] = [
           it: "1. Tabella Ufficiale Minimum Spend Tavoli VIP 2026/2027 nei Migliori Club di Milano"
         },
         content: {
-          en: "<p>Here are the verified 2026/2027 minimum spend requirements (100% converted into bottles for 6–10 guests) across Milan's top priority clubs:</p><ul><li><strong>1. Just Me Milano (Parco Sempione):</strong> Weekday Dancefloor €320–€400 · Weekend Dancefloor €500 · Privé Branca €800–€1,200 · Super Privé DJ Console €1,500–€5,000+.</li><li><strong>2. Pineta Club (Corso Como):</strong> Singing Aperitivo Table €25–€35/person · Club Dancefloor €300–€400 · VIP Privé €500–€800.</li><li><strong>3. Aria Club Milano (San Siro):</strong> Aperitivo Table €25–€35/person · Dancefloor Table €250–€350 · Privé Aria €450–€600 · Privé Console DJ €700–€1,200.</li><li><strong>4. 55 Milano (Sempione / Arco della Pace):</strong> Reserved Apericena Table €20–€35/person · Dinner Show €50–€70/person · After-Dinner Bottle Table €200–€450.</li><li><strong>5. Voya Rooftop (Isola 20th Floor):</strong> Sunset Lounge Table €200–€300 · Night Skyline VIP Table €400–€800.</li><li><strong>6. Repvblic Milano (Repubblica):</strong> Dancefloor €250–€350 · Privé €500–€900 · Console €1,000+.</li><li><strong>Armani/Privé & Gattopardo:</strong> Dancefloor/Lounge €500–€600 · Weekend Privé €1,000–€3,000+.</li></ul>",
-          it: "<p>Ecco i listini minimum spend verificati 2026/2027 (100% convertiti in bottiglie per gruppi di 6–10 persone) nei club prioritari di Milano:</p><ul><li><strong>1. Just Me Milano (Parco Sempione):</strong> Pista Infrasettimanale 320–400€ · Pista Weekend 500€ · Privé Branca 800–1.200€ · Super Privé Console DJ 1.500–5.000€+.</li><li><strong>2. Pineta Club (Corso Como):</strong> Tavolo Aperitivo Cantato 25–35€/pax · Tavolo Pista Dopocena 300–400€ · Privé VIP 500–800€.</li><li><strong>3. Aria Club Milano (San Siro):</strong> Tavolo Aperitivo 25–35€/pax · Tavolo Pista 250–350€ · Privé Aria 450–600€ · Privé Console DJ 700–1.200€.</li><li><strong>4. 55 Milano (Sempione / Piero della Francesca):</strong> Tavolo Apericena Riservato 20–35€/pax · Cena Cantata 50–70€/pax · Tavolo Bottiglia Dopocena 200–450€.</li><li><strong>5. Voya Rooftop (Isola 20° Piano):</strong> Tavolo Sunset Aperitivo 200–300€ · Tavolo VIP Skyline Dopocena 400–800€.</li><li><strong>6. Repvblic Milano (Repubblica):</strong> Pista 250–350€ · Privé 500–900€ · Console 1.000€+.</li><li><strong>Armani/Privé & Gattopardo:</strong> Lounge/Pista 500–600€ · Privé Weekend 1.000–3.000€+.</li></ul>"
+          en: "<p>Here are the verified 2026/2027 minimum spend requirements (100% converted into bottles for 6–10 guests) across Milan's top priority clubs:</p><ul><li><strong>1. Just Me Milano (Parco Sempione):</strong> Weekday Dancefloor €320–€400 · Weekend Dancefloor €500 · Privé Branca €800–€1,200 · Super Privé DJ Console €1,500–€5,000+.</li><li><strong>2. Pineta Club (Corso Como):</strong> Singing Aperitivo Table €25–€35/person · Club Dancefloor €300–€400 · VIP Privé €500–€800.</li><li><strong>3. Aria Club Milano (San Siro):</strong> Aperitivo Table €25–€35/person · Dancefloor Table €250–€350 · Privé Aria €450–€600 · Privé Console DJ €700–€1,200.</li><li><strong>4. 55 Milano (Sempione / Arco della Pace):</strong> Reserved Apericena Table €20–€35/person · Dinner Show €50–€70/person · After-Dinner Bottle Table €200–€450.</li><li><strong>5. Voya Rooftop (Isola 20th Floor):</strong> Sunset Lounge Table €200–€300 · Night Skyline VIP Table €400–€800.</li><li><strong>6. Repvblic Milano (Repubblica):</strong> Dancefloor €250–€350 · Privé €500–€900 · Console €1,000+.</li><li><strong>Armani/Privé:</strong> Dancefloor/Lounge €500–€600 · Weekend Privé €1,000–€3,000+.</li></ul>",
+          it: "<p>Ecco i listini minimum spend verificati 2026/2027 (100% convertiti in bottiglie per gruppi di 6–10 persone) nei club prioritari di Milano:</p><ul><li><strong>1. Just Me Milano (Parco Sempione):</strong> Pista Infrasettimanale 320–400€ · Pista Weekend 500€ · Privé Branca 800–1.200€ · Super Privé Console DJ 1.500–5.000€+.</li><li><strong>2. Pineta Club (Corso Como):</strong> Tavolo Aperitivo Cantato 25–35€/pax · Tavolo Pista Dopocena 300–400€ · Privé VIP 500–800€.</li><li><strong>3. Aria Club Milano (San Siro):</strong> Tavolo Aperitivo 25–35€/pax · Tavolo Pista 250–350€ · Privé Aria 450–600€ · Privé Console DJ 700–1.200€.</li><li><strong>4. 55 Milano (Sempione / Piero della Francesca):</strong> Tavolo Apericena Riservato 20–35€/pax · Cena Cantata 50–70€/pax · Tavolo Bottiglia Dopocena 200–450€.</li><li><strong>5. Voya Rooftop (Isola 20° Piano):</strong> Tavolo Sunset Aperitivo 200–300€ · Tavolo VIP Skyline Dopocena 400–800€.</li><li><strong>6. Repvblic Milano (Repubblica):</strong> Pista 250–350€ · Privé 500–900€ · Console 1.000€+.</li><li><strong>Armani/Privé:</strong> Lounge/Pista 500–600€ · Privé Weekend 1.000–3.000€+.</li></ul>"
         }
       },
       {
@@ -2939,6 +2888,8 @@ applyGscGuidesBatch20261207S1(mockGuides);
 applyPartnerBoost20261207(mockGuides);
 applyVertical5Clusters20261207(mockGuides);
 applyGscGuidesBatch20261208S1(mockGuides);
+applyGscGuidesBatch20261208S3(mockGuides);
+applyGscGuidesBatch20261209S1(mockGuides);
 populateGuideSlugs35(mockGuides);
 for (const g of mockGuides) {
   if (GUIDE_HERO_IMAGES_114[g.id]) {

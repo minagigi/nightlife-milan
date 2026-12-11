@@ -3,24 +3,24 @@ import type { ClubbingLocalePack } from './pillarClubbing35Types';
 export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', ClubbingLocalePack> = {
   ro: {
     title: 'Cluburi Partenere Milano 2026/2027: Prețuri și Mese VIP',
-    excerpt: 'Ghid oficial pentru 18 cluburi partenere din Milano 2026/2027: Just Me ex Just Cavalli, Il Gattopardo, Pineta, Gate, Aria și Revelion. WhatsApp +39 351 912 7047.',
+    excerpt: 'Ghid oficial pentru 17 cluburi partenere din Milano 2026/2027: Just Me ex Just Cavalli, Pineta, Gate, Aria și Revelion. WhatsApp +39 351 912 7047.',
     h2: [
-      '1. Toate cele 18 Cluburi Partenere din Milano și Lacul Garda 2026/2027',
+      '1. Toate cele 17 Cluburi Partenere din Milano și Lacul Garda 2026/2027',
       '2. Parco Sempione, Brera și Corso Como: Just Me, Pineta și The Club',
-      '3. Il Gattopardo, Voya Rooftop, 55 Milano și REPVBLIC: Biserică și Rooftop',
+      '3. Voya Rooftop, 55 Milano și REPVBLIC: Biserică și Rooftop',
       '4. Reggaeton, San Siro, Navigli și Est: Gate, Aria, Bobino și Arene',
       '5. Selecția la Intrare, Dress Code, Grupuri de Băieți și Cluburi Închise 31/12',
       '6. Metroul de Noapte, Parcare în Afara ZTL și Concierge Direct WhatsApp',
     ],
     h3: [
-      'Matricea Comparativă a Celor 18 Cluburi Partenere (Săptămână și Revelion)',
+      'Matricea Comparativă a Celor 17 Cluburi Partenere (Săptămână și Revelion)',
       'Tarife Confirmate 2027 față de Repere Anterioare și Status TBA',
       'Rezervări Directe prin Concierge fără Comisioane Ascunse',
       'Just Me Milano (ex Just Cavalli): Program 7/7, Dress Code și Mese VIP',
       'Pineta Milano, The Club Brera, Hollywood, 11 Clubroom și Tocqueville 13',
       'Cină Festivă cu Muzică Live față de Servire Târzie la Sticlă',
-      'Il Gattopardo Milano: Intrare, Dress Code și Minim 600 EUR de Revelion',
-      'Voya Rooftop Etaj 20 All-Inclusive, 55 Milano și REPVBLIC',
+      '55 Milano și REPVBLIC',
+      'Voya Rooftop Etaj 20 All-Inclusi',
       'Comparație de Arhitectură: Fostă Biserică, Turn și Loft Industrial',
       'PERREO XL @ Gate Milano și Aria Club San Siro: Centre Reggaeton',
       'Bobino Navigli, Bischeri, Magazzini Generali și Gala Pelledoca',
@@ -33,14 +33,14 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       'Combinarea Vieții de Noapte din Milano cu Băile Termale din Lombardia',
     ],
     intro: [
-      'Planificarea ieșirilor în Milano pentru 2026/2027 și noaptea de 31 decembrie cere date verificate direct la ușile cluburilor: codul vestimentar la Just Me Milano (fostul Just Cavalli de sub Torre Branca), intrarea săptămânală și mesele în fosta biserică Il Gattopardo, cele mai puternice petreceri reggaeton la PERREO XL @ Gate Milano și Aria Club San Siro, alături de întregul portofoliu de 18 parteneri oficiali.',
+      'Planificarea ieșirilor în Milano pentru 2026/2027 și noaptea de 31 decembrie cere date verificate direct la ușile cluburilor: codul vestimentar la Just Me Milano (fostul Just Cavalli de sub Torre Branca), intrarea săptămânală și mesele în fosta biserică cele mai puternice petreceri reggaeton la PERREO XL @ Gate Milano și Aria Club San Siro, alături de întregul portofoliu de 17 parteneri oficiali.',
       'Acest ghid adună regulile de weekend, pachetele confirmate pentru Revelion 2027 și reperele anterioare de la Milano până la Lacul Garda fără calcule inventate și cu asistență gratuită pe WhatsApp +39 351 912 7047.',
     ],
     overview: {
-      tableLead: 'Mai jos găsiți tabloul complet al celor 18 cluburi partenere active din Milano și zona Garda cu cartierul, adresa exactă, stilul muzical, codul vestimentar și tarifele.',
+      tableLead: 'Mai jos găsiți tabloul complet al celor 17 cluburi partenere active din Milano și zona Garda cu cartierul, adresa exactă, stilul muzical, codul vestimentar și tarifele.',
       venueSpecsSummary: 'Separăm ferm pachetele confirmate 2027 de reperele istorice aflate în așteptare și de ofertele TBA la cerere pentru TOM., fără a inventa vreodată numărul de sticle.',
       highlights: [
-        'Toți cei 18 parteneri din Sempione, Corso Como, Brera, Repubblica, Navigli, CityLife, San Siro și Garda',
+        'Toți cei 17 parteneri din Sempione, Corso Como, Brera, Repubblica, Navigli, CityLife, San Siro și Garda',
         'Regula de 100% consum minim la mesele VIP săptămânale pentru sticle alese din meniu',
         'Asistență directă WhatsApp (+39 351 912 7047) pentru hărți de mese și aprobări de grupuri',
         'Transparență deplină la bilete și cine festive pe 31 decembrie fără taxe suplimentare',
@@ -67,19 +67,15 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
         tocquevilleNye: 'Tocqueville 13 Revelion',
       },
     },
-    gattopardoCitylife: {
-      gattopardoDetail: 'În fosta biserică de pe Via Piero della Francesca 47, Il Gattopardo oferă săptămânal aperitiv la 20–25 EUR, intrare de la 20 EUR și mese între 300–1.200 EUR; pe 31 decembrie (22:30–05:00) accesul este exclusiv la masă de la 600 EUR de persoană consum minim cu plată integrală în avans (cupole la cerere).',
+    citylifeSempione: {
       voyaDetail: 'La etajul 20 în CityLife (Viale Achille Papa 30), Voya Rooftop Milano lansează pe 31 decembrie un pachet unic All-Inclusive la 300 EUR cu cină în 6 feluri, vin, toast și DJ până la 05:00.',
       fiftyFiveRepvblicDetail: '55 Milano pune la dispoziție un loft de 1.000 mp pentru hituri 80/90; REPVBLIC Milano (Piazza della Repubblica 12) confirmă Early Bird 45 EUR, Pista 600 EUR (6 persoane) și Privé 1.200 EUR (10 persoane).',
       tierRows: [
-        ['Il Gattopardo Milano', 'Fostă Biserică · House', 'Aperitiv 20–25 EUR · Intrare 20+ EUR · Mese 300–1.200 EUR', '600 EUR / pers. consum minim (100% avans; Cupole la cerere)'],
         ['Voya Rooftop Milano', 'Skyline House & Vocal', 'Mese 300 EUR Pistă / 500+ EUR Privé', '300 EUR Totul Inclus 6 feluri + DJ (20:00–05:00)'],
         ['55 Milano', 'Revival 80/90 & Vocal House', 'Mese 200 EUR Pistă / 350+ EUR Privé', '30/40/50 EUR (00:10) club / 100 EUR bufet / 160 EUR gală'],
         ['REPVBLIC Milano', 'Hituri Globale & Hip-Hop', 'Mese 300–500 EUR / 600+ EUR Privé', 'Early Bird 45 EUR · Pistă 600 EUR (6 pax) · Privé 1.200 EUR'],
       ],
       ctas: {
-        gattopardoClub: 'Prețuri și ținută Il Gattopardo',
-        gattopardoNye: 'Il Gattopardo Revelion 2027',
         voyaClub: 'Profil Voya Rooftop',
         repvblicNye: 'REPVBLIC Revelion 2027',
         fiftyFiveNye: '55 Milano Revelion',
@@ -109,7 +105,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       },
     },
     doorPolicyAndClosed: {
-      dressCodeDetail: 'Il Gattopardo, Just Me, Voya și The Club cer domnilor cămașă, sacou și pantofi din piele; Gate și Magazzini acceptă Urban Chic îngrijit fără trening.',
+      dressCodeDetail: 'Just Me, Voya și The Club cer domnilor cămașă, sacou și pantofi din piele; Gate și Magazzini acceptă Urban Chic îngrijit fără trening.',
       allMaleBottleDetail: 'Grupurile formate doar din băieți își asigură accesul printr-o masă VIP rezervată din timp pe WhatsApp +39 351 912 7047 și act de identitate original.',
       closedAlertDetail: 'Atenționare 31 decembrie: Fabrique Milano și Ceresio 7 sunt închise publicului; orientați-vă spre Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC sau Voya. Hotel Principe di Savoia: Închis pentru restaurare de la 28.12.2026 · fără eveniment de Revelion · se redeschide în 2029.',
       checklist: [
@@ -172,7 +168,6 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       elevenRates: 'NYE Reper: Club 40+ EUR, Bufet 65+ EUR, Privé 350–1.000 EUR',
       tocquevilleRates: 'NYE Reper: Club 35–45 EUR, Bufet 60 EUR, Cină 110–120 EUR, VIP 600–2.000 EUR',
       tomRates: 'Revelion 2027 TBA / Tarife oficiale la cerere pe WhatsApp',
-      gattopardoRates: 'Săpt. de la 20 EUR / Mese 300–1.200 EUR · NYE: 600 EUR/pers. min. spend',
       gardaRates: 'NYE Conf.: Club 20 EUR, Bufet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
       dressSmartChic: 'Smart Chic / Cămașă',
       dressBlackTie: 'Black Tie / Gală',
@@ -181,7 +176,6 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     },
     faqs: [
       ['Care este codul vestimentar și cât costă Just Me Milano (ex Just Cavalli)?', 'Se cere Smart Chic cu cămașă și pantofi din piele pentru domni; mese săptămânale 320–5.000+ EUR, Revelion 80 EUR acces, 300 EUR gală și VIP 600–5.000 EUR.'],
-      ['Cât costă intrarea și mesele la Il Gattopardo Milano?', 'Săptămânal intrare de la 20 EUR și mese 300–1.200 EUR; pe 31 decembrie acces exclusiv la masă de la 600 EUR/pers. consum minim cu plată integrală în avans.'],
       ['Unde se ascultă reggaeton în cluburile din Milano?', 'Principalul eveniment este PERREO XL @ Gate Milano, urmat de Aria Club San Siro, Pineta, Tocqueville 13, Hollywood, REPVBLIC, The Club și Just Me Milano.'],
       ['Este deschis Fabrique Milano de Revelion 2027?', 'Nu, este confirmat închis pe 31 decembrie; recomandăm Gate Milano, Magazzini Generali, REPVBLIC, Just Me sau Pineta.'],
       ['De ce apare TOM. The Ordinary Market cu status TBA?', 'Tarifele oficiale pentru 2027 se confirmă direct pe WhatsApp +39 351 912 7047 fără estimări inventate.'],
@@ -190,24 +184,24 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
   },
   sk: {
     title: 'Partnerské Kluby Miláno 2026/2027: Ceny a VIP Stoly',
-    excerpt: 'Oficiálny sprievodca 18 partnerskými klubmi v Miláne 2026/2027: Just Me ex Just Cavalli, Il Gattopardo, Pineta, Gate, Aria a Silvester. WhatsApp +39 351 912 7047.',
+    excerpt: 'Oficiálny sprievodca 17 partnerskými klubmi v Miláne 2026/2027: Just Me ex Just Cavalli, Pineta, Gate, Aria a Silvester. WhatsApp +39 351 912 7047.',
     h2: [
-      '1. Všetkých 18 Partnerských Klubov v Miláne a pri Garde 2026/2027',
+      '1. Všetkých 17 Partnerských Klubov v Miláne a pri Garde 2026/2027',
       '2. Parco Sempione, Brera a Corso Como: Just Me, Pineta a The Club',
-      '3. Il Gattopardo, Voya Rooftop, 55 Milano a REPVBLIC: Kostol a Strecha',
+      '3. Voya Rooftop, 55 Milano a REPVBLIC: Kostol a Strecha',
       '4. Reggaeton, San Siro, Navigli a Východ: Gate, Aria, Bobino a Arény',
       '5. Výber pri Vstupe, Dress Code, Pánske Skupiny a Zatvorené Kluby 31/12',
       '6. Nočné Metro, Parkovanie mimo ZTL a Priamy WhatsApp Concierge',
     ],
     h3: [
-      'Porovnávacia Tabuľka Všetkých 18 Partnerských Klubov (Týždeň a Silvester)',
+      'Porovnávacia Tabuľka Všetkých 17 Partnerských Klubov (Týždeň a Silvester)',
       'Potvrdené Ceny 2027 verzus Predchádzajúce Referencie a Stav TBA',
       'Priame Rezervácie cez Concierge bez Skrytých Poplatkov',
       'Just Me Milano (ex Just Cavalli): Otváracie Hodiny 7/7, Dress Code a Stoly',
       'Pineta Milano, The Club Brera, Hollywood, 11 Clubroom a Tocqueville 13',
       'Spievajúca Galavečera verzus Neskorý Servis Fliaš pri VIP Stole',
-      'Il Gattopardo Milano: Vstup, Dress Code a Minimum 600 EUR na Silvestra',
-      'Voya Rooftop 20. Poschodie All-Inclusive, 55 Milano a REPVBLIC',
+      '55 Milano a REPVBLIC',
+      'Voya Rooftop 20. Poschodie All-Inclusi',
       'Porovnanie Architektúry: Bývalý Kostol, Mrakodrap a Industriálny Loft',
       'PERREO XL @ Gate Milano a Aria Club San Siro: Centrá Reggaetonu',
       'Bobino Navigli, Bischeri, Magazzini Generali a Galavečera Pelledoca',
@@ -220,14 +214,14 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       'Prepojenie Klubového Milána s Termálnymi Kúpeľmi v Lombardii',
     ],
     intro: [
-      'Plánovanie večerov v Miláne počas sezóny 2026/2027 a oslavy 31. decembra vyžaduje overené informácie priamo z partnerských podnikov: prísny dress code v Just Me Milano (bývalý Just Cavalli pod vežou Torre Branca), týždenné vstupné a stoly v odsvätenom kostole Il Gattopardo, najžiadanejšie reggaetonové noci PERREO XL @ Gate Milano a Aria Club San Siro, ako aj celý zoznam 18 oficiálnych partnerov.',
+      'Plánovanie večerov v Miláne počas sezóny 2026/2027 a oslavy 31. decembra vyžaduje overené informácie priamo z partnerských podnikov: prísny dress code v Just Me Milano (bývalý Just Cavalli pod vežou Torre Branca), týždenné vstupné a stoly v odsvätenom kostole najžiadanejšie reggaetonové noci PERREO XL @ Gate Milano a Aria Club San Siro, ako aj celý zoznam 17 oficiálnych partnerov.',
       'Tento sprievodca spája víkendové pravidlá, potvrdené silvestrovské balíčky na rok 2027 a orientačné ceny z predchádzajúcej sezóny od Milána až po Gardské jazero bez vymyslených počtov fliaš a s bezplatnou pomocou na WhatsApp +39 351 912 7047.',
     ],
     overview: {
-      tableLead: 'Nižšie nájdete kompletný prehľad všetkých 18 aktívnych partnerských klubov v Miláne a pri Garde vrátane štvrte, presnej adresy, hudobného štýlu, dress codu a cien.',
+      tableLead: 'Nižšie nájdete kompletný prehľad všetkých 17 aktívnych partnerských klubov v Miláne a pri Garde vrátane štvrte, presnej adresy, hudobného štýlu, dress codu a cien.',
       venueSpecsSummary: 'Dôsledne rozlišujeme potvrdené tarify na rok 2027 od predchádzajúcich orientačných cien v štádiu čakania a statusu TBA na vyžiadanie pre TOM. bez akéhokoľvek domýšľania.',
       highlights: [
-        'Všetkých 18 partnerov v Sempione, Corso Como, Brere, Repubbliche, Navigli, CityLife, San Sire a pri Garde',
+        'Všetkých 17 partnerov v Sempione, Corso Como, Brere, Repubbliche, Navigli, CityLife, San Sire a pri Garde',
         'Pravidlo 100% minimálnej útraty pri týždenných VIP stoloch na fľaše podľa nápojového lístka',
         'Priamy kontakt cez WhatsApp (+39 351 912 7047) pre mapy stolov, guestlisty a pánske skupiny',
         'Úplná prehľadnosť silvestrovských vstupeniek a večerí bez sprostredkovateľských prirážok',
@@ -254,19 +248,15 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
         tocquevilleNye: 'Tocqueville 13 Silvester',
       },
     },
-    gattopardoCitylife: {
-      gattopardoDetail: 'V historickom kostole na Via Piero della Francesca 47 má Il Gattopardo cez týždeň aperitív za 20–25 EUR, vstup od 20 EUR a stoly 300–1.200 EUR; 31. decembra (22:30–05:00) platí vstup len so stolom od 600 EUR na osobu minimálnej útraty so 100% platbou vopred (kupoly na vyžiadanie).',
+    citylifeSempione: {
       voyaDetail: 'Na 20. poschodí v CityLife (Viale Achille Papa 30) ponúka Voya Rooftop Milano na Silvestra jednotnú cenu All-Inclusive 300 EUR so 6-chodovou večerou, vínom, prípitkom a DJ-om do 05:00.',
       fiftyFiveRepvblicDetail: '55 Milano disponuje priestranným loftom s rozlohou 1.000 m² pre revival 80/90; REPVBLIC Milano (Piazza della Repubblica 12) potvrdzuje Early Bird 45 EUR, Pista 600 EUR (6 osôb) a Privé 1.200 EUR (10 osôb).',
       tierRows: [
-        ['Il Gattopardo Milano', 'Bývalý Kostol · House', 'Aperitív 20–25 EUR · Vstup 20+ EUR · Stoly 300–1.200 EUR', '600 EUR / osoba min. spend (100% platba vopred; Kupoly na dotaz)'],
         ['Voya Rooftop Milano', 'Skyline House & Vocal', 'Stoly 300 EUR Parket / 500+ EUR Privé', '300 EUR All-Inclusive 6 chodov + DJ (20:00–05:00)'],
         ['55 Milano', 'Revival 80/90 & Vocal House', 'Stoly 200 EUR Parket / 350+ EUR Privé', '30/40/50 EUR (00:10) klub / 100 EUR bufet / 160 EUR gala'],
         ['REPVBLIC Milano', 'Svetové Hity & Hip-Hop', 'Stoly 300–500 EUR / 600+ EUR Privé', 'Early Bird 45 EUR · Parket 600 EUR (6 pax) · Privé 1.200 EUR'],
       ],
       ctas: {
-        gattopardoClub: 'Ceny a dress code Il Gattopardo',
-        gattopardoNye: 'Il Gattopardo Silvester 2027',
         voyaClub: 'Profil Voya Rooftop',
         repvblicNye: 'REPVBLIC Silvester 2027',
         fiftyFiveNye: '55 Milano Silvester',
@@ -296,7 +286,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       },
     },
     doorPolicyAndClosed: {
-      dressCodeDetail: 'Il Gattopardo, Just Me, Voya a The Club vyžadujú od mužov košeľu, sako a uzavretú koženú obuv; Gate a Magazzini akceptujú upravený Urban Chic bez teplákových súprav.',
+      dressCodeDetail: 'Just Me, Voya a The Club vyžadujú od mužov košeľu, sako a uzavretú koženú obuv; Gate a Magazzini akceptujú upravený Urban Chic bez teplákových súprav.',
       allMaleBottleDetail: 'Čisto mužské skupiny si zaistia hladký vstup vopred potvrdeným VIP stolom cez WhatsApp +39 351 912 7047 a originálnym fyzickým dokladom totožnosti.',
       closedAlertDetail: 'Dôležité upozornenie na 31. decembra: Fabrique Milano a Ceresio 7 zostávajú zatvorené; zvoľte Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC alebo Voya. Hotel Principe di Savoia: Zatvorené pre rekonštrukciu od 28. 12. 2026 · žiadny silvestrovský program · znovu otvorí v roku 2029.',
       checklist: [
@@ -359,7 +349,6 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       elevenRates: 'NYE Ref.: Klub 40+ EUR, Bufet 65+ EUR, Privé 350–1.000 EUR',
       tocquevilleRates: 'NYE Ref.: Klub 35–45 EUR, Bufet 60 EUR, Večera 110–120 EUR, VIP 600–2.000 EUR',
       tomRates: 'Silvester 2027 TBA / Oficiálne ceny na vyžiadanie cez WhatsApp',
-      gattopardoRates: 'Týž. od 20 EUR / Stoly 300–1.200 EUR · NYE: 600 EUR/os. min. spend',
       gardaRates: 'NYE Potvr.: Klub 20 EUR, Bufet 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
       dressSmartChic: 'Smart Chic / Košeľa',
       dressBlackTie: 'Black Tie / Spoločenský',
@@ -368,7 +357,6 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     },
     faqs: [
       ['Aký je dress code a ceny v Just Me Milano (ex Just Cavalli)?', 'Vyžaduje sa Smart Chic s košeľou a koženou obuvou pre pánov; týždenné stoly 320–5.000+ EUR, Silvester 80 EUR klub, 300 EUR gala a VIP 600–5.000 EUR.'],
-      ['Koľko stojí vstup a stôl v Il Gattopardo Milano?', 'Cez týždeň vstup od 20 EUR a stoly 300–1.200 EUR; 31. decembra je vstup iba so stolom od 600 EUR/os. predplatenej minimálnej útraty.'],
       ['Kde v Miláne hrajú reggaeton?', 'Hlavným podujatím je PERREO XL @ Gate Milano, ďalej Aria Club San Siro, Pineta, Tocqueville 13, Hollywood, REPVBLIC, The Club a Just Me Milano.'],
       ['Bude Fabrique Milano otvorené na Silvestra 2027?', 'Nie, 31. decembra zostáva potvrdenie zatvorené; zvoľte Gate Milano, Magazzini Generali, REPVBLIC, Just Me alebo Pineta.'],
       ['Prečo je pri TOM. The Ordinary Market uvedené TBA?', 'Aktuálne ceny na rok 2027 potvrdzujeme priamo cez WhatsApp +39 351 912 7047 bez neoverených odhadov.'],
@@ -377,24 +365,24 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
   },
   sl: {
     title: 'Partnerski Klubi Milano 2026/2027: Cene in VIP Mize',
-    excerpt: 'Uradni vodnik po 18 partnerskih klubih v Milanu 2026/2027: Just Me ex Just Cavalli, Il Gattopardo, Pineta, Gate, Aria in Silvestrovo. WhatsApp +39 351 912 7047.',
+    excerpt: 'Uradni vodnik po 17 partnerskih klubih v Milanu 2026/2027: Just Me ex Just Cavalli, Pineta, Gate, Aria in Silvestrovo. WhatsApp +39 351 912 7047.',
     h2: [
-      '1. Vseh 18 Partnerskih Klubov v Milanu in ob Gardskem Jezeru 2026/2027',
+      '1. Vseh 17 Partnerskih Klubov v Milanu in ob Gardskem Jezeru 2026/2027',
       '2. Parco Sempione, Brera in Corso Como: Just Me, Pineta in The Club',
-      '3. Il Gattopardo, Voya Rooftop, 55 Milano in REPVBLIC: Cerkev in Terasa',
+      '3. Voya Rooftop, 55 Milano in REPVBLIC: Cerkev in Terasa',
       '4. Reggaeton, San Siro, Navigli in Vzhod: Gate, Aria, Bobino in Arene',
       '5. Izbor na Vratih, Dress Code, Moške Skupine in Zaprti Klubi 31/12',
       '6. Nočni Metro, Parkiranje izven ZTL in Neposredni WhatsApp Concierge',
     ],
     h3: [
-      'Primerjalna Matrika Vseh 18 Partnerskih Klubov (Teden in Silvestrovo)',
+      'Primerjalna Matrika Vseh 17 Partnerskih Klubov (Teden in Silvestrovo)',
       'Potrjene Cene 2027 proti Prejšnjim Smernicam in Statusu TBA',
       'Neposredne Rezervacije pri Conciergeu brez Skritih Provizij',
       'Just Me Milano (ex Just Cavalli): Urnik 7/7, Dress Code in VIP Mize',
       'Pineta Milano, The Club Brera, Hollywood, 11 Clubroom in Tocqueville 13',
       'Pojoča Gala Večerja proti Poznemu Stekleničnemu Servisu',
-      'Il Gattopardo Milano: Vstopnina, Dress Code in Minimum 600 EUR 31/12',
-      'Voya Rooftop 20. Nadstropje All-Inclusive, 55 Milano in REPVBLIC',
+      '55 Milano in REPVBLIC',
+      'Voya Rooftop 20. Nadstropje All-Inclusi',
       'Primerjava Arhitekture: Nekdanja Cerkev, Nebotičnik in Loft',
       'PERREO XL @ Gate Milano in Aria Club San Siro: Reggaeton Središča',
       'Bobino Navigli, Bischeri, Magazzini Generali in Pelledoca Gala',
@@ -407,14 +395,14 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       'Povezava Nočnega Milana s Termalnimi Kopališči Lombardije',
     ],
     intro: [
-      'Načrtovanje nočnih izhodov v Milanu v sezoni 2026/2027 in praznovanja 31. decembra zahteva preverjene podatke neposredno iz partnerskih lokalov: pravila oblačenja v Just Me Milano (nekdanji Just Cavalli pod stolpom Torre Branca), tedenske vstopnine in mize v nekdanji cerkvi Il Gattopardo, najbolj obiskane reggaeton večere PERREO XL @ Gate Milano in Aria Club San Siro ter celoten seznam vseh 18 uradnih partnerjev.',
+      'Načrtovanje nočnih izhodov v Milanu v sezoni 2026/2027 in praznovanja 31. decembra zahteva preverjene podatke neposredno iz partnerskih lokalov: pravila oblačenja v Just Me Milano (nekdanji Just Cavalli pod stolpom Torre Branca), tedenske vstopnine in mize v nekdanji cerkvi najbolj obiskane reggaeton večere PERREO XL @ Gate Milano in Aria Club San Siro ter celoten seznam vseh 17 uradnih partnerjev.',
       'Ta vodnik združuje pogoje ob koncih tedna, potrjene silvestrske pakete za leto 2027 in referenčne cenike od Milana do Gardskega jezera brez izmišljenih izračunov ter z brezplačno podporo na WhatsApp +39 351 912 7047.',
     ],
     overview: {
-      tableLead: 'Spodaj je pregledna tabela vseh 18 aktivnih partnerskih klubov v Milanu in ob Gardskem jezeru s četrtjo, točnim naslovom, glasbo, dress codom in tarifami.',
+      tableLead: 'Spodaj je pregledna tabela vseh 17 aktivnih partnerskih klubov v Milanu in ob Gardskem jezeru s četrtjo, točnim naslovom, glasbo, dress codom in tarifami.',
       venueSpecsSummary: 'Jasno ločimo potrjene cene za leto 2027 od lanskih referenc v čakanju in statusa TBA na povpraševanje za TOM., ne da bi si kdaj izmišljali število steklenic.',
       highlights: [
-        'Vseh 18 partnerjev v Sempioneju, Corso Como, Breri, Repubblici, Naviglih, CityLife, San Siru in ob Gardi',
+        'Vseh 17 partnerjev v Sempioneju, Corso Como, Breri, Repubblici, Naviglih, CityLife, San Siru in ob Gardi',
         'Pravilo 100% minimalne porabe pri tedenskih VIP mizah v celoti za steklenice s karte',
         'Neposreden WhatsApp (+39 351 912 7047) za načrte miz, sezname gostov in moške skupine',
         'Popolna preglednost vstopnic in večerij 31. decembra brez posredniških pribitkov',
@@ -441,19 +429,15 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
         tocquevilleNye: 'Tocqueville 13 Silvestrovo',
       },
     },
-    gattopardoCitylife: {
-      gattopardoDetail: 'V posvetni nekdanji cerkvi na Via Piero della Francesca 47 Il Gattopardo ponuja tedenski aperitiv 20–25 EUR, vstop od 20 EUR in mize 300–1.200 EUR; 31. decembra (22:30–05:00) velja vstop le z mizo od 600 EUR na osebo z 100% predplačilom (kupole na povpraševanje).',
+    citylifeSempione: {
       voyaDetail: 'V 20. nadstropju CityLife (Viale Achille Papa 30) Voya Rooftop Milano za 31. december ponuja enotno ceno 300 EUR All-Inclusive s 6-hodno večerjo, vinom, zdravico in DJ-jem do 05:00.',
       fiftyFiveRepvblicDetail: '55 Milano ponuja 1.000 kv.m industrijskega lofta za uspešnice 80./90. let; REPVBLIC Milano (Piazza della Repubblica 12) potrjuje Early Bird 45 EUR, Pista 600 EUR (6 oseb) in Privé 1.200 EUR (10 oseb).',
       tierRows: [
-        ['Il Gattopardo Milano', 'Nekdanja Cerkev · House', 'Aperitiv 20–25 EUR · Vstop 20+ EUR · Mize 300–1.200 EUR', '600 EUR / osebo min. spend (100% predplačilo; Kupole na vprašanje)'],
         ['Voya Rooftop Milano', 'Skyline House & Vocal', 'Mize 300 EUR Plesišče / 500+ EUR Privé', '300 EUR Vse Vključeno 6 hodov + DJ (20:00–05:00)'],
         ['55 Milano', 'Revival 80/90 & Vocal House', 'Mize 200 EUR Plesišče / 350+ EUR Privé', '30/40/50 EUR (00:10) klub / 100 EUR bife / 160 EUR gala'],
         ['REPVBLIC Milano', 'Svetovni Hiti & Hip-Hop', 'Mize 300–500 EUR / 600+ EUR Privé', 'Early Bird 45 EUR · Plesišče 600 EUR (6 pax) · Privé 1.200 EUR'],
       ],
       ctas: {
-        gattopardoClub: 'Cene in dress code Il Gattopardo',
-        gattopardoNye: 'Il Gattopardo Silvestrovo 2027',
         voyaClub: 'Profil Voya Rooftop',
         repvblicNye: 'REPVBLIC Silvestrovo 2027',
         fiftyFiveNye: '55 Milano Silvestrovo',
@@ -483,7 +467,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       },
     },
     doorPolicyAndClosed: {
-      dressCodeDetail: 'Il Gattopardo, Just Me, Voya in The Club od moških zahtevajo srajco, suknjič in usnjene čevlje; Gate in Magazzini sprejemata urejen Urban Chic brez trenirk.',
+      dressCodeDetail: 'Just Me, Voya in The Club od moških zahtevajo srajco, suknjič in usnjene čevlje; Gate in Magazzini sprejemata urejen Urban Chic brez trenirk.',
       allMaleBottleDetail: 'Izključno moške družbe si zanesljiv vstop zagotovijo z vnaprej odobreno VIP mizo prek WhatsAppa +39 351 912 7047 in originalnim osebnim dokumentom.',
       closedAlertDetail: 'Opozorilo za 31. december: Fabrique Milano in Ceresio 7 bodo zaprti za javnost; izberite Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC ali Voya. Hotel Principe di Savoia: Zaprto zaradi prenove od 28. 12. 2026 · brez silvestrovanja · ponovno odprtje leta 2029.',
       checklist: [
@@ -546,7 +530,6 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       elevenRates: 'NYE Ref.: Klub 40+ EUR, Bife 65+ EUR, Privé 350–1.000 EUR',
       tocquevilleRates: 'NYE Ref.: Klub 35–45 EUR, Bife 60 EUR, Večerja 110–120 EUR, VIP 600–2.000 EUR',
       tomRates: 'Silvestrovo 2027 TBA / Uradne cene na povpraševanje po WhatsAppu',
-      gattopardoRates: 'Teden od 20 EUR / Mize 300–1.200 EUR · NYE: 600 EUR/os. min. spend',
       gardaRates: 'NYE Potr.: Klub 20 EUR, Bife 70 EUR, Gala 130 EUR, VIP 440–2.000 EUR',
       dressSmartChic: 'Smart Chic / Srajca',
       dressBlackTie: 'Black Tie / Svečani',
@@ -555,7 +538,6 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     },
     faqs: [
       ['Kakšen je dress code in cene v Just Me Milano (ex Just Cavalli)?', 'Obvezen je Smart Chic s srajco in usnjenimi čevlji za moške; tedenske mize 320–5.000+ EUR, Silvestrovo 80 EUR klub, 300 EUR gala in VIP 600–5.000 EUR.'],
-      ['Koliko staneta vstop in miza v Il Gattopardo Milano?', 'Ob vikendih vstop od 20 EUR in mize 300–1.200 EUR; 31. decembra je vstop možen le z mizo od 600 EUR/os. vnaprej plačanega minimuma.'],
       ['Kje v Milanu vrtijo reggaeton glasbo?', 'Vodilni je PERREO XL @ Gate Milano, poleg njega pa Aria Club San Siro, Pineta, Tocqueville 13, Hollywood, REPVBLIC, The Club in Just Me Milano.'],
       ['Ali bo Fabrique Milano odprt za Silvestrovo 2027?', 'Ne, 31. decembra ostaja potrjeno zaprt; izberite Gate Milano, Magazzini Generali, REPVBLIC, Just Me ali Pineta.'],
       ['Zakaj ima TOM. The Ordinary Market oznako TBA?', 'Uradne cene za 2027 potrdimo neposredno po WhatsAppu +39 351 912 7047 brez ugibanja.'],
@@ -564,24 +546,24 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
   },
   uk: {
     title: 'Партнерські Клуби Мілана 2026/2027: VIP Столи та Ціни',
-    excerpt: 'Офіційний гід по 18 партнерських клубах Мілана 2026/2027: Just Me ex Just Cavalli, Il Gattopardo, Pineta, Gate, Aria та Новий рік. WhatsApp +39 351 912 7047.',
+    excerpt: 'Офіційний гід по 17 партнерських клубах Мілана 2026/2027: Just Me ex Just Cavalli, Pineta, Gate, Aria та Новий рік. WhatsApp +39 351 912 7047.',
     h2: [
-      '1. Усі 18 Партнерських Клубів у Мілані та на Озері Гарда 2026/2027',
+      '1. Усі 17 Партнерських Клубів у Мілані та на Озері Гарда 2026/2027',
       '2. Парк Семпіоне, Брера та Корсо Комо: Just Me, Pineta та The Club',
-      '3. Il Gattopardo, Voya Rooftop, 55 Milano та REPVBLIC: Храм і Дах',
+      '3. Voya Rooftop, 55 Milano та REPVBLIC: Храм і Дах',
       '4. Регетон, Сан-Сіро, Навільї та Схід: Gate, Aria, Bobino та Арени',
       '5. Фейс-Контроль, Дрес-Код, Чоловічі Групи та Закриті Клуби 31/12',
       '6. Нічне Метро, Паркінг поза ZTL та Прямий WhatsApp Консьєрж',
     ],
     h3: [
-      'Порівняльна Матриця Усіх 18 Партнерських Клубів (Тиждень і Новий рік)',
+      'Порівняльна Матриця Усіх 17 Партнерських Клубів (Тиждень і Новий рік)',
       'Підтверджені Ціни 2027 проти Минулих Орієнтирів і Статусу TBA',
       'Пряме Бронювання через Консьєржа без Прихованих Комісій',
       'Just Me Milano (ex Just Cavalli): Графік 7/7, Дрес-Код і VIP Столи',
       'Pineta Milano, The Club Brera, Hollywood, 11 Clubroom та Tocqueville 13',
       'Співоча Гала-Вечеря проти Пізнього Замовлення Пляшок на Столі',
-      'Il Gattopardo Milano: Вхід, Дрес-Код і Мінімум 600 EUR на Новий рік',
-      'Voya Rooftop 20-й Поверх All-Inclusive, 55 Milano та REPVBLIC',
+      '55 Milano та REPVBLIC',
+      'Voya Rooftop 20-й Поверх All-Inclusi',
       'Порівняння Архітектури: Колишня Церква, Хмарочос та Лофт',
       'PERREO XL @ Gate Milano та Aria Club San Siro: Центри Регетону',
       'Bobino Navigli, Bischeri, Magazzini Generali та Гала в Pelledoca',
@@ -594,14 +576,14 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       'Поєднання Клубного Мілана з Термальними Комплексами Ломбардії',
     ],
     intro: [
-      'Планування нічного відпочинку в Мілані у 2026/2027 році та святкування 31 грудня потребує перевіреної інформації безпосередньо від клубів: правил входу в Just Me Milano (колишній Just Cavalli біля вежі Torre Branca), тижневих тарифів і столів у колишньому храмі Il Gattopardo, найпотужніших регетон-вечірок PERREO XL @ Gate Milano й Aria Club San Siro, а також повного переліку всіх 18 офіційних партнерів.',
+      'Планування нічного відпочинку в Мілані у 2026/2027 році та святкування 31 грудня потребує перевіреної інформації безпосередньо від клубів: правил входу в Just Me Milano (колишній Just Cavalli біля вежі Torre Branca), тижневих тарифів і столів у колишньому храмі найпотужніших регетон-вечірок PERREO XL @ Gate Milano й Aria Club San Siro, а також повного переліку всіх 17 офіційних партнерів.',
       'Цей гід об’єднує умови вихідних днів, підтверджені новорічні тарифи 2027 року та орієнтири минулого сезону від центру Мілана до озера Гарда без вигаданих підрахунків і з безкоштовною підтримкою в WhatsApp +39 351 912 7047.',
     ],
     overview: {
-      tableLead: 'Нижче наведена повна матриця всіх 18 активних партнерських клубів у Мілані та на Гарді із зазначенням району, точної адреси, музики, дрес-коду та вартості.',
+      tableLead: 'Нижче наведена повна матриця всіх 17 активних партнерських клубів у Мілані та на Гарді із зазначенням району, точної адреси, музики, дрес-коду та вартості.',
       venueSpecsSummary: 'Ми чітко відокремлюємо підтверджені тарифи на 2027 рік від минулих орієнтирів в очікуванні та статусу TBA за запитом для TOM., не вигадуючи кількість пляшок.',
       highlights: [
-        'Усі 18 партнерів у Семпіоне, Корсо Комо, Брері, Репуббліці, Навільї, CityLife, Сан-Сіро та на Гарді',
+        'Усі 17 партнерів у Семпіоне, Корсо Комо, Брері, Репуббліці, Навільї, CityLife, Сан-Сіро та на Гарді',
         'Правило 100% minimum spending для тижневих VIP-столів на замовлення напоїв із меню клубу',
         'Прямий WhatsApp-консьєрж (+39 351 912 7047) для схем столів, списків і чоловічих компаній',
         'Повна прозорість квитків і святкових вечер на 31 грудня без націнок посередників',
@@ -628,19 +610,15 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
         tocquevilleNye: 'Tocqueville 13 Новий рік',
       },
     },
-    gattopardoCitylife: {
-      gattopardoDetail: 'У деконсекрованій церкві на Via Piero della Francesca 47 Il Gattopardo пропонує у вихідні аперитив за 20–25 EUR, вхід від 20 EUR і столи 300–1.200 EUR; 31 грудня (22:30–05:00) вхід тільки зі столом від 600 EUR з особи мінімальної витрати зі 100% передоплатою (куполи за запитом).',
+    citylifeSempione: {
       voyaDetail: 'На 20-му поверсі в CityLife (Viale Achille Papa 30) Voya Rooftop Milano пропонує на 31 грудня єдиний пакет All-Inclusive 300 EUR із 6 стравами вечері, вином, тостом і DJ до 05:00.',
       fiftyFiveRepvblicDetail: '55 Milano має індустріальний лофт на 1.000 кв.м для хітів 80/90-х; REPVBLIC Milano (Piazza della Repubblica 12) підтверджує Early Bird 45 EUR, Pista 600 EUR (6 гостей) і Privé 1.200 EUR (10 гостей).',
       tierRows: [
-        ['Il Gattopardo Milano', 'Колишня Церква · House', 'Аперитив 20–25 EUR · Вхід 20+ EUR · Столи 300–1.200 EUR', '600 EUR / особа min. spend (100% передоплата; Куполи за запитом)'],
         ['Voya Rooftop Milano', 'Skyline House & Vocal', 'Столи 300 EUR Танцпол / 500+ EUR Privé', '300 EUR All-Inclusive 6 страв + DJ (20:00–05:00)'],
         ['55 Milano', 'Revival 80/90 & Vocal House', 'Столи 200 EUR Танцпол / 350+ EUR Privé', '30/40/50 EUR (00:10) клуб / 100 EUR фуршет / 160 EUR гала'],
         ['REPVBLIC Milano', 'Світові Хіти & Hip-Hop', 'Столи 300–500 EUR / 600+ EUR Privé', 'Early Bird 45 EUR · Танцпол 600 EUR (6 pax) · Privé 1.200 EUR'],
       ],
       ctas: {
-        gattopardoClub: 'Ціни та дрес-код Il Gattopardo',
-        gattopardoNye: 'Il Gattopardo Новий рік 2027',
         voyaClub: 'Профіль Voya Rooftop',
         repvblicNye: 'REPVBLIC Новий рік 2027',
         fiftyFiveNye: '55 Milano Новий рік',
@@ -670,7 +648,7 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       },
     },
     doorPolicyAndClosed: {
-      dressCodeDetail: 'Il Gattopardo, Just Me, Voya та The Club вимагають від чоловіків сорочку, піджак і класичне шкіряне взуття; Gate і Magazzini приймають охайний Urban Chic без спортивних костюмів.',
+      dressCodeDetail: 'Just Me, Voya та The Club вимагають від чоловіків сорочку, піджак і класичне шкіряне взуття; Gate і Magazzini приймають охайний Urban Chic без спортивних костюмів.',
       allMaleBottleDetail: 'Суто чоловічі компанії гарантують вхід завдяки завчасно підтвердженому VIP-столу через WhatsApp +39 351 912 7047 та оригіналу фізичного паспорта.',
       closedAlertDetail: 'Важливе попередження на 31 грудня: Fabrique Milano та Ceresio 7 не працюють для публіки; обирайте Gate Milano, Magazzini Generali, Just Me, Pineta, REPVBLIC або Voya. Hotel Principe di Savoia: Зачинено на реставрацію з 28.12.2026 · новорічного заходу не буде · відкриється у 2029 році.',
       checklist: [
@@ -733,7 +711,6 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
       elevenRates: 'NYE Орієнт.: Клуб 40+ EUR, Фуршет 65+ EUR, Privé 350–1.000 EUR',
       tocquevilleRates: 'NYE Орієнт.: Клуб 35–45 EUR, Фуршет 60 EUR, Вечеря 110–120 EUR, VIP 600–2.000 EUR',
       tomRates: 'Новий рік 2027 TBA / Офіційні тарифи за запитом у WhatsApp',
-      gattopardoRates: 'Тиж. від 20 EUR / Столи 300–1.200 EUR · NYE: 600 EUR/ос. min. spend',
       gardaRates: 'NYE Підтв.: Клуб 20 EUR, Фуршет 70 EUR, Гала 130 EUR, VIP 440–2.000 EUR',
       dressSmartChic: 'Smart Chic / Сорочка',
       dressBlackTie: 'Black Tie / Офіційний',
@@ -742,7 +719,6 @@ export const CLUBBING_PILLAR_EAST_2A: Record<'ro' | 'sk' | 'sl' | 'uk', Clubbing
     },
     faqs: [
       ['Який дрес-код і ціни в Just Me Milano (ex Just Cavalli)?', 'Для чоловіків обов’язкові сорочка і шкіряні туфлі в стилі Smart Chic; тижневі столи 320–5.000+ EUR, Новий рік 80 EUR клуб, 300 EUR гала та VIP 600–5.000 EUR.'],
-      ['Скільки коштують вхід і столи в Il Gattopardo Milano?', 'У вихідні вхід від 20 EUR і столи 300–1.200 EUR; 31 грудня доступ виключно за столом від 600 EUR/ос. передоплаченого мінімуму.'],
       ['Де в Мілані грають регетон?', 'Лідирує PERREO XL @ Gate Milano, а також Aria Club San Siro, Pineta, Tocqueville 13, Hollywood, REPVBLIC, The Club і Just Me Milano.'],
       ['Чи працюватиме Fabrique Milano на Новий рік 2027?', 'Ні, 31 грудня локація підтверджено закрита; оберіть Gate Milano, Magazzini Generali, REPVBLIC, Just Me або Pineta.'],
       ['Чому TOM. The Ordinary Market має статус TBA?', 'Офіційні пакети 2027 року підтверджуються безпосередньо у WhatsApp +39 351 912 7047 без вигаданих тарифів.'],

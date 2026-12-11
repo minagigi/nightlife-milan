@@ -28,7 +28,6 @@ const VENUE_ALIASES = [
   { venueId: 'v-11clubroom', aliases: ['11 club', '11club', '11 clubroom'] },
   { venueId: 'v-church81', aliases: ['church 81', 'church81'] },
   { venueId: 'v-mibmilano', aliases: ['mib milano', 'mib club'] },
-  { venueId: 'v-gattopardo', aliases: ['gattopardo'] },
   { venueId: 'v-terrazza21', aliases: ['terrazza 21', 'terrazza21', 'terrazza duomo 21'] },
   { venueId: 'v-magazzini', aliases: ['magazzini generali', 'magazzini'] },
   { venueId: 'v-armani-prive', aliases: ['armani privé', 'armani prive', 'armani/privé'] },

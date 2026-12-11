@@ -321,9 +321,9 @@ ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\
 </ul>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cl.citylife, locale)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cl.citylife, locale)} ${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(cl.fiftyfive, locale)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+<p>${escapeHtml(cl.fiftyfive, locale)} ${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 ${s3ThirdBlock}`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
@@ -703,7 +703,6 @@ function renderMyWayBustoArsizioGuide(locale: LocaleCode): RenderedGuide {
   const voyaClub = clubUrl('voya-rooftop-milan', locale);
   const fifClub = clubUrl('55-milano', locale);
   const jmClub = clubUrl('just-me-milano', locale);
-  const gattoClub = clubUrl('gattopardo-milano', locale);
   const pinClub = clubUrl('pineta-club-milano', locale);
   const vareseStatusUrl = capodannoEventPath('capodanno-varese-shed-club-palace-grand-hotel', locale);
   const a8CorridorGuide = guideUrl('g-114', locale);
@@ -720,7 +719,6 @@ function renderMyWayBustoArsizioGuide(locale: LocaleCode): RenderedGuide {
       ['Voya Rooftop 20° Piano (20 min via A8)', 'Viale Achille Papa 30 · First Exit Portello', tl.voyaRates, tl.dressBlackTie, linkTag(voyaClub, tl.statusConfirmed, locale)],
       ['55 Milano Loft & Terrace (22 min via A8)', 'Via Piero della Francesca 55 · Sempione', tl.fiftyFiveRates, tl.dressSmartChic, linkTag(fifClub, 'WhatsApp 0%', locale)],
       ['Just Me Milano Torre Branca (23 min · 7/7)', 'Parco Sempione · Viale Luigi Camoens 2', tl.justMeRates, tl.dressBlackTie, linkTag(jmClub, '0% Partner', locale)],
-      ['Il Gattopardo & Pineta Milano (24 min)', 'Via P. della Francesca 47 & Via Messina 38', '20-60 EUR Dinner/Club · VIP 250-1.500 EUR', tl.dressSmartChic, linkTag(pinClub, '0% Partner', locale)],
     ],
     locale,
     true,
@@ -745,7 +743,7 @@ function renderMyWayBustoArsizioGuide(locale: LocaleCode): RenderedGuide {
 ${bustoToMilanClubsTable}
 <h3>${escapeHtml(cp.h3[1], locale)}</h3>
 ${a8TransitAndParkingTable}
-<p>${linkTag(a8CorridorGuide, 'Varese & Busto Arsizio to Milan VIP Guide', locale)} · ${linkTag(vareseNyeGuide, 'Varese & Shed Club 2027 Status', locale)} · ${linkTag(rhoGuide, 'Rho Fiera & M5 Terraces', locale)} · ${linkTag(airportsGuide, 'Malpensa & Linate Corridor', locale)} · ${linkTag(gattoClub, 'Il Gattopardo', locale)} · ${linkTag(clubsHub, 'All Milan Clubs', locale)}.</p>`;
+<p>${linkTag(a8CorridorGuide, 'Varese & Busto Arsizio to Milan VIP Guide', locale)} · ${linkTag(vareseNyeGuide, 'Varese & Shed Club 2027 Status', locale)} · ${linkTag(rhoGuide, 'Rho Fiera & M5 Terraces', locale)} · ${linkTag(airportsGuide, 'Malpensa & Linate Corridor', locale)} · ${linkTag(clubsHub, 'All Milan Clubs', locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('san-siro', locale), 'San Siro & West Gate', locale)} · ${linkTag(zoneUrl('citylife-portello', locale), 'Portello & CityLife', locale)} · ${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Porta Garibaldi & Corso Como', locale)}.</p>`;
   const footerCta = `<p>${linkTag(a8CorridorGuide, lx.myw_disp, locale)} · ${linkTag(capodannoPath(locale), cp.conciergeAndTransit.nyeHubCta, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
@@ -781,7 +779,8 @@ function buildLazyGuide(
     heading: createLazyLocalizedString((loc) => renderer(loc).sections[idx].heading),
     content: createLazyLocalizedString((loc) => renderer(loc).sections[idx].content),
   }));
-  const faqs: FAQ[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  const quanteFaq = renderer('en').faqs.length;
+  const faqs: FAQ[] = Array.from({ length: quanteFaq }, (_, idx) => ({
     question: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].question),
     answer: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].answer),
   }));

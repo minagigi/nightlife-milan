@@ -23,6 +23,7 @@ import {
 } from '../lib/temporarilyHiddenVenues';
 import { middleware } from '../middleware';
 import { TERRAZZA21_OLD_GUIDE_SLUGS_35 } from './fixtures/terrazza21OldGuideSlugs35';
+import { REMOVED_VENUE_TEXT_RE } from '../lib/removedVenues';
 
 const MENTION_RE =
   /terrazza\s*(?:duomo\s*)?21|duomo\s*21(?!\d)|terrazza\s*ma\.?re|\bMA\.RE\b|terrazza-21|terrazza-duomo|duomo-21|braschi|capitaneo/i;
@@ -68,7 +69,7 @@ test('g-32 is the "from Piazza Duomo to Voya Rooftop" guide in 35 native locales
     const radio = text.match(/Radio Rooftop/g)?.length ?? 0;
     assert.ok(voya >= 12, `g-32 (${loc}) names Voya only ${voya} times`);
     assert.ok(voya > radio * 3, `g-32 (${loc}) must keep Voya in front: ${voya} vs Radio ${radio}`);
-    assert.doesNotMatch(text, /gattopardo/i, `g-32 (${loc})`);
+    assert.doesNotMatch(text, REMOVED_VENUE_TEXT_RE, `g-32 (${loc})`);
     assert.doesNotMatch(text, /(?:18|21|23|25)\s?\+/, `g-32 (${loc}) age mark`);
     assert.doesNotMatch(text, /[!—]/, `g-32 (${loc}) forbidden punctuation`);
     assert.match(

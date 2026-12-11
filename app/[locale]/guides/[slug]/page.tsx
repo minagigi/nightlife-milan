@@ -32,6 +32,16 @@ import GuideEditorialTemplate, {
   type GuideCanonicalHubBanner,
 } from '@/components/GuideEditorialTemplate';
 import { isTemporarilyHiddenGuideSlug } from '@/lib/temporarilyHiddenVenues';
+import { isRemovedVenueGuideSlug, REMOVED_GUIDE_REDIRECT_ID } from '@/lib/removedVenues';
+import { mockGuides as allGuidesForRedirect } from '@/lib/data';
+
+/** Vecchio indirizzo di una guida rimossa -> guida equivalente, nella lingua giusta. */
+function removedGuideRedirectPath(loc: LocaleCode): string {
+  const target = allGuidesForRedirect.find((g) => g.id === REMOVED_GUIDE_REDIRECT_ID);
+  const dir = getLocalizedDir35('guides', loc);
+  if (!target) return `${localePrefix(loc)}/${dir}`;
+  return `${localePrefix(loc)}/${dir}/${getLocalizedGuideSlug35(target, loc)}`;
+}
 
 // ISR Configuration (1 hour)
 export const revalidate = 3600;
@@ -92,7 +102,6 @@ const SINGLE_VENUE_GUIDE_RAW_SLUGS: Readonly<Record<string, string>> = {
   'g-27': 'hollywood-milan',
   'g-28': 'the-club-milan',
   'g-29': '11-clubroom-milan',
-  'g-30': 'gattopardo-milano',
   'g-31': 'mib-milan',
   'g-32': 'voya-rooftop-milan',
   'g-33': 'ceresio-7-milan',
@@ -186,6 +195,9 @@ export async function generateStaticParams() {
 // Generate Dynamic SEO Metadata
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale, slug } = await params;
+  if (isRemovedVenueGuideSlug(slug)) {
+    permanentRedirect(removedGuideRedirectPath(((locale as LocaleCode) || 'en') as LocaleCode));
+  }
   if (isTemporarilyHiddenGuideSlug(slug)) return notFound();
   const loc = ((locale as LocaleCode) || 'en') as LocaleCode;
   const guide = getGuideBySlug(slug, loc);
@@ -260,6 +272,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function GuidePage({ params }: Props) {
   const { locale, slug } = await params;
+  if (isRemovedVenueGuideSlug(slug)) {
+    permanentRedirect(removedGuideRedirectPath(((locale as LocaleCode) || 'en') as LocaleCode));
+  }
   if (isTemporarilyHiddenGuideSlug(slug)) return notFound();
   const loc = (locale as LocaleCode) || 'en';
   const guide = getGuideBySlug(slug, loc);
@@ -462,7 +477,6 @@ export default async function GuidePage({ params }: Props) {
       ? buildTasteExplorerData('terme', loc, guideUrl)
       : guide.id === 'g-118' ||
           guide.id === 'g-119' ||
-          guide.id === 'g-30' ||
           guide.id === 'g-121' ||
           guide.id === 'g-123' ||
           guide.id === 'g-124'

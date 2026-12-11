@@ -192,7 +192,6 @@ function renderDressCodeGuide(locale: LocaleCode): RenderedGuide {
       ['Just Me Milano (ex Just Cavalli · 7/7)', 'Parco Sempione · Viale Camoens 2 (Torre Branca)', tl.dressBlackTie, 'Collared Shirt, Tailored Trousers, Leather Shoes', linkTag(jmClub, '0% Partner', locale)],
       ['Voya Rooftop Milano (20F · 85 m)', 'Viale Achille Papa 30 (M5 Portello)', tl.dressEveningElegance, 'Cocktail Chic, Smart Jacket, Zero Sportswear', linkTag(voyaClub, tl.statusConfirmed, locale)],
       ['Pineta Milano · The Grace Club · 55 Milano', 'Via Messina 38 (M5) & Via P. della Francesca 55', tl.dressSmartChic, 'Shirt + Dark Leather Low-Tops Accepted w/ Blazer', linkTag(pinClub, '0% Partner', locale)],
-      ['REPVBLIC · Gattopardo · MIB · The Club', 'Repubblica · Sempione · Affari · Brera / Como', tl.dressSmartChic, 'Smart Casual Chic · Balanced M/F or VIP Table', linkTag(repClub, 'WhatsApp 0%', locale)],
       ['Volt · Amnesia · Gate · Tunnel · Magazzini', 'Vetra M4 · Repetti · Isola M5 · Ripamonti', tl.dressUrbanChic, 'Curated Monochrome Black & Street-Luxury (18+/21+)', linkTag(voltClub, tl.statusConfirmed, locale)],
     ],
     locale,
@@ -233,10 +232,10 @@ ${cp.doorPolicyAndClosed.checklist.map((c) => `<li>${escapeHtml(c, locale)}</li>
 <h3>${escapeHtml(cp.h3[4], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>`;
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[9], locale)}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[11], locale)}</h3>
@@ -341,9 +340,9 @@ ${corporatePackagesTable}
 <p>${linkTag(rooftopGuide, 'Milan Rooftops Guide', locale)} · ${linkTag(radioGuide, 'Radio Rooftop 10F', locale)} · ${linkTag(mfwGuide, 'MFW & Fuorisalone VIP', locale)} · ${linkTag(carlGuide, 'Carlsberg Øl Group Dinner', locale)} · ${linkTag(mibClub, 'MIB Piazza Affari', locale)} · ${linkTag(rooftopNyeCat, 'Rooftops NYE 2027', locale)}.</p>`;
 
   const s2 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)}</p>
+<p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)} ${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[5], locale)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
@@ -484,9 +483,9 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).j
 </ul>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[8], locale)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
@@ -604,9 +603,9 @@ ${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale)}</l
   const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>`;
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[4], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
@@ -733,9 +732,9 @@ ${cp.reggaetonNavigliSanSiro.bullets.map((b) => `<li>${escapeHtml(b, locale)}</l
   const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>`;
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[4], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
@@ -802,7 +801,8 @@ function buildLazyGuide(
     heading: createLazyLocalizedString((loc) => renderer(loc).sections[idx].heading),
     content: createLazyLocalizedString((loc) => renderer(loc).sections[idx].content),
   }));
-  const faqs: FAQ[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  const quanteFaq = renderer('en').faqs.length;
+  const faqs: FAQ[] = Array.from({ length: quanteFaq }, (_, idx) => ({
     question: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].question),
     answer: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].answer),
   }));

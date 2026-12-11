@@ -559,7 +559,6 @@ const CLOSED_VENUE_META: Record<
     alternatives: [
       'capodanno-in-villa-borromeo-fenaroli-reale',
       'capodanno-bergamo-setai-club-bobadilla',
-      'capodanno-il-gattopardo-milano',
     ],
   },
   'capodanno-volt-club-milano': {

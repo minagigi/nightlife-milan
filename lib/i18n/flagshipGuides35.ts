@@ -1766,7 +1766,7 @@ function buildPriorityTableHtml(pack: FlagshipLangPack, topicFocus: string): str
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">Aria Club Milano</td><td class="p-3">San Siro (Piazzale dello Sport 14)</td><td class="p-3">150m from San Siro Stadium & Garden</td><td class="p-3">€250+ Pista / €500+ Privé</td></tr>
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">55 Milano</td><td class="p-3">Sempione (Via Piero della Francesca 55)</td><td class="p-3">1,000m2 Loft, Graduations & Dinner Show</td><td class="p-3">€200+ Pista / €350+ Privé</td></tr>
 <tr class="border-t border-white/10"><td class="p-3 font-semibold">Voya Rooftop Milano</td><td class="p-3">Portello / CityLife (Via Achille Papa 30)</td><td class="p-3">20th-Floor 360 Skyline Sky Club</td><td class="p-3">€300+ Pista / €500+ Privé</td></tr>
-<tr class="border-t border-white/10"><td class="p-3 font-semibold">Repvblic / Armani Privé / Gattopardo</td><td class="p-3">Repubblica 12 / Via Pisoni 1 / Sempione</td><td class="p-3">Fashion Week, Historic Church & VIP</td><td class="p-3">€300-€500 Pista / €600+ Privé</td></tr>
+<tr class="border-t border-white/10"><td class="p-3 font-semibold">Repvblic / Armani Privé / </td><td class="p-3">Repubblica 12 / Via Pisoni 1 / Sempione</td><td class="p-3">Fashion Week, Historic Church & VIP</td><td class="p-3">€300-€500 Pista / €600+ Privé</td></tr>
 </tbody></table></div>`;
 }
 

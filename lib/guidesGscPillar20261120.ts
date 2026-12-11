@@ -402,7 +402,6 @@ function renderClubbingGuide(locale: LocaleCode): ClubbingRendered {
   const elevenNyeUrl = capodannoEventPath('capodanno-11clubroom-milano', locale);
   const tocquevilleNyeUrl = capodannoEventPath('capodanno-tocqueville-13-milano', locale);
   const tomNyeUrl = capodannoEventPath('capodanno-tom-the-ordinary-market-milano', locale);
-  const gattopardoNyeUrl = capodannoEventPath('capodanno-il-gattopardo-milano', locale);
   const gardaNyeUrl = capodannoEventPath('capodanno-justme-garda-lake', locale);
 
   const fabriqueNyeUrl = clubUrl('fabrique-milano', locale) /* evento Capodanno ritirato: la scheda ha la nota «chiuso» */;
@@ -420,7 +419,6 @@ function renderClubbingGuide(locale: LocaleCode): ClubbingRendered {
   const hollywoodClubUrl = clubUrl('hollywood-club-milano', locale);
   const theClubClubUrl = clubUrl('the-club-milano', locale);
   const elevenClubUrl = clubUrl('11-clubroom', locale);
-  const gattopardoClubUrl = clubUrl('gattopardo-milano', locale);
   const magazziniClubUrl = clubUrl('magazzini-generali-milano', locale);
   const bobinoClubUrl = clubUrl('bobino-milano', locale);
 
@@ -566,14 +564,6 @@ function renderClubbingGuide(locale: LocaleCode): ClubbingRendered {
       tl.statusTba,
     ],
     [
-      `${linkTag(gattopardoClubUrl, 'Il Gattopardo Milano')} · ${linkTag(gattopardoNyeUrl, 'NYE 2027')}`,
-      'Sempione · Via Piero della Francesca 47 (Ex Chiesa)',
-      'House, Vocal & Commercial Deluxe',
-      tl.dressBlackTie,
-      tl.gattopardoRates,
-      tl.statusConfirmed,
-    ],
-    [
       `${linkTag(gardaNyeUrl, 'JustMe Garda Lake (Lonato / Sirmione)')}`,
       'Lago di Garda · Via Lavagnone 13, Lonato del Garda (BS)',
       'Resort Clubbing, Commercial & House',
@@ -597,7 +587,7 @@ ${partnerRows
   const tierTable = `<div class="taste-table-scroll"><table class="taste-data-table">
 <thead><tr><th>${escapeHtml(tl.thFormula)}</th><th>${escapeHtml(tl.thWeeklyRef)}</th><th>${escapeHtml(tl.thNye2027)}</th><th>${escapeHtml(tl.thRates2027)}</th></tr></thead>
 <tbody>
-${p.gattopardoCitylife.tierRows
+${p.citylifeSempione.tierRows
   .map(
     ([club, style, weekly, nye]) =>
       `<tr><td class="font-semibold">${escapeHtml(sanitizeText(club))}</td><td>${escapeHtml(sanitizeText(style))}</td><td>${escapeHtml(sanitizeText(weekly))}</td><td>${escapeHtml(sanitizeText(nye))}</td></tr>`,
@@ -645,16 +635,14 @@ ${p.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(sanitizeText(b))}</li
 </ul>
 <p>${linkTag(pinetaClubUrl, p.sempioneBreraComo.ctas.pinetaClub)} · ${linkTag(theClubNyeUrl, p.sempioneBreraComo.ctas.theClubNye)} · ${linkTag(hollywoodNyeUrl, p.sempioneBreraComo.ctas.hollywoodNye)} · ${linkTag(tocquevilleNyeUrl, p.sempioneBreraComo.ctas.tocquevilleNye)} · ${linkTag(elevenClubUrl, '11 Clubroom Milano')}.</p>`;
 
-  const s3 = `<h3>${escapeHtml(sanitizeText(p.h3[6]))}</h3>
-<p>${escapeHtml(sanitizeText(p.gattopardoCitylife.gattopardoDetail))}</p>
-<p>${linkTag(gattopardoClubUrl, p.gattopardoCitylife.ctas.gattopardoClub)} · ${linkTag(gattopardoNyeUrl, p.gattopardoCitylife.ctas.gattopardoNye)}.</p>
-<h3>${escapeHtml(sanitizeText(p.h3[7]))}</h3>
-<p>${escapeHtml(sanitizeText(p.gattopardoCitylife.voyaDetail))}</p>
+  const s3 = `<h3>${escapeHtml(sanitizeText(p.h3[7]))}</h3>
+<p>${escapeHtml(sanitizeText(p.citylifeSempione.voyaDetail))}</p>
 ${renderVoyaNyeMenuEditorialHtml(locale)}
-<p>${escapeHtml(sanitizeText(p.gattopardoCitylife.fiftyFiveRepvblicDetail))}</p>
+<h3>${escapeHtml(sanitizeText(p.h3[6]))}</h3>
+<p>${escapeHtml(sanitizeText(p.citylifeSempione.fiftyFiveRepvblicDetail))}</p>
 <h3>${escapeHtml(sanitizeText(p.h3[8]))}</h3>
 ${tierTable}
-<p>${linkTag(voyaClubUrl, p.gattopardoCitylife.ctas.voyaClub)} · ${linkTag(repvblicNyeUrl, p.gattopardoCitylife.ctas.repvblicNye)} · ${linkTag(fiftyFiveNyeUrl, p.gattopardoCitylife.ctas.fiftyFiveNye)}.</p>`;
+<p>${linkTag(voyaClubUrl, p.citylifeSempione.ctas.voyaClub)} · ${linkTag(repvblicNyeUrl, p.citylifeSempione.ctas.repvblicNye)} · ${linkTag(fiftyFiveNyeUrl, p.citylifeSempione.ctas.fiftyFiveNye)}.</p>`;
 
   const s4 = `<h3>${escapeHtml(sanitizeText(p.h3[9]))}</h3>
 <p>${escapeHtml(sanitizeText(p.reggaetonNavigliSanSiro.gateAriaDetail))}</p>
@@ -746,7 +734,8 @@ function buildClubbingGuide(): Guide {
     content: createLazyLocalizedString((loc) => renderClubbingGuide(loc).sections[idx].content),
   }));
 
-  const faqs: FAQ[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  const quanteFaq = renderClubbingGuide('en').faqs.length;
+  const faqs: FAQ[] = Array.from({ length: quanteFaq }, (_, idx) => ({
     question: createLazyLocalizedString((loc) => renderClubbingGuide(loc).faqs[idx].question),
     answer: createLazyLocalizedString((loc) => renderClubbingGuide(loc).faqs[idx].answer),
   }));

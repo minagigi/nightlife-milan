@@ -37,12 +37,6 @@
 - insiderTip.en: "Treat it as dinner, not a snack. Tables near the DJ get loud after 23:00."
 - insiderTip.it: "Trattalo come una cena, non uno spuntino. I tavoli vicino al DJ si scaldano dopo le 23:00."
 
-### v-gattopardo — Gattopardo
-- description.en: "A deconsecrated church on Via Piero della Francesca, now Milan's most composed club. Stone arches, warm light, tables under the vault. Chic crowd, real selection at the door."
-- description.it: "Una chiesa sconsacrata in Via Piero della Francesca, oggi il club più composto di Milano. Archi di pietra, luce calda, tavoli sotto la volta. Crowd chic, selezione vera all'ingresso."
-- insiderTip.en: "Dress the part — this is the one room where elegance isn't optional."
-- insiderTip.it: "Vestiti all'altezza — è l'unica sala dove l'eleganza non è opzionale."
-
 ### v-armani-prive — Armani Privé
 - description.en: "In the fashion district on Via Gastone Pisoni. Spare, dark, exact. The most selective door in Milan and the crowd to match."
 - description.it: "Nel quadrilatero della moda, in Via Gastone Pisoni. Essenziale, scuro, preciso. La porta più selettiva di Milano e un pubblico all'altezza."

@@ -195,7 +195,6 @@ function renderCenoneVicinoAMeGuide(locale: LocaleCode): RenderedGuide {
   const quadrantTransitTable = makeTable(
     [tl.thDistrict, tl.thVenue, tl.thWeeklyRef, tl.thNye2027],
     [
-      ['M5 Lilla · Sempione / Portello / Cenisio', 'Just Me · Voya 20F · Pineta · 55 Milano · Il Gattopardo', '2-5 min walk from M5 stops', '40 - 300 EUR + VIP Booths'],
       ['M2 / M3 · Porta Nuova / Brera / Scala', "Carlsberg Øl · Radio Rooftop · Philipp's · Il Marchese · The Club", 'M2 Moscova / Garibaldi & M3 Turati', '40 - 200 EUR + On Request'],
       ['M2 · Navigli / Sud-Est', 'Bobino · Bischeri · Pelledoca', 'Porta Genova / Forlanini', '120 - 140 EUR All-Night'],
       ['A4 / A8 / A9 / SS36 · 12 Provinces', 'JustMe Garda · Villa Fenaroli · Barchetta Como · Mascara Mantova', 'Free Private Parking Outside ZTL', '50 - 240 EUR Confirmed'],
@@ -241,9 +240,9 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).j
   const s3 = `<h3>${escapeHtml(cp.h3[4], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>`;
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)}</p>
@@ -475,7 +474,7 @@ ${rooftopComparisonTable}
   const s2 = `<h3>${escapeHtml(cp.h3[4], locale)}</h3>
 <p>${escapeHtml(cp.intro[0], locale)} ${escapeHtml(cp.intro[1], locale)} ${escapeHtml(cp.sempioneBreraComo.corsoComoLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail, locale)} ${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[5], locale)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).join('\n')}
@@ -484,7 +483,7 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).j
   const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[8], locale)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
@@ -631,9 +630,9 @@ ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\
   const s3 = `<h3>${escapeHtml(cp.h3[3], locale)}</h3>
 <p>${escapeHtml(cp.sempioneBreraComo.justMeLead, locale)} ${escapeHtml(cp.sempioneBreraComo.pinetaClubLead, locale)}</p>
 <h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.voyaDetail, locale)} ${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>`;
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
 <p>${escapeHtml(cp.reggaetonNavigliSanSiro.navigliEastDetail, locale)} ${escapeHtml(cp.reggaetonNavigliSanSiro.gateAriaDetail, locale)}</p>
@@ -753,9 +752,9 @@ ${cp.sempioneBreraComo.bullets.map((b) => `<li>${escapeHtml(b, locale)}</li>`).j
 <p>${linkTag(marcNye, 'Il Marchese Scala', locale)} · ${linkTag(voyaNye, 'Voya Rooftop 20F', locale)} · ${linkTag(phGuide, "Philipp's Milano", locale)} · ${linkTag(tcGuide, 'The Club Brera', locale)} · ${linkTag(repGuide, 'REPVBLIC Milano', locale)} · ${linkTag(jmNye, 'Just Me Torre Branca', locale)}.</p>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+<p>${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[8], locale)}</h3>
 <ul class="list-disc pl-6 space-y-2 my-4">
 ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\n')}
@@ -824,7 +823,8 @@ function buildLazyGuide(
     heading: createLazyLocalizedString((loc) => renderer(loc).sections[idx].heading),
     content: createLazyLocalizedString((loc) => renderer(loc).sections[idx].content),
   }));
-  const faqs: FAQ[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  const quanteFaq = renderer('en').faqs.length;
+  const faqs: FAQ[] = Array.from({ length: quanteFaq }, (_, idx) => ({
     question: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].question),
     answer: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].answer),
   }));

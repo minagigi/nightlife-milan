@@ -318,9 +318,9 @@ ${cp.overview.highlights.map((h) => `<li>${escapeHtml(h, locale)}</li>`).join('\
 </ul>`;
 
   const s3 = `<h3>${escapeHtml(cp.h3[6], locale)}</h3>
-<p>${escapeHtml(cl.citylife, locale)} ${escapeHtml(cp.gattopardoCitylife.gattopardoDetail, locale)} ${escapeHtml(cp.gattopardoCitylife.voyaDetail, locale)}</p>
+<p>${escapeHtml(cl.citylife, locale)} ${escapeHtml(cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)} ${escapeHtml(cp.citylifeSempione.voyaDetail, locale)}</p>
 <h3>${escapeHtml(cp.h3[7], locale)}</h3>
-<p>${escapeHtml(cl.fiftyfive, locale)} ${escapeHtml(lx22.winter_rep || cp.gattopardoCitylife.fiftyFiveRepvblicDetail, locale)}</p>
+<p>${escapeHtml(cl.fiftyfive, locale)} ${escapeHtml(lx22.winter_rep || cp.citylifeSempione.fiftyFiveRepvblicDetail, locale)}</p>
 ${s3ThirdBlock}`;
 
   const s4 = `<h3>${escapeHtml(cp.h3[9], locale)}</h3>
@@ -465,7 +465,7 @@ function renderNightclubTables2027Guide(locale: LocaleCode): RenderedGuide {
   const voyaClub = clubUrl('voya-rooftop-milan', locale);
   const ariaClub = clubUrl('aria-club-milano', locale);
   const fifClub = clubUrl('55-milano', locale);
-  const gatClub = clubUrl('gattopardo-milano', locale);
+  const gatClub = clubUrl('milano', locale);
   const comoGuide = guideUrl('g-100', locale);
 
   const weeklyTablesTable = makeTable(
@@ -476,7 +476,6 @@ function renderNightclubTables2027Guide(locale: LocaleCode): RenderedGuide {
       ['Voya Rooftop Milano (85 m Skyline)', 'Viale Achille Papa 30 · M5 Portello', 'Weekly 300 - 500+ EUR · Sky Privé Booths', linkTag(voyaClub, tl.statusConfirmed, locale)],
       ['Aria Club Milano (150 m from San Siro)', 'Piazzale dello Sport 14 · M5 San Siro Stadio', 'Weekly 250 - 500+ EUR · Garden & Dancefloor', linkTag(ariaClub, tl.statusConfirmed, locale)],
       ['55 Milano (1,000 sqm Loft & Terrace)', 'Via Piero della Francesca 55 · M5 Gerusalemme', 'Weekly 200 - 350+ EUR · Keep-Table from 200 EUR', linkTag(fifClub, tl.statusConfirmed, locale)],
-      ['Il Gattopardo & the Corso Como Seven', 'Monumental Nave & Corso Como 15 / Via Tocqueville', 'Weekly 250 - 1,200 EUR · Dancefloor to Console Privé', linkTag(comoGuide, tl.statusConfirmed, locale)],
     ],
     locale,
     true,
@@ -490,7 +489,6 @@ function renderNightclubTables2027Guide(locale: LocaleCode): RenderedGuide {
       ['DJ-Console Super Privé (10 - 15 guests)', '900 - 2,500+ EUR · Skip-the-Line for the Whole Group', tl.dressBlackTie, tl.statusConfirmed],
       ['Official Xceed Link or Bank Transfer', '0% Extra Cost on the Published Rate', tl.dressSmartChic, tl.statusConfirmed],
       ['Site Checkout or WhatsApp Payment Link', '20 percent Conciergerie Service & Transaction Fees', tl.dressSmartChic, tl.statusConfirmed],
-      ['Gattopardo Minimum Spend Model (NYE 2027)', tl.gattopardoRates, tl.dressBlackTie, tl.statusConfirmed],
     ],
     locale,
   );
@@ -502,7 +500,7 @@ function renderNightclubTables2027Guide(locale: LocaleCode): RenderedGuide {
 ${weeklyTablesTable}
 <h3>${escapeHtml(cp.h3[2], locale)}</h3>
 ${spendMechanicsTable}
-<p>${linkTag(vipHub, lx.tav_disp, locale)} · ${linkTag(bottleHub, 'Bottle Price List', locale)} · ${linkTag(guestHub, 'Accredited Guest Lists', locale)} · ${linkTag(doorHub, 'Door Policy', locale)} · ${linkTag(gatClub, 'Il Gattopardo Milano', locale)} · ${linkTag(clubsHubUrl(locale), 'All Milan Clubs', locale)}.</p>`;
+<p>${linkTag(vipHub, lx.tav_disp, locale)} · ${linkTag(bottleHub, 'Bottle Price List', locale)} · ${linkTag(guestHub, 'Accredited Guest Lists', locale)} · ${linkTag(doorHub, 'Door Policy', locale)} · ${linkTag(clubsHubUrl(locale), 'All Milan Clubs', locale)}.</p>`;
 
   const zoneLinks = `<p>${linkTag(zoneUrl('parco-sempione', locale), 'Parco Sempione', locale)} · ${linkTag(zoneUrl('corso-como', locale), 'Corso Como & Porta Garibaldi', locale)} · ${linkTag(zoneUrl('san-siro', locale), 'San Siro', locale)} · ${linkTag(genreUrl('house', locale), 'House Nights', locale)}.</p>`;
   const footerCta = buildFooterCta(vipHub, lx.tav_disp, bottleHub, 'Bottle Prices', locale);
@@ -770,7 +768,8 @@ function buildLazyGuide(
     heading: createLazyLocalizedString((loc) => renderer(loc).sections[idx].heading),
     content: createLazyLocalizedString((loc) => renderer(loc).sections[idx].content),
   }));
-  const faqs: FAQ[] = [0, 1, 2, 3, 4, 5].map((idx) => ({
+  const quanteFaq = renderer('en').faqs.length;
+  const faqs: FAQ[] = Array.from({ length: quanteFaq }, (_, idx) => ({
     question: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].question),
     answer: createLazyLocalizedString((loc) => renderer(loc).faqs[idx].answer),
   }));

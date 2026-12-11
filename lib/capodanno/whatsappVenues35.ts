@@ -107,15 +107,6 @@ export interface WaLocaleDict {
   magazziniTablesNote: string;
   magazziniSteps: [string, string, string, string];
   magazziniSource: string;
-  gattopardoSub: string;
-  gattopardoDesc: string;
-  gattopardoFormat: string;
-  gattopardoMinSpend: string;
-  gattopardoMinSpendDesc: string;
-  gattopardoDomes: string;
-  gattopardoDomesDesc: string;
-  gattopardoSteps: [string, string, string];
-  gattopardoSource: string;
   gardaDesc: string;
   gardaFormat: string;
   gardaClub: string;
@@ -266,19 +257,6 @@ const IT: WaLocaleDict = {
     'Gran finale anni 2000 con Dj set e tavoli Privé fino alle 05:00',
   ],
   magazziniSource: 'Locandine e menù ufficiali confermati Magazzini Generali (Via Pietrasanta 16): Buffet Casino Night & Ale Zeus 20:30 a 80€, Club We Love 2000 dalle 23:00 a 30€ (+ braccialetti/borse gadget), Tavoli Pista 300€, Balconata 600€, Privé Palco 900€.',
-  gattopardoSub: 'Via Piero della Francesca 47 · Tavoli VIP 600€/persona · 22:30 – 05:00',
-  gattopardoDesc: 'Il Capodanno 2027 più scenografico nell’ex chiesa sconsacrata de Il Gattopardo Milano (22:30–05:00): ingresso esclusivamente con tavolo a 600€ a persona di minimum spending (pagamento 100% anticipato comprensivo di prenotazione, biglietto, ingresso e intero budget in bottiglie dal menu). Tavoli Cupole e Centrale su richiesta.',
-  gattopardoFormat: 'Luxury Club nell’Ex Chiesa Sconsacrata · Tavoli VIP 22:30 – 05:00',
-  gattopardoMinSpend: 'Tavolo VIP Minimum Spending (22:30 – 05:00)',
-  gattopardoMinSpendDesc: 'Prepagamento 100% richiesto: comprende già biglietto, ingresso prioritario e prenotazione tavolo, con il budget interamente spendibile in bottiglie dal menu.',
-  gattopardoDomes: 'Tavoli nelle Cupole & Tavolo Centrale',
-  gattopardoDomesDesc: 'Posizioni esclusive ad altissima visibilità nell’ex chiesa · disponibilità e quotazioni su richiesta.',
-  gattopardoSteps: [
-    'Apertura porte Il Gattopardo Milano e accoglienza Tavoli VIP',
-    'Countdown di mezzanotte sotto gli affreschi e lo chandelier',
-    'DJ set internazionale House & Commerciale fino alle 05:00',
-  ],
-  gattopardoSource: 'Listino ufficiale confermato Il Gattopardo Milano (22:30–05:00): tavoli a 600€ a persona di minimum spending con prepagamento 100% (prenotazione + biglietto + bottiglie); Cupole e Tavolo Centrale su richiesta.',
   gardaDesc: 'Capodanno sul Lago di Garda al JustMe Garda Lake (Via Lavagnone 13, Lonato del Garda / Desenzano · format Just Me in Rouge): dalle 20:30 Gran Cenone servito (130€) o Buffet in piedi (70€), dalle 22:30 Ticket Club con 1 drink (da 20€), oltre a tavoli Terrace (440€), Dance Floor (500€), Privé Ploom (700€), Stool (800€), Armand (900€) e VIP (2.000€). Tariffe di riferimento soggette a conferma.',
   gardaFormat: 'Just Me in Rouge · Dinner Live & Singing Show + Club fino alle 05:00 (21+)',
   gardaClub: 'Ingresso Club + 1 Drink (dalle 22:30)',
@@ -429,19 +407,6 @@ const EN: WaLocaleDict = {
     '2000s hits finale & VIP table service through 05:00',
   ],
   magazziniSource: 'Confirmed 2027 posters & menu for Magazzini Generali (Via Pietrasanta 16): Ale Zeus Buffet 20:30 €80, We Love 2000 Club 23:00 €30 (+ gadgets), Tables Dancefloor €300, Balcony €600, Stage Privé €900.',
-  gattopardoSub: 'Via Piero della Francesca 47 · VIP Tables €600/guest Min. Spend · 22:30 – 05:00',
-  gattopardoDesc: 'Celebrate inside Milan’s iconic deconsecrated church Il Gattopardo (22:30–05:00): VIP tables strictly at €600 per person minimum spend with 100% prepayment (covers table reservation, admission ticket, priority entry, and full bottle budget from the menu). Dome & Center Altar tables on request.',
-  gattopardoFormat: 'Iconic Deconsecrated Church Clubbing · VIP Tables 22:30 – 05:00',
-  gattopardoMinSpend: 'VIP Table Minimum Spend (22:30 – 05:00)',
-  gattopardoMinSpendDesc: '100% advance payment required: already includes entry ticket, table booking and full bottle spend budget.',
-  gattopardoDomes: 'Dome VIP Tables & Center Altar Table',
-  gattopardoDomesDesc: 'Signature prime architectural positions · custom quote and availability upon request.',
-  gattopardoSteps: [
-    'Il Gattopardo Milano doors open & VIP table check-in begins',
-    'Midnight countdown beneath the central dome and crystal chandelier',
-    'International House & Commercial DJ set through 05:00',
-  ],
-  gattopardoSource: 'Confirmed 2027 rate card for Il Gattopardo Milan (22:30–05:00): €600 per person minimum spend VIP tables (100% prepayment covering ticket, booking & bottles); Dome & Center tables upon request.',
   gardaDesc: 'Lake Garda New Year’s Eve at JustMe Garda Lake (Lonato / Desenzano · Just Me in Rouge): from 20:30 Gala Dinner (€130) or Standing Buffet (€70), from 22:30 Club Entry + 1 Drink (from €20), plus Terrace (€440), Dance Floor (€500), Privé Ploom (€700), Stool (€800), Armand (€900) and VIP (€2,000) tables. Benchmark rates subject to venue confirmation.',
   gardaFormat: 'Just Me in Rouge · Dinner Live & Singing Show + Club until 05:00 (21+)',
   gardaClub: 'Club Entry + 1 Drink (from 22:30)',
@@ -644,19 +609,6 @@ function buildNativeDict(s: NativeLocaleSeed): WaLocaleDict {
       `00:30 – 05:00 · Magazzini Generali`,
     ],
     magazziniSource: `${s.confirmedTag} · Magazzini Generali: 30€ / 80€ / 300€ / 600€ / 900€.`,
-    gattopardoSub: `Il Gattopardo ${s.milano} · 600€ ${s.perPerson} · 22:30 – 05:00`,
-    gattopardoDesc: `${s.nyePrefix} · Il Gattopardo ${s.milano} (Via Piero della Francesca 47, 22:30–05:00): ${s.minSpendLabel} 600€ ${s.perPerson}. ${s.domesLabel}: ${s.uponRequest}.`,
-    gattopardoFormat: `Il Gattopardo ${s.milano} · 22:30 – 05:00`,
-    gattopardoMinSpend: `${s.minSpendLabel} (22:30 – 05:00)`,
-    gattopardoMinSpendDesc: `600€ ${s.perPerson} (100%). ${s.whatsappBook}.`,
-    gattopardoDomes: s.domesLabel,
-    gattopardoDomesDesc: `${s.uponRequest} · ${s.whatsappBook}.`,
-    gattopardoSteps: [
-      `22:30 Il Gattopardo ${s.milano} · ${s.vipTablesWord}`,
-      `00:00 ${s.nyePrefix}`,
-      `00:30 – 05:00 · House & Commercial`,
-    ],
-    gattopardoSource: `${s.confirmedTag} · Il Gattopardo ${s.milano}: 600€ ${s.perPerson}.`,
     gardaDesc: `${s.nyePrefix} · JustMe Garda Lake (Just Me in Rouge · ${s.dec31}): 20€ · 70€ · 130€ · 440€–2.000€. ${s.benchmarkTag}.`,
     gardaFormat: 'Just Me in Rouge · 20:30 – 05:00 (21+)',
     gardaClub: `${s.afterDinnerLabel} (22:30)`,
@@ -1554,31 +1506,6 @@ function buildMagazzini(t: WaLocaleDict): CapodannoLocalizedEventContent {
   };
 }
 
-function buildGattopardo(t: WaLocaleDict): CapodannoLocalizedEventContent {
-  const tiers: CapodannoEventTier[] = [
-    { label: t.gattopardoMinSpend, price: `600€ ${t.perPerson}`, details: t.gattopardoMinSpendDesc },
-    { label: t.gattopardoDomes, price: t.uponRequest, details: t.gattopardoDomesDesc },
-  ];
-  return {
-    title: `${t.nyePrefix} Il Gattopardo ${t.milano} · ${t.minSpendShort}`,
-    subtitle: t.gattopardoSub,
-    description: t.gattopardoDesc,
-    musicAndFormat: t.gattopardoFormat,
-    dressCode: t.dressCodeBlackTie,
-    priceSummary: `${t.vipTablesWord} 600€ ${t.perPerson} · ${t.gattopardoDomes}: ${t.uponRequest}`,
-    tiers,
-    highlights: [
-      `Il Gattopardo ${t.milano} · Via Piero della Francesca 47`,
-      `600€ ${t.perPerson} (22:30 – 05:00)`,
-      t.confirmedTag,
-      t.whatsappBook,
-    ],
-    sourceBasis: t.gattopardoSource,
-    scheduleHeading: `${t.scheduleWord} · Il Gattopardo ${t.milano}`,
-    schedule: makeMenuSteps(['22:30', '00:00', '00:30'], t.gattopardoSteps),
-    offerPricesEur: [600],
-  };
-}
 
 function buildTheClub(t: WaLocaleDict): CapodannoLocalizedEventContent {
   const tiers: CapodannoEventTier[] = [
@@ -1791,7 +1718,6 @@ export function getWhatsappVenueNyeContent(slug: string, locale: string): Capoda
   if (slug === 'capodanno-justme-milano-torre-branca') return buildJustMe(t);
   if (slug === 'capodanno-pelledoca-milano') return buildPelledoca(t);
   if (slug === 'capodanno-magazzini-generali-milano') return buildMagazzini(t);
-  if (slug === 'capodanno-il-gattopardo-milano') return buildGattopardo(t);
   if (slug === 'capodanno-the-club-milano') return buildTheClub(t);
   if (slug === 'capodanno-armani-prive-milano') return buildArmaniTba(t);
   if (slug === 'capodanno-justme-garda-lake') return buildGarda(t);

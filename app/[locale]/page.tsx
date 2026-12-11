@@ -334,7 +334,6 @@ const PARTNER_22_ORDER: readonly { kind: 'venue'; id: string }[] = ([
   { kind: 'venue', id: 'v-aria' },
   { kind: 'venue', id: 'v-hollywood' },
   { kind: 'venue', id: 'v-11clubroom' },
-  { kind: 'venue', id: 'v-gattopardo' },
   { kind: 'venue', id: 'v-justme-garda' },
   { kind: 'venue', id: 'v-terrazza21' },
 ] as const).filter((entry) => Boolean(venuesData.find((v) => v.id === entry.id)));

@@ -68,7 +68,6 @@ test('Catalog includes all confirmed Capodanno + partner venues + holidays + ver
   assert.equal(getVenueIdByEventSlug('capodanno-55-milano'), '55-milano');
   assert.equal(getVenueIdByEventSlug('capodanno-tom-the-ordinary-market-milano'), 'tom-milano');
   assert.equal(getVenueIdByEventSlug('capodanno-carlsberg-ol-milano'), 'carlsberg-ol');
-  assert.equal(getVenueIdByEventSlug('capodanno-il-gattopardo-milano'), 'il-gattopardo');
   assert.ok(SKU_BY_ID.get('55-milano-gala-160'));
   assert.ok(resolveCatalogSku('55-milano-club-30'));
 
