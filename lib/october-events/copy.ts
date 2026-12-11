@@ -66,7 +66,7 @@ function native(locale: LocaleCode): NativeCopy {
   return {title,intro,notice,unknown,date,time,source,filters,venues,dates,poster,lineup,inquiry};
 }
 const genericName = /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) Night$/u;
-const conciseNames: Record<string,string> = {'251019':'Cappuccetto Rosso','249217':'CSP Partenopea','236320':'RAW: ANNĒ & ELLI ACULA','245082':'Fashion & Design Welcome Week','242373':'Matricole San Raffaele','239850':'Macello — Pensieri Cattivi','240627':'Macello — Pensieri Cattivi','alcatraz-europe-the-final-countdown-40th-anniversary-tour':'Europe — The Final Countdown','fabrique-jay-park-ft-lngshot-serenades-and-body-rolls-tour':'Jay Park ft. LNGSHOT'};
+const conciseNames: Record<string,string> = {'250230':'MC PAO Showcase','251019':'Cappuccetto Rosso','249217':'CSP Partenopea','236320':'RAW: ANNĒ & ELLI ACULA','245082':'Fashion & Design Welcome Week','242373':'Matricole San Raffaele','239850':'Macello — Pensieri Cattivi','240627':'Macello — Pensieri Cattivi','alcatraz-europe-the-final-countdown-40th-anniversary-tour':'Europe — The Final Countdown','fabrique-jay-park-ft-lngshot-serenades-and-body-rolls-tour':'Jay Park ft. LNGSHOT'};
 function date(value:string, locale:LocaleCode, short=false) { return new Intl.DateTimeFormat(getIntlLocale(locale), {timeZone:'Europe/Rome',day:'numeric',month:short?'short':'long',year:'numeric',...(short?{}:{weekday:'long' as const})}).format(new Date(value)); }
 function time(value:string) { return new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Rome',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(value)); }
 export function getOctoberEventSlug(event:OctoberEventRecord) {
@@ -141,11 +141,14 @@ export function getOctoberEventCopy(event:OctoberEventRecord, locale:LocaleCode)
   const isGeneric=genericName.test(event.officialName);
   // Nel titolo la località vera solo fuori dalla provincia di Milano (Alpi, laghi): l'hinterland (CAP 20xxx) resta «Milano».
   const titleCity=/^20\d{3}$/u.test(event.venue.structuredAddress?.postalCode||'')?p.city:values.city;
-  const compactName=isGeneric?`${event.venue.name} · ${event.officialName}`:(event.shortName||conciseNames[event.id]||event.officialName);
+  const compactName=isGeneric?`${event.venue.name} · ${event.officialName}`:(conciseNames[event.id]||event.shortName||event.officialName);
   const candidates=[`${compactName} · ${titleCity} · ${shortDate}`,`${compactName} · ${shortDate}`,`${compactName} · ${event.startISO.slice(0,10)}`,...(isGeneric?[`${event.venue.name} · ${titleCity} · ${shortDate}`,`${event.venue.name} · ${shortDate}`]:[])];
   const metaTitle=candidates.find(t=>t.length<=62);
   if(!metaTitle)throw new Error(`October title needs an editorial short name: ${event.id}/${locale}`);
-  const descriptions=(isGeneric?[`${compactName} · ${titleCity} · ${shortDate}.`,`${compactName} · ${shortDate}.`]:[`${compactName} · ${event.venue.name} · ${shortDate}.`,`${compactName} · ${shortDate}.`]).map(s=>withWhatsApp(s,locale,10000));
+  // Eventi con nome editoriale: in SERP vince la lineup reale, non la sigla della serata.
+  const seoLineup=conciseNames[event.id]?event.performers.map(a=>a.name).join(', '):'';
+  const seoLineupShort=conciseNames[event.id]?event.performers.slice(0,2).map(a=>a.name).join(', '):'';
+  const descriptions=(isGeneric?[`${compactName} · ${titleCity} · ${shortDate}.`,`${compactName} · ${shortDate}.`]:[...(seoLineup?[`${compactName} · ${event.venue.name} · ${shortDate}. ${seoLineup}.`]:[]),...(seoLineupShort&&seoLineupShort!==seoLineup?[`${compactName} · ${event.venue.name} · ${shortDate}. ${seoLineupShort}.`]:[]),`${compactName} · ${event.venue.name} · ${shortDate}.`,`${compactName} · ${shortDate}.`]).map(s=>withWhatsApp(s,locale,10000));
   const metaDescription=descriptions.find(s=>s.length<=158);
   if(!metaDescription)throw new Error(`October description exceeds bound: ${event.id}/${locale}`);
   const result = {locale,slug:getOctoberEventSlug(event),title,summary:lead,metaTitle,metaDescription,imageAlt:getOctoberPosterLabel(event,locale),introduction:lead,headings:{overview:fill(p.headings.overview),booking:fill(p.headings.booking),faq:fill(p.headings.faq)},sections,faqs,labels:{source:u.source,venue:v.heading,date:u.date,time:startLabel,music:l.music,age:l.minimumAge,dressCode:l.dressCode,offers:p.labels.offers,faq:p.headings.faq.replace('{event}',official).replace('{venue}',event.venue.name).replace('{city}',p.city),venueSection:v.heading,recommendations:p.labels.related.replace('{city}',p.city),askWhatsApp:p.labels.inquiry,openSource:u.source,noKnownValue:u.unknown}};
