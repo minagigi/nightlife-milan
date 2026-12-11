@@ -4548,6 +4548,7 @@
       "is_city_or_regional_hub": false
     },
     "weekly-posters/mib-saturday-loveaffair.webp": {
+      "post_diffida_20261209": "Dopo la diffida del 9 dicembre 2026 questo file e' byte-identico a weekly-posters/mib-friday-billions.webp: la locandina originale mostrava il locale rimosso dal sito.",
       "source_kind": "club_dna_editorial_flyer",
       "reference_previous_flyers": [
         "public/images/events/october-2026/mib-billions-venerd-30-ottobre-2026-c9664221a082.webp",
@@ -4568,57 +4569,11 @@
       },
       "design_score": 9.7,
       "critic_verified": true,
-      "sha256": "ff20f5a059078d2dc6a5338a99b8b4851a01f548ce354d2500ba16fcae387d0c",
-      "evaluated_sha256": "ff20f5a059078d2dc6a5338a99b8b4851a01f548ce354d2500ba16fcae387d0c",
+      "sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
+      "evaluated_sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
       "venue_or_hub_key": "mib",
       "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
-      "raw_sha256": "1384d1a6d8efc992ba76d6c97c1899278635ce2f0a1f98147ab2db8eeb208a45",
-      "raw_size": [
-        576,
-        1024
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.6421,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
-      "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false,
-      "note_sorgente_rigenerata": "9 dic 2026: la sorgente precedente ritraeva un locale non piu presente sul sito. Locandina rigenerata da materiale proprio del locale raffigurato."
-    },
-    "weekly-posters/mib-thursday-justice.webp": {
-      "source_kind": "official_flyer",
-      "verified_official_source": "official_club_or_xceed_flyer:mib-thursday-justice",
-      "sha256": "44ee3d8273819ecd55b44d864220cee9f121f52016e57446a43c4d01c4d81b43"
-    },
-    "weekly-posters/mib-wednesday-international.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/october-2026/mib-billions-venerd-30-ottobre-2026-c9664221a082.webp",
-        "public/images/events/october-2026/mib-love-affair-sabato-24-ottobre-2026-64a33dbcace7.webp",
-        "public/images/events/october-2026/mib-onetwo-20261207.webp"
-      ],
-      "is_homologous_venue_fallback": false,
-      "club_visual_dna": {
-        "palette": [
-          "#0A0A0C",
-          "#F5F3EE",
-          "#C9A565"
-        ],
-        "visual_subject": "Piazza Affari monumental neoclassical hall with crystal chandelier, high-contrast editorial club photography with 35mm grain",
-        "typography_archetype": "mib-didone-editorial-column",
-        "layout_anchor": "split-editorial-band",
-        "notes": "Derivato dal vero flyer MIB Gran Gala 2027 e dai flyer Xceed Billions/Love Affair/11WO: wordmark Didone MIB + impaginazione magazine nitida"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "4b2ddfadc509e662c41b70cddcfc695089179662e1eb5f63692e11f66e326011",
-      "evaluated_sha256": "4b2ddfadc509e662c41b70cddcfc695089179662e1eb5f63692e11f66e326011",
-      "venue_or_hub_key": "mib",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
-      "raw_sha256": "693d48d115e8acac0f979c8492d5790ce2605c00e102520ef7b5f0c70ed1d3d4",
+      "raw_sha256": "565ade4719d89974af6294a7dbe807b9e2e6147ccce08ff85a74b5f6ff690572",
       "raw_size": [
         1024,
         1280
@@ -4627,12 +4582,57 @@
         0.5,
         0.44
       ],
-      "arch_sim": 0.7648,
+      "arch_sim": 0.857,
       "venue_architecture_verified": true,
       "crowd_mood_verified": true,
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false,
-      "note_sorgente_rigenerata": "9 dic 2026: la sorgente precedente ritraeva un locale non piu presente sul sito. Locandina rigenerata da materiale proprio del locale raffigurato."
+      "is_city_or_regional_hub": false
+    },
+    "weekly-posters/mib-thursday-justice.webp": {
+      "source_kind": "official_flyer",
+      "verified_official_source": "official_club_or_xceed_flyer:mib-thursday-justice",
+      "sha256": "44ee3d8273819ecd55b44d864220cee9f121f52016e57446a43c4d01c4d81b43"
+    },
+    "weekly-posters/mib-wednesday-international.webp": {
+      "post_diffida_20261209": "Dopo la diffida del 9 dicembre 2026 questo file e' byte-identico a weekly-posters/mib-friday-billions.webp: la locandina originale mostrava il locale rimosso dal sito.",
+      "source_kind": "club_dna_editorial_flyer",
+      "reference_previous_flyers": [
+        "public/images/events/october-2026/mib-billions-venerd-30-ottobre-2026-c9664221a082.webp",
+        "public/images/events/october-2026/mib-love-affair-sabato-24-ottobre-2026-64a33dbcace7.webp",
+        "public/images/events/october-2026/mib-onetwo-20261207.webp"
+      ],
+      "is_homologous_venue_fallback": false,
+      "club_visual_dna": {
+        "palette": [
+          "#0A0A0C",
+          "#F5F3EE",
+          "#C9A565"
+        ],
+        "visual_subject": "Piazza Affari monumental neoclassical hall with crystal chandelier, high-contrast editorial club photography with 35mm grain",
+        "typography_archetype": "mib-didone-editorial-column",
+        "layout_anchor": "split-editorial-band",
+        "notes": "Derivato dal vero flyer MIB Gran Gala 2027 e dai flyer Xceed Billions/Love Affair/11WO: wordmark Didone MIB + impaginazione magazine nitida"
+      },
+      "design_score": 9.7,
+      "critic_verified": true,
+      "sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
+      "evaluated_sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
+      "venue_or_hub_key": "mib",
+      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
+      "raw_sha256": "565ade4719d89974af6294a7dbe807b9e2e6147ccce08ff85a74b5f6ff690572",
+      "raw_size": [
+        1024,
+        1280
+      ],
+      "centering": [
+        0.5,
+        0.44
+      ],
+      "arch_sim": 0.857,
+      "venue_architecture_verified": true,
+      "crowd_mood_verified": true,
+      "top_ui_safe_zone_clear": true,
+      "is_city_or_regional_hub": false
     },
     "weekly-posters/philipps-dinnershow.webp": {
       "source_kind": "club_dna_editorial_flyer",
