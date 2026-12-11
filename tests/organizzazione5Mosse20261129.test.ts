@@ -135,7 +135,7 @@ test('5 Architectural Moves (35 Locales): Capodanno 5 Contiguous Bands, Alps Hub
   // 3. Mossa 3: Single-Pass 4 destination tabs keeping STOREFRONT_VENUES locked at 8
   assert.deepEqual(
     STOREFRONT_VENUES.map((v) => v.id),
-    ['pineta', 'repvblic', 'justme', 'bischeri', 'bobino', 'voya', 'justme-garda', 'gate'],
+    ['voya', 'pineta', 'repvblic', 'justme', 'justme-garda', 'bischeri', 'bobino', 'gate'],
   );
   assert.equal(ALPINE_STOREFRONT_VENUES.length, 8);
   assert.equal(SPECIAL_HOLIDAY_STOREFRONT_VENUES.length, 2);

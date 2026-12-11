@@ -1710,16 +1710,17 @@ export const VENUE_BY_ID: Record<SinglePassVenueId, SinglePassVenueSpec> = Objec
   RAW_SINGLE_PASS_VENUES.map((v) => [v.id, v]),
 ) as Record<SinglePassVenueId, SinglePassVenueSpec>;
 
-// Ordine di vendita dei Single Pass di Milano: PERREO XL @ Gate Milano resta
-// in fondo alla lista (decisione dell'utente, 11 dic 2026).
+// Ordine di vendita dei Single Pass di Milano (decisione dell'utente, 11 dic 2026):
+// Voya primo, poi Pineta, REPVBLIC, Just Me e JustMe Garda, poi il resto con
+// PERREO XL @ Gate Milano in fondo.
 const MILAN_STOREFRONT_ORDER: readonly SinglePassVenueId[] = [
+  'voya',
   'pineta',
   'repvblic',
   'justme',
+  'justme-garda',
   'bischeri',
   'bobino',
-  'voya',
-  'justme-garda',
   'gate',
 ];
 
