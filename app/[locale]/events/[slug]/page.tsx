@@ -90,6 +90,7 @@ import HalloweenHub, { halloweenMetadata } from '@/components/HalloweenHub';
 import { halloweenNavigation } from '@/lib/halloween/routes';
 import OctoberEventPage from '@/components/OctoberEventPage';
 import { getOctoberEventBySlug } from '@/lib/octoberEvents';
+import { resolveOctoberLegacySlug } from '@/lib/october-events/legacySlugs';
 import { octoberEventMetadata } from '@/lib/octoberEventSeo';
 import EditorialPageSections from '@/components/EditorialPageSections';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
@@ -541,6 +542,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     if (slug !== capodannoEventSlug(capEvSlug, locale)) permanentRedirect(capodannoEventPath(capEvSlug, locale));
     return buildCapodannoEventMetadata(capEvSlug, locale);
   }
+  const octoberLegacy = resolveOctoberLegacySlug(slug, locale as LocaleCode);
+  if (octoberLegacy && octoberLegacy !== slug) permanentRedirect(`${localePrefix(locale)}/${getLocalizedDir35('events', locale)}/${octoberLegacy}`);
   const octoberEvent = getOctoberEventBySlug(slug, locale as LocaleCode);
   if (octoberEvent) return octoberEventMetadata(octoberEvent, locale as LocaleCode);
   const requestedProfile = getEventBatchProfile(slug);
@@ -776,6 +779,8 @@ export default async function EventPage({ params }: Props) {
     if (!capEv) notFound();
     return <CapodannoDetailView locale={locale} event={capEv} />;
   }
+  const octoberLegacy = resolveOctoberLegacySlug(slug, locale as LocaleCode);
+  if (octoberLegacy && octoberLegacy !== slug) permanentRedirect(`${localePrefix(locale)}/${getLocalizedDir35('events', locale)}/${octoberLegacy}`);
   const octoberEvent = getOctoberEventBySlug(slug, locale as LocaleCode);
   if (octoberEvent) return <OctoberEventPage event={octoberEvent} locale={locale as LocaleCode} initialNow={new Date().toISOString()}>
     <EditorialPageSections locale={locale as LocaleCode} path={`${localePrefix(locale)}/${getLocalizedDir35('events', locale)}/${slug}`} />
