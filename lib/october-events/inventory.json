@@ -38537,9 +38537,9 @@
     },
     {
       "id": "250230",
-      "sourceUrl": "https://xceed.me/en/milano/event/sunday-night-214/250230",
+      "sourceUrl": "https://xceed.me/en/milano/event/mcpao-showcase/256118",
       "sourceScope": "dated-calendar",
-      "affiliateUrl": "https://xceed.me/en/milano/event/sunday-night-214/250230/channel/nightlifemilan-1",
+      "affiliateUrl": "https://xceed.me/en/milano/event/mcpao-showcase/256118/channel/nightlifemilan-1",
       "affiliateStatus": "verified",
       "officialName": "Sunday Night · MC PAO Showcase",
       "shortName": "MC PAO Showcase",
@@ -38595,46 +38595,46 @@
           "price": 320,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-214/250230/channel/nightlifemilan-1"
+          "url": "https://xceed.me/en/milano/event/mcpao-showcase/256118/channel/nightlifemilan-1"
         },
         {
           "name": "Dance Floor Table",
           "price": 640,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-214/250230/channel/nightlifemilan-1"
+          "url": "https://xceed.me/en/milano/event/mcpao-showcase/256118/channel/nightlifemilan-1"
         },
         {
           "name": "Central Table",
           "price": 1280,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-214/250230/channel/nightlifemilan-1"
+          "url": "https://xceed.me/en/milano/event/mcpao-showcase/256118/channel/nightlifemilan-1"
         },
         {
           "name": "VIP Front Table",
           "price": 3200,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-214/250230/channel/nightlifemilan-1"
+          "url": "https://xceed.me/en/milano/event/mcpao-showcase/256118/channel/nightlifemilan-1"
         },
         {
           "name": "DJ Table",
           "price": 5000,
           "category": "table",
           "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-214/250230/channel/nightlifemilan-1"
+          "url": "https://xceed.me/en/milano/event/mcpao-showcase/256118/channel/nightlifemilan-1"
         },
         {
           "name": "Club + 1 Drink",
           "price": 15,
           "category": "ticket",
           "availability": "available",
-          "url": "https://xceed.me/en/milano/event/sunday-night-214/250230/channel/nightlifemilan-1",
+          "url": "https://xceed.me/en/milano/event/mcpao-showcase/256118/channel/nightlifemilan-1",
           "admissionFrom": "22:30"
         }
       ],
-      "provenance": "https://xceed.me/en/milano/event/sunday-night-214/250230 · owned affiliate HTML SHA-256 32e7abe9f2fc00b6142894d7f6f461f4da4b063193fdc77ceb35f09a9e78e188 · checked 2026-12-09T05:00:25.000Z · official flyer from WhatsApp group COMUNICATI & FLYER (2026-12-10T22:38Z, burst comf_525c1b60a569): lineup MC PAO Showcase, Vrai Riche pour Toujours, Magnum, Tractopelle Musik, Uptown Nights × Epasuka Milano",
+      "provenance": "https://xceed.me/en/milano/event/mcpao-showcase/256118 · owned affiliate link confirmed by the organiser 2026-12-12 (replaces sunday-night-214/250230) · checked 2026-12-12T00:00:00.000Z · official flyer from WhatsApp group COMUNICATI & FLYER (2026-12-10T22:38Z, burst comf_525c1b60a569): lineup MC PAO Showcase, Vrai Riche pour Toujours, Magnum, Tractopelle Musik, Uptown Nights × Epasuka Milano",
       "halloween": false,
       "commercialCheckedAt": "2026-12-09T05:00:25.000Z"
     },

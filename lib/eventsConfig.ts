@@ -250,7 +250,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Urban Chic', 'Hip-Hop and R&B'),
     image: '/images/events/october-2026/249249-sunday-uptown-06dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/sunday-night-214/250230/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/mcpao-showcase/256118/channel/nightlifemilan-1',
     priority: 100
   },
 
