@@ -1026,6 +1026,14 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Over 30, 40 & 50 NYE Milan 2027 · 80s/90s & Galas', shortName: 'Over 30, 40 & 50 NYE Milan 2', zone: '55 Milano · Bobino Legends · Nepentha · Voya 300 EUR' },
     pt: { name: 'Capodanno Over 30, 40 & 50 Milano · Revival 80/90 & Gala', shortName: 'Capodanno Over 30, 40 & 50 M', zone: '55 Milano · Bobino Legends · Nepentha · Voya 300 EUR' },
   },
+  'g-186': {
+    en: { name: 'Private Event & Nightlife Concierge Milan · Luis Desk', shortName: 'Private Event Concierge', zone: 'Head of Concierge Luis · Restaurants, VIP Tables & Chauffeurs' },
+    it: { name: 'Concierge Privato Eventi, Ristoranti e Tavoli VIP Milano', shortName: 'Concierge Privato Eventi', zone: 'Head of Concierge Luis · Ristoranti, Tavoli Privé & Autisti NCC' },
+    es: { name: 'Concierge Privado de Eventos, Restaurantes y Mesas VIP Milán', shortName: 'Concierge Privado Milán', zone: 'Head of Concierge Luis · Restaurantes, Mesas VIP y Choferes' },
+    fr: { name: 'Conciergerie Privée Événements, Restaurants & Tables VIP Milan', shortName: 'Conciergerie Privée Milan', zone: 'Head of Concierge Luis · Restaurants, Tables VIP & Chauffeurs' },
+    de: { name: 'Private Event & Nightlife Concierge Mailand · VIP-Tische', shortName: 'Private Concierge Mailand', zone: 'Head of Concierge Luis · Restaurants, VIP-Tische & Chauffeure' },
+    pt: { name: 'Concierge Privado de Eventos, Restaurantes e Mesas VIP Milão', shortName: 'Concierge Privado Milão', zone: 'Head of Concierge Luis · Restaurantes, Mesas VIP e Motoristas' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {

@@ -206,7 +206,9 @@ export function VipQuoteCalculator({ locale = 'it', initialVenueSlug }: { locale
         <div className="flex items-center gap-3 text-sm text-[#EAE3D5] bg-[#141311] px-4 py-2.5 shrink-0">
           <ShieldCheck className="w-4 h-4 text-[#25D366] shrink-0" />
           <span>
-            {isIt ? 'Zero commissioni d’agenzia · Prezzi ufficiali del locale' : 'Zero agency fees · Official venue prices'}
+            {isIt
+              ? 'Desk Privato Dedicato · Listini Ufficiali & Conciergerie (20%)'
+              : 'Dedicated Private Desk · Official Venue Lists & Concierge (20%)'}
           </span>
         </div>
       </div>

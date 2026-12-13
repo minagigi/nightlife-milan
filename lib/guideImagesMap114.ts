@@ -200,6 +200,7 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-179': '/images/seo-events/master/barchetta-como-real-01.webp',
   'g-180': '/images/seo-events/master/chalet-dei-rododendri-bormio-01.webp',
   'g-181': '/images/seo-events/master/fiftyfive-milano-dj-01.webp',
+  'g-186': '/images/guides-editorial/voya-rooftop-20f.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -513,6 +514,12 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/seo-events/master/fiftyfive-milano-lounge-01.webp',
     '/images/guides-editorial/fiftyfive-loft.webp',
     '/images/seo-events/master/fiftyfive-milano-cena-01.webp',
+  ],
+  'g-186': [
+    '/images/guides-editorial/just-me-dancefloor.webp',
+    '/images/guides-editorial/pineta-dancefloor.webp',
+    '/images/guides-editorial/repvblic-club.webp',
+    '/images/guides-editorial/fiftyfive-loft.webp',
   ],
 };
 

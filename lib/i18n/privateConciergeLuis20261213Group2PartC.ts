@@ -1,0 +1,1108 @@
+import type { PrivateConciergeGuideLocalePack } from './privateConciergeLuisTypes20261213';
+
+export const PRIVATE_CONCIERGE_LUIS_GROUP2_PART_C: Record<'hu' | 'ga' | 'lv' | 'lt', PrivateConciergeGuideLocalePack> = {
+  hu: {
+    title: 'Privát esemény és VIP concierge Milánó',
+    displayHeadline: 'Privát VIP Concierge',
+    excerpt:
+      'Exkluzív vacsorák, VIP asztalok, telt házas esték Luisszal és sofőrös magánautó Milánóban.',
+    categoryLabel: 'Privát Rendezvény és Nightlife Concierge · Luis Desk',
+    readTimeLabel: '14 perc olvasás',
+    badgeLabel: 'Head of Concierge Luis · Fizetős Privát Szolgáltatás · Telt Házas Bejutás és Sofőrök',
+    conciergeHubAnchor: 'Milánói Privát Concierge Iroda',
+    vipTablesAnchor: 'Milánói VIP Asztalok és Minimum Spend',
+    clubsHubAnchor: 'Hivatalos Partnerklubok Milánóban',
+    closingCtaLead:
+      'Írjon közvetlenül Luis Head of Concierge privát irodájának személyre szabott vacsorafoglalásért, emelt Privé asztalokért, telt házas dátumokért és előre egyeztetett sofőrös magánautóért:',
+    sections: [
+      {
+        h2: 'Mit jelent valójában egy privát rendezvény concierge és mivel foglalkozik Milánóban',
+        h3_1: 'Túl a nyilvános foglalási felületeken és az egyetlen klubhoz kötött szervezőkön',
+        p1: 'Egy milánói privát rendezvény- és éjszakai concierge nem egy automatikus online asztalfoglaló űrlap, és végképp nem tévesztendő össze azzal az utcai promóterrel, aki kizárólag egyetlen szórakozóhely jutalékáért dolgozik. A nyilvános foglalási oldalak csupán azt a maradék kapacitást mutatják meg, amelyet az étterem vagy a klub nem tartott fenn a saját törzsvendégeinek, míg az egyetlen helyhez kötött szervező akkor is a saját táncterére próbálja beterelni Önt, ha az adott este közönsége vagy zenei világa teljesen idegen az Ön társaságától. Egy dedikált privát concierge ezzel szemben az egész város felett átfogó irányítást ad egyetlen kézben: válogatott fine dining éttermek, élőzenés vacsorashow-k, kiemelt Privé páholyok, divathéti zártkörű események, vállalati vendéglátás és privát ünnepségek tartoznak hozzá.',
+        p2: 'Mivel csapatunk hétről hétre belülről ismeri a milánói vendéglátás működését, a plakátok mögötti valódi naptárat olvassuk. Ugyanaz a tér a Torre Branca lábánál a Just Me Milano kertjében, a Voya Rooftop huszadik emeleti üvegfalú panorámatermében, a Pineta Milano kristálycsilláros vacsoratermében, a Via Piero della Francesca mentén működő történelmi 55 Milano falai között vagy a REPVBLIC Milano nemzetközi klubjában egészen más korosztályt, öltözködési szűrőt és zenei hangulatot hoz csütörtökön, pénteken és szombaton. Az Ön személyes irodája pontosan az Ön vendégeinek életkorához, az alkalom súlyához, a zenei ízléshez és a tervezett költési kerethez illeszti a megfelelő helyszínt és a megfelelő estét.',
+        h3_2: 'Azonnali és pontos válaszok konkrét kérdésekre napokig tartó felesleges várakozás nélkül',
+        p3: 'Aki próbált már önállóan, távolról megszervezni egy fontos milánói vacsorát és az azt követő VIP klubasztalt, pontosan ismeri a szokásos forgatókönyvet: öt megválaszolatlan telefonhívás, három online adatlap, amely negyvennyolc órán belüli visszahívást ígér, félig elküldött alaprajzok és egymásnak ellentmondó minimum spend összegek. Az esetek túlnyomó többségében az érdeklődők két-három napot veszítenek el töredékes információk hajszolásával, majd végül egyáltalán nem foglalnak semmit, mert mire egyértelmű választ kapnának, a legjobb asztalok elfogynak vagy egyszerűen elmegy a kedvük az egésztől.',
+        p4: 'Amikor egy privát concierge segítségét veszi igénybe, ez az üresjárat azonnal megszűnik. Ön konkrét, részletes kérdéseket tesz fel, és perceken belül ellenőrzött, végleges válaszokat kap: pontosan melyik páholy szabad még a terem alaprajzán, hány lépésre fekszik a DJ pulttól vagy a fő közlekedési folyosótól, milyen a valódi korosztály azon az estén, milyen öltözéket vár el a bejáratnál a teremigazgató, hogyan számolják el az italkeret összegét, és meddig kell megérkezni az asztal biztonságos megtartásához.',
+        h3_3: 'Teljes esti dramaturgia az első vacsorafogástól a hajnali Privé páholyig',
+        p5: 'Ahelyett, hogy egymástól független foglalásokat próbálna összeilleszteni, amelyek azonnal szétesnek, amint a konyha húsz percet csúszik, egyetlen dedikált kapcsolattartó hangolja össze az egész este ritmusát. Az éttermi ültetés ideje, a különleges bor- vagy menükérések, a klub VIP recepciójára történő zökkenőmentes átlépés és a sofőrös magánautó egyetlen összehangolt menetrendként működik.',
+        bullets: [
+          'Személyre szabott étteremválasztás és kiemelt asztalpozíciók Milánó panorámás tetőteraszain, éneklős vacsorashow helyszínein és elismert konyháiban.',
+          'Emelt VIP Privé, tánctéri és DJ Console asztalfoglalások a Just Me Milano, Voya Rooftop, Pineta Milano, REPVBLIC, 55 Milano és MIB klubokban.',
+          'Azonnali, tényeken alapuló tájékoztatás az asztaltérképről, a palackválasztékról, a közönség összetételéről, a dress code szabályokról és az érkezési idősávról.',
+          'Előre megtervezett sofőrös magánautó szolgáltatás, reprezentatív Mercedes limuzinok és kisbuszok háztól házig történő pontos időzítéssel.',
+        ],
+        table: {
+          headers: [
+            'Az este szempontja',
+            'Egyéni keresés portálokon és telefonon',
+            'Egyetlen klubhoz kötött promóter',
+            'Privát Concierge Iroda (Luis Desk)',
+          ],
+          rows: [
+            [
+              'A szervezésre fordított idő',
+              'Órák vagy napok vesznek el válaszra várva, ami sokszor lezárt foglalás nélkül ér véget',
+              'Gyors visszajelzés, de csak egyetlen helyszínre korlátozva, még ha nem is illik Önhöz',
+              'Azonnali, pontos válaszok egyetlen beszélgetésben éttermekről, klubokról és autókról',
+            ],
+            [
+              'Az asztal helye a teremben',
+              'Szélső vagy átjáró melletti asztalok, amelyeket az egyszeri ismeretlen foglalóknak adnak',
+              'Átlagos elhelyezés az adott szervező heti kvótájától függően',
+              'Központi, kiemelt páholyok közvetlenül a tulajdonosokkal és teremvezetőkkel egyeztetve',
+            ],
+            [
+              'Amikor a helyszín telt házas',
+              'Automatikus elutasítás vagy lezárt várólista valódi alternatíva nélkül',
+              'Nincs jogosultság a tulajdonosi tartalék asztalok feloldására a listák zárása után',
+              'Luis Head of Concierge számára nem létezik telt ház: bejutás magasabb költési kerettel',
+            ],
+            [
+              'Hogyan tekintenek Önre odabent',
+              'Névtelen foglalási sorszám a bejárati táblagépen sok tucat másik között',
+              'Egyetlen név egy általános esti vendéglistán különösebb súly nélkül',
+              'Luis által személyesen beajánlott, megbecsült vendég, akinek azonnal súlya van a teremben',
+            ],
+            [
+              'Sofőrös magánautók és útvonal',
+              'Nincs megoldva, éjfél után hosszú sorban állás vár a ritka taxikra az utcán',
+              'A klub ajtaján kívül semmilyen közlekedési segítséget nem nyújt',
+              'Sofőrös limuzinok és luxus kisbuszok előre lefoglalva az Ön pontos időrendjéhez igazítva',
+            ],
+            [
+              'Váratlan helyzet vagy félreértés',
+              'Nincs élő kapcsolattartó a bejáratnál, egy apró félreértés tönkreteheti az estét',
+              'Korlátozott ráhatás, ha a biztonsági személyzet vagy a recepció másképp dönt',
+              'Pillanatok alatt, nyugodtan megoldva Luis és a klubtulajdonosok közvetlen vonalán',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Élménybeli kényelem és nulla stressz, nem pedig árengedmény: így működik a privát szolgáltatás',
+        h3_1: 'Miért nem a spórolásról szól a privát concierge, hanem a teljes nyugalomról',
+        p1: 'Tisztázzuk a legfontosabb alapelvet már az első pillanatban, teljes őszinteséggel: a privát rendezvény concierge igénybevétele soha nem jelent pénzügyi megtakarítást. Az ügyfelek nem azért fordulnak hozzánk, hogy a helyszín hivatalos árlistájánál kevesebbet fizessenek, alkudozzanak vagy ingyenes belépőket vadásszanak. Az előny kizárólag az élmény minőségében, a hozzáférés biztonságában és a teljes stresszmentességben rejlik attól a perctől kezdve, hogy kilép a szállodájából, egészen a hajnali hazaérkezésig.',
+        p2: 'Mivel ez egy dedikált, személyre szabott magánszolgáltatás, amelyet közvetlen tulajdonosi kapcsolatokkal és napi helyismerettel rendelkező szakemberek működtetnek, önálló díjazása van, amelyet a helyszín normál foglalási díján, az éttermi számlán vagy a klub minimum spend keretén felül, külön kell megfizetni. A Nightlife Milan online fizetési felületén és hivatalos kártyás fizetési hivatkozásain minden esetben átláthatóan megjelenik a Concierge Szolgáltatás és Tranzakciós Díjak (20%) tétel az alapár felett, míg az egyedi teljes esti szervezés és a sofőrös magánautó díját előre, tételesen adjuk meg.',
+        h3_2: 'Őszinte szűrő: kinek szól ez a szolgáltatás és kinek érdemes mást választania',
+        p3: 'A nyílt beszéd mindkét fél idejét megóvja: ez a szolgáltatás szándékosan nem olcsó, és nem azoknak készült, akik a lehető legkevesebb pénzből szeretnének kihozni egy estét. Ha az Ön elsődleges célja a város legolcsóbb belépőjegyének felkutatása, vagy öt különböző bár árlistájának összehasonlítása húsz euró megtakarításáért, arra ott vannak a nyilvános jegyértékesítő felületek és a szabadon látogatható bárok.',
+        p4: 'Privát irodánkat vállalkozóknak, nemzetközi utazóknak, cégvezetőknek, kiemelt ünnepségek házigazdáinak és igényes baráti társaságoknak építettük fel, akik pontosan tudják, mennyit ér a saját idejük. Amikor nyolc barát egyetlen hétvégére repül Milánóba, vagy egy vállalat fontos üzleti partnereket lát vendégül egy szakkiállítás után, egy rossz helyre tett asztal vagy egy bejárati visszautasítás kellemetlensége összehasonlíthatatlanul többe kerül, mint egy megbízható privát concierge díja.',
+        h3_3: 'Teljes pénzügyi átláthatóság mielőtt egyetlen eurót is elkötelezne',
+        p5: 'Minden ajánlatunk világosan szétválasztja a szórakozóhelyet megillető fogyasztási összeget és a privát concierge, illetve a tranzakciókezelés külön díját. Még a véglegesítés előtt pontosan látja, mekkora minimum spend keret váltható le italokra vagy vacsorára, hány főt fed le a foglalás, mennyi a külön concierge díj, és mennyibe kerül az előre lefoglalt sofőrös autó.',
+        bullets: [
+          'Fizetős magánszolgáltatás: az éttermi fogyasztástól vagy a klub minimum spend összegétől elkülönítve díjazzuk, rejtett helyszíni felárak nélkül.',
+          'Átlátható online fizetési szerkezet: a helyszín hivatalos alapára plusz a Concierge Szolgáltatás és Tranzakciós Díjak (20%) világosan feltüntetve.',
+          'Valódi időmegtakarítás: kiváltja a napokig tartó eredménytelen telefonálgatást, amely legtöbbször lefoglalt asztal nélkül ér véget.',
+          'Azoknak készült, akik a biztos eredményt, a legjobb asztalpozíciót és a nyugodt lebonyolítást keresik az olcsó kompromisszumok helyett.',
+        ],
+        table: {
+          headers: [
+            'Szolgáltatási elem',
+            'Mit foglal magában a gyakorlatban',
+            'Jellemző milánói irányár',
+            'A fizetés felépítése',
+          ],
+          rows: [
+            [
+              'Fine Dining és Vacsorashow Asztalok',
+              'Kiemelt elhelyezésű asztal a Voya Rooftop 20. emeletén, a Pineta éneklős vacsoráján, az 55 Milano termében vagy partneréttermekben',
+              '60 EUR és 300 EUR között vendégenként a menütől és dátumtól függően',
+              'A helyszín menü- vagy asztaldíja plusz külön privát concierge szolgáltatási díj',
+            ],
+            [
+              'Klub Tánctéri és Privé VIP Asztalok',
+              'Fenntartott páholy teljes palacklevásárlási kerettel és VIP host kísérettel a Just Me, Pineta, REPVBLIC, MIB vagy Tocqueville 13 klubban',
+              '300 EUR és 1.500 EUR közötti minimum spend normál hétvégi estéken',
+              'A teljes asztali minimum spend plusz Concierge Szolgáltatás és Tranzakciós Díjak (20%)',
+            ],
+            [
+              'DJ Console és Super Privé Páholyok',
+              'Központi asztalok közvetlenül a DJ pult mellett vagy a tulajdonosi emelvényen kiemelt hétvégéken és a Fashion Week alatt',
+              '1.500 EUR felett egészen 5.000 EUR+ összegig prémium champagne és párlat választékkal',
+              'Hivatalos kártyás fizetési hivatkozáson megerősítve külön 20% concierge és tranzakciós díjjal',
+            ],
+            [
+              'Telt Házas Kiemelt Esték Feloldása',
+              'Közvetlenül Luis Head of Concierge által kezelt vezetői allokáció, amikor minden nyilvános csatorna lezárult',
+              'A vezetőséggel átláthatóan egyeztetett magasabb spending budget küszöbérték',
+              'Kártyás megerősítéssel rögzítve, amint Luis lefoglalta a pontos páholyt a tulajdonossal',
+            ],
+            [
+              'Sofőrös Magánautók és Luxus Kisbuszok',
+              'Mercedes E-osztály, S-osztály vagy V-osztályú kisbusz hivatásos sofőrrel a szálloda, vacsora és klub közötti szakaszokra',
+              'Egyedi árajánlat a jármű kategóriája, a rendelkezésre állási órák és az útvonal alapján',
+              'Előre megrendelt és rendezett önálló privát személyszállítási szolgáltatás',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Felejtse el a merev komornyik sztereotípiát: valódi beágyazottság és súly a helyszínen belül',
+        h3_1: 'Miért nem nyit ki egyetlen ajtót sem a mesterkélt szertartásosság az igazi éjszakában',
+        p1: 'Amikor elhangzik a concierge szó, sokak lelki szemei előtt még mindig egy karikatúraszerű alak jelenik meg: egy merev tartású, szmokingos „kikeményített pingvin”, aki egy mahagóni szállodai pult mögött hajlongva betanult udvariassági fordulatokat ismételget. Ezt a képet érdemes azonnal elfelejteni. A legkeresettebb milánói éttermek, zártkörű klubok és kiemelt események valódi világában a merev formaság semmire sem megy.',
+        p2: 'Egy betanult szöveget felolvasó recepciós, aki felhívja egy zsúfolt klub központi telefonszámát, pontosan ugyanazt az udvarias elutasítást kapja, mint bármelyik idegen az internetről. Ami Milánóban valóban megmozgatja az asztalokat, az egy éles eszű, világlátott, helyi viszonyokban otthonosan mozgó szakember, aki keresztnevükön ismeri a tulajdonosokat, tíz másodperc alatt felméri egy este kereskedelmi ritmusát, és pontosan tudja, miként pozicionálja az ügyfelét úgy, hogy az igazgatóság a legjobb helyre akarja ültetni.',
+        h3_2: 'Nem egyetlen telefonhíváson múlik: így változik meg a megítélése azért, aki beküldte Önt',
+        p3: 'Itt rejlik az a szakmai igazság, amelyről a vendéglátáson kívül szinte senki sem beszél őszintén: a különbséget soha nem egy telefonhívás vagy egy táblázatba beírt foglalási sor jelenti. Két társaság elköltheti pontosan ugyanazt az összeget egy Privé asztalra a Just Me Milano, a Pineta vagy a Voya Rooftop falai között, mégis két teljesen eltérő estét élnek át. Az egyiket beültetik egy oszlop mögé a pincérfolyosó mellé, ahol húsz percet kell várni a jégre; a másikat név szerint üdvözlik a bársonykötélnél, azonnal felkísérik a központi emelt páholyba, és a teremigazgató személyesen figyel rá egész éjjel.',
+        p4: 'Miért történik ez így? Azért, mert a csúcskategóriás helyeken minden vendég magával viszi annak az embernek a tekintélyét, aki bemutatta. Amikor Ön egy olyan elismert, egész évben komoly forgalmat hozó privát concierge révén érkezik, akiben a tulajdonos az év ötvenkét hetében megbízik, ez a rang közvetlenül Önre száll át. Soha nem kezelik egyszeri, másnap elfelejtett turistaként: a ház megbecsült vendégeként fogadják, akinek az elégedettsége közvetlenül érinti az igazgató és a concierge közötti hosszú távú kapcsolatot.',
+        h3_3: 'Minden környezet pontos ismerete, hogy Ön mindig a megfelelő súllyal jelenjen meg',
+        p5: 'A különböző közegekben való magabiztos mozgás azt jelenti, hogy az este hangvételét, diszkrécióját és dinamikáját a helyszínhez hangoljuk. Egy visszafogott üzleti vacsora egy panorámás tetőteraszon csendes eleganciát és beszélgetésre alkalmas asztalt kíván, míg egy látványos születésnap a REPVBLIC vagy a Tocqueville 13 DJ pultja mellett pontos palackkoreográfiát és azonnali host figyelmet igényel. Egy tapasztalt concierge mindezt előkészíti, mielőtt Ön kiszállna az autóból.',
+        bullets: [
+          'Nulla mesterkélt alázatoskodás vagy gépies udvariaskodás: egy tapasztalt bennfentessel beszél, aki a tulajdonosok nyelvén kommunikál.',
+          'Átszármazó tekintély a bejáratnál: Luis irodájának ajánlásával érkezni megbízhatóságot és színvonalat jelez a főhostnak és a vezetőségnek.',
+          'Kiemelkedő alaprajzi pozicionálás: elkerüli a holttereket, a huzatos bejáratokat és a zsúfolt átjárókat azonos költési kategórián belül is.',
+          'Folyamatos figyelem az este során: a személyzet pontosan tudja, hogy az Ön visszajelzése eljut ahhoz a concierge-hez, aki minden héten kiemelt vendégeket hoz.',
+        ],
+      },
+      {
+        h2: 'Amikor egy helyszín mindenki másnak telt házas: így dolgozik Luis Head of Concierge',
+        h3_1: 'Miért nem jelenti a nyilvános „Sold Out” felirat azt, hogy valóban minden asztal elfogyott',
+        p1: 'A Milánói Divathét, a Salone del Mobile és a Fuorisalone formatervezési hét, a monzai Forma-1 Nagydíj hétvégéje, a nagy San Siro stadionkoncertek, a nemzetközi futballrangadók és szilveszter éjszakája alatt az online jegyfelületek és a szokásos éttermi vonalak napokkal vagy hetekkel korábban bezárnak. A külső érdeklődők számára a helyszín ilyenkor teljesen telt házas.',
+        p2: 'A valóságban azonban minden vezető éjszakai klub és presztízsétterem visszatart egy stratégiai asztaltartalékot közvetlenül a tulajdonos vagy az ügyvezető igazgató személyes zárolása alatt. Ezek a kiemelt páholyok soha nem kerülnek fel nyilvános weboldalakra, mert a vezetőség olyan megbízható partnereknek tartja fenn őket, akik kulturált, komoly költési hajlandóságú, a terem színvonalát emelő társaságokat tudnak hozni.',
+        h3_2: 'Luis Head of Concierge számára nem létezik telt ház: a spending budget kulcsa',
+        p3: 'Luis Head of Concierge számára a nyilvános telt ház tábla az a pont, ahol a valódi szakmai munka elkezdődik. Mivel Luis egész évben napi, közvetlen kapcsolatban áll a klubtulajdonosokkal és az ügyvezetőkkel, a lezárt listák mögött mindig van lehetőség a személyes egyeztetésre. A szabály egyértelmű és teljesen átlátható: amikor a kereslet meghaladja a normál befogadóképességet, egy kiemelt asztal megszerzéséhez magasabb spending budget vállalására lehet szükség.',
+        p4: 'Luis azonnal és mellébeszélés nélkül megmondja Önnek, milyen felső költési küszöb oldja fel a tulajdonosi zárolást vagy biztosít elsőbbséget egy központi páholyra az adott napon. Nincsenek üres ígéretek és nincsenek bizonytalan hátsó ajtós próbálkozások. Ha Ön készen áll vállalni az adott csúcsestéhez tartozó palack- vagy vacsorakeretet, Luis biztosítja a helyet, és gondoskodik arról is, hogy az asztal a terem megfelelő, értékes pontján legyen, soha nem egy utolsó pillanatban betoldott pótasztalnál.',
+        h3_3: 'Kiemelt milánói hetek, amikor a közvetlen vezetői csatorna mindent eldönt',
+        p5: 'Legyen szó arról, hogy szombat este hét órakor dönt úgy tízfős társaságával, hogy emelt Privé asztalt szeretne a Torre Branca alatt, vagy arról, hogy a Fashion Week közepén száll le a gépe a Linate repülőtéren kész vacsora- és klubterv nélkül, Luis perceken belül felméri a valós tulajdonosi mozgásteret, és azonnal kivitelezhető megoldást tesz le az asztalra.',
+        bullets: [
+          'Közvetlen hozzáférés a tulajdonosi zárolás alatt tartott páholyokhoz akkor is, amikor a portálok és a PR listák telt házat mutatnak.',
+          'Világos, előzetes tájékoztatás arról a magasabb spending budget keretről, amely a csúcsestéken feloldja a Privé vagy DJ Console helyeket.',
+          'Garancia az asztal elhelyezkedésére: telt házas estén is valódi, jó pozíciójú páholyt kap, nem pedig szűkös pótülést.',
+          'Bizonyított gyakorlat a Fashion Week, a Fuorisalone, a monzai Forma-1, a sztár DJ fellépések és a december 31-i gálaestek során.',
+        ],
+      },
+      {
+        h2: 'Privát sofőrök, sofőrös magánautók és az egész estés logisztika kellő időben megtervezve',
+        h3_1: 'Miért nem szabad soha a véletlenre bízni az éjszakai közlekedést Milánóban',
+        p1: 'Aki nem ismeri közelről a milánói éjszakát, gyakran alábecsül egy kritikus szűk keresztmetszetet: a késő esti közlekedést. Esős estéken 20:30 és 22:00 között, nemzetközi vásárok idején, vagy hajnali 02:30 és 04:30 között a Parco Sempione, a Corso Como, a Porta Nuova és a Navigli szórakozóhelyei előtt a nyilvános taxisorok rendszeresen negyvenöt percnél is hosszabbra nyúlnak. Estélyi ruhában vagy öltönyben a hideg utcán várakozni a klub előtt még a legtökéletesebb vacsora és italválaszték élményét is lerombolja.',
+        p2: 'Egy ügyfél kéréseinek maradéktalan teljesítése azt jelenti, hogy a bársonykötélen túlra is gondolunk, és kellő előrelátással megszervezzük a háztól házig tartó helyszínváltásokat. Privát irodánk engedéllyel rendelkező hivatásos NCC sofőröket, reprezentatív limuzinokat és luxus kisbuszokat hangol össze, így a sofőr már a szálloda bejáratánál várja Önt, közvetlenül az étterem ajtajánál teszi ki, átáll a klub VIP bejáratához, és készenlétben várakozik, amíg Ön úgy nem dönt, hogy ideje visszatérni.',
+        h3_2: 'Ajánlott előfoglalási idő sofőrös autókhoz, vacsorákhoz és többállomásos estékhez',
+        p3: 'Míg egy éttermi vagy klubasztalt Luis sokszor néhány órával a kapunyitás előtt is képes feloldani, a felső kategóriás sofőrös magánautók, az idegen nyelveket beszélő gépkocsivezetők, a személyi biztosítás és a több kisbuszos csoportmozgatás időben történő egyeztetést igényel, hogy a kiválasztott járművek kizárólag az Ön menetrendjéhez legyenek rendelve.',
+        p4: 'Normál hétvégéken negyvennyolc-hetvenkét órás előzetes jelzés, a Fashion Week, a Design Week vagy szilveszter idején pedig egy-két hetes előfoglalás lehetővé teszi, hogy irodánk percre pontosan összehangolja a rendszámokat, a belvárosi ZTL behajtási engedélyeket, a konyhai ültetési rendet és a klub VIP host fogadási idősávját.',
+        h3_3: 'Különleges egyedi kérések diszkréten, a háttérben elintézve',
+        p5: 'A ritka nagyformátumú champagne palackok (Magnum, Jeroboam, világító Dom Pérignon kiadások vagy Cristal) előzetes pincerögzítésétől kezdve az egyedi étrendi degusztációs menükön, virág- és tortamegjelenítéseken vagy személyi biztonsági kíséreten át egészen a Linate, Malpensa, Orio al Serio repülőterekre, a Comói-tóhoz, a Garda-tóhoz és az alpesi üdülőhelyekre vezető utakig minden kérést egyetlen irodának ad le, és mi pontosan végrehajtjuk.',
+        bullets: [
+          'Felső kategóriás limuzinok (Mercedes E-osztály és S-osztály) és luxus kisbuszok (Mercedes V-osztály és Sprinter) többnyelvű hivatásos sofőrrel.',
+          'Teljes belvárosi ZTL behajtási jogosultság és közvetlen megállás a VIP host bejárat előtt, felesleges gyaloglás nélkül.',
+          'Rugalmas óradíjas készenlét, így társasága korábban indulhat a vacsoráról, tovább maradhat a klubban vagy beiktathat egy újabb megállót.',
+          'Ritka palackformátumok, egyedi ünnepi torták, zárt különtermek és Milánón kívüli utazások előzetes megszervezése.',
+        ],
+        table: {
+          headers: [
+            'Kérés típusa',
+            'Ideális előzetes jelzés',
+            'Aznapi vagy last minute megvalósíthatóság',
+            'Mit hangol össze Luis az Ön számára',
+          ],
+          rows: [
+            [
+              'Kiemelt Étterem + VIP Klubasztal',
+              '3 - 7 nappal korábban',
+              'Magas, közvetlen vezetői tartalékokon keresztül',
+              'Összehangolt vacsoraidőpont, menüegyeztetés és emelt Privé páholy átadás',
+            ],
+            [
+              'Telt Házas Klub vagy Sztár DJ Este',
+              '24 - 72 órával korábban',
+              'Megoldható magasabb spending budget vállalásával',
+              'Közvetlen tulajdonosi egyeztetés központi Privé vagy Console asztalról a megfelelő helyen',
+            ],
+            [
+              'Sofőrös Magánautó vagy Mercedes V-osztály',
+              '48 - 96 órával korábban',
+              'A szabad készenléti flottától függően',
+              'Hivatásos NCC sofőr, ZTL belvárosi engedély, szállodai felvétel és éjszakai klubkészenlét',
+            ],
+            [
+              'Fashion Week, Fuorisalone és Szilveszter',
+              '1 - 3 héttel korábban',
+              'Vezetői spending szinteken keresztül oldható meg',
+              'Többestés éttermi terv, kiemelt klubpáholyok, dedikált járműflotta és élő menetrendkövetés',
+            ],
+            [
+              'Ritka Palackformátumok és Privát Különterem',
+              'Legalább 72 órával korábban',
+              'Azonnali ellenőrzés a helyszín élő pincekészletéből',
+              'Magnum és Jeroboam tételek zárolása, egyedi étrendi menük és ünnepi asztalelőkészítés',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Nyugalom, udvariasság, jó modor és azonnali problémamegoldás a tulajdonosokkal közvetlen vonalon',
+        h3_1: 'Miért a higgadtság, a tisztelet és a jó modor nyitja meg ma is a legjobb ajtókat',
+        p1: 'Az éjszakai élet gyors tempójú, a zene hangos, éjfél körül pedig hatalmas a nyomás a bejáratoknál, mégis egyetlen időtlen elv irányít minden komoly milánói helyszínt: az élet minősége nyugalomra, udvariasságra és jó modorra épül. Az agresszív fellépés, a bársonykötélnél mutatott fölényeskedés vagy a személyzettel való hangoskodás soha nem nyit meg egyetlen klubot sem, ellenkezőleg, minden ajtót bezár a városban.',
+        p2: 'Szolgáltatásunk szellemisége pontosan azokat a vendégeket tükrözi, akiket szívesen képviselünk: higgadt, tisztelettudó, az alkalomhoz illően öltözött és határozott embereket. Amikor a jó modor bennfentes tekintéllyel párosul, minden akadálytalanul működik. A bejárati vezetők, a fősommelier-k és a VIP hostok örömmel tesznek meg minden tőlük telhetőt az olyan udvarias vendégekért, akik mögött a ház csapatát kölcsönös tisztelettel kezelő concierge áll.',
+        h3_2: 'Kezdeti félreértések feloldása nulla idő alatt tulajdonosi szintű kommunikációval',
+        p3: 'Még a legjobban vezetett helyszíneken is előfordulhat egy mozgalmas estén apró kezdeti félreértés érkezéskor: műszakváltás a hostoknál a bejáratnál, forgalomban elakadt vendég, vacsora után csatlakozó plusz barát vagy bizonytalanság afelől, melyik teraszasztalt jelölték ki. Egy külső, kíséret nélküli foglaló számára egy ilyen ötperces félreértés könnyen félórás feszült vitává fajul a kötél külső oldalán.',
+        p4: 'Amikor Ön mögött Luis Head of Concierge áll, a súrlódás nulla idő alatt elpárolog. Nincs ügyfélszolgálati sorszám, nincs általános e-mail fiók és nincs közvetítői lánc. Luis személyes, közvetlen vonalon beszél a szórakozóhelyek tulajdonosaival és ügyvezető igazgatóival. Egyetlen nyugodt hívás vagy üzenet közvetlenül a tulajdonosnak vagy a teremvezetőnek azonnal tisztázza a helyzetet, elsimítja a félreértést, és perceken belül az asztalához kísérteti Önt.',
+        h3_3: 'Hogyan léphet kapcsolatba a privát irodával és indíthatja el a tervezést még ma',
+        p5: 'Az egyeztetés elindítása mindössze fél percet vesz igénybe. Küldjön egy tömör WhatsApp üzenetet a tervezett dátummal, a férfi és női vendégek pontos létszámával, a kívánt hangulattal (panorámás tetőterasz vacsora, éneklős vacsorashow, nemzetközi house vagy hiphop Privé páholy), a tervezett költési sávval és azzal, ha előre foglalt sofőrös magánautót is kér. Egyenes, azonnali válaszokat és megerősítésre kész tervet fog kapni.',
+        bullets: [
+          'Nyugodt, udvarias, úriemberhez méltó stílus az első WhatsApp üzenettől a hajnali sofőrös hazaérkezésig.',
+          'Bármilyen bejárati, ültetési vagy időzítési félreértés megoldása nulla idő alatt Luis közvetlen tulajdonosi és igazgatói kapcsolatán keresztül.',
+          'Élő operatív háttértámogatás minden nap 14:00 és 04:00 között WhatsAppon a +39 351 912 7047 számon és a concierge@nightlifemilan.com címen.',
+          'Rugalmas újratervezés este közben: ha a társaság hangulata változik, Luis káosz nélkül átalakítja a programot.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Olcsóbbá teszi az estét a privát rendezvény concierge a közvetlen foglaláshoz képest?',
+        answer:
+          'Nem. Az előny soha nem pénzügyi megtakarítás, hanem élménybeli minőség, biztos bejutás, kiváló asztalpozíció és nulla stressz. Mivel dedikált magánszolgáltatásról van szó, önálló díja van, amelyet a helyszíni számlán vagy a minimum spend kereten felül kell megfizetni, beleértve az online foglalásokra érvényes Concierge Szolgáltatás és Tranzakciós Díjak (20%) tételt.',
+      },
+      {
+        question: 'Valóban tud asztalt szerezni Luis Head of Concierge, ha egy étterem vagy klub telt házas?',
+        answer:
+          'Igen. Amikor a nyilvános felületek és a szokásos listák telt házat jeleznek, Luis Head of Concierge számára a sold out nem létezik. A legkeresettebb estéken szükség lehet egy magasabb, a vezetőséggel átláthatóan egyeztetett spending budget vállalására, amellyel Luis feloldja a tulajdonosi tartalékot és a megfelelő helyre ülteti Önt.',
+      },
+      {
+        question: 'Szerveznek sofőrös magánautót és luxus kisbuszt is a szálloda, az étterem és a klub között?',
+        answer:
+          'Igen. Kellő időben történő jelzés esetén, normál hétvégéken ideálisan 48 - 96 órával előre, a Fashion Week vagy szilveszter idején pedig még korábban, irodánk engedéllyel rendelkező sofőrös limuzinokat és Mercedes V-osztályú kisbuszokat állít készenlétbe az este minden állomására.',
+      },
+      {
+        question: 'Miért változtatja meg a fogadtatásunkat a helyszínen az, hogy ezen a concierge irodán keresztül érkezünk?',
+        answer:
+          'Mert egy egyszeri, névtelen foglalásnak nincs súlya, míg Luis ajánlásával érkezve a klubtulajdonosokkal ápolt egész éves bizalmi kapcsolatunk közvetlenül Önre vetül ki. A teremigazgatók és a VIP hostok pontosan tudják, ki küldte Önt, ami jobb asztalpozíciót és kiemelt figyelmet eredményez egész éjszaka.',
+      },
+      {
+        question: 'Mi történik, ha késés, létszámváltozás vagy kezdeti félreértés adódik a bejáratnál?',
+        answer:
+          'Mindent nyugalommal, udvariassággal és jó modorral oldunk meg nulla idő alatt. Luis közvetlenül a helyszínek tulajdonosaival és ügyvezető igazgatóival beszél, megkerülve a recepciós torlódásokat, így bármilyen kezdeti félreértés azonnal tisztázódik.',
+      },
+      {
+        question: 'Kinek készült ez a privát concierge szolgáltatás, és milyen gyorsan kapunk választ a kérdéseinkre?',
+        answer:
+          'Igényes utazóknak, társaságoknak és vállalatoknak készült, akik értékelik az idejüket, és nem akarnak napokat elveszíteni megválaszolatlan hívásokkal; nem olcsó szolgáltatás és nem a spórolni vágyóknak szól. Írjon WhatsAppon a +39 351 912 7047 számra konkrét kérdéseivel, és perceken belül egyenes, ellenőrzött választ kap.',
+      },
+    ],
+  },
+  ga: {
+    title: 'Concierge Príobháideach Imeachtaí Milano',
+    displayHeadline: 'Concierge Príobháideach',
+    excerpt:
+      'Bialanna, táblaí VIP, rochtain le Luis ar oícheanta lán go doras agus tiománaí príobháideach.',
+    categoryLabel: 'Concierge Príobháideach Imeachtaí & Oíche · Deasc Luis',
+    readTimeLabel: 'Léamh 14 nóiméad',
+    badgeLabel: 'Head of Concierge Luis · Seirbhís Phríobháideach · Rochtain Sold Out & Tiománaithe',
+    conciergeHubAnchor: 'Deasc Concierge Príobháideach Milano',
+    vipTablesAnchor: 'Táblaí VIP agus Íoschaiteachas Milano',
+    clubsHubAnchor: 'Clubanna Comhpháirtíochta Deimhnithe i Milano',
+    closingCtaLead:
+      'Scríobh go díreach chuig deasc phríobháideach Head of Concierge Luis le haghaidh bialanna roghnaithe, táblaí Privé, dátaí atá díolta amach agus gluaisteáin le tiománaí príobháideach curtha in áirithe roimh ré:',
+    sections: [
+      {
+        h2: 'Cad Is Concierge Príobháideach Imeachtaí Ann i nDáiríre agus Cad a Láimhseálann Sé i Milano',
+        h3_1: 'Thar Thairseacha Poiblí Áirithinte agus Thionscnóirí atá Ceangailte le hIonad Amháin',
+        p1: 'Ní foirm uathoibríoch áirithinte ar líne é concierge príobháideach imeachtaí agus saol oíche i Milano, agus ní tionscnóir sráide é atá ceangailte le club oíche amháin ach an oiread. Ní thaispeánann tairseacha poiblí ach na boird fhuílligh nár líon an bhialann nó an tolglann lena gcustaiméirí rialta féin, fad a bhrúnn tionscnóir aon-chlub cibé urlár damhsa a íocann a chuóta oíche gan beann ar aois ná ar stíl do ghrúpa. Feidhmíonn concierge príobháideach tiomnaithe mar do phointe stiúrtha aonair ar fud na cathrach ar fad: seomraí bia ardchaighdeáin, seónna dinnéir bheomhara, boird ardaithe Privé, cóisirí Sheachtain na Faisin, fáilteachas corparáideach agus ceiliúradh príobháideach.',
+        p2: 'Ós rud é go n-oibríonn an concierge ón taobh istigh d’fháilteachas Milano gach uile sheachtain, léann sé an fíorfhéilire taobh thiar de na fógraí poiblí. Athraíonn an seomra céanna faoi Torre Branca ag Just Me Milano, ar an bhfichidiú hurlár gloiní ag Voya Rooftop, i halla na gcoinnleoirí criostail ag Pineta Milano, ag 55 Milano ar Via Piero della Francesca nó i dtolglann idirnáisiúnta REPVBLIC Milano go hiomlán idir Déardaoin, Dé hAoine agus Dé Sathairn maidir le haois an tslua, formáid an cheoil agus roghnú ag an doras. Déanann do dheasc thiomnaithe aois bheacht do ghrúpa, an ócáid, do bhlas ceoil agus do bhuiséad caiteachais a mheaitseáil leis an seomra ceart ar an oíche cheart.',
+        h3_2: 'Freagraí Díreacha ar Cheisteanna Sonracha Gan Laethanta Curtha Amú ag Fanacht',
+        p3: 'Tuigeann gach duine a thug faoi dhinnéar tábhachtach agus bord Privé iar-dhinnéir a eagrú i Milano as a stuaim féin an gnáthchúrsa cráite: cúig ghlao gutháin gan freagra, trí fhoirm ghréasáin a gheallann glao ar ais laistigh de dhá uair an chloig is daichead, pleananna urláir doiléire seolta ina bpíosaí agus figiúirí íoschaiteachais atá ag teacht salach ar a chéile. I bhformhór mór na gcásanna caitheann daoine dhá nó trí lá ag dul i ndiaidh blúirí eolais agus ní chuireann siad aon rud in áirithe sa deireadh toisc go n-imíonn na boird is fearr sula bhfaigheann siad freagra soiléir.',
+        p4: 'Cuireann concierge príobháideach deireadh leis an am marbh sin láithreach bonn. Cuireann tú ceisteanna nithiúla sonracha agus faigheann tú freagraí deimhnithe ar an toirt: cén bhoth ar leith ar phlean an urláir atá fós oscailte, cén fad atá sí ó chonsól an DJ nó ón bpríomhbhealach siúil, cén aoisghrúpa fíor a bheidh i láthair an tráthnóna sin, cén cód gléasta a chuireann bainisteoir an dorais i bhfeidhm, conas a oibríonn creidmheas na mbuidéal agus cén fhuinneog teachta a choinníonn do bhord slán.',
+        h3_3: 'Ailtireacht na hOíche Iomláine ó Bhord an Dinnéir go dtí an Privé Déanach san Oíche',
+        p5: 'In ionad áirithintí scoite a fhuáil le chéile a thiteann as a chéile chomh luath agus a bhíonn fiche nóiméad de mhoill ar an gcistin, comhordaíonn deasc phríobháideach amháin seicheamh iomlán an tráthnóna. Oibríonn amanna suí na cistine, iarratais fíona, socruithe breithlae nó gnó, an t-aistriú réidh chuig deasc óstach VIP an chlub oíche agus gluaisteáin le tiománaí príobháideach mar aon sceideal sioncrónaithe amháin.',
+        bullets: [
+          'Meaitseáil shaincheaptha bialainne agus socrúchán príomhbhoird ar fud seomraí bia, díonta lánléargais agus dinnéir cheoil i Milano.',
+          'Áirithintí boird ardaithe VIP Privé, Urlár Damhsa agus Consól DJ ag Just Me Milano, Voya Rooftop, Pineta Milano, REPVBLIC, 55 Milano agus MIB.',
+          'Freagraí fíorasacha láithreacha ar gheoiméadracht phlean an urláir, liostaí buidéal, déimeagrafaic an tslua, cód gléasta agus fuinneoga teachta.',
+          'Comhordú roimh ré ar charranna sedan le tiománaí príobháideach, veaineanna feidhmiúcháin Mercedes agus amchlár ó dhoras go doras.',
+        ],
+        table: {
+          headers: [
+            'Gné den Oíche',
+            'Tairseacha Féinseirbhíse & Línte Gutháin',
+            'Tionscnóir Aon-Chlub Amháin',
+            'Deasc Concierge Príobháideach (Luis)',
+          ],
+          rows: [
+            [
+              'An t-am a chaitear ag pleanáil',
+              'Uaireanta nó laethanta caillte ag lorg freagraí a chríochnaíonn go minic gan áirithint ar bith',
+              'Freagra tapa, ach teoranta d’ionad amháin fiú nuair nach n-oireann an oíche do do ghrúpa',
+              'Freagraí láithreacha in aon snáithe amháin maidir le bialanna, clubanna, imeachtaí agus carranna',
+            ],
+            [
+              'Suíomh an bhoird sa seomra',
+              'Boird imeallacha nó pasáiste a thugtar do ghlaoiteoirí anaithnide aonuaire',
+              'Leithdháileadh caighdeánach ag brath ar chuóta seachtainiúil an tionscnóra sin',
+              'Príomhshuíomh ar phlean an urláir socraithe go díreach le húinéirí agus le bainisteoirí urláir',
+            ],
+            [
+              'Nuair atá ionad Díolta Amach',
+              'Diúltú uathoibríoch nó liosta feithimh dúnta gan aon bhealach eile isteach',
+              'Gan údarás ar bith chun boird na n-úinéirí a oscailt nuair a dhúnann na liostaí poiblí',
+              'Do Head of Concierge Luis níl a leithéid agus sold out ann: rochtain trí bhuiséad níos airde',
+            ],
+            [
+              'Conas a fheictear thú laistigh',
+              'Uimhir áirithinte gan ainm ar tháibléad ag an mbealach isteach',
+              'Ainm amháin i measc na ndosaenacha ar liosta ginearálta na hoíche',
+              'Aoi aitheanta curtha in aithne go pearsanta ag Luis, le meáchan agus meas láithreach sa seomra',
+            ],
+            [
+              'Tiománaithe agus turais ilstadanna',
+              'Gan láimhseáil; bíonn aíonna ag troid ar son tacsaithe ganna i ndiaidh meán oíche',
+              'Gan aon chomhordú taobh amuigh de dhoras an chlub oíche',
+              'Carranna sedan agus veaineanna só le tiománaí príobháideach sceidealaithe roimh ré duit',
+            ],
+            [
+              'Míthuiscint gan choinne ag an doras',
+              'Gan aon teagmháil bheo; is féidir le míthuiscint bheag an oíche ar fad a mhilleadh',
+              'Tionchar an-teoranta má bhíonn fadhb ag an tslándáil nó ag foireann an dorais',
+              'Réitithe in am náid trí chumarsáid chiúin dhíreach idir Luis agus úinéirí na gclubanna',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Eispéireas agus Suaimhneas Gan Strus, Ní Lascaine Airgid: Conas a Oibríonn Seirbhís Phríobháideach',
+        h3_1: 'Cén Fáth a bhFostaíonn Daoine Concierge Príobháideach: Cinnteacht a Cheannach Seachas Margadh Saor',
+        p1: 'Cuirfimis an bhunriail in iúl go soiléir agus gan aon débhríocht: ní aicearra eacnamaíoch é concierge príobháideach imeachtaí a fhostú go deo. Ní théann tú i dteagmháil le concierge príobháideach chun níos lú ná liosta praghsanna an ionaid a íoc, chun lascainí a lorg nó chun bealaí saora a iarraidh. Is buntáiste taithí, oibríochtúil agus síceolaíoch atá ann go hiomlán: gan strus, gan buille faoi thuairim, gan tráthnóna curtha amú sa seomra mícheart agus gan aon fhrithchuimilt ón nóiméad a fhágann tú d’óstán go dtí go bhfilleann tú slán.',
+        p2: 'Ós rud é gur seirbhís phríobháideach thiomnaithe í seo atá á reáchtáil ag speisialtóirí a dhearann do chlár taistil, a choinníonn caidreamh díreach le lucht bainistíochta agus a sheasann taobh thiar de d’áirithint i bhfíor-am, tá a costas féin ag baint léi agus íoctar í ar leithligh ó ghnátháirithint an ionaid, ó bhille an dinnéir nó ó chaiteachas buidéal an chlub. Ar sheiceálacha amach ar líne agus ar naisc íocaíochta a bhainistítear trí Nightlife Milan, cuirtear Táillí Seirbhíse Concierge & Idirbheart (20%) i bhfeidhm go trédhearcach os cionn bhunráta an ionaid, fad a luaitear bainistíocht iomlán saincheaptha agus lóistíocht tiománaí go soiléir roimh ré.',
+        h3_2: 'Scagaire Macánta: Cé Dóibh a Tógadh an tSeirbhís Seo agus Cé Ar Chóir Dóibh Í a Sheachaint',
+        p3: 'Níl an tseirbhís seo saor d’aon ghnó agus níl sí deartha do dhaoine atá ag iarraidh chomh beag agus is féidir a chaitheamh. Cosnaíonn macántacht ón gcéad nóiméad am gach duine. Más é an príomhsprioc atá agat ná an ticéad iontrála is ísle sa bhaile a aimsiú nó cúig bhar a chur i gcomparáid le fiche euro a shábháil, tá liostaí ticéad poiblí agus beáir oscailte sráide ann cheana féin don chúram sin.',
+        p4: 'Tógadh ár ndeasc phríobháideach d’fhiontraithe, do thaistealaithe idirnáisiúnta, do bhainisteoirí gnó, d’óstaigh cheiliúrtha agus do ghrúpaí géarchúiseacha a thuigeann costas an ama amú agus luach na hoíche tábhachtaí a dhéanamh i gceart ar an gcéad iarracht. Nuair a eitlíonn ochtar cairde isteach go Milano do dheireadh seachtaine, nó nuair a thugann comhlacht cuireadh do phríomhchliaint i ndiaidh aonaigh thrádála, cosnaíonn bord i gcúinne bocht nó diúltú ag an doras i bhfad níos mó ná táille concierge príobháidigh a chinntíonn oíche gan smál.',
+        h3_3: 'Soiléireacht Iomlán Costais Sula gCuireann Tú Aon Euro Amháin i Gheall',
+        p5: 'Deighleann gach luachan go soiléir an méid a bhaineann leis an ionad féin agus an méid a luachálann an concierge príobháideach agus bainistíocht an idirbhirt. Sula ndeimhníonn tú aon rud, bíonn an t-íoschaiteachas beacht ina bhuidéil nó ina chúrsaí dinnéir ar eolas agat, líon na n-aíonna atá clúdaithe, táille sheirbhíse ar leith an concierge agus aon charr le tiománaí príobháideach atá curtha in áirithe roimh ré.',
+        bullets: [
+          'Seirbhís phríobháideach íoctha: íoctha ar leithligh ó bhille na bialainne nó ó íoschaiteachas an chlub oíche, gan aon iontas folaithe ag an mbord.',
+          'Struchtúr trédhearcach íocaíochta ar líne: bunluach oifigiúil an ionaid móide Táillí Seirbhíse Concierge & Idirbheart (20%) léirithe roimh íocaíocht.',
+          'Am sábháilte go fíor: cuireann sé plean cinnte deimhnithe amháin in áit laethanta de ghlaonna gan toradh agus comhráite tréigthe.',
+          'Tógtha d’aíonna a chuireann luach ar shuaimhneas intinne, ar chaighdeán an bhoird agus ar fheidhmiú réidh seachas bheith ag seilg lascainí.',
+        ],
+        table: {
+          headers: [
+            'Comhpháirt na Seirbhíse',
+            'Cad a Chlúdaíonn Sé go Praiticiúil',
+            'Tagarmharc Tipiciúil i Milano',
+            'Conas a Struchtúraítear an Íocaíocht',
+          ],
+          rows: [
+            [
+              'Bialanna Ardchaighdeáin & Seónna Dinnéir',
+              'Príomhbhord curtha in áirithe ag Voya Rooftop urlár 20, dinnéar ceoil Pineta, 55 Milano nó bialanna comhpháirtíochta',
+              '60 EUR go 300 EUR an t-aoi ag brath ar an mbiachlár agus ar an dáta',
+              'Ráta biachláir nó boird an ionaid móide táille sheirbhíse ar leith an concierge phríobháidigh',
+            ],
+            [
+              'Boird VIP Urlár Damhsa & Privé Club',
+              'Both curtha in áirithe le creidmheas iomlán buidéal agus tionlacan óstach VIP ag Just Me, Pineta, REPVBLIC, MIB nó Tocqueville 13',
+              '300 EUR go 1.500 EUR d’íoschaiteachas ar ghnáthoícheanta deireadh seachtaine',
+              'Íoschaiteachas iomlán an bhoird móide Táillí Seirbhíse Concierge & Idirbheart (20%)',
+            ],
+            [
+              'Leithdháileadh Consól DJ & Super Privé',
+              'Bothanna lárnacha taobh le both an DJ nó ardáin na n-úinéirí le linn bhuaic-dheireadh seachtaine agus Sheachtain na Faisin',
+              '1.500 EUR go 5.000 EUR+ i seaimpéin agus i mbiotáille ardchaighdeáin',
+              'Deimhnithe trí nasc oifigiúil íocaíochta cárta le táille ar leith 20% concierge agus idirbhirt',
+            ],
+            [
+              'Oscailt Oícheanta Buaice atá Díolta Amach',
+              'Leithdháileadh feidhmiúcháin bainistithe go díreach ag Head of Concierge Luis nuair a bhíonn bealaí poiblí dúnta',
+              'Tairseach bhuiséid caiteachais níos airde socraithe go trédhearcach leis an mbainistíocht',
+              'Daingnithe ar dheimhniú cárta chomh luath agus a ghlasálann Luis an bhoth leis an úinéir',
+            ],
+            [
+              'Tiománaí Príobháideach & Veaineanna Feidhmiúcháin',
+              'Mercedes Aicme E, Aicme S nó veain Aicme V le tiománaí gairmiúil idir an t-óstán, an dinnéar agus an club',
+              'Luachan saincheaptha de réir aicme na feithicle, uaireanta ar fuireachas agus an bhealaigh',
+              'Curtha in áirithe agus socraithe roimh ré mar shocrú tiomnaithe iompair phríobháidigh',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Dearmad an Steiréitíopa den Bhuitléir Dolúbtha: Rochtain Chliste agus Do Mheáchan Laistigh den Seomra',
+        h3_1: 'Cén Fáth Nach nOsclaíonn Foirmiúlacht Shearamanach Aon Doras i bhFíorshaol na hOíche',
+        p1: 'Nuair a chloiseann daoine an focal concierge, samhlaíonn go leor acu fós figiúr dolúbtha i gculaith dhubh ina sheasamh go righin taobh thiar de dheasc mahagaine óstáin, ag umhlú go béasach agus ag aithris abairtí foghlamtha de ghlanmheabhair. Cuir an scigphictiúr sin i leataobh láithreach. I bhfíordhomhan na mbialann is mó éileamh, na gclubanna príobháideacha agus na mórimeachtaí i Milano, ní bhaineann searmanas righin rud ar bith amach.',
+        p2: 'Faigheann cléireach scripte a ghlaonn ar phríomhlíne club atá lán go doras an diúltú béasach céanna is a fhaigheann aon strainséir ar an idirlíon. Is é an rud a bhogann boird i Milano i ndáiríre ná oibreoir géarchúiseach, oilte, eolach ar chúrsaí na cathrach a bhfuil aithne chéadainm aige ar na húinéirí, a thuigeann rialacha neamhscríofa gach seomra, a léann cuisle thráchtála na hoíche laistigh de dheich soicind agus a thuigeann go beacht conas cliant a chur i láthair ionas go mbeidh an bhainistíocht ag iarraidh é a chur sa suíomh is fearr.',
+        h3_2: 'Ní Glao Gutháin Amháin Atá Ann: Conas a Bhreathnaítear Ort Laistigh den Imeacht Mar Gheall ar Cé a Chuir Ann Thú',
+        p3: 'Seo é an fíorrún is annamh a mhíníonn aon duine taobh amuigh d’earnáil an fháilteachais go macánta: ní glao gutháin aonair nó iontráil áirithinte clóscríofa i gcóras a dhéanann an difríocht riamh. Is féidir le dhá ghrúpa an tsuim chéanna airgid go díreach a chaitheamh ar bhord Privé ag Just Me Milano, ag Pineta nó ag Voya Rooftop agus dhá oíche go hiomlán difriúil a bheith acu. Cuirtear grúpa amháin i bhfolach taobh thiar de philéar in aice le pasáiste na bhfreastalaithe agus fanann siad fiche nóiméad ar oighear; cuirtear fáilte roimh an ngrúpa eile ina n-ainm féin ag an téad veilbhite, treoraítear díreach chuig suíochán ardaithe lárnach iad agus tagann stiúrthóir an urláir anall go pearsanta lena chinntiú go bhfuil gach rud i gceart.',
+        p4: 'Cén fáth a dtarlaíonn sé sin? Tarlaíonn sé toisc go n-iompraíonn gach aoi clú an duine a thug isteach iad laistigh de na hionaid is fearr. Nuair a shroicheann tú trí concierge príobháideach ardmheasta a dtugann an t-úinéir muinín dó dhá sheachtain is caoga sa bhliain, aistríonn an seasamh sin go díreach chugat féin. Ní chaitear leat riamh mar thurasóir aon-oíche nach bhfeicfear arís; glactar leat mar aoi luachmhar de chuid an tí a bhfuil a shástacht tábhachtach do chaidreamh fadtéarmach an stiúrthóra le do concierge.',
+        h3_3: 'Gach Timpeallacht a Léamh i gCeart chun an Seasamh Cuí a Thabhairt do Gach Aoi',
+        p5: 'Ciallaíonn fios a bheith agat conas bogadh trí thimpeallachtaí éagsúla go ndéantar an ton, an discréid agus an láithreacht a chur in oiriúint don suíomh. Éilíonn dinnéar ciúin corparáideach ar dhíon lánléargais galántacht shéimh; éilíonn ceiliúradh breithlae bríomhar in aice le both an DJ ag REPVBLIC nó ag Tocqueville 13 amú beacht, cóiréagrafaíocht bhuidéal agus aird láithreach ón óstach. Socraíonn concierge taithíoch gach mionsonra sula gcuireann tú cos amach as an gcarr fiú.',
+        bullets: [
+          'Gan aon seirbhíseachas righin róbatach: bíonn tú ag plé le saineolaí ón taobh istigh a labhraíonn teanga dhíreach úinéirí agus stiúrthóirí na n-ionad.',
+          'Údarás frithchaite ag an doras: léiríonn teacht faoi dheasc Luis iontaofacht, caighdeán agus meas don phríomhóstach agus don bhainistíocht.',
+          'Socrúchán níos fearr ar phlean an urláir: seachnaítear cúinní dalla, doirse gaofara agus pasáistí plódaithe ar an leibhéal céanna boird.',
+          'Leanúnachas cúraim ar feadh na hoíche: tá a fhios ag an bhfoireann laistigh go sroicheann d’aiseolas an concierge a thugann na boird is fearr isteach gach seachtain.',
+        ],
+      },
+      {
+        h2: 'Nuair Atá Ionad Díolta Amach do Gach Duine Eile: Conas a Oibríonn Head of Concierge Luis',
+        h3_1: 'Cén Fáth Nach gCiallaíonn "Díolta Amach" ar Bhealaí Poiblí go bhfuil Gach Bord Imithe',
+        p1: 'Le linn Sheachtain Faisin Milano, Salone del Mobile agus Fuorisalone, dheireadh seachtaine Fhoirmle a hAon Monza, ceolchoirmeacha móra San Siro, oícheanta móra peile idirnáisiúnta agus Oíche Chinn Bliana, dúnann leathanaigh phoiblí ticéad agus gnáthlínte áirithinte bialainne laethanta nó seachtainí roimh ré. Don phobal i gcoitinne, tá an t-ionad díolta amach go hiomlán.',
+        p2: 'I ndáiríre, coinníonn gach príomhchlub oíche agus seomra bia mór le rá fardal straitéiseach siar faoi ghlas díreach an úinéara nó an bhainisteora ghinearálta. Ní chuirtear na príomhbhoird sin ar taispeáint ar shuíomhanna gréasáin poiblí riamh toisc go gcoimeádann an bhainistíocht iad do chomhpháirtithe iontaofa atá in ann aíonna dea-bhéasacha, ardchaiteachais agus dea-phróifílithe a thabhairt isteach a ardaíonn atmaisféar an tseomra.',
+        h3_2: 'Do Head of Concierge Luis Níl A Leithéid agus Sold Out Ann: Luamhán an Bhuiséid Caiteachais',
+        p3: 'Dár Head of Concierge Luis, is ag comhartha poiblí díolta amach a thosaíonn an fhíorobair. Ós rud é go mbíonn cumarsáid dhíreach ag Luis le húinéirí clubanna agus le bainisteoirí ginearálta gach seachtain den bhliain, bíonn comhrá le déanamh i gcónaí nuair a bhíonn na liostaí poiblí dúnta. Tá an riail simplí agus go hiomlán trédhearcach: nuair a sháraíonn an t-éileamh an gnáthchumas, teastaíonn tairseach bhuiséid caiteachais níos airde chun príomhbhord a oscailt.',
+        p4: 'Insíonn Luis duit láithreach agus go soiléir cén uasteorainn chaiteachais a osclaíonn coimeád an úinéara nó a thugann tosaíocht ar phríomhbhoth ar an dáta sonrach sin. Níl aon gheallúintí bréagacha ná margáil chúldorais ann. Más mian leat an caiteachas buidéal nó dinnéir atá riachtanach don oíche bhuaice sin a ghealladh, daingníonn Luis an bord agus cinntíonn sé go bhfuil sé sa suíomh ceart sa seomra, gan tú a bhrú isteach i gcúinne cúng riamh díreach chun tú a chur isteach.',
+        h3_3: 'Seachtainí Buaice Milano ina nAthraíonn Rochtain Fheidhmiúcháin Gach Rud',
+        p5: 'Cibé acu a chinneann tú ag a seacht a chlog tráthnóna Dé Sathairn go dteastaíonn Privé ardaithe faoi Torre Branca ó do ghrúpa de dheichniúr, nó go dtuirlingíonn tú ag aerfort Linate i lár Sheachtain na Faisin gan plean dinnéir ná cóisire, déanann Luis infhaighteacht fhíor-ama na n-úinéirí a mheas laistigh de nóiméid agus cuireann sé roghanna nithiúla inrite os do chomhair.',
+        bullets: [
+          'Rochtain dhíreach ar bhothanna atá coinnithe ag na húinéirí nuair a thaispeánann féilirí poiblí agus gnáthliostaí PR go bhfuil an áit díolta amach.',
+          'Cumarsáid shoiléir roimh ré maidir leis an mbuiséad caiteachais uachtarach is gá chun suíomhanna Privé nó Consól DJ a oscailt ar oícheanta buaice.',
+          'Caighdeán suímh ráthaithe: má chuirimid isteach thú ar oíche atá díolta amach, faigheann tú bord ceart dea-shuíomhtha i gcónaí.',
+          'Taifead cruthaithe ar fud Sheachtain na Faisin, Sheachtain an Dearaidh, Fhoirmle a hAon Monza, aíonna mór-DJ agus oícheanta mórghála an 31 Nollaig.',
+        ],
+      },
+      {
+        h2: 'Tiománaithe Príobháideacha, Flít Charranna agus Lóistíocht na hOíche Iomláine Pleanáilte Roimh Ré',
+        h3_1: 'Cén Fáth Nár Chóir Gluaiseacht Oíche i Milano a Fhágáil Faoi Sheans Riamh',
+        p1: 'Déanann aon duine nach bhfuil eolach ar shaol oíche Milano beag is fiú de scrogaill ríthábhachtach amháin: iompar déanach san oíche. Idir 20:30 agus 22:00 ar thráthnónta báistí, le linn aontaí trádála, nó idir 02:30 agus 04:30 taobh amuigh de Parco Sempione, Corso Como, Porta Nuova agus Navigli, síneann scuainí tacsaithe poiblí thar chúig nóiméad is daichead go rialta. Milleann fanacht fada sa fhuacht taobh amuigh de chlub i bhfeisteas tráthnóna fiú an dinnéar agus an tseirbhís bhuidéal is fearr.',
+        p2: 'Ciallaíonn iarratais chliaint a chomhlíonadh i gceart breathnú thar an téad veilbhite agus gluaiseacht ó dhoras go doras a eagrú le fógra cuí roimh ré. Comhordaíonn ár ndeasc phríobháideach tiománaithe gairmiúla ceadúnaithe NCC (carranna sedan agus veaineanna só) ionas go mbíonn do thiománaí ag fanacht ag bealach isteach d’óstáin cheana féin, go bhfágann sé díreach ag doras na bialainne thú, go mbogann sé ar aghaidh do do theacht chuig an gclub oíche agus go bhfanann sé ar fuireachas cibé uair a chinneann tú filleadh.',
+        h3_2: 'Fógra Roimh Ré Molta do Charranna, do Dhinnéir agus do Chláir Ilstadanna',
+        p3: 'Cé gur minic a bhíonn Luis in ann bord club a oscailt uaireanta beaga sula n-osclaíonn na doirse, teastaíonn sceidealú ceart roimh ré le haghaidh feithiclí ardchaighdeáin le tiománaí príobháideach, tiománaithe ilteangacha, cosaint phearsanta agus gluaiseachtaí grúpa il-veaineanna chun feithiclí tiomnaithe a ghlasáil go heisiach do d’amchlár.',
+        p4: 'Trí fhógra ocht n-uaire is daichead go dhá uair is seachtó a thabhairt ar ghnáthdheireadh seachtaine, agus seachtain go dhá sheachtain le linn Sheachtain na Faisin, Sheachtain an Dearaidh nó Oíche Chinn Bliana, is féidir leis an deasc concierge plátaí feithicle, ceadanna rochtana lár na cathrach ZTL, sealanna cistine na bialainne agus amanna teachta óstach VIP a shioncrónú go dtí an nóiméad.',
+        h3_3: 'Iarratais Shaincheaptha Láimhseáilte go Ciúin Taobh Thiar de na Stáitsí',
+        p5: 'Ó fhormáidí annamha seaimpéin a réamhordú sa seiléar fíona (Magnum, Jeroboam, eagráin lonracha Dom Pérignon nó Cristal) go biachláir bhlaiseadh do riachtanais chothaithe, cur i láthair bláthanna nó cácaí saincheaptha, slándáil phríobháideach nó turais amach as an gcathair go Loch Como, Loch Garda, aerfoirt Linate, Malpensa agus ionaid sciála na nAlp, tugtar an mionteagasc uair amháin do dheasc amháin agus cuirtear i gcrích go glan é.',
+        bullets: [
+          'Carranna sedan feidhmiúcháin (Mercedes Aicme E agus Aicme S) agus veaineanna grúpa só (Mercedes Aicme V agus Sprinter) le tiománaithe ilteangacha ceadúnaithe.',
+          'Cead iomlán isteach i gcriosanna ZTL lár stairiúil na cathrach agus tuirlingt díreach ag bealach isteach VIP gan siúlóidí fada.',
+          'Fuireachas solúbtha in aghaidh na huaire ionas gur féidir le do ghrúpa an dinnéar a fhágáil go luath, fanacht níos faide sa chlub nó stad breise a chur leis.',
+          'Soláthar roimh ré ar fhormáidí annamha buidéal, cácaí saincheaptha, seomraí bia príobháideacha agus naisc taistil lasmuigh de Milano.',
+        ],
+        table: {
+          headers: [
+            'Cineál Iarratais',
+            'Fógra Ideálach Roimh Ré',
+            'Indéantacht ar an Lá Céanna',
+            'Cad a Chomhordaíonn Luis Duit',
+          ],
+          rows: [
+            [
+              'Príomhbhialann + Bord VIP Club',
+              '3 go 7 lá roimh ré',
+              'Ard trí choimeádtaí díreacha bainisteoirí',
+              'Am suí dinnéir sioncrónaithe, mionteagasc biachláir agus tabhairt ar láimh chuig both Privé ardaithe',
+            ],
+            [
+              'Club Díolta Amach nó Oíche Aoi-DJ Speisialta',
+              '24 go 72 uair roimh ré',
+              'Indéanta trí bhuiséad caiteachais níos airde',
+              'Idirbheartaíocht dhíreach leis an úinéir le haghaidh bord lárnach Privé nó Consóil sa suíomh ceart',
+            ],
+            [
+              'Carr Sedan nó Veain Aicme V le Tiománaí',
+              '48 go 96 uair roimh ré',
+              'Ag brath ar infhaighteacht fhlít ar fuireachas',
+              'Tiománaí ceadúnaithe NCC, ceadanna lár ZTL, bailiú ón óstán agus fuireachas déanach taobh amuigh den chlub',
+            ],
+            [
+              'Seachtain na Faisin / Fuorisalone / Gála Cinn Bliana',
+              '1 go 3 seachtaine roimh ré',
+              'Réitithe trí leibhéil chaiteachais fheidhmiúcháin',
+              'Bia il-oíche, príomhbhoird club, flít thiomnaithe feithiclí agus coigeartuithe beo ar an sceideal',
+            ],
+            [
+              'Formáidí Buidéal Annamha & Socruithe Príobháideacha',
+              '72 uair roimh ré ar a laghad',
+              'Deimhnithe i gcoinne stoc beo an tseiléir',
+              'Leithdháileadh seiléir ar sheaimpéin Magnum nó Jeroboam, biachláir speisialta agus cur i láthair boird',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Suaimhneas, Dea-Bhéasa agus Réiteach Fadhbanna in Am Náid trí Líne Dhíreach le hÚinéirí na gClubanna',
+        h3_1: 'Cén Fáth a Rialaíonn Béasaíocht, Stuaim agus Dea-Mhéin Fáilteachas den Scoth i gCónaí',
+        p1: 'Gluaiseann saol na hoíche go tapa, bíonn an ceol ard agus bíonn brú mór ag na doirse thart ar mheán oíche, ach rialaíonn prionsabal buan amháin gach seomra mór le rá i Milano: tá an saol tógtha ar shuaimhneas, ar chúirtéis agus ar dhea-bhéasa. Ní osclaíonn ionsaitheacht, sotal ag an téad veilbhite ná béicíl ar fhoireann an dorais club ar bith riamh; dúnann sé gach doras sa chathair.',
+        p2: 'Léiríonn ár bhfealsúnacht na haíonna is breá linn ionadaíocht a dhéanamh dóibh: daoine socra, measúla, dea-ghléasta agus cinntitheacha. Nuair a bhuailtear cúirtéis le húdarás ón taobh istigh, ritheann gach rud gan stró. Téann bainisteoirí dorais, príomh-sommeliers agus óstaigh VIP as a mbealach féin d’aíonna dea-bhéasacha a bhfuil tacaíocht concierge acu a chaithfidh le foirne na n-ionad le meas frithpháirteach.',
+        h3_2: 'Míthuiscintí Tosaigh a Réiteach in Am Náid trí Chumarsáid ar Leibhéal na nÚinéirí',
+        p3: 'Fiú sna hionaid is fearr a reáchtáiltear, is féidir le hoícheanta gnóthacha míthuiscint bheag a chruthú ar theacht duit ó am go chéile: athrú seal óstaigh ag an mbealach isteach, aoi gafa sa trácht, cara breise ag teacht i ndiaidh an dinnéir nó mearbhall faoi cén bord ar an ardán a sannadh. D’aoi gan chúnamh, fásann an mhíthuiscint chúig nóiméad sin ina hargóint tríocha nóiméad taobh amuigh den téad.',
+        p4: 'Le Head of Concierge Luis, imíonn aon fhrithchuimilt in am náid. Níl aon scuaine ticéad tacaíochta, aon bhosca poist ginearálta ná aon slabhra idirghabhálaithe ann. Labhraíonn Luis go díreach ar líne phearsanta le húinéirí agus le bainisteoirí ginearálta na n-ionad. Soiléiríonn glao nó teachtaireacht chiúin amháin díreach chuig an úinéir nó chuig stiúrthóir an urláir an treoir láithreach, réitíonn sé aon mhearbhall agus cuireann sé ag do bhord thú laistigh de nóiméid bheaga.',
+        h3_3: 'Conas Teagmháil a Dhéanamh leis an Deasc Phríobháideach agus Do Mhionteagasc a Thosú Inniu',
+        p5: 'Ní thógann sé ach tríocha soicind teacht ar an deasc. Seol teachtaireacht ghearr ar WhatsApp le do dháta, líon beacht na bhfear agus na mban, an t-atmaisféar is fearr leat (dinnéar díon lánléargais, seó dinnéir ceoil, Privé house idirnáisiúnta nó hip-hop), an raon caiteachais atá uait agus an dteastaíonn carranna le tiománaí príobháideach roimh ré. Gheobhaidh tú freagraí díreacha láithreacha agus plean saincheaptha réidh le deimhniú.',
+        bullets: [
+          'Caighdeán ciúin, cúirtéiseach, dea-bhéasach ón gcéad teachtaireacht WhatsApp go dtí an tuirlingt dheireanach ón tiománaí ag d’óstán.',
+          'Réiteach in am náid ar aon mhíthuiscint dorais, suíocháin nó ama trí líne dhíreach phearsanta Luis le húinéirí agus le bainisteoirí ginearálta.',
+          'Tacaíocht bheo gach lá ó 14:00 go 04:00 CET ar WhatsApp +39 351 912 7047 agus concierge@nightlifemilan.com.',
+          'Cúltaca réidh trasna ionad: má athraíonn giúmar do ghrúpa i lár na hoíche, bogann Luis do phlean go glan gan aon anord.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'An sábhálann úsáid an concierge phríobháidigh imeachtaí airgead i gcomparáid le hionad a chur in áirithe go díreach?',
+        answer:
+          'Ní shábhálann. Ní buntáiste eacnamaíoch é an tairbhe go deo; is buntáiste taithí, rochtana, socrúchán príomhbhoird agus suaimhneas gan strus é. Ós rud é gur seirbhís phríobháideach thiomnaithe í, tá a costas féin ag baint léi a íoctar ar leithligh ó bhille an ionaid nó ón íoschaiteachas, lena n-áirítear Táillí Seirbhíse Concierge & Idirbheart (20%) ar áirithintí ar líne.',
+      },
+      {
+        question: 'An féidir le Head of Concierge Luis bord a aimsiú i ndáiríre nuair atá bialann nó club oíche Díolta Amach?',
+        answer:
+          'Is féidir. Nuair a thaispeánann tairseacha poiblí agus gnáthliostaí go bhfuil ionad díolta amach, do Head of Concierge Luis níl a leithéid agus sold out ann. D’fhéadfadh oícheanta buaice a éileamh go ngeallfaí tairseach bhuiséid caiteachais níos airde socraithe go trédhearcach leis an mbainistíocht, ach osclaíonn Luis fardal na n-úinéirí agus daingníonn sé do bhord sa suíomh ceart.',
+      },
+      {
+        question: 'An socraíonn sibh tiománaithe príobháideacha, veaineanna só agus iompar idir an t-óstán, an dinnéar agus an club freisin?',
+        answer:
+          'Socraímid. Le fógra cuí roimh ré (48 go 96 uair an chloig go hidéalach ar ghnáthdheireadh seachtaine agus níos luaithe fós le linn Sheachtain na Faisin nó Oíche Chinn Bliana), sceidealaíonn ár ndeasc carranna sedan le tiománaí príobháideach ceadúnaithe agus veaineanna Mercedes Aicme V ar fuireachas do gach stad de do thráthnóna.',
+      },
+      {
+        question: 'Cén fáth a n-athraíonn teacht tríd an concierge sonrach seo an chaoi a gcaitear linn laistigh den imeacht?',
+        answer:
+          'Toisc nach mbíonn aon mheáchan ag áirithint aonair gan ainm, ach nuair a thagann tú curtha in aithne ag Luis, aistríonn ár gcaidreamh bliana le húinéirí na gclubanna go díreach chugat féin. Aithníonn bainisteoirí urláir agus óstaigh VIP cé a chuir ann thú, rud a thugann suíomh boird níos fearr agus seirbhís aireach ar feadh na hoíche.',
+      },
+      {
+        question: 'Cad a tharlaíonn má bhíonn moill, athrú ar an ngrúpa nó míthuiscint ag bealach isteach an ionaid?',
+        answer:
+          'Láimhseáiltear gach rud le suaimhneas, le cúirtéis agus le dea-bhéasa in am náid. Labhraíonn Luis go díreach le húinéirí agus le bainisteoirí ginearálta na n-ionad, ag seachaint scrogaill fáilte ionas go nglantar aon mhíthuiscint tosaigh láithreach.',
+      },
+      {
+        question: 'Cé dóibh a dearadh an tseirbhís concierge phríobháideach seo agus cé chomh tapa is a fhaighimid freagraí?',
+        answer:
+          'Tógadh í d’aíonna géarchúiseacha, do thaistealaithe agus do chuideachtaí a chuireann luach ar a gcuid ama agus ar fearr leo infheistíocht a dhéanamh i gcinnteacht seachas laethanta a chur amú ag fanacht ar ghlaonna nach bhfreagraítear. Seol teachtaireacht chuig WhatsApp +39 351 912 7047 le do cheisteanna sonracha agus faigh freagraí díreacha deimhnithe laistigh de nóiméid.',
+      },
+    ],
+  },
+  lv: {
+    title: 'Privāts pasākumu un VIP konsjeržs Milānā',
+    displayHeadline: 'Privāts VIP konsjeržs',
+    excerpt:
+      'Izsmalcināti restorāni, VIP galdiņi, izpārdoti vakari ar Luis un privātais šoferis Milānā.',
+    categoryLabel: 'Privāts Pasākumu un Naktsdzīves Konsjeržs · Luis Birojs',
+    readTimeLabel: '14 minūšu lasījums',
+    badgeLabel: 'Head of Concierge Luis · Maksas Privātais Serviss · Izpārdoti Vakari un Šoferi',
+    conciergeHubAnchor: 'Milānas Privātā Konsjerža Birojs',
+    vipTablesAnchor: 'Milānas VIP Galdiņi un Minimālais Tēriņš',
+    clubsHubAnchor: 'Oficiālie Partneru Klubi Milānā',
+    closingCtaLead:
+      'Rakstiet tieši Head of Concierge Luis privātajam birojam par piemeklētiem restorāniem, paaugstinātiem Privé galdiņiem, izpārdotiem datumiem un laikus saskaņotu auto ar privāto šoferi:',
+    sections: [
+      {
+        h2: 'Kas patiesībā ir privāts pasākumu konsjeržs un ko tieši viņš kārto Milānā',
+        h3_1: 'Daudz plašāk par publiskajiem rezervāciju portāliem un viena kluba aģentiem',
+        p1: 'Privāts pasākumu un naktsdzīves konsjeržs Milānā nav ne automatizēts tiešsaistes rezervācijas logs, ne arī ielas reklāmas aģents, kurš piesaistīts vienam konkrētam naktsklubam. Publiskās rezervāciju platformas parāda vienīgi atlikušos brīvos galdiņus, kurus restorāns vai atpūtas telpa nav atvēlējusi saviem pastāvīgajiem viesiem, savukārt viena kluba pārstāvis vienmēr virzīs jūs uz savu deju grīdu, lai izpildītu vakara kvotu, pat ja konkrētā publika nemaz neatbilst jūsu kompānijai. Turpretī personīgais privātais konsjeržs darbojas kā jūsu vienotais rīcības centrs visā pilsētā: izsmalcināti restorāni, enerģiskas muzikālās vakariņas, paaugstinātas Privé ložas, modes nedēļas slēgtie vakari, korporatīvā viesmīlība un privātas svinības.',
+        p2: 'Strādājot Milānas viesmīlības vidē no iekšpuses katru nedēļu, konsjeržs redz īsto kalendāru aiz publiskajām afišām. Viena un tā pati zāle zem Torre Branca torņa klubā Just Me Milano, stiklotajā divdesmitajā stāvā restorānā Voya Rooftop, zem kristāla lustrām klubā Pineta Milano, vēsturiskajās telpās 55 Milano uz Via Piero della Francesca ielas vai starptautiskajā klubā REPVBLIC Milano pilnībā maina viesu vecumu, mūzikas virzienu un ieejas atlasi starp ceturtdienu, piektdienu un sestdienu. Jūsu privātais birojs precīzi saskaņo kompānijas vecumu, notikuma raksturu, muzikālo gaumi un plānoto budžetu ar īsto zāli īstajā vakarā.',
+        h3_2: 'Tiešas un pārbaudītas atbildes uz konkrētiem jautājumiem bez veltīgi izniekotām dienām',
+        p3: 'Ikviens, kurš jebkad ir mēģinājis saviem spēkiem noorganizēt svarīgas vakariņas un tām sekojošu Privé galdiņu Milānas klubā, labi zina šo nogurdinošo ainu: pieci neatbildēti tālruņa zvani, trīs interneta anketas, kas sola atzvanīt četrdesmit astoņu stundu laikā, daļēji atsūtīti zāles plāni un pretrunīgi minimālā tēriņa skaitļi. Lielākajā daļā gadījumu cilvēki pazaudē divas vai trīs dienas, vācot neskaidras ziņu drumslas, un galu galā vispār neko nerezervē, jo labākie galdiņi pa to laiku jau ir aizņemti vai arī vienkārši zūd vēlme turpināt meklējumus.',
+        p4: 'Sadarbība ar privāto konsjeržu šo tukšo gaidīšanu novērš uzreiz. Jūs uzdodat konkrētus, praktiskus jautājumus un dažu minūšu laikā saņemat pārbaudītas, galīgas atbildes: kura tieši loža zāles plānā vēl ir brīva, cik tuvu tā atrodas dīdžeja pultij vai galvenajai ejai, kāds ir patiesais viesu vidējais vecums tajā datumā, kādu apģērba etiķeti pie ieejas prasa zāles vadītājs, kā tiek aprēķināts dzērienu kredīts un līdz cikiem jāierodas, lai galdiņš būtu pilnīgā drošībā.',
+        h3_3: 'Pilna vakara režija no pirmā vakariņu galda līdz pat nakts Privé ložai un mājupceļam',
+        p5: 'Tā vietā, lai mēģinātu salīmēt kopā nesaistītas rezervācijas, kuras sabrūk tiklīdz restorāna virtuve aizkavējas par divdesmit minūtēm, viens privātais birojs vada visu vakara gaitu kā vienotu veselumu. Virtuves sēšanās laiks, īpašas vīna kartes vai ēdienkartes vēlmes, svētku noformējums, raita pāreja pie naktskluba VIP viesu sagaidītāja un automašīnas ar privāto šoferi darbojas vienā precīzi saskaņotā grafikā.',
+        bullets: [
+          'Individuāla restorāna atlase un labāko galdiņu izvietojums Milānas panorāmas jumta terasēs, muzikālo vakariņu zālēs un autorvirtuvēs.',
+          'Paaugstinātu VIP Privé, deju grīdas un DJ Console galdiņu rezervācijas klubos Just Me Milano, Voya Rooftop, Pineta Milano, REPVBLIC, 55 Milano un MIB.',
+          'Tūlītējas, faktiem atbilstošas atbildes par zāles plānojumu, dzērienu kartēm, publikas sastāvu, apģērba prasībām un precīziem ierašanās laikiem.',
+          'Laikus saplānota privāto šoferu apkalpošana ar reprezentabliem Mercedes sedaniem un mikroautobusiem raitai kustībai starp visām pieturām.',
+        ],
+        table: {
+          headers: [
+            'Vakara aspekts',
+            'Pašu spēkiem portālos un pa tālruni',
+            'Viena konkrēta kluba aģents',
+            'Privātais Konsjerža Birojs (Luis)',
+          ],
+          rows: [
+            [
+              'Plānošanai patērētais laiks',
+              'Stundas vai dienas zūd gaidot atbildes, kas bieži beidzas bez nevienas apstiprinātas rezervācijas',
+              'Ātra atbilde, taču ierobežota ar vienu klubu pat tad, ja vakars neder jūsu kompānijai',
+              'Tūlītējas atbildes vienā sarakstē par restorāniem, klubiem, pasākumiem un automašīnām',
+            ],
+            [
+              'Galdiņa vieta zālē',
+              'Malējie vai caurstaigājamie galdiņi, ko piešķir nepazīstamiem vienreizējiem zvanītājiem',
+              'Standarta izvietojums atkarībā no konkrētā aģenta nedēļas kvotas',
+              'Centrālās un priviliģētās vietas, kas sarunātas tieši ar īpašniekiem un zāles direktoriem',
+            ],
+            [
+              'Kad vieta ir pilnībā izpārdota',
+              'Automātisks atteikums vai slēgta gaidīšanas rinda bez reālām iespējām tikt iekšā',
+              'Nav pilnvaru atvērt īpašnieku rezerves, tiklīdz publiskie saraksti ir slēgti',
+              'Head of Concierge Luis vārds izpārdots nepastāv: piekļuve ar augstāku tēriņu budžetu',
+            ],
+            [
+              'Kā uz jums skatās kluba iekšienē',
+              'Anonīms kārtas numurs planšetdatorā pie ieejas starp desmitiem citu apmeklētāju',
+              'Viens uzvārds vispārējā vakara sarakstā bez īpašas nozīmes personālam',
+              'Atzīts viesis, kuru personīgi pieteicis Luis, iegūstot tūlītēju svaru un cieņu zālē',
+            ],
+            [
+              'Privātie šoferi un maršruts',
+              'Netiek risināts; viesi pēc pusnakts aukstumā ilgi meklē brīvus taksometrus',
+              'Ārpus naktskluba durvīm nekāda transporta koordinācija nenotiek',
+              'Sedani un luksusa mikroautobusi ar privāto šoferi rezervēti laikus jūsu grafikam',
+            ],
+            [
+              'Negaidīti pārpratumi pie durvīm',
+              'Nav dzīva kontaktpersonas uz vietas; sīks pārpratums var sabojāt visu vakaru',
+              'Ļoti ierobežota ietekme, ja apsardze vai ieejas vadība pieņem stingru lēmumu',
+              'Atrisināts acumirklī mierīgā un tiešā saziņā starp Luis un klubu īpašniekiem',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Pieredzes ērtība un nekāda stresa, nevis atlaide: kā darbojas maksas privātais serviss',
+        h3_1: 'Kāpēc cilvēki izvēlas privāto konsjeržu: pirkt pārliecību un mieru, nevis lētāku cenu',
+        p1: 'Pateiksim pašu svarīgāko pamatprincipu skaidri un bez aplinkiem: vēršanās pie privāta pasākumu konsjerža nekad nav ekonomisks ietaupījums. Pie privātā konsjerža nevēršas tāpēc, lai samaksātu mazāk nekā norādīts iestādes cenrādī, meklētu atlaides vai kaulētos par bezmaksas ieeju. Ieguvums ir simtprocentīgi pieredzes, kvalitātes un emocionālā miera līmenī: nekāda stresa, nekādas minēšanas, nekādu sabojātu vakaru nepiemērotā telpā un nekādas aizķeršanās no brīža, kad iznākat no viesnīcas, līdz pat atgriešanās brīdim.',
+        p2: 'Tā kā šis ir īpaši veltīts privāts pakalpojums, ko nodrošina profesionāļi ar tiešiem vadības kontaktiem, ikdienas zāļu pārzināšanu un klātesošu atbalstu reāllaikā, tam ir sava cena un tas tiek apmaksāts atsevišķi no parastās restorāna rezervācijas, vakariņu rēķina vai kluba dzērienu tēriņa. Tiešsaistes pirkumos un oficiālajās maksājumu saitēs vietnē Nightlife Milan virs iestādes pamata cenas vienmēr pārskatāmi tiek piemērota pozīcija Konsjerža Serviss un Transakciju Maksas (20%), savukārt individuāla pilna vakara vadība un privāto šoferu loģistika tiek precīzi izcenota pirms apstiprināšanas.',
+        h3_2: 'Godīgs filtrs: kam šis serviss ir radīts un kam labāk izvēlēties citus risinājumus',
+        p3: 'Atklātība jau pašā sākumā ietaupa visu iesaistīto laiku: šis pakalpojums apzināti nav lēts, un tas nav domāts cilvēkiem, kuri vēlas iztērēt pēc iespējas mazāk. Ja jūsu galvenais mērķis ir atrast lētāko ieejas biļeti pilsētā vai salīdzināt piecus bārus, lai ietaupītu divdesmit eiro, šim nolūkam jau pastāv publiskās biļešu kases un brīvi pieejami vakara bāri.',
+        p4: 'Mūsu privātais birojs ir izveidots uzņēmējiem, starptautiskiem ceļotājiem, uzņēmumu vadītājiem, nozīmīgu svinību rīkotājiem un prasīgām draugu kompānijām, kuras labi apzinās sava laika vērtību. Kad astoņi draugi atlido uz Milānu vienai nedēļas nogalei vai uzņēmums uzņem svarīgus ārvalstu partnerus pēc izstādes, neveiksmīgi ierādīts galdiņš vai atteikums pie ieejas sagādā daudz lielākus zaudējumus un neērtumu nekā maksa par privāto konsjeržu, kurš garantē nevainojamu izpildījumu ar pirmo reizi.',
+        h3_3: 'Pilnīga izmaksu skaidrība pirms jūs apstiprināt kaut vienu eiro',
+        p5: 'Katrs piedāvājums skaidri nodala summu, kas pienākas restorānam vai klubam, no atlīdzības par privātā konsjerža darbu un maksājumu apstrādi. Vēl pirms rezervācijas apstiprināšanas jūs precīzi zināt minimālo tēriņu pudelēs vai vakariņu kārtās, iekļauto viesu skaitu, atsevišķo konsjerža servisa maksu un jebkura iepriekš pasūtīta privātā šofera auto izmaksas.',
+        bullets: [
+          'Maksas privātais pakalpojums: tiek apmaksāts atsevišķi no restorāna rēķina vai naktskluba minimālā tēriņa, bez jebkādiem slēptiem pārsteigumiem pie galdiņa.',
+          'Pārskatāma tiešsaistes apmaksas kārtība: iestādes oficiālā cena plus Konsjerža Serviss un Transakciju Maksas (20%) skaidri redzami pirms maksājuma.',
+          'Īsts laika ietaupījums: aizstāj vairāku dienu nesekmīgus zvanus un pamestas sarakstes ar vienu skaidru, pārbaudītu un gatavu plānu.',
+          'Radīts viesiem, kuri augstu vērtē sirdsmieru, izcilu galdiņa novietojumu un nevainojamu vakara gaitu, nevis atlaižu meklēšanu.',
+        ],
+        table: {
+          headers: [
+            'Pakalpojuma sadaļa',
+            'Ko tas praktiski ietver',
+            'Tipisks Milānas orientieris',
+            'Kā veidojas apmaksa',
+          ],
+          rows: [
+            [
+              'Izsmalcināti Restorāni un Vakariņu Šovi',
+              'Izcilas vietas galdiņš Voya Rooftop 20. stāvā, Pineta muzikālajās vakariņās, 55 Milano vai partneru restorānos',
+              'No 60 EUR līdz 300 EUR vienam viesim atkarībā no ēdienkartes un datuma',
+              'Restorāna ēdienkartes vai galdiņa cena plus atsevišķa privātā konsjerža maksa',
+            ],
+            [
+              'Klubu Deju Grīdas un Privé VIP Galdiņi',
+              'Rezervēta loža ar pilnu pudeļu kredītu un personīgu VIP sagaidīšanu klubos Just Me, Pineta, REPVBLIC, MIB vai Tocqueville 13',
+              'No 300 EUR līdz 1.500 EUR minimālais tēriņš parastās nedēļas nogalēs',
+              'Pilns galdiņa minimālais tēriņš plus Konsjerža Serviss un Transakciju Maksas (20%)',
+            ],
+            [
+              'DJ Console un Super Privé Ložas',
+              'Centrālās vietas tieši blakus dīdžeja pultij vai īpašnieku paaugstinājumā aktīvākajās nogalēs un Modes nedēļā',
+              'No 1.500 EUR līdz pat 5.000 EUR+ izcilā šampanietī un stiprajos dzērienos',
+              'Apstiprināts ar oficiālu kartes maksājuma saiti un atsevišķu 20% konsjerža un transakciju maksu',
+            ],
+            [
+              'Izpārdotu Vakaru un Datumu Atvēršana',
+              'Tieši Head of Concierge Luis vadīta īpašā kvota brīžos, kad visi publiskie kanāli ir slēgti',
+              'Ar vadību atklāti saskaņots paaugstināts tēriņu budžeta slieksnis',
+              'Nostiprināts ar kartes apstiprinājumu, tiklīdz Luis fiksē konkrēto ložu ar īpašnieku',
+            ],
+            [
+              'Privātais Šoferis un Luksusa Mikroautobusi',
+              'Mercedes E-klase, S-klase vai V-klases mikroautobuss ar profesionālu šoferi maršrutam starp viesnīcu, vakariņām un klubu',
+              'Individuāls aprēķins pēc auto klases, gaidīšanas stundām un maršruta',
+              'Laikus rezervēts un apmaksāts kā atsevišķs privātā transporta pakalpojums',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Aizmirstiet stīvo sulaiņa stereotipu: dzīva ietekme un jūsu svars pasākuma iekšienē',
+        h3_1: 'Kāpēc teatrāla pieklājība un samākslotas frāzes īstajā naktsdzīvē neatver nevienas durvis',
+        p1: 'Dzirdot vārdu konsjeržs, daudzi joprojām iztēlojas samākslotu karikatūru: stīvu, smokingā tērptu „uzpūtīgu pingvīnu”, kurš nekustīgi stāv aiz viesnīcas sarkankoka letes, dziļi klanās un skaita no galvas iemācītas pieklājības frāzes. Atmetiet šo priekšstatu uzreiz. Pieprasītāko Milānas restorānu, slēgto klubu un lielo notikumu īstajā pasaulē stīva ceremonija nedod pilnīgi neko.',
+        p2: 'Ierēdnis ar iemācītu tekstu, kurš zvana uz pilnībā aizņemta kluba kopējo tālruni, saņem tieši tādu pašu laipnu atteikumu kā jebkurš svešinieks internetā. Tas, kas Milānā patiešām iekustina galdiņus, ir ass, pieredzējis un pilsētas aizkulises pārzinošs profesionālis, kurš klubu īpašniekus uzrunā vārdā, desmit sekundēs nolasa vakara komerciālo pulsu un precīzi zina, kā pasniegt savu viesi tā, lai vadība pati vēlētos ierādīt viņam vislabāko vietu zālē.',
+        h3_2: 'Runa nav par vienu zvanu: svarīgi ir tas, kā jūs uztver kluba iekšienē pateicoties tam, kurš jūs atsūtīja',
+        p3: 'Šeit slēpjas galvenais noslēpums, kuru ārpus viesmīlības nozares gandrīz neviens godīgi nepaskaidro: atšķirību nekad neveido viens tālruņa zvans vai sistēmā ierakstīts uzvārds. Divas kompānijas var iztērēt pilnīgi vienādu summu par Privé galdiņu klubā Just Me Milano, Pineta vai Voya Rooftop un piedzīvot divus radikāli atšķirīgus vakarus. Vienu nosēdina aiz stabiem pie viesmīļu ejas, kur divdesmit minūtes jāgaida ledus; otru pie samta auklas sagaida vārdā, nekavējoties pavada uz centrālo paaugstināto dīvānu, un zāles direktors pats pienāk pārliecināties, vai viss ir nevainojami.',
+        p4: 'Kāpēc tā notiek? Tāpēc, ka augstākā līmeņa vietās katrs viesis ienāk ar tā cilvēka reputāciju, kurš viņu ir pieteicis. Kad jūs ierodaties caur cienījamu, visa gada garumā stabilu plūsmu nodrošinošu privāto konsjeržu, kuram īpašnieks uzticas piecdesmit divas nedēļas gadā, šis svars tiešā veidā pāriet uz jums. Pret jums nekad neizturas kā pret nejaušu vienas nakts tūristu, kuru rīt neviens vairs neredzēs; jūs uzņem kā nozīmīgu nama viesi, kura apmierinātība ir svarīga direktora ilgtermiņa attiecībām ar jūsu konsjeržu.',
+        h3_3: 'Prasme sajust katru vidi, lai katram viesim nodrošinātu viņam atbilstošu cieņu',
+        p5: 'Pārliecinoša orientēšanās dažādās vidēs nozīmē precīzi pielāgot vakara toni, diskrētumu un klātbūtni konkrētajai vietai. Klusām biznesa partneru vakariņām uz panorāmas jumta nepieciešama neuzkrītoša elegance un sarunām piemērots galdiņš, turpretī vērienīgai dzimšanas dienai blakus dīdžeja pultij klubā REPVBLIC vai Tocqueville 13 vajadzīga precīza pudeļu pasniegšanas horeogrāfija un tūlītēja VIP personāla uzmanība. Pieredzējis konsjeržs parūpējas par katru niansi vēl pirms jūs izkāpjat no automašīnas.',
+        bullets: [
+          'Nekādas mākslotas pazemības vai robotizētu frāžu: jūs runājat ar pieredzējušu savējo, kurš ar īpašniekiem un direktoriem runā tiešā valodā.',
+          'Atspoguļota autoritāte pie ieejas: ierašanās no Luis biroja vārda galvenajam sagaidītājam un vadībai uzreiz signalizē uzticamību un līmeni.',
+          'Pārāks izvietojums zāles plānā: izvairīšanās no aklajiem stūriem, caurvēja zonām un noslogotām ejām tajā pašā tēriņu kategorijā.',
+          'Nepārtraukta rūpība visa vakara garumā: zāles personāls zina, ka jūsu atsauksme nonāks pie konsjerža, kurš katru nedēļu atved labākos galdiņus.',
+        ],
+      },
+      {
+        h2: 'Kad vieta visiem citiem ir pilnībā izpārdota: kā strādā Head of Concierge Luis',
+        h3_1: 'Kāpēc publisks paziņojums "Sold Out" gandrīz nekad nenozīmē, ka pilnīgi visi galdiņi ir prom',
+        p1: 'Milānas Modes nedēļas, Salone del Mobile un Fuorisalone dizaina nedēļas, Moncas Pirmās formulas posma nedēļas nogales, lielo San Siro stadiona koncertu, starptautisko futbola derbiju un Vecgada vakara laikā tiešsaistes biļešu lapas un parastie restorānu tālruņi aizver rezervācijas vairākas dienas vai pat nedēļas iepriekš. Plašākai publikai iestāde ir pilnībā izpārdota.',
+        p2: 'Patiesībā ikviens vadošais naktsklubs un prestižs restorāns patur stratēģisku galdiņu rezervi tiešā īpašnieka vai ģenerāldirektora pārziņā. Šīs labākās ložas nekad netiek izliktas publiskās mājaslapās, jo vadība tās glabā pārbaudītiem sadarbības partneriem, kuri spēj atvest pieklājīgus, maksātspējīgus un rūpīgi atlasītus viesus, kas paceļ zāles atmosfēru, nevis rada problēmas.',
+        h3_2: 'Head of Concierge Luis izpārdots nepastāv: augstāka tēriņu budžeta svira',
+        p3: 'Mūsu Head of Concierge Luis publiska izpārdošanas zīme ir brīdis, kurā sākas īstais darbs. Tā kā Luis katru nedēļu visa gada garumā personīgi sazinās ar klubu īpašniekiem un ģenerāldirektoriem, saruna vienmēr ir iespējama pat tad, kad publiskie saraksti ir slēgti. Noteikums ir tiešs un pilnīgi atklāts: kad pieprasījums pārsniedz ierasto ietilpību, lai atvērtu priviliģētu galdiņu, var būt nepieciešams pacelties uz augstāku spending budget slieksni.',
+        p4: 'Luis jums uzreiz un skaidri pasaka, kāds tēriņu griestu līmenis konkrētajā datumā atbloķē īpašnieka rezervi vai dod priekšroku uz centrālo ložu. Šeit nav tukšu solījumu un apšaubāmas kaulēšanās pie sētas durvīm. Ja esat gatavi apstiprināt konkrētajam pīķa vakaram atbilstošo dzērienu vai vakariņu budžetu, Luis nodrošina galdiņu un parūpējas, lai tas atrastos pareizajā zāles vietā, nekad neiespiežot jūs improvizētā stūrī tikai tāpēc vien, lai ielaistu iekšā.',
+        h3_3: 'Milānas karstākās nedēļas, kurās tiešā piekļuve vadībai izšķir pilnīgi visu',
+        p5: 'Neatkarīgi no tā, vai sestdienas vakarā pulksten septiņos izlemjat, ka jūsu desmit cilvēku kompānijai vajag paaugstinātu Privé ložu zem Torre Branca, vai nolaidāties Linates lidostā Modes nedēļas vidū bez gatava vakariņu un kluba plāna, Luis dažās minūtēs izvērtē reālo īpašnieku pieejamību un piedāvā konkrētus, tūlīt izpildāmus variantus.',
+        bullets: [
+          'Tieša piekļuve īpašnieku turētajām ložām brīžos, kad publiskie kalendāri un standarta PR saraksti rāda Sold Out.',
+          'Skaidra un savlaicīga informācija par augstāko spending budget līmeni, kas nepieciešams Privé vai DJ Console vietu atvēršanai pīķa vakaros.',
+          'Garantēta novietojuma kvalitāte: pat pilnībā izpārdotā vakarā jūs saņemat pilnvērtīgu, labi novietotu galdiņu īstajā zonā.',
+          'Pārbaudīta pieredze Modes nedēļā, Dizaina nedēļā, Moncas Formula 1 posmā, zvaigžņu dīdžeju uzstāšanās reizēs un 31. decembra svinībās.',
+        ],
+      },
+      {
+        h2: 'Privātie šoferi, luksusa autoparks un visa vakara loģistika, kas saplānota laikus',
+        h3_1: 'Kāpēc nakts pārvietošanos Milānā nekad nedrīkst atstāt nejaušības ziņā',
+        p1: 'Ikviens, kurš nepārzina Milānas naktsdzīvi tuvumā, bieži nenovērtē vienu kritisku šauro vietu: vēlās nakts transportu. Lietainos vakaros starp 20:30 un 22:00, lielo izstāžu nedēļās vai arī starp 02:30 un 04:30 no rīta pie Parco Sempione, Corso Como, Porta Nuova un Navigli rajonu klubiem publiskās taksometru rindas regulāri ievelkas ilgāk par četrdesmit piecām minūtēm. Salšana uz ielas vakartērpos pie kluba durvīm sabojā pat visizsmalcinātāko vakariņu un šampanieša iespaidu.',
+        p2: 'Pilnvērtīga klienta vēlmju izpilde nozīmē raudzīties tālāk par kluba samta auklu un ar pienācīgu laika rezervi noorganizēt pārvietošanos no durvīm līdz durvīm. Mūsu privātais birojs piesaista licencētus profesionālus NCC šoferus ar reprezentabliem sedaniem un luksusa mikroautobusiem, lai jūsu šoferis jau gaidītu pie viesnīcas ieejas, izlaistu jūs tieši pie restorāna durvīm, pārvietotos uz naktskluba VIP ieeju un paliktu gaidīšanas režīmā līdz brīdim, kad nolemjat doties atpakaļ.',
+        h3_2: 'Ieteicamais pieteikšanas laiks automašīnām, vakariņām un vairāku pieturu vakariem',
+        p3: 'Kamēr galdiņu restorānā vai klubā Luis nereti spēj atrisināt pat dažas stundas pirms durvju atvēršanas, augstākās klases automašīnas ar privāto šoferi, svešvalodās runājoši vadītāji, personīgā apsardze un vairāku mikroautobusu kustība grupām prasa savlaicīgu plānošanu, lai konkrētie spēkrati tiktu rezervēti vienīgi jūsu grafikam.',
+        p4: 'Pieteikums četrdesmit astoņas līdz septiņdesmit divas stundas iepriekš parastās nedēļas nogalēs un vienu līdz divas nedēļas iepriekš Modes nedēļas, Dizaina nedēļas vai Vecgada vakara laikā ļauj konsjerža birojam līdz minūtei saskaņot auto numurus, vēsturiskā centra ZTL iebraukšanas atļaujas, restorāna virtuves laikus un VIP sagaidīšanas logus.',
+        h3_3: 'Īpašas individuālas vēlmes, kas klusi un precīzi tiek nokārtotas aizkulisēs',
+        p5: 'Sākot ar retu lielformāta šampanieša pudeļu (Magnum, Jeroboam, izgaismoto Dom Pérignon versiju vai Cristal) savlaicīgu rezervēšanu pagrabā un īpašām diētiskām degustācijas ēdienkartēm, līdz ziedu vai svētku kūku pasniegšanai, privātai apsardzei un izbraucieniem ārpus pilsētas uz Komo ezeru, Gardas ezeru, Linates un Malpensas lidostām vai Alpu kūrortiem - visas detaļas jūs izstāstāt vienu reizi vienam birojam, un tās tiek tīri izpildītas.',
+        bullets: [
+          'Biznesa un luksusa klases sedani (Mercedes E-klase un S-klase) un ietilpīgi mikroautobusi (Mercedes V-klase un Sprinter) ar licencētiem daudzvalodu šoferiem.',
+          'Pilna piekļuve vēsturiskā centra ZTL zonām un piebraukšana tieši pie restorāna durvīm vai kluba VIP ieejas bez gariem pārgājieniem.',
+          'Elastīga stundu dežūra gaidīšanas režīmā, lai jūsu kompānija varētu ātrāk doties prom no vakariņām, ilgāk uzkavēties klubā vai pievienot papildu pieturu.',
+          'Savlaicīga retu pudeļu formātu, individuālu kūku, slēgtu vakariņu zāļu un ārpuspilsētas braucienu sagatavošana.',
+        ],
+        table: {
+          headers: [
+            'Pieprasījuma veids',
+            'Ideālais pieteikšanas laiks',
+            'Iespējamība tajā pašā dienā',
+            'Ko tieši Luis saskaņo jūsu vietā',
+          ],
+          rows: [
+            [
+              'Izcils Restorāns + VIP Kluba Galdiņš',
+              '3 līdz 7 dienas iepriekš',
+              'Augsta caur tiešajām vadītāju rezervēm',
+              'Saskaņots vakariņu laiks, ēdienkartes pieteikums un raita nodošana paaugstinātā Privé ložā',
+            ],
+            [
+              'Izpārdots Klubs vai Īpašā Viesu DJ Nakts',
+              '24 līdz 72 stundas iepriekš',
+              'Iespējams ar augstāku tēriņu budžetu',
+              'Tiešas sarunas ar īpašnieku par centrālo Privé vai Console galdiņu pareizajā zāles punktā',
+            ],
+            [
+              'Privātā Šofera Sedans vai V-klases Auto',
+              '48 līdz 96 stundas iepriekš',
+              'Atkarīgs no brīvā dežūras autoparka',
+              'Licencēts NCC šoferis, ZTL centra atļaujas, sagaidīšana pie viesnīcas un nakts gaidīšana pie kluba',
+            ],
+            [
+              'Modes Nedēļa / Fuorisalone / Vecgada Gala',
+              '1 līdz 3 nedēļas iepriekš',
+              'Risināms caur vadības augstākā līmeņa kvotām',
+              'Vairāku vakaru restorāni, galveno klubu ložas, piesaistīts autoparks un dzīvas grafika korekcijas',
+            ],
+            [
+              'Reti Pudeļu Formāti un Privāti Noformējumi',
+              'Vismaz 72 stundas iepriekš',
+              'Tūlītēja pārbaude pēc faktiskā pagraba krājuma',
+              'Magnum un Jeroboam šampanieša rezervēšana pagrabā, pielāgotas ēdienkartes un galda sagatavošana',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Miers, pieklājība, labas manieres un tūlītējs risinājums tiešā saziņā ar klubu īpašniekiem',
+        h3_1: 'Kāpēc savaldība, cieņa un labas manieres joprojām valda vislabākajā viesmīlībā',
+        p1: 'Naktsdzīve rit strauji, mūzika skan skaļi un spiediens pie klubiem ap pusnakti ir milzīgs, tomēr katrā augstākā līmeņa Milānas zālē darbojas viens nemainīgs dzīves likums: viss balstās uz mieru, pieklājību un labām manierēm. Agresija, augstprātība pie samta auklas vai balss pacelšana pret ieejas personālu nekad neatver nevienu klubu; tā aizver visas durvis pilsētā.',
+        p2: 'Mūsu darba stils atspoguļo viesus, kurus ar prieku pārstāvam: nosvērtus, cieņpilnus, vietai atbilstoši ģērbtus un izlēmīgus cilvēkus. Kad pieklājība savienojas ar iekšēju autoritāti, viss notiek bez mazākās piepūles. Ieejas vadītāji, galvenie vīnziņi un VIP koordinatori izdara maksimumu laipnu viesu labā, aiz kuriem stāv konsjeržs, kurš pret zāles komandu izturas ar savstarpēju cieņu.',
+        h3_2: 'Sākotnējo pārpratumu atrisināšana nulles laikā īpašnieku līmeņa saziņā',
+        p3: 'Pat vislabāk vadītajās iestādēs saspringtā vakarā ierašanās brīdī reizēm var rasties sīks operatīvs pārpratums: maiņas nomaiņa pie ieejas, sastrēgumā aizkavējies viesis, vēl viens draugs, kurš pievienojas pēc vakariņām, vai neskaidrība par to, kurš tieši terases galdiņš ir piešķirts. Viesim bez aizmugures šāds piecu minūšu pārpratums ātri pārvēršas pusstundas strīdā ārpus norobežojuma.',
+        p4: 'Ar Head of Concierge Luis jebkura berze izzūd nulles laikā. Nav nekādas pieteikumu rindas, vispārēja atbalsta e-pasta vai starpnieku ķēdes. Luis sazinās tieši pa personīgo līniju ar iestāžu īpašniekiem un ģenerāldirektoriem. Viens mierīgs zvans vai ziņa tieši īpašniekam vai zāles vadītājam acumirklī precizē norādi, nogludina jebkuru neskaidrību un dažu mirkļu laikā pavada jūs pie galdiņa.',
+        h3_3: 'Kā sazināties ar privāto biroju un uzsākt sava vakara plānošanu jau šodien',
+        p5: 'Saziņa ar biroju aizņem trīsdesmit sekundes. Nosūtiet kodolīgu WhatsApp ziņu, norādot datumu, precīzu kungu un dāmu skaitu, vēlamo noskaņu (panorāmas vakariņas uz jumta, dziedošais vakariņu šovs, starptautiska house vai hip-hop Privé loža), vēlamo tēriņu amplitūdu un to, vai nepieciešamas laikus rezervētas automašīnas ar privāto šoferi. Jūs saņemsiet tiešas, tūlītējas atbildes un apstiprināšanai gatavu plānu.',
+        bullets: [
+          'Mierīgs, laipns un džentlmenisks standarts no pirmās WhatsApp ziņas līdz brīdim, kad šoferis jūs nogādā atpakaļ viesnīcā.',
+          'Jebkura ieejas, sēdvietu vai laika pārpratuma atrisināšana nulles laikā, pateicoties Luis tiešajai līnijai ar īpašniekiem un direktoriem.',
+          'Dzīvs operatīvais atbalsts katru dienu no 14:00 līdz 04:00 CET lietotnē WhatsApp +39 351 912 7047 un uz concierge@nightlifemilan.com.',
+          'Raita plāna pielāgošana vakara gaitā: ja jūsu kompānijas noskaņojums mainās, Luis bez haosa pārkārto maršrutu.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Vai privātā pasākumu konsjerža izmantošana ļauj ietaupīt naudu salīdzinājumā ar tiešu rezervāciju?',
+        answer:
+          'Nē. Izdevīgums nekad nav ekonomisks; tas ir pieredzes, drošas piekļuves, labākās galdiņa vietas un pilnīga miera izdevīgums. Tā kā šis ir personīgs privātais serviss, tam ir sava cena, ko maksā atsevišķi no iestādes rēķina vai minimālā tēriņa, ieskaitot Konsjerža Servisa un Transakciju Maksas (20%) tiešsaistes rezervācijām.',
+      },
+      {
+        question: 'Vai Head of Concierge Luis tiešām spēj atrast galdiņu, kad restorāns vai naktsklubs ir izpārdots?',
+        answer:
+          'Jā. Kad publiskie portāli un parastie saraksti rāda Sold Out, Head of Concierge Luis izpārdots nepastāv. Pieprasītākajos vakaros var būt nepieciešams apstiprināt ar vadību atklāti saskaņotu augstāku spending budget slieksni, taču Luis atver īpašnieku rezerves un nodrošina galdiņu pareizajā zāles vietā.',
+      },
+      {
+        question: 'Vai jūs organizējat arī privātos šoferus un luksusa mikroautobusus braucieniem starp viesnīcu, vakariņām un klubu?',
+        answer:
+          'Jā. Piesakot ar pienācīgu laika rezervi (vēlams 48 līdz 96 stundas iepriekš parastās nedēļas nogalēs un vēl agrāk Modes nedēļā vai Vecgada vakarā), mūsu birojs nodrošina licencētus sedanus ar privāto šoferi un Mercedes V-klases mikroautobusus dežūras režīmā katram jūsu vakara posmam.',
+      },
+      {
+        question: 'Kāpēc ierašanās caur šo konkrēto konsjeržu maina attieksmi pret mums pasākuma iekšienē?',
+        answer:
+          'Tāpēc, ka vienai anonīmai rezervācijai nav nekāda svara, turpretī ierodoties ar Luis pieteikumu, mūsu ikgadējās uzticības attiecības ar klubu īpašniekiem tiešā veidā pāriet uz jums. Zāles vadītāji un VIP sagaidītāji zina, kurš jūs atsūtīja, nodrošinot labāku galdiņa novietojumu un uzmanīgu apkalpošanu visu nakti.',
+      },
+      {
+        question: 'Kas notiek, ja pie ieejas rodas kavēšanās, izmaiņas viesu skaitā vai sākotnējs pārpratums?',
+        answer:
+          'Viss tiek nokārtots ar mieru, pieklājību un labām manierēm nulles laikā. Luis runā tieši ar iestāžu īpašniekiem un ģenerāldirektoriem, apejot reģistratūras sastrēgumus, tāpēc jebkurš sākotnējs pārpratums tiek atrisināts nekavējoties.',
+      },
+      {
+        question: 'Kam šis privātā konsjerža serviss ir paredzēts un cik ātri mēs saņemsim atbildes uz jautājumiem?',
+        answer:
+          'Tas ir radīts prasīgiem viesiem, ceļotājiem un uzņēmumiem, kuri novērtē savu laiku un dod priekšroku ieguldījumam drošā rezultātā, nevis dienu tērēšanai neatbildētos zvanos. Rakstiet uz WhatsApp +39 351 912 7047 savus konkrētos jautājumus un saņemiet tiešas, pārbaudītas atbildes dažu minūšu laikā.',
+      },
+    ],
+  },
+  lt: {
+    title: 'Privatus renginių konsjeržas Milane',
+    displayHeadline: 'Privatus VIP konsjeržas',
+    excerpt:
+      'Atrinkti restoranai, VIP staliukai, išparduoti vakarai su Luis ir privatus vairuotojas Milane.',
+    categoryLabel: 'Privatus Renginių ir Naktinio Gyvenimo Konsjeržas · Luis Biuras',
+    readTimeLabel: '14 min. skaitymas',
+    badgeLabel: 'Head of Concierge Luis · Mokama Privati Paslauga · Sold Out Prieiga ir Vairuotojai',
+    conciergeHubAnchor: 'Milano Privataus Konsjeržo Biuras',
+    vipTablesAnchor: 'Milano VIP Staliukai ir Minimali Suma',
+    clubsHubAnchor: 'Patvirtinti Partnerių Klubai Milane',
+    closingCtaLead:
+      'Rašykite tiesiogiai Head of Concierge Luis privačiam biurui dėl atrinktų restoranų, pakeltų Privé staliukų, išparduotų datų ir iš anksto suplanuotų automobilių su privačiu vairuotoju:',
+    sections: [
+      {
+        h2: 'Kas iš tikrųjų yra privatus renginių konsjeržas ir kuo jis užsiima Milane',
+        h3_1: 'Daug daugiau nei vieši rezervacijų portalai ir vienam klubui dirbantys vadybininkai',
+        p1: 'Privatus renginių ir naktinio gyvenimo konsjeržas Milane nėra nei automatinė internetinė staliukų užsakymo forma, nei gatvės reklamuotojas, pririštas prie vieno naktinio klubo. Vieši portalai rodo tik likutines vietas, kurių restoranas ar klubas nepasiliko savo nuolatiniams svečiams, o vieno klubo platintojas visada stums tą vienintelę šokių aikštelę, iš kurios gauna vakaro komisinius, net jeigu publika visiškai netinka jūsų kompanijai. Tuo tarpu dedikuotas privatus konsjeržas veikia kaip vieningas jūsų valdymo centras visame mieste: aukštosios virtuvės restoranai, gyvos muzikos vakarienės šou, pakeltos Privé ložės, mados savaitės uždari vakarėliai, verslo svečių priėmimas ir asmeninės šventės.',
+        p2: 'Kiekvieną savaitę dirbdamas Milano svetingumo pasaulio viduje, konsjeržas mato tikrąjį kalendorių už viešų afišų. Ta pati erdvė po Torre Branca bokštu klube Just Me Milano, įstiklintame dvidešimtajame Voya Rooftop aukšte, po krištoliniais sietynais klube Pineta Milano, istorinėse 55 Milano erdvėse Via Piero della Francesca gatvėje ar tarptautiniame klube REPVBLIC Milano ketvirtadienį, penktadienį ir šeštadienį visiškai pakeičia publikos amžių, muzikos kryptį bei durų atranką. Jūsų asmeninis biuras tiksliai suderina svečių amžių, progos pobūdį, muzikinį skonį ir planuojamą biudžetą su tinkama sale tinkamą vakarą.',
+        h3_2: 'Tiesūs ir patikrinti atsakymai į konkrečius klausimus be veltui iššvaistytų dienų',
+        p3: 'Kiekvienas, kuris bandė savarankiškai suorganizuoti svarbią vakarienę ir po jos laukiantį Privé staliuką Milano klube, puikiai žino varginančią rutiną: penki neatsakyti telefono skambučiai, trys internetinės užklausos, žadančios perskambinti per keturiasdešimt aštuonias valandas, nuotrupomis siunčiami salės planai ir vienas kitam prieštaraujantys minimalaus biudžeto skaičiai. Daugeliu atvejų žmonės praranda dvi ar tris dienas gaudydami padriką informaciją ir galiausiai apskritai nieko neužsako, nes geriausi staliukai per tą laiką ištirpsta arba tiesiog praeina noras vaikytis klubus.',
+        p4: 'Kreipimasis į privatų konsjeržą šį tuščią laukimą nutraukia akimirksniu. Jūs užduodate konkrečius, dalykiškus klausimus ir per kelias minutes gaunate patikrintus, galutinius atsakymus: kuri tiksliai ložė salės plane dar laisva, kokiu atstumu ji yra nuo didžėjaus pulto ar pagrindinio praėjimo, koks tikrasis publikos amžius tą vakarą, kokio aprangos kodo prie durų reikalauja salės vadovas, kaip skaičiuojamas gėrimų kreditas ir iki kurios valandos būtina atvykti, kad jūsų staliukas liktų saugus.',
+        h3_3: 'Pilna vakaro architektūra nuo vakarienės stalo iki naktinės Privé ložės ir grįžimo',
+        p5: 'Užuot bandę sulipdyti atskiras rezervacijas, kurios subyra vos tik restorano virtuvė užtrunka dvidešimt minučių ilgiau, turite vieną atsakingą biurą, sinchronizuojantį visą vakaro eigą. Virtuvės pasodinimo laikas, someljė ir specialaus meniu pageidavimai, šventinis stalo paruošimas, sklandus perėjimas pas naktinio klubo VIP pasitikimo komandą ir automobiliai su privačiu vairuotoju veikia kaip vienas tikslus tvarkaraštis.',
+        bullets: [
+          'Individualus restorano parinkimas ir geriausių staliukų išdėstymas Milano panoraminėse stogo terasose, dainuojančiose vakarienėse ir autorinėse virtuvėse.',
+          'Pakeltų VIP Privé, šokių aikštelės ir DJ Console staliukų rezervacijos klubuose Just Me Milano, Voya Rooftop, Pineta Milano, REPVBLIC, 55 Milano ir MIB.',
+          'Skubūs, faktais pagrįsti atsakymai apie salės geometriją, butelių kortas, publikos demografiją, aprangos taisykles ir tikslius atvykimo langus.',
+          'Išankstinis lengvųjų automobilių su privačiu vairuotoju bei reprezentacinių Mercedes mikroautobusų suderinimas sklandžiam judėjimui nuo durų iki durų.',
+        ],
+        table: {
+          headers: [
+            'Vakaro aspektas',
+            'Savarankiškai per portalus ir telefonus',
+            'Vieno klubo reklamuotojas',
+            'Privatus Konsjeržo Biuras (Luis)',
+          ],
+          rows: [
+            [
+              'Planavimui sugaištas laikas',
+              'Valandos ar dienos prarandamos laukiant atsakymų, dažnai baigiant be jokios patvirtintos rezervacijos',
+              'Greitas atsakymas, bet apribotas viena vieta, net jei vakaro formatas netinka jūsų grupei',
+              'Momentiniai atsakymai viename pokalbyje dėl restoranų, klubų, renginių ir automobilių',
+            ],
+            [
+              'Staliuko vieta salėje',
+              'Šoniniai arba praėjimo staliukai, skiriami vienkartiniams nepažįstamiems skambintojams',
+              'Standartinis paskirstymas pagal savaitinę konkretaus platintojo kvotą',
+              'Centrinės ir geriausios pozicijos plane, suderintos tiesiogiai su savininkais ir salės direktoriais',
+            ],
+            [
+              'Kai vieta skelbiama Išparduota',
+              'Automatinis atmetimas arba uždarytas laukiančiųjų sąrašas be jokios realios išeities',
+              'Nėra įgaliojimų atrakinti savininkų rezervų, kai vieši sąrašai jau uždaryti',
+              'Head of Concierge Luis sąvoka išparduota neegzistuoja: patekimas su didesniu biudžetu',
+            ],
+            [
+              'Kaip į jus žiūrima viduje',
+              'Anoniminis rezervacijos numeris planšetėje prie įėjimo tarp dešimčių kitų',
+              'Viena pavardė bendrame vakaro sąraše be jokio išskirtinio svorio',
+              'Pripažintas svečias, kurį asmeniškai pristatė Luis, iš karto turintis svorį ir pagarbą salėje',
+            ],
+            [
+              'Privatūs vairuotojai ir maršrutas',
+              'Nesprendžiama; po vidurnakčio svečiai šaltyje ilgai medžioja retus laisvus taksi',
+              'Už naktinio klubo durų jokia transporto koordinacija nevykdoma',
+              'Sedanai ir prabangūs mikroautobusai su privačiu vairuotoju suplanuoti iš anksto jūsų grafikui',
+            ],
+            [
+              'Netikėti nesusipratimai prie durų',
+              'Nėra gyvo kontakto vietoje; smulkus nesusipratimas gali sugadinti visą vakarą',
+              'Labai ribota įtaka, jei apsauga ar įėjimo personalas laikosi griežtos pozicijos',
+              'Išsprendžiama per nulį laiko ramia, tiesiogine Luis ir klubų savininkų komunikacija',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Patirties vertė ir nulis streso, o ne nuolaida: kaip veikia mokama privati paslauga',
+        h3_1: 'Kodėl žmonės samdo privatų konsjeržą: perkamas užtikrintumas, o ne pigūs pasiūlymai',
+        p1: 'Išdėstykime pamatinę taisyklę visiškai aiškiai ir be jokių dviprasmybių: kreipimasis į privatų renginių konsjeržą niekada nėra ekonominis taupymo būdas. Į privatų konsjeržą nesikreipiama norint sumokėti mažiau už oficialų vietos kainyną, medžioti nuolaidas ar derėtis dėl nemokamų kvietimų. Visa nauda yra patirties, operatyvumo ir psichologinės ramybės pusėje: nulis streso, nulis spėliojimų, nė vieno sugadinto vakaro netinkamoje salėje ir jokios trinties nuo akimirkos, kai išeinate iš viešbučio, iki pat sugrįžimo.',
+        p2: 'Kadangi tai yra dedikuota privati paslauga, kurią teikia specialistai, kuriantys jūsų maršrutą, palaikantys tiesioginius ryšius su vadovais ir realiuoju laiku stovintys už jūsų rezervacijos, ji turi savo kainą ir yra apmokama atskirai nuo įprastos vietos rezervacijos, vakarienės sąskaitos ar klubo butelių krepšelio. Internetiniuose atsiskaitymuose ir mokėjimo nuorodose per Nightlife Milan prie bazinės vietos kainos skaidriai pridedamas Konsjeržo Paslaugos ir Operacijų Mokestis (20%), o individualus viso vakaro valdymas bei privataus vairuotojo logistika aiškiai įkainojami iš anksto.',
+        h3_2: 'Atviras filtras: kam ši paslauga sukurta ir kam verta rinktis kitą kelią',
+        p3: 'Atvirumas nuo pat pradžių saugo visų laiką: ši paslauga sąmoningai nėra pigi ir nėra skirta žmonėms, ieškantiems būdo išleisti kuo mažiau. Jeigu pagrindinis jūsų tikslas yra surasti pigiausią įėjimo bilietą mieste arba lyginti penkis barus siekiant sutaupyti dvidešimt eurų, tam jau puikiai tinka viešos bilietų platformos ir laisvo įėjimo barai.',
+        p4: 'Mūsų privatus biuras sukurtas verslininkams, tarptautiniams keliautojams, įmonių vadovams, svarbių švenčių šeimininkams ir išrankioms draugų grupėms, kurios puikiai supranta prarasto laiko kainą bei vertę padaryti svarbų vakarą nepriekaištingą iš pirmo karto. Kai aštuoni draugai atskrenda į Milaną savaitgaliui arba įmonė priima svarbius klientus po parodos, prastoje vietoje pastatytas staliukas ar atmetimas prie durų kainuoja nepalyginamai brangiau už privataus konsjeržo mokestį, garantuojantį sklandų įgyvendinimą.',
+        h3_3: 'Visiškas išlaidų aiškumas prieš įsipareigojant nors vienam eurui',
+        p5: 'Kiekvienas pasiūlymas aiškiai atskiria tai, kas priklauso pačiai vietai, ir tai, kas atlygina už privataus konsjeržo darbą bei operacijos administravimą. Prieš patvirtindami jūs tiksliai žinote minimalią sumą, paverčiamą gėrimų buteliais ar vakarienės patiekalais, įtrauktų svečių skaičių, atskirą konsjeržo mokestį ir iš anksto užsakyto automobilio su vairuotoju kainą.',
+        bullets: [
+          'Mokama privati paslauga: apmokama atskirai nuo restorano sąskaitos ar naktinio klubo minimalios sumos, be jokių paslėptų staigmenų prie staliuko.',
+          'Skaidri internetinio atsiskaitymo struktūra: oficiali vietos kaina plius Konsjeržo Paslaugos ir Operacijų Mokestis (20%), aiškiai nurodytas prieš mokant.',
+          'Tikras sutaupytas laikas: pakeičia kelias dienas bevaisių skambučių ir nutrūkusių susirašinėjimų vienu konkrečiu, patikrintu planu.',
+          'Sukurta svečiams, kurie vertina ramybę, aukščiausią staliuko poziciją ir sklandžią eigą labiau už nuolaidų paieškas.',
+        ],
+        table: {
+          headers: [
+            'Paslaugos sudedamoji dalis',
+            'Ką tai praktiškai apima',
+            'Tipinis Milano orientyras',
+            'Kaip struktūruojamas mokėjimas',
+          ],
+          rows: [
+            [
+              'Aukštosios Virtuvės Restoranai ir Vakarienės Šou',
+              'Geriausios vietos staliukas Voya Rooftop 20 aukšte, Pineta dainuojančioje vakarienėje, 55 Milano ar partnerių restoranuose',
+              'Nuo 60 EUR iki 300 EUR svečiui priklausomai nuo meniu ir datos',
+              'Vietos meniu ar staliuko kaina plius atskiras privataus konsjeržo paslaugos mokestis',
+            ],
+            [
+              'Klubų Šokių Aikštelės ir Privé VIP Staliukai',
+              'Rezervuota ložė su pilnu butelių kreditu ir dedikuota VIP palyda klubuose Just Me, Pineta, REPVBLIC, MIB ar Tocqueville 13',
+              'Nuo 300 EUR iki 1.500 EUR minimali suma įprastais savaitgalio vakarais',
+              'Pilna staliuko minimali suma plius Konsjeržo Paslaugos ir Operacijų Mokestis (20%)',
+            ],
+            [
+              'DJ Console ir Super Privé Pozicijos',
+              'Centrinės ložės šalia didžėjaus pulto arba pakeltose savininkų zonose piko savaitgaliais ir Mados savaitės metu',
+              'Nuo 1.500 EUR iki 5.000 EUR+ aukščiausios klasės šampanui ir stipriesiems gėrimams',
+              'Patvirtinama per oficialią mokėjimo kortele nuorodą su atskiru 20% konsjeržo ir operacijos mokesčiu',
+            ],
+            [
+              'Išparduotų Piko Vakarų Atrakinimas',
+              'Vadovybės lygmens vieta, kurią tiesiogiai valdo Head of Concierge Luis, kai vieši kanalai uždaryti',
+              'Su vadovybe skaidriai suderinta aukštesnė spending budget riba',
+              'Užtikrinama patvirtinus kortele, kai tik Luis užfiksuoja konkrečią ložę su savininku',
+            ],
+            [
+              'Privatus Vairuotojas ir Prabangūs Mikroautobusai',
+              'Mercedes E klasės, S klasės sedanas arba V klasės mikroautobusas su profesionaliu vairuotoju tarp viešbučio, vakarienės ir klubo',
+              'Skaičiuojama individualiai pagal automobilio klasę, budėjimo valandas ir maršrutą',
+              'Užsakoma ir apmokama iš anksto kaip atskira privataus transporto paslauga',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Pamirškite sustingusio liokajaus stereotipą: gyva pažintis ir jūsų svoris renginio viduje',
+        h3_1: 'Kodėl iškilmingas formalumas tikrame naktiniame gyvenime neatidaro nė vienerių durų',
+        p1: 'Išgirdę žodį konsjeržas, daugelis vis dar įsivaizduoja karikatūrinį personažą: sustingusį, smokingu vilkintį „išsipūtusį pingviną“, stovintį už raudonmedžio viešbučio stalo, mandagiai besilankstantį ir kartojantį išmoktas mandagumo frazes. Atidėkite šį vaizdinį į šalį nedelsdami. Tikrame paklausiausių Milano restoranų, uždarų klubų ir pagrindinių renginių pasaulyje sausas manieringumas neduoda visiškai nieko.',
+        p2: 'Pagal šabloną kalbantis tarnautojas, skambinantis į pilnai užpildyto klubo bendrąją liniją, išgirsta lygiai tokį patį mandagų atsakymą „vietų nėra“, kaip ir bet kuris nepažįstamasis iš interneto. Tai, kas Milane iš tikrųjų judina staliukus, yra aštraus proto, patyręs, miesto užkulisius puikiai pažįstantis profesionalas, vadinantis savininkus vardais, per dešimt sekundžių perprantantis komercinį vakaro pulsą ir tiksliai žinantis, kaip pristatyti klientą, kad vadovybė pati norėtų pasodinti jį geriausioje vietoje.',
+        h3_2: 'Tai ne vienas telefono skambutis: svarbiausia, kaip į jus žiūrima viduje dėl to, kas jus atsiuntė',
+        p3: 'Čia slypi tikroji paslaptis, kurios už svetingumo sektoriaus ribų beveik niekas sąžiningai nepaaiškina: skirtumo niekada nesukuria vienas skambutis ar sistemoje įrašyta eilutė. Dvi kompanijos gali išleisti lygiai tokią pačią sumą Privé staliukui klube Just Me Milano, Pineta arba Voya Rooftop ir patirti du visiškai skirtingus vakarus. Viena pasodinama už kolonos netoli padavėjų koridoriaus ir dvidešimt minučių laukia ledo; kitą prie aksominės virvės pasitinka vardu, tiesiai palydi į centrinę pakeltą ložę, o salės direktorius asmeniškai prieina įsitikinti, kad viskas vyksta sklandžiai.',
+        p4: 'Kodėl taip nutinka? Todėl, kad aukščiausio lygio vietose kiekvienas svečias nešasi to žmogaus, kuris jį pristatė, reputaciją. Kai atvykstate per gerbiamą, visus metus stiprų srautą generuojantį privatų konsjeržą, kuriuo savininkas pasitiki penkiasdešimt dvi savaites per metus, tas autoritetas tiesiogiai persiduoda jums. Į jus niekada nežiūrima kaip į vienadienį turistą; jūs priimamas kaip vertinamas namų svečias, kurio patirtis tiesiogiai svarbi ilgalaikiams direktoriaus ir jūsų konsjeržo santykiams.',
+        h3_3: 'Gebėjimas skaityti kiekvieną aplinką, kad svečiui būtų suteiktas tinkamas statusas',
+        p5: 'Mokėjimas judėti skirtingose erdvėse reiškia tikslų tono, diskretiškumo ir matomumo suderinimą. Ramiai verslo partnerių vakarienei panoraminėje stogo terasoje reikia santūrios elegancijos, o energingam gimtadieniui prie pat didžėjaus pulto klube REPVBLIC ar Tocqueville 13 būtinas tikslus butelių pateikimo laikas ir nuolatinis VIP komandos dėmesys. Patyręs konsjeržas suderina kiekvieną smulkmeną dar prieš jums išlipant iš automobilio.',
+        bullets: [
+          'Jokio dirbtinio nuolankumo ar robotiškų frazių: bendraujate su patyrusiu savu žmogumi, kalbančiu tiesia vietų savininkų ir direktorių kalba.',
+          'Atspindėtas autoritetas prie durų: atvykimas per Luis biurą vyriausiajam pasitikimo vadovui ir administracijai iškart reiškia patikimumą bei lygį.',
+          'Pranašesnis išdėstymas salės plane: išvengiama aklų kampų, skersvėjų prie įėjimo ir judrių praėjimų tame pačiame biudžeto lygyje.',
+          'Nuolatinis dėmesys visą vakarą: personalas salėje žino, kad jūsų atsiliepimas pasiekia konsjeržą, kuris kas savaitę atveda stipriausius staliukus.',
+        ],
+      },
+      {
+        h2: 'Kai vieta visiems kitiems yra išparduota: kaip dirba Head of Concierge Luis',
+        h3_1: 'Kodėl viešas užrašas "Sold Out" beveik niekada nereiškia, kad nebeliko nė vieno staliuko',
+        p1: 'Milano mados savaitės, Salone del Mobile ir Fuorisalone dizaino savaitės, Moncos Formulės 1 savaitgalio, didžiųjų San Siro stadiono koncertų, tarptautinių futbolo derbių ir Naujųjų metų išvakarių metu internetiniai bilietų puslapiai bei įprastos restoranų linijos užsidaro prieš kelias dienas ar savaites. Plačiajai publikai vieta atrodo visiškai išparduota.',
+        p2: 'Iš tikrųjų kiekvienas pagrindinis naktinis klubas ir prestižinis restoranas pasilieka strateginį staliukų rezervą su tiesioginiu savininko arba generalinio direktoriaus užraktu. Tos geriausios ložės niekada nepasirodo viešose svetainėse, nes vadovybė jas saugo patikimiems partneriams, galintiems atvesti mandagius, aukšto biudžeto, tinkamai parinktus svečius, kurie kuria salės atmosferą, o ne kelia rūpesčius.',
+        h3_2: 'Head of Concierge Luis sąvoka išparduota neegzistuoja: spending budget svertas',
+        p3: 'Mūsų Head of Concierge Luis viešas išpardavimo ženklas yra ta vieta, kurioje prasideda tikrasis darbas. Kadangi Luis ištisus metus kas savaitę tiesiogiai bendrauja su klubų savininkais ir generaliniais direktoriais, uždarius viešus sąrašus pokalbis visada įmanomas. Taisyklė tiesi ir visiškai skaidri: kai paklausa viršija įprastą talpą, norint gauti geriausią staliuką gali prireikti pereiti prie aukštesnės spending budget ribos.',
+        p4: 'Luis iš karto ir be užuolankų pasako, kokia biudžeto riba konkrečią datą atrakina savininko rezervą arba suteikia pirmumą centrinei ložei. Čia nėra tuščių pažadų ar abejotinų derybų prie galinių durų. Jeigu esate pasirengę skirti tam piko vakarui reikalingą gėrimų ar vakarienės biudžetą, Luis užtikrina staliuką ir pasirūpina, kad jis stovėtų tinkamoje salės vietoje, niekada neįspraudžiant jūsų į atsitiktinį kampą vien tam, kad patektumėte į vidų.',
+        h3_3: 'Karščiausios Milano savaitės, kai tiesioginis vadovybės kanalas nulemia viską',
+        p5: 'Nesvarbu, ar šeštadienio vakarą septintą valandą nusprendžiate, kad dešimties žmonių grupei reikia pakeltos Privé ložės po Torre Branca, ar nusileidžiate Linatės oro uoste pačiame Mados savaitės įkarštyje neturėdami vakarienės ir vakarėlio plano - Luis per kelias minutes įvertina realų savininkų rezervą ir pateikia konkrečius, iškart įgyvendinamus sprendimus.',
+        bullets: [
+          'Tiesioginė prieiga prie savininkų saugomų ložių, kai vieši kalendoriai ir įprasti PR sąrašai rodo Sold Out.',
+          'Aiški išankstinė komunikacija apie aukštesnį spending budget slenkstį, reikalingą piko vakarų Privé arba DJ Console pozicijoms atrakinti.',
+          'Garantuota vietos kokybė: net ir išparduotą vakarą gaunate visavertį, geroje salės zonoje esantį staliuką.',
+          'Patikrinta patirtis per Mados savaitę, Dizaino savaitę, Moncos Formulę 1, garsių didžėjų pasirodymus ir gruodžio 31-osios šventes.',
+        ],
+      },
+      {
+        h2: 'Privatūs vairuotojai, prabangus automobilių parkas ir iš anksto suplanuota viso vakaro logistika',
+        h3_1: 'Kodėl naktinio judėjimo Milane niekada negalima palikti atsitiktinumui',
+        p1: 'Tie, kurie iš arti nepažįsta naktinio Milano, dažnai nuvertina vieną kritinę kliūtį: vėlyvos nakties transportą. Lietingais vakarais tarp 20:30 ir 22:00, didžiųjų parodų metu arba tarp 02:30 ir 04:30 ryto prie Parco Sempione, Corso Como, Porta Nuova ir Navigli klubų viešos taksi eilės nuolat išsitęsia ilgiau nei keturiasdešimt penkioms minutėms. Šalimas lauke su vakarine apranga prie klubo durų sugadina net pačios geriausios vakarienės ir šampano įspūdį.',
+        p2: 'Tinkamai įgyvendinti kliento poreikius reiškia matyti toliau aksominės virvės ir su deramu išankstiniu pranešimu suorganizuoti judėjimą nuo durų iki durų. Mūsų privatus biuras koordinuoja licencijuotus profesionalius NCC vairuotojus su reprezentaciniais sedanais ir prabangiais mikroautobusais, todėl vairuotojas jau laukia prie jūsų viešbučio, išleidžia tiesiai prie restorano įėjimo, persikelia prie naktinio klubo VIP durų ir lieka budėjimo režime, kol nusprendžiate grįžti.',
+        h3_2: 'Rekomenduojamas išankstinis laikas automobiliams, vakarienėms ir kelių sustojimų maršrutams',
+        p3: 'Nors staliuką klube ar restorane Luis dažnai gali atrakinti likus vos kelioms valandoms iki durų atidarymo, aukščiausios klasės automobiliai su privačiu vairuotoju, keliomis kalbomis kalbantys vairuotojai, asmens apsauga ir kelių mikroautobusų judėjimas grupėms reikalauja tinkamo išankstinio planavimo, kad konkretūs automobiliai būtų priskirti išimtinai jūsų grafikui.',
+        p4: 'Pranešimas prieš keturiasdešimt aštuonias ar septyniasdešimt dvi valandas įprastais savaitgaliais, o per Mados savaitę, Dizaino savaitę ar Naujųjų metų išvakares - prieš vieną ar dvi savaites, leidžia konsjeržo biurui minučių tikslumu suderinti automobilių numerius, istorinio centro ZTL leidimus, virtuvės pasodinimo laikus ir VIP pasitikimo langus.',
+        h3_3: 'Individualūs pageidavimai, tyliai ir tiksliai sutvarkomi užkulisiuose',
+        p5: 'Nuo išankstinio retų didelio formato šampano butelių (Magnum, Jeroboam, šviečiančių Dom Pérignon leidimų ar Cristal) rezervavimo rūsyje ir specialių degustacinių meniu iki gėlių ar šventinių tortų pateikimo, privačios apsaugos bei kelionių už miesto į Komo ežerą, Gardos ežerą, Linatės ir Malpensos oro uostus ar Alpių kurortus - viską išsakote vieną kartą vienam biurui, ir viskas švariai įvykdoma.',
+        bullets: [
+          'Verslo ir prabangos klasės sedanai (Mercedes E klasė ir S klasė) bei erdvūs mikroautobusai (Mercedes V klasė ir Sprinter) su licencijuotais daugiakalbiais vairuotojais.',
+          'Pilna prieiga prie istorinio centro ZTL zonų ir sustojimas tiesiai prie restorano durų ar VIP pasitikimo įėjimo be ilgų pasivaikščiojimų.',
+          'Lankstus valandinis budėjimas, kad jūsų kompanija galėtų anksčiau išvykti iš vakarienės, ilgiau pasilikti klube arba pridėti neplanuotą sustojimą.',
+          'Išankstinis retų butelių formatų, vardinių tortų, privačių vakarienės salių ir užmiesčio kelionių suderinimas.',
+        ],
+        table: {
+          headers: [
+            'Užklausos tipas',
+            'Idealus išankstinis laikas',
+            'Galimybė tą pačią dieną',
+            'Ką Luis suderina už jus',
+          ],
+          rows: [
+            [
+              'Atrinktas Restoranas + VIP Klubo Staliukas',
+              'Prieš 3 - 7 dienas',
+              'Aukšta per tiesioginius vadovų rezervus',
+              'Sinchronizuotas vakarienės laikas, meniu suderinimas ir sklandus palydėjimas į pakeltą Privé ložę',
+            ],
+            [
+              'Išparduotas Klubas ar Kviestinio DJ Naktis',
+              'Prieš 24 - 72 valandas',
+              'Įmanoma su aukštesniu spending budget',
+              'Tiesioginės derybos su savininku dėl centrinio Privé ar Console staliuko tinkamoje salės vietoje',
+            ],
+            [
+              'Sedanas su Vairuotoju arba V klasės Van',
+              'Prieš 48 - 96 valandas',
+              'Priklauso nuo laisvo budinčio parko',
+              'Licencijuotas NCC vairuotojas, ZTL centro leidimai, paėmimas iš viešbučio ir naktinis budėjimas prie klubo',
+            ],
+            [
+              'Mados Savaitė / Fuorisalone / Naujųjų Gala',
+              'Prieš 1 - 3 savaites',
+              'Sprendžiama per aukščiausius vadovybės lygius',
+              'Kelių vakarų vakarienės, pagrindinių klubų staliukai, priskirtas automobilių parkas ir gyvi grafiko pakeitimai',
+            ],
+            [
+              'Reti Butelių Formatai ir Privatūs Paruošimai',
+              'Bent prieš 72 valandas',
+              'Tikrinama pagal realų rūsio likutį',
+              'Magnum ir Jeroboam šampano rezervacija rūsyje, specialūs meniu ir šventinis stalo pateikimas',
+            ],
+          ],
+        },
+      },
+      {
+        h2: 'Ramybė, mandagumas, geros manieros ir akimirksniu sprendžiami klausimai tiesiogine linija su savininkais',
+        h3_1: 'Kodėl mandagumas, savitvarda ir geros manieros vis dar valdo aukščiausio lygio svetingumą',
+        p1: 'Naktinis gyvenimas juda greitai, muzika groja garsiai, o spaudimas prie durų vidurnaktį būna didžiulis, tačiau kiekvienoje geriausioje Milano salėje galioja vienas nesenstantis principas: gyvenimas statomas ant ramybės, mandagumo ir gerų manierų. Agresija, arogancija prie aksominės virvės ar balso kėlimas prieš durų personalą niekada neatidaro klubo; tai uždaro visas miesto duris.',
+        p2: 'Mūsų filosofija atspindi svečius, kuriems su malonumu atstovaujame: ramius, pagarbius, pagal vietą apsirengusius ir ryžtingus žmones. Kai mandagumas susitinka su vidiniu autoritetu, viskas vyksta be menkiausių pastangų. Durų vadovai, vyriausieji someljė ir VIP koordinatoriai padaro viską dėl kultūringų svečių, už kurių stovi konsjeržas, gerbiantis vietos komandą.',
+        h3_2: 'Pradinių nesusipratimų išsprendimas per nulį laiko per savininkų lygmens ryšį',
+        p3: 'Net ir geriausiai valdomose vietose intensyvų vakarą atvykus kartais gali kilti trumpas operatyvinis nesusipratimas: pasikeitusi pasitikimo pamaina prie įėjimo, spūstyje užstrigęs svečias, po vakarienės prisijungęs papildomas draugas ar neaiškumas, kuris terasos staliukas buvo priskirtas. Svečiui be užnugario toks penkių minučių nesusipratimas greitai virsta pusvalandžio ginču už atitvaro.',
+        p4: 'Su Head of Concierge Luis bet kokia trintis išnyksta per nulį laiko. Nėra jokios užklausų eilės, bendro pagalbos pašto ar tarpininkų grandinės. Luis bendrauja tiesiogiai asmenine linija su vietų savininkais ir generaliniais direktoriais. Vienas ramus skambutis ar žinutė tiesiai savininkui arba salės direktoriui akimirksniu patikslina nurodymą, išsklaido bet kokią painiavą ir per kelias akimirkas palydi jus prie staliuko.',
+        h3_3: 'Kaip susisiekti su privačiu biuru ir pradėti planuoti savo vakarą jau šiandien',
+        p5: 'Susisiekti su biuru užtrunka trisdešimt sekundžių. Parašykite glaustą WhatsApp žinutę, nurodydami datą, tikslų vyrų ir moterų skaičių, pageidaujamą atmosferą (panoraminė vakarienė ant stogo, dainuojantis vakarienės šou, tarptautinė house ar hip-hop Privé ložė), planuojamą biudžeto rėžį ir tai, ar reikalingi iš anksto užsakyti automobiliai su privačiu vairuotoju. Gausite tiesius, greitus atsakymus ir patvirtinimui paruoštą planą.',
+        bullets: [
+          'Ramus, mandagus ir džentelmeniškas standartas nuo pirmosios WhatsApp žinutės iki galutinio vairuotojo parvežimo į viešbutį.',
+          'Bet kokio įėjimo, pasodinimo ar laiko nesusipratimo išsprendimas per nulį laiko per tiesioginę asmeninę Luis liniją su savininkais ir direktoriais.',
+          'Gyvas operatyvinis palaikymas kasdien nuo 14:00 iki 04:00 CET per WhatsApp +39 351 912 7047 ir el. paštu concierge@nightlifemilan.com.',
+          'Sklandus plano perstumdymas vakaro eigoje: jei kompanijos nuotaika pasikeičia, Luis be jokio chaoso pakoreguoja maršrutą.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Ar naudojimasis privačiu renginių konsjeržu leidžia sutaupyti pinigų lyginant su tiesiogine rezervacija?',
+        answer:
+          'Ne. Nauda niekada nėra ekonominė; tai patirties, patikimos prieigos, geriausios staliuko vietos ir nulio streso nauda. Kadangi tai dedikuota privati paslauga, ji turi savo kainą, mokamą atskirai nuo vietos sąskaitos ar minimalios sumos, įskaitant Konsjeržo Paslaugos ir Operacijų Mokestį (20%) užsakymams internetu.',
+      },
+      {
+        question: 'Ar Head of Concierge Luis tikrai gali rasti staliuką, kai restoranas ar naktinis klubas yra išparduotas?',
+        answer:
+          'Taip. Kai vieši portalai ir standartiniai sąrašai rodo Sold Out, Head of Concierge Luis sąvoka išparduota neegzistuoja. Karščiausiais vakarais gali prireikti įsipareigoti su vadovybe skaidriai suderintai aukštesnei spending budget ribai, tačiau Luis atrakina savininkų rezervus ir užtikrina staliuką tinkamoje salės vietoje.',
+      },
+      {
+        question: 'Ar taip pat organizuojate privačius vairuotojus ir prabangius mikroautobusus tarp viešbučio, vakarienės ir klubo?',
+        answer:
+          'Taip. Pranešus su tinkama laiko atsarga (idealiu atveju prieš 48 - 96 valandas įprastais savaitgaliais ir dar anksčiau per Mados savaitę ar Naujųjų metų išvakares), mūsų biuras paskiria licencijuotus sedanus su privačiu vairuotoju ir Mercedes V klasės mikroautobusus budėti visuose jūsų vakaro sustojimuose.',
+      },
+      {
+        question: 'Kodėl atvykimas per šį konkretų konsjeržą pakeičia tai, kaip su mumis elgiamasi renginio viduje?',
+        answer:
+          'Todėl, kad viena anoniminė rezervacija neturi jokio svorio, o atvykus su Luis pristatymu, mūsų visus metus puoselėjamas ryšys su klubų savininkais tiesiogiai persiduoda jums. Salės vadovai ir VIP koordinatoriai žino, kas jus atsiuntė, todėl gaunate geresnę staliuko vietą ir dėmesingą aptarnavimą visą naktį.',
+      },
+      {
+        question: 'Kas nutinka, jeigu atvykus prie įėjimo pasitaiko vėlavimas, grupės pokytis ar pradinis nesusipratimas?',
+        answer:
+          'Viskas išsprendžiama su ramybe, mandagumu ir geromis manieromis per nulį laiko. Luis kalbasi tiesiogiai su vietų savininkais ir generaliniais direktoriais, aplenkdamas registratūros kamščius, todėl bet koks pradinis nesusipratimas išsklaidomas akimirksniu.',
+      },
+      {
+        question: 'Kam skirta ši privataus konsjeržo paslauga ir kaip greitai gaunami atsakymai į konkrečius klausimus?',
+        answer:
+          'Ji sukurta išrankiems svečiams, keliautojams ir įmonėms, vertinančioms savo laiką ir norinčioms investuoti į tikrumą, o ne švaistyti dienas neatsakytiems skambučiams. Parašykite į WhatsApp +39 351 912 7047 savo konkrečius klausimus ir per kelias minutes gaukite tiesius, patikrintus atsakymus.',
+      },
+    ],
+  },
+};

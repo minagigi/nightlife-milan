@@ -12,6 +12,12 @@ import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { getHubSeoMeta35 } from '@/lib/i18n/hubSeoMeta35';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { isTemporarilyHiddenVenueName } from '@/lib/temporarilyHiddenVenues';
+import Link from '@/components/LocalizedLink';
+import { mockGuides } from '@/lib/data';
+import { getLocalizedText } from '@/lib/seo';
+import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
+import { getLocalizedGuideSlug35 } from '@/lib/guides100Catalog';
+import { PRIVATE_CONCIERGE_GUIDE_ID } from '@/lib/guidePrivateConciergeLuis20261213';
 import {
   VipQuoteCalculator,
   PrioritySixShowcase,
@@ -159,11 +165,11 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
 
   const faqs = [
     {
-      q: tr(locale, 'Is the Milan nightlife concierge service free?', 'Il servizio Concierge Nightlife Milan è davvero gratuito?'),
+      q: tr(locale, 'How does the private concierge service fee work?', 'Come funziona il costo del servizio privato Concierge?'),
       a: tr(
         locale,
-        'Advice on WhatsApp is free. Bookings are paid online (site checkout or payment link) and include Concierge Service & Transaction Fees (20%). Xceed tickets for Just Me, Pineta, Aria and JustMe Garda are the only 0% option.',
-        'La consulenza su WhatsApp è gratuita. Le prenotazioni si pagano online (checkout sul sito o link di pagamento) e includono Servizio di Conciergerie & Transaction Fees (20%). I biglietti Xceed per Just Me, Pineta, Aria e JustMe Garda sono l\'unica opzione allo 0%.'
+        'Nightlife Milan operates as a dedicated private concierge desk focused on prime table placement, sold-out access with Head of Concierge Luis, and zero stress. Online bookings and dedicated payment links include Concierge Service & Transaction Fees (20%) separate from the venue rate.',
+        'Nightlife Milan opera come desk concierge privato dedicato alla scelta della migliore posizione in sala, all’accesso oltre il sold out con l’Head of Concierge Luis e a zero stress. Le prenotazioni online e i link di pagamento dedicati prevedono Servizio di Conciergerie & Transaction Fees (20%) a parte rispetto alla tariffa del locale.'
       ),
     },
     {
@@ -265,7 +271,7 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
         <section className="relative pt-16 pb-20 px-6 text-center border-b border-[#F6F1E7]/14">
           <div className="relative max-w-3xl mx-auto">
             <p className="font-mono text-[#EAE3D5] text-[11px] tracking-[0.28em] uppercase mb-5">
-              {tr(locale, 'OFFICIAL CONCIERGE DESK · 7/7 WHATSAPP · ZERO FEES', 'DESK CONCIERGE UFFICIALE · WHATSAPP 7/7 · ZERO COMMISSIONI')}
+              {tr(locale, 'PRIVATE CONCIERGE DESK · HEAD OF CONCIERGE LUIS · 7/7 WHATSAPP', 'DESK CONCIERGE PRIVATO · HEAD OF CONCIERGE LUIS · WHATSAPP 7/7')}
             </p>
             <h1 className="font-serif text-5xl sm:text-6xl lg:text-7xl font-normal text-[#F6F1E7] leading-[0.96] mb-6">
               {tr(locale, 'Milan Nightlife VIP Concierge', 'Concierge Ufficiale Vita Notturna Milano')}
@@ -273,8 +279,8 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
             <p className="font-sans text-[#C2B9AA] text-lg leading-relaxed max-w-2xl mx-auto mb-8">
               {tr(
                 locale,
-                'Planning a night out in Milan? We coordinate club matching, VIP table reservations, official bottle lists, and nominal guest-list access via WhatsApp at zero extra cost.',
-                'Organizzi una serata a Milano? Coordiniamo scelta del club, prenotazione Tavoli VIP, listini bottiglie ufficiali e accredito in lista nominale su WhatsApp a costo zero.'
+                'Planning an important night in Milan? Led by Head of Concierge Luis, our private desk coordinates restaurants, prime VIP tables, sold-out access, and advance chauffeur cars with zero stress.',
+                'Organizzi una serata importante a Milano? Guidato dall’Head of Concierge Luis, il nostro desk privato coordina ristoranti, tavoli VIP nella posizione giusta, accesso oltre il sold out e autisti NCC con dovuto anticipo a zero stress.'
               )}
             </p>
 
@@ -311,7 +317,7 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle className="w-3.5 h-3.5 text-[#EAE3D5]" />
-                <span className="font-mono text-[11px] uppercase tracking-wider">{tr(locale, 'Zero Agency Markup', 'Zero Sovrapprezzo')}</span>
+                <span className="font-mono text-[11px] uppercase tracking-wider">{tr(locale, 'Direct Owner Access · Luis Desk', 'Linea Diretta Titolari · Desk Luis')}</span>
               </div>
               <div className="flex items-center gap-2">
                 <Shield className="w-3.5 h-3.5 text-[#EAE3D5]" />
@@ -363,8 +369,8 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
                   title: tr(locale, 'Arrive at the VIP Host desk', 'Accedi dal desk VIP Host'),
                   desc: tr(
                     locale,
-                    'Your reservation name is registered at the door: skip the general queue and pay directly at the club.',
-                    'Il tuo nome è registrato alla porta VIP: entri dalla corsia dedicata e paghi direttamente al club.'
+                    'Confirm via official card checkout (+20% Concierge & Transaction Fees) and arrive introduced directly by Luis’s desk.',
+                    'Conferma tramite checkout ufficiale a carta (+20% Servizio di Conciergerie & Transaction Fees) ed entra presentato direttamente dal desk di Luis.'
                   ),
                 },
               ].map((item) => (
@@ -478,7 +484,7 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
               ))}
             </div>
             <div className="flex flex-wrap gap-2">
-              {['Just Me', 'Pineta Club', 'Voya Rooftop', 'Repvblic', '55 Milano', 'Carlsberg ØL', 'Magazzini Generali', 'Bobino', 'The Club', 'Tocqueville 13', 'TOM.', 'MIB Milano', 'Hollywood', 'Gattopardo', 'Terrazza Duomo 21']
+              {['Just Me', 'Pineta Club', 'Voya Rooftop', 'Repvblic', '55 Milano', 'Carlsberg ØL', 'Magazzini Generali', 'Bobino', 'The Club', 'Tocqueville 13', 'TOM.', 'MIB Milano', 'Hollywood']
                 .filter((v) => !isTemporarilyHiddenVenueName(v))
                 .map((v) => (
                 <span key={v} className="px-3.5 py-1.5 border border-[#F6F1E7]/14 bg-[#0B0A09] text-[#E4DDD0] text-xs font-mono tracking-wider">
@@ -496,6 +502,33 @@ export default async function ConciergePage({ params }: { params: Promise<{ loca
           <VipQuoteCalculator locale={locale} />
           <PrioritySixShowcase locale={locale} />
         </section>
+
+        {/* Pillar Guide Cross-Link */}
+        {(() => {
+          const locCode = (locale as LocaleCode) || 'en';
+          const conciergeGuide = mockGuides.find((g) => g.id === PRIVATE_CONCIERGE_GUIDE_ID);
+          if (!conciergeGuide) return null;
+          const guideTitle = getLocalizedText(conciergeGuide.title, locCode);
+          const guideExcerpt = getLocalizedText(conciergeGuide.excerpt, locCode);
+          const guidePath = `${localePrefix(locCode)}/${getLocalizedDir35('guides', locCode)}/${getLocalizedGuideSlug35(conciergeGuide, locCode)}`;
+          return (
+            <section className="px-6 pb-16">
+              <div className="max-w-3xl mx-auto p-8 border border-[#EAE3D5]/30 bg-[#0B0A09]">
+                <p className="font-mono text-[#EAE3D5] text-[11px] tracking-[0.24em] uppercase mb-2">
+                  {tr(locale, 'HEAD OF CONCIERGE LUIS · EDITORIAL GUIDE', 'HEAD OF CONCIERGE LUIS · GUIDA EDITORIALE')}
+                </p>
+                <h2 className="font-serif text-2xl sm:text-3xl text-[#F6F1E7] mb-3">
+                  <Link href={guidePath} locale={locCode} className="hover:text-[#25D366] transition-colors">
+                    {guideTitle}
+                  </Link>
+                </h2>
+                <p className="font-sans text-[#C2B9AA] text-sm leading-relaxed">
+                  {guideExcerpt}
+                </p>
+              </div>
+            </section>
+          );
+        })()}
 
         {/* Final CTA */}
         <section className="px-6 pb-24">

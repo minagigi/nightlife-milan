@@ -611,6 +611,14 @@ const GUIDE_META: Record<
     badgeEn: "55 Milano · Bobino Legends · Nepentha · Voya 300 EUR",
     badgeIt: "55 Milano · Bobino Legends · Nepentha · Voya 300 EUR",
   },
+  'g-186': {
+    categoryEn: 'Private Event & Nightlife Concierge · Head of Concierge Luis',
+    categoryIt: 'Concierge Privato Eventi, Ristoranti & Tavoli VIP · Desk Luis',
+    readTimeEn: '14 min read',
+    readTimeIt: '14 min di lettura',
+    badgeEn: 'Luis Direct Owner Line · Sold-Out Access · Private Chauffeurs',
+    badgeIt: 'Linea Diretta Luis · Accesso Oltre Sold Out · Autisti NCC',
+  },
   'g-144': {
     categoryEn: 'Milan Nightclub VIP Tables · Real Price Matrix',
     categoryIt: 'Tavoli Discoteca Milano · Listini Reali & Privé',
@@ -670,6 +678,7 @@ export default async function GuidesPage({
   const orderedIds = [
     'g-dress-code',
     'g-vip-bottle-prices',
+    'g-186',
     'g-new-years-eve-2027',
     'g-117',
     'g-118',

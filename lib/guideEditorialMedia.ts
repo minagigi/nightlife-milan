@@ -27,6 +27,7 @@ import { getGsc20261209S1DisplayHeadline } from './guidesGscBatch20261209S1';
 import { getGsc20261211PersonasDisplayHeadline } from './guidesGscBatch20261211Personas';
 import { getGsc20261211Wave1SingleDisplayHeadline } from './guidesGscBatch20261211Wave1Single';
 import { getGsc20261211Wave2DestDisplayHeadline } from './guidesGscBatch20261211Wave2Dest';
+import { getPrivateConciergeLuisDisplayHeadline } from './guidePrivateConciergeLuis20261213';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -320,6 +321,10 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const privateConciergeLuis = getPrivateConciergeLuisDisplayHeadline(guideId, locale);
+  if (privateConciergeLuis) {
+    return clampConciseHeadline(privateConciergeLuis);
+  }
   const gsc20261211opus = getGsc20261211Wave1SingleDisplayHeadline(guideId, locale) || getGsc20261211Wave2DestDisplayHeadline(guideId, locale);
   if (gsc20261211opus) {
     return clampConciseHeadline(gsc20261211opus);
@@ -2230,6 +2235,22 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/venues/55-milano/55-milano-interior-07.webp',
       '/images/seo-events/master/bobino-milano-live-01.webp',
       '/images/seo-events/master/bobino-milano-cena-01.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-186': {
+    candidates: [
+      '/images/guides-editorial/just-me-dancefloor.webp',
+      '/images/guides-editorial/pineta-dancefloor.webp',
+      '/images/guides-editorial/repvblic-club.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/seo-events/master/mib-milano-interior-01.webp',
+      '/images/seo-events/master/tocqueville-13-04.webp',
+      '/images/seo-events/master/bobino-milano-cena-01.webp',
+      '/images/guides-editorial/tom-milano-dinner.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/guides-editorial/armani-prive-lounge.webp',
+      '/images/guides-editorial/hollywood-corso-como.webp',
     ],
     allowFaqPlate: true,
   },
