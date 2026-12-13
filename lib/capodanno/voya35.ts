@@ -6,6 +6,7 @@ import type {
   CapodannoRelatedHolidayBanner,
 } from '@/lib/capodanno/repvblic35';
 import { getVoyaKidsPack } from '@/lib/capodanno/voyaKids35';
+import { VOYA_DIETARY_NOTE_35 } from '@/lib/capodanno/voyaDietaryNote35';
 
 const VOYA_ADDR = 'Viale Achille Papa 30 (Portello / CityLife), 20149 Milano';
 export function getVoyaNyeMenuImageSrc(locale: string): string {
@@ -74,7 +75,7 @@ function buildVoyaContent(loc: LocaleCode, p: VoyaBasePack): CapodannoLocalizedE
       {
         label: p.tierLabel,
         price: p.tierPrice,
-        details: p.tierDetails,
+        details: `${p.tierDetails} ${VOYA_DIETARY_NOTE_35[loc] || VOYA_DIETARY_NOTE_35.en}`,
       },
       {
         label: kids.label,
@@ -82,7 +83,7 @@ function buildVoyaContent(loc: LocaleCode, p: VoyaBasePack): CapodannoLocalizedE
         details: `${kids.details} ${kids.disclaimer}`,
       },
     ],
-    highlights: [...p.highlights, `${kids.label}: ${kids.price}`],
+    highlights: [...p.highlights, VOYA_DIETARY_NOTE_35[loc] || VOYA_DIETARY_NOTE_35.en, `${kids.label}: ${kids.price}`],
     sourceBasis: p.sourceBasis,
     menusHeading: p.menusHeading,
     menus: [menu, kidsMenu],

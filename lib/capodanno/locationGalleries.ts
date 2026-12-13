@@ -42,6 +42,12 @@ export const CAPODANNO_LOCATION_GALLERY_KEYS: Readonly<Record<string, readonly s
   // ritagli fedeli delle foto ufficiali (pelledoca.org, qiclubbing.it/foto), OK del revisore 6 dic 2026 sera
   'capodanno-pelledoca-milano': ['pelledoca-milano'],
   'capodanno-qi-clubbing-brescia': ['qiclubbing-01'],
+  'capodanno-voya-rooftop-milano': [
+    'voya-rooftop-nye-2027-01',
+    'voya-rooftop-nye-2027-02',
+    'voya-rooftop-nye-2027-03',
+    'voya-rooftop-nye-2027-04',
+  ],
 };
 
 /** Eventi senza foto vere della location ancora approvate: niente galleria, solo locandina. */
@@ -91,7 +97,6 @@ export const CAPODANNO_GALLERY_PENDING_SLUGS: ReadonlySet<string> = new Set<stri
   'capodanno-tram-storico-milano-atmosfera',
   'capodanno-tunnel-club-milano',
   'capodanno-volt-club-milano',
-  'capodanno-voya-rooftop-milano',
   'capodanno-world-winter-week-aprica',
   'capodanno-zero-club-bergamo',
 ]);

@@ -2369,7 +2369,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     basePriceCents: 30000,
     guestsPerUnit: 1,
     genderPolicy: 'equal',
-    requiresDietary: false,
+    requiresDietary: true,
     confirmed: true,
   },
   // Luigi, 8 dic 2026: bambini fino a 11 anni inclusi 100 € con menu bambini standard (menu indicativo).
@@ -2387,7 +2387,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     basePriceCents: 10000,
     guestsPerUnit: 1,
     genderPolicy: 'equal',
-    requiresDietary: false,
+    requiresDietary: true,
     maxQuantityPerOrder: 20,
     eventDateLabel: '2026-12-31',
     confirmed: true,

@@ -113,7 +113,7 @@ test('Terme di Sirmione confirms 198 EUR, non-partner status, JustMe Garda Lake 
 });
 
 test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections, >= 18 H3, 0 inner H2, 6 FAQs, clean limits & images <= 300 KB across all 35 locales', () => {
-  const expectedActiveGuides = 186 - getTemporarilyHiddenGuideIds().size;
+  const expectedActiveGuides = 189 - getTemporarilyHiddenGuideIds().size;
   assert.equal(mockGuides.length, expectedActiveGuides, `Expected ${expectedActiveGuides} total active guides, got ${mockGuides.length}`);
 
   for (const id of ([
@@ -217,6 +217,9 @@ test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections,
     'g-183',
     'g-184',
     'g-185',
+    'g-187',
+    'g-188',
+    'g-189',
     'g-186',
   ] as const).filter((id) => !isTemporarilyHiddenGuideId(id))) {
     const guide = mockGuides.find((g) => g.id === id);

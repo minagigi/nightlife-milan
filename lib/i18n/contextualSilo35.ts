@@ -1,3 +1,5 @@
+import { capodannoEventPath } from '@/lib/capodanno/routes';
+const VOYA_EXCLUSIVE_DIETARY_SLUGS: ReadonlySet<string> = new Set(["be-gliuteno-veganiskas-naujieji-metai-milanas-2027-voya", "bez-gluten-vegan-nova-godina-milano-2027-voya-rooftop", "bez-gluten-veganska-nova-godina-milano-2027-voya-rooftop", "bez-glutena-vegan-nova-godina-milano-2027-voya-rooftop", "bez-glutena-veganski-docek-milano-2027-voya-rooftop", "bez-glutena-veganski-docek-nove-godine-milano-2027-voya", "bez-glyutena-vegan-novyj-god-milan-2027-voya-rooftop", "bez-hlyutenu-vehan-novyj-rik-milan-2027-voya-rooftop", "bezglutena-veganu-vecgada-vakars-milana-2027-voya-rooftop", "bezlepkove-vegan-silvester-milano-2027-voya-rooftop", "bezlepkove-vegan-silvestr-milan-2027-voya-rooftop", "bla-glutina-vegan-ewwel-tas-sena-milan-2027-voya-rooftop", "brez-glutena-vegansko-silvestrovanje-milano-2027-voya-rooftop", "capodanno-halal-milano-2027-cenone-voya-rooftop-certificato", "capodanno-kosher-milano-2027-cenone-voya-rooftop-certificato", "capodanno-senza-glutine-celiaci-vegano-intolleranze-milano-2027-voya", "choris-glouteni-vegan-protochronia-milano-2027-voya-rooftop", "ewwel-tas-sena-halal-milan-2027-voya-rooftop", "ewwel-tas-sena-kosher-milan-2027-voya-rooftop", "gan-glutan-veaganach-oiche-chinn-bliana-milano-2027-voya", "gluteeniton-vegaaninen-uusivuosi-milano-2027-voya-rooftop", "gluteenivaba-vegan-aastavahetus-milano-2027-voya-rooftop", "gluteinlaust-vegan-gamlarskvold-milano-2027-voya-rooftop", "gluten-free-vegan-dietary-new-years-eve-milan-2027-voya-rooftop", "glutenfri-vegansk-nyarsafton-milano-2027-voya-rooftop", "glutenfri-vegansk-nytaarsaften-milano-2027-voya-rooftop", "glutenfri-vegansk-nyttaarsaften-milano-2027-voya-rooftop", "glutenmentes-vegan-szilveszter-milano-2027-voya-rooftop", "glutensiz-vegan-ozel-diyet-yilbasi-milano-2027-voya-rooftop", "glutenvrij-vegan-oud-en-nieuw-milaan-2027-voya-rooftop", "halal-aastavahetus-milano-2027-ohtusook-voya-rooftop", "halal-docek-nove-godine-milano-2027-vecera-voya-rooftop", "halal-docek-nove-godine-milano-2027-voya-rooftop", "halal-gamlarskvold-milano-2027-kvoldverdur-voya-rooftop", "halal-naujieji-metai-milanas-2027-voya-rooftop", "halal-new-years-eve-milan-2027-voya-rooftop-certified-dinner", "halal-nova-godina-milano-2027-vecera-voya-rooftop", "halal-nova-godina-milano-2027-vecherya-voya-rooftop", "halal-novyj-god-milan-2027-uzhin-voya-rooftop", "halal-novyj-rik-milan-2027-vecherya-voya-rooftop", "halal-nyarsafton-milano-2027-middag-voya-rooftop", "halal-nytaarsaften-milano-2027-middag-voya-rooftop", "halal-nyttaarsaften-milano-2027-middag-voya-rooftop", "halal-oud-en-nieuw-milaan-2027-diner-voya-rooftop", "halal-protochronia-milano-2027-deipno-voya-rooftop", "halal-silvester-milano-2027-vecera-voya-rooftop", "halal-silvestr-milan-2027-vecere-voya-rooftop", "halal-silvestrovanje-milano-2027-vecerja-voya-rooftop", "halal-szilveszter-milano-2027-vacsora-voya-rooftop", "halal-uusivuosi-milano-2027-illallinen-voya-rooftop", "halal-vecgada-vakars-milana-2027-voya-rooftop", "koser-docek-nove-godine-milano-2027-vecera-voya-rooftop", "koser-docek-nove-godine-milano-2027-voya-rooftop", "koser-nova-godina-milano-2027-vecera-voya-rooftop", "koser-silvester-milano-2027-vecera-voya-rooftop", "koser-silvestr-milan-2027-vecere-voya-rooftop", "koser-silvestrovanje-milano-2027-vecerja-voya-rooftop", "koser-szilveszter-milano-2027-vacsora-voya-rooftop", "kosera-vecgada-vakars-milana-2027-voya-rooftop", "koseriniai-naujieji-metai-milanas-2027-voya-rooftop", "kosher-aastavahetus-milano-2027-ohtusook-voya-rooftop", "kosher-gamlarskvold-milano-2027-kvoldverdur-voya-rooftop", "kosher-new-years-eve-milan-2027-voya-rooftop-certified-dinner", "kosher-nova-godina-milano-2027-vecherya-voya-rooftop", "kosher-nyarsafton-milano-2027-middag-voya-rooftop", "kosher-nytaarsaften-milano-2027-middag-voya-rooftop", "kosher-nyttaarsaften-milano-2027-middag-voya-rooftop", "kosher-protochronia-milano-2027-deipno-voya-rooftop", "kosher-uusivuosi-milano-2027-illallinen-voya-rooftop", "koshernyj-novyj-god-milan-2027-uzhin-voya-rooftop", "koshernyj-novyj-rik-milan-2027-vecherya-voya-rooftop", "kosjer-oud-en-nieuw-milaan-2027-diner-voya-rooftop", "milan-qingzhen-kuanian-2027-voya-rooftop-wanban", "milan-wufuzhi-sushi-kuanian-2027-voya-rooftop", "milan-youtai-kosher-kuanian-2027-voya-rooftop", "milano-helal-yilbasi-2027-voya-rooftop-sertifikali-yemek", "milano-koser-yilbasi-2027-voya-rooftop-sertifikali-yemek", "nochevieja-halal-milan-2027-cena-voya-rooftop-certificada", "nochevieja-kosher-milan-2027-cena-voya-rooftop-certificada", "nochevieja-sin-gluten-vegano-alergias-milan-2027-voya-rooftop", "nouvel-an-casher-kosher-milan-2027-diner-voya-rooftop", "nouvel-an-halal-milan-2027-diner-voya-rooftop-certifie", "nouvel-an-sans-gluten-vegan-allergies-milan-2027-voya-rooftop", "oiche-chinn-bliana-cosair-milano-2027-voya-rooftop", "oiche-chinn-bliana-halal-milano-2027-voya-rooftop", "pa-gluten-vegan-viti-i-ri-milano-2027-voya-rooftop", "ras-alsana-halal-milan-2027-asha-voya-rooftop", "ras-alsana-khali-gluten-nabati-milan-2027-voya-rooftop", "ras-alsana-kosher-milan-2027-asha-voya-rooftop", "reveillon-halal-milao-2027-jantar-voya-rooftop-certificado", "reveillon-kosher-milao-2027-jantar-voya-rooftop-certificado", "reveillon-sem-gluten-vegano-intolerancias-milao-2027-voya-rooftop", "revelion-fara-gluten-vegan-intolerante-milano-2027-voya-rooftop", "revelion-halal-milano-2027-cina-voya-rooftop-certificata", "revelion-kosher-milano-2027-cina-voya-rooftop-certificata", "silvester-glutenfrei-vegan-allergien-mailand-2027-voya-rooftop", "silvester-halal-mailand-2027-galadinner-voya-rooftop", "silvester-koscher-mailand-2027-galadinner-voya-rooftop", "sylwester-bezglutenowy-weganski-diety-mediolan-2027-voya-rooftop", "sylwester-halal-mediolan-2027-kolacja-voya-rooftop", "sylwester-koszerny-mediolan-2027-kolacja-voya-rooftop", "viti-i-ri-hallall-milano-2027-darka-voya-rooftop", "viti-i-ri-kosher-milano-2027-darka-voya-rooftop"]);
 import {
   DEFAULT_LOCALE,
   getLocaleDef,
@@ -1697,13 +1699,33 @@ export function resolveContextualSiloCards(
       candidates = [hubs.vip, hubs.lists, ...pickPartnerClubs(2, cleanKey), hubs.thisWeek];
     }
   } else if (cluster === 'guides') {
-    candidates = [
-      ...pickPartnerClubs(2, cleanKey),
-      hubs.vip,
-      hubs.thisWeek,
-      hubs.nye,
-      hubs.guides,
-    ];
+    const lastGuideSeg = cleanKey.split('/').filter(Boolean).pop()?.toLowerCase() || '';
+    if (VOYA_EXCLUSIVE_DIETARY_SLUGS.has(lastGuideSeg)) {
+      const voyaNode = OFFICIAL_PARTNER_CLUBS.find((c) => c.id === 'v-voya');
+      const voyaClubCard: ContextualSiloCard | null = voyaNode
+        ? {
+            href: `${lp}/${getLocalizedDir35('clubs', lang)}/${getLocalizedVenueSlug35('v-voya', lang)}`,
+            title: voyaNode.name,
+            tag: pack.cardTags.partnerClub,
+            imageSrc: getVenueCardPhoto4x5('v-voya'),
+          }
+        : null;
+      const voyaNyeCard: ContextualSiloCard = {
+        href: capodannoEventPath('capodanno-voya-rooftop-milano', lang),
+        title: 'Voya Rooftop · Capodanno 2027 (300 EUR)',
+        tag: pack.cardTags.calendar,
+        imageSrc: '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+      };
+      candidates = [...(voyaClubCard ? [voyaClubCard] : []), voyaNyeCard, hubs.nye, hubs.guides];
+    } else {
+      candidates = [
+        ...pickPartnerClubs(2, cleanKey),
+        hubs.vip,
+        hubs.thisWeek,
+        hubs.nye,
+        hubs.guides,
+      ];
+    }
   } else {
     // 'events' (including Capodanno, dated events, tonight, this-week, single-pass)
     candidates = [

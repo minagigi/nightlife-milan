@@ -76,6 +76,9 @@ const NATIVE_GUIDE_TITLE_PREFIX_35: Readonly<Record<LocaleCode, string>> = {
   mk: 'Водич',
 };
 
+const EXCLUSIVE_SINGLE_VENUE_GUIDE_IDS: ReadonlySet<string> = new Set(['g-187', 'g-188', 'g-189']);
+const VOYA_ONLY_RELATED_GUIDE_ORDER = ['g-187', 'g-188', 'g-189', 'g-156', 'g-18'] as const;
+
 const SINGLE_VENUE_GUIDE_RAW_SLUGS: Readonly<Record<string, string>> = {
   'g-15': 'just-me-milan',
   'g-16': 'pineta-milan',
@@ -109,6 +112,9 @@ const SINGLE_VENUE_GUIDE_RAW_SLUGS: Readonly<Record<string, string>> = {
   'g-154': 'philipps-milano',
   'g-156': 'voya-rooftop-milan',
   'g-157': 'just-me-milan',
+  'g-187': 'voya-rooftop-milan',
+  'g-188': 'voya-rooftop-milan',
+  'g-189': 'voya-rooftop-milan',
 };
 
 const NYE_VERTICAL_GUIDE_IDS: ReadonlySet<string> = new Set([
@@ -146,6 +152,9 @@ const NYE_VERTICAL_GUIDE_IDS: ReadonlySet<string> = new Set([
   'g-183',
   'g-184',
   'g-185',
+  'g-187',
+  'g-188',
+  'g-189',
 ]);
 
 function resolvePrimaryVenueForGuide(guideId: string): Venue | undefined {
@@ -327,16 +336,25 @@ export default async function GuidePage({ params }: Props) {
     title: getLocalizedText(s.heading, loc).replace(/^#+\s*/, '').replace(/\u2014/g, ' - '),
   }));
 
+  const isExclusiveSingleVenue = EXCLUSIVE_SINGLE_VENUE_GUIDE_IDS.has(guide.id);
   const primaryVenue = resolvePrimaryVenueForGuide(guide.id);
   const allVenues = getVenues();
-  const relatedVenues = primaryVenue
-    ? [primaryVenue, ...allVenues.filter((v) => v.id !== primaryVenue.id)].slice(0, 6)
-    : allVenues.slice(0, 6);
+  const relatedVenues = isExclusiveSingleVenue
+    ? (primaryVenue ? [primaryVenue] : [])
+    : primaryVenue
+      ? [primaryVenue, ...allVenues.filter((v) => v.id !== primaryVenue.id)].slice(0, 6)
+      : allVenues.slice(0, 6);
 
   // Other guides for cross-linking (never surface consolidated 308 guides)
-  const otherGuides = mockGuides
-    .filter((g) => g.id !== guide.id && !isConsolidatedNyeMasterGuideId(g.id))
-    .slice(0, 4);
+  const otherGuides = isExclusiveSingleVenue
+    ? VOYA_ONLY_RELATED_GUIDE_ORDER
+        .filter((id) => id !== guide.id)
+        .map((id) => mockGuides.find((g) => g.id === id))
+        .filter((g): g is NonNullable<typeof g> => Boolean(g))
+        .slice(0, 4)
+    : mockGuides
+        .filter((g) => g.id !== guide.id && !isConsolidatedNyeMasterGuideId(g.id))
+        .slice(0, 4);
 
   // Build text+SVG canonical entity hub banner (zero <img>, zero <h1>)
   let canonicalHubBanner: GuideCanonicalHubBanner | null = null;
@@ -487,13 +505,15 @@ export default async function GuidePage({ params }: Props) {
         : null;
   const resolvedMedia = resolveDistinctGuidePageMedia(
     guide,
-    // g-32 is the Voya guide: its partner cards open with Voya.
-    guide.id === 'g-32' && primaryVenue
-      ? [primaryVenue, ...allVenues.filter((v) => v.id !== primaryVenue.id)]
-      : allVenues,
+    isExclusiveSingleVenue
+      ? relatedVenues
+      : guide.id === 'g-32' && primaryVenue
+        ? [primaryVenue, ...allVenues.filter((v) => v.id !== primaryVenue.id)]
+        : allVenues,
     otherGuides,
     bundle,
     rawExplorerData,
+    loc,
   );
   const explorerData = resolvedMedia.explorerData;
 
@@ -515,6 +535,7 @@ export default async function GuidePage({ params }: Props) {
       )}
 
       <GuideEditorialTemplate
+        exclusiveSingleVenue={isExclusiveSingleVenue}
         guide={guide}
         locale={loc}
         langPrefix={langPrefix}

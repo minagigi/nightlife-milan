@@ -1066,6 +1066,30 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Latin, Reggaeton & Hip-Hop NYE Milan 2027 · Clubs', shortName: 'Latin, Reggaeton & Hip-Hop N', zone: 'PERREO XL @ Gate · The Club · Hollywood · Ahynama' },
     pt: { name: 'Capodanno Latino, Reggaeton & Hip-Hop Milano 2027', shortName: 'Capodanno Latino, Reggaeton ', zone: 'PERREO XL @ Gate · The Club · Hollywood · Ahynama' },
   },
+  'g-187': {
+    en: { name: 'Halal NYE 2027 · Voya Rooftop', shortName: 'Halal NYE 2027', zone: 'Portello / CityLife · 20F' },
+    it: { name: 'Capodanno Halal 2027 · Voya Rooftop', shortName: 'Capodanno Halal 2027', zone: 'Portello / CityLife · 20° Piano' },
+    es: { name: 'Capodanno Halal 2027 · Voya Rooftop', shortName: 'Capodanno Halal 2027', zone: 'Portello / CityLife · Piso 20' },
+    fr: { name: 'Halal NYE 2027 · Voya Rooftop', shortName: 'Halal NYE 2027', zone: 'Portello / CityLife · 20e Étage' },
+    de: { name: 'Halal NYE 2027 · Voya Rooftop', shortName: 'Halal NYE 2027', zone: 'Portello / CityLife · 20. Etage' },
+    pt: { name: 'Capodanno Halal 2027 · Voya Rooftop', shortName: 'Capodanno Halal 2027', zone: 'Portello / CityLife · 20º Andar' },
+  },
+  'g-188': {
+    en: { name: 'Kosher NYE 2027 · Voya Rooftop', shortName: 'Kosher NYE 2027', zone: 'Portello / CityLife · 20F' },
+    it: { name: 'Capodanno Kosher 2027 · Voya Rooftop', shortName: 'Capodanno Kosher 2027', zone: 'Portello / CityLife · 20° Piano' },
+    es: { name: 'Capodanno Kosher 2027 · Voya Rooftop', shortName: 'Capodanno Kosher 2027', zone: 'Portello / CityLife · Piso 20' },
+    fr: { name: 'Kosher NYE 2027 · Voya Rooftop', shortName: 'Kosher NYE 2027', zone: 'Portello / CityLife · 20e Étage' },
+    de: { name: 'Kosher NYE 2027 · Voya Rooftop', shortName: 'Kosher NYE 2027', zone: 'Portello / CityLife · 20. Etage' },
+    pt: { name: 'Capodanno Kosher 2027 · Voya Rooftop', shortName: 'Capodanno Kosher 2027', zone: 'Portello / CityLife · 20º Andar' },
+  },
+  'g-189': {
+    en: { name: 'Gluten-Free & Dietary NYE 2027 · Voya', shortName: 'Gluten-Free & Dietary NYE 20', zone: 'Portello / CityLife · 20F' },
+    it: { name: 'Capodanno Senza Glutine & Diete · Voya', shortName: 'Capodanno Senza Glutine & Di', zone: 'Portello / CityLife · 20° Piano' },
+    es: { name: 'Capodanno Senza Glutine & Diete · Voya', shortName: 'Capodanno Senza Glutine & Di', zone: 'Portello / CityLife · Piso 20' },
+    fr: { name: 'Gluten-Free & Dietary NYE 2027 · Voya', shortName: 'Gluten-Free & Dietary NYE 20', zone: 'Portello / CityLife · 20e Étage' },
+    de: { name: 'Gluten-Free & Dietary NYE 2027 · Voya', shortName: 'Gluten-Free & Dietary NYE 20', zone: 'Portello / CityLife · 20. Etage' },
+    pt: { name: 'Capodanno Senza Glutine & Diete · Voya', shortName: 'Capodanno Senza Glutine & Di', zone: 'Portello / CityLife · 20º Andar' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {

@@ -205,6 +205,9 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-183': '/images/seo-events/master/agriturismo-dolce-luna-milano-01.webp',
   'g-184': '/images/seo-events/master/bobino-milano-live-01.webp',
   'g-185': '/images/seo-events/master/gate-milano.webp',
+  'g-187': '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+  'g-188': '/images/seo-events/master/voya-rooftop-nye-2027-06.webp',
+  'g-189': '/images/guides-editorial/voya-rooftop-20f.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -548,6 +551,24 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/seo-events/master/gate-s07-getting-there-exterior.webp',
     '/images/seo-events/master/gate-s09-cta-climax-booking.webp',
     '/images/guides-editorial/gate-neon.webp',
+  ],
+  'g-187': [
+    '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+  ],
+  'g-188': [
+    '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+  ],
+  'g-189': [
+    '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
   ],
 };
 

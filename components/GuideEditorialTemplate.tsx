@@ -1,3 +1,4 @@
+import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
 import { ArrowLeft, ArrowUpRight, MapPin, MessageCircle } from 'lucide-react';
@@ -66,6 +67,7 @@ export interface GuideEditorialTemplateProps {
   partnerCards?: Array<{ venue: Venue; coverSrc: string }>;
   relatedGuideCards?: Array<{ guide: Guide; coverSrc: string }>;
   canonicalHubBanner?: GuideCanonicalHubBanner | null;
+  exclusiveSingleVenue?: boolean;
   t: {
     back: string;
     toc: string;
@@ -106,6 +108,7 @@ export default function GuideEditorialTemplate({
   partnerCards,
   relatedGuideCards,
   canonicalHubBanner,
+  exclusiveSingleVenue = false,
   t,
   ui,
 }: GuideEditorialTemplateProps) {
@@ -118,7 +121,7 @@ export default function GuideEditorialTemplate({
   const isPillarExplorer = Boolean(explorerData);
   const leadRate = explorerData?.items[0]?.rate || '';
   const leadRateShort = leadRate.includes('·') ? leadRate.split('·')[0].trim() : leadRate;
-  const leadVenue = explorerData?.items[0]?.name || relatedVenues[0]?.localizedContent?.name?.[locale] || relatedVenues[0]?.localizedContent?.name?.en || 'Just Me Milano';
+  const leadVenue = explorerData?.items[0]?.name || relatedVenues[0]?.localizedContent?.name?.[locale] || relatedVenues[0]?.localizedContent?.name?.en || (exclusiveSingleVenue ? 'Voya Rooftop Milano' : 'Just Me Milano');
   const deskAltLabel = explorerData?.items[0]?.primaryLabel || t.toc;
   const secondaryJumpHref = isPillarExplorer ? '#explorer' : '#partner-clubs';
   const secondaryJumpLabel = isPillarExplorer ? explorerData!.allLabel : t.relatedVenues;
@@ -648,9 +651,9 @@ export default function GuideEditorialTemplate({
       {/* 7. VIP Quote Calculator & Curated Photo Related Guides (#050505 Obsidian) */}
       <section className="bg-[#050505] text-[#FFFFFF] py-14 sm:py-20">
         <div className="max-w-[1440px] mx-auto px-5 sm:px-10 lg:px-14">
-          <VipQuoteCalculator locale={locale} />
+          {!exclusiveSingleVenue && <VipQuoteCalculator locale={locale} />}
 
-          <div className="pt-14 mt-14" data-no-lightbox="true">
+          <div className={exclusiveSingleVenue ? '' : 'pt-14 mt-14'} data-no-lightbox="true">
             <h2 className="taste-section-display font-bold text-[#FFFFFF] mb-8">
               {t.otherGuides}
             </h2>
@@ -696,7 +699,11 @@ export default function GuideEditorialTemplate({
         </div>
       </section>
 
-      <EditorialPageSections locale={locale} path={`${langPrefix}/guides/${slug}`} />
+      {exclusiveSingleVenue ? (
+        <SeoAuthorityHub lang={locale} pageKey={`/guides/${slug}`} pagePath={`${langPrefix}/guides/${slug}`} />
+      ) : (
+        <EditorialPageSections locale={locale} path={`${langPrefix}/guides/${slug}`} />
+      )}
     </main>
   );
 }

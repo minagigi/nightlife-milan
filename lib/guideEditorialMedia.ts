@@ -28,6 +28,7 @@ import { getGsc20261211PersonasDisplayHeadline } from './guidesGscBatch20261211P
 import { getGsc20261211Wave1SingleDisplayHeadline } from './guidesGscBatch20261211Wave1Single';
 import { getGsc20261211Wave2DestDisplayHeadline } from './guidesGscBatch20261211Wave2Dest';
 import { getGsc20261211Wave3ProvDisplayHeadline } from './guidesGscBatch20261211Wave3Prov';
+import { getVoyaDietaryDisplayHeadline } from './guidesVoyaCapodannoDietary20261213';
 import { getPrivateConciergeLuisDisplayHeadline } from './guidePrivateConciergeLuis20261213';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
@@ -326,7 +327,7 @@ export function getEditorialDisplayHeadline(
   if (privateConciergeLuis) {
     return clampConciseHeadline(privateConciergeLuis);
   }
-  const gsc20261211opus = getGsc20261211Wave1SingleDisplayHeadline(guideId, locale) || getGsc20261211Wave2DestDisplayHeadline(guideId, locale) || getGsc20261211Wave3ProvDisplayHeadline(guideId, locale);
+  const gsc20261211opus = getGsc20261211Wave1SingleDisplayHeadline(guideId, locale) || getGsc20261211Wave2DestDisplayHeadline(guideId, locale) || getGsc20261211Wave3ProvDisplayHeadline(guideId, locale) || getVoyaDietaryDisplayHeadline(guideId, locale);
   if (gsc20261211opus) {
     return clampConciseHeadline(gsc20261211opus);
   }
@@ -878,6 +879,50 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/aria-s02-architecture.webp": "c626068b1d5d472b",
   "/images/seo-events/master/aria-s03-sound-dancefloor.webp": "fe3f24eca686d5cd",
   "/images/seo-events/master/aria-s04-tickets-aperitivo.webp": "9cdc8e93878f27a7",
+  "/images/seo-events/master/voya-rooftop-nye-2027-01.webp": "0242433333322307",
+  "/images/seo-events/master/voya-rooftop-nye-2027-02.webp": "008812b333703083",
+  "/images/seo-events/master/voya-rooftop-nye-2027-03.webp": "7a7b1b1303a93c9a",
+  "/images/seo-events/master/voya-rooftop-nye-2027-04.webp": "710383839665d2de",
+  "/images/seo-events/master/voya-rooftop-nye-2027-05.webp": "071f3ee004bd8e69",
+  "/images/seo-events/master/voya-rooftop-nye-2027-06.webp": "07070703491f9bb9",
+  "/images/events/cards-4x5/partner-clubs/voya-rooftop-milan.webp": "cc8e070f0f8e0f33",
+  "/images/events/cards-4x5/capodanno-2027-posters/capodanno-voya-rooftop-milano.webp": "0c4e4dcc8f0f3333",
+  "/images/neutri/venues-voya-rooftop-milan-voya-rooftop-milan-interior-01.webp": "c9c9c9c9c9c9c9c9",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-ar.webp": "0f07333333310f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-bg.webp": "0f0f1f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-bs.webp": "0f0f1f1f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-cs.webp": "0f0f1f1f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-da.webp": "0f0f1f1f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-de.webp": "0f0f1f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-el.webp": "0f0f0f0f0d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-en.webp": "0f1f0f0f0d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-es.webp": "0f1f1f0f1d3d1f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-et.webp": "0f0f1f1f0d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-fi.webp": "0f0f1f1f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-fr.webp": "0f0f1f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-ga.webp": "0f0f0f0f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-hr.webp": "0f0f1f1f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-hu.webp": "0f0f1f1f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-is.webp": "0f0f0f1f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-it.webp": "0f0f0f1f0d3d0f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-lt.webp": "0f0f0f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-lv.webp": "0f0f1f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-mk.webp": "0f0f1f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-mt.webp": "0f1f0f0f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-nl.webp": "0f0f0f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-no.webp": "0f0f1f1f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-pl.webp": "0f0f0f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-pt.webp": "0f1f1f0f0d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-ro.webp": "0f0f1f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-ru.webp": "0f0f0f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-sk.webp": "0f0f1f1f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-sl.webp": "0f0f1f1f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-sq.webp": "0f0f1f1f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-sr.webp": "0f0f1f1f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-sv.webp": "0f0f1f1f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-tr.webp": "0f0f0f0f1d390f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-uk.webp": "0f0f1f0f1d391f33",
+  "/images/events/capodanno-2027-menus/voya-nye-2027-menu-zh.webp": "0f0f1f1f1d390f33",
   "/images/the-club-milano.webp": "ccccccdafadac2e2",
   "/images/venues/11-clubroom/11-clubroom-interior-01.webp": "87c747564e4b6334",
   "/images/venues/11-clubroom/11-clubroom-interior-02.webp": "0f0f4d4f0f0b075f",
@@ -1073,10 +1118,17 @@ const VENUE_PHOTO_CANDIDATES: Record<string, string[]> = {
     "/images/venues/pineta-milano/pineta-milano-party-01.webp"
   ],
   "voya-rooftop-milan": [
+    "/images/seo-events/master/voya-rooftop-nye-2027-01.webp",
+    "/images/seo-events/master/voya-rooftop-nye-2027-02.webp",
+    "/images/seo-events/master/voya-rooftop-nye-2027-03.webp",
+    "/images/seo-events/master/voya-rooftop-nye-2027-04.webp",
+    "/images/seo-events/master/voya-rooftop-nye-2027-05.webp",
+    "/images/seo-events/master/voya-rooftop-nye-2027-06.webp",
     "/images/guides-editorial/voya-rooftop-20f.webp",
-    "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp",
+    "/images/seo-events/master/voya-rooftop-milan-interior-01.webp",
+    "/images/seo-events/master/voya-rooftop-milan-cucina-01.webp",
     "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp",
-    "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp",
+    "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp"
   ],
   "repvblic-milano": [
     "/images/guides-editorial/repvblic-club.webp",
@@ -1427,6 +1479,12 @@ const CAPTION_BY_SRC: Record<string, { caption: string; district: string }> = {
   '/images/guides-editorial/pineta-dancefloor.webp': { caption: 'Pineta Milano · Main Room & Urban Room', district: 'M5 Cenisio / Porta Garibaldi' },
   '/images/guides-editorial/pineta-vip.webp': { caption: 'Pineta Milano · Champagne & VIP Privé', district: 'Via Messina 38' },
   '/images/events/curated/aperitivi-milano-pineta-scene-v2.webp': { caption: 'Pineta Milano · Royal Buffet & Lounge', district: 'Via Messina 38' },
+  '/images/seo-events/master/voya-rooftop-nye-2027-01.webp': { caption: 'Voya Rooftop · Salotti Panoramici 20° Piano & Fuochi', district: 'Viale Achille Papa 30 · Portello / CityLife' },
+  '/images/seo-events/master/voya-rooftop-nye-2027-02.webp': { caption: 'Voya Rooftop · Sala Cenone di Capodanno Vista CityLife', district: '20° Piano · 85m di Altezza' },
+  '/images/seo-events/master/voya-rooftop-nye-2027-03.webp': { caption: 'Voya Rooftop · Salotto VIP Bon Voyage & Brindisi Gala', district: 'Viale Achille Papa 30 · Milano' },
+  '/images/seo-events/master/voya-rooftop-nye-2027-04.webp': { caption: 'Voya Rooftop · Cocktail Bar, Mocktail Pairing & DJ Set', district: '20° Piano · 20:00 - 05:00' },
+  '/images/seo-events/master/voya-rooftop-nye-2027-05.webp': { caption: 'Voya Rooftop · Vista Panoramica 360° Torri CityLife', district: '85 Metri sullo Skyline di Milano' },
+  '/images/seo-events/master/voya-rooftop-nye-2027-06.webp': { caption: 'Voya Rooftop · Terrazza Vetrata 20° Piano di Notte', district: 'Portello / CityLife · M5 Portello' },
   '/images/guides-editorial/voya-rooftop-20f.webp': { caption: 'Voya Rooftop · 20° Piano Skyline (85m)', district: 'Viale Achille Papa 30 · Portello' },
   '/images/guides-editorial/loolapaloosa-corso-como.webp': { caption: 'Loolapaloosa Milano · Corso Como', district: 'Corso Como · Porta Garibaldi' },
   '/images/guides-editorial/repvblic-club.webp': { caption: 'REPVBLIC Milano · Main Dancefloor', district: 'Piazza della Repubblica 12' },
@@ -1522,11 +1580,11 @@ function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
 }
 
 const ROOFTOP_IDS = new Set([
-  'g-rooftops-milan', 'g-8', 'g-18', 'g-32', 'g-33', 'g-39', 'g-50', 'g-51', 'g-73', 'g-75', 'g-76', 'g-81', 'g-87', 'g-93', 'g-129', 'g-155', 'g-156', 'g-172',
+  'g-rooftops-milan', 'g-8', 'g-18', 'g-32', 'g-33', 'g-39', 'g-50', 'g-51', 'g-73', 'g-75', 'g-76', 'g-81', 'g-87', 'g-93', 'g-129', 'g-155', 'g-156', 'g-172', 'g-187', 'g-188', 'g-189',
 ]);
 const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128', 'g-150', 'g-153', 'g-158']);
 const DINNER_IDS = new Set([
-  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169', 'g-170', 'g-173',
+  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169', 'g-170', 'g-173', 'g-187', 'g-188', 'g-189',
 ]);
 const ELECTRONIC_IDS = new Set([
   'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139', 'g-148',
@@ -1535,6 +1593,7 @@ const ELECTRONIC_IDS = new Set([
 interface SingleVenueGuideSpec {
   candidates: string[];
   allowFaqPlate: boolean;
+  strictVenueOnly?: boolean;
 }
 
 const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
@@ -2353,6 +2412,57 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
     ],
     allowFaqPlate: true,
   },
+  'g-187': {
+    candidates: [
+      '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-06.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/seo-events/master/voya-rooftop-milan-interior-01.webp',
+      '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp',
+    ],
+    allowFaqPlate: true,
+    strictVenueOnly: true,
+  },
+  'g-188': {
+    candidates: [
+      '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-06.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/seo-events/master/voya-rooftop-milan-interior-01.webp',
+      '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+    ],
+    allowFaqPlate: true,
+    strictVenueOnly: true,
+  },
+  'g-189': {
+    candidates: [
+      '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-06.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/seo-events/master/voya-rooftop-milan-interior-01.webp',
+      '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
+      '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+      '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+    ],
+    allowFaqPlate: true,
+    strictVenueOnly: true,
+  },
 };
 
 const THEME_CANDIDATES = {
@@ -2449,7 +2559,9 @@ export function getGuideEditorialBundle(
   let allowFaq = true;
 
   if (singleSpec) {
-    orderedCandidates = [...singleSpec.candidates, ...guideInlines, ...GLOBAL_EDITORIAL_FALLBACK_SRCS];
+    orderedCandidates = singleSpec.strictVenueOnly
+      ? [...singleSpec.candidates, ...guideInlines]
+      : [...singleSpec.candidates, ...guideInlines, ...GLOBAL_EDITORIAL_FALLBACK_SRCS];
     allowFaq = singleSpec.allowFaqPlate;
   } else if (TERME_IDS.has(guide.id)) {
     orderedCandidates = [...guideInlines, ...THEME_CANDIDATES.terme, ...GLOBAL_EDITORIAL_FALLBACK_SRCS];
@@ -2523,6 +2635,7 @@ export function resolveDistinctGuidePageMedia(
   otherGuides: Guide[],
   bundle: GuideEditorialBundle,
   explorerData?: TasteExplorerData | null,
+  locale: LocaleCode = 'it',
 ): ResolvedGuidePageMedia {
   const tracker = new PerceptualPageTracker();
 
@@ -2540,7 +2653,7 @@ export function resolveDistinctGuidePageMedia(
   if (guide.faqs && guide.faqs.length > 0 && bundle.faqPlate) {
     tracker.mark(bundle.faqPlate.src);
   }
-  for (const inl of extractInlineImgsFromGuide(guide, 'it')) {
+  for (const inl of extractInlineImgsFromGuide(guide, locale)) {
     tracker.mark(inl);
   }
 
@@ -2586,14 +2699,21 @@ export function resolveDistinctGuidePageMedia(
   }
 
   const relatedGuideCards: Array<{ guide: Guide; coverSrc: string }> = [];
+  const strictSpec = SINGLE_VENUE_SPECS[guide.id]?.strictVenueOnly ? SINGLE_VENUE_SPECS[guide.id] : null;
   for (const rg of otherGuides) {
-    const rgPool = [
-      GUIDE_HERO_IMAGES_114[rg.id] || rg.image || '',
-      ...(GUIDE_INLINE_IMAGES_114[rg.id] || []),
-      getGuideCardCover(rg.id),
-      ...GLOBAL_EDITORIAL_FALLBACK_SRCS,
-    ].filter(Boolean);
-    const picked = tracker.takeFirst(rgPool) || GLOBAL_EDITORIAL_FALLBACK_SRCS[0];
+    const rgPool = strictSpec
+      ? [
+          GUIDE_HERO_IMAGES_114[rg.id] || rg.image || '',
+          ...(GUIDE_INLINE_IMAGES_114[rg.id] || []),
+          ...strictSpec.candidates,
+        ].filter(Boolean)
+      : [
+          GUIDE_HERO_IMAGES_114[rg.id] || rg.image || '',
+          ...(GUIDE_INLINE_IMAGES_114[rg.id] || []),
+          getGuideCardCover(rg.id),
+          ...GLOBAL_EDITORIAL_FALLBACK_SRCS,
+        ].filter(Boolean);
+    const picked = tracker.takeFirst(rgPool) || (strictSpec ? strictSpec.candidates[0] : GLOBAL_EDITORIAL_FALLBACK_SRCS[0]);
     relatedGuideCards.push({ guide: rg, coverSrc: picked });
   }
 
