@@ -1,3 +1,5 @@
+import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { getWords35 } from '@/lib/capodanno/capodannoUi35';
 import { formatCapodannoHours35 } from '@/lib/capodanno/capodannoUi35';
 import type { LocaleCode } from './i18n/localeRegistry';
 import { isEnabledLocale, localePrefix } from './i18n/localeRegistry';
@@ -1024,7 +1026,11 @@ export function resolveVenueWeeklyHeroSchedule(
           badgeLabel: badgePrefix,
           title: locCode === 'it' ? capEv.titleIt : capEv.titleEn,
           timeLabel: formatCapodannoHours35(capEv.hours || '20:30 - 05:00', locCode),
-          priceLabel: capEv.priceFromEur > 0 ? `€${capEv.priceFromEur}` : ui.uponRequest,
+          priceLabel: isSoldOutPricesVisibleNye(capEv.slug)
+            ? getWords35(locCode).soldOutNye2027Badge
+            : capEv.priceFromEur > 0
+              ? `€${capEv.priceFromEur}`
+              : ui.uponRequest,
           genres: ['New Year Gala', 'Countdown', 'VIP Tables'],
           imageSrc: toCardPoster4x5(capEv.image),
           href: capHref,

@@ -10,19 +10,42 @@ import {
   getCapodannoLastTables,
   getLastTablesNyeLabel35,
 } from '../lib/capodanno/lastTablesNye35';
-import { SKU_BY_ID } from '../lib/single-pass/catalog';
+import {
+  getSoldOutPricesVisibleAlternativeSlug,
+  isSoldOutPricesVisibleNye,
+  isSoldOutSinglePassVenue,
+} from '../lib/capodanno/soldOutPricesVisibleNye';
+import { getVenueIdByEventSlug, SKU_BY_ID } from '../lib/single-pass/catalog';
 import { isTemporarilyHiddenCapodannoSlug } from '../lib/temporarilyHiddenVenues';
 
-test('Como lake hotels: last 3 tables before total sell-out (5 Dec 2026)', () => {
-  for (const slug of ['capodanno-hotel-barchetta-excelsior-como', 'capodanno-albergo-terminus-como']) {
+test('alberghi sold out dal 13 dic 2026: listino in vista, checkout spento, alternativa aperta, niente «ultimi tavoli»', () => {
+  for (const slug of [
+    'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
+    'capodanno-hotel-barchetta-excelsior-como',
+    'capodanno-albergo-terminus-como',
+    'capodanno-como-made-club-villa-erba-palace-hotel',
+    'capodanno-in-villa-borromeo-fenaroli-reale',
+    'capodanno-franciacorta-number-one-villa-fenaroli',
+    'capodanno-terrazza-gallia-excelsior-milano',
+  ]) {
     const ev = getCapodannoEventBySlug(slug);
     assert.ok(ev, `missing ${slug}`);
-    assert.equal(Boolean(ev.soldOutForNye || ev.closedForNye), false, `${slug} must stay on sale`);
-    assert.equal(getCapodannoLastTables(slug), 3);
+    assert.equal(isSoldOutPricesVisibleNye(slug), true, slug);
+    assert.equal(Boolean(ev.soldOutForNye || ev.closedForNye), false, `${slug}: listino e llms.txt restano`);
+    assert.equal(getCapodannoLastTables(slug), undefined, slug);
+    const venueId = getVenueIdByEventSlug(slug);
+    if (venueId) assert.equal(isSoldOutSinglePassVenue(venueId), true, `${slug}: checkout ancora aperto`);
+    const alternative = getCapodannoEventBySlug(getSoldOutPricesVisibleAlternativeSlug(slug));
+    assert.ok(alternative && !alternative.soldOutForNye && !alternative.closedForNye, `${slug}: alternativa chiusa`);
+    assert.equal(isSoldOutPricesVisibleNye(alternative.slug), false, `${slug}: alternativa sold out`);
   }
   assert.equal(SOLDOUT_CAPODANNO_SLUGS.has('capodanno-palace-hotel-como'), true);
-  assert.equal(getCapodannoLastTables('capodanno-palace-hotel-como'), undefined);
-  for (const n of LAST_TABLES_CAPODANNO.values()) assert.equal(n, 3);
+  assert.equal(LAST_TABLES_CAPODANNO.size, 0);
+  const pay = fs.readFileSync(
+    path.join(__dirname, '..', 'app', 'api', 'single-pass', 'orders', '[orderId]', 'pay', 'route.ts'),
+    'utf8',
+  );
+  assert.match(pay, /isSoldOutSinglePassVenue\(item\.venueId\)/);
 });
 
 test('last-tables label exists in all 35 locales with the number 3 and no before/after words', () => {

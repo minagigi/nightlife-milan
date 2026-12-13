@@ -705,7 +705,7 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
       'Partner +20% email must include concierge booking fee row',
     );
 
-    // 7. T-031 New non-partner location checkout (channel: 'venue'): Barchetta Como 175€ + 20% (35€) = 210€
+    // 7. Barchetta Como sold out dal 13 dic 2026: il checkout rifiuta, nessun PaymentIntent
     const barchettaRes = await checkoutPost(
       mkPost({
         locale: 'it',
@@ -719,22 +719,9 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
         acceptedTerms: true,
       }),
     );
-    assert.equal(barchettaRes.status, 200);
-    const barchettaOk = (await barchettaRes.json()) as {
-      ok: boolean;
-      orderId: string;
-      subtotalBaseCents: number;
-      feeRate: number;
-      feeCents: number;
-      totalEurCents: number;
-    };
-    assert.equal(barchettaOk.ok, true);
-    assert.equal(barchettaOk.subtotalBaseCents, 17500);
-    assert.equal(barchettaOk.feeRate, 0.2);
-    assert.equal(barchettaOk.feeCents, 3500);
-    assert.equal(barchettaOk.totalEurCents, 21000);
+    assert.equal(barchettaRes.status, 409);
 
-    // 8. T-031 New non-partner location checkout: Terminus Como 240€ + 20% (48€) = 288€
+    // 8. Terminus Como sold out dal 13 dic 2026: stesso rifiuto
     const terminusRes = await checkoutPost(
       mkPost({
         locale: 'en',
@@ -748,33 +735,18 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
         acceptedTerms: true,
       }),
     );
-    assert.equal(terminusRes.status, 200);
-    const terminusOk = (await terminusRes.json()) as {
-      ok: boolean;
-      subtotalBaseCents: number;
-      feeRate: number;
-      feeCents: number;
-      totalEurCents: number;
-    };
-    assert.equal(terminusOk.subtotalBaseCents, 24000);
-    assert.equal(terminusOk.feeRate, 0.2);
-    assert.equal(terminusOk.feeCents, 4800);
-    assert.equal(terminusOk.totalEurCents, 28800);
+    assert.equal(terminusRes.status, 409);
 
     if (td21Hidden) {
-      assert.equal(capturedPaymentIntentBodies.length, 4);
+      assert.equal(capturedPaymentIntentBodies.length, 2);
       assert.equal(capturedPaymentIntentBodies[0].get('amount'), '16800');
       assert.equal(capturedPaymentIntentBodies[0].get('metadata[fee_rate]'), '0.2');
       assert.equal(capturedPaymentIntentBodies[0].get('metadata[venue_net_eur_cents]'), '14000');
       assert.equal(capturedPaymentIntentBodies[1].get('amount'), '16800');
       assert.equal(capturedPaymentIntentBodies[1].get('metadata[fee_rate]'), '0.2');
       assert.equal(capturedPaymentIntentBodies[1].get('metadata[fee_eur_cents]'), '2800');
-      assert.equal(capturedPaymentIntentBodies[2].get('amount'), '21000');
-      assert.equal(capturedPaymentIntentBodies[2].get('metadata[fee_rate]'), '0.2');
-      assert.equal(capturedPaymentIntentBodies[3].get('amount'), '28800');
-      assert.equal(capturedPaymentIntentBodies[3].get('metadata[fee_rate]'), '0.2');
     } else {
-      assert.equal(capturedPaymentIntentBodies.length, 7);
+      assert.equal(capturedPaymentIntentBodies.length, 5);
       assert.equal(capturedPaymentIntentBodies[0].get('amount'), '115200');
       assert.equal(capturedPaymentIntentBodies[0].get('metadata[fee_rate]'), '0.2');
       assert.equal(capturedPaymentIntentBodies[1].get('amount'), '115200');
@@ -787,10 +759,6 @@ test('End-to-end /api/single-pass/checkout POST enforces pairing/allergies and c
       assert.equal(capturedPaymentIntentBodies[4].get('amount'), '16800');
       assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_rate]'), '0.2');
       assert.equal(capturedPaymentIntentBodies[4].get('metadata[fee_eur_cents]'), '2800');
-      assert.equal(capturedPaymentIntentBodies[5].get('amount'), '21000');
-      assert.equal(capturedPaymentIntentBodies[5].get('metadata[fee_rate]'), '0.2');
-      assert.equal(capturedPaymentIntentBodies[6].get('amount'), '28800');
-      assert.equal(capturedPaymentIntentBodies[6].get('metadata[fee_rate]'), '0.2');
     }
   } finally {
     globalThis.fetch = origFetch;

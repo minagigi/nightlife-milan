@@ -1019,50 +1019,50 @@ export function getT031OverrideContent(
     return {
       title: soldOutTitle,
       subtitle: isIt
-        ? 'Lungo Lario Trieste 16, 22100 Como · Gala di Capodanno al Ristorante Antica Darsena tutto esaurito · Alternative del gruppo: Barchetta & Terminus'
-        : 'Lungo Lario Trieste 16, 22100 Como · Ristorante Antica Darsena NYE Gala is Sold Out · Sister properties available: Hotel Barchetta Excelsior & Albergo Terminus',
+        ? 'Lungo Lario Trieste 16, 22100 Como · Gala di Capodanno al Ristorante Antica Darsena tutto esaurito'
+        : 'Lungo Lario Trieste 16, 22100 Como · Ristorante Antica Darsena NYE Gala is Sold Out',
       description: isIt
-        ? 'Avviso ufficiale di disponibilità Capodanno 2027: il Gala di Capodanno al Ristorante Antica Darsena del Palace Hotel Como è ufficialmente tutto esaurito e non sono più disponibili posti per il 31 dicembre 2026. Il gruppo alberghiero propone come alternative ufficiali aperte sul lungolago di Como l’Hotel Barchetta Excelsior (Cenone di Gala 5 portate al Ristorante Bistro con vini DOCG a 175€) e l’Albergo Terminus · Bar delle Terme (Cenone di San Silvestro con abbinamento vini, musica dal vivo e terrazza fuochi a 240€).'
-        : 'Official NYE 2027 availability notice: the New Year’s Eve Gala Dinner at Palace Hotel Como (Ristorante Antica Darsena) is officially sold out for December 31, 2026. The hotel group officially recommends its two lakefront sister properties in Como with open availability: Hotel Barchetta Excelsior (€175 5-course Gala Dinner with DOCG wines) and Albergo Terminus · Bar delle Terme (€240 NYE Gala Dinner with fine wine pairing, live music and fireworks terrace).',
-      musicAndFormat: isIt ? 'Evento Esaurito · Alternative del Gruppo Aperte sul Lago di Como' : 'Sold Out · Sister Properties Open on Lake Como',
+        ? 'Avviso ufficiale di disponibilità Capodanno 2027: il Gala di Capodanno al Ristorante Antica Darsena del Palace Hotel Como è ufficialmente tutto esaurito e non sono più disponibili posti per il 31 dicembre 2026. Sold out anche gli altri due hotel sul lungolago, Barchetta Excelsior e Albergo Terminus. Per il 31 dicembre sui laghi restano aperti Orsa Maggiore a Lecco e JustMe Garda Lake a Lonato del Garda.'
+        : 'Official NYE 2027 availability notice: the New Year’s Eve Gala Dinner at Palace Hotel Como (Ristorante Antica Darsena) is officially sold out for December 31, 2026. Its two lakefront neighbours, Hotel Barchetta Excelsior and Albergo Terminus, are sold out too. Still open on the lakes for December 31: Orsa Maggiore in Lecco and JustMe Garda Lake in Lonato del Garda.',
+      musicAndFormat: isIt ? 'Evento Esaurito · Alternative Aperte sui Laghi' : 'Sold Out · Open Alternatives on the Lakes',
       dressCode: isIt ? 'Gala / Elegante (Evento Sold Out)' : 'Gala / Elegant (Sold Out)',
       priceSummary: isIt
-        ? 'Esaurito (Sold Out) · Alternative disponibili: Hotel Barchetta Excelsior (175€) e Albergo Terminus (240€)'
-        : 'Sold Out · Available sister venues: Hotel Barchetta Excelsior (€175) & Albergo Terminus (€240)',
+        ? 'Esaurito (Sold Out) · Alternative aperte: Orsa Maggiore Lecco e JustMe Garda Lake'
+        : 'Sold Out · Open alternatives: Orsa Maggiore Lecco & JustMe Garda Lake',
       tiers: [],
       highlights: isIt
         ? [
             'Capodanno 2027 al Palace Hotel Como ufficialmente tutto esaurito (non acquistabile)',
-            'Alternativa ufficiale 1 del gruppo: Hotel Barchetta Excelsior Como · Cenone 5 portate 175€',
-            'Alternativa ufficiale 2 del gruppo: Albergo Terminus Como · Bar delle Terme 240€ con live music e fuochi',
+            'Alternativa 1: Orsa Maggiore Lecco, sul lago',
+            'Alternativa 2: JustMe Garda Lake, Lonato del Garda',
             'Assistenza diretta Concierge Nightlife Milan su WhatsApp +39 351 912 7047',
           ]
         : [
             'Palace Hotel Como NYE 2027 is officially sold out (not bookable)',
-            'Official sister alternative 1: Hotel Barchetta Excelsior Como · 5-course Gala Dinner €175',
-            'Official sister alternative 2: Albergo Terminus Como · Bar delle Terme €240 with live music & fireworks',
+            'Alternative 1: Orsa Maggiore Lecco, on the lake',
+            'Alternative 2: JustMe Garda Lake, Lonato del Garda',
             'Direct Nightlife Milan Concierge assistance on WhatsApp +39 351 912 7047',
           ],
       sourceBasis: isIt
-        ? 'Comunicazione ufficiale Front Office Palace Hotel Como (19 novembre 2026): Capodanno tutto esaurito; disponibili le strutture del gruppo Hotel Barchetta Excelsior e Albergo Terminus.'
-        : 'Official notice from Palace Hotel Como Front Office (November 19, 2026): NYE Gala completely sold out; group sister venues Hotel Barchetta Excelsior and Albergo Terminus open for booking.',
+        ? 'Comunicazione ufficiale Front Office Palace Hotel Como (19 novembre 2026): Capodanno tutto esaurito.'
+        : 'Official notice from Palace Hotel Como Front Office (November 19, 2026): NYE Gala completely sold out.',
       soldOutForNye: true,
       closureBannerTitle: isIt
         ? 'CAPODANNO 2027 ESAURITO (SOLD OUT) · PALACE HOTEL COMO'
         : 'NEW YEAR’S EVE 2027 SOLD OUT · PALACE HOTEL COMO',
       closureBannerBody: isIt
-        ? 'Il Capodanno al Palace Hotel Como è ufficialmente tutto esaurito. Prenota qui sotto una delle due strutture del gruppo con disponibilità confermata sul lungolago di Como: Hotel Barchetta Excelsior (175€) oppure Albergo Terminus · Bar delle Terme (240€).'
-        : 'New Year’s Eve at Palace Hotel Como is officially sold out. Book one of the hotel group’s two confirmed lakefront sister properties in Como below: Hotel Barchetta Excelsior (€175) or Albergo Terminus · Bar delle Terme (€240).',
+        ? 'Il Capodanno al Palace Hotel Como è ufficialmente tutto esaurito. Qui sotto trovi due serate ancora aperte sui laghi: Orsa Maggiore Lecco e JustMe Garda Lake.'
+        : 'New Year’s Eve at Palace Hotel Como is officially sold out. Below are two nights still open on the lakes: Orsa Maggiore Lecco and JustMe Garda Lake.',
       alternativesHeading: isIt
-        ? 'Strutture del Gruppo Aperte sul Lago di Como per Capodanno 2027'
-        : 'Lake Como Sister Properties Open & Bookable for NYE 2027',
+        ? 'Serate Aperte sui Laghi per Capodanno 2027'
+        : 'Nights Still Open on the Lakes for NYE 2027',
       alternativesSubheading: isIt
-        ? 'Alternative ufficiali proposte dal gruppo Palace Hotel Como con menù, vini inclusi e prenotazione online:'
-        : 'Official sister properties recommended by Palace Hotel Como with full menus, wine pairings and online booking:',
-      alternativeSlugs: ['capodanno-hotel-barchetta-excelsior-como', 'capodanno-albergo-terminus-como'],
+        ? 'Le alternative che proponiamo per il 31 dicembre:'
+        : 'Our alternatives for December 31:',
+      alternativeSlugs: ['capodanno-lecco-orsa-maggiore-villa-lario-valsassina', 'capodanno-justme-garda-lake'],
       shots: isIt
-        ? ['Palace Hotel Como · Lungo Lario Trieste', 'Sala Storica Capodanno · Evento Sold Out', 'Sala Manzoni & Affaccio Lago di Como', 'Facciata Storica · Alternative Barchetta & Terminus']
-        : ['Palace Hotel Como · Lungo Lario Trieste', 'Historic Gala Hall · Sold Out Event', 'Sala Manzoni & Lake Como Waterfront', 'Historic Facade · Barchetta & Terminus Alternatives'],
+        ? ['Palace Hotel Como · Lungo Lario Trieste', 'Sala Storica Capodanno · Evento Sold Out', 'Sala Manzoni & Affaccio Lago di Como', 'Facciata Storica sul Lungolago']
+        : ['Palace Hotel Como · Lungo Lario Trieste', 'Historic Gala Hall · Sold Out Event', 'Sala Manzoni & Lake Como Waterfront', 'Historic Lakefront Facade'],
     };
   }
 

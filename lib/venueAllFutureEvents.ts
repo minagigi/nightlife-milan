@@ -1,3 +1,5 @@
+import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
+import { getWords35 } from '@/lib/capodanno/capodannoUi35';
 import { formatCapodannoHours35 } from '@/lib/capodanno/capodannoUi35';
 import { getCapodannoLocalizedEventTitle } from '@/lib/capodanno/i18n';
 import { capodannoEventPath } from '@/lib/capodanno/routes';
@@ -219,8 +221,9 @@ export function getAllFutureAvailableVenueEvents(
     const capHref = capodannoEventPath(openCapEv.slug, locCode);
     const startMs = parseRomeAwareTimestampMs(CAPODANNO_2027_WINDOW.startISO);
     const endMs = computeEventEffectiveEndMs(CAPODANNO_2027_WINDOW);
-    const rawPrice =
-      typeof openCapEv.priceFromEur === 'number' && openCapEv.priceFromEur > 0
+    const rawPrice = isSoldOutPricesVisibleNye(openCapEv.slug)
+      ? getWords35(locCode).soldOutNye2027Badge
+      : typeof openCapEv.priceFromEur === 'number' && openCapEv.priceFromEur > 0
         ? `€${openCapEv.priceFromEur}`
         : galleryCopy.uponRequest;
     pushDatedCard(

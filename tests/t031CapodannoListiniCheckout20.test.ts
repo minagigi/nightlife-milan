@@ -187,7 +187,7 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
     assert.ok(getVenueIdByEventSlug(slug), `New open event must have checkout venue mapping: ${slug}`);
   }
 
-  // Palace Hotel Como is Sold Out -> excluded from open hubs, links to Barchetta & Terminus
+  // Palace Hotel Como is Sold Out -> excluded from open hubs, links to open lake nights (Barchetta & Terminus sold out, 13 dic 2026)
   const palace = getCapodannoEventBySlug('capodanno-palace-hotel-como')!;
   assert.equal(palace.soldOutForNye, true);
   assert.ok(SOLDOUT_CAPODANNO_SLUGS.has('capodanno-palace-hotel-como'));
@@ -197,8 +197,8 @@ test('T-031: 4 new venues (STK, Barchetta, Terminus, Palace Sold Out) + Radio Ro
   const palaceIt = getCapodannoLocalizedEventContent(palace, 'it');
   assert.equal(palaceIt.soldOutForNye, true);
   assert.deepEqual(palaceIt.alternativeSlugs, [
-    'capodanno-hotel-barchetta-excelsior-como',
-    'capodanno-albergo-terminus-como',
+    'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+    'capodanno-justme-garda-lake',
   ]);
 
   // Locali chiusi il 31/12: tutti ritirati con 308 (6 dic 2026, anche Battello Navigli e Circus/Art Club):

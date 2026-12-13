@@ -126,7 +126,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const isClosedForNye = Boolean(event.closedForNye || localized.closedForNye);
   const isSoldOutForNye = Boolean(event.soldOutForNye || localized.soldOutForNye);
   const isUnavailableForNye = isClosedForNye || isSoldOutForNye;
-  // Sold out col listino in vista (Terrazza Gallia, QC Terme): badge SOLD OUT, prezzi visibili, niente acquisto online.
+  // Sold out col listino in vista (Terrazza Gallia, QC Terme, alberghi): badge SOLD OUT, prezzi visibili, niente acquisto online.
   const isSoldOutPricesVisible = !isUnavailableForNye && isSoldOutPricesVisibleNye(event.slug);
   const soldOutAlternative = isSoldOutPricesVisible
     ? getCapodannoEventBySlug(getSoldOutPricesVisibleAlternativeSlug(event.slug))
@@ -141,7 +141,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
       : ['capodanno-justme-milano-torre-branca', 'capodanno-pineta-milano', 'capodanno-voya-rooftop-milano', 'capodanno-repvblic-milano'];
   const alternativeEventsResolved = alternativeSlugList
     .map((s) => getCapodannoEventBySlug(s))
-    .filter((e): e is CapodannoEventItem => e !== undefined && !e.closedForNye && !e.soldOutForNye);
+    .filter((e): e is CapodannoEventItem => e !== undefined && !e.closedForNye && !e.soldOutForNye && !isSoldOutPricesVisibleNye(e.slug));
   const rooftopAlternatives = isUnavailableForNye ? alternativeEventsResolved : [];
   const confirmedAlternatives =
     !isUnavailableForNye && localized.alternativeSlugs && localized.alternativeSlugs.length > 0
@@ -194,7 +194,8 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   });
 
   const related = CAPODANNO_EVENTS.filter(
-    (item) => !item.closedForNye && !item.soldOutForNye && item.category === event.category && item.slug !== event.slug
+    (item) =>
+      !item.closedForNye && !item.soldOutForNye && !isSoldOutPricesVisibleNye(item.slug) && item.category === event.category && item.slug !== event.slug
   ).slice(0, 6);
 
   const displayHours = formatCapodannoHours35(event.hours, locale);

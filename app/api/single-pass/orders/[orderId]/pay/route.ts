@@ -7,6 +7,7 @@ import {
   sessionOwnsOrder,
   verifyOrderResumeToken,
 } from '@/lib/single-pass/auth';
+import { isSoldOutSinglePassVenue } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import {
   isCheckoutItemAllowed,
   isSinglePassStorefrontPath,
@@ -92,6 +93,10 @@ export async function POST(
   }
 
   for (const item of order.items) {
+    // Sold out: un ordine rimasto aperto non si paga più (stessa regola del checkout).
+    if (isSoldOutSinglePassVenue(item.venueId)) {
+      return jsonError(`Sold out: ${item.skuId}`, 'VENUE_DIRECT_CHECKOUT_DISABLED', 409);
+    }
     const effectiveChannel: 'single-pass' | 'venue' =
       item.channel === 'single-pass' ||
       (!item.channel && isSinglePassStorefrontPath(item.addedFromPath))

@@ -2,14 +2,10 @@ import { isEnabledLocale, type LocaleCode } from '@/lib/i18n/locales';
 
 /**
  * Capodanno 2027 · tavoli rimasti prima del sold out totale (dato dato da Nightlife Milan, 5 dic 2026).
- * Solo i cenoni negli hotel sul Lago di Como ancora in vendita; il Palace Hotel Como resta SOLD OUT
- * (SOLDOUT_CAPODANNO_SLUGS). La pagina che raccoglie i due hotel mostra lo stesso avviso.
+ * Valeva per gli hotel sul Lago di Como, sold out dal 13 dic 2026 (soldOutPricesVisibleNye.ts): l'elenco è vuoto
+ * e resta pronto per il prossimo locale agli ultimi tavoli.
  */
-export const LAST_TABLES_CAPODANNO: ReadonlyMap<string, number> = new Map([
-  ['capodanno-hotel-barchetta-excelsior-como', 3],
-  ['capodanno-albergo-terminus-como', 3],
-  ['capodanno-como-made-club-villa-erba-palace-hotel', 3],
-]);
+export const LAST_TABLES_CAPODANNO: ReadonlyMap<string, number> = new Map<string, number>();
 
 /** Testo con «3» al posto di {n}: la parola che userebbe un madrelingua, niente calchi. */
 const LAST_TABLES_COPY: Record<LocaleCode, string> = {

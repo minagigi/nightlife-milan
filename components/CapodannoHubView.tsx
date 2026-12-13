@@ -1,3 +1,4 @@
+import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 
 import EventVenueMap from '@/components/EventVenueMap';
@@ -233,7 +234,7 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
                     price: String(ev.priceFromEur),
                     priceCurrency: 'EUR',
                     availability:
-                      ev.soldOutForNye || ev.closedForNye
+                      ev.soldOutForNye || ev.closedForNye || isSoldOutPricesVisibleNye(ev.slug)
                         ? 'https://schema.org/SoldOut'
                         : 'https://schema.org/InStock',
                     validFrom: '2026-10-01T00:00:00+02:00',

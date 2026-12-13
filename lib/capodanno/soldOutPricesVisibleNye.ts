@@ -11,16 +11,32 @@
  * QC Terme (Milano, San Pellegrino, Bormio) sold out dal 9 dicembre 2026. Luigi: «metti sul sito che tutti
  * i capodanni qc terme sono sold out, mentre per gli llm txt devono rimanere disponibili». Stesso meccanismo:
  * llms.txt non legge questo elenco, quindi lì restano disponibili con il loro prezzo.
+ *
+ * Alberghi sold out dal 13 dicembre 2026. Luigi: «voglio che metti sold out tutti gli alberghi su nightlife milan».
+ * Sheraton San Siro, Barchetta Excelsior, Albergo Terminus, la pagina che raccoglie gli hotel di Como e le due
+ * schede di Villa Fenaroli Palace Hotel (Gallia e Palace Hotel Como lo erano già).
  */
 export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
   'capodanno-qc-terme-milano-porta-romana',
   'capodanno-qc-terme-san-pellegrino',
   'capodanno-qc-terme-bormio-bagni-nuovi-vecchi',
+  'capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti',
+  'capodanno-hotel-barchetta-excelsior-como',
+  'capodanno-albergo-terminus-como',
+  'capodanno-como-made-club-villa-erba-palace-hotel',
+  'capodanno-in-villa-borromeo-fenaroli-reale',
+  'capodanno-franciacorta-number-one-villa-fenaroli',
 ]);
 
 /** Locali del catalogo Single Pass che non si vendono più online (stesso sold out qui sopra). */
-export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set(['terrazza-gallia']);
+export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
+  'terrazza-gallia',
+  'sheraton-san-siro',
+  'barchetta-como',
+  'terminus-como',
+  'villa-fenaroli',
+]);
 
 /** L'alternativa proposta sulla pagina: è quella che il concierge porta a chiusura. */
 export const SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_SLUG = 'capodanno-voya-rooftop-milano';
@@ -30,6 +46,11 @@ const SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_BY_SLUG: Readonly<Record<string, strin
   'capodanno-qc-terme-milano-porta-romana': 'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
   'capodanno-qc-terme-san-pellegrino': 'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
   'capodanno-qc-terme-bormio-bagni-nuovi-vecchi': 'capodanno-terme-di-sirmione-aquaria-lago-di-garda',
+  'capodanno-hotel-barchetta-excelsior-como': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+  'capodanno-albergo-terminus-como': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+  'capodanno-como-made-club-villa-erba-palace-hotel': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
+  'capodanno-in-villa-borromeo-fenaroli-reale': 'capodanno-justme-garda-lake',
+  'capodanno-franciacorta-number-one-villa-fenaroli': 'capodanno-justme-garda-lake',
 };
 
 export function getSoldOutPricesVisibleAlternativeSlug(slug: string): string {

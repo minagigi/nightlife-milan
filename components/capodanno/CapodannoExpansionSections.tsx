@@ -1,3 +1,4 @@
+import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
 import { SITE_CONTACT } from '@/config/contact';
@@ -203,7 +204,7 @@ export function CapodannoHoneymoonFourTerritories({ locale }: { locale: string }
       {territories.map((terr) => {
         const items = HONEYMOON_4_TERRITORY_SLUGS[terr.key]
           .map((s) => getCapodannoEventBySlug(s))
-          .filter((ev): ev is CapodannoEventItem => Boolean(ev && !ev.closedForNye && !ev.soldOutForNye));
+          .filter((ev): ev is CapodannoEventItem => Boolean(ev && !ev.closedForNye && !ev.soldOutForNye && !isSoldOutPricesVisibleNye(ev.slug)));
 
         if (items.length === 0) return null;
 
