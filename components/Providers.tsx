@@ -2,7 +2,9 @@
 
 import React, { Suspense, useEffect, useState } from 'react';
 import dynamic from 'next/dynamic';
+import { usePathname } from 'next/navigation';
 import { FavoritesProvider, useFavorites } from './FavoritesContext';
+import { isInternalAdminPath } from './HidePublicSiteChrome';
 import { SinglePassCartProvider, useSinglePassCart } from './single-pass/SinglePassCartContext';
 import AttributionTracker from './single-pass/AttributionTracker';
 
@@ -37,16 +39,25 @@ function SinglePassCartDrawerGate({ lang }: { lang: string }) {
 }
 
 export function Providers({ children, lang }: { children: React.ReactNode; lang: string }) {
+  const pathname = usePathname();
+  const isAdmin = isInternalAdminPath(pathname);
+
   return (
     <FavoritesProvider>
       <SinglePassCartProvider locale={lang}>
-        <Suspense fallback={null}>
-          <AttributionTracker />
-        </Suspense>
+        {!isAdmin && (
+          <Suspense fallback={null}>
+            <AttributionTracker />
+          </Suspense>
+        )}
         {children}
-        <FavoritesDrawerGate lang={lang} />
-        <SinglePassCartDrawerGate lang={lang} />
-        <SiteImageLightbox locale={lang} />
+        {!isAdmin && (
+          <>
+            <FavoritesDrawerGate lang={lang} />
+            <SinglePassCartDrawerGate lang={lang} />
+            <SiteImageLightbox locale={lang} />
+          </>
+        )}
       </SinglePassCartProvider>
     </FavoritesProvider>
   );

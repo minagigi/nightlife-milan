@@ -1,4 +1,4 @@
-import Link from '@/components/LocalizedLink';
+import Link from 'next/link';
 import {
   Ban,
   Clock,
@@ -143,6 +143,7 @@ export function CrmUnrecoverableBreakdownPanel({
             <Link
               key={reason}
               href={makeHref(isSelected ? 'all' : subKey)}
+              prefetch={false}
               className={`block border p-3 transition ${
                 isSelected
                   ? 'border-[#E8C068] bg-[#E8C068]/15'

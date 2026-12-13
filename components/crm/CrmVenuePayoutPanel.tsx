@@ -1,4 +1,4 @@
-import Link from '@/components/LocalizedLink';
+import Link from 'next/link';
 import { Building2, CheckCircle2, Clock } from 'lucide-react';
 import { buildTabHref, type CrmVistaTab } from '@/lib/crmNav';
 import type { VenuePayoutBreakdownRow, VenuePayoutSummary } from '@/lib/crmVenuePayout';
@@ -86,6 +86,7 @@ export default function CrmVenuePayoutPanel({
         <div className="flex flex-wrap items-center gap-2">
           <Link
             href={hrefForSub(activeSub === 'venue_to_pay' ? 'all' : 'venue_to_pay')}
+            prefetch={false}
             className={`inline-flex min-h-[44px] items-center gap-1.5 px-3.5 text-xs font-semibold uppercase tracking-wider transition ${
               activeSub === 'venue_to_pay'
                 ? 'bg-amber-300 text-[#050505]'
@@ -97,6 +98,7 @@ export default function CrmVenuePayoutPanel({
           </Link>
           <Link
             href={hrefForSub(activeSub === 'venue_paid' ? 'all' : 'venue_paid')}
+            prefetch={false}
             className={`inline-flex min-h-[44px] items-center gap-1.5 px-3.5 text-xs font-semibold uppercase tracking-wider transition ${
               activeSub === 'venue_paid'
                 ? 'bg-emerald-400 text-[#050505]'
@@ -112,6 +114,7 @@ export default function CrmVenuePayoutPanel({
       <div className="grid gap-3 sm:grid-cols-3">
         <Link
           href={hrefForSub('venue_to_pay')}
+          prefetch={false}
           className="block border border-amber-300/40 bg-amber-950/20 p-3.5 transition hover:border-amber-200"
         >
           <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
@@ -128,6 +131,7 @@ export default function CrmVenuePayoutPanel({
 
         <Link
           href={hrefForSub('venue_paid')}
+          prefetch={false}
           className="block border border-emerald-400/40 bg-emerald-950/20 p-3.5 transition hover:border-emerald-300"
         >
           <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
@@ -198,6 +202,7 @@ export default function CrmVenuePayoutPanel({
                       {row.toPayOrdersCount > 0 && (
                         <Link
                           href={hrefForVenueRow(row, 'venue_to_pay')}
+                          prefetch={false}
                           className="inline-flex min-h-[36px] items-center border border-amber-300/45 bg-amber-950/30 px-2.5 text-[11px] font-semibold text-amber-200 hover:bg-amber-900/45"
                         >
                           Da pagare ({row.toPayOrdersCount})
@@ -206,6 +211,7 @@ export default function CrmVenuePayoutPanel({
                       {row.paidOrdersCount > 0 && (
                         <Link
                           href={hrefForVenueRow(row, 'venue_paid')}
+                          prefetch={false}
                           className="inline-flex min-h-[36px] items-center border border-emerald-400/45 bg-emerald-950/30 px-2.5 text-[11px] font-semibold text-emerald-200 hover:bg-emerald-900/45"
                         >
                           Già pagati ({row.paidOrdersCount})

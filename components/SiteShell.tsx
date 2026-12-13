@@ -11,6 +11,7 @@ import Header from '@/components/Header';
 import BookingFeeNotice from '@/components/BookingFeeNotice';
 import { getCustomerCopy35 } from '@/lib/single-pass/customerCopy35';
 import HideOnCheckout from '@/components/HideOnCheckout';
+import HidePublicSiteChrome from '@/components/HidePublicSiteChrome';
 import Footer from '@/components/Footer';
 import BackToTop from '@/components/BackToTop';
 import { getFavoritesCopy } from '@/components/favoritesCopy';
@@ -184,23 +185,29 @@ export default async function SiteShell({ locale, editorialFields, copyrightYear
       <body className="font-sans antialiased bg-[#050505] text-[#F6F1E7] min-h-screen flex flex-col pb-[calc(env(safe-area-inset-bottom)+6.5rem)]" suppressHydrationWarning>
         <Providers lang={locale}>
           <a className="skip-link" href="#main-content">{getSkipToMainContent(locale)}</a>
-          <Header publicPath={publicPath} currentLocale={locale} editorialFields={editorialFields} favoritesTitle={getFavoritesCopy(locale).title} resolvedNav={resolvedNav} />
+          <HidePublicSiteChrome>
+            <Header publicPath={publicPath} currentLocale={locale} editorialFields={editorialFields} favoritesTitle={getFavoritesCopy(locale).title} resolvedNav={resolvedNav} />
+          </HidePublicSiteChrome>
           <MainContent>{children}</MainContent>
-          <HideOnCheckout>
-            <GlobalPriorityRecommendations events={recommendedEvents} locale={locale} initialNow={initialNow.toISOString()}
-              priorityClubSlugs={priorityClubSlugs}
-              heading={getPriorityRecommendationsHeading(locale)} empty={calendarCopy.empty}
-              viewEvent={selectionCopy.shared.viewEvent} scrollLeft={calendarCopy.scrollLeft} scrollRight={calendarCopy.scrollRight} />
-            <BackToTop label={getBackToTopLabel(locale)} />
-            <BookingFeeNotice title={getCustomerCopy35(locale).feeTitle} intro={getCustomerCopy35(locale).feeIntro} terms={getCustomerCopy35(locale).feeTerms} />
-          </HideOnCheckout>
-          <Footer lang={locale} editorialFields={editorialFields} copyrightYear={copyrightYear} />
-          <HideOnCheckout>
-            <WhatsAppFloating locale={locale} capodannoCategorySlugs={capodannoCategorySlugs} />
-          </HideOnCheckout>
+          <HidePublicSiteChrome>
+            <HideOnCheckout>
+              <GlobalPriorityRecommendations events={recommendedEvents} locale={locale} initialNow={initialNow.toISOString()}
+                priorityClubSlugs={priorityClubSlugs}
+                heading={getPriorityRecommendationsHeading(locale)} empty={calendarCopy.empty}
+                viewEvent={selectionCopy.shared.viewEvent} scrollLeft={calendarCopy.scrollLeft} scrollRight={calendarCopy.scrollRight} />
+              <BackToTop label={getBackToTopLabel(locale)} />
+              <BookingFeeNotice title={getCustomerCopy35(locale).feeTitle} intro={getCustomerCopy35(locale).feeIntro} terms={getCustomerCopy35(locale).feeTerms} />
+            </HideOnCheckout>
+            <Footer lang={locale} editorialFields={editorialFields} copyrightYear={copyrightYear} />
+            <HideOnCheckout>
+              <WhatsAppFloating locale={locale} capodannoCategorySlugs={capodannoCategorySlugs} />
+            </HideOnCheckout>
+          </HidePublicSiteChrome>
         </Providers>
-        <GoogleAnalytics />
-        <AnalyticsTracker />
+        <HidePublicSiteChrome>
+          <GoogleAnalytics />
+          <AnalyticsTracker />
+        </HidePublicSiteChrome>
       </body>
     </html>
   );

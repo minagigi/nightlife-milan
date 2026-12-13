@@ -288,39 +288,70 @@ function toIndexEntry(p: CrmCustomerProfile): CrmCustomerIndexEntry {
  * in parallelo; quelli già recuperati restano in memoria finché l'indice non li contiene.
  */
 const PROFILE_SWEEP_INTERVAL_MS = 5 * 60_000;
+const CUSTOMER_INDEX_CACHE_TTL_MS = 5_000;
 let lastProfileSweepAt = 0;
+let customerIndexCache: { at: number; entries: CrmCustomerIndexEntry[] } | null = null;
 const recoveredProfiles = new Map<string, CrmCustomerIndexEntry>();
 
+async function sweepMissingCustomerProfiles(knownIds: { has(key: string): boolean }): Promise<void> {
+  const paths = await listCrmBlobPaths(PROFILES_PREFIX, 2000).catch(() => [] as string[]);
+  const missing = paths
+    .map((p) => p.slice(PROFILES_PREFIX.length, -5))
+    .filter((id) => isCustomerId(id) && !knownIds.has(id))
+    .slice(0, 100);
+  if (missing.length === 0) return;
+  const read = await mapWithConcurrency(missing, 8, (id) => readCustomerProfile(id));
+  for (const p of read) {
+    if (!p) continue;
+    recoveredProfiles.set(p.id, toIndexEntry(p));
+  }
+  customerIndexCache = null;
+}
+
 export async function listCustomerIndex(): Promise<CrmCustomerIndexEntry[]> {
+  if (
+    singlePassBlobConfigured() &&
+    customerIndexCache &&
+    Date.now() - customerIndexCache.at < CUSTOMER_INDEX_CACHE_TTL_MS
+  ) {
+    return customerIndexCache.entries;
+  }
   const doc = await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH);
   const byId = new Map((doc?.customers || []).map((c) => [c.id, c]));
   for (const [id, entry] of recoveredProfiles) {
     if (byId.has(id)) recoveredProfiles.delete(id);
     else byId.set(id, entry);
   }
-  // In memoria (test e sviluppo) la scansione costa zero: si fa sempre.
-  if (!singlePassBlobConfigured() || Date.now() - lastProfileSweepAt > PROFILE_SWEEP_INTERVAL_MS) {
+  // In memoria (test e sviluppo) la scansione costa zero: si fa sempre in modo sincrono.
+  if (!singlePassBlobConfigured()) {
+    await sweepMissingCustomerProfiles(byId);
+    for (const [id, entry] of recoveredProfiles) {
+      if (!byId.has(id)) byId.set(id, entry);
+    }
+  } else if (Date.now() - lastProfileSweepAt > PROFILE_SWEEP_INTERVAL_MS) {
     lastProfileSweepAt = Date.now();
-    // Recupero dei profili rimasti fuori dall'indice per scritture concorrenti.
-    const paths = await listCrmBlobPaths(PROFILES_PREFIX, 2000).catch(() => [] as string[]);
-    const missing = paths
-      .map((p) => p.slice(PROFILES_PREFIX.length, -5))
-      .filter((id) => isCustomerId(id) && !byId.has(id))
-      .slice(0, 100);
-    const read = await mapWithConcurrency(missing, 8, (id) => readCustomerProfile(id));
-    for (const p of read) {
-      if (!p) continue;
-      const entry = toIndexEntry(p);
-      byId.set(p.id, entry);
-      recoveredProfiles.set(p.id, entry);
+    if (!doc) {
+      await sweepMissingCustomerProfiles(byId);
+      for (const [id, entry] of recoveredProfiles) {
+        if (!byId.has(id)) byId.set(id, entry);
+      }
+    } else {
+      // Non blocca la navigazione interattiva del CRM quando l'indice primario è già stato letto.
+      void sweepMissingCustomerProfiles(new Set(byId.keys())).catch(() => {});
     }
   }
-  return [...byId.values()];
+  const entries = [...byId.values()];
+  if (singlePassBlobConfigured()) {
+    customerIndexCache = { at: Date.now(), entries };
+  }
+  return entries;
 }
 
 export function resetCustomerIndexSweepForTests(): void {
   lastProfileSweepAt = 0;
   recoveredProfiles.clear();
+  customerIndexCache = null;
+  noMergeCache = null;
 }
 
 export async function upsertIndexEntries(entries: CrmCustomerIndexEntry[]): Promise<void> {
@@ -337,16 +368,24 @@ export async function upsertIndexEntries(entries: CrmCustomerIndexEntry[]): Prom
     updatedAt: new Date().toISOString(),
     customers,
   } satisfies ProfilesIndexDoc);
+  if (singlePassBlobConfigured()) {
+    customerIndexCache = { at: Date.now(), entries: customers };
+  }
 }
 
 export async function removeCustomerFromIndex(id: string): Promise<void> {
   const doc = await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH);
   if (!doc) return;
+  const remaining = doc.customers.filter((c) => c.id !== id);
   await writeCrmBlobJson(PROFILES_INDEX_PATH, {
     ...doc,
     updatedAt: new Date().toISOString(),
-    customers: doc.customers.filter((c) => c.id !== id),
+    customers: remaining,
   });
+  recoveredProfiles.delete(id);
+  if (singlePassBlobConfigured()) {
+    customerIndexCache = { at: Date.now(), entries: remaining };
+  }
 }
 
 function hasConciergeLeadData(lead?: CrmConciergeLead): boolean {
@@ -507,8 +546,15 @@ function noMergePath(token: string): string {
   return `${NO_MERGE_PREFIX}${crypto.createHash('sha256').update(token).digest('hex')}.json`;
 }
 
+const NO_MERGE_CACHE_TTL_MS = 60_000;
+let noMergeCache: { at: number; tokens: Set<string> } | null = null;
+
 /** Recapiti che l'operatore ha dichiarato «non è la stessa persona». */
 export async function loadNoMergeTokens(): Promise<Set<string>> {
+  const useCache = singlePassBlobConfigured();
+  if (useCache && noMergeCache && Date.now() - noMergeCache.at < NO_MERGE_CACHE_TTL_MS) {
+    return new Set(noMergeCache.tokens);
+  }
   const paths = (await listCrmBlobPaths(NO_MERGE_PREFIX, 1000)).filter((p) => p.endsWith('.json'));
   // Un file assente vale «nessun token»; un errore di lettura sale: con un token perso due persone
   // dichiarate diverse tornerebbero unite. mapWithConcurrency da solo lo scarterebbe in silenzio.
@@ -527,6 +573,7 @@ export async function loadNoMergeTokens(): Promise<Set<string>> {
     const token = cleanIdentityToken(d?.token || '');
     if (token) out.add(token);
   }
+  if (useCache) noMergeCache = { at: Date.now(), tokens: new Set(out) };
   return out;
 }
 
@@ -535,6 +582,7 @@ export async function separateSharedContact(token: string): Promise<boolean> {
   const clean = cleanIdentityToken(token);
   if (!clean) return false;
   await writeCrmBlobJson(noMergePath(clean), { token: clean, at: new Date().toISOString() });
+  noMergeCache = null;
   return true;
 }
 
@@ -542,6 +590,7 @@ export async function undoSeparateSharedContact(token: string): Promise<boolean>
   const clean = cleanIdentityToken(token);
   if (!clean) return false;
   await deleteCrmBlob(noMergePath(clean));
+  noMergeCache = null;
   return true;
 }
 

@@ -1,8 +1,9 @@
+import Link from 'next/link';
 import { crmNavItems, type CrmNavKey } from '@/lib/crmNav';
 
 /**
  * Barra del CRM: Diario | Clienti | Ordini | Recupero carrelli | Percorso lead | Analisi.
- * Componente server senza script; fascia scura leggibile sia sulle pagine chiare sia su quelle scure.
+ * Usa `next/link` con `prefetch={false}` per transizioni istantanee senza tempeste di prefetch RSC.
  */
 export default function CrmNav({ crmPath, active }: { crmPath: string; active?: CrmNavKey }) {
   return (
@@ -10,12 +11,18 @@ export default function CrmNav({ crmPath, active }: { crmPath: string; active?: 
       <ul className="crm-nav-list">
         {crmNavItems(crmPath).map((item) => (
           <li key={item.key}>
-            <a className="crm-nav-link" href={item.href} aria-current={item.key === active ? 'page' : undefined}>
+            <Link
+              className="crm-nav-link"
+              href={item.href}
+              prefetch={false}
+              aria-current={item.key === active ? 'page' : undefined}
+            >
               {item.label}
-            </a>
+            </Link>
           </li>
         ))}
       </ul>
     </nav>
   );
 }
+

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from '@/components/LocalizedLink';
+import Link from 'next/link';
 import {
   AlertTriangle,
   Building2,
@@ -80,6 +80,7 @@ import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { formatOrderAmountForCustomer } from '@/lib/crmOperations';
 import CrmFulfillmentBoard, { parseCoda } from '@/components/crm/CrmFulfillmentBoard';
 import CrmVenuePayoutPanel from '@/components/crm/CrmVenuePayoutPanel';
+import CrmVenuePayoutToggleButton from '@/components/crm/CrmVenuePayoutToggleButton';
 import {
   CrmRecoveryFlow7dPanel,
   CrmRowRecoveryActions,
@@ -817,6 +818,7 @@ export default async function CrmPage({
         <section className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4">
           <Link
             href={buildTabHref(crmPath, { vista: 'paid', q: query })}
+            prefetch={false}
             className="block border border-emerald-400/30 bg-emerald-950/20 p-3 sm:p-4 transition hover:border-emerald-300"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
@@ -834,6 +836,7 @@ export default async function CrmPage({
 
           <Link
             href={buildTabHref(crmPath, { vista: 'paid', sub: 'venue_to_pay', q: query })}
+            prefetch={false}
             className="block border border-amber-300/45 bg-amber-950/25 p-3 sm:p-4 transition hover:border-amber-200"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
@@ -851,6 +854,7 @@ export default async function CrmPage({
 
           <Link
             href={buildTabHref(crmPath, { vista: 'paid', sub: 'venue_paid', q: query })}
+            prefetch={false}
             className="block border border-emerald-400/45 bg-emerald-950/25 p-3 sm:p-4 transition hover:border-emerald-300"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
@@ -869,6 +873,7 @@ export default async function CrmPage({
 
           <Link
             href={buildTabHref(crmPath, { vista: 'failed', q: query })}
+            prefetch={false}
             className="block border border-rose-400/35 bg-rose-950/20 p-3 sm:p-4 transition hover:border-rose-300"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-rose-300">
@@ -885,6 +890,7 @@ export default async function CrmPage({
 
           <Link
             href={buildTabHref(crmPath, { vista: 'abandoned', q: query })}
+            prefetch={false}
             className="block border border-amber-300/35 bg-amber-950/20 p-3 sm:p-4 transition hover:border-amber-200"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
@@ -928,6 +934,7 @@ export default async function CrmPage({
 
           <Link
             href={buildTabHref(crmPath, { vista: 'contacts', q: query })}
+            prefetch={false}
             className="block border border-white/15 bg-white/[0.025] p-3 sm:p-4 transition hover:border-white/40"
           >
             <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
@@ -996,6 +1003,7 @@ export default async function CrmPage({
 
             <Link
               href={`${crmPath}/single-pass`}
+              prefetch={false}
               className="inline-flex min-h-[44px] shrink-0 items-center border border-emerald-400/50 bg-emerald-950/40 px-3.5 text-xs font-bold uppercase tracking-wider text-emerald-200 hover:bg-emerald-900/50"
             >
               Analisi &amp; Pagamenti →
@@ -1260,6 +1268,7 @@ export default async function CrmPage({
                   q: query,
                   ord,
                 })}
+                prefetch={false}
                 aria-current={active ? 'page' : undefined}
                 className={`inline-flex min-h-[44px] items-center px-4 text-xs font-semibold uppercase tracking-wider transition ${
                   active
@@ -1391,6 +1400,7 @@ export default async function CrmPage({
                         q: query,
                         ord,
                       })}
+                      prefetch={false}
                       className={`inline-flex min-h-[44px] items-center px-3 text-xs font-bold transition ${
                         activePill
                           ? 'bg-white text-[#050505]'
@@ -1478,6 +1488,7 @@ export default async function CrmPage({
 
                 <Link
                   href={buildTabHref(crmPath, { vista })}
+                  prefetch={false}
                   className="mt-auto inline-flex min-h-[44px] items-center justify-center border border-white/20 px-4 text-xs font-bold uppercase tracking-wider text-white/75 hover:border-white hover:text-white"
                 >
                   Azzera
@@ -1866,32 +1877,18 @@ export default async function CrmPage({
                               )}
 
                               {venuePayout && venuePayout.status !== 'not_applicable' && (
-                                <form action={toggleOrderVenuePayoutAction}>
-                                  <input type="hidden" name="customerId" value={custId} />
-                                  <input type="hidden" name="locale" value={locale} />
-                                  <input type="hidden" name="orderId" value={o.id} />
-                                  <input
-                                    type="hidden"
-                                    name="venuePayoutStatus"
-                                    value={venuePayout.status === 'paid' ? 'to_pay' : 'paid'}
-                                  />
-                                  <input type="hidden" name="originView" value="paid_table" />
-                                  <input type="hidden" name="vista" value={vista} />
-                                  <input type="hidden" name="sub" value={sub} />
-                                  <input type="hidden" name="back" value={currentListHref} />
-                                  <CrmSubmitButton
-                                    className={`inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider transition ${
-                                      venuePayout.status === 'to_pay'
-                                        ? 'bg-amber-300 text-[#050505] hover:bg-amber-200'
-                                        : 'border border-emerald-400/50 bg-emerald-950/45 text-emerald-200 hover:bg-emerald-900/55'
-                                    }`}
-                                  >
-                                    <Building2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                                    {venuePayout.status === 'to_pay'
-                                      ? `Segna pagato al locale (${formatEurFromCents(venuePayout.amountCents, 'it')})`
-                                      : '✓ Pagato al locale · Riporta da pagare'}
-                                  </CrmSubmitButton>
-                                </form>
+                                <CrmVenuePayoutToggleButton
+                                  key={`${o.id}:${venuePayout.status}`}
+                                  action={toggleOrderVenuePayoutAction}
+                                  customerId={custId}
+                                  locale={locale}
+                                  orderId={o.id}
+                                  initialStatus={venuePayout.status}
+                                  formattedAmount={formatEurFromCents(venuePayout.amountCents, 'it')}
+                                  vista={vista}
+                                  sub={sub}
+                                  back={currentListHref}
+                                />
                               )}
 
                               {row.bucket === 'paid' && isResOnly && fStatus === 'da_acquistare' && (
@@ -2400,6 +2397,7 @@ export default async function CrmPage({
                 </button>
                 <Link
                   href={`${crmPath}?vista=contacts`}
+                  prefetch={false}
                   className="mt-auto inline-flex min-h-[44px] items-center justify-center px-3 text-sm text-white/60 hover:text-white"
                 >
                   Azzera
@@ -2528,6 +2526,7 @@ export default async function CrmPage({
                               </a>
                               <Link
                                 href={`${crmPath}/contact/${contact.id}?back=${encodeURIComponent(currentListHref)}`}
+                                prefetch={false}
                                 title="Storico Eventbrite"
                                 aria-label={`Storico Eventbrite di ${contact.name}`}
                                 className="grid h-11 w-11 place-items-center border border-white/15 text-white/65 hover:border-white/35 hover:text-white"

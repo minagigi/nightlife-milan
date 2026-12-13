@@ -19,6 +19,7 @@ import {
 } from '../lib/crmCustomer360';
 import { buildDiaryEvents } from '../lib/crmDiary';
 import { isReservationOnlyOrder } from '../lib/crmFulfillment';
+import { isInternalAdminPath } from '../components/HidePublicSiteChrome';
 import { customerIdForOrder } from '../lib/crmIdentity';
 import { updateOrderFulfillment } from '../lib/crmOperations';
 import { readCrmDatabase } from '../lib/crmStore';
@@ -679,4 +680,88 @@ test('Casi reali 13 dic 2026: fee miste cena+tavolo (Simone Ambrosini), sola pre
   assert.equal(resolveOrderVenuePayout(lubos).status, 'not_applicable');
   assert.equal(resolveOrderVenuePayout(lubos).amountCents, 0);
   assert.equal(effectiveOrderAgencyFeeCents(lubos), 18_000);
+
+  // 3) Payload identico a Simone Ambrosini in produzione: 5 x 30€ "Prenotazione cena Philipp's (30 € a persona)" + 640€ Tavolo Silver + 128€ fee = 918€
+  const ambrosiniReal = buildExternalOrderFromStripe({
+    session: {
+      id: 'cs_live_ambrosini_real_918',
+      created: 1_796_150_000,
+      status: 'complete',
+      payment_status: 'paid',
+      amount_total: 91_800,
+      currency: 'eur',
+      livemode: true,
+      customer_details: { name: 'Simone Ambrosini', email: 'ambrosini@studioapa.com', phone: '+393200628141' },
+      metadata: {
+        source: 'whatsapp_concierge',
+        whatsapp: '393200628141',
+        locale: "PHILIPP'S",
+        data_evento: '11/12/2026',
+        evento: 'CLUB FOR LIFE',
+        persone: '5',
+      },
+      line_items: {
+        data: [
+          { description: "Prenotazione cena Philipp's (30 € a persona)", quantity: 5, amount_total: 15_000 },
+          { description: 'Tavolo Silver dopocena · spending budget da consumare in serata', quantity: 1, amount_total: 64_000 },
+          { description: 'Servizio di Conciergerie & Transaction Fees (20%)', quantity: 1, amount_total: 12_800 },
+        ],
+      },
+    },
+  });
+  assert.ok(ambrosiniReal);
+  assert.equal(ambrosiniReal.subtotalBaseCents, 64_000);
+  assert.equal(ambrosiniReal.feeCents, 27_800);
+  assert.equal(resolveOrderVenuePayout(ambrosiniReal).amountCents, 64_000);
+  assert.equal(effectiveOrderAgencyFeeCents(ambrosiniReal), 27_800);
+
+  // 4) Payload identico a Luboš Garabik in produzione: titolo con "TAVOLO GOLD" ma sole fee pagate online (320€) e budget 1.280€ da pagare al locale
+  const lubosReal = buildExternalOrderFromStripe({
+    session: {
+      id: 'cs_live_lubos_real_320',
+      created: 1_797_090_958,
+      status: 'complete',
+      payment_status: 'paid',
+      amount_total: 32_000,
+      currency: 'eur',
+      livemode: true,
+      customer_details: { name: 'Luboš Garabik', email: 'Garabiklubos@gmail.com', phone: '+421944552384', address: { country: 'SK' } },
+      metadata: {
+        source: 'whatsapp_concierge',
+        whatsapp: '421944552384',
+        lingua: 'en',
+        locale: "PHILIPP'S MILANO",
+        data_evento: '12/12/2026',
+        persone: '2',
+        prenotazione_fissa: 'true',
+        prodotto: "PHILIPP'S MILANO · CENA 2 + TAVOLO GOLD · 12/12/2026",
+        prenotazione_da_fare:
+          "PHILIPP'S MILANO · sabato 12/12/2026 · CENA 2 + TAVOLO GOLD · Luboš Garabik · 2 persone · arrivo ore 20:30 · online pagate solo le fee, budget tavolo 1.280 € e cena da pagare al locale",
+      },
+      line_items: {
+        data: [
+          { description: "Servizio Concierge & Booking · Cena Philipp's", quantity: 2, amount_total: 6_400 },
+          { description: 'Servizio di Conciergerie & Transaction Fees (20%)', quantity: 1, amount_total: 25_600 },
+        ],
+      },
+    },
+  });
+  assert.ok(lubosReal);
+  assert.equal(lubosReal.subtotalBaseCents, 0);
+  assert.equal(lubosReal.feeCents, 32_000);
+  assert.equal(isReservationOnlyOrder(lubosReal), true);
+  assert.equal(resolveOrderVenuePayout(lubosReal).status, 'not_applicable');
+  assert.equal(resolveOrderVenuePayout(lubosReal).amountCents, 0);
+  assert.equal(effectiveOrderAgencyFeeCents(lubosReal), 32_000);
+
+  // 5) Isolamento assoluto di /crm e /analytics dalla shell pubblica e da GlobalSearch (?q= non apre mai pagine del sito)
+  assert.equal(isInternalAdminPath('/crm'), true);
+  assert.equal(isInternalAdminPath('/it/crm'), true);
+  assert.equal(isInternalAdminPath('/it/crm/clienti'), true);
+  assert.equal(isInternalAdminPath('/en/crm/customer/cust_123'), true);
+  assert.equal(isInternalAdminPath('/analytics'), true);
+  assert.equal(isInternalAdminPath('/it/analytics'), true);
+  assert.equal(isInternalAdminPath('/it'), false);
+  assert.equal(isInternalAdminPath('/it/locali/voya-rooftop-milan'), false);
+  assert.equal(isInternalAdminPath('/it/single-pass'), false);
 });

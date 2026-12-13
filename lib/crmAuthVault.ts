@@ -92,6 +92,9 @@ interface RecoveryUsedMarker {
 }
 
 const memoryAuthBlobs = new Map<string, string>();
+const ACTIVE_CREDS_CACHE_TTL_MS = 30_000;
+let cachedActiveCreds: { at: number; value: ActiveCrmCredentials | null } | null = null;
+const cachedAuthVaultKeys = new Map<string, Buffer>();
 
 export function crmAuthBlobConfigured(): boolean {
   return Boolean((process.env.BLOB_READ_WRITE_TOKEN || '').trim());
@@ -99,12 +102,14 @@ export function crmAuthBlobConfigured(): boolean {
 
 export function clearCrmAuthMemoryStoreForTests(): void {
   memoryAuthBlobs.clear();
+  cachedActiveCreds = null;
 }
 
 /** Solo test: scrive un documento credenziali nel deposito in memoria (es. il vecchio formato cifrato). */
 export function writeCrmVaultDocForTests(doc: unknown): void {
   if (crmAuthBlobConfigured()) throw new Error('solo con il deposito in memoria');
   memoryAuthBlobs.set(CREDENTIALS_DOC_PATH, JSON.stringify(doc));
+  cachedActiveCreds = null;
 }
 
 function deriveVaultEncryptionKey(): Buffer {
@@ -114,7 +119,11 @@ function deriveVaultEncryptionKey(): Buffer {
     || (process.env.EMAIL_LINK_SECRET || '').trim()
     || (process.env.BLOB_READ_WRITE_TOKEN || '').trim()
     || 'nlm-crm-auth-dev-vault-key-2026-only';
-  return crypto.scryptSync(seed, 'nlm-crm-auth-vault-v1', 32);
+  const hit = cachedAuthVaultKeys.get(seed);
+  if (hit) return hit;
+  const derived = crypto.scryptSync(seed, 'nlm-crm-auth-vault-v1', 32);
+  cachedAuthVaultKeys.set(seed, derived);
+  return derived;
 }
 
 export function encryptCrmVaultSecret(plain: StoredCrmCredentialsPlain): EncryptedSecretBox {
@@ -244,42 +253,55 @@ export type ActiveCrmCredentials = {
 };
 
 export async function resolveActiveCrmCredentials(): Promise<ActiveCrmCredentials | null> {
+  const useCache = crmAuthBlobConfigured();
+  if (useCache && cachedActiveCreds && Date.now() - cachedActiveCreds.at < ACTIVE_CREDS_CACHE_TTL_MS) {
+    return cachedActiveCreds.value;
+  }
   const doc = await readPrivateJson<CrmCredentialsBlobDoc | CrmCredentialsBlobDocV2>(CREDENTIALS_DOC_PATH);
   if (doc?.version === 2 && doc.username && doc.password?.hash) {
     const epoch = Number.isInteger(doc.passwordEpoch) && doc.passwordEpoch >= 0 ? doc.passwordEpoch : 1;
     const stored = doc.password;
-    return {
+    const resolved: ActiveCrmCredentials = {
       username: doc.username,
       passwordEpoch: epoch,
       source: 'vault',
       checkPassword: (candidate) => verifyCrmPasswordHash(candidate, stored),
     };
+    if (useCache) cachedActiveCreds = { at: Date.now(), value: resolved };
+    return resolved;
   }
   if (doc?.version === 1 && doc.encrypted) {
     const decrypted = decryptCrmVaultSecret(doc.encrypted);
     if (decrypted) {
       const epoch = Number.isInteger(doc.passwordEpoch) && doc.passwordEpoch >= 0 ? doc.passwordEpoch : 1;
       const legacyPassword = decrypted.password;
-      return {
+      const resolved: ActiveCrmCredentials = {
         username: decrypted.username,
         passwordEpoch: epoch,
         source: 'vault',
         checkPassword: (candidate) => sha256Equal(candidate, legacyPassword),
         legacyEncrypted: true,
       };
+      if (useCache) cachedActiveCreds = { at: Date.now(), value: resolved };
+      return resolved;
     }
   }
 
   const envUser = (process.env.CRM_USER || process.env.ANALYTICS_USER || '').trim();
   const envPass = process.env.CRM_PASSWORD || process.env.ANALYTICS_PASSWORD || '';
-  if (!envUser || !envPass) return null;
+  if (!envUser || !envPass) {
+    if (useCache) cachedActiveCreds = { at: Date.now(), value: null };
+    return null;
+  }
 
-  return {
+  const resolved: ActiveCrmCredentials = {
     username: envUser,
     passwordEpoch: 0,
     source: 'env',
     checkPassword: (candidate) => sha256Equal(candidate, envPass),
   };
+  if (useCache) cachedActiveCreds = { at: Date.now(), value: resolved };
+  return resolved;
 }
 
 async function writeHashedCredentials(
@@ -298,6 +320,7 @@ async function writeHashedCredentials(
     password: hashCrmPassword(password),
   };
   await writePrivateJson(CREDENTIALS_DOC_PATH, doc, true);
+  cachedActiveCreds = null;
 }
 
 export async function verifyCrmCredentialsInput(

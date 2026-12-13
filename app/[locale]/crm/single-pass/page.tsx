@@ -316,6 +316,7 @@ export default async function CrmSinglePassPage({
           <div className="flex flex-wrap gap-2">
             <Link
               href={`${lp}/crm`}
+              prefetch={false}
               className="inline-flex min-h-[44px] items-center border border-white/20 px-4 text-xs font-bold uppercase tracking-wider text-white/80 hover:border-white hover:text-white"
             >
               CRM Generale

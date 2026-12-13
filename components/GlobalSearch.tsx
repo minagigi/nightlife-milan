@@ -24,6 +24,7 @@ import {
 } from 'lucide-react';
 import Link from '@/components/LocalizedLink';
 import { usePathname, useRouter } from 'next/navigation';
+import { isInternalAdminPath } from '@/components/HidePublicSiteChrome';
 import { mockVenues, mockZones, mockGuides } from '@/lib/data';
 import { CONTACT } from '@/config/contact';
 import { localePrefix as urlLocalePrefix, type LocaleCode } from '@/lib/i18n/locales';
@@ -1408,6 +1409,13 @@ export default function GlobalSearch({
 
   const prevPathname = useRef(pathname);
   useEffect(() => {
+    if (isInternalAdminPath(pathname) || isInternalAdminPath(window.location.pathname)) {
+      if (isOpen) {
+        setIsOpen(false);
+        setQuery('');
+      }
+      return;
+    }
     const urlQuery = new URLSearchParams(window.location.search).get('q')?.trim() || '';
     if (prevPathname.current !== pathname) {
       prevPathname.current = pathname;

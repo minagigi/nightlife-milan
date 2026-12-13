@@ -80,6 +80,10 @@ export function clearMemoryStoreForTests(): void {
   memoryBlobs.clear();
   memoryBinaryBlobs.clear();
   orderCache.clear();
+  recoveredOrderSummaries.clear();
+  ordersSummariesCache = null;
+  cartsIndexCache = null;
+  stripeVaultCache = null;
   lastOrdersSweepAt = 0;
 }
 
@@ -158,6 +162,10 @@ async function deletePrivateBlob(pathname: string): Promise<void> {
   }
 }
 
+const cachedVaultMasterKeys = new Map<string, Buffer>();
+const STRIPE_VAULT_CACHE_TTL_MS = 60_000;
+let stripeVaultCache: { at: number; value: StripeVaultConfig | null } | null = null;
+
 function getVaultMasterKey(): Buffer {
   const seed =
     (process.env.VAULT_ENCRYPTION_KEY || '').trim() ||
@@ -165,7 +173,11 @@ function getVaultMasterKey(): Buffer {
     (process.env.CRM_PASSWORD || '').trim() ||
     (process.env.ANALYTICS_PASSWORD || '').trim() ||
     'nlm-sp-dev-vault-2027';
-  return crypto.scryptSync(seed, 'nlm-single-pass-vault-salt', 32);
+  const hit = cachedVaultMasterKeys.get(seed);
+  if (hit) return hit;
+  const derived = crypto.scryptSync(seed, 'nlm-single-pass-vault-salt', 32);
+  cachedVaultMasterKeys.set(seed, derived);
+  return derived;
 }
 
 export function encryptVaultJson(value: StripeVaultConfig): EncryptedPayload {
@@ -199,14 +211,22 @@ export function decryptVaultJson(payload: EncryptedPayload): StripeVaultConfig |
 }
 
 export async function readStripeVaultConfig(): Promise<StripeVaultConfig | null> {
+  const useCache = singlePassBlobConfigured();
+  if (useCache && stripeVaultCache && Date.now() - stripeVaultCache.at < STRIPE_VAULT_CACHE_TTL_MS) {
+    return stripeVaultCache.value;
+  }
   const payload = await readPrivateJson<EncryptedPayload>(STRIPE_VAULT_PATH);
-  if (!payload) return null;
-  return decryptVaultJson(payload);
+  const decrypted = payload ? decryptVaultJson(payload) : null;
+  if (useCache) stripeVaultCache = { at: Date.now(), value: decrypted };
+  return decrypted;
 }
 
 export async function writeStripeVaultConfig(config: StripeVaultConfig): Promise<void> {
   const encrypted = encryptVaultJson(config);
   await writePrivateJson(STRIPE_VAULT_PATH, encrypted);
+  if (singlePassBlobConfigured()) {
+    stripeVaultCache = { at: Date.now(), value: config };
+  }
 }
 
 export async function getMemberByEmail(email: string): Promise<SinglePassMember | null> {
@@ -308,6 +328,13 @@ async function upsertOrderIndex(order: SinglePassOrder): Promise<void> {
     updatedAt: new Date().toISOString(),
     orders: filtered,
   });
+  recoveredOrderSummaries.delete(summary.id);
+  if (singlePassBlobConfigured()) {
+    ordersSummariesCache = {
+      at: Date.now(),
+      summaries: filtered.filter((s) => !isExcludedPreNov1Order(s)),
+    };
+  }
 }
 
 export async function saveOrder(
@@ -449,6 +476,8 @@ export async function deleteOrderById(orderId: string): Promise<boolean> {
   const existingOrder = await getOrderById(cleanId);
   await deletePrivateBlob(orderStorageKey(cleanId));
   orderCache.delete(cleanId);
+  recoveredOrderSummaries.delete(cleanId);
+  ordersSummariesCache = null;
 
   const current = await readPrivateJson<OrdersIndexDoc>(ORDERS_INDEX_PATH);
   if (current) {
@@ -525,21 +554,72 @@ export async function listExistingOrderIds(): Promise<Set<string>> {
 
 /** Il giro di controllo "ordini fuori indice" (fino a 5 list() del Blob) si fa al massimo ogni 5 minuti. */
 const ORDERS_SWEEP_INTERVAL_MS = 5 * 60_000;
+const ORDERS_SUMMARIES_CACHE_TTL_MS = 5_000;
 let lastOrdersSweepAt = 0;
+let ordersSummariesCache: { at: number; summaries: SinglePassOrderSummary[] } | null = null;
+const recoveredOrderSummaries = new Map<string, SinglePassOrderSummary>();
+
+async function sweepMissingOrderBlobs(knownIds: { has(key: string): boolean }): Promise<void> {
+  const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
+  const missingPaths: string[] = [];
+  let cursor: string | undefined;
+  for (let page = 0; page < 5; page += 1) {
+    const listed = await list({
+      prefix: ORDERS_PREFIX,
+      limit: 500,
+      ...(cursor ? { cursor } : {}),
+      token,
+    });
+    for (const b of listed.blobs) {
+      if (!b.pathname.endsWith('.json')) continue;
+      const id = b.pathname.slice(ORDERS_PREFIX.length, -5);
+      if (!knownIds.has(id)) missingPaths.push(b.pathname);
+    }
+    if (!listed.hasMore || !listed.cursor) break;
+    cursor = listed.cursor;
+  }
+  if (missingPaths.length === 0) return;
+  const recovered = await mapWithConcurrency(
+    missingPaths.slice(0, 100),
+    12,
+    (p) => readPrivateJson<SinglePassOrder>(p),
+  );
+  for (const o of recovered) {
+    if (o?.id && !isExcludedPreNov1Order(o)) {
+      rememberOrder(o);
+      recoveredOrderSummaries.set(o.id, toOrderSummary(o));
+    }
+  }
+  ordersSummariesCache = null;
+}
 
 export async function listAllOrderSummaries(): Promise<SinglePassOrderSummary[]> {
+  if (
+    singlePassBlobConfigured() &&
+    ordersSummariesCache &&
+    Date.now() - ordersSummariesCache.at < ORDERS_SUMMARIES_CACHE_TTL_MS
+  ) {
+    return ordersSummariesCache.summaries;
+  }
   const byId = new Map<string, SinglePassOrderSummary>();
+  let indexLoaded = false;
   try {
     const indexed = await readPrivateJson<OrdersIndexDoc>(ORDERS_INDEX_PATH, {
       allowCachedFallbackOn5xx: true,
     });
     if (indexed?.orders) {
+      indexLoaded = true;
       for (const s of indexed.orders) {
         if (!isExcludedPreNov1Order(s)) byId.set(s.id, s);
       }
     }
   } catch {
     // Proceed to list() recovery sweep if index read fails
+  }
+
+  for (const [id, rec] of recoveredOrderSummaries) {
+    if (byId.has(id)) recoveredOrderSummaries.delete(id);
+    else if (!isExcludedPreNov1Order(rec)) byId.set(id, rec);
   }
 
   // Fallback sweep so concurrent index overwrites can never orphan an order blob.
@@ -554,49 +634,34 @@ export async function listAllOrderSummaries(): Promise<SinglePassOrderSummary[]>
         } catch {}
       }
     }
-  } else if (Date.now() - lastOrdersSweepAt > ORDERS_SWEEP_INTERVAL_MS || byId.size === 0) {
+  } else if (Date.now() - lastOrdersSweepAt > ORDERS_SWEEP_INTERVAL_MS || !indexLoaded) {
     lastOrdersSweepAt = Date.now();
-    try {
-      const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
-      const missingPaths: string[] = [];
-      let cursor: string | undefined;
-      for (let page = 0; page < 5; page += 1) {
-        const listed = await list({
-          prefix: ORDERS_PREFIX,
-          limit: 500,
-          ...(cursor ? { cursor } : {}),
-          token,
-        });
-        for (const b of listed.blobs) {
-          if (!b.pathname.endsWith('.json')) continue;
-          const id = b.pathname.slice(ORDERS_PREFIX.length, -5);
-          if (!byId.has(id)) missingPaths.push(b.pathname);
+    if (!indexLoaded) {
+      try {
+        await sweepMissingOrderBlobs(byId);
+        for (const [id, rec] of recoveredOrderSummaries) {
+          if (!byId.has(id)) byId.set(id, rec);
         }
-        if (!listed.hasMore || !listed.cursor) break;
-        cursor = listed.cursor;
+      } catch {
+        // Index still returned safely even if list throws
       }
-      if (missingPaths.length > 0) {
-        const recovered = await mapWithConcurrency(
-          missingPaths.slice(0, 100),
-          8,
-          (p) => readPrivateJson<SinglePassOrder>(p),
-        );
-        for (const o of recovered) {
-          if (o?.id && !isExcludedPreNov1Order(o)) byId.set(o.id, toOrderSummary(o));
-        }
-      }
-    } catch {
-      // Index still returned safely even if list throws
+    } else {
+      // Non blocca il caricamento pagina CRM quando l'indice primario è integro.
+      void sweepMissingOrderBlobs(new Set(byId.keys())).catch(() => {});
     }
   }
 
-  return Array.from(byId.values()).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+  const summaries = Array.from(byId.values()).sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+  if (singlePassBlobConfigured()) {
+    ordersSummariesCache = { at: Date.now(), summaries };
+  }
+  return summaries;
 }
 
-// Copia in memoria degli ordini già letti (per istanza del server). Il CRM rileggeva fino a 1.000 ordini
-// uno per uno a ogni pagina e a ogni chiamata del bot (5-6 s): ora rilegge solo quelli cambiati,
-// riconosciuti dall'updatedAt nell'indice. Scadenza di sicurezza 60 s per le scritture concorrenti.
-const ORDER_CACHE_TTL_MS = 60_000;
+// Copia in memoria degli ordini già letti (per istanza del server). L'indice `orders-index.json`
+// contiene l'esatto `updatedAt` di ciascun ordine: finché `hit.order.updatedAt === summary.updatedAt`,
+// la copia in memoria è identica al Blob e può restare valida fino a 15 minuti senza riletture.
+const ORDER_CACHE_TTL_MS = 15 * 60_000;
 const ORDER_CACHE_MAX = 3000;
 const orderCache = new Map<string, { order: SinglePassOrder; at: number }>();
 
@@ -610,6 +675,8 @@ function rememberOrder(order: SinglePassOrder): void {
 
 export function clearOrderCacheForTests(): void {
   orderCache.clear();
+  ordersSummariesCache = null;
+  recoveredOrderSummaries.clear();
 }
 
 async function readOrderForList(summary: SinglePassOrderSummary): Promise<SinglePassOrder | null> {
@@ -632,7 +699,7 @@ export async function listAllOrders(limit = 500): Promise<SinglePassOrder[]> {
   const summaries = await listAllOrderSummaries();
   const orders = await mapWithConcurrency(
     summaries.slice(0, limit),
-    16,
+    32,
     (s) => readOrderForList(s),
   );
   return orders
@@ -807,6 +874,8 @@ export async function purgePreNov1OrdersFromStore(): Promise<{
 }
 
 const MAX_INDEXED_CARTS = 500;
+const CARTS_INDEX_CACHE_TTL_MS = 5_000;
+let cartsIndexCache: { at: number; carts: AbandonedCartRecord[] } | null = null;
 
 export function sanitizeCartSessionId(raw: unknown): string | null {
   if (typeof raw !== 'string') return null;
@@ -873,11 +942,15 @@ async function upsertCartIndex(record: AbandonedCartRecord): Promise<void> {
     filtered.unshift(record);
   }
   filtered.sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+  const capped = filtered.slice(0, MAX_INDEXED_CARTS);
   await writePrivateJson(CARTS_INDEX_PATH, {
     version: 1 as const,
     updatedAt: new Date().toISOString(),
-    carts: filtered.slice(0, MAX_INDEXED_CARTS),
+    carts: capped,
   });
+  if (singlePassBlobConfigured()) {
+    cartsIndexCache = { at: Date.now(), carts: capped };
+  }
 }
 
 async function removeFromCartIndex(cartSessionId: string): Promise<void> {
@@ -890,6 +963,9 @@ async function removeFromCartIndex(cartSessionId: string): Promise<void> {
     updatedAt: new Date().toISOString(),
     carts: filtered,
   });
+  if (singlePassBlobConfigured()) {
+    cartsIndexCache = { at: Date.now(), carts: filtered };
+  }
 }
 
 export async function upsertCartDraft(draft: AbandonedCartRecord): Promise<AbandonedCartRecord> {
@@ -991,6 +1067,13 @@ export async function deleteCartDraftById(cartSessionId: string): Promise<boolea
 }
 
 export async function listAllCartDrafts(limit = 250): Promise<AbandonedCartRecord[]> {
+  if (
+    singlePassBlobConfigured() &&
+    cartsIndexCache &&
+    Date.now() - cartsIndexCache.at < CARTS_INDEX_CACHE_TTL_MS
+  ) {
+    return cartsIndexCache.carts.slice(0, limit);
+  }
   const indexed = await readPrivateJson<CartsIndexDoc>(CARTS_INDEX_PATH);
   const byId = new Map<string, AbandonedCartRecord>();
   if (indexed?.carts) {
@@ -1034,9 +1117,11 @@ export async function listAllCartDrafts(limit = 250): Promise<AbandonedCartRecor
     } catch {}
   }
 
-  return Array.from(byId.values())
-    .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
-    .slice(0, limit);
+  const sorted = Array.from(byId.values()).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+  if (singlePassBlobConfigured()) {
+    cartsIndexCache = { at: Date.now(), carts: sorted };
+  }
+  return sorted.slice(0, limit);
 }
 
 export async function readIndexedOrderSummariesOnly(): Promise<SinglePassOrderSummary[]> {

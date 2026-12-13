@@ -38,11 +38,19 @@ const FULL_TICKET_DINNER_TABLE_RE =
 const RESERVATION_ONLY_ITEM_RE =
   /\b(?:(?:booking|concierge|reservation|service|agency)\s*fee|servizio\s+(?:di\s+)?concierg(?:e|erie)?(?:\s*(?:&|e)\s*booking)?|quota\s+(?:di\s+)?prenotazione|solo\s+prenotazione|tavolo\s+d['’]appoggio|prenotazione\s+(?:aperitivo|cena|ristorante|tavolo)|(?:table|dinner|aperitivo|restaurant|vip\s+table|guest\s*list)\s+(?:reservation|booking)|pay(?:ment)?\s+at\s+(?:the\s+)?(?:venue|club|restaurant|table|door)|pagamento\s+(?:al\s+locale|in\s+loco|al\s+tavolo|alla\s+cassa))\b/i;
 
+const ONLINE_FEE_ONLY_META_RE =
+  /online\s+pagat[ea]\s+solo\s+l[ea]\s+fee|only\s+(?:the\s+)?fees?\s+paid\s+online|(?:budget|cena|tavolo|dinner|table)[^.]{0,90}\bda\s+pagare\s+al\s+locale\b/i;
+
 /**
  * Riconosce gli ordini in cui dobbiamo solo fare la prenotazione al locale (avendo incassato
  * unicamente booking/concierge fee, senza biglietti, cena completa o tavolo completo).
  */
 export function isReservationOnlyOrder(order: SinglePassOrder): boolean {
+  const explicitCost = order.fulfillment?.supplierCostCents;
+  if (typeof explicitCost === 'number' && Number.isFinite(explicitCost) && explicitCost > 0) {
+    return false;
+  }
+
   const mode = order.fulfillment?.workMode;
   if (mode === 'solo_prenotazione') return true;
   if (mode === 'acquisto_completo') return false;
@@ -65,6 +73,13 @@ export function isReservationOnlyOrder(order: SinglePassOrder): boolean {
     return false;
   }
 
+  // Se l'ordine esterno ha già `subtotalBaseCents === 0` e `feeCents > 0` (tutte le righe Stripe erano fee,
+  // es. Luboš Garabik «CENA 2 + TAVOLO GOLD» con sole fee pagate online), è puro guadagno a 0 € verso il locale
+  // anche se il titolo cita il tavolo Gold/Silver/Bronze da pagare in loco.
+  if (order.subtotalBaseCents === 0 && order.feeCents > 0) {
+    return true;
+  }
+
   const combinedText = [
     meta.evento || '',
     meta.prodotto || '',
@@ -73,7 +88,15 @@ export function isReservationOnlyOrder(order: SinglePassOrder): boolean {
     ...order.items.map((i) => `${i.title} ${i.venueName}`),
   ].join(' ');
 
-  if (HOLIDAY_OR_FULL_EVENT_RE.test(combinedText) || FULL_TICKET_DINNER_TABLE_RE.test(combinedText)) {
+  if (HOLIDAY_OR_FULL_EVENT_RE.test(combinedText)) {
+    return false;
+  }
+
+  if (ONLINE_FEE_ONLY_META_RE.test(meta.prenotazione_da_fare || '') || ONLINE_FEE_ONLY_META_RE.test(combinedText)) {
+    return true;
+  }
+
+  if (FULL_TICKET_DINNER_TABLE_RE.test(combinedText)) {
     return false;
   }
 

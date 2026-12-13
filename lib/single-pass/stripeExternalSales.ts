@@ -125,9 +125,17 @@ export type StripePaymentLinkLike = {
   line_items?: { data?: StripeLineItemLike[] } | null;
 };
 
-// 4 dic 2026 + 13 dic 2026: righe fee/prenotazione («Booking fee», «Reservation fee», «Fee cena», «Fee tavolo post cena», «Quota prenotazione») vanno sempre in feeCents e mai nella quota locale.
+// 4 dic 2026 + 13 dic 2026: righe fee/prenotazione («Booking fee», «Reservation fee», «Fee cena», «Fee tavolo post cena», «Prenotazione cena (30 € a persona)», nota fissa `nota_fee.py`) vanno sempre in feeCents e mai nella quota locale.
 const FEE_LINE_RE =
   /concierg|(?:booking|reservation|transaction|service|agency)\s*fee|servizio\s+di\s+concierg|commission|\bfee\s+(?:per\s+|di\s+|for\s+)?(?:la\s+|il\s+)?(?:cena|tavolo|post\s*cena|prenotazione|ingresso|lista|dinner|table|after\s*dinner|reservation|booking)\b|\b(?:cena|tavolo|prenotazione|dinner|table)\s+fee\b|\bquota\s+(?:di\s+)?prenotazione\b/i;
+const PURE_FEE_DISCLAIMER_RE =
+  /\bneither\s+a\s+deposit\s+nor\s+credit\b|\bnon\s+costituisce\s+un\s+acconto\s+n[eé]\s+un\s+credito\b|\bnie\s+je\s+z[aá]lohou\s+ani\s+kreditom\b/i;
+const RESERVATION_FEE_ROW_RE =
+  /\bprenotazione\s+(?:cena|tavolo|aperitivo|ristorante|lista)\b|\b(?:dinner|table|aperitivo|restaurant)\s+(?:reservation|booking)\b/i;
+const VENUE_SPEND_ROW_RE =
+  /\b(?:cenone|gran\s+gal[aà]|spending\s+budget|minimum\s+spend(?:ing)?|bottigli[ae]|bottles?|bigliett[oi]|tickets?)\b/i;
+const HOLIDAY_META_RE =
+  /\b(?:capodanno|31\s*[/.-]\s*12|new\s*year|\bnye\b|silvester|r[eé]veillon|nochevieja|natale|25\s*[/.-]\s*12|christmas)\b/i;
 const LANGUAGE_CODE_RE = /^[a-z]{2}(?:-[a-z]{2})?$/i;
 
 const LANGUAGE_NAMES: Record<string, string> = {
@@ -331,17 +339,29 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
     parseEventDateToIso(eventName, new Date((createdSec || Date.now() / 1000) * 1000));
   const guests = Number.parseInt(metadata.persone || '', 10);
 
+  const isHolidayMeta =
+    metadata.capodanno === 'true' ||
+    eventDate === '2026-12-31' ||
+    HOLIDAY_META_RE.test(`${eventName} ${metadata.data_evento || ''}`);
+
   const items: SinglePassOrderItem[] = [];
   let baseCents = 0;
   let feeCents = 0;
   rawLines.forEach((line, idx) => {
     const name = lineName(line);
+    const rawDesc = (line.description || '').trim();
     const eur = lineEur[idx] || 0;
-    if (FEE_LINE_RE.test(name)) {
+    const qty = Math.max(1, line.quantity || 1);
+    const unitEur = Math.round(eur / qty);
+    const isReservationFeeRow =
+      !isHolidayMeta &&
+      unitEur <= 10_000 &&
+      RESERVATION_FEE_ROW_RE.test(name) &&
+      !VENUE_SPEND_ROW_RE.test(name);
+    if (FEE_LINE_RE.test(name) || PURE_FEE_DISCLAIMER_RE.test(rawDesc) || isReservationFeeRow) {
       feeCents += eur;
       return;
     }
-    const qty = Math.max(1, line.quantity || 1);
     baseCents += eur;
     items.push({
       skuId: `stripe-line-${idx + 1}`,

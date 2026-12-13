@@ -1,7 +1,9 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState, type ComponentType } from 'react';
+import { usePathname } from 'next/navigation';
 import { Search } from 'lucide-react';
+import { isInternalAdminPath } from './HidePublicSiteChrome';
 
 type LoadedSearchProps = {
   currentLocale: string;
@@ -58,18 +60,22 @@ function loadGlobalSearchModule() {
 }
 
 export default function GlobalSearchLazy({ currentLocale }: { currentLocale: string }) {
+  const pathname = usePathname();
+  const isAdmin = isInternalAdminPath(pathname);
   const [LoadedSearch, setLoadedSearch] = useState<ComponentType<LoadedSearchProps> | null>(null);
   const [activated, setActivated] = useState(false);
   const activatingRef = useRef(false);
 
   const warmModule = useCallback(() => {
+    if (isAdmin) return;
     loadGlobalSearchModule().catch(() => {
       cachedSearchPromise = null;
     });
-  }, []);
+  }, [isAdmin]);
 
   const activateAndOpen = useCallback(() => {
-    if (activatingRef.current) return;
+    if (isAdmin || activatingRef.current) return;
+    if (typeof window !== 'undefined' && isInternalAdminPath(window.location.pathname)) return;
     activatingRef.current = true;
     loadGlobalSearchModule()
       .then((mod) => {
@@ -80,16 +86,18 @@ export default function GlobalSearchLazy({ currentLocale }: { currentLocale: str
         cachedSearchPromise = null;
         activatingRef.current = false;
       });
-  }, []);
+  }, [isAdmin]);
 
   useEffect(() => {
-    if (activated) return;
+    if (isAdmin || activated) return;
+    if (isInternalAdminPath(window.location.pathname)) return;
     const urlQuery = new URLSearchParams(window.location.search).get('q')?.trim() || '';
     if (urlQuery) {
       activateAndOpen();
       return;
     }
     const onKeyDown = (e: KeyboardEvent) => {
+      if (isInternalAdminPath(window.location.pathname)) return;
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
         activateAndOpen();
@@ -97,7 +105,9 @@ export default function GlobalSearchLazy({ currentLocale }: { currentLocale: str
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [activated, activateAndOpen]);
+  }, [isAdmin, activated, activateAndOpen]);
+
+  if (isAdmin) return null;
 
   if (activated && LoadedSearch) {
     return <LoadedSearch currentLocale={currentLocale} initialOpen={true} />;
