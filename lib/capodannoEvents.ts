@@ -26,6 +26,10 @@ import {
   SOCIAL_TABLE_DUO_CURATED_SLUGS,
   SOLO_TRAVELER_CURATED_SLUGS,
 } from './capodanno/expansion4Segments35';
+import {
+  SINGLE_OVER_40_50_CURATED_SLUGS,
+  SINGLE_OVER_40_50_META_35,
+} from './capodanno/singleOver4050Cat35';
 
 export {
   CAPODANNO_HEAD_12_SLUGS,
@@ -47,6 +51,7 @@ export type CapodannoCategory =
 export type CapodannoSubCategorySlug =
   | 'capodanno-solo-traveler-milano'
   | 'capodanno-single-milano'
+  | 'capodanno-single-over-40-50-milano'
   | 'capodanno-luna-di-miele-milano'
   | 'capodanno-social-table-milano'
   | 'capodanno-rooftop-milano'
@@ -174,8 +179,8 @@ const RAW_CAPODANNO_CATEGORY_PAGES: readonly CapodannoCategoryPageDef[] = [
     titleEn: 'New Year’s Eve 2027 Milan & Lombardy: All __OPEN_COUNT__ Club, Rooftop, Dinner Show, Theatre, Special & Public Square Events',
     subtitleIt: 'Il catalogo completo con filtri interattivi per tipologia di locale, target (coppie, single, famiglie, over 30/40), genere musicale, quartiere e fascia di prezzo.',
     subtitleEn: 'The complete directory with interactive filters by venue type, target crowd (couples, singles, families, 30+ adults), music genre, district, and budget.',
-    quickAnswerIt: 'Usa i filtri interattivi o scegli una delle 19 pagine categoria dedicate per confrontare i __OPEN_COUNT__ eventi aperti di Capodanno 2027 tra Milano, Alpi, Lago di Garda, Brescia, Bergamo e Lombardia: dai 4 percorsi su misura (1. Solo Traveler, 2. Single con Tavoli Condivisi Cena e Serata, 3. Luna di Miele tra Milano, Montagna, Brescia e Bergamo, 4. Social Table in 2 per Amici e Coppie) fino a Rooftop panoramici, Discoteche, Locali con Cenone Cantato e Famiglie (Carlsberg Øl Milano 75€ adulti · 40€ bambini fino a 12 anni), Teatri (Manzoni, Carcano, Scala), Hotel 5★ e Ville, Speakeasy, Terme e Baita in Motoslitta.',
-    quickAnswerEn: 'Use our interactive filters or browse 19 dedicated category pages across __OPEN_COUNT__ open New Year’s Eve 2027 events in Milan, the Alps, Lake Garda, Brescia, Bergamo, and Lombardy: starting with 4 tailored paths (1. Solo Travelers, 2. Singles Shared Dinner & VIP Tables, 3. Honeymoon Private Tables across Milan, Alps, Brescia & Bergamo, 4. Duo Social Tables for Pairs of Friends & Couples), plus Panoramic Rooftops, Nightclubs, Singing Dinner Shows & Family NYE (Carlsberg Øl Milan €75 adults · €40 kids up to 12), Theatres (Manzoni, Carcano, La Scala), 5★ Hotels & Villas, Speakeasies, Thermal Spas & Snowmobile Chalets.',
+    quickAnswerIt: 'Usa i filtri interattivi o scegli una delle 20 pagine categoria dedicate per confrontare i __OPEN_COUNT__ eventi aperti di Capodanno 2027 tra Milano, Alpi, Lago di Garda, Brescia, Bergamo e Lombardia: dai 4 percorsi su misura (1. Solo Traveler, 2. Single con Tavoli Condivisi Cena e Serata, 3. Luna di Miele tra Milano, Montagna, Brescia e Bergamo, 4. Social Table in 2 per Amici e Coppie) fino a Rooftop panoramici, Discoteche, Locali con Cenone Cantato e Famiglie (Carlsberg Øl Milano 75€ adulti · 40€ bambini fino a 12 anni), Teatri (Manzoni, Carcano, Scala), Hotel 5★ e Ville, Speakeasy, Terme e Baita in Motoslitta.',
+    quickAnswerEn: 'Use our interactive filters or browse 20 dedicated category pages across __OPEN_COUNT__ open New Year’s Eve 2027 events in Milan, the Alps, Lake Garda, Brescia, Bergamo, and Lombardy: starting with 4 tailored paths (1. Solo Travelers, 2. Singles Shared Dinner & VIP Tables, 3. Honeymoon Private Tables across Milan, Alps, Brescia & Bergamo, 4. Duo Social Tables for Pairs of Friends & Couples), plus Panoramic Rooftops, Nightclubs, Singing Dinner Shows & Family NYE (Carlsberg Øl Milan €75 adults · €40 kids up to 12), Theatres (Manzoni, Carcano, La Scala), 5★ Hotels & Villas, Speakeasies, Thermal Spas & Snowmobile Chalets.',
   },
   {
     slug: 'capodanno-solo-traveler-milano',
@@ -206,6 +211,21 @@ const RAW_CAPODANNO_CATEGORY_PAGES: readonly CapodannoCategoryPageDef[] = [
     subtitleEn: EXPANSION_SEEDS_35.en.singleSub,
     quickAnswerIt: `${EXPANSION_SEEDS_35.it.singleDinnerBody} ${EXPANSION_SEEDS_35.it.singleNightBody}`,
     quickAnswerEn: `${EXPANSION_SEEDS_35.en.singleDinnerBody} ${EXPANSION_SEEDS_35.en.singleNightBody}`,
+  },
+  {
+    slug: 'capodanno-single-over-40-50-milano',
+    path: '/events/capodanno-single-over-40-50-milano',
+    group: 'target',
+    badgeIt: SINGLE_OVER_40_50_META_35.it.badge,
+    badgeEn: SINGLE_OVER_40_50_META_35.en.badge,
+    shortLabelIt: SINGLE_OVER_40_50_META_35.it.shortLabel,
+    shortLabelEn: SINGLE_OVER_40_50_META_35.en.shortLabel,
+    titleIt: SINGLE_OVER_40_50_META_35.it.h1,
+    titleEn: SINGLE_OVER_40_50_META_35.en.h1,
+    subtitleIt: SINGLE_OVER_40_50_META_35.it.subtitle,
+    subtitleEn: SINGLE_OVER_40_50_META_35.en.subtitle,
+    quickAnswerIt: SINGLE_OVER_40_50_META_35.it.quickAnswer,
+    quickAnswerEn: SINGLE_OVER_40_50_META_35.en.quickAnswer,
   },
   {
     slug: 'capodanno-luna-di-miele-milano',
@@ -1401,6 +1421,9 @@ const UNSORTED_CAPODANNO_EVENTS: CapodannoEventItem[] = SEEDS.map((rawSeed: any[
         (rawClassified.formulas.includes('cenone') || rawClassified.formulas.includes('tavolo-vip')))
     ) {
       augmentedSubs.add('capodanno-social-table-milano');
+    }
+    if (SINGLE_OVER_40_50_CURATED_SLUGS.has(slug)) {
+      augmentedSubs.add('capodanno-single-over-40-50-milano');
     }
   }
   const classified = {

@@ -1,3 +1,4 @@
+import { getSingleOver4050CatMeta35 } from '@/lib/capodanno/singleOver4050Cat35';
 import { translateCapodannoHoursText35 } from './hoursText35';
 import { SITE_CONTACT } from '@/config/contact';
 import type {
@@ -1256,20 +1257,24 @@ export function getWords35(locale: string): LocaleWords35 {
   const exp = getExpansionSeed35(code);
   return {
     ...base,
-    tocCategoriesTpl: base.tocCategoriesTpl.replace(/16/g, '19'),
-    categoryBoxHeading: base.categoryBoxHeading.replace(/16/g, '19'),
-    categoryBoxEyebrow: base.categoryBoxEyebrow.replace(/16/g, '19'),
+    tocCategoriesTpl: base.tocCategoriesTpl.replace(/16/g, '20'),
+    categoryBoxHeading: base.categoryBoxHeading.replace(/16/g, '20'),
+    categoryBoxEyebrow: base.categoryBoxEyebrow.replace(/16/g, '20'),
     cats: {
       ...base.cats,
       'capodanno-solo-traveler-milano': { label: exp.soloShort, badge: exp.soloBadge },
       'capodanno-single-milano': { label: exp.singleShort, badge: exp.singleBadge },
       'capodanno-luna-di-miele-milano': { label: exp.honeyShort, badge: exp.honeyBadge },
       'capodanno-social-table-milano': { label: exp.socialShort, badge: exp.socialBadge },
+      'capodanno-single-over-40-50-milano': { label: getSingleOver4050CatMeta35(code).shortLabel, badge: getSingleOver4050CatMeta35(code).badge },
     },
   };
 }
 
 export function getCapodannoCategoryBadge35(slug: string, locale: string, fallbackIt: string, fallbackEn: string): string {
+  if (slug === 'capodanno-single-over-40-50-milano') {
+    return getSingleOver4050CatMeta35(locale).badge;
+  }
   if (isPriority4NyeSegment(slug)) {
     return getPriority4SegmentMeta35(slug, locale).badge;
   }
@@ -1280,6 +1285,9 @@ export function getCapodannoCategoryBadge35(slug: string, locale: string, fallba
 }
 
 export function getCapodannoCategoryShortLabel35(slug: string, locale: string, fallbackIt: string, fallbackEn: string): string {
+  if (slug === 'capodanno-single-over-40-50-milano') {
+    return getSingleOver4050CatMeta35(locale).shortLabel;
+  }
   if (isPriority4NyeSegment(slug)) {
     return getPriority4SegmentMeta35(slug, locale).shortLabel;
   }
@@ -1294,6 +1302,9 @@ export function getCapodannoCategoryQuickAnswer35(
   locale: string,
   eventsCount: number,
 ): string {
+  if (pageDef.slug === 'capodanno-single-over-40-50-milano') {
+    return getSingleOver4050CatMeta35(locale).quickAnswer;
+  }
   if (isPriority4NyeSegment(pageDef.slug)) {
     return getPriority4SegmentMeta35(pageDef.slug, locale).quickAnswer;
   }

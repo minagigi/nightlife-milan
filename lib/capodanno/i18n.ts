@@ -1,3 +1,4 @@
+import { getSingleOver4050CatMeta35 } from '@/lib/capodanno/singleOver4050Cat35';
 import { capodannoNavigation } from '@/lib/capodanno/routes';
 import {
   getRepvblicNyeContent,
@@ -297,7 +298,7 @@ export function getCapodannoUiCopy(locale: string): CapodannoUiCopy {
       eventsBreadcrumb: 'Eventi',
       verifiedEventsLabel: 'EVENTI VERIFICATI',
       tocTitle: 'Indice dei Contenuti della Pagina',
-      tocCategories: '1. Le 19 Categorie di Capodanno 2027',
+      tocCategories: '1. Le 20 Categorie di Capodanno 2027',
       tocFilter: '2. Filtro Rapido per Target, Musica e Budget',
       tocCatalog: '3. Schede Locali, Prezzi e Formule',
       tocTable: '4. Tabella Comparativa Prezzi e Orari',
@@ -395,7 +396,7 @@ export function getCapodannoUiCopy(locale: string): CapodannoUiCopy {
       eventsBreadcrumb: 'Eventos',
       verifiedEventsLabel: 'EVENTOS VERIFICADOS',
       tocTitle: 'Índice de Contenidos de la Página',
-      tocCategories: '1. Las 19 Categorías de Nochevieja 2027',
+      tocCategories: '1. Las 20 Categorías de Nochevieja 2027',
       tocFilter: '2. Filtro Interactivo por Público, Música y Presupuesto',
       tocCatalog: '3. Catálogo de Locales, Cenas y Mesas VIP',
       tocTable: '4. Tabla Comparativa de Precios y Horarios',
@@ -434,7 +435,7 @@ export function getCapodannoUiCopy(locale: string): CapodannoUiCopy {
       eventsBreadcrumb: 'Événements',
       verifiedEventsLabel: 'ÉVÉNEMENTS VÉRIFIÉS',
       tocTitle: 'Sommaire de la Page',
-      tocCategories: '1. Les 19 Catégories du Nouvel An 2027',
+      tocCategories: '1. Les 20 Catégories du Nouvel An 2027',
       tocFilter: '2. Filtre Interactif par Public, Musique et Budget',
       tocCatalog: '3. Catalogue des Clubs, Rooftops et Dîners',
       tocTable: '4. Tableau Comparatif des Tarifs et Horaires',
@@ -484,7 +485,7 @@ export function getCapodannoUiCopy(locale: string): CapodannoUiCopy {
       tocBooking: '3. Direktbuchung über WhatsApp Concierge & Kontakt',
       tocRelated: '6. Weitere Silvester-Events in dieser Kategorie',
       quickGuideLabel: 'Kurzübersicht & Preise',
-      categoryBoxEyebrow: 'SILVESTER 2027 THEMEN-GUIDES (19 KATEGORIEN)',
+      categoryBoxEyebrow: 'SILVESTER 2027 THEMEN-GUIDES (20 KATEGORIEN)',
       categoryBoxHeading: 'Nach Kategorie wählen: Rooftop-Terrassen, Clubs, Galadinner, Paare, Singles, Familien, Ü30/Ü40 oder Budget',
       filterEyebrow: 'INTERAKTIVER SILVESTER-FILTER',
       filterHeadingPrefix: 'Silvester-Events nach Wunsch filtern',
@@ -523,7 +524,7 @@ export function getCapodannoUiCopy(locale: string): CapodannoUiCopy {
       tocBooking: '3. Reserva Direta por WhatsApp e Contactos',
       tocRelated: '6. Outros Eventos de Réveillon Relacionados',
       quickGuideLabel: 'Guia Rápido e Preços',
-      categoryBoxEyebrow: 'GUIAS DE CATEGORIA RÉVEILLON 2027 (19 TEMAS)',
+      categoryBoxEyebrow: 'GUIAS DE CATEGORIA RÉVEILLON 2027 (20 TEMAS)',
       categoryBoxHeading: 'Escolha por Categoria: Rooftops, Discotecas, Ceias de Gala, Casais, Solteiros, Famílias, +30/+40 ou Preço',
       filterEyebrow: 'FILTRO INTERATIVO DE EVENTOS',
       filterHeadingPrefix: 'Filtre os Eventos à sua Medida',
@@ -603,6 +604,9 @@ export function getCapodannoLocalizedCategorySeoTitle(
   locale: string,
   eventsCount: number,
 ): string {
+  if (pageDef.slug === 'capodanno-single-over-40-50-milano') {
+    return getSingleOver4050CatMeta35(locale).seoTitle;
+  }
   if (isPriority4NyeSegment(pageDef.slug)) {
     return getPriority4SegmentMeta35(pageDef.slug, locale).seoTitle;
   }
@@ -614,6 +618,9 @@ export function getCapodannoLocalizedCategoryTitle(
   locale: string,
   eventsCount: number,
 ): string {
+  if (pageDef.slug === 'capodanno-single-over-40-50-milano') {
+    return getSingleOver4050CatMeta35(locale).h1;
+  }
   if (isPriority4NyeSegment(pageDef.slug)) {
     return getPriority4SegmentMeta35(pageDef.slug, locale).h1;
   }
@@ -635,6 +642,9 @@ export function getCapodannoLocalizedCategorySubtitle(
   locale: string,
   eventsCount: number,
 ): string {
+  if (pageDef.slug === 'capodanno-single-over-40-50-milano') {
+    return getSingleOver4050CatMeta35(locale).subtitle;
+  }
   if (isPriority4NyeSegment(pageDef.slug)) {
     return getPriority4SegmentMeta35(pageDef.slug, locale).subtitle;
   }

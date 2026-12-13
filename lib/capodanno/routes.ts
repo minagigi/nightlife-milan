@@ -5,6 +5,7 @@ import {
   isTemporarilyHiddenCapodannoSlug,
 } from '@/lib/temporarilyHiddenVenues';
 import { EXPANSION_SEEDS_35 } from '@/lib/capodanno/expansion4Seeds35';
+import { SINGLE_OVER_40_50_META_35 } from '@/lib/capodanno/singleOver4050Cat35';
 
 const ORTHODOX_NYE_ROUTE_SLUGS_35: Readonly<Record<LocaleCode, string>> = {
   en: 'orthodox-new-year-justme-milan-2027',
@@ -86,6 +87,7 @@ export const CAPODANNO_CATEGORY_IDS: readonly string[] = [
   'capodanno-2027',
   'capodanno-solo-traveler-milano',
   'capodanno-single-milano',
+  'capodanno-single-over-40-50-milano',
   'capodanno-luna-di-miele-milano',
   'capodanno-social-table-milano',
   'capodanno-rooftop-milano',
@@ -1000,6 +1002,7 @@ export const CAPODANNO_NAVIGATION: Readonly<Record<LocaleCode, CapodannoLocaleNa
           'capodanno-solo-traveler-milano': exp.slugSolo,
           'capodanno-luna-di-miele-milano': exp.slugHoneymoon,
           'capodanno-social-table-milano': exp.slugSocial,
+          'capodanno-single-over-40-50-milano': (SINGLE_OVER_40_50_META_35[code] || SINGLE_OVER_40_50_META_35.en).slug,
         },
       },
     ];

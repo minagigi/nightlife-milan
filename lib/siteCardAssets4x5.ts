@@ -568,6 +568,7 @@ const CAPODANNO_CATEGORY_POSTER_4X5: Readonly<Record<string, string>> = {
   'capodanno-hotel-5-stelle-ville-castelli': '/images/events/cards-4x5/capodanno-categories/capodanno-hotel-5-stelle-ville-castelli.webp',
   'capodanno-coppie-romantico-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-coppie-romantico-milano.webp',
   'capodanno-single-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-single-milano.webp',
+  'capodanno-single-over-40-50-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-single-over-40-50-milano.webp',
   'capodanno-over-30-40-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-over-30-40-milano.webp',
   'capodanno-techno-elettronica-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-techno-elettronica-milano.webp',
   'capodanno-latino-reggaeton-hiphop-milano': '/images/events/cards-4x5/capodanno-categories/capodanno-latino-reggaeton-hiphop-milano.webp',

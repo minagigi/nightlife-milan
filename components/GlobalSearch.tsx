@@ -961,7 +961,7 @@ const CAPODANNO_CATEGORIES_QUICK = [
   {
     id: 'capodanno-2027',
     label: { it: 'Tutti i 129 Eventi Capodanno 2027', en: 'All 129 NYE 2027 Events' },
-    badge: { it: 'Catalogo Master (19 Categorie)', en: 'Master Catalog (19 Categories)' },
+    badge: { it: 'Catalogo Master (20 Categorie)', en: 'Master Catalog (20 Categories)' },
     terms: 'capodanno 2027 milano lombardia tutti 129 eventi new years eve',
   },
   {
@@ -975,6 +975,12 @@ const CAPODANNO_CATEGORIES_QUICK = [
     label: { it: 'Capodanno per Single (Tavoli Condivisi Cena & VIP)', en: 'Singles NYE Milan (Shared Dinner & VIP Tables)' },
     badge: { it: '2 · SINGLE · Tavoli Condivisi per Fascia d’Età', en: '2 · SINGLES · Age-Matched Shared Tables' },
     terms: 'capodanno single milano tavoli condivisi cena cantata cenone tavolo vip serata conoscere gente fascia eta',
+  },
+  {
+    id: 'capodanno-single-over-40-50-milano',
+    label: { it: 'Capodanno Single Over 40 & Over 50 (Tavoli per Età)', en: 'Singles Over 40 & Over 50 NYE (Age-Matched Tables)' },
+    badge: { it: '5 · SINGLE 40+ & 50+ · Tavoli Condivisi & Revival', en: '5 · SINGLES 40+ & 50+ · Shared Tables & Revival' },
+    terms: 'capodanno single over 40 over 50 milano 2027 tavoli condivisi per eta revival 80 90 55 milano bobino just me',
   },
   {
     id: 'capodanno-luna-di-miele-milano',

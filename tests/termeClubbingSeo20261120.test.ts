@@ -113,7 +113,7 @@ test('Terme di Sirmione confirms 198 EUR, non-partner status, JustMe Garda Lake 
 });
 
 test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections, >= 18 H3, 0 inner H2, 6 FAQs, clean limits & images <= 300 KB across all 35 locales', () => {
-  const expectedActiveGuides = 173 - getTemporarilyHiddenGuideIds().size;
+  const expectedActiveGuides = 181 - getTemporarilyHiddenGuideIds().size;
   assert.equal(mockGuides.length, expectedActiveGuides, `Expected ${expectedActiveGuides} total active guides, got ${mockGuides.length}`);
 
   for (const id of ([
@@ -205,6 +205,14 @@ test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections,
     'g-171',
     'g-172',
     'g-173',
+    'g-174',
+    'g-175',
+    'g-176',
+    'g-177',
+    'g-178',
+    'g-179',
+    'g-180',
+    'g-181',
   ] as const).filter((id) => !isTemporarilyHiddenGuideId(id))) {
     const guide = mockGuides.find((g) => g.id === id);
     assert.ok(guide, `Missing guide ${id}`);
@@ -260,7 +268,10 @@ test('GSC Pillar & Upgraded Guides in mockGuides: >= 2,000 words, 6 H2 sections,
       assert.ok(h3Count >= 18, `${id} (${loc}) expected >= 18 <h3>, got ${h3Count}`);
       assert.ok(tableCount >= 2, `${id} (${loc}) expected >= 2 <table> elements, got ${tableCount}`);
 
-      const plainWords = stripTags(bodyParts.join(' ')).split(/\s+/).filter(Boolean).length;
+      const plainText = stripTags(bodyParts.join(' '));
+      const hanChars = (plainText.match(/[\u4e00-\u9fff]/g) || []).length;
+      // Cinese senza spazi artificiali: 1 parola ~ 1,5 caratteri han (12 dic 2026)
+      const plainWords = plainText.replace(/[\u4e00-\u9fff]+/g, ' ').split(/\s+/).filter(Boolean).length + Math.round(hanChars / 1.5);
       assert.ok(plainWords >= 2000, `${id} (${loc}) word count ${plainWords} < 2,000`);
 
       const allRaw = [title, excerpt, ...bodyParts].join(' ');
@@ -502,6 +513,14 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     'g-171',
     'g-172',
     'g-173',
+    'g-174',
+    'g-175',
+    'g-176',
+    'g-177',
+    'g-178',
+    'g-179',
+    'g-180',
+    'g-181',
   ] as const) {
     const hero = GUIDE_HERO_IMAGES_114[gid];
     const inlines = GUIDE_INLINE_IMAGES_114[gid] || [];

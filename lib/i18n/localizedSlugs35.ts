@@ -2534,6 +2534,7 @@ const NYE_CAT_STEM_MATCHERS: ReadonlyArray<readonly [RegExp, string]> = [
   [/(?:^|-)(?:hotel-5|ville-castelli|villas-castles|luxury-hotel|castell|villa)(?:-|$)/i, 'capodanno-hotel-5-stelle-ville-castelli'],
   [/(?:^|-)(?:cenone|gala-dinner|dinner-show|cena)(?:-|$)/i, 'capodanno-locali-cenone-milano'],
   [/(?:^|-)(?:coppie|couples|romantic)(?:-|$)/i, 'capodanno-coppie-romantico-milano'],
+  [/(?:single|singles|solter|celibat|odinok|bekar|danshen|azab|singl|singur|neobvarz|samc|nezadan|vallalis|sinku|egyedul|brivaj|vienisi|samsk|einhleyp|vilnyh|beqar|slobodn).*(?:40|50)|(?:40|50).*(?:single|singles|solter|celibat|odinok|bekar|danshen|azab|singl|singur|neobvarz|samc|nezadan|vallalis|sinku|egyedul|brivaj|vienisi|samsk|einhleyp|vilnyh|beqar|slobodn)/i, 'capodanno-single-over-40-50-milano'],
   [/(?:^|-)(?:single|singles|solter)(?:-|$)/i, 'capodanno-single-milano'],
   [/(?:^|-)(?:famigli|family|bambini|kids)(?:-|$)/i, 'capodanno-famiglie-bambini-milano'],
   [/(?:^|-)(?:over-30|over-40|30-40)(?:-|$)/i, 'capodanno-over-30-40-milano'],

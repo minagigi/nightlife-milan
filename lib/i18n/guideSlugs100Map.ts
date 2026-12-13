@@ -5884,6 +5884,302 @@ export const GUIDE_100_SLUGS_MAP: Record<string, Record<LocaleCode, string>> = {
     "sr": "nova-godina-monca-autodrom-brijanca-2027-gala-vecera-klubovi-vodic-rs",
     "bs": "nova-godina-monza-autodrom-brianza-2027-gala-vecera-klubovi-vodic-ba",
     "mk": "nova-godina-monca-avtodrom-brijanca-2027-gala-vecera-klubovi-vodic"
+  },
+  "g-174": {
+      "en": "milan-singles-over-40-over-50-dinner-tables-guide-2027",
+      "it": "guida-capodanno-single-over-40-over-50-milano-lombardia-2027",
+      "es": "guia-nochevieja-singles-over-40-50-milano-2027",
+      "fr": "guide-reveillon-singles-over-40-50-milano-2027",
+      "de": "ratgeber-silvester-singles-over-40-50-milano-2027",
+      "pt": "guia-reveillon-singles-over-40-50-milano-2027",
+      "nl": "gids-oud-en-nieuw-singles-over-40-50-milano-2027",
+      "ru": "gid-novyj-god-singles-over-40-50-milano-2027",
+      "tr": "rehber-yilbasi-singles-over-40-50-milano-2027",
+      "zh": "kuanian-zhinan-singles-over-40-50-milano-2027",
+      "ar": "dalil-ras-al-sana-singles-over-40-50-milano-2027",
+      "pl": "przewodnik-sylwester-singles-over-40-50-milano-2027",
+      "ro": "ghid-revelion-singles-over-40-50-milano-2027",
+      "bg": "gajd-nova-godina-singles-over-40-50-milano-2027",
+      "hr": "vodic-docek-nove-godine-singles-over-40-50-milano-2027",
+      "cs": "pruvodce-silvestr-singles-over-40-50-milano-2027",
+      "da": "guide-nytaarsaften-singles-over-40-50-milano-2027",
+      "et": "teejuht-aastavahetus-singles-over-40-50-milano-2027",
+      "fi": "opas-uusivuosi-singles-over-40-50-milano-2027",
+      "el": "odigos-protochronia-singles-over-40-50-milano-2027",
+      "hu": "utmutato-szilveszter-singles-over-40-50-milano-2027",
+      "ga": "treoir-oiche-chinn-bliana-singles-over-40-50-milano-2027",
+      "lv": "celvedis-vecgada-vakars-singles-over-40-50-milano-2027",
+      "lt": "gidas-naujieji-metai-singles-over-40-50-milano-2027",
+      "mt": "gwida-lejlet-l-ewwel-tas-sena-singles-over-40-50-milano-2027",
+      "sk": "sprievodca-silvester-singles-over-40-50-milano-2027",
+      "sl": "vodnik-silvestrovanje-singles-over-40-50-milano-2027",
+      "sv": "guide-nyarsafton-singles-over-40-50-milano-2027",
+      "no": "guide-nyttarsaften-singles-over-40-50-milano-2027",
+      "is": "handbok-gamlarskvold-singles-over-40-50-milano-2027",
+      "uk": "putivnyk-novyj-rik-singles-over-40-50-milano-2027",
+      "sq": "udhezues-viti-i-ri-singles-over-40-50-milano-2027",
+      "sr": "vodic-nova-godina-singles-over-40-50-milano-2027",
+      "bs": "vodic-docek-nove-godine-ba-singles-over-40-50-milano-2027",
+      "mk": "vodic-nova-godina-mk-singles-over-40-50-milano-2027"
+  },
+  "g-175": {
+      "en": "singles-lake-garda-mountain-thermal-spa-trips-from-milan-2027",
+      "it": "guida-capodanno-single-fuori-milano-lago-garda-montagna-terme-2027",
+      "es": "guia-nochevieja-single-garda-montagna-terme-2027",
+      "fr": "guide-reveillon-single-garda-montagna-terme-2027",
+      "de": "ratgeber-silvester-single-garda-montagna-terme-2027",
+      "pt": "guia-reveillon-single-garda-montagna-terme-2027",
+      "nl": "gids-oud-en-nieuw-single-garda-montagna-terme-2027",
+      "ru": "gid-novyj-god-single-garda-montagna-terme-2027",
+      "tr": "rehber-yilbasi-single-garda-montagna-terme-2027",
+      "zh": "kuanian-zhinan-single-garda-montagna-terme-2027",
+      "ar": "dalil-ras-al-sana-single-garda-montagna-terme-2027",
+      "pl": "przewodnik-sylwester-single-garda-montagna-terme-2027",
+      "ro": "ghid-revelion-single-garda-montagna-terme-2027",
+      "bg": "gajd-nova-godina-single-garda-montagna-terme-2027",
+      "hr": "vodic-docek-nove-godine-single-garda-montagna-terme-2027",
+      "cs": "pruvodce-silvestr-single-garda-montagna-terme-2027",
+      "da": "guide-nytaarsaften-single-garda-montagna-terme-2027",
+      "et": "teejuht-aastavahetus-single-garda-montagna-terme-2027",
+      "fi": "opas-uusivuosi-single-garda-montagna-terme-2027",
+      "el": "odigos-protochronia-single-garda-montagna-terme-2027",
+      "hu": "utmutato-szilveszter-single-garda-montagna-terme-2027",
+      "ga": "treoir-oiche-chinn-bliana-single-garda-montagna-terme-2027",
+      "lv": "celvedis-vecgada-vakars-single-garda-montagna-terme-2027",
+      "lt": "gidas-naujieji-metai-single-garda-montagna-terme-2027",
+      "mt": "gwida-lejlet-l-ewwel-tas-sena-single-garda-montagna-terme-2027",
+      "sk": "sprievodca-silvester-single-garda-montagna-terme-2027",
+      "sl": "vodnik-silvestrovanje-single-garda-montagna-terme-2027",
+      "sv": "guide-nyarsafton-single-garda-montagna-terme-2027",
+      "no": "guide-nyttarsaften-single-garda-montagna-terme-2027",
+      "is": "handbok-gamlarskvold-single-garda-montagna-terme-2027",
+      "uk": "putivnyk-novyj-rik-single-garda-montagna-terme-2027",
+      "sq": "udhezues-viti-i-ri-single-garda-montagna-terme-2027",
+      "sr": "vodic-nova-godina-single-garda-montagna-terme-2027",
+      "bs": "vodic-docek-nove-godine-ba-single-garda-montagna-terme-2027",
+      "mk": "vodic-nova-godina-mk-single-garda-montagna-terme-2027"
+  },
+  "g-176": {
+      "en": "milan-singles-shared-dinner-tables-whatsapp-groups-single-pass-2027",
+      "it": "guida-cenone-feste-capodanno-single-tavoli-condivisi-whatsapp-2027",
+      "es": "guia-nochevieja-cenone-single-tavoli-whatsapp-2027",
+      "fr": "guide-reveillon-cenone-single-tavoli-whatsapp-2027",
+      "de": "ratgeber-silvester-cenone-single-tavoli-whatsapp-2027",
+      "pt": "guia-reveillon-cenone-single-tavoli-whatsapp-2027",
+      "nl": "gids-oud-en-nieuw-cenone-single-tavoli-whatsapp-2027",
+      "ru": "gid-novyj-god-cenone-single-tavoli-whatsapp-2027",
+      "tr": "rehber-yilbasi-cenone-single-tavoli-whatsapp-2027",
+      "zh": "kuanian-zhinan-cenone-single-tavoli-whatsapp-2027",
+      "ar": "dalil-ras-al-sana-cenone-single-tavoli-whatsapp-2027",
+      "pl": "przewodnik-sylwester-cenone-single-tavoli-whatsapp-2027",
+      "ro": "ghid-revelion-cenone-single-tavoli-whatsapp-2027",
+      "bg": "gajd-nova-godina-cenone-single-tavoli-whatsapp-2027",
+      "hr": "vodic-docek-nove-godine-cenone-single-tavoli-whatsapp-2027",
+      "cs": "pruvodce-silvestr-cenone-single-tavoli-whatsapp-2027",
+      "da": "guide-nytaarsaften-cenone-single-tavoli-whatsapp-2027",
+      "et": "teejuht-aastavahetus-cenone-single-tavoli-whatsapp-2027",
+      "fi": "opas-uusivuosi-cenone-single-tavoli-whatsapp-2027",
+      "el": "odigos-protochronia-cenone-single-tavoli-whatsapp-2027",
+      "hu": "utmutato-szilveszter-cenone-single-tavoli-whatsapp-2027",
+      "ga": "treoir-oiche-chinn-bliana-cenone-single-tavoli-whatsapp-2027",
+      "lv": "celvedis-vecgada-vakars-cenone-single-tavoli-whatsapp-2027",
+      "lt": "gidas-naujieji-metai-cenone-single-tavoli-whatsapp-2027",
+      "mt": "gwida-lejlet-l-ewwel-tas-sena-cenone-single-tavoli-whatsapp-2027",
+      "sk": "sprievodca-silvester-cenone-single-tavoli-whatsapp-2027",
+      "sl": "vodnik-silvestrovanje-cenone-single-tavoli-whatsapp-2027",
+      "sv": "guide-nyarsafton-cenone-single-tavoli-whatsapp-2027",
+      "no": "guide-nyttarsaften-cenone-single-tavoli-whatsapp-2027",
+      "is": "handbok-gamlarskvold-cenone-single-tavoli-whatsapp-2027",
+      "uk": "putivnyk-novyj-rik-cenone-single-tavoli-whatsapp-2027",
+      "sq": "udhezues-viti-i-ri-cenone-single-tavoli-whatsapp-2027",
+      "sr": "vodic-nova-godina-cenone-single-tavoli-whatsapp-2027",
+      "bs": "vodic-docek-nove-godine-ba-cenone-single-tavoli-whatsapp-2027",
+      "mk": "vodic-nova-godina-mk-cenone-single-tavoli-whatsapp-2027"
+  },
+  "g-177": {
+      "en": "best-singles-bars-clubs-nights-milan-year-round-and-nye-2027",
+      "it": "guida-locali-serate-eventi-per-single-milano-2027-e-capodanno",
+      "es": "guia-nochevieja-locali-serate-single-milano-2027",
+      "fr": "guide-reveillon-locali-serate-single-milano-2027",
+      "de": "ratgeber-silvester-locali-serate-single-milano-2027",
+      "pt": "guia-reveillon-locali-serate-single-milano-2027",
+      "nl": "gids-oud-en-nieuw-locali-serate-single-milano-2027",
+      "ru": "gid-novyj-god-locali-serate-single-milano-2027",
+      "tr": "rehber-yilbasi-locali-serate-single-milano-2027",
+      "zh": "kuanian-zhinan-locali-serate-single-milano-2027",
+      "ar": "dalil-ras-al-sana-locali-serate-single-milano-2027",
+      "pl": "przewodnik-sylwester-locali-serate-single-milano-2027",
+      "ro": "ghid-revelion-locali-serate-single-milano-2027",
+      "bg": "gajd-nova-godina-locali-serate-single-milano-2027",
+      "hr": "vodic-docek-nove-godine-locali-serate-single-milano-2027",
+      "cs": "pruvodce-silvestr-locali-serate-single-milano-2027",
+      "da": "guide-nytaarsaften-locali-serate-single-milano-2027",
+      "et": "teejuht-aastavahetus-locali-serate-single-milano-2027",
+      "fi": "opas-uusivuosi-locali-serate-single-milano-2027",
+      "el": "odigos-protochronia-locali-serate-single-milano-2027",
+      "hu": "utmutato-szilveszter-locali-serate-single-milano-2027",
+      "ga": "treoir-oiche-chinn-bliana-locali-serate-single-milano-2027",
+      "lv": "celvedis-vecgada-vakars-locali-serate-single-milano-2027",
+      "lt": "gidas-naujieji-metai-locali-serate-single-milano-2027",
+      "mt": "gwida-lejlet-l-ewwel-tas-sena-locali-serate-single-milano-2027",
+      "sk": "sprievodca-silvester-locali-serate-single-milano-2027",
+      "sl": "vodnik-silvestrovanje-locali-serate-single-milano-2027",
+      "sv": "guide-nyarsafton-locali-serate-single-milano-2027",
+      "no": "guide-nyttarsaften-locali-serate-single-milano-2027",
+      "is": "handbok-gamlarskvold-locali-serate-single-milano-2027",
+      "uk": "putivnyk-novyj-rik-locali-serate-single-milano-2027",
+      "sq": "udhezues-viti-i-ri-locali-serate-single-milano-2027",
+      "sr": "vodic-nova-godina-locali-serate-single-milano-2027",
+      "bs": "vodic-docek-nove-godine-ba-locali-serate-single-milano-2027",
+      "mk": "vodic-nova-godina-mk-locali-serate-single-milano-2027"
+  },
+  "g-178": {
+      "en": "lake-garda-desenzano-sirmione-gala-dinners-clubs-spas-2027",
+      "it": "guida-capodanno-lago-di-garda-desenzano-sirmione-cenoni-club-2027",
+      "es": "guia-nochevieja-lago-di-garda-desenzano-sirmione-2027",
+      "fr": "guide-reveillon-lago-di-garda-desenzano-sirmione-2027",
+      "de": "ratgeber-silvester-lago-di-garda-desenzano-sirmione-2027",
+      "pt": "guia-reveillon-lago-di-garda-desenzano-sirmione-2027",
+      "nl": "gids-oud-en-nieuw-lago-di-garda-desenzano-sirmione-2027",
+      "ru": "gid-novyj-god-lago-di-garda-desenzano-sirmione-2027",
+      "tr": "rehber-yilbasi-lago-di-garda-desenzano-sirmione-2027",
+      "zh": "kuanian-zhinan-lago-di-garda-desenzano-sirmione-2027",
+      "ar": "dalil-ras-al-sana-lago-di-garda-desenzano-sirmione-2027",
+      "pl": "przewodnik-sylwester-lago-di-garda-desenzano-sirmione-2027",
+      "ro": "ghid-revelion-lago-di-garda-desenzano-sirmione-2027",
+      "bg": "gajd-nova-godina-lago-di-garda-desenzano-sirmione-2027",
+      "hr": "vodic-docek-nove-godine-lago-di-garda-desenzano-sirmione-2027",
+      "cs": "pruvodce-silvestr-lago-di-garda-desenzano-sirmione-2027",
+      "da": "guide-nytaarsaften-lago-di-garda-desenzano-sirmione-2027",
+      "et": "teejuht-aastavahetus-lago-di-garda-desenzano-sirmione-2027",
+      "fi": "opas-uusivuosi-lago-di-garda-desenzano-sirmione-2027",
+      "el": "odigos-protochronia-lago-di-garda-desenzano-sirmione-2027",
+      "hu": "utmutato-szilveszter-lago-di-garda-desenzano-sirmione-2027",
+      "ga": "treoir-oiche-chinn-bliana-lago-di-garda-desenzano-sirmione-2027",
+      "lv": "celvedis-vecgada-vakars-lago-di-garda-desenzano-sirmione-2027",
+      "lt": "gidas-naujieji-metai-lago-di-garda-desenzano-sirmione-2027",
+      "mt": "gwida-lejlet-l-ewwel-tas-sena-lago-di-garda-desenzano-sirmione-2027",
+      "sk": "sprievodca-silvester-lago-di-garda-desenzano-sirmione-2027",
+      "sl": "vodnik-silvestrovanje-lago-di-garda-desenzano-sirmione-2027",
+      "sv": "guide-nyarsafton-lago-di-garda-desenzano-sirmione-2027",
+      "no": "guide-nyttarsaften-lago-di-garda-desenzano-sirmione-2027",
+      "is": "handbok-gamlarskvold-lago-di-garda-desenzano-sirmione-2027",
+      "uk": "putivnyk-novyj-rik-lago-di-garda-desenzano-sirmione-2027",
+      "sq": "udhezues-viti-i-ri-lago-di-garda-desenzano-sirmione-2027",
+      "sr": "vodic-nova-godina-lago-di-garda-desenzano-sirmione-2027",
+      "bs": "vodic-docek-nove-godine-ba-lago-di-garda-desenzano-sirmione-2027",
+      "mk": "vodic-nova-godina-mk-lago-di-garda-desenzano-sirmione-2027"
+  },
+  "g-179": {
+      "en": "lake-como-lecco-lake-maggiore-hotels-villas-clubs-2027",
+      "it": "guida-capodanno-lago-di-como-lecco-lago-maggiore-hotel-club-2027",
+      "es": "guia-nochevieja-lago-como-lecco-maggiore-2027",
+      "fr": "guide-reveillon-lago-como-lecco-maggiore-2027",
+      "de": "ratgeber-silvester-lago-como-lecco-maggiore-2027",
+      "pt": "guia-reveillon-lago-como-lecco-maggiore-2027",
+      "nl": "gids-oud-en-nieuw-lago-como-lecco-maggiore-2027",
+      "ru": "gid-novyj-god-lago-como-lecco-maggiore-2027",
+      "tr": "rehber-yilbasi-lago-como-lecco-maggiore-2027",
+      "zh": "kuanian-zhinan-lago-como-lecco-maggiore-2027",
+      "ar": "dalil-ras-al-sana-lago-como-lecco-maggiore-2027",
+      "pl": "przewodnik-sylwester-lago-como-lecco-maggiore-2027",
+      "ro": "ghid-revelion-lago-como-lecco-maggiore-2027",
+      "bg": "gajd-nova-godina-lago-como-lecco-maggiore-2027",
+      "hr": "vodic-docek-nove-godine-lago-como-lecco-maggiore-2027",
+      "cs": "pruvodce-silvestr-lago-como-lecco-maggiore-2027",
+      "da": "guide-nytaarsaften-lago-como-lecco-maggiore-2027",
+      "et": "teejuht-aastavahetus-lago-como-lecco-maggiore-2027",
+      "fi": "opas-uusivuosi-lago-como-lecco-maggiore-2027",
+      "el": "odigos-protochronia-lago-como-lecco-maggiore-2027",
+      "hu": "utmutato-szilveszter-lago-como-lecco-maggiore-2027",
+      "ga": "treoir-oiche-chinn-bliana-lago-como-lecco-maggiore-2027",
+      "lv": "celvedis-vecgada-vakars-lago-como-lecco-maggiore-2027",
+      "lt": "gidas-naujieji-metai-lago-como-lecco-maggiore-2027",
+      "mt": "gwida-lejlet-l-ewwel-tas-sena-lago-como-lecco-maggiore-2027",
+      "sk": "sprievodca-silvester-lago-como-lecco-maggiore-2027",
+      "sl": "vodnik-silvestrovanje-lago-como-lecco-maggiore-2027",
+      "sv": "guide-nyarsafton-lago-como-lecco-maggiore-2027",
+      "no": "guide-nyttarsaften-lago-como-lecco-maggiore-2027",
+      "is": "handbok-gamlarskvold-lago-como-lecco-maggiore-2027",
+      "uk": "putivnyk-novyj-rik-lago-como-lecco-maggiore-2027",
+      "sq": "udhezues-viti-i-ri-lago-como-lecco-maggiore-2027",
+      "sr": "vodic-nova-godina-lago-como-lecco-maggiore-2027",
+      "bs": "vodic-docek-nove-godine-ba-lago-como-lecco-maggiore-2027",
+      "mk": "vodic-nova-godina-mk-lago-como-lecco-maggiore-2027"
+  },
+  "g-180": {
+      "en": "livigno-ponte-di-legno-tonale-aprica-madesimo-chalets-clubs-2027",
+      "it": "guida-capodanno-livigno-ponte-di-legno-tonale-aprica-madesimo-2027",
+      "es": "guia-nochevieja-livigno-tonale-aprica-madesimo-2027",
+      "fr": "guide-reveillon-livigno-tonale-aprica-madesimo-2027",
+      "de": "ratgeber-silvester-livigno-tonale-aprica-madesimo-2027",
+      "pt": "guia-reveillon-livigno-tonale-aprica-madesimo-2027",
+      "nl": "gids-oud-en-nieuw-livigno-tonale-aprica-madesimo-2027",
+      "ru": "gid-novyj-god-livigno-tonale-aprica-madesimo-2027",
+      "tr": "rehber-yilbasi-livigno-tonale-aprica-madesimo-2027",
+      "zh": "kuanian-zhinan-livigno-tonale-aprica-madesimo-2027",
+      "ar": "dalil-ras-al-sana-livigno-tonale-aprica-madesimo-2027",
+      "pl": "przewodnik-sylwester-livigno-tonale-aprica-madesimo-2027",
+      "ro": "ghid-revelion-livigno-tonale-aprica-madesimo-2027",
+      "bg": "gajd-nova-godina-livigno-tonale-aprica-madesimo-2027",
+      "hr": "vodic-docek-nove-godine-livigno-tonale-aprica-madesimo-2027",
+      "cs": "pruvodce-silvestr-livigno-tonale-aprica-madesimo-2027",
+      "da": "guide-nytaarsaften-livigno-tonale-aprica-madesimo-2027",
+      "et": "teejuht-aastavahetus-livigno-tonale-aprica-madesimo-2027",
+      "fi": "opas-uusivuosi-livigno-tonale-aprica-madesimo-2027",
+      "el": "odigos-protochronia-livigno-tonale-aprica-madesimo-2027",
+      "hu": "utmutato-szilveszter-livigno-tonale-aprica-madesimo-2027",
+      "ga": "treoir-oiche-chinn-bliana-livigno-tonale-aprica-madesimo-2027",
+      "lv": "celvedis-vecgada-vakars-livigno-tonale-aprica-madesimo-2027",
+      "lt": "gidas-naujieji-metai-livigno-tonale-aprica-madesimo-2027",
+      "mt": "gwida-lejlet-l-ewwel-tas-sena-livigno-tonale-aprica-madesimo-2027",
+      "sk": "sprievodca-silvester-livigno-tonale-aprica-madesimo-2027",
+      "sl": "vodnik-silvestrovanje-livigno-tonale-aprica-madesimo-2027",
+      "sv": "guide-nyarsafton-livigno-tonale-aprica-madesimo-2027",
+      "no": "guide-nyttarsaften-livigno-tonale-aprica-madesimo-2027",
+      "is": "handbok-gamlarskvold-livigno-tonale-aprica-madesimo-2027",
+      "uk": "putivnyk-novyj-rik-livigno-tonale-aprica-madesimo-2027",
+      "sq": "udhezues-viti-i-ri-livigno-tonale-aprica-madesimo-2027",
+      "sr": "vodic-nova-godina-livigno-tonale-aprica-madesimo-2027",
+      "bs": "vodic-docek-nove-godine-ba-livigno-tonale-aprica-madesimo-2027",
+      "mk": "vodic-nova-godina-mk-livigno-tonale-aprica-madesimo-2027"
+  },
+  "g-181": {
+      "en": "milan-over-30-40-50-adults-80s-90s-revival-dinner-shows-2027",
+      "it": "guida-capodanno-over-30-40-50-anni-80-90-milano-cenoni-club-2027",
+      "es": "guia-nochevieja-over-30-40-50-revival-milano-2027",
+      "fr": "guide-reveillon-over-30-40-50-revival-milano-2027",
+      "de": "ratgeber-silvester-over-30-40-50-revival-milano-2027",
+      "pt": "guia-reveillon-over-30-40-50-revival-milano-2027",
+      "nl": "gids-oud-en-nieuw-over-30-40-50-revival-milano-2027",
+      "ru": "gid-novyj-god-over-30-40-50-revival-milano-2027",
+      "tr": "rehber-yilbasi-over-30-40-50-revival-milano-2027",
+      "zh": "kuanian-zhinan-over-30-40-50-revival-milano-2027",
+      "ar": "dalil-ras-al-sana-over-30-40-50-revival-milano-2027",
+      "pl": "przewodnik-sylwester-over-30-40-50-revival-milano-2027",
+      "ro": "ghid-revelion-over-30-40-50-revival-milano-2027",
+      "bg": "gajd-nova-godina-over-30-40-50-revival-milano-2027",
+      "hr": "vodic-docek-nove-godine-over-30-40-50-revival-milano-2027",
+      "cs": "pruvodce-silvestr-over-30-40-50-revival-milano-2027",
+      "da": "guide-nytaarsaften-over-30-40-50-revival-milano-2027",
+      "et": "teejuht-aastavahetus-over-30-40-50-revival-milano-2027",
+      "fi": "opas-uusivuosi-over-30-40-50-revival-milano-2027",
+      "el": "odigos-protochronia-over-30-40-50-revival-milano-2027",
+      "hu": "utmutato-szilveszter-over-30-40-50-revival-milano-2027",
+      "ga": "treoir-oiche-chinn-bliana-over-30-40-50-revival-milano-2027",
+      "lv": "celvedis-vecgada-vakars-over-30-40-50-revival-milano-2027",
+      "lt": "gidas-naujieji-metai-over-30-40-50-revival-milano-2027",
+      "mt": "gwida-lejlet-l-ewwel-tas-sena-over-30-40-50-revival-milano-2027",
+      "sk": "sprievodca-silvester-over-30-40-50-revival-milano-2027",
+      "sl": "vodnik-silvestrovanje-over-30-40-50-revival-milano-2027",
+      "sv": "guide-nyarsafton-over-30-40-50-revival-milano-2027",
+      "no": "guide-nyttarsaften-over-30-40-50-revival-milano-2027",
+      "is": "handbok-gamlarskvold-over-30-40-50-revival-milano-2027",
+      "uk": "putivnyk-novyj-rik-over-30-40-50-revival-milano-2027",
+      "sq": "udhezues-viti-i-ri-over-30-40-50-revival-milano-2027",
+      "sr": "vodic-nova-godina-over-30-40-50-revival-milano-2027",
+      "bs": "vodic-docek-nove-godine-ba-over-30-40-50-revival-milano-2027",
+      "mk": "vodic-nova-godina-mk-over-30-40-50-revival-milano-2027"
   }
 };
 
@@ -5913,7 +6209,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-electronic-new-years-eve-milan-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latin-reggaeton-hiphop-new-years-eve-milan-2027",
       "capodanno-economico-low-cost-milano": "budget-low-cost-new-years-eve-milan-2027",
-      "capodanno-terme-spa-baita-montagna": "thermal-spa-mountain-chalet-new-years-eve-2027"
+      "capodanno-terme-spa-baita-montagna": "thermal-spa-mountain-chalet-new-years-eve-2027",
+      "capodanno-single-over-40-50-milano": "new-years-eve-singles-over-40-over-50-milan-2027"
     }
   },
   "it": {
@@ -5936,7 +6233,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "capodanno-techno-elettronica-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "capodanno-latino-reggaeton-hiphop-milano-2027",
       "capodanno-economico-low-cost-milano": "capodanno-economico-low-cost-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "capodanno-terme-spa-baita-montagna-2027"
+      "capodanno-terme-spa-baita-montagna": "capodanno-terme-spa-baita-montagna-2027",
+      "capodanno-single-over-40-50-milano": "capodanno-single-over-40-50-milano-2027"
     }
   },
   "es": {
@@ -5959,7 +6257,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "nochevieja-techno-electronica-milan-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "nochevieja-latino-reggaeton-hiphop-milan-2027",
       "capodanno-economico-low-cost-milano": "nochevieja-economica-barata-milan-2027",
-      "capodanno-terme-spa-baita-montagna": "nochevieja-termas-spa-montana-2027"
+      "capodanno-terme-spa-baita-montagna": "nochevieja-termas-spa-montana-2027",
+      "capodanno-single-over-40-50-milano": "nochevieja-solteros-mayores-40-50-milan-2027"
     }
   },
   "fr": {
@@ -5982,7 +6281,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "nouvel-an-techno-electro-milan-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "nouvel-an-latino-reggaeton-hiphop-milan-2027",
       "capodanno-economico-low-cost-milano": "nouvel-an-pas-cher-economique-milan-2027",
-      "capodanno-terme-spa-baita-montagna": "nouvel-an-thermes-spa-chalet-montagne-2027"
+      "capodanno-terme-spa-baita-montagna": "nouvel-an-thermes-spa-chalet-montagne-2027",
+      "capodanno-single-over-40-50-milano": "reveillon-celibataires-plus-de-40-50-ans-milan-2027"
     }
   },
   "de": {
@@ -6005,7 +6305,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "silvester-techno-elektronisch-mailand-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "silvester-latino-reggaeton-hiphop-mailand-2027",
       "capodanno-economico-low-cost-milano": "guenstiges-silvester-mailand-2027",
-      "capodanno-terme-spa-baita-montagna": "silvester-therme-spa-berghuette-2027"
+      "capodanno-terme-spa-baita-montagna": "silvester-therme-spa-berghuette-2027",
+      "capodanno-single-over-40-50-milano": "silvester-singles-ueber-40-50-mailand-2027"
     }
   },
   "pt": {
@@ -6028,7 +6329,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "reveillon-techno-eletronica-milao-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "reveillon-latino-reggaeton-hiphop-milao-2027",
       "capodanno-economico-low-cost-milano": "reveillon-barato-economico-milao-2027",
-      "capodanno-terme-spa-baita-montagna": "reveillon-termas-spa-chale-montanha-2027"
+      "capodanno-terme-spa-baita-montagna": "reveillon-termas-spa-chale-montanha-2027",
+      "capodanno-single-over-40-50-milano": "reveillon-solteiros-mais-40-50-milao-2027"
     }
   },
   "nl": {
@@ -6051,7 +6353,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "oud-en-nieuw-techno-elektronisch-milaan-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "oud-en-nieuw-latin-reggaeton-hiphop-milaan-2027",
       "capodanno-economico-low-cost-milano": "goedkoop-oud-en-nieuw-milaan-2027",
-      "capodanno-terme-spa-baita-montagna": "oud-en-nieuw-thermen-spa-berghut-2027"
+      "capodanno-terme-spa-baita-montagna": "oud-en-nieuw-thermen-spa-berghut-2027",
+      "capodanno-single-over-40-50-milano": "oud-en-nieuw-singles-40-50-plus-milaan-2027"
     }
   },
   "ru": {
@@ -6074,7 +6377,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "novyy-god-tekhno-elektronika-milan-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "novyy-god-latino-reggeton-khipkhop-milan-2027",
       "capodanno-economico-low-cost-milano": "byudzhetnyy-nedorogoy-novyy-god-milan-2027",
-      "capodanno-terme-spa-baita-montagna": "novyy-god-termy-spa-shale-v-gorakh-2027"
+      "capodanno-terme-spa-baita-montagna": "novyy-god-termy-spa-shale-v-gorakh-2027",
+      "capodanno-single-over-40-50-milano": "novyj-god-dlja-odinokih-40-50-pljus-milan-2027"
     }
   },
   "tr": {
@@ -6097,7 +6401,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "milano-tekno-elektronik-yilbasi-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "milano-latin-reggaeton-hiphop-yilbasi-2027",
       "capodanno-economico-low-cost-milano": "milano-uygun-fiyatli-ekonomik-yilbasi-2027",
-      "capodanno-terme-spa-baita-montagna": "termal-spa-dag-evi-yilbasi-2027"
+      "capodanno-terme-spa-baita-montagna": "termal-spa-dag-evi-yilbasi-2027",
+      "capodanno-single-over-40-50-milano": "yilbasi-bekarlar-40-50-yas-ustu-milano-2027"
     }
   },
   "zh": {
@@ -6120,7 +6425,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "2027-milan-techno-dianzi-yinle-kuanian",
       "capodanno-latino-reggaeton-hiphop-milano": "2027-milan-lading-reggaeton-xiha-kuanian",
       "capodanno-economico-low-cost-milano": "2027-milan-pingjia-shihui-kuanian",
-      "capodanno-terme-spa-baita-montagna": "2027-wenquan-spa-shanmuwu-kuanian"
+      "capodanno-terme-spa-baita-montagna": "2027-wenquan-spa-shanmuwu-kuanian",
+      "capodanno-single-over-40-50-milano": "milan-kuanian-danshen-40-50-sui-2027"
     }
   },
   "ar": {
@@ -6143,7 +6449,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "haflat-techno-electronic-ras-alsana-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "haflat-latino-reggaeton-ras-alsana-milano-2027",
       "capodanno-economico-low-cost-milano": "ras-alsana-iqtisadiya-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "ras-alsana-spa-wa-jibal-2027"
+      "capodanno-terme-spa-baita-montagna": "ras-alsana-spa-wa-jibal-2027",
+      "capodanno-single-over-40-50-milano": "ras-al-sana-lil-azab-40-50-milano-2027"
     }
   },
   "bg": {
@@ -6166,7 +6473,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "tehno-elektronna-nova-godina-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-regeton-hiphop-nova-godina-milano-2027",
       "capodanno-economico-low-cost-milano": "izgodna-byudzhetna-nova-godina-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "spa-termi-planinska-hizha-nova-godina-2027"
+      "capodanno-terme-spa-baita-montagna": "spa-termi-planinska-hizha-nova-godina-2027",
+      "capodanno-single-over-40-50-milano": "nova-godina-za-neobvarzani-40-50-milano-2027"
     }
   },
   "hr": {
@@ -6189,7 +6497,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-elektronska-nova-godina-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-reggaeton-hiphop-nova-godina-milano-2027",
       "capodanno-economico-low-cost-milano": "povoljni-docek-nove-godine-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "terme-spa-planinska-kuca-nova-godina-2027"
+      "capodanno-terme-spa-baita-montagna": "terme-spa-planinska-kuca-nova-godina-2027",
+      "capodanno-single-over-40-50-milano": "nova-godina-samci-40-50-plus-milano-2027"
     }
   },
   "cs": {
@@ -6212,7 +6521,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "silvestr-techno-elektronika-milan-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "silvestr-latino-reggaeton-hiphop-milan-2027",
       "capodanno-economico-low-cost-milano": "levny-cenove-dostupny-silvestr-milan-2027",
-      "capodanno-terme-spa-baita-montagna": "silvestr-lazne-spa-horska-chata-2027"
+      "capodanno-terme-spa-baita-montagna": "silvestr-lazne-spa-horska-chata-2027",
+      "capodanno-single-over-40-50-milano": "silvestr-pro-nezadane-40-50-plus-milan-2027"
     }
   },
   "da": {
@@ -6235,7 +6545,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "nytaarsaften-techno-elektronisk-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "nytaarsaften-latin-reggaeton-hiphop-milano-2027",
       "capodanno-economico-low-cost-milano": "billig-budgetvenlig-nytaarsaften-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "nytaarsaften-termer-spa-bjerghytte-2027"
+      "capodanno-terme-spa-baita-montagna": "nytaarsaften-termer-spa-bjerghytte-2027",
+      "capodanno-single-over-40-50-milano": "nytaar-for-singler-40-50-plus-milano-2027"
     }
   },
   "et": {
@@ -6258,7 +6569,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-elektrooniline-aastavahetus-milanos-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latiino-reggaeton-hiphop-aastavahetus-milanos-2027",
       "capodanno-economico-low-cost-milano": "soodne-aastavahetus-milanos-2027",
-      "capodanno-terme-spa-baita-montagna": "aastavahetus-spaa-magimaja-2027"
+      "capodanno-terme-spa-baita-montagna": "aastavahetus-spaa-magimaja-2027",
+      "capodanno-single-over-40-50-milano": "aastavahetus-vallalistele-40-50-pluss-milano-2027"
     }
   },
   "fi": {
@@ -6281,7 +6593,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-elektroninen-uusivuosi-milanossa-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-reggaeton-hiphop-uusivuosi-milanossa-2027",
       "capodanno-economico-low-cost-milano": "edullinen-uusivuosi-milanossa-2027",
-      "capodanno-terme-spa-baita-montagna": "uusivuosi-kylpyla-spa-vuoristomaja-2027"
+      "capodanno-terme-spa-baita-montagna": "uusivuosi-kylpyla-spa-vuoristomaja-2027",
+      "capodanno-single-over-40-50-milano": "uusivuosi-sinkuille-40-50-plus-milano-2027"
     }
   },
   "el": {
@@ -6304,7 +6617,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "protochronia-techno-ilektroniki-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "protochronia-latin-reggaeton-hiphop-milano-2027",
       "capodanno-economico-low-cost-milano": "oikonomiki-protochronia-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "protochronia-therma-spa-salet-vouno-2027"
+      "capodanno-terme-spa-baita-montagna": "protochronia-therma-spa-salet-vouno-2027",
+      "capodanno-single-over-40-50-milano": "protochronia-gia-singles-40-50-milano-2027"
     }
   },
   "hu": {
@@ -6327,7 +6641,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-elektronikus-szilveszter-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latin-reggaeton-hiphop-szilveszter-milano-2027",
       "capodanno-economico-low-cost-milano": "olcso-penztarcabarat-szilveszter-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "szilveszter-termalfurdo-spa-hegyi-fahaz-2027"
+      "capodanno-terme-spa-baita-montagna": "szilveszter-termalfurdo-spa-hegyi-fahaz-2027",
+      "capodanno-single-over-40-50-milano": "szilveszter-egyedulalloknak-40-50-felett-milano-2027"
     }
   },
   "ga": {
@@ -6350,7 +6665,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-leictreonach-oiche-chinn-bliana-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "laidineach-reggaeton-oiche-chinn-bliana-milano-2027",
       "capodanno-economico-low-cost-milano": "oiche-chinn-bliana-ar-chostas-iseal-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "spa-teirmeach-seile-sleibhe-oiche-chinn-bliana-2027"
+      "capodanno-terme-spa-baita-montagna": "spa-teirmeach-seile-sleibhe-oiche-chinn-bliana-2027",
+      "capodanno-single-over-40-50-milano": "oiche-chinn-bliana-singil-40-50-milano-2027"
     }
   },
   "lv": {
@@ -6373,7 +6689,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-elektroniska-muzika-vecgada-vakars-milana-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-reggaeton-hiphop-vecgada-vakars-milana-2027",
       "capodanno-economico-low-cost-milano": "izdevigs-budzeta-vecgada-vakars-milana-2027",
-      "capodanno-terme-spa-baita-montagna": "vecgada-vakars-termas-spa-kalnu-namins-2027"
+      "capodanno-terme-spa-baita-montagna": "vecgada-vakars-termas-spa-kalnu-namins-2027",
+      "capodanno-single-over-40-50-milano": "vecgada-vakars-brivajiem-40-50-plus-milana-2027"
     }
   },
   "lt": {
@@ -6396,7 +6713,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-elektronine-muzika-naujieji-metai-milane-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-reggaeton-hiphop-naujieji-metai-milane-2027",
       "capodanno-economico-low-cost-milano": "nebrangus-naujuju-metu-sutikimas-milane-2027",
-      "capodanno-terme-spa-baita-montagna": "naujieji-metai-spa-termose-kalnu-namelyje-2027"
+      "capodanno-terme-spa-baita-montagna": "naujieji-metai-spa-termose-kalnu-namelyje-2027",
+      "capodanno-single-over-40-50-milano": "naujieji-metai-vienisiems-40-50-plius-milanas-2027"
     }
   },
   "mt": {
@@ -6419,7 +6737,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-elettronika-l-ewwel-tas-sena-milan-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-reggaeton-hiphop-l-ewwel-tas-sena-milan-2027",
       "capodanno-economico-low-cost-milano": "l-ewwel-tas-sena-irhis-milan-2027",
-      "capodanno-terme-spa-baita-montagna": "terme-spa-chalet-muntanji-l-ewwel-tas-sena-2027"
+      "capodanno-terme-spa-baita-montagna": "terme-spa-chalet-muntanji-l-ewwel-tas-sena-2027",
+      "capodanno-single-over-40-50-milano": "lejlet-is-sena-l-gdida-singles-40-50-milan-2027"
     }
   },
   "pl": {
@@ -6442,7 +6761,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "sylwester-techno-elektronika-mediolan-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "sylwester-latino-reggaeton-hiphop-mediolan-2027",
       "capodanno-economico-low-cost-milano": "tani-budzetowy-sylwester-mediolan-2027",
-      "capodanno-terme-spa-baita-montagna": "sylwester-termy-spa-domek-w-gorach-2027"
+      "capodanno-terme-spa-baita-montagna": "sylwester-termy-spa-domek-w-gorach-2027",
+      "capodanno-single-over-40-50-milano": "sylwester-dla-singli-40-50-plus-mediolan-2027"
     }
   },
   "ro": {
@@ -6465,7 +6785,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "revelion-techno-muzica-electronica-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "revelion-latino-reggaeton-hiphop-milano-2027",
       "capodanno-economico-low-cost-milano": "revelion-ieftin-accesibil-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "revelion-terme-spa-cabana-munte-2027"
+      "capodanno-terme-spa-baita-montagna": "revelion-terme-spa-cabana-munte-2027",
+      "capodanno-single-over-40-50-milano": "revelion-singuri-peste-40-50-ani-milano-2027"
     }
   },
   "sk": {
@@ -6488,7 +6809,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "silvester-techno-elektronika-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "silvester-latino-reggaeton-hiphop-milano-2027",
       "capodanno-economico-low-cost-milano": "lacny-cenovo-dostupny-silvester-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "silvester-kupele-spa-horska-chata-2027"
+      "capodanno-terme-spa-baita-montagna": "silvester-kupele-spa-horska-chata-2027",
+      "capodanno-single-over-40-50-milano": "silvester-pre-nezadanych-40-50-plus-milano-2027"
     }
   },
   "sl": {
@@ -6511,7 +6833,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-elektronsko-silvestrovanje-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-reggaeton-hiphop-silvestrovanje-milano-2027",
       "capodanno-economico-low-cost-milano": "ugodno-silvestrovanje-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "silvestrovanje-terme-spa-gorska-koca-2027"
+      "capodanno-terme-spa-baita-montagna": "silvestrovanje-terme-spa-gorska-koca-2027",
+      "capodanno-single-over-40-50-milano": "silvestrovanje-za-samske-40-50-plus-milano-2027"
     }
   },
   "sv": {
@@ -6534,7 +6857,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "nyarsafton-techno-elektronisk-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "nyarsafton-latin-reggaeton-hiphop-milano-2027",
       "capodanno-economico-low-cost-milano": "prisvard-budget-nyarsafton-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "nyarsafton-termer-spa-fjallstuga-2027"
+      "capodanno-terme-spa-baita-montagna": "nyarsafton-termer-spa-fjallstuga-2027",
+      "capodanno-single-over-40-50-milano": "nyar-for-singlar-40-50-plus-milano-2027"
     }
   },
   "no": {
@@ -6557,7 +6881,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "nyttaarsaften-techno-elektronisk-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "nyttaarsaften-latin-reggaeton-hiphop-milano-2027",
       "capodanno-economico-low-cost-milano": "rimelig-budsjett-nyttaarsaften-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "nyttaarsaften-termer-spa-fjellhytte-2027"
+      "capodanno-terme-spa-baita-montagna": "nyttaarsaften-termer-spa-fjellhytte-2027",
+      "capodanno-single-over-40-50-milano": "nyttar-for-single-40-50-pluss-milano-2027"
     }
   },
   "is": {
@@ -6580,7 +6905,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-raftonlist-gamlarskvold-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latin-reggaeton-hiphop-gamlarskvold-milano-2027",
       "capodanno-economico-low-cost-milano": "hagkvaemt-odyrt-gamlarskvold-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "gamlarskvold-heilsulind-spa-fjallaskali-2027"
+      "capodanno-terme-spa-baita-montagna": "gamlarskvold-heilsulind-spa-fjallaskali-2027",
+      "capodanno-single-over-40-50-milano": "gamlarskvold-einhleypir-40-50-pluss-milano-2027"
     }
   },
   "uk": {
@@ -6603,7 +6929,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "tekhno-elektronnyi-novyi-rik-milan-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-reheton-khipkhop-novyi-rik-milan-2027",
       "capodanno-economico-low-cost-milano": "biudzhetnyi-nedorohyi-novyi-rik-milan-2027",
-      "capodanno-terme-spa-baita-montagna": "novyi-rik-termy-spa-shale-v-horakh-2027"
+      "capodanno-terme-spa-baita-montagna": "novyi-rik-termy-spa-shale-v-horakh-2027",
+      "capodanno-single-over-40-50-milano": "novyj-rik-dlja-vilnyh-40-50-pljus-milan-2027"
     }
   },
   "sq": {
@@ -6626,7 +6953,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "viti-i-ri-techno-elektronike-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "viti-i-ri-latino-reggaeton-hiphop-milano-2027",
       "capodanno-economico-low-cost-milano": "viti-i-ri-ekonomik-lire-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "viti-i-ri-terme-spa-mal-2027"
+      "capodanno-terme-spa-baita-montagna": "viti-i-ri-terme-spa-mal-2027",
+      "capodanno-single-over-40-50-milano": "viti-i-ri-beqare-mbi-40-50-vjec-milano-2027"
     }
   },
   "sr": {
@@ -6649,7 +6977,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "tehno-elektronski-docek-u-milanu-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-reggaeton-hiphop-docek-u-milanu-2027",
       "capodanno-economico-low-cost-milano": "povoljan-jeftin-docek-u-milanu-2027",
-      "capodanno-terme-spa-baita-montagna": "terme-spa-planinska-brvnara-docek-2027"
+      "capodanno-terme-spa-baita-montagna": "terme-spa-planinska-brvnara-docek-2027",
+      "capodanno-single-over-40-50-milano": "docek-za-slobodne-40-50-plus-u-milanu-2027"
     }
   },
   "bs": {
@@ -6672,7 +7001,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "techno-elektronska-nova-godina-u-milanu-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-reggaeton-hiphop-nova-godina-u-milanu-2027",
       "capodanno-economico-low-cost-milano": "povoljna-budzetska-nova-godina-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "terme-spa-planinska-koliba-nova-godina-2027"
+      "capodanno-terme-spa-baita-montagna": "terme-spa-planinska-koliba-nova-godina-2027",
+      "capodanno-single-over-40-50-milano": "nova-godina-slobodni-40-50-plus-milano-2027"
     }
   },
   "mk": {
@@ -6695,7 +7025,8 @@ export const CAPODANNO_NAV_35: Record<LocaleCode, {
       "capodanno-techno-elettronica-milano": "tehno-elektronska-nova-godina-milano-2027",
       "capodanno-latino-reggaeton-hiphop-milano": "latino-reggaeton-hiphop-nova-godina-milano-2027",
       "capodanno-economico-low-cost-milano": "povolna-ekonomicna-nova-godina-milano-2027",
-      "capodanno-terme-spa-baita-montagna": "termi-spa-planinska-koliba-nova-godina-2027"
+      "capodanno-terme-spa-baita-montagna": "termi-spa-planinska-koliba-nova-godina-2027",
+      "capodanno-single-over-40-50-milano": "docek-nova-godina-slobodni-40-50-plus-milano-2027"
     }
   }
 };

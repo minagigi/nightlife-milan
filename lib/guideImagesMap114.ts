@@ -192,6 +192,14 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-171': '/images/guides-editorial/pineta-vip.webp',
   'g-172': '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
   'g-173': '/images/venues/editorial/05-milano-hinterland-monza-lombardia.webp',
+  'g-174': '/images/seo-events/master/fiftyfive-milano-cena-01.webp',
+  'g-175': '/images/seo-events/master/terme-sirmione-02.webp',
+  'g-176': '/images/seo-events/master/repvblic-gallery-01-v1.webp',
+  'g-177': '/images/guides-editorial/just-me-pavilion.webp',
+  'g-178': '/images/seo-events/master/terme-sirmione-03.webp',
+  'g-179': '/images/seo-events/master/barchetta-como-real-01.webp',
+  'g-180': '/images/seo-events/master/chalet-dei-rododendri-bormio-01.webp',
+  'g-181': '/images/seo-events/master/fiftyfive-milano-dj-01.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -457,6 +465,54 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/guides-editorial/bischeri-gala.webp',
     '/images/guides-editorial/just-me-exterior.webp',
     '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+  ],
+  'g-174': [
+    '/images/seo-events/master/fiftyfive-milano-dj-01.webp',
+    '/images/seo-events/master/fiftyfive-milano-interior-01.webp',
+    '/images/seo-events/master/fiftyfive-milano-lounge-01.webp',
+    '/images/guides-editorial/fiftyfive-loft.webp',
+  ],
+  'g-175': [
+    '/images/seo-events/master/terme-sirmione-03.webp',
+    '/images/seo-events/master/terme-sirmione-04.webp',
+    '/images/venues/editorial/terme-di-sirmione-card.webp',
+    '/images/venues/editorial/qc-terme-bormio-bagni-vecchi-card.webp',
+  ],
+  'g-176': [
+    '/images/seo-events/master/repvblic-gallery-02-v1.webp',
+    '/images/venues/repvblic-milano/repvblic-milano-interior-05.webp',
+    '/images/venues/repvblic-milano/repvblic-milano-interior-06.webp',
+    '/images/venues/repvblic-milano/repvblic-milano-interior-07.webp',
+  ],
+  'g-177': [
+    '/images/guides-editorial/pineta-vip.webp',
+    '/images/seo-events/master/voya-rooftop-milan-interior-01.webp',
+    '/images/neutri/voya-rooftop-milan.webp',
+    '/images/guides-editorial/voya-rooftop-20f.webp',
+  ],
+  'g-178': [
+    '/images/seo-events/master/terme-sirmione-04.webp',
+    '/images/venues/editorial/terme-di-sirmione-card.webp',
+    '/images/seo-events/master/terme-sirmione-02.webp',
+    '/images/neutri/attesa/weekly-posters-justme-garda-resident-weekly.webp',
+  ],
+  'g-179': [
+    '/images/seo-events/master/barchetta-como-real-02.webp',
+    '/images/seo-events/master/barchetta-como-real-03.webp',
+    '/images/seo-events/master/barchetta-como-real-04.webp',
+    '/images/guides-editorial/barchetta-como-dining.webp',
+  ],
+  'g-180': [
+    '/images/seo-events/master/chalet-dei-rododendri-bormio-02.webp',
+    '/images/seo-events/master/chalet-dei-rododendri-bormio-03.webp',
+    '/images/venues/editorial/chalet-dei-rododendri-bormio-card.webp',
+    '/images/venues/editorial/kosmo-livigno-card.webp',
+  ],
+  'g-181': [
+    '/images/seo-events/master/fiftyfive-milano-interior-01.webp',
+    '/images/seo-events/master/fiftyfive-milano-lounge-01.webp',
+    '/images/guides-editorial/fiftyfive-loft.webp',
+    '/images/seo-events/master/fiftyfive-milano-cena-01.webp',
   ],
 };
 

@@ -22,7 +22,7 @@ import {
 } from '@/lib/capodanno/i18n';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
-import { getVenueCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
+import { getCapodannoCategoryCardPoster4x5, getVenueCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
 import { SITE_CONTACT } from '@/config/contact';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { localePrefix, canonicalPageUrl } from '@/lib/i18n/locales';
@@ -106,7 +106,7 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
   const storefrontPreset =
     pageDef.slug === 'capodanno-solo-traveler-milano'
       ? ('solo-traveler' as const)
-      : pageDef.slug === 'capodanno-single-milano'
+      : pageDef.slug === 'capodanno-single-milano' || pageDef.slug === 'capodanno-single-over-40-50-milano'
         ? ('single' as const)
         : pageDef.slug === 'capodanno-social-table-milano'
           ? ('social-duo' as const)
@@ -473,6 +473,39 @@ export default function CapodannoHubView({ locale, mode, canonicalPath }: Props)
             locale={locale}
             canonicalPath={canonicalPath}
           />
+        )}
+        {pageDef.slug === 'capodanno-single-over-40-50-milano' && (
+          <div
+            data-cat20-hero-card="capodanno-single-over-40-50-milano"
+            className="mt-8 flex flex-col gap-6 border border-[#F6F1E7]/18 bg-[#0B0A09] p-4 sm:p-6 lg:flex-row lg:items-stretch lg:gap-8"
+          >
+            <div
+              data-no-lightbox="true"
+              className="relative aspect-[4/5] w-full shrink-0 overflow-hidden border border-[#F6F1E7]/16 bg-[#050505] lg:w-[360px]"
+            >
+              <Image
+                src={getCapodannoCategoryCardPoster4x5(pageDef.slug)}
+                alt={title}
+                width={1080}
+                height={1350}
+                priority
+                quality={95}
+                sizes="(max-width: 1024px) 100vw, 360px"
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <div className="flex flex-1 flex-col justify-center gap-4">
+              <span className="inline-flex w-fit items-center border border-[#EAE3D5]/35 bg-[#161513] px-3 py-1 font-mono text-xs font-bold uppercase tracking-wider text-[#F6F1E7]">
+                {getCapodannoCategoryBadge35(pageDef.slug, locale, pageDef.badgeIt, pageDef.badgeEn)}
+              </span>
+              <h2 className="font-display text-2xl font-bold uppercase text-[#F6F1E7] sm:text-3xl">
+                {shortLabel} · 2027
+              </h2>
+              <p className="text-sm leading-relaxed text-[#D8CFC0] sm:text-base">
+                {quickAnswer}
+              </p>
+            </div>
+          </div>
         )}
         {storefrontPreset && (
           <div className="mt-8">
