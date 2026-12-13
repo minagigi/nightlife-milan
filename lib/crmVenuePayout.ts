@@ -129,7 +129,21 @@ export function resolveOrderVenuePayout(order: SinglePassOrder): OrderVenuePayou
     isFeeIncludedEstimate = Boolean(order.feeIncludedInLineItems && order.feeCents === 0);
   }
 
-  const status: VenuePayoutStatus = explicitStatus === 'paid' ? 'paid' : 'to_pay';
+  const rawStoredFulfillmentStatus = order.fulfillment?.status;
+  const implicitlyPaidFromFulfillment =
+    rawStoredFulfillmentStatus === 'acquistato_da_inviare' ||
+    rawStoredFulfillmentStatus === 'inviato_cliente' ||
+    rawStoredFulfillmentStatus === 'completato_storico' ||
+    Boolean(order.fulfillment?.purchasedAt);
+
+  const status: VenuePayoutStatus =
+    explicitStatus === 'paid'
+      ? 'paid'
+      : explicitStatus === 'to_pay'
+        ? 'to_pay'
+        : implicitlyPaidFromFulfillment
+          ? 'paid'
+          : 'to_pay';
   return {
     status,
     amountCents,
@@ -137,9 +151,26 @@ export function resolveOrderVenuePayout(order: SinglePassOrder): OrderVenuePayou
     isFeeIncludedEstimate,
     exceedsNetCollected: amountCents > netCollected,
     hasPartialCustomerBalance,
-    paidAt: status === 'paid' ? order.fulfillment?.venuePaidAt || order.fulfillment?.purchasedAt || null : null,
+    paidAt:
+      status === 'paid'
+        ? order.fulfillment?.venuePaidAt ||
+          order.fulfillment?.purchasedAt ||
+          order.fulfillment?.sentToCustomerAt ||
+          order.fulfillment?.autoDispatchAt ||
+          order.fulfillment?.updatedAt ||
+          order.paidAt ||
+          null
+        : null,
     note,
   };
+}
+
+/** Commissione / guadagno netto di agenzia sull'ordine pagato (incassato netto meno quota dovuta/saldata al locale). */
+export function effectiveOrderAgencyFeeCents(order: SinglePassOrder): number {
+  const net = netCollectedOrderCents(order);
+  if (net <= 0) return 0;
+  const vp = resolveOrderVenuePayout(order);
+  return Math.max(0, net - vp.amountCents);
 }
 
 /** Ripartisce la quota locale dell'ordine sulle sue righe senza mai duplicare né perdere centesimi. */

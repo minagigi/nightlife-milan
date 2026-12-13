@@ -212,9 +212,13 @@ export async function updateOrderFulfillment(
     parseEventDateToIso(input.purchasedAt) ||
     prev?.purchasedAt ||
     (status === 'acquistato_da_inviare' || status === 'inviato_cliente' ? nowIso : null);
+  const autoPaidFromTicketPurchase =
+    !prev?.venuePayoutStatus && (status === 'acquistato_da_inviare' || status === 'inviato_cliente');
   const nextVenueStatus: VenuePayoutStatus | undefined = VENUE_PAYOUT_STATUSES.has(input.venuePayoutStatus as VenuePayoutStatus)
     ? (input.venuePayoutStatus as VenuePayoutStatus)
-    : prev?.venuePayoutStatus;
+    : autoPaidFromTicketPurchase
+      ? 'paid'
+      : prev?.venuePayoutStatus;
   const nextVenuePaidAt =
     nextVenueStatus === 'paid'
       ? parseEventDateToIso(input.venuePaidAt) || prev?.venuePaidAt || nowIso

@@ -41,6 +41,7 @@ import {
 } from '@/lib/crmCustomer360';
 import {
   effectiveFulfillmentStatus,
+  effectiveOrderAgencyFeeCents,
   fulfillmentBadgeForOrder,
   isReservationOnlyOrder,
   orderEventDate,
@@ -570,8 +571,8 @@ export default async function CrmPage({
   const venueSummary = summarizeVenuePayouts(paidOrders);
 
   const paidGrossCents = paidOrders.reduce((s, o) => s + o.totalCents, 0);
-  const paidBaseCents = paidOrders.reduce((s, o) => s + o.subtotalBaseCents, 0);
-  const paidFeeCents = paidOrders.reduce((s, o) => s + o.feeCents, 0);
+  const paidBaseCents = venueSummary.totalVenueCents;
+  const paidFeeCents = paidOrders.reduce((s, o) => s + effectiveOrderAgencyFeeCents(o), 0);
   const paidGuests = paidOrders.reduce((s, o) => s + computeOrderGuests(o), 0);
 
   const failedAmountCents = failedOrders.reduce((s, o) => s + o.totalCents, 0);

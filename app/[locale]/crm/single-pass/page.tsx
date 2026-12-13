@@ -24,6 +24,7 @@ import { paginateRows, parsePageParam } from '@/lib/crmListParams';
 import { readCrmDatabase } from '@/lib/crmStore';
 import {
   allocateOrderVenuePayoutItems,
+  effectiveOrderAgencyFeeCents,
   resolveOrderVenuePayout,
   summarizeVenuePayouts,
 } from '@/lib/crmVenuePayout';
@@ -201,8 +202,8 @@ export default async function CrmSinglePassPage({
     );
 
   const grossEurCents = paidOrders.reduce((s, o) => s + o.totalCents, 0);
-  const feeEurCents = paidOrders.reduce((s, o) => s + o.feeCents, 0);
   const venueSummary = summarizeVenuePayouts(paidOrders);
+  const feeEurCents = paidOrders.reduce((s, o) => s + effectiveOrderAgencyFeeCents(o), 0);
   const totalConfirmedPeople = paidOrders.reduce(
     (s, o) =>
       s +

@@ -18,16 +18,22 @@ import {
   resetCustomerIndexSweepForTests,
 } from '../lib/crmCustomer360';
 import { buildDiaryEvents } from '../lib/crmDiary';
+import { isReservationOnlyOrder } from '../lib/crmFulfillment';
 import { customerIdForOrder } from '../lib/crmIdentity';
 import { updateOrderFulfillment } from '../lib/crmOperations';
 import { readCrmDatabase } from '../lib/crmStore';
 import {
   allocateOrderVenuePayoutItems,
+  effectiveOrderAgencyFeeCents,
   netCollectedOrderCents,
   resolveOrderVenuePayout,
   summarizeVenuePayouts,
 } from '../lib/crmVenuePayout';
 import { listWhatsappOutbox } from '../lib/crmWhatsappOutbox';
+import {
+  buildExternalOrderFromStripe,
+  mergeExternalOrder,
+} from '../lib/single-pass/stripeExternalSales';
 import {
   clearMemoryStoreForTests,
   getCartDraftById,
@@ -205,11 +211,12 @@ test('resolveOrderVenuePayout e summarizeVenuePayouts: calcolo esatto quota loca
   // 2. Costo vivo esplicito inserito (420,00 €) e stato "paid"
   const ordCost = makeOrder('NLM-SP-PAY-2', {
     fulfillment: {
-      status: 'acquistato',
+      status: 'acquistato_da_inviare',
       supplierCostCents: 42000,
       venuePayoutStatus: 'paid',
       venuePaidAt: '2026-12-13T15:00:00.000Z',
       venuePayoutNote: 'Bonifico Unicredit #99',
+      updatedAt: '2026-12-13T15:00:00.000Z',
     },
   });
   const resCost = resolveOrderVenuePayout(ordCost);
@@ -219,9 +226,23 @@ test('resolveOrderVenuePayout e summarizeVenuePayouts: calcolo esatto quota loca
   assert.equal(resCost.paidAt, '2026-12-13T15:00:00.000Z');
   assert.equal(resCost.note, 'Bonifico Unicredit #99');
 
+  // 2b. Ordine già segnato come acquistato_da_inviare o inviato_cliente prima che esistesse venuePayoutStatus -> risulta automaticamente "paid"
+  const ordLegacyBought = makeOrder('NLM-SP-CAPODANNO-BOUGHT', {
+    fulfillment: {
+      status: 'inviato_cliente',
+      purchasedAt: '2026-12-10T14:00:00.000Z',
+      sentToCustomerAt: '2026-12-10T14:05:00.000Z',
+      updatedAt: '2026-12-10T14:05:00.000Z',
+    },
+  });
+  const resLegacyBought = resolveOrderVenuePayout(ordLegacyBought);
+  assert.equal(resLegacyBought.status, 'paid');
+  assert.equal(resLegacyBought.amountCents, 50000);
+  assert.equal(resLegacyBought.paidAt, '2026-12-10T14:00:00.000Z');
+
   // 3. Costo vivo esplicito = 0 -> not_applicable (0 €)
   const ordZeroCost = makeOrder('NLM-SP-PAY-ZERO', {
-    fulfillment: { status: 'acquistato', supplierCostCents: 0 },
+    fulfillment: { status: 'acquistato_da_inviare', supplierCostCents: 0, updatedAt: '2026-12-13T15:00:00.000Z' },
   });
   assert.equal(resolveOrderVenuePayout(ordZeroCost).status, 'not_applicable');
   assert.equal(resolveOrderVenuePayout(ordZeroCost).amountCents, 0);
@@ -257,7 +278,7 @@ test('resolveOrderVenuePayout e summarizeVenuePayouts: calcolo esatto quota loca
   assert.equal(resolveOrderVenuePayout(ordRefunded).amountCents, 0);
 
   const ordRejected = makeOrder('NLM-SP-REJ', {
-    fulfillment: { status: 'rifiutata_location' },
+    fulfillment: { status: 'rifiutata_location', updatedAt: '2026-12-13T16:00:00.000Z' },
   });
   assert.equal(resolveOrderVenuePayout(ordRejected).status, 'not_applicable');
 
@@ -270,7 +291,7 @@ test('resolveOrderVenuePayout e summarizeVenuePayouts: calcolo esatto quota loca
 
   const ordCostExceedsNet = makeOrder('NLM-SP-EXCEEDS', {
     stripe: { refundedCents: 25000 },
-    fulfillment: { status: 'acquistato', supplierCostCents: 40000 },
+    fulfillment: { status: 'acquistato_da_inviare', supplierCostCents: 40000, updatedAt: '2026-12-13T16:00:00.000Z' },
   });
   assert.equal(resolveOrderVenuePayout(ordCostExceedsNet).exceedsNetCollected, true);
 
@@ -299,11 +320,11 @@ test('resolveOrderVenuePayout e summarizeVenuePayouts: calcolo esatto quota loca
     subtotalBaseCents: 30000,
     feeCents: 6000,
     totalCents: 36000,
-    fulfillment: { status: 'da_acquistare', supplierCostCents: 10000 }, // 100,00 € divisi su 3 pesi uguali -> 3333 + 3333 + 3334
+    fulfillment: { status: 'da_acquistare', supplierCostCents: 10000, updatedAt: '2026-12-13T16:00:00.000Z' }, // 100,00 € divisi su 3 pesi uguali -> 3333 + 3333 + 3334
     items: [
       { ...ordBase.items[0], skuId: 's1', venueId: 'justme', venueName: 'Just Me Milano', lineBaseCents: 10000, lineTotalCents: 12000 },
-      { ...ordBase.items[0], skuId: 's2', venueId: 'gattopardo', venueName: 'Il Gattopardo', lineBaseCents: 10000, lineTotalCents: 12000 },
-      { ...ordBase.items[0], skuId: 's3', venueId: 'hollywood', venueName: 'Hollywood Rythmoteque', lineBaseCents: 10000, lineTotalCents: 12000 },
+      { ...ordBase.items[0], skuId: 's2', venueId: 'il-gattopardo', venueName: 'Il Gattopardo', lineBaseCents: 10000, lineTotalCents: 12000 },
+      { ...ordBase.items[0], skuId: 's3', venueId: 'pineta', venueName: 'Pineta Milano', lineBaseCents: 10000, lineTotalCents: 12000 },
     ],
   });
   const allocs = allocateOrderVenuePayoutItems(ordMulti);
@@ -339,7 +360,7 @@ test('toggleOrderVenuePayoutAction: 1-click da pagare <-> pagato senza notifiche
   resetAllStores();
   const ord = makeOrder('NLM-SP-TOGGLE-1', {
     confirmationEmailSentAt: null,
-    fulfillment: { status: 'da_acquistare' },
+    fulfillment: { status: 'da_acquistare', updatedAt: '2026-12-13T10:00:00.000Z' },
   });
   await saveOrder(ord);
   const custId = customerIdForOrder(ord);
@@ -370,7 +391,7 @@ test('toggleOrderVenuePayoutAction: 1-click da pagare <-> pagato senza notifiche
   assert.ok(afterPaid.fulfillment?.venuePaidAt);
   // Stato evasione verso il cliente finale intatto e ZERO messaggi WhatsApp/email accodati
   assert.equal(afterPaid.fulfillment?.status, 'da_acquistare');
-  assert.equal(afterPaid.fulfillment?.confirmationSentAt, undefined);
+  assert.equal(afterPaid.fulfillment?.autoDispatchAt, undefined);
   assert.equal((await listWhatsappOutbox()).length, 0);
 
   // 2. Aggiornare altri campi fulfillment senza passare venuePayoutStatus preserva lo stato pagato al locale
@@ -388,13 +409,12 @@ test('toggleOrderVenuePayoutAction: 1-click da pagare <-> pagato senza notifiche
   const profile = await readCustomerProfile(custId);
   assert.ok(profile);
   assert.ok(profile.activity.some((a) => a.kind === 'pagamento_locale'));
-  const profiles = new Map([[custId, profile]]);
   const customers = buildCustomer360List([afterPartialSave!], [], [], new Date('2026-12-14T12:00:00.000Z'));
   const diaryEvents = buildDiaryEvents({
     orders: [afterPartialSave!],
     carts: [],
     customers,
-    profiles,
+    profiles: [profile],
     recoveryState: await readAbandonedRecoveryState(),
     contactBlocks: null,
     sinceIso: '',
@@ -438,10 +458,11 @@ test('Non recuperabili: nascosti da tutte le viste CRM e dal Diario, ma conserva
   const paidToPay = makeOrder('NLM-SP-VIS-TOPAY');
   const paidDone = makeOrder('NLM-SP-VIS-PAID', {
     fulfillment: {
-      status: 'acquistato',
+      status: 'acquistato_da_inviare',
       supplierCostCents: 41000,
       venuePayoutStatus: 'paid',
       venuePaidAt: '2026-12-13T17:00:00.000Z',
+      updatedAt: '2026-12-13T17:00:00.000Z',
     },
   });
   const refunded = makeOrder('NLM-SP-VIS-REFUND', {
@@ -468,7 +489,6 @@ test('Non recuperabili: nascosti da tutte le viste CRM e dal Diario, ma conserva
       fullName: 'Sara Recuperabile',
       email: 'sara.rec@gmail.com',
       whatsapp: '+393403334455',
-      spokenLanguages: ['Italiano'],
     },
   });
 
@@ -537,7 +557,7 @@ test('Non recuperabili: nascosti da tutte le viste CRM e dal Diario, ma conserva
     orders: allOrders,
     carts: allCarts,
     customers,
-    profiles: new Map(),
+    profiles: [],
     recoveryState,
     contactBlocks: null,
     sinceIso: '',
@@ -576,4 +596,87 @@ test('Non recuperabili: nascosti da tutte le viste CRM e dal Diario, ma conserva
   const toPayCsv = await toPayCsvRes.text();
   assert.ok(toPayCsv.includes(paidToPay.id));
   assert.equal(toPayCsv.includes(paidDone.id), false);
+});
+
+test('Casi reali 13 dic 2026: fee miste cena+tavolo (Simone Ambrosini), sola prenotazione inglese puro guadagno (Lubos) e blocco accountingEditedAt su sync Stripe', () => {
+  // 1) Ordine misto Stripe: Tavolo Silver 640€ + Fee per cena 100€ + Fee tavolo post cena 128€
+  const mixed = buildExternalOrderFromStripe({
+    session: {
+      id: 'cs_live_mixed_ambrosini',
+      created: 1_796_100_000,
+      status: 'complete',
+      payment_status: 'paid',
+      amount_total: 86_800,
+      currency: 'eur',
+      livemode: true,
+      customer_details: { name: 'Simone Ambrosini', email: 'simone@example.com', phone: '+393200628141' },
+      metadata: { source: 'whatsapp_concierge', whatsapp: '393200628141', locale: "Philipp's", data_evento: '2026-12-11', persone: '5' },
+      line_items: {
+        data: [
+          { description: 'Tavolo VIP Silver Club For Life', quantity: 1, amount_total: 64_000 },
+          { description: 'Fee per cena (5 persone)', quantity: 1, amount_total: 10_000 },
+          { description: 'Fee per tavolo post cena', quantity: 1, amount_total: 12_800 },
+        ],
+      },
+    },
+  });
+  assert.ok(mixed);
+  assert.equal(mixed.subtotalBaseCents, 64_000);
+  assert.equal(mixed.feeCents, 22_800);
+  assert.equal(resolveOrderVenuePayout(mixed).amountCents, 64_000);
+  assert.equal(effectiveOrderAgencyFeeCents(mixed), 22_800);
+
+  // Se l'ordine era su riga unica e viene rettificato a mano con accountingEditedAt, mergeExternalOrder non sovrascrive la ripartizione
+  const singleLineFresh = buildExternalOrderFromStripe({
+    session: {
+      id: 'cs_live_single_ambrosini',
+      created: 1_796_100_000,
+      status: 'complete',
+      payment_status: 'paid',
+      amount_total: 86_800,
+      currency: 'eur',
+      livemode: true,
+      customer_details: { name: 'Simone Ambrosini', email: 'simone@example.com' },
+      metadata: { source: 'whatsapp_concierge', whatsapp: '393200628141', locale: "Philipp's" },
+      line_items: {
+        data: [{ description: "Philipp's Cena + Tavolo Post Cena", quantity: 1, amount_total: 86_800 }],
+      },
+    },
+  })!;
+  const correctedExisting: SinglePassOrder = {
+    ...singleLineFresh,
+    subtotalBaseCents: 64_000,
+    feeCents: 22_800,
+    feeIncludedInLineItems: false,
+    accountingEditedAt: '2026-12-13T22:30:00.000Z',
+    fulfillment: { status: 'da_acquistare', supplierCostCents: 64_000, updatedAt: '2026-12-13T22:30:00.000Z' },
+  };
+  const merged = mergeExternalOrder(correctedExisting, singleLineFresh);
+  assert.equal(merged.subtotalBaseCents, 64_000);
+  assert.equal(merged.feeCents, 22_800);
+  assert.equal(resolveOrderVenuePayout(merged).amountCents, 64_000);
+  assert.equal(effectiveOrderAgencyFeeCents(merged), 22_800);
+
+  // 2) Ordine estero in inglese di sola prenotazione (es. Lubos, SK, English, gruppo con Table Reservation / Reservation Fee)
+  const lubos = buildExternalOrderFromStripe({
+    session: {
+      id: 'cs_live_lubos_sk',
+      created: 1_796_200_000,
+      status: 'complete',
+      payment_status: 'paid',
+      amount_total: 18_000,
+      currency: 'eur',
+      livemode: true,
+      customer_details: { name: 'Lubos', email: 'garabiklubos@gmail.com', phone: '+421944552384', address: { country: 'SK' } },
+      metadata: { source: 'whatsapp_concierge', whatsapp: '421944552384', lingua: 'en', persone: '6', locale: 'Terrazza Duomo 21' },
+      line_items: {
+        data: [{ description: 'Table Reservation (Pay at Venue)', quantity: 1, amount_total: 18_000 }],
+      },
+    },
+  });
+  assert.ok(lubos);
+  assert.equal(isReservationOnlyOrder(lubos), true);
+  assert.equal(resolveOrderVenuePayout(lubos).status, 'not_applicable');
+  assert.equal(resolveOrderVenuePayout(lubos).amountCents, 0);
+  assert.equal(effectiveOrderAgencyFeeCents(lubos), 18_000);
 });

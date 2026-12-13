@@ -401,6 +401,8 @@ export type SinglePassOrder = {
   opsAlertAt?: string | null;
   /** Anagrafica corretta a mano nel CRM: la sincronizzazione Stripe non la sovrascrive. */
   customerEditedAt?: string | null;
+  /** Ripartizione contabile (quota locale vs commissioni) corretta nel CRM: la sincronizzazione Stripe non la sovrascrive. */
+  accountingEditedAt?: string | null;
   /** Data e ora ISO 8601 UTC di accettazione espressa del mandato e dei Termini al checkout. */
   termsAcceptedAt?: string | null;
   /** Versione dei Termini e Condizioni accettati dal cliente (es. '2026-12-02'). */

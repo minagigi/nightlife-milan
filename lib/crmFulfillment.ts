@@ -36,7 +36,7 @@ const FULL_TICKET_DINNER_TABLE_RE =
   /\b(?:bigliett[oi]|tickets?|billets?|entradas?|prevendit[ae]|spending\s+budget|minimum\s+spend(?:ing)?|bronze|silver|gold|super\s*priv[eé]|bottigli[ae]|bottles?|cena\s+completa|cena\s+servita|cena\s+cantata|royal\s+buffet|all[- ]night|dinner\s+plac[eé]e)\b/i;
 
 const RESERVATION_ONLY_ITEM_RE =
-  /\b(?:booking\s*fee|concierge\s*fee|servizio\s+(?:di\s+)?concierg(?:e|erie)?(?:\s*(?:&|e)\s*booking)?|quota\s+prenotazione|solo\s+prenotazione|tavolo\s+d['’]appoggio|prenotazione\s+(?:aperitivo|cena|ristorante|tavolo))\b/i;
+  /\b(?:(?:booking|concierge|reservation|service|agency)\s*fee|servizio\s+(?:di\s+)?concierg(?:e|erie)?(?:\s*(?:&|e)\s*booking)?|quota\s+(?:di\s+)?prenotazione|solo\s+prenotazione|tavolo\s+d['’]appoggio|prenotazione\s+(?:aperitivo|cena|ristorante|tavolo)|(?:table|dinner|aperitivo|restaurant|vip\s+table|guest\s*list)\s+(?:reservation|booking)|pay(?:ment)?\s+at\s+(?:the\s+)?(?:venue|club|restaurant|table|door)|pagamento\s+(?:al\s+locale|in\s+loco|al\s+tavolo|alla\s+cassa))\b/i;
 
 /**
  * Riconosce gli ordini in cui dobbiamo solo fare la prenotazione al locale (avendo incassato
@@ -77,16 +77,25 @@ export function isReservationOnlyOrder(order: SinglePassOrder): boolean {
     return false;
   }
 
+  const effectiveGuests = Math.max(1, order.totalHeadcount || 1);
   const allItemsReservationFee =
     order.items.length > 0 &&
-    order.items.every(
-      (item) => RESERVATION_ONLY_ITEM_RE.test(item.title) && item.unitTotalCents <= 15_000,
-    );
+    order.items.every((item) => {
+      const perGuestCents = Math.round(
+        item.lineTotalCents / Math.max(effectiveGuests, item.totalGuests || 1, item.quantity || 1),
+      );
+      return RESERVATION_ONLY_ITEM_RE.test(item.title) && (item.unitTotalCents <= 15_000 || perGuestCents <= 10_000);
+    });
   if (allItemsReservationFee) return true;
 
   if (
     (meta.prenotazione_fissa === 'true' || Boolean(meta.prenotazione_da_fare)) &&
-    order.items.every((item) => item.unitTotalCents <= 10_000)
+    order.items.every((item) => {
+      const perGuestCents = Math.round(
+        item.lineTotalCents / Math.max(effectiveGuests, item.totalGuests || 1, item.quantity || 1),
+      );
+      return item.unitTotalCents <= 10_000 || perGuestCents <= 10_000;
+    })
   ) {
     return true;
   }
@@ -153,6 +162,7 @@ export function netMarginCents(order: SinglePassOrder): number | null {
 export {
   VENUE_PAYOUT_LABELS,
   allocateOrderVenuePayoutItems,
+  effectiveOrderAgencyFeeCents,
   netCollectedOrderCents,
   resolveOrderVenuePayout,
   summarizeVenuePayouts,

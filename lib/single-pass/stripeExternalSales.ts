@@ -125,8 +125,9 @@ export type StripePaymentLinkLike = {
   line_items?: { data?: StripeLineItemLike[] } | null;
 };
 
-// 4 dic 2026 (ordine NLM-CONC-20261202-E48BE7): la riga «Booking fee – Tavolo d'appoggio» finiva in «Prezzo del locale».
-const FEE_LINE_RE = /concierg|booking\s*fee|transaction\s*fee|servizio\s+di\s+concierg|commission/i;
+// 4 dic 2026 + 13 dic 2026: righe fee/prenotazione («Booking fee», «Reservation fee», «Fee cena», «Fee tavolo post cena», «Quota prenotazione») vanno sempre in feeCents e mai nella quota locale.
+const FEE_LINE_RE =
+  /concierg|(?:booking|reservation|transaction|service|agency)\s*fee|servizio\s+di\s+concierg|commission|\bfee\s+(?:per\s+|di\s+|for\s+)?(?:la\s+|il\s+)?(?:cena|tavolo|post\s*cena|prenotazione|ingresso|lista|dinner|table|after\s*dinner|reservation|booking)\b|\b(?:cena|tavolo|prenotazione|dinner|table)\s+fee\b|\bquota\s+(?:di\s+)?prenotazione\b/i;
 const LANGUAGE_CODE_RE = /^[a-z]{2}(?:-[a-z]{2})?$/i;
 
 const LANGUAGE_NAMES: Record<string, string> = {
@@ -534,6 +535,7 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
 export function mergeExternalOrder(existing: SinglePassOrder | null, fresh: SinglePassOrder): SinglePassOrder {
   if (!existing) return fresh;
   const keepPaid = existing.status === 'paid' && fresh.status !== 'cancelled';
+  const keepAccounting = Boolean(existing.accountingEditedAt);
   return {
     ...fresh,
     accessPin: existing.accessPin,
@@ -543,6 +545,17 @@ export function mergeExternalOrder(existing: SinglePassOrder | null, fresh: Sing
     paidAt: existing.paidAt || fresh.paidAt,
     customer: existing.customerEditedAt ? existing.customer : fresh.customer,
     ...(existing.customerEditedAt ? { customerEditedAt: existing.customerEditedAt } : {}),
+    ...(keepAccounting
+      ? {
+          items: existing.items,
+          subtotalBaseCents: existing.subtotalBaseCents,
+          feeCents: existing.feeCents,
+          feeRate: existing.feeRate,
+          totalCents: existing.totalCents,
+          feeIncludedInLineItems: existing.feeIncludedInLineItems,
+          accountingEditedAt: existing.accountingEditedAt,
+        }
+      : {}),
     eventDate: existing.operational?.eventDate ?? existing.eventDate ?? fresh.eventDate,
     fulfillment: existing.fulfillment,
     operational: existing.operational || fresh.operational,
