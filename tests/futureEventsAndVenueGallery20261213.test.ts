@@ -150,12 +150,23 @@ test('3. Single-venue full future events gallery: untruncated JustMe (>40), zero
     );
   }
 
-  // Zangola Madonna di Campiglio must include its future Axel Group winter nights + inventory + NYE
+  // Zangola Madonna di Campiglio must include all future winter nights without duplicate dates or '$$$' price pills
   const zangolaFuture = getAllFutureAvailableVenueEvents(zangola, 'it', refNow);
   assert.ok(
-    zangolaFuture.some((c) => c.id.startsWith('future-axel-')),
-    'Expected Zangola future gallery to include AXEL_GROUP_DATED_EVENTS winter nights',
+    zangolaFuture.length >= 10,
+    `Expected Zangola future gallery to include >=10 future winter nights, got ${zangolaFuture.length}`,
   );
+  const singleDayZangolaDates = zangolaFuture
+    .filter((c) => !isMultiDayProgramSpan(c.startISO, c.endISO))
+    .map((c) => c.ymd);
+  assert.equal(
+    new Set(singleDayZangolaDates).size,
+    singleDayZangolaDates.length,
+    `Duplicate single-day dates found on Zangola: ${JSON.stringify(singleDayZangolaDates)}`,
+  );
+  for (const card of zangolaFuture) {
+    assert.equal(/^\$+$/.test(card.priceLabel.trim()), false, `Raw '$$$' forbidden in priceLabel: ${card.priceLabel}`);
+  }
 
   // All 35 locales must provide native copy without em-dashes or English fallback leakage
   for (const loc of ALL_35_LOCALES) {

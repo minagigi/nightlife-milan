@@ -364,15 +364,22 @@ export function getAllFutureAvailableVenueEvents(
       (acc, o) => (typeof o.price === 'number' && o.price > 0 && o.price < acc ? o.price : acc),
       999_999,
     );
+    const cleanVenuePriceRange =
+      venue.priceRange && /[\d€]/.test(venue.priceRange) && !/^\$+$/.test(venue.priceRange.trim())
+        ? venue.priceRange
+        : '';
     const rawPrice =
       isSuperG && ev.admissionStatus === 'sold_out'
         ? '€1.000'
         : minOffer < 999_999
           ? `€${minOffer}`
-          : venue.priceRange || galleryCopy.uponRequest;
+          : cleanVenuePriceRange || galleryCopy.uponRequest;
 
     const tStr = ev.startISO.slice(11, 16) || '23:00';
     const endStr = ev.endISO ? ev.endISO.slice(11, 16) : '05:00';
+    const compactStartYmd = romeYmdFromMs(Math.max(startMs, nowMs));
+    const compactEndYmd = romeYmdFromMs(endMs);
+    const compactRangeBadge = `${compactStartYmd.slice(8, 10)}.${compactStartYmd.slice(5, 7)} - ${compactEndYmd.slice(8, 10)}.${compactEndYmd.slice(5, 7)}`;
 
     pushDatedCard(
       {
@@ -390,7 +397,7 @@ export function getAllFutureAvailableVenueEvents(
           `${ev.officialName || vName} (${vName} ${ymd})`,
           sourcePageUrl || cardHref,
         ),
-        badge: multiSpan ? sanitizeDisplayText(activeDateLabel) : ymd.split('-').reverse().join('.'),
+        badge: multiSpan ? compactRangeBadge : ymd.split('-').reverse().join('.'),
         isRecurring: false,
         startISO: ev.startISO,
         endISO: ev.endISO,
@@ -412,6 +419,8 @@ export function getAllFutureAvailableVenueEvents(
       if (isZangola && ax.venueType !== 'zangola') continue;
       if (!isFutureOrLiveEvent({ startISO: ax.startISO, endISO: ax.endISO }, nowMs)) continue;
       if (ax.ymd === '2026-12-31' && seenDatedDayKeys.has(`${venue.id}|2026-12-31|nye`)) continue;
+      // Avoid duplicating a date already present in verified OCTOBER_EVENTS for this same venue
+      if (bookedRomeDays.has(ax.ymd)) continue;
 
       const startMs = parseRomeAwareTimestampMs(ax.startISO);
       const endMs = computeEventEffectiveEndMs({ startISO: ax.startISO, endISO: ax.endISO });
@@ -421,6 +430,12 @@ export function getAllFutureAvailableVenueEvents(
           ? 'Check&Love · Aperitivo, Cena Cantata & Serata Club'
           : 'Check&Love · Interactive Dinner Show & Club Night'
         : `${ax.seriesName} · ${ax.performer}`;
+      const axPrice =
+        ax.entryEur >= 10
+          ? `€${ax.entryEur}`
+          : ax.vipEur >= 100
+            ? `VIP €${ax.vipEur}`
+            : galleryCopy.uponRequest;
 
       pushDatedCard(
         {
@@ -428,7 +443,7 @@ export function getAllFutureAvailableVenueEvents(
           title: sanitizeDisplayText(axTitle),
           dateLabel: formatLocalizedShortDate(ax.ymd, locCode),
           timeLabel: sanitizeDisplayText(ax.hours),
-          priceLabel: ax.entryEur > 0 ? `€${ax.entryEur}` : `€${ax.vipEur}`,
+          priceLabel: axPrice,
           categoryLabel: vName,
           genres: ax.genres.slice(0, 3).map(sanitizeDisplayText),
           imageSrc: sanitizeCardPoster4x5(ax.card4x5Src || ax.posterSrc, venue.id),

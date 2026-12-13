@@ -153,10 +153,10 @@ export default function VenueAllFutureEventsGallery({
                   quality={92}
                   className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                 />
-                <span className="absolute top-3 left-3 bg-[#050505]/92 border border-[#F6F1E7]/25 px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[#EAE3D5]">
+                <span className="absolute top-3 left-3 max-w-[56%] truncate bg-[#050505]/92 border border-[#F6F1E7]/25 px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[#EAE3D5]">
                   {ev.badge}
                 </span>
-                <span className="absolute top-3 right-3 bg-[#F6F1E7] px-2.5 py-1 font-mono text-xs font-extrabold text-[#050505]">
+                <span className="absolute top-3 right-3 max-w-[38%] truncate bg-[#F6F1E7] px-2.5 py-1 font-mono text-xs font-extrabold text-[#050505]">
                   {ev.priceLabel.startsWith('€') ? `${copy.fromPrice} ${ev.priceLabel}` : ev.priceLabel}
                 </span>
               </Link>
