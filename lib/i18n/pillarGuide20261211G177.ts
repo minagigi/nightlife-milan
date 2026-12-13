@@ -1914,7 +1914,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
     "h2_s1": "Jak single w Mediolanie naprawdę spędzają wieczory",
     "h3_s1_intro": "Rytm tygodnia i skala hałasu",
     "lead_pre": "Mediolańscy single wychodzą według rytmu tygodnia, od aperitivo po wpół do ósmej aż po nocne kluby, a wszystkie rezerwacje zaczynają się w jednym miejscu:",
-    "lead_post": ". Ten przewodnik porządkuje mediolańskie lokale dla singli według dnia tygodnia, dzielnicy, wieku gości i poziomu hałasu, żebyś wiedział, gdzie przy barze da się spokojnie rozmawiać, a gdzie tańczy się we wspólnych strefach prive. Na 31 grudnia 2026 oraz na prawosławny Nowy Rok 13 stycznia 2027 podajemy ceny w EUR, na przykład Just Me Milano od 80 do 300 EUR, 55 Milano od 100 do 160 EUR i Pineta Milano od 40 do 160 EUR. Rezerwacja odbywa się wyłącznie kartą na nightlifemilan.com z usługą Concierge i opłatami transakcyjnymi (20%).",
+    "lead_post": ". Ten przewodnik porządkuje mediolańskie lokale dla singli według dnia tygodnia, dzielnicy, wieku gości i poziomu hałasu, żebyś wiedział, gdzie przy barze da się spokojnie rozmawiać, a gdzie tańczy się we wspólnych strefach privé. Na 31 grudnia 2026 oraz na prawosławny Nowy Rok 13 stycznia 2027 podajemy ceny w EUR, na przykład Just Me Milano od 80 do 300 EUR, 55 Milano od 100 do 160 EUR i Pineta Milano od 40 do 160 EUR. Rezerwacja odbywa się wyłącznie kartą na nightlifemilan.com z usługą Concierge i opłatami transakcyjnymi (20%).",
     "deep_p2": "Na osi Parco Sempione i Corso Como lokal Just Me Milano działa siedem dni w tygodniu od 19:30, najpierw jako aperitivo pod wieżą Torre Branca, później jako klub, a bilety sylwestrowe kosztują od 80 do 300 EUR. W 55 Milano znajdziesz monumentalny bar o długości 25 metrów, przy którym obcy ludzie naturalnie zaczynają rozmowę podczas apericeny XL, a wieczór La Dolce Vita 31 grudnia kosztuje 100 lub 160 EUR. Tocqueville 13, Hollywood i 11Clubroom dopełniają tę trasę dla tych, którzy po kolacji chcą przejść do głośniejszej sali bez zmiany dzielnicy.",
     "deep_p3": "W rejonie Porta Garibaldi, Brery i Piazza della Repubblica lokal Pineta Milano proponuje kolację z występem na żywo, podczas której cały stół śpiewa razem, a cena na 31 grudnia wynosi od 40 do 160 EUR. REPVBLIC Milano to międzynarodowe miejsce spotkań ekspatów i środowiska mody, z biletem za 45 EUR w Sylwestra. The Club Brera pasuje do tych, którzy lubią kameralne, eleganckie wieczory, a Philipp's Milano kosztuje 31 grudnia od 70 do 350 EUR. W stronę CityLife Voya Rooftop na dwudziestym piętrze oferuje panoramiczne aperitivo przez całą zimę.",
     "h3_s1_t1": "Najważniejsze lokale dla singli w skrócie",
@@ -2017,7 +2017,7 @@ const GSC_GUIDE_G177_LOCALSINGLE365_LEX_A: Record<OpusLocaleA, OpusWaveGuideLexi
       },
       {
         "col1": "Tańczysz do świtu",
-        "col2": "Wybierz kluby w okolicy Parco Sempione, tańcz w strefach prive i oszczędzaj siły przed północą",
+        "col2": "Wybierz kluby w okolicy Parco Sempione, tańcz w strefach privé i oszczędzaj siły przed północą",
         "col3": "Od 80 do 300 EUR, karta (20%)",
         "targetKind": "category",
         "targetSlug": "capodanno-discoteche-milano",

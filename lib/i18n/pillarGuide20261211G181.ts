@@ -66,7 +66,7 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
         "venueLabel": "Just Me Milano",
         "district": "Torre Branca",
         "formulaNote": "Gran Gala at the foot of the tower, after dinner entry and private VIP tables for groups",
-        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Prive 600-5,000 EUR",
+        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Privé 600-5,000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
         "anchorLabel": "Just Me New Year"
@@ -145,7 +145,7 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
     "h3_s3_1": "Voya Rooftop and the seafood cenone",
     "s3_p1": "Voya Rooftop is on the glazed 20th floor of a tower in Viale Achille Papa 30, 85 metres above the city, and from the windows the midnight fireworks are visible across the whole skyline. The Gran Cenone has six courses of seafood and costs 300 EUR, which becomes 360 EUR online with the Concierge Service. The private table is guaranteed, so a couple or a group of friends keeps one position from the welcome drink until the toast. It suits adults who value cuisine and a calm atmosphere above all else, and who prefer to talk during the dinner instead of shouting over a speaker.",
     "h3_s3_2": "Just Me Milano and Philipp's at The Plein Hotel",
-    "s3_p2": "Just Me Milano sits at Torre Branca in Parco Sempione and offers a Gran Gala at 300 EUR (360 EUR online), a Dopocena at 80 EUR (96 EUR online) and Prive VIP tables from 600 to 5,000 EUR. Philipp's Milano, inside The Plein Hotel at Via Daniele Manin 21, is a more fashion oriented choice, with a gala at 350 EUR (420 EUR online), club entry from 70 to 100 EUR (84 to 120 EUR online) and VIP rooms between 1,000 and 2,500 EUR. Both places apply a careful door policy, so confirm the guest names in advance and keep the booking confirmation available on the phone.",
+    "s3_p2": "Just Me Milano sits at Torre Branca in Parco Sempione and offers a Gran Gala at 300 EUR (360 EUR online), a Dopocena at 80 EUR (96 EUR online) and Privé VIP tables from 600 to 5,000 EUR. Philipp's Milano, inside The Plein Hotel at Via Daniele Manin 21, is a more fashion oriented choice, with a gala at 350 EUR (420 EUR online), club entry from 70 to 100 EUR (84 to 120 EUR online) and VIP rooms between 1,000 and 2,500 EUR. Both places apply a careful door policy, so confirm the guest names in advance and keep the booking confirmation available on the phone.",
     "h3_s3_3": "How to compare the three gala venues",
     "s3_bullets": [
       "Voya Rooftop is the best choice for a seafood menu and panoramic fireworks, with a table that is guaranteed for the whole dinner.",
@@ -238,8 +238,8 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
       {
         "venueLabel": "Just Me Milano",
         "district": "Torre Branca",
-        "formulaNote": "Gran Gala ai piedi della torre, ingresso dopocena e tavoli Prive VIP per i gruppi",
-        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Prive 600-5.000 EUR",
+        "formulaNote": "Gran Gala ai piedi della torre, ingresso dopocena e tavoli Privé VIP per i gruppi",
+        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Privé 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
         "anchorLabel": "Capodanno Just Me"
@@ -318,7 +318,7 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
     "h3_s3_1": "Voya Rooftop e il cenone di pesce",
     "s3_p1": "Voya Rooftop si trova al 20 piano vetrato di una torre in Viale Achille Papa 30, a 85 metri sopra la città, e dalle vetrate i fuochi di mezzanotte si vedono lungo tutto lo skyline. Il Gran Cenone ha sei portate di pesce e costa 300 EUR, che diventano 360 EUR online con il Servizio di Conciergerie. Il tavolo privato è garantito, quindi una coppia o una comitiva mantiene la stessa posizione dall'aperitivo al brindisi. È adatto agli adulti che apprezzano la cucina e un'atmosfera calma più di ogni altra cosa, e che preferiscono parlare durante la cena invece di gridare sopra una cassa.",
     "h3_s3_2": "Just Me Milano e Philipp's al The Plein Hotel",
-    "s3_p2": "Just Me Milano sorge a Torre Branca nel Parco Sempione e propone un Gran Gala a 300 EUR (360 EUR online), un Dopocena a 80 EUR (96 EUR online) e tavoli Prive VIP da 600 a 5.000 EUR. Philipp's Milano, dentro The Plein Hotel in Via Daniele Manin 21, è una scelta più legata alla moda, con un gala a 350 EUR (420 EUR online), ingresso club da 70 a 100 EUR (da 84 a 120 EUR online) e sale VIP tra 1.000 e 2.500 EUR. Entrambi applicano una selezione attenta all'ingresso, quindi confermate prima i nomi degli ospiti e tenete la conferma della prenotazione sul telefono.",
+    "s3_p2": "Just Me Milano sorge a Torre Branca nel Parco Sempione e propone un Gran Gala a 300 EUR (360 EUR online), un Dopocena a 80 EUR (96 EUR online) e tavoli Privé VIP da 600 a 5.000 EUR. Philipp's Milano, dentro The Plein Hotel in Via Daniele Manin 21, è una scelta più legata alla moda, con un gala a 350 EUR (420 EUR online), ingresso club da 70 a 100 EUR (da 84 a 120 EUR online) e sale VIP tra 1.000 e 2.500 EUR. Entrambi applicano una selezione attenta all'ingresso, quindi confermate prima i nomi degli ospiti e tenete la conferma della prenotazione sul telefono.",
     "h3_s3_3": "Come confrontare i tre locali di gala",
     "s3_bullets": [
       "Voya Rooftop è la scelta migliore per un menù di pesce e fuochi panoramici, con un tavolo garantito per tutta la cena.",
@@ -411,8 +411,8 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
       {
         "venueLabel": "Just Me Milano",
         "district": "Torre Branca",
-        "formulaNote": "Gran Gala a los pies de la torre, entrada de después de la cena y mesas Prive VIP para grupos",
-        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Prive 600-5.000 EUR",
+        "formulaNote": "Gran Gala a los pies de la torre, entrada de después de la cena y mesas Privé VIP para grupos",
+        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Privé 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
         "anchorLabel": "Nochevieja en Just Me"
@@ -491,7 +491,7 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
     "h3_s3_1": "Voya Rooftop y la cena de pescado",
     "s3_p1": "Voya Rooftop se encuentra en la planta 20 acristalada de una torre en Viale Achille Papa 30, a 85 metros sobre la ciudad, y desde los ventanales los fuegos de medianoche se ven en todo el skyline. El Gran Cenone tiene seis platos de pescado y cuesta 300 EUR, que online son 360 EUR con el Servicio de Conserjería. La mesa privada está garantizada, así que una pareja o un grupo de amigos mantiene la misma posición desde el aperitivo hasta el brindis. Es ideal para adultos que valoran la cocina y un ambiente tranquilo por encima de todo, y que prefieren conversar durante la cena en lugar de gritar sobre un altavoz.",
     "h3_s3_2": "Just Me Milano y Philipp's en The Plein Hotel",
-    "s3_p2": "Just Me Milano está en Torre Branca, en el Parco Sempione, y propone un Gran Gala a 300 EUR (360 EUR online), un Dopocena a 80 EUR (96 EUR online) y mesas Prive VIP de 600 a 5.000 EUR. Philipp's Milano, dentro de The Plein Hotel en Via Daniele Manin 21, es una opción más ligada a la moda, con una gala a 350 EUR (420 EUR online), entrada al club de 70 a 100 EUR (de 84 a 120 EUR online) y salas VIP entre 1.000 y 2.500 EUR. Ambos aplican una selección cuidada en la puerta, por eso confirmad antes los nombres de los invitados y tened la confirmación de la reserva en el teléfono.",
+    "s3_p2": "Just Me Milano está en Torre Branca, en el Parco Sempione, y propone un Gran Gala a 300 EUR (360 EUR online), un Dopocena a 80 EUR (96 EUR online) y mesas Privé VIP de 600 a 5.000 EUR. Philipp's Milano, dentro de The Plein Hotel en Via Daniele Manin 21, es una opción más ligada a la moda, con una gala a 350 EUR (420 EUR online), entrada al club de 70 a 100 EUR (de 84 a 120 EUR online) y salas VIP entre 1.000 y 2.500 EUR. Ambos aplican una selección cuidada en la puerta, por eso confirmad antes los nombres de los invitados y tened la confirmación de la reserva en el teléfono.",
     "h3_s3_3": "Cómo comparar los tres locales de gala",
     "s3_bullets": [
       "Voya Rooftop es la mejor opción para un menú de pescado y fuegos panorámicos, con una mesa garantizada durante toda la cena.",
@@ -584,8 +584,8 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
       {
         "venueLabel": "Just Me Milano",
         "district": "Torre Branca",
-        "formulaNote": "Gran Gala au pied de la tour, entrée après dîner et tables Prive VIP pour les groupes",
-        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Prive 600-5.000 EUR",
+        "formulaNote": "Gran Gala au pied de la tour, entrée après dîner et tables Privé VIP pour les groupes",
+        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Privé 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
         "anchorLabel": "Réveillon Just Me"
@@ -664,7 +664,7 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
     "h3_s3_1": "Voya Rooftop et le dîner de poisson",
     "s3_p1": "Voya Rooftop occupe le 20e étage vitré d'une tour au Viale Achille Papa 30, à 85 mètres au-dessus de la ville, et depuis les baies les feux de minuit se voient sur toute la skyline. Le Gran Cenone compte six plats de poisson et coûte 300 EUR, soit 360 EUR en ligne avec le Service de Conciergerie. La table privée est garantie, si bien qu'un couple ou un groupe d'amis garde la même place de l'apéritif jusqu'au toast. Il convient aux adultes qui privilégient avant tout la cuisine et une atmosphère calme, et qui préfèrent parler pendant le dîner plutôt que crier par-dessus une enceinte.",
     "h3_s3_2": "Just Me Milano et Philipp's au The Plein Hotel",
-    "s3_p2": "Just Me Milano se trouve à la Torre Branca dans le Parco Sempione et propose un Gran Gala à 300 EUR (360 EUR en ligne), un Dopocena à 80 EUR (96 EUR en ligne) et des tables Prive VIP de 600 à 5.000 EUR. Philipp's Milano, dans The Plein Hotel au 21 Via Daniele Manin, est un choix plus tourné vers la mode, avec un gala à 350 EUR (420 EUR en ligne), une entrée au club de 70 à 100 EUR (de 84 à 120 EUR en ligne) et des salons VIP entre 1.000 et 2.500 EUR. Les deux appliquent une sélection attentive à l'entrée, confirmez donc à l'avance les noms des invités et gardez la confirmation de réservation sur votre téléphone.",
+    "s3_p2": "Just Me Milano se trouve à la Torre Branca dans le Parco Sempione et propose un Gran Gala à 300 EUR (360 EUR en ligne), un Dopocena à 80 EUR (96 EUR en ligne) et des tables Privé VIP de 600 à 5.000 EUR. Philipp's Milano, dans The Plein Hotel au 21 Via Daniele Manin, est un choix plus tourné vers la mode, avec un gala à 350 EUR (420 EUR en ligne), une entrée au club de 70 à 100 EUR (de 84 à 120 EUR en ligne) et des salons VIP entre 1.000 et 2.500 EUR. Les deux appliquent une sélection attentive à l'entrée, confirmez donc à l'avance les noms des invités et gardez la confirmation de réservation sur votre téléphone.",
     "h3_s3_3": "Comment comparer les trois lieux de gala",
     "s3_bullets": [
       "Voya Rooftop est le meilleur choix pour un menu de poisson et des feux panoramiques, avec une table garantie pendant tout le dîner.",
@@ -1449,8 +1449,8 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
       {
         "venueLabel": "Just Me Milano",
         "district": "Torre Branca",
-        "formulaNote": "Parco Sempione'de Gran Gala, ardından Dopocena ve isteyenler için Prive VIP masalar",
-        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Prive 600-5.000 EUR",
+        "formulaNote": "Parco Sempione'de Gran Gala, ardından Dopocena ve isteyenler için Privé VIP masalar",
+        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Privé 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
         "anchorLabel": "Just Me Torre Branca yılbaşı"
@@ -1529,13 +1529,13 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
     "h3_s3_1": "Voya Rooftop'ta deniz ürünleri galası",
     "s3_p1": "Camlı yirminci katta, yerden yaklaşık seksen beş metre yükseklikte, Viale Achille Papa 30 adresindeki Voya Rooftop Milano, gece yarısı havai fişeklerini sıcak bir salonun içinden izlemenizi sağlar. Altı servisli deniz ürünleri menüsü, çevrimiçi 360 EUR karşılığında satılır ve liste fiyatı 300 EUR'dur. En önemli ayrıntı, masanın garanti edilmesidir: grubunuz gece boyunca aynı yerde oturur, yemek servisi ve sohbet kesintiye uğramaz. Soğuk havada dışarıda beklemek istemeyen çiftler için bu seçenek, Milano'da yılbaşını yetişkin bir sakinlikle geçirmenin en dikkat çekici yollarından biridir.",
     "h3_s3_2": "Just Me Torre Branca ve Philipp's Plein Hotel",
-    "s3_p2": "Parco Sempione'deki Torre Branca'da Just Me Milano, Gran Gala'yı 300 EUR'dan, çevrimiçi 360 EUR olarak sunar; yemekten sonra katılmak isteyenler için Dopocena 96 EUR'dur ve Prive VIP masalar 600 ile 5.000 EUR arasında değişir. The Plein Hotel içindeki Philipp's Milano ise Via Daniele Manin 21 adresinde Gala'yı 420 EUR, Club girişini 84 ile 120 EUR, VIP bölümü ise 1.000 ile 2.500 EUR olarak listeler. İki mekan da şık giyim bekler; şehir silüetini ve otel konforunu birlikte arayan gruplar için güçlü alternatiflerdir ve erken ayırtılmaları gerekir.",
+    "s3_p2": "Parco Sempione'deki Torre Branca'da Just Me Milano, Gran Gala'yı 300 EUR'dan, çevrimiçi 360 EUR olarak sunar; yemekten sonra katılmak isteyenler için Dopocena 96 EUR'dur ve Privé VIP masalar 600 ile 5.000 EUR arasında değişir. The Plein Hotel içindeki Philipp's Milano ise Via Daniele Manin 21 adresinde Gala'yı 420 EUR, Club girişini 84 ile 120 EUR, VIP bölümü ise 1.000 ile 2.500 EUR olarak listeler. İki mekan da şık giyim bekler; şehir silüetini ve otel konforunu birlikte arayan gruplar için güçlü alternatiflerdir ve erken ayırtılmaları gerekir.",
     "h3_s3_3": "Üç gala arasındaki farklar",
     "s3_bullets": [
       "Voya Rooftop, camlı panoramik katı ve garantili özel masasıyla en sakin ve en manzaralı seçenek; çevrimiçi fiyat 360 EUR.",
       "Just Me Torre Branca, Parco Sempione ortamında Gran Gala 360 EUR ve gece yarısından sonra Dopocena 96 EUR sunar.",
       "Philipp's Milano, The Plein Hotel çatısı altında Gala 420 EUR ve Club 84/120 EUR olarak iki ayrı deneyim barındırır.",
-      "Her üç mekanda da Prive veya VIP masalar sınırlıdır; kartla ödeme tamamlanmadan masa kesinleşmez ve ücret (20%) olarak gösterilir."
+      "Her üç mekanda da Privé veya VIP masalar sınırlıdır; kartla ödeme tamamlanmadan masa kesinleşmez ve ücret (20%) olarak gösterilir."
     ],
     "h2_s4": "Salon havası ve canlı müzik: Nepentha, Blue Note ve Jazz Cafe",
     "h3_s4_1": "Nepentha ve piano bar geleneği",
@@ -1622,8 +1622,8 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
       {
         "venueLabel": "Just Me Milano",
         "district": "Torre Branca",
-        "formulaNote": "森皮奥内公园的 Gran Gala，之后有 Dopocena，并可选择 Prive VIP 餐桌",
-        "priceSummary": "Gala 360 EUR，Dopocena 96 EUR，Prive 600-5.000 EUR",
+        "formulaNote": "森皮奥内公园的 Gran Gala，之后有 Dopocena，并可选择 Privé VIP 餐桌",
+        "priceSummary": "Gala 360 EUR，Dopocena 96 EUR，Privé 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
         "anchorLabel": "Just Me Torre Branca跨年"
@@ -1795,8 +1795,8 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
       {
         "venueLabel": "Just Me Milano",
         "district": "Torre Branca",
-        "formulaNote": "حفل كبير في حديقة سيمبيوني يليه Dopocena مع طاولات Prive VIP اختيارية",
-        "priceSummary": "حفل 360 EUR، Dopocena 96 EUR، Prive 600-5.000 EUR",
+        "formulaNote": "حفل كبير في حديقة سيمبيوني يليه Dopocena مع طاولات Privé VIP اختيارية",
+        "priceSummary": "حفل 360 EUR، Dopocena 96 EUR، Privé 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
         "anchorLabel": "رأس السنة في Just Me Torre Branca"
@@ -1875,13 +1875,13 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
     "h3_s3_1": "عشاء المأكولات البحرية في Voya Rooftop",
     "s3_p1": "يقع Voya Rooftop Milano في Viale Achille Papa 30، في الطابق العشرين الزجاجي على ارتفاع نحو خمسة وثمانين متراً، ويتيح لكم مشاهدة ألعاب منتصف الليل النارية من داخل صالة دافئة. تبلغ وجبة المأكولات البحرية من ست أطباق 300 EUR، ويصبح السعر 360 EUR عبر الإنترنت. والتفصيل الأهم أن الطاولة مضمونة: تجلس مجموعتكم في المكان نفسه طوال الليل ولا ينقطع التقديم ولا الحديث. وبالنسبة للأزواج الذين لا يريدون الانتظار في البرد خارجاً، فهذا من أبرز الطرق لاستقبال العام الجديد في ميلانو بهدوء الراشدين، ويصلح أيضاً للاحتفال بالمناسبات الخاصة، فاحجزوا مبكراً.",
     "h3_s3_2": "Just Me Torre Branca وحفل فندق Philipp's",
-    "s3_p2": "في Torre Branca داخل حديقة سيمبيوني، يقدم Just Me Milano الحفل الكبير بسعر 300 EUR ثم 360 EUR عبر الإنترنت، ومن يريد الانضمام بعد العشاء يمكنه اختيار Dopocena بسعر 96 EUR، أما طاولات Prive VIP فتتراوح بين 600 و5.000 EUR. وفي Philipp's Milano داخل The Plein Hotel على العنوان Via Daniele Manin 21، يبلغ الحفل 420 EUR، ودخول النادي بين 84 و120 EUR، ومنطقة VIP بين 1.000 و2.500 EUR. يتطلب المكانان لباساً أنيقاً، وهما خياران قويان للمجموعات التي تريد أفق المدينة وراحة الفندق معاً، ويجب حجزهما قبل وقت طويل.",
+    "s3_p2": "في Torre Branca داخل حديقة سيمبيوني، يقدم Just Me Milano الحفل الكبير بسعر 300 EUR ثم 360 EUR عبر الإنترنت، ومن يريد الانضمام بعد العشاء يمكنه اختيار Dopocena بسعر 96 EUR، أما طاولات Privé VIP فتتراوح بين 600 و5.000 EUR. وفي Philipp's Milano داخل The Plein Hotel على العنوان Via Daniele Manin 21، يبلغ الحفل 420 EUR، ودخول النادي بين 84 و120 EUR، ومنطقة VIP بين 1.000 و2.500 EUR. يتطلب المكانان لباساً أنيقاً، وهما خياران قويان للمجموعات التي تريد أفق المدينة وراحة الفندق معاً، ويجب حجزهما قبل وقت طويل.",
     "h3_s3_3": "الفروق بين الحفلات الثلاث",
     "s3_bullets": [
       "Voya Rooftop يتميز بطابقه الزجاجي البانورامي وطاولته الخاصة المضمونة، وهو الخيار الأهدأ والأجمل إطلالة، بسعر 360 EUR عبر الإنترنت.",
       "Just Me Torre Branca يقدم الحفل الكبير بسعر 360 EUR في أجواء حديقة سيمبيوني، ثم Dopocena بسعر 96 EUR بعد منتصف الليل.",
       "Philipp's Milano يجمع داخل The Plein Hotel تجربتين مختلفتين تماماً: حفل بسعر 420 EUR وليل نادٍ بسعر 84/120 EUR.",
-      "طاولات Prive وVIP في الأماكن الثلاثة محدودة العدد، ولا تُؤكد قبل اكتمال الدفع بالبطاقة، وتظهر الرسوم بصيغة (20%) بوضوح."
+      "طاولات Privé وVIP في الأماكن الثلاثة محدودة العدد، ولا تُؤكد قبل اكتمال الدفع بالبطاقة، وتظهر الرسوم بصيغة (20%) بوضوح."
     ],
     "h2_s4": "أجواء الصالون والموسيقى الحية: Nepentha وBlue Note وJazz Cafe",
     "h3_s4_1": "Nepentha وتقليد البيانو بار",
@@ -1968,8 +1968,8 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
       {
         "venueLabel": "Just Me Milano",
         "district": "Torre Branca",
-        "formulaNote": "Gran Gala w parku Sempione, potem Dopocena i opcjonalne stoliki Prive VIP",
-        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Prive 600-5.000 EUR",
+        "formulaNote": "Gran Gala w parku Sempione, potem Dopocena i opcjonalne stoliki Privé VIP",
+        "priceSummary": "Gala 360 EUR, Dopocena 96 EUR, Privé 600-5.000 EUR",
         "targetKind": "event",
         "targetSlug": "capodanno-justme-milano-torre-branca",
         "anchorLabel": "sylwester w Just Me Torre Branca"
@@ -2048,13 +2048,13 @@ const GSC_GUIDE_G181_OVER304050REVIVAL_LEX_A: Record<OpusLocaleA, OpusWaveGuideL
     "h3_s3_1": "Kolacja z owocami morza w Voya Rooftop",
     "s3_p1": "Voya Rooftop Milano przy Viale Achille Papa 30 mieści się na przeszklonym dwudziestym piętrze, na wysokości około osiemdziesięciu pięciu metrów, i pozwala oglądać północne fajerwerki z ciepłego wnętrza. Sześciodaniowa kolacja z owocami morza kosztuje 300 EUR, a online 360 EUR. Najważniejszy szczegół to gwarantowany stolik: Wasza grupa siedzi przez całą noc w tym samym miejscu, a serwis i rozmowa nie są przerywane. Dla par, które nie chcą czekać na mrozie na zewnątrz, to jeden z najbardziej wyrazistych sposobów na powitanie Nowego Roku w Mediolanie z dorosłym spokojem, także przy okazji rocznic, więc rezerwujcie wcześnie.",
     "h3_s3_2": "Just Me Torre Branca i hotelowa gala w Philipp's",
-    "s3_p2": "W Torre Branca w parku Sempione Just Me Milano oferuje Gran Gala za 300 EUR, online 360 EUR; osoby dołączające po kolacji mogą wybrać Dopocena za 96 EUR, a stoliki Prive VIP kosztują od 600 do 5.000 EUR. W Philipp's Milano, w hotelu The Plein przy Via Daniele Manin 21, gala kosztuje 420 EUR, wejście do klubu od 84 do 120 EUR, a strefa VIP od 1.000 do 2.500 EUR. Oba miejsca wymagają eleganckiego stroju i są mocnymi propozycjami dla grup, które chcą połączyć panoramę miasta z komfortem hotelu, jednak rezerwacji trzeba dokonać z dużym wyprzedzeniem.",
+    "s3_p2": "W Torre Branca w parku Sempione Just Me Milano oferuje Gran Gala za 300 EUR, online 360 EUR; osoby dołączające po kolacji mogą wybrać Dopocena za 96 EUR, a stoliki Privé VIP kosztują od 600 do 5.000 EUR. W Philipp's Milano, w hotelu The Plein przy Via Daniele Manin 21, gala kosztuje 420 EUR, wejście do klubu od 84 do 120 EUR, a strefa VIP od 1.000 do 2.500 EUR. Oba miejsca wymagają eleganckiego stroju i są mocnymi propozycjami dla grup, które chcą połączyć panoramę miasta z komfortem hotelu, jednak rezerwacji trzeba dokonać z dużym wyprzedzeniem.",
     "h3_s3_3": "Różnice między trzema galami",
     "s3_bullets": [
       "Voya Rooftop oferuje przeszklone panoramiczne piętro i gwarantowany prywatny stolik, to najspokojniejsza i najbardziej widokowa opcja za 360 EUR online.",
       "Just Me Torre Branca proponuje Gran Gala za 360 EUR w otoczeniu parku Sempione oraz Dopocena za 96 EUR po północy.",
       "Philipp's Milano łączy w The Plein Hotel dwa różne doświadczenia: galę za 420 EUR oraz noc klubową za 84/120 EUR.",
-      "Stoliki Prive i VIP w tych trzech miejscach są ograniczone i nie są potwierdzane przed zakończeniem płatności kartą, a opłata widnieje jako (20%)."
+      "Stoliki Privé i VIP w tych trzech miejscach są ograniczone i nie są potwierdzane przed zakończeniem płatności kartą, a opłata widnieje jako (20%)."
     ],
     "h2_s4": "Salonowy klimat i muzyka na żywo: Nepentha, Blue Note i Jazz Cafe",
     "h3_s4_1": "Nepentha i tradycja piano baru",

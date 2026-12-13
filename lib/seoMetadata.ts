@@ -140,7 +140,8 @@ export function truncateSeoText(value: string, maxLength: number): string {
 
 function stripTrailingWhatsappSentence(value: string): string {
   if (value.includes(PHONE)) return value;
-  return value.replace(/(?:[^.!?]{0,90}\bWhatsApp\b[^.!?]*[.!?]?\s*)$/iu, '').trim();
+  const stripped = value.replace(/(?:[^.!?]{0,90}\bWhatsApp\b[^.!?]*[.!?]?\s*)$/iu, '').trim();
+  return stripped.length >= 50 ? stripped : value;
 }
 
 /** Adds one localized, measurable booking CTA without wasting title space. */
