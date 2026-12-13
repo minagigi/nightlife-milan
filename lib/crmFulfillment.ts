@@ -150,6 +150,19 @@ export function netMarginCents(order: SinglePassOrder): number | null {
   return order.totalCents - (order.stripe?.refundedCents || 0) - cost;
 }
 
+export {
+  VENUE_PAYOUT_LABELS,
+  allocateOrderVenuePayoutItems,
+  netCollectedOrderCents,
+  resolveOrderVenuePayout,
+  summarizeVenuePayouts,
+  type AllocatedVenuePayoutItem,
+  type OrderVenuePayoutResolution,
+  type VenuePayoutAmountSource,
+  type VenuePayoutBreakdownRow,
+  type VenuePayoutSummary,
+} from '@/lib/crmVenuePayout';
+
 export function isOpsAlertSuppressed(
   order: SinglePassOrder,
   opts: { silentBackfill?: boolean; now?: Date } = {},

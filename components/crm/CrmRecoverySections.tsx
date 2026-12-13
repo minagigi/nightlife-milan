@@ -202,8 +202,8 @@ export function CrmRecoveryFlow7dPanel({
           </h2>
           <p className="mt-1 text-xs text-white/70">
             Uscita automatica istantanea appena il cliente paga su qualsiasi ordine; superati i 7
-            giorni senza conversione la richiesta si chiude senza altri messaggi e passa nei Non
-            Recuperabili.
+            giorni senza conversione la richiesta si chiude senza altri messaggi e resta conservata
+            solo nell&apos;archivio dati.
           </p>
         </div>
 

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from '@/components/LocalizedLink';
 import {
   AlertTriangle,
+  Building2,
   CheckCircle2,
   Download,
   Eye,
@@ -19,14 +20,14 @@ import {
   XCircle,
 } from 'lucide-react';
 import {
-  UNRECOVERABLE_REASON_META,
   abortedRecoveryRunNotice,
   classifyEcommerceRecovery,
+  isHiddenUnrecoverableCart,
+  isHiddenUnrecoverableOrder,
   readAbandonedRecoveryState,
   targetKeyForCart,
   targetKeyForOrder,
   type ClassifiedAbandonedEntry,
-  type UnrecoverableReason,
 } from '@/lib/crmAbandonedRecovery';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { loadContactBlocks } from '@/lib/crmConsent';
@@ -43,6 +44,8 @@ import {
   fulfillmentBadgeForOrder,
   isReservationOnlyOrder,
   orderEventDate,
+  resolveOrderVenuePayout,
+  summarizeVenuePayouts,
 } from '@/lib/crmFulfillment';
 import { customerIdForIdentity, customerIdForOrder, normalizeCustomerEmail } from '@/lib/crmIdentity';
 import {
@@ -75,11 +78,11 @@ import {
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { formatOrderAmountForCustomer } from '@/lib/crmOperations';
 import CrmFulfillmentBoard, { parseCoda } from '@/components/crm/CrmFulfillmentBoard';
+import CrmVenuePayoutPanel from '@/components/crm/CrmVenuePayoutPanel';
 import {
   CrmRecoveryFlow7dPanel,
   CrmRowRecoveryActions,
   CrmRowRecoveryStatusBox,
-  CrmUnrecoverableBreakdownPanel,
 } from '@/components/crm/CrmRecoverySections';
 import { crmFilterOptions, filterCrmContacts, type CrmPermissionStatus } from '@/lib/crmModel';
 import { crmStorageConfigured, readCrmDatabase } from '@/lib/crmStore';
@@ -105,6 +108,7 @@ import {
 import {
   confirmReservationDoneAction,
   rejectReservationAndRefundAction,
+  toggleOrderVenuePayoutAction,
 } from './customer/actions';
 
 export const dynamic = 'force-dynamic';
@@ -117,24 +121,23 @@ export const metadata: Metadata = {
 
 type SearchParams = Promise<Record<string, string | string[] | undefined>>;
 
-type VistaTab = CrmVistaTab;
+type VistaTab = Exclude<CrmVistaTab, 'unrecoverable'>;
 type SubBucket =
   | 'all'
   | 'paid'
+  | 'venue_to_pay'
+  | 'venue_paid'
+  | 'venue_exempt'
   | 'refunded'
   | 'failed'
   | 'abandoned_all'
   | 'abandoned_checkout'
-  | 'abandoned_cart'
-  | 'unrecoverable_all'
-  | 'unrec_checkout'
-  | 'unrec_cart'
-  | `reason_${UnrecoverableReason}`;
+  | 'abandoned_cart';
 
 type UnifiedEcommerceRow =
   | {
       kind: 'order';
-      bucket: 'paid' | 'refunded' | 'failed' | 'abandoned_checkout' | 'unrecoverable_checkout';
+      bucket: 'paid' | 'refunded' | 'failed' | 'abandoned_checkout';
       sortIso: string;
       channels: Array<'single-pass' | 'venue'>;
       order: SinglePassOrder;
@@ -142,7 +145,7 @@ type UnifiedEcommerceRow =
     }
   | {
       kind: 'cart';
-      bucket: 'abandoned_cart' | 'unrecoverable_cart';
+      bucket: 'abandoned_cart';
       sortIso: string;
       channels: Array<'single-pass' | 'venue'>;
       cart: AbandonedCartRecord;
@@ -242,36 +245,53 @@ const ESITO_MESSAGES: Record<string, { tone: 'ok' | 'warn'; text: string }> = {
     text: 'Stato del gruppo WhatsApp salvato, ma il link non è stato accettato: deve iniziare con https://chat.whatsapp.com/ oppure https://wa.me/.',
   },
   'permesso-email-aggiornato': { tone: 'ok', text: 'Permesso email aggiornato.' },
+  'locale-pagato': {
+    tone: 'ok',
+    text: 'Ordine segnato come già pagato al locale. Nessuna notifica inviata al cliente.',
+  },
+  'locale-da-pagare': {
+    tone: 'ok',
+    text: 'Ordine riportato tra quelli ancora da pagare al locale.',
+  },
+  'locale-errore': {
+    tone: 'warn',
+    text: 'Impossibile aggiornare il pagamento al locale su un ordine non saldato o già rimborsato.',
+  },
 };
 
 /** La riga appartiene alla scheda (vista + sotto-filtro)? */
 function rowInVista(row: UnifiedEcommerceRow, vista: VistaTab, sub: SubBucket): boolean {
   if (vista === 'contacts') return false;
-  if (vista === 'paid') return row.bucket === 'paid';
+  if (vista === 'paid') {
+    if (row.kind !== 'order' || row.bucket !== 'paid') return false;
+    if (sub === 'venue_to_pay') return resolveOrderVenuePayout(row.order).status === 'to_pay';
+    if (sub === 'venue_paid') return resolveOrderVenuePayout(row.order).status === 'paid';
+    if (sub === 'venue_exempt') return resolveOrderVenuePayout(row.order).status === 'not_applicable';
+    return true;
+  }
   if (vista === 'failed') return row.bucket === 'failed';
   if (vista === 'abandoned') {
     if (sub === 'abandoned_checkout') return row.bucket === 'abandoned_checkout';
     if (sub === 'abandoned_cart') return row.bucket === 'abandoned_cart';
     return row.bucket === 'abandoned_checkout' || row.bucket === 'abandoned_cart';
   }
-  if (vista === 'unrecoverable') {
-    if (row.bucket !== 'unrecoverable_checkout' && row.bucket !== 'unrecoverable_cart') return false;
-    if (sub === 'unrec_checkout') return row.bucket === 'unrecoverable_checkout';
-    if (sub === 'unrec_cart') return row.bucket === 'unrecoverable_cart';
-    if (sub.startsWith('reason_')) {
-      return row.recoveryEntry?.unrecoverableReason === (sub.slice('reason_'.length) as UnrecoverableReason);
-    }
-    return true;
-  }
   if (sub === 'paid') return row.bucket === 'paid';
+  if (sub === 'venue_to_pay') {
+    return row.kind === 'order' && row.bucket === 'paid' && resolveOrderVenuePayout(row.order).status === 'to_pay';
+  }
+  if (sub === 'venue_paid') {
+    return row.kind === 'order' && row.bucket === 'paid' && resolveOrderVenuePayout(row.order).status === 'paid';
+  }
+  if (sub === 'venue_exempt') {
+    return (
+      row.kind === 'order' && row.bucket === 'paid' && resolveOrderVenuePayout(row.order).status === 'not_applicable'
+    );
+  }
   if (sub === 'refunded') return row.bucket === 'refunded';
   if (sub === 'failed') return row.bucket === 'failed';
   if (sub === 'abandoned_all') return row.bucket === 'abandoned_checkout' || row.bucket === 'abandoned_cart';
   if (sub === 'abandoned_checkout') return row.bucket === 'abandoned_checkout';
   if (sub === 'abandoned_cart') return row.bucket === 'abandoned_cart';
-  if (sub === 'unrecoverable_all') {
-    return row.bucket === 'unrecoverable_checkout' || row.bucket === 'unrecoverable_cart';
-  }
   return true;
 }
 
@@ -491,26 +511,21 @@ export default async function CrmPage({
     rawVista === 'paid' ||
     rawVista === 'failed' ||
     rawVista === 'abandoned' ||
-    rawVista === 'unrecoverable' ||
     rawVista === 'contacts'
       ? rawVista
       : 'ecommerce';
 
   const rawSub = param(queryParams, 'sub', 'all');
-  const isReasonSub = (val: string): val is `reason_${UnrecoverableReason}` =>
-    val.startsWith('reason_') &&
-    Object.prototype.hasOwnProperty.call(UNRECOVERABLE_REASON_META, val.slice('reason_'.length));
   const sub: SubBucket =
     rawSub === 'paid' ||
+    rawSub === 'venue_to_pay' ||
+    rawSub === 'venue_paid' ||
+    rawSub === 'venue_exempt' ||
     rawSub === 'refunded' ||
     rawSub === 'failed' ||
     rawSub === 'abandoned_all' ||
     rawSub === 'abandoned_checkout' ||
-    rawSub === 'abandoned_cart' ||
-    rawSub === 'unrecoverable_all' ||
-    rawSub === 'unrec_checkout' ||
-    rawSub === 'unrec_cart' ||
-    isReasonSub(rawSub)
+    rawSub === 'abandoned_cart'
       ? rawSub
       : 'all';
 
@@ -524,9 +539,10 @@ export default async function CrmPage({
   const vipFilter = parseVipFilter(param(queryParams, 'vip'));
   const todayIso = new Date().toISOString().slice(0, 10);
 
-  // Link che conservano ricerca, scheda e filtri correnti (senza gli esiti già mostrati).
+  //Link che conservano ricerca, scheda e filtri correnti (senza gli esiti già mostrati e senza viste rimosse).
   // `vista` c'è sempre: l'indirizzo senza parametri è il diario.
-  const baseListParams = crmListBaseParams(queryParams, TRANSIENT_PARAMS);
+  const normalizedQueryParams = { ...queryParams, vista, ...(sub !== 'all' ? { sub } : { sub: undefined }) };
+  const baseListParams = crmListBaseParams(normalizedQueryParams, TRANSIENT_PARAMS);
   const listHref = (overrides: Record<string, string | null>): string => crmListHref(crmPath, baseListParams, overrides);
   const currentListHref = listHref({ p: pageParam > 1 ? String(pageParam) : null });
   const customerHref = (id: string, hash?: string): string =>
@@ -549,6 +565,9 @@ export default async function CrmPage({
     contactBlocks,
     noMergeTokens,
   });
+  const visibleOrders = allOrders.filter((o) => !isHiddenUnrecoverableOrder(o, recovery));
+  const visibleAbandonedCarts = abandonedCarts.filter((c) => !isHiddenUnrecoverableCart(c, recovery));
+  const venueSummary = summarizeVenuePayouts(paidOrders);
 
   const paidGrossCents = paidOrders.reduce((s, o) => s + o.totalCents, 0);
   const paidBaseCents = paidOrders.reduce((s, o) => s + o.subtotalBaseCents, 0);
@@ -563,22 +582,20 @@ export default async function CrmPage({
 
   const recoverableCount = recovery.metrics.recoverableCount;
   const recoverableCents = recovery.metrics.recoverableCents;
-  const unrecoverableCount = recovery.metrics.unrecoverableCount;
-  const unrecoverableCents = recovery.metrics.unrecoverableCents;
 
   const avgPaidOrderCents =
     paidOrders.length > 0 ? Math.round(paidGrossCents / paidOrders.length) : 0;
   const conversionPct =
-    allOrders.length > 0 ? Math.round((paidOrders.length / allOrders.length) * 100) : 0;
+    visibleOrders.length > 0 ? Math.round((paidOrders.length / visibleOrders.length) * 100) : 0;
 
   let singlePassRecordsCount = 0;
   let venueDirectRecordsCount = 0;
-  for (const o of allOrders) {
+  for (const o of visibleOrders) {
     const ch = resolveOrderChannels(o.items);
     if (ch.includes('single-pass')) singlePassRecordsCount += 1;
     if (ch.includes('venue')) venueDirectRecordsCount += 1;
   }
-  for (const c of abandonedCarts) {
+  for (const c of visibleAbandonedCarts) {
     const ch = c.channels?.length ? c.channels : resolveOrderChannels(c.items);
     if (ch.includes('single-pass')) singlePassRecordsCount += 1;
     if (ch.includes('venue')) venueDirectRecordsCount += 1;
@@ -638,9 +655,9 @@ export default async function CrmPage({
   const contactsExportQs = contactsExportParams.toString();
   const contactsExportHref = `${crmPath}/export${contactsExportQs ? `?${contactsExportQs}` : ''}`;
 
-  // Build unified e-commerce rows and apply active filters
+  // Build unified e-commerce rows (excluding non-recoverable records, kept only as stored data)
   const unifiedRows: UnifiedEcommerceRow[] = [
-    ...allOrders.map((order): UnifiedEcommerceRow => {
+    ...visibleOrders.map((order): UnifiedEcommerceRow => {
       const recoveryEntry = recovery.byTargetKey.get(targetKeyForOrder(order.id));
       const bucket =
         order.status === 'paid'
@@ -649,9 +666,7 @@ export default async function CrmPage({
             ? 'refunded'
             : order.status === 'payment_failed'
               ? 'failed'
-              : recoveryEntry?.recoverable
-                ? 'abandoned_checkout'
-                : 'unrecoverable_checkout';
+              : 'abandoned_checkout';
       return {
         kind: 'order',
         bucket,
@@ -661,12 +676,11 @@ export default async function CrmPage({
         recoveryEntry,
       };
     }),
-    ...abandonedCarts.map((cart): UnifiedEcommerceRow => {
+    ...visibleAbandonedCarts.map((cart): UnifiedEcommerceRow => {
       const recoveryEntry = recovery.byTargetKey.get(targetKeyForCart(cart.cartSessionId));
-      const bucket = recoveryEntry?.recoverable ? 'abandoned_cart' : 'unrecoverable_cart';
       return {
         kind: 'cart',
-        bucket,
+        bucket: 'abandoned_cart',
         sortIso: cart.updatedAt || cart.createdAt,
         channels: cart.channels?.length ? cart.channels : resolveOrderChannels(cart.items),
         cart,
@@ -722,17 +736,17 @@ export default async function CrmPage({
   const ordersCapped = allOrders.length >= 1000;
   const cartsCapped = allCartDrafts.length >= 500;
 
-  // Distinct venues present across orders/carts + catalog
+  // Distinct venues present across visible orders/carts + catalog
   const ecomVenueOptions = Array.from(
     new Map<string, string>([
       ...SINGLE_PASS_VENUES.map((v): [string, string] => [v.id, v.name]),
-      ...allOrders.flatMap((o) =>
+      ...visibleOrders.flatMap((o) =>
         o.items.map((i): [string, string] => [
           i.venueId,
           i.venueName || VENUE_BY_ID[i.venueId]?.name || i.venueId,
         ]),
       ),
-      ...abandonedCarts.flatMap((c) =>
+      ...visibleAbandonedCarts.flatMap((c) =>
         c.items.map((i): [string, string] => [
           i.venueId,
           i.venueName || VENUE_BY_ID[i.venueId]?.name || i.venueId,
@@ -799,7 +813,7 @@ export default async function CrmPage({
   );
 
   const kpiCards = (
-        <section className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4 xl:grid-cols-7">
+        <section className="grid grid-cols-2 gap-2 sm:gap-3 lg:grid-cols-4">
           <Link
             href={buildTabHref(crmPath, { vista: 'paid', q: query })}
             className="block border border-emerald-400/30 bg-emerald-950/20 p-3 sm:p-4 transition hover:border-emerald-300"
@@ -814,6 +828,41 @@ export default async function CrmPage({
             <p className="mt-0.5 text-[11px] text-white/45">
               Base {formatEurFromCents(paidBaseCents, 'it')} + Commissioni{' '}
               {formatEurFromCents(paidFeeCents, 'it')}
+            </p>
+          </Link>
+
+          <Link
+            href={buildTabHref(crmPath, { vista: 'paid', sub: 'venue_to_pay', q: query })}
+            className="block border border-amber-300/45 bg-amber-950/25 p-3 sm:p-4 transition hover:border-amber-200"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
+              Da Pagare ai Locali
+            </p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">
+              {formatEurFromCents(venueSummary.toPayCents, 'it')}
+            </p>
+            <p className="mt-1 font-mono text-xs text-amber-200">
+              {venueSummary.toPayCount} {venueSummary.toPayCount === 1 ? 'ordine' : 'ordini'} ·{' '}
+              {venueSummary.venuesToPayCount} {venueSummary.venuesToPayCount === 1 ? 'locale' : 'locali'}
+            </p>
+            <p className="mt-0.5 text-[11px] text-white/55">Ancora da saldare ai locali</p>
+          </Link>
+
+          <Link
+            href={buildTabHref(crmPath, { vista: 'paid', sub: 'venue_paid', q: query })}
+            className="block border border-emerald-400/45 bg-emerald-950/25 p-3 sm:p-4 transition hover:border-emerald-300"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
+              Già Pagati ai Locali
+            </p>
+            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">
+              {formatEurFromCents(venueSummary.paidCents, 'it')}
+            </p>
+            <p className="mt-1 font-mono text-xs text-emerald-200">
+              {venueSummary.paidCount} {venueSummary.paidCount === 1 ? 'ordine saldato' : 'ordini saldati'}
+            </p>
+            <p className="mt-0.5 text-[11px] text-white/55">
+              Totale locali {formatEurFromCents(venueSummary.totalVenueCents, 'it')}
             </p>
           </Link>
 
@@ -850,23 +899,6 @@ export default async function CrmPage({
             </p>
           </Link>
 
-          <Link
-            href={buildTabHref(crmPath, { vista: 'unrecoverable', q: query })}
-            className="block border border-zinc-400/35 bg-zinc-900/45 p-3 sm:p-4 transition hover:border-zinc-200"
-          >
-            <p className="text-[11px] font-bold uppercase tracking-wider text-zinc-300">
-              Non Recuperabili
-            </p>
-            <p className="mt-1 font-mono text-xl font-bold text-white sm:text-2xl">{unrecoverableCount}</p>
-            <p className="mt-1 font-mono text-xs text-zinc-300">
-              {formatEurFromCents(unrecoverableCents, 'it')} isolati
-            </p>
-            <p className="mt-0.5 text-[11px] text-white/45">
-              {recovery.metrics.unrecoverableCheckoutsCount} pagamenti avviati ·{' '}
-              {recovery.metrics.unrecoverableCartsCount} carrelli
-            </p>
-          </Link>
-
           <div className="border border-white/12 bg-white/[0.025] p-3 sm:p-4">
             <p className="text-[11px] font-bold uppercase tracking-wider text-white/55">
               Scontrino &amp; Resa
@@ -878,7 +910,7 @@ export default async function CrmPage({
               Conversione ordini: {conversionPct}%
             </p>
             <p className="mt-0.5 text-[11px] text-white/45">
-              Su {allOrders.length} ordini inviati
+              Su {visibleOrders.length} ordini attivi
             </p>
           </div>
 
@@ -913,7 +945,7 @@ export default async function CrmPage({
     <main className="crm-shell crm-chiaro min-h-screen px-3 py-8 text-white sm:px-6">
       <CrmUrlCleaner keys={TRANSIENT_PARAMS} rememberList ensure={{ vista: 'ecommerce' }} />
       <div className="mx-auto max-w-[1540px] space-y-6">
-        <CrmNav crmPath={crmPath} active={crmNavKeyForHome(queryParams)} />
+        <CrmNav crmPath={crmPath} active={crmNavKeyForHome(normalizedQueryParams)} />
         {/* Top Header */}
         <header className="flex flex-col gap-5 border-b border-white/15 pb-6 xl:flex-row xl:items-end xl:justify-between">
           <div>
@@ -1093,6 +1125,9 @@ export default async function CrmPage({
                 {clientsShown.map((c) => {
                   const vip = vipLevelFromTags(c.profile?.tags);
                   const stageLabel = LEAD_STAGES.find((st) => st.id === c.leadStage)?.label || '';
+                  const visibleClientOrdersCount = c.orders.filter(
+                    (o) => !isHiddenUnrecoverableOrder(o, recovery),
+                  ).length;
                   return (
                     <li key={c.id}>
                       <a
@@ -1116,8 +1151,8 @@ export default async function CrmPage({
                           {' · '}
                           {c.paidOrders.length
                             ? `${c.paidOrders.length} ${c.paidOrders.length === 1 ? 'acquisto' : 'acquisti'} · ${formatEurFromCents(c.totalSpentCents, 'it')}`
-                            : c.orders.length
-                              ? `${c.orders.length} ordini non pagati`
+                            : visibleClientOrdersCount
+                              ? `${visibleClientOrdersCount} ordini non pagati`
                               : 'Nessun ordine'}
                         </span>
                         <span className="text-xs font-semibold text-[#E8C068]">Apri scheda cliente 360 →</span>
@@ -1208,10 +1243,6 @@ export default async function CrmPage({
                 label: `Abbandonati Recuperabili (${recoverableCount})`,
               },
               {
-                key: 'unrecoverable' as const,
-                label: `Non Recuperabili (${unrecoverableCount})`,
-              },
-              {
                 key: 'contacts' as const,
                 label: `Anagrafica Contatti Eventi (${allContacts.length})`,
               },
@@ -1263,47 +1294,76 @@ export default async function CrmPage({
               />
             )}
 
-            {vista === 'unrecoverable' && (
-              <CrmUnrecoverableBreakdownPanel
-                recovery={recovery}
+            {(vista === 'paid' ||
+              sub === 'paid' ||
+              sub === 'venue_to_pay' ||
+              sub === 'venue_paid' ||
+              sub === 'venue_exempt') && (
+              <CrmVenuePayoutPanel
+                summary={venueSummary}
                 crmPath={crmPath}
+                vista={vista}
                 activeSub={sub}
                 channelFilter={channelFilter}
                 venueFilter={ecomVenueFilter}
                 query={query}
+                ord={ord}
               />
             )}
 
-            {/* Sub-filter Pills for E-Commerce / Abandoned / Unrecoverable */}
-            {(vista === 'ecommerce' || vista === 'abandoned' || vista === 'unrecoverable') && (
+            {/* Sub-filter Pills for Paid / E-Commerce / Abandoned */}
+            {(vista === 'paid' || vista === 'ecommerce' || vista === 'abandoned') && (
               <div className="flex flex-wrap items-center gap-2">
-                {(vista === 'ecommerce'
-                  ? ([
-                      { id: 'all' as const, label: `Tutti (${unifiedRows.length})` },
-                      { id: 'paid' as const, label: `Pagati (${paidOrders.length})` },
-                      ...(refundedPaidOrders.length > 0
-                        ? [{ id: 'refunded' as const, label: `Rimborsati (${refundedPaidOrders.length})` }]
+                {(vista === 'paid'
+                  ? [
+                      { id: 'all' as const, label: `Tutti i Pagati (${paidOrders.length})` },
+                      {
+                        id: 'venue_to_pay' as const,
+                        label: `Da pagare ai locali (${venueSummary.toPayCount}) · ${formatEurFromCents(venueSummary.toPayCents, 'it')}`,
+                      },
+                      {
+                        id: 'venue_paid' as const,
+                        label: `Già pagati ai locali (${venueSummary.paidCount}) · ${formatEurFromCents(venueSummary.paidCents, 'it')}`,
+                      },
+                      ...(venueSummary.notApplicablePaidCount > 0
+                        ? [
+                            {
+                              id: 'venue_exempt' as const,
+                              label: `Sola prenotazione · 0 € locale (${venueSummary.notApplicablePaidCount})`,
+                            },
+                          ]
                         : []),
-                      { id: 'failed' as const, label: `Falliti (${failedOrders.length})` },
-                      {
-                        id: 'abandoned_all' as const,
-                        label: `Abbandonati Recuperabili (${recoverableCount})`,
-                      },
-                      {
-                        id: 'abandoned_checkout' as const,
-                        label: `Pagamenti Avviati Recuperabili (${recovery.metrics.recoverableCheckoutsCount})`,
-                      },
-                      {
-                        id: 'abandoned_cart' as const,
-                        label: `Carrelli Recuperabili (${recovery.metrics.recoverableCartsCount})`,
-                      },
-                      {
-                        id: 'unrecoverable_all' as const,
-                        label: `Non Recuperabili (${unrecoverableCount})`,
-                      },
-                    ])
-                  : vista === 'abandoned'
-                    ? ([
+                    ]
+                  : vista === 'ecommerce'
+                    ? [
+                        { id: 'all' as const, label: `Tutti (${unifiedRows.length})` },
+                        { id: 'paid' as const, label: `Pagati (${paidOrders.length})` },
+                        {
+                          id: 'venue_to_pay' as const,
+                          label: `Da pagare ai locali (${venueSummary.toPayCount})`,
+                        },
+                        {
+                          id: 'venue_paid' as const,
+                          label: `Già pagati ai locali (${venueSummary.paidCount})`,
+                        },
+                        ...(refundedPaidOrders.length > 0
+                          ? [{ id: 'refunded' as const, label: `Rimborsati (${refundedPaidOrders.length})` }]
+                          : []),
+                        { id: 'failed' as const, label: `Falliti (${failedOrders.length})` },
+                        {
+                          id: 'abandoned_all' as const,
+                          label: `Abbandonati Recuperabili (${recoverableCount})`,
+                        },
+                        {
+                          id: 'abandoned_checkout' as const,
+                          label: `Pagamenti Avviati Recuperabili (${recovery.metrics.recoverableCheckoutsCount})`,
+                        },
+                        {
+                          id: 'abandoned_cart' as const,
+                          label: `Carrelli Recuperabili (${recovery.metrics.recoverableCartsCount})`,
+                        },
+                      ]
+                    : ([
                         {
                           id: 'all',
                           label: `Tutti i Recuperabili (${recoverableCount})`,
@@ -1315,20 +1375,6 @@ export default async function CrmPage({
                         {
                           id: 'abandoned_cart',
                           label: `Carrelli Prima del Pagamento (${recovery.metrics.recoverableCartsCount})`,
-                        },
-                      ] as const)
-                    : ([
-                        {
-                          id: 'all',
-                          label: `Tutti i Non Recuperabili (${unrecoverableCount})`,
-                        },
-                        {
-                          id: 'unrec_checkout',
-                          label: `Pagamenti Avviati Non Saldati (${recovery.metrics.unrecoverableCheckoutsCount})`,
-                        },
-                        {
-                          id: 'unrec_cart',
-                          label: `Carrelli Prima del Pagamento (${recovery.metrics.unrecoverableCartsCount})`,
                         },
                       ] as const)
                 ).map((pill) => {
@@ -1492,6 +1538,7 @@ export default async function CrmPage({
                         const isResOnly = isReservationOnlyOrder(o);
                         const fBadge = fulfillmentBadgeForOrder(o, fStatus);
                         const custId = customerIdByOrder.get(o.id) || customerIdForOrder(o);
+                        const venuePayout = row.bucket === 'paid' ? resolveOrderVenuePayout(o) : null;
 
                         const badgeConfig =
                           row.bucket === 'paid'
@@ -1514,18 +1561,13 @@ export default async function CrmPage({
                                     label: 'PAGAMENTO FALLITO',
                                     cls: 'bg-rose-400 text-[#050505]',
                                   }
-                                : row.bucket === 'unrecoverable_checkout'
-                                  ? {
-                                      label: 'PAGAMENTO AVVIATO · NON RECUPERABILE',
-                                      cls: 'bg-zinc-400 text-[#050505]',
-                                    }
-                                  : {
-                                      label:
-                                        o.status === 'expired'
-                                          ? 'PAGAMENTO AVVIATO SCADUTO · RECUPERABILE'
-                                          : 'PAGAMENTO AVVIATO ABBANDONATO · RECUPERABILE',
-                                      cls: 'bg-amber-300 text-[#050505]',
-                                    };
+                                : {
+                                    label:
+                                      o.status === 'expired'
+                                        ? 'PAGAMENTO AVVIATO SCADUTO · RECUPERABILE'
+                                        : 'PAGAMENTO AVVIATO ABBANDONATO · RECUPERABILE',
+                                    cls: 'bg-amber-300 text-[#050505]',
+                                  };
                         const realOrderEmail = isBlockedEmailRecipient(o.customer.email)
                           ? o.fulfillment?.rejectionEmailTo && !isBlockedEmailRecipient(o.fulfillment.rejectionEmailTo)
                             ? o.fulfillment.rejectionEmailTo
@@ -1555,6 +1597,30 @@ export default async function CrmPage({
                                 <p className="mt-1 text-[11px] font-semibold text-amber-200">
                                   {fBadge.label}
                                 </p>
+                              )}
+                              {venuePayout && (
+                                <>
+                                  <span
+                                    className={`mt-1 block w-fit px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider ${
+                                      venuePayout.status === 'to_pay'
+                                        ? 'bg-amber-300 text-[#050505]'
+                                        : venuePayout.status === 'paid'
+                                          ? 'border border-emerald-400/50 bg-emerald-950/60 text-emerald-200'
+                                          : 'border border-white/20 bg-white/[0.06] text-white/75'
+                                    }`}
+                                  >
+                                    {venuePayout.status === 'to_pay'
+                                      ? `Da pagare al locale · ${formatEurFromCents(venuePayout.amountCents, 'it')}`
+                                      : venuePayout.status === 'paid'
+                                        ? `Pagato al locale · ${formatEurFromCents(venuePayout.amountCents, 'it')}`
+                                        : '0,00 € al locale'}
+                                  </span>
+                                  {venuePayout.status === 'paid' && venuePayout.paidAt && (
+                                    <p className="mt-0.5 font-mono text-[10px] text-emerald-300">
+                                      Saldato locale: {formatDate(venuePayout.paidAt)}
+                                    </p>
+                                  )}
+                                </>
                               )}
                               <p className="mt-2 font-mono text-xs font-bold text-white">{o.id}</p>
                               <p className="font-mono text-[10px] text-white/50">
@@ -1738,6 +1804,30 @@ export default async function CrmPage({
                                 {formatEurFromCents(o.subtotalBaseCents, 'it')} +{' '}
                                 {formatEurFromCents(o.feeCents, 'it')} commissioni
                               </p>
+                              {venuePayout && (
+                                <div className="mt-1 space-y-0.5">
+                                  <p
+                                    className={`text-[11px] font-semibold ${
+                                      venuePayout.status === 'to_pay'
+                                        ? 'text-amber-300'
+                                        : venuePayout.status === 'paid'
+                                          ? 'text-emerald-300'
+                                          : 'text-white/50'
+                                    }`}
+                                  >
+                                    Al locale: {formatEurFromCents(venuePayout.amountCents, 'it')}
+                                  </p>
+                                  {venuePayout.amountSource === 'supplier_cost' && (
+                                    <p className="text-[10px] text-white/55">Costo vivo inserito</p>
+                                  )}
+                                  {venuePayout.isFeeIncludedEstimate && (
+                                    <p className="text-[10px] text-amber-200">Stima (commissione inclusa)</p>
+                                  )}
+                                  {venuePayout.exceedsNetCollected && (
+                                    <p className="text-[10px] text-rose-300">Supera netto incassato</p>
+                                  )}
+                                </div>
+                              )}
                               {cur !== 'EUR' && (
                                 <p className="mt-1 text-xs font-bold text-[#E8C068]">
                                   {formatMinorCurrency(presMinor, cur, 'en')} ({cur})
@@ -1774,6 +1864,35 @@ export default async function CrmPage({
                                 <CrmRowRecoveryActions entry={row.recoveryEntry} locale={locale} back={currentListHref} />
                               )}
 
+                              {venuePayout && venuePayout.status !== 'not_applicable' && (
+                                <form action={toggleOrderVenuePayoutAction}>
+                                  <input type="hidden" name="customerId" value={custId} />
+                                  <input type="hidden" name="locale" value={locale} />
+                                  <input type="hidden" name="orderId" value={o.id} />
+                                  <input
+                                    type="hidden"
+                                    name="venuePayoutStatus"
+                                    value={venuePayout.status === 'paid' ? 'to_pay' : 'paid'}
+                                  />
+                                  <input type="hidden" name="originView" value="paid_table" />
+                                  <input type="hidden" name="vista" value={vista} />
+                                  <input type="hidden" name="sub" value={sub} />
+                                  <input type="hidden" name="back" value={currentListHref} />
+                                  <CrmSubmitButton
+                                    className={`inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider transition ${
+                                      venuePayout.status === 'to_pay'
+                                        ? 'bg-amber-300 text-[#050505] hover:bg-amber-200'
+                                        : 'border border-emerald-400/50 bg-emerald-950/45 text-emerald-200 hover:bg-emerald-900/55'
+                                    }`}
+                                  >
+                                    <Building2 className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                                    {venuePayout.status === 'to_pay'
+                                      ? `Segna pagato al locale (${formatEurFromCents(venuePayout.amountCents, 'it')})`
+                                      : '✓ Pagato al locale · Riporta da pagare'}
+                                  </CrmSubmitButton>
+                                </form>
+                              )}
+
                               {row.bucket === 'paid' && isResOnly && fStatus === 'da_acquistare' && (
                                 <div className="space-y-2 border border-[#E8C068]/45 bg-[#E8C068]/10 p-2.5">
                                   <p className="text-[10px] font-semibold uppercase tracking-wider text-[#E8C068]">
@@ -1786,6 +1905,7 @@ export default async function CrmPage({
                                     <input type="hidden" name="originView" value="paid_table" />
                                     <input type="hidden" name="vista" value={vista} />
                                     <input type="hidden" name="sub" value={sub} />
+                                    <input type="hidden" name="back" value={currentListHref} />
                                     <CrmSubmitButton
                                       className="inline-flex min-h-[44px] w-full items-center justify-center gap-1.5 bg-emerald-400 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-emerald-300"
                                     >
@@ -1963,7 +2083,6 @@ export default async function CrmPage({
                         .join(', ');
                       const guestName = c.customer?.fullName || '';
                       const waCartText = `${guestName ? `Ciao ${guestName}, ` : 'Ciao, '}abbiamo visto il tuo carrello su Nightlife Milan per ${pkgSummaryShort}. Se hai bisogno di supporto o vuoi completare la prenotazione puoi riprendere da qui: ${cartCheckoutUrl}`;
-                      const isUnrecCart = row.bucket === 'unrecoverable_cart';
                       const cartCustId =
                         customerIdByCart.get(c.cartSessionId) ||
                         (c.customer?.email || c.customer?.whatsapp
@@ -1973,16 +2092,8 @@ export default async function CrmPage({
                       return (
                         <tr key={`cart-${c.cartSessionId}`} className="hover:bg-white/[0.025]">
                           <td className="crm-cell-status p-3 align-top" data-label="Stato e codice">
-                            <span
-                              className={`inline-block px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider ${
-                                isUnrecCart
-                                  ? 'bg-zinc-400 text-[#050505]'
-                                  : 'bg-[#E8C068] text-[#050505]'
-                              }`}
-                            >
-                              {isUnrecCart
-                                ? 'CARRELLO NON RECUPERABILE'
-                                : 'CARRELLO RECUPERABILE'}
+                            <span className="inline-block bg-[#E8C068] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-[#050505]">
+                              CARRELLO RECUPERABILE
                             </span>
                             <p className="mt-2 font-mono text-xs font-bold text-white">
                               {shortCartCode}

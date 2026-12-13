@@ -1,5 +1,6 @@
 import { cookies } from 'next/headers';
 import { verifyActiveNodeCrmSession } from '@/lib/crmAuthVault';
+import { resolveOrderVenuePayout } from '@/lib/crmFulfillment';
 import { CRM_SESSION_COOKIE } from '@/lib/crmSession';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import { listAllOrders } from '@/lib/single-pass/store';
@@ -53,6 +54,9 @@ export async function GET(request: Request) {
     'Booking Fee Rate',
     'Booking Fee EUR',
     'Total EUR',
+    'Venue Payout Status',
+    'Venue Amount EUR',
+    'Venue Paid At',
     'Dietary / Allergies',
     'Presentment Currency',
     'Presentment Total',
@@ -92,6 +96,7 @@ export async function GET(request: Request) {
             );
       const cur = (o.presentmentCurrency || 'EUR').toUpperCase();
       const presStr = formatMinorCurrency(o.presentmentTotalMinor ?? o.totalCents, cur, 'en');
+      const vp = resolveOrderVenuePayout(o);
 
       return [
         o.id,
@@ -109,6 +114,9 @@ export async function GET(request: Request) {
         `${Math.round((o.feeRate ?? 0.20) * 100)}%`,
         (o.feeCents / 100).toFixed(2),
         (o.totalCents / 100).toFixed(2),
+        vp.status,
+        (vp.amountCents / 100).toFixed(2),
+        vp.paidAt || '',
         o.customer.dietaryNotes || '',
         cur,
         presStr,

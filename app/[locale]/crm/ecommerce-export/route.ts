@@ -9,6 +9,7 @@ import {
   type UnrecoverableReason,
 } from '@/lib/crmAbandonedRecovery';
 import { verifyActiveNodeCrmSession } from '@/lib/crmAuthVault';
+import { resolveOrderVenuePayout } from '@/lib/crmFulfillment';
 import { CRM_SESSION_COOKIE } from '@/lib/crmSession';
 import { buildSearchIndex, matchesSearchIndex, parseSearchQuery } from '@/lib/crmSearch';
 import { readCrmDatabase } from '@/lib/crmStore';
@@ -41,7 +42,17 @@ function matchesExportFilter(
   unrecReason: UnrecoverableReason | null,
   vista: string,
   sub: string,
+  order?: SinglePassOrder,
 ): boolean {
+  if (sub === 'venue_to_pay') {
+    return bucket === 'paid' && Boolean(order) && resolveOrderVenuePayout(order!).status === 'to_pay';
+  }
+  if (sub === 'venue_paid') {
+    return bucket === 'paid' && Boolean(order) && resolveOrderVenuePayout(order!).status === 'paid';
+  }
+  if (sub === 'venue_exempt') {
+    return bucket === 'paid' && Boolean(order) && resolveOrderVenuePayout(order!).status === 'not_applicable';
+  }
   if (vista === 'paid') return bucket === 'paid';
   if (vista === 'failed') return bucket === 'failed';
   if (vista === 'abandoned') {
@@ -153,6 +164,9 @@ export async function GET(request: Request) {
     'Base EUR',
     'Fee EUR',
     'Total EUR',
+    'Venue Payout Status',
+    'Venue Amount EUR',
+    'Venue Paid At',
     'Presentment Currency',
     'Presentment Total',
     'Payment Attempts',
@@ -183,7 +197,7 @@ export async function GET(request: Request) {
               ? 'recoverable_checkout'
               : 'unrecoverable_checkout';
 
-    if (!matchesExportFilter(bucket, clsEntry?.unrecoverableReason || null, vista, sub)) continue;
+    if (!matchesExportFilter(bucket, clsEntry?.unrecoverableReason || null, vista, sub, o)) continue;
     const channels = resolveOrderChannels(o.items);
     if (channelFilter !== 'all' && !channels.includes(channelFilter as 'single-pass' | 'venue')) {
       continue;
@@ -251,6 +265,7 @@ export async function GET(request: Request) {
               ? 'RECOVERABLE_CHECKOUT'
               : 'UNRECOVERABLE_CHECKOUT';
 
+    const vp = resolveOrderVenuePayout(o);
     csvRows.push(
       [
         recordTypeLabel,
@@ -270,6 +285,9 @@ export async function GET(request: Request) {
         (o.subtotalBaseCents / 100).toFixed(2),
         (o.feeCents / 100).toFixed(2),
         (o.totalCents / 100).toFixed(2),
+        vp.status,
+        (vp.amountCents / 100).toFixed(2),
+        vp.paidAt || '',
         cur,
         presStr,
         o.paymentAttempts || 0,
@@ -351,6 +369,9 @@ export async function GET(request: Request) {
         (c.subtotalBaseCents / 100).toFixed(2),
         (c.feeCents / 100).toFixed(2),
         (c.totalCents / 100).toFixed(2),
+        'not_applicable',
+        '0.00',
+        '',
         cur,
         presStr,
         0,

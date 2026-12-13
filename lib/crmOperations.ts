@@ -45,6 +45,7 @@ import {
   onOrderPaid,
   orderEventDate,
   orderHeadline,
+  resolveOrderVenuePayout,
 } from '@/lib/crmFulfillment';
 import {
   AUTO_DISPATCH_SKIP_LABELS,
@@ -89,11 +90,13 @@ import {
 } from '@/lib/single-pass/store';
 import { refundOrderOnStripe, resolveStripeCredentials } from '@/lib/single-pass/stripe';
 import type {
+  AbandonedCartRecord,
   CrmOrderDocumentMeta,
   OrderFulfillmentStatus,
   OrderFulfillmentSupplier,
   OrderFulfillmentWorkMode,
   SinglePassOrder,
+  VenuePayoutStatus,
 } from '@/lib/single-pass/types';
 
 export const CUSTOMER_EMAIL_FROM = 'Nightlife Milan <confirm@nightlifemilan.com>';
@@ -110,9 +113,11 @@ const FULFILLMENT_STATUSES = new Set<OrderFulfillmentStatus>([
   'completato_storico',
 ]);
 const SUPPLIERS = new Set<OrderFulfillmentSupplier>(['xceed', 'portale_locale', 'referente_locale', 'lista_diretta', 'altro']);
+const VENUE_PAYOUT_STATUSES = new Set<VenuePayoutStatus>(['to_pay', 'paid', 'not_applicable']);
 
 export type CrmWorkspace = {
   orders: SinglePassOrder[];
+  carts: AbandonedCartRecord[];
   customers: Customer360[];
   profiles: CrmCustomerIndexEntry[];
 };
@@ -124,7 +129,7 @@ export async function loadCrmWorkspace(): Promise<CrmWorkspace> {
     listCustomerIndex(),
     loadNoMergeTokens(),
   ]);
-  return { orders, profiles, customers: buildCustomer360List(orders, carts, profiles, new Date(), noMergeTokens) };
+  return { orders, carts, profiles, customers: buildCustomer360List(orders, carts, profiles, new Date(), noMergeTokens) };
 }
 
 export async function loadCustomer360(id: string): Promise<{ workspace: CrmWorkspace; customer: Customer360 | null }> {
@@ -186,7 +191,17 @@ function parseEurToCents(raw: string): number | null {
 export async function updateOrderFulfillment(
   groupCustomerId: string,
   orderId: string,
-  input: { status: string; supplier?: string; externalReference?: string; supplierCost?: string; purchasedAt?: string; operatorNotes?: string },
+  input: {
+    status: string;
+    supplier?: string;
+    externalReference?: string;
+    supplierCost?: string;
+    purchasedAt?: string;
+    operatorNotes?: string;
+    venuePayoutStatus?: string;
+    venuePaidAt?: string;
+    venuePayoutNote?: string;
+  },
 ): Promise<SinglePassOrder | null> {
   const order = await getOrderById(orderId);
   if (!order || !FULFILLMENT_STATUSES.has(input.status as OrderFulfillmentStatus)) return null;
@@ -197,6 +212,19 @@ export async function updateOrderFulfillment(
     parseEventDateToIso(input.purchasedAt) ||
     prev?.purchasedAt ||
     (status === 'acquistato_da_inviare' || status === 'inviato_cliente' ? nowIso : null);
+  const nextVenueStatus: VenuePayoutStatus | undefined = VENUE_PAYOUT_STATUSES.has(input.venuePayoutStatus as VenuePayoutStatus)
+    ? (input.venuePayoutStatus as VenuePayoutStatus)
+    : prev?.venuePayoutStatus;
+  const nextVenuePaidAt =
+    nextVenueStatus === 'paid'
+      ? parseEventDateToIso(input.venuePaidAt) || prev?.venuePaidAt || nowIso
+      : nextVenueStatus === 'to_pay' || nextVenueStatus === 'not_applicable'
+        ? null
+        : prev?.venuePaidAt ?? null;
+  const nextVenueNote =
+    input.venuePayoutNote !== undefined
+      ? input.venuePayoutNote.trim().slice(0, 200)
+      : prev?.venuePayoutNote;
   const saved = await saveOrder({
     ...order,
     fulfillment: {
@@ -205,6 +233,9 @@ export async function updateOrderFulfillment(
       ...(SUPPLIERS.has(input.supplier as OrderFulfillmentSupplier) ? { supplier: input.supplier as OrderFulfillmentSupplier } : prev?.supplier ? { supplier: prev.supplier } : {}),
       externalReference: (input.externalReference ?? prev?.externalReference ?? '').slice(0, 200),
       supplierCostCents: input.supplierCost !== undefined ? parseEurToCents(input.supplierCost) : prev?.supplierCostCents ?? null,
+      ...(nextVenueStatus ? { venuePayoutStatus: nextVenueStatus } : {}),
+      venuePaidAt: nextVenuePaidAt,
+      ...(nextVenueNote !== undefined ? { venuePayoutNote: nextVenueNote } : {}),
       purchasedAt,
       confirmedDoneAt: status === 'prenotazione_confermata' ? prev?.confirmedDoneAt || nowIso : prev?.confirmedDoneAt || null,
       sentToCustomerAt: status === 'inviato_cliente' ? prev?.sentToCustomerAt || nowIso : prev?.sentToCustomerAt || null,
@@ -221,6 +252,72 @@ export async function updateOrderFulfillment(
       const esito = await autoDispatchOrderConfirmation(groupCustomerId, orderId);
       if (esito.sent) return (await getOrderById(orderId)) || saved;
     }
+  }
+  return saved;
+}
+
+/**
+ * Aggiorna lo stato del pagamento verso il locale (1-clic o modulo dedicato) senza alterare lo stato
+ * biglietto né inviare conferme al cliente.
+ */
+export async function setOrderVenuePayoutStatus(
+  groupCustomerId: string,
+  orderId: string,
+  input: {
+    venuePayoutStatus: string;
+    supplierCost?: string;
+    venuePaidAt?: string;
+    venuePayoutNote?: string;
+  },
+): Promise<SinglePassOrder | null> {
+  if (!VENUE_PAYOUT_STATUSES.has(input.venuePayoutStatus as VenuePayoutStatus)) return null;
+  const order = await getOrderById(orderId);
+  if (!order || order.status !== 'paid') return null;
+  const currentFulfillmentStatus = effectiveFulfillmentStatus(order);
+  if (currentFulfillmentStatus === 'rifiutata_location' || currentFulfillmentStatus === 'annullato') {
+    return null;
+  }
+
+  const nextStatus = input.venuePayoutStatus as VenuePayoutStatus;
+  const nowIso = new Date().toISOString();
+  const prev = order.fulfillment;
+  const fallbackStatus = currentFulfillmentStatus || 'da_acquistare';
+  const venuePaidAt =
+    nextStatus === 'paid'
+      ? parseEventDateToIso(input.venuePaidAt) || prev?.venuePaidAt || nowIso
+      : null;
+  const supplierCostCents =
+    input.supplierCost !== undefined ? parseEurToCents(input.supplierCost) : prev?.supplierCostCents ?? null;
+  const venuePayoutNote =
+    input.venuePayoutNote !== undefined
+      ? input.venuePayoutNote.trim().slice(0, 200)
+      : prev?.venuePayoutNote || '';
+
+  const saved = await saveOrder({
+    ...order,
+    fulfillment: {
+      ...(prev || { status: fallbackStatus, updatedAt: nowIso }),
+      status: prev?.status || fallbackStatus,
+      supplierCostCents,
+      venuePayoutStatus: nextStatus,
+      venuePaidAt,
+      venuePayoutNote,
+      updatedAt: nowIso,
+    },
+    updatedAt: nowIso,
+  });
+
+  if (prev?.venuePayoutStatus !== nextStatus) {
+    const res = resolveOrderVenuePayout(saved);
+    const eurText = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(res.amountCents / 100);
+    const effectiveCustomerId = isCustomerId(groupCustomerId) ? groupCustomerId : customerIdForOrder(order);
+    const label =
+      nextStatus === 'paid'
+        ? `Ordine ${orderId}: segnato pagato al locale (${eurText})`
+        : nextStatus === 'not_applicable'
+          ? `Ordine ${orderId}: nessun pagamento dovuto al locale`
+          : `Ordine ${orderId}: riportato da pagare al locale (${eurText})`;
+    await logActivity(effectiveCustomerId, 'pagamento_locale', label, orderId);
   }
   return saved;
 }

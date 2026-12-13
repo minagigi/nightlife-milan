@@ -1111,6 +1111,31 @@ export function classifyEcommerceRecovery(input: {
   };
 }
 
+/**
+ * Un ordine non saldato e non fallito (checkout avviato / link scaduto / annullato senza pagamento)
+ * classificato come non recuperabile va nascosto dalle viste UI, restando intatto su Blob e nei CSV.
+ */
+export function isHiddenUnrecoverableOrder(
+  order: SinglePassOrder,
+  recovery: EcommerceRecoveryClassification,
+): boolean {
+  if (order.status === 'paid' || order.status === 'payment_failed') return false;
+  if (order.status === 'cancelled' && Boolean(order.paidAt)) return false;
+  return !recovery.byTargetKey.get(targetKeyForOrder(order.id))?.recoverable;
+}
+
+/**
+ * Un carrello prima del pagamento già convertito, svuotato, vuoto o classificato come non recuperabile
+ * va nascosto dalle viste UI, restando intatto su Blob e nei CSV.
+ */
+export function isHiddenUnrecoverableCart(
+  cart: AbandonedCartRecord,
+  recovery: EcommerceRecoveryClassification,
+): boolean {
+  if (cart.convertedOrderId || cart.clearedAt || cart.items.length === 0) return true;
+  return !recovery.byTargetKey.get(targetKeyForCart(cart.cartSessionId))?.recoverable;
+}
+
 export function buildRecoveryUrlForEntry(
   entry: Pick<ClassifiedAbandonedEntry, 'kind'> &
     ({ kind: 'order'; order: SinglePassOrder } | { kind: 'cart'; cart: AbandonedCartRecord }),

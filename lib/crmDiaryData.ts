@@ -1,7 +1,7 @@
 // Letture del diario in home. Non carica l'archivio Eventbrite né lo stato di Stripe: solo ordini, carrelli,
 // indice clienti, stato del recupero, registro dei blocchi e i profili dei clienti più attivi nel periodo.
 import { mapWithConcurrency } from '@/lib/blobPrivateRead';
-import { readAbandonedRecoveryState } from '@/lib/crmAbandonedRecovery';
+import { classifyEcommerceRecovery, readAbandonedRecoveryState } from '@/lib/crmAbandonedRecovery';
 import { loadContactBlocks } from '@/lib/crmConsent';
 import {
   buildCustomer360List,
@@ -65,7 +65,25 @@ export async function loadDiaryHome(opts: { giorni: number; tipo: DiaryFilter; n
     profiles = read.filter((p): p is CrmCustomerProfile => p !== null);
   }
 
-  const all = buildDiaryEvents({ orders, carts, customers, profiles, recoveryState, contactBlocks, sinceIso });
+  const activeCarts = carts.filter((c) => !c.convertedOrderId && !c.clearedAt && c.items.length > 0);
+  const recovery = classifyEcommerceRecovery({
+    orders,
+    carts: activeCarts,
+    recoveryState,
+    contactBlocks,
+    noMergeTokens,
+  });
+  const all = buildDiaryEvents({
+    orders,
+    carts,
+    customers,
+    profiles,
+    recoveryState,
+    contactBlocks,
+    sinceIso,
+    excludeUnrecoverableAbandoned: true,
+    recovery,
+  });
   const capped = capDiaryEvents(filterDiaryEvents(all, opts.tipo), DIARY_MAX_EVENTS);
   return {
     events: capped.events,

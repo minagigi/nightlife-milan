@@ -1,6 +1,13 @@
 // Diario del CRM: i fatti in ordine di tempo, ricavati dai dati che esistono già (ordini, carrelli,
 // profili, stato del recupero, registro dei blocchi). Solo funzioni pure: nessuna lettura, nessuna scrittura.
-import type { AbandonedRecoveryStateDoc, RecoveryChannelOutcome } from '@/lib/crmAbandonedRecovery';
+import {
+  classifyEcommerceRecovery,
+  isHiddenUnrecoverableCart,
+  isHiddenUnrecoverableOrder,
+  type AbandonedRecoveryStateDoc,
+  type EcommerceRecoveryClassification,
+  type RecoveryChannelOutcome,
+} from '@/lib/crmAbandonedRecovery';
 import type { ContactBlockSource, ContactBlocks } from '@/lib/crmConsent';
 import {
   LEAD_STAGES,
@@ -9,7 +16,7 @@ import {
   type CrmCustomerProfile,
   type Customer360,
 } from '@/lib/crmCustomer360';
-import { effectiveFulfillmentStatus } from '@/lib/crmFulfillment';
+import { effectiveFulfillmentStatus, resolveOrderVenuePayout } from '@/lib/crmFulfillment';
 import { TEMPLATE_KINDS } from '@/lib/crmMessageTemplates';
 import { todayInRome } from '@/lib/eventDateParse';
 import type { AbandonedCartRecord, SinglePassOrder } from '@/lib/single-pass/types';
@@ -271,7 +278,7 @@ const BLOCK_SOURCE_LABEL: Record<Exclude<ContactBlockSource, 'seed'>, string> = 
 };
 
 /** Attività che ripetono un fatto già letto dall'ordine. */
-const DUPLICATE_ACTIVITY_KINDS = new Set(['pagamento', 'prenotazione', 'rifiuto_location', 'documento']);
+const DUPLICATE_ACTIVITY_KINDS = new Set(['pagamento', 'prenotazione', 'rifiuto_location', 'documento', 'pagamento_locale']);
 /** Attività «di scheda»: si vedono solo nello Storico della scheda cliente. */
 const CARD_ACTIVITY_KINDS = new Set(['profilo', 'identita', 'arrivo', 'nota_eliminata', 'documento_eliminato', 'anagrafica']);
 /** Stati del biglietto che hanno già una data propria sull'ordine. */
@@ -327,11 +334,25 @@ export type BuildDiaryInput = {
   onlyCustomerId?: string;
   /** Comprende i fatti «Scheda» (anagrafica modificata, nota o documento eliminati…): veri solo nello Storico. */
   includeCardEvents?: boolean;
+  /** Esclude dalle viste UI tutti i carrelli e checkout abbandonati classificati come non recuperabili. */
+  excludeUnrecoverableAbandoned?: boolean;
+  /** Classificazione già calcolata sull'intero workspace (evita di ricalcolarla nella Scheda 360). */
+  recovery?: EcommerceRecoveryClassification | null;
 };
 
 /** Fatti dal più recente. Nessun archivio dedicato: tutto è ricavato dai dati passati. */
 export function buildDiaryEvents(input: BuildDiaryInput): DiaryEvent[] {
   const { orders, carts, customers, profiles, recoveryState, contactBlocks } = input;
+  const activeRecovery =
+    input.excludeUnrecoverableAbandoned
+      ? input.recovery ||
+        classifyEcommerceRecovery({
+          orders,
+          carts: carts.filter((c) => !c.convertedOrderId && !c.clearedAt && c.items.length > 0),
+          recoveryState,
+          contactBlocks,
+        })
+      : null;
   const out: DiaryEvent[] = [];
 
   const byOrder = new Map<string, Customer360>();
@@ -383,6 +404,7 @@ export function buildDiaryEvents(input: BuildDiaryInput): DiaryEvent[] {
 
   // Ordini.
   for (const o of orders) {
+    if (activeRecovery && isHiddenUnrecoverableOrder(o, activeRecovery)) continue;
     const customer = byOrder.get(o.id) || null;
     const who = { customer, name: o.customer.fullName };
     const what = orderWhat(o);
@@ -425,6 +447,17 @@ export function buildDiaryEvents(input: BuildDiaryInput): DiaryEvent[] {
     if (f?.purchasedAt) push('lavorazione', f.purchasedAt, who, `Biglietto acquistato: ${what}`, { orderId: o.id, key: `${o.id}:acquisto`, tone: 'ok' });
     if (f?.confirmedDoneAt) push('lavorazione', f.confirmedDoneAt, who, `Prenotazione confermata al locale: ${what}`, { orderId: o.id, key: `${o.id}:conferma`, tone: 'ok' });
     if (f?.rejectedByVenueAt) push('lavorazione', f.rejectedByVenueAt, who, `Prenotazione rifiutata dal locale: ${what}`, { orderId: o.id, key: `${o.id}:rifiuto`, tone: 'urgent' });
+    if (f?.venuePayoutStatus === 'paid' && f?.venuePaidAt) {
+      const vp = resolveOrderVenuePayout(o);
+      if (vp.status === 'paid' && vp.amountCents > 0) {
+        push('lavorazione', f.venuePaidAt, who, `Pagato al locale: ${what}`, {
+          orderId: o.id,
+          key: `${o.id}:pagamento-locale`,
+          tone: 'ok',
+          amountCents: vp.amountCents,
+        });
+      }
+    }
     const arrival = o.operational?.arrival;
     if (arrival?.at) {
       push('arrivo', arrival.at, who, `${arrival.status === 'arrived' ? 'Arrivato' : 'Non si è presentato'}: ${what}`, {
@@ -436,7 +469,8 @@ export function buildDiaryEvents(input: BuildDiaryInput): DiaryEvent[] {
 
   // Carrelli lasciati sul sito (quelli diventati ordine sono già «Pagamento avviato sul sito»).
   for (const cart of carts) {
-    if (cart.convertedOrderId || cart.items.length === 0) continue;
+    if (cart.convertedOrderId || cart.clearedAt || cart.items.length === 0) continue;
+    if (activeRecovery && isHiddenUnrecoverableCart(cart, activeRecovery)) continue;
     const customer = byCart.get(cart.cartSessionId) || null;
     push('carrello', cart.createdAt, { customer, name: cart.customer?.fullName || 'Visitatore del sito' }, cut(cart.itemSummary, 110), {
       amountCents: cart.totalCents,
@@ -447,21 +481,27 @@ export function buildDiaryEvents(input: BuildDiaryInput): DiaryEvent[] {
   // Recupero carrelli: una riga per cliente e giorno.
   const recoveryRows = new Map<string, { at: string; who: { customer: Customer360 | null; name: string }; counts: Record<StepBucket, number>; steps: number[] }>();
   for (const rec of Object.values(recoveryState?.records || {})) {
+    const isUnrecTarget =
+      activeRecovery &&
+      !rec.recoveredAt &&
+      !activeRecovery.byTargetKey.get(rec.targetKey)?.recoverable;
     const customer =
       (rec.kind === 'order' ? byOrder.get(rec.targetId) : byCart.get(rec.targetId)) || byAnyId.get(rec.customerKey) || null;
     const fallbackName =
       rec.kind === 'order' ? orderById.get(rec.targetId)?.customer.fullName || 'Cliente senza nome' : 'Visitatore del sito';
     const who = { customer, name: fallbackName };
-    for (const exec of Object.values(rec.steps || {})) {
-      const when = exec ? normalizeAt(exec.at) : null;
-      if (!exec || !when) continue;
-      const key = `${customer?.id || rec.targetKey}|${diaryDayKey(when.at)}`;
-      const row = recoveryRows.get(key) || { at: when.at, who, counts: { inviato: 0, saltato: 0, fallito: 0 }, steps: [] };
-      if (when.at > row.at) row.at = when.at;
-      row.counts[recoveryStepBucket(exec.emailOutcome, exec.whatsappOutcome)] += 1;
-      const stepNumber = Number.parseInt(exec.stepId.replace(/^step_(\d).*$/, '$1'), 10);
-      if (Number.isFinite(stepNumber)) row.steps.push(stepNumber);
-      recoveryRows.set(key, row);
+    if (!isUnrecTarget) {
+      for (const exec of Object.values(rec.steps || {})) {
+        const when = exec ? normalizeAt(exec.at) : null;
+        if (!exec || !when) continue;
+        const key = `${customer?.id || rec.targetKey}|${diaryDayKey(when.at)}`;
+        const row = recoveryRows.get(key) || { at: when.at, who, counts: { inviato: 0, saltato: 0, fallito: 0 }, steps: [] };
+        if (when.at > row.at) row.at = when.at;
+        row.counts[recoveryStepBucket(exec.emailOutcome, exec.whatsappOutcome)] += 1;
+        const stepNumber = Number.parseInt(exec.stepId.replace(/^step_(\d).*$/, '$1'), 10);
+        if (Number.isFinite(stepNumber)) row.steps.push(stepNumber);
+        recoveryRows.set(key, row);
+      }
     }
     if (rec.recoveredAt) {
       push('recupero', rec.recoveredAt, who, 'Carrello recuperato: il cliente ha pagato', { tone: 'ok', key: `${rec.targetKey}:recuperato` });

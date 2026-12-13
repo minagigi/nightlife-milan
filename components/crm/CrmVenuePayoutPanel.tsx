@@ -1,0 +1,224 @@
+import Link from '@/components/LocalizedLink';
+import { Building2, CheckCircle2, Clock } from 'lucide-react';
+import { buildTabHref, type CrmVistaTab } from '@/lib/crmNav';
+import type { VenuePayoutBreakdownRow, VenuePayoutSummary } from '@/lib/crmVenuePayout';
+import { formatEurFromCents } from '@/lib/single-pass/catalog';
+
+export default function CrmVenuePayoutPanel({
+  summary,
+  crmPath,
+  vista,
+  activeSub,
+  channelFilter,
+  venueFilter,
+  query,
+  ord,
+}: {
+  summary: VenuePayoutSummary;
+  crmPath: string;
+  vista: CrmVistaTab;
+  activeSub: string;
+  channelFilter: string;
+  venueFilter: string;
+  query: string;
+  ord: string;
+}) {
+  const hrefForSub = (sub: string) =>
+    buildTabHref(crmPath, {
+      vista: vista === 'paid' ? 'paid' : 'paid',
+      sub,
+      channel: channelFilter,
+      venue: venueFilter,
+      q: query,
+      ord,
+    });
+
+  const hrefForVenueRow = (row: VenuePayoutBreakdownRow, sub: string) => {
+    if (row.usesCustomVenueName || row.venueId === 'club-event') {
+      return buildTabHref(crmPath, {
+        vista: 'paid',
+        sub,
+        channel: channelFilter,
+        q: row.venueName,
+        ord,
+      });
+    }
+    return buildTabHref(crmPath, {
+      vista: 'paid',
+      sub,
+      channel: channelFilter,
+      venue: row.venueId,
+      q: query,
+      ord,
+    });
+  };
+
+  return (
+    <section
+      data-venue-payout-panel="true"
+      aria-label="Contabilità pagamenti ai locali"
+      className="border border-[#E8C068]/40 bg-white/[0.025] p-4 sm:p-5 space-y-4"
+    >
+      <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+        <div>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 bg-[#E8C068] px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505]">
+              <Building2 className="h-3.5 w-3.5" aria-hidden="true" />
+              Contabilità Pagamenti ai Locali
+            </span>
+            <span className="font-mono text-xs text-white/70">
+              Separazione tra ordini già saldati ai locali e ordini ancora da saldare
+            </span>
+          </div>
+          <h2 className="mt-2 text-lg font-semibold text-white sm:text-xl">
+            Da pagare ai locali: {formatEurFromCents(summary.toPayCents, 'it')} ({summary.toPayCount}{' '}
+            {summary.toPayCount === 1 ? 'ordine' : 'ordini'}) · Già pagati ai locali:{' '}
+            {formatEurFromCents(summary.paidCents, 'it')} ({summary.paidCount}{' '}
+            {summary.paidCount === 1 ? 'ordine' : 'ordini'})
+          </h2>
+          <p className="mt-1 text-xs text-white/65">
+            Il calcolo usa il costo vivo inserito sull&apos;ordine (se presente), altrimenti la quota base del locale al
+            netto delle nostre commissioni. Gli ordini di sola prenotazione ({summary.notApplicablePaidCount}) e i
+            rimborsati contano 0,00 € verso il locale.
+          </p>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2">
+          <Link
+            href={hrefForSub(activeSub === 'venue_to_pay' ? 'all' : 'venue_to_pay')}
+            className={`inline-flex min-h-[44px] items-center gap-1.5 px-3.5 text-xs font-semibold uppercase tracking-wider transition ${
+              activeSub === 'venue_to_pay'
+                ? 'bg-amber-300 text-[#050505]'
+                : 'border border-amber-300/50 bg-amber-950/30 text-amber-200 hover:bg-amber-900/45'
+            }`}
+          >
+            <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+            Solo da pagare ({summary.toPayCount})
+          </Link>
+          <Link
+            href={hrefForSub(activeSub === 'venue_paid' ? 'all' : 'venue_paid')}
+            className={`inline-flex min-h-[44px] items-center gap-1.5 px-3.5 text-xs font-semibold uppercase tracking-wider transition ${
+              activeSub === 'venue_paid'
+                ? 'bg-emerald-400 text-[#050505]'
+                : 'border border-emerald-400/50 bg-emerald-950/30 text-emerald-200 hover:bg-emerald-900/45'
+            }`}
+          >
+            <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" />
+            Solo già pagati ({summary.paidCount})
+          </Link>
+        </div>
+      </div>
+
+      <div className="grid gap-3 sm:grid-cols-3">
+        <Link
+          href={hrefForSub('venue_to_pay')}
+          className="block border border-amber-300/40 bg-amber-950/20 p-3.5 transition hover:border-amber-200"
+        >
+          <p className="text-[11px] font-bold uppercase tracking-wider text-amber-300">
+            Ancora da pagare ai locali
+          </p>
+          <p className="mt-1 font-mono text-2xl font-bold text-white">
+            {formatEurFromCents(summary.toPayCents, 'it')}
+          </p>
+          <p className="mt-1 text-xs text-amber-200">
+            {summary.toPayCount} {summary.toPayCount === 1 ? 'ordine' : 'ordini'} su {summary.venuesToPayCount}{' '}
+            {summary.venuesToPayCount === 1 ? 'locale' : 'locali'}
+          </p>
+        </Link>
+
+        <Link
+          href={hrefForSub('venue_paid')}
+          className="block border border-emerald-400/40 bg-emerald-950/20 p-3.5 transition hover:border-emerald-300"
+        >
+          <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-300">
+            Già pagato ai locali
+          </p>
+          <p className="mt-1 font-mono text-2xl font-bold text-white">
+            {formatEurFromCents(summary.paidCents, 'it')}
+          </p>
+          <p className="mt-1 text-xs text-emerald-200">
+            {summary.paidCount} {summary.paidCount === 1 ? 'ordine saldato' : 'ordini saldati'}
+          </p>
+        </Link>
+
+        <div className="border border-white/15 bg-black/30 p-3.5">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-white/60">
+            Totale quota locali (Pagato + Da pagare)
+          </p>
+          <p className="mt-1 font-mono text-2xl font-bold text-white">
+            {formatEurFromCents(summary.totalVenueCents, 'it')}
+          </p>
+          <p className="mt-1 text-xs text-white/65">
+            {summary.notApplicablePaidCount > 0
+              ? `${summary.notApplicablePaidCount} ordini di sola prenotazione a 0,00 € per il locale`
+              : 'Nessun ordine a 0,00 € per il locale'}
+          </p>
+        </div>
+      </div>
+
+      {summary.byVenue.length > 0 && (
+        <div className="overflow-x-auto border border-white/12">
+          <table className="w-full text-left text-xs">
+            <thead className="bg-white/[0.04] text-[11px] uppercase tracking-wider text-white/55">
+              <tr>
+                <th className="p-2.5 font-semibold">Locale</th>
+                <th className="p-2.5 text-right font-semibold">Da pagare al locale</th>
+                <th className="p-2.5 text-right font-semibold">Già pagato al locale</th>
+                <th className="p-2.5 text-right font-semibold">Totale locale</th>
+                <th className="p-2.5 text-right font-semibold">Filtra ordini</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-white/10">
+              {summary.byVenue.map((row) => (
+                <tr key={row.venueKey} className="hover:bg-white/[0.025]">
+                  <td className="p-2.5 font-semibold text-white">{row.venueName}</td>
+                  <td className="p-2.5 text-right font-mono">
+                    {row.toPayCents > 0 ? (
+                      <span className="font-bold text-amber-200">
+                        {formatEurFromCents(row.toPayCents, 'it')} ({row.toPayOrdersCount})
+                      </span>
+                    ) : (
+                      <span className="text-white/45">0,00 €</span>
+                    )}
+                  </td>
+                  <td className="p-2.5 text-right font-mono">
+                    {row.paidCents > 0 ? (
+                      <span className="font-bold text-emerald-300">
+                        {formatEurFromCents(row.paidCents, 'it')} ({row.paidOrdersCount})
+                      </span>
+                    ) : (
+                      <span className="text-white/45">0,00 €</span>
+                    )}
+                  </td>
+                  <td className="p-2.5 text-right font-mono text-white/85">
+                    {formatEurFromCents(row.totalCents, 'it')} ({row.totalOrdersCount})
+                  </td>
+                  <td className="p-2.5 text-right">
+                    <div className="inline-flex flex-wrap justify-end gap-1.5">
+                      {row.toPayOrdersCount > 0 && (
+                        <Link
+                          href={hrefForVenueRow(row, 'venue_to_pay')}
+                          className="inline-flex min-h-[36px] items-center border border-amber-300/45 bg-amber-950/30 px-2.5 text-[11px] font-semibold text-amber-200 hover:bg-amber-900/45"
+                        >
+                          Da pagare ({row.toPayOrdersCount})
+                        </Link>
+                      )}
+                      {row.paidOrdersCount > 0 && (
+                        <Link
+                          href={hrefForVenueRow(row, 'venue_paid')}
+                          className="inline-flex min-h-[36px] items-center border border-emerald-400/45 bg-emerald-950/30 px-2.5 text-[11px] font-semibold text-emerald-200 hover:bg-emerald-900/45"
+                        >
+                          Già pagati ({row.paidOrdersCount})
+                        </Link>
+                      )}
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </section>
+  );
+}

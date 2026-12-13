@@ -34,7 +34,7 @@ delete process.env.SMTP_PASS;
 delete process.env.EMAIL_TEST_OVERRIDE;
 
 const nowSec = Math.floor(Date.now() / 1000);
-const futureDate = '2026-12-12';
+const futureDate = new Date(Date.now() + 7 * 86_400_000).toISOString().slice(0, 10);
 
 function makeStripeSession(overrides: Partial<StripeCheckoutSessionLike> = {}): StripeCheckoutSessionLike {
   return {

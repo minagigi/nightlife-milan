@@ -22,6 +22,7 @@ import {
   sendCustomerCommunication,
   setCustomerContactBlock,
   setOrderArrival,
+  setOrderVenuePayoutStatus,
   setOrderWorkMode,
   updateCustomerPipeline,
   updateOrderFulfillment,
@@ -65,24 +66,25 @@ function done(form: FormData, path: string, notice: string, hash = ''): never {
 }
 
 const SAFE_CODAS = new Set(['tutti', 'da_acquistare', 'da_inviare', 'completati', 'pipeline']);
-const SAFE_VISTAS = new Set(['ecommerce', 'paid', 'failed', 'abandoned', 'unrecoverable']);
+const SAFE_VISTAS = new Set(['ecommerce', 'paid', 'failed', 'abandoned']);
 const SAFE_SUBS = new Set([
   'all',
   'paid',
+  'venue_to_pay',
+  'venue_paid',
+  'venue_exempt',
   'refunded',
   'failed',
   'abandoned_all',
   'abandoned_checkout',
   'abandoned_cart',
-  'unrecoverable_all',
-  'unrec_checkout',
-  'unrec_cart',
 ]);
 
-function finishOrderAction(form: FormData, customerId: string, orderId: string, notice: string): never {
+function finishOrderAction(form: FormData, customerId: string, orderId: string, notice: string, listEsitoCode?: string): never {
   const base = crmBase(field(form, 'locale'));
   const custPath = `${base}/customer/${customerId}`;
   revalidatePath(base);
+  revalidatePath(`${base}/single-pass`);
   revalidatePath(custPath);
 
   const originView = field(form, 'originView');
@@ -91,18 +93,30 @@ function finishOrderAction(form: FormData, customerId: string, orderId: string, 
     const coda = SAFE_CODAS.has(rawCoda) ? rawCoda : 'da_acquistare';
     const sp = new URLSearchParams();
     if (coda !== 'tutti') sp.set('coda', coda);
+    else sp.set('vista', 'ecommerce');
     sp.set('esito', notice);
     redirect(`${base}?${sp.toString()}`);
   }
   if (originView === 'paid_table') {
+    const safeBack = safeCrmBackHref(field(form, 'back'), base);
+    if (safeBack) {
+      const targetUrl = new URL(safeBack, 'https://crm.local');
+      if (targetUrl.pathname === base) {
+        if (!targetUrl.searchParams.get('vista') && !targetUrl.searchParams.get('coda')) {
+          targetUrl.searchParams.set('vista', 'ecommerce');
+        }
+        targetUrl.searchParams.set('esito', listEsitoCode || notice);
+        redirect(`${targetUrl.pathname}?${targetUrl.searchParams.toString()}`);
+      }
+    }
     const rawVista = field(form, 'vista');
     const rawSub = field(form, 'sub');
     const vista = SAFE_VISTAS.has(rawVista) ? rawVista : 'ecommerce';
     const sub = SAFE_SUBS.has(rawSub) ? rawSub : 'all';
     const sp = new URLSearchParams();
-    if (vista !== 'ecommerce') sp.set('vista', vista);
+    sp.set('vista', vista);
     if (sub !== 'all') sp.set('sub', sub);
-    sp.set('esito', notice);
+    sp.set('esito', listEsitoCode || notice);
     redirect(`${base}?${sp.toString()}`);
   }
   const kept = keptQuery(form);
@@ -287,6 +301,9 @@ export async function savePipelineAction(form: FormData): Promise<void> {
 export async function saveFulfillmentAction(form: FormData): Promise<void> {
   await requireCrmActionSession();
   const { id, path } = customerPath(form);
+  const hasVenueStatus = form.has('venuePayoutStatus');
+  const hasVenuePaidAt = form.has('venuePaidAt');
+  const hasVenueNote = form.has('venuePayoutNote');
   await updateOrderFulfillment(id, field(form, 'orderId'), {
     status: field(form, 'status'),
     supplier: field(form, 'supplier'),
@@ -294,8 +311,40 @@ export async function saveFulfillmentAction(form: FormData): Promise<void> {
     supplierCost: field(form, 'supplierCost'),
     purchasedAt: field(form, 'purchasedAt'),
     operatorNotes: field(form, 'operatorNotes'),
+    ...(hasVenueStatus ? { venuePayoutStatus: field(form, 'venuePayoutStatus') } : {}),
+    ...(hasVenuePaidAt ? { venuePaidAt: field(form, 'venuePaidAt') } : {}),
+    ...(hasVenueNote ? { venuePayoutNote: field(form, 'venuePayoutNote') } : {}),
   });
-  done(form, path, 'Gestione biglietto salvata');
+  done(form, path, 'Gestione biglietto e pagamento locale salvati');
+}
+
+/** Segna in 1 clic se l'ordine è già stato pagato al locale o è ancora da pagare al locale. */
+export async function toggleOrderVenuePayoutAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const { id } = customerPath(form);
+  const orderId = field(form, 'orderId');
+  const nextStatus = field(form, 'venuePayoutStatus') === 'paid'
+    ? 'paid'
+    : field(form, 'venuePayoutStatus') === 'not_applicable'
+      ? 'not_applicable'
+      : 'to_pay';
+  const saved = await setOrderVenuePayoutStatus(id, orderId, {
+    venuePayoutStatus: nextStatus,
+    ...(form.has('supplierCost') ? { supplierCost: field(form, 'supplierCost') } : {}),
+    ...(form.has('venuePaidAt') ? { venuePaidAt: field(form, 'venuePaidAt') } : {}),
+    ...(form.has('venuePayoutNote') ? { venuePayoutNote: field(form, 'venuePayoutNote') } : {}),
+  });
+  if (!saved) {
+    finishOrderAction(form, id, orderId, `Stato pagamento locale non aggiornato per l'ordine ${orderId}.`, 'locale-errore');
+  }
+  const notice =
+    nextStatus === 'paid'
+      ? `Ordine ${orderId} segnato come già pagato al locale.`
+      : nextStatus === 'not_applicable'
+        ? `Ordine ${orderId} segnato senza pagamento dovuto al locale.`
+        : `Ordine ${orderId} riportato tra quelli ancora da pagare al locale.`;
+  const code = nextStatus === 'paid' ? 'locale-pagato' : 'locale-da-pagare';
+  finishOrderAction(form, id, orderId, notice, code);
 }
 
 /** Cambio rapido di stato dalla coda in /crm. */

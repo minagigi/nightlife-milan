@@ -3,6 +3,7 @@ import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { reconcileCrmEcommerceAction } from '@/app/[locale]/crm/actions';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { countDueFollowUps } from '@/lib/crmClientList';
+import { summarizeVenuePayouts } from '@/lib/crmFulfillment';
 import {
   DIARY_DAY_STEPS,
   DIARY_FILTERS,
@@ -40,6 +41,9 @@ export default function CrmDiaryHome({
   const authCopy = getCrmAuthCopy(locale);
   const currentHref = diaryHref(crmPath, { tipo, giorni });
   const { toBuy, toSend } = fulfillmentQueues(data.orders, now);
+  const venueSummary = summarizeVenuePayouts(data.orders);
+  const eur = (cents: number) =>
+    new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(cents / 100);
   const followUps = countDueFollowUps(data.customers, todayInRome(now));
   const days = groupDiaryByDay(data.events, now);
   const nextDays = DIARY_DAY_STEPS.find((step) => step > giorni) || null;
@@ -96,6 +100,17 @@ export default function CrmDiaryHome({
           </a>
           <a href={`${crmPath}?coda=da_inviare`} className="crm-diary-queue">
             <strong>{toSend.length}</strong> {toSend.length === 1 ? 'acquistato da inviare al cliente' : 'acquistati da inviare al cliente'}
+          </a>
+          <a
+            href={`${crmPath}?vista=paid&sub=venue_to_pay`}
+            className={`crm-diary-queue${venueSummary.toPayCount > 0 ? ' crm-diary-queue--urgent' : ''}`}
+          >
+            <strong>{venueSummary.toPayCount}</strong>{' '}
+            {venueSummary.toPayCount === 1 ? 'ordine da pagare al locale' : 'ordini da pagare ai locali'} ({eur(venueSummary.toPayCents)})
+          </a>
+          <a href={`${crmPath}?vista=paid&sub=venue_paid`} className="crm-diary-queue">
+            <strong>{venueSummary.paidCount}</strong>{' '}
+            {venueSummary.paidCount === 1 ? 'già pagato al locale' : 'già pagati ai locali'} ({eur(venueSummary.paidCents)})
           </a>
         </div>
 

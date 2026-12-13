@@ -10,9 +10,23 @@ import {
   Trash2,
   Users,
 } from 'lucide-react';
+import {
+  classifyEcommerceRecovery,
+  isHiddenUnrecoverableCart,
+  isHiddenUnrecoverableOrder,
+  readAbandonedRecoveryState,
+} from '@/lib/crmAbandonedRecovery';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
+import { loadContactBlocks } from '@/lib/crmConsent';
+import { loadNoMergeTokens } from '@/lib/crmCustomer360';
 import { paginateRows, parsePageParam } from '@/lib/crmListParams';
+import { readCrmDatabase } from '@/lib/crmStore';
+import {
+  allocateOrderVenuePayoutItems,
+  resolveOrderVenuePayout,
+  summarizeVenuePayouts,
+} from '@/lib/crmVenuePayout';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import CrmNav from '@/components/crm/CrmNav';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
@@ -43,6 +57,8 @@ type BreakdownRow = {
   unitsSold: number;
   headcount: number;
   revenueCents: number;
+  toPayVenueCents: number;
+  paidVenueCents: number;
 };
 
 type FlowCountRow = {
@@ -88,11 +104,16 @@ export default async function CrmSinglePassPage({
 }) {
   const [{ locale }, sp] = await Promise.all([params, searchParams]);
   await requireCrmServerSession(locale);
-  const [allOrders, allCartDrafts, gatewayStatus] = await Promise.all([
-    listAllOrders(500),
-    listAllCartDrafts(250),
-    getStripeCredentialStatus(),
-  ]);
+  const [allOrders, allCartDrafts, gatewayStatus, database, recoveryState, noMergeTokens, contactBlocks] =
+    await Promise.all([
+      listAllOrders(500),
+      listAllCartDrafts(250),
+      getStripeCredentialStatus(),
+      readCrmDatabase({ allowCachedFallbackOn5xx: true }),
+      readAbandonedRecoveryState(),
+      loadNoMergeTokens(),
+      loadContactBlocks().catch(() => null),
+    ]);
   const authCopy = getCrmAuthCopy(locale);
 
   const lp = localePrefix(locale);
@@ -112,7 +133,21 @@ export default async function CrmSinglePassPage({
   const ordersCapped = allOrders.length >= 500;
   const cartsCapped = allCartDrafts.length >= 250;
 
-  const filtered = allOrders.filter((o) => {
+  const activeCartDrafts = allCartDrafts.filter(
+    (c) => !c.convertedOrderId && !c.clearedAt && c.items.length > 0,
+  );
+  const recovery = classifyEcommerceRecovery({
+    orders: allOrders,
+    carts: activeCartDrafts,
+    crmDatabase: database,
+    recoveryState,
+    contactBlocks,
+    noMergeTokens,
+  });
+  const visibleOrders = allOrders.filter((o) => !isHiddenUnrecoverableOrder(o, recovery));
+  const visibleCartDrafts = activeCartDrafts.filter((c) => !isHiddenUnrecoverableCart(c, recovery));
+
+  const filtered = visibleOrders.filter((o) => {
     if (venueFilter !== 'all' && !o.items.some((i) => i.venueId === venueFilter)) {
       return false;
     }
@@ -124,20 +159,15 @@ export default async function CrmSinglePassPage({
 
   const paidOrders = filtered.filter((o) => o.status === 'paid');
   const failedOrders = filtered.filter((o) => o.status === 'payment_failed');
-  // Abbandonati come nella lista CRM: un ordine rimborsato (annullato dopo il pagamento) non lo è,
-  // e i carrelli già convertiti in ordine, svuotati o senza prodotti non si contano.
+  // Abbandonati recuperabili come nella lista CRM: i non recuperabili restano archiviati ma non visibili.
   const pendingOrders = filtered.filter(
     (o) =>
       o.status === 'awaiting_payment' ||
       o.status === 'expired' ||
       (o.status === 'cancelled' && !o.paidAt),
   );
-  const filteredCartDrafts = allCartDrafts.filter(
-    (c) =>
-      !c.convertedOrderId &&
-      !c.clearedAt &&
-      c.items.length > 0 &&
-      (venueFilter === 'all' || c.items.some((i) => i.venueId === venueFilter)),
+  const filteredCartDrafts = visibleCartDrafts.filter(
+    (c) => venueFilter === 'all' || c.items.some((i) => i.venueId === venueFilter),
   );
   const ordersPage = paginateRows(filtered, pageParam);
   const currentHref = hrefForPage(ordersPage.page);
@@ -172,7 +202,7 @@ export default async function CrmSinglePassPage({
 
   const grossEurCents = paidOrders.reduce((s, o) => s + o.totalCents, 0);
   const feeEurCents = paidOrders.reduce((s, o) => s + o.feeCents, 0);
-  const baseEurCents = paidOrders.reduce((s, o) => s + o.subtotalBaseCents, 0);
+  const venueSummary = summarizeVenuePayouts(paidOrders);
   const totalConfirmedPeople = paidOrders.reduce(
     (s, o) =>
       s +
@@ -194,16 +224,22 @@ export default async function CrmSinglePassPage({
   const productMap = new Map<string, BreakdownRow>();
   for (const o of paidOrders) {
     const seenOrderKeys = new Set<string>();
-    for (const item of o.items) {
-      const k = `${item.venueName}::${item.title}`;
+    const allocatedItems = allocateOrderVenuePayoutItems(o);
+    for (let idx = 0; idx < o.items.length; idx += 1) {
+      const item = o.items[idx];
+      const alloc = allocatedItems[idx];
+      const effVenueName = alloc?.venueName || item.venueName;
+      const k = `${effVenueName}::${item.title}`;
       const existing = productMap.get(k) || {
         key: k,
-        venueName: item.venueName,
+        venueName: effVenueName,
         skuTitle: item.title,
         ordersCount: 0,
         unitsSold: 0,
         headcount: 0,
         revenueCents: 0,
+        toPayVenueCents: 0,
+        paidVenueCents: 0,
       };
       if (!seenOrderKeys.has(k)) {
         existing.ordersCount += 1;
@@ -212,6 +248,10 @@ export default async function CrmSinglePassPage({
       existing.unitsSold += item.quantity;
       existing.headcount += typeof item.totalGuests === 'number' ? item.totalGuests : item.quantity;
       existing.revenueCents += item.lineTotalCents;
+      if (alloc) {
+        if (alloc.status === 'to_pay') existing.toPayVenueCents += alloc.amountCents;
+        else if (alloc.status === 'paid') existing.paidVenueCents += alloc.amountCents;
+      }
       productMap.set(k, existing);
     }
   }
@@ -341,7 +381,7 @@ export default async function CrmSinglePassPage({
         )}
 
         {/* Riquadri numerici */}
-        <section className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-6">
+        <section className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-7">
           <div className="border border-white/10 bg-white/[0.03] p-4">
             <p className="text-[11px] uppercase text-white/50">Ordini Confermati</p>
             <p className="mt-1 font-mono text-2xl font-bold text-emerald-300">{paidOrders.length}</p>
@@ -357,13 +397,27 @@ export default async function CrmSinglePassPage({
             <p className="mt-1 font-mono text-xl font-bold text-rose-300">
               {failedOrders.length} falliti{' '}
               <span className="text-xs text-amber-300">
-                · {pendingOrders.length + filteredCartDrafts.length} abbandonati
+                · {pendingOrders.length + filteredCartDrafts.length} recuperabili
               </span>
             </p>
           </div>
-          <div className="border border-white/10 bg-white/[0.03] p-4">
-            <p className="text-[11px] uppercase text-white/50">Base Locale (EUR)</p>
-            <p className="mt-1 font-mono text-xl font-bold">{formatEurFromCents(baseEurCents, 'it')}</p>
+          <div className="border border-amber-300/35 bg-amber-950/20 p-4">
+            <p className="text-[11px] uppercase text-amber-300">Da Pagare ai Locali (EUR)</p>
+            <p className="mt-1 font-mono text-xl font-bold text-white">
+              {formatEurFromCents(venueSummary.toPayCents, 'it')}
+            </p>
+            <p className="mt-0.5 text-[11px] text-amber-200">
+              {venueSummary.toPayCount} {venueSummary.toPayCount === 1 ? 'ordine' : 'ordini'}
+            </p>
+          </div>
+          <div className="border border-emerald-400/35 bg-emerald-950/20 p-4">
+            <p className="text-[11px] uppercase text-emerald-300">Già Pagato ai Locali (EUR)</p>
+            <p className="mt-1 font-mono text-xl font-bold text-white">
+              {formatEurFromCents(venueSummary.paidCents, 'it')}
+            </p>
+            <p className="mt-0.5 text-[11px] text-emerald-200">
+              {venueSummary.paidCount} {venueSummary.paidCount === 1 ? 'ordine' : 'ordini'}
+            </p>
           </div>
           <div className="border border-white/10 bg-white/[0.03] p-4">
             <p className="text-[11px] uppercase text-white/50">Commissioni (EUR)</p>
@@ -395,6 +449,8 @@ export default async function CrmSinglePassPage({
                       <th className="py-2 pr-3">Locale · Pacchetto</th>
                       <th className="py-2 pr-3 text-right">Ordini</th>
                       <th className="py-2 pr-3 text-right">Persone</th>
+                      <th className="py-2 pr-3 text-right">Da pagare</th>
+                      <th className="py-2 pr-3 text-right">Già pagato</th>
                       <th className="py-2 text-right">Totale EUR</th>
                     </tr>
                   </thead>
@@ -407,6 +463,12 @@ export default async function CrmSinglePassPage({
                         </td>
                         <td className="py-2 pr-3 text-right font-mono">{row.ordersCount} ({row.unitsSold}x)</td>
                         <td className="py-2 pr-3 text-right font-mono font-bold text-emerald-300">{row.headcount}</td>
+                        <td className="py-2 pr-3 text-right font-mono text-amber-200">
+                          {formatEurFromCents(row.toPayVenueCents, 'it')}
+                        </td>
+                        <td className="py-2 pr-3 text-right font-mono text-emerald-200">
+                          {formatEurFromCents(row.paidVenueCents, 'it')}
+                        </td>
                         <td className="py-2 text-right font-mono font-bold">
                           {formatEurFromCents(row.revenueCents, 'it')}
                         </td>
@@ -609,6 +671,7 @@ export default async function CrmSinglePassPage({
                         );
                   const cur = (o.presentmentCurrency || 'EUR').toUpperCase();
                   const presMinor = o.presentmentTotalMinor ?? o.totalCents;
+                  const venuePayout = o.status === 'paid' ? resolveOrderVenuePayout(o) : null;
 
                   return (
                     <tr key={o.id} className="hover:bg-white/[0.02]">
@@ -630,6 +693,23 @@ export default async function CrmSinglePassPage({
                             ? 'Rimborsato'
                             : ORDER_STATUS_LABELS[o.status] || 'Stato da verificare'}
                         </span>
+                        {venuePayout && (
+                          <span
+                            className={`mt-1 block w-fit px-2 py-0.5 text-[10px] font-bold uppercase ${
+                              venuePayout.status === 'to_pay'
+                                ? 'bg-amber-300 text-[#050505]'
+                                : venuePayout.status === 'paid'
+                                  ? 'border border-emerald-400/50 bg-emerald-950/50 text-emerald-200'
+                                  : 'border border-white/20 bg-white/10 text-white/75'
+                            }`}
+                          >
+                            {venuePayout.status === 'to_pay'
+                              ? `DA PAGARE AL LOCALE · ${formatEurFromCents(venuePayout.amountCents, 'it')}`
+                              : venuePayout.status === 'paid'
+                                ? `PAGATO AL LOCALE · ${formatEurFromCents(venuePayout.amountCents, 'it')}`
+                                : '0 € AL LOCALE'}
+                          </span>
+                        )}
                         {o.lastPaymentError && o.status !== 'paid' && (
                           <p className="mt-1 max-w-[200px] border border-rose-400/40 bg-rose-950/40 p-1.5 text-[10px] text-rose-100">
                             <strong className="block font-mono text-rose-200">
@@ -707,6 +787,19 @@ export default async function CrmSinglePassPage({
                         <p className="text-[11px] text-white/55">
                           ({formatEurFromCents(o.subtotalBaseCents, 'it')} + {formatEurFromCents(o.feeCents, 'it')})
                         </p>
+                        {venuePayout && (
+                          <p
+                            className={`mt-0.5 text-[11px] font-semibold ${
+                              venuePayout.status === 'to_pay'
+                                ? 'text-amber-300'
+                                : venuePayout.status === 'paid'
+                                  ? 'text-emerald-300'
+                                  : 'text-white/50'
+                            }`}
+                          >
+                            Al locale: {formatEurFromCents(venuePayout.amountCents, 'it')}
+                          </p>
+                        )}
                         {cur !== 'EUR' && (
                           <p className="mt-1 font-bold text-amber-300">
                             {formatMinorCurrency(presMinor, cur, 'en')} ({cur})

@@ -8,7 +8,12 @@ import CrmNav from '@/components/crm/CrmNav';
 import CrmDocumentUploadFields from '@/components/crm/CrmDocumentUploadFields';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
-import { readAbandonedRecoveryState } from '@/lib/crmAbandonedRecovery';
+import {
+  classifyEcommerceRecovery,
+  isHiddenUnrecoverableCart,
+  isHiddenUnrecoverableOrder,
+  readAbandonedRecoveryState,
+} from '@/lib/crmAbandonedRecovery';
 import { requireCrmServerSession } from '@/lib/crmAuthVault';
 import { followUpDay, followUpLabel, followUpStateOf, removableContacts } from '@/lib/crmClientList';
 import { loadContactBlocks } from '@/lib/crmConsent';
@@ -31,11 +36,13 @@ import { signedDocumentUrl } from '@/lib/crmDocuments';
 import {
   FULFILLMENT_LABELS,
   SUPPLIER_LABELS,
+  VENUE_PAYOUT_LABELS,
   effectiveFulfillmentStatus,
   fulfillmentBadgeForOrder,
   isReservationOnlyOrder,
   netMarginCents,
   orderEventDate,
+  resolveOrderVenuePayout,
 } from '@/lib/crmFulfillment';
 import {
   TEMPLATE_KINDS,
@@ -46,6 +53,7 @@ import {
   type CrmTemplateLang,
 } from '@/lib/crmMessageTemplates';
 import { formatOrderAmountForCustomer, loadCustomer360, templateValuesForOrder } from '@/lib/crmOperations';
+import { readCrmDatabase } from '@/lib/crmStore';
 import { safeCrmBackHref } from '@/lib/crmListParams';
 import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { todayInRome } from '@/lib/eventDateParse';
@@ -66,6 +74,7 @@ import {
   sendCommunicationAction,
   setOrderArrivalAction,
   setOrderWorkModeAction,
+  toggleOrderVenuePayoutAction,
 } from '../actions';
 import { ContactBlockSection, SharedContactsSection, loadContactBlockView } from './CustomerContactSections';
 import CustomerExtraSections from './CustomerExtraSections';
@@ -238,6 +247,7 @@ function OrderCard({
   const fStatus = effectiveFulfillmentStatus(order);
   const fBadge = fulfillmentBadgeForOrder(order, fStatus);
   const isResOnly = isReservationOnlyOrder(order);
+  const venuePayout = resolveOrderVenuePayout(order);
   const margin = netMarginCents(order);
   const feePct = Math.round((order.feeRate || 0) * 100);
   const docs = order.documents || [];
@@ -259,6 +269,12 @@ function OrderCard({
           {fBadge && <Badge tone={fBadge.tone}>{fBadge.label}</Badge>}
           {(order.status === 'paid' || order.paidAt) && isResOnly && (
             <Badge tone="warn">Sola prenotazione</Badge>
+          )}
+          {venuePayout.status === 'to_pay' && (
+            <Badge tone="warn">Da pagare al locale · {eur(venuePayout.amountCents)}</Badge>
+          )}
+          {venuePayout.status === 'paid' && (
+            <Badge tone="ok">Già pagato al locale · {eur(venuePayout.amountCents)}</Badge>
           )}
         </div>
         <span className="c360-tech">{order.id}</span>
@@ -485,9 +501,65 @@ function OrderCard({
         </section>
       ) : null}
 
+      {order.status === 'paid' && venuePayout.status !== 'not_applicable' ? (
+        <section
+          className="c360-card"
+          style={{
+            background: venuePayout.status === 'paid' ? '#ecfdf5' : '#fffbeb',
+            borderColor: venuePayout.status === 'paid' ? '#22c55e' : '#d97706',
+            display: 'grid',
+            gap: 10,
+          }}
+        >
+          <div className="c360-row" style={{ justifyContent: 'space-between' }}>
+            <div>
+              <h3 style={{ margin: 0, color: venuePayout.status === 'paid' ? '#14532d' : '#92400e' }}>
+                {venuePayout.status === 'paid'
+                  ? `✓ Già pagato al locale: ${eur(venuePayout.amountCents)}`
+                  : `Da pagare al locale: ${eur(venuePayout.amountCents)}`}
+              </h3>
+              <p className="c360-muted" style={{ margin: '2px 0 0' }}>
+                {venuePayout.amountSource === 'supplier_cost'
+                  ? 'Calcolato sul costo vivo inserito per questo ordine.'
+                  : venuePayout.isFeeIncludedEstimate
+                    ? 'Importo stimato sul totale incassato (commissione inclusa nella riga unica): inserisci sotto il costo vivo del locale per il valore esatto.'
+                    : 'Calcolato sulla quota base del locale (al netto di Servizio di Conciergerie & Transaction Fees).'}
+                {venuePayout.paidAt ? ` Saldato il ${dateTime(venuePayout.paidAt)}.` : ''}
+                {venuePayout.note ? ` Riferimento: ${venuePayout.note}.` : ''}
+                {venuePayout.exceedsNetCollected
+                  ? ' Attenzione: il costo vivo supera quanto incassato netto dal cliente.'
+                  : ''}
+              </p>
+            </div>
+            <form action={toggleOrderVenuePayoutAction}>
+              <Hidden customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+              <input type="hidden" name="orderId" value={order.id} />
+              <input type="hidden" name="originView" value="customer" />
+              <input
+                type="hidden"
+                name="venuePayoutStatus"
+                value={venuePayout.status === 'paid' ? 'to_pay' : 'paid'}
+              />
+              <CrmSubmitButton
+                className={venuePayout.status === 'paid' ? 'c360-btn c360-btn--ghost' : 'c360-btn'}
+                style={
+                  venuePayout.status === 'paid'
+                    ? undefined
+                    : { background: '#14532d', borderColor: '#14532d', color: '#ffffff' }
+                }
+              >
+                {venuePayout.status === 'paid'
+                  ? 'Riporta come da pagare al locale'
+                  : `✓ Segna già pagato al locale (${eur(venuePayout.amountCents)})`}
+              </CrmSubmitButton>
+            </form>
+          </div>
+        </section>
+      ) : null}
+
       {order.status === 'paid' || order.paidAt ? (
         <details open={!isResOnly && (fStatus === 'da_acquistare' || fStatus === 'acquistato_da_inviare')}>
-          <summary>Gestione acquisto biglietto e margine</summary>
+          <summary>Gestione acquisto biglietto, pagamento locale e margine</summary>
           {order.fulfillment?.autoDispatchAt ? (
             <p className="c360-muted" style={{ margin: '10px 0 0', color: '#14532d' }}>
               ✓ Conferma automatica inviata al cliente il {dateTime(order.fulfillment.autoDispatchAt)} in{' '}
@@ -533,6 +605,29 @@ function OrderCard({
             <label>
               Data acquisto
               <input type="date" name="purchasedAt" defaultValue={order.fulfillment?.purchasedAt?.slice(0, 10) || ''} />
+            </label>
+            <label>
+              Pagamento al locale
+              <select name="venuePayoutStatus" defaultValue={order.fulfillment?.venuePayoutStatus || venuePayout.status}>
+                {Object.entries(VENUE_PAYOUT_LABELS).map(([id, label]) => (
+                  <option key={id} value={id}>
+                    {label}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <label>
+              Data pagamento al locale
+              <input type="date" name="venuePaidAt" defaultValue={order.fulfillment?.venuePaidAt?.slice(0, 10) || ''} />
+            </label>
+            <label>
+              Riferimento pagamento al locale
+              <input
+                type="text"
+                name="venuePayoutNote"
+                defaultValue={order.fulfillment?.venuePayoutNote || ''}
+                placeholder="Es. Bonifico, pagato su Xceed, contanti"
+              />
             </label>
             <div>
               <p className="c360-muted" style={{ margin: 0 }}>Margine netto</p>
@@ -797,7 +892,7 @@ export default async function Customer360Page({
 }) {
   const [{ locale, id }, query] = await Promise.all([params, searchParams]);
   await requireCrmServerSession(locale);
-  const { customer } = await loadCustomer360(id);
+  const { workspace, customer } = await loadCustomer360(id);
   if (!customer) notFound();
 
   const profile: CrmCustomerProfile | null = await readMergedCustomerProfile(
@@ -814,12 +909,13 @@ export default async function Customer360Page({
   const primaryPhone = customer.phones[0] || '';
   const primaryEmail = customer.emails[0] || '';
   const back = safeCrmBackHref(query.back, crmPath);
-  const [blockView, noMergeTokens, recoveryState, contactBlocks] = await Promise.all([
+  const [blockView, noMergeTokens, recoveryState, contactBlocks, crmDb] = await Promise.all([
     loadContactBlockView(customer),
     loadNoMergeTokens().catch(() => new Set<string>()),
     // Solo per lo Storico: se non si leggono, la scheda si apre lo stesso senza solleciti e blocchi nello Storico.
     readAbandonedRecoveryState().catch(() => null),
     loadContactBlocks().catch(() => null),
+    readCrmDatabase({ allowCachedFallbackOn5xx: true }).catch(() => null),
   ]);
   // Registro non leggibile: si mostra comunque la casella di conferma, il server decide.
   const doNotContact = !blockView || blockView.level === 'doNotContact';
@@ -841,6 +937,20 @@ export default async function Customer360Page({
     holderProfiles.map((p) => ({ id: p.id, emails: p.emails, phones: p.phones, fromConcierge: Boolean(p.conciergeLead) })),
   );
 
+  const activeWorkspaceCarts = (workspace.carts || []).filter(
+    (c) => !c.convertedOrderId && !c.clearedAt && c.items.length > 0,
+  );
+  const workspaceRecovery = classifyEcommerceRecovery({
+    orders: workspace.orders,
+    carts: activeWorkspaceCarts,
+    crmDatabase: crmDb,
+    recoveryState,
+    contactBlocks,
+    noMergeTokens,
+  });
+  const visibleOrders = customer.orders.filter((o) => !isHiddenUnrecoverableOrder(o, workspaceRecovery));
+  const visibleCarts = customer.carts.filter((c) => !isHiddenUnrecoverableCart(c, workspaceRecovery));
+
   const history = buildDiaryEvents({
     orders: customer.orders,
     carts: customer.carts,
@@ -851,10 +961,12 @@ export default async function Customer360Page({
     sinceIso: '',
     onlyCustomerId: customer.id,
     includeCardEvents: true,
+    excludeUnrecoverableAbandoned: true,
+    recovery: workspaceRecovery,
   });
   const historyFirst = groupDiaryByDay(history.slice(0, HISTORY_FIRST), now);
   const historyRest = groupDiaryByDay(history.slice(HISTORY_FIRST), now);
-  const orderIds = new Set(customer.orders.map((o) => o.id));
+  const orderIds = new Set(visibleOrders.map((o) => o.id));
   const langHref = (l: string) => `?${new URLSearchParams(back ? { lingua: l, back } : { lingua: l }).toString()}#ordini`;
 
   return (
@@ -1045,7 +1157,7 @@ export default async function Customer360Page({
         <section id="ordini" className="c360-block" aria-labelledby="c360-ordini-titolo">
           <div className="c360-row" style={{ justifyContent: 'space-between' }}>
             <h2 id="c360-ordini-titolo" className="c360-display" style={{ margin: 0 }}>
-              Acquisti e proposte ({customer.orders.length})
+              Acquisti e proposte ({visibleOrders.length})
             </h2>
             <div className="c360-row" aria-label="Lingua dei messaggi">
               <span className="c360-muted">Lingua dei messaggi:</span>
@@ -1056,8 +1168,8 @@ export default async function Customer360Page({
               ))}
             </div>
           </div>
-          {customer.orders.length === 0 && <p className="c360-card c360-muted">Nessun acquisto o link di pagamento per ora.</p>}
-          {customer.orders.map((o) => (
+          {visibleOrders.length === 0 && <p className="c360-card c360-muted">Nessun acquisto o link di pagamento per ora.</p>}
+          {visibleOrders.map((o) => (
             <OrderCard
               key={o.id}
               order={o}
@@ -1069,7 +1181,7 @@ export default async function Customer360Page({
               doNotContact={doNotContact}
             />
           ))}
-          {customer.carts.map((c) => (
+          {visibleCarts.map((c) => (
             <article key={c.cartSessionId} className="c360-card">
               <Badge tone="warn">Carrello non completato</Badge>
               <p style={{ marginBottom: 0 }}>

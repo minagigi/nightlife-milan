@@ -9,6 +9,7 @@ import {
   isReservationOnlyOrder,
   orderEventDate,
   orderHeadline,
+  resolveOrderVenuePayout,
 } from '@/lib/crmFulfillment';
 import { customerIdForOrder } from '@/lib/crmIdentity';
 import { fulfillmentQueues } from '@/lib/crmDiary';
@@ -23,6 +24,7 @@ import {
   rejectReservationAndRefundAction,
   savePipelineAction,
   syncAllStripeSalesAction,
+  toggleOrderVenuePayoutAction,
 } from '@/app/[locale]/crm/customer/actions';
 
 export type CrmCoda = 'tutti' | 'da_acquistare' | 'da_inviare' | 'completati' | 'pipeline';
@@ -352,6 +354,7 @@ export default function CrmFulfillmentBoard({
             const status = effectiveFulfillmentStatus(o);
             const badge = fulfillmentBadgeForOrder(o, status);
             const isResOnly = isReservationOnlyOrder(o);
+            const venuePayout = resolveOrderVenuePayout(o);
             const realEmail =
               (!isBlockedEmailRecipient(o.customer.email) ? o.customer.email : '') ||
               c?.emails.find((e) => !isBlockedEmailRecipient(e)) ||
@@ -366,6 +369,16 @@ export default function CrmFulfillmentBoard({
                     <span className={`c360-badge c360-badge--${day.tone}`}>{day.text}</span>
                     {badge && <span className={`c360-badge c360-badge--${badge.tone}`}>{badge.label}</span>}
                     {isResOnly && <span className="c360-badge c360-badge--warn">Sola prenotazione</span>}
+                    {venuePayout.status === 'to_pay' && (
+                      <span className="c360-badge c360-badge--warn">
+                        Da pagare al locale · {eur(venuePayout.amountCents)}
+                      </span>
+                    )}
+                    {venuePayout.status === 'paid' && (
+                      <span className="c360-badge c360-badge--ok">
+                        Già pagato al locale · {eur(venuePayout.amountCents)}
+                      </span>
+                    )}
                     <span className="c360-badge c360-badge--info">{channelLabel(o)}</span>
                   </div>
                   <p style={{ margin: '6px 0 0', fontSize: 17, fontWeight: 600 }}>
@@ -418,6 +431,25 @@ export default function CrmFulfillmentBoard({
                       <a className="c360-btn c360-btn--accent" href={href}>
                         Invia al cliente
                       </a>
+                    )}
+                    {venuePayout.status !== 'not_applicable' && (
+                      <form action={toggleOrderVenuePayoutAction}>
+                        <input type="hidden" name="customerId" value={custId} />
+                        <input type="hidden" name="locale" value={locale} />
+                        <input type="hidden" name="orderId" value={o.id} />
+                        <input type="hidden" name="originView" value="board" />
+                        <input type="hidden" name="coda" value={coda} />
+                        <input
+                          type="hidden"
+                          name="venuePayoutStatus"
+                          value={venuePayout.status === 'paid' ? 'to_pay' : 'paid'}
+                        />
+                        <CrmSubmitButton
+                          className={venuePayout.status === 'paid' ? 'c360-btn c360-btn--ghost' : 'c360-btn'}
+                        >
+                          {venuePayout.status === 'paid' ? 'Riporta da pagare al locale' : 'Segna pagato al locale'}
+                        </CrmSubmitButton>
+                      </form>
                     )}
                   </div>
                   {status === 'da_acquistare' && isResOnly && (
