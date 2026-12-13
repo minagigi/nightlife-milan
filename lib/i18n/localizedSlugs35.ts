@@ -1815,11 +1815,19 @@ for (const [enSlug, itSlug] of STATIC_MOCK_EVENT_SPECS) {
   }
 }
 
+const OUT_OF_MILAN_DATED_SLUG_RE =
+  /(?:^|-)(?:garda|lonato|desenzano|sirmione|courmayeur|campiglio|zangola|cortina|cervinia|aprica|bormio|valmalenco|livigno|bergamo|brescia|como|varese)(?:-|$)/i;
+
 const DATED_PARTY_PREFIXES: readonly string[] = (() => {
   const s = new Set<string>();
   for (const loc of ALL_35_LOCALES) {
     const tk = SLUG_TOKENS_35[loc];
-    if (tk) s.add(`${tk.party}-${tk.milan}-`);
+    if (tk) {
+      s.add(`${tk.party}-${tk.milan}-`);
+      if (loc !== 'en') {
+        s.add(`${tk.party}-`);
+      }
+    }
   }
   return [...s].sort((a, b) => b.length - a.length);
 })();
@@ -1829,9 +1837,19 @@ const OCTOBER_ROUTE_SLUGS_SET: ReadonlySet<string> = new Set(
 );
 
 function stripDatedPartyPrefix(slug: string): string {
+  if (OCTOBER_ROUTE_SLUGS_SET.has(slug)) {
+    return slug;
+  }
   for (const prefix of DATED_PARTY_PREFIXES) {
     if (slug.startsWith(prefix)) {
-      return slug.slice(prefix.length);
+      const candidate = slug.slice(prefix.length);
+      if (
+        OCTOBER_ROUTE_SLUGS_SET.has(candidate) ||
+        weeklyEventSlugToCanonical.has(candidate) ||
+        /-(2026-(?:10|11|12)-\d{2}|2027-\d{2}-\d{2})$/.test(candidate)
+      ) {
+        return candidate;
+      }
     }
   }
   return slug;
@@ -1973,7 +1991,9 @@ export function getLocalizedEventSlug35(rawSlug: string, locale: LocaleCode): st
   if (/-(2026-(?:10|11|12)-\d{2}|2027-\d{2}-\d{2})$/.test(canonEvent)) {
     if (locale === 'en') return canonEvent;
     const tk = SLUG_TOKENS_35[locale] || SLUG_TOKENS_35.en;
-    const prefix = `${tk.party}-${tk.milan}-`;
+    const prefix = OUT_OF_MILAN_DATED_SLUG_RE.test(canonEvent)
+      ? `${tk.party}-`
+      : `${tk.party}-${tk.milan}-`;
     return canonEvent.startsWith(prefix) ? canonEvent : `${prefix}${canonEvent}`;
   }
   return canonEvent;
