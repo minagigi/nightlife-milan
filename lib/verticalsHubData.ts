@@ -1026,16 +1026,19 @@ export function resolveSuggestedEventsForVertical(
   locale: string
 ): CarouselEventCard[] {
   const isIt = locale === 'it';
-  const shiftedMs = Date.now() - 6 * 3600 * 1000;
-  const todayISO = new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Europe/Rome',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(new Date(shiftedMs));
+  const nowMs = Date.now();
+  const fallbackPoster = '/images/events/cards-4x5/flagship-weekly/justme-weekly.webp';
+  const isFutureWindow = (startISO: string, endISO?: string | null): boolean => {
+    const endMs = endISO ? Date.parse(endISO) : Date.parse(startISO) + 7 * 3600_000;
+    return Number.isFinite(endMs) && endMs > nowMs;
+  };
 
   const upcomingDated = OCTOBER_EVENTS.filter(
-    (ev) => ev.id !== '251019' && ev.id !== '249216' && ev.id !== '249217' && ev.startISO.slice(0, 10) >= todayISO,
+    (ev) =>
+      ev.id !== '251019' &&
+      ev.id !== '249216' &&
+      ev.id !== '249217' &&
+      isFutureWindow(ev.startISO, ev.endISO),
   ).sort((a, b) => a.startISO.localeCompare(b.startISO));
 
   const filteredDated =
@@ -1058,6 +1061,7 @@ export function resolveSuggestedEventsForVertical(
     const dStr = ev.startISO.slice(0, 10);
     const endStr = ev.endISO ? ev.endISO.slice(11, 16) : '05:00';
     const cardHref = `${localePrefix(locale as LocaleCode)}/${getLocalizedDir35('events', locale as LocaleCode)}/${getLocalizedEventSlug35(slug, locale as LocaleCode)}`;
+    const endMs = ev.endISO ? Date.parse(ev.endISO) : Date.parse(ev.startISO) + 6 * 3600_000;
     return {
       id: `vert-${ev.id}`,
       title: ev.officialName || ev.shortName || ev.venue.name,
@@ -1066,15 +1070,20 @@ export function resolveSuggestedEventsForVertical(
       priceLabel: minOffer < 999 ? `€${minOffer}` : '€20',
       categoryLabel: ev.venue.name,
       genres: ev.genres.slice(0, 3),
-      imageSrc: ev.image?.src || '/images/venues/just-me-milano/just-me-milano-torre-branca-01.webp',
+      imageSrc: ev.image?.src && !ev.image.src.startsWith('/images/venues/') ? ev.image.src : fallbackPoster,
       href: cardHref,
       whatsappHref: getConciergeBookingUrl(locale, `${ev.officialName || ev.venue.name} (${ev.venue.name} ${dStr})`, cardHref),
       badge: isIt ? 'PROSSIMO EVENTO' : 'UPCOMING LIVE',
+      endMs: Number.isFinite(endMs) ? endMs : undefined,
     };
   });
 
-  // Add weekly curated proposals
-  for (const w of weeklyEvents.slice(0, 4)) {
+  // Add weekly curated proposals (exclude seasonal summer-only venues in winter Oct-Apr)
+  const romeMonth = Number(
+    new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Rome', month: 'numeric' }).format(new Date(nowMs)),
+  );
+  const isWinter = romeMonth < 5 || romeMonth > 9;
+  for (const w of weeklyEvents.filter((item) => !(isWinter && item.seasonalSummerOnly)).slice(0, 4)) {
     const weeklyHref = `/${locale}/events/${w.clubSlug}-${w.day}-${w.eventSlug}`;
     cards.push({
       id: `vert-weekly-${w.id}`,
@@ -1084,7 +1093,7 @@ export function resolveSuggestedEventsForVertical(
       priceLabel: w.pricing.club || w.pricing.aperitif || '€20',
       categoryLabel: w.clubName,
       genres: (w.genres && w.genres.length > 0 ? w.genres : ['Aperitivo & Club', 'VIP Tables']).slice(0, 3),
-      imageSrc: w.image || '/images/venues/pineta-milano/pineta-milano-interior-01.webp',
+      imageSrc: w.image && !w.image.startsWith('/images/venues/') ? w.image : fallbackPoster,
       href: weeklyHref,
       whatsappHref: getConciergeBookingUrl(locale, `${w.name} (${w.clubName})`, weeklyHref),
       badge: isIt ? 'SERATA PROPOSTA' : 'CONCIERGE WEEKLY PICK',
@@ -1092,9 +1101,9 @@ export function resolveSuggestedEventsForVertical(
     });
   }
 
-  // Add Holiday / NYE / Christmas / Thanksgiving / Partenopea highlights if focus is holidays or all
+  // Add Holiday / NYE / Christmas / Orthodox NYE highlights only while in the future
   if (focus === 'holidays' || focus === 'all') {
-    if ('2026-11-27' >= todayISO) {
+    if (isFutureWindow('2026-11-27T19:30:00+01:00', '2026-11-28T05:00:00+01:00')) {
       const partenopeaHref = partenopeaJustMePath(locale);
       cards.unshift({
         id: 'vert-partenopea-justme-2026',
@@ -1116,10 +1125,11 @@ export function resolveSuggestedEventsForVertical(
           partenopeaHref,
         ),
         badge: isIt ? '27 NOV · PARTENOPEA 70€' : '27 NOV · PARTENOPEA €70',
+        endMs: Date.parse('2026-11-28T05:00:00+01:00'),
       });
     }
 
-    if ('2026-11-26' >= todayISO) {
+    if (isFutureWindow('2026-11-26T19:30:00+01:00', '2026-11-27T05:00:00+01:00')) {
       const thanksgivingHref = thanksgivingJustMePath(locale);
       cards.unshift({
         id: 'vert-thanksgiving-justme-2026',
@@ -1141,62 +1151,73 @@ export function resolveSuggestedEventsForVertical(
           thanksgivingHref,
         ),
         badge: isIt ? '26 NOV · THANKSGIVING' : '26 NOV · THANKSGIVING',
+        endMs: Date.parse('2026-11-27T05:00:00+01:00'),
       });
     }
 
-    const christmasHref = christmasVoyaPath(locale);
-    cards.push({
-      id: 'vert-xmas-voya-2026',
-      title: isIt
-        ? 'Pranzo di Natale 2026 · Voya Rooftop Milano (20° Piano)'
-        : 'Christmas Day Menu 2026 · Voya Rooftop Milan (20th Floor)',
-      dateLabel: '2026-12-25',
-      timeLabel: isIt ? '25 Dic · Orari 24/7 su WhatsApp' : 'Dec 25 · Seating via 24/7 WhatsApp',
-      priceLabel: '€100',
-      categoryLabel: 'Voya Rooftop Milan',
-      genres: [isIt ? 'Menù 5 Portate' : '5-Course Menu', isIt ? 'Vini Inclusi' : 'Wine Included'],
-      imageSrc: '/images/events/christmas-2026-posters/natale-voya-rooftop-milano-2026.webp',
-      href: christmasHref,
-      whatsappHref: getConciergeBookingUrl(locale, 'Voya Rooftop Christmas Menu (25 Dec €100)', christmasHref),
-      badge: isIt ? 'NATALE 25 DIC · €100' : 'CHRISTMAS 25 DEC · €100',
-    });
-
-    const orthodoxHref = orthodoxNyeJustMePath(locale);
-    cards.push({
-      id: 'vert-orthodox-nye-justme-2027',
-      title: isIt
-        ? 'Capodanno Ortodosso 2027 · JustMe Milano (Il ritorno di Cappuccetto Rosso)'
-        : 'Orthodox New Year 2027 · JustMe Milan (Il ritorno di Cappuccetto Rosso)',
-      dateLabel: '2027-01-13',
-      timeLabel: isIt ? '13 Gen · Cena 19:30 · Party 23:30–05:00' : 'Jan 13 · Dinner 19:30 · Party 23:30–05:00',
-      priceLabel: '€20–€80',
-      categoryLabel: 'JustMe Milano · Torre Branca',
-      genres: ['DJ Nazar Radchuk', isIt ? 'Silver €60 · Gold €80 · Club €20' : 'Silver €60 · Gold €80 · Club €20'],
-      imageSrc: ORTHODOX_NYE_JUSTME_POSTER_SRC,
-      href: orthodoxHref,
-      whatsappHref: getConciergeBookingUrl(
-        locale,
-        'Capodanno Ortodosso 2027 · JustMe Milano (13 Gennaio)',
-        orthodoxHref,
-      ),
-      badge: isIt ? '13 GEN · ORTODOSSO' : '13 JAN · ORTHODOX NYE',
-    });
-
-    for (const cap of CAPODANNO_EVENTS.slice(0, 4)) {
-      const capHref = capodannoEventPath(cap.slug, locale);
+    if (isFutureWindow('2026-12-25T12:30:00+01:00', '2026-12-26T02:00:00+01:00')) {
+      const christmasHref = christmasVoyaPath(locale);
       cards.push({
-        id: `vert-cap-${cap.slug}`,
-        title: isIt ? cap.titleIt : cap.titleEn,
-        dateLabel: '2026-12-31',
-        timeLabel: cap.hours || '20:30 – 06:00',
-        priceLabel: `€${cap.priceFromEur || 40}`,
-        categoryLabel: cap.venueName,
-        genres: ['Cenone / Buffet', 'NYE Party'],
-        imageSrc: cap.image,
-        href: capHref,
-        whatsappHref: getConciergeBookingUrl(locale, `${cap.venueName} Capodanno 2027`, capHref),
-        badge: isIt ? 'CAPODANNO 31 DIC' : 'NYE 31 DEC',
+        id: 'vert-xmas-voya-2026',
+        title: isIt
+          ? 'Pranzo di Natale 2026 · Voya Rooftop Milano (20° Piano)'
+          : 'Christmas Day Menu 2026 · Voya Rooftop Milan (20th Floor)',
+        dateLabel: '2026-12-25',
+        timeLabel: isIt ? '25 Dic · Orari 24/7 su WhatsApp' : 'Dec 25 · Seating via 24/7 WhatsApp',
+        priceLabel: '€100',
+        categoryLabel: 'Voya Rooftop Milan',
+        genres: [isIt ? 'Menù 5 Portate' : '5-Course Menu', isIt ? 'Vini Inclusi' : 'Wine Included'],
+        imageSrc: '/images/events/christmas-2026-posters/natale-voya-rooftop-milano-2026.webp',
+        href: christmasHref,
+        whatsappHref: getConciergeBookingUrl(locale, 'Voya Rooftop Christmas Menu (25 Dec €100)', christmasHref),
+        badge: isIt ? 'NATALE 25 DIC · €100' : 'CHRISTMAS 25 DEC · €100',
+        endMs: Date.parse('2026-12-26T02:00:00+01:00'),
       });
+    }
+
+    if (isFutureWindow('2027-01-13T19:30:00+01:00', '2027-01-14T06:00:00+01:00')) {
+      const orthodoxHref = orthodoxNyeJustMePath(locale);
+      cards.push({
+        id: 'vert-orthodox-nye-justme-2027',
+        title: isIt
+          ? 'Capodanno Ortodosso 2027 · JustMe Milano (Il ritorno di Cappuccetto Rosso)'
+          : 'Orthodox New Year 2027 · JustMe Milan (Il ritorno di Cappuccetto Rosso)',
+        dateLabel: '2027-01-13',
+        timeLabel: isIt ? '13 Gen · Cena 19:30 · Party 23:30–05:00' : 'Jan 13 · Dinner 19:30 · Party 23:30–05:00',
+        priceLabel: '€20–€80',
+        categoryLabel: 'JustMe Milano · Torre Branca',
+        genres: ['DJ Nazar Radchuk', isIt ? 'Silver €60 · Gold €80 · Club €20' : 'Silver €60 · Gold €80 · Club €20'],
+        imageSrc: ORTHODOX_NYE_JUSTME_POSTER_SRC,
+        href: orthodoxHref,
+        whatsappHref: getConciergeBookingUrl(
+          locale,
+          'Capodanno Ortodosso 2027 · JustMe Milano (13 Gennaio)',
+          orthodoxHref,
+        ),
+        badge: isIt ? '13 GEN · ORTODOSSO' : '13 JAN · ORTHODOX NYE',
+        endMs: Date.parse('2027-01-14T06:00:00+01:00'),
+      });
+    }
+
+    if (isFutureWindow('2026-12-31T20:30:00+01:00', '2027-01-01T07:00:00+01:00')) {
+      const nyeEndMs = Date.parse('2027-01-01T07:00:00+01:00');
+      for (const cap of CAPODANNO_EVENTS.filter((c) => !c.closedForNye && !c.soldOutForNye).slice(0, 4)) {
+        const capHref = capodannoEventPath(cap.slug, locale);
+        cards.push({
+          id: `vert-cap-${cap.slug}`,
+          title: isIt ? cap.titleIt : cap.titleEn,
+          dateLabel: '2026-12-31',
+          timeLabel: cap.hours || '20:30 – 06:00',
+          priceLabel: `€${cap.priceFromEur || 40}`,
+          categoryLabel: cap.venueName,
+          genres: ['Cenone / Buffet', 'NYE Party'],
+          imageSrc: cap.image,
+          href: capHref,
+          whatsappHref: getConciergeBookingUrl(locale, `${cap.venueName} Capodanno 2027`, capHref),
+          badge: isIt ? 'CAPODANNO 31 DIC' : 'NYE 31 DEC',
+          endMs: nyeEndMs,
+        });
+      }
     }
   }
 

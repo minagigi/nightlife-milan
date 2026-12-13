@@ -252,10 +252,13 @@ export default async function EventIntentLanding({ intent, locale }: { intent: E
   const config = INTENTS[intent];
   const lang = coreLocale(locale);
   const lp = localePrefix(locale);
+  const nowMs = Date.now();
   const allItems = getEventDiscoveryItems(await getAllCalendarEvents(), locale);
   const items = allItems
     .filter(({ event }) => {
       if (!isUpcomingRome(event.dateISO)) return false;
+      const endMs = event.endDateISO ? Date.parse(event.endDateISO) : Date.parse(event.dateISO) + 6 * 3600_000;
+      if (Number.isFinite(endMs) && endMs <= nowMs) return false;
       if (event.id === 'just-singing-in-the-rain-2026') {
         return intent === 'international' || intent === 'university-erasmus' || intent === '18-plus';
       }

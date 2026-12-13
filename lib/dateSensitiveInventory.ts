@@ -47,8 +47,11 @@ export type DateSensitiveCarouselPresentation = DateSensitiveEventPresentation &
   venueFeatured: boolean;
 };
 
+import { isFutureOrLiveEvent } from './futureEventCutoff';
+
 const ACTIVE_FLOOR_ROME_DAY = '2026-11-02';
 const MAX_SERIALIZED_EVENTS = 650;
+const CACHE_TTL_BUCKET_MS = 300_000;
 const ROME_DAY_FMT = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Europe/Rome',
   year: 'numeric',
@@ -63,16 +66,8 @@ function isCurrentOrUpcomingOccurrence(dateISO: string, endDateISO?: string | nu
   const startMs = Date.parse(dateISO);
   if (!Number.isFinite(startMs)) return false;
   const eventDay = ROME_DAY_FMT.format(new Date(startMs));
-  const todayRome = ROME_DAY_FMT.format(new Date());
-  const floorDay = todayRome > ACTIVE_FLOOR_ROME_DAY ? todayRome : ACTIVE_FLOOR_ROME_DAY;
-  if (eventDay >= floorDay) return true;
-  if (endDateISO) {
-    const endMs = Date.parse(endDateISO);
-    if (Number.isFinite(endMs) && endMs > Date.now() && eventDay >= ACTIVE_FLOOR_ROME_DAY) {
-      return true;
-    }
-  }
-  return false;
+  if (eventDay < ACTIVE_FLOOR_ROME_DAY && !endDateISO) return false;
+  return isFutureOrLiveEvent({ startISO: dateISO, endISO: endDateISO });
 }
 
 export const normVenueId = (id: string) => (id === 'v-55' ? 'v-55milano' : id);
@@ -284,16 +279,23 @@ function getSpecialModulePresentations(locale: string, venueId?: string, include
 }
 
 export async function getDateSensitiveInventory(locale: string, venueId?: string): Promise<DateSensitiveEventPresentation[]> {
+  const nowMs = Date.now();
+  const ttlBucket = Math.floor(nowMs / CACHE_TTL_BUCKET_MS);
   const activeFlag = isJustSingingRainActive() ? 'rain1' : 'rain0';
-  const cacheKey = `${locale}|${venueId ? normVenueId(venueId) : ''}|${activeFlag}`;
+  const cacheKey = `${locale}|${venueId ? normVenueId(venueId) : ''}|${activeFlag}|${ttlBucket}`;
+  if (inventoryCache.size > 140) inventoryCache.clear();
   const cached = inventoryCache.get(cacheKey);
-  if (cached) return cached;
+  if (cached) {
+    const list = await cached;
+    return list.filter((item) => isFutureOrLiveEvent({ startISO: item.dateISO, endISO: item.endDateISO }, nowMs));
+  }
 
   const promise = (async () => {
     const october = await getOctoberDateSensitivePresentations(locale, venueId);
     const specials = getSpecialModulePresentations(locale, venueId, !venueId);
     const supplemental = getPriorityVenueSupplementalPresentations(locale, venueId);
     return [...october, ...specials, ...supplemental]
+      .filter((item) => isFutureOrLiveEvent({ startISO: item.dateISO, endISO: item.endDateISO }, Date.now()))
       .sort(
         (left, right) =>
           getVenuePriorityRank(left.venueId || left.venueName) - getVenuePriorityRank(right.venueId || right.venueName) ||
@@ -312,10 +314,16 @@ export async function getDateSensitiveCarouselInventory(
   _matches?: (event: Event) => boolean,
   matchesOctober?: (event: typeof OCTOBER_EVENTS[number]) => boolean,
 ): Promise<DateSensitiveCarouselPresentation[]> {
-  const carouselKey = `${locale}|${isJustSingingRainActive() ? 'rain1' : 'rain0'}`;
+  const nowMs = Date.now();
+  const ttlBucket = Math.floor(nowMs / CACHE_TTL_BUCKET_MS);
+  const carouselKey = `${locale}|${isJustSingingRainActive() ? 'rain1' : 'rain0'}|${ttlBucket}`;
+  if (carouselCache.size > 140) carouselCache.clear();
   if (!matchesOctober) {
     const cached = carouselCache.get(carouselKey);
-    if (cached) return cached;
+    if (cached) {
+      const list = await cached;
+      return list.filter((item) => isFutureOrLiveEvent({ startISO: item.dateISO, endISO: item.endDateISO }, nowMs));
+    }
   }
 
   const compute = async (): Promise<DateSensitiveCarouselPresentation[]> => {

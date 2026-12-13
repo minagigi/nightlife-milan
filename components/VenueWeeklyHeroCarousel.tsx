@@ -52,26 +52,35 @@ export default function VenueWeeklyHeroCarousel({
   const scrollRef = useRef<HTMLDivElement | null>(null);
   const [selectedDay, setSelectedDay] = useState<string>('all');
   const [liveTodayKey, setLiveTodayKey] = useState<string>(schedule.todayRomeKey);
+  const [clientNowMs, setClientNowMs] = useState<number | null>(null);
 
   useEffect(() => {
     const clientKey = computeClientRomeNightDayKey();
     if (clientKey) setLiveTodayKey(clientKey);
+    setClientNowMs(Date.now());
+    const id = window.setInterval(() => setClientNowMs(Date.now()), 60_000);
+    return () => window.clearInterval(id);
   }, []);
+
+  const liveScheduleCards = useMemo(() => {
+    if (clientNowMs === null) return schedule.cards;
+    return schedule.cards.filter((c) => !c.endMs || c.endMs > clientNowMs);
+  }, [schedule.cards, clientNowMs]);
 
   const dayFilters = useMemo(() => {
     const map = new Map<string, string>();
-    for (const c of schedule.cards) {
+    for (const c of liveScheduleCards) {
       if (!map.has(c.dayKey)) {
         map.set(c.dayKey, c.dayPillLabel);
       }
     }
     return Array.from(map.entries()).map(([dayKey, label]) => ({ dayKey, label }));
-  }, [schedule.cards]);
+  }, [liveScheduleCards]);
 
   const visibleCards = useMemo(() => {
-    if (selectedDay === 'all') return schedule.cards;
-    return schedule.cards.filter((c) => c.dayKey === selectedDay);
-  }, [schedule.cards, selectedDay]);
+    if (selectedDay === 'all') return liveScheduleCards;
+    return liveScheduleCards.filter((c) => c.dayKey === selectedDay);
+  }, [liveScheduleCards, selectedDay]);
 
   const {
     copy: humanCopy,
@@ -207,7 +216,7 @@ export default function VenueWeeklyHeroCarousel({
                   : 'bg-[#141311] text-[#F6F1E7] border-[#F6F1E7]/25 hover:bg-[#F6F1E7] hover:text-[#050505]'
               }`}
             >
-              {ui.allDaysLabel} ({schedule.cards.length})
+              {ui.allDaysLabel} ({liveScheduleCards.length})
             </button>
             {dayFilters.map((df) => {
               const active = selectedDay === df.dayKey;
@@ -253,6 +262,7 @@ export default function VenueWeeklyHeroCarousel({
                     key={card.id}
                     data-weekly-hero-card={idx + 1}
                     data-weekly-night-card={card.dayKey}
+                    data-event-end-ms={card.endMs}
                     style={{ backgroundColor: 'var(--ground, #050505)' }}
                     className="w-[280px] sm:w-[320px] shrink-0 snap-start flex flex-col justify-between border border-[#F6F1E7]/16 bg-[#050505] overflow-hidden hover:border-[#F6F1E7]/45 transition-colors group"
                   >

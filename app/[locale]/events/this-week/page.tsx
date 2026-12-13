@@ -7,6 +7,7 @@ import Link from '@/components/LocalizedLink';
 import Image from 'next/image';
 import { Clock, MapPin, Calendar } from 'lucide-react';
 import { getAllCalendarEvents, romeDayKey, romeDayKeyOffset, dayOfWeekForKey } from '@/lib/calendarEvents';
+import { isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import type { Event, Venue } from '@/lib/types';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { compareEventDiscoveryItems, getEventDiscoveryItems } from '@/lib/eventDiscovery';
@@ -188,9 +189,13 @@ export default async function EventsThisWeekPage({ params }: Props) {
   const startDay = new Date(`${todayKey}T12:00:00Z`);
   const sunday = new Date(`${sundayKey}T12:00:00Z`);
 
+  const nowMs = Date.now();
   const allItems = getEventDiscoveryItems(await getAllCalendarEvents(), locale);
   const weekItems = allItems
     .filter(({ event }) => {
+      if (!isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, nowMs)) {
+        return false;
+      }
       const key = romeDayKey(event.dateISO);
       return key >= todayKey && key <= sundayKey;
     })

@@ -290,7 +290,11 @@ export default function V01HomeCarousels({
   }, [dateSensitiveEvents, initialNow]);
 
   const seasonalEvents = useMemo(() => {
-    const m = now.getMonth() + 1;
+    const romeMonthStr = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'Europe/Rome',
+      month: 'numeric',
+    }).format(now);
+    const m = Number(romeMonthStr) || now.getMonth() + 1;
     const isWinter = m < 5 || m > 9;
     if (!isWinter) return dateSensitiveEvents;
     return dateSensitiveEvents.filter((ev) => {

@@ -1,7 +1,8 @@
 'use client';
 
-import { Suspense, useRef } from 'react';
+import { Suspense, useEffect, useRef, useState } from 'react';
 import { Event, Venue } from '@/lib/types';
+import { isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import EventCard from './EventCard';
 import { HumanEventCarousel } from './HumanEventCarousel';
 import { useSearchParams } from 'next/navigation';
@@ -23,7 +24,19 @@ function GridContent({ items, lang, title, subtitle }: DiscoveryGridProps) {
   const zoneFilter = searchParams.get('zone')?.toLowerCase().trim();
   const priceFilter = searchParams.get('price')?.toLowerCase().trim();
 
-  let filteredItems = [...items];
+  const [clientNowMs, setClientNowMs] = useState<number | null>(null);
+  useEffect(() => {
+    setClientNowMs(Date.now());
+    const t = window.setInterval(() => setClientNowMs(Date.now()), 60_000);
+    return () => window.clearInterval(t);
+  }, []);
+
+  let filteredItems =
+    clientNowMs === null
+      ? [...items]
+      : items.filter(({ event }) =>
+          isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, clientNowMs),
+        );
 
   if (genreFilter) {
     filteredItems = filteredItems.filter(item => 

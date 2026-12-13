@@ -5,6 +5,7 @@ import { getLocalizedText } from '@/lib/seo';
 import { localePrefix } from '@/lib/i18n/locales';
 import { tr } from '@/lib/i18n/t';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
+import { computeEventEffectiveEndMs } from '@/lib/futureEventCutoff';
 import FavoriteButton from './FavoriteButton';
 
 interface EventCardProps {
@@ -13,6 +14,7 @@ interface EventCardProps {
   lang: string;
   priority?: boolean;
   isTonight?: boolean;
+  'data-event-end-ms'?: number;
 }
 
 function hasBakedContactStrip(src: string): boolean {
@@ -25,8 +27,19 @@ function hasBakedContactStrip(src: string): boolean {
   );
 }
 
-export default function EventCard({ event, venue, lang, priority = false, isTonight = false }: EventCardProps) {
+export default function EventCard({
+  event,
+  venue,
+  lang,
+  priority = false,
+  isTonight = false,
+  'data-event-end-ms': explicitEndMs,
+}: EventCardProps) {
   const lp = localePrefix(lang);
+  const computedEndMs =
+    typeof explicitEndMs === 'number' && Number.isFinite(explicitEndMs)
+      ? explicitEndMs
+      : computeEventEffectiveEndMs({ startISO: event.dateISO, endISO: event.endDateISO });
   const slug = getLocalizedText(event.localizedContent.slug, lang);
   const title = getLocalizedText(event.localizedContent.title, lang);
   const venueName = getLocalizedText(venue.localizedContent.name, lang);
@@ -67,6 +80,7 @@ export default function EventCard({ event, venue, lang, priority = false, isToni
     <article
       className="group relative flex h-full flex-col justify-between overflow-hidden border border-[#F6F1E7]/14 bg-[#0B0A09] transition-colors duration-200 hover:border-[#EAE3D5] hover:bg-[#141311]"
       data-event-card={event.id}
+      data-event-end-ms={Number.isFinite(computedEndMs) ? computedEndMs : undefined}
     >
       {venue.isFeatured && (
         <div className="h-[2px] w-full bg-[#25D366]" />

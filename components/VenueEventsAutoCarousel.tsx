@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
@@ -54,19 +54,34 @@ export default function VenueEventsAutoCarousel({
   const firstSegment = pathname.split('/').filter(Boolean)[0] || '';
   const activeLocale = isEnabledLocale(firstSegment) ? firstSegment : 'en';
   const [activeTab, setActiveTab] = useState<TabKey>(defaultTab);
+  const [clientNowMs, setClientNowMs] = useState<number | null>(null);
+
+  useEffect(() => {
+    setClientNowMs(Date.now());
+    const id = window.setInterval(() => setClientNowMs(Date.now()), 60_000);
+    return () => window.clearInterval(id);
+  }, []);
+
+  const filterFutureCards = (items: CarouselEventCard[]) =>
+    clientNowMs === null ? items : items.filter((ev) => !ev.endMs || ev.endMs > clientNowMs);
+
+  const liveTonight = useMemo(() => filterFutureCards(tonight), [tonight, clientNowMs]);
+  const liveThisWeek = useMemo(() => filterFutureCards(thisWeek), [thisWeek, clientNowMs]);
+  const liveCurated = useMemo(() => filterFutureCards(curatedProposals), [curatedProposals, clientNowMs]);
+  const liveFuture = useMemo(() => filterFutureCards(future), [future, clientNowMs]);
 
   const rawItems: CarouselEventCard[] =
     activeTab === 'tonight'
-      ? tonight
+      ? liveTonight
       : activeTab === 'thisWeek'
-        ? thisWeek
+        ? liveThisWeek
         : activeTab === 'curated'
-          ? curatedProposals
-          : future;
+          ? liveCurated
+          : liveFuture;
 
-  const showTonightFallback = activeTab === 'tonight' && tonight.length === 0;
+  const showTonightFallback = activeTab === 'tonight' && liveTonight.length === 0;
   const activeItems: CarouselEventCard[] =
-    rawItems.length > 0 ? rawItems : curatedProposals.length > 0 ? curatedProposals : future;
+    rawItems.length > 0 ? rawItems : liveCurated.length > 0 ? liveCurated : liveFuture;
 
   return (
     <div className="space-y-12 my-12">
@@ -92,10 +107,10 @@ export default function VenueEventsAutoCarousel({
         <div className="flex flex-wrap gap-2 border-b border-[#F6F1E7]/14 pb-4 mb-6" role="tablist">
           {(
             [
-              { key: 'tonight', label: ui.tabTonight, count: tonight.length },
-              { key: 'thisWeek', label: ui.tabThisWeek, count: thisWeek.length },
-              { key: 'curated', label: ui.tabCurated, count: curatedProposals.length },
-              { key: 'future', label: ui.tabFuture, count: future.length },
+              { key: 'tonight', label: ui.tabTonight, count: liveTonight.length },
+              { key: 'thisWeek', label: ui.tabThisWeek, count: liveThisWeek.length },
+              { key: 'curated', label: ui.tabCurated, count: liveCurated.length },
+              { key: 'future', label: ui.tabFuture, count: liveFuture.length },
             ] as const
           ).map((t) => {
             const active = activeTab === t.key;
@@ -140,6 +155,7 @@ export default function VenueEventsAutoCarousel({
           {activeItems.map((ev) => (
             <article
               key={ev.id}
+              data-event-end-ms={ev.endMs}
               className="flex flex-col justify-between border border-[#F6F1E7]/14 bg-[#050505] overflow-hidden hover:border-[#F6F1E7]/45 transition group"
             >
               <div>

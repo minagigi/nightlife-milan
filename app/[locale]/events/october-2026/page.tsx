@@ -11,10 +11,11 @@ import { OCTOBER_EVENTS } from '@/lib/octoberEvents';
 import { formatOctoberEventDate } from '@/lib/octoberEventSeo';
 import { getDateSensitiveInventory } from '@/lib/dateSensitiveInventory';
 import { getVenuePriorityRank } from '@/lib/dateSensitiveView';
+import { computeEventEffectiveEndMs, isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import { jsonLdString } from '@/lib/seo';
 import { getScarcityAndChatCopy } from '@/lib/i18n/scarcityAndChatCopy';
 
-export const revalidate = false;
+export const revalidate = 1800;
 
 type Props={params:Promise<{locale:string}>};
 const BASE='https://nightlifemilan.com';
@@ -27,13 +28,15 @@ export async function generateMetadata({params}:Props):Promise<Metadata>{
 }
 export default async function October2026EventsPage({params}:Props){
   const {locale}=await params,code=locale as LocaleCode,copy=await readOctoberHubCopy(code),prefix=localePrefix(code),eventsDir=getLocalizedDir35('events', code);
+  const nowMs = Date.now();
   const scarcity = getScarcityAndChatCopy(code);
-  const baseCards:OctoberCalendarCard[]=await Promise.all(OCTOBER_EVENTS.filter((event) => event.startISO.slice(0, 10) >= "2026-10-18").map(async event=>{
+  const baseCards:OctoberCalendarCard[]=await Promise.all(OCTOBER_EVENTS.filter((event) => isFutureOrLiveEvent({ startISO: event.startISO, endISO: event.endISO }, nowMs)).map(async event=>{
     const text=await readOctoberEventCopy(event,code);
-    return {id:event.id,href:`${prefix}/${eventsDir}/${text.slug}`,title:text.title,summary:text.summary,dateKey:event.startISO.slice(0,10),dateLabel:formatOctoberEventDate(code,event.startISO),venueId:event.venue.id,venueName:event.venue.name,image:{...event.image,alt:text.imageAlt},statusBadge:scarcity.almostSoldOutBadge,openEventCtaLabel:scarcity.openEventCardCta,booking:event.affiliateStatus==='verified'&&event.affiliateUrl?{href:event.affiliateUrl,label:text.labels.offers,affiliate:true}:undefined};
+    const endMs = computeEventEffectiveEndMs({ startISO: event.startISO, endISO: event.endISO });
+    return {id:event.id,href:`${prefix}/${eventsDir}/${text.slug}`,title:text.title,summary:text.summary,dateKey:event.startISO.slice(0,10),dateLabel:formatOctoberEventDate(code,event.startISO),venueId:event.venue.id,venueName:event.venue.name,image:{...event.image,alt:text.imageAlt},statusBadge:scarcity.almostSoldOutBadge,openEventCtaLabel:scarcity.openEventCardCta,booking:event.affiliateStatus==='verified'&&event.affiliateUrl?{href:event.affiliateUrl,label:text.labels.offers,affiliate:true}:undefined,endMs};
   }));
   const supplementalInv = (await getDateSensitiveInventory(code)).filter(
-    (item) => item.id.startsWith('priority-') && item.dateISO.slice(0, 10) >= '2026-10-18',
+    (item) => item.id.startsWith('priority-') && isFutureOrLiveEvent({ startISO: item.dateISO, endISO: item.endDateISO }, nowMs),
   );
   const supplementalCards: OctoberCalendarCard[] = supplementalInv.map((item) => ({
     id: item.id,
@@ -48,12 +51,12 @@ export default async function October2026EventsPage({params}:Props){
     statusBadge: scarcity.almostSoldOutBadge,
     openEventCtaLabel: scarcity.openEventCardCta,
     booking: item.affiliateUrl ? { href: item.affiliateUrl, label: 'Xceed', affiliate: true } : undefined,
+    endMs: computeEventEffectiveEndMs({ startISO: item.dateISO, endISO: item.endDateISO }),
   }));
   const cards: OctoberCalendarCard[] = [...baseCards, ...supplementalCards].sort(
     (a, b) =>
-      (a.dateKey >= '2026-11-02' ? 0 : 1) - (b.dateKey >= '2026-11-02' ? 0 : 1) ||
-      getVenuePriorityRank(a.venueId || a.venueName) - getVenuePriorityRank(b.venueId || b.venueName) ||
       a.dateKey.localeCompare(b.dateKey) ||
+      getVenuePriorityRank(a.venueId || a.venueName) - getVenuePriorityRank(b.venueId || b.venueName) ||
       a.id.localeCompare(b.id),
   );
   const graph={'@context':'https://schema.org','@type':'ItemList',name:copy.labels.heading,numberOfItems:cards.length,itemListElement:cards.map((c,i)=>({'@type':'ListItem',position:i+1,name:c.title,url:BASE+c.href}))};

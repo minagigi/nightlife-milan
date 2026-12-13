@@ -32,6 +32,17 @@ import {
 } from './bergamo-brescia/activeNights35';
 import { AXEL_GROUP_DATED_EVENTS, axelGroupEventPath } from './axel-group-events/events35';
 import { getVenueWeeklyHeroUi35 } from './venueWeeklyHero35';
+import {
+  CAPODANNO_2027_WINDOW,
+  computeEventEffectiveEndMs,
+  isFutureOrLiveEvent,
+  romeMonthFromMs,
+} from './futureEventCutoff';
+import {
+  getAllFutureAvailableVenueEvents,
+  sanitizeCardPoster4x5,
+  stripPriceFeePercentages,
+} from './venueAllFutureEvents';
 
 function venueDisplayName(venue: Venue, locale: string): string {
   return (locale === 'it' ? venue.localizedContent?.name?.it : venue.localizedContent?.name?.en) || venue.localizedContent?.name?.en || 'Club Milano';
@@ -757,6 +768,7 @@ export interface CarouselEventCard {
   whatsappHref: string;
   badge: string;
   isRecurring?: boolean;
+  endMs?: number;
 }
 
 export interface CelebrationOption {
@@ -1191,113 +1203,39 @@ export function resolveVenueEventsForCarousel(
   curatedProposals: CarouselEventCard[];
   future: CarouselEventCard[];
 } {
+  const nowMs = Date.now();
   const isIt = locale === 'it';
   const vName = venueDisplayName(venue, locale);
   const vTags = venue.tags || ['House', 'Commercial', 'VIP Tables'];
   const { todayISO, endOfWeekISO } = getMilanNightlifeDateISO();
   const clubSlug = VENUE_WORD_TO_CLUB_SLUG[venue.id] || venue.slugs.en;
-  const venueNameLower = vName.toLowerCase();
 
   const locCode = (isEnabledLocale(locale) ? locale : 'en') as LocaleCode;
   const heroUi = getVenueWeeklyHeroUi35(locCode);
   const lp = localePrefix(locCode);
   const toHref = (enPath: string) => localizeInternalHref(`${lp}${enPath}`, locCode);
-  const monthNum = Number(todayISO.slice(5, 7));
+  const monthNum = romeMonthFromMs(nowMs);
   const isWinterSeason = monthNum < 5 || monthNum > 9;
-  const stripFeePct = (raw: string) =>
-    raw.replace(/\s*\([^)]*%\)/g, '').replace(/\s*\+\s*\d+\s*%[^,.;)]*/g, '').trim();
 
-  const matchedDated = OCTOBER_EVENTS.filter((ev) => {
-    if (ev.id === '251019' || ev.id === '249216' || ev.id === '249217') return false;
-    if (ev.venue.id === venue.id) return true;
-    if (venue.id === 'v-apollo' && ev.venue.id === 'apollo') return true;
-    if (venue.id === 'v-55milano' && ev.venue.id === 'v-55') return true;
-    const evVenueLower = ev.venue.name.toLowerCase();
-    return (
-      evVenueLower.includes(venueNameLower.replace(' milano', '')) ||
-      venueNameLower.includes(evVenueLower.replace(' milano', ''))
-    );
-  }).sort((a, b) => a.startISO.localeCompare(b.startISO));
+  // All future available events for this exact venue (untruncated, strict venue match, deduplicated)
+  const allFuture = getAllFutureAvailableVenueEvents(venue, locCode, nowMs, sourcePageUrl);
 
-  const mapDatedCard = (ev: (typeof OCTOBER_EVENTS)[number], badge: string): CarouselEventCard => {
-    const slug = getOctoberEventSlug(ev);
-    const minOffer = ev.offers.reduce<number>(
-      (acc, o) => (typeof o.price === 'number' && o.price > 0 && o.price < acc ? o.price : acc),
-      999
-    );
-    const priceLabel = stripFeePct(minOffer < 999 ? `€${minOffer}` : venue.priceRange || '€20');
-    const dStr = ev.startISO.slice(0, 10);
-    const tStr = ev.startISO.slice(11, 16) || '23:00';
-    const endStr = ev.endISO ? ev.endISO.slice(11, 16) : '05:00';
-    const fallbackImg = '/images/events/cards-4x5/flagship-weekly/justme-weekly.webp';
-    const cardHref = toHref(`/events/${slug}`);
-    return {
-      id: ev.id,
-      title: ev.officialName || ev.shortName || vName,
-      dateLabel: dStr,
-      timeLabel: `${tStr} – ${endStr}`,
-      priceLabel,
-      categoryLabel: ev.venue.name,
-      genres: ev.genres.slice(0, 3),
-      imageSrc: ev.image?.src || fallbackImg,
-      href: cardHref,
-      whatsappHref: getConciergeBookingUrl(locale, `${ev.officialName || vName} (${vName} ${dStr})`, sourcePageUrl || cardHref),
-      badge,
-    };
-  };
+  const tonight: CarouselEventCard[] = allFuture
+    .filter((ev) => ev.ymd === todayISO)
+    .map((ev) => ({ ...ev, badge: heroUi.tonightBadge }));
 
-  const tonight: CarouselEventCard[] = matchedDated
-    .filter((ev) => ev.startISO.slice(0, 10) === todayISO)
-    .map((ev) => mapDatedCard(ev, heroUi.tonightBadge));
+  const thisWeek: CarouselEventCard[] = allFuture.filter(
+    (ev) => ev.ymd >= todayISO && ev.ymd <= endOfWeekISO,
+  );
 
-  const thisWeek: CarouselEventCard[] = matchedDated
-    .filter((ev) => {
-      const d = ev.startISO.slice(0, 10);
-      return d >= todayISO && d <= endOfWeekISO;
-    })
-    .slice(0, 12)
-    .map((ev) => mapDatedCard(ev, heroUi.specialDateBadge));
+  const matchedWeekly =
+    venue.id === 'v-aria' && isWinterSeason
+      ? []
+      : weeklyEvents.filter((w) => {
+          if (isWinterSeason && w.seasonalSummerOnly) return false;
+          return `v-${w.clubSlug}` === venue.id;
+        });
 
-  const future: CarouselEventCard[] = matchedDated
-    .filter((ev) => ev.startISO.slice(0, 10) >= todayISO)
-    .slice(0, 16)
-    .map((ev) => mapDatedCard(ev, heroUi.specialDateBadge));
-
-  if (venue.id === 'v-pineta') {
-    for (const ax of AXEL_GROUP_DATED_EVENTS) {
-      if (ax.venueType !== 'pineta' || ax.ymd < todayISO) continue;
-      const axHref = axelGroupEventPath(ax.id, locCode);
-      const axCard: CarouselEventCard = {
-        id: `axel-${ax.id}`,
-        title: isIt
-          ? 'Check&Love · Aperitivo, Cena Cantata & Serata Club'
-          : 'Check&Love · Interactive Dinner Show & Club Night',
-        dateLabel: ax.ymd,
-        timeLabel: ax.hours,
-        priceLabel: `€${ax.entryEur}`,
-        categoryLabel: ax.venueName,
-        genres: ax.genres.slice(0, 3),
-        imageSrc: ax.card4x5Src || ax.posterSrc,
-        href: axHref,
-        whatsappHref: getConciergeBookingUrl(locale, `Check&Love Pineta Milano (${ax.ymd})`, sourcePageUrl || axHref),
-        badge: ax.ymd === todayISO ? heroUi.tonightBadge : heroUi.specialDateBadge,
-      };
-      if (ax.ymd === todayISO) tonight.push(axCard);
-      if (ax.ymd <= endOfWeekISO) thisWeek.push(axCard);
-      future.push(axCard);
-    }
-  }
-
-  const matchedWeekly = weeklyEvents.filter((w) => {
-    if (isWinterSeason && w.seasonalSummerOnly) return false;
-    if (`v-${w.clubSlug}` === venue.id) return true;
-    const wLoc = w.clubName.toLowerCase();
-    const cleanVenue = venueNameLower.replace(/\s+milano?$/i, '').trim();
-    const cleanWeekly = wLoc.replace(/\s+milano?$/i, '').trim();
-    return cleanVenue.length >= 4 && cleanWeekly.length >= 4 && (wLoc.includes(cleanVenue) || venueNameLower.includes(cleanWeekly));
-  });
-
-  const fallbackImg = '/images/events/cards-4x5/flagship-weekly/justme-weekly.webp';
   const curatedProposals: CarouselEventCard[] = matchedWeekly.map((w) => {
     const weeklyHref = toHref(`/events/${w.clubSlug}-${w.day}-${w.eventSlug}`);
     const refSun = new Date(Date.UTC(2026, 10, 22 + (w.dayOfWeek || 0), 12, 0, 0));
@@ -1309,13 +1247,16 @@ export function resolveVenueEventsForCarousel(
     }
     return {
       id: `weekly-${w.id}`,
-      title: w.name,
+      title: w.name.replace(/[\u2014\u2013]/g, ' - '),
       dateLabel: wDayLabel,
       timeLabel: '20:30 - 05:00',
-      priceLabel: stripFeePct(w.pricing.club || w.pricing.aperitif || heroUi.uponRequest),
+      priceLabel: stripPriceFeePercentages(
+        w.pricing.club || w.pricing.aperitif || heroUi.uponRequest,
+        heroUi.uponRequest,
+      ),
       categoryLabel: vName,
       genres: (w.genres && w.genres.length > 0 ? w.genres : vTags).slice(0, 3),
-      imageSrc: w.image || fallbackImg,
+      imageSrc: sanitizeCardPoster4x5(w.image, venue.id),
       href: weeklyHref,
       whatsappHref: getConciergeBookingUrl(locale, `${w.name} (${vName})`, sourcePageUrl || weeklyHref),
       badge: heroUi.weeklyNightBadge,
@@ -1323,255 +1264,51 @@ export function resolveVenueEventsForCarousel(
     };
   });
 
-  const openCapEv = getCapodannoEventForClub(clubSlug, venue.localizedContent.name.en);
-  if (openCapEv && !openCapEv.closedForNye && !openCapEv.soldOutForNye && !isBergamoBresciaVenueId(venue.id)) {
-    const capHref = capodannoEventPath(openCapEv.slug, locale);
-    const nyeCard: CarouselEventCard = {
-      id: `${venue.id}-prop-nye-2027`,
-      title: isIt ? openCapEv.titleIt : openCapEv.titleEn,
-      dateLabel: '2026-12-31',
-      timeLabel: formatCapodannoHours35(openCapEv.hours || '20:30 - 05:00', locale),
-      priceLabel: stripFeePct(
-        typeof openCapEv.priceFromEur === 'number' && openCapEv.priceFromEur > 0
-          ? `€${openCapEv.priceFromEur}`
-          : heroUi.uponRequest,
-      ),
-      categoryLabel: vName,
-      genres: vTags.slice(0, 3),
-      imageSrc: openCapEv.image || '/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp',
-      href: capHref,
-      whatsappHref: getConciergeBookingUrl(locale, `${vName} Capodanno 2027`, sourcePageUrl || capHref),
-      badge: heroUi.specialDateBadge,
-      isRecurring: false,
-    };
-    future.push(nyeCard);
-    if (curatedProposals.length < 6) {
-      curatedProposals.push(nyeCard);
-    }
-  }
-
   if (isBergamoBresciaVenueId(venue.id)) {
     const nightUi = getNightUi35(locale);
-    const nowDate = new Date();
-    const clubNights = BERGAMO_BRESCIA_ACTIVE_NIGHTS.filter((s) => s.venueId === venue.id);
-    for (const s of clubNights) {
+    const nowDate = new Date(nowMs);
+    for (const s of BERGAMO_BRESCIA_ACTIVE_NIGHTS) {
+      if (s.venueId !== venue.id || s.kind !== 'weekly') continue;
       const win = computeActiveNightWindowISO(s, nowDate);
-      if (win.isExpired) continue;
+      if (win.isExpired || !isFutureOrLiveEvent({ startISO: win.startISO, endISO: win.endISO }, nowMs)) {
+        continue;
+      }
       const evHref = bergamoBresciaNightPath(s.id, locale);
-      const card: CarouselEventCard = {
-        id: `bg-bs-${s.id}`,
-        title: isIt ? s.titleIt : s.titleEn,
-        dateLabel:
-          s.kind === 'weekly' && s.dayKey
-            ? nightUi.dayLabels[s.dayKey]
-            : win.startISO.slice(0, 10),
-        timeLabel: s.hoursLabel,
+      curatedProposals.push({
+        id: `bg-bs-curated-${s.id}`,
+        title: (isIt ? s.titleIt : s.titleEn).replace(/[\u2014\u2013]/g, ' - '),
+        dateLabel: s.dayKey ? nightUi.dayLabels[s.dayKey] : win.startISO.slice(0, 10),
+        timeLabel: s.hoursLabel.replace(/[\u2014\u2013]/g, ' - '),
         priceLabel: nightUi.uponRequest,
         categoryLabel: `${s.venueName} · ${s.city} (${s.province})`,
         genres: s.genres.slice(0, 3),
-        imageSrc: s.posterSrc,
+        imageSrc: sanitizeCardPoster4x5(s.posterSrc, venue.id),
         href: evHref,
         whatsappHref: getConciergeBookingUrl(locale, `${s.venueName} · ${s.hoursLabel}`, sourcePageUrl || evHref),
-        badge: s.kind === 'weekly' ? nightUi.weeklyBadge : nightUi.datedBadge,
-        isRecurring: s.kind === 'weekly',
-      };
-      if (s.kind === 'weekly') {
-        thisWeek.push(card);
-        curatedProposals.push(card);
-      } else {
-        future.push(card);
-      }
-    }
-    const capEv = getCapodannoEventForClub(clubSlug, venue.localizedContent.name.en);
-    if (capEv) {
-      const capHref = capodannoEventPath(capEv.slug, locale);
-      const nyeCard: CarouselEventCard = {
-        id: `cap-${capEv.slug}`,
-        title: isIt ? capEv.titleIt : capEv.titleEn,
-        dateLabel: '2026-12-31',
-        timeLabel: formatCapodannoHours35(capEv.hours || '20:30 – 05:00', locale),
-        priceLabel: nightUi.uponRequest,
-        categoryLabel: isIt ? 'Capodanno 31 Dicembre' : 'New Year’s Eve 31 Dec',
-        genres: ['Cenone / Gala', 'Countdown', 'VIP Privé'],
-        imageSrc: capEv.image || fallbackImg,
-        href: capHref,
-        whatsappHref: getConciergeBookingUrl(locale, `${vName} Capodanno 2027`, sourcePageUrl || capHref),
-        badge: isIt ? 'CAPODANNO 2027' : 'NYE 2027',
-      };
-      future.push(nyeCard);
-      curatedProposals.push(nyeCard);
-    }
-    if (tonight.length === 0 && thisWeek.length > 0) {
-      tonight.push(thisWeek[0]);
-    }
-    return { tonight, thisWeek, curatedProposals, future };
-  }
-
-  const capEvent = getCapodannoEventForClub(clubSlug);
-  if (capEvent) {
-    const capHref = capodannoEventPath(capEvent.slug, locale);
-    future.push({
-      id: `cap-${capEvent.slug}`,
-      title: isIt ? capEvent.titleIt : capEvent.titleEn,
-      dateLabel: '2026-12-31',
-      timeLabel: formatCapodannoHours35(capEvent.hours || '20:30 – 06:00', locale),
-      priceLabel: capEvent.priceFromEur > 0 ? `€${capEvent.priceFromEur}` : isIt ? 'Su richiesta WA' : 'Upon request WA',
-      categoryLabel: isIt ? 'Capodanno 31 Dicembre' : 'New Year’s Eve 31 Dec',
-      genres: ['Cenone / Buffet', 'Countdown', 'Open Format'],
-      imageSrc: capEvent.image || fallbackImg,
-      href: capHref,
-      whatsappHref: getConciergeBookingUrl(locale, `${vName} Capodanno 2027`, sourcePageUrl || capHref),
-      badge: isIt ? 'CAPODANNO 31 DIC' : 'NYE 31 DEC',
-    });
-  }
-
-  if (venue.id === 'v-voya' || clubSlug === 'voya-rooftop-milan') {
-    const xmasHref = christmasVoyaPath(locale);
-    future.unshift({
-      id: 'xmas-voya-rooftop-2026',
-      title: isIt
-        ? 'Pranzo di Natale 2026 · Voya Rooftop Milano (20° Piano)'
-        : 'Christmas Day Menu 2026 · Voya Rooftop Milan (20th Floor)',
-      dateLabel: '2026-12-25',
-      timeLabel: isIt ? '25 Dic · Orari 24/7 su WhatsApp' : 'Dec 25 · Hours via 24/7 WhatsApp',
-      priceLabel: '€100',
-      categoryLabel: isIt ? 'Natale 25 Dicembre · 5 Portate' : 'Christmas 25 Dec · 5 Courses',
-      genres: [isIt ? 'Menù Ufficiale 5 Portate' : 'Official 5-Course Menu', isIt ? 'Vini Inclusi' : 'Wine Included'],
-      imageSrc: '/images/events/christmas-2026-posters/natale-voya-rooftop-milano-2026.webp',
-      href: xmasHref,
-      whatsappHref: getConciergeBookingUrl(locale, 'Voya Rooftop Natale 25 Dicembre €100', sourcePageUrl || xmasHref),
-      badge: isIt ? 'NATALE 25 DIC · €100' : 'CHRISTMAS 25 DEC · €100',
-    });
-  }
-
-  if (venue.id === 'v-justme' || clubSlug === 'just-me-milano' || clubSlug === 'just-me-milan') {
-    for (const list of [tonight, thisWeek, future]) {
-      for (let idx = list.length - 1; idx >= 0; idx--) {
-        if (list[idx].id.includes('249169') || list[idx].href.includes('249169')) {
-          list.splice(idx, 1);
-        }
-      }
-    }
-    const romeNowDay = todayISO;
-    const romeEndWeekDay = endOfWeekISO;
-    const rainActive = isJustSingingRainActive();
-    const rainPack = rainActive ? getJustSingingRainContent(locale) : null;
-    const rainCard = rainPack
-      ? {
-          id: 'just-singing-in-the-rain-2026',
-          title: rainPack.metaTitle,
-          dateLabel: '2026-11-25',
-          timeLabel: `${rainPack.dateBadge} · ${rainPack.formats[1]?.title || ''}`,
-          priceLabel: rainPack.offerPhrase,
-          categoryLabel: 'Nightlife Milan · Just Me Milano · Viale Luigi Camoens 2',
-          genres: ['Commercial', 'Hip Hop', 'R&B'],
-          imageSrc: JUST_SINGING_RAIN_POSTER_SRC,
-          href: justSingingRainPath(locale),
-          whatsappHref: getConciergeBookingUrl(
-            locale,
-            'Just Singing in the Rain @ Just Me Milano (25 Novembre)',
-            sourcePageUrl || justSingingRainPath(locale),
-          ),
-          badge: `#1 · ${rainPack.offerPhrase}`,
-        }
-      : null;
-    const thanksgivingDay = '2026-11-26';
-    const orthodoxHref = orthodoxNyeJustMePath(locale);
-    const orthodoxBanner = getJustMeOrthodoxRelatedBanner(locale);
-    future.unshift({
-      id: 'orthodox-nye-justme-2027',
-      title: orthodoxBanner.title,
-      dateLabel: '2027-01-13',
-      timeLabel: isIt ? '13 Gen · Cena 19:30 · Party 23:30–05:00' : '13 Jan · Dinner 19:30 · Party 23:30–05:00',
-      priceLabel: '€20–€80',
-      categoryLabel: isIt ? 'Capodanno Ortodosso · JustMe Milano' : 'Orthodox NYE · JustMe Milan',
-      genres: ['DJ Nazar Radchuk', 'House', 'Hip-Hop', 'Hits'],
-      imageSrc: ORTHODOX_NYE_JUSTME_POSTER_SRC,
-      href: orthodoxHref,
-      whatsappHref: getConciergeBookingUrl(
-        locale,
-        'Capodanno Ortodosso 2027 @ JustMe Milano (13 Gennaio)',
-        sourcePageUrl || orthodoxHref,
-      ),
-      badge: isIt ? '13 GEN · ORTODOSSO' : '13 JAN · ORTHODOX NYE',
-    });
-    if (thanksgivingDay >= romeNowDay) {
-      const tgHref = thanksgivingJustMePath(locale);
-      const tgCard = {
-        id: 'thanksgiving-justme-2026',
-        title: isIt
-          ? 'Thanksgiving 2026 & Vida Loca · American Royal Buffet'
-          : 'Thanksgiving 2026 & Vida Loca · American Royal Buffet',
-        dateLabel: thanksgivingDay,
-        timeLabel: isIt
-          ? 'Gio 26 Nov · Royal Buffet 19:30 · Vida Loca 22:30–05:00'
-          : 'Thu 26 Nov · Royal Buffet 19:30 · Vida Loca 22:30–05:00',
-        priceLabel: '€15 · Tavoli €320–€5.000',
-        categoryLabel: isIt ? 'Speciale Thanksgiving · JustMe Milano' : 'Thanksgiving Special · JustMe Milan',
-        genres: ['House', 'Hip-Hop', 'Hits', 'EDM', 'Reggaeton'],
-        imageSrc: THANKSGIVING_JUSTME_POSTER_SRC,
-        href: tgHref,
-        whatsappHref: getConciergeBookingUrl(
-          locale,
-          'Thanksgiving 2026 & Vida Loca @ JustMe Milano (26 Novembre)',
-          sourcePageUrl || tgHref,
-        ),
-        badge: isIt ? '26 NOV · THANKSGIVING' : '26 NOV · THANKSGIVING',
-      };
-      future.unshift(tgCard);
-      if (thanksgivingDay <= romeEndWeekDay) {
-        thisWeek.unshift(tgCard);
-      }
-      if (thanksgivingDay === romeNowDay) {
-        tonight.unshift(tgCard);
-      }
-    }
-    const partenopeaDay = '2026-11-27';
-    if (partenopeaDay >= romeNowDay) {
-      const cspHref = partenopeaJustMePath(locale);
-      const cspCard = {
-        id: 'partenopea-justme-2026',
-        title: isIt
-          ? 'CSP · Cena Spettacolo Partenopea · Menu 70€ (Pineta Napoli)'
-          : 'CSP · Cena Spettacolo Partenopea · €70 Menu (Pineta Napoli)',
-        dateLabel: partenopeaDay,
-        timeLabel: isIt
-          ? 'Ven 27 Nov · Aperitivo 19:30 · Dinner Show 21:30 · Party 23:00–05:00'
-          : 'Fri 27 Nov · Aperitif 19:30 · Dinner Show 21:30 · Party 23:00–05:00',
-        priceLabel: 'Menu €70 · €15/€20 · Tavoli €320–€5.000',
-        categoryLabel: isIt ? 'Speciale Partenopea · JustMe Milano' : 'Neapolitan Dinner Show · JustMe Milan',
-        genres: ['Live Music', 'John Vaccaro', 'DJ Franky Dee', 'Antonio Marigliano'],
-        imageSrc: PARTENOPEA_JUSTME_POSTER_SRC,
-        href: cspHref,
-        whatsappHref: getConciergeBookingUrl(
-          locale,
-          'CSP Cena Spettacolo Partenopea @ JustMe Milano (27 Novembre)',
-          sourcePageUrl || cspHref,
-        ),
-        badge: isIt ? '27 NOV · PARTENOPEA 70€' : '27 NOV · PARTENOPEA €70',
-      };
-      future.push(cspCard);
-      if (partenopeaDay <= romeEndWeekDay) {
-        thisWeek.push(cspCard);
-      }
-      if (partenopeaDay === romeNowDay) {
-        tonight.push(cspCard);
-      }
-    }
-    future.sort((a, b) => a.dateLabel.localeCompare(b.dateLabel));
-    thisWeek.sort((a, b) => a.dateLabel.localeCompare(b.dateLabel));
-    if (rainCard) {
-      tonight.unshift(rainCard);
-      thisWeek.unshift(rainCard);
-      future.unshift(rainCard);
+        badge: nightUi.weeklyBadge,
+        isRecurring: true,
+        endMs: computeEventEffectiveEndMs({ startISO: win.startISO, endISO: win.endISO }),
+      });
     }
   }
 
-  if (thisWeek.length === 0) {
+  const openCapEv = getCapodannoEventForClub(clubSlug, venue.localizedContent.name.en);
+  if (
+    openCapEv &&
+    !openCapEv.closedForNye &&
+    !openCapEv.soldOutForNye &&
+    isFutureOrLiveEvent(CAPODANNO_2027_WINDOW, nowMs) &&
+    curatedProposals.length < 6
+  ) {
+    const nyeFromFuture = allFuture.find((c) => c.ymd === '2026-12-31');
+    if (nyeFromFuture) {
+      curatedProposals.push(nyeFromFuture);
+    }
+  }
+
+  const future: CarouselEventCard[] = allFuture.length > 0 ? allFuture : [...curatedProposals];
+  if (thisWeek.length === 0 && curatedProposals.length > 0) {
     thisWeek.push(...curatedProposals.slice(0, 4));
-  }
-  if (future.length === 0) {
-    future.push(...curatedProposals);
   }
 
   return { tonight, thisWeek, curatedProposals, future };

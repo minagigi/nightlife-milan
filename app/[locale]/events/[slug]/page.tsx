@@ -1227,10 +1227,16 @@ export default async function EventPage({ params }: Props) {
   const isCurrentEvent = (candidate: Event) =>
     candidate.id === event.id ||
     (candidate.venueId === event.venueId && Math.abs(new Date(candidate.dateISO).getTime() - currentEventStartMs) < 5 * 60 * 1000);
+  const nowMs = Date.now();
+  const isFutureEventItem = (e: Event) => {
+    if (!isUpcomingRome(e.dateISO)) return false;
+    const endMs = e.endDateISO ? Date.parse(e.endDateISO) : Date.parse(e.dateISO) + 6 * 3600_000;
+    return !Number.isFinite(endMs) || endMs > nowMs;
+  };
   const moreVenueEvents: MoreVenueEventItem[] = allVenueCalendarItems
     .filter(
       ({ event: e }) =>
-        e.venueId === event.venueId && !isCurrentEvent(e) && isUpcomingRome(e.dateISO)
+        e.venueId === event.venueId && !isCurrentEvent(e) && isFutureEventItem(e)
     )
     .sort(compareEventDiscoveryItems)
     .slice(0, 4)
@@ -1244,19 +1250,21 @@ export default async function EventPage({ params }: Props) {
         minute: '2-digit',
         timeZone: 'Europe/Rome',
       }).format(new Date(e.dateISO));
+      const eEndMs = e.endDateISO ? Date.parse(e.endDateISO) : Date.parse(e.dateISO) + 6 * 3600_000;
       return {
         href: `${localePrefix(locale)}/events/${eSlug}`,
         title: getLocalizedText(e.localizedContent.title, locale),
         dateStr: eDateStr,
         imageSrc: toCardPoster4x5(
-          e.image || venue.image || '/images/milan-nightclub-luxury-vip-champagne.webp'
+          e.image || '/images/events/cards-4x5/flagship-weekly/justme-weekly.webp'
         ),
+        endMs: Number.isFinite(eEndMs) ? eEndMs : undefined,
       };
     });
 
   // One discovery gallery backed by verified editorial & Xceed inventory.
   const discoveryEvents = allVenueCalendarItems
-    .filter(({ event: e }) => !isCurrentEvent(e) && isUpcomingRome(e.dateISO))
+    .filter(({ event: e }) => !isCurrentEvent(e) && isFutureEventItem(e))
     .sort(compareEventDiscoveryItems);
 
   const eventVisualGallery = getEventVisualGallery(event.localizedContent.slug.en, locale);

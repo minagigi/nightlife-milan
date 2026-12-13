@@ -5,6 +5,7 @@ import Link from '@/components/LocalizedLink';
 import Image from 'next/image';
 import { Calendar, Clock, MapPin } from 'lucide-react';
 import { getAllCalendarEvents, romeDayKey, romeDayKeyOffset } from '@/lib/calendarEvents';
+import { isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import { generateEventListSchema, jsonLdString } from '@/lib/seo';
 import type { Event, Venue } from '@/lib/types';
 import { getEventDiscoveryItems } from '@/lib/eventDiscovery';
@@ -170,8 +171,16 @@ export default async function TonightPage({ params }: Props) {
   const todayKey = romeDayKeyOffset(0);
   const tomorrowKey = romeDayKeyOffset(1);
 
-  const items = allItems.filter(({ event }) => romeDayKey(event.dateISO) === todayKey);
-  const tomorrowItems = allItems.filter(({ event }) => romeDayKey(event.dateISO) === tomorrowKey);
+  const items = allItems.filter(
+    ({ event }) =>
+      romeDayKey(event.dateISO) === todayKey &&
+      isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, renderedAtMs),
+  );
+  const tomorrowItems = allItems.filter(
+    ({ event }) =>
+      romeDayKey(event.dateISO) === tomorrowKey &&
+      isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, renderedAtMs),
+  );
 
   const getMilanHour = (dateISO: string) => {
     return parseInt(

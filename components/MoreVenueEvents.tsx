@@ -8,6 +8,7 @@ export interface MoreVenueEventItem {
   title: string;
   dateStr: string;
   imageSrc: string;
+  endMs?: number;
 }
 
 interface MoreVenueEventsProps {
@@ -36,6 +37,7 @@ export default function MoreVenueEvents({ items, locale, venueName }: MoreVenueE
           <Link
             key={item.href}
             href={item.href}
+            data-event-end-ms={item.endMs}
             className="group flex flex-col overflow-hidden rounded-xl border border-white/15 bg-[#0B0A09] hover:border-champagne/50 transition-colors"
           >
             <div className="relative aspect-[4/5] w-full overflow-hidden border-b border-white/10 bg-[#050505]">

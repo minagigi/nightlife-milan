@@ -15,9 +15,10 @@ import { getTocLabel35 } from '@/lib/i18n/contextualSilo35';
 import type { LocaleCode } from '@/lib/i18n/locales';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
+import { computeEventEffectiveEndMs, isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 
-export const revalidate = 3600;
+export const revalidate = 1800;
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -193,12 +194,12 @@ const BEST_VENUES = [
 
 const SEASONAL_PEAKS = [
   {
-    titleIt: 'Capodanno 2027 & Halloween Night',
-    titleEn: 'New Year’s Eve 2027 & Halloween Night',
+    titleIt: 'Capodanno 2027, Natale & Inverno Alpino',
+    titleEn: 'New Year’s Eve 2027, Christmas & Alpine Winter',
     descIt:
-      'Cenoni di Gala, Royal Buffet e Tavoli VIP fino alle 06:00 del mattino nei 6 club prioritari (Just Me, Pineta, Aria, 55 Milano, Voya Rooftop, Repvblic).',
+      'Cenoni di Gala, Royal Buffet e Tavoli VIP fino alle 06:00 del mattino nei 6 club prioritari (Just Me, Pineta, Aria, 55 Milano, Voya Rooftop, Repvblic) e sulle Alpi.',
     descEn:
-      'Gala Dinners, Royal Buffets, and all-night VIP Tables until 06:00 AM across all 6 priority clubs (Just Me, Pineta, Aria, 55 Milano, Voya Rooftop, Repvblic).',
+      'Gala Dinners, Royal Buffets, and all-night VIP Tables until 06:00 AM across all 6 priority clubs (Just Me, Pineta, Aria, 55 Milano, Voya Rooftop, Repvblic) and in the Italian Alps.',
   },
   {
     titleIt: 'Milano Fashion Week, Fuorisalone & GP F1 Monza',
@@ -226,18 +227,29 @@ export default async function EventsBestPage({ params }: Props) {
 
   const venueIds = BEST_VENUES.map((v) => v.id);
 
+  const nowMs = Date.now();
   const allItems = getEventDiscoveryItems(await getAllCalendarEvents(), locale);
   const upcomingByVenue: Record<string, typeof allItems[number]['event'][]> = {};
   allItems
     .map(({ event }) => event)
-    .filter((e) => venueIds.includes(e.venueId) && isUpcomingRome(e.dateISO))
+    .filter(
+      (e) =>
+        venueIds.includes(e.venueId) &&
+        isFutureOrLiveEvent({ startISO: e.dateISO, endISO: e.endDateISO }, nowMs),
+    )
     .forEach((e) => {
       if (!upcomingByVenue[e.venueId]) upcomingByVenue[e.venueId] = [];
       upcomingByVenue[e.venueId].push(e);
     });
 
   const shownItems = BEST_VENUES.flatMap((v) =>
-    allItems.filter(({ event }) => event.venueId === v.id && isUpcomingRome(event.dateISO)).slice(0, 3),
+    allItems
+      .filter(
+        ({ event }) =>
+          event.venueId === v.id &&
+          isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, nowMs),
+      )
+      .slice(0, 3),
   );
   const eventListSchema =
     shownItems.length > 0
@@ -434,10 +446,15 @@ export default async function EventsBestPage({ params }: Props) {
                             ? event.image
                             : '/images/events/cards-4x5/flagship-weekly/justme-weekly.webp',
                         );
+                        const evEndMs = computeEventEffectiveEndMs({
+                          startISO: event.dateISO,
+                          endISO: event.endDateISO,
+                        });
                         return (
                           <Link
                             key={event.id}
                             href={`${lp}/events/${slug}`}
+                            data-event-end-ms={Number.isFinite(evEndMs) ? evEndMs : undefined}
                             className="flex flex-col justify-between overflow-hidden rounded-lg bg-[#0B0A09] border border-champagne/20 hover:border-champagne/55 transition-colors group"
                           >
                             <div>

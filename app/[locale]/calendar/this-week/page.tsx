@@ -5,6 +5,7 @@ import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
 import { getVenueCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
 import { getAllCalendarEvents, romeDayKey, romeDayKeyOffset, romeUpcomingSundayKey } from '@/lib/calendarEvents';
+import { isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import { generateEventListSchema, jsonLdString } from '@/lib/seo';
 import DiscoveryGrid from '@/components/DiscoveryGrid';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
@@ -164,7 +165,11 @@ export default async function ThisWeekPage({ params }: Props) {
   const todayKey = romeDayKeyOffset(0);
   const sundayKey = romeUpcomingSundayKey();
 
+  const nowMs = Date.now();
   const items = allItems.filter(({ event }) => {
+    if (!isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, nowMs)) {
+      return false;
+    }
     const key = romeDayKey(event.dateISO);
     return key >= todayKey && key <= sundayKey;
   });

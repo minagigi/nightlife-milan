@@ -13,6 +13,7 @@ import DiscoveryGrid from '@/components/DiscoveryGrid';
 import { MapPin, Calendar, GlassWater, Train, Car, Sparkles, MessageCircle } from 'lucide-react';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { getAllCalendarEvents } from '@/lib/calendarEvents';
+import { isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import { getEventDiscoveryItems, slimDiscoveryItemsForClient } from '@/lib/eventDiscovery';
 import { VipQuoteCalculator } from '@/components/NightlifeExpansionModules';
 import EditorialPageSections from '@/components/EditorialPageSections';
@@ -22,7 +23,7 @@ import { getVenueCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
 import { isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 import { isOutOfMilanVenueId } from '@/lib/outOfMilanVenues';
 
-export const revalidate = 3600;
+export const revalidate = 1800;
 
 const ZONE_HERO_MAP: Record<string, string> = {
   'brera': '/images/neutri/pillars-zone-hero-01.webp',
@@ -269,8 +270,11 @@ export default async function ZonePage({ params }: Props) {
   const displayedVenues = zoneVenues.length > 0 ? zoneVenues : allVenues.slice(0, 6);
 
   const venueIds = new Set(displayedVenues.map((v) => v.id));
+  const nowMs = Date.now();
   const items = getEventDiscoveryItems(await getAllCalendarEvents(), loc).filter(
-    ({ event }) => venueIds.has(event.venueId)
+    ({ event }) =>
+      venueIds.has(event.venueId) &&
+      isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, nowMs)
   );
 
   const eventsTonight = items.length;

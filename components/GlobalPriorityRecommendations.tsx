@@ -3,6 +3,7 @@ import Link from '@/components/LocalizedLink';
 import type { PriorityRecommendationPresentation } from '@/lib/priorityVenueRecommendations';
 import { localePrefix } from '@/lib/i18n/locales';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
+import { computeEventEffectiveEndMs } from '@/lib/futureEventCutoff';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 
 export default function GlobalPriorityRecommendations({
@@ -34,8 +35,13 @@ export default function GlobalPriorityRecommendations({
         <HumanEventCarousel locale={locale} ariaLabel={heading}>
           {topEvents.map((ev) => {
             const poster = toCardPoster4x5(ev.image || '/images/events/cards-4x5/flagship-weekly/justme-weekly.webp');
+            const endMs = computeEventEffectiveEndMs({ startISO: ev.dateISO, endISO: ev.endDateISO });
             return (
-              <article key={ev.id} className="border border-[#F6F1E7]/14 bg-[#0B0A09] overflow-hidden flex flex-col justify-between">
+              <article
+                key={ev.id}
+                data-event-end-ms={Number.isFinite(endMs) ? endMs : undefined}
+                className="border border-[#F6F1E7]/14 bg-[#0B0A09] overflow-hidden flex flex-col justify-between"
+              >
                 <div>
                   <Link href={`${lp}/events/${ev.slug}`} prefetch={false} className="block">
                     <div data-no-lightbox="true" className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505] border-b border-[#F6F1E7]/14">

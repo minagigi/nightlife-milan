@@ -1,9 +1,10 @@
 'use client';
 
-import { Suspense } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import EventCard from './EventCard';
 import { HumanEventCarousel } from './HumanEventCarousel';
+import { computeEventEffectiveEndMs, isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import { Event, Venue } from '@/lib/types';
 
 interface EventsCarouselProps {
@@ -19,7 +20,19 @@ function CarouselInner({ items, lang, showTonightTag }: EventsCarouselProps) {
   const zoneFilter  = searchParams.get('zone')?.toLowerCase().trim();
   const priceFilter = searchParams.get('price')?.toLowerCase().trim();
 
-  let filtered = [...items];
+  const [clientNowMs, setClientNowMs] = useState<number | null>(null);
+  useEffect(() => {
+    setClientNowMs(Date.now());
+    const t = window.setInterval(() => setClientNowMs(Date.now()), 60_000);
+    return () => window.clearInterval(t);
+  }, []);
+
+  let filtered =
+    clientNowMs === null
+      ? [...items]
+      : items.filter(({ event }) =>
+          isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, clientNowMs),
+        );
   if (genreFilter) filtered = filtered.filter(i => i.event.genre.map(g => g.toLowerCase()).includes(genreFilter));
   if (zoneFilter)  filtered = filtered.filter(i => i.venue.zone.toLowerCase() === zoneFilter);
   if (priceFilter) filtered = filtered.filter(i => {
@@ -48,11 +61,21 @@ function CarouselInner({ items, lang, showTonightTag }: EventsCarouselProps) {
         cardSize="compact"
         resetKey={`${genreFilter || ''}-${zoneFilter || ''}-${priceFilter || ''}`}
       >
-        {filtered.map(({ event, venue }, i) => (
-          <div key={event.id}>
-            <EventCard event={event} venue={venue} lang={lang} priority={i < 4} isTonight={showTonightTag} />
-          </div>
-        ))}
+        {filtered.map(({ event, venue }, i) => {
+          const endMs = computeEventEffectiveEndMs({ startISO: event.dateISO, endISO: event.endDateISO });
+          return (
+            <div key={event.id} data-event-end-ms={Number.isFinite(endMs) ? endMs : undefined}>
+              <EventCard
+                event={event}
+                venue={venue}
+                lang={lang}
+                priority={i < 4}
+                isTonight={showTonightTag}
+                data-event-end-ms={Number.isFinite(endMs) ? endMs : undefined}
+              />
+            </div>
+          );
+        })}
       </HumanEventCarousel>
     </div>
   );

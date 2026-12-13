@@ -7,6 +7,7 @@ import Link from '@/components/LocalizedLink';
 import Image from 'next/image';
 import { Clock, MapPin, Calendar } from 'lucide-react';
 import { getAllCalendarEvents, romeDayKey, romeDayKeyOffset } from '@/lib/calendarEvents';
+import { isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import type { Event, Venue } from '@/lib/types';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { compareEventDiscoveryItems, getEventDiscoveryItems } from '@/lib/eventDiscovery';
@@ -173,8 +174,13 @@ export default async function EventsTonightPage({ params }: Props) {
   const allItems = getEventDiscoveryItems(await getAllCalendarEvents(), locale);
   const todayKey = romeDayKeyOffset(0);
 
+  const nowMs = now.getTime();
   const items = allItems
-    .filter(({ event }) => romeDayKey(event.dateISO) === todayKey)
+    .filter(
+      ({ event }) =>
+        romeDayKey(event.dateISO) === todayKey &&
+        isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, nowMs)
+    )
     .sort(compareEventDiscoveryItems);
 
   const getMilanHour = (iso: string) =>

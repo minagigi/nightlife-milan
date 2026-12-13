@@ -29,10 +29,17 @@ import PageContextualToc from '@/components/PageContextualToc';
 import { getTocLabel35 } from '@/lib/i18n/contextualSilo35';
 import VerticalHubsAndEventsSection from '@/components/VerticalHubsAndEventsSection';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
+import {
+  CAPODANNO_2027_WINDOW,
+  CHRISTMAS_VOYA_2026_WINDOW,
+  ORTHODOX_NYE_2027_WINDOW,
+  computeEventEffectiveEndMs,
+  isFutureOrLiveEvent,
+} from '@/lib/futureEventCutoff';
 import type { LocaleCode } from '@/lib/i18n/locales';
 
 // ISR Configuration
-export const revalidate = 3600;
+export const revalidate = 1800;
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -108,7 +115,15 @@ type MajorSpecialEventCard = {
   venuesEn: string;
   descIt: string;
   descEn: string;
-  linkKind?: 'orthodox-nye' | 'thanksgiving-justme' | 'partenopea-justme' | 'just-singing-rain' | 'capodanno-2027';
+  linkKind?:
+    | 'orthodox-nye'
+    | 'thanksgiving-justme'
+    | 'partenopea-justme'
+    | 'just-singing-rain'
+    | 'capodanno-2027'
+    | 'christmas-voya';
+  startISO?: string;
+  endISO?: string;
   activeOnly?: boolean;
   linkLabelIt?: string;
   linkLabelEn?: string;
@@ -127,6 +142,8 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
     descEn:
       'Wednesday Nov 25, 2026 (19:30–05:00), promoted and offered by Nightlife Milan: free entry until 00:30 with 1 complimentary drink, 19:30 aperitivo, dinner on request via WhatsApp, and Commercial, Hip Hop & R&B club night (18+). Free Eventbrite registration + WhatsApp confirmation +39 351 912 7047.',
     linkKind: 'just-singing-rain',
+    startISO: '2026-11-25T19:30:00+01:00',
+    endISO: '2026-11-26T05:00:00+01:00',
     activeOnly: true,
     linkLabelIt: 'Ingresso Gratis + Drink Offerto →',
     linkLabelEn: 'Free Entry + Free Drink →',
@@ -143,6 +160,8 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
     descEn:
       'Thursday Nov 26, 2026 (19:30–05:00): 19:30 Full American Style Royal Buffet with live Old Turkey Show Cooking & American Dessert Selection (€15 w/ 1 drink), followed from 22:30 by Vida Loca Radio 105 (€15 club, tables €320–€5,000) & complimentary shuttle parking.',
     linkKind: 'thanksgiving-justme',
+    startISO: '2026-11-26T19:30:00+01:00',
+    endISO: '2026-11-27T05:00:00+01:00',
     linkLabelIt: 'Royal Buffet 15€ & Tavoli Vida Loca →',
     linkLabelEn: '€15 Royal Buffet & Vida Loca Tables →',
   },
@@ -158,6 +177,8 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
     descEn:
       'Friday Nov 27, 2026 (19:30–05:00): 19:30 Aperitif (€15), 21:30 live Dinner Show hosted by Voice John Vaccaro with full €70 Neapolitan menu & party retention, followed at 23:00 by DJ Franky Dee & Antonio Marigliano (€20 club, tables €320–€5,000).',
     linkKind: 'partenopea-justme',
+    startISO: '2026-11-27T19:30:00+01:00',
+    endISO: '2026-11-28T05:00:00+01:00',
     linkLabelIt: 'Menu 70€, Party 20€ & Tavoli →',
     linkLabelEn: '€70 Menu, €20 Party & Tables →',
   },
@@ -173,6 +194,8 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
     descEn:
       'Wednesday Jan 13, 2027 (19:30–05:00) with Guest Star DJ Nazar Radchuk: Silver Dinner €60, Gold Seafood Dinner €80, Club + 1 Drink €20, and Best Look contest winning a 1-week 4-star mountain residence stay.',
     linkKind: 'orthodox-nye',
+    startISO: ORTHODOX_NYE_2027_WINDOW.startISO,
+    endISO: ORTHODOX_NYE_2027_WINDOW.endISO,
     linkLabelIt: 'Menu 60€/80€ & Pass Club 20€ →',
     linkLabelEn: '€60/€80 Menus & €20 Club Pass →',
   },
@@ -188,6 +211,8 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
     descEn:
       'Milan’s flagship December 31 celebration: Pineta Moulin Rouge (Royal Buffet €40, Club €40, Seated Gala €160, VIP €300–€1,500 · by card on nightlifemilan.com), REPVBLIC (Early Bird €45, Tables €600–€1,200), Voya Rooftop 20th Floor (€300 6-course Gala + DJ Set, Concierge Service & Transaction Fees calculated at checkout), Just Me, Aria Club & 55 Milano.',
     linkKind: 'capodanno-2027',
+    startISO: CAPODANNO_2027_WINDOW.startISO,
+    endISO: CAPODANNO_2027_WINDOW.endISO,
     linkLabelIt: 'Tutti gli Eventi Capodanno 2027 →',
     linkLabelEn: 'All NYE 2027 Events →',
   },
@@ -202,6 +227,11 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
       'Menù ufficiale di Natale in 5 portate a 100€ a persona con 1 bottiglia di vino ogni 4 ospiti, acqua e caffè inclusi (Mondeghili, Flan di zucca e porcini, Ravioli Plin Voya, Filetto di manzo con crema di patate al tartufo, Sinfonia cioccolato/pistacchio/lamponi). Prenotazione online (Servizio di Conciergerie & Transaction Fees calcolato al checkout) o assistenza WhatsApp 24/7.',
     descEn:
       'Official 5-course Christmas Day tasting menu at €100 per person including 1 bottle of wine per 4 guests, water & coffee (Mondeghili, Pumpkin & porcini flan, Voya Plin ravioli, Beef fillet with truffle potato cream, Chocolate/pistachio/raspberry symphony). Direct online booking (Concierge Service & Transaction Fees calculated at checkout) or 24/7 WhatsApp support.',
+    linkKind: 'christmas-voya',
+    startISO: CHRISTMAS_VOYA_2026_WINDOW.startISO,
+    endISO: CHRISTMAS_VOYA_2026_WINDOW.endISO,
+    linkLabelIt: 'Menu Natale 100€ & Tavoli →',
+    linkLabelEn: '€100 Christmas Menu & Tables →',
   },
   {
     badgeIt: '31 Ottobre · Peak Autunnale',
@@ -214,6 +244,8 @@ const MAJOR_SPECIAL_EVENTS: MajorSpecialEventCard[] = [
       'Allestimenti scenografici, performer internazionali, Dinner Show a tema e sold-out garantito in tutti i 6 club prioritari. Prenotazione Tavoli VIP consigliata con almeno 10 giorni di anticipo.',
     descEn:
       'Immersive stage production, international performers, themed Dinner Shows, and guaranteed sell-out across all 6 priority clubs. VIP Table booking recommended at least 10 days ahead.',
+    startISO: '2026-10-31T20:30:00+01:00',
+    endISO: '2026-11-02T06:00:00+01:00',
   },
   {
     badgeIt: 'Settembre & Febbraio',
@@ -354,8 +386,8 @@ export default async function SpecialEventsPage({ params }: Props) {
           <p className="font-sans text-champagne/60 text-[9px] tracking-[0.3em] uppercase mb-3">Quick Answer</p>
           <p className="font-sans text-white/75 text-sm leading-relaxed">
             {isIt
-              ? `Gli eventi speciali e VIP a Milano per Autunno/Inverno 2026 e Capodanno 2027 comprendono Capodanno 2027, Halloween, Milano Fashion Week, Fuorisalone Design Week, GP F1 Monza, Dopo-Partita Calcio San Siro (Inter & Milan) e Afterparty Concerti (Aria Club a 150m). ${items.length} eventi premium attivi nei 6 club prioritari. Prenota VIP table via WhatsApp +39 351 912 7047 o concierge@nightlifemilan.com — risposta in 10 minuti.`
-              : `Special and VIP events in Milan for Autumn/Winter 2026 & NYE 2027 include New Year's Eve 2027, Halloween, Milan Fashion Week, Fuorisalone Design Week, F1 Monza GP, San Siro Football Afterparties (Inter & AC Milan) and Concert Afterparties (Aria Club at 150m). ${items.length} premium events available across our 6 priority clubs. Book VIP table via WhatsApp +39 351 912 7047 or concierge@nightlifemilan.com — reply in 10 minutes.`}
+              ? `Gli eventi speciali e VIP in programma a Milano e sulle Alpi comprendono Capodanno 2027, Natale 2026, Capodanno Ortodosso, Milano Fashion Week, Fuorisalone Design Week, GP F1 Monza, Dopo-Partita Calcio San Siro (Inter & Milan) e Afterparty Concerti (Aria Club a 150m). ${items.length} eventi premium attivi nei 6 club prioritari. Prenota VIP table via WhatsApp +39 351 912 7047 o concierge@nightlifemilan.com.`
+              : `Upcoming special and VIP events in Milan and the Italian Alps include New Year's Eve 2027, Christmas 2026, Orthodox New Year, Milan Fashion Week, Fuorisalone Design Week, F1 Monza GP, San Siro Football Afterparties (Inter & AC Milan) and Concert Afterparties (Aria Club at 150m). ${items.length} premium events available across our 6 priority clubs. Book VIP table via WhatsApp +39 351 912 7047 or concierge@nightlifemilan.com.`}
           </p>
         </div>
 
@@ -363,7 +395,7 @@ export default async function SpecialEventsPage({ params }: Props) {
         <div className="flex flex-wrap gap-2 mb-8">
           {[
             tr(locale, 'NYE 2027 Milan', 'Capodanno 2027 Milano'),
-            tr(locale, 'Halloween 2026', 'Halloween 2026'),
+            tr(locale, 'Alps Après-Ski 2026/2027', 'Montagna & Après-Ski Alpi'),
             tr(locale, 'Milan Fashion Week', 'Milano Fashion Week'),
             tr(locale, 'Fuorisalone Design Week', 'Fuorisalone Design Week'),
             tr(locale, 'Monza F1 GP', 'GP Formula 1 Monza'),
@@ -412,7 +444,11 @@ export default async function SpecialEventsPage({ params }: Props) {
         </div>
 
         <HumanEventCarousel locale={locale}>
-          {MAJOR_SPECIAL_EVENTS.filter((ev) => !ev.activeOnly || isJustSingingRainActive()).map((ev, evIdx) => {
+          {MAJOR_SPECIAL_EVENTS.filter((ev) => {
+            if (ev.activeOnly && !isJustSingingRainActive()) return false;
+            if (ev.startISO && !isFutureOrLiveEvent({ startISO: ev.startISO, endISO: ev.endISO })) return false;
+            return true;
+          }).map((ev, evIdx) => {
             const rainLoc = ev.linkKind === 'just-singing-rain' ? getJustSingingRainContent(locale) : null;
             const badgeText = rainLoc ? `#1 · ${rainLoc.dateBadge} · ${rainLoc.offerPhrase}` : isIt ? ev.badgeIt : ev.badgeEn;
             const titleText = rainLoc ? rainLoc.h1 : isIt ? ev.titleIt : ev.titleEn;
@@ -433,7 +469,9 @@ export default async function SpecialEventsPage({ params }: Props) {
                       ? justSingingRainPath(locale)
                       : ev.linkKind === 'capodanno-2027'
                         ? capodannoPath(locale)
-                        : `${lp}/football-afterparties`;
+                        : ev.linkKind === 'christmas-voya'
+                          ? christmasVoyaPath(locale)
+                          : `${lp}/football-afterparties`;
             const posterSrc =
               ev.linkKind === 'orthodox-nye'
                 ? toCardPoster4x5(ORTHODOX_NYE_JUSTME_POSTER_SRC)
@@ -445,10 +483,14 @@ export default async function SpecialEventsPage({ params }: Props) {
                       ? toCardPoster4x5(JUST_SINGING_RAIN_POSTER_SRC)
                       : ev.linkKind === 'capodanno-2027'
                         ? getCapodannoCategoryCardPoster4x5('capodanno-2027')
-                        : resolveCardImageByHref(cardHref, evIdx);
+                        : ev.linkKind === 'christmas-voya'
+                          ? toCardPoster4x5('/images/events/christmas-2026-posters/natale-voya-rooftop-milano-2026.webp')
+                          : resolveCardImageByHref(cardHref, evIdx);
+            const evEndMs = ev.startISO ? computeEventEffectiveEndMs({ startISO: ev.startISO, endISO: ev.endISO }) : undefined;
             return (
               <div
                 key={ev.titleEn}
+                data-event-end-ms={evEndMs && Number.isFinite(evEndMs) ? evEndMs : undefined}
                 className="rounded-2xl border border-white/10 bg-white/[0.02] overflow-hidden flex flex-col justify-between hover:border-champagne/40 transition-colors"
               >
                 <div>

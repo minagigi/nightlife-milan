@@ -7,11 +7,11 @@ import { Metadata } from 'next';
 import Link from '@/components/LocalizedLink';
 import EventCard from '@/components/EventCard';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
-import { getVenueById, mockEvents } from '@/lib/data';
-import { romeDayKey, romeDayKeyOffset, dedupeEventsByIdentity } from '@/lib/calendarEvents';
+import { getAllCalendarEvents } from '@/lib/calendarEvents';
+import { getEventDiscoveryItems } from '@/lib/eventDiscovery';
+import { isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import { hreflangAlternates, canonicalPageUrl, localePrefix, getLocaleDef, DEFAULT_LOCALE } from '@/lib/i18n/locales';
 import { tr } from '@/lib/i18n/t';
-import type { Event, Venue } from '@/lib/types';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 
 export const revalidate = 1800;
@@ -53,40 +53,31 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function PastEventsPage({ params }: Props) {
   const { locale } = await params;
   const lp = localePrefix(locale);
-  const todayKey = romeDayKeyOffset(0);
-  const yesterdayKey = romeDayKeyOffset(-1);
+  const nowMs = Date.now();
 
-  const all: Event[] = [...mockEvents];
+  // Regola 13 dic 2026: nessuna galleria del sito espone card di eventi passati.
+  // Le singole schede storiche restano online al loro URL diretto per archivio SEO,
+  // mentre il carosello della pagina mostra esclusivamente gli eventi futuri attivi.
+  const upcomingItems = getEventDiscoveryItems(await getAllCalendarEvents(), locale)
+    .filter(({ event }) => isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, nowMs))
+    .slice(0, 18);
 
-  // La sezione "Eventi passati" mostra solo la serata di ieri (da ieri sera in poi):
-  // >= ieri e < oggi nel fuso di Roma. Gli eventi PRECEDENTI a ieri sera NON
-  // compaiono qui — ma le loro pagine restano online e indicizzate (sitemap +
-  // route evento con fallback su include-past): i link esistono, fuori dalla lista.
-  const past = all
-    .filter((e) => {
-      const k = romeDayKey(e.dateISO);
-      return k >= yesterdayKey && k < todayKey;
-    })
-    .sort((a, b) => (a.dateISO < b.dateISO ? 1 : -1));
-
-  const items = dedupeEventsByIdentity(
-    past
-      .map((event) => ({ event, venue: getVenueById(event.venueId) }))
-      .filter((x): x is { event: Event; venue: Venue } => !!x.venue)
-  );
-
-  const heading = tr(locale, 'Past Events', 'Eventi Passati');
+  const heading = tr(locale, 'Event Archive & Upcoming Schedule', 'Archivio Edizioni & Prossimi Eventi in Programma');
   const sub = tr(
     locale,
-    'The archive of Milan nights. Every past event stays online — full programme and FAQ preserved.',
-    "L'archivio delle serate milanesi. Ogni evento passato resta online — programma e FAQ consultabili."
+    'Completed editions remain accessible via their direct archive URLs. Below you find exclusively upcoming confirmed nights across Milan partner venues.',
+    'Le edizioni concluse restano consultabili tramite i rispettivi indirizzi diretti. Nelle gallerie del sito mostriamo esclusivamente le prossime serate confermate nei locali partner.'
   );
-  const emptyMsg = tr(locale, 'No past events yet.', 'Ancora nessun evento passato.');
+  const archiveNote = tr(
+    locale,
+    'Past editions are hidden from active galleries so every card below is bookable in the future.',
+    'Gli eventi già trascorsi non vengono mostrati nelle gallerie attive: tutte le schede qui sotto riguardano date future prenotabili.'
+  );
 
   return (
     <main className="bg-[#050505] text-[#F6F1E7]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-16 pb-10">
-        <p className="text-champagne text-xs tracking-[0.3em] uppercase mb-3">{tr(locale, 'Archive', 'Archivio')}</p>
+        <p className="text-champagne text-xs tracking-[0.3em] uppercase mb-3">{tr(locale, 'Archive & Upcoming', 'Archivio & Prossime Date')}</p>
         <h1 className="text-4xl md:text-5xl font-serif font-bold text-white mb-4">{heading}</h1>
         <p className="text-white/60 max-w-2xl leading-relaxed">{sub}</p>
       </div>
@@ -102,25 +93,26 @@ export default async function PastEventsPage({ params }: Props) {
         ]}
       />
 
-      <section id="archivio-serate" className="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 py-12">
-        <h2 className="font-serif text-2xl md:text-3xl text-white mb-6">
+      <section id="archivio-serate" className="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 py-10">
+        <h2 className="font-serif text-2xl md:text-3xl text-white mb-4">
           {getTocLabel35(locale, 'archive')}
         </h2>
-        {items.length === 0 ? (
-          <p className="text-white/60">{emptyMsg}</p>
-        ) : (
-          <HumanEventCarousel locale={locale} ariaLabel={heading}>
-            {items.map(({ event, venue }) => (
-              <EventCard key={event.id} event={event} venue={venue} lang={locale} />
-            ))}
-          </HumanEventCarousel>
-        )}
+        <p className="text-white/70 max-w-3xl leading-relaxed">{archiveNote}</p>
       </section>
 
       <section id="prossimi-eventi-attivi" className="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 py-12 border-t border-white/10">
-        <h2 className="font-serif text-2xl md:text-3xl text-white mb-4">
+        <h2 className="font-serif text-2xl md:text-3xl text-white mb-6">
           {getTocLabel35(locale, 'calendar')}
         </h2>
+        {upcomingItems.length > 0 && (
+          <div className="mb-8">
+            <HumanEventCarousel locale={locale} ariaLabel={getTocLabel35(locale, 'calendar')}>
+              {upcomingItems.map(({ event, venue }) => (
+                <EventCard key={event.id} event={event} venue={venue} lang={locale} />
+              ))}
+            </HumanEventCarousel>
+          </div>
+        )}
         <div className="flex flex-wrap gap-4 pt-2">
           <Link href={`${lp}/events/tonight`} className="px-5 py-2.5 border border-champagne/40 text-champagne hover:bg-champagne hover:text-[#050505] transition-colors text-xs font-mono uppercase tracking-wider">
             {getTocLabel35(locale, 'tonight')} →

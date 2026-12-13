@@ -969,24 +969,24 @@ export default function EditorialPageSections({ locale, path }: Props) {
             </p>
             <h2 className="mb-4 font-display text-3xl text-[#F6F1E7] sm:text-4xl">
               {isIt
-                ? 'Eventi Speciali e Serate Tematiche a Milano: Capodanno 2027, Halloween, Fashion Week ed Erasmus'
-                : 'Milan Special & Thematic Nights: NYE 2027, Halloween, Fashion Week, Monza F1 & Erasmus'}
+                ? 'Eventi Speciali e Serate Tematiche in Programma: Capodanno 2027, Montagna Après-Ski, Fashion Week ed Erasmus'
+                : 'Upcoming Special & Thematic Nights: NYE 2027, Alps Après-Ski, Fashion Week, Monza F1 & Erasmus'}
             </h2>
             <p className="mb-8 font-sans text-base text-[#C2B9AA] max-w-4xl">
               {isIt
-                ? 'Filtra per appuntamento stagionale, fascia anagrafica o pubblico universitario nei club partner di Milano.'
-                : 'Filter Milan partner club nights by seasonal peak date, age policy, or international student format.'}
+                ? 'Filtra per appuntamento stagionale futuro, fascia anagrafica o pubblico universitario nei club partner di Milano e sulle Alpi.'
+                : 'Filter upcoming partner club nights in Milan and the Italian Alps by seasonal peak date, age policy, or international student format.'}
             </p>
             <HumanEventCarousel locale={locale}>
               <article className="flex flex-col overflow-hidden border border-[#F6F1E7]/14 bg-[#141311]">
                 <Link
-                  href={`${lp}/events/halloween-2026`}
+                  href={`${lp}/alps-apres-ski`}
                   prefetch={false}
                   className="group relative block aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#050505]"
                 >
                   <Image
-                    src="/images/pillars/events-special-01.webp"
-                    alt="Halloween 2026 Milano"
+                    src="/images/neutri/capodanno-baita-neve-flow-01.webp"
+                    alt={isIt ? 'Montagna, Après-Ski e Capodanno sulle Alpi 2026/2027' : 'Italian Alps Après-Ski & Mountain NYE 2026/2027'}
                     fill
                     quality={92}
                     sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
@@ -994,14 +994,16 @@ export default function EditorialPageSections({ locale, path }: Props) {
                   />
                 </Link>
                 <div className="p-6">
-                  <p className="font-sans tabular-nums text-[13px] font-bold text-[#C2B9AA] uppercase mb-1">30 OTT – 1 NOV 2026</p>
+                  <p className="font-sans tabular-nums text-[13px] font-bold text-[#C2B9AA] uppercase mb-1">INVERNO 2026 / 2027</p>
                   <h3 className="font-display text-xl text-[#F6F1E7] mb-2">
-                    <Link href={`${lp}/events/halloween-2026`} prefetch={false} className="underline-offset-4 hover:underline">Halloween 2026 Milano ↗</Link>
+                    <Link href={`${lp}/alps-apres-ski`} prefetch={false} className="underline-offset-4 hover:underline">
+                      {isIt ? 'Montagna, Après-Ski & Capodanno Alpi ↗' : 'Alps Après-Ski & Mountain NYE 2027 ↗'}
+                    </Link>
                   </h3>
                   <p className="text-[13px] text-[#C2B9AA] leading-relaxed">
                     {isIt
-                      ? 'Allestimenti a tema e Dinner Show tra Just Me Milano, Pineta, 55 Milano, Tocqueville 13 e Magazzini Generali.'
-                      : 'Themed productions and Dinner Shows across Just Me Milano, Pineta, 55 Milano, Tocqueville 13, and Magazzini Generali.'}
+                      ? 'Serate in quota, club show e veglioni futuri a Courmayeur, Madonna di Campiglio, Cortina d’Ampezzo, Breuil-Cervinia e Valtellina.'
+                      : 'Upcoming mountain club nights, slope-side après-ski, and chalet galas across Courmayeur, Campiglio, Cortina, Cervinia, and Valtellina.'}
                   </p>
                 </div>
               </article>

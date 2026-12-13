@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import EventIntentLanding, { buildIntentMetadata } from '@/components/EventIntentLanding';
 
+export const revalidate = 1800;
+
 type Props = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

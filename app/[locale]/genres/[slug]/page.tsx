@@ -20,6 +20,7 @@ import { Music, ArrowLeft, Calendar, MessageCircle } from 'lucide-react';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 import { generateEventListSchema, jsonLdString } from '@/lib/seo';
 import { getAllCalendarEvents } from '@/lib/calendarEvents';
+import { isFutureOrLiveEvent } from '@/lib/futureEventCutoff';
 import { getEventDiscoveryItems, slimDiscoveryItemsForClient } from '@/lib/eventDiscovery';
 import { VipQuoteCalculator } from '@/components/NightlifeExpansionModules';
 import EditorialPageSections from '@/components/EditorialPageSections';
@@ -30,7 +31,7 @@ import TasteHeroCrossfade from '@/components/TasteHeroCrossfade';
 import { getVenueCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
 
 // ISR Configuration
-export const revalidate = 3600;
+export const revalidate = 1800;
 
 const GENRE_HERO_MAP: Record<string, string> = {
   techno: '/images/pillars/genre-hero-01.webp',
@@ -413,8 +414,11 @@ export default async function GenrePage({ params }: Props) {
   if (!genre) return notFound();
 
   const gLoc = getGenreLocalized35(canonicalGenreSlug, loc);
+  const nowMs = Date.now();
   const items = getEventDiscoveryItems(await getAllCalendarEvents(), loc).filter(
-    ({ event }) => event.genre.includes(genre.id)
+    ({ event }) =>
+      event.genre.includes(genre.id) &&
+      isFutureOrLiveEvent({ startISO: event.dateISO, endISO: event.endDateISO }, nowMs)
   );
 
   const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';

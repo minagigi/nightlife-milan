@@ -44,9 +44,18 @@ import {
 import { getOctoberEventCopy, getOctoberEventSlug } from '@/lib/october-events/copy';
 import { OCTOBER_EVENTS } from '@/lib/octoberEvents';
 import { formatOctoberEventDate, formatOctoberEventTime } from '@/lib/octoberEventSeo';
+import {
+  CAPODANNO_2027_WINDOW,
+  computeEventEffectiveEndMs,
+  formatActiveEventRangeLabel,
+  formatDotDateRome,
+  isFutureOrLiveEvent,
+  isMultiDayProgramSpan,
+  parseRomeAwareTimestampMs,
+} from '@/lib/futureEventCutoff';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 
-export const revalidate = 3600;
+export const revalidate = 1800;
 
 const BASE_URL = process.env.APP_URL || 'https://nightlifemilan.com';
 const HUB_POSTER_SRC = '/images/neutri/capodanno-baita-neve-flow-01.webp';
@@ -194,39 +203,60 @@ export default async function AlpsApresSkiHubPage({
   const copy = getAlpineWinterHubCopy35(locale);
   const mapCopy = getEventVenueCopy(locale);
 
-  const nyeCards: AlpineEventCardViewModel[] = ALPINE_NYE_SPECS.flatMap((spec) => {
-    const ev = getCapodannoEventBySlug(spec.slug);
-    if (!ev || ev.closedForNye || ev.soldOutForNye) return [];
-    const locEv = getCapodannoLocalizedEventContent(ev, locale);
-    const href = capodannoEventPath(ev.slug, locale);
-    const datePart = locale === 'it' ? '31 Dic 2026' : '31.12.2026';
-    return [
-      {
-        id: ev.slug,
-        cluster: spec.cluster,
-        kind: 'nye' as const,
-        venueName: ev.venueName,
-        city: ev.city,
-        province: ev.province,
-        altitudeBadge: spec.altitudeBadge,
-        whenLabel: `${datePart} · ${formatCapodannoHours35(ev.hours, locale)}`,
-        priceBadge: formatCapodannoPriceBadge35(ev, locale),
-        title: locEv.title,
-        summary: locEv.description,
-        genresLabel: locEv.musicAndFormat,
-        posterSrc: ev.image,
-        href,
-        waHref: getConciergeBookingUrl(locale, `Capodanno 2027 · ${ev.venueName}`, hubPath),
-      },
-    ];
-  });
+  const nowMs = Date.now();
+  const nyeStartMs = parseRomeAwareTimestampMs(CAPODANNO_2027_WINDOW.startISO);
+  const nyeEndMs = computeEventEffectiveEndMs(CAPODANNO_2027_WINDOW);
+  const isNyeUpcoming = isFutureOrLiveEvent(CAPODANNO_2027_WINDOW, nowMs);
 
-  const datedCards: AlpineEventCardViewModel[] = OCTOBER_EVENTS.flatMap((ev) => {
+  const nyeCards: AlpineEventCardViewModel[] = isNyeUpcoming
+    ? ALPINE_NYE_SPECS.flatMap((spec) => {
+        const ev = getCapodannoEventBySlug(spec.slug);
+        if (!ev || ev.closedForNye || ev.soldOutForNye) return [];
+        const locEv = getCapodannoLocalizedEventContent(ev, locale);
+        const href = capodannoEventPath(ev.slug, locale);
+        const datePart = locale === 'it' ? '31 Dic 2026' : '31.12.2026';
+        return [
+          {
+            id: ev.slug,
+            cluster: spec.cluster,
+            kind: 'nye' as const,
+            venueName: ev.venueName,
+            city: ev.city,
+            province: ev.province,
+            altitudeBadge: spec.altitudeBadge,
+            whenLabel: `${datePart} · ${formatCapodannoHours35(ev.hours, locale)}`,
+            priceBadge: formatCapodannoPriceBadge35(ev, locale),
+            title: locEv.title,
+            summary: locEv.description,
+            genresLabel: locEv.musicAndFormat,
+            posterSrc: ev.image,
+            href,
+            waHref: getConciergeBookingUrl(locale, `Capodanno 2027 · ${ev.venueName}`, hubPath),
+            startMs: nyeStartMs,
+            endMs: nyeEndMs,
+            activeDotDate: '31.12.2026',
+          },
+        ];
+      })
+    : [];
+
+  const datedCardsWithSort = OCTOBER_EVENTS.flatMap((ev) => {
     const meta = DATED_ALPINE_VENUE_META[ev.venue.id];
     if (!meta) return [];
+    if (!isFutureOrLiveEvent({ startISO: ev.startISO, endISO: ev.endISO }, nowMs)) {
+      return [];
+    }
+    const startMs = parseRomeAwareTimestampMs(ev.startISO);
+    const endMs = computeEventEffectiveEndMs({ startISO: ev.startISO, endISO: ev.endISO });
+    const isMultiDay = isMultiDayProgramSpan(startMs, endMs);
+    const effectiveStartMs = isMultiDay ? Math.max(startMs, nowMs) : startMs;
+
     const evCopy = getOctoberEventCopy(ev, locale);
-    const dateLabel = formatOctoberEventDate(locale, ev.startISO);
-    const timeLabel = formatOctoberEventTime(locale, ev.startISO, ev.endISO);
+    const dateLabel =
+      isMultiDay && startMs < nowMs
+        ? formatActiveEventRangeLabel(locale, startMs, endMs, nowMs)
+        : formatOctoberEventDate(locale, ev.startISO);
+    const timeLabel = isMultiDay ? '' : formatOctoberEventTime(locale, ev.startISO, ev.endISO);
     const rawSlug = getOctoberEventSlug(ev);
     const locSlug = getLocalizedEventSlug35(rawSlug, locale);
     const href = `${lp}/${eventsDir}/${locSlug}`;
@@ -238,31 +268,44 @@ export default async function AlpsApresSkiHubPage({
     const minPrice = pricedOffers.length > 0 ? Math.min(...pricedOffers) : null;
     const priceBadge =
       ev.admissionStatus === 'sold_out'
-        ? 'SOLD OUT'
+        ? ev.venue.id.startsWith('v-super-g-')
+          ? 'VIP 1.000 €'
+          : 'SOLD OUT'
         : minPrice !== null
           ? `${minPrice} €`
           : meta.fallbackPriceBadge;
 
-    return [
-      {
-        id: ev.id,
-        cluster: meta.cluster,
-        kind: 'dated' as const,
-        venueName: ev.venue.name,
-        city: meta.city,
-        province: meta.province,
-        altitudeBadge: meta.altitudeBadge,
-        whenLabel: timeLabel ? `${dateLabel} · ${timeLabel}` : dateLabel,
-        priceBadge,
-        title: evCopy.title,
-        summary: evCopy.summary,
-        genresLabel: ev.genres.length > 0 ? ev.genres.join(' · ') : 'Après-Ski & Alpine Clubbing',
-        posterSrc: ev.image.src,
-        href,
-        waHref: getConciergeBookingUrl(locale, `${ev.venue.name} · ${ev.officialName}`, hubPath),
-      },
-    ];
+    const card: AlpineEventCardViewModel = {
+      id: ev.id,
+      cluster: meta.cluster,
+      kind: 'dated' as const,
+      venueName: ev.venue.name,
+      city: meta.city,
+      province: meta.province,
+      altitudeBadge: meta.altitudeBadge,
+      whenLabel: timeLabel ? `${dateLabel} · ${timeLabel}` : dateLabel,
+      priceBadge,
+      title: evCopy.title,
+      summary: evCopy.summary,
+      genresLabel: ev.genres.length > 0 ? ev.genres.join(' · ') : 'Après-Ski & Alpine Clubbing',
+      posterSrc: ev.image.src,
+      href,
+      waHref: getConciergeBookingUrl(locale, `${ev.venue.name} · ${ev.officialName}`, hubPath),
+      startMs: effectiveStartMs,
+      endMs,
+      activeDotDate: formatDotDateRome(effectiveStartMs),
+    };
+
+    return [{ card, sortMs: effectiveStartMs, multiDayPenalty: isMultiDay ? 1 : 0 }];
   });
+
+  datedCardsWithSort.sort(
+    (a, b) =>
+      a.sortMs - b.sortMs ||
+      a.multiDayPenalty - b.multiDayPenalty ||
+      a.card.id.localeCompare(b.card.id),
+  );
+  const datedCards: AlpineEventCardViewModel[] = datedCardsWithSort.map((entry) => entry.card);
 
   const waMainHref = getConciergeBookingUrl(
     locale,

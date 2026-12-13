@@ -21,6 +21,7 @@ import BnplPaymentStrip from '@/components/BnplPaymentStrip';
 import Link from '@/components/LocalizedLink';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
+import { capodannoPath } from '@/lib/capodanno/routes';
 import { getPaymentTerms35 } from '@/lib/capodanno/paymentTerms35';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
@@ -821,12 +822,12 @@ export default function PartenopeaJustMeDetailView({
           <div className="flex flex-col justify-between overflow-hidden rounded-xl border border-white/15 bg-white/[0.03] p-5 space-y-4">
             <div className="space-y-4">
               <Link
-                href={thanksgivingPath}
+                href={capodannoPath(locale)}
                 className="group relative block aspect-[4/5] w-full overflow-hidden rounded-lg border border-white/10 bg-[#050505]"
               >
                 <Image
-                  src="/images/events/cards-4x5/thanksgiving-2026/thanksgiving-justme-milano-2026.webp"
-                  alt={c.thanksgivingBannerTitle}
+                  src="/images/pillars/capodanno-hub-gala-01.webp"
+                  alt="Capodanno 2027 Milano"
                   fill
                   quality={92}
                   sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 25vw"
@@ -835,17 +836,17 @@ export default function PartenopeaJustMeDetailView({
               </Link>
               <div className="space-y-1.5">
                 <p className="font-mono text-[11px] uppercase text-champagne">
-                  {c.thanksgivingBannerEyebrow}
+                  31.12.2026
                 </p>
-                <h3 className="font-serif text-lg text-[#F6F1E7]">{c.thanksgivingBannerTitle}</h3>
-                <p className="font-sans text-xs text-[#C2B9AA]">{c.thanksgivingBannerDesc}</p>
+                <h3 className="font-serif text-lg text-[#F6F1E7]">Capodanno 2027 Milano</h3>
+                <p className="font-sans text-xs text-[#C2B9AA]">{c.dec31BannerDesc}</p>
               </div>
             </div>
             <Link
-              href={thanksgivingPath}
+              href={capodannoPath(locale)}
               className="inline-flex min-h-[44px] items-center gap-1.5 font-mono text-xs font-bold uppercase text-champagne hover:underline"
             >
-              {c.thanksgivingBannerCta} <ArrowRight className="h-3.5 w-3.5" />
+              {c.dec31BannerCta} <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
 

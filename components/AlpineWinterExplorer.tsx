@@ -1,11 +1,12 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Image from 'next/image';
 import { ArrowRight, Calendar, MapPin, MessageCircle, Mountain } from 'lucide-react';
 import Link from '@/components/LocalizedLink';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
+import { formatDotDateRome } from '@/lib/futureEventCutoff';
 
 export type AlpineClusterKey =
   | 'all'
@@ -30,6 +31,9 @@ export interface AlpineEventCardViewModel {
   posterSrc: string;
   href: string;
   waHref: string;
+  startMs: number;
+  endMs: number;
+  activeDotDate: string;
 }
 
 export interface AlpineWinterExplorerLabels {
@@ -65,9 +69,28 @@ export default function AlpineWinterExplorer({
   labels,
 }: Props) {
   const [activeCluster, setActiveCluster] = useState<AlpineClusterKey>('all');
+  const [clientNowMs, setClientNowMs] = useState<number | null>(null);
+
+  useEffect(() => {
+    setClientNowMs(Date.now());
+    const timer = window.setInterval(() => {
+      setClientNowMs(Date.now());
+    }, 60_000);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  const liveNyeCards = useMemo(
+    () => (clientNowMs === null ? nyeCards : nyeCards.filter((c) => c.endMs > clientNowMs)),
+    [nyeCards, clientNowMs],
+  );
+
+  const liveDatedCards = useMemo(
+    () => (clientNowMs === null ? datedCards : datedCards.filter((c) => c.endMs > clientNowMs)),
+    [datedCards, clientNowMs],
+  );
 
   const counts = useMemo(() => {
-    const allItems = [...nyeCards, ...datedCards];
+    const allItems = [...liveNyeCards, ...liveDatedCards];
     const countFor = (c: Exclude<AlpineClusterKey, 'all'>) =>
       allItems.filter((item) => item.cluster === c).length;
     return {
@@ -77,23 +100,35 @@ export default function AlpineWinterExplorer({
       'cortina-cervinia': countFor('cortina-cervinia'),
       valtellina: countFor('valtellina'),
     };
-  }, [nyeCards, datedCards]);
+  }, [liveNyeCards, liveDatedCards]);
 
   const filteredNye = useMemo(
     () =>
       activeCluster === 'all'
-        ? nyeCards
-        : nyeCards.filter((c) => c.cluster === activeCluster),
-    [activeCluster, nyeCards],
+        ? liveNyeCards
+        : liveNyeCards.filter((c) => c.cluster === activeCluster),
+    [activeCluster, liveNyeCards],
   );
 
   const filteredDated = useMemo(
     () =>
       activeCluster === 'all'
-        ? datedCards
-        : datedCards.filter((c) => c.cluster === activeCluster),
-    [activeCluster, datedCards],
+        ? liveDatedCards
+        : liveDatedCards.filter((c) => c.cluster === activeCluster),
+    [activeCluster, liveDatedCards],
   );
+
+  const datedRangeBadge = useMemo(() => {
+    if (filteredDated.length === 0) return '';
+    const effectiveStarts = filteredDated.map((c) =>
+      clientNowMs !== null ? Math.max(c.startMs, clientNowMs) : c.startMs,
+    );
+    const minMs = Math.min(...effectiveStarts);
+    const maxMs = Math.max(...filteredDated.map((c) => c.endMs));
+    const firstDot = formatDotDateRome(minMs);
+    const lastDot = formatDotDateRome(maxMs);
+    return firstDot === lastDot ? firstDot : `${firstDot} - ${lastDot}`;
+  }, [filteredDated, clientNowMs]);
 
   const filterButtons: Array<{ key: AlpineClusterKey; label: string; count: number }> = [
     { key: 'all', label: labels.filterAll, count: counts.all },
@@ -107,6 +142,7 @@ export default function AlpineWinterExplorer({
     <article
       key={card.id}
       data-event-card={card.id}
+      data-event-end-ms={card.endMs}
       data-no-lightbox="true"
       className="flex flex-col justify-between overflow-hidden border border-[#F6F1E7]/16 bg-[#0B0A09] text-[#F6F1E7]"
     >
@@ -263,12 +299,12 @@ export default function AlpineWinterExplorer({
         </section>
       )}
 
-      {/* Band 2: 25 Dated December & January Winter Nights */}
+      {/* Band 2: Upcoming Dated December & January Winter Nights */}
       {filteredDated.length > 0 && (
         <section id="calendario-dicembre-gennaio" className="scroll-mt-24 space-y-4">
           <div className="max-w-4xl space-y-1.5">
             <span className="inline-block border border-[#EAE3D5]/40 bg-[#141311] px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#EAE3D5]">
-              04.12.2026 - 05.01.2027 · {labels.datedBadge} ({filteredDated.length})
+              {datedRangeBadge ? `${datedRangeBadge} · ` : ''}{labels.datedBadge} ({filteredDated.length})
             </span>
             <h2 className="font-serif text-2xl font-normal text-[#F6F1E7] sm:text-4xl">
               {labels.datedSectionHeading}

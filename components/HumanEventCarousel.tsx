@@ -854,6 +854,29 @@ function resolveCardSizeClasses(cardSize: 'standard' | 'compact' | 'wide' | 'cus
   return '[&>*:not(script)]:shrink-0 [&>*:not(script)]:snap-start [&>*:not(script)]:!w-[78vw] [&>*:not(script)]:max-w-[332px] sm:[&>*:not(script)]:!w-[304px] lg:[&>*:not(script)]:!w-[calc((100%-2.5rem)/3.22)] lg:[&>*:not(script)]:min-w-[282px] lg:[&>*:not(script)]:max-w-[372px]';
 }
 
+function extractChildEventEndMs(node: React.ReactNode): number | null {
+  if (!React.isValidElement(node)) return null;
+  const props = (node.props || {}) as Record<string, unknown>;
+  const direct = props['data-event-end-ms'];
+  if (typeof direct === 'number' && Number.isFinite(direct) && direct > 0) return direct;
+  if (typeof direct === 'string' && direct.trim().length > 0) {
+    const parsed = Number(direct);
+    if (Number.isFinite(parsed) && parsed > 0) return parsed;
+  }
+  // Support single-element wrapper (`<div key={id}><EventCard data-event-end-ms={...} /></div>`)
+  const inner = props.children;
+  if (React.isValidElement(inner)) {
+    const innerProps = (inner.props || {}) as Record<string, unknown>;
+    const nested = innerProps['data-event-end-ms'];
+    if (typeof nested === 'number' && Number.isFinite(nested) && nested > 0) return nested;
+    if (typeof nested === 'string' && nested.trim().length > 0) {
+      const parsed = Number(nested);
+      if (Number.isFinite(parsed) && parsed > 0) return parsed;
+    }
+  }
+  return null;
+}
+
 export function HumanEventCarousel({
   children,
   locale = 'en',
@@ -874,8 +897,27 @@ export function HumanEventCarousel({
     trackRef.current = node;
   }, []);
 
-  const childArray = React.Children.toArray(children);
-  const itemCount = childArray.length;
+  // Post-mount live clock (null during SSR & initial hydration -> zero hydration mismatch)
+  const [clientNowMs, setClientNowMs] = useState<number | null>(null);
+  useEffect(() => {
+    setClientNowMs(Date.now());
+    const timer = window.setInterval(() => {
+      setClientNowMs(Date.now());
+    }, 60_000);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  const visibleChildren = useMemo(() => {
+    const all = React.Children.toArray(children);
+    if (clientNowMs === null) return all;
+    return all.filter((child) => {
+      const endMs = extractChildEventEndMs(child);
+      return endMs === null || endMs > clientNowMs;
+    });
+  }, [children, clientNowMs]);
+
+  const itemCount = visibleChildren.length;
+  const effectiveResetKey = `${resetKey ?? ''}:${itemCount}`;
 
   const {
     copy,
@@ -891,7 +933,7 @@ export function HumanEventCarousel({
     setWrapperNode,
     wrapperHandlers,
     trackHandlers,
-  } = useHumanAutoScroll(trackRef, { locale, resetKey });
+  } = useHumanAutoScroll(trackRef, { locale, resetKey: effectiveResetKey });
 
   const sizeClasses = resolveCardSizeClasses(cardSize, itemCount);
   const combinedTrackClass = [
@@ -941,7 +983,7 @@ export function HumanEventCarousel({
           {...trackDataAttributes}
           {...trackHandlers}
         >
-          {children}
+          {visibleChildren}
         </ol>
       ) : as === 'ul' ? (
         <ul
@@ -951,7 +993,7 @@ export function HumanEventCarousel({
           {...trackDataAttributes}
           {...trackHandlers}
         >
-          {children}
+          {visibleChildren}
         </ul>
       ) : (
         <div
@@ -960,7 +1002,7 @@ export function HumanEventCarousel({
           {...trackDataAttributes}
           {...trackHandlers}
         >
-          {children}
+          {visibleChildren}
         </div>
       )}
     </div>

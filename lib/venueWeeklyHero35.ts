@@ -27,6 +27,14 @@ import {
   getNightUi35,
 } from './bergamo-brescia/activeNights35';
 import { toCardPoster4x5 } from './cardPoster4x5';
+import {
+  CAPODANNO_2027_WINDOW,
+  CHRISTMAS_VOYA_2026_WINDOW,
+  ORTHODOX_NYE_2027_WINDOW,
+  computeEventEffectiveEndMs,
+  isFutureOrLiveEvent,
+} from './futureEventCutoff';
+import { matchesVenueStrict } from './venueAllFutureEvents';
 
 export interface VenueWeeklyHeroUi {
   tocLabel: string;
@@ -63,6 +71,7 @@ export interface VenueWeeklyHeroCard {
   href: string;
   whatsappHref: string;
   isSpecialDate: boolean;
+  endMs?: number;
 }
 
 export interface WinterPartnerChip {
@@ -845,6 +854,7 @@ export function resolveVenueWeeklyHeroSchedule(
   const currentMonth = Number(todayRomeKey.slice(5, 7));
   const isWinterSeason = currentMonth < 5 || currentMonth > 9;
 
+  const nowMs = Date.now();
   // Aria Club Milan winter closure rule (Oct-Apr): show seasonal notice + confirmed special events + open partner clubs
   if (venue.id === 'v-aria' && isWinterSeason) {
     const winterPartners: WinterPartnerChip[] = [
@@ -856,7 +866,7 @@ export function resolveVenueWeeklyHeroSchedule(
     ];
     const specialCards: VenueWeeklyHeroCard[] = [];
     const capEv = getCapodannoEventForClub('aria-club-milano', venue.localizedContent.name.en);
-    if (capEv && !capEv.closedForNye) {
+    if (capEv && !capEv.closedForNye && !capEv.soldOutForNye && isFutureOrLiveEvent(CAPODANNO_2027_WINDOW, nowMs)) {
       const capHref = capodannoEventPath(capEv.slug, locCode);
       const dayLabel = formatDayShortLabel('2026-12-31', locCode);
       specialCards.push({
@@ -873,6 +883,7 @@ export function resolveVenueWeeklyHeroSchedule(
         href: capHref,
         whatsappHref: getConciergeBookingUrl(locCode, `${vName} Capodanno 2027`, sourcePageUrl || capHref),
         isSpecialDate: true,
+        endMs: computeEventEffectiveEndMs(CAPODANNO_2027_WINDOW),
       });
     }
     return {
@@ -884,18 +895,16 @@ export function resolveVenueWeeklyHeroSchedule(
   }
 
   const cards: VenueWeeklyHeroCard[] = [];
+  const isSuperG = venue.id.startsWith('v-super-g-');
 
-  // Match all dated OCTOBER_EVENTS for this venue
+  // Match all future dated OCTOBER_EVENTS strictly for this venue (no cross-city / cross-resort leaks)
   const matchedOctober = OCTOBER_EVENTS.filter((ev) => {
     if (ev.excluded) return false;
     if (ev.id === '251019' || ev.id === '249216' || ev.id === '249217') return false;
-    if (ev.venue.id === venue.id) return true;
-    if (venue.id === 'v-apollo' && ev.venue.id === 'apollo') return true;
-    if (venue.id === 'v-55milano' && ev.venue.id === 'v-55') return true;
-    const evVenueLower = ev.venue.name.toLowerCase();
-    const cleanV = venueNameLower.replace(/\s+milano?$/i, '').trim();
-    const cleanEv = evVenueLower.replace(/\s+milano?$/i, '').trim();
-    return cleanV.length >= 5 && cleanEv.length >= 5 && (evVenueLower === venueNameLower || evVenueLower.includes(cleanV));
+    if (venue.id === 'v-justme' && ev.id === '249169') return false;
+    if (ev.admissionStatus === 'sold_out' && !isSuperG) return false;
+    if (!matchesVenueStrict(ev.venue.id, ev.venue.name, venue)) return false;
+    return isFutureOrLiveEvent({ startISO: ev.startISO, endISO: ev.endISO }, nowMs);
   }).sort((a, b) => a.startISO.localeCompare(b.startISO));
 
   // Match weeklyEvents in lib/eventsConfig.ts
@@ -917,50 +926,8 @@ export function resolveVenueWeeklyHeroSchedule(
     const badgePrefix = offset === 0 ? `${ui.tonightBadge} · ${shortDay}` : shortDay;
     let addedDatedForDay = false;
 
-    // 1a. Special standalone JustMe / Voya / Pineta (Axel Check&Love) dates on this exact dayKey
-    if (venue.id === 'v-justme' && dayKey === '2026-11-26') {
-      const tgHref = thanksgivingJustMePath(locCode);
-      cards.push({
-        id: 'hero-thanksgiving-justme-2026',
-        dayKey,
-        dayOffset: offset,
-        dayPillLabel: shortDay,
-        badgeLabel: badgePrefix,
-        title: 'Thanksgiving 2026 & Vida Loca · American Royal Buffet',
-        timeLabel: '19:30 - 05:00',
-        priceLabel: '€15',
-        genres: ['House', 'Hip-Hop', 'Reggaeton'],
-        imageSrc: toCardPoster4x5(THANKSGIVING_JUSTME_POSTER_SRC),
-        href: tgHref,
-        whatsappHref: getConciergeBookingUrl(locCode, 'Thanksgiving JustMe Milano (26 Nov)', sourcePageUrl || tgHref),
-        isSpecialDate: true,
-      });
-      addedDatedForDay = true;
-    }
-
-    if (venue.id === 'v-justme' && dayKey === '2026-11-27') {
-      const cspHref = partenopeaJustMePath(locCode);
-      cards.push({
-        id: 'hero-partenopea-justme-2026',
-        dayKey,
-        dayOffset: offset,
-        dayPillLabel: shortDay,
-        badgeLabel: badgePrefix,
-        title: locCode === 'it'
-          ? 'CSP · Cena Spettacolo Partenopea (Pineta Napoli)'
-          : 'CSP · Neapolitan Dinner Show & Party (Pineta Napoli)',
-        timeLabel: '19:30 - 05:00',
-        priceLabel: '€20 - €70',
-        genres: ['Live Show', 'House', 'Commercial'],
-        imageSrc: toCardPoster4x5(PARTENOPEA_JUSTME_POSTER_SRC),
-        href: cspHref,
-        whatsappHref: getConciergeBookingUrl(locCode, 'Cena Spettacolo Partenopea JustMe (27 Nov)', sourcePageUrl || cspHref),
-        isSpecialDate: true,
-      });
-      addedDatedForDay = true;
-    }
-
-    if (venue.id === 'v-justme' && dayKey === '2027-01-13') {
+    // 1a. Special standalone JustMe / Voya / Pineta & Zangola (Axel Group) dates on this exact dayKey
+    if (venue.id === 'v-justme' && dayKey === '2027-01-13' && isFutureOrLiveEvent(ORTHODOX_NYE_2027_WINDOW, nowMs)) {
       const orthHref = orthodoxNyeJustMePath(locCode);
       const orthBanner = getJustMeOrthodoxRelatedBanner(locCode);
       cards.push({
@@ -977,11 +944,12 @@ export function resolveVenueWeeklyHeroSchedule(
         href: orthHref,
         whatsappHref: getConciergeBookingUrl(locCode, 'Orthodox NYE JustMe Milano (13 Jan)', sourcePageUrl || orthHref),
         isSpecialDate: true,
+        endMs: computeEventEffectiveEndMs(ORTHODOX_NYE_2027_WINDOW),
       });
       addedDatedForDay = true;
     }
 
-    if (venue.id === 'v-voya' && dayKey === '2026-12-25') {
+    if (venue.id === 'v-voya' && dayKey === '2026-12-25' && isFutureOrLiveEvent(CHRISTMAS_VOYA_2026_WINDOW, nowMs)) {
       const xmasHref = christmasVoyaPath(locCode);
       cards.push({
         id: 'hero-xmas-voya-2026',
@@ -999,40 +967,52 @@ export function resolveVenueWeeklyHeroSchedule(
         href: xmasHref,
         whatsappHref: getConciergeBookingUrl(locCode, 'Voya Rooftop Natale 25 Dicembre', sourcePageUrl || xmasHref),
         isSpecialDate: true,
+        endMs: computeEventEffectiveEndMs(CHRISTMAS_VOYA_2026_WINDOW),
       });
       addedDatedForDay = true;
     }
 
-    if (venue.id === 'v-pineta') {
+    if (venue.id === 'v-pineta' || venue.id === 'v-zangola-campiglio') {
+      const targetAxelType = venue.id === 'v-pineta' ? 'pineta' : 'zangola';
       for (const axEv of AXEL_GROUP_DATED_EVENTS) {
-        if (axEv.venueType === 'pineta' && axEv.ymd === dayKey) {
+        if (
+          axEv.venueType === targetAxelType &&
+          axEv.ymd === dayKey &&
+          dayKey !== '2026-12-31' &&
+          isFutureOrLiveEvent({ startISO: axEv.startISO, endISO: axEv.endISO }, nowMs)
+        ) {
           const slugs35 = axelGroupEventAllSlugs35(axEv.id);
           const slugLoc = slugs35[locCode] || slugs35.en;
           const axHref = `${lp}/${getLocalizedDir35('events', locCode)}/${slugLoc}`;
+          const axTitle =
+            targetAxelType === 'pineta'
+              ? locCode === 'it'
+                ? 'Check&Love · Aperitivo, Cena Cantata & Serata Club'
+                : 'Check&Love · Interactive Dinner Show & Club Night'
+              : `${axEv.seriesName} · ${axEv.performer}`;
           cards.push({
             id: `hero-axel-${axEv.id}`,
             dayKey,
             dayOffset: offset,
             dayPillLabel: shortDay,
             badgeLabel: badgePrefix,
-            title: locCode === 'it'
-              ? 'Check&Love · Aperitivo, Cena Cantata & Serata Club'
-              : 'Check&Love · Interactive Dinner Show & Club Night',
+            title: axTitle.replace(/[\u2014\u2013]/g, ' - '),
             timeLabel: axEv.hours,
-            priceLabel: `€${axEv.entryEur}`,
+            priceLabel: `€${axEv.entryEur > 0 ? axEv.entryEur : axEv.vipEur}`,
             genres: axEv.genres.slice(0, 3),
             imageSrc: toCardPoster4x5(axEv.card4x5Src || axEv.posterSrc),
             href: axHref,
-            whatsappHref: getConciergeBookingUrl(locCode, `Check&Love Pineta Milano (${dayKey})`, sourcePageUrl || axHref),
+            whatsappHref: getConciergeBookingUrl(locCode, `${axTitle} (${dayKey})`, sourcePageUrl || axHref),
             isSpecialDate: true,
+            endMs: computeEventEffectiveEndMs({ startISO: axEv.startISO, endISO: axEv.endISO }),
           });
           addedDatedForDay = true;
         }
       }
     }
 
-    // 1b. Capodanno Dec 31 if within the 7-day rolling window
-    if (dayKey === '2026-12-31') {
+    // 1b. Capodanno Dec 31 if within the 7-day rolling window and still active
+    if (dayKey === '2026-12-31' && isFutureOrLiveEvent(CAPODANNO_2027_WINDOW, nowMs)) {
       const capEv = getCapodannoEventForClub(venue.slugs.en, venue.localizedContent.name.en);
       if (capEv && !capEv.closedForNye && !capEv.soldOutForNye) {
         const capHref = capodannoEventPath(capEv.slug, locCode);
@@ -1050,6 +1030,7 @@ export function resolveVenueWeeklyHeroSchedule(
           href: capHref,
           whatsappHref: getConciergeBookingUrl(locCode, `${vName} Capodanno 2027`, sourcePageUrl || capHref),
           isSpecialDate: true,
+          endMs: computeEventEffectiveEndMs(CAPODANNO_2027_WINDOW),
         });
         addedDatedForDay = true;
       }
@@ -1086,6 +1067,7 @@ export function resolveVenueWeeklyHeroSchedule(
         href: cardHref,
         whatsappHref: getConciergeBookingUrl(locCode, `${ev.officialName || vName} (${vName} ${dayKey})`, sourcePageUrl || cardHref),
         isSpecialDate: true,
+        endMs: computeEventEffectiveEndMs({ startISO: ev.startISO, endISO: ev.endISO }),
       });
       addedDatedForDay = true;
     }
@@ -1114,6 +1096,7 @@ export function resolveVenueWeeklyHeroSchedule(
           href: evHref,
           whatsappHref: getConciergeBookingUrl(locCode, `${s.venueName} (${dayKey})`, sourcePageUrl || evHref),
           isSpecialDate: s.kind === 'dated',
+          endMs: computeEventEffectiveEndMs({ startISO: win.startISO, endISO: win.endISO }),
         });
         if (s.kind === 'dated') addedDatedForDay = true;
       }
@@ -1123,8 +1106,10 @@ export function resolveVenueWeeklyHeroSchedule(
     if (!addedDatedForDay) {
       const dayWeeklies = matchedWeekly.filter((w) => w.dayOfWeek === dow);
       for (const w of dayWeeklies) {
-        const weeklyHref = toHref(`/events/${w.clubSlug}-${w.day}-${w.eventSlug}`);
         const startHour = w.pricing.aperitif ? '19:30' : '23:00';
+        const occStartISO = `${dayKey}T${startHour}:00`;
+        if (!isFutureOrLiveEvent({ startISO: occStartISO }, nowMs)) continue;
+        const weeklyHref = toHref(`/events/${w.clubSlug}-${w.day}-${w.eventSlug}`);
         const rawPrice = w.pricing.club || w.pricing.aperitif || ui.uponRequest;
         const numMatch = rawPrice.match(/€\s*\d+|\d+\s*€/);
         const compactPrice = numMatch
@@ -1144,6 +1129,7 @@ export function resolveVenueWeeklyHeroSchedule(
           href: weeklyHref,
           whatsappHref: getConciergeBookingUrl(locCode, `${w.name} · ${vName} (${dayKey})`, sourcePageUrl || weeklyHref),
           isSpecialDate: false,
+          endMs: computeEventEffectiveEndMs({ startISO: occStartISO }),
         });
       }
     }
@@ -1152,7 +1138,7 @@ export function resolveVenueWeeklyHeroSchedule(
   // Defensive fallback: if a club only has future special dates >7 days ahead (e.g. Gate / Fabrique concert hall week gap),
   // surface its next confirmed dated events so the weekly schedule strip is never empty.
   if (cards.length === 0 && matchedOctober.length > 0) {
-    for (const ev of matchedOctober.filter((e) => e.startISO.slice(0, 10) >= todayRomeKey).slice(0, 6)) {
+    for (const ev of matchedOctober.slice(0, 6)) {
       const dKey = ev.startISO.slice(0, 10);
       const shortDay = formatDayShortLabel(dKey, locCode);
       const slug = getOctoberEventSlug(ev);
@@ -1175,6 +1161,7 @@ export function resolveVenueWeeklyHeroSchedule(
         href: cardHref,
         whatsappHref: getConciergeBookingUrl(locCode, `${ev.officialName || vName} (${dKey})`, sourcePageUrl || cardHref),
         isSpecialDate: true,
+        endMs: computeEventEffectiveEndMs({ startISO: ev.startISO, endISO: ev.endISO }),
       });
     }
   }

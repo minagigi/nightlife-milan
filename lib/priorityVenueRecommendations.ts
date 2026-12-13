@@ -5,6 +5,7 @@ import { getLocalizedText } from './seo';
 import { formatEventPresentationLabels, type EventPresentationLabels } from './i18n/eventPresentationLabels';
 import { isEnabledLocale } from './i18n/locales';
 import { getVenueById } from './data';
+import { isFutureOrLiveEvent } from './futureEventCutoff';
 import {
   getJustSingingRainContent,
   isJustSingingRainActive,
@@ -35,11 +36,18 @@ const recommendationCache = new Map<string, PriorityRecommendationPresentation[]
 
 export function getTopPriorityVenueRecommendations(locale: string, limit = 6): PriorityRecommendationPresentation[] {
   if (!isEnabledLocale(locale)) return [];
+  const nowMs = Date.now();
+  const ttlBucket = Math.floor(nowMs / 300_000);
   const rainActive = isJustSingingRainActive();
   const todayKey = romeDayKeyOffset(0);
-  const cacheKey = `${locale}|${rainActive ? 'rain1' : 'rain0'}|${todayKey}`;
+  const cacheKey = `${locale}|${rainActive ? 'rain1' : 'rain0'}|${todayKey}|${ttlBucket}`;
+  if (recommendationCache.size > 140) recommendationCache.clear();
   const cached = recommendationCache.get(cacheKey);
-  if (cached) return cached.slice(0, limit);
+  if (cached) {
+    return cached
+      .filter((ev) => isFutureOrLiveEvent({ startISO: ev.dateISO, endISO: ev.endDateISO }, nowMs))
+      .slice(0, limit);
+  }
 
   const out: PriorityRecommendationPresentation[] = [];
   const seenVenues = new Set<string>();

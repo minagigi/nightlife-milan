@@ -34,11 +34,13 @@ import PublicPlaceVenuePage from '@/components/PublicPlaceVenuePage';
 import { getPublicPlaceCopy35 } from '@/lib/i18n/publicPlace35';
 import { getTocHeading35, getTocLabel35 } from '@/lib/i18n/contextualSilo35';
 import TasteMotionLayer from '@/components/TasteMotionLayer';
+import VenueAllFutureEventsGallery from '@/components/VenueAllFutureEventsGallery';
 import VenueEventsAutoCarousel from '@/components/VenueEventsAutoCarousel';
 import VenueWeeklyHeroCarousel from '@/components/VenueWeeklyHeroCarousel';
-import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import EventVenueMap from '@/components/EventVenueMap';
 import { getEventVenueCopy } from '@/lib/i18n/eventVenueCopy';
+import { getVenueFutureGalleryCopy35 } from '@/lib/i18n/venueFutureGalleryCopy35';
+import { getAllFutureAvailableVenueEvents } from '@/lib/venueAllFutureEvents';
 import { getVenueWeeklyHeroUi35, resolveVenueWeeklyHeroSchedule } from '@/lib/venueWeeklyHero35';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { getVenueCardPhoto4x5, getZoneCardPhoto4x5, getGuideCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
@@ -1674,15 +1676,13 @@ export default async function ClubPage({ params }: Props) {
   const servicesTags = venue.tags || [venue.category];
   
   const lp = localePrefix(locale);
-  const venueEvents = getEventDiscoveryItems(await getAllCalendarEvents(), locale)
-    .filter((item) => item.event.venueId === venue.id && !item.event.id.startsWith('weekly-'))
-    .map((item) => item.event);
-  const futureVenueEvents = venueEvents
-    .filter((e) => isUpcomingRome(e.dateISO))
-    .sort((a, b) => new Date(a.dateISO).getTime() - new Date(b.dateISO).getTime());
-  const pastVenueEvents = venueEvents
-    .filter((e) => !isUpcomingRome(e.dateISO))
-    .sort((a, b) => new Date(b.dateISO).getTime() - new Date(a.dateISO).getTime());
+  const allFutureVenueEvents = getAllFutureAvailableVenueEvents(
+    venue,
+    locale,
+    Date.now(),
+    canonicalClubUrl,
+  );
+  const futureGalleryCopy = getVenueFutureGalleryCopy35(locale);
   const hasMapUrl = venue.coordinates?.latitude
     ? `https://www.google.com/maps/search/?api=1&query=${venue.coordinates.latitude},${venue.coordinates.longitude}`
     : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${name} ${venue.address.streetAddress} ${localityDisplay}`)}`;
@@ -1802,12 +1802,38 @@ export default async function ClubPage({ params }: Props) {
       }
     : null;
 
-  const venueEventsLd = futureVenueEvents.length > 0
-    ? generateEventListSchema(
-        futureVenueEvents.map((event) => ({ event, venue })),
-        locale,
-        `${tr(locale, 'Upcoming Events at', 'Prossimi Eventi da')} ${name}`,
-      )
+  const venueEventsLd = allFutureVenueEvents.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: futureGalleryCopy.headingTemplate.replace('{venue}', name),
+        numberOfItems: allFutureVenueEvents.length,
+        itemListElement: allFutureVenueEvents.slice(0, 50).map((ev, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          item: {
+            '@type': 'Event',
+            name: ev.title,
+            startDate: ev.startISO,
+            ...(ev.endISO ? { endDate: ev.endISO } : {}),
+            url: `${baseUrl}${ev.href}`,
+            image: `${baseUrl}${ev.imageSrc}`,
+            eventStatus: 'https://schema.org/EventScheduled',
+            eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+            location: {
+              '@type': 'Place',
+              name: canonicalBrandName,
+              address: {
+                '@type': 'PostalAddress',
+                streetAddress: venue.address.streetAddress,
+                addressLocality: localityDisplay,
+                postalCode: venue.address.postalCode,
+                addressCountry: venue.address.addressCountry || 'IT',
+              },
+            },
+          },
+        })),
+      }
     : null;
 
   const weeklyHeroUi = getVenueWeeklyHeroUi35(locCode);
@@ -1949,6 +1975,11 @@ export default async function ClubPage({ params }: Props) {
           <a href="#serate-settimana-locale" className="px-4 py-2 bg-[#25D366] text-[#050505] hover:bg-[#2EE472] transition-colors">
             {weeklyHeroUi.tocLabel}
           </a>
+          {allFutureVenueEvents.length > 0 && (
+            <a href="#galleria-eventi-futuri-locale" className="px-4 py-2 bg-[#050505] text-[#25D366] hover:bg-[#1F1C18] transition-colors">
+              {futureGalleryCopy.tocLabel}
+            </a>
+          )}
           {venue.id === 'v-philipps' && (
             <a href="#menu-ristorante-philipps" className="px-4 py-2 bg-[#050505] text-[#D4AF6A] hover:bg-[#1F1C18] transition-colors">
               {getPhilippsMenuUi35(locale).tocLabel}
@@ -2222,92 +2253,6 @@ export default async function ClubPage({ params }: Props) {
             </div>
           )}
 
-          {/* Upcoming Events at this venue */}
-          {futureVenueEvents.length > 0 && (
-            <section className="min-w-0">
-              <h2 className="text-2xl font-serif font-bold text-white mb-6 flex items-center gap-3" data-taste-reveal>
-                <Calendar className="w-6 h-6 text-champagne" />
-                {tr(locale, 'Upcoming Events at', 'Prossimi Eventi da')} {name}
-              </h2>
-              <HumanEventCarousel locale={locale}>
-                {futureVenueEvents.map((ev) => {
-                  const evTitle = getLocalizedText(ev.localizedContent.title, locale).replace(/[\u2014–]/g, ' - ');
-                  const evSlug = getLocalizedText(ev.localizedContent.slug, locale);
-                  const dateStr = new Intl.DateTimeFormat(locale, {
-                    weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Europe/Rome',
-                  }).format(new Date(ev.dateISO));
-                  const timeStr = new Intl.DateTimeFormat(locale, {
-                    hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Rome',
-                  }).format(new Date(ev.dateISO));
-                  const fallbackPoster = weeklyHeroSchedule.cards[0]?.imageSrc || '/images/events/cards-4x5/flagship-weekly/justme-weekly.webp';
-                  const evPoster = toCardPoster4x5(ev.image && !ev.image.startsWith('/images/venues/') ? ev.image : fallbackPoster);
-                  return (
-                    <Link
-                      key={ev.id}
-                      href={`${lp}/events/${evSlug}`}
-                      className="flex flex-col justify-between border border-[#F6F1E7]/14 bg-[#0B0A09] hover:border-[#EAE3D5]/45 transition-colors group min-w-0 overflow-hidden"
-                    >
-                      <div>
-                        <div data-no-lightbox="true" className="relative aspect-[4/5] w-full overflow-hidden bg-[#050505] border-b border-[#F6F1E7]/12">
-                          <Image
-                            src={evPoster}
-                            alt={`${evTitle} - ${name}`}
-                            width={1080}
-                            height={1350}
-                            sizes="(max-width: 768px) 78vw, 340px"
-                            quality={92}
-                            className="h-full w-full object-cover"
-                          />
-                          <span className="absolute top-3 left-3 bg-[#050505]/92 border border-[#F6F1E7]/25 px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#EAE3D5]">
-                            {dateStr} · {timeStr}
-                          </span>
-                        </div>
-                        <div className="p-4">
-                          <h3 className="font-serif text-lg font-bold text-[#F6F1E7] group-hover:text-[#25D366] transition-colors line-clamp-2">
-                            {evTitle}
-                          </h3>
-                        </div>
-                      </div>
-                      <div className="px-4 pb-4 pt-2 border-t border-[#F6F1E7]/10 flex items-center justify-between font-mono text-xs font-semibold uppercase tracking-wider text-[#EAE3D5]">
-                        <span>{weeklyHeroUi.openEventSheetCta}</span>
-                        <span aria-hidden="true">→</span>
-                      </div>
-                    </Link>
-                  );
-                })}
-              </HumanEventCarousel>
-            </section>
-          )}
-
-          {/* Past Events at this venue */}
-          {pastVenueEvents.length > 0 && (
-            <section className="min-w-0">
-              <h2 className="text-2xl font-serif font-bold text-white/60 mb-6 flex items-center gap-3" data-taste-reveal>
-                <Clock className="w-6 h-6 text-white/40" />
-                {tr(locale, 'Past Events at', 'Eventi Passati da')} {name}
-              </h2>
-              <div className="space-y-2" data-taste-stagger>
-                {pastVenueEvents.slice(0, 12).map((ev) => {
-                  const evTitle = getLocalizedText(ev.localizedContent.title, locale).replace(/[\u2014–]/g, ' - ');
-                  const evSlug = getLocalizedText(ev.localizedContent.slug, locale);
-                  const dateStr = new Intl.DateTimeFormat(locale, {
-                    day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Europe/Rome',
-                  }).format(new Date(ev.dateISO));
-                  return (
-                    <Link
-                      key={ev.id}
-                      href={`${lp}/events/${evSlug}`}
-                      className="flex items-center justify-between gap-3 py-2.5 px-4 bg-[#0B0A09] hover:bg-[#141311] transition-colors group min-w-0 overflow-hidden"
-                    >
-                      <span className="text-[#C2B9AA] text-sm truncate group-hover:text-[#F6F1E7] transition-colors min-w-0 flex-1 block">{evTitle}</span>
-                      <span className="text-[#C2B9AA] text-[13px] tabular-nums shrink-0">{dateStr}</span>
-                    </Link>
-                  );
-                })}
-              </div>
-            </section>
-          )}
-
           {/* TheTimeline (3 Acts — Unboxed Couture Noir Time-Ledger) */}
           {c?.acts && (
             <section className="min-w-0">
@@ -2351,6 +2296,14 @@ export default async function ClubPage({ params }: Props) {
               </div>
             </section>
           )}
+
+          {/* Complete Future Scheduled Events Gallery for this Venue (adjacent to Venue Photo Gallery) */}
+          <VenueAllFutureEventsGallery
+            venueName={name}
+            locale={locale}
+            copy={futureGalleryCopy}
+            events={allFutureVenueEvents}
+          />
 
           {/* Venue Gallery & More Info */}
           <section className="min-w-0">
