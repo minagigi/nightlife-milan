@@ -1034,6 +1034,38 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Private Event & Nightlife Concierge Mailand · VIP-Tische', shortName: 'Private Concierge Mailand', zone: 'Head of Concierge Luis · Restaurants, VIP-Tische & Chauffeure' },
     pt: { name: 'Concierge Privado de Eventos, Restaurantes e Mesas VIP Milão', shortName: 'Concierge Privado Milão', zone: 'Head of Concierge Luis · Restaurantes, Mesas VIP e Motoristas' },
   },
+  'g-182': {
+    en: { name: 'Pavia, Cremona, Lodi & Franciacorta NYE 2027 · Galas', shortName: 'Pavia, Cremona, Lodi & Franc', zone: 'Le Rotonde · Number One · Franciacorta · Castles' },
+    it: { name: 'Capodanno Pavia, Cremona, Lodi & Franciacorta 2027', shortName: 'Capodanno Pavia, Cremona, Lo', zone: 'Le Rotonde · Number One · Franciacorta · Castles' },
+    es: { name: 'Capodanno Pavia, Cremona, Lodi & Franciacorta 2027', shortName: 'Capodanno Pavia, Cremona, Lo', zone: 'Le Rotonde · Number One · Franciacorta · Castles' },
+    fr: { name: 'Pavia, Cremona, Lodi & Franciacorta NYE 2027 · Galas', shortName: 'Pavia, Cremona, Lodi & Franc', zone: 'Le Rotonde · Number One · Franciacorta · Castles' },
+    de: { name: 'Pavia, Cremona, Lodi & Franciacorta NYE 2027 · Galas', shortName: 'Pavia, Cremona, Lodi & Franc', zone: 'Le Rotonde · Number One · Franciacorta · Castles' },
+    pt: { name: 'Capodanno Pavia, Cremona, Lodi & Franciacorta 2027', shortName: 'Capodanno Pavia, Cremona, Lo', zone: 'Le Rotonde · Number One · Franciacorta · Castles' },
+  },
+  'g-183': {
+    en: { name: 'Agriturismo, Farmhouses & Hotel+Dinner Packages 2027', shortName: 'Agriturismo, Farmhouses & Ho', zone: 'Dolce Luna 118 · Corten 90 · Sheraton/Melia 149-270' },
+    it: { name: 'Capodanno Agriturismo, Cascina & Hotel + Camera 2027', shortName: 'Capodanno Agriturismo, Casci', zone: 'Dolce Luna 118 · Corten 90 · Sheraton/Melia 149-270' },
+    es: { name: 'Capodanno Agriturismo, Cascina & Hotel + Camera 2027', shortName: 'Capodanno Agriturismo, Casci', zone: 'Dolce Luna 118 · Corten 90 · Sheraton/Melia 149-270' },
+    fr: { name: 'Agriturismo, Farmhouses & Hotel+Dinner Packages 2027', shortName: 'Agriturismo, Farmhouses & Ho', zone: 'Dolce Luna 118 · Corten 90 · Sheraton/Melia 149-270' },
+    de: { name: 'Agriturismo, Farmhouses & Hotel+Dinner Packages 2027', shortName: 'Agriturismo, Farmhouses & Ho', zone: 'Dolce Luna 118 · Corten 90 · Sheraton/Melia 149-270' },
+    pt: { name: 'Capodanno Agriturismo, Cascina & Hotel + Camera 2027', shortName: 'Capodanno Agriturismo, Casci', zone: 'Dolce Luna 118 · Corten 90 · Sheraton/Melia 149-270' },
+  },
+  'g-184': {
+    en: { name: 'Navigli, Darsena & Tortona NYE 2027 · Dinners & Clubs', shortName: 'Navigli, Darsena & Tortona N', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
+    it: { name: 'Capodanno Navigli, Darsena & Tortona Milano 2027', shortName: 'Capodanno Navigli, Darsena &', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
+    es: { name: 'Capodanno Navigli, Darsena & Tortona Milano 2027', shortName: 'Capodanno Navigli, Darsena &', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
+    fr: { name: 'Navigli, Darsena & Tortona NYE 2027 · Dinners & Clubs', shortName: 'Navigli, Darsena & Tortona N', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
+    de: { name: 'Navigli, Darsena & Tortona NYE 2027 · Dinners & Clubs', shortName: 'Navigli, Darsena & Tortona N', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
+    pt: { name: 'Capodanno Navigli, Darsena & Tortona Milano 2027', shortName: 'Capodanno Navigli, Darsena &', zone: 'Bobino 120/35 · Bischeri 140 · TOM · Magazzini · SuperClub' },
+  },
+  'g-185': {
+    en: { name: 'Latin, Reggaeton & Hip-Hop NYE Milan 2027 · Clubs', shortName: 'Latin, Reggaeton & Hip-Hop N', zone: 'PERREO XL @ Gate · The Club · Hollywood · Ahynama' },
+    it: { name: 'Capodanno Latino, Reggaeton & Hip-Hop Milano 2027', shortName: 'Capodanno Latino, Reggaeton ', zone: 'PERREO XL @ Gate · The Club · Hollywood · Ahynama' },
+    es: { name: 'Capodanno Latino, Reggaeton & Hip-Hop Milano 2027', shortName: 'Capodanno Latino, Reggaeton ', zone: 'PERREO XL @ Gate · The Club · Hollywood · Ahynama' },
+    fr: { name: 'Latin, Reggaeton & Hip-Hop NYE Milan 2027 · Clubs', shortName: 'Latin, Reggaeton & Hip-Hop N', zone: 'PERREO XL @ Gate · The Club · Hollywood · Ahynama' },
+    de: { name: 'Latin, Reggaeton & Hip-Hop NYE Milan 2027 · Clubs', shortName: 'Latin, Reggaeton & Hip-Hop N', zone: 'PERREO XL @ Gate · The Club · Hollywood · Ahynama' },
+    pt: { name: 'Capodanno Latino, Reggaeton & Hip-Hop Milano 2027', shortName: 'Capodanno Latino, Reggaeton ', zone: 'PERREO XL @ Gate · The Club · Hollywood · Ahynama' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {

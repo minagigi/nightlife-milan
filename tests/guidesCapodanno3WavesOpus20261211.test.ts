@@ -16,10 +16,11 @@ import { clearOpusWaveRenderCache } from '../lib/guidesOpusWaveCommon20261211';
 const NEW_12_IDS = [
   'g-174', 'g-175', 'g-176', 'g-177',
   'g-178', 'g-179', 'g-180', 'g-181',
+  'g-182', 'g-183', 'g-184', 'g-185',
 ] as const;
 
 const TAKEDOWN_RE = /Gattopardo|Dazi\s+Milano|Terrazza\s+Duomo\s*21|MA\.RE|Teatro\s+Lirico|Giorgio\s+Gaber|Teatro\s+Nazionale|Stage\s+Entertainment|Roberto\s+Cavalli|\bStripe\b|\bXceed\b|\+\s*20%/i;
-const BONIFICO_RE = /\b(?:bonifico|bonifici|virement|überweisung|ueberweisung|transferencia\s+bancaria|bank\s+transfer|wire\s+transfer|iban)\b/i;
+const BONIFICO_RE = /(?<![\p{L}\p{N}])(?:bonifico|bonifici|virement|überweisung|ueberweisung|transferencia\s+bancaria|bank\s+transfer|wire\s+transfer|iban)(?![\p{L}\p{N}])/iu;
 
 function stripHtml(html: string): string {
   return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
@@ -43,8 +44,8 @@ test('20th Capodanno category capodanno-single-over-40-50-milano is wired across
   }
 });
 
-test('All 8 new guides (g-174..g-181) render 35 native locales with 6 sections, 18 H3s, 3 tables, 6 FAQs, zero bonifico/takedowns, and zero Gate 16c <p> >= 320 collisions', () => {
-  assert.equal(mockGuides.length, 182);
+test('All 12 new guides (g-174..g-185) render 35 native locales with 6 sections, 18 H3s, 3 tables, 6 FAQs, zero bonifico/takedowns, and zero Gate 16c <p> >= 320 collisions', () => {
+  assert.equal(mockGuides.length, 186);
   const byId = new Map(mockGuides.map((g) => [g.id, g]));
   for (const id of NEW_12_IDS) {
     assert.ok(byId.has(id), `Missing guide ${id}`);

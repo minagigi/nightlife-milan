@@ -142,6 +142,10 @@ const NYE_VERTICAL_GUIDE_IDS: ReadonlySet<string> = new Set([
   'g-179',
   'g-180',
   'g-181',
+  'g-182',
+  'g-183',
+  'g-184',
+  'g-185',
 ]);
 
 function resolvePrimaryVenueForGuide(guideId: string): Venue | undefined {

@@ -201,6 +201,10 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-180': '/images/seo-events/master/chalet-dei-rododendri-bormio-01.webp',
   'g-181': '/images/seo-events/master/fiftyfive-milano-dj-01.webp',
   'g-186': '/images/guides-editorial/voya-rooftop-20f.webp',
+  'g-182': '/images/venues/editorial/le-rotonde-garlasco-card.webp',
+  'g-183': '/images/seo-events/master/agriturismo-dolce-luna-milano-01.webp',
+  'g-184': '/images/seo-events/master/bobino-milano-live-01.webp',
+  'g-185': '/images/seo-events/master/gate-milano.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -520,6 +524,30 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/guides-editorial/pineta-dancefloor.webp',
     '/images/guides-editorial/repvblic-club.webp',
     '/images/guides-editorial/fiftyfive-loft.webp',
+  ],
+  'g-182': [
+    '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp',
+    '/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp',
+    '/images/seo-events/master/castello-sforzesco-milano-01.webp',
+    '/images/seo-events/master/castello-sforzesco-milano-02.webp',
+  ],
+  'g-183': [
+    '/images/seo-events/master/agriturismo-dolce-luna-milano-02.webp',
+    '/images/seo-events/master/agriturismo-dolce-luna-milano-03.webp',
+    '/images/seo-events/master/agriturismo-dolce-luna-milano-04.webp',
+    '/images/seo-events/master/agriturismo-dolce-luna-milano-05.webp',
+  ],
+  'g-184': [
+    '/images/seo-events/master/bobino-milano-cena-01.webp',
+    '/images/seo-events/master/bobino-milano-party-01.webp',
+    '/images/seo-events/master/bobino-milano.webp',
+    '/images/guides-editorial/apollo-navigli.webp',
+  ],
+  'g-185': [
+    '/images/seo-events/master/gate-s06-door-policy-dress.webp',
+    '/images/seo-events/master/gate-s07-getting-there-exterior.webp',
+    '/images/seo-events/master/gate-s09-cta-climax-booking.webp',
+    '/images/guides-editorial/gate-neon.webp',
   ],
 };
 

@@ -27,6 +27,7 @@ import { getGsc20261209S1DisplayHeadline } from './guidesGscBatch20261209S1';
 import { getGsc20261211PersonasDisplayHeadline } from './guidesGscBatch20261211Personas';
 import { getGsc20261211Wave1SingleDisplayHeadline } from './guidesGscBatch20261211Wave1Single';
 import { getGsc20261211Wave2DestDisplayHeadline } from './guidesGscBatch20261211Wave2Dest';
+import { getGsc20261211Wave3ProvDisplayHeadline } from './guidesGscBatch20261211Wave3Prov';
 import { getPrivateConciergeLuisDisplayHeadline } from './guidePrivateConciergeLuis20261213';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
@@ -325,7 +326,7 @@ export function getEditorialDisplayHeadline(
   if (privateConciergeLuis) {
     return clampConciseHeadline(privateConciergeLuis);
   }
-  const gsc20261211opus = getGsc20261211Wave1SingleDisplayHeadline(guideId, locale) || getGsc20261211Wave2DestDisplayHeadline(guideId, locale);
+  const gsc20261211opus = getGsc20261211Wave1SingleDisplayHeadline(guideId, locale) || getGsc20261211Wave2DestDisplayHeadline(guideId, locale) || getGsc20261211Wave3ProvDisplayHeadline(guideId, locale);
   if (gsc20261211opus) {
     return clampConciseHeadline(gsc20261211opus);
   }
@@ -843,6 +844,40 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/capodanno-aprica-www-flow-02.webp": "fffe1e08eccc4e86",
   "/images/seo-events/master/capodanno-aprica-www-flow-03.webp": "f9f9f9a97e2e0f4f",
   "/images/seo-events/master/capodanno-aprica-www-flow-04.webp": "8c8041c185cdcd93",
+  "/images/venues/editorial/le-rotonde-garlasco-card.webp": "01e0e6f657c6d4d4",
+  "/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp": "6a6a6a6e6a6a6a33",
+  "/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp": "5555551515555531",
+  "/images/seo-events/master/castello-sforzesco-milano-01.webp": "0f0e0e8e0e372302",
+  "/images/seo-events/master/castello-sforzesco-milano-02.webp": "c0c0e0e6e0d8940c",
+  "/images/seo-events/master/castello-sforzesco-milano-03.webp": "0020216187012131",
+  "/images/seo-events/master/castello-sforzesco-milano-04.webp": "0e0f0d0f0f8e8f47",
+  "/images/seo-events/master/castello-sforzesco-milano-05.webp": "73694d0f4e0c0f0f",
+  "/images/venues/editorial/castello-sforzesco-milano-card.webp": "0c0e0f0f8f8f1771",
+  "/images/seo-events/master/agriturismo-dolce-luna-milano-01.webp": "26d6454c69a99101",
+  "/images/seo-events/master/agriturismo-dolce-luna-milano-02.webp": "7030f8d8b2f3cdea",
+  "/images/seo-events/master/agriturismo-dolce-luna-milano-03.webp": "fcf0dc5c51531b1f",
+  "/images/seo-events/master/agriturismo-dolce-luna-milano-04.webp": "000179e464c4b098",
+  "/images/seo-events/master/agriturismo-dolce-luna-milano-05.webp": "8797323d3758dcf8",
+  "/images/seo-events/master/dolce-luna-milano-01.webp": "0d0b33735f4161c4",
+  "/images/seo-events/master/dolce-luna-milano-02.webp": "071317242e711c17",
+  "/images/seo-events/master/dolce-luna-milano-03.webp": "1f07fbefcf393ffe",
+  "/images/seo-events/master/dolce-luna-milano-04.webp": "3d7efabdf8f0fc7d",
+  "/images/venues/editorial/agriturismo-dolce-luna-milano-card.webp": "98b964c773c9993f",
+  "/images/seo-events/master/cascina-corten-01.webp": "9b9b9e74f7cbc347",
+  "/images/seo-events/master/cascina-corten-02.webp": "c8b0f0f43132cb73",
+  "/images/seo-events/master/navigami-navigli-milano-01.webp": "8fcb989fec644666",
+  "/images/seo-events/master/navigami-navigli-milano-02.webp": "9c9e969e9b1b1c98",
+  "/images/seo-events/master/navigami-navigli-milano-03.webp": "00e06030c0081c05",
+  "/images/venues/editorial/navigami-navigli-milano-card.webp": "717bffc7c30bffff",
+  "/images/seo-events/master/gate-s06-door-policy-dress.webp": "4d0b670e97527353",
+  "/images/seo-events/master/gate-s09-cta-climax-booking.webp": "3c7979674c60a1e1",
+  "/images/seo-events/master/aria-club-milano-bar-01.webp": "1f0b87b9191d3e1c",
+  "/images/seo-events/master/aria-club-milano-buffet-01.webp": "84b1e45452dff8c1",
+  "/images/seo-events/master/aria-club-milano-buffet-02.webp": "171f160c2f0f6d71",
+  "/images/seo-events/master/aria-club-milano-garden-01.webp": "c0c2c6c6dae465fd",
+  "/images/seo-events/master/aria-s02-architecture.webp": "c626068b1d5d472b",
+  "/images/seo-events/master/aria-s03-sound-dancefloor.webp": "fe3f24eca686d5cd",
+  "/images/seo-events/master/aria-s04-tickets-aperitivo.webp": "9cdc8e93878f27a7",
   "/images/the-club-milano.webp": "ccccccdafadac2e2",
   "/images/venues/11-clubroom/11-clubroom-interior-01.webp": "87c747564e4b6334",
   "/images/venues/11-clubroom/11-clubroom-interior-02.webp": "0f0f4d4f0f0b075f",
@@ -2251,6 +2286,70 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
       '/images/guides-editorial/armani-prive-lounge.webp',
       '/images/guides-editorial/hollywood-corso-como.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-182': {
+    candidates: [
+      '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp',
+      '/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp',
+      '/images/seo-events/master/castello-sforzesco-milano-01.webp',
+      '/images/seo-events/master/castello-sforzesco-milano-02.webp',
+      '/images/seo-events/master/castello-sforzesco-milano-03.webp',
+      '/images/seo-events/master/castello-sforzesco-milano-04.webp',
+      '/images/seo-events/master/castello-sforzesco-milano-05.webp',
+      '/images/venues/editorial/castello-sforzesco-milano-card.webp',
+      '/images/seo-events/master/bischeri-milano-03.webp',
+      '/images/seo-events/master/bischeri-milano-04.webp',
+      '/images/guides-editorial/bischeri-dinner.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-183': {
+    candidates: [
+      '/images/seo-events/master/agriturismo-dolce-luna-milano-02.webp',
+      '/images/seo-events/master/agriturismo-dolce-luna-milano-03.webp',
+      '/images/seo-events/master/agriturismo-dolce-luna-milano-04.webp',
+      '/images/seo-events/master/agriturismo-dolce-luna-milano-05.webp',
+      '/images/seo-events/master/dolce-luna-milano-01.webp',
+      '/images/seo-events/master/dolce-luna-milano-02.webp',
+      '/images/seo-events/master/dolce-luna-milano-03.webp',
+      '/images/seo-events/master/dolce-luna-milano-04.webp',
+      '/images/venues/editorial/agriturismo-dolce-luna-milano-card.webp',
+      '/images/seo-events/master/cascina-corten-01.webp',
+      '/images/seo-events/master/cascina-corten-02.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-184': {
+    candidates: [
+      '/images/seo-events/master/bobino-milano-cena-01.webp',
+      '/images/seo-events/master/bobino-milano-party-01.webp',
+      '/images/seo-events/master/bobino-milano.webp',
+      '/images/guides-editorial/apollo-navigli.webp',
+      '/images/seo-events/master/navigami-navigli-milano-01.webp',
+      '/images/seo-events/master/navigami-navigli-milano-02.webp',
+      '/images/seo-events/master/navigami-navigli-milano-03.webp',
+      '/images/venues/editorial/navigami-navigli-milano-card.webp',
+      '/images/seo-events/master/bischeri-milano-03.webp',
+      '/images/seo-events/master/bischeri-milano-04.webp',
+      '/images/guides-editorial/bischeri-dinner.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-185': {
+    candidates: [
+      '/images/seo-events/master/gate-s06-door-policy-dress.webp',
+      '/images/seo-events/master/gate-s07-getting-there-exterior.webp',
+      '/images/seo-events/master/gate-s09-cta-climax-booking.webp',
+      '/images/guides-editorial/gate-neon.webp',
+      '/images/seo-events/master/aria-club-milano-bar-01.webp',
+      '/images/seo-events/master/aria-club-milano-buffet-01.webp',
+      '/images/seo-events/master/aria-club-milano-buffet-02.webp',
+      '/images/seo-events/master/aria-club-milano-garden-01.webp',
+      '/images/seo-events/master/aria-s02-architecture.webp',
+      '/images/seo-events/master/aria-s03-sound-dancefloor.webp',
+      '/images/seo-events/master/aria-s04-tickets-aperitivo.webp',
     ],
     allowFaqPlate: true,
   },
