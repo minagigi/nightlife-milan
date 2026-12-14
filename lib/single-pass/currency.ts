@@ -30,7 +30,7 @@ export type SupportedCurrency = (typeof SUPPORTED_CURRENCIES)[number];
 const SUPPORTED_SET = new Set<string>(SUPPORTED_CURRENCIES);
 
 /** True zero-decimal currencies where 1 major unit === 1 minor integer unit. */
-export const ZERO_DECIMAL_CURRENCIES = new Set<string>(['JPY']);
+export const ZERO_DECIMAL_CURRENCIES = new Set<string>(['JPY', 'KRW', 'CLP', 'VND']);
 
 /**
  * Currencies that require whole integer major units * 100 ending in `00`:

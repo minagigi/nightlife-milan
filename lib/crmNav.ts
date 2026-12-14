@@ -31,7 +31,7 @@ export function crmNavKeyForHome(q: Query): CrmNavKey {
 
 // ---------- Indirizzi della lista ordini (spostati da app/[locale]/crm/page.tsx) ----------
 
-export type CrmVistaTab = 'ecommerce' | 'paid' | 'failed' | 'abandoned' | 'unrecoverable' | 'contacts';
+export type CrmVistaTab = 'ecommerce' | 'paid' | 'fees' | 'failed' | 'abandoned' | 'unrecoverable' | 'contacts';
 
 /**
  * Link a una scheda della lista ordini. `vista` si scrive sempre, anche `ecommerce`: l'indirizzo senza

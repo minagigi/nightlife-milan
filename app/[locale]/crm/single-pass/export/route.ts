@@ -1,16 +1,22 @@
 import { cookies } from 'next/headers';
 import { verifyActiveNodeCrmSession } from '@/lib/crmAuthVault';
-import { resolveOrderVenuePayout } from '@/lib/crmFulfillment';
+import {
+  formatSettlementMinorCurrency,
+  isFeeLedgerEligibleOrder,
+  resolveOrderFeeEarnings,
+  resolveOrderVenuePayout,
+} from '@/lib/crmFulfillment';
 import { CRM_SESSION_COOKIE } from '@/lib/crmSession';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
-import { listAllOrders } from '@/lib/single-pass/store';
+import { listAllOrders, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 function csvCell(val: string | number | null | undefined): string {
   const raw = String(val ?? '');
-  const sanitized = /^[=+\-@\t\r]/.test(raw) ? `'${raw}` : raw;
+  const isSafeSignedNumber = /^-?\d+(?:\.\d+)?$/.test(raw);
+  const sanitized = !isSafeSignedNumber && /^[=+\-@\t\r]/.test(raw) ? `'${raw}` : raw;
   return `"${sanitized.replace(/"/g, '""')}"`;
 }
 
@@ -26,9 +32,16 @@ export async function GET(request: Request) {
   const url = new URL(request.url);
   const venueFilter = (url.searchParams.get('venue') || 'all').trim();
   const statusFilter = (url.searchParams.get('status') || 'all').trim();
+  const vista = (url.searchParams.get('vista') || 'all').trim();
 
-  const orders = await listAllOrders(500);
+  const [orders, payoutsSnapshot] = await Promise.all([
+    listAllOrders(1000),
+    readStripePayoutsSnapshot().catch(() => null),
+  ]);
   const filtered = orders.filter((o) => {
+    if (vista === 'fees' && !isFeeLedgerEligibleOrder(o)) {
+      return false;
+    }
     if (venueFilter !== 'all' && !o.items.some((i) => i.venueId === venueFilter)) {
       return false;
     }
@@ -75,6 +88,15 @@ export async function GET(request: Request) {
     'Created At',
     'Paid At',
     'Failed At',
+    'Gross Agency Fee EUR',
+    'Stripe Fee EUR',
+    'Net Agency Fee EUR',
+    'Settlement Currency',
+    'Stripe Net Settlement',
+    'Transfer Lifecycle',
+    'Transfer Date',
+    'Transfer Destination Account',
+    'Stripe Payout ID',
   ];
 
   const rows = [
@@ -97,6 +119,7 @@ export async function GET(request: Request) {
       const cur = (o.presentmentCurrency || 'EUR').toUpperCase();
       const presStr = formatMinorCurrency(o.presentmentTotalMinor ?? o.totalCents, cur, 'en');
       const vp = resolveOrderVenuePayout(o);
+      const fe = isFeeLedgerEligibleOrder(o) ? resolveOrderFeeEarnings(o, payoutsSnapshot) : null;
 
       return [
         o.id,
@@ -135,6 +158,17 @@ export async function GET(request: Request) {
         o.createdAt,
         o.paidAt || '',
         o.failedAt || '',
+        fe ? (fe.grossAgencyFeeEurCents / 100).toFixed(2) : '0.00',
+        fe && fe.stripeFeeSource !== 'pending_sync' ? (fe.stripeFeeEurCents / 100).toFixed(2) : '0.00',
+        fe ? (fe.netAgencyFeeEurCents / 100).toFixed(2) : '0.00',
+        fe?.settlementCurrency || '',
+        fe && fe.settlementNetMinor !== null && fe.settlementCurrency
+          ? formatSettlementMinorCurrency(fe.settlementNetMinor, fe.settlementCurrency, 'en')
+          : '',
+        fe?.transfer.lifecycle || '',
+        fe?.transfer.transferDateIso || '',
+        fe && fe.transfer.lifecycle !== 'awaiting_sync' ? fe.transfer.destinationAccountLabel : '',
+        fe?.transfer.payoutId || '',
       ]
         .map(csvCell)
         .join(',');

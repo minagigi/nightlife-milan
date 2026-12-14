@@ -196,6 +196,30 @@ export {
   type VenuePayoutSummary,
 } from '@/lib/crmVenuePayout';
 
+export {
+  DEFAULT_STRIPE_DESTINATIONS_BY_CURRENCY,
+  NIGHTLIFE_STRIPE_ACCOUNT_ID,
+  computeStripeFeeEurCents,
+  formatPayoutDestinationLabel,
+  formatRomeDateFromIso,
+  formatSettlementMinorCurrency,
+  isDirectBankTransferWithoutStripe,
+  isFeeLedgerEligibleOrder,
+  isTransferredOrMaturedLifecycle,
+  matchesFeeEarningsSubFilter,
+  resolveOrderFeeEarnings,
+  summarizeFeeEarnings,
+  type CurrencySettlementBreakdown,
+  type FeeEarningsSubFilter,
+  type FeeEarningsSummary,
+  type FeeOrderKind,
+  type FeePayoutBatchRow,
+  type OrderFeeEarningsRow,
+  type OrderTransferResolution,
+  type StripeFeeSource,
+  type StripeTransferLifecycle,
+} from '@/lib/crmFeeEarnings';
+
 export function isOpsAlertSuppressed(
   order: SinglePassOrder,
   opts: { silentBackfill?: boolean; now?: Date } = {},

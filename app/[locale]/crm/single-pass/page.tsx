@@ -28,13 +28,14 @@ import {
   resolveOrderVenuePayout,
   summarizeVenuePayouts,
 } from '@/lib/crmVenuePayout';
+import { summarizeFeeEarnings } from '@/lib/crmFeeEarnings';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import CrmNav from '@/components/crm/CrmNav';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
 import { localePrefix } from '@/lib/i18n/locales';
 import { SINGLE_PASS_VENUES, formatEurFromCents } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
-import { listAllCartDrafts, listAllOrders } from '@/lib/single-pass/store';
+import { listAllCartDrafts, listAllOrders, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
 import { getStripeCredentialStatus } from '@/lib/single-pass/stripe';
 import {
   deleteOrderAction,
@@ -105,16 +106,25 @@ export default async function CrmSinglePassPage({
 }) {
   const [{ locale }, sp] = await Promise.all([params, searchParams]);
   await requireCrmServerSession(locale);
-  const [allOrders, allCartDrafts, gatewayStatus, database, recoveryState, noMergeTokens, contactBlocks] =
-    await Promise.all([
-      listAllOrders(500),
-      listAllCartDrafts(250),
-      getStripeCredentialStatus(),
-      readCrmDatabase({ allowCachedFallbackOn5xx: true }),
-      readAbandonedRecoveryState(),
-      loadNoMergeTokens(),
-      loadContactBlocks().catch(() => null),
-    ]);
+  const [
+    allOrders,
+    allCartDrafts,
+    gatewayStatus,
+    database,
+    recoveryState,
+    noMergeTokens,
+    contactBlocks,
+    payoutsSnapshot,
+  ] = await Promise.all([
+    listAllOrders(1000),
+    listAllCartDrafts(500),
+    getStripeCredentialStatus(),
+    readCrmDatabase({ allowCachedFallbackOn5xx: true }),
+    readAbandonedRecoveryState(),
+    loadNoMergeTokens(),
+    loadContactBlocks().catch(() => null),
+    readStripePayoutsSnapshot().catch(() => null),
+  ]);
   const authCopy = getCrmAuthCopy(locale);
 
   const lp = localePrefix(locale);
@@ -131,8 +141,8 @@ export default async function CrmSinglePassPage({
     const text = qs.toString();
     return text ? `${pagePath}?${text}` : pagePath;
   };
-  const ordersCapped = allOrders.length >= 500;
-  const cartsCapped = allCartDrafts.length >= 250;
+  const ordersCapped = allOrders.length >= 1000;
+  const cartsCapped = allCartDrafts.length >= 500;
 
   const activeCartDrafts = allCartDrafts.filter(
     (c) => !c.convertedOrderId && !c.clearedAt && c.items.length > 0,
@@ -203,7 +213,8 @@ export default async function CrmSinglePassPage({
 
   const grossEurCents = paidOrders.reduce((s, o) => s + o.totalCents, 0);
   const venueSummary = summarizeVenuePayouts(paidOrders);
-  const feeEurCents = paidOrders.reduce((s, o) => s + effectiveOrderAgencyFeeCents(o), 0);
+  const feeSummary = summarizeFeeEarnings(filtered, payoutsSnapshot);
+  const feeEurCents = feeSummary.totalGrossAgencyFeeEurCents;
   const totalConfirmedPeople = paidOrders.reduce(
     (s, o) =>
       s +
@@ -321,6 +332,13 @@ export default async function CrmSinglePassPage({
             >
               CRM Generale
             </Link>
+            <Link
+              href={`${lp}/crm?vista=fees`}
+              prefetch={false}
+              className="inline-flex min-h-[44px] items-center border border-[#E8C068]/70 bg-[#E8C068]/15 px-4 text-xs font-bold uppercase tracking-wider text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]"
+            >
+              Guadagni Fee &amp; Trasferimenti
+            </Link>
             <a
               href={`${lp}/crm/credentials`}
               className="inline-flex min-h-[44px] items-center gap-1.5 border border-white/25 bg-white/10 px-4 text-xs font-bold uppercase tracking-wider text-white hover:bg-white/20"
@@ -421,12 +439,20 @@ export default async function CrmSinglePassPage({
               {venueSummary.paidCount} {venueSummary.paidCount === 1 ? 'ordine' : 'ordini'}
             </p>
           </div>
-          <div className="border border-white/10 bg-white/[0.03] p-4">
-            <p className="text-[11px] uppercase text-white/50">Commissioni (EUR)</p>
-            <p className="mt-1 font-mono text-xl font-bold text-emerald-200">
-              +{formatEurFromCents(feeEurCents, 'it')}
+          <Link
+            href={`${lp}/crm?vista=fees`}
+            prefetch={false}
+            className="block border border-[#E8C068]/45 bg-[#E8C068]/10 p-4 transition hover:border-[#E8C068]"
+          >
+            <p className="text-[11px] uppercase text-[#E8C068]">Guadagno Fee Netto (EUR)</p>
+            <p className="mt-1 font-mono text-xl font-bold text-emerald-300">
+              {formatEurFromCents(feeSummary.totalNetAgencyFeeEurCents, 'it')}
             </p>
-          </div>
+            <p className="mt-0.5 font-mono text-[10px] text-white/75">
+              Lordo +{formatEurFromCents(feeEurCents, 'it')} · Stripe -
+              {formatEurFromCents(feeSummary.totalStripeFeeEurCents, 'it')}
+            </p>
+          </Link>
           <div className="border border-white/10 bg-white/[0.03] p-4">
             <p className="text-[11px] uppercase text-white/50">Incasso Totale (EUR)</p>
             <p className="mt-1 font-mono text-2xl font-bold text-white">

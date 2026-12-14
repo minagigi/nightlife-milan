@@ -19,6 +19,10 @@ import {
   saveOrder,
   writeStripeVaultConfig,
 } from './store';
+import {
+  syncSingleOrderStripeSettlement,
+  syncStripeSettlementsAndPayouts,
+} from './stripeSettlementSync';
 import type {
   SinglePassOrder,
   StripeCredentialStatus,
@@ -437,7 +441,9 @@ export async function markOrderPaidIdempotently(
     }
   }
 
-  return onOrderPaid(updated, { silentBackfill: opts.silentBackfill });
+  const afterPaid = await onOrderPaid(updated, { silentBackfill: opts.silentBackfill });
+  await syncSingleOrderStripeSettlement(afterPaid.id).catch(() => undefined);
+  return (await getOrderById(afterPaid.id)) || afterPaid;
 }
 
 export async function verifyPaymentIntentAndFinalizeOrder(
@@ -897,6 +903,8 @@ export async function reconcileEcommerceWithGateway(limit = 100): Promise<Gatewa
         skippedErrors += 1;
       }
     }
+
+    await syncStripeSettlementsAndPayouts({ secretKey: creds.secretKey }).catch(() => null);
 
     return {
       ok: true,

@@ -38,10 +38,13 @@ import {
   SUPPLIER_LABELS,
   VENUE_PAYOUT_LABELS,
   effectiveFulfillmentStatus,
+  formatSettlementMinorCurrency,
   fulfillmentBadgeForOrder,
+  isFeeLedgerEligibleOrder,
   isReservationOnlyOrder,
   netMarginCents,
   orderEventDate,
+  resolveOrderFeeEarnings,
   resolveOrderVenuePayout,
 } from '@/lib/crmFulfillment';
 import {
@@ -58,7 +61,8 @@ import { safeCrmBackHref } from '@/lib/crmListParams';
 import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { todayInRome } from '@/lib/eventDateParse';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
-import type { SinglePassOrder } from '@/lib/single-pass/types';
+import { readStripePayoutsSnapshot } from '@/lib/single-pass/store';
+import type { SinglePassOrder, StripePayoutsSnapshot } from '@/lib/single-pass/types';
 import { completeFollowUpAction, removeContactAction, setFollowUpAction } from '../../clienti/actions';
 import {
   addCustomerNoteAction,
@@ -233,6 +237,7 @@ function OrderCard({
   back,
   lingua,
   doNotContact,
+  payoutsSnapshot,
 }: {
   order: SinglePassOrder;
   customer: Customer360;
@@ -242,12 +247,16 @@ function OrderCard({
   lingua: string;
   /** Un recapito della persona è segnato «mai contattare»: gli invii chiedono la conferma esplicita. */
   doNotContact: boolean;
+  payoutsSnapshot?: StripePayoutsSnapshot | null;
 }) {
   const badge = statusBadge(order);
   const fStatus = effectiveFulfillmentStatus(order);
   const fBadge = fulfillmentBadgeForOrder(order, fStatus);
   const isResOnly = isReservationOnlyOrder(order);
   const venuePayout = resolveOrderVenuePayout(order);
+  const feeEarnings = isFeeLedgerEligibleOrder(order)
+    ? resolveOrderFeeEarnings(order, payoutsSnapshot)
+    : null;
   const margin = netMarginCents(order);
   const feePct = Math.round((order.feeRate || 0) * 100);
   const docs = order.documents || [];
@@ -338,6 +347,94 @@ function OrderCard({
       </div>
 
       <CrmBankTransferBox order={order} customerId={customer.id} locale={locale} back={back} lingua={lingua} />
+
+      {feeEarnings && (
+        <section
+          data-order-fee-earnings="true"
+          className="c360-card"
+          style={{ background: '#f7f5f0', borderColor: '#d4c39a', display: 'grid', gap: 10 }}
+        >
+          <div className="c360-row" style={{ justifyContent: 'space-between' }}>
+            <h3 style={{ margin: 0 }}>Guadagno Mie Fee &amp; Trasferimento Stripe</h3>
+            {feeEarnings.transfer.transferCurrency && (
+              <Badge tone="info">
+                Accredito: {feeEarnings.transfer.destinationAccountLabel}
+              </Badge>
+            )}
+          </div>
+          <table className="c360-breakdown">
+            <tbody>
+              <tr>
+                <td>Totale pagato dal cliente</td>
+                <td>
+                  <strong>{eur(feeEarnings.customerPaidNetEurCents)}</strong>
+                  {feeEarnings.presentmentCurrency !== 'EUR'
+                    ? ` (${formatMinorCurrency(feeEarnings.presentmentTotalMinor, feeEarnings.presentmentCurrency, 'en')} ${feeEarnings.presentmentCurrency})`
+                    : ''}
+                  {feeEarnings.customerRefundedEurCents > 0
+                    ? ` · Rimborsati ${eur(feeEarnings.customerRefundedEurCents)} su ${eur(feeEarnings.customerBilledEurCents)}`
+                    : ''}
+                </td>
+              </tr>
+              <tr>
+                <td>Quota locale</td>
+                <td>
+                  {eur(feeEarnings.venueShareEurCents)}
+                  {feeEarnings.venuePayoutStatus === 'not_applicable'
+                    ? ' (0,00 € · puro guadagno)'
+                    : feeEarnings.venuePayoutStatus === 'paid'
+                      ? ' (già pagato al locale)'
+                      : ' (ancora da pagare al locale)'}
+                </td>
+              </tr>
+              <tr>
+                <td>Guadagno mie fee lordo (prima di Stripe)</td>
+                <td>
+                  <strong>{eur(feeEarnings.grossAgencyFeeEurCents)}</strong>
+                  {feeEarnings.isFeeIncludedUnallocated ? ' (quota locale da scorporare)' : ''}
+                </td>
+              </tr>
+              <tr>
+                <td>Fee applicata da Stripe</td>
+                <td style={{ color: '#b91c1c' }}>
+                  {feeEarnings.stripeFeeSource === 'pending_sync'
+                    ? 'Da sincronizzare con Stripe'
+                    : feeEarnings.stripeFeeSource === 'bank_transfer_exempt'
+                      ? `${eur(0)} (bonifico diretto)`
+                      : `-${eur(feeEarnings.stripeFeeEurCents)}${
+                          feeEarnings.settlementCurrency &&
+                          feeEarnings.settlementCurrency !== 'EUR' &&
+                          feeEarnings.settlementFeeMinor !== null
+                            ? ` (-${formatSettlementMinorCurrency(feeEarnings.settlementFeeMinor, feeEarnings.settlementCurrency, 'it')})`
+                            : ''
+                        }`}
+                </td>
+              </tr>
+              <tr className="c360-total">
+                <td>Guadagno mie fee netto (tolte fee Stripe)</td>
+                <td style={{ color: feeEarnings.netAgencyFeeEurCents < 0 ? '#b91c1c' : '#14532d' }}>
+                  {eur(feeEarnings.netAgencyFeeEurCents)}
+                </td>
+              </tr>
+              <tr>
+                <td>Trasferimento Stripe (quando avviene e data)</td>
+                <td>{feeEarnings.transfer.whenTransferredLabel}</td>
+              </tr>
+              <tr>
+                <td>Conto di accredito e valuta</td>
+                <td>
+                  {feeEarnings.transfer.destinationAccountLabel}
+                  {feeEarnings.transfer.transferCurrency ? ` · Valuta ${feeEarnings.transfer.transferCurrency}` : ''}
+                  {feeEarnings.settlementNetMinor !== null && feeEarnings.settlementCurrency
+                    ? ` · Netto saldo Stripe ${formatSettlementMinorCurrency(feeEarnings.settlementNetMinor, feeEarnings.settlementCurrency, 'it')}`
+                    : ''}
+                  {feeEarnings.transfer.payoutId ? ` · ID ${feeEarnings.transfer.payoutId}` : ''}
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      )}
 
       {order.status === 'paid' || order.paidAt ? (
         <section className="c360-card" style={{ background: '#f7f5f0', display: 'grid', gap: 14 }}>
@@ -909,13 +1006,14 @@ export default async function Customer360Page({
   const primaryPhone = customer.phones[0] || '';
   const primaryEmail = customer.emails[0] || '';
   const back = safeCrmBackHref(query.back, crmPath);
-  const [blockView, noMergeTokens, recoveryState, contactBlocks, crmDb] = await Promise.all([
+  const [blockView, noMergeTokens, recoveryState, contactBlocks, crmDb, payoutsSnapshot] = await Promise.all([
     loadContactBlockView(customer),
     loadNoMergeTokens().catch(() => new Set<string>()),
     // Solo per lo Storico: se non si leggono, la scheda si apre lo stesso senza solleciti e blocchi nello Storico.
     readAbandonedRecoveryState().catch(() => null),
     loadContactBlocks().catch(() => null),
     readCrmDatabase({ allowCachedFallbackOn5xx: true }).catch(() => null),
+    readStripePayoutsSnapshot().catch(() => null),
   ]);
   // Registro non leggibile: si mostra comunque la casella di conferma, il server decide.
   const doNotContact = !blockView || blockView.level === 'doNotContact';
@@ -1179,6 +1277,7 @@ export default async function Customer360Page({
               back={back}
               lingua={lingua}
               doNotContact={doNotContact}
+              payoutsSnapshot={payoutsSnapshot}
             />
           ))}
           {visibleCarts.map((c) => (

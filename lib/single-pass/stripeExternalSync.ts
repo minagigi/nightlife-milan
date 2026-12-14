@@ -21,14 +21,21 @@ import {
   type StripePaymentLinkLike,
 } from './stripeExternalSales';
 import { markOrderPaidIdempotently, resolveStripeCredentials } from './stripe';
+import { syncStripeSettlementsAndPayouts } from './stripeSettlementSync';
 import type { SinglePassOrder } from './types';
 
-const STRIPE_API_BASE = 'https://api.stripe.com/v1';
+function resolveStripeApiBase(): string {
+  const localTest = (process.env.NLM_LOCAL_TEST_STRIPE_BASE || '').trim();
+  if (!process.env.VERCEL && /^http:\/\/127\.0\.0\.1:\d+\/v1\/?$/.test(localTest)) {
+    return localTest.replace(/\/$/, '');
+  }
+  return 'https://api.stripe.com/v1';
+}
 
 async function stripeGet<T>(path: string): Promise<T | null> {
   const creds = await resolveStripeCredentials();
   if (!creds) throw new Error('Chiave gateway non configurata');
-  const res = await fetch(`${STRIPE_API_BASE}/${path}`, {
+  const res = await fetch(`${resolveStripeApiBase()}/${path}`, {
     headers: { Authorization: `Bearer ${creds.secretKey}` },
     cache: 'no-store',
   });
@@ -39,7 +46,7 @@ async function stripeGet<T>(path: string): Promise<T | null> {
 
 const SESSION_EXPAND = [
   'line_items.data.price.product',
-  'payment_intent.latest_charge',
+  'payment_intent.latest_charge.balance_transaction',
   'payment_link',
 ]
   .map((e) => `expand[]=${encodeURIComponent(e)}`)
@@ -79,6 +86,8 @@ async function persistExternalOrder(
     existing.totalCents === merged.totalCents &&
     existing.stripe?.chargeId === merged.stripe?.chargeId &&
     existing.stripe?.refundedCents === merged.stripe?.refundedCents &&
+    existing.stripe?.settlement?.balanceTransactionId === merged.stripe?.settlement?.balanceTransactionId &&
+    existing.stripe?.settlement?.balanceStatus === merged.stripe?.settlement?.balanceStatus &&
     existing.customer.fullName === merged.customer.fullName;
   if (unchanged && !(merged.status === 'paid' && !existing?.fulfillment)) {
     // Già pagato (bonifico o lettura silenziosa) ma lo staff non è mai stato avvisato: l'avviso parte ora,
@@ -134,7 +143,7 @@ export async function ingestPaymentIntent(
   opts: { silentBackfill?: boolean } = {},
 ): Promise<IngestOutcome> {
   const pi = await stripeGet<StripePaymentIntentLike & { invoice?: string | null }>(
-    `payment_intents/${encodeURIComponent(piId)}?expand[]=latest_charge`,
+    `payment_intents/${encodeURIComponent(piId)}?expand[]=latest_charge.balance_transaction`,
   );
   if (!pi) return { orderId: null, action: 'skipped', becamePaid: false };
   if (pi.metadata?.order_id?.startsWith('NLM-SP-')) {
@@ -232,6 +241,9 @@ export type StripeSalesSyncSummary = {
   purgedPreNov1Count: number;
   purgedOrphanCustomersCount: number;
   bySource: Record<string, number>;
+  settlementsUpdated?: number;
+  payoutsIndexed?: number;
+  payoutReadPermitted?: boolean;
   errors: number;
   nextCursor: string | null;
   error?: string;
@@ -363,6 +375,13 @@ export async function syncAllStripeSales(opts: {
         }
       } catch {
         // se la chiave non ha accesso alla lista PI, le sessioni e i webhook coprono il resto
+      }
+
+      const settlementSync = await syncStripeSettlementsAndPayouts().catch(() => null);
+      if (settlementSync) {
+        summary.settlementsUpdated = settlementSync.ordersUpdated;
+        summary.payoutsIndexed = settlementSync.payoutsIndexed;
+        summary.payoutReadPermitted = settlementSync.payoutReadPermitted;
       }
     }
   } catch (err) {

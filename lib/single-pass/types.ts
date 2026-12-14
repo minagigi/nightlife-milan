@@ -272,7 +272,72 @@ export type CrmOrderDocumentMeta = {
   uploadedAt: string;
 };
 
-/** Riga Stripe "come è stato venduto" per ordini esterni al checkout del sito. */
+export type StripeSettlementFeeDetail = {
+  type: string;
+  amountMinor: number;
+  currency: string;
+  description?: string | null;
+};
+
+/** Dati reali del movimento sul saldo Stripe (balance_transaction) per calcolo esatto fee Stripe e valuta di regolamento. */
+export type OrderStripeSettlement = {
+  balanceTransactionId: string;
+  currency: string;
+  grossMinor: number;
+  feeMinor: number;
+  netMinor: number;
+  exchangeRate?: number | null;
+  balanceStatus: 'pending' | 'available' | string;
+  createdAt?: string | null;
+  availableOn?: string | null;
+  feeDetails?: StripeSettlementFeeDetail[];
+  refundFeeAdjustmentMinor?: number;
+  refundCheckedForCents?: number;
+  syncedAt: string;
+};
+
+export type StripePayoutTransferStatus =
+  | 'paid'
+  | 'in_transit'
+  | 'pending'
+  | 'canceled'
+  | 'failed';
+
+/** Dati del bonifico / trasferimento Stripe verso il conto bancario o la carta collegata. */
+export type OrderStripePayout = {
+  payoutId: string;
+  status: StripePayoutTransferStatus;
+  payoutAmountMinor: number;
+  currency: string;
+  createdAt?: string | null;
+  arrivalDate: string;
+  method?: string | null;
+  automatic?: boolean;
+  destinationId?: string | null;
+  destinationType?: 'bank_account' | 'card' | string | null;
+  destinationBankName?: string | null;
+  destinationLast4?: string | null;
+  destinationLabel?: string | null;
+  syncedAt: string;
+};
+
+export type StripeIndexedPayoutRecord = OrderStripePayout & {
+  balanceTransactionIds: string[];
+  chargeIds: string[];
+};
+
+export type StripePayoutsSnapshot = {
+  version: 1;
+  accountId: string | null;
+  payoutReadPermitted: boolean;
+  scheduleInterval: string | null;
+  scheduleDelayDays: number | null;
+  defaultDestinationsByCurrency: Record<string, string>;
+  payouts: StripeIndexedPayoutRecord[];
+  syncedAt: string;
+};
+
+/** Riga Stripe "come è stato venduto" per ordini esterni al checkout del sito e regolamento contabile. */
 export type OrderStripeDetails = {
   checkoutSessionId?: string | null;
   paymentIntentId?: string | null;
@@ -293,6 +358,8 @@ export type OrderStripeDetails = {
   livemode?: boolean;
   metadata?: Record<string, string>;
   customFields?: Array<{ label: string; value: string }>;
+  settlement?: OrderStripeSettlement | null;
+  payout?: OrderStripePayout | null;
 };
 
 export type SinglePassOrderStatus =

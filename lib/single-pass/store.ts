@@ -10,6 +10,7 @@ import type {
   SinglePassMember,
   SinglePassOrder,
   SinglePassOrderSummary,
+  StripePayoutsSnapshot,
   StripeVaultConfig,
 } from './types';
 
@@ -19,6 +20,7 @@ const ORDERS_INDEX_PATH = 'single-pass/v1/orders-index.json';
 const CARTS_PREFIX = 'single-pass/v1/carts/';
 const CARTS_INDEX_PATH = 'single-pass/v1/carts-index.json';
 const STRIPE_VAULT_PATH = 'single-pass/v1/config/stripe-credentials.json';
+const STRIPE_PAYOUTS_SNAPSHOT_PATH = 'single-pass/v1/config/stripe-payouts-snapshot.json';
 const OPS_ALERT_PREFIX = 'crm/v1/ops-alerts/';
 
 /** 1 novembre 2026 00:00:00 Europe/Rome (CET UTC+1): prima di questa data nessun acquisto appartiene a Nightlife Milan CRM. */
@@ -84,6 +86,7 @@ export function clearMemoryStoreForTests(): void {
   ordersSummariesCache = null;
   cartsIndexCache = null;
   stripeVaultCache = null;
+  stripePayoutsSnapshotCache = null;
   lastOrdersSweepAt = 0;
 }
 
@@ -165,6 +168,8 @@ async function deletePrivateBlob(pathname: string): Promise<void> {
 const cachedVaultMasterKeys = new Map<string, Buffer>();
 const STRIPE_VAULT_CACHE_TTL_MS = 60_000;
 let stripeVaultCache: { at: number; value: StripeVaultConfig | null } | null = null;
+const STRIPE_PAYOUTS_SNAPSHOT_CACHE_TTL_MS = 30_000;
+let stripePayoutsSnapshotCache: { at: number; value: StripePayoutsSnapshot | null } | null = null;
 
 function getVaultMasterKey(): Buffer {
   const seed =
@@ -226,6 +231,31 @@ export async function writeStripeVaultConfig(config: StripeVaultConfig): Promise
   await writePrivateJson(STRIPE_VAULT_PATH, encrypted);
   if (singlePassBlobConfigured()) {
     stripeVaultCache = { at: Date.now(), value: config };
+  }
+}
+
+export async function readStripePayoutsSnapshot(): Promise<StripePayoutsSnapshot | null> {
+  const useCache = singlePassBlobConfigured();
+  if (
+    useCache &&
+    stripePayoutsSnapshotCache &&
+    Date.now() - stripePayoutsSnapshotCache.at < STRIPE_PAYOUTS_SNAPSHOT_CACHE_TTL_MS
+  ) {
+    return stripePayoutsSnapshotCache.value;
+  }
+  const snap = await readPrivateJson<StripePayoutsSnapshot>(STRIPE_PAYOUTS_SNAPSHOT_PATH, {
+    allowCachedFallbackOn5xx: true,
+  });
+  if (useCache) {
+    stripePayoutsSnapshotCache = { at: Date.now(), value: snap };
+  }
+  return snap;
+}
+
+export async function writeStripePayoutsSnapshot(snapshot: StripePayoutsSnapshot): Promise<void> {
+  await writePrivateJson(STRIPE_PAYOUTS_SNAPSHOT_PATH, snapshot);
+  if (singlePassBlobConfigured()) {
+    stripePayoutsSnapshotCache = { at: Date.now(), value: snapshot };
   }
 }
 
@@ -352,6 +382,34 @@ export async function saveOrder(
   rememberOrder(order);
   await upsertOrderIndex(order);
   return order;
+}
+
+/**
+ * Aggiorna esclusivamente i metadati contabili Stripe (`order.stripe.settlement`, `order.stripe.payout`, `chargeId`, `paymentIntentId`)
+ * rileggendo l'ordine subito prima di salvare e senza riscrivere `orders-index.json`, così da eliminare race condition sull'indice
+ * e non sovrascrivere mai `fulfillment`, `accountingEditedAt`, `supplierCostCents` o `customer`.
+ */
+export async function patchOrderStripeAccounting(
+  orderId: string,
+  updater: (current: SinglePassOrder) => {
+    stripe: NonNullable<SinglePassOrder['stripe']>;
+    stripePaymentIntentId?: string | null;
+  } | null,
+): Promise<SinglePassOrder | null> {
+  const latest = await getOrderById(orderId);
+  if (!latest) return null;
+  const patch = updater(latest);
+  if (!patch) return latest;
+  const updated: SinglePassOrder = {
+    ...latest,
+    ...(patch.stripePaymentIntentId && !latest.stripePaymentIntentId
+      ? { stripePaymentIntentId: patch.stripePaymentIntentId }
+      : {}),
+    stripe: patch.stripe,
+  };
+  await writePrivateJson(orderStorageKey(updated.id), updated);
+  rememberOrder(updated);
+  return updated;
 }
 
 function buildFailureFingerprint(f: {

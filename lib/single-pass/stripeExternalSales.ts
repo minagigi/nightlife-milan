@@ -9,12 +9,32 @@ import { NLM_CRM_MIN_ORDER_ISO, NLM_CRM_MIN_ORDER_UNIX } from './store';
 import type {
   OrderSalesSource,
   OrderStripeDetails,
+  OrderStripeSettlement,
   SinglePassOrder,
   SinglePassOrderItem,
   SinglePassOrderStatus,
+  StripeSettlementFeeDetail,
 } from './types';
 
 export { NLM_CRM_MIN_ORDER_ISO, NLM_CRM_MIN_ORDER_UNIX };
+
+export type StripeBalanceTransactionLike = {
+  id: string;
+  amount?: number;
+  fee?: number;
+  net?: number;
+  currency?: string;
+  exchange_rate?: number | null;
+  status?: string;
+  created?: number;
+  available_on?: number;
+  fee_details?: Array<{
+    type?: string;
+    amount?: number;
+    currency?: string;
+    description?: string | null;
+  }> | null;
+};
 
 export type StripeChargeLike = {
   id: string;
@@ -27,6 +47,7 @@ export type StripeChargeLike = {
   currency?: string;
   receipt_url?: string | null;
   payment_intent?: string | null;
+  balance_transaction?: string | StripeBalanceTransactionLike | null;
   billing_details?: {
     email?: string | null;
     name?: string | null;
@@ -452,6 +473,8 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
   const piId = pi?.id || idOf(session?.payment_intent as string | null) || null;
   const paidAt = status === 'paid' ? isoFromUnix(charge?.created) || isoFromUnix(pi?.created) || nowIso : null;
 
+  const stripeSettlement = parseStripeBalanceTransaction(charge?.balance_transaction, nowIso);
+
   const stripe: OrderStripeDetails = {
     checkoutSessionId: session?.id || null,
     paymentIntentId: piId,
@@ -474,6 +497,7 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
     livemode,
     metadata: Object.fromEntries(Object.entries(metadata).map(([k, v]) => [k, String(v).slice(0, 450)])),
     ...(customFields.length ? { customFields } : {}),
+    ...(stripeSettlement ? { settlement: stripeSettlement } : {}),
   };
 
   return {
@@ -595,6 +619,62 @@ export function mergeExternalOrder(existing: SinglePassOrder | null, fresh: Sing
       checkoutSessionId: fresh.stripe?.checkoutSessionId || existing.stripe?.checkoutSessionId || null,
       paymentIntentId: fresh.stripe?.paymentIntentId || existing.stripe?.paymentIntentId || null,
       chargeId: fresh.stripe?.chargeId || existing.stripe?.chargeId || null,
+      settlement: fresh.stripe?.settlement
+        ? {
+            ...(existing.stripe?.settlement?.refundFeeAdjustmentMinor !== undefined &&
+            fresh.stripe.settlement.refundFeeAdjustmentMinor === undefined
+              ? {
+                  refundFeeAdjustmentMinor: existing.stripe.settlement.refundFeeAdjustmentMinor,
+                  refundCheckedForCents: existing.stripe.settlement.refundCheckedForCents,
+                }
+              : {}),
+            ...fresh.stripe.settlement,
+          }
+        : existing.stripe?.settlement || null,
+      payout: fresh.stripe?.payout || existing.stripe?.payout || null,
     },
+  };
+}
+
+export function parseStripeBalanceTransaction(
+  btx: string | StripeBalanceTransactionLike | null | undefined,
+  nowIso = new Date().toISOString(),
+): OrderStripeSettlement | null {
+  if (!btx || typeof btx !== 'object' || !btx.id) return null;
+  const currency = String(btx.currency || 'eur').trim().toLowerCase();
+  const grossMinor = typeof btx.amount === 'number' && Number.isFinite(btx.amount) ? Math.round(btx.amount) : 0;
+  const feeMinor = typeof btx.fee === 'number' && Number.isFinite(btx.fee) ? Math.round(btx.fee) : 0;
+  const netMinor =
+    typeof btx.net === 'number' && Number.isFinite(btx.net) ? Math.round(btx.net) : grossMinor - feeMinor;
+  const exchangeRate =
+    typeof btx.exchange_rate === 'number' && Number.isFinite(btx.exchange_rate) && btx.exchange_rate > 0
+      ? btx.exchange_rate
+      : null;
+  const feeDetails: StripeSettlementFeeDetail[] = Array.isArray(btx.fee_details)
+    ? btx.fee_details
+        .filter((fd) => fd && typeof fd.amount === 'number')
+        .map((fd) => ({
+          type: String(fd.type || 'stripe_fee'),
+          amountMinor: Math.round(fd.amount || 0),
+          currency: String(fd.currency || currency).toLowerCase(),
+          ...(fd.description ? { description: String(fd.description).slice(0, 160) } : {}),
+        }))
+    : [];
+
+  return {
+    balanceTransactionId: String(btx.id),
+    currency,
+    grossMinor,
+    feeMinor,
+    netMinor,
+    exchangeRate,
+    balanceStatus: String(btx.status || 'pending'),
+    createdAt: typeof btx.created === 'number' && btx.created > 0 ? new Date(btx.created * 1000).toISOString() : null,
+    availableOn:
+      typeof btx.available_on === 'number' && btx.available_on > 0
+        ? new Date(btx.available_on * 1000).toISOString()
+        : null,
+    ...(feeDetails.length > 0 ? { feeDetails } : {}),
+    syncedAt: nowIso,
   };
 }

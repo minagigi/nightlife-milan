@@ -3,7 +3,7 @@ import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { reconcileCrmEcommerceAction } from '@/app/[locale]/crm/actions';
 import { getCrmAuthCopy } from '@/lib/crmAuthCopy';
 import { countDueFollowUps } from '@/lib/crmClientList';
-import { summarizeVenuePayouts } from '@/lib/crmFulfillment';
+import { summarizeFeeEarnings, summarizeVenuePayouts } from '@/lib/crmFulfillment';
 import {
   DIARY_DAY_STEPS,
   DIARY_FILTERS,
@@ -42,6 +42,7 @@ export default function CrmDiaryHome({
   const currentHref = diaryHref(crmPath, { tipo, giorni });
   const { toBuy, toSend } = fulfillmentQueues(data.orders, now);
   const venueSummary = summarizeVenuePayouts(data.orders);
+  const feeSummary = summarizeFeeEarnings(data.orders, null, now);
   const eur = (cents: number) =>
     new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(cents / 100);
   const followUps = countDueFollowUps(data.customers, todayInRome(now));
@@ -111,6 +112,10 @@ export default function CrmDiaryHome({
           <a href={`${crmPath}?vista=paid&sub=venue_paid`} className="crm-diary-queue">
             <strong>{venueSummary.paidCount}</strong>{' '}
             {venueSummary.paidCount === 1 ? 'già pagato al locale' : 'già pagati ai locali'} ({eur(venueSummary.paidCents)})
+          </a>
+          <a href={`${crmPath}?vista=fees`} className="crm-diary-queue">
+            Guadagno mie fee netto: <strong>{eur(feeSummary.totalNetAgencyFeeEurCents)}</strong> (lordo{' '}
+            {eur(feeSummary.totalGrossAgencyFeeEurCents)})
           </a>
         </div>
 

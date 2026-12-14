@@ -9,22 +9,29 @@ import {
   type UnrecoverableReason,
 } from '@/lib/crmAbandonedRecovery';
 import { verifyActiveNodeCrmSession } from '@/lib/crmAuthVault';
-import { resolveOrderVenuePayout } from '@/lib/crmFulfillment';
+import {
+  formatSettlementMinorCurrency,
+  isFeeLedgerEligibleOrder,
+  matchesFeeEarningsSubFilter,
+  resolveOrderFeeEarnings,
+  resolveOrderVenuePayout,
+} from '@/lib/crmFulfillment';
 import { CRM_SESSION_COOKIE } from '@/lib/crmSession';
 import { buildSearchIndex, matchesSearchIndex, parseSearchQuery } from '@/lib/crmSearch';
 import { readCrmDatabase } from '@/lib/crmStore';
 import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { resolveOrderChannels } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
-import { listAllCartDrafts, listAllOrders } from '@/lib/single-pass/store';
-import type { AbandonedCartRecord, SinglePassOrder } from '@/lib/single-pass/types';
+import { listAllCartDrafts, listAllOrders, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
+import type { AbandonedCartRecord, SinglePassOrder, StripePayoutsSnapshot } from '@/lib/single-pass/types';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 function csvCell(val: string | number | null | undefined): string {
   const raw = String(val ?? '');
-  const sanitized = /^[=+\-@\t\r]/.test(raw) ? `'${raw}` : raw;
+  const isSafeSignedNumber = /^-?\d+(?:\.\d+)?$/.test(raw);
+  const sanitized = !isSafeSignedNumber && /^[=+\-@\t\r]/.test(raw) ? `'${raw}` : raw;
   return `"${sanitized.replace(/"/g, '""')}"`;
 }
 
@@ -43,7 +50,12 @@ function matchesExportFilter(
   vista: string,
   sub: string,
   order?: SinglePassOrder,
+  payoutsSnapshot?: StripePayoutsSnapshot | null,
 ): boolean {
+  if (vista === 'fees') {
+    if (!order || !isFeeLedgerEligibleOrder(order)) return false;
+    return matchesFeeEarningsSubFilter(resolveOrderFeeEarnings(order, payoutsSnapshot), sub);
+  }
   if (sub === 'venue_to_pay') {
     return bucket === 'paid' && Boolean(order) && resolveOrderVenuePayout(order!).status === 'to_pay';
   }
@@ -129,11 +141,12 @@ export async function GET(request: Request) {
   const searchQuery = parseSearchQuery(url.searchParams.get('q'));
   const q = searchQuery.raw;
 
-  const [orders, carts, crmDb, recoveryState] = await Promise.all([
+  const [orders, carts, crmDb, recoveryState, payoutsSnapshot] = await Promise.all([
     listAllOrders(1000),
     listAllCartDrafts(500),
     readCrmDatabase({ allowCachedFallbackOn5xx: true }).catch(() => null),
     readAbandonedRecoveryState(),
+    readStripePayoutsSnapshot().catch(() => null),
   ]);
 
   const activeCarts = carts.filter(
@@ -180,6 +193,15 @@ export async function GET(request: Request) {
     'UTM / Referrer',
     'Created At',
     'Updated / Paid / Failed At',
+    'Gross Agency Fee EUR',
+    'Stripe Fee EUR',
+    'Net Agency Fee EUR',
+    'Settlement Currency',
+    'Stripe Net Settlement',
+    'Transfer Lifecycle',
+    'Transfer Date',
+    'Transfer Destination Account',
+    'Stripe Payout ID',
   ];
 
   const csvRows: string[] = [headers.map(csvCell).join(',')];
@@ -197,7 +219,7 @@ export async function GET(request: Request) {
               ? 'recoverable_checkout'
               : 'unrecoverable_checkout';
 
-    if (!matchesExportFilter(bucket, clsEntry?.unrecoverableReason || null, vista, sub, o)) continue;
+    if (!matchesExportFilter(bucket, clsEntry?.unrecoverableReason || null, vista, sub, o, payoutsSnapshot)) continue;
     const channels = resolveOrderChannels(o.items);
     if (channelFilter !== 'all' && !channels.includes(channelFilter as 'single-pass' | 'venue')) {
       continue;
@@ -266,6 +288,7 @@ export async function GET(request: Request) {
               : 'UNRECOVERABLE_CHECKOUT';
 
     const vp = resolveOrderVenuePayout(o);
+    const fe = isFeeLedgerEligibleOrder(o) ? resolveOrderFeeEarnings(o, payoutsSnapshot) : null;
     csvRows.push(
       [
         recordTypeLabel,
@@ -301,13 +324,24 @@ export async function GET(request: Request) {
         refLabel,
         o.createdAt,
         o.paidAt || o.failedAt || o.updatedAt,
+        fe ? (fe.grossAgencyFeeEurCents / 100).toFixed(2) : '0.00',
+        fe && fe.stripeFeeSource !== 'pending_sync' ? (fe.stripeFeeEurCents / 100).toFixed(2) : '0.00',
+        fe ? (fe.netAgencyFeeEurCents / 100).toFixed(2) : '0.00',
+        fe?.settlementCurrency || '',
+        fe && fe.settlementNetMinor !== null && fe.settlementCurrency
+          ? formatSettlementMinorCurrency(fe.settlementNetMinor, fe.settlementCurrency, 'en')
+          : '',
+        fe?.transfer.lifecycle || '',
+        fe?.transfer.transferDateIso || '',
+        fe && fe.transfer.lifecycle !== 'awaiting_sync' ? fe.transfer.destinationAccountLabel : '',
+        fe?.transfer.payoutId || '',
       ]
         .map(csvCell)
         .join(','),
     );
   }
 
-  for (const c of activeCarts as AbandonedCartRecord[]) {
+  for (const c of vista === 'fees' ? [] : (activeCarts as AbandonedCartRecord[])) {
     const clsEntry = recovery.byTargetKey.get(targetKeyForCart(c.cartSessionId));
     const bucket: EcommerceExportBucket = clsEntry?.recoverable
       ? 'recoverable_cart'
@@ -385,6 +419,15 @@ export async function GET(request: Request) {
         refLabel,
         c.createdAt,
         c.updatedAt,
+        '0.00',
+        '0.00',
+        '0.00',
+        '',
+        '',
+        '',
+        '',
+        '',
+        '',
       ]
         .map(csvCell)
         .join(','),

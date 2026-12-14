@@ -66,13 +66,17 @@ function done(form: FormData, path: string, notice: string, hash = ''): never {
 }
 
 const SAFE_CODAS = new Set(['tutti', 'da_acquistare', 'da_inviare', 'completati', 'pipeline']);
-const SAFE_VISTAS = new Set(['ecommerce', 'paid', 'failed', 'abandoned']);
+const SAFE_VISTAS = new Set(['ecommerce', 'paid', 'fees', 'failed', 'abandoned']);
 const SAFE_SUBS = new Set([
   'all',
   'paid',
   'venue_to_pay',
   'venue_paid',
   'venue_exempt',
+  'fee_reservations',
+  'fee_orders',
+  'payout_paid',
+  'payout_pending',
   'refunded',
   'failed',
   'abandoned_all',

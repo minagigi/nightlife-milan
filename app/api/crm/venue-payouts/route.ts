@@ -11,13 +11,22 @@ import {
 import {
   effectiveFulfillmentStatus,
   effectiveOrderAgencyFeeCents,
+  isFeeLedgerEligibleOrder,
   isReservationOnlyOrder,
   orderEventDate,
+  resolveOrderFeeEarnings,
   resolveOrderVenuePayout,
+  summarizeFeeEarnings,
   summarizeVenuePayouts,
 } from '@/lib/crmFulfillment';
 import { customerIdForOrder } from '@/lib/crmIdentity';
-import { getOrderById, listAllCartDrafts, listAllOrders, saveOrder } from '@/lib/single-pass/store';
+import {
+  getOrderById,
+  listAllCartDrafts,
+  listAllOrders,
+  readStripePayoutsSnapshot,
+  saveOrder,
+} from '@/lib/single-pass/store';
 import type {
   OrderFulfillmentStatus,
   OrderFulfillmentWorkMode,
@@ -46,11 +55,12 @@ export async function GET(request: Request) {
   const denied = await requireCrmApiAccess(request, { allowMachine: true, mutating: false });
   if (denied) return denied;
 
-  const [allOrders, allCarts, customerIndex, noMergeTokens] = await Promise.all([
+  const [allOrders, allCarts, customerIndex, noMergeTokens, payoutsSnapshot] = await Promise.all([
     listAllOrders(1000),
     listAllCartDrafts(500),
     listCustomerIndex(),
     loadNoMergeTokens(),
+    readStripePayoutsSnapshot().catch(() => null),
   ]);
 
   const customers360 = buildCustomer360List(allOrders, allCarts, customerIndex, new Date(), noMergeTokens);
@@ -61,6 +71,7 @@ export async function GET(request: Request) {
 
   const paidOrders = allOrders.filter((o) => o.status === 'paid');
   const summary = summarizeVenuePayouts(paidOrders);
+  const feeSummary = summarizeFeeEarnings(allOrders, payoutsSnapshot);
 
   const detailedOrders = await Promise.all(
     paidOrders.map(async (o) => {
@@ -68,6 +79,8 @@ export async function GET(request: Request) {
       const custId = c360?.id || customerIdForOrder(o);
       const profile = await readCustomerProfile(custId).catch(() => null);
       const vp = resolveOrderVenuePayout(o);
+      const fe = resolveOrderFeeEarnings(o, payoutsSnapshot);
+      const { order: _omittedOrder, ...feeEarningsClean } = fe;
       return {
         id: o.id,
         customerId: custId,
@@ -82,6 +95,7 @@ export async function GET(request: Request) {
         feeIncludedInLineItems: Boolean(o.feeIncludedInLineItems),
         accountingEditedAt: o.accountingEditedAt || null,
         effectiveAgencyFeeCents: effectiveOrderAgencyFeeCents(o),
+        feeEarnings: feeEarningsClean,
         items: o.items,
         operational: o.operational || null,
         fulfillment: o.fulfillment || null,
@@ -97,6 +111,13 @@ export async function GET(request: Request) {
     }),
   );
 
+  const refundedFeeOrders = allOrders
+    .filter((o) => o.status !== 'paid' && isFeeLedgerEligibleOrder(o))
+    .map((o) => {
+      const { order: _omitted, ...clean } = resolveOrderFeeEarnings(o, payoutsSnapshot);
+      return clean;
+    });
+
   return privateJson(
     {
       ok: true,
@@ -104,6 +125,27 @@ export async function GET(request: Request) {
       paidGrossCents: paidOrders.reduce((s, o) => s + o.totalCents, 0),
       totalVenueCents: summary.totalVenueCents,
       totalAgencyFeeCents: paidOrders.reduce((s, o) => s + effectiveOrderAgencyFeeCents(o), 0),
+      totalGrossAgencyFeeEurCents: feeSummary.totalGrossAgencyFeeEurCents,
+      totalStripeFeeEurCents: feeSummary.totalStripeFeeEurCents,
+      totalNetAgencyFeeEurCents: feeSummary.totalNetAgencyFeeEurCents,
+      feeEarningsSummary: {
+        ordersCount: feeSummary.ordersCount,
+        reservationsOnlyCount: feeSummary.reservationsOnlyCount,
+        fullOrdersCount: feeSummary.fullOrdersCount,
+        refundedWithFeeCount: feeSummary.refundedWithFeeCount,
+        syncedStripeOrdersCount: feeSummary.syncedStripeOrdersCount,
+        pendingSyncOrdersCount: feeSummary.pendingSyncOrdersCount,
+        totalCustomerPaidEurCents: feeSummary.totalCustomerPaidEurCents,
+        totalVenueShareEurCents: feeSummary.totalVenueShareEurCents,
+        totalGrossAgencyFeeEurCents: feeSummary.totalGrossAgencyFeeEurCents,
+        totalStripeFeeEurCents: feeSummary.totalStripeFeeEurCents,
+        totalNetAgencyFeeEurCents: feeSummary.totalNetAgencyFeeEurCents,
+        payoutReadPermitted: feeSummary.payoutReadPermitted,
+        scheduleDescription: feeSummary.scheduleDescription,
+        byCurrencySettlement: feeSummary.byCurrencySettlement,
+        payoutBatches: feeSummary.payoutBatches,
+      },
+      refundedFeeOrders,
       summary: {
         toPayCount: summary.toPayCount,
         toPayCents: summary.toPayCents,

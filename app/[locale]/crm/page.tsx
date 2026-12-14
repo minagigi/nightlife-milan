@@ -43,9 +43,13 @@ import {
   effectiveFulfillmentStatus,
   effectiveOrderAgencyFeeCents,
   fulfillmentBadgeForOrder,
+  isFeeLedgerEligibleOrder,
   isReservationOnlyOrder,
+  matchesFeeEarningsSubFilter,
   orderEventDate,
+  resolveOrderFeeEarnings,
   resolveOrderVenuePayout,
+  summarizeFeeEarnings,
   summarizeVenuePayouts,
 } from '@/lib/crmFulfillment';
 import { customerIdForIdentity, customerIdForOrder, normalizeCustomerEmail } from '@/lib/crmIdentity';
@@ -79,6 +83,10 @@ import {
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { formatOrderAmountForCustomer } from '@/lib/crmOperations';
 import CrmFulfillmentBoard, { parseCoda } from '@/components/crm/CrmFulfillmentBoard';
+import {
+  CrmFeeEarningsHeaderPanel,
+  CrmFeeEarningsLedgerTable,
+} from '@/components/crm/CrmFeeEarningsPanel';
 import CrmVenuePayoutPanel from '@/components/crm/CrmVenuePayoutPanel';
 import CrmVenuePayoutToggleButton from '@/components/crm/CrmVenuePayoutToggleButton';
 import {
@@ -98,7 +106,7 @@ import {
   resolveOrderChannels,
 } from '@/lib/single-pass/catalog';
 import { formatMinorCurrency } from '@/lib/single-pass/currency';
-import { listAllCartDrafts, listAllOrders } from '@/lib/single-pass/store';
+import { listAllCartDrafts, listAllOrders, readStripePayoutsSnapshot } from '@/lib/single-pass/store';
 import { getStripeCredentialStatus } from '@/lib/single-pass/stripe';
 import type { AbandonedCartRecord, SinglePassOrder } from '@/lib/single-pass/types';
 import {
@@ -130,6 +138,10 @@ type SubBucket =
   | 'venue_to_pay'
   | 'venue_paid'
   | 'venue_exempt'
+  | 'fee_reservations'
+  | 'fee_orders'
+  | 'payout_paid'
+  | 'payout_pending'
   | 'refunded'
   | 'failed'
   | 'abandoned_all'
@@ -264,6 +276,10 @@ const ESITO_MESSAGES: Record<string, { tone: 'ok' | 'warn'; text: string }> = {
 /** La riga appartiene alla scheda (vista + sotto-filtro)? */
 function rowInVista(row: UnifiedEcommerceRow, vista: VistaTab, sub: SubBucket): boolean {
   if (vista === 'contacts') return false;
+  if (vista === 'fees') {
+    if (row.kind !== 'order' || !isFeeLedgerEligibleOrder(row.order)) return false;
+    return matchesFeeEarningsSubFilter(resolveOrderFeeEarnings(row.order), sub);
+  }
   if (vista === 'paid') {
     if (row.kind !== 'order' || row.bucket !== 'paid') return false;
     if (sub === 'venue_to_pay') return resolveOrderVenuePayout(row.order).status === 'to_pay';
@@ -310,6 +326,10 @@ function rowSearchFields(row: UnifiedEcommerceRow): { fields: Array<string | nul
         o.operational?.venueName,
         o.operational?.eventName,
         o.operational?.listOrTableName,
+        o.stripe?.payout?.payoutId,
+        o.stripe?.payout?.destinationLabel,
+        o.stripe?.settlement?.balanceTransactionId,
+        o.stripe?.settlement?.currency,
         o.lastPaymentError?.code,
         o.lastPaymentError?.declineCode,
         o.lastPaymentError?.message,
@@ -435,18 +455,28 @@ export default async function CrmPage({
     return <CrmDiaryHome crmPath={diaryPath} locale={locale} tipo={tipo} giorni={giorni} data={data} now={now} />;
   }
 
-  const [database, allOrders, allCartDrafts, gatewayStatus, customerIndex, recoveryState, noMergeTokens, contactBlocks] =
-    await Promise.all([
-      readCrmDatabase({ allowCachedFallbackOn5xx: true }),
-      listAllOrders(1000),
-      listAllCartDrafts(500),
-      getStripeCredentialStatus(),
-      listCustomerIndex(),
-      readAbandonedRecoveryState(),
-      loadNoMergeTokens(),
-      // Registro dei blocchi per la causa «Da non contattare»: se non è leggibile la lista si apre lo stesso.
-      loadContactBlocks().catch(() => null),
-    ]);
+  const [
+    database,
+    allOrders,
+    allCartDrafts,
+    gatewayStatus,
+    customerIndex,
+    recoveryState,
+    noMergeTokens,
+    contactBlocks,
+    payoutsSnapshot,
+  ] = await Promise.all([
+    readCrmDatabase({ allowCachedFallbackOn5xx: true }),
+    listAllOrders(1000),
+    listAllCartDrafts(500),
+    getStripeCredentialStatus(),
+    listCustomerIndex(),
+    readAbandonedRecoveryState(),
+    loadNoMergeTokens(),
+    // Registro dei blocchi per la causa «Da non contattare»: se non è leggibile la lista si apre lo stesso.
+    loadContactBlocks().catch(() => null),
+    readStripePayoutsSnapshot().catch(() => null),
+  ]);
 
   const authCopy = getCrmAuthCopy(locale);
   const crmPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
@@ -511,6 +541,7 @@ export default async function CrmPage({
   const rawVista = param(queryParams, 'vista', 'ecommerce');
   const vista: VistaTab =
     rawVista === 'paid' ||
+    rawVista === 'fees' ||
     rawVista === 'failed' ||
     rawVista === 'abandoned' ||
     rawVista === 'contacts'
@@ -523,6 +554,10 @@ export default async function CrmPage({
     rawSub === 'venue_to_pay' ||
     rawSub === 'venue_paid' ||
     rawSub === 'venue_exempt' ||
+    rawSub === 'fee_reservations' ||
+    rawSub === 'fee_orders' ||
+    rawSub === 'payout_paid' ||
+    rawSub === 'payout_pending' ||
     rawSub === 'refunded' ||
     rawSub === 'failed' ||
     rawSub === 'abandoned_all' ||
@@ -570,6 +605,7 @@ export default async function CrmPage({
   const visibleOrders = allOrders.filter((o) => !isHiddenUnrecoverableOrder(o, recovery));
   const visibleAbandonedCarts = abandonedCarts.filter((c) => !isHiddenUnrecoverableCart(c, recovery));
   const venueSummary = summarizeVenuePayouts(paidOrders);
+  const feeSummary = summarizeFeeEarnings(visibleOrders, payoutsSnapshot);
 
   const paidGrossCents = paidOrders.reduce((s, o) => s + o.totalCents, 0);
   const paidBaseCents = venueSummary.totalVenueCents;
@@ -868,6 +904,28 @@ export default async function CrmPage({
             </p>
             <p className="mt-0.5 text-[11px] text-white/55">
               Totale locali {formatEurFromCents(venueSummary.totalVenueCents, 'it')}
+            </p>
+          </Link>
+
+          <Link
+            href={buildTabHref(crmPath, { vista: 'fees', q: query })}
+            prefetch={false}
+            className="block border border-[#E8C068]/45 bg-[#E8C068]/10 p-3 sm:p-4 transition hover:border-[#E8C068]"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-[#E8C068]">
+              Guadagno Mie Fee (Netto)
+            </p>
+            <p className="mt-1 font-mono text-xl font-bold text-emerald-300 sm:text-2xl">
+              {formatEurFromCents(feeSummary.totalNetAgencyFeeEurCents, 'it')}
+            </p>
+            <p className="mt-1 font-mono text-xs text-white/90">
+              Lordo {formatEurFromCents(feeSummary.totalGrossAgencyFeeEurCents, 'it')} · Stripe -
+              {formatEurFromCents(feeSummary.totalStripeFeeEurCents, 'it')}
+            </p>
+            <p className="mt-0.5 text-[11px] text-[#E8C068]">
+              {feeSummary.reservationsOnlyCount}{' '}
+              {feeSummary.reservationsOnlyCount === 1 ? 'prenotazione' : 'prenotazioni'} +{' '}
+              {feeSummary.fullOrdersCount} {feeSummary.fullOrdersCount === 1 ? 'ordine' : 'ordini'} · Vedi elenco →
             </p>
           </Link>
 
@@ -1244,6 +1302,10 @@ export default async function CrmPage({
                 label: `Ordini Pagati (${paidOrders.length})`,
               },
               {
+                key: 'fees' as const,
+                label: `Guadagni Fee & Trasferimenti (${feeSummary.ordersCount})`,
+              },
+              {
                 key: 'failed' as const,
                 label: `Pagamenti Falliti (${failedOrders.length})`,
               },
@@ -1301,6 +1363,21 @@ export default async function CrmPage({
                 locale={locale}
                 vista={vista}
                 back={currentListHref}
+              />
+            )}
+
+            {vista === 'fees' && (
+              <CrmFeeEarningsHeaderPanel
+                summary={feeSummary}
+                crmPath={crmPath}
+                locale={locale}
+                activeSub={sub}
+                channelFilter={channelFilter}
+                venueFilter={ecomVenueFilter}
+                query={query}
+                ord={ord}
+                exportHref={ecomExportHref}
+                currentListHref={currentListHref}
               />
             )}
 
@@ -1502,7 +1579,22 @@ export default async function CrmPage({
               hrefForPage={(page) => listHref({ p: page > 1 ? String(page) : null })}
             />
 
-            {/* Unified Operational E-Commerce Table */}
+            {vista === 'fees' ? (
+              <CrmFeeEarningsLedgerTable
+                rows={ecomPage.rows
+                  .filter((r): r is Extract<UnifiedEcommerceRow, { kind: 'order' }> => r.kind === 'order')
+                  .map((r) => resolveOrderFeeEarnings(r.order, payoutsSnapshot))}
+                customerHrefForOrder={(orderId) =>
+                  customerHref(
+                    customerIdByOrder.get(orderId) ||
+                      customerIdForOrder(allOrders.find((x) => x.id === orderId) || allOrders[0]),
+                    `ordine-${orderId}`,
+                  )
+                }
+                formatDateTime={formatDateTime}
+              />
+            ) : (
+            /* Unified Operational E-Commerce Table */
             <section className="overflow-x-auto border border-white/15">
               <table className="crm-stack w-full text-left text-xs md:min-w-[1280px]">
                 <thead className="bg-white/[0.04] text-[11px] uppercase tracking-wider text-white/55">
@@ -1845,6 +1937,39 @@ export default async function CrmPage({
                                   {formatMinorCurrency(presMinor, cur, 'en')} ({cur})
                                 </p>
                               )}
+                              {(row.bucket === 'paid' || row.bucket === 'refunded') &&
+                                isFeeLedgerEligibleOrder(o) &&
+                                (() => {
+                                  const fe = resolveOrderFeeEarnings(o, payoutsSnapshot);
+                                  return (
+                                    <div className="mt-1.5 border-t border-white/10 pt-1 text-[10px] space-y-0.5">
+                                      <p className="text-[#E8C068]">
+                                        Fee lorda: {formatEurFromCents(fe.grossAgencyFeeEurCents, 'it')}
+                                      </p>
+                                      <p className="text-rose-300">
+                                        {fe.stripeFeeSource === 'pending_sync'
+                                          ? 'Fee Stripe: da sincr.'
+                                          : `Fee Stripe: -${formatEurFromCents(fe.stripeFeeEurCents, 'it')}`}
+                                      </p>
+                                      <p
+                                        className={`font-bold ${
+                                          fe.netAgencyFeeEurCents < 0 ? 'text-rose-300' : 'text-emerald-300'
+                                        }`}
+                                      >
+                                        Fee netta: {formatEurFromCents(fe.netAgencyFeeEurCents, 'it')}
+                                      </p>
+                                      {fe.transfer.transferCurrency && (
+                                        <p className="font-sans text-[10px] text-white/65">
+                                          {fe.transfer.transferDateRome
+                                            ? `${fe.transfer.transferDateRome} · `
+                                            : ''}
+                                          {fe.transfer.destinationAccountLabel.replace(/\s*\(Conto [A-Z]+\)$/, '')} (
+                                          {fe.transfer.transferCurrency})
+                                        </p>
+                                      )}
+                                    </div>
+                                  );
+                                })()}
                             </td>
 
                             {/* Col 6: Recovery & Admin Actions */}
@@ -2279,6 +2404,7 @@ export default async function CrmPage({
                 </tbody>
               </table>
             </section>
+            )}
 
             {ecomPage.pageCount > 1 && (
               <CrmPager
