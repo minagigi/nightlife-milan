@@ -2163,6 +2163,8 @@ export function buildUniversalStructuredVenuePricing35(
     };
   }
 
+  const venueContextStamp = `${displayVenueName} (${venue.district})`;
+
   const pack: StructuredOfficialVenuePricingPack = {
     venueId,
     ui: {
@@ -2183,7 +2185,9 @@ export function buildUniversalStructuredVenuePricing35(
     feePanel: {
       eyebrow: sanitizePublicText(adaptFeePercentageText(baseChrome.feePanel.eyebrow, venueFeeRate)),
       heading: sanitizePublicText(adaptFeePercentageText(baseChrome.feePanel.heading, venueFeeRate)),
-      lead: sanitizePublicText(adaptFeePercentageText(baseChrome.feePanel.lead, venueFeeRate)),
+      lead: sanitizePublicText(
+        `${venueContextStamp} · ${adaptFeePercentageText(baseChrome.feePanel.lead, venueFeeRate)}`,
+      ),
       points: baseChrome.feePanel.points.map((p) =>
         sanitizePublicText(adaptFeePercentageText(p, venueFeeRate)),
       ),
@@ -2191,7 +2195,7 @@ export function buildUniversalStructuredVenuePricing35(
     conciergePanel: {
       eyebrow: sanitizePublicText(baseChrome.conciergePanel.eyebrow),
       heading: sanitizePublicText(baseChrome.conciergePanel.heading),
-      lead: sanitizePublicText(baseChrome.conciergePanel.lead),
+      lead: sanitizePublicText(`${venueContextStamp} · ${baseChrome.conciergePanel.lead}`),
       points: baseChrome.conciergePanel.points.map((p) => sanitizePublicText(p)),
     },
     officialFormulas,
