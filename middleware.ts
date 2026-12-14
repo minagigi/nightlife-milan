@@ -690,7 +690,13 @@ export async function middleware(request: NextRequest) {
       return res;
     }
 
-    const res = nextWithCsp(request, pageCsp, nonce);
+    const isStrictFallback = isInternalAdmin || shouldUseStrictNonceCsp(rawRestPath);
+    const res = nextWithCsp(
+      request,
+      isStrictFallback ? pageCsp : cachedPageCsp,
+      nonce,
+      isStrictFallback,
+    );
     maybePersistLocaleCookie(request, res, firstSegment, isBot);
     if (analyticsRe.test(cleanPathname)) {
       return applyAnalyticsPrivateHeaders(res);
