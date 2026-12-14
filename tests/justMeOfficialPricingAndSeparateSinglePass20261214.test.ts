@@ -206,13 +206,14 @@ test('Checkout API enforces minQuantityPerOrder=2 on Gala Dinner and allows stan
 });
 
 test('35-language structured official pricing & SKU titles parity + scope isolation', () => {
-  assert.equal(getStructuredOfficialVenuePricing35('capodanno-pineta-milano', 'it'), null);
-  assert.equal(getStructuredOfficialVenuePricing35('capodanno-bischeri-milano', 'en'), null);
+  assert.equal(getStructuredOfficialVenuePricing35('capodanno-aria-club-milano', 'it'), null);
+  assert.equal(getStructuredOfficialVenuePricing35('capodanno-hollywood-milano', 'en'), null);
 
   for (const loc of ALL_35_LOCALES) {
     const pack = getStructuredOfficialVenuePricing35('capodanno-justme-milano-torre-branca', loc);
     assert.ok(pack, `Missing structured JustMe pricing pack for locale ${loc}`);
     assert.equal(pack.officialFormulas.length, 8);
+    assert.ok(pack.dedicatedSinglePass, `Missing dedicatedSinglePass on JustMe for ${loc}`);
     assert.equal(pack.dedicatedSinglePass.cards.length, 5);
     assert.equal(pack.feePanel.points.length, 3);
     assert.equal(pack.conciergePanel.points.length, 3);

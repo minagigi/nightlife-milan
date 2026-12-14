@@ -367,19 +367,12 @@ export async function POST(request: Request) {
       venueName: pair.sku.venueNameOverride || venue?.name || 'Nightlife Milan Venue',
       eventSlug: pair.sku.eventSlugOverride || venue?.eventSlug || 'events',
       category: pair.sku.category,
-      title:
-        pair.sku.venueId === 'aprica-world-winter-week' ||
-        pair.sku.venueId === 'philipps-milano' ||
-        Boolean(pair.sku.venueOfficialOnly)
-          ? localizeSinglePassSku(
-              pair.sku,
-              locale,
-              getSinglePassCopy(locale),
-              pair.sku.venueNameOverride || venue?.name,
-            ).title
-          : locale === 'it'
-            ? pair.sku.titleIt
-            : pair.sku.titleEn,
+      title: localizeSinglePassSku(
+        pair.sku,
+        locale,
+        getSinglePassCopy(locale),
+        pair.sku.venueNameOverride || venue?.name,
+      ).title,
       arrivalTime: pair.sku.arrivalTime,
       ...(pair.dietary ? { dietaryChoice: pair.dietary } : {}),
       guestsPerUnit,

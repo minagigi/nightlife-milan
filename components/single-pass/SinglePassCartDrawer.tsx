@@ -137,14 +137,7 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
                       item.quantity,
                       skuFeeRate,
                     );
-                    const pkgTitle =
-                      sku.venueId === 'aprica-world-winter-week' ||
-                      sku.venueId === 'philipps-milano' ||
-                      Boolean(sku.venueOfficialOnly)
-                        ? localizeSinglePassSku(sku, lang, copy, venueName).title
-                        : isIt
-                          ? sku.titleIt
-                          : sku.titleEn;
+                    const pkgTitle = localizeSinglePassSku(sku, lang, copy, venueName).title;
                     const feePct = Math.round(skuFeeRate * 100);
                     const itemGuests = Math.max(0, sku.guestsPerUnit ?? 1) * item.quantity;
 

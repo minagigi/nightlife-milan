@@ -117,6 +117,11 @@ export const CONFIRMED_CAPODANNO_SLUGS = new Set<string>([
   'capodanno-bormio-residence-le-orchidee',
   'capodanno-chiesa-valmalenco-baita-campanacci',
   'capodanno-philipps-milano',
+  'capodanno-il-marchese-milano',
+  'capodanno-frezza-milano-cascina-romana',
+  'capodanno-church-81-milano',
+  'capodanno-beach-garden-milano',
+  'capodanno-le-jardin-milano-idroscalo',
 ]);
 
 export function isConfirmedCapodannoSlug(slug: string): boolean {
@@ -1701,6 +1706,111 @@ const RAW_SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] = [
     dressCodeEn: 'Strictly Elegant Evening Attire · Minimum age 25 (collared shirt, blazer & dress shoes mandatory for men)',
     posterSrc: getCapodannoOfficialPosterSrc('capodanno-philipps-milano'),
   },
+  {
+    id: 'il-marchese-milano',
+    eventSlug: 'capodanno-il-marchese-milano',
+    partner: false,
+    name: 'Il Marchese Milano · Amaro Bar & Osteria',
+    taglineIt: 'Brera / Teatro alla Scala · Gran Cenone 150€, Cenone + Tavolo Champagne 250€, Dopocena 60€ & Tavolo Champagne 300€',
+    taglineEn: 'Brera / La Scala · Gala Dinner €150, Dinner + Champagne Table €250, After-Dinner €60 & Champagne Table €300',
+    district: 'Centro / Teatro alla Scala (Via dei Bossi)',
+    address: 'Via dei Bossi 3, 20121 Milano',
+    hours: '20:30 – 03:00',
+    ageBandLabelIt: '21+ anni · Salotto Gourmet & Amaro Bar',
+    ageBandLabelEn: 'Ages 21+ · Gourmet Salon & Amaro Bar',
+    recommendedMinAge: 21,
+    recommendedMaxAge: 65,
+    strictMaxAge: null,
+    musicIt: 'Live Performance & DJ Set esclusivo nel Salone e Amaro Bar fino alle 03:00',
+    musicEn: 'Live Performance & DJ Set inside the Grand Salon and Amaro Bar until 03:00',
+    dressCodeIt: 'Elegante di San Silvestro',
+    dressCodeEn: 'Elegant New Year’s Eve evening attire',
+    posterSrc: getCapodannoOfficialPosterSrc('capodanno-il-marchese-milano'),
+  },
+  {
+    id: 'frezza-milano',
+    eventSlug: 'capodanno-frezza-milano-cascina-romana',
+    partner: false,
+    name: 'Frezza Milano · Cascina Romana',
+    taglineIt: 'Porta Venezia · Cena Servita di Mare + Brindisi & Party DJ Set 130€',
+    taglineEn: 'Porta Venezia · Served Seafood NYE Dinner + Toast & DJ Set €130',
+    district: 'Porta Venezia (Via Sirtori)',
+    address: 'Via Giuseppe Sirtori 34, 20129 Milano',
+    hours: '20:30 – 02:30',
+    ageBandLabelIt: '20+ anni · Ristorante & Party',
+    ageBandLabelEn: 'Ages 20+ · Dining & DJ Party',
+    recommendedMinAge: 20,
+    recommendedMaxAge: 65,
+    strictMaxAge: null,
+    musicIt: 'Cena conviviale con selezione musicale e Party DJ Set post-brindisi fino alle 02:30',
+    musicEn: 'Festive NYE dinner soundtrack followed by a post-midnight DJ Set until 02:30',
+    dressCodeIt: 'Smart Chic / Elegante',
+    dressCodeEn: 'Smart Chic / Elegant attire',
+    posterSrc: getCapodannoOfficialPosterSrc('capodanno-frezza-milano-cascina-romana'),
+  },
+  {
+    id: 'church-81-milano',
+    eventSlug: 'capodanno-church-81-milano',
+    partner: false,
+    name: 'Church 81 Milano · Eyes Wide Shut',
+    taglineIt: 'Chiesa Sconsacrata · Cena di Gala Eyes Wide Shut Menù Pesce o Carne 90€ + Party fino alle 04:00',
+    taglineEn: 'Deconsecrated Church · Eyes Wide Shut Gala Dinner Seafood or Meat €90 + Party until 04:00',
+    district: 'Bovisa / Certosa',
+    address: 'Via Giovanni Bovio 11, 20159 Milano',
+    hours: '20:30 – 04:00',
+    ageBandLabelIt: '21+ anni · Gala Masquerade Eyes Wide Shut',
+    ageBandLabelEn: 'Ages 21+ · Eyes Wide Shut Masquerade Gala',
+    recommendedMinAge: 21,
+    recommendedMaxAge: 60,
+    strictMaxAge: null,
+    musicIt: 'Spettacolo Eyes Wide Shut durante il Gala e DJ Set clubbing fino alle 04:00',
+    musicEn: 'Eyes Wide Shut live dinner atmosphere & clubbing DJ Set until 04:00',
+    dressCodeIt: 'Elegante / Tema Eyes Wide Shut con maschera consigliata',
+    dressCodeEn: 'Elegant evening wear / Eyes Wide Shut masquerade touch encouraged',
+    posterSrc: getCapodannoOfficialPosterSrc('capodanno-church-81-milano'),
+  },
+  {
+    id: 'beach-garden-milano',
+    eventSlug: 'capodanno-beach-garden-milano',
+    partner: false,
+    name: 'Beach Garden Milano · Idroscalo',
+    taglineIt: 'Idroscalo · Royal Buffet Gourmet + Serata 65€ · Ingresso Dopocena + 1 Drink 30€',
+    taglineEn: 'Idroscalo · Gourmet Royal Buffet + Party €65 · After-Dinner + 1 Drink €30',
+    district: 'Idroscalo / Segrate',
+    address: 'Via Circonvallazione Idroscalo 51, 20054 Segrate (MI)',
+    hours: '20:30 – 05:00',
+    ageBandLabelIt: '18+ anni · Royal Buffet & Clubbing',
+    ageBandLabelEn: 'Ages 18+ · Royal Buffet & Clubbing',
+    recommendedMinAge: 18,
+    recommendedMaxAge: 55,
+    strictMaxAge: null,
+    musicIt: 'Commercial, House, Hit Internazionali & Revival fino alle 05:00',
+    musicEn: 'Commercial, House, Global Hits & Party Anthems until 05:00',
+    dressCodeIt: 'Elegante / Smart Chic di Capodanno',
+    dressCodeEn: 'Smart Chic New Year’s Eve attire',
+    posterSrc: getCapodannoOfficialPosterSrc('capodanno-beach-garden-milano'),
+  },
+  {
+    id: 'le-jardin-milano',
+    eventSlug: 'capodanno-le-jardin-milano-idroscalo',
+    partner: false,
+    name: 'Le Jardin Milano · Beach Garden Club Idroscalo',
+    taglineIt: 'Idroscalo · Royal Buffet Gourmet + Serata 65€ · Ingresso Dopocena + 1 Drink 30€',
+    taglineEn: 'Idroscalo · Gourmet Royal Buffet + Party €65 · After-Dinner + 1 Drink €30',
+    district: 'Idroscalo / Segrate',
+    address: 'Via Circonvallazione Idroscalo 51, 20054 Segrate (MI)',
+    hours: '20:30 – 05:00',
+    ageBandLabelIt: '18+ anni · Royal Buffet & Clubbing',
+    ageBandLabelEn: 'Ages 18+ · Royal Buffet & Clubbing',
+    recommendedMinAge: 18,
+    recommendedMaxAge: 55,
+    strictMaxAge: null,
+    musicIt: 'Commercial, House, Hit Internazionali & Revival fino alle 05:00',
+    musicEn: 'Commercial, House, Global Hits & Party Anthems until 05:00',
+    dressCodeIt: 'Elegante / Smart Chic di Capodanno',
+    dressCodeEn: 'Smart Chic New Year’s Eve attire',
+    posterSrc: getCapodannoOfficialPosterSrc('capodanno-le-jardin-milano-idroscalo'),
+  },
 ];
 
 export const SINGLE_PASS_VENUES: readonly SinglePassVenueSpec[] =
@@ -2547,6 +2657,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     guestsPerUnit: 1,
     genderPolicy: 'equal',
     requiresDietary: true,
+    venueOfficialOnly: true,
     maxQuantityPerOrder: 20,
     eventDateLabel: '2026-12-31',
     confirmed: true,
@@ -2712,7 +2823,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     id: 'justme-orthodox-silver',
     venueId: 'justme-orthodox',
     category: 'gala-dinner',
-    titleIt: 'Silver Seated Dinner + Party (dalle 19:30) · 13 Gennaio 2027',
+    titleIt: 'Cena Servita Menu Silver + Party (dalle 19:30) · 13 Gennaio 2027',
     titleEn: 'Silver Seated Dinner + Party (from 19:30) · Jan 13, 2027',
     descriptionIt:
       'Menu Silver servito al tavolo dalle 19:30 con vino ogni 4 ospiti, acqua e serata club inclusa fino alle 05:00.',
@@ -2731,7 +2842,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     venueId: 'justme-orthodox',
     category: 'gala-dinner',
     featured: true,
-    titleIt: 'Gold Seafood Dinner + Party (dalle 19:30) · 13 Gennaio 2027',
+    titleIt: 'Cena Servita Menu Gold Mare + Party (dalle 19:30) · 13 Gennaio 2027',
     titleEn: 'Gold Seafood Dinner + Party (from 19:30) · Jan 13, 2027',
     descriptionIt:
       'Percorso degustazione Gold Seafood completo dalle 19:30 (astice, salmone, caviale) con vino ogni 4, acqua e accesso VIP club.',
@@ -5963,6 +6074,1352 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     eventDateLabel: '2026-12-31',
     confirmed: true,
   },
+
+  // === OFFICIAL PRIVATE VENUE SKUS (SEPARATED FROM SINGLE PASS STOREFRONT) ===
+  // 1) PINETA MILANO (9 OFFICIAL FORMULAS · STRICT UNDER 30)
+  {
+    id: 'pineta-venue-gala-160',
+    venueId: 'pineta',
+    category: 'gala-dinner',
+    titleIt: 'Cena di Gala Servita Moulin Rouge (ore 21:00)',
+    titleEn: 'Served Moulin Rouge Gala Dinner (from 21:00)',
+    descriptionIt:
+      'Menu Gala completo servito al tavolo riservato per la tua coppia o compagnia (Under 30, 18–29 anni): acqua, caffè, 1 bottiglia di vino ogni 3 ospiti, 2 show Burlesque dal vivo e accesso alle 2 sale club fino alle 05:00.',
+    descriptionEn:
+      'Full served Gala Dinner at a private restaurant table for your couple or group (Strict Under 30, ages 18–29): water, coffee, 1 bottle of wine every 3 guests, 2 live Burlesque shows and party across 2 club rooms until 05:00.',
+    arrivalTime: '21:00',
+    basePriceCents: 16000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    requiresDietary: true,
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'pineta-venue-buffet-40',
+    venueId: 'pineta',
+    category: 'royal-buffet',
+    titleIt: 'Royal Buffet di San Silvestro + Serata (ore 20:30)',
+    titleEn: 'New Year’s Eve Royal Buffet + Club Party (from 20:30)',
+    descriptionIt:
+      'Buffet reale completo dalle 20:30 con antipasti, primi, secondi, cotechino e lenticchie, pandoro e panettone, flûte di benvenuto, 1 drink incluso e festa nelle 2 sale fino alle 05:00 (Under 30, 18–29 anni).',
+    descriptionEn:
+      'Full Royal Buffet from 20:30 with starters, hot courses, midnight cotechino & lentils, panettone/pandoro, welcome flute, 1 bar drink and 2-room clubbing until 05:00 (Strict Under 30, ages 18–29).',
+    arrivalTime: '20:30',
+    basePriceCents: 4000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'pineta-venue-club-40',
+    venueId: 'pineta',
+    category: 'club-entry',
+    titleIt: 'Ingresso Solo Discoteca + 1 Drink (dalle 23:00)',
+    titleEn: 'Club Party Admission + 1 Drink (from 23:00)',
+    descriptionIt:
+      'Biglietto individuale ufficiale dalle 23:00 con accesso alle 2 sale (Main Room House/Commerciale & Urban Room Hip-Hop/Reggaeton), 1 drink incluso e brindisi di mezzanotte (Under 30, 18–29 anni).',
+    descriptionEn:
+      'Official individual club ticket from 23:00 with full access to both rooms (Main Room House/Commercial & Urban Room Hip-Hop/Reggaeton), 1 drink and midnight countdown toast (Strict Under 30, ages 18–29).',
+    arrivalTime: '23:00',
+    basePriceCents: 4000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'pineta-venue-table-side-300',
+    venueId: 'pineta',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Privato Side Floor Outdoor (fino a 5 ospiti · dalle 23:00)',
+    titleEn: 'Private Side Floor Outdoor VIP Table (up to 5 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo VIP privato riservato in area Side Floor Outdoor fino a 5 ospiti inclusi con ingresso prioritario salta-fila e credito 100% spendibile in bottiglie dal listino ufficiale Pineta (Under 30).',
+    descriptionEn:
+      'Private VIP table in the Side Floor Outdoor zone for up to 5 guests with fast-track VIP entry and 100% bottle credit from Pineta’s official NYE bottle list (Strict Under 30).',
+    arrivalTime: '23:00',
+    basePriceCents: 30000,
+    guestsPerUnit: 5,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 4,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'pineta-venue-table-dancefloor-600',
+    venueId: 'pineta',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Privato Dance Floor Main Room (fino a 10 ospiti · dalle 23:00)',
+    titleEn: 'Private Dance Floor Main Room VIP Table (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo VIP privato a bordo pista centrale Main Room fino a 10 ospiti inclusi con ingresso prioritario e credito 100% in bottiglie premium dal listino ufficiale Pineta (Under 30).',
+    descriptionEn:
+      'Private VIP table right beside the Main Room Dance Floor for up to 10 guests with priority VIP admission and 100% bottle service credit (Strict Under 30).',
+    arrivalTime: '23:00',
+    basePriceCents: 60000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 4,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'pineta-venue-table-balcony-900',
+    venueId: 'pineta',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Privato Privé Balcony Panoramico (fino a 10 ospiti · dalle 23:00)',
+    titleEn: 'Private Panoramic Privé Balcony VIP Table (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo VIP privato rialzato in balconata panoramica sul main stage e sugli show Burlesque fino a 10 ospiti inclusi con credito 100% in bottiglie dal listino ufficiale (Under 30).',
+    descriptionEn:
+      'Elevated private Privé Balcony VIP table overlooking the main stage and Burlesque shows for up to 10 guests with 100% bottle service credit (Strict Under 30).',
+    arrivalTime: '23:00',
+    basePriceCents: 90000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 3,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'pineta-venue-table-domperignon-1000',
+    venueId: 'pineta',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Privato Dom Pérignon Area (fino a 10 ospiti · dalle 23:00)',
+    titleEn: 'Private Dom Pérignon Area VIP Table (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo VIP esclusivo nella Dom Pérignon Area fino a 10 ospiti inclusi con accoglienza prioritaria dedicata e credito 100% convertibile in Champagne e distillati premium (Under 30).',
+    descriptionEn:
+      'Exclusive private VIP table in the Dom Pérignon Area for up to 10 guests with dedicated priority check-in and 100% Champagne & premium spirits credit (Strict Under 30).',
+    arrivalTime: '23:00',
+    basePriceCents: 100000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 3,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'pineta-venue-table-terrace-1200',
+    venueId: 'pineta',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Privato Terrace VIP (fino a 10 ospiti · dalle 23:00)',
+    titleEn: 'Private Terrace VIP Table (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo VIP privato in area Terrace riservata fino a 10 ospiti inclusi con ingresso salta-fila e credito integrale 100% in bottiglie dal listino ufficiale Pineta (Under 30).',
+    descriptionEn:
+      'Private VIP table in the reserved Terrace VIP section for up to 10 guests with fast-track entry and 100% bottle service credit (Strict Under 30).',
+    arrivalTime: '23:00',
+    basePriceCents: 120000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 2,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'pineta-venue-table-vip-indoor-1500',
+    venueId: 'pineta',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Super Privé VIP Indoor Consolle (fino a 10 ospiti · dalle 23:00)',
+    titleEn: 'Private Indoor DJ Console Super VIP Table (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Postazione ammiraglia Super Privé VIP Indoor accanto alla console centrale del Pineta Milano fino a 10 ospiti inclusi con 100% di credito bottiglie premium e Champagne (Under 30).',
+    descriptionEn:
+      'Flagship Indoor DJ Console Super VIP table at Pineta Milano for up to 10 guests with priority VIP check-in and 100% premium bottle & Champagne credit (Strict Under 30).',
+    arrivalTime: '23:00',
+    basePriceCents: 150000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 2,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // 2) VOYA ROOFTOP MILAN (OFFICIAL PRIVATE ADULT DINNER)
+  {
+    id: 'voya-venue-gala-300',
+    venueId: 'voya',
+    category: 'gala-dinner',
+    titleIt: 'Gran Cenone Panoramico 6 Portate + DJ Set al 20° Piano (Tavolo Riservato)',
+    titleEn: 'Panoramic 6-Course NYE Gala Dinner + 20th-Floor DJ Set (Private Table)',
+    descriptionIt:
+      'Tavolo ristorante privato riservato alla tua coppia, famiglia o gruppo al 20° Piano (85m, vista 360° sui fuochi di Milano): menù ufficiale 6 portate + cotechino e lenticchie dopo mezzanotte, 1 bottiglia di vino ogni 4 ospiti, acqua, brindisi e DJ set fino alle 05:00.',
+    descriptionEn:
+      'Private dining table reserved for your couple, family or group on the 20th Floor (85m, 360° Milan fireworks view): official 6-course gala menu + post-midnight cotechino & lentils, 1 bottle of wine every 4 guests, water, midnight toast and DJ set until 05:00.',
+    arrivalTime: '20:00',
+    basePriceCents: 30000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    requiresDietary: true,
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // 3) REPVBLIC MILANO (3 OFFICIAL PRIVATE FORMULAS)
+  {
+    id: 'repvblic-venue-early-bird-45',
+    venueId: 'repvblic',
+    category: 'club-entry',
+    titleIt: 'Ingresso Serata Ufficiale + Flûte di Mezzanotte & 1 Drink (dalle 23:00)',
+    titleEn: 'Official NYE Party Ticket + Midnight Flute & 1 Drink (from 23:00)',
+    descriptionIt:
+      'Biglietto individuale ufficiale dalle 23:00 in Piazza della Repubblica 12 con flûte per il brindisi di mezzanotte, 1 drink incluso e DJ set Hit Internazionali, Hip-Hop & House fino alle 05:00.',
+    descriptionEn:
+      'Official individual party ticket from 23:00 at Piazza della Repubblica 12 including midnight toast flute, 1 bar drink and International Hits, Hip-Hop & House DJ set until 05:00.',
+    arrivalTime: '23:00',
+    basePriceCents: 4500,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'repvblic-venue-table-dancefloor-600',
+    venueId: 'repvblic',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo VIP Privato Zona Dancefloor (fino a 6 ospiti · dalle 23:00)',
+    titleEn: 'Private Dancefloor Zone VIP Table (up to 6 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo VIP privato riservato nel cuore della pista centrale REPVBLIC fino a 6 ospiti inclusi con ingresso prioritario salta-fila e credito 100% in bottiglie dalla bottle list ufficiale.',
+    descriptionEn:
+      'Private VIP table in the heart of REPVBLIC’s Dancefloor Zone for up to 6 guests with priority VIP admission and 100% bottle service credit from the official bottle list.',
+    arrivalTime: '23:00',
+    basePriceCents: 60000,
+    guestsPerUnit: 6,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 4,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'repvblic-venue-table-prive-1200',
+    venueId: 'repvblic',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Super VIP Privato Zona Privé (fino a 10 ospiti · dalle 23:00)',
+    titleEn: 'Private VIP Privé Zone Table (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo VIP privato nell’area esclusiva Privé REPVBLIC fino a 10 ospiti inclusi con accoglienza salta-fila dedicata e credito integrale 100% convertibile in Champagne e superalcolici premium.',
+    descriptionEn:
+      'Private VIP table in REPVBLIC’s exclusive VIP Privé area for up to 10 guests with dedicated fast-track check-in and 100% credit for Champagne and premium spirits.',
+    arrivalTime: '23:00',
+    basePriceCents: 120000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 3,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // 4) BOBINO MILANO (OFFICIAL PRIVATE DINNER & SCHEDULED ACTIVE AFTER-DINNER)
+  {
+    id: 'bobino-venue-dinner-120',
+    venueId: 'bobino',
+    category: 'gala-dinner',
+    titleIt: 'Cena Servita BOBINO LEGENDS al Tavolo Riservato (dalle 20:30)',
+    titleEn: 'BOBINO LEGENDS Served Gala Dinner at Private Table (from 20:30)',
+    descriptionIt:
+      'Tavolo ristorante privato dalle 20:30 in Piazzale Stazione Genova 4: 5 antipasti, Tortelli di zucca piacentini (o Risotto alla milanese), Filetto di branzino (o Maialino), Cotechino e lenticchie, Pandoro/Panettone, vino 1 ogni 4, Ferrari Maximum Brut, Video Show LEDWALL e party fino alle 04:00.',
+    descriptionEn:
+      'Private dining table from 20:30 at Piazzale Stazione Genova 4: 5 starters, pumpkin tortelli (or Milanese risotto), sea bass fillet (or suckling pig), cotechino & lentils, pandoro/panettone, wine 1 per 4, Ferrari Maximum Brut toast, LEDWALL Video Show and party till 04:00.',
+    arrivalTime: '20:30',
+    basePriceCents: 12000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    requiresDietary: true,
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'bobino-venue-after-dinner-35',
+    venueId: 'bobino',
+    category: 'club-entry',
+    titleIt: 'Prevendita Ufficiale After Dinner Party + 2 Drink (dalle 23:30)',
+    titleEn: 'Official After Dinner Party Presale + 2 Drinks (from 23:30)',
+    descriptionIt:
+      'Biglietto individuale ufficiale After Dinner dalle 23:30 con priorità all’ingresso, 2 drink inclusi e DJ set hit anni 70/80/90 & 2000–oggi con DJ Matthew Brown e Roberto Milani fino alle 04:00 (35€ fino al 23/12, 40€ dal 24/12).',
+    descriptionEn:
+      'Official individual After Dinner presale from 23:30 with priority admission, 2 drinks included and 70s/80s/90s & 2000s–today DJ sets by DJ Matthew Brown & Roberto Milani until 04:00 (€35 through Dec 23, €40 from Dec 24).',
+    arrivalTime: '23:30',
+    priceSchedule: [
+      { untilISO: '2026-12-23T23:59:59+01:00', basePriceCents: 3500 },
+    ],
+    basePriceCents: 4000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // 5) BISCHERI MILANO (3 OFFICIAL PRIVATE FORMULAS)
+  {
+    id: 'bischeri-venue-dinner-terra-140',
+    venueId: 'bischeri',
+    category: 'gala-dinner',
+    titleIt: 'Gran Cenone Servito Menù di Terra al Tavolo Privato (dalle 20:30)',
+    titleEn: 'Served Meat Gala Dinner at Private Table (from 20:30)',
+    descriptionIt:
+      'Tavolo ristorante privato riservato per la tua coppia o compagnia in Viale Gorizia 8 (Navigli): Menù di Terra completo, acqua ogni 2 ospiti, coperto, brindisi di mezzanotte con Prosecco Extra-Dry e Music Dinner Show & DJ set Gigi Zeus fino alle 05:00.',
+    descriptionEn:
+      'Private dining table reserved for your couple or group at Viale Gorizia 8 (Navigli): full served Meat Gala Menu, water every 2 guests, cover, midnight Extra-Dry Prosecco toast and live Music Dinner Show & DJ Gigi Zeus party until 05:00.',
+    arrivalTime: '20:30',
+    basePriceCents: 14000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    dietaryPreset: 'terra',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'bischeri-venue-dinner-mare-140',
+    venueId: 'bischeri',
+    category: 'gala-dinner',
+    titleIt: 'Gran Cenone Servito Menù di Mare al Tavolo Privato (dalle 20:30)',
+    titleEn: 'Served Seafood Gala Dinner at Private Table (from 20:30)',
+    descriptionIt:
+      'Tavolo ristorante privato riservato per la tua coppia o compagnia in Viale Gorizia 8 (Navigli): Menù di Mare completo, acqua ogni 2 ospiti, coperto, brindisi di mezzanotte con Prosecco Extra-Dry e Music Dinner Show & DJ set Gigi Zeus fino alle 05:00.',
+    descriptionEn:
+      'Private dining table reserved for your couple or group at Viale Gorizia 8 (Navigli): full served Seafood Gala Menu, water every 2 guests, cover, midnight Extra-Dry Prosecco toast and live Music Dinner Show & DJ Gigi Zeus party until 05:00.',
+    arrivalTime: '20:30',
+    basePriceCents: 14000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    dietaryPreset: 'mare',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'bischeri-venue-after-dinner-40',
+    venueId: 'bischeri',
+    category: 'club-entry',
+    titleIt: 'Ingresso Dopocena + 2 Drink & DJ Set Gigi Zeus (dalle 23:30)',
+    titleEn: 'After-Dinner Party Ticket + 2 Drinks & DJ Gigi Zeus (from 23:30)',
+    descriptionIt:
+      'Biglietto individuale ufficiale dalle 23:30 sui Navigli (Viale Gorizia 8) con 2 drink inclusi, brindisi e festa disco dance con DJ Gigi Zeus fino alle 05:00.',
+    descriptionEn:
+      'Official individual after-dinner party ticket from 23:30 on the Navigli (Viale Gorizia 8) including 2 drinks and DJ Gigi Zeus dance party until 05:00.',
+    arrivalTime: '23:30',
+    basePriceCents: 4000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // 6) PERREO XL @ GATE MILANO (9 OFFICIAL RELEASES & PRIVATE TABLES)
+  {
+    id: 'gate-venue-early-bird-20',
+    venueId: 'gate',
+    category: 'club-entry',
+    titleIt: 'Prevendita Early Bird · Ingresso entro le 00:00',
+    titleEn: 'Early Bird Official Ticket · Entry before 00:00',
+    descriptionIt:
+      'Biglietto individuale ufficiale PERREO XL @ Gate Milano (Via Valtellina 21) con ingresso entro la mezzanotte e maratona Reggaeton, Dembow & Latin Urban dalle 23:00 alle 05:00.',
+    descriptionEn:
+      'Official individual PERREO XL @ Gate Milano ticket (Via Valtellina 21) valid for entry before midnight, Reggaeton, Dembow & Latin Urban party 23:00–05:00.',
+    arrivalTime: '23:00',
+    basePriceCents: 2000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'gate-venue-1st-post00-25',
+    venueId: 'gate',
+    category: 'club-entry',
+    titleIt: 'Prevendita 1st Release · Ingresso dopo le 00:00',
+    titleEn: '1st Release Official Ticket · Entry after 00:00',
+    descriptionIt:
+      'Biglietto individuale ufficiale 1st Release con ingresso flessibile dopo la mezzanotte a PERREO XL @ Gate Milano fino alle 05:00.',
+    descriptionEn:
+      'Official individual 1st Release ticket valid for entry after midnight at PERREO XL @ Gate Milano until 05:00.',
+    arrivalTime: '00:00',
+    basePriceCents: 2500,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'gate-venue-2nd-pre00-30',
+    venueId: 'gate',
+    category: 'club-entry',
+    titleIt: 'Prevendita 2nd Release · Ingresso entro le 00:00',
+    titleEn: '2nd Release Official Ticket · Entry before 00:00',
+    descriptionIt:
+      'Seconda fascia prevendita ufficiale con ingresso entro le 00:00 a PERREO XL @ Gate Milano (Via Valtellina 21).',
+    descriptionEn:
+      'Official 2nd Release presale ticket valid for entry before 00:00 at PERREO XL @ Gate Milano (Via Valtellina 21).',
+    arrivalTime: '23:00',
+    basePriceCents: 3000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'gate-venue-2nd-post00-35',
+    venueId: 'gate',
+    category: 'club-entry',
+    titleIt: 'Prevendita 2nd Release · Ingresso dopo le 00:00',
+    titleEn: '2nd Release Official Ticket · Entry after 00:00',
+    descriptionIt:
+      'Seconda fascia prevendita ufficiale con ingresso dopo la mezzanotte a PERREO XL @ Gate Milano fino alle 05:00.',
+    descriptionEn:
+      'Official 2nd Release presale ticket valid for entry after midnight at PERREO XL @ Gate Milano until 05:00.',
+    arrivalTime: '00:00',
+    basePriceCents: 3500,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'gate-venue-3rd-pre00-40',
+    venueId: 'gate',
+    category: 'club-entry',
+    titleIt: 'Prevendita 3rd Release · Ingresso entro le 00:00',
+    titleEn: '3rd Release Official Ticket · Entry before 00:00',
+    descriptionIt:
+      'Terza fascia prevendita ufficiale con ingresso entro le 00:00 a PERREO XL @ Gate Milano.',
+    descriptionEn:
+      'Official 3rd Release presale ticket valid for entry before 00:00 at PERREO XL @ Gate Milano.',
+    arrivalTime: '23:00',
+    basePriceCents: 4000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'gate-venue-3rd-post00-45',
+    venueId: 'gate',
+    category: 'club-entry',
+    titleIt: 'Prevendita 3rd Release · Ingresso dopo le 00:00',
+    titleEn: '3rd Release Official Ticket · Entry after 00:00',
+    descriptionIt:
+      'Terza fascia prevendita ufficiale con ingresso flessibile dopo le 00:00 a PERREO XL @ Gate Milano fino alle 05:00.',
+    descriptionEn:
+      'Official 3rd Release presale ticket with flexible post-midnight admission at PERREO XL @ Gate Milano until 05:00.',
+    arrivalTime: '00:00',
+    basePriceCents: 4500,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'gate-venue-final-wave-50',
+    venueId: 'gate',
+    category: 'club-entry',
+    titleIt: 'Final Wave Anytime · Ingresso Flessibile Tutta la Notte',
+    titleEn: 'Final Wave Anytime Ticket · Flexible All-Night Admission',
+    descriptionIt:
+      'Ultima fascia ufficiale Final Wave con orario d’ingresso flessibile dopo le 00:00 fino alle 05:00 a PERREO XL @ Gate Milano.',
+    descriptionEn:
+      'Official Final Wave ticket granting flexible post-midnight admission all night at PERREO XL @ Gate Milano.',
+    arrivalTime: '00:00',
+    basePriceCents: 5000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'gate-venue-table-pista-500',
+    venueId: 'gate',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Privato Pista PERREO XL (fino a 10 ospiti · dalle 23:00)',
+    titleEn: 'Private Main Floor VIP Table PERREO XL (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo VIP privato riservato in pista a Gate Milano fino a 10 ospiti inclusi con accesso dedicato salta-fila e credito 100% spendibile in bottiglie dalla bottle list ufficiale.',
+    descriptionEn:
+      'Private Main Floor VIP table at Gate Milano for up to 10 guests with dedicated fast-track entry and 100% bottle service credit.',
+    arrivalTime: '23:00',
+    basePriceCents: 50000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 4,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'gate-venue-table-prive-600',
+    venueId: 'gate',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Privato Privé VIP PERREO XL (fino a 10 ospiti · dalle 23:00)',
+    titleEn: 'Private VIP Privé Table PERREO XL (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo VIP privato nell’area rialzata Privé VIP di Gate Milano fino a 10 ospiti inclusi con ingresso prioritario VIP e credito integrale 100% in bottiglie premium.',
+    descriptionEn:
+      'Elevated private VIP Privé table at Gate Milano for up to 10 guests with priority VIP admission and 100% premium bottle service credit.',
+    arrivalTime: '23:00',
+    basePriceCents: 60000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 4,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // 7) JUSTME GARDA LAKE (PRIVATE FORMULAS + MISSING STOOL 800 & SUPER VIP 2000 TABLES)
+  {
+    id: 'justme-garda-venue-club-20',
+    venueId: 'justme-garda',
+    category: 'club-entry',
+    titleIt: 'Ingresso Club Nuit Rouge + 1 Drink (dalle 22:30)',
+    titleEn: 'Nuit Rouge Club Admission + 1 Drink (from 22:30)',
+    descriptionIt:
+      'Biglietto individuale ufficiale dalle 22:30 a JustMe Garda Lake (Via Lavagnone 13, Lonato del Garda) con 1 drink incluso, spettacolo Rouge di mezzanotte e DJ set fino alle 05:00.',
+    descriptionEn:
+      'Official individual club ticket from 22:30 at JustMe Garda Lake (Via Lavagnone 13, Lonato del Garda) with 1 drink, midnight Rouge show and DJ set until 05:00.',
+    arrivalTime: '22:30',
+    basePriceCents: 2000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-garda-venue-buffet-70',
+    venueId: 'justme-garda',
+    category: 'royal-buffet',
+    titleIt: 'Royal Buffet di Gala in Piedi + Brindisi & Club (dalle 20:30)',
+    titleEn: 'Standing Royal Gala Buffet + Midnight Toast & Club (from 20:30)',
+    descriptionIt:
+      'Formula ufficiale Buffet di Gala dalle 20:30 a JustMe Garda Lake con drink di benvenuto, isole gastronomiche, brindisi di mezzanotte e accesso completo al party fino alle 05:00.',
+    descriptionEn:
+      'Official Standing Royal Buffet from 20:30 at JustMe Garda Lake with welcome drink, gourmet buffet stations, midnight toast and full club access until 05:00.',
+    arrivalTime: '20:30',
+    basePriceCents: 7000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-garda-venue-gala-130',
+    venueId: 'justme-garda',
+    category: 'gala-dinner',
+    titleIt: 'Gran Cenone Servito Gala Live al Tavolo Privato (dalle 20:30)',
+    titleEn: 'Served Live Gala Dinner at Private Table (from 20:30)',
+    descriptionIt:
+      'Tavolo ristorante privato dalle 20:30 a JustMe Garda Lake con menù servito di San Silvestro, vini selezionati inclusi, Dining & Singing Show dal vivo, brindisi e festa fino alle 05:00.',
+    descriptionEn:
+      'Private restaurant table from 20:30 at JustMe Garda Lake featuring the full served NYE Gala menu, selected wines, live Dining & Singing Show, midnight toast and party until 05:00.',
+    arrivalTime: '20:30',
+    basePriceCents: 13000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    requiresDietary: true,
+    venueOfficialOnly: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-garda-table-stool-800',
+    venueId: 'justme-garda',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Privé Stool High-Top (fino a 8 ospiti · dalle 22:30)',
+    titleEn: 'Private Stool High-Top VIP Table (up to 8 guests · from 22:30)',
+    descriptionIt:
+      'Tavolo VIP privato Stool High-Top a JustMe Garda Lake fino a 8 ospiti inclusi con ingresso prioritario e credito 100% spendibile in bottiglie dalla bottle list ufficiale.',
+    descriptionEn:
+      'Private Stool High-Top VIP table at JustMe Garda Lake for up to 8 guests with priority admission and 100% bottle service credit.',
+    arrivalTime: '22:30',
+    basePriceCents: 80000,
+    guestsPerUnit: 8,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 3,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-garda-table-supervip-2000',
+    venueId: 'justme-garda',
+    category: 'vip-table-full',
+    titleIt: 'Tavolo Super Privé VIP Consolle (fino a 12 ospiti · dalle 22:30)',
+    titleEn: 'Flagship DJ Console Super VIP Privé Table (up to 12 guests · from 22:30)',
+    descriptionIt:
+      'Postazione ammiraglia Super Privé VIP di JustMe Garda Lake fino a 12 ospiti inclusi con ingresso VIP dedicato e credito integrale 100% in Champagne prestige e grandi formati.',
+    descriptionEn:
+      'Flagship Super VIP Privé table at JustMe Garda Lake for up to 12 guests with dedicated VIP check-in and 100% credit for prestige Champagne and large-format spirits.',
+    arrivalTime: '22:30',
+    basePriceCents: 200000,
+    guestsPerUnit: 12,
+    genderPolicy: 'equal',
+    venueOfficialOnly: true,
+    maxQuantityPerOrder: 2,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // === 5 NEWLY CONFIRMED CAPODANNO 2027 VENUES ===
+  // IL MARCHESE MILANO (VIA DEI BOSSI 3)
+  {
+    id: 'il-marchese-cenone-150',
+    venueId: 'il-marchese-milano',
+    category: 'gala-dinner',
+    titleIt: 'Il Marchese Milano · Gran Cenone di San Silvestro + DJ Set (dalle 20:30)',
+    titleEn: 'Il Marchese Milano · Served NYE Gala Dinner + DJ Set (from 20:30)',
+    descriptionIt:
+      'Aperitivo Franciacorta Berlucchi, tris di antipasti, lasagna di mare, spigola, panettone al mirto, acqua, caffè, 1 bottiglia di vino ogni 4 ospiti, brindisi con cotechino e lenticchie e DJ set fino alle 03:00.',
+    descriptionEn:
+      'Franciacorta Berlucchi welcome, starter trio, seafood lasagna, sea bass, myrtle panettone, water, coffee, 1 bottle of wine per 4 guests, midnight toast with cotechino & lentils and DJ set until 03:00.',
+    arrivalTime: '20:30',
+    basePriceCents: 15000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    requiresDietary: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'il-marchese-cenone-champagne-250',
+    venueId: 'il-marchese-milano',
+    category: 'all-night-combo',
+    titleIt: 'Il Marchese Milano · Gran Cenone + Tavolo Riservato Dopocena Champagne (20:30–03:00)',
+    titleEn: 'Il Marchese Milano · Gala Dinner + All-Night Reserved Champagne Table (20:30–03:00)',
+    descriptionIt:
+      'Percorso completo del Gran Cenone con vini e Franciacorta inclusi più mantenimento garantito del tavolo riservato per tutto il dopocena con 1 bottiglia di Champagne ogni 4 ospiti.',
+    descriptionEn:
+      'Full served Gala Dinner with wines and Franciacorta plus guaranteed reserved table kept all night through the DJ party with 1 bottle of Champagne every 4 guests.',
+    arrivalTime: '20:30',
+    basePriceCents: 25000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    requiresDietary: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'il-marchese-dopocena-60',
+    venueId: 'il-marchese-milano',
+    category: 'club-entry',
+    titleIt: 'Il Marchese Milano · Ingresso Dopocena + 2 Drink & Live DJ Set (dalle 00:30)',
+    titleEn: 'Il Marchese Milano · After-Dinner Admission + 2 Drinks & Live DJ Set (from 00:30)',
+    descriptionIt:
+      'Ingresso dopocena dalle 00:30 alle 03:00 con 2 drink d’autore inclusi presso il celebre Salone e Amaro Bar di Via dei Bossi 3.',
+    descriptionEn:
+      'After-dinner admission from 00:30 to 03:00 including 2 signature drinks inside the Grand Salon and Amaro Bar at Via dei Bossi 3.',
+    arrivalTime: '00:30',
+    basePriceCents: 6000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'il-marchese-table-champagne-300',
+    venueId: 'il-marchese-milano',
+    category: 'vip-table-full',
+    titleIt: 'Il Marchese Milano · Tavolo Riservato Dopocena Champagne (fino a 5 ospiti · dalle 00:30)',
+    titleEn: 'Il Marchese Milano · Private After-Dinner Champagne Table (up to 5 guests · from 00:30)',
+    descriptionIt:
+      'Tavolo riservato nel dopocena dalle 00:30 alle 03:00 fino a 5 ospiti inclusi con bottiglia di Champagne inclusa e accesso prioritario.',
+    descriptionEn:
+      'Private after-dinner table from 00:30 to 03:00 for up to 5 guests including Champagne bottle service and priority door entry.',
+    arrivalTime: '00:30',
+    basePriceCents: 30000,
+    guestsPerUnit: 5,
+    genderPolicy: 'equal',
+    maxQuantityPerOrder: 3,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // FREZZA MILANO - CASCINA ROMANA (VIA SIRTORI 34)
+  {
+    id: 'frezza-cenone-party-130',
+    venueId: 'frezza-milano',
+    category: 'gala-dinner',
+    titleIt: 'Frezza Milano · Cena Servita di San Silvestro + Brindisi & Party DJ Set (dalle 20:30)',
+    titleEn: 'Frezza Milano · Served NYE Seafood Dinner + Toast & DJ Set (from 20:30)',
+    descriptionIt:
+      '4 antipasti di mare, paccheri allo scoglio, coda di rospo in vaso-cottura, millefoglie ai frutti di bosco, acqua, 1 bottiglia di vino ogni 3 ospiti, brindisi con cotechino e lenticchie e DJ set fino alle 02:30 (varianti carne/vegetariane/gluten-free su richiesta al Concierge).',
+    descriptionEn:
+      '4 seafood starters, paccheri allo scoglio, monkfish, berry millefeuille, water, 1 bottle of wine per 3 guests, midnight toast with cotechino & lentils and DJ set till 02:30 (meat, vegetarian and gluten-free alternatives arranged via Concierge).',
+    arrivalTime: '20:30',
+    basePriceCents: 13000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    requiresDietary: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // CHURCH 81 MILANO (EYES WIDE SHUT)
+  {
+    id: 'church-81-gala-pesce-90',
+    venueId: 'church-81-milano',
+    category: 'gala-dinner',
+    titleIt: 'Church 81 Milano · Cena di Gala Eyes Wide Shut · Menù di Pesce + Party (20:30)',
+    titleEn: 'Church 81 Milano · Eyes Wide Shut Gala Dinner · Seafood Menu + Party (20:30)',
+    descriptionIt:
+      'Flûte di Prosecco Millesimato, Tris di Mare, Paccheri ai frutti di mare o Risotto limone e gamberi, Salmone o Branzino, panettone caldo con mascarpone, cotechino con lenticchie e party fino alle 04:00 (ampio parcheggio gratuito).',
+    descriptionEn:
+      'Vintage Prosecco welcome flute, Seafood Trio, Seafood Paccheri or Lemon Shrimp Risotto, Salmon or Sea Bass, warm panettone with mascarpone, midnight cotechino & lentils and party until 04:00 (free parking).',
+    arrivalTime: '20:30',
+    basePriceCents: 9000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    dietaryPreset: 'mare',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'church-81-gala-carne-90',
+    venueId: 'church-81-milano',
+    category: 'gala-dinner',
+    titleIt: 'Church 81 Milano · Cena di Gala Eyes Wide Shut · Menù di Carne + Party (20:30)',
+    titleEn: 'Church 81 Milano · Eyes Wide Shut Gala Dinner · Meat Menu + Party (20:30)',
+    descriptionIt:
+      'Flûte di Prosecco Millesimato, Tris di tartare (Fassona, Chianina, Angus), Pappardelle al ragù di manzo o Ravioli di brasato, Filetto lardellato o Anatra all’arancia, panettone caldo, cotechino con lenticchie e party fino alle 04:00.',
+    descriptionEn:
+      'Vintage Prosecco welcome flute, Tartare Trio (Fassona, Chianina, Angus), Beef Ragu Pappardelle or Braised Ravioli, Lardo Beef Fillet or Duck à l’Orange, warm panettone, midnight cotechino & lentils and party till 04:00.',
+    arrivalTime: '20:30',
+    basePriceCents: 9000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    dietaryPreset: 'terra',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // BEACH GARDEN MILANO (IDROSCALO)
+  {
+    id: 'beach-garden-royal-buffet-65',
+    venueId: 'beach-garden-milano',
+    category: 'royal-buffet',
+    titleIt: 'Beach Garden Milano · Royal Buffet di San Silvestro + Serata Club (20:30–05:00)',
+    titleEn: 'Beach Garden Milano · NYE Royal Buffet + Club Party (20:30–05:00)',
+    descriptionIt:
+      '17 antipasti gourmet di terra e di mare, lasagne autunnali, agnolotti al nero di seppia ai frutti di mare, manzo alla Wellington, dolce con gelato, specialità di mezzanotte, 1 drink, 1 flûte brindisi e DJ set fino alle 05:00.',
+    descriptionEn:
+      '17 gourmet meat & seafood starters, autumn lasagna, cuttlefish-ink seafood agnolotti, Beef Wellington, dessert with gelato, midnight specialties, 1 drink, 1 midnight toast flute and DJ set until 05:00.',
+    arrivalTime: '20:30',
+    basePriceCents: 6500,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'beach-garden-dopocena-30',
+    venueId: 'beach-garden-milano',
+    category: 'club-entry',
+    titleIt: 'Beach Garden Milano · Ingresso Dopocena + 1 Drink & Party (23:00–05:00)',
+    titleEn: 'Beach Garden Milano · After-Dinner Admission + 1 Drink & Party (23:00–05:00)',
+    descriptionIt:
+      'Ingresso ufficiale dalle 23:00 con 1 drink incluso, countdown di mezzanotte e serata clubbing all’Idroscalo fino alle 05:00.',
+    descriptionEn:
+      'Official admission from 23:00 including 1 bar drink, midnight countdown and clubbing at Idroscalo until 05:00.',
+    arrivalTime: '23:00',
+    basePriceCents: 3000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // LE JARDIN MILANO (IDROSCALO)
+  {
+    id: 'le-jardin-royal-buffet-65',
+    venueId: 'le-jardin-milano',
+    category: 'royal-buffet',
+    titleIt: 'Le Jardin Milano · Royal Buffet di San Silvestro + Serata Club (20:30–05:00)',
+    titleEn: 'Le Jardin Milano · NYE Royal Buffet + Club Party (20:30–05:00)',
+    descriptionIt:
+      '17 antipasti gourmet di terra e di mare, lasagne autunnali, agnolotti al nero di seppia ai frutti di mare, manzo alla Wellington, dolce con gelato, specialità di mezzanotte, 1 drink, 1 flûte brindisi e DJ set fino alle 05:00.',
+    descriptionEn:
+      '17 gourmet meat & seafood starters, autumn lasagna, cuttlefish-ink seafood agnolotti, Beef Wellington, dessert with gelato, midnight specialties, 1 drink, 1 midnight toast flute and DJ set until 05:00.',
+    arrivalTime: '20:30',
+    basePriceCents: 6500,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'le-jardin-dopocena-30',
+    venueId: 'le-jardin-milano',
+    category: 'club-entry',
+    titleIt: 'Le Jardin Milano · Ingresso Dopocena + 1 Drink & Party (23:00–05:00)',
+    titleEn: 'Le Jardin Milano · After-Dinner Admission + 1 Drink & Party (23:00–05:00)',
+    descriptionIt:
+      'Ingresso ufficiale dalle 23:00 con 1 drink incluso, countdown di mezzanotte e serata clubbing all’Idroscalo fino alle 05:00.',
+    descriptionEn:
+      'Official admission from 23:00 including 1 bar drink, midnight countdown and clubbing at Idroscalo until 05:00.',
+    arrivalTime: '23:00',
+    basePriceCents: 3000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // === COMPLETE OFFICIAL SUB-TIERS ON EXISTING MAPPED VENUES ===
+  // 55 MILANO (2ND/3RD RELEASE & DINNER TABLE KEEP)
+  {
+    id: '55-milano-club-2nd-40',
+    venueId: '55-milano',
+    category: 'club-entry',
+    titleIt: '55 Milano · Ingresso Dopocena 2ª Release + 1 Drink (dalle 00:10)',
+    titleEn: '55 Milano · After-Dinner 2nd Release Admission + 1 Drink (from 00:10)',
+    descriptionIt:
+      'Seconda fascia prevendita ufficiale dalle 00:10 con 1 consumazione inclusa, live show e DJ set fino alle 05:00 in Via Piero della Francesca 55.',
+    descriptionEn:
+      'Official 2nd Release after-dinner ticket from 00:10 including 1 drink, live shows and DJ set until 05:00 at Via Piero della Francesca 55.',
+    arrivalTime: '00:10',
+    basePriceCents: 4000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: '55-milano-club-3rd-50',
+    venueId: '55-milano',
+    category: 'club-entry',
+    titleIt: '55 Milano · Ingresso Dopocena 3ª Release + 1 Drink (dalle 00:10)',
+    titleEn: '55 Milano · After-Dinner 3rd Release Admission + 1 Drink (from 00:10)',
+    descriptionIt:
+      'Terza fascia prevendita ufficiale dalle 00:10 con 1 consumazione inclusa, live show e DJ set fino alle 05:00.',
+    descriptionEn:
+      'Official 3rd Release after-dinner ticket from 00:10 including 1 drink, live shows and DJ set until 05:00.',
+    arrivalTime: '00:10',
+    basePriceCents: 5000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: '55-milano-table-keep-200',
+    venueId: '55-milano',
+    category: 'vip-table-full',
+    titleIt: '55 Milano · Mantenimento Tavolo della Cena nel Dopocena (dalle 00:30)',
+    titleEn: '55 Milano · Keep Reserved Dinner Table After 00:30 (Bottle Credit)',
+    descriptionIt:
+      'Riservato agli ospiti della Cena Servita o Buffet: consente di mantenere il proprio tavolo riservato durante tutta la festa con 200€ interamente convertibili in bottiglie.',
+    descriptionEn:
+      'Reserved for Gala or Seated Buffet dinner guests: keep your private table throughout the party after 00:30 with €200 full bottle credit.',
+    arrivalTime: '00:30',
+    basePriceCents: 20000,
+    guestsPerUnit: 0,
+    genderPolicy: 'equal',
+    maxQuantityPerOrder: 4,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // THE CLUB MILANO (GOLD 1200 / WHITE 1500 / SUPER PRIVE 2000)
+  {
+    id: 'the-club-table-gold-1200',
+    venueId: 'the-club',
+    category: 'vip-table-full',
+    titleIt: 'The Club Milano · Tavolo Gold VIP / DJ Booth (fino a 10 ingressi · dalle 23:00)',
+    titleEn: 'The Club Milano · Gold VIP / DJ Booth Table (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo riservato Gold VIP / DJ Booth fino a 10 ospiti inclusi con ingresso prioritario salta-fila e credito 100% in bottiglie dalla bottle list ufficiale The Club.',
+    descriptionEn:
+      'Private Gold VIP / DJ Booth table for up to 10 guests with priority VIP admission and 100% bottle service credit at The Club Milano.',
+    arrivalTime: '23:00',
+    basePriceCents: 120000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    maxQuantityPerOrder: 3,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'the-club-table-white-1500',
+    venueId: 'the-club',
+    category: 'vip-table-full',
+    titleIt: 'The Club Milano · Tavolo White VIP Privé (fino a 10 ingressi · dalle 23:00)',
+    titleEn: 'The Club Milano · White VIP Privé Table (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Tavolo riservato nell’iconico White VIP Privé di Corso Garibaldi 97 fino a 10 ospiti inclusi con accoglienza VIP dedicata e 100% credito bottiglie premium.',
+    descriptionEn:
+      'Private table in The Club Milano’s signature White VIP Privé (Corso Garibaldi 97) for up to 10 guests with dedicated VIP host and 100% premium bottle credit.',
+    arrivalTime: '23:00',
+    basePriceCents: 150000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    maxQuantityPerOrder: 2,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'the-club-table-super-prive-2000',
+    venueId: 'the-club',
+    category: 'vip-table-full',
+    titleIt: 'The Club Milano · Tavolo Super Privé Consolle (fino a 10 ingressi · dalle 23:00)',
+    titleEn: 'The Club Milano · Flagship Super Privé Console Table (up to 10 guests · from 23:00)',
+    descriptionIt:
+      'Postazione ammiraglia Super Privé accanto alla console DJ di The Club Milano fino a 10 ospiti inclusi con credito integrale 100% in Champagne prestige e distillati.',
+    descriptionEn:
+      'Flagship Super Privé table beside the DJ console at The Club Milano for up to 10 guests with 100% credit for prestige Champagne and spirits.',
+    arrivalTime: '23:00',
+    basePriceCents: 200000,
+    guestsPerUnit: 10,
+    genderPolicy: 'equal',
+    maxQuantityPerOrder: 2,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // TOM MILANO (TAVOLO CONSOLLE 1500)
+  {
+    id: 'tom-milano-table-consolle-1500',
+    venueId: 'tom-milano',
+    category: 'vip-table-full',
+    titleIt: 'TOM Milano · Tavolo VIP Consolle · fino a 15 Ospiti (dalle 00:30)',
+    titleEn: 'TOM Milano · DJ Console VIP Table · up to 15 Guests (from 00:30)',
+    descriptionIt:
+      'Tavolo ammiraglio VIP Consolle di TOM. The Ordinary Market (Via Molino delle Armi) dalle 00:30 fino a 15 ospiti inclusi con credito integrale 100% sulla bottle list ufficiale.',
+    descriptionEn:
+      'Flagship DJ Console VIP Table at TOM. The Ordinary Market from 00:30 for up to 15 guests with 100% bottle service credit from TOM’s official list.',
+    arrivalTime: '00:30',
+    basePriceCents: 150000,
+    guestsPerUnit: 15,
+    genderPolicy: 'equal',
+    maxQuantityPerOrder: 2,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // MIB MILANO (TAVOLO DOPOCENA PER OSPITI A CENA 250)
+  {
+    id: 'mib-table-dinner-keep-250',
+    venueId: 'mib-milano',
+    category: 'vip-table-full',
+    titleIt: 'MIB Milano · Tavolo Dopocena Riservato Ospiti a Cena (fino a 5 ospiti · 1 Bottiglia)',
+    titleEn: 'MIB Milano · After-Dinner Reserved Table for Dinner Guests (up to 5 guests · 1 Bottle)',
+    descriptionIt:
+      'Formula dedicata a chi prenota il Cenone Servito o Buffet al MIB Piazza Affari: tavolo riservato fino a 5 ospiti per tutto il dopocena con 1 bottiglia di Champagne o superalcolico inclusa.',
+    descriptionEn:
+      'Dedicated upgrade for MIB Piazza Affari Gala or Buffet dinner guests: reserved table for up to 5 guests all night including 1 bottle of Champagne or premium spirit.',
+    arrivalTime: '23:30',
+    basePriceCents: 25000,
+    guestsPerUnit: 0,
+    genderPolicy: 'equal',
+    maxQuantityPerOrder: 4,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // TEMPIO DEL FUTURO PERDUTO (EARLY 10 / FINAL 20 / AFTERPARTY MATTINA 15)
+  {
+    id: 'tempio-nye-early-10',
+    venueId: 'tempio-futuro-perduto',
+    category: 'club-entry',
+    titleIt: 'Tempio del Futuro Perduto · Prevendita Early Release Maratona 9 Anni (dalle 22:00)',
+    titleEn: 'Tempio del Futuro Perduto · Early Release 9-Year Marathon Ticket (from 22:00)',
+    descriptionIt:
+      'Prima fascia prevendita per la maratona 9 Anni Tempio dalle 22:00 del 31/12 fino alle 13:00 dell’01/01 in Via Luigi Nono 9 (registrazione tessera gratuita inclusa).',
+    descriptionEn:
+      'Early Release ticket for the 9-Year Tempio NYE Marathon from 22:00 Dec 31 through 13:00 Jan 1 at Via Luigi Nono 9 (free membership registration required).',
+    arrivalTime: '22:00',
+    basePriceCents: 1000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'tempio-nye-final-20',
+    venueId: 'tempio-futuro-perduto',
+    category: 'club-entry',
+    titleIt: 'Tempio del Futuro Perduto · Prevendita Final Release Anytime (22:00–13:00)',
+    titleEn: 'Tempio del Futuro Perduto · Final Release Anytime Marathon Ticket (22:00–13:00)',
+    descriptionIt:
+      'Fascia completa Anytime per la maratona elettronica 9 Anni Tempio con ingresso flessibile tutta la notte e mattinata del 1° gennaio.',
+    descriptionEn:
+      'Full Anytime release ticket for the 9-Year Tempio electronic marathon with flexible entry throughout New Year’s Eve and New Year’s Day morning.',
+    arrivalTime: '22:00',
+    basePriceCents: 2000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'tempio-morning-jan1-15',
+    venueId: 'tempio-futuro-perduto',
+    category: 'club-entry',
+    titleIt: 'Tempio del Futuro Perduto · Ticket Afterparty Mattina 1° Gennaio 2027 (dalle 06:00)',
+    titleEn: 'Tempio del Futuro Perduto · Jan 1 Morning Afterparty Ticket (from 06:00)',
+    descriptionIt:
+      'Ingresso dedicato all’afterparty mattutino del 1° gennaio 2027 dalle 06:00 alle 13:00 in Via Luigi Nono 9.',
+    descriptionEn:
+      'Dedicated morning afterparty admission on January 1, 2027 from 06:00 to 13:00 at Via Luigi Nono 9.',
+    arrivalTime: '06:00',
+    basePriceCents: 1500,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2027-01-01',
+    confirmed: true,
+  },
+
+  // TEATRO ALLA SCALA (ZONA 6 60 / ZONA 5 90 / ZONA 3 220)
+  {
+    id: 'teatro-scala-zona6-60',
+    venueId: 'teatro-scala',
+    category: 'holiday-special',
+    titleIt: 'Teatro alla Scala · Lo Schiaccianoci (17:00) · Palchi / Galleria Zona 6',
+    titleEn: 'Teatro alla Scala · The Nutcracker (17:00) · Boxes / Gallery Zone 6',
+    descriptionIt:
+      'Posto ufficiale in Zona 6 (ascolto / visibilità ridotta) per il Gala di San Silvestro Lo Schiaccianoci del 31 dicembre 2026 ore 17:00 al Teatro alla Scala.',
+    descriptionEn:
+      'Official Zone 6 seat (listening / partial view) for the New Year’s Eve performance of The Nutcracker on December 31, 2026 at 17:00 at Teatro alla Scala.',
+    arrivalTime: '17:00',
+    basePriceCents: 6000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'teatro-scala-zona5-90',
+    venueId: 'teatro-scala',
+    category: 'holiday-special',
+    titleIt: 'Teatro alla Scala · Lo Schiaccianoci (17:00) · Palchi Zona 5',
+    titleEn: 'Teatro alla Scala · The Nutcracker (17:00) · Boxes Zone 5',
+    descriptionIt:
+      'Posto ufficiale nei Palchi Zona 5 per la recita di San Silvestro Lo Schiaccianoci del 31 dicembre 2026 ore 17:00 al Teatro alla Scala.',
+    descriptionEn:
+      'Official Zone 5 box seat for the New Year’s Eve performance of The Nutcracker on December 31, 2026 at 17:00 at Teatro alla Scala.',
+    arrivalTime: '17:00',
+    basePriceCents: 9000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'teatro-scala-zona3-220',
+    venueId: 'teatro-scala',
+    category: 'holiday-special',
+    titleIt: 'Teatro alla Scala · Lo Schiaccianoci (17:00) · Platea / Palchi Zona 3',
+    titleEn: 'Teatro alla Scala · The Nutcracker (17:00) · Stalls / Boxes Zone 3',
+    descriptionIt:
+      'Settore superiore Platea / Palchi Zona 3 per Lo Schiaccianoci di San Silvestro ore 17:00 al Teatro alla Scala con selezione migliori posti contigui tramite Concierge.',
+    descriptionEn:
+      'Prime Zone 3 Stalls / Box seat for The Nutcracker on December 31 at 17:00 at Teatro alla Scala with contiguous seat selection handled by your Concierge.',
+    arrivalTime: '17:00',
+    basePriceCents: 22000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // TEATRI MILANO HUB (MANZONI + CARCANO COMBINED PAGE: ADD MANZONI SHOW SEATS)
+  {
+    id: 'teatro-manzoni-1700-40',
+    venueId: 'teatri-milano',
+    category: 'holiday-special',
+    titleIt: 'Teatro Manzoni · Vincenzo Salemme «...e fuori nevica» (17:00 · Poltrona)',
+    titleEn: 'Teatro Manzoni · Vincenzo Salemme Show (17:00 · Poltrona Stalls)',
+    descriptionIt:
+      'Biglietto settore Poltrona per la recita pomeridiana delle ore 17:00 del 31 dicembre al Teatro Manzoni (Via Manzoni 42).',
+    descriptionEn:
+      'Poltrona seat for the 17:00 New Year’s Eve afternoon performance by Vincenzo Salemme at Teatro Manzoni (Via Manzoni 42).',
+    arrivalTime: '17:00',
+    basePriceCents: 4000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'teatro-manzoni-1700-56',
+    venueId: 'teatri-milano',
+    category: 'holiday-special',
+    titleIt: 'Teatro Manzoni · Vincenzo Salemme «...e fuori nevica» (17:00 · Poltronissima)',
+    titleEn: 'Teatro Manzoni · Vincenzo Salemme Show (17:00 · Poltronissima Prime Stalls)',
+    descriptionIt:
+      'Biglietto settore Poltronissima per la recita pomeridiana delle ore 17:00 del 31 dicembre al Teatro Manzoni.',
+    descriptionEn:
+      'Poltronissima prime seat for the 17:00 New Year’s Eve performance by Vincenzo Salemme at Teatro Manzoni.',
+    arrivalTime: '17:00',
+    basePriceCents: 5600,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'teatro-manzoni-1700-67',
+    venueId: 'teatri-milano',
+    category: 'holiday-special',
+    titleIt: 'Teatro Manzoni · Vincenzo Salemme «...e fuori nevica» (17:00 · Prestige)',
+    titleEn: 'Teatro Manzoni · Vincenzo Salemme Show (17:00 · Prestige First Rows)',
+    descriptionIt:
+      'Biglietto settore Prestige prime file per la recita pomeridiana delle ore 17:00 del 31 dicembre al Teatro Manzoni.',
+    descriptionEn:
+      'Top-tier Prestige front-stalls seat for the 17:00 New Year’s Eve performance at Teatro Manzoni.',
+    arrivalTime: '17:00',
+    basePriceCents: 6700,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'teatro-manzoni-2130-70',
+    venueId: 'teatri-milano',
+    category: 'holiday-special',
+    titleIt: 'Teatro Manzoni · Vincenzo Salemme Speciale San Silvestro + Brindisi (21:30 · Poltrona)',
+    titleEn: 'Teatro Manzoni · Vincenzo Salemme NYE Gala + Midnight Toast (21:30 · Poltrona)',
+    descriptionIt:
+      'Recita serale di San Silvestro ore 21:30 con brindisi di mezzanotte in sala insieme a Vincenzo Salemme e alla compagnia (settore Poltrona).',
+    descriptionEn:
+      'New Year’s Eve 21:30 gala performance including midnight toast with Vincenzo Salemme and the cast (Poltrona stalls).',
+    arrivalTime: '21:30',
+    basePriceCents: 7000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'teatro-manzoni-2130-110',
+    venueId: 'teatri-milano',
+    category: 'holiday-special',
+    titleIt: 'Teatro Manzoni · Vincenzo Salemme Speciale San Silvestro + Brindisi (21:30 · Poltronissima)',
+    titleEn: 'Teatro Manzoni · Vincenzo Salemme NYE Gala + Midnight Toast (21:30 · Poltronissima)',
+    descriptionIt:
+      'Recita serale di San Silvestro ore 21:30 con brindisi di mezzanotte insieme alla compagnia nel settore centrale Poltronissima.',
+    descriptionEn:
+      'New Year’s Eve 21:30 gala performance including midnight toast with the cast in central Poltronissima stalls.',
+    arrivalTime: '21:30',
+    basePriceCents: 11000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'teatro-manzoni-2130-130',
+    venueId: 'teatri-milano',
+    category: 'holiday-special',
+    titleIt: 'Teatro Manzoni · Vincenzo Salemme Speciale San Silvestro + Brindisi (21:30 · Prestige)',
+    titleEn: 'Teatro Manzoni · Vincenzo Salemme NYE Gala + Midnight Toast (21:30 · Prestige)',
+    descriptionIt:
+      'Migliori poltrone Prestige prime file per la recita di San Silvestro ore 21:30 con brindisi di mezzanotte insieme a Vincenzo Salemme.',
+    descriptionEn:
+      'Front-row Prestige stalls for the 21:30 New Year’s Eve gala performance and midnight toast with Vincenzo Salemme.',
+    arrivalTime: '21:30',
+    basePriceCents: 13000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // LIVIGNO (TOP NEW YEAR 3000M LA STUVETTA 350 & STALET EXTRA GUEST 70)
+  {
+    id: 'livigno-stuvetta-3000m-350',
+    venueId: 'livigno-kosmo-stalet',
+    category: 'gala-dinner',
+    titleIt: 'Top New Year a 3.000m · Ristoro La Stuvetta + Festa Stalet (Carosello 3000)',
+    titleEn: 'Top New Year at 3,000m · La Stuvetta Alpine Gala + Stalet Party (Carosello 3000)',
+    descriptionIt:
+      'Cenone esclusivo d’alta quota a 3.000 metri al Ristoro La Stuvetta (risalita in cabinovia Carosello 3000) più discesa e cocktail omaggio alla festa di Capodanno allo Stalet.',
+    descriptionEn:
+      'High-altitude 3,000m NYE Gala Dinner at Ristoro La Stuvetta (via Carosello 3000 gondola) followed by complimentary cocktail & after-dinner party at Stalet.',
+    arrivalTime: '20:00',
+    basePriceCents: 35000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    requiresDietary: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'livigno-stalet-extra-guest-70',
+    venueId: 'livigno-kosmo-stalet',
+    category: 'royal-buffet',
+    titleIt: 'Stalet Après-Ski (Carosello 3000) · Quota Ospite Aggiuntivo al Tavolo Buffet (dalle 21:00)',
+    titleEn: 'Stalet Après-Ski (Carosello 3000) · Extra Guest Seat for Buffet Table (from 21:00)',
+    descriptionIt:
+      'Quota individuale aggiuntiva (+70€ a persona oltre i 4 ospiti del Tavolo Buffet Stalet da 280€) con cena buffet nel tendone riscaldato e party fino a tardi.',
+    descriptionEn:
+      'Additional guest seat (+€70 per person beyond the 4-guest €280 Stalet Buffet Table) including heated-marquee buffet dinner and party.',
+    arrivalTime: '21:00',
+    basePriceCents: 7000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // MOOD LIVE / GARDEN CLUB (DOPOCENA 30)
+  {
+    id: 'mood-live-dopocena-30',
+    venueId: 'mood-live-garden',
+    category: 'club-entry',
+    titleIt: 'Mood Live / Garden Club · Ingresso Dopocena + 1 Drink & Party (23:00–05:00)',
+    titleEn: 'Mood Live / Garden Club · After-Dinner Admission + 1 Drink & Party (23:00–05:00)',
+    descriptionIt:
+      'Ingresso ufficiale dalle 23:00 con 1 drink incluso, countdown di mezzanotte e serata clubbing fino alle 05:00.',
+    descriptionEn:
+      'Official after-dinner admission from 23:00 including 1 drink, midnight countdown and clubbing until 05:00.',
+    arrivalTime: '23:00',
+    basePriceCents: 3000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // BOBADILLA (TAVOLO DOPO CENA 120)
+  {
+    id: 'bobadilla-table-addon-120',
+    venueId: 'bobadilla',
+    category: 'vip-table-full',
+    titleIt: 'Bobadilla Club · Tavolo Riservato Dopo Cena con 1 Bottiglia (ogni 5 ospiti · ingressi esclusi)',
+    titleEn: 'Bobadilla Club · Reserved After-Dinner Table with 1 Bottle (per 5 guests · admission separate)',
+    descriptionIt:
+      'Supplemento tavolo riservato nel dopocena fino a 5 persone con 1 bottiglia di Champagne o distillato inclusa (da abbinare ai biglietti Ingresso Dopo Cena Donna 25€ / Uomo 35€).',
+    descriptionEn:
+      'Reserved after-dinner table upgrade for up to 5 guests including 1 bottle of Champagne or spirit (pair with €25 Ladies / €35 Gentlemen after-dinner tickets).',
+    arrivalTime: '23:00',
+    basePriceCents: 12000,
+    guestsPerUnit: 0,
+    genderPolicy: 'equal',
+    maxQuantityPerOrder: 4,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // COCO BEACH LAGO DI GARDA (DINNER REGULAR 150 & VIP TABLE 640)
+  {
+    id: 'coco-beach-dinner-regular-150',
+    venueId: 'coco-beach',
+    category: 'gala-dinner',
+    titleIt: 'Coco Beach Club · Gala Dinner Show Vista Lago + Fuochi & Party (dalle 20:30)',
+    titleEn: 'Coco Beach Club · Lakefront Gala Dinner Show + Fireworks & Party (from 20:30)',
+    descriptionIt:
+      'Entrée 6 assaggi, antipasto polpo, bis di primi, branzino e gamberi, panettone Italo Vezzoli, Berlucchi Satèn, 1 bottiglia di vino ogni 3 ospiti, spettacolo fuochi sul Lago di Garda e festa fino all’alba.',
+    descriptionEn:
+      '6-bite welcome entrée, octopus starter, two pasta courses, sea bass & prawns, Italo Vezzoli panettone, Berlucchi Satèn, 1 wine bottle per 3 guests, Lake Garda fireworks and party till dawn.',
+    arrivalTime: '20:30',
+    basePriceCents: 15000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    requiresDietary: true,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'coco-beach-vip-table-640',
+    venueId: 'coco-beach',
+    category: 'vip-table-full',
+    titleIt: 'Coco Beach Club · Tavolo VIP Riservato (fino a 8 ingressi inclusi · 640€ min. spending)',
+    titleEn: 'Coco Beach Club · Private VIP Table (up to 8 entries included · €640 bottle spending)',
+    descriptionIt:
+      'Tavolo VIP privato a Coco Beach Lonato del Garda con 8 ingressi omaggio inclusi e 640€ interamente spendibili in bottiglie dalla lista ufficiale.',
+    descriptionEn:
+      'Private VIP table at Coco Beach Lake Garda including up to 8 complimentary entries and €640 full bottle service credit.',
+    arrivalTime: '23:30',
+    basePriceCents: 64000,
+    guestsPerUnit: 8,
+    genderPolicy: 'equal',
+    maxQuantityPerOrder: 3,
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // LE ROTONDE DI GARLASCO (TAVOLO 30 & HOTEL+BUFFET 89)
+  {
+    id: 'le-rotonde-table-30',
+    venueId: 'le-rotonde',
+    category: 'vip-table-share',
+    titleIt: 'Le Rotonde Garlasco · Ingresso + Posto al Tavolo Riservato Promo',
+    titleEn: 'Le Rotonde Garlasco · Party Admission + Reserved Table Seat Promo',
+    descriptionIt:
+      'Ingresso ufficiale al Capodanno multi-sala Le Rotonde NYE 2027 fino alle 07:00 con posto al tavolo riservato per la serata.',
+    descriptionEn:
+      'Official multi-room NYE 2027 party admission until 07:00 at Le Rotonde Garlasco with reserved table seating.',
+    arrivalTime: '22:30',
+    basePriceCents: 3000,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'le-rotonde-hotel-buffet-89',
+    venueId: 'le-rotonde',
+    category: 'holiday-special',
+    titleIt: 'Le Rotonde Garlasco · Pacchetto Completo Hotel + Gran Buffet + Party',
+    titleEn: 'Le Rotonde Garlasco · Complete Hotel Stay + Grand Buffet + NYE Party Package',
+    descriptionIt:
+      'Pacchetto ufficiale all-inclusive a persona con pernottamento in hotel convenzionato, Gran Buffet di San Silvestro dalle 20:30 e festa multi-sala fino alle 07:00.',
+    descriptionEn:
+      'Official all-in package per guest including partner hotel overnight stay, Grand NYE Buffet from 20:30 and multi-room party until 07:00.',
+    arrivalTime: '20:30',
+    basePriceCents: 8900,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
+  // MASCARA MANTOVA (PIZZA + LIVE SHOW 75)
+  {
+    id: 'mascara-pizza-show-75',
+    venueId: 'mascara-mantova',
+    category: 'gala-dinner',
+    titleIt: 'Mascara Mantova · Formula Pizza Gourmet + Live Show Sara Alice & 4 Sale (Tavolo Riservato)',
+    titleEn: 'Mascara Mantova · Gourmet Pizza Dinner + Sara Alice Live Show & 4 Rooms (Reserved Table)',
+    descriptionIt:
+      'Tavolo riservato nella sala scelta con menù Pizza di San Silvestro, Live Show Sara Alice, 1 consumazione, guardaroba gratuito e accesso a tutte le 4 sale musicali.',
+    descriptionEn:
+      'Reserved table in your chosen room featuring the NYE Pizza Dinner, Sara Alice Live Show, 1 drink, free cloakroom and full access across all 4 music rooms.',
+    arrivalTime: '20:30',
+    basePriceCents: 7500,
+    guestsPerUnit: 1,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
 ];
 
 
@@ -6193,6 +7650,12 @@ const EVENT_SLUG_TO_VENUE_ID: Record<string, SinglePassVenueId> = {
   'capodanno-bormio-residence-le-orchidee': 'bormio-orchidee',
   'capodanno-chiesa-valmalenco-baita-campanacci': 'chiesa-baita-campanacci',
   'capodanno-philipps-milano': 'philipps-milano',
+  'capodanno-il-marchese-milano': 'il-marchese-milano',
+  'capodanno-frezza-milano-cascina-romana': 'frezza-milano',
+  'capodanno-church-81-milano': 'church-81-milano',
+  'capodanno-beach-garden-milano': 'beach-garden-milano',
+  'capodanno-le-jardin-milano-idroscalo': 'le-jardin-milano',
+  'capodanno-ortodosso-justme-milano': 'justme-orthodox',
 };
 
 export function getVenueIdByEventSlug(eventSlug: string): SinglePassVenueId | null {
@@ -6204,15 +7667,121 @@ export function getSkusForVenue(venueId: SinglePassVenueId): SinglePassSku[] {
   return SINGLE_PASS_SKUS.filter((s) => s.venueId === venueId);
 }
 
+const OFFICIAL_VENUE_SKU_ORDER_OVERRIDES: Partial<Record<SinglePassVenueId, readonly string[]>> = {
+  voya: ['voya-venue-gala-300', 'voya-nye-kids-u11-100'],
+  bobino: [
+    'bobino-venue-dinner-120',
+    'bobino-venue-after-dinner-35',
+    'bobino-dinner-table-keep',
+    'bobino-after-dinner-table',
+  ],
+  'justme-garda': [
+    'justme-garda-venue-club-20',
+    'justme-garda-venue-buffet-70',
+    'justme-garda-venue-gala-130',
+    'justme-garda-terrace-table',
+    'justme-garda-dancefloor-table',
+    'justme-garda-prive-ploom',
+    'justme-garda-table-stool-800',
+    'justme-garda-prive-armand',
+    'justme-garda-table-supervip-2000',
+  ],
+  'coco-beach': [
+    'coco-beach-dinner-regular-150',
+    'coco-beach-winter-garden',
+    'coco-beach-mainroom-lady',
+    'coco-beach-mainroom-man',
+    'coco-beach-vip-table-640',
+  ],
+  '55-milano': [
+    '55-milano-gala-160',
+    '55-milano-buffet-100',
+    '55-milano-club-30',
+    '55-milano-club-2nd-40',
+    '55-milano-club-3rd-50',
+    '55-milano-vip-table-350',
+    '55-milano-table-keep-200',
+  ],
+  'the-club': [
+    'the-club-entry-lady',
+    'the-club-entry-man',
+    'the-club-buffet-party',
+    'the-club-prive-entry',
+    'the-club-table-pista',
+    'the-club-table-gold-1200',
+    'the-club-table-white-1500',
+    'the-club-table-super-prive-2000',
+  ],
+  'mib-milano': [
+    'mib-gala-dinner',
+    'mib-buffet-dinner',
+    'mib-brindisi-2330',
+    'mib-after-midnight',
+    'mib-table-dinner-keep-250',
+    'mib-table-pista',
+    'mib-table-prive',
+    'mib-table-superprive',
+  ],
+  'tempio-futuro-perduto': [
+    'tempio-nye-early-10',
+    'tempio-nye-entry-15',
+    'tempio-nye-final-20',
+    'tempio-morning-jan1-15',
+  ],
+  'teatro-scala': [
+    'teatro-scala-zona6-60',
+    'teatro-scala-zona5-90',
+    'teatro-scala-zona4',
+    'teatro-scala-zona3-220',
+    'teatro-scala-zona2',
+  ],
+  'teatri-milano': [
+    'teatro-carcano-gioele-dix',
+    'teatro-carcano-gioele-dix-ridotto',
+    'teatro-manzoni-1700-40',
+    'teatro-manzoni-1700-56',
+    'teatro-manzoni-1700-67',
+    'teatro-manzoni-2130-70',
+    'teatro-manzoni-2130-110',
+    'teatro-manzoni-2130-130',
+    'teatro-manzoni-bistrot-cena',
+  ],
+  'livigno-kosmo-stalet': [
+    'livigno-kosmo-dinner',
+    'livigno-stalet-table-4',
+    'livigno-stalet-extra-guest-70',
+    'livigno-stuvetta-3000m-350',
+  ],
+  'mascara-mantova': [
+    'mascara-gran-cenone',
+    'mascara-pizza-show-75',
+    'mascara-gran-buffet',
+  ],
+};
+
 export function getOfficialVenueSkus(venueId: SinglePassVenueId): SinglePassSku[] {
   if (isTemporarilyHiddenSinglePassVenueId(venueId)) return [];
-  return SINGLE_PASS_SKUS.filter((s) => s.venueId === venueId && s.venueOfficialOnly === true);
+  const explicitIds = OFFICIAL_VENUE_SKU_ORDER_OVERRIDES[venueId];
+  if (explicitIds) {
+    return explicitIds
+      .map((id) => SKU_BY_ID.get(id))
+      .filter((s): s is SinglePassSku => Boolean(s));
+  }
+  if (STOREFRONT_VENUE_ID_SET.has(venueId)) {
+    return SINGLE_PASS_SKUS.filter((s) => s.venueId === venueId && s.venueOfficialOnly === true);
+  }
+  return SINGLE_PASS_SKUS.filter((s) => s.venueId === venueId);
 }
 
 export function getDedicatedSinglePassSkus(venueId: SinglePassVenueId): SinglePassSku[] {
   if (isTemporarilyHiddenSinglePassVenueId(venueId)) return [];
+  if (!STOREFRONT_VENUE_ID_SET.has(venueId)) return [];
   return SINGLE_PASS_SKUS.filter(
-    (s) => s.venueId === venueId && !s.venueOfficialOnly && s.category !== 'vip-table-full',
+    (s) =>
+      s.venueId === venueId &&
+      !s.venueOfficialOnly &&
+      s.category !== 'vip-table-full' &&
+      !s.id.includes('-kids-'),
   );
 }
 
@@ -6473,7 +8042,7 @@ const KIDS_REQUIRE_ADULT_RULES: ReadonlyArray<{
   errorCode: CarlsbergKidsCartErrorCode;
 }> = [
   { kidsSkuId: 'carlsberg-ol-kids-u12-40', adultSkuIds: ['carlsberg-ol-family-gala-75'], errorCode: 'CARLSBERG_KIDS_REQUIRES_ADULT' },
-  { kidsSkuId: 'voya-nye-kids-u11-100', adultSkuIds: ['voya-nye-gala-dinner'], errorCode: 'VOYA_KIDS_REQUIRES_ADULT' },
+  { kidsSkuId: 'voya-nye-kids-u11-100', adultSkuIds: ['voya-nye-gala-dinner', 'voya-venue-gala-300'], errorCode: 'VOYA_KIDS_REQUIRES_ADULT' },
 ];
 
 /** Controlla tutte le quote bambini (Carlsberg Øl, Voya Rooftop): serve almeno 1 adulto dello stesso locale. */

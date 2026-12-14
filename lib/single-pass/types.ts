@@ -76,6 +76,11 @@ export type SinglePassVenueId =
   | 'bormio-orchidee'
   | 'chiesa-baita-campanacci'
   | 'philipps-milano'
+  | 'il-marchese-milano'
+  | 'frezza-milano'
+  | 'church-81-milano'
+  | 'beach-garden-milano'
+  | 'le-jardin-milano'
   | 'club-event';
 
 export type SinglePassPackageCategory =

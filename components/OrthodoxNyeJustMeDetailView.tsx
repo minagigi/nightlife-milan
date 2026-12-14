@@ -2,10 +2,12 @@ import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
 import EventVenueMap from '@/components/EventVenueMap';
 import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import CapodannoOfficialPricingTable from '@/components/single-pass/CapodannoOfficialPricingTable';
 import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import { SITE_CONTACT } from '@/config/contact';
+import { getStructuredOfficialVenuePricing35 } from '@/lib/capodanno/officialVenuePricing35';
 import { getPaymentTerms35 } from '@/lib/capodanno/paymentTerms35';
 import { capodannoEventPath } from '@/lib/capodanno/routes';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
@@ -57,6 +59,10 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
     loc,
     `${c.whatsappContext} · VIP Privé Bottle Table Request`,
     fullCanonicalUrl,
+  );
+  const structuredPricing = getStructuredOfficialVenuePricing35(
+    'orthodox-new-year-justme-milan-2027',
+    loc,
   );
 
   const imagePack = buildSeoEventImagePack({
@@ -530,67 +536,35 @@ export default function OrthodoxNyeJustMeDetailView({ locale }: { locale: string
         </section>
 
         {/* 3. Tickets & VIP Privé Pricing Grid — Alternativa 02 Capitolo Carta Calda #F6F1E7 */}
-        <section id="tickets-vip" className="mt-10 space-y-6 border-2 border-[#050505] bg-[#F6F1E7] p-6 text-[#050505] sm:p-10">
-          <div>
-            <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-              TARIFFE UFFICIALI & PRENOTAZIONE
-            </p>
-            <h2 className="mt-1 font-serif text-2xl font-bold text-[#050505] sm:text-3xl">{c.ticketsHeading}</h2>
-            <p className="mt-1 text-sm text-[#3D3830]">{c.ticketsSubheading}</p>
-          </div>
-
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-            {c.tiers.map((tier) => (
-              <div
-                key={tier.id}
-                className="flex flex-col justify-between border border-[#050505] bg-[#FFFFFF] p-6 text-[#050505]"
-              >
-                <div>
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="bg-[#050505] px-2.5 py-0.5 font-mono text-[11px] font-bold uppercase tracking-wider text-[#F6F1E7]">
-                      {tier.badge}
-                    </span>
-                    <span className="font-serif text-2xl font-extrabold text-[#050505]">{tier.price}</span>
-                  </div>
-                  <h3 className="mt-3 font-serif text-xl font-bold text-[#050505]">{tier.title}</h3>
-                  <p className="mt-1.5 text-xs text-[#4A453E]">{tier.summary}</p>
-                  <ul className="mt-4 space-y-2 text-sm text-[#24201B]">
-                    {tier.bullets.map((b) => (
-                      <li key={b} className="flex items-start gap-2">
-                        <span className="mt-1 text-xs font-bold text-[#050505]">◆</span>
-                        <span>{b}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div className="mt-6 bg-[#050505] p-1.5">
-                  {tier.action === 'tickets' ? (
-                    <a
-                      href="#official-tickets-ecommerce"
-                      className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#EAE3D5] px-4 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#F6F1E7]"
-                    >
-                      {c.ticketsCtaLabel}
-                    </a>
-                  ) : (
-                    <a
-                      href={whatsappVipHref}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex min-h-[44px] w-full items-center justify-center bg-[#25D366] px-4 py-2.5 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"
-                    >
-                      {c.whatsappCtaLabel}
-                    </a>
-                  )}
-                </div>
+        <section id="tickets-vip" className="mt-10 scroll-mt-28 space-y-6 border-2 border-[#050505] bg-[#F6F1E7] p-6 text-[#050505] sm:p-10">
+          {structuredPricing ? (
+            <>
+              <CapodannoOfficialPricingTable
+                locale={loc}
+                venueName={ORTHODOX_NYE_JUSTME_VENUE.name}
+                sourceBasis={c.ticketsSubheading}
+                sellingFastBadge={scarcity?.sellingFastBadge}
+                pack={structuredPricing}
+                conciergeWhatsAppHref={whatsappVipHref}
+              />
+              <p className="border border-[#050505]/25 bg-[#EAE3D5] p-4 text-sm font-medium text-[#050505]">
+                {c.vipConciergeNote}
+              </p>
+            </>
+          ) : (
+            <>
+              <div>
+                <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                  TARIFFE UFFICIALI & PRENOTAZIONE
+                </p>
+                <h2 className="mt-1 font-serif text-2xl font-bold text-[#050505] sm:text-3xl">{c.ticketsHeading}</h2>
+                <p className="mt-1 text-sm text-[#3D3830]">{c.ticketsSubheading}</p>
               </div>
-            ))}
-          </div>
-
-          <p className="border border-[#050505]/25 bg-[#EAE3D5] p-4 text-sm font-medium text-[#050505]">{c.vipConciergeNote}</p>
+              <SinglePassVenueModule locale={locale} venueId="justme-orthodox" />
+              <p className="border border-[#050505]/25 bg-[#EAE3D5] p-4 text-sm font-medium text-[#050505]">{c.vipConciergeNote}</p>
+            </>
+          )}
         </section>
-
-        <SinglePassVenueModule locale={locale} venueId="justme-orthodox" />
 
         {/* 4. Theme, Dress Code & 4-Star Mountain Contest */}
         <section id="contest-dresscode" className="mt-10 space-y-6 border border-[#8B1E2B]/50 bg-[#0D0A0C] p-6 sm:p-10">

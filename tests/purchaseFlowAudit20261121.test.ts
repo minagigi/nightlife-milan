@@ -180,7 +180,11 @@ test('Mini-group WhatsApp eligibility includes bobino on single-pass and exclude
     path.join(REPO_ROOT, 'app/[locale]/single-pass/page.tsx'),
     'utf8',
   );
-  assert.equal(storefrontSrc.includes("s.category !== 'vip-table-full'"), true);
+  assert.equal(
+    storefrontSrc.includes("s.category !== 'vip-table-full'") ||
+      storefrontSrc.includes('getDedicatedSinglePassSkus'),
+    true,
+  );
   assert.equal(singlePassPageSrc.includes("sku.category !== 'vip-table-full'"), true);
 
   // Partner venues & Voya Rooftop allow venue-channel checkout with +20% Concierge & Transaction Fees (29 Nov 2026 rule)

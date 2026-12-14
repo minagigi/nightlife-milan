@@ -6,15 +6,6 @@ import { Check, MessageCircle, Minus, Plus, ShoppingBag, Users } from 'lucide-re
 import Link from '@/components/LocalizedLink';
 import { localePrefix } from '@/lib/i18n/locales';
 import type { StructuredOfficialVenuePricingPack } from '@/lib/capodanno/officialVenuePricing35';
-import {
-  SKU_BY_ID,
-  VENUE_BY_ID,
-  formatEurFromCents,
-} from '@/lib/single-pass/catalog';
-import {
-  getSinglePassCopy,
-  localizeVenueAgeBand,
-} from '@/lib/single-pass/i18n35';
 import { useSinglePassCart } from './SinglePassCartContext';
 
 type Props = {
@@ -25,25 +16,37 @@ type Props = {
 export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Props) {
   const router = useRouter();
   const lp = localePrefix(locale);
-  const copy = getSinglePassCopy(locale);
   const { addItem, currency, formatConvertedEurCents } = useSinglePassCart();
-  const venue = VENUE_BY_ID[pack.venueId];
   const sp = pack.dedicatedSinglePass;
 
   const [quantities, setQuantities] = useState<Record<string, number>>(() => {
     const init: Record<string, number> = {};
-    for (const c of sp.cards) {
+    for (const c of sp?.cards ?? []) {
       init[c.skuId] = 1;
     }
     return init;
   });
 
-  if (!venue || sp.cards.length === 0) return null;
+  const [dietaryChoices, setDietaryChoices] = useState<Record<string, string>>({});
+
+  if (!sp || sp.cards.length === 0) return null;
 
   const setCardQty = (skuId: string, next: number) => {
     const clamped = Math.max(1, Math.min(4, next));
     setQuantities((prev) => ({ ...prev, [skuId]: clamped }));
   };
+
+  const setCardDietary = (skuId: string, value: string) => {
+    setDietaryChoices((prev) => ({ ...prev, [skuId]: value }));
+  };
+
+  const addToCartLabel = pack.ui.addToCartCta || 'Add to Cart';
+  const buyNowLabel = pack.ui.buyNowCta || 'Buy Now';
+  const dietaryFormLabel = pack.ui.dietaryFormLabel || 'Menu';
+  const dietaryStandardLabel = pack.ui.dietaryStandardOptionLabel || 'Standard Menu';
+  const dietaryOptions = pack.ui.dietaryOptions ?? [];
+  const ageBadgeShort = sp.ageBadgeShort || '21+';
+  const localizedAgeBand = sp.localizedAgeBand || ageBadgeShort;
 
   return (
     <div className="border-b border-[#050505] bg-[#12100E] py-12 text-[#F6F1E7]">
@@ -59,7 +62,7 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
           <div className="max-w-3xl">
             <div className="flex flex-wrap items-center gap-2">
               <span className="bg-[#EAE3D5] px-2.5 py-1 font-mono text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#050505]">
-                SINGLE PASS · {localizeVenueAgeBand(venue, locale)}
+                SINGLE PASS · {localizedAgeBand}
               </span>
               <span className="font-mono text-[11px] font-bold uppercase tracking-[0.12em] text-[#25D366]">
                 {sp.eyebrow}
@@ -86,9 +89,9 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
 
         {/* 4 Ad-Hoc Single Pass Pillars */}
         <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {sp.pillars.map((pillar) => (
+          {sp.pillars.map((pillar, idx) => (
             <div
-              key={pillar}
+              key={`sp-pillar-${idx}`}
               className="flex items-start gap-2.5 border border-[#EAE3D5]/18 bg-[#181512] p-3.5 text-xs leading-relaxed text-[#F6F1E7] sm:text-[13px]"
             >
               <Users className="mt-0.5 h-4 w-4 shrink-0 text-[#25D366]" aria-hidden="true" />
@@ -100,10 +103,13 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
         {/* Dedicated Single Pass Package Cards (channel = 'single-pass') */}
         <div className="mt-7 grid grid-cols-1 gap-5 md:grid-cols-2">
           {sp.cards.map((card, idx) => {
-            const sku = SKU_BY_ID.get(card.skuId);
-            if (!sku) return null;
+            const basePriceCents = card.basePriceCents ?? 0;
+            if (basePriceCents <= 0) return null;
             const qty = quantities[card.skuId] ?? 1;
             const isFlagship = idx === 0;
+            const showDietarySelect = Boolean(card.requiresDietary && !card.dietaryPreset);
+            const selectedDietary =
+              card.dietaryPreset || (dietaryChoices[card.skuId] || undefined);
 
             return (
               <article
@@ -116,10 +122,10 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
                 <div className={isFlagship ? 'lg:col-span-7' : ''}>
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="font-mono text-[11px] font-bold uppercase tracking-wider text-[#EAE3D5]">
-                      {copy.categoryLabels[sku.category]}
+                      {card.categoryLabel}
                     </span>
                     <span className="bg-[#EAE3D5]/15 px-2.5 py-0.5 font-mono text-xs font-bold text-[#F6F1E7]">
-                      {sku.arrivalTime} · 30–49
+                      {card.arrivalTime} · {ageBadgeShort}
                     </span>
                   </div>
 
@@ -128,8 +134,8 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
                   </h3>
 
                   <ul className="mt-3.5 space-y-2 border-t border-[#EAE3D5]/14 pt-3 text-xs leading-relaxed text-[#EAE3D5] sm:text-[13px]">
-                    {card.points.map((pt) => (
-                      <li key={pt} className="flex items-start gap-2">
+                    {card.points.map((pt, ptIdx) => (
+                      <li key={`${card.skuId}-sp-pt-${ptIdx}`} className="flex items-start gap-2">
                         <Check
                           className="mt-0.5 h-4 w-4 shrink-0 text-[#25D366]"
                           aria-hidden="true"
@@ -151,14 +157,14 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <div>
                         <span className="font-display text-3xl font-extrabold tabular-nums text-[#F6F1E7]">
-                          {formatEurFromCents(sku.basePriceCents, locale)}
+                          {card.formattedEurPrice}
                         </span>
                         <span className="ml-2 text-xs font-semibold text-[#C2B9AA]">
                           {card.unitLabel}
                         </span>
                         {currency !== 'EUR' ? (
                           <span className="ml-2 font-mono text-xs font-bold text-[#EAE3D5]">
-                            (~{formatConvertedEurCents(sku.basePriceCents)})
+                            (~{formatConvertedEurCents(basePriceCents)})
                           </span>
                         ) : null}
                       </div>
@@ -192,6 +198,30 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
                     <p className="mt-1.5 text-xs font-medium text-[#EAE3D5]">
                       {pack.ui.feeNoteShort}
                     </p>
+
+                    {showDietarySelect && dietaryOptions.length > 0 ? (
+                      <div className="mt-3">
+                        <label
+                          htmlFor={`sp-dietary-${card.skuId}`}
+                          className="block font-mono text-[10px] font-bold uppercase tracking-wider text-[#C2B9AA]"
+                        >
+                          {dietaryFormLabel}
+                        </label>
+                        <select
+                          id={`sp-dietary-${card.skuId}`}
+                          value={dietaryChoices[card.skuId] || ''}
+                          onChange={(e) => setCardDietary(card.skuId, e.target.value)}
+                          className="mt-1 min-h-[38px] w-full border border-[#EAE3D5]/40 bg-[#12100E] px-2.5 py-1.5 text-xs font-semibold text-[#F6F1E7]"
+                        >
+                          <option value="">{dietaryStandardLabel}</option>
+                          {dietaryOptions.map((opt) => (
+                            <option key={opt.value} value={opt.value}>
+                              {opt.label}
+                            </option>
+                          ))}
+                        </select>
+                      </div>
+                    ) : null}
                   </div>
 
                   <div className="mt-4">
@@ -200,9 +230,9 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
                         type="button"
                         onClick={() =>
                           addItem(
-                            sku.id,
+                            card.skuId,
                             qty,
-                            sku.dietaryPreset,
+                            selectedDietary,
                             true,
                             undefined,
                             undefined,
@@ -212,15 +242,15 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
                         className="inline-flex min-h-[44px] items-center justify-center gap-1.5 border border-[#EAE3D5] bg-[#12100E] px-3 py-2.5 text-xs font-bold text-[#F6F1E7] transition hover:bg-[#EAE3D5] hover:text-[#050505]"
                       >
                         <ShoppingBag className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                        <span>{copy.addToCartCta}</span>
+                        <span>{addToCartLabel}</span>
                       </button>
                       <button
                         type="button"
                         onClick={() => {
                           addItem(
-                            sku.id,
+                            card.skuId,
                             qty,
-                            sku.dietaryPreset,
+                            selectedDietary,
                             false,
                             undefined,
                             undefined,
@@ -230,7 +260,7 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
                         }}
                         className="inline-flex min-h-[44px] items-center justify-center bg-[#25D366] px-3.5 py-2.5 text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
                       >
-                        {copy.buyNowCta}
+                        {buyNowLabel}
                       </button>
                     </div>
 

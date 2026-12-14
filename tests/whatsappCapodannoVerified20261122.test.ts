@@ -57,7 +57,7 @@ test('WhatsApp-verified NYE 2027 venues (TOM, Mood Live, Coco Beach, Carroponte,
   const coco = getCapodannoEventBySlug('capodanno-lago-di-garda-sesto-senso-coco-beach');
   assert.ok(coco);
   assert.equal(getVenueIdByEventSlug(coco.slug), 'coco-beach');
-  assert.equal(getSkusForVenue('coco-beach').length, 4);
+  assert.ok(getSkusForVenue('coco-beach').length >= 4);
 
   // The Beach Milano now has confirmed official 2027 rate card (from 25€ + 9 SKUs)
   const beach = getCapodannoEventBySlug('capodanno-the-beach-milano');

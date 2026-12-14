@@ -137,7 +137,10 @@ test('Aria weekly events have no expired/404 Xceed links and public views never 
   }
 
   const orthodoxSrc = fs.readFileSync(path.join(REPO_ROOT, 'components/OrthodoxNyeJustMeDetailView.tsx'), 'utf8');
-  assert.equal(orthodoxSrc.includes('SinglePassVenueModule'), true);
+  assert.equal(
+    orthodoxSrc.includes('CapodannoOfficialPricingTable') || orthodoxSrc.includes('SinglePassVenueModule'),
+    true,
+  );
 
   const tgEn = getThanksgivingJustMeContent('en');
   assert.equal(tgEn.tocItems[1]?.id, 'official-xceed-booking');

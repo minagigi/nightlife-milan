@@ -33,6 +33,7 @@ import {
   SPECIAL_HOLIDAY_STOREFRONT_VENUES,
   STOREFRONT_VENUES,
   formatEurFromCents,
+  getDedicatedSinglePassSkus,
   getCourmayeurDatedStorefrontEvents,
 } from '@/lib/single-pass/catalog';
 import type { SupportedCurrency } from '@/lib/single-pass/currency';
@@ -131,12 +132,8 @@ export default function SinglePassStorefront({
     if (destinationTab !== 'all' && destinationTab !== 'milan') return [];
     return STOREFRONT_VENUES.filter((v) => {
       if (selectedVenue !== 'all' && v.id !== selectedVenue) return false;
-      const skus = SINGLE_PASS_SKUS.filter(
-        (s) =>
-          s.venueId === v.id &&
-          !s.venueOfficialOnly &&
-          s.category !== 'vip-table-full' &&
-          (selectedCategory === 'all' || s.category === selectedCategory),
+      const skus = getDedicatedSinglePassSkus(v.id).filter(
+        (s) => selectedCategory === 'all' || s.category === selectedCategory,
       );
       return skus.length > 0;
     });
@@ -326,12 +323,11 @@ export default function SinglePassStorefront({
   };
 
   const renderVenueSection = (venue: SinglePassVenueSpec, allowFullVipTables: boolean) => {
-    const skus = SINGLE_PASS_SKUS.filter(
-      (s) =>
-        s.venueId === venue.id &&
-        !s.venueOfficialOnly &&
-        (allowFullVipTables || s.category !== 'vip-table-full') &&
-        (selectedCategory === 'all' || s.category === selectedCategory),
+    const baseSkus = !allowFullVipTables
+      ? getDedicatedSinglePassSkus(venue.id)
+      : SINGLE_PASS_SKUS.filter((s) => s.venueId === venue.id && !s.venueOfficialOnly);
+    const skus = baseSkus.filter(
+      (s) => selectedCategory === 'all' || s.category === selectedCategory,
     );
     if (skus.length === 0) return null;
     const ageBand = localizeVenueAgeRange35(venue, locale);

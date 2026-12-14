@@ -189,22 +189,10 @@ export default function SinglePassCartPageView({ locale }: { locale: string }) {
                             )}
                           </div>
                           <h2 className="mt-1 font-display text-xl font-bold text-[#F6F1E7] sm:text-2xl">
-                            {sku.venueId === 'aprica-world-winter-week' ||
-                            sku.venueId === 'philipps-milano' ||
-                            Boolean(sku.venueOfficialOnly)
-                              ? localizeSinglePassSku(sku, locale, copy, venueName).title
-                              : isIt
-                                ? sku.titleIt
-                                : sku.titleEn}
+                            {localizeSinglePassSku(sku, locale, copy, venueName).title}
                           </h2>
                           <p className="mt-1 text-sm leading-relaxed text-[#C2B9AA]">
-                            {sku.venueId === 'aprica-world-winter-week' ||
-                            sku.venueId === 'philipps-milano' ||
-                            Boolean(sku.venueOfficialOnly)
-                              ? localizeSinglePassSku(sku, locale, copy, venueName).description
-                              : isIt
-                                ? sku.descriptionIt
-                                : sku.descriptionEn}
+                            {localizeSinglePassSku(sku, locale, copy, venueName).description}
                           </p>
                         </div>
                       </div>

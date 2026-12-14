@@ -548,7 +548,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                             {ui.tocBooking}
                           </a>
                         </li>
-                        {structuredOfficialPricing && (
+                        {structuredOfficialPricing?.dedicatedSinglePass && (
                           <li className="shrink-0">
                             <a
                               href="#single-pass-dedicato"
@@ -1031,7 +1031,7 @@ export default function CapodannoDetailView({ locale, event }: Props) {
         </div>
 
         {/* SEZIONE SEPARATA STUDIATA AD HOC: Single Pass (completamente separata dal listino privato del locale) */}
-        {structuredOfficialPricing ? (
+        {structuredOfficialPricing?.dedicatedSinglePass ? (
           <CapodannoDedicatedSinglePassSection locale={locale} pack={structuredOfficialPricing} />
         ) : null}
 

@@ -917,15 +917,41 @@ function detectSkuQualifier(sku: SinglePassSku, loc: string): string {
   else if (hay.includes('silver')) tags.push('Silver');
   else if (hay.includes('gold')) tags.push('Gold');
   else if (hay.includes('platinum')) tags.push('Platinum');
-  if (hay.includes('pista') || hay.includes('dancefloor')) tags.push(q?.floor || 'Pista');
+  else if (hay.includes('white')) tags.push('White VIP');
+  else if (hay.includes('dom perignon') || hay.includes('domperignon') || hay.includes('pérignon')) tags.push('Dom Pérignon');
+  else if (hay.includes('champagne')) tags.push('Champagne');
+  else if (hay.includes('ploom')) tags.push('Ploom');
+  else if (hay.includes('armand')) tags.push('Armand');
+  else if (hay.includes('stool')) tags.push('Stool');
+  if (hay.includes('pista') || hay.includes('dancefloor') || hay.includes('main floor')) tags.push(q?.floor || 'Pista');
   else if (hay.includes('balcon') || hay.includes('balcony')) tags.push(q?.balcony || 'Balconata');
-  else if (hay.includes('palco') || hay.includes('stage') || hay.includes('console')) tags.push(q?.stage || 'VIP Palco');
+  else if (hay.includes('palco') || hay.includes('stage') || hay.includes('console') || hay.includes('consolle') || hay.includes('superprive') || hay.includes('super-prive') || hay.includes('super vip')) tags.push(q?.stage || 'VIP Stage');
+  else if (hay.includes('side floor') || hay.includes('side-300') || hay.includes('dehor')) tags.push('Dehor / Outdoor');
+  else if (hay.includes('prive') || hay.includes('privé')) tags.push('Privé VIP');
   if (hay.includes('f1') || hay.includes('1st floor') || hay.includes('1°')) tags.push(q?.firstFloor || '1° Piano');
   else if (hay.includes('f5') || hay.includes('5th floor') || hay.includes('5°') || hay.includes('panoramic terrace')) tags.push(q?.fifthFloor || '5° Piano');
-  else if (hay.includes('terrace')) tags.push(q?.terrace || 'Rooftop');
+  else if (hay.includes('terrace')) tags.push(q?.terrace || 'Terrace');
   if (hay.includes('early')) tags.push(q?.earlyBird || 'Early Bird');
+  else if (hay.includes('1st-post00') || hay.includes('1st release')) tags.push('1st Release');
+  else if (hay.includes('2nd-pre00')) tags.push('2nd Release <00:00');
+  else if (hay.includes('2nd-post00') || hay.includes('2nd-40') || hay.includes('second-release')) tags.push('2nd Release');
+  else if (hay.includes('3rd-pre00')) tags.push('3rd Release <00:00');
+  else if (hay.includes('3rd-post00') || hay.includes('3rd-50')) tags.push('3rd Release');
+  else if (hay.includes('final-wave') || hay.includes('final-20')) tags.push('Final Wave');
+  if (hay.includes('zona6') || hay.includes('zone 6')) tags.push('Zone 6');
+  else if (hay.includes('zona5') || hay.includes('zone 5')) tags.push('Zone 5');
+  else if (hay.includes('zona4') || hay.includes('zone 4')) tags.push('Zone 4');
+  else if (hay.includes('zona3') || hay.includes('zone 3')) tags.push('Zone 3');
+  else if (hay.includes('zona2') || hay.includes('zone 2')) tags.push('Zone 2');
+  if (hay.includes('poltronissima')) tags.push('Poltronissima');
+  else if (hay.includes('prestige')) tags.push('Prestige');
+  else if (hay.includes('poltrona')) tags.push('Poltrona');
+  if (sku.dietaryPreset === 'mare' || hay.includes('pesce') || hay.includes('seafood')) tags.push('Seafood');
+  else if (sku.dietaryPreset === 'terra' || hay.includes('carne') || hay.includes('meat')) tags.push('Meat');
+  else if (hay.includes('pizza')) tags.push('Pizza Show');
+  else if (hay.includes('hotel')) tags.push('Hotel + Buffet');
   if (hay.includes('combo') || (hay.includes('gala') && (hay.includes('bronze') || hay.includes('silver')))) tags.push(q?.galaPrefix || 'Gala');
-  if (hay.includes('child') || hay.includes('kid') || hay.includes('u12')) tags.push(q?.child || 'Junior');
+  if (hay.includes('child') || hay.includes('kid') || hay.includes('u12') || hay.includes('u11') || hay.includes('bambin') || hay.includes('bimbi')) tags.push(q?.child || 'Junior');
   else if (hay.includes('adult')) tags.push(q?.adult || 'Adult');
   if (tags.length === 0) {
     const cleanSuffix = sku.titleEn.includes('·')
@@ -962,7 +988,7 @@ export function localizeSinglePassSku(
     const ph = getPhilippsSkuLocalized35(sku.id, locale);
     if (ph) return ph;
   }
-  if (sku.id === 'voya-nye-gala-dinner') {
+  if (sku.id === 'voya-nye-gala-dinner' || sku.id === 'voya-venue-gala-300') {
     const vc = getVoyaNyeContent(locale);
     return {
       title: vc.tiers[0]?.label || sku.titleEn,
@@ -994,11 +1020,24 @@ export function localizeSinglePassSku(
   const catLabel = pack.categoryLabels[sku.category] || sku.category;
   const vName = sku.venueNameOverride || venueName || '';
   const qualifier = detectSkuQualifier(sku, locale);
-  const gText = `${sku.guestsPerUnit} ${sku.guestsPerUnit === 1 ? w.guestSingular : w.guestPlural}`;
+  const gText =
+    sku.guestsPerUnit > 0
+      ? `${sku.guestsPerUnit} ${sku.guestsPerUnit === 1 ? w.guestSingular : w.guestPlural}`
+      : catLabel;
   const mid = qualifier ? `${catLabel} (${qualifier})` : catLabel;
-  const title = vName ? `${vName} · ${mid} · ${gText}` : `${mid} · ${gText} · ${sku.arrivalTime}`;
+  const title =
+    sku.guestsPerUnit > 0
+      ? vName
+        ? `${vName} · ${mid} · ${gText} (${sku.arrivalTime})`
+        : `${mid} · ${gText} · ${sku.arrivalTime}`
+      : vName
+        ? `${vName} · ${mid} (${sku.arrivalTime})`
+        : `${mid} · ${sku.arrivalTime}`;
   const datePart = sku.eventDateLabel ? `${sku.eventDateLabel} · ` : `${w.dateBadge} · `;
-  const description = `${datePart}${mid} · ${gText} · ${w.hoursLabel} ${sku.arrivalTime} · ${w.freeAdviceTpl}`;
+  const description =
+    sku.guestsPerUnit > 0
+      ? `${datePart}${mid} · ${gText} · ${w.hoursLabel} ${sku.arrivalTime} · ${w.freeAdviceTpl}`
+      : `${datePart}${mid} · ${w.hoursLabel} ${sku.arrivalTime} · ${w.freeAdviceTpl}`;
   return { title, description };
 }
 

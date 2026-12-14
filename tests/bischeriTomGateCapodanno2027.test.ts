@@ -215,7 +215,7 @@ test('capodanno-church-81-milano & capodanno-55-milano (La Dolce Vita 2027) pass
   assert.equal(ch.partner, false);
   assert.match(ch.address, /Via della Chiesa Rossa 81/i);
   assert.equal(getCapodannoEventForClub('church-81')?.slug, 'capodanno-church-81-milano');
-  assert.equal(getVenueIdByEventSlug('capodanno-church-81-milano'), null);
+  assert.equal(getVenueIdByEventSlug('capodanno-church-81-milano'), 'church-81-milano');
 
   const ff = getCapodannoEventBySlug('capodanno-55-milano');
   assert.ok(ff, 'Missing capodanno-55-milano');
