@@ -1,7 +1,13 @@
 import SeoAuthorityHub from '@/components/SeoAuthorityHub';
+import BnplPaymentStrip from '@/components/BnplPaymentStrip';
+import {
+  GuideDirectCheckoutSection,
+  GuideMidPageConfigurator,
+  GuideStickyConversionRibbon,
+} from '@/components/guides/GuideSalesModules';
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
-import { ArrowLeft, ArrowUpRight, MapPin, MessageCircle } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, MapPin, MessageCircle } from 'lucide-react';
 import TasteMotionLayer from '@/components/TasteMotionLayer';
 import TasteHeroCrossfade from '@/components/TasteHeroCrossfade';
 import TastePillarExplorer from '@/components/TastePillarExplorer';
@@ -13,6 +19,11 @@ import type { LocaleCode } from '@/lib/i18n/locales';
 import type { GuideEditorialBundle } from '@/lib/guideEditorialMedia';
 import { resolveDistinctGuidePageMedia } from '@/lib/guideEditorialMedia';
 import { getLocalizedGuideSlug35 } from '@/lib/guides100Catalog';
+import {
+  enhanceGuideSectionForSales,
+  type GuideSalesContext,
+} from '@/lib/guides/guideSalesResolver';
+import { getGuideSalesCroCopy35 } from '@/lib/i18n/guideSalesCro35';
 import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getLocalizedVenueSlug35 } from '@/lib/i18n/localizedSlugs35';
 import { getLocalizedText } from '@/lib/seo';
@@ -68,6 +79,7 @@ export interface GuideEditorialTemplateProps {
   relatedGuideCards?: Array<{ guide: Guide; coverSrc: string }>;
   canonicalHubBanner?: GuideCanonicalHubBanner | null;
   exclusiveSingleVenue?: boolean;
+  salesContext?: GuideSalesContext;
   t: {
     back: string;
     toc: string;
@@ -109,9 +121,12 @@ export default function GuideEditorialTemplate({
   relatedGuideCards,
   canonicalHubBanner,
   exclusiveSingleVenue = false,
+  salesContext,
   t,
   ui,
 }: GuideEditorialTemplateProps) {
+  const salesCopy = getGuideSalesCroCopy35(locale);
+  const effectiveWaUrl = salesContext?.heroWhatsAppUrl || waUrl;
   const fallbackMedia =
     !partnerCards || !relatedGuideCards
       ? resolveDistinctGuidePageMedia(guide, relatedVenues, otherGuides, bundle, explorerData)
@@ -161,29 +176,59 @@ export default function GuideEditorialTemplate({
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-5" data-taste-reveal>
+              {salesContext && (
+                <div className="mb-3 inline-flex items-center gap-2 bg-[#25D366] px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-[#050505]">
+                  <span>{salesContext.scarcityBadge}</span>
+                </div>
+              )}
               <h1 className="font-display font-extrabold text-[#FFFFFF] m-0 mb-4">
                 {displayHeadline}
               </h1>
               <p className="text-[19px] font-semibold text-[#F6F1E7] leading-snug mb-3 max-w-xl">
                 {title}
               </p>
-              <p className="text-base text-[#C9C7C2] leading-relaxed mb-7 max-w-xl">
+              <p className="text-base text-[#C9C7C2] leading-relaxed mb-6 max-w-xl">
                 {excerpt}
               </p>
               <div className="flex flex-wrap gap-3">
-                <a
-                  href={waUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="taste-btn-primary"
-                >
-                  <MessageCircle className="w-4 h-4 shrink-0" />
-                  <span>{ui.whatsappCta}</span>
-                </a>
-                <a href={secondaryJumpHref} className="taste-btn-outline-light">
-                  <span>{secondaryJumpLabel}</span>
-                </a>
+                {salesContext ? (
+                  <>
+                    <a href="#prenota-ora-guida" className="taste-btn-primary">
+                      <span>{salesContext.heroPrimaryCtaLabel}</span>
+                      <ArrowRight className="w-4 h-4 shrink-0 rtl:rotate-180" aria-hidden="true" />
+                    </a>
+                    <a
+                      href={effectiveWaUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="taste-btn-outline-light"
+                    >
+                      <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                      <span>{salesContext.heroSecondaryWaLabel}</span>
+                    </a>
+                  </>
+                ) : (
+                  <>
+                    <a
+                      href={effectiveWaUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="taste-btn-primary"
+                    >
+                      <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                      <span>{ui.whatsappCta}</span>
+                    </a>
+                    <a href={secondaryJumpHref} className="taste-btn-outline-light">
+                      <span>{secondaryJumpLabel}</span>
+                    </a>
+                  </>
+                )}
               </div>
+              {salesContext && (
+                <div className="mt-3.5 text-sm font-medium text-[#EAE3D5]">
+                  {salesContext.heroPaymentMicro}
+                </div>
+              )}
             </div>
 
             <div className="lg:col-span-7">
@@ -196,6 +241,14 @@ export default function GuideEditorialTemplate({
           </div>
         </div>
       </section>
+
+      {salesContext && (
+        <>
+          <BnplPaymentStrip locale={locale} placement="after-hero" />
+          <GuideDirectCheckoutSection locale={locale} salesContext={salesContext} />
+          <GuideStickyConversionRibbon locale={locale} salesContext={salesContext} />
+        </>
+      )}
 
       {canonicalHubBanner && (
         <section
@@ -281,12 +334,21 @@ export default function GuideEditorialTemplate({
                 className="flex snap-x gap-2.5 overflow-x-auto pb-2 sm:grid sm:grid-cols-2 sm:gap-3 sm:overflow-visible sm:pb-0"
                 data-taste-stagger
               >
+                {salesContext && (
+                  <a
+                    href="#prenota-ora-guida"
+                    className="flex min-h-[46px] shrink-0 snap-start items-center justify-between gap-3 border border-[#050505] bg-[#25D366] px-4 py-3 text-[14px] font-extrabold text-[#050505] transition-colors hover:bg-[#20bd5a] sm:px-5 sm:py-4 sm:text-[15px]"
+                  >
+                    <span>{salesCopy.tocBookNowLabel}</span>
+                    <ArrowRight className="w-4 h-4 shrink-0 rtl:rotate-180" aria-hidden="true" />
+                  </a>
+                )}
                 <a
                   href={secondaryJumpHref}
                   className="flex min-h-[46px] shrink-0 snap-start items-center justify-between gap-3 border border-[#050505] bg-[#050505] px-4 py-3 text-[14px] font-bold text-[#F6F1E7] transition-colors hover:bg-[#1E1C19] sm:px-5 sm:py-4 sm:text-[15px]"
                 >
                   <span>{isPillarExplorer ? explorerData!.heading : t.relatedVenues}</span>
-                  <span aria-hidden="true">→</span>
+                  <ArrowRight className="w-4 h-4 shrink-0 rtl:rotate-180" aria-hidden="true" />
                 </a>
                 {tocSections.map((sec) => (
                   <a
@@ -367,7 +429,7 @@ export default function GuideEditorialTemplate({
                 </h2>
               </div>
               <div className="lg:col-span-5 lg:text-right">
-                <a href={waUrl} target="_blank" rel="noopener noreferrer" className="taste-btn-primary">
+                <a href={effectiveWaUrl} target="_blank" rel="noopener noreferrer" className="taste-btn-primary">
                   <MessageCircle className="w-4 h-4 shrink-0" />
                   <span>{ui.whatsappCta}</span>
                 </a>
@@ -422,19 +484,22 @@ export default function GuideEditorialTemplate({
         const secHeading = getLocalizedText(section.heading, locale)
           .replace(/^#+\s*/, '')
           .replace(/\u2014/g, ' - ');
-        const secContent = normalizeGuideSectionHtml(
+        const rawNormalizedSec = normalizeGuideSectionHtml(
           getLocalizedText(section.content, locale),
         );
+        const secContent = salesContext
+          ? enhanceGuideSectionForSales(rawNormalizedSec, salesContext, locale)
+          : rawNormalizedSec;
         const isLight = index % 2 === 0;
         const isLastDark = !isLight && index === guide.sections.length - 1 && index >= 3;
         const secPlate =
           index >= 1 && !isLastDark ? (bundle.chapterPlates[index - 1] ?? null) : null;
 
         return (
+          <div key={section.id}>
           <section
-            key={section.id}
             id={section.id}
-            className={`scroll-mt-24 py-14 sm:py-20 ${
+            className={`scroll-mt-36 xl:scroll-mt-44 py-14 sm:py-20 ${
               isLight ? 'bg-[#F6F1E7] text-[#050505]' : 'bg-[#050505] text-[#FFFFFF]'
             }`}
           >
@@ -446,8 +511,8 @@ export default function GuideEditorialTemplate({
                       <h2 className="font-display font-bold text-[#050505] m-0">{secHeading}</h2>
                     </div>
                     <div className="lg:col-span-4 lg:text-right">
-                      <a href={secondaryJumpHref} className="taste-btn-dark">
-                        <span>{secondaryJumpLabel}</span>
+                      <a href={salesContext ? '#prenota-ora-guida' : secondaryJumpHref} className="taste-btn-dark">
+                        <span>{salesContext ? salesCopy.tocBookNowLabel : secondaryJumpLabel}</span>
                       </a>
                     </div>
                   </div>
@@ -563,7 +628,7 @@ export default function GuideEditorialTemplate({
                         {deskAltLabel} · {ui.bookDesc}
                       </p>
                       <a
-                        href={waUrl}
+                        href={effectiveWaUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="taste-btn-primary w-full"
@@ -577,12 +642,16 @@ export default function GuideEditorialTemplate({
               )}
             </div>
           </section>
+          {salesContext && index === 1 && (
+            <GuideMidPageConfigurator locale={locale} salesContext={salesContext} />
+          )}
+          </div>
         );
       })}
 
       {/* 6. Split FAQ Accordion (#F6F1E7 Carta Calda) */}
       {guide.faqs && guide.faqs.length > 0 && (
-        <section id="faq-guide" className="scroll-mt-24 bg-[#F6F1E7] text-[#050505] py-14 sm:py-20">
+        <section id="faq-guide" className="scroll-mt-36 xl:scroll-mt-44 bg-[#F6F1E7] text-[#050505] py-14 sm:py-20">
           <div className="max-w-[1440px] mx-auto px-5 sm:px-10 lg:px-14">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
               <div className="lg:col-span-7">
@@ -633,7 +702,7 @@ export default function GuideEditorialTemplate({
                     {ui.bookDesc}
                   </p>
                   <a
-                    href={waUrl}
+                    href={effectiveWaUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="taste-btn-dark w-full"

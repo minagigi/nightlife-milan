@@ -31,9 +31,10 @@ import {
 import GuideEditorialTemplate, {
   type GuideCanonicalHubBanner,
 } from '@/components/GuideEditorialTemplate';
+import { resolveGuideSalesContext } from '@/lib/guides/guideSalesResolver';
 import { isTemporarilyHiddenGuideSlug } from '@/lib/temporarilyHiddenVenues';
 
-// ISR Configuration (1 hour)
+// ISR Configuration (24h CDN ISR cache per Vercel Cost Guard; GuideSalesModules + resolver guarantee 24h future window)
 export const revalidate = 86400;
 
 const GUIDE_HERO_IMAGES: Record<string, string> = GUIDE_HERO_IMAGES_114;
@@ -488,7 +489,17 @@ export default async function GuidePage({ params }: Props) {
     };
   }
 
-  const waUrl = getConciergeBookingUrl(loc, title, guideUrl);
+  const salesContext = resolveGuideSalesContext({
+    guide,
+    locale: loc,
+    primaryVenue,
+    relatedVenues,
+    isExclusiveSingleVenue,
+    isNyeVerticalGuide: NYE_VERTICAL_GUIDE_IDS.has(guide.id),
+    guideUrl,
+    title,
+  });
+  const waUrl = salesContext.heroWhatsAppUrl || getConciergeBookingUrl(loc, title, guideUrl);
   const heroImg = GUIDE_HERO_IMAGES[guide.id] || guide.image || '/images/guides-editorial/just-me-pavilion.webp';
   const bundle = getGuideEditorialBundle(guide, loc, title, heroImg);
   const displayHeadline = getEditorialDisplayHeadline(guide.id, loc, title);
@@ -536,6 +547,7 @@ export default async function GuidePage({ params }: Props) {
 
       <GuideEditorialTemplate
         exclusiveSingleVenue={isExclusiveSingleVenue}
+        salesContext={salesContext}
         guide={guide}
         locale={loc}
         langPrefix={langPrefix}

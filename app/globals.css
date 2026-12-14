@@ -673,6 +673,64 @@ main img[data-lightbox-ready='true']:focus-visible {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+.taste-prose-dark a.taste-table-cta-primary,
+.taste-prose-light a.taste-table-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.45rem 0.95rem;
+  background-color: #25D366;
+  color: #050505;
+  font-weight: 800;
+  font-size: 0.875rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.taste-prose-dark a.taste-table-cta-primary:hover,
+.taste-prose-light a.taste-table-cta-primary:hover {
+  background-color: #20bd5a;
+  color: #050505;
+  text-decoration: none;
+}
+.taste-prose-dark a.taste-table-cta-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.45rem 0.9rem;
+  background-color: #141311;
+  color: #F6F1E7;
+  border: 1px solid rgba(246, 241, 231, 0.45);
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.taste-prose-dark a.taste-table-cta-wa:hover {
+  border-color: #25D366;
+  color: #25D366;
+  text-decoration: none;
+}
+.taste-prose-light a.taste-table-cta-wa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.45rem 0.9rem;
+  background-color: #FFFFFF;
+  color: #050505;
+  border: 1px solid #050505;
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.taste-prose-light a.taste-table-cta-wa:hover {
+  background-color: #050505;
+  color: #F6F1E7;
+  text-decoration: none;
+}
 
 .taste-table-scroll {
   width: 100%;
