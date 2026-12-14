@@ -50,7 +50,7 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-29': '/images/venues/11-clubroom/11-clubroom-interior-01.webp',
   'g-30': '/images/guides-editorial/gattopardo-nave.webp',
   'g-31': '/images/seo-events/master/mib-milano-interior-01.webp',
-  'g-32': '/images/neutri/venues-voya-rooftop-milan-voya-rooftop-milan-interior-01.webp',
+  'g-32': '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp',
   'g-33': '/images/guides-editorial/ceresio-pool-dusk.webp',
   'g-34': '/images/guides-editorial/apollo-navigli.webp',
   'g-35': '/images/venues/magazzini-generali/magazzini-generali-interior-01.webp',
@@ -205,9 +205,9 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-183': '/images/seo-events/master/agriturismo-dolce-luna-milano-01.webp',
   'g-184': '/images/seo-events/master/bobino-milano-live-01.webp',
   'g-185': '/images/seo-events/master/gate-milano.webp',
-  'g-187': '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
-  'g-188': '/images/seo-events/master/voya-rooftop-nye-2027-06.webp',
-  'g-189': '/images/guides-editorial/voya-rooftop-20f.webp',
+  'g-187': '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+  'g-188': '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+  'g-189': '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -494,8 +494,8 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
   ],
   'g-177': [
     '/images/guides-editorial/pineta-vip.webp',
-    '/images/seo-events/master/voya-rooftop-milan-interior-01.webp',
-    '/images/neutri/voya-rooftop-milan.webp',
+    '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp',
+    '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
     '/images/guides-editorial/voya-rooftop-20f.webp',
   ],
   'g-178': [
@@ -553,22 +553,22 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/guides-editorial/gate-neon.webp',
   ],
   'g-187': [
-    '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
     '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
-    '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
     '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-08.webp',
   ],
   'g-188': [
     '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
-    '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
-    '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
-    '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-06.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-09.webp',
   ],
   'g-189': [
-    '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
-    '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
     '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
     '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-07.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-08.webp',
   ],
 };
 

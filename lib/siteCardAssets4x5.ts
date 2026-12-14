@@ -738,13 +738,13 @@ const VOYA_G189_CARD_KEYS = new Set(["be-gliuteno-veganiskas-naujieji-metai-mila
 export function getGuideCardPhoto4x5(guideIdOrSlug: string | undefined | null, index = 0): string {
   const clean = (guideIdOrSlug || '').trim().toLowerCase();
   if (clean === 'g-187' || VOYA_G187_CARD_KEYS.has(clean)) return '/images/seo-events/master/voya-rooftop-nye-2027-01.webp';
-  if (clean === 'g-188' || VOYA_G188_CARD_KEYS.has(clean)) return '/images/seo-events/master/voya-rooftop-nye-2027-02.webp';
-  if (clean === 'g-189' || VOYA_G189_CARD_KEYS.has(clean)) return '/images/seo-events/master/voya-rooftop-nye-2027-03.webp';
+  if (clean === 'g-188' || VOYA_G188_CARD_KEYS.has(clean)) return '/images/seo-events/master/voya-rooftop-nye-2027-03.webp';
+  if (clean === 'g-189' || VOYA_G189_CARD_KEYS.has(clean)) return '/images/seo-events/master/voya-rooftop-nye-2027-02.webp';
   if (VENUE_GUIDE_ID_MAP[clean]) {
     return getVenueCardPhoto4x5(VENUE_GUIDE_ID_MAP[clean]);
   }
   // Voya skyline: g-18 already carries the Voya venue card.
-  if (clean === 'g-32') return '/images/neutri/venues-voya-rooftop-milan-voya-rooftop-milan-interior-01.webp';
+  if (clean === 'g-32') return '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp';
   if (clean.includes('dress-code')) return '/images/pillars/door-policy-01.webp';
   if (clean.includes('vip') || clean.includes('bottle')) return '/images/pillars/bottle-prices-01.webp';
   if (clean.includes('rooftop')) return '/images/pillars/rooftops-01.webp';

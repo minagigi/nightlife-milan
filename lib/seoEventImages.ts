@@ -551,7 +551,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'backdoor43': ['backdoor43-real-01', 'backdoor43-real-02', 'backdoor43-real-03', 'backdoor43-real-04'],
   'pineta': ['pineta-milano-ingresso-01', 'pineta-milano-cena-01', 'pineta-milano-lounge-01', 'pineta-milano-party-01'],
   'aria': ['aria-club-milano-interior-01', 'aria-club-milano-buffet-01', 'aria-club-milano-bar-01', 'aria-club-milano-garden-01'],
-  'voya': ['voya-rooftop-milan-skyline-01', 'voya-rooftop-milan-cena-01', 'voya-rooftop-milan-lounge-01', 'voya-rooftop-milan-interior-07'],
+  'voya': ['voya-rooftop-milan-sala-04', 'voya-rooftop-milan-20f-01', 'voya-rooftop-milan-interior-01', 'voya-rooftop-milan-cucina-01'],
   '55-milano': ['fiftyfive-milano-interior-01', 'fiftyfive-milano-cena-01', 'fiftyfive-milano-lounge-01', 'fiftyfive-milano-dj-01'],
   'hollywood': ['hollywood-interior-01', 'hollywood-interior-02', 'hollywood-interior-03', 'hollywood-interior-04'],
   'the-club': ['the-club-milano-interior-01', 'the-club-milano-interior-03', 'the-club-milano-interior-05', 'the-club-milano-interior-07'],
@@ -663,7 +663,7 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'tram': ['atmosfera-real-01', 'atmosfera-real-02', 'terrazza-duomo-21-real-01', 'capodanno-tram-storico-flow-01'],
   'castello-villa': ['terme-villa-gala-flow-01', 'palace-varese-real-01', 'gattopardo-interior-01', 'castello-di-malpaga-01'],
   'piazza': ['terrazza-duomo-21-real-01', 'terrazza-duomo-21-real-02', 'castello-sforzesco-milano-01', 'piazza-gae-aulenti-milano-01'],
-  'rooftop-generic': ['voya-rooftop-milan-skyline-01', 'terrazza-duomo-21-real-01', 'ceresio-7-interior-01', 'radio-rooftop-real-01'],
+  'rooftop-generic': ['voya-rooftop-milan-20f-01', 'terrazza-duomo-21-real-01', 'ceresio-7-interior-01', 'radio-rooftop-real-01'],
   'dinner-show-generic': ['signorvino-gala-flow-01', 'bischeri-milano-01', 'fiftyfive-milano-cena-01', 'gattopardo-interior-02'],
 };
 

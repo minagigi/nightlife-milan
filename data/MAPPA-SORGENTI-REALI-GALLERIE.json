@@ -11823,95 +11823,93 @@
   },
   "voya-rooftop-milan-cucina-01": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_10_sushi_fusion_vino.jpg",
+    "raw_sha256": "ad6e0af492b1587207c1a406c9ae29313ed48c33ec50d96ac192cf8877976679",
     "raw_size": [
       2400,
       1800
     ],
     "centering": [
-      0.7,
-      0.5
+      0.45,
+      0.45
     ],
-    "arch_sim": 0.635,
-    "mode": "wave0_verified_flow_4x5"
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.756
   },
   "voya-rooftop-milan-cucina-01.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_10_sushi_fusion_vino.jpg",
+    "raw_sha256": "ad6e0af492b1587207c1a406c9ae29313ed48c33ec50d96ac192cf8877976679",
     "raw_size": [
       2400,
       1800
     ],
     "centering": [
-      0.7,
-      0.5
+      0.45,
+      0.45
     ],
-    "arch_sim": 0.635,
-    "mode": "wave0_verified_flow_4x5"
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.756
   },
   "voya-rooftop-milan-drink-01": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "aa0bc607f9261aeeffec7951fcd8af3d871d82f75ac9d8afa94ed68677eed69d",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
+    "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
     "raw_size": [
-      1024,
-      1280
+      2400,
+      1800
     ],
     "centering": [
-      0.5,
+      0.42,
       0.5
     ],
-    "arch_sim": 0.521,
-    "mode": "wave0_verified_flow_4x5",
-    "note_sorgente_rigenerata": "9 dic 2026: la sorgente precedente ritraeva un locale non piu presente sul sito. Locandina rigenerata da materiale proprio del locale raffigurato."
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.653
   },
   "voya-rooftop-milan-drink-01.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "aa0bc607f9261aeeffec7951fcd8af3d871d82f75ac9d8afa94ed68677eed69d",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
+    "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
     "raw_size": [
-      1024,
-      1280
+      2400,
+      1800
     ],
     "centering": [
-      0.5,
+      0.42,
       0.5
     ],
-    "arch_sim": 0.521,
-    "mode": "wave0_verified_flow_4x5",
-    "note_sorgente_rigenerata": "9 dic 2026: la sorgente precedente ritraeva un locale non piu presente sul sito. Locandina rigenerata da materiale proprio del locale raffigurato."
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.653
   },
   "voya-rooftop-milan-interior-01": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_07_sala_cena_sera_bon_voyage.jpg",
+    "raw_sha256": "9ff0e7efa82d251f39845751330f346693372eb481cdb50a8641972bf4efdf5e",
     "raw_size": [
       2400,
       1800
     ],
     "centering": [
-      0.7,
+      0.28,
       0.5
     ],
-    "arch_sim": 0.635,
-    "mode": "wave0_verified_flow_4x5"
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.89
   },
   "voya-rooftop-milan-interior-01.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_07_sala_cena_sera_bon_voyage.jpg",
+    "raw_sha256": "9ff0e7efa82d251f39845751330f346693372eb481cdb50a8641972bf4efdf5e",
     "raw_size": [
       2400,
       1800
     ],
     "centering": [
-      0.7,
+      0.28,
       0.5
     ],
-    "arch_sim": 0.635,
-    "mode": "wave0_verified_flow_4x5"
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.89
   },
   "voya-rooftop-milan-interior-07": {
     "club": "voya",
@@ -11922,12 +11920,11 @@
       1800
     ],
     "centering": [
-      0.5,
-      0.45
+      0.42,
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\voya-rooftop-milan-interior-07.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.99
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.653
   },
   "voya-rooftop-milan-interior-07.webp": {
     "club": "voya",
@@ -11938,12 +11935,11 @@
       1800
     ],
     "centering": [
-      0.5,
-      0.45
+      0.42,
+      0.5
     ],
-    "preframed_4x5": "D:\\lavori-antigravity\\nightlife-immagini-singoli-eventi-da-foto-reali-20261128\\preframes_3x4\\voya-rooftop-milan-interior-07.jpg",
-    "mode": "google_flow_nb21_full_bleed_3x4",
-    "arch_sim": 0.99
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.653
   },
   "voya-rooftop-milan-lounge-01": {
     "club": "voya",
@@ -30820,51 +30816,48 @@
   },
   "voya-rooftop-nye-2027-01": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
-    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
     "raw_size": [
       2400,
-      1800
+      1600
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.806
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.743
   },
   "voya-rooftop-nye-2027-01.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
-    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
     "raw_size": [
       2400,
-      1800
+      1600
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.806
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.743
   },
   "/images/seo-events/master/voya-rooftop-nye-2027-01.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
-    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
     "raw_size": [
       2400,
-      1800
+      1600
     ],
     "centering": [
       0.5,
-      0.48
+      0.5
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.806
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.743
   },
   "voya-rooftop-nye-2027-02": {
     "club": "voya",
@@ -30878,9 +30871,8 @@
       0.55,
       0.48
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.839
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.642
   },
   "voya-rooftop-nye-2027-02.webp": {
     "club": "voya",
@@ -30894,9 +30886,8 @@
       0.55,
       0.48
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.839
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.642
   },
   "/images/seo-events/master/voya-rooftop-nye-2027-02.webp": {
     "club": "voya",
@@ -30910,44 +30901,56 @@
       0.55,
       0.48
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.839
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.642
   },
   "voya-rooftop-nye-2027-03": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_02_angolo_bon_voyage_vetrate.jpg",
-    "raw_sha256": "ad815e47559f7d3ea446c9136e7cfb06cfab50986e8b1724526c723285493b64",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
+    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
     "raw_size": [
       2400,
-      1600
+      1800
     ],
     "centering": [
-      0.48,
+      0.5,
       0.48
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.949
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.559
   },
   "voya-rooftop-nye-2027-03.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_02_angolo_bon_voyage_vetrate.jpg",
-    "raw_sha256": "ad815e47559f7d3ea446c9136e7cfb06cfab50986e8b1724526c723285493b64",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
+    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
     "raw_size": [
       2400,
-      1600
+      1800
     ],
     "centering": [
-      0.48,
+      0.5,
       0.48
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.949
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.559
   },
   "/images/seo-events/master/voya-rooftop-nye-2027-03.webp": {
     "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
+    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.5,
+      0.48
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.559
+  },
+  "voya-rooftop-nye-2027-04": {
+    "club": "voya",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_02_angolo_bon_voyage_vetrate.jpg",
     "raw_sha256": "ad815e47559f7d3ea446c9136e7cfb06cfab50986e8b1724526c723285493b64",
     "raw_size": [
@@ -30958,44 +30961,86 @@
       0.48,
       0.48
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.949
-  },
-  "voya-rooftop-nye-2027-04": {
-    "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
-    "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
-    "raw_size": [
-      2400,
-      1800
-    ],
-    "centering": [
-      0.52,
-      0.46
-    ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.75
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.802
   },
   "voya-rooftop-nye-2027-04.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
-    "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_02_angolo_bon_voyage_vetrate.jpg",
+    "raw_sha256": "ad815e47559f7d3ea446c9136e7cfb06cfab50986e8b1724526c723285493b64",
     "raw_size": [
       2400,
-      1800
+      1600
     ],
     "centering": [
-      0.52,
-      0.46
+      0.48,
+      0.48
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.75
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.802
   },
   "/images/seo-events/master/voya-rooftop-nye-2027-04.webp": {
     "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_02_angolo_bon_voyage_vetrate.jpg",
+    "raw_sha256": "ad815e47559f7d3ea446c9136e7cfb06cfab50986e8b1724526c723285493b64",
+    "raw_size": [
+      2400,
+      1600
+    ],
+    "centering": [
+      0.48,
+      0.48
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.802
+  },
+  "voya-rooftop-nye-2027-05": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_14_tavoli_vetrata_giorno_brunch.jpg",
+    "raw_sha256": "edfaea33fe3408d5eb3215ffa139c4d90bac27b66b6fd8ed7388cc6cd9fb9d99",
+    "raw_size": [
+      1536,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.583
+  },
+  "voya-rooftop-nye-2027-05.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_14_tavoli_vetrata_giorno_brunch.jpg",
+    "raw_sha256": "edfaea33fe3408d5eb3215ffa139c4d90bac27b66b6fd8ed7388cc6cd9fb9d99",
+    "raw_size": [
+      1536,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.583
+  },
+  "/images/seo-events/master/voya-rooftop-nye-2027-05.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_14_tavoli_vetrata_giorno_brunch.jpg",
+    "raw_sha256": "edfaea33fe3408d5eb3215ffa139c4d90bac27b66b6fd8ed7388cc6cd9fb9d99",
+    "raw_size": [
+      1536,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.583
+  },
+  "voya-rooftop-nye-2027-06": {
+    "club": "voya",
     "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
     "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
     "raw_size": [
@@ -31004,106 +31049,504 @@
     ],
     "centering": [
       0.52,
-      0.46
+      0.48
     ],
-    "preframed_4x5": "",
-    "mode": "flow_nano_banana_3_4x5_from_real_photo_20261213_voya_nye",
-    "arch_sim": 0.75
-  },
-  "voya-rooftop-nye-2027-05": {
-    "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_08_skyline_citylife_notte.jpg",
-    "raw_sha256": "eabfa7201e8caa5325140fab4febcbb8caefc65cba21f97d7357d1875361f8c4",
-    "raw_size": [
-      2400,
-      1351
-    ],
-    "centering": [
-      0.62,
-      0.5
-    ],
-    "preframed_4x5": "",
-    "mode": "real_photo_grade_only_code_20261213_voya_nye",
-    "arch_sim": 0.918
-  },
-  "voya-rooftop-nye-2027-05.webp": {
-    "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_08_skyline_citylife_notte.jpg",
-    "raw_sha256": "eabfa7201e8caa5325140fab4febcbb8caefc65cba21f97d7357d1875361f8c4",
-    "raw_size": [
-      2400,
-      1351
-    ],
-    "centering": [
-      0.62,
-      0.5
-    ],
-    "preframed_4x5": "",
-    "mode": "real_photo_grade_only_code_20261213_voya_nye",
-    "arch_sim": 0.918
-  },
-  "/images/seo-events/master/voya-rooftop-nye-2027-05.webp": {
-    "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_08_skyline_citylife_notte.jpg",
-    "raw_sha256": "eabfa7201e8caa5325140fab4febcbb8caefc65cba21f97d7357d1875361f8c4",
-    "raw_size": [
-      2400,
-      1351
-    ],
-    "centering": [
-      0.62,
-      0.5
-    ],
-    "preframed_4x5": "",
-    "mode": "real_photo_grade_only_code_20261213_voya_nye",
-    "arch_sim": 0.918
-  },
-  "voya-rooftop-nye-2027-06": {
-    "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
-    "raw_size": [
-      2400,
-      1800
-    ],
-    "centering": [
-      0.45,
-      0.5
-    ],
-    "preframed_4x5": "",
-    "mode": "real_photo_grade_only_code_20261213_voya_nye",
-    "arch_sim": 0.935
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.634
   },
   "voya-rooftop-nye-2027-06.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
+    "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
     "raw_size": [
       2400,
       1800
     ],
     "centering": [
-      0.45,
-      0.5
+      0.52,
+      0.48
     ],
-    "preframed_4x5": "",
-    "mode": "real_photo_grade_only_code_20261213_voya_nye",
-    "arch_sim": 0.935
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.634
   },
   "/images/seo-events/master/voya-rooftop-nye-2027-06.webp": {
     "club": "voya",
-    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_04_skyline_notte_20_piano.jpg",
-    "raw_sha256": "9176f9db413a51c711e61731e6f0abbe424b08a601c3575645caaade6d30b2c5",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
+    "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.52,
+      0.48
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.634
+  },
+  "/images/seo-events/master/voya-rooftop-nye-2027-07.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_13_bar_luce_calda.jpg",
+    "raw_sha256": "6f667b1d6332f1a0dd9774c8a2479a8c4399702c60ef8c1ec6c3e3bf08438818",
+    "raw_size": [
+      2144,
+      3812
+    ],
+    "centering": [
+      0.5,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.844
+  },
+  "voya-rooftop-nye-2027-07.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_13_bar_luce_calda.jpg",
+    "raw_sha256": "6f667b1d6332f1a0dd9774c8a2479a8c4399702c60ef8c1ec6c3e3bf08438818",
+    "raw_size": [
+      2144,
+      3812
+    ],
+    "centering": [
+      0.5,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.844
+  },
+  "voya-rooftop-nye-2027-07": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_13_bar_luce_calda.jpg",
+    "raw_sha256": "6f667b1d6332f1a0dd9774c8a2479a8c4399702c60ef8c1ec6c3e3bf08438818",
+    "raw_size": [
+      2144,
+      3812
+    ],
+    "centering": [
+      0.5,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.844
+  },
+  "/images/seo-events/master/voya-rooftop-nye-2027-08.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
+    "raw_size": [
+      2400,
+      1600
+    ],
+    "centering": [
+      0.12,
+      0.58
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.677
+  },
+  "voya-rooftop-nye-2027-08.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
+    "raw_size": [
+      2400,
+      1600
+    ],
+    "centering": [
+      0.12,
+      0.58
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.677
+  },
+  "voya-rooftop-nye-2027-08": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
+    "raw_size": [
+      2400,
+      1600
+    ],
+    "centering": [
+      0.12,
+      0.58
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.677
+  },
+  "/images/seo-events/master/voya-rooftop-nye-2027-09.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_10_sushi_fusion_vino.jpg",
+    "raw_sha256": "ad6e0af492b1587207c1a406c9ae29313ed48c33ec50d96ac192cf8877976679",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.735
+  },
+  "voya-rooftop-nye-2027-09.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_10_sushi_fusion_vino.jpg",
+    "raw_sha256": "ad6e0af492b1587207c1a406c9ae29313ed48c33ec50d96ac192cf8877976679",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.735
+  },
+  "voya-rooftop-nye-2027-09": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_10_sushi_fusion_vino.jpg",
+    "raw_sha256": "ad6e0af492b1587207c1a406c9ae29313ed48c33ec50d96ac192cf8877976679",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.5,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.735
+  },
+  "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
+    "raw_size": [
+      2400,
+      1600
+    ],
+    "centering": [
+      0.86,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.78
+  },
+  "voya-rooftop-milan-interior-04.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
+    "raw_size": [
+      2400,
+      1600
+    ],
+    "centering": [
+      0.86,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.78
+  },
+  "voya-rooftop-milan-interior-04": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
+    "raw_size": [
+      2400,
+      1600
+    ],
+    "centering": [
+      0.86,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.78
+  },
+  "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_14_tavoli_vetrata_giorno_brunch.jpg",
+    "raw_sha256": "edfaea33fe3408d5eb3215ffa139c4d90bac27b66b6fd8ed7388cc6cd9fb9d99",
+    "raw_size": [
+      1536,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.42
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.762
+  },
+  "voya-rooftop-milan-interior-05.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_14_tavoli_vetrata_giorno_brunch.jpg",
+    "raw_sha256": "edfaea33fe3408d5eb3215ffa139c4d90bac27b66b6fd8ed7388cc6cd9fb9d99",
+    "raw_size": [
+      1536,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.42
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.762
+  },
+  "voya-rooftop-milan-interior-05": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_14_tavoli_vetrata_giorno_brunch.jpg",
+    "raw_sha256": "edfaea33fe3408d5eb3215ffa139c4d90bac27b66b6fd8ed7388cc6cd9fb9d99",
+    "raw_size": [
+      1536,
+      2048
+    ],
+    "centering": [
+      0.5,
+      0.42
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.762
+  },
+  "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_07_sala_cena_sera_bon_voyage.jpg",
+    "raw_sha256": "9ff0e7efa82d251f39845751330f346693372eb481cdb50a8641972bf4efdf5e",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.28,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.89
+  },
+  "voya-rooftop-milan-interior-06.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_07_sala_cena_sera_bon_voyage.jpg",
+    "raw_sha256": "9ff0e7efa82d251f39845751330f346693372eb481cdb50a8641972bf4efdf5e",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.28,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.89
+  },
+  "voya-rooftop-milan-interior-06": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_07_sala_cena_sera_bon_voyage.jpg",
+    "raw_sha256": "9ff0e7efa82d251f39845751330f346693372eb481cdb50a8641972bf4efdf5e",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.28,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.89
+  },
+  "/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-07.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
+    "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.653
+  },
+  "/images/guides-editorial/voya-rooftop-20f.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
+    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.22,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.721
+  },
+  "voya-rooftop-20f.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
+    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.22,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.721
+  },
+  "voya-rooftop-20f": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
+    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.22,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.721
+  },
+  "/images/seo-events/master/voya-rooftop-milan-cucina-01.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_10_sushi_fusion_vino.jpg",
+    "raw_sha256": "ad6e0af492b1587207c1a406c9ae29313ed48c33ec50d96ac192cf8877976679",
     "raw_size": [
       2400,
       1800
     ],
     "centering": [
       0.45,
+      0.45
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.756
+  },
+  "/images/seo-events/master/voya-rooftop-milan-interior-01.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_07_sala_cena_sera_bon_voyage.jpg",
+    "raw_sha256": "9ff0e7efa82d251f39845751330f346693372eb481cdb50a8641972bf4efdf5e",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.28,
       0.5
     ],
-    "preframed_4x5": "",
-    "mode": "real_photo_grade_only_code_20261213_voya_nye",
-    "arch_sim": 0.935
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.89
+  },
+  "/images/seo-events/master/voya-rooftop-milan-drink-01.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_06_bancone_cocktail_bar_voya.jpg",
+    "raw_sha256": "9516637538837e2c031d77b35399449b0c0c0e7bdbcd219b72f89ccf873676ab",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.42,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.653
+  },
+  "/images/seo-events/master/voya-rooftop-milan-sala-04.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
+    "raw_size": [
+      2400,
+      1600
+    ],
+    "centering": [
+      0.86,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.78
+  },
+  "voya-rooftop-milan-sala-04.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
+    "raw_size": [
+      2400,
+      1600
+    ],
+    "centering": [
+      0.86,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.78
+  },
+  "voya-rooftop-milan-sala-04": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_01_sala_vetrate_crepuscolo.jpg",
+    "raw_sha256": "7a96659f9e0f993c43739a7e2289ba982aac63a8c9e85e72311356db53437568",
+    "raw_size": [
+      2400,
+      1600
+    ],
+    "centering": [
+      0.86,
+      0.52
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.78
+  },
+  "/images/seo-events/master/voya-rooftop-milan-20f-01.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
+    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.22,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.721
+  },
+  "voya-rooftop-milan-20f-01.webp": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
+    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.22,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.721
+  },
+  "voya-rooftop-milan-20f-01": {
+    "club": "voya",
+    "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\voya\\sorgenti\\voya_03_salotti_vetrata_notte.jpg",
+    "raw_sha256": "88698eed9637650eedecd929ccc819bef189f068ea70c15cfd940ccd22921680",
+    "raw_size": [
+      2400,
+      1800
+    ],
+    "centering": [
+      0.22,
+      0.5
+    ],
+    "mode": "flow_nano_banana_3_4x5_clean_fullframe_20261214_voya_v2",
+    "arch_sim": 0.721
   }
 }

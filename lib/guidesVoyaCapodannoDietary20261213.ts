@@ -215,24 +215,24 @@ export function applyVoyaCapodannoDietaryGuides20261213(guidesList: Guide[]): vo
     {
       id: 'g-187',
       renderer: (loc) => renderVoyaExclusiveGuide('g-187', VOYA_DIETARY_20261213_G187_35[loc] || VOYA_DIETARY_20261213_G187_35.en, loc),
-      hero: '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+      hero: '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
     },
     {
       id: 'g-188',
       renderer: (loc) => renderVoyaExclusiveGuide('g-188', VOYA_DIETARY_20261213_G188_35[loc] || VOYA_DIETARY_20261213_G188_35.en, loc),
-      hero: '/images/seo-events/master/voya-rooftop-nye-2027-06.webp',
+      hero: '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
     },
     {
       id: 'g-189',
       renderer: (loc) => renderVoyaExclusiveGuide('g-189', VOYA_DIETARY_20261213_G189_35[loc] || VOYA_DIETARY_20261213_G189_35.en, loc),
-      hero: '/images/guides-editorial/voya-rooftop-20f.webp',
+      hero: '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
     },
   ];
   for (const sp of specs) {
     if (!guidesList.some((g) => g.id === sp.id)) {
       const built = buildLazyOpusGuide(sp.id, sp.renderer, [MusicGenre.COMMERCIAL, MusicGenre.HOUSE], sp.hero);
       built.datePublished = '2026-12-13';
-      built.dateModified = '2026-12-13';
+      built.dateModified = '2026-12-14';
       guidesList.push(built);
     }
   }

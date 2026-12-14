@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
 import { mockGuides, getVenues } from '../lib/data';
+import { GUIDE_HERO_IMAGES_114 } from '../lib/guideImagesMap114';
 import { ALL_35_LOCALES } from '../lib/i18n/localizedSlugs35';
 import { getLocalizedText } from '../lib/seo';
 import { getCapodannoGalleryOverride } from '../lib/capodanno/locationGalleries';
@@ -84,5 +87,52 @@ test('All 3 Voya dietary guides (g-187, g-188, g-189) are 100% Voya-only across 
         `${gid} (${loc}) #silo-correlati must include Voya Rooftop: ${JSON.stringify(silo.cards.map((c) => c.href))}`,
       );
     }
+  }
+});
+
+test('All 15 Voya v2 clean Flow WebPs + Partner Club card exist <= 300 KB and render 15 unique images on g-187, g-188, g-189', () => {
+  const pubDir = path.resolve(__dirname, '..', 'public');
+  const required16 = [
+    '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-05.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-06.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-07.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-08.webp',
+    '/images/seo-events/master/voya-rooftop-nye-2027-09.webp',
+    '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp',
+    '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp',
+    '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp',
+    '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-07.webp',
+    '/images/guides-editorial/voya-rooftop-20f.webp',
+    '/images/seo-events/master/voya-rooftop-milan-cucina-01.webp',
+    '/images/events/cards-4x5/partner-clubs/voya-rooftop-milan.webp',
+  ];
+  for (const rel of required16) {
+    const fp = path.join(pubDir, rel.replace(/^\//, ''));
+    assert.ok(fs.existsSync(fp), `Missing Voya v2 image on disk: ${fp}`);
+    const sz = fs.statSync(fp).size;
+    assert.ok(sz > 20_000 && sz <= 300_000, `${rel} out of byte bounds: ${sz}`);
+  }
+
+  const voyaVenue = getVenues().find((v) => v.id === 'v-voya')!;
+  for (const gid of VOYA_IDS) {
+    const g = mockGuides.find((x) => x.id === gid)!;
+    const otherVoyaGuides = mockGuides.filter((x) => ['g-187', 'g-188', 'g-189', 'g-156', 'g-18'].includes(x.id) && x.id !== gid).slice(0, 4);
+    const hero = GUIDE_HERO_IMAGES_114[gid] || g.image!;
+    const bundle = getGuideEditorialBundle(g, 'it', getLocalizedText(g.title, 'it'), hero);
+    const resolved = resolveDistinctGuidePageMedia(g, [voyaVenue], otherVoyaGuides, bundle, null, 'it');
+    const all15 = [
+      ...bundle.heroSlides.map((p) => p.src),
+      ...bundle.stripPlates.map((p) => p.src),
+      ...bundle.chapterPlates.map((p) => p.src),
+      ...(bundle.faqPlate ? [bundle.faqPlate.src] : []),
+      ...resolved.partnerCards.map((c) => c.coverSrc),
+      ...resolved.relatedGuideCards.map((c) => c.coverSrc),
+    ];
+    assert.equal(all15.length, 15, `${gid} expected 15 media slots, got ${all15.length}`);
+    assert.equal(new Set(all15).size, 15, `${gid} has duplicate src in 15 slots: ${JSON.stringify(all15)}`);
   }
 });

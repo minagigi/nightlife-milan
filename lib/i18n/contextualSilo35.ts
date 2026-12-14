@@ -1714,7 +1714,7 @@ export function resolveContextualSiloCards(
         href: capodannoEventPath('capodanno-voya-rooftop-milano', lang),
         title: 'Voya Rooftop · Capodanno 2027 (300 EUR)',
         tag: pack.cardTags.calendar,
-        imageSrc: '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
+        imageSrc: '/images/events/cards-4x5/capodanno-2027-posters/capodanno-voya-rooftop-milano.webp',
       };
       candidates = [...(voyaClubCard ? [voyaClubCard] : []), voyaNyeCard, hubs.nye, hubs.guides];
     } else {
