@@ -57,10 +57,14 @@ import {
   getCapodannoOfficialPosterSrc,
 } from '@/lib/seoEventImages';
 import { getClubNyeBannerCopy35 } from '@/lib/clubSeoMeta35';
+import { getStructuredOfficialVenuePricing35 } from '@/lib/capodanno/officialVenuePricing35';
+import CapodannoDedicatedSinglePassSection from '@/components/single-pass/CapodannoDedicatedSinglePassSection';
+import CapodannoOfficialPricingTable from '@/components/single-pass/CapodannoOfficialPricingTable';
 import SinglePassVenueModule from '@/components/single-pass/SinglePassVenueModule';
 import TerrazzaDuomoBookingModule from '@/components/single-pass/TerrazzaDuomoBookingModule';
 import {
   DISABLED_DIRECT_CHECKOUT_VENUE_IDS,
+  SKU_BY_ID,
   getSkusForVenue,
   getSkuFeeRate,
   getVenueIdByEventSlug,
@@ -171,6 +175,14 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const matchedPublicVenueHref = matchedPublicVenue
     ? `${prefix}/${getLocalizedDir35('clubs', locale as LocaleCode)}/${getLocalizedVenueSlug35(matchedPublicVenue.id, locale as LocaleCode)}`
     : null;
+  const singlePassVenueId = getVenueIdByEventSlug(event.slug);
+  // Acquisto online spento per il locale (es. Villa Fenaroli in attesa di conferma): listino visibile,
+  // niente modulo di acquisto né nota sulla fee; si prenota dal pulsante WhatsApp qui sotto.
+  const isDirectCheckoutOff = Boolean(singlePassVenueId && DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has(singlePassVenueId));
+  const structuredOfficialPricing =
+    !isUnavailableForNye && !isSoldOutPricesVisible && !isDirectCheckoutOff && singlePassVenueId
+      ? getStructuredOfficialVenuePricing35(event.slug, locale)
+      : null;
 
   const seoPack = buildSeoEventImagePack({
     locale,
@@ -183,7 +195,9 @@ export default function CapodannoDetailView({ locale, event }: Props) {
       ui.bookingHeading,
       `${ui.mapHeadingEvent} · ${event.venueName}`,
     ],
-    h3List: tiers.map((t) => t.label),
+    h3List: structuredOfficialPricing
+      ? structuredOfficialPricing.officialFormulas.map((f) => f.title)
+      : tiers.map((t) => t.label),
     categorySlug: event.category,
     music,
     dressCode: dress,
@@ -274,8 +288,22 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                   '@type': 'PerformingGroup',
                   name: `${event.venueName} Resident DJs`,
                 },
-        offers:
-          multiOfferPrices && multiOfferPrices.length > 0
+        offers: structuredOfficialPricing
+          ? structuredOfficialPricing.officialFormulas.map((f) => {
+              const sku = SKU_BY_ID.get(f.skuId);
+              const priceEur = sku ? Math.round(sku.basePriceCents / 100) : event.priceFromEur;
+              return {
+                '@type': 'Offer',
+                name: f.title,
+                description: f.subtitle,
+                url: schemaOfferUrl,
+                price: String(priceEur),
+                priceCurrency: 'EUR',
+                availability: offerAvailability,
+                validFrom: '2026-10-01T00:00:00+02:00',
+              };
+            })
+          : multiOfferPrices && multiOfferPrices.length > 0
             ? tiers.slice(0, multiOfferPrices.length).map((tier, idx) => ({
                 '@type': 'Offer',
                 name: tier.label,
@@ -338,10 +366,6 @@ export default function CapodannoDetailView({ locale, event }: Props) {
   const mapQuery = encodeURIComponent(`${event.venueName}, ${event.address}, ${event.city}`);
   const [capDisplayH1, ...capTitleExtra] = title.split(/\s*·\s*/);
   const capTitleQualifier = capTitleExtra.join(' · ');
-  const singlePassVenueId = getVenueIdByEventSlug(event.slug);
-  // Acquisto online spento per il locale (es. Villa Fenaroli in attesa di conferma): listino visibile,
-  // niente modulo di acquisto né nota sulla fee; si prenota dal pulsante WhatsApp qui sotto.
-  const isDirectCheckoutOff = Boolean(singlePassVenueId && DISABLED_DIRECT_CHECKOUT_VENUE_IDS.has(singlePassVenueId));
 
   return (
     <main
@@ -524,6 +548,16 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                             {ui.tocBooking}
                           </a>
                         </li>
+                        {structuredOfficialPricing && (
+                          <li className="shrink-0">
+                            <a
+                              href="#single-pass-dedicato"
+                              className="inline-flex min-h-[38px] items-center border border-[#25D366]/65 bg-[#141311] px-3.5 py-1.5 text-[#F6F1E7] hover:border-[#25D366]"
+                            >
+                              {structuredOfficialPricing.dedicatedSinglePass.tocLabel}
+                            </a>
+                          </li>
+                        )}
                         {(localized.menus?.length ?? 0) > 0 && (
                           <li className="shrink-0">
                             <a
@@ -757,89 +791,110 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                   </div>
                 ) : null}
 
-                {/* Tariffe Ufficiali — Tabella aperta a righe con filetti sottili (1 colonna < 768px) */}
-                <div
-                  id="prezzi-formule"
-                  className="bg-[#F6F1E7] text-[#050505]"
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#050505] pb-4">
-                    <div>
-                      <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
-                        01 · {ui.tocPrices}
-                      </p>
-                      <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
-                        {ui.pricesHeadingPrefix} · {event.venueName}
-                      </h2>
-                    </div>
-                    {!isPartyOnly && !isSoldOutPricesVisible && event.priceFromEur > 0 && (
-                      <span
-                        className="bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase text-[#F6F1E7]"
-                        data-selling-fast-badge
-                      >
-                        {scarcity.sellingFastBadge}
-                      </span>
+                {/* Tariffe Ufficiali — Acquisto diretto punto per punto oppure Tabella aperta standard */}
+                {structuredOfficialPricing ? (
+                  <CapodannoOfficialPricingTable
+                    locale={locale}
+                    venueName={event.venueName}
+                    sourceBasis={sourceBasis}
+                    sellingFastBadge={
+                      !isPartyOnly && !isSoldOutPricesVisible && event.priceFromEur > 0
+                        ? scarcity.sellingFastBadge
+                        : undefined
+                    }
+                    pack={structuredOfficialPricing}
+                    conciergeWhatsAppHref={getConciergeBookingUrl(
+                      locale,
+                      `${title} (${event.venueName} - 31/12/2026)`,
+                      `${SITE_URL}${canonicalPath}`,
                     )}
-                  </div>
-                  <p className="mt-3 text-xs font-medium leading-relaxed text-[#4A453E] sm:text-[13px]">
-                    {sourceBasis}
-                  </p>
-                  {event.priceFromEur > 0 &&
-                    !isSoldOutPricesVisible &&
-                    !isDirectCheckoutOff &&
-                    (isTerrazzaDuomo21 || Boolean(singlePassVenueId)) &&
-                    (() => {
-                      const spSkus = singlePassVenueId ? getSkusForVenue(singlePassVenueId) : [];
-                      const spFeeRate = spSkus.length > 0 ? getSkuFeeRate(spSkus[0], 'venue') : 0.2;
-                      return (
-                        <p
-                          className="mt-2 text-xs font-bold text-[#050505] sm:text-[13px]"
-                          data-checkout-fee-note
-                        >
-                          {formatCheckoutFeeNote35(locale, spFeeRate)}
-                        </p>
-                      );
-                    })()}
-
-                  <div className="mt-4 border-y border-[#050505]/25">
-                    <table className="block w-full border-collapse text-left text-sm tabular-nums text-[#050505] md:table">
-                      <thead className="hidden border-b border-[#050505]/25 font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E] md:table-header-group">
-                        <tr>
-                          <th className="py-3 pr-6">{ui.colPrices} · {event.venueName}</th>
-                          <th className="whitespace-nowrap py-3 pl-6 text-right">{ui.colPrices}</th>
-                        </tr>
-                      </thead>
-                      <tbody className="block divide-y divide-[#050505]/18 md:table-row-group">
-                        {tiers.map((tier) => (
-                          <tr
-                            key={tier.label}
-                            className="block py-4 md:table-row md:py-0"
+                  />
+                ) : (
+                  <>
+                    <div
+                      id="prezzi-formule"
+                      className="bg-[#F6F1E7] text-[#050505]"
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#050505] pb-4">
+                        <div>
+                          <p className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#4A453E]">
+                            01 · {ui.tocPrices}
+                          </p>
+                          <h2 className="mt-1 font-display text-2xl font-bold uppercase text-[#050505] sm:text-3xl">
+                            {ui.pricesHeadingPrefix} · {event.venueName}
+                          </h2>
+                        </div>
+                        {!isPartyOnly && !isSoldOutPricesVisible && event.priceFromEur > 0 && (
+                          <span
+                            className="bg-[#050505] px-3 py-1 font-mono text-xs font-bold uppercase text-[#F6F1E7]"
+                            data-selling-fast-badge
                           >
-                            <td className="block align-top md:table-cell md:py-4 md:pr-6">
-                              <h3 className="font-display text-xl font-bold leading-snug text-[#050505]">
-                                {tier.label}
-                              </h3>
-                              <p className="mt-1 text-sm leading-relaxed text-[#3D3830]">
-                                {tier.details}
-                              </p>
-                            </td>
-                            <td className="mt-2 block text-left align-top md:mt-0 md:table-cell md:whitespace-nowrap md:py-4 md:pl-6 md:text-right">
-                              <span className="font-display text-2xl font-extrabold text-[#050505] sm:text-3xl">
-                                {tier.price}
-                              </span>
-                            </td>
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
+                            {scarcity.sellingFastBadge}
+                          </span>
+                        )}
+                      </div>
+                      <p className="mt-3 text-xs font-medium leading-relaxed text-[#4A453E] sm:text-[13px]">
+                        {sourceBasis}
+                      </p>
+                      {event.priceFromEur > 0 &&
+                        !isSoldOutPricesVisible &&
+                        !isDirectCheckoutOff &&
+                        (isTerrazzaDuomo21 || Boolean(singlePassVenueId)) &&
+                        (() => {
+                          const spSkus = singlePassVenueId ? getSkusForVenue(singlePassVenueId) : [];
+                          const spFeeRate = spSkus.length > 0 ? getSkuFeeRate(spSkus[0], 'venue') : 0.2;
+                          return (
+                            <p
+                              className="mt-2 text-xs font-bold text-[#050505] sm:text-[13px]"
+                              data-checkout-fee-note
+                            >
+                              {formatCheckoutFeeNote35(locale, spFeeRate)}
+                            </p>
+                          );
+                        })()}
 
-                {/* Direct E-Commerce Booking Module */}
-                {isTerrazzaDuomo21 ? (
-                  <TerrazzaDuomoBookingModule locale={locale} />
-                ) : singlePassVenueId && !isSoldOutPricesVisible && !isDirectCheckoutOff ? (
-                  <SinglePassVenueModule locale={locale} venueId={singlePassVenueId} />
-                ) : null}
+                      <div className="mt-4 border-y border-[#050505]/25">
+                        <table className="block w-full border-collapse text-left text-sm tabular-nums text-[#050505] md:table">
+                          <thead className="hidden border-b border-[#050505]/25 font-mono text-xs font-bold uppercase tracking-wider text-[#4A453E] md:table-header-group">
+                            <tr>
+                              <th className="py-3 pr-6">{ui.colPrices} · {event.venueName}</th>
+                              <th className="whitespace-nowrap py-3 pl-6 text-right">{ui.colPrices}</th>
+                            </tr>
+                          </thead>
+                          <tbody className="block divide-y divide-[#050505]/18 md:table-row-group">
+                            {tiers.map((tier) => (
+                              <tr
+                                key={tier.label}
+                                className="block py-4 md:table-row md:py-0"
+                              >
+                                <td className="block align-top md:table-cell md:py-4 md:pr-6">
+                                  <h3 className="font-display text-xl font-bold leading-snug text-[#050505]">
+                                    {tier.label}
+                                  </h3>
+                                  <p className="mt-1 text-sm leading-relaxed text-[#3D3830]">
+                                    {tier.details}
+                                  </p>
+                                </td>
+                                <td className="mt-2 block text-left align-top md:mt-0 md:table-cell md:whitespace-nowrap md:py-4 md:pl-6 md:text-right">
+                                  <span className="font-display text-2xl font-extrabold text-[#050505] sm:text-3xl">
+                                    {tier.price}
+                                  </span>
+                                </td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+
+                    {/* Direct E-Commerce Booking Module */}
+                    {isTerrazzaDuomo21 ? (
+                      <TerrazzaDuomoBookingModule locale={locale} />
+                    ) : singlePassVenueId && !isSoldOutPricesVisible && !isDirectCheckoutOff ? (
+                      <SinglePassVenueModule locale={locale} venueId={singlePassVenueId} />
+                    ) : null}
+                  </>
+                )}
 
                 {/* Dark Action Plinth: Concierge WhatsApp (il pagamento con carta sta nel modulo sopra) */}
                 <div
@@ -974,6 +1029,11 @@ export default function CapodannoDetailView({ locale, event }: Props) {
             )}
           </div>
         </div>
+
+        {/* SEZIONE SEPARATA STUDIATA AD HOC: Single Pass (completamente separata dal listino privato del locale) */}
+        {structuredOfficialPricing ? (
+          <CapodannoDedicatedSinglePassSection locale={locale} pack={structuredOfficialPricing} />
+        ) : null}
 
         {/* Listino prezzi ufficiale Super G (Capodanno nelle sedi Super G e alla Zangola) */}
         {SUPER_G_NYE_LISTINO[event.slug] && (

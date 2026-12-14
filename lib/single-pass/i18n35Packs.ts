@@ -3,6 +3,7 @@ import { getCarlsbergOlNyeContent } from '@/lib/capodanno/carlsbergOl35';
 import { getVoyaNyeContent } from '@/lib/capodanno/voya35';
 import { getApricaSkuLocalized35 } from '@/lib/capodanno/apricaWinterWeek35';
 import { getPhilippsSkuLocalized35 } from '@/lib/capodanno/philipps35';
+import { getJustMeOfficialSkuLocalized35 } from './justMeOfficialSkuTitles35';
 import type { SinglePassCopyPack } from './i18n35';
 import type { SinglePassPackageCategory, SinglePassSku, SinglePassVenueId, SinglePassVenueSpec } from './types';
 
@@ -943,6 +944,10 @@ export function localizeSinglePassSku(
   pack: SinglePassCopyPack,
   venueName?: string,
 ): { title: string; description: string } {
+  if (sku.venueOfficialOnly && sku.venueId === 'justme') {
+    const jm = getJustMeOfficialSkuLocalized35(sku.id, locale);
+    if (jm) return jm;
+  }
   if (locale === 'it') {
     return { title: sku.titleIt, description: sku.descriptionIt };
   }

@@ -21,8 +21,10 @@ import {
   computeSinglePassPrice,
   getSkuFeeRate,
   getSkuMaxQuantity,
+  getSkuMinQuantity,
   isCheckoutItemAllowed,
   isSinglePassStorefrontPath,
+  isStandalonePrivateTableSku,
   resolveCatalogSku,
   validateAgeForSkus,
   validateApricaCart,
@@ -35,6 +37,7 @@ import {
   fetchEurExchangeRates,
   normalizeSupportedCurrency,
 } from '@/lib/single-pass/currency';
+import { getSinglePassCopy, localizeSinglePassSku } from '@/lib/single-pass/i18n35';
 import {
   generateAccessPin,
   generateOrderId,
@@ -163,6 +166,17 @@ export async function POST(request: Request) {
   }
 
   const resolvedPairs = Array.from(merged.values());
+  for (const pair of resolvedPairs) {
+    const minQty = getSkuMinQuantity(pair.sku);
+    if (pair.qty < minQty) {
+      return jsonError(
+        `Package ${pair.sku.id} requires at least ${minQty} units per order.`,
+        'MIN_QUANTITY_NOT_MET',
+        400,
+        { field: 'cart', fieldErrors: { cart: 'MIN_QUANTITY_NOT_MET' } },
+      );
+    }
+  }
   const terrazzaValidation = validateTerrazzaDuomoCart(
     resolvedPairs.map((p) => ({ sku: p.sku, quantity: p.qty })),
   );
@@ -353,7 +367,19 @@ export async function POST(request: Request) {
       venueName: pair.sku.venueNameOverride || venue?.name || 'Nightlife Milan Venue',
       eventSlug: pair.sku.eventSlugOverride || venue?.eventSlug || 'events',
       category: pair.sku.category,
-      title: locale === 'it' ? pair.sku.titleIt : pair.sku.titleEn,
+      title:
+        pair.sku.venueId === 'aprica-world-winter-week' ||
+        pair.sku.venueId === 'philipps-milano' ||
+        Boolean(pair.sku.venueOfficialOnly)
+          ? localizeSinglePassSku(
+              pair.sku,
+              locale,
+              getSinglePassCopy(locale),
+              pair.sku.venueNameOverride || venue?.name,
+            ).title
+          : locale === 'it'
+            ? pair.sku.titleIt
+            : pair.sku.titleEn,
       arrivalTime: pair.sku.arrivalTime,
       ...(pair.dietary ? { dietaryChoice: pair.dietary } : {}),
       guestsPerUnit,
@@ -380,12 +406,19 @@ export async function POST(request: Request) {
     });
   }
 
-  if (totalHeadcount < 1) {
+  const standaloneTableUnits = resolvedPairs.reduce(
+    (sum, p) => sum + (isStandalonePrivateTableSku(p.sku) ? p.qty : 0),
+    0,
+  );
+  if (totalHeadcount < 1 && standaloneTableUnits < 1) {
     return jsonError(
       'At least 1 guest formula is required in the order.',
       'TABLE_REQUIRES_FORMULA',
       400,
     );
+  }
+  if (totalHeadcount < 1 && standaloneTableUnits > 0) {
+    totalHeadcount = standaloneTableUnits;
   }
 
   const orderFeeRate =

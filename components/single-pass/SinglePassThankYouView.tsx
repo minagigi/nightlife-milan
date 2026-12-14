@@ -297,7 +297,7 @@ export default function SinglePassThankYouView({
                       ? `${guestCount} ${
                           guestCount === 1 ? uxCopy.guestUnitSingular : uxCopy.guestsUnit
                         }`
-                      : formatZeroGuestAddonBadge35(locale, item.venueId)}
+                      : formatZeroGuestAddonBadge35(locale, item.venueId, item.category)}
                     {item.dietaryChoice ? ` · ${item.dietaryChoice}` : ''}
                   </p>
                 </div>

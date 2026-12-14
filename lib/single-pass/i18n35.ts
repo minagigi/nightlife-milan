@@ -600,12 +600,19 @@ const APRICA_ADDON_BADGE_35: Record<LocaleCode, string> = {
   mk: 'Додаток за пакет Aprica (4 ноќевања)',
 };
 
-export function formatZeroGuestAddonBadge35(locale: string, venueId?: string): string {
+export function formatZeroGuestAddonBadge35(
+  locale: string,
+  venueId?: string,
+  category?: SinglePassPackageCategory,
+): string {
   if (venueId === 'aprica-world-winter-week') {
     return (
       (APRICA_ADDON_BADGE_35 as Record<string, string>)[locale] ||
       APRICA_ADDON_BADGE_35[DEFAULT_LOCALE]
     );
+  }
+  if (category === 'vip-table-full' && venueId !== 'terrazza-duomo-21') {
+    return getSinglePassCopy(locale).categoryLabels['vip-table-full'];
   }
   return getTerrazzaCheckoutUi35(locale).tableAddonBadge;
 }
@@ -710,7 +717,51 @@ const CARLSBERG_KIDS_VALIDATION_35: Record<LocaleCode, string> = {
   mk: 'Детскиот билет до 12 години (40 €) во Carlsberg Øl Милано бара најмалку 1 билет за возрасен (75 €) во кошничката.',
 };
 
+const MIN_QUANTITY_VALIDATION_35: Record<LocaleCode, string> = {
+  en: 'This private table dinner formula requires at least 2 guests per order. If you are attending solo, select the separate Single Pass section on the event page.',
+  it: 'Questa formula cena al tavolo privato richiede almeno 2 ospiti per ordine. Se partecipi da solo, scegli la sezione separata Single Pass nella pagina dell’evento.',
+  es: 'Esta fórmula de cena en mesa privada requiere al menos 2 asistentes por pedido. Si asistes solo, elige la sección separada Single Pass en la página del evento.',
+  fr: 'Cette formule dîner en table privée requiert au moins 2 convives par commande. Si vous venez seul, choisissez la section séparée Single Pass sur la page de l’événement.',
+  de: 'Diese Gala-Dinner-Formel am privaten Tisch erfordert mindestens 2 Gäste pro Bestellung. Wenn Sie allein teilnehmen, wählen Sie den separaten Single-Pass-Bereich auf der Eventseite.',
+  pt: 'Esta fórmula de ceia em mesa privada requer pelo menos 2 convidados por pedido. Se participa sozinho, escolha a secção separada Single Pass na página do evento.',
+  nl: 'Deze dinerformule aan een privétafel vereist minimaal 2 gasten per bestelling. Kom je alleen, kies dan de aparte Single Pass-sectie op de evenementpagina.',
+  ru: 'Эта формула гала-ужина за отдельным столом требует минимум 2 гостей в заказе. Если вы идёте один, выберите отдельный раздел Single Pass на странице события.',
+  tr: 'Özel masada gala yemeği formülü sipariş başına en az 2 misafir gerektirir. Tek başınıza katılıyorsanız etkinlik sayfasındaki ayrı Single Pass bölümünü seçin.',
+  zh: '此私人餐桌跨年晚宴套餐每单至少需预订 2 位宾客。若您独自参加，请在活动页面选择独立的 Single Pass 专区。',
+  ar: 'تتطلب باقة العشاء على طاولة خاصة ضيفين على الأقل لكل طلب. إذا كنت تحضر بمفردك، اختر قسم Single Pass المنفصل في صفحة الفعالية.',
+  bg: 'Тази формула за гала вечеря на самостоятелна маса изисква поне 2 гости в поръчката. Ако сте сами, изберете отделния раздел Single Pass на страницата на събитието.',
+  hr: 'Ova formula svečane večere za privatnim stolom zahtijeva najmanje 2 gosta po narudžbi. Ako dolazite sami, odaberite zasebni odjeljak Single Pass na stranici događaja.',
+  cs: 'Tato varianta slavnostní večeře u soukromého stolu vyžaduje alespoň 2 hosty v objednávce. Pokud jdete sami, zvolte samostatnou sekci Single Pass na stránce akce.',
+  da: 'Denne gallamiddag ved privat bord kræver mindst 2 gæster pr. bestilling. Deltager du alene, kan du vælge den separate Single Pass-sektion på eventsiden.',
+  et: 'See privaatse lauaga galaõhtusöögi pakett nõuab vähemalt 2 külalist tellimuse kohta. Kui osaled üksi, vali ürituse lehel eraldi Single Passi jaotis.',
+  fi: 'Tämä yksityispöydän gaalaillallinen edellyttää vähintään 2 vierasta tilausta kohden. Jos osallistut yksin, valitse tapahtumasivun erillinen Single Pass -osio.',
+  el: 'Αυτή η φόρμουλα επίσημου δείπνου σε ιδιωτικό τραπέζι απαιτεί τουλάχιστον 2 άτομα ανά παραγγελία. Αν συμμετέχετε μόνοι, επιλέξτε την ξεχωριστή ενότητα Single Pass στη σελίδα της εκδήλωσης.',
+  hu: 'Ez a privát asztalos gálavacsora-csomag rendelésenként legalább 2 vendéget igényel. Ha egyedül érkezik, válassza az eseményoldal különálló Single Pass szekcióját.',
+  ga: 'Teastaíonn ar a laghad 2 aoi in aghaidh an ordaithe don dinnéar mór seo ag bord príobháideach. Má tá tú ag freastal i d’aonar, roghnaigh an rannóg leithleach Single Pass ar leathanach na hócáide.',
+  lv: 'Šai svētku vakariņu formulai pie privāta galdiņa nepieciešami vismaz 2 viesi pasūtījumā. Ja apmeklējat viens, izvēlieties atsevišķo Single Pass sadaļu pasākuma lapā.',
+  lt: 'Šiam šventinės vakarienės prie privataus staliuko paketui reikia bent 2 svečių užsakyme. Jei dalyvaujate vienas, renginio puslapyje pasirinkite atskirą „Single Pass“ skiltį.',
+  mt: 'Din il-formula ta’ ikla gala f’mejda privata teħtieġ mill-inqas 2 mistednin f’kull ordni. Jekk qed tattendi waħdek, agħżel it-taqsima separata Single Pass fil-paġna tal-avveniment.',
+  pl: 'Ta formuła kolacji galowej przy prywatnym stoliku wymaga co najmniej 2 gości w zamówieniu. Jeśli wybierasz się solo, wybierz osobną sekcję Single Pass na stronie wydarzenia.',
+  ro: 'Această formulă de cină festivă la masă privată necesită cel puțin 2 oaspeți pe comandă. Dacă participi singur, alege secțiunea separată Single Pass din pagina evenimentului.',
+  sk: 'Táto formula slávnostnej večere pri súkromnom stole vyžaduje aspoň 2 hostí v objednávke. Ak idete sami, vyberte samostatnú sekciu Single Pass na stránke podujatia.',
+  sl: 'Ta paket slavnostne večerje za zasebno mizo zahteva najmanj 2 gosta na naročilo. Če prihajate sami, na strani dogodka izberite ločeni razdelek Single Pass.',
+  sv: 'Denna galamiddag vid privat bord kräver minst 2 gäster per beställning. Deltar du ensam väljer du den separata Single Pass-sektionen på eventsidan.',
+  no: 'Denne gallamiddagen ved privat bord krever minst 2 gjester per bestilling. Deltar du alene, velger du den separate Single Pass-seksjonen på arrangementssiden.',
+  is: 'Þessi hátíðarkvöldverður við einkaborð krefst að minnsta kosti 2 gesta í hverri pöntun. Ef þú mætir ein(n) skaltu velja sérstaka Single Pass-hlutann á viðburðarsíðunni.',
+  uk: 'Ця формула гала-вечері за окремим столиком потребує щонайменше 2 гостей у замовленні. Якщо ви йдете самі, оберіть окремий розділ Single Pass на сторінці події.',
+  sq: 'Kjo formulë darke gala në tavolinë private kërkon të paktën 2 të ftuar për porosi. Nëse merrni pjesë vetëm, zgjidhni seksionin e veçantë Single Pass në faqen e eventit.',
+  sr: 'Ova formula svečane večere za privatnim stolom zahteva najmanje 2 gosta po porudžbini. Ako dolazite sami, izaberite posebni odeljak Single Pass na stranici događaja.',
+  bs: 'Ova formula svečane večere za privatnim stolom zahtijeva najmanje 2 gosta po narudžbi. Ako dolazite sami, odaberite posebni odjeljak Single Pass na stranici događaja.',
+  mk: 'Оваа формула за гала вечера на приватна маса бара најмалку 2 гости по нарачка. Ако доаѓате сами, изберете го посебниот оддел Single Pass на страницата на настанот.',
+};
+
 export function formatCartValidationError35(locale: string, errorCode: string): string {
+  if (errorCode === 'MIN_QUANTITY_NOT_MET' || errorCode.startsWith('MIN_QUANTITY_NOT_MET:')) {
+    return (
+      (MIN_QUANTITY_VALIDATION_35 as Record<string, string | undefined>)[locale] ||
+      MIN_QUANTITY_VALIDATION_35.en
+    );
+  }
   if (errorCode === 'VOYA_KIDS_REQUIRES_ADULT') {
     return getVoyaKidsPack(locale).cartError;
   }

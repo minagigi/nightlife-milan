@@ -141,7 +141,10 @@ export type SinglePassSku = {
     floorGroup: 'f1' | 'f5';
     maxGuestsPerTable: number;
   };
+  minQuantityPerOrder?: number;
   maxQuantityPerOrder?: number;
+  /** Riservato al listino ufficiale privato sulla scheda evento (escluso dallo storefront /single-pass). */
+  venueOfficialOnly?: true;
   eventSlugOverride?: string;
   eventDateLabel?: string;
   venueNameOverride?: string;
@@ -634,6 +637,7 @@ export type SinglePassApiErrorCode =
   | 'APRICA_BUS_MAX_EXCEEDED'
   | 'CARLSBERG_KIDS_REQUIRES_ADULT'
   | 'VOYA_KIDS_REQUIRES_ADULT'
+  | 'MIN_QUANTITY_NOT_MET'
   | 'DIETARY_NOTES_REQUIRED'
   | 'TERMS_REQUIRED'
   | 'INVALID_PASSWORD'

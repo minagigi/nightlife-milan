@@ -180,7 +180,7 @@ export default function SinglePassCartPageView({ locale }: { locale: string }) {
                                 ? `${itemGuests} ${
                                     itemGuests === 1 ? uxCopy.guestUnitSingular : uxCopy.guestsUnit
                                   }`
-                                : formatZeroGuestAddonBadge35(locale, sku.venueId)}
+                                : formatZeroGuestAddonBadge35(locale, sku.venueId, sku.category)}
                             </p>
                             {item.channel === 'single-pass' && (
                               <span className="bg-[#EAE3D5] px-2 py-0.5 text-[11px] font-bold text-[#050505]">
@@ -189,14 +189,18 @@ export default function SinglePassCartPageView({ locale }: { locale: string }) {
                             )}
                           </div>
                           <h2 className="mt-1 font-display text-xl font-bold text-[#F6F1E7] sm:text-2xl">
-                            {sku.venueId === 'aprica-world-winter-week'
+                            {sku.venueId === 'aprica-world-winter-week' ||
+                            sku.venueId === 'philipps-milano' ||
+                            Boolean(sku.venueOfficialOnly)
                               ? localizeSinglePassSku(sku, locale, copy, venueName).title
                               : isIt
                                 ? sku.titleIt
                                 : sku.titleEn}
                           </h2>
                           <p className="mt-1 text-sm leading-relaxed text-[#C2B9AA]">
-                            {sku.venueId === 'aprica-world-winter-week'
+                            {sku.venueId === 'aprica-world-winter-week' ||
+                            sku.venueId === 'philipps-milano' ||
+                            Boolean(sku.venueOfficialOnly)
                               ? localizeSinglePassSku(sku, locale, copy, venueName).description
                               : isIt
                                 ? sku.descriptionIt

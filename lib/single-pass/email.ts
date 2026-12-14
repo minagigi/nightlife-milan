@@ -94,7 +94,9 @@ export function buildSinglePassOrderEmail(
       const paxCount = typeof item.totalGuests === 'number' ? item.totalGuests : item.quantity;
       const guestWord = paxCount === 1 ? strings.guestSingular : strings.guestPlural;
       const paxLabel =
-        paxCount > 0 ? `${paxCount} ${guestWord}` : formatZeroGuestAddonBadge35(order.locale, item.venueId);
+        paxCount > 0
+          ? `${paxCount} ${guestWord}`
+          : formatZeroGuestAddonBadge35(order.locale, item.venueId, item.category);
       return `<tr>
           <td style="padding:10px 8px;border-bottom:1px solid #222;text-align:${alignStart};color:#F6F1E7;">
             <strong>${escapeHtml(item.venueName)}</strong><br/>
@@ -212,7 +214,9 @@ export function buildSinglePassOrderEmail(
       const paxCount = typeof i.totalGuests === 'number' ? i.totalGuests : i.quantity;
       const guestWord = paxCount === 1 ? strings.guestSingular : strings.guestPlural;
       const paxLabel =
-        paxCount > 0 ? `${paxCount} ${guestWord}` : formatZeroGuestAddonBadge35(order.locale, i.venueId);
+        paxCount > 0
+          ? `${paxCount} ${guestWord}`
+          : formatZeroGuestAddonBadge35(order.locale, i.venueId, i.category);
       return `- ${i.venueName}: ${i.title} x${i.quantity} (${paxLabel})${i.dietaryChoice ? ` [${i.dietaryChoice}]` : ''} = ${formatEurFromCents(i.lineBaseCents, order.locale)}`;
     }),
     `${strings.venuePriceLabel}: ${formatEurFromCents(order.subtotalBaseCents, order.locale)}`,
@@ -275,7 +279,7 @@ export function buildStaffActivationEmail(
           <span style="font-size:12px;color:#C2B9AA;">SKU: ${escapeHtml(item.skuId)} · Orario: ${escapeHtml(item.arrivalTime)}${item.dietaryChoice ? ` · Secondo: ${escapeHtml(item.dietaryChoice)}` : ''}</span>
         </td>
         <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:center;color:#F6F1E7;">${item.quantity}</td>
-        <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:center;color:#F6F1E7;">${paxCount > 0 ? `${paxCount} pax` : item.venueId === 'aprica-world-winter-week' ? 'Supplemento Aprica' : 'Tavolo add-on'}</td>
+        <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:center;color:#F6F1E7;">${paxCount > 0 ? `${paxCount} pax` : item.venueId === 'aprica-world-winter-week' ? 'Supplemento Aprica' : item.category === 'vip-table-full' && item.venueId !== 'terrazza-duomo-21' ? 'Tavolo VIP privato' : 'Tavolo add-on'}</td>
         <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:right;color:#D4AF37;">${escapeHtml(formatEurFromCents(item.lineBaseCents, 'it'))}</td>
         <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:right;color:#C2B9AA;">+${itemFeePct}% (${escapeHtml(formatEurFromCents(item.lineFeeCents, 'it'))})</td>
         <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:right;color:#F6F1E7;">${escapeHtml(formatEurFromCents(item.lineTotalCents, 'it'))}</td>
@@ -407,7 +411,7 @@ export function buildStaffActivationEmail(
           <span style="font-size:12px;color:#C2B9AA;">${escapeHtml(itemChannelLabel)} · SKU: ${escapeHtml(item.skuId)} · Orario: ${escapeHtml(item.arrivalTime)}${item.dietaryChoice ? ` · Menù: ${escapeHtml(item.dietaryChoice)}` : ''}</span>
         </td>
         <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:center;color:#F6F1E7;">${item.quantity}</td>
-        <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:center;color:#F6F1E7;">${paxCount > 0 ? `${paxCount} pax` : item.venueId === 'aprica-world-winter-week' ? 'Supplemento Aprica' : 'Tavolo add-on'}</td>
+        <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:center;color:#F6F1E7;">${paxCount > 0 ? `${paxCount} pax` : item.venueId === 'aprica-world-winter-week' ? 'Supplemento Aprica' : item.category === 'vip-table-full' && item.venueId !== 'terrazza-duomo-21' ? 'Tavolo VIP privato' : 'Tavolo add-on'}</td>
         <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:right;color:#D4AF37;">${escapeHtml(formatEurFromCents(item.lineBaseCents, 'it'))}</td>
         <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:right;color:#C2B9AA;">+${itemFeePct}% (${escapeHtml(formatEurFromCents(item.lineFeeCents, 'it'))})</td>
         <td style="padding:8px;border-bottom:1px solid #2A2620;text-align:right;color:#F6F1E7;">${escapeHtml(formatEurFromCents(item.lineTotalCents, 'it'))}</td>
@@ -483,7 +487,7 @@ export function buildStaffActivationEmail(
       const paxCount = typeof i.totalGuests === 'number' ? i.totalGuests : i.quantity;
       const itemFeePct = Math.round((i.feeRate ?? (i.lineBaseCents > 0 ? i.lineFeeCents / i.lineBaseCents : feeInfo.rate)) * 100);
       const itemChan = i.channel === 'single-pass' ? 'Single Pass' : itemFeePct === 0 ? 'Partner 0%' : `Concierge +${itemFeePct}%`;
-      return `- [${itemChan}] ${i.venueName} · ${i.title} x${i.quantity} (${paxCount > 0 ? `${paxCount} pax` : i.venueId === 'aprica-world-winter-week' ? 'Supplemento Aprica' : 'Tavolo add-on'})${i.dietaryChoice ? ` [${i.dietaryChoice}]` : ''} | Netto locale: ${formatEurFromCents(i.lineBaseCents, 'it')} | Fee: ${formatEurFromCents(i.lineFeeCents, 'it')} | Totale: ${formatEurFromCents(i.lineTotalCents, 'it')}`;
+      return `- [${itemChan}] ${i.venueName} · ${i.title} x${i.quantity} (${paxCount > 0 ? `${paxCount} pax` : i.venueId === 'aprica-world-winter-week' ? 'Supplemento Aprica' : i.category === 'vip-table-full' && i.venueId !== 'terrazza-duomo-21' ? 'Tavolo VIP privato' : 'Tavolo add-on'})${i.dietaryChoice ? ` [${i.dietaryChoice}]` : ''} | Netto locale: ${formatEurFromCents(i.lineBaseCents, 'it')} | Fee: ${formatEurFromCents(i.lineFeeCents, 'it')} | Totale: ${formatEurFromCents(i.lineTotalCents, 'it')}`;
     }),
     '',
     `NETTO DA BONIFICARE AL LOCALE: ${netVenueStr}`,

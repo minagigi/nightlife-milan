@@ -18,7 +18,9 @@ import {
   computeSinglePassPrice,
   getSkuFeeRate,
   getSkuMaxQuantity,
+  getSkuMinQuantity,
   isCheckoutItemAllowed,
+  isStandalonePrivateTableSku,
   resolveCatalogSku,
   resolveItemChannel,
   resolveOrderChannels,
@@ -29,6 +31,7 @@ import {
   fetchEurExchangeRates,
   normalizeSupportedCurrency,
 } from '@/lib/single-pass/currency';
+import { getSinglePassCopy, localizeSinglePassSku } from '@/lib/single-pass/i18n35';
 import {
   markCartDraftCleared,
   sanitizeCartSessionId,
@@ -116,14 +119,15 @@ export async function POST(request: Request) {
     const channel = resolveItemChannel(raw);
     if (!isCheckoutItemAllowed(sku, channel).ok) continue;
 
+    const minQty = getSkuMinQuantity(sku);
     const maxQty = getSkuMaxQuantity(sku);
-    const qty = Math.max(1, Math.min(maxQty, Math.floor(Number(raw.quantity) || 1)));
+    const qty = Math.max(minQty, Math.min(maxQty, Math.floor(Number(raw.quantity) || minQty)));
     const feeRate = getSkuFeeRate(sku, channel);
     const pricing = computeSinglePassPrice(sku.basePriceCents, qty, feeRate);
     const venueSpec = VENUE_BY_ID[sku.venueId];
     const venueName = sku.venueNameOverride || venueSpec?.name || sku.venueId;
     const eventSlug = sku.eventSlugOverride || venueSpec?.eventSlug || sku.venueId;
-    const guestsPerUnit = Math.max(1, sku.guestsPerUnit || 1);
+    const guestsPerUnit = isStandalonePrivateTableSku(sku) ? 0 : Math.max(1, sku.guestsPerUnit || 1);
     const key = `${sku.id}::${channel}`;
 
     const prev = merged.get(key);
@@ -138,7 +142,14 @@ export async function POST(request: Request) {
         eventSlug,
         channel,
         category: sku.category,
-        title: locale === 'it' ? sku.titleIt : sku.titleEn,
+        title:
+          sku.venueId === 'aprica-world-winter-week' ||
+          sku.venueId === 'philipps-milano' ||
+          Boolean(sku.venueOfficialOnly)
+            ? localizeSinglePassSku(sku, locale, getSinglePassCopy(locale), venueName).title
+            : locale === 'it'
+              ? sku.titleIt
+              : sku.titleEn,
         arrivalTime: sku.arrivalTime,
         ...(raw.dietaryChoice ? { dietaryChoice: String(raw.dietaryChoice).slice(0, 60) } : {}),
         guestsPerUnit,

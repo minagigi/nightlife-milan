@@ -134,6 +134,7 @@ export default function SinglePassStorefront({
       const skus = SINGLE_PASS_SKUS.filter(
         (s) =>
           s.venueId === v.id &&
+          !s.venueOfficialOnly &&
           s.category !== 'vip-table-full' &&
           (selectedCategory === 'all' || s.category === selectedCategory),
       );
@@ -148,6 +149,7 @@ export default function SinglePassStorefront({
       const skus = SINGLE_PASS_SKUS.filter(
         (s) =>
           s.venueId === v.id &&
+          !s.venueOfficialOnly &&
           (selectedCategory === 'all' || s.category === selectedCategory),
       );
       return skus.length > 0;
@@ -164,6 +166,7 @@ export default function SinglePassStorefront({
       const skus = SINGLE_PASS_SKUS.filter(
         (s) =>
           s.venueId === v.id &&
+          !s.venueOfficialOnly &&
           (selectedCategory === 'all' || s.category === selectedCategory),
       );
       return skus.length > 0;
@@ -326,6 +329,7 @@ export default function SinglePassStorefront({
     const skus = SINGLE_PASS_SKUS.filter(
       (s) =>
         s.venueId === venue.id &&
+        !s.venueOfficialOnly &&
         (allowFullVipTables || s.category !== 'vip-table-full') &&
         (selectedCategory === 'all' || s.category === selectedCategory),
     );

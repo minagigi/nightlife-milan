@@ -181,11 +181,12 @@ function validateStoredEntries(cat: CatalogModule, parsed: unknown): SinglePassC
       if (!cat.isCheckoutItemAllowed(resolved, entryChannel).ok) {
         return [];
       }
+      const minQty = cat.getSkuMinQuantity(resolved);
       const maxQty = cat.getSkuMaxQuantity(resolved);
       return [
         {
           skuId: entry.skuId,
-          quantity: Math.max(1, Math.min(maxQty, Math.floor(Number(entry.quantity) || 1))),
+          quantity: Math.max(minQty, Math.min(maxQty, Math.floor(Number(entry.quantity) || minQty))),
           ...(entry.dietaryChoice
             ? { dietaryChoice: String(entry.dietaryChoice).slice(0, 60) }
             : {}),
@@ -380,8 +381,9 @@ export function SinglePassCartProvider({
   ) => {
     const sku = cat.resolveCatalogSku(skuId);
     if (!sku) return;
+    const minQty = cat.getSkuMinQuantity(sku);
     const maxQty = cat.getSkuMaxQuantity(sku);
-    const safeQty = Math.max(1, Math.min(maxQty, Math.floor(quantity)));
+    const safeQty = Math.max(minQty, Math.min(maxQty, Math.floor(quantity)));
     const resolvedChannel: 'single-pass' | 'venue' =
       channel ||
       (cat.isSinglePassStorefrontPath(originPath) ? 'single-pass' : 'venue');
@@ -511,12 +513,17 @@ export function SinglePassCartProvider({
     mutationGenRef.current += 1;
     const applyQty = (cat: CatalogModule | null) => {
       const sku = cat ? cat.resolveCatalogSku(skuId) : null;
+      const minQty = sku ? cat!.getSkuMinQuantity(sku) : 1;
       const maxQty = sku ? cat!.getSkuMaxQuantity(sku) : 10;
+      if (safeQty < minQty) {
+        removeItem(skuId, channel);
+        return;
+      }
       userMutatedRef.current = true;
       setItems((prev) =>
         prev.map((item) =>
           item.skuId === skuId && (!channel || (item.channel || 'venue') === channel)
-            ? { ...item, quantity: Math.max(1, Math.min(maxQty, safeQty)) }
+            ? { ...item, quantity: Math.max(minQty, Math.min(maxQty, safeQty)) }
             : item,
         ),
       );

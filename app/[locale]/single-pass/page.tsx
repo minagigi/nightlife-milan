@@ -95,6 +95,7 @@ export default async function SinglePassPage({
 
   const productNodes = SINGLE_PASS_SKUS.filter(
     (sku) =>
+      !sku.venueOfficialOnly &&
       sku.category !== 'vip-table-full' &&
       STOREFRONT_VENUES.some((venue) => venue.id === sku.venueId),
   ).map((sku) => {

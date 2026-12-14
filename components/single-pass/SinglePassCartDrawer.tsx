@@ -138,7 +138,9 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
                       skuFeeRate,
                     );
                     const pkgTitle =
-                      sku.venueId === 'aprica-world-winter-week'
+                      sku.venueId === 'aprica-world-winter-week' ||
+                      sku.venueId === 'philipps-milano' ||
+                      Boolean(sku.venueOfficialOnly)
                         ? localizeSinglePassSku(sku, lang, copy, venueName).title
                         : isIt
                           ? sku.titleIt

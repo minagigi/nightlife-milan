@@ -469,6 +469,7 @@ export default function SinglePassCheckoutView({
       case 'APRICA_BUS_MAX_EXCEEDED':
       case 'CARLSBERG_KIDS_REQUIRES_ADULT':
       case 'VOYA_KIDS_REQUIRES_ADULT':
+      case 'MIN_QUANTITY_NOT_MET':
         return formatCartValidationError35(locale, code);
       case 'EMPTY_CART':
         return uxCopy.errEmptyCart;
@@ -1050,7 +1051,9 @@ export default function SinglePassCheckoutView({
                             )}
                           </div>
                           <h2 className="mt-1 font-display text-xl font-bold text-[#F6F1E7]">
-                            {sku.venueId === 'aprica-world-winter-week'
+                            {sku.venueId === 'aprica-world-winter-week' ||
+                            sku.venueId === 'philipps-milano' ||
+                            Boolean(sku.venueOfficialOnly)
                               ? localizeSinglePassSku(sku, locale, copy, venueName).title
                               : isIt
                                 ? sku.titleIt
@@ -1058,7 +1061,9 @@ export default function SinglePassCheckoutView({
                           </h2>
                           <p className="mt-1.5 max-w-[68ch] text-sm leading-relaxed text-[#C2B9AA]">
                             {serviceDescription(
-                              sku.venueId === 'aprica-world-winter-week'
+                              sku.venueId === 'aprica-world-winter-week' ||
+                              sku.venueId === 'philipps-milano' ||
+                              Boolean(sku.venueOfficialOnly)
                                 ? localizeSinglePassSku(sku, locale, copy, venueName).description
                                 : isIt
                                   ? sku.descriptionIt
@@ -1070,7 +1075,7 @@ export default function SinglePassCheckoutView({
                               ? `${itemGuestCount} ${
                                   itemGuestCount === 1 ? uxCopy.guestUnitSingular : uxCopy.guestsUnit
                                 }`
-                              : formatZeroGuestAddonBadge35(locale, sku.venueId)}
+                              : formatZeroGuestAddonBadge35(locale, sku.venueId, sku.category)}
                             {perGuestCents > 0
                               ? ` · ${formatEurFromCents(perGuestCents, locale)} / ${uxCopy.guestUnitSingular}`
                               : ''}

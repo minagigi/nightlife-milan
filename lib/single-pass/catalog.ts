@@ -2228,6 +2228,165 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     confirmed: true,
   },
 
+  // JUST ME TORRE BRANCA — LISTINO UFFICIALE PRIVATO DEL LOCALE (COPPIE, GRUPPI & TAVOLI VIP INTERI)
+  {
+    id: 'justme-venue-club-entry-80',
+    venueId: 'justme',
+    category: 'club-entry',
+    venueOfficialOnly: true,
+    featured: true,
+    titleIt: 'Ingresso Club Dopocena + 1 Drink (dalle 23:30)',
+    titleEn: 'After-Dinner Club Admission + 1 Drink (from 23:30)',
+    descriptionIt:
+      'Biglietto individuale ufficiale per il party The Great Gatsby sotto la Torre Branca dalle 23:30 con 1 drink incluso, spettacolo di mezzanotte e assistenza personale del Concierge.',
+    descriptionEn:
+      'Official individual club ticket for The Great Gatsby party beneath Torre Branca from 23:30 including 1 drink, midnight show, and personal Concierge follow-up.',
+    arrivalTime: '23:30',
+    basePriceCents: 8000,
+    guestsPerUnit: 1,
+    maxQuantityPerOrder: 12,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-venue-gala-dinner-300',
+    venueId: 'justme',
+    category: 'gala-dinner',
+    venueOfficialOnly: true,
+    featured: true,
+    titleIt: 'Gran Cenone di Gala Servito The Great Gatsby (dalle 20:00 · min. 2 ospiti)',
+    titleEn: 'Served Gala Dinner The Great Gatsby (from 20:00 · min. 2 guests)',
+    descriptionIt:
+      'Red Carpet dalle 19:30 e Gran Cenone gourmet servito al tavolo privato dalle 20:00 (minimo 2 ospiti) con vini bianchi e rossi, acqua, caffè, live show e accesso al club fino alle 05:30.',
+    descriptionEn:
+      'Red Carpet from 19:30 and private-table 5-course Gala Dinner from 20:00 (minimum 2 guests) with white and red wines, water, coffee, live show, and club access until 05:30.',
+    arrivalTime: '19:30',
+    basePriceCents: 30000,
+    guestsPerUnit: 1,
+    minQuantityPerOrder: 2,
+    maxQuantityPerOrder: 12,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-venue-combo-dinner2-bronze-1000',
+    venueId: 'justme',
+    category: 'all-night-combo',
+    venueOfficialOnly: true,
+    featured: true,
+    titleIt: 'Pacchetto per 2 Ospiti: Gran Cenone × 2 + Tavolo VIP Bronze Privato (Area Dehor)',
+    titleEn: '2-Guest All-Night Package: Gala Dinner × 2 + Private Bronze VIP Table (Dehor Area)',
+    descriptionIt:
+      'Formula completa per 2 persone: Gran Cenone di Gala servito dalle 20:00 con vini inclusi + Tavolo VIP Bronze privato in Area Dehor riservato per tutta la notte con credito bottiglie.',
+    descriptionEn:
+      'Complete 2-guest package: served Gala Dinner from 20:00 with wines included plus a private Bronze VIP Table in the heated Dehor Area for the entire night with bottle credit.',
+    arrivalTime: '19:30',
+    basePriceCents: 100000,
+    guestsPerUnit: 2,
+    maxQuantityPerOrder: 5,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-venue-combo-dinner2-silver-1200',
+    venueId: 'justme',
+    category: 'all-night-combo',
+    venueOfficialOnly: true,
+    featured: true,
+    titleIt: 'Pacchetto per 2 Ospiti: Gran Cenone × 2 + Tavolo VIP Silver Privato (Area Dance Floor)',
+    titleEn: '2-Guest All-Night Package: Gala Dinner × 2 + Private Silver VIP Table (Dance Floor Area)',
+    descriptionIt:
+      'Formula completa per 2 persone: Gran Cenone di Gala servito dalle 20:00 con vini inclusi + Tavolo VIP Silver privato a bordo pista riservato per tutta la notte con credito bottiglie.',
+    descriptionEn:
+      'Complete 2-guest package: served Gala Dinner from 20:00 with wines included plus a private Silver VIP Table by the Dance Floor for the entire night with bottle credit.',
+    arrivalTime: '19:30',
+    basePriceCents: 120000,
+    guestsPerUnit: 2,
+    maxQuantityPerOrder: 5,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-venue-table-bronze-600',
+    venueId: 'justme',
+    category: 'vip-table-full',
+    venueOfficialOnly: true,
+    titleIt: 'Tavolo VIP Privato Bronze · Area Dehor (dalle 23:30)',
+    titleEn: 'Private Bronze VIP Table · Dehor Area (from 23:30)',
+    descriptionIt:
+      'Tavolo privato intero in Area Dehor riscaldata dalle 23:30 con ingresso VIP prioritario, credito bottiglie da listino e definizione ospiti/posizione con il Concierge.',
+    descriptionEn:
+      'Full private Bronze VIP Table in the heated Dehor Area from 23:30 with priority VIP entry, official bottle credit, and personal Concierge table placement.',
+    arrivalTime: '23:30',
+    basePriceCents: 60000,
+    guestsPerUnit: 0,
+    maxQuantityPerOrder: 4,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-venue-table-silver-800',
+    venueId: 'justme',
+    category: 'vip-table-full',
+    venueOfficialOnly: true,
+    titleIt: 'Tavolo VIP Privato Silver · Area Dance Floor (dalle 23:30)',
+    titleEn: 'Private Silver VIP Table · Dance Floor Area (from 23:30)',
+    descriptionIt:
+      'Tavolo privato intero a bordo Dance Floor dalle 23:30 nel cuore del club con ingresso VIP prioritario, credito bottiglie da listino e gestione personale del Concierge.',
+    descriptionEn:
+      'Full private Silver VIP Table in the Dance Floor Area from 23:30 with priority VIP entry, official bottle credit, and personal Concierge coordination.',
+    arrivalTime: '23:30',
+    basePriceCents: 80000,
+    guestsPerUnit: 0,
+    maxQuantityPerOrder: 4,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-venue-table-gold-3000',
+    venueId: 'justme',
+    category: 'vip-table-full',
+    venueOfficialOnly: true,
+    titleIt: 'Tavolo VIP Privato Gold · Area Privé (dalle 23:30)',
+    titleEn: 'Private Gold VIP Table · Privé Area (from 23:30)',
+    descriptionIt:
+      'Tavolo privato intero in Area Privé rialzata dalle 23:30 con accoglienza VIP dedicata, credito Champagne e distillati prestige da listino e coordinamento su misura col Concierge.',
+    descriptionEn:
+      'Full private Gold VIP Table in the elevated Privé Area from 23:30 with dedicated VIP welcome, prestige Champagne/spirits credit, and bespoke Concierge service.',
+    arrivalTime: '23:30',
+    basePriceCents: 300000,
+    guestsPerUnit: 0,
+    maxQuantityPerOrder: 3,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+  {
+    id: 'justme-venue-table-platinum-5000',
+    venueId: 'justme',
+    category: 'vip-table-full',
+    venueOfficialOnly: true,
+    titleIt: 'Tavolo VIP Privato Platinum · Super Privé Consolle DJ (dalle 23:30)',
+    titleEn: 'Private Platinum VIP Table · DJ Console Super Privé (from 23:30)',
+    descriptionIt:
+      'Postazione ammiraglia Super Privé accanto alla Consolle DJ dalle 23:30 sotto la cupola di cristallo, ingresso VIP dedicato, credito grands formats Champagne e assistenza Concierge dedicata.',
+    descriptionEn:
+      'Flagship Super Privé booth beside the DJ Console from 23:30 beneath the crystal dome, dedicated VIP entry, prestige Magnum Champagne credit, and personal Concierge care.',
+    arrivalTime: '23:30',
+    basePriceCents: 500000,
+    guestsPerUnit: 0,
+    maxQuantityPerOrder: 2,
+    genderPolicy: 'equal',
+    eventDateLabel: '2026-12-31',
+    confirmed: true,
+  },
+
   // BISCHERI MILANO (OVER 50 SOCIAL)
   {
     id: 'bischeri-dinner-terra',
@@ -6045,6 +6204,24 @@ export function getSkusForVenue(venueId: SinglePassVenueId): SinglePassSku[] {
   return SINGLE_PASS_SKUS.filter((s) => s.venueId === venueId);
 }
 
+export function getOfficialVenueSkus(venueId: SinglePassVenueId): SinglePassSku[] {
+  if (isTemporarilyHiddenSinglePassVenueId(venueId)) return [];
+  return SINGLE_PASS_SKUS.filter((s) => s.venueId === venueId && s.venueOfficialOnly === true);
+}
+
+export function getDedicatedSinglePassSkus(venueId: SinglePassVenueId): SinglePassSku[] {
+  if (isTemporarilyHiddenSinglePassVenueId(venueId)) return [];
+  return SINGLE_PASS_SKUS.filter(
+    (s) => s.venueId === venueId && !s.venueOfficialOnly && s.category !== 'vip-table-full',
+  );
+}
+
+export function isStandalonePrivateTableSku(
+  sku: Pick<SinglePassSku, 'category' | 'tableAddon' | 'guestsPerUnit'>,
+): boolean {
+  return sku.category === 'vip-table-full' && !sku.tableAddon && (sku.guestsPerUnit ?? 1) === 0;
+}
+
 const INVENTORY_BY_ID = new Map<string, OctoberEventRecord>(
   (OCTOBER_EVENTS_INVENTORY.events || []).map((ev) => [ev.id, ev]),
 );
@@ -6214,6 +6391,12 @@ export function getSkuFeeRate(
   return typeof sku.feeRate === 'number' && Number.isFinite(sku.feeRate) && sku.feeRate > 0
     ? sku.feeRate
     : SINGLE_PASS_FEE_RATE;
+}
+
+export function getSkuMinQuantity(sku: Pick<SinglePassSku, 'minQuantityPerOrder'>): number {
+  return typeof sku.minQuantityPerOrder === 'number' && sku.minQuantityPerOrder >= 1
+    ? Math.floor(sku.minQuantityPerOrder)
+    : 1;
 }
 
 export function getSkuMaxQuantity(sku: Pick<SinglePassSku, 'maxQuantityPerOrder'>): number {
