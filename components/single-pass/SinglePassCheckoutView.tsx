@@ -35,6 +35,7 @@ import {
   getTerrazzaCheckoutUi35,
   localizeSinglePassSku,
 } from '@/lib/single-pass/i18n35';
+import { getStandardMenuLabel35 } from '@/lib/single-pass/standardMenu35';
 import { CURRENT_TERMS_VERSION, getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import type {
   CheckoutFieldKey,
@@ -470,6 +471,7 @@ export default function SinglePassCheckoutView({
       case 'CARLSBERG_KIDS_REQUIRES_ADULT':
       case 'VOYA_KIDS_REQUIRES_ADULT':
       case 'MIN_QUANTITY_NOT_MET':
+      case 'ADDON_REQUIRES_BASE':
         return formatCartValidationError35(locale, code);
       case 'EMPTY_CART':
         return uxCopy.errEmptyCart;
@@ -1074,14 +1076,15 @@ export default function SinglePassCheckoutView({
                           {sku.requiresDietary && !sku.dietaryPreset && (
                             <select
                               aria-label={copy.formDietary}
-                              value={
-                                DINNER_DIETARY_OPTIONS.some((o) => o.value === item.dietaryChoice)
-                                  ? item.dietaryChoice
-                                  : DINNER_DIETARY_OPTIONS[0].value
-                              }
+                              value={item.dietaryChoice || ''}
                               onChange={(e) => updateDietary(item.skuId, e.target.value, item.channel)}
                               className="mt-2 h-11 border border-[#F6F1E7]/30 bg-[#050505] px-3 text-sm text-[#F6F1E7]"
                             >
+                              <option value="">{getStandardMenuLabel35(locale)}</option>
+                              {item.dietaryChoice &&
+                                !DINNER_DIETARY_OPTIONS.some((o) => o.value === item.dietaryChoice) && (
+                                  <option value={item.dietaryChoice}>{item.dietaryChoice}</option>
+                                )}
                               {DINNER_DIETARY_OPTIONS.map((opt) => (
                                 <option key={opt.value} value={opt.value}>
                                   {isIt ? opt.labelIt : opt.labelEn}
@@ -1190,10 +1193,12 @@ export default function SinglePassCheckoutView({
               </div>
 
               <div className="mt-4 space-y-2.5 text-sm tabular-nums sm:text-base">
-                <div className="flex justify-between text-[#4A453E]">
-                  <span>{copy.guestsLabel}</span>
-                  <span className="font-mono font-bold text-[#050505]">{totalGuests}</span>
-                </div>
+                {totalGuests > 0 && (
+                  <div className="flex justify-between text-[#4A453E]">
+                    <span>{copy.guestsLabel}</span>
+                    <span className="font-mono font-bold text-[#050505]">{totalGuests}</span>
+                  </div>
+                )}
                 <div className="flex justify-between text-[#4A453E]">
                   <span>{mandate.venuePriceLabel}</span>
                   <span className="font-mono font-semibold text-[#050505]">

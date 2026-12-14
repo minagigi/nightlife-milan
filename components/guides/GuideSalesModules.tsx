@@ -127,18 +127,21 @@ export function GuideDirectCheckoutSection({
   const getSkuNote = (sku: GuideSerializedSkuDto) =>
     noteBySku[sku.id] !== undefined ? noteBySku[sku.id] : sku.defaultDietaryNote;
 
-  const hasCompanionInCart = (companionId: string | null) => {
-    if (!companionId) return true;
-    return items.some((it) => it.skuId === companionId && it.quantity >= 1);
-  };
+  const hasCompanionInCart = (sku: GuideSerializedSkuDto) =>
+    sku.acceptedBaseSkuIds.length === 0 ||
+    items.some((it) => it.quantity >= 1 && sku.acceptedBaseSkuIds.includes(it.skuId));
+
+  // I supplementi Aprica non possono superare i posti del pacchetto base.
+  const companionQty = (sku: GuideSerializedSkuDto, qty: number) =>
+    sku.venueId === 'aprica-world-winter-week' ? qty : 1;
 
   const handlePayNow = (sku: GuideSerializedSkuDto) => {
     const qty = getSkuQty(sku);
     const note = getSkuNote(sku).trim() || undefined;
-    if (sku.companionPrimarySkuId && !hasCompanionInCart(sku.companionPrimarySkuId)) {
+    if (sku.companionPrimarySkuId && !hasCompanionInCart(sku)) {
       addItem(
         sku.companionPrimarySkuId,
-        1,
+        companionQty(sku, qty),
         note,
         false,
         salesContext.guidePath,
@@ -153,10 +156,10 @@ export function GuideDirectCheckoutSection({
   const handleAddToCart = (sku: GuideSerializedSkuDto) => {
     const qty = getSkuQty(sku);
     const note = getSkuNote(sku).trim() || undefined;
-    if (sku.companionPrimarySkuId && !hasCompanionInCart(sku.companionPrimarySkuId)) {
+    if (sku.companionPrimarySkuId && !hasCompanionInCart(sku)) {
       addItem(
         sku.companionPrimarySkuId,
-        1,
+        companionQty(sku, qty),
         note,
         false,
         salesContext.guidePath,
@@ -339,7 +342,7 @@ export function GuideDirectCheckoutSection({
                 const lineInstallment =
                   lineTotal <= 250_000 ? Math.round(lineTotal / 3) : null;
                 const needsCompanionAutoAdd =
-                  Boolean(sku.companionPrimarySkuId) && !hasCompanionInCart(sku.companionPrimarySkuId);
+                  Boolean(sku.companionPrimarySkuId) && !hasCompanionInCart(sku);
                 const dynamicWaHref = note
                   ? buildClientWaHref(
                       getGuideSalesCroCopy35(locale)

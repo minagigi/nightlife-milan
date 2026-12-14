@@ -205,7 +205,7 @@ test('Voya Kosher g-188, Famiglie g-170, Single g-171 & Aprica g-180 exact prici
   const apricaBus = aprica!.skus.find((s) => s.id === 'aprica-addon-bus');
   if (apricaBus) {
     assert.equal(apricaBus.isPrimaryStandalone, false);
-    assert.equal(apricaBus.companionPrimarySkuId, 'aprica-pkg-4n-hotel');
+    assert.equal(apricaBus.companionPrimarySkuId, 'aprica-hotel-gold');
   }
 });
 

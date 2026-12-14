@@ -10,6 +10,7 @@ import { selectMasterAssetKeys } from '../lib/seoEventImages';
 import {
   CONFIRMED_CAPODANNO_SLUGS,
   SINGLE_PASS_SKUS,
+  resolveScheduledBasePriceCents,
   getVenueIdByEventSlug,
 } from '../lib/single-pass/catalog';
 
@@ -33,7 +34,10 @@ test('capodanno-bobino-milano has verified BOBINO LEGENDS facts, 20:30-04:00 hou
   const bobinoSkus = SINGLE_PASS_SKUS.filter((s) => s.venueId === 'bobino');
   assert.ok(bobinoSkus.length >= 4);
   assert.equal(bobinoSkus.find((s) => s.id === 'bobino-legends-dinner')?.basePriceCents, 12000);
-  assert.equal(bobinoSkus.find((s) => s.id === 'bobino-after-dinner-party')?.basePriceCents, 3000);
+  const party = bobinoSkus.find((s) => s.id === 'bobino-after-dinner-party')!;
+  assert.equal(resolveScheduledBasePriceCents(party, Date.parse('2026-12-07T12:00:00+01:00')), 3000);
+  assert.equal(resolveScheduledBasePriceCents(party, Date.parse('2026-12-14T12:00:00+01:00')), 3500);
+  assert.equal(resolveScheduledBasePriceCents(party, Date.parse('2026-12-28T12:00:00+01:00')), 4000);
   assert.equal(bobinoSkus.find((s) => s.id === 'bobino-dinner-table-keep')?.basePriceCents, 20000);
   assert.equal(bobinoSkus.find((s) => s.id === 'bobino-after-dinner-table')?.basePriceCents, 25000);
 

@@ -21,6 +21,7 @@ import {
   getSinglePassCopy,
   localizeSinglePassSku,
 } from '@/lib/single-pass/i18n35';
+import { getStandardMenuLabel35 } from '@/lib/single-pass/standardMenu35';
 import { getMandateCopy35 } from '@/lib/single-pass/mandateCopy35';
 import { cartRowKey, useSinglePassCart } from './SinglePassCartContext';
 
@@ -219,14 +220,15 @@ export default function SinglePassCartPageView({ locale }: { locale: string }) {
                           </span>
                         </label>
                         <select
-                          value={
-                            DINNER_DIETARY_OPTIONS.some((o) => o.value === item.dietaryChoice)
-                              ? item.dietaryChoice
-                              : DINNER_DIETARY_OPTIONS[0].value
-                          }
+                          value={item.dietaryChoice || ''}
                           onChange={(e) => updateDietary(item.skuId, e.target.value, item.channel)}
                           className="mt-1.5 h-12 w-full border border-[#050505] bg-[#FFFFFF] px-3 text-base text-[#050505]"
                         >
+                          <option value="">{getStandardMenuLabel35(locale)}</option>
+                          {item.dietaryChoice &&
+                            !DINNER_DIETARY_OPTIONS.some((o) => o.value === item.dietaryChoice) && (
+                              <option value={item.dietaryChoice}>{item.dietaryChoice}</option>
+                            )}
                           {DINNER_DIETARY_OPTIONS.map((opt) => (
                             <option key={opt.value} value={opt.value}>
                               {isIt ? opt.labelIt : opt.labelEn}
@@ -284,10 +286,12 @@ export default function SinglePassCartPageView({ locale }: { locale: string }) {
                     {isIt ? 'Riepilogo Trasparente' : 'Transparent Order Summary'}
                   </h2>
                   <div className="space-y-2.5 border-t border-[#050505]/20 pt-3 text-sm tabular-nums">
-                    <div className="flex justify-between text-[#050505]">
-                      <span>{copy.guestsLabel}</span>
-                      <span className="font-mono font-bold">{totalGuests}</span>
-                    </div>
+                    {totalGuests > 0 && (
+                      <div className="flex justify-between text-[#050505]">
+                        <span>{copy.guestsLabel}</span>
+                        <span className="font-mono font-bold">{totalGuests}</span>
+                      </div>
+                    )}
                     <div className="flex justify-between text-[#050505]">
                       <span>{mandate.venuePriceLabel}</span>
                       <span className="font-mono font-semibold">

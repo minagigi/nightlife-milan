@@ -697,11 +697,14 @@ export function SinglePassCartProvider({
     const terrazzaValidation = cat.validateTerrazzaDuomoCart(resolvedPairs);
     const apricaValidation = cat.validateApricaCart(resolvedPairs);
     const carlsbergValidation = cat.validateCarlsbergKidsCart(resolvedPairs);
+    const addonValidation = cat.validateAddonRequiresBaseCart(resolvedPairs);
     const cartValidation: CartValidationResult = !terrazzaValidation.ok
       ? terrazzaValidation
       : !apricaValidation.ok
         ? apricaValidation
-        : carlsbergValidation;
+        : !carlsbergValidation.ok
+          ? carlsbergValidation
+          : addonValidation;
 
     const converted = convertEurBreakdown(subtotalBaseCents, totalFeeCents, currency, rate);
     return {

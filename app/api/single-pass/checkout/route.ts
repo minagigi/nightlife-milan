@@ -26,6 +26,7 @@ import {
   isSinglePassStorefrontPath,
   isStandalonePrivateTableSku,
   resolveCatalogSku,
+  validateAddonRequiresBaseCart,
   validateAgeForSkus,
   validateApricaCart,
   validateCarlsbergKidsCart,
@@ -231,6 +232,17 @@ export async function POST(request: Request) {
         kidsQty: carlsbergValidation.kidsQty,
         adultQty: carlsbergValidation.adultQty,
       },
+    );
+  }
+  const addonValidation = validateAddonRequiresBaseCart(
+    resolvedPairs.map((p) => ({ sku: p.sku, quantity: p.qty })),
+  );
+  if (!addonValidation.ok) {
+    return jsonError(
+      `${addonValidation.addonSkuId} is a supplement and requires a dinner, entry or package from the same venue in the same order.`,
+      addonValidation.errorCode,
+      400,
+      { field: 'cart', fieldErrors: { cart: addonValidation.errorCode } },
     );
   }
   const fullName = String(body.fullName || '').trim().slice(0, 120);

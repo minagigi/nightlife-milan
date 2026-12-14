@@ -2577,14 +2577,18 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     venueId: 'bobino',
     category: 'club-entry',
     featured: true,
-    titleIt: 'Prevendita After Dinner BOBINO LEGENDS (Entro 7/12 · 2 Drink & Precedenza)',
-    titleEn: 'BOBINO LEGENDS Early After Dinner Presale (Until Dec 7 · 2 Drinks & Priority Entry)',
+    titleIt: 'Prevendita After Dinner BOBINO LEGENDS (2 Drink & Precedenza)',
+    titleEn: 'BOBINO LEGENDS After Dinner Presale (2 Drinks & Priority Entry)',
     descriptionIt:
-      'Ingresso prioritario dalle 23:30 con 2 drink inclusi in fascia Early Online entro il 7 dicembre 2026 (successivamente 35€ fino al 23/12, 40€ fino al 31/12, 50€ senza prevendita) e DJ set hit 2000–oggi fino alle 04:00 con DJ Matthew Brown & Roberto Milani.',
+      'Ingresso prioritario dalle 23:30 con 2 drink inclusi (35€ fino al 23/12, 40€ dal 24/12 al 31/12, 50€ senza prevendita) e DJ set hit 2000–oggi fino alle 04:00 con DJ Matthew Brown & Roberto Milani.',
     descriptionEn:
-      'Priority fast-track entry from 23:30 including 2 drinks (early online release until Dec 7, rising to €35 Dec 8–23, €40 Dec 24–31, €50 walk-in) plus 2000s–today DJ sets till 04:00 by DJ Matthew Brown & Roberto Milani.',
+      'Priority fast-track entry from 23:30 including 2 drinks (€35 through Dec 23, €40 Dec 24–31, €50 walk-in) plus 2000s–today DJ sets till 04:00 by DJ Matthew Brown & Roberto Milani.',
     arrivalTime: '23:30',
-    basePriceCents: 3000,
+    priceSchedule: [
+      { untilISO: '2026-12-08T00:00:00+01:00', basePriceCents: 3000 },
+      { untilISO: '2026-12-23T23:59:59+01:00', basePriceCents: 3500 },
+    ],
+    basePriceCents: 4000,
     guestsPerUnit: 1,
     genderPolicy: 'equal',
     confirmed: true,
@@ -4210,6 +4214,7 @@ export const SINGLE_PASS_SKUS: readonly SinglePassSku[] = [
     descriptionIt: 'Dinner Show dalle 20:30 con 1 bottiglia vino ogni 3 ospiti, panettone, fuochi d’artificio e club.',
     descriptionEn: 'Dinner Show from 20:30 with 1 bottle of wine per 3 guests, panettone, fireworks & club.',
     arrivalTime: '20:30',
+    saleEndsISO: '2026-12-10T00:00:00+01:00',
     basePriceCents: 12000,
     feeRate: NON_PARTNER_FEE_RATE,
     guestsPerUnit: 1,
@@ -7662,9 +7667,13 @@ export function getVenueIdByEventSlug(eventSlug: string): SinglePassVenueId | nu
   return EVENT_SLUG_TO_VENUE_ID[eventSlug] || null;
 }
 
-export function getSkusForVenue(venueId: SinglePassVenueId): SinglePassSku[] {
+export function isSkuOnSale(sku: Pick<SinglePassSku, 'saleEndsISO'>, nowMs = Date.now()): boolean {
+  return !sku.saleEndsISO || nowMs < Date.parse(sku.saleEndsISO);
+}
+
+export function getSkusForVenue(venueId: SinglePassVenueId, nowMs = Date.now()): SinglePassSku[] {
   if (isTemporarilyHiddenSinglePassVenueId(venueId)) return [];
-  return SINGLE_PASS_SKUS.filter((s) => s.venueId === venueId);
+  return SINGLE_PASS_SKUS.filter((s) => s.venueId === venueId && isSkuOnSale(s, nowMs));
 }
 
 const OFFICIAL_VENUE_SKU_ORDER_OVERRIDES: Partial<Record<SinglePassVenueId, readonly string[]>> = {
@@ -7925,7 +7934,7 @@ export function getCourmayeurDatedStorefrontEvents(
 
 export function resolveCatalogSku(skuId: string, nowMs = Date.now()): SinglePassSku | null {
   const staticSku = SKU_BY_ID.get(skuId);
-  if (staticSku) return staticSku;
+  if (staticSku) return isSkuOnSale(staticSku, nowMs) ? staticSku : null;
 
   const match = /^xceed:([a-zA-Z0-9_-]+):(\d+)$/.exec(skuId.trim());
   if (!match) return null;
@@ -8033,7 +8042,8 @@ export type CarlsbergKidsCartValidationResult =
 export type CartValidationResult =
   | TerrazzaCartValidationResult
   | ApricaCartValidationResult
-  | CarlsbergKidsCartValidationResult;
+  | CarlsbergKidsCartValidationResult
+  | AddonCartValidationResult;
 
 /** Quote bambini che si vendono solo insieme ad almeno 1 quota adulti dello stesso locale. */
 const KIDS_REQUIRE_ADULT_RULES: ReadonlyArray<{
@@ -8066,6 +8076,48 @@ export function validateCarlsbergKidsCart(
 }
 
 export const validateKidsRequireAdultCart = validateCarlsbergKidsCart;
+
+export type AddonCartValidationResult =
+  | { ok: true }
+  | { ok: false; errorCode: 'ADDON_REQUIRES_BASE'; addonSkuId: string; baseSkuIds: readonly string[] };
+
+/**
+ * Supplementi riservati a chi ha già una formula dello stesso locale: da soli non si vendono.
+ * La prima base è quella proposta dalle guide quando nel carrello non ce n'è nessuna.
+ */
+export const ADDON_REQUIRES_BASE_RULES: Readonly<Record<string, readonly string[]>> = {
+  '55-milano-table-keep-200': ['55-milano-gala-160', '55-milano-buffet-100'],
+  'mib-table-dinner-keep-250': ['mib-gala-dinner', 'mib-buffet-dinner'],
+  'bobadilla-table-addon-120': [
+    'bobadilla-after-dinner-man',
+    'bobadilla-after-dinner-lady',
+    'bobadilla-gran-cenone',
+  ],
+  'bobino-dinner-table-keep': ['bobino-legends-dinner', 'bobino-venue-dinner-120'],
+  'bobino-after-dinner-table': [
+    'bobino-after-dinner-party',
+    'bobino-venue-after-dinner-35',
+    'bobino-legends-dinner',
+    'bobino-venue-dinner-120',
+  ],
+  'nepentha-tavolo-cena-addon-200': ['nepentha-cenone-90'],
+  'livigno-stalet-extra-guest-70': ['livigno-stalet-table-4'],
+  'chiesa-baita-addon-bus-44': ['chiesa-baita-campanacci-base-149'],
+  'chiesa-baita-addon-cancel-15': ['chiesa-baita-campanacci-base-149'],
+};
+
+export function validateAddonRequiresBaseCart(
+  entries: ReadonlyArray<{ sku: SinglePassSku; quantity: number }>,
+): AddonCartValidationResult {
+  const inCart = new Set(entries.filter((e) => e.quantity > 0).map((e) => e.sku.id));
+  for (const id of inCart) {
+    const baseSkuIds = ADDON_REQUIRES_BASE_RULES[id];
+    if (baseSkuIds && !baseSkuIds.some((base) => inCart.has(base))) {
+      return { ok: false, errorCode: 'ADDON_REQUIRES_BASE', addonSkuId: id, baseSkuIds };
+    }
+  }
+  return { ok: true };
+}
 
 export function validateApricaCart(
   entries: ReadonlyArray<{ sku: SinglePassSku; quantity: number }>,

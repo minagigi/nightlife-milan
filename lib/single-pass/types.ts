@@ -136,6 +136,8 @@ export type SinglePassSku = {
   basePriceCents: number;
   /** Prezzo a data: fino a untilISO (escluso) vale basePriceCents della fase; dopo l'ultima fase vale basePriceCents dello SKU. */
   priceSchedule?: ReadonlyArray<{ untilISO: string; basePriceCents: number }>;
+  /** Fine vendita (escluso): da quel momento lo SKU non si mostra e non si compra più. */
+  saleEndsISO?: string;
   feeRate?: number;
   guestsPerUnit: number;
   genderPolicy: 'equal';
@@ -643,6 +645,7 @@ export type SinglePassApiErrorCode =
   | 'CARLSBERG_KIDS_REQUIRES_ADULT'
   | 'VOYA_KIDS_REQUIRES_ADULT'
   | 'MIN_QUANTITY_NOT_MET'
+  | 'ADDON_REQUIRES_BASE'
   | 'DIETARY_NOTES_REQUIRED'
   | 'TERMS_REQUIRED'
   | 'INVALID_PASSWORD'

@@ -755,7 +755,48 @@ const MIN_QUANTITY_VALIDATION_35: Record<LocaleCode, string> = {
   mk: 'Оваа формула за гала вечера на приватна маса бара најмалку 2 гости по нарачка. Ако доаѓате сами, изберете го посебниот оддел Single Pass на страницата на настанот.',
 };
 
+const ADDON_REQUIRES_BASE_35: Record<LocaleCode, string> = {
+  it: 'Questo supplemento è riservato a chi ha già una cena, un ingresso o un pacchetto dello stesso locale: aggiungilo al carrello. Se hai già prenotato, scrivici su WhatsApp.',
+  en: 'This supplement is only for guests who have a dinner, entry or package at the same venue: add one to your cart. If you have already booked, message us on WhatsApp.',
+  es: 'Este suplemento es solo para quien tiene una cena, una entrada o un paquete en el mismo local: añádelo al carrito. Si ya has reservado, escríbenos por WhatsApp.',
+  fr: 'Ce supplément est réservé aux clients ayant un dîner, une entrée ou un forfait dans le même établissement : ajoutez-en un au panier. Si vous avez déjà réservé, écrivez-nous sur WhatsApp.',
+  de: 'Dieser Zusatz gilt nur für Gäste mit Dinner, Eintritt oder Paket in derselben Location: Bitte legen Sie eines davon in den Warenkorb. Wenn Sie schon gebucht haben, schreiben Sie uns auf WhatsApp.',
+  pt: 'Este suplemento é só para quem tem um jantar, uma entrada ou um pacote no mesmo espaço: adicione um ao carrinho. Se já reservou, escreva-nos por WhatsApp.',
+  nl: 'Deze toeslag is alleen voor gasten met een diner, entree of pakket bij dezelfde locatie: voeg er een toe aan je winkelwagen. Heb je al geboekt, stuur ons dan een WhatsApp-bericht.',
+  ru: 'Эта доплата доступна только гостям с ужином, входным билетом или пакетом в том же заведении: добавьте один из них в корзину. Если вы уже забронировали, напишите нам в WhatsApp.',
+  tr: 'Bu ek hizmet yalnızca aynı mekânda yemeği, girişi veya paketi olan misafirler içindir: sepetinize birini ekleyin. Zaten rezervasyon yaptıysanız bize WhatsApp’tan yazın.',
+  zh: '此附加项目仅供已预订同一场所晚宴、门票或套餐的宾客选购，请先将其中一项加入购物车。如您已预订，请通过 WhatsApp 联系我们。',
+  ar: 'هذه الإضافة مخصصة لمن لديه عشاء أو تذكرة دخول أو باقة في المكان نفسه: أضف أحدها إلى السلة. إذا كنت قد حجزت بالفعل، راسلنا على واتساب.',
+  bg: 'Тази добавка е само за гости с вечеря, вход или пакет в същото заведение: добавете едно от тях в количката. Ако вече имате резервация, пишете ни в WhatsApp.',
+  hr: 'Ovaj dodatak namijenjen je samo gostima koji imaju večeru, ulaznicu ili paket u istom klubu: dodajte jedno od toga u košaricu. Ako ste već rezervirali, pišite nam na WhatsApp.',
+  cs: 'Tento příplatek je jen pro hosty, kteří mají večeři, vstup nebo balíček ve stejném podniku: přidejte jej do košíku. Pokud už máte rezervaci, napište nám na WhatsApp.',
+  da: 'Dette tillæg er kun for gæster med middag, entré eller pakke samme sted: læg en af dem i kurven. Har du allerede booket, så skriv til os på WhatsApp.',
+  et: 'See lisa on ainult külalistele, kellel on samas kohas õhtusöök, pääse või pakett: lisa üks neist ostukorvi. Kui oled juba broneerinud, kirjuta meile WhatsAppis.',
+  fi: 'Tämä lisä on vain vieraille, joilla on illallinen, sisäänpääsy tai paketti samassa paikassa: lisää jokin niistä ostoskoriin. Jos olet jo varannut, lähetä meille viesti WhatsAppissa.',
+  el: 'Αυτό το συμπλήρωμα ισχύει μόνο για όσους έχουν δείπνο, είσοδο ή πακέτο στον ίδιο χώρο: προσθέστε ένα στο καλάθι. Αν έχετε ήδη κάνει κράτηση, στείλτε μας μήνυμα στο WhatsApp.',
+  hu: 'Ez a kiegészítő csak azoknak szól, akiknek vacsorájuk, belépőjük vagy csomagjuk van ugyanazon a helyszínen: tegyen egyet a kosárba. Ha már foglalt, írjon nekünk WhatsAppon.',
+  ga: 'Níl an breiseán seo ach d’aíonna a bhfuil dinnéar, ticéad iontrála nó pacáiste acu san ionad céanna: cuir ceann acu sa chiseán. Má tá áirithint déanta agat cheana, scríobh chugainn ar WhatsApp.',
+  lv: 'Šī piemaksa paredzēta tikai viesiem, kuriem tajā pašā vietā ir vakariņas, ieeja vai pakete: pievienojiet kādu no tām grozam. Ja jau esat rezervējis, rakstiet mums WhatsApp.',
+  lt: 'Šis priedas skirtas tik svečiams, turintiems vakarienę, įėjimą ar paketą toje pačioje vietoje: įdėkite vieną iš jų į krepšelį. Jei jau rezervavote, parašykite mums per „WhatsApp“.',
+  mt: 'Dan is-suppliment huwa biss għal min għandu ikla, dħul jew pakkett fl-istess post: żid wieħed minnhom mal-basket. Jekk diġà bbukkjajt, iktbilna fuq WhatsApp.',
+  pl: 'Ten dodatek jest tylko dla gości, którzy mają kolację, wstęp lub pakiet w tym samym lokalu: dodaj jedno z nich do koszyka. Jeśli masz już rezerwację, napisz do nas na WhatsApp.',
+  ro: 'Acest supliment este doar pentru cei care au o cină, o intrare sau un pachet în același local: adaugă una dintre ele în coș. Dacă ai rezervat deja, scrie-ne pe WhatsApp.',
+  sk: 'Tento príplatok je len pre hostí, ktorí majú večeru, vstup alebo balík v tom istom podniku: pridajte jedno z nich do košíka. Ak už máte rezerváciu, napíšte nám na WhatsApp.',
+  sl: 'Ta dodatek je samo za goste, ki imajo večerjo, vstopnico ali paket v istem lokalu: dodajte eno od tega v košarico. Če ste že rezervirali, nam pišite na WhatsApp.',
+  sv: 'Det här tillägget är bara för gäster med middag, entré eller paket på samma ställe: lägg till något av dem i varukorgen. Har du redan bokat, skriv till oss på WhatsApp.',
+  no: 'Dette tillegget er bare for gjester med middag, inngang eller pakke på samme sted: legg en av dem i handlekurven. Har du allerede bestilt, skriv til oss på WhatsApp.',
+  is: 'Þessi viðbót er aðeins fyrir gesti sem eiga kvöldverð, aðgang eða pakka á sama stað: bættu einu af því í körfuna. Ef þú hefur þegar bókað skaltu skrifa okkur á WhatsApp.',
+  uk: 'Ця доплата лише для гостей, які мають вечерю, вхід або пакет у тому самому закладі: додайте щось із цього до кошика. Якщо ви вже забронювали, напишіть нам у WhatsApp.',
+  sq: 'Kjo shtesë është vetëm për ata që kanë një darkë, hyrje ose paketë në të njëjtin lokal: shtoni njërën në shportë. Nëse keni rezervuar tashmë, na shkruani në WhatsApp.',
+  sr: 'Ovaj dodatak je samo za goste koji imaju večeru, ulaznicu ili paket u istom klubu: dodajte jedno od toga u korpu. Ako ste već rezervisali, pišite nam na WhatsApp.',
+  bs: 'Ovaj dodatak je samo za goste koji imaju večeru, ulaznicu ili paket u istom klubu: dodajte jedno od toga u korpu. Ako ste već rezervisali, pišite nam na WhatsApp.',
+  mk: 'Овој додаток е само за гости што имаат вечера, влез или пакет во истиот клуб: додајте едно од нив во кошничката. Ако веќе резервиравте, пишете ни на WhatsApp.',
+};
+
 export function formatCartValidationError35(locale: string, errorCode: string): string {
+  if (errorCode === 'ADDON_REQUIRES_BASE') {
+    return (ADDON_REQUIRES_BASE_35 as Record<string, string | undefined>)[locale] || ADDON_REQUIRES_BASE_35.en;
+  }
   if (errorCode === 'MIN_QUANTITY_NOT_MET' || errorCode.startsWith('MIN_QUANTITY_NOT_MET:')) {
     return (
       (MIN_QUANTITY_VALIDATION_35 as Record<string, string | undefined>)[locale] ||

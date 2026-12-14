@@ -23,6 +23,7 @@ import {
   computeSinglePassPrice,
   getSkuFeeRate,
   getSkuMaxQuantity,
+  ADDON_REQUIRES_BASE_RULES,
   getSkusForVenue,
 } from '@/lib/single-pass/catalog';
 import {
@@ -43,12 +44,13 @@ import { matchesVenueStrict } from '@/lib/venueAllFutureEvents';
 
 export const MAX_BNPL_3X_TOTAL_CENTS = 250_000;
 
-const DEPENDENT_COMPANION_BY_SKU_ID: Readonly<Record<string, string>> = {
-  'voya-nye-kids-u11-100': 'voya-nye-gala-dinner',
-  'carlsberg-ol-kids-u12-40': 'carlsberg-ol-family-gala-75',
-  'aprica-addon-half-board': 'aprica-pkg-4n-hotel',
-  'aprica-addon-bus': 'aprica-pkg-4n-hotel',
-  'bobino-dinner-table-keep': 'bobino-gala-dinner-120',
+/** SKU che si vendono solo con una base: la prima è quella aggiunta in automatico se nel carrello non ce n'è nessuna. */
+const DEPENDENT_BASES_BY_SKU_ID: Readonly<Record<string, readonly string[]>> = {
+  'voya-nye-kids-u11-100': ['voya-nye-gala-dinner', 'voya-venue-gala-300'],
+  'carlsberg-ol-kids-u12-40': ['carlsberg-ol-family-gala-75'],
+  'aprica-addon-half-board': ['aprica-hotel-gold', 'aprica-hotel-platinum'],
+  'aprica-addon-bus': ['aprica-hotel-gold', 'aprica-hotel-platinum', 'aprica-apt-gold', 'aprica-apt-platinum'],
+  ...ADDON_REQUIRES_BASE_RULES,
 };
 
 const PRIMARY_VENUE_SLUG_TO_SP_IDS: Readonly<Record<string, readonly SinglePassVenueId[]>> = {
@@ -114,6 +116,7 @@ export interface GuideSerializedSkuDto {
   maxQuantity: number;
   isPrimaryStandalone: boolean;
   companionPrimarySkuId: string | null;
+  acceptedBaseSkuIds: readonly string[];
   defaultDietaryNote: string;
   unitBaseCents: number;
   unitFeeCents: number;
@@ -199,7 +202,7 @@ function trimToCleanSummary(raw: string, maxChars = 195): string {
 export function isStandalonePrimarySku(sku: SinglePassSku): boolean {
   if (sku.guestsPerUnit <= 0) return false;
   if (sku.tableAddon) return false;
-  if (sku.id in DEPENDENT_COMPANION_BY_SKU_ID) return false;
+  if (sku.id in DEPENDENT_BASES_BY_SKU_ID) return false;
   return true;
 }
 
@@ -229,7 +232,7 @@ export function isPurchasableSinglePassVenue(
   if (capEv && (capEv.soldOutForNye || capEv.closedForNye || isSoldOutPricesVisibleNye(capEv.slug))) {
     return false;
   }
-  const skus = getSkusForVenue(venueId);
+  const skus = getSkusForVenue(venueId, nowMs);
   return skus.length > 0 && skus.some(isStandalonePrimarySku);
 }
 
@@ -509,7 +512,7 @@ export function resolveGuideSalesContext(params: {
     .map((venueId) => {
       const spec = VENUE_BY_ID[venueId];
       if (!spec) return null;
-      const rawSkus = getSkusForVenue(venueId);
+      const rawSkus = getSkusForVenue(venueId, nowMs);
       if (rawSkus.length === 0) return null;
       const venueFeeRate = getSkuFeeRate(rawSkus[0], 'venue');
       const lastCount = getCapodannoLastTables(spec.eventSlug);
@@ -523,7 +526,7 @@ export function resolveGuideSalesContext(params: {
         const breakdown = computeSinglePassPrice(sku.basePriceCents, 1, feeRate);
         const locSku = localizeSinglePassSku(sku, locale, spCopy, spec.name);
         const isPrimary = isStandalonePrimarySku(sku);
-        const companionId = DEPENDENT_COMPANION_BY_SKU_ID[sku.id] || null;
+        const acceptedBaseSkuIds = DEPENDENT_BASES_BY_SKU_ID[sku.id] ?? [];
         const skuNote = defaultNote || sku.dietaryPreset || '';
         const noteClause = skuNote ? ` [${skuNote}]` : '';
         const waMsg = copy.waPreFilledNyeTpl
@@ -544,7 +547,8 @@ export function resolveGuideSalesContext(params: {
           guestsPerUnit: Math.max(1, sku.guestsPerUnit),
           maxQuantity: getSkuMaxQuantity(sku),
           isPrimaryStandalone: isPrimary,
-          companionPrimarySkuId: companionId,
+          companionPrimarySkuId: acceptedBaseSkuIds[0] ?? null,
+          acceptedBaseSkuIds,
           defaultDietaryNote: skuNote,
           unitBaseCents: breakdown.unitBaseCents,
           unitFeeCents: breakdown.unitFeeCents,
