@@ -1,0 +1,450 @@
+'use client';
+
+import Image from 'next/image';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Mic, MicOff, PhoneOff } from 'lucide-react';
+import type { VoiceConversation } from '@elevenlabs/client';
+import { SITE_CONTACT } from '@/config/contact';
+import { VOICE_MAX_SECONDS, VOICE_WARN_SECONDS, type VoiceCard, type VoiceLang } from '@/lib/voice/config';
+
+type Phase = 'idle' | 'ringing' | 'live' | 'ended' | 'failed';
+type Problem = 'mic' | 'limit' | 'off';
+
+const COPY = {
+  it: {
+    open: 'Parla con Alex',
+    role: 'Il concierge digitale di Nightlife Milan',
+    ringing: 'Sta squillando',
+    allow: 'Consenti il microfono per parlare',
+    listening: 'Ti ascolta',
+    speaking: 'Sta parlando',
+    ended: 'Chiamata finita',
+    failed: 'Chiamata non riuscita',
+    mute: 'Disattiva il microfono',
+    unmute: 'Riattiva il microfono',
+    hang: 'Riaggancia',
+    again: 'Richiama Alex',
+    close: 'Torna al sito',
+    whatsapp: 'Scrivi su WhatsApp',
+    from: 'da',
+    see: 'Vedi e prenota',
+    cards: 'Serate consigliate da Alex',
+    mic: 'Alex non ti sente: il microfono è bloccato. Consentilo nelle impostazioni del browser e richiama. Se hai aperto il sito da Instagram, aprilo in Safari o Chrome.',
+    limit: 'Alex ha ricevuto troppe chiamate. Riprova più tardi o scrivi al team su WhatsApp.',
+    off: 'Alex non è raggiungibile in questo momento. Il team ti risponde su WhatsApp.',
+  },
+  en: {
+    open: 'Talk to Alex',
+    role: 'The Nightlife Milan digital concierge',
+    ringing: 'Ringing',
+    allow: 'Allow the microphone to talk',
+    listening: 'Listening',
+    speaking: 'Speaking',
+    ended: 'Call ended',
+    failed: 'Call failed',
+    mute: 'Mute microphone',
+    unmute: 'Unmute microphone',
+    hang: 'Hang up',
+    again: 'Call Alex again',
+    close: 'Back to the site',
+    whatsapp: 'Message us on WhatsApp',
+    from: 'from',
+    see: 'View and book',
+    cards: 'Nights picked by Alex',
+    mic: 'Alex can’t hear you: the microphone is blocked. Allow it in your browser settings and call again. If you opened the site from Instagram, open it in Safari or Chrome.',
+    limit: 'Alex has had too many calls. Try again later or message the team on WhatsApp.',
+    off: 'Alex can’t be reached right now. The team will answer you on WhatsApp.',
+  },
+} as const;
+
+const RING_FOCUS = 'focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F6F1E7]';
+
+// Le indicazioni di recitazione tra parentesi quadre servono alla voce, non si leggono.
+const clean = (text: string) => text.replace(/\[[^\]]*\]\s*/g, '').trim();
+const wait = (ms: number) => new Promise<void>((done) => setTimeout(done, ms));
+const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+
+/** Squillo italiano (425 Hz) generato sul momento. Parte dentro il tocco, così su iPhone l'audio si sblocca. */
+function startRing(): () => void {
+  const Ctx =
+    window.AudioContext || (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+  if (!Ctx) return () => {};
+  const ctx = new Ctx();
+  void ctx.resume().catch(() => {});
+  const gain = ctx.createGain();
+  const tone = ctx.createOscillator();
+  gain.gain.value = 0;
+  tone.frequency.value = 425;
+  tone.connect(gain).connect(ctx.destination);
+  for (let i = 0; i < 12; i += 1) {
+    const at = ctx.currentTime + 0.05 + i * 3;
+    gain.gain.setTargetAtTime(0.07, at, 0.02);
+    gain.gain.setTargetAtTime(0, at + 1, 0.03);
+  }
+  tone.start();
+  return () => {
+    if (ctx.state !== 'closed') void ctx.close().catch(() => {});
+  };
+}
+
+async function askMicrophone(): Promise<boolean> {
+  if (!navigator.mediaDevices?.getUserMedia) return false;
+  const request = navigator.mediaDevices.getUserMedia({ audio: true }).then(
+    (stream) => {
+      stream.getTracks().forEach((track) => track.stop());
+      return true;
+    },
+    () => false,
+  );
+  return Promise.race([request, wait(20_000).then(() => false)]);
+}
+
+export default function VoiceCall({ lang }: { lang: VoiceLang }) {
+  const t = COPY[lang];
+  const dialog = useRef<HTMLDialogElement>(null);
+  const skyline = useRef<HTMLCanvasElement>(null);
+  const call = useRef<VoiceConversation | null>(null);
+  const attempt = useRef(0);
+  const stopRing = useRef<() => void>(() => {});
+  const catalog = useRef<VoiceCard[]>([]);
+
+  const [phase, setPhase] = useState<Phase>('idle');
+  const [problem, setProblem] = useState<Problem | null>(null);
+  const [speaking, setSpeaking] = useState(false);
+  const [micReady, setMicReady] = useState(false);
+  const [muted, setMuted] = useState(false);
+  const [seconds, setSeconds] = useState(0);
+  const [caption, setCaption] = useState('');
+  const [cards, setCards] = useState<VoiceCard[]>([]);
+  const [offerWhatsApp, setOfferWhatsApp] = useState(false);
+
+  const hangUp = useCallback((next: Phase = 'ended') => {
+    attempt.current += 1;
+    stopRing.current();
+    const current = call.current;
+    call.current = null;
+    void current?.endSession().catch(() => {});
+    setSpeaking(false);
+    setPhase(next);
+  }, []);
+
+  const fail = useCallback(
+    (why: Problem) => {
+      setProblem(why);
+      hangUp('failed');
+    },
+    [hangUp],
+  );
+
+  const start = useCallback(async () => {
+    attempt.current += 1;
+    const mine = attempt.current;
+    const stale = () => mine !== attempt.current;
+    stopRing.current();
+    stopRing.current = startRing();
+    setPhase('ringing');
+    setProblem(null);
+    setMicReady(false);
+    setMuted(false);
+    setSeconds(0);
+    setCaption('');
+    setCards([]);
+    setOfferWhatsApp(false);
+    if (!dialog.current?.open) dialog.current?.showModal();
+
+    const ringing = wait(1800);
+    if (!(await askMicrophone())) {
+      if (!stale()) fail('mic');
+      return;
+    }
+    if (stale()) return;
+    setMicReady(true);
+
+    try {
+      const [response, sdk] = await Promise.all([
+        fetch('/api/voice/session', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ lang }),
+        }),
+        import('@elevenlabs/client'),
+      ]);
+      if (stale()) return;
+      if (!response.ok) {
+        fail(response.status === 429 ? 'limit' : 'off');
+        return;
+      }
+      const session = (await response.json()) as { url: string; cards: VoiceCard[]; vars: Record<string, string> };
+      catalog.current = session.cards;
+      await ringing;
+      if (stale()) return;
+
+      const conversation = (await sdk.Conversation.startSession({
+        signedUrl: session.url,
+        connectionType: 'websocket',
+        workletPaths: {
+          rawAudioProcessor: '/voice/rawAudioProcessor.js',
+          audioConcatProcessor: '/voice/audioConcatProcessor.js',
+        },
+        libsampleratePath: '/voice/libsamplerate.worklet.js',
+        overrides: { agent: { language: lang } },
+        dynamicVariables: session.vars,
+        clientTools: {
+          mostra_serate: ({ slug }: { slug?: string[] | string }) => {
+            const wanted = [slug ?? []].flat().slice(0, 2);
+            const found = wanted.flatMap((s) => catalog.current.find((card) => card.slug === s) ?? []);
+            if (!found.length) return 'Nessuna scheda mostrata: usa gli id tra parentesi quadre del listino.';
+            if (!stale()) setCards(found);
+            return `Sullo schermo ora c'è: ${found.map((card) => card.name).join(', ')}.`;
+          },
+          apri_whatsapp: () => {
+            if (!stale()) setOfferWhatsApp(true);
+            return 'Il pulsante WhatsApp è sullo schermo.';
+          },
+        },
+        onMessage: ({ message, source }) => {
+          if (!stale() && source === 'ai' && clean(message)) setCaption(clean(message));
+        },
+        onModeChange: ({ mode }) => {
+          if (!stale()) setSpeaking(mode === 'speaking');
+        },
+        onDisconnect: (details) => {
+          if (stale()) return;
+          if (details.reason === 'error') fail('off');
+          else hangUp();
+        },
+      })) as VoiceConversation;
+
+      if (stale()) {
+        void conversation.endSession().catch(() => {});
+        return;
+      }
+      stopRing.current();
+      call.current = conversation;
+      setPhase('live');
+    } catch (error) {
+      if (!stale()) fail(/limit|quota|concurren/i.test(String(error)) ? 'limit' : 'off');
+    }
+  }, [fail, hangUp, lang]);
+
+  useEffect(() => {
+    if (phase !== 'live') return;
+    const began = Date.now();
+    let warned = false;
+    const timer = setInterval(() => {
+      const passed = Math.floor((Date.now() - began) / 1000);
+      setSeconds(Math.min(passed, VOICE_MAX_SECONDS));
+      if (!warned && passed >= VOICE_WARN_SECONDS) {
+        warned = true;
+        call.current?.sendContextualUpdate(
+          'Restano trenta secondi. Nella prossima risposta chiudi: ricorda che la pagina è sullo schermo, saluta e usa end_call.',
+        );
+      }
+      if (passed >= VOICE_MAX_SECONDS) hangUp();
+    }, 500);
+    return () => clearInterval(timer);
+  }, [phase, hangUp]);
+
+  useEffect(() => {
+    const leave = () => hangUp('ended');
+    window.addEventListener('pagehide', leave);
+    return () => {
+      window.removeEventListener('pagehide', leave);
+      attempt.current += 1;
+      stopRing.current();
+      void call.current?.endSession().catch(() => {});
+    };
+  }, [hangUp]);
+
+  // Lo skyline: le finestre di Milano si accendono con la voce di chi sta parlando.
+  useEffect(() => {
+    const canvas = skyline.current;
+    const pen = canvas?.getContext('2d');
+    if (!canvas || !pen || phase === 'idle') return;
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let frame = 0;
+    let level = 0;
+    const draw = () => {
+      const ratio = window.devicePixelRatio || 1;
+      const { clientWidth: w, clientHeight: h } = canvas;
+      if (canvas.width !== Math.round(w * ratio) || canvas.height !== Math.round(h * ratio)) {
+        canvas.width = Math.round(w * ratio);
+        canvas.height = Math.round(h * ratio);
+      }
+      pen.setTransform(ratio, 0, 0, ratio, 0, 0);
+      pen.clearRect(0, 0, w, h);
+      const live = call.current;
+      const volume = live && !still ? Math.max(live.getOutputVolume(), live.getInputVolume() * 0.8) : 0;
+      level = still ? 0.25 : level + (volume - level) * 0.22;
+      const towers = Math.max(14, Math.floor(w / 18));
+      const step = w / towers;
+      const pane = (step - 7) / 2;
+      for (let i = 0; i < towers; i += 1) {
+        const height = h * (0.22 + 0.74 * Math.abs(Math.sin(i * 1.7 + 0.6) * Math.cos(i * 0.53)));
+        const floors = Math.max(1, Math.floor(height / 9));
+        for (let f = 0; f < floors; f += 1) {
+          pen.fillStyle = f / floors < level * 1.9 ? '#F6F1E7' : 'rgba(246,241,231,0.13)';
+          pen.fillRect(i * step + 2, h - (f + 1) * 9, pane, 5);
+          pen.fillRect(i * step + 4 + pane, h - (f + 1) * 9, pane, 5);
+        }
+      }
+      if (!still && phase === 'live') frame = requestAnimationFrame(draw);
+    };
+    draw();
+    return () => cancelAnimationFrame(frame);
+  }, [phase]);
+
+  const inCall = phase === 'ringing' || phase === 'live';
+  let status: string = t.ended;
+  if (phase === 'ringing') status = micReady ? t.ringing : t.allow;
+  else if (phase === 'live') status = speaking ? t.speaking : t.listening;
+  else if (phase === 'failed') status = t.failed;
+
+  const close = () => {
+    hangUp('idle');
+    dialog.current?.close();
+  };
+
+  return (
+    <>
+      <button
+        type="button"
+        data-voice-open
+        onClick={() => void start()}
+        className={`inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#F6F1E7] px-8 text-base font-semibold text-[#050505] transition-colors hover:bg-[#FFFFFF] ${RING_FOCUS}`}
+      >
+        <Mic aria-hidden="true" className="size-5" />
+        {t.open}
+      </button>
+
+      <dialog
+        ref={dialog}
+        aria-labelledby="voice-call-name"
+        data-voice-phase={phase}
+        onCancel={(event) => {
+          event.preventDefault();
+          close();
+        }}
+        className="m-auto h-dvh max-h-none w-full max-w-none overflow-hidden bg-[#0B0A09] p-0 text-[#F6F1E7] backdrop:bg-black/80 sm:h-[min(760px,94dvh)] sm:w-[400px] sm:rounded-[36px] sm:border sm:border-[#F6F1E7]/15"
+      >
+        <div className="flex h-full flex-col pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[max(2rem,env(safe-area-inset-top))]">
+          <div className="px-6 text-center">
+            <p id="voice-call-name" className="font-display text-5xl leading-tight">
+              Alex
+            </p>
+            <p className="mt-1 text-sm text-[#C2B9AA]">{t.role}</p>
+            <p className="mt-4 flex items-center justify-center gap-3 text-sm">
+              <span role="status" data-voice-status>
+                {status}
+              </span>
+              {phase === 'live' || phase === 'ended' ? (
+                <span className="tabular-nums text-[#C2B9AA]">{clock(seconds)}</span>
+              ) : null}
+            </p>
+          </div>
+
+          <div className="flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto overscroll-contain px-6 py-5">
+            {problem ? (
+              <p role="alert" data-voice-problem={problem} className="my-auto text-center text-base leading-relaxed">
+                {t[problem]}
+              </p>
+            ) : (
+              <p data-voice-caption className="my-auto text-center text-lg leading-relaxed text-[#EAE3D5]">
+                {caption}
+              </p>
+            )}
+            {cards.length ? (
+              <ul aria-label={t.cards} className="grid gap-3">
+                {cards.map((card) => (
+                  <li key={card.slug}>
+                    <a
+                      href={card.href}
+                      data-voice-card={card.slug}
+                      className={`flex items-center gap-4 rounded-2xl bg-[#F6F1E7] p-3 text-left text-[#050505] transition-colors hover:bg-[#FFFFFF] ${RING_FOCUS}`}
+                    >
+                      <Image
+                        src={card.image}
+                        alt=""
+                        width={72}
+                        height={90}
+                        sizes="72px"
+                        className="h-[90px] w-[72px] shrink-0 rounded-lg object-cover"
+                      />
+                      <span className="min-w-0">
+                        <span className="block font-semibold leading-snug">{card.name}</span>
+                        <span className="mt-1 block text-sm text-[#3A362F]">
+                          {t.from} {card.from} € + {card.fee}% fee
+                        </span>
+                        <span className="mt-2 block text-sm font-semibold underline underline-offset-4">{t.see}</span>
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+            {offerWhatsApp || problem ? (
+              <a
+                href={SITE_CONTACT.whatsapp.link}
+                target="_blank"
+                rel="noopener"
+                onClick={() => inCall && hangUp()}
+                className={`flex min-h-12 shrink-0 items-center justify-center rounded-full bg-[#25D366] px-6 text-center font-semibold text-[#050505] hover:bg-[#2EE472] ${RING_FOCUS}`}
+              >
+                {t.whatsapp}
+              </a>
+            ) : null}
+          </div>
+
+          <canvas ref={skyline} aria-hidden="true" className="h-20 w-full shrink-0" />
+
+          <div className="flex shrink-0 items-center justify-center gap-8 px-6 pt-6">
+            {phase === 'live' ? (
+              <button
+                type="button"
+                aria-label={muted ? t.unmute : t.mute}
+                onClick={() => {
+                  call.current?.setMicMuted(!muted);
+                  setMuted(!muted);
+                }}
+                className={`grid size-16 place-items-center rounded-full ${RING_FOCUS} ${
+                  muted ? 'bg-[#F6F1E7] text-[#050505]' : 'bg-[#2A2723] text-[#F6F1E7]'
+                }`}
+              >
+                {muted ? <MicOff aria-hidden="true" /> : <Mic aria-hidden="true" />}
+              </button>
+            ) : null}
+            {inCall ? (
+              <button
+                type="button"
+                data-voice-hang
+                aria-label={t.hang}
+                onClick={() => hangUp()}
+                className={`grid size-16 place-items-center rounded-full bg-[#C62828] text-[#FFFFFF] hover:bg-[#B71C1C] ${RING_FOCUS}`}
+              >
+                <PhoneOff aria-hidden="true" />
+              </button>
+            ) : (
+              <div className="grid w-full gap-3">
+                <button
+                  type="button"
+                  onClick={() => void start()}
+                  className={`min-h-12 rounded-full bg-[#F6F1E7] px-6 font-semibold text-[#050505] hover:bg-[#FFFFFF] ${RING_FOCUS}`}
+                >
+                  {t.again}
+                </button>
+                <button
+                  type="button"
+                  data-voice-close
+                  onClick={close}
+                  className={`min-h-12 rounded-full border border-[#F6F1E7]/40 px-6 text-[#F6F1E7] hover:border-[#F6F1E7] ${RING_FOCUS}`}
+                >
+                  {t.close}
+                </button>
+              </div>
+            )}
+          </div>
+        </div>
+      </dialog>
+    </>
+  );
+}

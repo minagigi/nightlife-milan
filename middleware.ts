@@ -3,10 +3,12 @@ import type { NextRequest } from 'next/server';
 import {
   buildCachedPageCspHeader,
   buildPageCspHeader,
+  buildVoiceCallCspHeader,
   generateCspNonce,
   shouldUseStrictNonceCsp,
   STATIC_STRICT_CSP,
 } from '@/lib/csp';
+import { isVoiceCallPath } from '@/lib/voice/config';
 import { enabledLocaleCodes, LOCALES, localePrefix, type LocaleCode } from '@/lib/i18n/locales';
 import { getEventBatchProfile, isEventBatchLocaleHttpIndexable } from '@/lib/eventBatchProfiles';
 import { isRemovedCuratedSitePath } from '@/lib/eventVisibility';
@@ -448,7 +450,9 @@ export async function middleware(request: NextRequest) {
 
   const nonce = generateCspNonce();
   const pageCsp = buildPageCspHeader(nonce);
-  const cachedPageCsp = buildCachedPageCspHeader();
+  const cachedPageCsp = isVoiceCallPath(request.nextUrl.pathname)
+    ? buildVoiceCallCspHeader()
+    : buildCachedPageCspHeader();
   const pickCsp = (restPath: string) =>
     shouldUseStrictNonceCsp(restPath) ? pageCsp : cachedPageCsp;
 

@@ -229,6 +229,14 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      // Chiamata con Alex: microfono solo qui. Deve stare dopo la regola generale, vince l'ultima.
+      ...['/prova-alex-k7m4x', '/:locale([a-z]{2})/prova-alex-k7m4x'].map((source) => ({
+        source,
+        headers: [
+          { key: 'Permissions-Policy', value: 'camera=(), microphone=(self), geolocation=()' },
+          { key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' },
+        ],
+      })),
       {
         source: '/:path*',
         has: [{ type: 'host', value: '(?:.+\\.)?vercel\\.app' }],

@@ -53,6 +53,14 @@ export function buildCachedPageCspHeader(
   ].join('; ') + ';';
 }
 
+/** Solo per la pagina della chiamata con Alex: aggiunge il collegamento vocale a ElevenLabs. */
+export function buildVoiceCallCspHeader(): string {
+  return buildCachedPageCspHeader().replace(
+    "connect-src 'self'",
+    "connect-src 'self' https://*.elevenlabs.io wss://*.elevenlabs.io",
+  );
+}
+
 const STRICT_NONCE_EXACT_PATHS = new Set<string>([
   '/single-pass',
   '/cart',
