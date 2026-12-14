@@ -37,7 +37,7 @@ import {
 } from '@/components/NightlifeExpansionModules';
 import VerticalHubsAndEventsSection from '@/components/VerticalHubsAndEventsSection';
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
 

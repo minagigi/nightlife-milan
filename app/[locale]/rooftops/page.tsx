@@ -16,7 +16,7 @@ import { Sparkles, MapPin, Clock, MessageCircle, ShieldCheck, CheckCircle2 } fro
 import { VipQuoteCalculator, PrioritySixShowcase } from '@/components/NightlifeExpansionModules';
 import { isTemporarilyHiddenClubSlug, isTemporarilyHiddenVenueId } from '@/lib/temporarilyHiddenVenues';
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
 

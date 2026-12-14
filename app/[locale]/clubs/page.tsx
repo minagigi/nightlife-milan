@@ -18,7 +18,7 @@ import { getTocLabel35 } from '@/lib/i18n/contextualSilo35';
 import VerticalHubsAndEventsSection from '@/components/VerticalHubsAndEventsSection';
 import TonightRainSpotlight from '@/components/TonightRainSpotlight';
 
-export const revalidate = 300;
+export const revalidate = 1800;
 
 const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
 

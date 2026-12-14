@@ -13,7 +13,7 @@ import {
   SanSiroMatchAfterpartyFinder,
 } from '@/components/NightlifeExpansionModules';
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 export const metadata: Metadata = {
   title: 'Just Me Milano & Top 6 VIP Clubs | Prezzi, Eventi e Prenotazioni 2026/2027',

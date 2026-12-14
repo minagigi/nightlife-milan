@@ -19,7 +19,7 @@ import type { LocaleCode } from '@/lib/i18n/locales';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { getGuideCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
 

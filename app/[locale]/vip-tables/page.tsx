@@ -23,7 +23,7 @@ import { getTableConciergeLead, getTableConciergeSharedCopy } from '@/lib/tableC
 import { venuesData } from '@/lib/venuesData';
 import { getLocalizedText } from '@/lib/seo';
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
 

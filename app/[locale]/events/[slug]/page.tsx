@@ -202,7 +202,7 @@ function buildVenueGalleryImages(venue: Venue, eventTitle: string, locale: strin
 // Eventbrite (risoluzione evento + contenuto gold) avviene solo alla rigenerazione,
 // NON a ogni visita (force-dynamic rendeva ogni richiesta lentissima/timeout).
 // revalidate breve + maxDuration alto per la prima generazione on-demand.
-export const revalidate = 600;
+export const revalidate = 1800;
 // Eventbrite pages are generated on demand and then retained through ISR.
 // Excluding their slugs from the build path list avoids repeated organizer scans.
 export const dynamicParams = true;

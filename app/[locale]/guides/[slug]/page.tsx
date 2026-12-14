@@ -34,7 +34,7 @@ import GuideEditorialTemplate, {
 import { isTemporarilyHiddenGuideSlug } from '@/lib/temporarilyHiddenVenues';
 
 // ISR Configuration (1 hour)
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const GUIDE_HERO_IMAGES: Record<string, string> = GUIDE_HERO_IMAGES_114;
 

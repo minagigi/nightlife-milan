@@ -242,10 +242,10 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
-    formats: ['image/avif', 'image/webp'],
+    formats: ['image/webp'],
     qualities: [40, 45, 50, 65, 75, 80, 85, 92, 95],
-    minimumCacheTTL: 86400,
-    deviceSizes: [640, 750, 828, 1080, 1200, 1536, 1920, 2048],
+    minimumCacheTTL: 2678400,
+    deviceSizes: [640, 828, 1080, 1200, 1920],
     imageSizes: [512, 600],
     remotePatterns: [
       { protocol: 'https', hostname: 'picsum.photos', pathname: '/**' },

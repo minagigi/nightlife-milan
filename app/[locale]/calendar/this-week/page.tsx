@@ -13,7 +13,7 @@ import { getEventDiscoveryItems, slimDiscoveryItemsForClient } from '@/lib/event
 import { WeeklyNightlifeNavigator, VipQuoteCalculator } from '@/components/NightlifeExpansionModules';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 1800;
 
 type Props = {
   params: Promise<{ locale: string }>;

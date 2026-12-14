@@ -36,7 +36,7 @@ import {
 } from '@/components/NightlifeExpansionModules';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
 

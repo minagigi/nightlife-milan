@@ -28,7 +28,6 @@ import { orthodoxNyeJustMePath } from '@/lib/orthodox-nye/justme35';
 import { getNyeInternationalHubCards35 } from '@/lib/i18n/nyeInternationalHubCards35';
 import { getV01SiteCopy } from '@/lib/i18n/v01SiteCopy35';
 import Image from 'next/image';
-import { headers } from 'next/headers';
 import Link from '@/components/LocalizedLink';
 import { notFound } from 'next/navigation';
 import { SITE_CONTACT } from '@/config/contact';
@@ -52,7 +51,7 @@ import { OFFICIAL_SERP_NAME_BY_ID } from '@/lib/clubSeoMeta35';
 
 // Cache senza scadenza. Gli aggiornamenti avvengono solo al deploy o tramite
 // revalidatePath dopo una modifica editoriale esplicita.
-export const revalidate = 3600;
+export const revalidate = 1800;
 
 type HomeIndexedLocale = 'en' | 'it' | 'es' | 'fr' | 'de' | 'pt';
 const HOME_SAFE_COPY: Record<HomeIndexedLocale, {
@@ -482,7 +481,6 @@ async function getCachedHomeLocaleBundle(locale: string, initialNow: Date): Prom
 }
 
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
-  await headers();
   const { locale } = await params;
   if (!isEnabledLocale(locale)) notFound();
   const initialNow = new Date();

@@ -14,7 +14,7 @@ import TonightRainSpotlight from '@/components/TonightRainSpotlight';
 import type { LocaleCode } from '@/lib/i18n/locales';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 
-export const revalidate = 300;
+export const revalidate = 1800;
 
 const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
 

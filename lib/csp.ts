@@ -54,22 +54,12 @@ export function buildCachedPageCspHeader(
 }
 
 const STRICT_NONCE_EXACT_PATHS = new Set<string>([
-  '/',
-  '/privacy',
-  '/cookie-policy',
-  '/terms',
-  '/refund-policy',
-  '/accessibility',
   '/single-pass',
   '/cart',
   '/checkout',
   '/thank-you',
   '/account',
   '/analytics',
-  '/events/tonight',
-  '/events/this-week',
-  '/calendar/tonight',
-  '/calendar/this-week',
 ]);
 
 export function shouldUseStrictNonceCsp(canonicalOrRawRestPath: string): boolean {

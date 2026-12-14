@@ -16,7 +16,7 @@ import { getTocLabel35 } from '@/lib/i18n/contextualSilo35';
 import TonightRainSpotlight from '@/components/TonightRainSpotlight';
 import type { LocaleCode } from '@/lib/i18n/locales';
 
-export const revalidate = 300;
+export const revalidate = 86400;
 
 const baseUrl = process.env.APP_URL || 'https://nightlifemilan.com';
 

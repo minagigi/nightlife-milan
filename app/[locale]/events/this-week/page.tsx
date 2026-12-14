@@ -20,7 +20,7 @@ import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import { getVenueCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 1800;
 
 type Props = { params: Promise<{ locale: string }> };
 
