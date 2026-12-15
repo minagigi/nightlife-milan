@@ -54,7 +54,8 @@ export function buildVoiceNyeCatalog(lang: VoiceLang, nowMs = Date.now()): Voice
       // Il nome del locale davanti alla formula è già all'inizio della riga.
       const title = raw.toLowerCase().startsWith(firstWord) ? raw.replace(/^[^·]{2,45} · (?=.{6})/, '') : raw;
       const unit = sku.guestsPerUnit === 1 ? (it ? 'a persona' : 'per person') : it ? 'in tutto' : 'in total';
-      return `${short(title, full ? 90 : 60)} = ${euro(sku.basePriceCents)} € ${unit}`;
+      // L'id tra graffe serve a crea_pagamento: Luis non lo pronuncia.
+      return `${short(title, full ? 90 : 60)} {${sku.id}} = ${euro(sku.basePriceCents)} € ${unit}`;
     });
 
     lines.push(

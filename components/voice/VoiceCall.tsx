@@ -8,7 +8,7 @@ import { SITE_CONTACT } from '@/config/contact';
 import type { VoiceCard, VoiceLang } from '@/lib/voice/config';
 
 type Phase = 'idle' | 'ringing' | 'live' | 'ended' | 'failed';
-type Problem = 'mic' | 'limit' | 'off';
+type Problem = 'mic' | 'limit' | 'off' | 'quota' | 'blocked' | 'timeup';
 
 const COPY = {
   it: {
@@ -37,6 +37,9 @@ const COPY = {
     mic: 'Luis non ti sente: il microfono è bloccato. Consentilo nelle impostazioni del browser e richiama. Se hai aperto il sito da Instagram, aprilo in Safari o Chrome.',
     limit: 'Luis ha ricevuto troppe chiamate. Riprova più tardi o scrivi al team su WhatsApp.',
     off: 'Luis non è raggiungibile in questo momento. Il team ti risponde su WhatsApp.',
+    quota: 'Hai già parlato con Luis per 15 minuti nelle ultime 4 ore. Puoi richiamarlo dalle {time}, oppure scrivere al team su WhatsApp: ti risponde subito.',
+    blocked: 'Per oggi le chiamate con Luis non sono disponibili. Il team ti risponde su WhatsApp.',
+    timeup: 'Il tempo della chiamata è finito. Per continuare scrivi al team su WhatsApp: riparte da dove vi siete lasciati.',
   },
   en: {
     open: 'Talk to Luis',
@@ -64,6 +67,9 @@ const COPY = {
     mic: 'Luis can’t hear you: the microphone is blocked. Allow it in your browser settings and call again. If you opened the site from Instagram, open it in Safari or Chrome.',
     limit: 'Luis has had too many calls. Try again later or message the team on WhatsApp.',
     off: 'Luis can’t be reached right now. The team will answer you on WhatsApp.',
+    quota: 'You’ve already talked to Luis for 15 minutes in the last 4 hours. You can call him again from {time}, or message the team on WhatsApp: they’ll answer right away.',
+    blocked: 'Calls with Luis aren’t available today. The team will answer you on WhatsApp.',
+    timeup: 'The call time is over. To carry on, message the team on WhatsApp: they’ll pick up where you left off.',
   },
 } as const;
 
@@ -72,6 +78,18 @@ const RING_FOCUS = 'focus-visible:outline-2 focus-visible:outline-offset-4 focus
 // Le indicazioni di recitazione tra parentesi quadre servono alla voce, non si leggono.
 const clean = (text: string) => text.replace(/\[[^\]]*\]\s*/g, '').trim();
 const wait = (ms: number) => new Promise<void>((done) => setTimeout(done, ms));
+/** Id casuale del dispositivo: col numero e l'IP conta i 15 minuti ogni 4 ore. */
+function deviceId(): string {
+  try {
+    const saved = window.localStorage.getItem('nlm-voice-device');
+    if (saved) return saved;
+    const fresh = window.crypto?.randomUUID?.() || `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+    window.localStorage.setItem('nlm-voice-device', fresh);
+    return fresh;
+  } catch {
+    return '';
+  }
+}
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
 /** Squillo italiano (425 Hz) generato sul momento. Parte dentro il tocco, così su iPhone l'audio si sblocca. */
@@ -133,7 +151,8 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
   const lines = useRef<Array<{ who: 'luis' | 'cliente'; text: string }>>([]);
   const saved = useRef(true);
   const saveCall = useCallback(() => {
-    if (saved.current || !waToken.current || !lines.current.length) return;
+    // Si manda anche senza frasi: il server riconta i minuti prenotati.
+    if (saved.current || !waToken.current) return;
     saved.current = true;
     void fetch('/api/voice/save', {
       method: 'POST',
@@ -143,7 +162,10 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
     }).catch(() => {});
   }, []);
   const [phoneError, setPhoneError] = useState(false);
+  const [retryAt, setRetryAt] = useState(0);
   const waToken = useRef('');
+  const maxSeconds = useRef(0);
+  const warned = useRef(false);
 
   const hangUp = useCallback((next: Phase = 'ended') => {
     attempt.current += 1;
@@ -201,7 +223,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
         fetch('/api/voice/session', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ lang: locale, phone, name: fullName.trim() }),
+          body: JSON.stringify({ lang: locale, phone, name: fullName.trim(), device: deviceId() }),
         }),
         import('@elevenlabs/client'),
       ]);
@@ -213,6 +235,12 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
         return;
       }
       if (!response.ok) {
+        const why = response.status === 429 ? ((await response.json().catch(() => ({}))) as { code?: string; retryAt?: number }) : {};
+        if (why.code === 'VOICE_QUOTA' || why.code === 'VOICE_BLOCKED') {
+          setRetryAt(Number(why.retryAt) || 0);
+          fail(why.code === 'VOICE_QUOTA' ? 'quota' : 'blocked');
+          return;
+        }
         fail(response.status === 429 ? 'limit' : 'off');
         return;
       }
@@ -223,8 +251,11 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
         lang: string;
         greeting: string;
         token: string;
+        maxSeconds?: number;
       };
       waToken.current = session.token;
+      maxSeconds.current = Number(session.maxSeconds) || 900;
+      warned.current = false;
       catalog.current = session.cards;
       await ringing;
       if (stale()) return;
@@ -280,6 +311,45 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
               ? 'Il team ha ricevuto la richiesta e risponde al cliente su WhatsApp.'
               : 'Richiesta non arrivata al team: proponi apri_whatsapp.';
           },
+          crea_pagamento: async ({
+            slug,
+            formule,
+            email,
+            eta,
+            verifica,
+          }: {
+            slug?: string;
+            formule?: string | Array<{ id?: string; quantita?: number }>;
+            email?: string;
+            eta?: string;
+            verifica?: boolean | string;
+          }) => {
+            const res = await fetch('/api/voice/pay', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ token: waToken.current, slug, formule, email, eta, verifica }),
+            }).catch(() => null);
+            const data = ((await res?.json().catch(() => null)) || {}) as { message?: string };
+            return data.message || 'Link non creato: usa avvisa_team.';
+          },
+          salva_scheda: async (card: Record<string, string | undefined>) => {
+            const res = await fetch('/api/voice/crm', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ ...card, token: waToken.current, perditempo: false }),
+            }).catch(() => null);
+            return res?.ok ? 'Scheda salvata.' : 'Scheda non salvata: continua la chiamata normalmente.';
+          },
+          segna_perditempo: async ({ motivo }: { motivo?: string }) => {
+            const res = await fetch('/api/voice/crm', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ token: waToken.current, perditempo: true, motivo }),
+            }).catch(() => null);
+            const data = ((await res?.json().catch(() => null)) || {}) as { message?: string };
+            if (!stale()) setOfferWhatsApp(true);
+            return data.message || 'Saluta con cortesia, rimanda a WhatsApp e chiudi con end_call.';
+          },
           apri_whatsapp: () => {
             if (!stale()) setOfferWhatsApp(true);
             return 'Il pulsante WhatsApp è sullo schermo.';
@@ -311,6 +381,22 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
       if (!stale()) fail(/limit|quota|concurren/i.test(String(error)) ? 'limit' : 'off');
     }
   }, [fail, hangUp, locale, phone, fullName, saveCall]);
+
+  // Allo scadere dei minuti rimasti la chiamata si chiude da sola; un minuto prima Luis viene avvisato.
+  useEffect(() => {
+    if (phase !== 'live' || !maxSeconds.current) return;
+    if (seconds >= maxSeconds.current - 60 && !warned.current) {
+      warned.current = true;
+      call.current?.sendContextualUpdate(
+        'Manca un minuto alla fine del tempo di questa chiamata: chiudi con calma, riassumi e ricorda che il team continua su WhatsApp.',
+      );
+    }
+    if (seconds >= maxSeconds.current) {
+      saveCall();
+      setProblem('timeup');
+      hangUp('ended');
+    }
+  }, [phase, seconds, saveCall, hangUp]);
 
   useEffect(() => {
     if (phase !== 'live') return;
@@ -469,7 +555,14 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
           <div className="flex min-h-0 flex-1 flex-col gap-5 overflow-y-auto overscroll-contain px-6 py-5">
             {problem ? (
               <p role="alert" data-voice-problem={problem} className="my-auto text-center text-base leading-relaxed">
-                {t[problem]}
+                {problem === 'quota'
+                  ? t.quota.replace(
+                      '{time}',
+                      new Intl.DateTimeFormat(lang === 'it' ? 'it-IT' : 'en-GB', { timeStyle: 'short' }).format(
+                        new Date(retryAt || Date.now()),
+                      ),
+                    )
+                  : t[problem]}
               </p>
             ) : (
               <p data-voice-caption className="my-auto text-center text-lg leading-relaxed text-[#EAE3D5]">

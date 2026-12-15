@@ -29,7 +29,7 @@ export async function POST(request: Request) {
   const fullName = `${first} ${surname}`;
   const memory = await readVoiceMemory(caller.digits, fullName).catch(() => '');
   return NextResponse.json(
-    { token: makeVoiceWaToken(caller.digits, caller.lang, fullName), memory },
+    { token: makeVoiceWaToken(caller.digits, caller.lang, fullName, caller.call), memory },
     { headers: { 'Cache-Control': 'no-store' } },
   );
 }

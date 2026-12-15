@@ -3,11 +3,13 @@ import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
 import { checkOriginOrReject } from '@/lib/single-pass/apiHelpers';
 import { readVoiceWaToken } from '@/lib/voice/whatsappToken';
 import { saveVoiceCall } from '@/lib/voice/crmMemory';
+import { finishVoiceCall } from '@/lib/voice/limit';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
 // Una sola trascrizione per chiamata: il gettone firmato dice numero e nome dichiarati prima di chiamare.
+// Qui si ricontano anche i minuti: quelli prenotati all'avvio diventano quelli usati davvero.
 const perCall = createMemoryRateLimiter({ windowMs: 3 * 60 * 60 * 1000, maxPerKey: 1 });
 
 export async function POST(request: Request) {
@@ -22,6 +24,11 @@ export async function POST(request: Request) {
   }
   const caller = readVoiceWaToken(String(body.token || ''));
   if (!caller) return NextResponse.json({ code: 'BAD_TOKEN' }, { status: 403 });
+  if (caller.call) {
+    await finishVoiceCall(caller.call).catch((error) => {
+      console.error('[voice] minutes not recounted', error instanceof Error ? error.name : 'unknown');
+    });
+  }
   const lines = (Array.isArray(body.lines) ? body.lines : [])
     .slice(0, 400)
     .map((l) => `${l.who === 'luis' ? 'Luis' : 'Cliente'}: ${String(l.text || '').replace(/\[[^\]]*\]\s*/g, '').trim().slice(0, 1000)}`)

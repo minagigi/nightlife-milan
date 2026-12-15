@@ -4,6 +4,8 @@ import { createMemoryRateLimiter } from '@/lib/memoryRateLimit';
 import { checkOriginOrReject } from '@/lib/single-pass/apiHelpers';
 import { VOICE_AGENT_ID } from '@/lib/voice/config';
 import { buildVoiceNyeCatalog } from '@/lib/voice/nyeCatalog';
+import { buildVoiceWeeklyCatalog } from '@/lib/voice/weeklyCatalog';
+import { VOICE_BUDGET_SEC, reserveVoiceMinutes, voiceQuotaKeys } from '@/lib/voice/limit';
 import { voiceCallLang, voiceGreeting } from '@/lib/voice/callLang';
 import { makeVoiceWaToken } from '@/lib/voice/whatsappToken';
 import {
@@ -15,8 +17,8 @@ import {
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-// Nessun tetto di chiamate al giorno (Luigi, 15 dic). Resta solo un freno contro chi chiama a raffica
-// dallo stesso indirizzo, che nessun cliente vero raggiunge.
+// Limite di Luigi (15 dic notte): 15 minuti ogni 4 ore per persona, contati per numero WhatsApp e per
+// IP + dispositivo (lib/voice/limit.ts). Resta anche un freno contro chi chiama a raffica dallo stesso indirizzo.
 const perIp = createMemoryRateLimiter({ windowMs: 60 * 60 * 1000, maxPerKey: 30 });
 // Lo stesso numero WhatsApp non riceve più di 6 messaggi di benvenuto l'ora, chiunque lo scriva.
 const perPhone = createMemoryRateLimiter({ windowMs: 60 * 60 * 1000, maxPerKey: 6 });
@@ -37,7 +39,8 @@ export async function POST(request: Request) {
 
   const key = process.env.ELEVENLABS_API_KEY;
   if (!key) return reply({ code: 'VOICE_OFF' }, 503);
-  if (!perIp.take(clientIpFromRequest(request) || 'unknown')) {
+  const ip = clientIpFromRequest(request) || 'unknown';
+  if (!perIp.take(ip)) {
     return reply({ code: 'VOICE_LIMIT' }, 429);
   }
 
@@ -45,8 +48,10 @@ export async function POST(request: Request) {
   let pageLang = 'it';
   let digits = '';
   let fullName = '';
+  let device = '';
   try {
-    const body = (await request.json()) as { lang?: string; phone?: string; name?: string };
+    const body = (await request.json()) as { lang?: string; phone?: string; name?: string; device?: string };
+    device = String(body?.device || '');
     fullName = String(body?.name || '').replace(/\s+/g, ' ').trim().slice(0, 80);
     pageLang = String(body?.lang || 'it');
     callLang = voiceCallLang(pageLang);
@@ -69,6 +74,14 @@ export async function POST(request: Request) {
     }
     const { signed_url: url } = (await signed.json()) as { signed_url?: string };
     if (!url) return reply({ code: 'VOICE_OFF' }, 503);
+    // I minuti si prenotano solo quando la chiamata può partire davvero; se l'archivio non risponde, la chiamata parte.
+    const quota = await reserveVoiceMinutes(voiceQuotaKeys(digits, ip, device)).catch((error) => {
+      console.error('[voice] quota store failed', error instanceof Error ? error.name : 'unknown');
+      return { ok: true as const, call: '', seconds: VOICE_BUDGET_SEC };
+    });
+    if (!quota.ok) {
+      return reply({ code: quota.reason === 'blocked' ? 'VOICE_BLOCKED' : 'VOICE_QUOTA', retryAt: quota.retryAt }, 429);
+    }
     const { cards, text } = buildVoiceNyeCatalog(lang);
     const today = new Intl.DateTimeFormat(lang === 'it' ? 'it-IT' : 'en-GB', {
       dateStyle: 'full',
@@ -87,12 +100,15 @@ export async function POST(request: Request) {
       cards,
       lang: callLang,
       greeting: voiceGreeting(pageLang, fullName.split(' ')[0]),
-      token: makeVoiceWaToken(digits, callLang, fullName),
+      token: makeVoiceWaToken(digits, callLang, fullName, quota.call),
+      maxSeconds: quota.seconds,
       vars: {
         oggi: today,
         listino: text,
         whatsapp: welcome.ok ? 'sì' : 'no',
         nome: fullName,
+        minuti_rimasti: String(Math.floor(quota.seconds / 60)),
+        listino_settimanale: buildVoiceWeeklyCatalog(lang),
       },
     });
   } catch (error) {

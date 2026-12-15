@@ -23,6 +23,7 @@ import {
 import { markOrderPaidIdempotently, resolveStripeCredentials } from './stripe';
 import { syncStripeSettlementsAndPayouts } from './stripeSettlementSync';
 import type { SinglePassOrder } from './types';
+import { VOICE_PAY_CHANNEL, sendVoicePaidConfirmation } from '@/lib/voice/paidConfirmation';
 
 function resolveStripeApiBase(): string {
   const localTest = (process.env.NLM_LOCAL_TEST_STRIPE_BASE || '').trim();
@@ -134,7 +135,14 @@ export async function ingestCheckoutSession(
   if (site) return site;
   const fresh = buildExternalOrderFromStripe({ session });
   if (!fresh) return { orderId: null, action: 'skipped', becamePaid: false };
-  return persistExternalOrder(fresh, opts);
+  const outcome = await persistExternalOrder(fresh, opts);
+  // Link creato da Luis in chiamata: il bot non lo conosce, quindi conferma email + WhatsApp parte da qui.
+  if (outcome.becamePaid && outcome.orderId && !opts.silentBackfill && session.metadata?.canale === VOICE_PAY_CHANNEL) {
+    await sendVoicePaidConfirmation(outcome.orderId).catch((error) => {
+      console.error('[voice] paid confirmation failed', error instanceof Error ? error.name : 'unknown');
+    });
+  }
+  return outcome;
 }
 
 /** PaymentIntent senza order_id: risale alla sessione di Checkout, altrimenti registra il solo PI (es. Invoice). */
