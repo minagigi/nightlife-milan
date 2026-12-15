@@ -13,9 +13,11 @@ type Problem = 'mic' | 'limit' | 'off';
 const COPY = {
   it: {
     open: 'Parla con Luis',
-    role: 'Il Concierge Digitale di Nightlife Milan',
+    role: 'Il Digital Concierge di Nightlife Milan',
     phone: 'Il tuo numero WhatsApp',
-    phoneHint: 'Luis ti scrive lì le serate e i link di cui parlate.',
+    phoneHint: 'Il numero WhatsApp serve per mandarti comunicazioni e indicazioni in base alle tue richieste.',
+    name: 'Nome e cognome',
+    badName: 'Scrivi nome e cognome.',
     badPhone: 'Scrivi il numero completo, con il prefisso: ad esempio +39 333 123 4567.',
     ringing: 'Sta squillando',
     allow: 'Consenti il microfono per parlare',
@@ -40,7 +42,9 @@ const COPY = {
     open: 'Talk to Luis',
     role: 'The Nightlife Milan Digital Concierge',
     phone: 'Your WhatsApp number',
-    phoneHint: 'Luis sends the nights and links you talk about there.',
+    phoneHint: 'We need your WhatsApp number to send you updates and directions based on your requests.',
+    name: 'First and last name',
+    badName: 'Enter your first and last name.',
     badPhone: 'Enter the full number with the country code, for example +44 7700 900123.',
     ringing: 'Ringing',
     allow: 'Allow the microphone to talk',
@@ -124,6 +128,20 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
   const [cards, setCards] = useState<VoiceCard[]>([]);
   const [offerWhatsApp, setOfferWhatsApp] = useState(false);
   const [phone, setPhone] = useState('');
+  const [fullName, setFullName] = useState('');
+  const [nameError, setNameError] = useState(false);
+  const lines = useRef<Array<{ who: 'luis' | 'cliente'; text: string }>>([]);
+  const saved = useRef(true);
+  const saveCall = useCallback(() => {
+    if (saved.current || !waToken.current || !lines.current.length) return;
+    saved.current = true;
+    void fetch('/api/voice/save', {
+      method: 'POST',
+      keepalive: true,
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ token: waToken.current, lines: lines.current.slice(-400) }),
+    }).catch(() => {});
+  }, []);
   const [phoneError, setPhoneError] = useState(false);
   const waToken = useRef('');
 
@@ -147,11 +165,14 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
 
   const start = useCallback(async () => {
     const digits = phone.replace(/\D/g, '').replace(/^00/, '');
-    if (digits.length < 8 || digits.length > 15) {
-      setPhoneError(true);
-      return;
-    }
-    setPhoneError(false);
+    const badName = fullName.trim().split(/\s+/).length < 2;
+    const badPhone = digits.length < 8 || digits.length > 15;
+    setNameError(badName);
+    setPhoneError(badPhone);
+    if (badName || badPhone) return;
+    saveCall();
+    lines.current = [];
+    saved.current = false;
     attempt.current += 1;
     const mine = attempt.current;
     const stale = () => mine !== attempt.current;
@@ -180,7 +201,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
         fetch('/api/voice/session', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ lang: locale, phone }),
+          body: JSON.stringify({ lang: locale, phone, name: fullName.trim() }),
         }),
         import('@elevenlabs/client'),
       ]);
@@ -252,12 +273,14 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
           },
         },
         onMessage: ({ message, source }) => {
+          if (clean(message)) lines.current.push({ who: source === 'ai' ? 'luis' : 'cliente', text: clean(message) });
           if (!stale() && source === 'ai' && clean(message)) setCaption(clean(message));
         },
         onModeChange: ({ mode }) => {
           if (!stale()) setSpeaking(mode === 'speaking');
         },
         onDisconnect: (details) => {
+          saveCall();
           if (stale()) return;
           if (details.reason === 'error') fail('off');
           else hangUp();
@@ -274,7 +297,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
     } catch (error) {
       if (!stale()) fail(/limit|quota|concurren/i.test(String(error)) ? 'limit' : 'off');
     }
-  }, [fail, hangUp, locale, phone]);
+  }, [fail, hangUp, locale, phone, fullName, saveCall]);
 
   useEffect(() => {
     if (phase !== 'live') return;
@@ -284,7 +307,10 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
   }, [phase]);
 
   useEffect(() => {
-    const leave = () => hangUp('ended');
+    const leave = () => {
+      saveCall();
+      hangUp('ended');
+    };
     window.addEventListener('pagehide', leave);
     return () => {
       window.removeEventListener('pagehide', leave);
@@ -292,7 +318,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
       stopRing.current();
       void call.current?.endSession().catch(() => {});
     };
-  }, [hangUp]);
+  }, [hangUp, saveCall]);
 
   // Lo skyline: le finestre di Milano si accendono con la voce di chi sta parlando.
   useEffect(() => {
@@ -352,6 +378,23 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
           void start();
         }}
       >
+        <label htmlFor="voice-name" className="text-sm font-medium text-[#DED8CC]">
+          {t.name}
+        </label>
+        <input
+          id="voice-name"
+          type="text"
+          autoComplete="name"
+          required
+          value={fullName}
+          aria-invalid={nameError}
+          onChange={(event) => {
+            setFullName(event.target.value);
+            setNameError(false);
+          }}
+          className={`min-h-14 rounded-full border border-[#F6F1E7]/30 bg-transparent px-6 text-lg text-[#F6F1E7] ${RING_FOCUS}`}
+        />
+        {nameError ? <p className="text-sm text-[#F2B8A0]">{t.badName}</p> : null}
         <label htmlFor="voice-phone" className="text-sm font-medium text-[#DED8CC]">
           {t.phone}
         </label>

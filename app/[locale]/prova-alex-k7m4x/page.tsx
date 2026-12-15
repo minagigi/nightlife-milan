@@ -10,13 +10,11 @@ export const metadata: Metadata = {
 const COPY = {
   it: {
     title: 'Dove festeggi il Capodanno?',
-    text: 'Chiedilo a Luis a voce. Conosce i locali di Milano, ti dice i prezzi e ti mostra la pagina giusta per prenotare.',
-    note: 'Luis è il Concierge Digitale di Nightlife Milan. L’audio non viene registrato e il testo della chiamata si cancella dopo sette giorni.',
+    text: 'Parla con Luis, il Digital Concierge di Nightlife Milan.',
   },
   en: {
     title: 'Where are you spending New Year’s Eve?',
-    text: 'Ask Luis out loud. He knows Milan’s venues, tells you the prices and shows you the right page to book.',
-    note: 'Luis is the Nightlife Milan Digital Concierge. The audio is not recorded and the text of the call is deleted after seven days.',
+    text: 'Talk to Luis, the Nightlife Milan Digital Concierge.',
   },
 } as const;
 
@@ -32,7 +30,6 @@ export default async function VoiceTestPage({ params }: { params: Promise<{ loca
         <div className="mt-10">
           <VoiceCall lang={lang} locale={locale} />
         </div>
-        <p className="mx-auto mt-8 max-w-sm text-sm leading-relaxed text-[#C2B9AA]">{t.note}</p>
       </div>
     </main>
   );

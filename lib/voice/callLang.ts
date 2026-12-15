@@ -3,7 +3,7 @@
  * Solo le lingue che il riconoscimento vocale capisce davvero; le altre partono in inglese.
  */
 const GREETING: Record<string, string> = {
-  it: 'Nightlife Milan, buonasera! Sono Luis, il tuo Concierge Digitale. Che Capodanno hai in mente?',
+  it: 'Nightlife Milan, buonasera! Sono Luis, il Digital Concierge di Nightlife Milan. Che Capodanno hai in mente?',
   en: 'Nightlife Milan, good evening! I’m Luis, your Digital Concierge. What kind of New Year’s Eve do you have in mind?',
   es: 'Nightlife Milan, ¡buenas noches! Soy Luis, tu Concierge Digital. ¿Qué Nochevieja tienes en mente?',
   fr: 'Nightlife Milan, bonsoir ! Je suis Luis, votre Concierge Digital. Quel réveillon avez-vous en tête ?',

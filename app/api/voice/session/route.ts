@@ -6,6 +6,7 @@ import { VOICE_AGENT_ID } from '@/lib/voice/config';
 import { buildVoiceNyeCatalog } from '@/lib/voice/nyeCatalog';
 import { voiceCallLang, voiceGreeting } from '@/lib/voice/callLang';
 import { makeVoiceWaToken } from '@/lib/voice/whatsappToken';
+import { readVoiceMemory } from '@/lib/voice/crmMemory';
 import {
   enqueueWhatsappOutboxItem,
   isBlockedWhatsappRecipient,
@@ -22,7 +23,7 @@ const perIp = createMemoryRateLimiter({ windowMs: 60 * 60 * 1000, maxPerKey: 30 
 const perPhone = createMemoryRateLimiter({ windowMs: 60 * 60 * 1000, maxPerKey: 6 });
 
 const WELCOME = {
-  it: 'Ciao, sono Luis, il Concierge Digitale di Nightlife Milan. Stiamo parlando dal sito: qui ti scrivo le serate e i link di cui parliamo, così li ritrovi con calma. Per qualsiasi cosa il team ti risponde su questo numero.',
+  it: 'Ciao, sono Luis, il Digital Concierge di Nightlife Milan. Stiamo parlando dal sito: qui ti scrivo le serate e i link di cui parliamo, così li ritrovi con calma. Per qualsiasi cosa il team ti risponde su questo numero.',
   en: 'Hi, this is Luis, the Nightlife Milan Digital Concierge. We’re talking on the website: I’ll send the nights and links we discuss here, so you can find them later. The team answers on this number for anything else.',
 };
 
@@ -43,14 +44,16 @@ export async function POST(request: Request) {
 
   let callLang = 'it';
   let digits = '';
+  let fullName = '';
   try {
-    const body = (await request.json()) as { lang?: string; phone?: string };
+    const body = (await request.json()) as { lang?: string; phone?: string; name?: string };
+    fullName = String(body?.name || '').replace(/\s+/g, ' ').trim().slice(0, 80);
     callLang = voiceCallLang(String(body?.lang || 'it'));
     digits = normalizeWhatsappDigits(body?.phone);
   } catch {
     return reply({ code: 'BAD_REQUEST' }, 400);
   }
-  if (isBlockedWhatsappRecipient(digits)) return reply({ code: 'BAD_PHONE' }, 400);
+  if (fullName.split(' ').length < 2 || isBlockedWhatsappRecipient(digits)) return reply({ code: 'BAD_PHONE' }, 400);
   if (!perPhone.take(digits)) return reply({ code: 'VOICE_LIMIT' }, 429);
   const lang: 'it' | 'en' = callLang === 'it' ? 'it' : 'en';
 
@@ -83,8 +86,14 @@ export async function POST(request: Request) {
       cards,
       lang: callLang,
       greeting: voiceGreeting(callLang),
-      token: makeVoiceWaToken(digits, callLang),
-      vars: { oggi: today, listino: text, whatsapp: welcome.ok ? 'sì' : 'no' },
+      token: makeVoiceWaToken(digits, callLang, fullName),
+      vars: {
+        oggi: today,
+        listino: text,
+        whatsapp: welcome.ok ? 'sì' : 'no',
+        nome: fullName,
+        memoria: (await readVoiceMemory(digits, fullName).catch(() => '')) || '(nessuna)',
+      },
     });
   } catch (error) {
     console.error('[voice] session failed', error instanceof Error ? error.name : 'unknown');
