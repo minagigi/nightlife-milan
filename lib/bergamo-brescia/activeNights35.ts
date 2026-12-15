@@ -14,12 +14,14 @@ import type { BergamoBresciaVenueId } from './clubsSeed';
 export interface BergamoBresciaActiveNightSeed {
   id: string;
   venueId: BergamoBresciaVenueId;
-  clubKey: 'setai' | 'capogiro' | 'tiky' | 'zeroclub' | 'qiclubbing' | 'numberone';
+  clubKey: 'setai' | 'capogiro' | 'tiky' | 'zeroclub' | 'qiclubbing' | 'numberone' | 'vitaprive' | 'hypeclub';
   nyeSlug:
     | 'capodanno-setai-club-bergamo'
     | 'capodanno-capogiro-curno-bergamo'
     | 'capodanno-tiky-klub-seriate-bergamo'
     | 'capodanno-zero-club-bergamo'
+    | 'capodanno-hype-club-cortenuova-bergamo'
+    | 'capodanno-vita-prive-brescia'
     | 'capodanno-qi-clubbing-brescia'
     | 'capodanno-number-one-brescia';
   venueName: string;
@@ -846,6 +848,119 @@ export const BERGAMO_BRESCIA_ACTIVE_NIGHTS: readonly BergamoBresciaActiveNightSe
     dressIt: 'Festive Student Casual (documento d’identità fisico originale obbligatorio)',
     dressEn: 'Festive Student Casual (original physical photo ID mandatory)',
   },
+  // ── 7. VITA PRIVÉ & VITA MOOD & FOOD BRESCIA (2) ──
+  {
+    id: 'bgbs-vita-prive-friday',
+    venueId: 'v-vita-prive-brescia',
+    clubKey: 'vitaprive',
+    nyeSlug: 'capodanno-vita-prive-brescia',
+    venueName: 'VITA Privé & VITA Brescia',
+    city: 'Brescia',
+    province: 'BS',
+    streetAddress: 'Piazzale Arnaldo, 21',
+    postalCode: '25121',
+    latitude: 45.5358,
+    longitude: 10.2274,
+    highwayExitIt: 'Casello A4 Brescia Centro (8 min) · Metro Brescia Vittoria / FS',
+    highwayExitEn: 'A4 Brescia Centro exit (8 min) · Brescia Metro Vittoria / Train Station',
+    driveMinutesFromMilan: 60,
+    kind: 'weekly',
+    dayKey: 'friday',
+    dayOfWeek: 5,
+    startHour: 21,
+    startMinute: 0,
+    durationHours: 6,
+    hoursLabel: '21:00 – 03:00',
+    minAge: '21+ / 25+',
+    hasDinner: true,
+    genres: ['Singing Dinner', 'Vocal House', 'Commercial', 'Luxury Privé'],
+    posterSrc: '/images/events/cards-4x5/weekly-posters/bgbs-vita-prive-friday.webp',
+    assetKeys: ['vitaprive-01', 'vitaprive-02', 'vitaprive-03', 'vitaprive-04'],
+    enSlug: 'vita-prive-brescia-friday-singing-dinner-piazzale-arnaldo',
+    itSlug: 'venerdi-vita-prive-brescia-cena-cantata-piazzale-arnaldo-tavoli',
+    slugStem: 'vita-prive-brescia-friday-dinner',
+    titleIt: 'Venerdì VITA Privé & VITA Brescia · Cena Cantata, Apericena Box & Boutique Privé in Piazzale Arnaldo',
+    titleEn: 'Friday at VITA Privé & VITA Brescia · Singing Dinner, Apericena Box & Boutique Privé on Piazzale Arnaldo',
+    formatSummaryIt: 'Apericena Box con tavolo riservato (22€), Cena Cantata servita dalle 21:00 e Luxury Privé Club in Piazzale Arnaldo 21 / 18',
+    formatSummaryEn: '€22 Reserved Apericena Box, 21:00 Singing Dinner Show, and Luxury Privé Club at Piazzale Arnaldo 21 / 18 in Brescia',
+    dressIt: 'Sartorial & Evening Chic (21+ / 25+, giacca o camicia uomo, abito elegante donna)',
+    dressEn: 'Sartorial & Evening Chic (21+ / 25+, blazer or collared shirt for men, cocktail dress for women)',
+  },
+  {
+    id: 'bgbs-vita-prive-saturday',
+    venueId: 'v-vita-prive-brescia',
+    clubKey: 'vitaprive',
+    nyeSlug: 'capodanno-vita-prive-brescia',
+    venueName: 'VITA Privé & VITA Brescia',
+    city: 'Brescia',
+    province: 'BS',
+    streetAddress: 'Piazzale Arnaldo, 21',
+    postalCode: '25121',
+    latitude: 45.5358,
+    longitude: 10.2274,
+    highwayExitIt: 'Casello A4 Brescia Centro (8 min) · Metro Brescia Vittoria / FS',
+    highwayExitEn: 'A4 Brescia Centro exit (8 min) · Brescia Metro Vittoria / Train Station',
+    driveMinutesFromMilan: 60,
+    kind: 'weekly',
+    dayKey: 'saturday',
+    dayOfWeek: 6,
+    startHour: 21,
+    startMinute: 0,
+    durationHours: 6.5,
+    hoursLabel: '21:00 – 03:30',
+    minAge: '23+ / 25+',
+    hasDinner: true,
+    genres: ['Luxury Dinner Show', 'House', 'Commercial Hits', 'Champagne Privé'],
+    posterSrc: '/images/events/cards-4x5/weekly-posters/bgbs-vita-prive-saturday.webp',
+    assetKeys: ['vitaprive-01', 'vitaprive-02', 'vitaprive-03', 'vitaprive-04'],
+    enSlug: 'vita-prive-brescia-saturday-luxury-dinner-show-champagne-club',
+    itSlug: 'sabato-vita-prive-brescia-dinner-show-champagne-tavoli-vip',
+    slugStem: 'vita-prive-brescia-saturday-club',
+    titleIt: 'Sabato VITA Privé Brescia (Piazzale Arnaldo) · Luxury Dinner Show & Champagne Club',
+    titleEn: 'Saturday at VITA Privé Brescia (Piazzale Arnaldo) · Luxury Dinner Show & Champagne Club',
+    formatSummaryIt: 'La serata regina del sabato in Piazzale Arnaldo a Brescia: Dinner Show gourmet dalle 21:00 e Tavoli VIP Champagne fino alle 03:30',
+    formatSummaryEn: 'Flagship Saturday night on Brescia’s Piazzale Arnaldo: 21:00 Gourmet Dinner Show and VIP Champagne booths until 03:30',
+    dressIt: 'Sartorial & Haute Couture Serale (selezione adulta curata in Piazzale Arnaldo)',
+    dressEn: 'Evening Sartorial & Cocktail Attire (curated adult door selection on Piazzale Arnaldo)',
+  },
+  // ── 8. HYPE CLUB CORTENUOVA · BERGAMO (1) ──
+  {
+    id: 'bgbs-hype-club-saturday',
+    venueId: 'v-hype-club-bergamo',
+    clubKey: 'hypeclub',
+    nyeSlug: 'capodanno-hype-club-cortenuova-bergamo',
+    venueName: 'Hype Club Cortenuova (Bergamo)',
+    city: 'Cortenuova',
+    province: 'BG',
+    streetAddress: 'Via Giosuè Carducci, 2',
+    postalCode: '24050',
+    latitude: 45.5389,
+    longitude: 9.7892,
+    highwayExitIt: 'Casello A35 BreBeMi Calcio / Romano di Lombardia (7 min) o A4 Seriate / Palazzolo',
+    highwayExitEn: 'A35 BreBeMi Calcio / Romano di Lombardia exit (7 min) or A4 Seriate / Palazzolo',
+    driveMinutesFromMilan: 45,
+    kind: 'weekly',
+    dayKey: 'saturday',
+    dayOfWeek: 6,
+    startHour: 23,
+    startMinute: 0,
+    durationHours: 5.5,
+    hoursLabel: '23:00 – 04:30',
+    minAge: '18+',
+    hasDinner: false,
+    genres: ['Urban', 'Reggaeton', 'Hip-Hop', 'Commercial'],
+    posterSrc: '/images/events/cards-4x5/weekly-posters/bgbs-hype-club-saturday.webp',
+    assetKeys: ['hypeclub-01', 'hypeclub-02', 'hypeclub-03', 'hypeclub-04'],
+    enSlug: 'hype-club-cortenuova-bergamo-saturday-urban-reggaeton-vip-tables',
+    itSlug: 'sabato-hype-club-cortenuova-bergamo-urban-reggaeton-tavoli-vip',
+    slugStem: 'hype-club-bergamo-saturday-urban',
+    titleIt: 'Sabato Hype Club Cortenuova (Bergamo) · Urban, Reggaeton & All or Nothing Bottle Show',
+    titleEn: 'Saturday at Hype Club Cortenuova (Bergamo) · Urban, Reggaeton & All or Nothing Bottle Show',
+    formatSummaryIt: 'Sabato notte Urban, Reggaeton, Trap e Hit Commerciali con Tavoli VIP Pista (30€/pax), Privé (40€/pax), Backstage (50€/pax) e Combo 1.000€',
+    formatSummaryEn: 'Saturday Urban, Reggaeton, Trap & Commercial showcase with €30 Pista, €40 Privé, €50 Backstage VIP tables (min. 5 guests) and €1,000 Bottle Shows',
+    dressIt: 'Urban & Contemporary Club Chic (18+, documento fisico originale obbligatorio)',
+    dressEn: 'Urban & Contemporary Club Chic (18+, original physical photo ID mandatory)',
+  },
 ];
 
 // Lazily build 35-locale slug maps to avoid any circular module init order with localizedSlugs35
@@ -1016,7 +1131,7 @@ const NIGHT_UI_35: Readonly<Record<LocaleCode, NightUiPack>> = (() => {
       bookWaCta: 'Prenota Tavolo / Lista su WhatsApp',
       openClubCta: 'Scheda Ufficiale del Club',
       openNyeCta: 'Capodanno 2027 in Questo Club',
-      openHubCta: 'Tutti i 6 Club Bergamo & Brescia',
+      openHubCta: 'Tutti gli 8 Club Bergamo & Brescia',
       tierDinner: 'Tavolo Cena / Dinner Show (dalle 21:00)',
       tierEntry: 'Ingresso in Lista Nominale / Prevendita Salta-Fila',
       tierVip: 'Tavolo VIP Privé / Consolle con Bottiglie',
@@ -1044,7 +1159,7 @@ const NIGHT_UI_35: Readonly<Record<LocaleCode, NightUiPack>> = (() => {
       bookWaCta: 'Book VIP Table / List on WhatsApp',
       openClubCta: 'Official Club Profile',
       openNyeCta: 'New Year’s Eve 2027 at This Club',
-      openHubCta: 'All 6 Bergamo & Brescia Clubs',
+      openHubCta: 'All 8 Bergamo & Brescia Clubs',
       tierDinner: 'Dinner Show Reserved Table (from 21:00)',
       tierEntry: 'Nominal Guest List / Pre-Sale Entry',
       tierVip: 'VIP Privé / DJ Booth Bottle Table',
@@ -1072,7 +1187,7 @@ const NIGHT_UI_35: Readonly<Record<LocaleCode, NightUiPack>> = (() => {
       bookWaCta: 'Reservar Mesa / Lista en WhatsApp',
       openClubCta: 'Ver Ficha del Club',
       openNyeCta: 'Nochevieja 2027 en Este Club',
-      openHubCta: 'Los 6 Clubes de Bérgamo y Brescia',
+      openHubCta: 'Los 8 Clubes de Bérgamo y Brescia',
       tierDinner: 'Mesa Cena Espectáculo (desde 21:00)',
       tierEntry: 'Lista Nominal / Entrada Anticipada',
       tierVip: 'Mesa VIP Privé con Botellas',
@@ -1100,7 +1215,7 @@ const NIGHT_UI_35: Readonly<Record<LocaleCode, NightUiPack>> = (() => {
       bookWaCta: 'Réserver Table / Liste sur WhatsApp',
       openClubCta: 'Fiche Officielle du Club',
       openNyeCta: 'Nouvel An 2027 dans ce Club',
-      openHubCta: 'Les 6 Clubs Bergame & Brescia',
+      openHubCta: 'Les 8 Clubs Bergame & Brescia',
       tierDinner: 'Table Dîner Spectacle (dès 21h00)',
       tierEntry: 'Guest List Nominative / Prévente',
       tierVip: 'Table Carré VIP Privé avec Bouteilles',
@@ -1128,7 +1243,7 @@ const NIGHT_UI_35: Readonly<Record<LocaleCode, NightUiPack>> = (() => {
       bookWaCta: 'VIP-Tisch / Liste per WhatsApp buchen',
       openClubCta: 'Offizielles Club-Profil',
       openNyeCta: 'Silvester 2027 in diesem Club',
-      openHubCta: 'Alle 6 Clubs in Bergamo & Brescia',
+      openHubCta: 'Alle 8 Clubs in Bergamo & Brescia',
       tierDinner: 'Dinner-Show-Tisch (ab 21:00 Uhr)',
       tierEntry: 'Gästeliste / Vorverkauf-Einlass',
       tierVip: 'VIP-Privé-Tisch mit Flaschenservice',
@@ -1156,7 +1271,7 @@ const NIGHT_UI_35: Readonly<Record<LocaleCode, NightUiPack>> = (() => {
       bookWaCta: 'Reservar Mesa / Lista no WhatsApp',
       openClubCta: 'Perfil Oficial do Clube',
       openNyeCta: 'Réveillon 2027 Neste Clube',
-      openHubCta: 'Os 6 Clubes de Bérgamo e Brescia',
+      openHubCta: 'Os 8 Clubes de Bérgamo e Brescia',
       tierDinner: 'Mesa Jantar Show (a partir das 21:00)',
       tierEntry: 'Guest List Nominal / Ingresso Antecipado',
       tierVip: 'Mesa VIP Privé com Garrafas',
@@ -1241,7 +1356,7 @@ const NIGHT_UI_35: Readonly<Record<LocaleCode, NightUiPack>> = (() => {
       bookWaCta: c.wa,
       openClubCta: c.cl,
       openNyeCta: c.ny,
-      openHubCta: 'Bergamo & Brescia (6 Clubs)',
+      openHubCta: 'Bergamo & Brescia (8 Clubs)',
       tierDinner: `Dinner Show (21:00) · ${c.req}`,
       tierEntry: `Guest List / Entry · ${c.req}`,
       tierVip: `VIP Privé Table · ${c.req}`,
@@ -1322,12 +1437,12 @@ export function getBergamoBresciaNightLocalized(
 
   const overviewParagraphs: [string, string, string] = isIt
     ? [
-        `${seed.venueName} (${fullAddr}) rappresenta uno dei sei poli fondamentali del corridoio notturno Bergamo-Brescia sull’asse autostradale A4. Con l’appuntamento "${seed.titleIt}" (${seed.hoursLabel}), il locale propone una regia musicale focalizzata su ${seed.genres.join(', ')}, progettata per offrire acustica nitida, accoglienza strutturata e aree Tavoli VIP Privé separate dal flusso generale della pista.`,
+        `${seed.venueName} (${fullAddr}) rappresenta uno degli otto poli fondamentali del corridoio notturno Bergamo-Brescia sull’asse autostradale A4 e A35 BreBeMi. Con l’appuntamento "${seed.titleIt}" (${seed.hoursLabel}), il locale propone una regia musicale focalizzata su ${seed.genres.join(', ')}, progettata per offrire acustica nitida, accoglienza strutturata e aree Tavoli VIP Privé separate dal flusso generale della pista.`,
         `La selezione all’ingresso richiede abbigliamento coerente con l’identità del club (${dress}) ed età minima ${seed.minAge}, sempre accompagnata da documento d’identità fisico originale. Per i gruppi di amici, coppie, feste di compleanno o lauree, la prenotazione anticipata del Tavolo Privé garantisce accesso prioritario dedicato e bottiglie servite al tavolo senza attese.`,
         `Dal punto di vista logistico, ${seed.venueName} dista circa ${seed.driveMinutesFromMilan} minuti da Milano Est lungo l’autostrada A4 (${highway}) e dispone di parcheggi comodi nelle immediate vicinanze dell’ingresso, rendendo agevole sia l’arrivo per cena o apertura porte sia il rientro a fine serata.`,
       ]
     : [
-        `${seed.venueName} (${fullAddr}) stands among the six flagship clubs anchoring the Bergamo and Brescia A4 nightlife corridor. During "${seed.titleEn}" (${seed.hoursLabel}), the venue delivers a curated sound experience spanning ${seed.genres.join(', ')}, pairing punchy club production with elevated VIP Privé seating and attentive bottle service.`,
+        `${seed.venueName} (${fullAddr}) stands among the eight flagship clubs anchoring the Bergamo and Brescia A4 / A35 nightlife corridor. During "${seed.titleEn}" (${seed.hoursLabel}), the venue delivers a curated sound experience spanning ${seed.genres.join(', ')}, pairing punchy club production with elevated VIP Privé seating and attentive bottle service.`,
         `Door selection enforces ${dress} alongside a ${seed.minAge} age guideline and mandatory physical government-issued photo ID. Groups of friends, couples, birthday celebrations, and corporate guests can reserve a VIP Privé booth in advance to enjoy dedicated fast-track reception and reserved seating throughout the night.`,
         `Strategically positioned ~${seed.driveMinutesFromMilan} minutes east of Milan via the A4 highway (${highway}), ${seed.venueName} offers straightforward road access and convenient club parking right by the venue.`,
       ];
@@ -1464,6 +1579,7 @@ export interface BergamoBresciaCardViewModel {
   title: string;
   whenLabel: string;
   genresLabel: string;
+  priceBadge?: string;
   posterSrc: string;
   href: string;
   waHref: string;

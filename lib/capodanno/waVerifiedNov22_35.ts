@@ -536,12 +536,6 @@ const TBA_VENUES: Record<string, TbaVenueSpec> = {
     noteIt: 'Conferma diretta dalla direzione: il circolo ARCO Oneway Club non ha ancora pubblicato il programma e i prezzi di Capodanno 2027. Ricevi l’avviso al rilascio ufficiale via Concierge.',
     noteEn: 'Direct confirmation from management: Oneway Club (ARCO cultural club) has not yet published its NYE 2027 schedule or rates. Request an alert via Concierge upon release.',
   },
-  'capodanno-bergamo-bolgia-osio-sopra': {
-    venueName: 'Bolgia Osio Sopra (Bergamo)',
-    address: 'Via Vaccarezza 8, 24040 Osio Sopra (BG)',
-    noteIt: 'Conferma diretta dalla direzione: il programma e i biglietti di Capodanno 2027 al Bolgia di Osio Sopra usciranno nei primi giorni di dicembre. Alternative già confermate a Bergamo: Bobadilla Club Dalmine (25€–140€).',
-    noteEn: 'Direct confirmation from management: Bolgia Osio Sopra (Bergamo) will release its NYE 2027 programme and tickets in early December. Confirmed open alternative in Bergamo: Bobadilla Club Dalmine (€25–€140).',
-  },
 };
 
 function buildTbaVenue(slug: string, locale: string, d: WaNov22Dict): CapodannoLocalizedEventContent | null {

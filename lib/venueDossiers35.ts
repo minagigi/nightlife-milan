@@ -141,6 +141,20 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
     'v-number-one-brescia': [
       '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp',
     ],
+    'v-vita-prive-brescia': [
+      '/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp',
+      '/images/seo-events/master/vitaprive-01.webp',
+      '/images/seo-events/master/vitaprive-02.webp',
+      '/images/seo-events/master/vitaprive-03.webp',
+      '/images/seo-events/master/vitaprive-04.webp',
+    ],
+    'v-hype-club-bergamo': [
+      '/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp',
+      '/images/seo-events/master/hypeclub-01.webp',
+      '/images/seo-events/master/hypeclub-02.webp',
+      '/images/seo-events/master/hypeclub-03.webp',
+      '/images/seo-events/master/hypeclub-04.webp',
+    ],
   };
   if (map[venue.id]) return map[venue.id];
   if (venue.gallery && venue.gallery.length >= 5) return venue.gallery;

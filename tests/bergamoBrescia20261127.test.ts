@@ -51,11 +51,11 @@ test('Bergamo & Brescia hub localizes natively across all 35 enabled locales wit
   assert.equal(uniquePaths.size, 35);
 });
 
-test('All 6 Bergamo & Brescia clubs, 21 active nights, and 6 Capodanno 2027 sheets resolve in 35 locales', () => {
-  assert.equal(bergamoBresciaVenueBatch.length, 6);
-  assert.equal(BERGAMO_BRESCIA_VENUE_IDS.length, 6);
-  assert.equal(BERGAMO_BRESCIA_ACTIVE_NIGHTS.length, 21);
-  assert.equal(BERGAMO_BRESCIA_NYE_SLUGS.length, 6);
+test('All 8 Bergamo & Brescia clubs, 24 active nights, and 8 Capodanno 2027 sheets resolve in 35 locales', () => {
+  assert.equal(bergamoBresciaVenueBatch.length, 8);
+  assert.equal(BERGAMO_BRESCIA_VENUE_IDS.length, 8);
+  assert.equal(BERGAMO_BRESCIA_ACTIVE_NIGHTS.length, 24);
+  assert.equal(BERGAMO_BRESCIA_NYE_SLUGS.length, 8);
 
   for (const venue of bergamoBresciaVenueBatch) {
     for (const loc of enabledLocaleCodes) {
@@ -78,13 +78,24 @@ test('All 6 Bergamo & Brescia clubs, 21 active nights, and 6 Capodanno 2027 shee
 
   const refNow = new Date('2026-11-27T12:00:00+01:00');
   const activeCardsIt = getBergamoBresciaActiveNightCards('it', refNow);
-  assert.equal(activeCardsIt.length, 21, 'All 21 weekly + Dec 2026 nights should be active on Nov 27, 2026');
+  assert.equal(activeCardsIt.length, 24, 'All 24 weekly + Dec 2026 nights should be active on Nov 27, 2026');
+
+  const expectedPriceFrom: Record<string, number> = {
+    'capodanno-vita-prive-brescia': 120,
+    'capodanno-capogiro-curno-bergamo': 45,
+    'capodanno-number-one-brescia': 140,
+    'capodanno-setai-club-bergamo': 0,
+    'capodanno-hype-club-cortenuova-bergamo': 0,
+    'capodanno-tiky-klub-seriate-bergamo': 0,
+    'capodanno-zero-club-bergamo': 0,
+    'capodanno-qi-clubbing-brescia': 0,
+  };
 
   for (const nyeSlug of BERGAMO_BRESCIA_NYE_SLUGS) {
     const seed = getCapodannoEventBySlug(nyeSlug);
     assert.ok(seed, `Missing Capodanno seed for ${nyeSlug}`);
     assert.equal(seed.partner, false, `${nyeSlug} must have partner: false`);
-    assert.equal(seed.priceFromEur, 0, `${nyeSlug} must use priceFromEur: 0 (upon request, never invented)`);
+    assert.equal(seed.priceFromEur, expectedPriceFrom[nyeSlug], `${nyeSlug} unexpected priceFromEur`);
 
     for (const loc of enabledLocaleCodes) {
       const p = capodannoEventPath(nyeSlug, loc);
@@ -114,7 +125,7 @@ test('All 58 Bergamo & Brescia Flow assets exist with exact 1080x1350 and 1920x1
     assert.equal(meta.height, 1350, `${rel} must be 1350px tall`);
   }
 
-  for (const prefix of ['setai', 'capogiro', 'tiky', 'zeroclub', 'qiclubbing', 'numberone']) {
+  for (const prefix of ['setai', 'capogiro', 'tiky', 'zeroclub', 'qiclubbing', 'numberone', 'vitaprive', 'hypeclub']) {
     for (const idx of ['01', '02', '03', '04']) {
       if (FOTO_MASTER_BOCCIATE.has(`${prefix}-${idx}`)) continue; // bocciata dal revisore: il locale resta solo testo
       const rel = `/images/seo-events/master/${prefix}-${idx}.webp`;

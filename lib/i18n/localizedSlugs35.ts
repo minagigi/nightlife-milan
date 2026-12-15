@@ -939,6 +939,28 @@ const CANONICAL_VENUE_BASES: Array<{
     },
     aliases: ['number-one', 'numberone', 'number-one-brescia', 'number-one-franciacorta', 'number-one-corte-franca', 'number-one-disco'],
   },
+  {
+    canonicalSlug: 'vita-prive-brescia',
+    id: 'v-vita-prive-brescia',
+    brandSlug: 'vita-prive-brescia',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'vita-prive-brescia';
+      if (locale === 'it') return 'vita-prive-brescia-tavoli-vip';
+      return `vita-prive-brescia-${tk.vipTables}`;
+    },
+    aliases: ['vita-prive', 'vitaprive', 'vita-mood-food-brescia', 'vita-brescia', 'vita-piazzale-arnaldo-brescia'],
+  },
+  {
+    canonicalSlug: 'hype-club-cortenuova-bergamo',
+    id: 'v-hype-club-bergamo',
+    brandSlug: 'hype-club-cortenuova-bergamo',
+    customSlugBuilder: (locale, tk) => {
+      if (locale === 'en') return 'hype-club-cortenuova-bergamo';
+      if (locale === 'it') return 'hype-club-cortenuova-bergamo-tavoli-vip';
+      return `hype-club-cortenuova-bergamo-${tk.vipTables}`;
+    },
+    aliases: ['hype-club', 'hypeclub', 'hype-club-bergamo', 'hype-cortenuova', 'hype-club-cortenuova'],
+  },
 ];
 
 export const VENUE_SLUGS_35: Record<string, Record<LocaleCode, string>> = {};

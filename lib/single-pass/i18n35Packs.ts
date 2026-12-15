@@ -129,6 +129,11 @@ function makePackFromSeed(loc: string, cfg: LocaleSpSeed): SinglePassCopyPack {
     'the-beach': 'The Beach Milano',
     'zelig-cabaret': 'Area Zelig Cabaret',
     'aprica-world-winter-week': 'World Winter Week Aprica',
+    bobadilla: 'Bobadilla Club Bergamo',
+    'vita-prive-brescia': 'VITA Privé & VITA Brescia',
+    'capogiro-bergamo': 'Capogiro Joyclub Bergamo',
+    'bolgia-bergamo': 'Bolgia Osio Sopra Bergamo',
+    'number-one-brescia': 'Number One Franciacorta',
     'club-event': `${w.eventsBreadcrumb} · Nightlife Milan`,
   };
   const h1 = cfg.heroH1 || `Single Pass ${cfg.nye}: ${w.lblVenueType.replace(/^1\.\s*/, '')} & ${w.verifiedEventsLabel}`;

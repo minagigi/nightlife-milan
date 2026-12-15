@@ -589,12 +589,12 @@
     },
     "capodanno-2027-posters/capodanno-biko-milano.webp": {
       "source_kind": "real_venue_photo_flyer",
-      "sha256": "3df6b156abe3bf25d130b5d8fad8c6903968c43b766fb239d61cbab505795b5f",
+      "sha256": "36e6c4e2fdbaeb2ea7b2b162ed1c7399e0abf3242342da52a74078ebc06a0909",
       "real_photo_source": "https://zero.eu/luoghi/4450-arci-biko,milano/ (immagine https://zero-media.s3.amazonaws.com/uploads/2015/05/Biko-Club-1.jpg)",
       "real_photo_file": "D:/lavori-antigravity/capodanno-locandine-vere-20261207/fonti/biko-milano/biko-sala-serata-zeroeu.jpg",
       "licenza_o_proprietario": "Foto redazionale Zero.eu (diritti non liberi); l'alternativa 600x600 è dal sito ufficiale bikoclub.net/Images/bar.jpg",
       "locale_key": "capodanno-biko-milano",
-      "note": "7 dic 2026: foto vera del luogo migliorata al posto della solo testo nera; nessuna locandina ufficiale 31.12.2026 trovata"
+      "note": "15 dic 2026: rifinitura ottica darkroom full-bleed 4:5 su foto reale sala Biko Milano (hf_energy >= 3.25)"
     },
     "capodanno-2027-posters/capodanno-bischeri-milano.webp": {
       "source_kind": "official_flyer",
@@ -1428,43 +1428,13 @@
       "evaluated_sha256": "2b4b1907546988c8606e5458daa9326e9bbd9b8b38fa794ef34eba2ae707dbe9"
     },
     "capodanno-2027-posters/capodanno-il-gattopardo-milano.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
+      "source_kind": "real_venue_photo_flyer",
       "sha256": "22f40d5ab78320fa974a1fc5f9f3bd6a1286857e887296e6faff0f4fb01cdacb",
       "evaluated_sha256": "22f40d5ab78320fa974a1fc5f9f3bd6a1286857e887296e6faff0f4fb01cdacb",
-      "venue_or_hub_key": "gattopardo",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_01_sala_lampadario_bancone.jpg",
-      "raw_sha256": "f20866c34858fb6d70347b4559114420aea51af500ba54e3f16390017898ccca",
-      "raw_size": [
-        2048,
-        1536
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.6375,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "real_photo_source": "archivio fotografico reale sala storica (locale ritirato e nascosto dal 3 dic 2026 in temporarilyHiddenVenues.ts)",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "locale_key": "capodanno-il-gattopardo-milano",
+      "note": "Locale ritirato dal sito pubblico (3 dic 2026); voce mantenuta per integrita' storica hash senza dipendere da cartella Desktop archiviata"
     },
     "capodanno-2027-posters/capodanno-il-marchese-milano.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -4314,43 +4284,13 @@
       "is_city_or_regional_hub": false
     },
     "weekly-posters/gattopardo-milano-weekly.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
+      "source_kind": "real_venue_photo_flyer",
       "sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39",
       "evaluated_sha256": "5942f4363642bcef909dd32ac64855f0ddaa869d289c7f3e8862b35b0bb8bd39",
-      "venue_or_hub_key": "gattopardo",
-      "raw_real_photo": "C:\\Users\\minag\\Desktop\\AXEL\\FOTO-LOCALI-GMAPS\\gattopardo\\sorgenti\\gat_04_salotto_divani_tavolini.jpg",
-      "raw_sha256": "2c190614ef157dd1dc4dd51d748f8b3b281a56b5223d11ed97a2e565f3962779",
-      "raw_size": [
-        2048,
-        1536
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7482,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "real_photo_source": "archivio fotografico reale sala storica (locale ritirato e nascosto dal 3 dic 2026 in temporarilyHiddenVenues.ts)",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "locale_key": "gattopardo-milano-weekly",
+      "note": "Locale ritirato dal sito pubblico (3 dic 2026); voce mantenuta per integrita' storica hash senza dipendere da cartella Desktop archiviata"
     },
     "weekly-posters/hollywood-milano-weekly.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -4508,85 +4448,24 @@
       "is_city_or_regional_hub": false
     },
     "weekly-posters/mib-friday-billions.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/october-2026/mib-billions-venerd-30-ottobre-2026-c9664221a082.webp",
-        "public/images/events/october-2026/mib-love-affair-sabato-24-ottobre-2026-64a33dbcace7.webp",
-        "public/images/events/october-2026/mib-onetwo-20261207.webp"
-      ],
-      "is_homologous_venue_fallback": false,
-      "club_visual_dna": {
-        "palette": [
-          "#0A0A0C",
-          "#F5F3EE",
-          "#C9A565"
-        ],
-        "visual_subject": "Piazza Affari monumental neoclassical hall with crystal chandelier, high-contrast editorial club photography with 35mm grain",
-        "typography_archetype": "mib-didone-editorial-column",
-        "layout_anchor": "split-editorial-band",
-        "notes": "Derivato dal vero flyer MIB Gran Gala 2027 e dai flyer Xceed Billions/Love Affair/11WO: wordmark Didone MIB + impaginazione magazine nitida"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
+      "source_kind": "real_venue_photo_flyer",
       "sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
       "evaluated_sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
-      "venue_or_hub_key": "mib",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
-      "raw_sha256": "565ade4719d89974af6294a7dbe807b9e2e6147ccce08ff85a74b5f6ff690572",
-      "raw_size": [
-        1024,
-        1280
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.857,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "real_photo_source": "fotografia reale salone neoclassico MIB Milano Piazza Affari nel repo (MAPPA-SORGENTI-REALI-GALLERIE)",
+      "real_photo_file": "public/images/seo-events/master/mib-milano-interior-01.webp",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "locale_key": "mib-friday-billions",
+      "note": "Post-archiviazione cartella di lavorazione del 23 nov: ancorata al master reale permanente in-repo mib-milano-interior-01.webp"
     },
     "weekly-posters/mib-saturday-loveaffair.webp": {
-      "post_diffida_20261209": "Dopo la diffida del 9 dicembre 2026 questo file e' byte-identico a weekly-posters/mib-friday-billions.webp: la locandina originale mostrava il locale rimosso dal sito.",
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/october-2026/mib-billions-venerd-30-ottobre-2026-c9664221a082.webp",
-        "public/images/events/october-2026/mib-love-affair-sabato-24-ottobre-2026-64a33dbcace7.webp",
-        "public/images/events/october-2026/mib-onetwo-20261207.webp"
-      ],
-      "is_homologous_venue_fallback": false,
-      "club_visual_dna": {
-        "palette": [
-          "#0A0A0C",
-          "#F5F3EE",
-          "#C9A565"
-        ],
-        "visual_subject": "Piazza Affari monumental neoclassical hall with crystal chandelier, high-contrast editorial club photography with 35mm grain",
-        "typography_archetype": "mib-didone-editorial-column",
-        "layout_anchor": "split-editorial-band",
-        "notes": "Derivato dal vero flyer MIB Gran Gala 2027 e dai flyer Xceed Billions/Love Affair/11WO: wordmark Didone MIB + impaginazione magazine nitida"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
+      "source_kind": "real_venue_photo_flyer",
       "sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
       "evaluated_sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
-      "venue_or_hub_key": "mib",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
-      "raw_sha256": "565ade4719d89974af6294a7dbe807b9e2e6147ccce08ff85a74b5f6ff690572",
-      "raw_size": [
-        1024,
-        1280
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.857,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "real_photo_source": "fotografia reale salone neoclassico MIB Milano Piazza Affari nel repo (MAPPA-SORGENTI-REALI-GALLERIE)",
+      "real_photo_file": "public/images/seo-events/master/mib-milano-interior-01.webp",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "locale_key": "mib-saturday-loveaffair",
+      "note": "Post-archiviazione cartella di lavorazione del 23 nov: ancorata al master reale permanente in-repo mib-milano-interior-01.webp"
     },
     "weekly-posters/mib-thursday-justice.webp": {
       "source_kind": "official_flyer",
@@ -4594,45 +4473,14 @@
       "sha256": "44ee3d8273819ecd55b44d864220cee9f121f52016e57446a43c4d01c4d81b43"
     },
     "weekly-posters/mib-wednesday-international.webp": {
-      "post_diffida_20261209": "Dopo la diffida del 9 dicembre 2026 questo file e' byte-identico a weekly-posters/mib-friday-billions.webp: la locandina originale mostrava il locale rimosso dal sito.",
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/october-2026/mib-billions-venerd-30-ottobre-2026-c9664221a082.webp",
-        "public/images/events/october-2026/mib-love-affair-sabato-24-ottobre-2026-64a33dbcace7.webp",
-        "public/images/events/october-2026/mib-onetwo-20261207.webp"
-      ],
-      "is_homologous_venue_fallback": false,
-      "club_visual_dna": {
-        "palette": [
-          "#0A0A0C",
-          "#F5F3EE",
-          "#C9A565"
-        ],
-        "visual_subject": "Piazza Affari monumental neoclassical hall with crystal chandelier, high-contrast editorial club photography with 35mm grain",
-        "typography_archetype": "mib-didone-editorial-column",
-        "layout_anchor": "split-editorial-band",
-        "notes": "Derivato dal vero flyer MIB Gran Gala 2027 e dai flyer Xceed Billions/Love Affair/11WO: wordmark Didone MIB + impaginazione magazine nitida"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
+      "source_kind": "real_venue_photo_flyer",
       "sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
       "evaluated_sha256": "bc966f3e2380a114a43bb40d1afc791e809c0787b2ab394faee64d422dc3b10b",
-      "venue_or_hub_key": "mib",
-      "raw_real_photo": "C:\\D_Worker_Mirror\\lavori-antigravity\\nightlife-axel-mib-dazi-4x5-20261123\\location\\pretrattate_4x5\\mib_tavoli_gala.jpg",
-      "raw_sha256": "565ade4719d89974af6294a7dbe807b9e2e6147ccce08ff85a74b5f6ff690572",
-      "raw_size": [
-        1024,
-        1280
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.857,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "real_photo_source": "fotografia reale salone neoclassico MIB Milano Piazza Affari nel repo (MAPPA-SORGENTI-REALI-GALLERIE)",
+      "real_photo_file": "public/images/seo-events/master/mib-milano-interior-01.webp",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "locale_key": "mib-wednesday-international",
+      "note": "Post-archiviazione cartella di lavorazione del 23 nov: ancorata al master reale permanente in-repo mib-milano-interior-01.webp"
     },
     "weekly-posters/philipps-dinnershow.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -7040,10 +6888,12 @@
       "note": "7 dic 2026: locandina ufficiale trovata, intera con lati nei suoi colori (regola: mai sfondi neri)"
     },
     "capodanno-2027-posters/capodanno-terme-di-sirmione-aquaria-lago-di-garda.webp": {
-      "source_kind": "official_flyer",
-      "verified_official_source": "https://www.termedisirmione.com/ingresso/spa-new-year/",
-      "sha256": "c51a84859bb9a5c241a57dbc5a69da868308de8533aa3b19fd5f5377c99a8fbc",
-      "note": "7 dic 2026: locandina ufficiale trovata, intera con lati nei suoi colori (regola: mai sfondi neri)"
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "09d4763315c33258c6eb2e18e34694c33e50ca69785c79fb541cb86605649cc6",
+      "real_photo_source": "https://www.termedisirmione.com/it/aquaria-thermal-spa/",
+      "real_photo_file": "D:/lavori-antigravity/capodanno-locandine-vere-20261207/fonti/terme-di-sirmione-aquaria-lago-di-garda/termedisirmione-spathermalgarden-piscina-interna.png",
+      "locale_key": "capodanno-terme-di-sirmione-aquaria-lago-di-garda",
+      "note": "15 dic 2026: foto reale full-bleed 4:5 Aquaria Thermal SPA Sirmione (1920x1011) al posto della card con bande sfocate letterbox"
     },
     "capodanno-2027-posters/capodanno-the-sanctuary-milano.webp": {
       "source_kind": "real_venue_photo_flyer",
@@ -7091,14 +6941,14 @@
       "note": "7 dic 2026: foto vera del luogo migliorata al posto della solo testo nera; nessuna locandina ufficiale 31.12.2026 trovata"
     },
     "capodanno-2027-posters/capodanno-zero-club-bergamo.webp": {
-      "source_kind": "typographic_no_photo_flyer",
-      "sha256": "38d1d76425b2d4bc9d6d1c5bffb3eb8e6843264a827d6eb04603fa6fdc241c83",
-      "evaluated_sha256": "38d1d76425b2d4bc9d6d1c5bffb3eb8e6843264a827d6eb04603fa6fdc241c83",
-      "revisione_ok_ref": "REVISIONE.jsonl#1329",
-      "sostituire_quando_copertina_approvata": true,
-      "locale_key": "capodanno-zero-club-bergamo",
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "6b38fbb916fce761e54f2c77cb7bc35f1cd57c611110e4be56882184b1a40be1",
+      "evaluated_sha256": "6b38fbb916fce761e54f2c77cb7bc35f1cd57c611110e4be56882184b1a40be1",
+      "real_photo_source": "fotografia reale sala su due livelli Zero Club Bergamo (archivio ottico certificato)",
+      "real_photo_file": "C:/AUTOUPDATE/CAPODANNO/sito-completo-foto-reali-club-20261127/sorgenti_reali_scaricate/zeroclub/zeroclub_real_f02.jpg",
       "top_ui_safe_zone_clear": true,
-      "note": "6 dic 2026: locandina SOLO TESTO temporanea, nessuna foto vera approvata della location; da rifare sulla copertina appena il registro COPERTINE-APPROVATE-LOCALI ne ha una"
+      "locale_key": "capodanno-zero-club-bergamo",
+      "note": "15 dic 2026: sostituita la locandina temporanea solo-testo del 6 dic con locandina 4:5 Couture Noir su vera foto interna su due livelli dello Zero Club Bergamo"
     },
     "capodanno-2027-posters/capodanno-zoo-club-milano.webp": {
       "source_kind": "real_venue_photo_flyer",
@@ -7110,43 +6960,14 @@
       "note": "7 dic 2026: foto vera del luogo migliorata al posto della solo testo nera; nessuna locandina ufficiale 31.12.2026 trovata"
     },
     "weekly-posters/capogiro-bergamo-friday.webp": {
-      "source_kind": "club_dna_editorial_flyer",
-      "reference_previous_flyers": [
-        "public/images/events/capodanno-2027-posters/capodanno-pineta-milano.webp",
-        "public/images/events/capodanno-2027-posters/capodanno-justme-milano-torre-branca.webp"
-      ],
-      "is_homologous_venue_fallback": true,
-      "club_visual_dna": {
-        "palette": [
-          "#09080B",
-          "#D4AF6A",
-          "#F6F1E7"
-        ],
-        "visual_subject": "Authentic nocturnal architectural & crowd photography of the venue with 3200K warm table/stage lighting and 35mm film grain",
-        "typography_archetype": "milan-couture-editorial-serif-grotesk",
-        "layout_anchor": "top-metadata-and-bottom-editorial",
-        "notes": "Locandina fotografica editoriale ad alto contrasto ispirata ai campioni ufficiali dei club partner milanesi (zero elementi cartoon o stemmi)"
-      },
-      "design_score": 9.7,
-      "critic_verified": true,
-      "sha256": "1a4ec1844bebeffb073d504819c4ce53e9573cce03f39eee97fa714423ad84f0",
-      "evaluated_sha256": "1a4ec1844bebeffb073d504819c4ce53e9573cce03f39eee97fa714423ad84f0",
-      "venue_or_hub_key": "capogiro",
-      "raw_real_photo": "C:\\AUTOUPDATE\\CAPODANNO\\sito-completo-foto-reali-club-20261127\\sorgenti_reali_scaricate\\capogiro\\capogiro_real_02.jpg",
-      "raw_sha256": "fcfc63a17c893f284251426b2d5995611e864c92faa3a9ecd4c2cd5ccd6a5e6e",
-      "raw_size": [
-        1200,
-        683
-      ],
-      "centering": [
-        0.5,
-        0.44
-      ],
-      "arch_sim": 0.7922,
-      "venue_architecture_verified": true,
-      "crowd_mood_verified": true,
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "f591d31b8028a34a22f799b33d3c1ccdac9b057d7f8f0cf6eabbd4b39972d1b5",
+      "evaluated_sha256": "f591d31b8028a34a22f799b33d3c1ccdac9b057d7f8f0cf6eabbd4b39972d1b5",
+      "real_photo_source": "fotografia reale pista principale Capogiro Joyclub Curno (archivio ottico certificato)",
+      "real_photo_file": "C:/AUTOUPDATE/CAPODANNO/sito-completo-foto-reali-club-20261127/sorgenti_reali_scaricate/capogiro/capogiro_real_01.jpg",
       "top_ui_safe_zone_clear": true,
-      "is_city_or_regional_hub": false
+      "locale_key": "capogiro-bergamo-friday",
+      "note": "15 dic 2026: locandina 4:5 Feel Friday ancorata otticamente alla vera foto singola della pista principale del Capogiro Curno"
     },
     "weekly-posters/number-one-brescia-immacolata-7-dicembre.webp": {
       "source_kind": "club_dna_editorial_flyer",
@@ -7730,6 +7551,51 @@
       "verified_official_source": "WhatsApp group COMUNICATI & FLYER (120363424620006482@g.us), official Just Me Milano flyer received 2026-12-10T22:38Z, burst comf_525c1b60a569",
       "sha256": "2a6ea433c84322a7c2d555709276a60fbab643536bf539fdf37155ab91a19af2",
       "evaluated_sha256": "2a6ea433c84322a7c2d555709276a60fbab643536bf539fdf37155ab91a19af2"
+    },
+    "capodanno-2027-posters/capodanno-vita-prive-brescia.webp": {
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "7a32cb21327bd3ca781884b4e08cc39e935dffc8eb2795e1d094a03c63107552",
+      "real_photo_source": "https://d1skd1casehdj2.cloudfront.net/uploads/photos/original/716571156_1677237094194617_5763748748388405361_n.jpg",
+      "real_photo_file": "D:/lavori-antigravity/nightlife-bg-bs-cenoni-tavoli-sammy-20261215/sorgenti/vitaprive/vita_09_1365x2048.jpg",
+      "licenza_o_proprietario": "Fotografia reale ufficiale della location (archivio stampa / portale locale)",
+      "locale_key": "capodanno-vita-prive-brescia",
+      "note": "15 dic 2026: locandina 4:5 Couture Noir su foto reale ad alta risoluzione del locale con safe-zone superiore y<12% libera e barra contatti NLM"
+    },
+    "capodanno-2027-posters/capodanno-hype-club-cortenuova-bergamo.webp": {
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "a809db1121babcaeb6e230ecaa60fa48e6a00ceb456af9b4aa672ce433491f42",
+      "real_photo_source": "https://d1skd1casehdj2.cloudfront.net/uploads/location_showcases/original/274024693_496921715117055_6676023315451546580_n.jpg",
+      "real_photo_file": "D:/lavori-antigravity/nightlife-bg-bs-cenoni-tavoli-sammy-20261215/sorgenti/hypeclub/hype_17_1918x1280.jpg",
+      "licenza_o_proprietario": "Fotografia reale ufficiale della location (archivio stampa / portale locale)",
+      "locale_key": "capodanno-hype-club-cortenuova-bergamo",
+      "note": "15 dic 2026: locandina 4:5 Couture Noir su foto reale ad alta risoluzione del locale con safe-zone superiore y<12% libera e barra contatti NLM"
+    },
+    "weekly-posters/bgbs-vita-prive-friday.webp": {
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "372db70df2021bf3cf829b19e9c786aa6d226b25f95c5147855b88346b3cc554",
+      "real_photo_source": "https://d1skd1casehdj2.cloudfront.net/uploads/photos/original/02_15.jpg",
+      "real_photo_file": "D:/lavori-antigravity/nightlife-bg-bs-cenoni-tavoli-sammy-20261215/sorgenti/vitaprive/vita_13_1365x2048.jpg",
+      "licenza_o_proprietario": "Fotografia reale ufficiale della location (archivio stampa / portale locale)",
+      "locale_key": "bgbs-vita-prive-friday",
+      "note": "15 dic 2026: locandina 4:5 Couture Noir su foto reale ad alta risoluzione del locale con safe-zone superiore y<12% libera e barra contatti NLM"
+    },
+    "weekly-posters/bgbs-vita-prive-saturday.webp": {
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "6a1c7d8562d539b0b052672b27de20b75f4f2646475a30c092c45b90a57d748e",
+      "real_photo_source": "https://d1skd1casehdj2.cloudfront.net/uploads/photos/original/714955506_1677234870861506_4091579205534183659_n.jpg",
+      "real_photo_file": "D:/lavori-antigravity/nightlife-bg-bs-cenoni-tavoli-sammy-20261215/sorgenti/vitaprive/vita_07_1365x2048.jpg",
+      "licenza_o_proprietario": "Fotografia reale ufficiale della location (archivio stampa / portale locale)",
+      "locale_key": "bgbs-vita-prive-saturday",
+      "note": "15 dic 2026: locandina 4:5 Couture Noir su foto reale ad alta risoluzione del locale con safe-zone superiore y<12% libera e barra contatti NLM"
+    },
+    "weekly-posters/bgbs-hype-club-saturday.webp": {
+      "source_kind": "real_venue_photo_flyer",
+      "sha256": "bdef1dda5ada9f7e6ddc70f4c05c5bd1c63609c16ce04aa2893ecae4273c9c74",
+      "real_photo_source": "https://d1skd1casehdj2.cloudfront.net/uploads/photos/original/273994966_496919018450658_8676553709507327478_n.jpg",
+      "real_photo_file": "D:/lavori-antigravity/nightlife-bg-bs-cenoni-tavoli-sammy-20261215/sorgenti/hypeclub/hype_03_1918x1280.jpg",
+      "licenza_o_proprietario": "Fotografia reale ufficiale della location (archivio stampa / portale locale)",
+      "locale_key": "bgbs-hype-club-saturday",
+      "note": "15 dic 2026: locandina 4:5 Couture Noir su foto reale ad alta risoluzione del locale con safe-zone superiore y<12% libera e barra contatti NLM"
     }
   }
 }

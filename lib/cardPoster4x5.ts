@@ -965,6 +965,21 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/weekly-posters/tiky-klub-bergamo-saturday.webp": "/images/events/cards-4x5/weekly-posters/tiky-klub-bergamo-saturday.webp",
   "/images/events/weekly-posters/zero-club-bergamo-friday.webp": "/images/events/cards-4x5/weekly-posters/zero-club-bergamo-friday.webp",
   "/images/events/weekly-posters/pelledoca-resident-weekly.webp": "/images/events/cards-4x5/weekly-posters/pelledoca-resident-weekly.webp",
+  "/images/events/capodanno-2027-posters/capodanno-vita-prive-brescia.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-vita-prive-brescia.webp",
+  "/images/events/capodanno-2027-posters/capodanno-hype-club-cortenuova-bergamo.webp": "/images/events/cards-4x5/capodanno-2027-posters/capodanno-hype-club-cortenuova-bergamo.webp",
+  "/images/events/weekly-posters/bgbs-vita-prive-friday.webp": "/images/events/cards-4x5/weekly-posters/bgbs-vita-prive-friday.webp",
+  "/images/events/weekly-posters/bgbs-vita-prive-saturday.webp": "/images/events/cards-4x5/weekly-posters/bgbs-vita-prive-saturday.webp",
+  "/images/events/weekly-posters/bgbs-hype-club-saturday.webp": "/images/events/cards-4x5/weekly-posters/bgbs-hype-club-saturday.webp",
+  "/images/venues/bergamo-brescia/vita-prive-brescia.webp": "/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp",
+  "/images/venues/bergamo-brescia/hype-club-cortenuova-bergamo.webp": "/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp",
+  "/images/seo-events/master/vitaprive-01.webp": "/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp",
+  "/images/seo-events/master/vitaprive-02.webp": "/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp",
+  "/images/seo-events/master/vitaprive-03.webp": "/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp",
+  "/images/seo-events/master/vitaprive-04.webp": "/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp",
+  "/images/seo-events/master/hypeclub-01.webp": "/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp",
+  "/images/seo-events/master/hypeclub-02.webp": "/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp",
+  "/images/seo-events/master/hypeclub-03.webp": "/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp",
+  "/images/seo-events/master/hypeclub-04.webp": "/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp",
 };
 
 export function toCardPoster4x5(src: string | undefined | null): string {

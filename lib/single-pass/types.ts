@@ -81,6 +81,10 @@ export type SinglePassVenueId =
   | 'church-81-milano'
   | 'beach-garden-milano'
   | 'le-jardin-milano'
+  | 'vita-prive-brescia'
+  | 'capogiro-bergamo'
+  | 'bolgia-bergamo'
+  | 'number-one-brescia'
   | 'club-event';
 
 export type SinglePassPackageCategory =

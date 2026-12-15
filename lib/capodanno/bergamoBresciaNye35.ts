@@ -3,12 +3,14 @@ import type { CapodannoLocalizedEventContent } from './repvblic35';
 import { capodannoNavigation } from './routes';
 
 export const BERGAMO_BRESCIA_NYE_SLUGS = [
-  'capodanno-setai-club-bergamo',
+  'capodanno-vita-prive-brescia',
   'capodanno-capogiro-curno-bergamo',
+  'capodanno-number-one-brescia',
+  'capodanno-setai-club-bergamo',
+  'capodanno-hype-club-cortenuova-bergamo',
   'capodanno-tiky-klub-seriate-bergamo',
   'capodanno-zero-club-bergamo',
   'capodanno-qi-clubbing-brescia',
-  'capodanno-number-one-brescia',
 ] as const;
 
 export type BergamoBresciaNyeSlug = (typeof BERGAMO_BRESCIA_NYE_SLUGS)[number];
@@ -133,17 +135,17 @@ const NYE_VENUE_SEEDS: Readonly<Record<BergamoBresciaNyeSlug, NyeVenueSeed>> = {
     exitInfoIt: 'a soli 2 minuti reali dal casello autostradale A4 Rovato nel cuore della Franciacorta',
     exitInfoEn: 'just 2 minutes from the A4 Rovato motorway exit in the heart of Franciacorta',
     hasDinner: true,
-    musicIt: 'Gold Edition Gourmet Dinner Show, Franciacorta DOCG Toast & Luxury Night Club House / Commercial',
-    musicEn: 'Gold Edition Gourmet Dinner Show, Franciacorta DOCG Toast & Luxury Night Club House / Commercial',
-    dressIt: 'Gala Glamour & Haute Couture (abito lungo/paillettes donna, smoking o completo scuro uomo)',
+    musicIt: '20:30 Cena a Buffet in Franciacorta + 23:30 Open Club House, Tech-House & Commercial con Luxury Privé',
+    musicEn: '20:30 Franciacorta Gala Buffet Dinner + 23:30 Open Club House, Tech-House & Commercial with Luxury Privé',
+    dressIt: 'Gala Elegante 21+ / 25+ (abito lungo/paillettes donna, smoking o completo scuro uomo)',
     dressEn: 'Gala Glamour & Evening Couture (sequins/gown for women, dark suit or tuxedo for men)',
     taglineByLoc: {
-      it: 'Gold Edition Dinner Show, Bollicine Franciacorta & Luxury Club',
-      en: 'Gold Edition Gourmet Dinner Show, Franciacorta Toast & Luxury Club',
-      es: 'Cena de Gala Gold Edition en Franciacorta y Club de Lujo',
-      fr: 'Dîner Spectacle Gold Edition en Franciacorta & Club de Luxe',
-      de: 'Gold Edition Silvester-Dinner-Show in der Franciacorta & Luxus-Club',
-      pt: 'Dinner Show Gold Edition em Franciacorta e Luxury Club',
+      it: '20:30 Cena a Buffet, 23:30 Open Club & Luxury Privé in Franciacorta',
+      en: '20:30 Gala Buffet, 23:30 Open Club & Luxury Privé in Franciacorta',
+      es: '20:30 Cena Buffet, 23:30 Open Club y Privé de Lujo en Franciacorta',
+      fr: '20h30 Dîner Buffet, 23h30 Open Club & Carré VIP en Franciacorta',
+      de: '20:30 Silvester-Buffet, 23:30 Open Club & Luxus-Privé in der Franciacorta',
+      pt: '20:30 Ceia Buffet, 23:30 Open Club e Luxury Privé em Franciacorta',
     },
   },
   'capodanno-number-one-brescia': {
@@ -152,7 +154,7 @@ const NYE_VENUE_SEEDS: Readonly<Record<BergamoBresciaNyeSlug, NyeVenueSeed>> = {
     cityLabel: 'Corte Franca, Franciacorta (Brescia)',
     province: 'BS',
     address: 'Via Provinciale 1/B, 25040 Corte Franca (BS)',
-    hours: '22:00 – 05:00',
+    hours: '22:00 – 05:30',
     exitInfoIt: 'tra Franciacorta e Lago d’Iseo (uscita A4 Rovato / Palazzolo sull’Oglio, ampio parcheggio dedicato)',
     exitInfoEn: 'between Franciacorta and Lake Iseo (A4 Rovato / Palazzolo exit, vast dedicated club parking)',
     hasDinner: false,
@@ -161,12 +163,58 @@ const NYE_VENUE_SEEDS: Readonly<Record<BergamoBresciaNyeSlug, NyeVenueSeed>> = {
     dressIt: 'Festive Club Chic (documento fisico originale obbligatorio all’ingresso)',
     dressEn: 'Festive Club Chic (valid physical government photo ID mandatory)',
     taglineByLoc: {
-      it: 'Il Grande Festival Multisala di Capodanno in Franciacorta',
-      en: 'Franciacorta’s Grand Multi-Arena New Year’s Eve Festival',
-      es: 'Gran Festival Multisala de Nochevieja en Franciacorta',
-      fr: 'Le Grand Festival Multi-Salles du Nouvel An en Franciacorta',
-      de: 'Das Große Multi-Arena-Silvesterfestival in der Franciacorta',
-      pt: 'O Grande Festival Multi-Salas de Réveillon em Franciacorta',
+      it: 'Tavoli VIP con Bottiglia da 140€ & Mega-Festival Multisala',
+      en: 'VIP Bottle Tables from €140 & Multi-Arena NYE Festival',
+      es: 'Mesas VIP desde 140€ y Gran Festival Multisala',
+      fr: 'Tables VIP dès 140€ & Grand Festival Multi-Salles',
+      de: 'VIP-Tische ab 140€ & Großes Multi-Arena-Silvesterfestival',
+      pt: 'Mesas VIP desde 140€ e Grande Festival Multi-Salas',
+    },
+  },
+  'capodanno-vita-prive-brescia': {
+    slug: 'capodanno-vita-prive-brescia',
+    venueName: 'VITA Privé & VITA Brescia',
+    cityLabel: 'Piazzale Arnaldo, Brescia Centro',
+    province: 'BS',
+    address: 'Piazzale Arnaldo 21 / 18, 25121 Brescia (BS)',
+    hours: '20:30 – 04:30',
+    exitInfoIt: 'nel salotto storico di Piazzale Arnaldo a Brescia (8 minuti dal casello A4 Brescia Centro)',
+    exitInfoEn: 'on historic Piazzale Arnaldo in downtown Brescia (8 minutes from A4 Brescia Centro exit)',
+    hasDinner: true,
+    musicIt: 'Luxury Dinner Show 9 Portate + Champagne Charles Heidsieck (160€) & Cena Cantata Mare/Carne (120€) + Boutique Privé Club',
+    musicEn: '9-Course Luxury Dinner Show + Charles Heidsieck Champagne (€160) & Seafood/Meat Singing Dinner (€120) + Boutique Privé Club',
+    dressIt: 'Sartorial & Evening Gala 23+ (giacca uomo, abito elegante o cocktail donna)',
+    dressEn: 'Sartorial & Evening Gala 23+ (blazer/suit for men, evening or cocktail dress for women)',
+    taglineByLoc: {
+      it: 'Gran Cenone 9 Portate 160€ & Cena Cantata 120€ in Piazzale Arnaldo',
+      en: '€160 9-Course Dinner Show & €120 Singing Dinner on Piazzale Arnaldo',
+      es: 'Cena Gala 9 Platos 160€ y Cena Cantada 120€ en Piazzale Arnaldo',
+      fr: 'Dîner Gala 9 Plats 160€ & Dîner Chantant 120€ Piazzale Arnaldo',
+      de: '9-Gänge-Galadinner 160€ & Singing-Dinner 120€ am Piazzale Arnaldo',
+      pt: 'Ceia Gala 9 Pratos 160€ e Jantar Cantado 120€ em Piazzale Arnaldo',
+    },
+  },
+  'capodanno-hype-club-cortenuova-bergamo': {
+    slug: 'capodanno-hype-club-cortenuova-bergamo',
+    venueName: 'Hype Club Cortenuova (Bergamo)',
+    cityLabel: 'Cortenuova, Bergamo',
+    province: 'BG',
+    address: 'Via Giosuè Carducci 2, 24050 Cortenuova (BG)',
+    hours: '23:00 – 05:00',
+    exitInfoIt: 'a 7 minuti dai caselli A35 BreBeMi di Calcio e Romano di Lombardia con ampio parcheggio dedicato',
+    exitInfoEn: '7 minutes from the A35 BreBeMi Calcio and Romano di Lombardia exits with spacious club parking',
+    hasDinner: false,
+    musicIt: 'Urban, Reggaeton, Hip-Hop, Commercial & Scenografici Bottle Show All or Nothing (18+)',
+    musicEn: 'Urban, Reggaeton, Hip-Hop, Commercial & Theatrical All or Nothing Bottle Shows (18+)',
+    dressIt: 'Urban & Festive Club Chic (18+, documento fisico originale obbligatorio)',
+    dressEn: 'Urban & Festive Club Chic (18+, valid physical government photo ID mandatory)',
+    taglineByLoc: {
+      it: 'Veglione Urban, Reggaeton, Bottle Show & Tavoli VIP a Cortenuova',
+      en: 'Urban, Reggaeton, Bottle Show & VIP Tables in Cortenuova',
+      es: 'Nochevieja Urban, Reggaeton, Bottle Show y Mesas VIP en Cortenuova',
+      fr: 'Réveillon Urban, Reggaeton, Bottle Show & Tables VIP à Cortenuova',
+      de: 'Urban-, Reggaeton- & Bottle-Show-Silvester in Cortenuova',
+      pt: 'Réveillon Urban, Reggaeton, Bottle Show e Mesas VIP em Cortenuova',
     },
   },
 };
@@ -427,28 +475,6 @@ export function getBergamoBresciaNyeContent(
 
   const subtitle = `${seed.venueName} · ${seed.address} · 31/12/2026 (${seed.hours})`;
 
-  const tiers = [
-    ...(seed.hasDinner
-      ? [
-          {
-            label: p.tierDinnerLabel,
-            price: p.uponRequestBadge,
-            details: p.tierDinnerDesc,
-          },
-        ]
-      : []),
-    {
-      label: p.tierEntryLabel,
-      price: p.uponRequestBadge,
-      details: p.tierEntryDesc,
-    },
-    {
-      label: p.tierVipLabel,
-      price: p.uponRequestBadge,
-      details: p.tierVipDesc,
-    },
-  ];
-
   const scheduleSteps = seed.hasDinner
     ? p.schedDinner.map((row) => {
         const [time, ...rest] = row.split(' · ');
@@ -458,6 +484,199 @@ export function getBergamoBresciaNyeContent(
         const [time, ...rest] = row.split(' · ');
         return { time, label: rest.join(' · ') };
       });
+
+  if (slug === 'capodanno-vita-prive-brescia') {
+    const isIt = loc === 'it';
+    const priceSummary = isIt
+      ? 'VITA Privé Gran Cenone 9 Portate + Champagne Charles Heidsieck: 160€ · VITA Mood & Food Cena Cantata Mare/Carne: 120€'
+      : 'VITA Privé 9-Course Luxury Dinner Show + Charles Heidsieck Champagne: €160 · VITA Mood & Food Singing Dinner: €120';
+    return {
+      title,
+      subtitle,
+      description: isIt
+        ? 'Capodanno 2027 nel salotto storico di Piazzale Arnaldo a Brescia con la doppia esperienza firmata VITA: al civico 21 VITA Privé ospita il Gran Cenone Luxury Dinner Show di 9 portate a 160€ a persona (1 bottiglia di vino ogni 4 ospiti, flûte di Champagne Charles Heidsieck a mezzanotte e party nel Privé), mentre al civico 18 VITA Mood & Food propone la Cena Cantata di San Silvestro Mare o Carne a 120€ a persona (vino 1/4, brindisi e serata inclusi, min. 2 ospiti). Acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o WhatsApp +39 351 912 7047.'
+        : 'Celebrate New Year’s Eve 2027 on Brescia’s iconic Piazzale Arnaldo across VITA’s two venues: at No. 21, VITA Privé stages a 9-course Luxury Gala Dinner Show at €160 per person (1 wine bottle per 4 guests, midnight Charles Heidsieck Champagne toast & Privé party), while at No. 18, VITA Mood & Food hosts a live Seafood or Meat Singing Dinner at €120 per person (wine 1/4, midnight toast & party, min. 2 guests). Direct online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
+      musicAndFormat: music,
+      dressCode: dress,
+      priceSummary,
+      offerPricesEur: [120, 160],
+      tiers: [
+        {
+          label: isIt
+            ? 'VITA Privé (Piazzale Arnaldo 21) · Gran Cenone Luxury Dinner Show 9 Portate + Party (20:30)'
+            : 'VITA Privé (Piazzale Arnaldo 21) · 9-Course Luxury Gala Dinner Show + Party (20:30)',
+          price: isIt ? '160€ a persona' : '€160 / guest',
+          details: isIt
+            ? '9 portate gourmet servite, 1 bottiglia di vino ogni 4 ospiti, flûte di Champagne Charles Heidsieck a mezzanotte e party nel Privé (min. 2 ospiti).'
+            : '9 served gourmet courses, 1 wine bottle per 4 guests, midnight Charles Heidsieck Champagne toast & Privé party (min. 2 guests).',
+        },
+        {
+          label: isIt
+            ? 'VITA Mood & Food (Piazzale Arnaldo 18) · Cena Cantata Mare o Carne + Party (20:30)'
+            : 'VITA Mood & Food (Piazzale Arnaldo 18) · Seafood or Meat Singing Dinner + Party (20:30)',
+          price: isIt ? '120€ a persona' : '€120 / guest',
+          details: isIt
+            ? 'Cenone servito a scelta Mare o Carne con Cena Cantata dal vivo, acqua, 1 bottiglia di vino ogni 4, brindisi e serata (min. 2 ospiti).'
+            : 'Served Seafood or Meat Singing Dinner, water, 1 wine bottle per 4 guests, midnight sparkling toast & party (min. 2 guests).',
+        },
+      ],
+      highlights: [
+        `${seed.venueName} · ${seed.address}`,
+        `31/12/2026: ${seed.hours} (${isIt ? seed.exitInfoIt : seed.exitInfoEn})`,
+        priceSummary,
+        'nightlifemilan.com & WhatsApp Concierge +39 351 912 7047',
+      ],
+      sourceBasis: isIt
+        ? 'Listino ufficiale confermato Capodanno 2027 VITA Privé (Piazzale Arnaldo 21 · 160€) e VITA Mood & Food (Piazzale Arnaldo 18 · 120€): acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o link di pagamento su WhatsApp +39 351 912 7047.'
+        : 'Confirmed official NYE 2027 rate card for VITA Privé (Piazzale Arnaldo 21 · €160) and VITA Mood & Food (Piazzale Arnaldo 18 · €120): direct checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
+      scheduleHeading: p.schedHeading,
+      schedule: scheduleSteps,
+      customFaqs: [
+        { q: p.faq1Q(seed.venueName), a: p.faq1A(seed.venueName, seed.address, seed.hours) },
+        { q: p.faq2Q(seed.venueName), a: p.faq2A(seed.venueName) },
+        { q: p.faq3Q(seed.venueName), a: p.faq3A(dress) },
+      ],
+    };
+  }
+
+  if (slug === 'capodanno-capogiro-curno-bergamo') {
+    const isIt = loc === 'it';
+    const priceSummary = isIt
+      ? 'Cena a Buffet + Serata 25+: 45€ (promo entro 22/12, poi 55€) · Tavolo VIP Privé con Bottiglie (fino a 6 pax): 390€'
+      : 'Gala Buffet + 25+ Club Party: €45 (early bird by Dec 22, then €55) · VIP Privé Bottle Table (up to 6 guests): €390';
+    return {
+      title,
+      subtitle,
+      description: isIt
+        ? 'Capodanno 2027 «Capodanno a Rio» da Capogiro Joyclub in Via Trento 14 a Curno (Bergamo, pubblico adulto 25+): Cena a Buffet dalle 20:30 con drink, brindisi di mezzanotte e accesso completo a Main Room e Voice Bar karaoke dal vivo a 45€ in promo entro il 22 dicembre (poi 55€), più Tavoli VIP Privé dalle 23:15 a 390€ fino a 6 ospiti. Acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o WhatsApp +39 351 912 7047.'
+        : 'Celebrate New Year’s Eve 2027 \"Capodanno a Rio\" at Capogiro Joyclub on Via Trento 14 in Curno (Bergamo, adult 25+ crowd): 20:30 Gala Buffet Dinner + drink, midnight toast, Main Room & live karaoke Voice Bar at €45 early bird until Dec 22 (then €55), plus €390 VIP Privé Bottle Tables for up to 6 guests. Direct online checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
+      musicAndFormat: music,
+      dressCode: dress,
+      priceSummary,
+      offerPricesEur: [45, 55, 390],
+      tiers: [
+        {
+          label: isIt
+            ? 'Cena a Buffet Capodanno a Rio + Serata & Voice Bar (20:30 · Adulti 25+)'
+            : 'Capodanno a Rio Gala Buffet + Club & Voice Bar Party (20:30 · 25+)',
+          price: isIt ? '45€ (entro 22/12) · poi 55€' : '€45 (by Dec 22) · then €55',
+          details: isIt
+            ? 'Cena a buffet con drink, brindisi di mezzanotte e serata completa tra Main Room 25+ e Voice Bar karaoke dal vivo.'
+            : 'Gala buffet dinner with drink, midnight sparkling toast, and full night across the 25+ Main Room and live karaoke Voice Bar.',
+        },
+        {
+          label: isIt
+            ? 'Tavolo VIP Privé Dopocena con Bottiglie (fino a 6 ospiti · 23:15)'
+            : 'After-Dinner VIP Privé Bottle Table (up to 6 guests · 23:15)',
+          price: '390€',
+          details: isIt
+            ? 'Tavolo riservato fino a 6 persone con credito completo in bottiglie dal listino ufficiale e ingresso salta-fila.'
+            : 'Reserved VIP booth for up to 6 guests with full bottle credit from the official list and skip-the-line entry.',
+        },
+      ],
+      highlights: [
+        `${seed.venueName} · ${seed.address}`,
+        `31/12/2026: ${seed.hours} (${isIt ? seed.exitInfoIt : seed.exitInfoEn})`,
+        priceSummary,
+        'nightlifemilan.com & WhatsApp Concierge +39 351 912 7047',
+      ],
+      sourceBasis: isIt
+        ? 'Listino ufficiale confermato Capodanno a Rio 2027 Capogiro Joyclub Curno (Via Trento 14, BG): Buffet+Club 45€ entro 22/12 (poi 55€) e Tavolo VIP 390€ (6 pax). Acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o WhatsApp +39 351 912 7047.'
+        : 'Confirmed official Capodanno a Rio 2027 rate card for Capogiro Joyclub Curno (Via Trento 14, BG): €45 Buffet+Club until Dec 22 (then €55) and €390 VIP Table (6 guests). Direct checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
+      scheduleHeading: p.schedHeading,
+      schedule: scheduleSteps,
+      customFaqs: [
+        { q: p.faq1Q(seed.venueName), a: p.faq1A(seed.venueName, seed.address, seed.hours) },
+        { q: p.faq2Q(seed.venueName), a: p.faq2A(seed.venueName) },
+        { q: p.faq3Q(seed.venueName), a: p.faq3A(dress) },
+      ],
+    };
+  }
+
+  if (slug === 'capodanno-number-one-brescia') {
+    const isIt = loc === 'it';
+    const priceSummary = isIt
+      ? 'Tavoli VIP con Bottiglia: 140€ (Premium 0,70L · 5 pax) · 160€ (Belvedere · 5 pax) · 300€ (Magnum 1,5L / Altius · 8 pax) · 450€ (Dom Pérignon / Nir Magnum · 10 pax)'
+      : 'VIP Bottle Tables: €140 (0.70L Premium · 5 pax) · €160 (Belvedere · 5 pax) · €300 (1.5L Magnum / Altius · 8 pax) · €450 (Dom Pérignon / Nir Magnum · 10 pax)';
+    return {
+      title,
+      subtitle,
+      description: isIt
+        ? 'Capodanno 2027 nella storica arena multisala del Number One in Via Provinciale 1/B a Corte Franca (Brescia, Franciacorta / Lago d’Iseo): giovedì 31 dicembre 2026 dalle 22:00 alle 05:30 con Tavoli VIP ufficiali da 140€ (bottiglia Premium 0,70 L, fino a 5 ospiti), 160€ (Belvedere 0,70 L), 300€ (Balconata Moët Magnum 1,5 L o Altius, fino a 8 ospiti) e 450€ (Super Privé Dom Pérignon o Nir Magnum, fino a 10 ospiti; quota ingresso 20€/persona regolata alla cassa VIP). Acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o WhatsApp +39 351 912 7047.'
+        : 'Celebrate New Year’s Eve 2027 at Number One megaclub on Via Provinciale 1/B in Corte Franca (Brescia, Franciacorta / Lake Iseo): Dec 31, 2026 from 22:00 until 05:30 with official VIP Bottle Tables at €140 (0.70L Premium, up to 5 guests), €160 (0.70L Belvedere), €300 (1.5L Moët Magnum or Altius Balcony, up to 8 guests), and €450 (Dom Pérignon or Nir Magnum Super Privé, up to 10 guests; €20/guest admission settled at VIP desk). Direct checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
+      musicAndFormat: music,
+      dressCode: dress,
+      priceSummary,
+      offerPricesEur: [140, 160, 300, 450],
+      tiers: [
+        {
+          label: isIt
+            ? 'Tavolo VIP con Bottiglia Premium 0,70 L / Belvedere Pure 0,70 L (fino a 5 ospiti)'
+            : 'VIP Table with 0.70L Premium Bottle / Belvedere Pure (up to 5 guests)',
+          price: '140€ / 160€',
+          details: isIt
+            ? 'Include 1 bottiglia 0,70 L (Grey Goose, Gin Mare, Hendrick’s o Moët Brut a 140€; Belvedere a 160€); ingresso 20€/ospite regolato alla cassa VIP.'
+            : 'Includes 1× 0.70L bottle (Grey Goose, Gin Mare, Hendrick’s or Moët Brut €140; Belvedere €160); €20/guest admission settled at VIP desk.',
+        },
+        {
+          label: isIt
+            ? 'Tavolo Balconata VIP con Moët Magnum 1,5 L o Grey Goose Altius (fino a 8 ospiti)'
+            : 'Panoramic Balcony VIP Table with Moët Magnum 1.5L or Altius (up to 8 guests)',
+          price: '300€',
+          details: isIt
+            ? 'Tavolo in Balconata panoramica sull’arena principale con Magnum 1,5 L o Altius; ingresso 20€/ospite regolato alla cassa VIP.'
+            : 'Elevated Balcony VIP booth overlooking the main arena with 1.5L Magnum or Altius; €20/guest admission settled at VIP desk.',
+        },
+        {
+          label: isIt
+            ? 'Tavolo Super Privé con Dom Pérignon Vintage o Moët Nir Magnum 1,5 L (fino a 10 ospiti)'
+            : 'Super Privé Table with Dom Pérignon Vintage or Moët Nir Magnum 1.5L (up to 10 guests)',
+          price: '450€',
+          details: isIt
+            ? 'Postazione Super Privé fino a 10 persone con Dom Pérignon o Nir/Ruinart Magnum 1,5 L; ingresso 20€/ospite regolato alla cassa VIP.'
+            : 'Super Privé booth for up to 10 guests with Dom Pérignon or Nir/Ruinart Magnum 1.5L; €20/guest admission settled at VIP desk.',
+        },
+      ],
+      highlights: [
+        `${seed.venueName} · ${seed.address}`,
+        `31/12/2026: ${seed.hours} (${isIt ? seed.exitInfoIt : seed.exitInfoEn})`,
+        priceSummary,
+        'nightlifemilan.com & WhatsApp Concierge +39 351 912 7047',
+      ],
+      sourceBasis: isIt
+        ? 'Listino ufficiale confermato Tavoli VIP Capodanno 2027 Number One Corte Franca (Via Provinciale 1/B, BS): 140€ / 160€ / 300€ / 450€ (+20€/ospite ingresso alla cassa VIP). Acquisto online su nightlifemilan.com (+20% Servizio di Conciergerie & Transaction Fees) o WhatsApp +39 351 912 7047.'
+        : 'Confirmed official NYE 2027 VIP Table rate card for Number One Corte Franca (Via Provinciale 1/B, BS): €140 / €160 / €300 / €450 (+€20/guest admission at VIP desk). Direct checkout on nightlifemilan.com (+20% Concierge Service & Transaction Fees) or WhatsApp +39 351 912 7047.',
+      scheduleHeading: p.schedHeading,
+      schedule: scheduleSteps,
+      customFaqs: [
+        { q: p.faq1Q(seed.venueName), a: p.faq1A(seed.venueName, seed.address, seed.hours) },
+        { q: p.faq2Q(seed.venueName), a: p.faq2A(seed.venueName) },
+        { q: p.faq3Q(seed.venueName), a: p.faq3A(dress) },
+      ],
+    };
+  }
+
+  const tiers = [
+    ...(seed.hasDinner
+      ? [
+          {
+            label:
+              slug === 'capodanno-qi-clubbing-brescia'
+                ? loc === 'it'
+                  ? 'Cena a Buffet in Franciacorta + 23:30 Open Club (dalle 20:30)'
+                  : '20:30 Franciacorta Gala Buffet Dinner + 23:30 Open Club'
+                : p.tierDinnerLabel,
+            price: p.uponRequestBadge,
+            details: p.tierDinnerDesc,
+          },
+        ]
+      : []),
+    {
+      label: p.tierVipLabel,
+      price: p.uponRequestBadge,
+      details: p.tierVipDesc,
+    },
+  ];
 
   return {
     title,

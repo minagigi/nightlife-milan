@@ -141,6 +141,28 @@ export function buildPaymentIntentParams(
   if (order.attribution?.addedFromPaths?.length) {
     params.set('metadata[added_from]', order.attribution.addedFromPaths.join(',').slice(0, 180));
   }
+  if (Array.isArray(order.items) && order.items.length > 0) {
+    const venueIds = Array.from(new Set(order.items.map((i) => i.venueId))).join(',').slice(0, 200);
+    const venueNames = Array.from(new Set(order.items.map((i) => i.venueName))).join(' | ').slice(0, 250);
+    const skuIds = order.items.map((i) => `${i.skuId}x${i.quantity}`).join(',').slice(0, 250);
+    const itemsSummary = order.items
+      .map(
+        (i) =>
+          `${i.quantity}x ${i.title}${i.dietaryChoice ? ` [${i.dietaryChoice}]` : ''}${i.arrivalTime ? ` (${i.arrivalTime})` : ''}`,
+      )
+      .join(' ; ')
+      .slice(0, 480);
+    if (venueIds) params.set('metadata[venue_ids]', venueIds);
+    if (venueNames) params.set('metadata[venue_names]', venueNames);
+    if (skuIds) params.set('metadata[sku_ids]', skuIds);
+    if (itemsSummary) params.set('metadata[items_summary]', itemsSummary);
+  }
+  if (order.eventDate) {
+    params.set('metadata[event_date]', String(order.eventDate).slice(0, 32));
+  }
+  if (order.customer.dietaryNotes) {
+    params.set('metadata[dietary_notes]', String(order.customer.dietaryNotes).slice(0, 250));
+  }
 
   return params;
 }

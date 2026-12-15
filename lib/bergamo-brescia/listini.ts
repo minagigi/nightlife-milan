@@ -8,12 +8,13 @@
  */
 import type { BergamoBresciaVenueId } from './clubsSeed';
 
-export const BG_BS_LISTINO_CHECKED = '2026-12-04';
+export const BG_BS_LISTINO_CHECKED = '2026-12-15';
 
 export type BgBsDetail =
   | { kind: 'pass'; n: number }
   | { kind: 'noPass' }
   | { kind: 'perPerson' }
+  | { kind: 'minGuests'; n: number }
   | { kind: 'availability' }
   | { kind: 'freeGift' };
 
@@ -22,8 +23,23 @@ export type BgBsItem = { name?: string; key?: BgBsItemKey; price: number; from?:
 export type BgBsCategory = { name?: string; key?: BgBsCatKey; items: BgBsItem[] };
 export type BgBsGroupKey = 'entry' | 'entryOnly' | 'tables' | 'bottles';
 export type BgBsGroup = { key: BgBsGroupKey; note?: 'tablesNote'; categories: BgBsCategory[] };
-export type BgBsItemKey = 'man' | 'woman' | 'dinnerNight' | 'tableMin' | 'guestList' | 'uniList';
-export type BgBsCatKey = 'catBase' | 'catRum' | 'catSparkling';
+export type BgBsItemKey =
+  | 'man'
+  | 'woman'
+  | 'dinnerNight'
+  | 'tableMin'
+  | 'guestList'
+  | 'uniList'
+  | 'vitaApericenaBox'
+  | 'qiMeatDinner'
+  | 'qiSeafoodDinner'
+  | 'qiTableLounge'
+  | 'qiTableCentral'
+  | 'qiTableConsole'
+  | 'hypeTablePista'
+  | 'hypeTablePrive'
+  | 'hypeTableBackstage';
+export type BgBsCatKey = 'catBase' | 'catRum' | 'catSparkling' | 'catCombos';
 
 const p = (n: number): BgBsDetail[] => [{ kind: 'pass', n }];
 const t = (name: string, price: number, pass: number): BgBsItem => ({ name, price, details: p(pass) });
@@ -136,8 +152,6 @@ export const BG_BS_LISTINI: Partial<Record<BergamoBresciaVenueId, BgBsGroup[]>> 
           name: 'Capogiro Joy Club · Feel Party Restaurant',
           items: [
             { key: 'dinnerNight', price: 65, details: [{ kind: 'perPerson' }] },
-            { key: 'man', price: 20 },
-            { key: 'woman', price: 15 },
           ],
         },
       ],
@@ -152,23 +166,110 @@ export const BG_BS_LISTINI: Partial<Record<BergamoBresciaVenueId, BgBsGroup[]>> 
       ],
     },
   ],
-  // Zero Club: prezzi del venerdì dalla biglietteria ufficiale del locale (Fourvenues, Unibg Party 9 ottobre 2026, stagione 2026/27).
   'v-zero-club-bergamo': [
     {
-      key: 'entryOnly',
+      key: 'tables',
+      categories: [{ name: 'Superprivé', items: [{ key: 'tableMin', price: 150, from: true, details: p(5) }] }],
+    },
+  ],
+  'v-vita-prive-brescia': [
+    {
+      key: 'entry',
       categories: [
         {
-          name: 'Zero Club Bergamo',
+          name: 'VITA Mood & Food · Piazzale Arnaldo',
+          items: [{ key: 'vitaApericenaBox', price: 22, details: [{ kind: 'perPerson' }] }],
+        },
+      ],
+    },
+  ],
+  'v-qi-clubbing-brescia': [
+    {
+      key: 'entry',
+      categories: [
+        {
+          name: 'Qi Clubbing · Friday Dinner Show',
           items: [
-            { key: 'guestList', price: 15 },
-            { key: 'uniList', price: 10 },
+            { key: 'qiMeatDinner', price: 40, details: [{ kind: 'perPerson' }] },
+            { key: 'qiSeafoodDinner', price: 45, details: [{ kind: 'perPerson' }] },
           ],
         },
       ],
     },
     {
       key: 'tables',
-      categories: [{ name: 'Superprivé', items: [{ key: 'tableMin', price: 150, from: true, details: p(5) }] }],
+      note: 'tablesNote',
+      categories: [
+        {
+          name: 'Qi Clubbing · VIP Privé',
+          items: [
+            { key: 'qiTableLounge', price: 300, details: p(10) },
+            { key: 'qiTableCentral', price: 400, details: p(10) },
+            { key: 'qiTableConsole', price: 1000, details: p(10) },
+          ],
+        },
+      ],
+    },
+  ],
+  'v-hype-club-bergamo': [
+    {
+      key: 'tables',
+      categories: [
+        {
+          name: 'Hype Club · VIP Tables (100% bottle credit)',
+          items: [
+            { key: 'hypeTablePista', price: 30, details: [{ kind: 'perPerson' }, { kind: 'minGuests', n: 5 }] },
+            { key: 'hypeTablePrive', price: 40, details: [{ kind: 'perPerson' }, { kind: 'minGuests', n: 5 }] },
+            { key: 'hypeTableBackstage', price: 50, details: [{ kind: 'perPerson' }, { kind: 'minGuests', n: 5 }] },
+          ],
+        },
+        {
+          key: 'catCombos',
+          items: [
+            b('Triplete Azul (3× Clase Azul + All or Nothing Show)', 1000),
+            b('Triplete Dompe (3× Dom Pérignon + All or Nothing Show)', 1000),
+            b('Hustler (Dom Pérignon + Clase Azul + Don Julio 1942 + Show)', 1000),
+          ],
+        },
+      ],
+    },
+    {
+      key: 'bottles',
+      categories: [
+        {
+          name: 'Champagne & Sparkling',
+          items: [
+            b('Bellavista Franciacorta', 80),
+            b('Moët & Chandon Brut', 150),
+            b('Moët & Chandon Ice Impérial', 180),
+            b('Moët & Chandon Nectar Impérial Rosé (Nir)', 200),
+            b('Moët & Chandon Magnum 1,5 L', 320),
+            b('Ruinart Blanc de Blancs', 220),
+            b('Dom Pérignon Vintage', 400),
+            b('Dom Pérignon Luminous', 450),
+            b('Armand de Brignac Ace of Spades', 550),
+            b('Cristal Louis Roederer', 600),
+          ],
+        },
+        {
+          name: 'Vodka, Gin & Tequila',
+          items: [
+            b('Skyy / Eristoff Base', 120),
+            b('Bombay Sapphire / Tanqueray Base', 120),
+            b('Havana Club 7 / Jack Daniel’s', 130),
+            b('Grey Goose 0,70 L', 150),
+            b('Belvedere Pure 0,70 L', 150),
+            b('Belvedere Luminous 1,75 L', 350),
+            b('Grey Goose Magnum 1,5 L', 320),
+            b('Gin Mare / Hendrick’s 0,70 L', 150),
+            b('Malfy Rosa / Pompelmo 0,70 L', 140),
+            b('Patrón Silver 0,70 L', 180),
+            b('Don Julio Blanco 0,70 L', 200),
+            b('Don Julio 1942', 400),
+            b('Clase Azul Reposado', 450),
+          ],
+        },
+      ],
     },
   ],
   'v-number-one-brescia': [
@@ -264,6 +365,7 @@ export type BgBsListinoCopy = {
   pass: string; // {n}
   noPass: string;
   perPerson: string;
+  minGuests: string; // {n}
   availability: string;
   freeGift: string;
   items: Record<BgBsItemKey, string>;
@@ -323,10 +425,27 @@ for (const line of ROWS.trim().split('\n')) {
     pass,
     noPass,
     perPerson,
+    minGuests: 'min. {n} pax',
     availability,
     freeGift,
-    items: { man, woman, dinnerNight, tableMin, guestList: '', uniList: '' },
-    cats: { catBase, catRum, catSparkling },
+    items: {
+      man,
+      woman,
+      dinnerNight,
+      tableMin,
+      guestList: '',
+      uniList: '',
+      vitaApericenaBox: '',
+      qiMeatDinner: '',
+      qiSeafoodDinner: '',
+      qiTableLounge: '',
+      qiTableCentral: '',
+      qiTableConsole: '',
+      hypeTablePista: '',
+      hypeTablePrive: '',
+      hypeTableBackstage: '',
+    },
+    cats: { catBase, catRum, catSparkling, catCombos: '' },
     progHeading,
     dinnerLive,
     tablesNote,
@@ -377,6 +496,61 @@ for (const line of ROWS_LISTE.trim().split('\n')) {
   COPY[lang].items.guestList = guestList;
   COPY[lang].items.uniList = uniList;
 }
+
+// lingua | minGuests | vitaApericenaBox | qiMeatDinner | qiSeafoodDinner | qiTableLounge | qiTableCentral | qiTableConsole | hypeTablePista | hypeTablePrive | hypeTableBackstage | catCombos
+const ROWS_EXTRA_35 = `
+en|min. {n} guests|Apericena Box with reserved table (1 drink included)|Friday Singing Dinner (meat menu + club)|Friday Singing Dinner (seafood menu + club)|Lounge VIP Table|Central Lateral Privé Table|DJ Console & Top Privé Table|Dancefloor VIP Table|Elevated Privé Table|Backstage Console VIP Table|Bottle Show Combos (All or Nothing Show)
+it|min. {n} persone|Apericena Box con tavolo riservato (1 drink incluso)|Cena Cantata del venerdì (menù carne + serata)|Cena Cantata del venerdì (menù pesce + serata)|Tavolo Salotto Lounge|Tavolo Privé Centrale Laterale|Tavolo Consolle & Top Privé|Tavolo Pista|Tavolo Privé|Tavolo Backstage Consolle|Combo Bottle Show (All or Nothing Show)
+es|mín. {n} personas|Apericena Box con mesa reservada (1 copa incluida)|Cena Cantada de viernes (menú carne + club)|Cena Cantada de viernes (menú pescado + club)|Mesa Salón Lounge|Mesa Privé Central Lateral|Mesa Cabina DJ y Top Privé|Mesa Pista|Mesa Privé|Mesa Backstage Cabina|Combos Bottle Show (All or Nothing Show)
+fr|min. {n} personnes|Apericena Box avec table réservée (1 boisson incluse)|Dîner Chantant du vendredi (menu viande + club)|Dîner Chantant du vendredi (menu poisson + club)|Table Salon Lounge|Table Carré Central Latéral|Table Console DJ & Top Privé|Table Piste|Table Carré Privé|Table Backstage Console|Combos Bottle Show (All or Nothing Show)
+de|mind. {n} Gäste|Apericena-Box mit reserviertem Tisch (inkl. 1 Drink)|Freitags-Singing-Dinner (Fleischmenü + Club)|Freitags-Singing-Dinner (Fischmenü + Club)|Lounge-VIP-Tisch|Zentraler Seiten-Privé-Tisch|DJ-Console- & Top-Privé-Tisch|Dancefloor-Tisch|Privé-Tisch|Backstage-Console-Tisch|Bottle-Show-Combos (All or Nothing Show)
+pt|mín. {n} pessoas|Apericena Box com mesa reservada (1 bebida incluída)|Jantar Cantado de sexta (menu carne + balada)|Jantar Cantado de sexta (menu peixe + balada)|Mesa Lounge VIP|Mesa Privé Central Lateral|Mesa Cabine DJ & Top Privé|Mesa Pista|Mesa Camarote Privé|Mesa Backstage Cabine|Combos Bottle Show (All or Nothing Show)
+nl|min. {n} gasten|Apericena Box met gereserveerde tafel (incl. 1 drankje)|Vrijdag Singing Dinner (vleesmenu + club)|Vrijdag Singing Dinner (vismenu + club)|Lounge VIP-tafel|Centrale Privé-tafel|DJ- Booth & Top Privé-tafel|Dansvloer VIP-tafel|Privé-tafel|Backstage VIP-tafel|Bottle Show-combo's (All or Nothing Show)
+ru|мин. {n} чел.|Apericena Box с бронированным столом (1 напиток включён)|Пятничный ужин с вокалом (мясное меню + клуб)|Пятничный ужин с вокалом (рыбное меню + клуб)|Стол Lounge VIP|Центральный боковой стол Privé|Стол у DJ-пульта и Top Privé|Стол у танцпола|Стол Privé|Стол Backstage у сцены|Комбо Bottle Show (All or Nothing Show)
+tr|en az {n} kişi|Rezerve masalı Apericena Box (1 içecek dahil)|Cuma Şarkılı Akşam Yemeği (et menüsü + kulüp)|Cuma Şarkılı Akşam Yemeği (balık menüsü + kulüp)|Lounge VIP Masa|Merkez Yan Privé Masa|DJ Kabini ve Top Privé Masa|Pist VIP Masa|Privé Masa|Backstage VIP Masa|Bottle Show Komboları (All or Nothing Show)
+zh|至少 {n} 人|Apericena 餐盒含预留座位（含 1 杯饮品）|周五驻唱晚宴（肉类菜单 + 夜店）|周五驻唱晚宴（海鲜菜单 + 夜店）|Lounge 贵宾卡座|中央侧区 Privé 卡座|DJ 台与顶级 Privé 卡座|舞池卡座|Privé 贵宾卡座|后台 Backstage 卡座|灯光秀酒水套餐（All or Nothing Show）
+ar|الحد الأدنى {n} أشخاص|صندوق أبيريتشينا مع طاولة محجوزة (يشمل مشروباً)|عشاء غنائي يوم الجمعة (قائمة لحوم + النادي)|عشاء غنائي يوم الجمعة (قائمة مأكولات بحرية + النادي)|طاولة لاونج VIP|طاولة بريفيه مركزية جانبية|طاولة منصة الدي جي وتوب بريفيه|طاولة ساحة الرقص|طاولة بريفيه VIP|طاولة باك ستيج خلف الدي جي|باقات استعراض الزجاجات (All or Nothing Show)
+bg|мин. {n} гости|Apericena Box с резервирана маса (вкл. 1 напитка)|Петъчна пееща вечеря (месно меню + клуб)|Петъчна пееща вечеря (рибно меню + клуб)|Маса Lounge VIP|Централна странична маса Privé|Маса до DJ пулта и Top Privé|Маса на дансинга|Маса Privé|Маса Backstage|Комбо пакети Bottle Show (All or Nothing Show)
+hr|min. {n} osoba|Apericena Box s rezerviranim stolom (1 piće uključeno)|Petak večera uz pjevanje (mesni meni + klub)|Petak večera uz pjevanje (riblji meni + klub)|Lounge VIP stol|Središnji bočni Privé stol|DJ pult i Top Privé stol|Stol uz podij|Privé stol|Backstage VIP stol|Bottle Show paketi (All or Nothing Show)
+cs|min. {n} osob|Apericena Box s rezervovaným stolem (1 drink v ceně)|Páteční zpívaná večeře (masové menu + klub)|Páteční zpívaná večeře (rybí menu + klub)|Stůl Lounge VIP|Centrální boční stůl Privé|Stůl u DJ pultu a Top Privé|Stůl u parketu|Stůl Privé|Stůl Backstage|Komba Bottle Show (All or Nothing Show)
+da|min. {n} gæster|Apericena Box med reserveret bord (inkl. 1 drink)|Fredags-syngemiddag (kødmenu + klub)|Fredags-syngemiddag (fiskemenu + klub)|Lounge VIP-bord|Centralt side-Privé-bord|DJ-pult & Top Privé-bord|Dansegulv VIP-bord|Privé-bord|Backstage VIP-bord|Bottle Show-pakker (All or Nothing Show)
+et|min {n} külalist|Apericena Box broneeritud lauaga (1 jook hinnas)|Reedene lauluõhtusöök (lihamenüü + klubi)|Reedene lauluõhtusöök (kalamenüü + klubi)|Lounge VIP-laud|Keskne külgmine Privé-laud|DJ-puldi ja Top Privé laud|Tantsupõranda laud|Privé-laud|Backstage VIP-laud|Bottle Show paketid (All or Nothing Show)
+fi|väh. {n} vierasta|Apericena Box varatulla pöydällä (sis. 1 juoman)|Perjantain lauluillallinen (lihamenu + klubi)|Perjantain lauluillallinen (kalamenu + klubi)|Lounge VIP -pöytä|Keskeinen sivu-Privé-pöytä|DJ-koppi & Top Privé -pöytä|Tanssilattian VIP-pöytä|Privé-pöytä|Backstage VIP -pöytä|Bottle Show -paketit (All or Nothing Show)
+el|τουλάχιστον {n} άτομα|Apericena Box με κρατημένο τραπέζι (1 ποτό)|Παρασκευή Δείπνο με Τραγούδι (μενού κρέατος + κλαμπ)|Παρασκευή Δείπνο με Τραγούδι (μενού ψαριού + κλαμπ)|Τραπέζι Lounge VIP|Κεντρικό Πλαϊνό Τραπέζι Privé|Τραπέζι Κονσόλας DJ & Top Privé|Τραπέζι Πίστας|Τραπέζι Privé|Τραπέζι Backstage|Πακέτα Bottle Show (All or Nothing Show)
+hu|min. {n} fő|Apericena Box foglalt asztallal (1 itallal)|Pénteki énekes vacsora (húsmenü + klub)|Pénteki énekes vacsora (halmenü + klub)|Lounge VIP asztal|Középső oldalsó Privé asztal|DJ-pult és Top Privé asztal|Tánctéri VIP asztal|Privé asztal|Backstage VIP asztal|Bottle Show csomagok (All or Nothing Show)
+ga|ar a laghad {n} aoi|Bosca Apericena le bord in áirithe (1 deoch san áireamh)|Dinnéar Ceoil Aoine (biachlár feola + club)|Dinnéar Ceoil Aoine (biachlár éisc + club)|Bord Lounge VIP|Bord Privé Lárnach Taobh|Bord Consól DJ & Top Privé|Bord Urlár Rince|Bord Privé|Bord Backstage|Pacáistí Bottle Show (All or Nothing Show)
+lv|min. {n} viesi|Apericena Box ar rezervētu galdu (iekļauts 1 dzēriens)|Piektdienas dziedošās vakariņas (gaļas ēdienkarte + klubs)|Piektdienas dziedošās vakariņas (zivju ēdienkarte + klubs)|Lounge VIP galds|Centrālais sānu Privé galds|DJ pults un Top Privé galds|Deju grīdas galds|Privé galds|Backstage VIP galds|Bottle Show komplekti (All or Nothing Show)
+lt|min. {n} svečiai|Apericena Box su rezervuotu staliuku (1 gėrimas įskaičiuotas)|Penktadienio dainuojanti vakarienė (mėsos meniu + klubas)|Penktadienio dainuojanti vakarienė (žuvies meniu + klubas)|Lounge VIP staliukas|Centrinis šoninis Privé staliukas|DJ pulto ir Top Privé staliukas|Šokių aikštelės staliukas|Privé staliukas|Backstage VIP staliukas|Bottle Show rinkiniai (All or Nothing Show)
+mt|min. {n} mistednin|Apericena Box b'mejda riservata (xarba inkluża)|Ikla Kantata tal-Ġimgħa (menu laħam + klabb)|Ikla Kantata tal-Ġimgħa (menu ħut + klabb)|Mejda Lounge VIP|Mejda Privé Ċentrali Laterali|Mejda Console DJ u Top Privé|Mejda Pista|Mejda Privé|Mejda Backstage|Pakketti Bottle Show (All or Nothing Show)
+pl|min. {n} osób|Apericena Box z rezerwowanym stolikiem (1 drink w cenie)|Piątkowa kolacja śpiewana (menu mięsne + klub)|Piątkowa kolacja śpiewana (menu rybne + klub)|Stolik Lounge VIP|Centralny boczny stolik Privé|Stolik DJ Console i Top Privé|Stolik przy parkiecie|Stolik Privé|Stolik Backstage|Pakiety Bottle Show (All or Nothing Show)
+ro|min. {n} persoane|Apericena Box cu masă rezervată (1 băutură inclusă)|Cină Cântată de vineri (meniu carne + club)|Cină Cântată de vineri (meniu pește + club)|Masă Lounge VIP|Masă Privé Centrală Laterală|Masă Pupitru DJ & Top Privé|Masă Ring|Masă Privé|Masă Backstage|Pachete Bottle Show (All or Nothing Show)
+sk|min. {n} osôb|Apericena Box s rezervovaným stolom (1 drink v cene)|Piatková spievaná večera (mäsové menu + klub)|Piatková spievaná večera (rybie menu + klub)|Stôl Lounge VIP|Centrálny bočný stôl Privé|Stôl pri DJ pulte a Top Privé|Stôl pri parkete|Stôl Privé|Stôl Backstage|Balíčky Bottle Show (All or Nothing Show)
+sl|min. {n} gostov|Apericena Box z rezervirano mizo (1 pijača vključena)|Petkova pojoča večerja (mesni meni + klub)|Petkova pojoča večerja (ribji meni + klub)|Miza Lounge VIP|Osrednja stranska miza Privé|Miza ob DJ pultu in Top Privé|Miza ob plesišču|Miza Privé|Miza Backstage|Paketi Bottle Show (All or Nothing Show)
+sv|min. {n} gäster|Apericena Box med reserverat bord (inkl. 1 drink)|Fredagsmiddag med sång (köttmeny + klubb)|Fredagsmiddag med sång (fiskmeny + klubb)|Lounge VIP-bord|Centralt sido-Privé-bord|DJ-bås & Top Privé-bord|Dansgolvsbord|Privé-bord|Backstage VIP-bord|Bottle Show-paket (All or Nothing Show)
+no|min. {n} gjester|Apericena Box med reservert bord (inkl. 1 drink)|Fredagsmiddag med sang (kjøttmeny + klubb)|Fredagsmiddag med sang (fiskemeny + klubb)|Lounge VIP-bord|Sentralt side-Privé-bord|DJ-pult & Top Privé-bord|Dansegulvbord|Privé-bord|Backstage VIP-bord|Bottle Show-pakker (All or Nothing Show)
+is|lágm. {n} gestir|Apericena Box með fráteknu borði (1 drykkur innifalinn)|Föstudagskvöldverður með söng (kjötseðill + klúbbur)|Föstudagskvöldverður með söng (fiskseðill + klúbbur)|Lounge VIP borð|Miðlægt hliðar-Privé borð|DJ-borð & Top Privé borð|Dansgólfsborð|Privé borð|Backstage VIP borð|Bottle Show pakkar (All or Nothing Show)
+uk|мін. {n} гостей|Apericena Box із заброньованим столом (1 напій включено)|П’ятнична співоча вечеря (м’ясне меню + клуб)|П’ятнична співоча вечеря (рибне меню + клуб)|Стіл Lounge VIP|Центральний бічний стіл Privé|Стіл біля DJ-пульта і Top Privé|Стіл біля танцполу|Стіл Privé|Стіл Backstage|Комбо Bottle Show (All or Nothing Show)
+sq|min. {n} persona|Apericena Box me tavolinë të rezervuar (1 pije e përfshirë)|Darkë me këngë të premten (menu mishi + klub)|Darkë me këngë të premten (menu peshku + klub)|Tavolinë Lounge VIP|Tavolinë Privé Qendrore Anësore|Tavolinë Konzola DJ & Top Privé|Tavolinë Pista|Tavolinë Privé|Tavolinë Backstage|Paketa Bottle Show (All or Nothing Show)
+sr|min. {n} osoba|Apericena Box sa rezervisanim stolom (1 piće uključeno)|Petak večera uz pevanje (mesni meni + klub)|Petak večera uz pevanje (riblji meni + klub)|Lounge VIP sto|Centralni bočni Privé sto|DJ pult i Top Privé sto|Sto uz podijum|Privé sto|Backstage VIP sto|Bottle Show paketi (All or Nothing Show)
+bs|min. {n} osoba|Apericena Box s rezervisanim stolom (1 piće uključeno)|Petak večera uz pjevanje (mesni meni + klub)|Petak večera uz pjevanje (riblji meni + klub)|Lounge VIP sto|Centralni bočni Privé sto|DJ pult i Top Privé sto|Sto uz podij|Privé sto|Backstage VIP sto|Bottle Show paketi (All or Nothing Show)
+mk|мин. {n} гости|Apericena Box со резервирана маса (вкл. 1 пијалак)|Петочна распеана вечера (месно мени + клуб)|Петочна распеана вечера (рибно мени + клуб)|Маса Lounge VIP|Централна странична маса Privé|Маса до DJ пулт и Top Privé|Маса на подиум|Маса Privé|Маса Backstage|Комбо пакети Bottle Show (All or Nothing Show)
+`;
+for (const line of ROWS_EXTRA_35.trim().split('\n')) {
+  const f = line.split('|');
+  if (f.length !== 12 || !COPY[f[0]]) throw new Error(`listini BG/BS: riga extra ${f[0]} non valida (${f.length})`);
+  const [lang, minGuests, vitaApericenaBox, qiMeatDinner, qiSeafoodDinner, qiTableLounge, qiTableCentral, qiTableConsole, hypeTablePista, hypeTablePrive, hypeTableBackstage, catCombos] = f;
+  COPY[lang].minGuests = minGuests;
+  COPY[lang].items.vitaApericenaBox = vitaApericenaBox;
+  COPY[lang].items.qiMeatDinner = qiMeatDinner;
+  COPY[lang].items.qiSeafoodDinner = qiSeafoodDinner;
+  COPY[lang].items.qiTableLounge = qiTableLounge;
+  COPY[lang].items.qiTableCentral = qiTableCentral;
+  COPY[lang].items.qiTableConsole = qiTableConsole;
+  COPY[lang].items.hypeTablePista = hypeTablePista;
+  COPY[lang].items.hypeTablePrive = hypeTablePrive;
+  COPY[lang].items.hypeTableBackstage = hypeTableBackstage;
+  COPY[lang].cats.catCombos = catCombos;
+}
 export const BG_BS_LISTINO_LOCALES = Object.keys(COPY);
 
 export function getBgBsListinoCopy35(locale: string): BgBsListinoCopy {
@@ -384,7 +558,11 @@ export function getBgBsListinoCopy35(locale: string): BgBsListinoCopy {
 }
 
 /** Il listino Setai è quello del sabato («Saturday / Winter 2026»): sulle altre serate Setai non si mostra. */
-const LISTINO_ONLY_ON_DAY: Partial<Record<string, string>> = { 'v-setai-bergamo': 'saturday', 'v-zero-club-bergamo': 'friday' };
+const LISTINO_ONLY_ON_DAY: Partial<Record<string, string>> = {
+  'v-setai-bergamo': 'saturday',
+  'v-zero-club-bergamo': 'friday',
+  'v-hype-club-bergamo': 'saturday',
+};
 export function getBgBsListinoForNight(venueId: string, day?: string): BgBsGroup[] | null {
   const only = LISTINO_ONLY_ON_DAY[venueId];
   if (only && (day || '').toLowerCase() !== only) return null;
@@ -416,6 +594,8 @@ export function bgBsDetailLabel(d: BgBsDetail, copy: BgBsListinoCopy): string {
       return copy.noPass;
     case 'perPerson':
       return copy.perPerson;
+    case 'minGuests':
+      return copy.minGuests.replace('{n}', String(d.n));
     case 'availability':
       return copy.availability;
     case 'freeGift':

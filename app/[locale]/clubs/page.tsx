@@ -132,6 +132,8 @@ export default async function ClubsPage({
     'zero-club-bergamo': 'v-zero-club-bergamo',
     'qi-clubbing-brescia': 'v-qi-clubbing-brescia',
     'number-one-brescia': 'v-number-one-brescia',
+    'vita-prive-brescia': 'v-vita-prive-brescia',
+    'hype-club-bergamo': 'v-hype-club-bergamo',
   };
   const clubsDir = getLocalizedDir35('clubs', localeCode);
   const todayDow = new Date().getDay();

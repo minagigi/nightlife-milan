@@ -219,7 +219,7 @@ export default function BergamoBresciaHomeSection({
                   : 'border border-white/15 bg-[#050505] text-[#EAE3D5] hover:border-[#EAE3D5]'
               }`}
             >
-              6 Club (BG & BS)
+              8 Club (BG & BS)
             </button>
             {clubs
               .filter((c) => province === 'ALL' || c.province === province)

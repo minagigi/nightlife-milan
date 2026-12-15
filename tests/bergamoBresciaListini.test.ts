@@ -21,9 +21,9 @@ test('listini BG/BS: copia in tutte le lingue del sito', () => {
   }
 });
 
-test('Capogiro: prezzi dal messaggio del 3/12/2026', () => {
+test('Capogiro: solo cena cantata + serata e tavoli bottiglia (zero ingressi singoli 15/20€)', () => {
   const cap = items('v-capogiro-bergamo');
-  assert.deepEqual(cap.map((i) => [i.key, i.price]), [['dinnerNight', 65], ['man', 20], ['woman', 15], ['tableMin', 390]]);
+  assert.deepEqual(cap.map((i) => [i.key, i.price]), [['dinnerNight', 65], ['tableMin', 390]]);
 });
 
 test('Setai: listino tavoli del sabato, inverno 2026', () => {
@@ -45,7 +45,8 @@ test('Number One: listino bottiglie Winter Season 2026-2027', () => {
 test('programma Capogiro di dicembre e sintesi llms', () => {
   assert.equal(CAPOGIRO_DECEMBER_2026.length, 12);
   assert.equal(CAPOGIRO_DECEMBER_2026.at(-1)?.capogiro, 'Capodanno a Rio');
-  assert.match(bgBsListinoSummary('v-capogiro-bergamo', 'it') || '', /Ingresso uomo con drink €20/);
+  assert.match(bgBsListinoSummary('v-capogiro-bergamo', 'it') || '', /Cena al Feel \+ serata Capogiro €65/);
+  assert.doesNotMatch(bgBsListinoSummary('v-capogiro-bergamo', 'it') || '', /€20|€15/);
   assert.match(bgBsListinoSummary('v-setai-bergamo', 'en') || '', /€70–€1,400/);
 });
 
@@ -68,18 +69,19 @@ test('Setai: listino solo sulle serate del sabato', async () => {
   assert.ok(getBgBsListinoForNight('v-number-one-brescia', undefined));
 });
 
-test('Zero Club: listino del venerdì con liste e Superprivé, tradotto in tutte le lingue', async () => {
+test('Zero Club: solo tavolo Superprivé 150€ (zero liste 10/15€), tradotto in tutte le lingue', async () => {
   const { getBgBsListinoForNight, bgBsGroupLabel, bgBsItemName } = await import('../lib/bergamo-brescia/listini');
   const g = getBgBsListinoForNight('v-zero-club-bergamo', 'friday');
   assert.ok(g);
   assert.equal(getBgBsListinoForNight('v-zero-club-bergamo', 'saturday'), null);
   assert.equal(getBgBsListinoForNight('v-zero-club-bergamo', 'wednesday'), null);
   const prices = g!.flatMap((x) => x.categories.flatMap((c) => c.items.map((i) => i.price)));
-  assert.deepEqual(prices, [15, 10, 150]);
+  assert.deepEqual(prices, [150]);
   for (const l of BG_BS_LISTINO_LOCALES) {
     const c = getBgBsListinoCopy35(l);
     for (const grp of g!) assert.ok(bgBsGroupLabel(grp, c).trim(), `${l}: gruppo ${grp.key} vuoto`);
     for (const it of g![0].categories[0].items) assert.ok(bgBsItemName(it, c).trim(), `${l}: voce ${it.key} vuota`);
   }
-  assert.match(bgBsListinoSummary('v-zero-club-bergamo', 'it') || '', /Ingresso in lista nominale con drink €15/);
+  assert.doesNotMatch(bgBsListinoSummary('v-zero-club-bergamo', 'it') || '', /€15\b|€10\b/);
+  assert.match(bgBsListinoSummary('v-zero-club-bergamo', 'it') || '', /€150/);
 });

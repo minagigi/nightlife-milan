@@ -181,6 +181,8 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   'v-zero-club-bergamo': '/images/neutri/attesa/partner-clubs-zero-club-bergamo.webp',
   'v-qi-clubbing-brescia': '/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp',
   'v-number-one-brescia': '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp',
+  'v-vita-prive-brescia': '/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp',
+  'v-hype-club-bergamo': '/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp',
 
   // Canonical EN/IT slugs & common aliases
   'just-me-milano': '/images/events/cards-4x5/partner-clubs/just-me-milano.webp',
@@ -317,9 +319,13 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   'zero-club-bergamo': '/images/neutri/attesa/partner-clubs-zero-club-bergamo.webp',
   'qi-clubbing-erbusco-brescia': '/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp',
   'number-one-corte-franca-brescia': '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp',
+  'vita-prive-brescia': '/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp',
+  'hype-club-cortenuova-bergamo': '/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp',
 };
 
 const BRAND_STEM_MATCHERS: ReadonlyArray<[string, string]> = [
+  ['vita-prive', '/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp'],
+  ['hype-club', '/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp'],
   ['justme-garda', '/images/events/cards-4x5/partner-clubs/justme-garda-lake.webp'],
   ['just-me', '/images/events/cards-4x5/partner-clubs/just-me-milano.webp'],
   ['justme', '/images/events/cards-4x5/partner-clubs/just-me-milano.webp'],

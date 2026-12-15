@@ -1079,6 +1079,7 @@ export function resolveVenueWeeklyHeroSchedule(
     }
 
     // 1d. Bergamo & Brescia dated & weekly nights on this day
+    let addedBgBsWeeklyForDay = false;
     if (isBgBs && nightUi) {
       for (const s of bgBsNights) {
         const win = computeActiveNightWindowISO(s, new Date());
@@ -1105,11 +1106,12 @@ export function resolveVenueWeeklyHeroSchedule(
           endMs: computeEventEffectiveEndMs({ startISO: win.startISO, endISO: win.endISO }),
         });
         if (s.kind === 'dated') addedDatedForDay = true;
+        else addedBgBsWeeklyForDay = true;
       }
     }
 
     // 2. Recurring weekly formats on `dow` (fills any open night not already replaced by a dated override)
-    if (!addedDatedForDay) {
+    if (!addedDatedForDay && !addedBgBsWeeklyForDay) {
       const dayWeeklies = matchedWeekly.filter((w) => w.dayOfWeek === dow);
       for (const w of dayWeeklies) {
         const startHour = w.pricing.aperitif ? '19:30' : '23:00';

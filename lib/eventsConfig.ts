@@ -1325,7 +1325,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Every Friday at Capogiro Joyclub (Via Trento 14, Curno BG): 21:00 Singing Dinner Party, 23:30 live karaoke Voice Bar, and Main Room clubbing for a polished 25+ adult crowd.',
       it: 'Ogni venerdì al Capogiro Joyclub (Via Trento 14, Curno BG): Cena Party cantata dalle 21:00, Voice Bar karaoke dal vivo dalle 23:30 e Main Room per un pubblico adulto 25+ e over 30.'
     },
-    pricing: { aperitif: 'Feel dinner + Capogiro night €65 per person', club: 'Men €20 · Women €15 (drink included)', tables: 'From €390 minimum spend (1 complimentary extra per bottle)' },
+    pricing: { aperitif: 'Feel dinner + Capogiro night €65 per person', club: 'Dinner Party & VIP Tables via WhatsApp', tables: 'From €390 minimum spend (1 complimentary extra per bottle)' },
     dressCode: { en: 'Adult Smart Elegant (25+).', it: 'Adult Smart Elegant (25+).' },
     faqs: defaultFaqs('Capogiro Joyclub Bergamo', 'Via Trento 14, Curno (BG)', '25+', 'Adult Smart Elegant', 'Dinner Show, Voice Bar and House/Revival'),
     image: '/images/events/cards-4x5/weekly-posters/capogiro-bergamo-friday.webp',
@@ -1345,7 +1345,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Saturday night at Capogiro Joyclub Curno (Bergamo): 21:00 Singing Dinner Show, live karaoke Voice Bar, and Main Room House & Commercial party tailored to 25+ guests.',
       it: 'Il sabato sera al Capogiro Joyclub di Curno (Bergamo): Cena Spettacolo cantata dalle 21:00, Voice Bar live karaoke e Main Room House e Commerciale per ospiti 25+.'
     },
-    pricing: { aperitif: 'Feel dinner + Capogiro night €65 per person', club: 'Men €20 · Women €15 (drink included)', tables: 'From €390 minimum spend (1 complimentary extra per bottle)' },
+    pricing: { aperitif: 'Feel dinner + Capogiro night €65 per person', club: 'Dinner Party & VIP Tables via WhatsApp', tables: 'From €390 minimum spend (1 complimentary extra per bottle)' },
     dressCode: { en: 'Adult Smart Elegant (25+).', it: 'Adult Smart Elegant (25+).' },
     faqs: defaultFaqs('Capogiro Joyclub Bergamo', 'Via Trento 14, Curno (BG)', '25+', 'Adult Smart Elegant', 'Singing Dinner, Voice Bar and Club'),
     image: '/images/events/weekly-posters/capogiro-bergamo-saturday.webp',
@@ -1445,7 +1445,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Premiere Friday at Zero Club Bergamo (Via Evaristo Baschenis 9): dual-room electronic Tech-House and Hip-Hop/Urban in central Bergamo.',
       it: 'Premiere Friday allo Zero Club di Bergamo Centro (Via Evaristo Baschenis 9): doppia sala Tech-House e Hip-Hop/Urban.'
     },
-    pricing: { club: 'Guest list €15 incl. 1 drink · University list €10 incl. 1 drink', tables: 'Superprivé tables from €150 incl. 5 entries' },
+    pricing: { club: 'Superprivé & VIP Tables via WhatsApp', tables: 'Superprivé tables from €150 incl. 5 entries' },
     dressCode: { en: 'Smart Urban Clubwear (Club Card + ID).', it: 'Smart Urban Clubwear (Tessera Club + Documento).' },
     faqs: defaultFaqs('Zero Club Bergamo', 'Via Evaristo Baschenis 9, Bergamo', '18+ / 20+', 'Smart Urban Clubwear', 'Tech-House and Hip-Hop/Urban'),
     image: '/images/events/cards-4x5/weekly-posters/zero-club-bergamo-friday.webp',
@@ -1485,7 +1485,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Every Friday at Qi Clubbing in Erbusco (Via dell’Industria 83, 2 min from A4 Rovato exit): 21:00 Gourmet Dinner Show and 23:30 Luxury Club.',
       it: 'Ogni venerdì da Qi Clubbing a Erbusco (Via dell’Industria 83, a 2 min dal casello A4 Rovato): Dinner Show dalle 21:00 e Luxury Club dalle 23:30.'
     },
-    pricing: { aperitif: 'Dinner Show upon request', club: 'Upon request via WhatsApp', tables: 'Luxury Privé upon request via WhatsApp' },
+    pricing: { aperitif: 'Singing Dinner €40 Meat · €45 Seafood (incl. club)', club: 'Dinner Show & VIP Tables via WhatsApp', tables: 'Pista €300 · Privé €400 · Console €1,000 (10 passes)' },
     dressCode: { en: 'Strictly Elegant (21+).', it: 'Elegante Curato (21+).' },
     faqs: defaultFaqs('Qi Clubbing Franciacorta', 'Via dell’Industria 83, Erbusco (BS)', '21+', 'Strictly Elegant', 'Dinner Show, House and Commercial'),
     image: '/images/events/cards-4x5/weekly-posters/qi-clubbing-brescia-friday.webp',
@@ -1505,7 +1505,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Flagship Saturday night at Qi Clubbing Erbusco (Franciacorta, BS): 21:00 seated Dinner Show paired with Franciacorta wines and 23:30 House & Tech-House Privé.',
       it: 'Il sabato sera simbolo della Franciacorta da Qi Clubbing Erbusco (BS): Dinner Show servito dalle 21:00 e Luxury Privé House & Tech-House dalle 23:30.'
     },
-    pricing: { aperitif: 'Dinner Show upon request', club: 'Upon request via WhatsApp', tables: 'Luxury Privé upon request via WhatsApp' },
+    pricing: { aperitif: 'Dinner Show upon request via WhatsApp', club: 'Dinner Show & VIP Tables via WhatsApp', tables: 'Pista €300 · Privé €400 · Console €1,000 (10 passes)' },
     dressCode: { en: 'Strictly Elegant (21+ / 25+).', it: 'Elegante Curato (21+ / 25+).' },
     faqs: defaultFaqs('Qi Clubbing Franciacorta', 'Via dell’Industria 83, Erbusco (BS)', '21+ / 25+', 'Strictly Elegant', 'Dinner Show, House and Tech-House'),
     image: '/images/events/cards-4x5/weekly-posters/qi-clubbing-brescia-saturday.webp',
@@ -1529,6 +1529,66 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     dressCode: { en: 'Smart Club Casual (original physical ID mandatory).', it: 'Smart Club Casual (documento fisico originale obbligatorio).' },
     faqs: defaultFaqs('Number One Franciacorta', 'Via Provinciale 1/B, Corte Franca (BS)', '18+', 'Smart Club Casual', 'EDM, Commercial, Tech-House and Urban'),
     image: '/images/events/cards-4x5/weekly-posters/number-one-brescia-saturday.webp',
+    priority: 68
+  },
+  {
+    id: 'bgbs-vita-prive-friday',
+    clubSlug: 'vita-prive-brescia',
+    clubName: 'VITA Privé & VITA Mood & Food Brescia',
+    day: 'friday',
+    dayOfWeek: 5,
+    eventSlug: 'friday-apericena-dinner-boutique-prive',
+    name: 'Friday Apericena Box, Singing Dinner & VITA Privé Boutique Club',
+    genres: ['Dinner Show', 'House', 'Commercial'],
+    target: '23+ / 25+, Piazzale Arnaldo & Downtown Brescia Crowd',
+    description: {
+      en: 'Every Friday at VITA Mood & Food and VITA Privé (Piazzale Arnaldo 18 / 21, Brescia): €22 Apericena Box with drink and food platter, Singing Dinner Show, and late-night VITA Privé boutique clubbing.',
+      it: 'Ogni venerdì da VITA Mood & Food e VITA Privé (Piazzale Arnaldo 18 / 21, Brescia): Apericena Box a 22 € con drink e tagliere degustazione, Cena Cantata e boutique club VITA Privé.'
+    },
+    pricing: { aperitif: 'Apericena Box €22 (drink + food platter)', club: 'Dinner Show & VIP Tables via WhatsApp', tables: 'VITA Privé Boutique Tables via WhatsApp' },
+    dressCode: { en: 'Smart Elegant Piazzale Arnaldo (23+).', it: 'Smart Elegant Piazzale Arnaldo (23+).' },
+    faqs: defaultFaqs('VITA Privé & VITA Mood & Food Brescia', 'Piazzale Arnaldo 21 / 18, Brescia (BS)', '23+', 'Smart Elegant', 'Dinner Show, House and Commercial'),
+    image: '/images/events/cards-4x5/weekly-posters/bgbs-vita-prive-friday.webp',
+    priority: 68
+  },
+  {
+    id: 'bgbs-vita-prive-saturday',
+    clubSlug: 'vita-prive-brescia',
+    clubName: 'VITA Privé & VITA Mood & Food Brescia',
+    day: 'saturday',
+    dayOfWeek: 6,
+    eventSlug: 'saturday-luxury-dinner-vita-prive-club',
+    name: 'Saturday Apericena, Singing Dinner & VITA Privé Luxury Club',
+    genres: ['Dinner Show', 'House', 'Tech-House'],
+    target: '23+ / 25+, Brescia Center & Franciacorta VIP Crowd',
+    description: {
+      en: 'Flagship Saturday in Piazzale Arnaldo (Brescia) across VITA Mood & Food (no. 18) and VITA Privé (no. 21): €22 Apericena Box, Singing Dinner, and VIP bottle tables until late.',
+      it: 'Il sabato sera in Piazzale Arnaldo a Brescia tra VITA Mood & Food (civico 18) e VITA Privé (civico 21): Apericena Box a 22 €, Cena Cantata e Tavoli VIP Privé fino a tarda notte.'
+    },
+    pricing: { aperitif: 'Apericena Box €22 · Singing Dinner via WhatsApp', club: 'Dinner Show & VIP Tables via WhatsApp', tables: 'VITA Privé Boutique Tables via WhatsApp' },
+    dressCode: { en: 'Strictly Smart Elegant (23+).', it: 'Elegante Curato (23+).' },
+    faqs: defaultFaqs('VITA Privé & VITA Mood & Food Brescia', 'Piazzale Arnaldo 21 / 18, Brescia (BS)', '23+', 'Strictly Smart Elegant', 'Dinner Show, House and Tech-House'),
+    image: '/images/events/cards-4x5/weekly-posters/bgbs-vita-prive-saturday.webp',
+    priority: 68
+  },
+  {
+    id: 'bgbs-hype-club-saturday',
+    clubSlug: 'hype-club-bergamo',
+    clubName: 'Hype Club Cortenuova',
+    day: 'saturday',
+    dayOfWeek: 6,
+    eventSlug: 'saturday-vip-arena-cortenuova',
+    name: 'Saturday Hype Club Arena · Pista, Privé & Backstage VIP Tables',
+    genres: ['Urban', 'Reggaeton', 'Commercial', 'Tech-House'],
+    target: '20+, Bergamo Bassa, Brescia West & A4 Romano Crowd',
+    description: {
+      en: 'Every Saturday at Hype Club Cortenuova (Via Giosuè Carducci 2, BG): VIP-table club arena with Pista (€30/pax), Privé (€40/pax), and Backstage (€50/pax) bottle tables from minimum 5 guests plus €1,000 Triplete & Hustler bottle combos.',
+      it: 'Ogni sabato all’Hype Club di Cortenuova (Via Giosuè Carducci 2, BG): arena club dedicata ai Tavoli VIP con Pista (30 €/pax), Privé (40 €/pax) e Backstage (50 €/pax) minimo 5 persone e combo bottiglie Triplete e Hustler da 1.000 €.'
+    },
+    pricing: { club: 'VIP Tables Only (min. 5 guests)', tables: 'Pista €30/pax · Privé €40/pax · Backstage €50/pax (min. 5 pax) · Combos €1,000' },
+    dressCode: { en: 'Smart Club Chic.', it: 'Smart Club Chic.' },
+    faqs: defaultFaqs('Hype Club Cortenuova', 'Via Giosuè Carducci 2, Cortenuova (BG)', '20+', 'Smart Club Chic', 'Urban, Reggaeton, Commercial and Tech-House'),
+    image: '/images/events/cards-4x5/weekly-posters/bgbs-hype-club-saturday.webp',
     priority: 68
   },
 

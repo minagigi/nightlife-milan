@@ -204,6 +204,14 @@ const venueTitles: Record<string, { en: string; it: string }> = {
     en: 'Number One Corte Franca (Brescia) | Multi-Room Megaclub, Student Xmas, NYE 2027 & VIP Tables',
     it: 'Number One Corte Franca (Brescia) | Megaclub Multisala, Serate, Capodanno 2027 & Tavoli VIP',
   },
+  'v-vita-prive-brescia': {
+    en: 'VITA Privé & VITA Brescia (Piazzale Arnaldo) | Luxury Singing Dinner Show, NYE 2027 & VIP Tables',
+    it: 'VITA Privé & VITA Brescia (Piazzale Arnaldo) | Cena Cantata, Supperclub, Capodanno 2027 & Tavoli VIP',
+  },
+  'v-hype-club-bergamo': {
+    en: 'Hype Club Cortenuova (Bergamo) | Urban & House Nights, VIP Bottle Tables, Combos & NYE 2027',
+    it: 'Hype Club Cortenuova (Bergamo) | Serate Urban & House, Tavoli VIP, Combo Bottiglie & Capodanno 2027',
+  },
 };
 
 const venueKeywords: Record<string, { en: string[]; it: string[] }> = {
@@ -326,6 +334,14 @@ const venueKeywords: Record<string, { en: string[]; it: string[] }> = {
   'v-number-one-brescia': {
     en: ['number one brescia', 'number one corte franca', 'number one franciacorta megaclub', 'the end student xmas party number one', 'number one nye 2027'],
     it: ['number one brescia', 'discoteca number one corte franca', 'number one franciacorta tavoli vip', 'student xmas party number one 22 dicembre', 'capodanno number one brescia 2027'],
+  },
+  'v-vita-prive-brescia': {
+    en: ['vita prive brescia', 'vita mood food brescia', 'piazzale arnaldo dinner show brescia', 'vita prive nye 2027', 'supperclub brescia vip tables'],
+    it: ['vita prive brescia', 'vita mood food brescia', 'cena cantata piazzale arnaldo brescia', 'capodanno vita prive brescia 2027', 'tavoli vip vita brescia'],
+  },
+  'v-hype-club-bergamo': {
+    en: ['hype club bergamo', 'hype club cortenuova', 'hype club vip table prices', 'triplete azul hype club', 'capodanno hype club cortenuova 2027'],
+    it: ['hype club bergamo', 'hype club cortenuova via carducci 2', 'prezzi tavoli hype club bergamo', 'discoteca cortenuova bassa bergamasca', 'capodanno hype club bergamo 2027'],
   },
 };
 

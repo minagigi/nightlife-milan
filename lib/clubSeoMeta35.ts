@@ -516,6 +516,8 @@ export const OFFICIAL_SERP_NAME_BY_ID: Readonly<Record<string, string>> = {
   'v-zero-club-bergamo': 'Zero Club Bergamo',
   'v-qi-clubbing-brescia': 'Qi Clubbing Brescia',
   'v-number-one-brescia': 'Number One Brescia',
+  'v-vita-prive-brescia': 'VITA Privé Brescia',
+  'v-hype-club-bergamo': 'Hype Club Bergamo',
 };
 
 /** Confirmed minimum VIP table spend (EUR) strictly for managed/verified venues in clubContent */
@@ -1127,6 +1129,14 @@ export const FLAGSHIP_TITLES_EN_IT: Readonly<Record<string, { en: string; it: st
   'v-number-one-brescia': {
     en: 'Number One Corte Franca (Brescia): Megaclub, NYE & VIP Tables',
     it: 'Number One Corte Franca (Brescia): Megaclub, Serate e Tavoli',
+  },
+  'v-vita-prive-brescia': {
+    en: 'VITA Privé Brescia (Piazzale Arnaldo): Dinner Show, NYE & VIP',
+    it: 'VITA Privé Brescia (Piazzale Arnaldo): Cena Cantata e Tavoli',
+  },
+  'v-hype-club-bergamo': {
+    en: 'Hype Club Cortenuova (Bergamo): VIP Tables, Combos & Nights',
+    it: 'Hype Club Cortenuova (Bergamo): Tavoli VIP, Combo e Serate',
   },
 };
 

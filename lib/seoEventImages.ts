@@ -470,8 +470,11 @@ export function inferTargetAndOutfit(params: {
   if (s.includes('capogiro')) {
     return { target: 'over30_adults', outfit: 'sequins_evening' };
   }
-  if (s.includes('qi-clubbing') || s.includes('qiclubbing') || s.includes('qi clubbing')) {
+  if (s.includes('qi-clubbing') || s.includes('qiclubbing') || s.includes('qi clubbing') || s.includes('vita-prive') || s.includes('vitaprive') || s.includes('vita prive')) {
     return { target: 'couples_vip', outfit: 'haute_couture' };
+  }
+  if (s.includes('hype-club') || s.includes('hypeclub') || s.includes('hype club') || s.includes('cortenuova')) {
+    return { target: 'young_clubbers', outfit: 'urban_reggaeton' };
   }
   if ((s.includes('setai') && !s.includes('bobadilla')) || s.includes('tiky')) {
     return { target: 'fashion_international', outfit: 'sequins_evening' };
@@ -540,6 +543,8 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'zeroclub': ['zeroclub-01', 'zeroclub-02', 'zeroclub-03', 'zeroclub-04'],
   'qiclubbing': ['qiclubbing-01', 'qiclubbing-02', 'qiclubbing-03', 'qiclubbing-04'],
   'numberone': ['numberone-01', 'numberone-02', 'numberone-03', 'numberone-04'],
+  'vitaprive': ['vitaprive-01', 'vitaprive-02', 'vitaprive-03', 'vitaprive-04'],
+  'hypeclub': ['hypeclub-01', 'hypeclub-02', 'hypeclub-03', 'hypeclub-04'],
   'justme': ['just-me-milano-torre-branca-01', 'just-me-milano-cena-01', 'just-me-milano-prive-01', 'just-me-milano-party-01'],
   'justme-nye': ['capodanno-justme-gatsby-01', 'capodanno-justme-gatsby-02', 'capodanno-justme-gatsby-03', 'capodanno-justme-gatsby-04'],
   'justme-garda': ['justme-garda-01', 'justme-garda-02', 'justme-garda-03', 'justme-garda-04'],
@@ -635,7 +640,6 @@ const VENUE_MASTER_KEYS: Record<string, [string, string, string, string]> = {
   'masada': ['masada-1', 'masada-2', 'masada-3', 'masada-4'],
   'tocqueville': ['tocqueville-13', 'tocqueville-13-02', 'tocqueville-13-03', 'tocqueville-13-04'],
   'spirit-de-milan': ['spirit-de-milan', 'spirit-de-milan-02', 'spirit-de-milan-03', 'spirit-de-milan-04'],
-  'blue-note': ['blue-note-milano', 'blue-note-milano-02', 'blue-note-milano-03', 'blue-note-milano-04'],
   'super-club': ['super-club-milano-01', 'super-club-milano-02', 'super-club-milano-03', 'super-club-milano-04'],
   // CAPODANNOAMILANO_2027_VMKEYS_START
   'noir-lissone': ['noir-lissone-01', 'noir-lissone-02', 'noir-lissone-03', 'noir-lissone-04'],
@@ -748,6 +752,8 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('zero-club') || s.includes('zeroclub') || s.includes('zero club')) return VENUE_MASTER_KEYS['zeroclub'];
   if (s.includes('qi-clubbing') || s.includes('qiclubbing') || s.includes('qi clubbing')) return VENUE_MASTER_KEYS['qiclubbing'];
   if ((s.includes('number-one') || s.includes('numberone') || s.includes('number one')) && !s.includes('fenaroli')) return VENUE_MASTER_KEYS['numberone'];
+  if (s.includes('vita-prive') || s.includes('vitaprive') || s.includes('vita prive')) return VENUE_MASTER_KEYS['vitaprive'];
+  if (s.includes('hype-club') || s.includes('hypeclub') || s.includes('hype club') || s.includes('cortenuova')) return VENUE_MASTER_KEYS['hypeclub'];
   if (s.includes('aprica') || s.includes('world-winter-week')) return VENUE_MASTER_KEYS['aprica'];
   if (s.includes('garda-lake') || s.includes('desenzano') || s.includes('justme-garda')) return VENUE_MASTER_KEYS['justme-garda'];
   if (
@@ -822,7 +828,6 @@ export function selectMasterAssetKeys(slug: string, venueName = '', categorySlug
   if (s.includes('tocqueville')) return VENUE_MASTER_KEYS['tocqueville'];
   if (s.includes('bobino')) return VENUE_MASTER_KEYS['bobino'];
   if (s.includes('spirit-de-milan')) return VENUE_MASTER_KEYS['spirit-de-milan'];
-  if (s.includes('blue-note')) return VENUE_MASTER_KEYS['blue-note'];
   if (s.includes('terme') || s.includes('aquaria') || s.includes('spa')) return VENUE_MASTER_KEYS['terme'];
   if (s.includes('baita') || s.includes('motoslitta') || s.includes('livigno') || s.includes('fiaccolata')) return VENUE_MASTER_KEYS['baita'];
   if (s.includes('tram') || s.includes('atmosfera') || s.includes('battello')) return VENUE_MASTER_KEYS['tram'];
@@ -1217,6 +1222,13 @@ function buildSeoEventUxPack(params: {
         hay.includes('zero club') ||
         hay.includes('qi-clubbing') ||
         hay.includes('qi clubbing') ||
+        hay.includes('vita-prive') ||
+        hay.includes('vita prive') ||
+        hay.includes('hype-club') ||
+        hay.includes('hype club') ||
+        hay.includes('cortenuova') ||
+        hay.includes('bolgia') ||
+        hay.includes('bobadilla') ||
         hay.includes('movie-club') ||
         hay.includes('movie club') ||
         hay.includes('noir') ||
