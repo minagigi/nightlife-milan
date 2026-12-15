@@ -16,8 +16,8 @@ const COPY = {
     role: 'Il Digital Concierge di Nightlife Milan',
     phone: 'Il tuo numero WhatsApp',
     phoneHint: 'Ti inviamo su WhatsApp le informazioni complete che ci richiedi in chiamata.',
-    name: 'Nome e cognome',
-    badName: 'Scrivi nome e cognome.',
+    name: 'Il tuo nome',
+    badName: 'Scrivi il tuo nome.',
     badPhone: 'Scrivi il numero completo, con il prefisso: ad esempio +39 333 123 4567.',
     ringing: 'Sta squillando',
     allow: 'Consenti il microfono per parlare',
@@ -43,8 +43,8 @@ const COPY = {
     role: 'The Nightlife Milan Digital Concierge',
     phone: 'Your WhatsApp number',
     phoneHint: 'We’ll send you on WhatsApp all the details you ask for during the call.',
-    name: 'First and last name',
-    badName: 'Enter your first and last name.',
+    name: 'Your first name',
+    badName: 'Enter your first name.',
     badPhone: 'Enter the full number with the country code, for example +44 7700 900123.',
     ringing: 'Ringing',
     allow: 'Allow the microphone to talk',
@@ -165,7 +165,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
 
   const start = useCallback(async () => {
     const digits = phone.replace(/\D/g, '').replace(/^00/, '');
-    const badName = fullName.trim().split(/\s+/).length < 2;
+    const badName = fullName.trim().length < 2;
     const badPhone = digits.length < 8 || digits.length > 15;
     setNameError(badName);
     setPhoneError(badPhone);
@@ -256,6 +256,19 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
             return sent?.ok
               ? 'Messaggio WhatsApp in partenza: arriva al cliente entro un paio di minuti.'
               : 'Messaggio non partito: non dire al cliente che è arrivato.';
+          },
+          salva_cognome: async ({ cognome }: { cognome?: string }) => {
+            const res = await fetch('/api/voice/identify', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ token: waToken.current, surname: cognome }),
+            }).catch(() => null);
+            if (!res?.ok) return 'Cognome non salvato: chiedilo di nuovo, scandito.';
+            const data = (await res.json()) as { token: string; memory: string };
+            waToken.current = data.token;
+            return data.memory
+              ? `Cognome salvato. Chiamate precedenti di questo cliente:\n${data.memory}`
+              : 'Cognome salvato. Nessuna chiamata precedente: è la prima volta, non parlare di chiamate passate.';
           },
           avvisa_team: async ({ richiesta }: { richiesta?: string }) => {
             const sent = await fetch('/api/voice/whatsapp', {
@@ -384,7 +397,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
         <input
           id="voice-name"
           type="text"
-          autoComplete="name"
+          autoComplete="given-name"
           required
           value={fullName}
           aria-invalid={nameError}

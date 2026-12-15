@@ -33,6 +33,9 @@ export function voiceCallLang(locale: string): string {
   return GREETING[locale] ? locale : 'en';
 }
 
-export function voiceGreeting(lang: string): string {
-  return GREETING[voiceCallLang(lang)];
+/** «Ciao Marco, sono Luis…»: il nome va subito dopo il primo saluto. */
+export function voiceGreeting(lang: string, firstName = ''): string {
+  const text = GREETING[voiceCallLang(lang)];
+  const name = firstName.replace(/[^\p{L}'-]/gu, '').slice(0, 30);
+  return name ? text.replace(/^([^,，،]+)([,，،])/u, `$1 ${name}$2`) : text;
 }

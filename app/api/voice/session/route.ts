@@ -6,7 +6,6 @@ import { VOICE_AGENT_ID } from '@/lib/voice/config';
 import { buildVoiceNyeCatalog } from '@/lib/voice/nyeCatalog';
 import { voiceCallLang, voiceGreeting } from '@/lib/voice/callLang';
 import { makeVoiceWaToken } from '@/lib/voice/whatsappToken';
-import { readVoiceMemory } from '@/lib/voice/crmMemory';
 import {
   enqueueWhatsappOutboxItem,
   isBlockedWhatsappRecipient,
@@ -53,7 +52,7 @@ export async function POST(request: Request) {
   } catch {
     return reply({ code: 'BAD_REQUEST' }, 400);
   }
-  if (fullName.split(' ').length < 2 || isBlockedWhatsappRecipient(digits)) return reply({ code: 'BAD_PHONE' }, 400);
+  if (fullName.length < 2 || isBlockedWhatsappRecipient(digits)) return reply({ code: 'BAD_PHONE' }, 400);
   if (!perPhone.take(digits)) return reply({ code: 'VOICE_LIMIT' }, 429);
   const lang: 'it' | 'en' = callLang === 'it' ? 'it' : 'en';
 
@@ -85,14 +84,13 @@ export async function POST(request: Request) {
       url,
       cards,
       lang: callLang,
-      greeting: voiceGreeting(callLang),
+      greeting: voiceGreeting(callLang, fullName.split(' ')[0]),
       token: makeVoiceWaToken(digits, callLang, fullName),
       vars: {
         oggi: today,
         listino: text,
         whatsapp: welcome.ok ? 'sì' : 'no',
         nome: fullName,
-        memoria: (await readVoiceMemory(digits, fullName).catch(() => '')) || '(nessuna)',
       },
     });
   } catch (error) {
