@@ -3,6 +3,8 @@ import { Building2, CheckCircle2, Clock } from 'lucide-react';
 import { buildTabHref, type CrmVistaTab } from '@/lib/crmNav';
 import type { VenuePayoutBreakdownRow, VenuePayoutSummary } from '@/lib/crmVenuePayout';
 import { formatEurFromCents } from '@/lib/single-pass/catalog';
+import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
+import { addVenuePartialPaymentAction, removeVenuePartialPaymentAction } from '@/app/[locale]/crm/customer/actions';
 
 export default function CrmVenuePayoutPanel({
   summary,
@@ -13,6 +15,9 @@ export default function CrmVenuePayoutPanel({
   venueFilter,
   query,
   ord,
+  locale = 'it',
+  customerIdByOrderId = {},
+  back = '',
 }: {
   summary: VenuePayoutSummary;
   crmPath: string;
@@ -22,6 +27,10 @@ export default function CrmVenuePayoutPanel({
   venueFilter: string;
   query: string;
   ord: string;
+  /** Per i moduli dei pagamenti parziali al locale. */
+  locale?: string;
+  customerIdByOrderId?: Record<string, string>;
+  back?: string;
 }) {
   const hrefForSub = (sub: string) =>
     buildTabHref(crmPath, {
@@ -243,8 +252,11 @@ export default function CrmVenuePayoutPanel({
                 <span className="font-mono text-xs text-white/70">
                   {row.totalOrdersCount} {row.totalOrdersCount === 1 ? 'ordine' : 'ordini'} · quota locale{' '}
                   {formatEurFromCents(row.totalCents, 'it')}
+                  {row.paidCents > 0 && (
+                    <span className="text-emerald-300"> · pagato {formatEurFromCents(row.paidCents, 'it')}</span>
+                  )}
                   {row.toPayCents > 0 && (
-                    <span className="text-amber-200"> · da pagare {formatEurFromCents(row.toPayCents, 'it')}</span>
+                    <span className="text-amber-200"> · rimanente {formatEurFromCents(row.toPayCents, 'it')}</span>
                   )}
                 </span>
               </summary>
@@ -259,7 +271,9 @@ export default function CrmVenuePayoutPanel({
                       <th className="p-2 font-semibold">Serata</th>
                       <th className="p-2 text-right font-semibold">Incassato</th>
                       <th className="p-2 text-right font-semibold">Quota locale</th>
-                      <th className="p-2 font-semibold">Stato locale</th>
+                      <th className="p-2 text-right font-semibold">Pagato al locale</th>
+                      <th className="p-2 text-right font-semibold">Rimanente</th>
+                      <th className="p-2 font-semibold">Pagamento parziale</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-white/10">
@@ -276,11 +290,76 @@ export default function CrmVenuePayoutPanel({
                         <td className="p-2 whitespace-nowrap">{fmtDate(o.eventDate)}</td>
                         <td className="p-2 text-right font-mono">{formatEurFromCents(o.orderTotalCents, 'it')}</td>
                         <td className="p-2 text-right font-mono font-semibold">{formatEurFromCents(o.venueCents, 'it')}</td>
-                        <td className="p-2">
-                          {o.status === 'to_pay' ? (
-                            <span className="text-amber-200">Da pagare</span>
+                        <td className="p-2 text-right font-mono text-emerald-300">{formatEurFromCents(o.paidSoFarCents, 'it')}</td>
+                        <td className="p-2 text-right font-mono">
+                          {o.remainingCents > 0 ? (
+                            <span className="font-semibold text-amber-200">{formatEurFromCents(o.remainingCents, 'it')}</span>
                           ) : (
-                            <span className="text-emerald-300">Pagato</span>
+                            <span className="text-emerald-300">Saldato</span>
+                          )}
+                        </td>
+                        <td className="p-2 align-top">
+                          {o.partialPayments.length > 0 && (
+                            <ul className="mb-1.5 space-y-1" data-partial-payments={o.orderId}>
+                              {o.partialPayments.map((pp) => (
+                                <li key={pp.id} className="flex flex-wrap items-center gap-1.5 text-white/80">
+                                  <span className="font-mono">{formatEurFromCents(pp.amountCents, 'it')}</span>
+                                  <span className="text-white/55">{fmtDate(pp.paidAt)}</span>
+                                  {pp.note && <span className="text-white/55">· {pp.note}</span>}
+                                  <form action={removeVenuePartialPaymentAction}>
+                                    <input type="hidden" name="customerId" value={customerIdByOrderId[o.orderId] || ''} />
+                                    <input type="hidden" name="locale" value={locale} />
+                                    <input type="hidden" name="orderId" value={o.orderId} />
+                                    <input type="hidden" name="paymentId" value={pp.id} />
+                                    <input type="hidden" name="originView" value="paid_table" />
+                                    <input type="hidden" name="back" value={back} />
+                                    <CrmSubmitButton className="min-h-[28px] border border-white/25 px-1.5 text-[10px] text-white/70 hover:bg-white/10">
+                                      Togli
+                                    </CrmSubmitButton>
+                                  </form>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                          {o.remainingCents > 0 && customerIdByOrderId[o.orderId] && (
+                            <form action={addVenuePartialPaymentAction} className="flex flex-wrap items-end gap-1.5" data-partial-form={o.orderId}>
+                              <input type="hidden" name="customerId" value={customerIdByOrderId[o.orderId]} />
+                              <input type="hidden" name="locale" value={locale} />
+                              <input type="hidden" name="orderId" value={o.orderId} />
+                              <input type="hidden" name="originView" value="paid_table" />
+                              <input type="hidden" name="back" value={back} />
+                              <label className="text-[10px] text-white/60">
+                                Importo €
+                                <input
+                                  name="amount"
+                                  inputMode="decimal"
+                                  required
+                                  placeholder="500"
+                                  aria-label={`Importo pagato al locale per ${o.orderId}`}
+                                  className="mt-0.5 block h-9 w-20 border border-white/20 bg-[#17191c] px-2 text-xs text-white"
+                                />
+                              </label>
+                              <label className="text-[10px] text-white/60">
+                                Data
+                                <input
+                                  type="date"
+                                  name="paidAt"
+                                  className="mt-0.5 block h-9 w-32 border border-white/20 bg-[#17191c] px-2 text-xs text-white"
+                                />
+                              </label>
+                              <label className="text-[10px] text-white/60">
+                                Nota
+                                <input
+                                  name="note"
+                                  maxLength={200}
+                                  placeholder="bonifico, contanti…"
+                                  className="mt-0.5 block h-9 w-28 border border-white/20 bg-[#17191c] px-2 text-xs text-white"
+                                />
+                              </label>
+                              <CrmSubmitButton className="h-9 bg-[#E8C068] px-2.5 text-[11px] font-semibold text-[#050505] hover:bg-[#f0cf85]">
+                                Registra
+                              </CrmSubmitButton>
+                            </form>
                           )}
                         </td>
                       </tr>

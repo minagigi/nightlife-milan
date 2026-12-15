@@ -229,6 +229,16 @@ export type OrderFulfillmentSupplier =
 /** Stato del saldo economico di Nightlife Milan verso il locale per un ordine incassato. */
 export type VenuePayoutStatus = 'to_pay' | 'paid' | 'not_applicable';
 
+export type VenuePartialPayment = {
+  id: string;
+  /** Importo versato al locale, centesimi EUR. */
+  amountCents: number;
+  /** Data ISO del versamento. */
+  paidAt: string;
+  note?: string;
+  createdAt: string;
+};
+
 export type OrderFulfillmentDetails = {
   status: OrderFulfillmentStatus;
   workMode?: OrderFulfillmentWorkMode;
@@ -243,6 +253,8 @@ export type OrderFulfillmentDetails = {
   venuePaidAt?: string | null;
   /** Riferimento del pagamento al locale (es. bonifico, Xceed, saldo serata). */
   venuePayoutNote?: string;
+  /** Pagamenti parziali (acconti) fatti dall'operatore al locale, 16 dic 2026. */
+  venuePartialPayments?: VenuePartialPayment[];
   purchasedAt?: string | null;
   sentToCustomerAt?: string | null;
   confirmedDoneAt?: string | null;

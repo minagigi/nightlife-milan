@@ -23,6 +23,8 @@ import {
   setCustomerContactBlock,
   setOrderArrival,
   setOrderVenuePayoutStatus,
+  addOrderVenuePartialPayment,
+  removeOrderVenuePartialPayment,
   setOrderWorkMode,
   updateCustomerPipeline,
   updateOrderFulfillment,
@@ -349,6 +351,34 @@ export async function toggleOrderVenuePayoutAction(form: FormData): Promise<void
         : `Ordine ${orderId} riportato tra quelli ancora da pagare al locale.`;
   const code = nextStatus === 'paid' ? 'locale-pagato' : 'locale-da-pagare';
   finishOrderAction(form, id, orderId, notice, code);
+}
+
+/** Pagamento parziale al locale: importo, data e nota. */
+export async function addVenuePartialPaymentAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const { id } = customerPath(form);
+  const orderId = field(form, 'orderId');
+  const res = await addOrderVenuePartialPayment(id, orderId, {
+    amount: field(form, 'amount'),
+    paidAt: field(form, 'paidAt'),
+    note: field(form, 'note'),
+  });
+  if (!res.ok) finishOrderAction(form, id, orderId, res.reason);
+  finishOrderAction(form, id, orderId, `Ordine ${orderId}: pagamento parziale al locale registrato.`);
+}
+
+/** Toglie un pagamento parziale al locale. */
+export async function removeVenuePartialPaymentAction(form: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const { id } = customerPath(form);
+  const orderId = field(form, 'orderId');
+  const saved = await removeOrderVenuePartialPayment(id, orderId, field(form, 'paymentId'));
+  finishOrderAction(
+    form,
+    id,
+    orderId,
+    saved ? `Ordine ${orderId}: pagamento parziale tolto.` : `Ordine ${orderId}: pagamento parziale non trovato.`,
+  );
 }
 
 /** Cambio rapido di stato dalla coda in /crm. */

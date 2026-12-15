@@ -1411,6 +1411,11 @@ export default async function CrmPage({
                 venueFilter={ecomVenueFilter}
                 query={query}
                 ord={ord}
+                locale={locale}
+                back={currentListHref}
+                customerIdByOrderId={Object.fromEntries(
+                  paidOrders.map((o) => [o.id, customerIdByOrder.get(o.id) || customerIdForOrder(o)]),
+                )}
               />
             )}
 

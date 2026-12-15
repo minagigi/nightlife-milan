@@ -375,6 +375,76 @@ export async function setOrderVenuePayoutStatus(
   return saved;
 }
 
+/** Registra un pagamento parziale (acconto) fatto dall'operatore al locale. 16 dic 2026. */
+export async function addOrderVenuePartialPayment(
+  groupCustomerId: string,
+  orderId: string,
+  input: { amount: string; paidAt?: string; note?: string },
+): Promise<{ ok: true; order: SinglePassOrder } | { ok: false; reason: string }> {
+  const amountCents = parseEurToCents(input.amount);
+  if (amountCents === null || amountCents <= 0) return { ok: false, reason: 'Importo non valido.' };
+  const order = await getOrderById(orderId);
+  if (!order || order.status !== 'paid') return { ok: false, reason: `Ordine ${orderId} non pagato o non trovato.` };
+  const before = resolveOrderVenuePayout(order);
+  if (before.status === 'not_applicable') return { ok: false, reason: `Ordine ${orderId}: nessuna quota dovuta al locale.` };
+  if (amountCents > before.remainingCents) {
+    const fmt = (c: number) => new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(c / 100);
+    return { ok: false, reason: `Importo ${fmt(amountCents)} oltre il rimanente ${fmt(before.remainingCents)}.` };
+  }
+  const nowIso = new Date().toISOString();
+  const prev = order.fulfillment;
+  const fallbackStatus = effectiveFulfillmentStatus(order) || 'da_acquistare';
+  const payment = {
+    id: crypto.randomUUID(),
+    amountCents,
+    paidAt: parseEventDateToIso(input.paidAt) || nowIso,
+    note: (input.note || '').trim().slice(0, 200),
+    createdAt: nowIso,
+  };
+  const saved = await saveOrder({
+    ...order,
+    fulfillment: {
+      ...(prev || { status: fallbackStatus, updatedAt: nowIso }),
+      status: prev?.status || fallbackStatus,
+      venuePartialPayments: [...(prev?.venuePartialPayments || []), payment],
+      updatedAt: nowIso,
+    },
+    updatedAt: nowIso,
+  });
+  const after = resolveOrderVenuePayout(saved);
+  const fmt = (c: number) => new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(c / 100);
+  const effectiveCustomerId = isCustomerId(groupCustomerId) ? groupCustomerId : customerIdForOrder(order);
+  await logActivity(
+    effectiveCustomerId,
+    'pagamento_locale',
+    `Ordine ${orderId}: pagamento parziale al locale ${fmt(amountCents)} (pagato ${fmt(after.paidSoFarCents)}, rimanente ${fmt(after.remainingCents)})`,
+    orderId,
+  );
+  return { ok: true, order: saved };
+}
+
+/** Toglie un pagamento parziale registrato per errore. */
+export async function removeOrderVenuePartialPayment(
+  groupCustomerId: string,
+  orderId: string,
+  paymentId: string,
+): Promise<SinglePassOrder | null> {
+  const order = await getOrderById(orderId);
+  const list = order?.fulfillment?.venuePartialPayments || [];
+  const target = list.find((p) => p.id === paymentId);
+  if (!order || !order.fulfillment || !target) return null;
+  const nowIso = new Date().toISOString();
+  const saved = await saveOrder({
+    ...order,
+    fulfillment: { ...order.fulfillment, venuePartialPayments: list.filter((p) => p.id !== paymentId), updatedAt: nowIso },
+    updatedAt: nowIso,
+  });
+  const fmt = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(target.amountCents / 100);
+  const effectiveCustomerId = isCustomerId(groupCustomerId) ? groupCustomerId : customerIdForOrder(order);
+  await logActivity(effectiveCustomerId, 'pagamento_locale', `Ordine ${orderId}: tolto pagamento parziale al locale ${fmt}`, orderId);
+  return saved;
+}
+
 export async function setOrderWorkMode(
   groupCustomerId: string,
   orderId: string,

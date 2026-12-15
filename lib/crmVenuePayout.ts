@@ -1,7 +1,7 @@
 // Contabilità e separazione ordini verso i locali: "ancora da pagare ai locali" vs "già pagati ai locali".
 // Modulo puro senza I/O: tutte le decisioni dipendono esclusivamente dall'ordine salvato.
 import { effectiveFulfillmentStatus, isReservationOnlyOrder } from '@/lib/crmFulfillment';
-import type { SinglePassOrder, SinglePassVenueId, VenuePayoutStatus } from '@/lib/single-pass/types';
+import type { SinglePassOrder, SinglePassVenueId, VenuePartialPayment, VenuePayoutStatus } from '@/lib/single-pass/types';
 import { canonicalVenueForOrderWithoutItems, canonicalVenuesForItems } from '@/lib/crmVenueCanonical';
 
 export type VenuePayoutAmountSource = 'supplier_cost' | 'base_share' | 'zero';
@@ -18,6 +18,12 @@ export type OrderVenuePayoutResolution = {
   hasPartialCustomerBalance: boolean;
   paidAt: string | null;
   note: string;
+  /** Già versato al locale (saldo pieno o somma dei pagamenti parziali), centesimi. */
+  paidSoFarCents: number;
+  /** Ancora da versare al locale, centesimi. */
+  remainingCents: number;
+  /** Pagamenti parziali registrati, dal più vecchio. */
+  partialPayments: VenuePartialPayment[];
 };
 
 export type AllocatedVenuePayoutItem = {
@@ -56,6 +62,10 @@ export type VenuePayoutOrderLine = {
   status: VenuePayoutStatus;
   venueCents: number;
   orderTotalCents: number;
+  /** Parte di questo locale già versata e ancora da versare. */
+  paidSoFarCents: number;
+  remainingCents: number;
+  partialPayments: VenuePartialPayment[];
 };
 
 export type VenuePayoutSummary = {
@@ -100,7 +110,18 @@ function zeroResolution(note: string, hasPartialCustomerBalance = false): OrderV
     hasPartialCustomerBalance,
     paidAt: null,
     note,
+    paidSoFarCents: 0,
+    remainingCents: 0,
+    partialPayments: [],
   };
+}
+
+/** Pagamenti parziali validi, dal più vecchio. */
+export function validPartialPayments(order: SinglePassOrder): VenuePartialPayment[] {
+  return (order.fulfillment?.venuePartialPayments || [])
+    .filter((p) => p && Number.isFinite(p.amountCents) && p.amountCents > 0)
+    .slice()
+    .sort((a, b) => (a.paidAt || '').localeCompare(b.paidAt || ''));
 }
 
 /** Calcola stato e importo dovuto/pagato al locale per un singolo ordine. */
@@ -142,7 +163,9 @@ export function resolveOrderVenuePayout(order: SinglePassOrder): OrderVenuePayou
     rawStoredFulfillmentStatus === 'completato_storico' ||
     Boolean(order.fulfillment?.purchasedAt);
 
-  const status: VenuePayoutStatus =
+  const partialPayments = validPartialPayments(order);
+  const partialSum = partialPayments.reduce((s, p) => s + p.amountCents, 0);
+  const baseStatus: VenuePayoutStatus =
     explicitStatus === 'paid'
       ? 'paid'
       : explicitStatus === 'to_pay'
@@ -150,6 +173,10 @@ export function resolveOrderVenuePayout(order: SinglePassOrder): OrderVenuePayou
         : implicitlyPaidFromFulfillment
           ? 'paid'
           : 'to_pay';
+  // I parziali che coprono tutta la quota saldano l'ordine da soli.
+  const status: VenuePayoutStatus = baseStatus === 'to_pay' && partialSum >= amountCents ? 'paid' : baseStatus;
+  const paidSoFarCents = status === 'paid' ? amountCents : Math.min(partialSum, amountCents);
+  const lastPartialAt = partialPayments.length ? partialPayments[partialPayments.length - 1].paidAt : null;
   return {
     status,
     amountCents,
@@ -160,6 +187,7 @@ export function resolveOrderVenuePayout(order: SinglePassOrder): OrderVenuePayou
     paidAt:
       status === 'paid'
         ? order.fulfillment?.venuePaidAt ||
+          lastPartialAt ||
           order.fulfillment?.purchasedAt ||
           order.fulfillment?.sentToCustomerAt ||
           order.fulfillment?.autoDispatchAt ||
@@ -168,6 +196,9 @@ export function resolveOrderVenuePayout(order: SinglePassOrder): OrderVenuePayou
           null
         : null,
     note,
+    paidSoFarCents,
+    remainingCents: amountCents - paidSoFarCents,
+    partialPayments,
   };
 }
 
@@ -248,13 +279,10 @@ export function summarizeVenuePayouts(orders: SinglePassOrder[]): VenuePayoutSum
       if (order.status === 'paid') notApplicablePaidCount += 1;
       continue;
     }
-    if (res.status === 'to_pay') {
-      toPayOrders.push(order);
-      toPayCents += res.amountCents;
-    } else {
-      paidOrders.push(order);
-      paidCents += res.amountCents;
-    }
+    if (res.status === 'to_pay') toPayOrders.push(order);
+    else paidOrders.push(order);
+    toPayCents += res.remainingCents;
+    paidCents += res.paidSoFarCents;
 
     const allocated = allocateOrderVenuePayoutItems(order);
     const seenKeysInOrder = new Set<string>();
@@ -280,9 +308,13 @@ export function summarizeVenuePayouts(orders: SinglePassOrder[]): VenuePayoutSum
         if (res.status === 'to_pay') row.toPayOrdersCount += 1;
         else row.paidOrdersCount += 1;
       }
+      const pieceRemaining = res.amountCents > 0 ? Math.round((res.remainingCents * piece.amountCents) / res.amountCents) : 0;
+      const piecePaid = piece.amountCents - pieceRemaining;
       const line = row.orders.find((l) => l.orderId === order.id);
       if (line) {
         line.venueCents += piece.amountCents;
+        line.remainingCents += pieceRemaining;
+        line.paidSoFarCents += piecePaid;
         if (!line.itemTitles.includes(piece.skuTitle)) line.itemTitles.push(piece.skuTitle);
       } else {
         row.orders.push({
@@ -294,10 +326,13 @@ export function summarizeVenuePayouts(orders: SinglePassOrder[]): VenuePayoutSum
           status: res.status,
           venueCents: piece.amountCents,
           orderTotalCents: order.totalCents,
+          paidSoFarCents: piecePaid,
+          remainingCents: pieceRemaining,
+          partialPayments: res.partialPayments,
         });
       }
-      if (res.status === 'to_pay') row.toPayCents += piece.amountCents;
-      else row.paidCents += piece.amountCents;
+      row.toPayCents += pieceRemaining;
+      row.paidCents += piecePaid;
       row.totalCents += piece.amountCents;
       byVenueMap.set(piece.venueKey, row);
     }
