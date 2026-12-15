@@ -8,6 +8,7 @@ import {
   fulfillmentBadgeForOrder,
   isReservationOnlyOrder,
   orderEventDate,
+  orderAmountTextsIt,
   orderHeadline,
   resolveOrderVenuePayout,
 } from '@/lib/crmFulfillment';
@@ -391,9 +392,11 @@ export default function CrmFulfillmentBoard({
                   </p>
                 </div>
                 <div>
-                  <p style={{ margin: 0, fontSize: 19, fontWeight: 600, fontVariantNumeric: 'tabular-nums' }}>{eur(o.totalCents)}</p>
+                  <p style={{ margin: 0, fontSize: 19, fontWeight: 600, fontVariantNumeric: 'tabular-nums' }}>
+                    {orderAmountTextsIt(o).total}
+                  </p>
                   <p className="c360-muted" style={{ margin: 0 }}>
-                    Quota {eur(o.subtotalBaseCents)} + servizio {o.feeCents ? eur(o.feeCents) : 'incluso'}
+                    Quota {orderAmountTextsIt(o).base} + servizio {orderAmountTextsIt(o).fee || 'incluso'}
                   </p>
                   <p className="c360-tech" style={{ margin: 0 }}>{o.id}</p>
                 </div>

@@ -20,6 +20,7 @@ import {
   type StripePaymentIntentLike,
   type StripePaymentLinkLike,
 } from './stripeExternalSales';
+import { fetchEurExchangeRates } from './currency';
 import { markOrderPaidIdempotently, resolveStripeCredentials } from './stripe';
 import { syncStripeSettlementsAndPayouts } from './stripeSettlementSync';
 import type { SinglePassOrder } from './types';
@@ -57,6 +58,83 @@ export async function fetchExpandedCheckoutSession(id: string): Promise<StripeCh
   return stripeGet<StripeCheckoutSessionLike>(`checkout/sessions/${encodeURIComponent(id)}?${SESSION_EXPAND}`);
 }
 
+// 15 dic 2026: incassi Concierge in GBP/USD/... senza conversione Stripe venivano salvati con le
+// unità minime estere come centesimi EUR (£1.200 = 1.200 €). Qui si legge il cambio BCE del giorno
+// del pagamento e lo si passa al builder, che resta puro.
+const fxToEurCache = new Map<string, number>();
+
+export function clearHistoricalFxCacheForTests(): void {
+  fxToEurCache.clear();
+}
+
+async function fetchFrankfurterRate(currency: string, day: string): Promise<number | null> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 4000);
+  try {
+    const res = await fetch(`https://api.frankfurter.dev/v1/${day}?from=${currency}&to=EUR`, {
+      signal: controller.signal,
+      cache: 'no-store',
+    });
+    if (!res.ok) return null;
+    const body = (await res.json()) as { rates?: { EUR?: number } };
+    const rate = Number(body?.rates?.EUR);
+    return Number.isFinite(rate) && rate > 0 ? rate : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/** Cambio BCE «1 unità di `currency` = X EUR» del giorno indicato (YYYY-MM-DD), con ripiego sull'ultimo. */
+export async function historicalFxToEur(currency: string, day: string): Promise<number | null> {
+  const cur = currency.trim().toUpperCase();
+  if (!/^[A-Z]{3}$/.test(cur) || cur === 'EUR') return null;
+  const key = `${cur}:${day}`;
+  const cached = fxToEurCache.get(key);
+  if (cached) return cached;
+  let rate = /^\d{4}-\d{2}-\d{2}$/.test(day) ? await fetchFrankfurterRate(cur, day) : null;
+  if (!rate) rate = await fetchFrankfurterRate(cur, 'latest');
+  if (!rate) {
+    // Ultimo ripiego: listino BCE del giorno già usato dal checkout del sito (mai i valori di riserva fissi).
+    const ecb = await fetchEurExchangeRates().catch(() => null);
+    const perEur = ecb && ecb.source !== 'baseline' ? Number((ecb.rates as Record<string, number>)[cur]) : 0;
+    rate = perEur > 0 ? 1 / perEur : null;
+  }
+  if (rate) fxToEurCache.set(key, rate);
+  return rate;
+}
+
+/**
+ * Serve il cambio solo se l'incasso non è in euro e Stripe non dice già quanto vale in euro
+ * (`currency_conversion` da EUR, `metadata.eur_total_cents`, balance transaction in EUR).
+ */
+export async function resolveFxToEurForStripe(input: {
+  session?: StripeCheckoutSessionLike | null;
+  paymentIntent?: StripePaymentIntentLike | null;
+}): Promise<number | null> {
+  const session = input.session || null;
+  const pi = input.paymentIntent || (session && typeof session.payment_intent === 'object' ? session.payment_intent : null);
+  const charge = pi && typeof pi.latest_charge === 'object' ? pi.latest_charge : null;
+  const currency = (session?.currency || pi?.currency || charge?.currency || 'eur').toUpperCase();
+  if (currency === 'EUR') return null;
+  const conv = session?.currency_conversion;
+  if (conv?.source_currency?.toLowerCase() === 'eur' && typeof conv.amount_total === 'number') return null;
+  const metadata = { ...(pi?.metadata || {}), ...(session?.metadata || {}) };
+  if (Number(metadata.eur_total_cents) > 0) return null;
+  const btx = charge?.balance_transaction;
+  if (btx && typeof btx === 'object' && String(btx.currency || '').toLowerCase() === 'eur' && (btx.amount || 0) > 0) {
+    return null;
+  }
+  const sec = charge?.created || pi?.created || session?.created || Math.floor(Date.now() / 1000);
+  const day = new Date(sec * 1000).toISOString().slice(0, 10);
+  try {
+    return await historicalFxToEur(currency, day);
+  } catch {
+    return null;
+  }
+}
+
 export type IngestOutcome = {
   orderId: string | null;
   action: 'created' | 'updated' | 'unchanged' | 'site_order' | 'skipped';
@@ -85,6 +163,10 @@ async function persistExternalOrder(
     existing &&
     existing.status === merged.status &&
     existing.totalCents === merged.totalCents &&
+    existing.subtotalBaseCents === merged.subtotalBaseCents &&
+    existing.feeCents === merged.feeCents &&
+    existing.presentmentFeeMinor === merged.presentmentFeeMinor &&
+    existing.fxRate === merged.fxRate &&
     existing.stripe?.chargeId === merged.stripe?.chargeId &&
     existing.stripe?.refundedCents === merged.stripe?.refundedCents &&
     existing.stripe?.settlement?.balanceTransactionId === merged.stripe?.settlement?.balanceTransactionId &&
@@ -133,7 +215,8 @@ export async function ingestCheckoutSession(
   if (!session) return { orderId: null, action: 'skipped', becamePaid: false };
   const site = await handleSiteSession(session, opts);
   if (site) return site;
-  const fresh = buildExternalOrderFromStripe({ session });
+  const fxToEur = await resolveFxToEurForStripe({ session });
+  const fresh = buildExternalOrderFromStripe({ session, fxToEur });
   if (!fresh) return { orderId: null, action: 'skipped', becamePaid: false };
   const outcome = await persistExternalOrder(fresh, opts);
   // Link creato da Luis in chiamata: il bot non lo conosce, quindi conferma email + WhatsApp parte da qui.
@@ -206,7 +289,9 @@ export async function ingestPaymentIntent(
     }
   }
 
-  const fresh = buildExternalOrderFromStripe(invoiceSession ? { session: invoiceSession, paymentIntent: pi } : { paymentIntent: pi });
+  const buildInput = invoiceSession ? { session: invoiceSession, paymentIntent: pi } : { paymentIntent: pi };
+  const fxToEur = await resolveFxToEurForStripe(buildInput);
+  const fresh = buildExternalOrderFromStripe({ ...buildInput, fxToEur });
   if (!fresh) return { orderId: null, action: 'skipped', becamePaid: false };
   return persistExternalOrder(fresh, opts);
 }
@@ -232,8 +317,15 @@ async function ingestUnopenedPaymentLink(
   const withLines = await stripeGet<{ data?: StripeLineItemLike[] }>(
     `payment_links/${encodeURIComponent(link.id)}/line_items?limit=20&expand[]=${encodeURIComponent('data.price.product')}`,
   );
+  const linkLines = withLines?.data || [];
+  const linkCurrency = (linkLines[0]?.currency || 'eur').toUpperCase();
+  const fxToEur =
+    linkCurrency === 'EUR' || Number(link.metadata?.eur_total_cents) > 0
+      ? null
+      : await historicalFxToEur(linkCurrency, new Date().toISOString().slice(0, 10)).catch(() => null);
   const fresh = buildExternalOrderFromStripe({
-    paymentLink: { ...link, line_items: { data: withLines?.data || [] } },
+    paymentLink: { ...link, line_items: { data: linkLines } },
+    fxToEur,
   });
   if (!fresh) return { orderId: null, action: 'skipped', becamePaid: false };
   return persistExternalOrder(fresh, opts);

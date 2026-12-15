@@ -5,6 +5,7 @@ import { daysUntilEvent } from '@/lib/eventDateParse';
 import { customerIdForOrder } from '@/lib/crmIdentity';
 import { enqueueWhatsappOutboxItem } from '@/lib/crmWhatsappOutbox';
 import { createCrmBlobJsonIfAbsent, saveOrder } from '@/lib/single-pass/store';
+import { formatMinorCurrency } from '@/lib/single-pass/currency';
 import type {
   OrderFulfillmentDetails,
   OrderFulfillmentStatus,
@@ -237,6 +238,43 @@ function formatEur(cents: number): string {
   return new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(cents / 100);
 }
 
+/**
+ * 15 dic 2026: importi di un ordine per lo staff. Se il cliente ha pagato in un'altra valuta
+ * (es. GBP dal Concierge) si mostrano prima gli importi originali e poi il controvalore in euro:
+ * «£1.200,00 (≈ 1.403,40 €)», «quota £1.000,00 + servizio £200,00».
+ */
+export function orderAmountTextsIt(order: SinglePassOrder): {
+  foreign: boolean;
+  total: string;
+  base: string;
+  fee: string | null;
+  zero: string;
+} {
+  const cur = String(order.presentmentCurrency || 'EUR').toUpperCase();
+  const presTotal = Number(order.presentmentTotalMinor) || 0;
+  if (cur !== 'EUR' && presTotal > 0) {
+    const presFee = Math.max(0, Number(order.presentmentFeeMinor) || 0);
+    const presBase =
+      Number(order.presentmentSubtotalMinor) > 0 && Number(order.presentmentSubtotalMinor) + presFee === presTotal
+        ? Number(order.presentmentSubtotalMinor)
+        : Math.max(0, presTotal - presFee);
+    return {
+      foreign: true,
+      total: `${formatMinorCurrency(presTotal, cur, 'it')} (≈ ${formatEur(order.totalCents)})`,
+      base: formatMinorCurrency(presBase, cur, 'it'),
+      fee: presFee > 0 ? formatMinorCurrency(presFee, cur, 'it') : null,
+      zero: formatMinorCurrency(0, cur, 'it'),
+    };
+  }
+  return {
+    foreign: false,
+    total: formatEur(order.totalCents),
+    base: formatEur(order.subtotalBaseCents),
+    fee: order.feeCents ? formatEur(order.feeCents) : null,
+    zero: formatEur(0),
+  };
+}
+
 export function orderHeadline(order: SinglePassOrder): string {
   const venue = order.operational?.venueName || order.items[0]?.venueName || 'Locale';
   const event = order.operational?.eventName || order.items[0]?.title || '';
@@ -248,7 +286,7 @@ export function buildOpsAlertEmail(order: SinglePassOrder, customerUrl: string):
   html: string;
   text: string;
 } {
-  const subject = `🔴 [ACQUISTARE BIGLIETTO] ${order.customer.fullName} — ${orderHeadline(order)} (${formatEur(order.totalCents)})`;
+  const subject = `🔴 [ACQUISTARE BIGLIETTO] ${order.customer.fullName} — ${orderHeadline(order)} (${orderAmountTextsIt(order).total})`;
   const date = orderEventDate(order) || 'data da confermare';
   const channel =
     order.salesSource === 'whatsapp_concierge_stripe'
@@ -259,6 +297,7 @@ export function buildOpsAlertEmail(order: SinglePassOrder, customerUrl: string):
           ? 'Pagamento Stripe'
           : 'Checkout del sito';
   const lines = order.items.map((i) => `${i.quantity} x ${i.title} (${i.venueName})`);
+  const amounts = orderAmountTextsIt(order);
   const text = [
     `Nuova vendita pagata: va acquistato il biglietto o confermata la prenotazione al locale.`,
     ``,
@@ -268,7 +307,7 @@ export function buildOpsAlertEmail(order: SinglePassOrder, customerUrl: string):
     `Evento: ${orderHeadline(order)} · ${date}`,
     `Persone: ${order.totalHeadcount}`,
     `Cosa: ${lines.join('; ')}`,
-    `Totale incassato: ${formatEur(order.totalCents)} (quota ${formatEur(order.subtotalBaseCents)} + servizio ${formatEur(order.feeCents)})`,
+    `Totale incassato: ${amounts.total} (quota ${amounts.base} + servizio ${amounts.fee || amounts.zero})`,
     `Canale: ${channel}`,
     `Ordine: ${order.id}`,
     ``,

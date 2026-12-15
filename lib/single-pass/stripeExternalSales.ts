@@ -5,6 +5,7 @@ import crypto from 'node:crypto';
 import { normalizeSpokenLanguageToIso } from '@/lib/crmMessageTemplates';
 import { parseEventDateToIso } from '@/lib/eventDateParse';
 import type { LocaleCode } from '@/lib/i18n/locales';
+import { minorUnitsToDisplayNumber } from './currency';
 import { NLM_CRM_MIN_ORDER_ISO, NLM_CRM_MIN_ORDER_UNIX, isNonNightlifeSaleText } from './store';
 import type {
   OrderSalesSource,
@@ -276,7 +277,33 @@ type BuildInput = {
   charge?: StripeChargeLike | null;
   paymentLink?: StripePaymentLinkLike | null;
   nowIso?: string;
+  /**
+   * 15 dic 2026: cambio BCE «1 unità della valuta presentata = X EUR» del giorno del pagamento,
+   * letto da stripeExternalSync quando Stripe non dà né `currency_conversion` né l'importo in EUR
+   * della balance transaction. Senza, un incasso in GBP finiva salvato come centesimi EUR.
+   */
+  fxToEur?: number | null;
 };
+
+/** Converte un importo in unità minime della valuta presentata in centesimi EUR. */
+function presentmentMinorToEurCents(minor: number, currency: string, fxToEur: number): number {
+  return Math.round(minorUnitsToDisplayNumber(minor, currency) * fxToEur * 100);
+}
+
+/** Valuta presentata per 1 EUR (stessa convenzione del checkout del sito e di Stripe `fx_rate`). */
+function presentmentPerEur(presentmentMinor: number, currency: string, eurCents: number): number {
+  if (presentmentMinor <= 0 || eurCents <= 0) return 1;
+  const rate = minorUnitsToDisplayNumber(presentmentMinor, currency) / (eurCents / 100);
+  return Number.isFinite(rate) && rate > 0 ? Math.round(rate * 1e6) / 1e6 : 1;
+}
+
+/** Importo lordo in EUR della balance transaction, se Stripe ha già convertito l'incasso in euro. */
+function settledEurFromCharge(charge: StripeChargeLike | null): number | null {
+  const btx = charge?.balance_transaction;
+  if (!btx || typeof btx !== 'object') return null;
+  if (String(btx.currency || '').toLowerCase() !== 'eur') return null;
+  return typeof btx.amount === 'number' && btx.amount > 0 ? Math.round(btx.amount) : null;
+}
 
 function resolveStatus(input: BuildInput, charge: StripeChargeLike | null): SinglePassOrderStatus {
   const { session, paymentIntent: pi } = input;
@@ -346,24 +373,49 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
   ) {
     return null;
   }
-  const presentmentCurrency = (session?.currency || pi?.currency || charge?.currency || 'eur').toUpperCase();
+  const presentmentCurrency = (
+    session?.currency || pi?.currency || charge?.currency || rawLines[0]?.currency || 'eur'
+  ).toUpperCase();
   const presentmentTotal =
     session?.amount_total ?? pi?.amount_received ?? pi?.amount ??
     rawLines.reduce((s, l) => s + (l.amount_total || 0), 0);
   const conversion = session?.currency_conversion;
   const convertedFromEur =
     conversion?.source_currency?.toLowerCase() === 'eur' && typeof conversion.amount_total === 'number';
-  const eurTotal = convertedFromEur
-    ? Number(conversion!.amount_total)
-    : presentmentCurrency === 'EUR'
-      ? presentmentTotal
-      : Number(metadata.eur_total_cents) || presentmentTotal;
+  // Ordine di affidabilità per l'importo in euro di un incasso in valuta estera: conversione Stripe
+  // del Checkout, importo EUR scritto dal bot, lordo EUR della balance transaction, cambio BCE del
+  // giorno passato dal sync. Solo se mancano tutti resta l'importo presentato (comportamento storico).
+  const metaEurTotal = Number(metadata.eur_total_cents) || 0;
+  const settledEur = presentmentCurrency === 'EUR' ? null : settledEurFromCharge(charge);
+  const fxToEur =
+    typeof input.fxToEur === 'number' && Number.isFinite(input.fxToEur) && input.fxToEur > 0 ? input.fxToEur : null;
+  let eurTotal: number;
+  let eurKnown = true;
+  if (convertedFromEur) eurTotal = Number(conversion!.amount_total);
+  else if (presentmentCurrency === 'EUR') eurTotal = presentmentTotal;
+  else if (metaEurTotal > 0) eurTotal = metaEurTotal;
+  else if (settledEur) eurTotal = settledEur;
+  else if (fxToEur) eurTotal = presentmentMinorToEurCents(presentmentTotal, presentmentCurrency, fxToEur);
+  else {
+    eurTotal = presentmentTotal;
+    eurKnown = false;
+  }
 
   const linePresentment = rawLines.map((l) => l.amount_total ?? l.amount_subtotal ?? 0);
   const lineEur =
     presentmentCurrency === 'EUR' && !convertedFromEur
       ? linePresentment
       : scaleToEur(linePresentment, eurTotal, linePresentment.reduce((s, v) => s + v, 0));
+  const isFeeLine = (line: StripeLineItemLike, eurAmount: number): boolean => {
+    const name = lineName(line);
+    const unitEur = Math.round(eurAmount / Math.max(1, line.quantity || 1));
+    const isReservationFeeRow =
+      !isHolidayMeta &&
+      unitEur <= 10_000 &&
+      RESERVATION_FEE_ROW_RE.test(name) &&
+      !VENUE_SPEND_ROW_RE.test(name);
+    return FEE_LINE_RE.test(name) || PURE_FEE_DISCLAIMER_RE.test((line.description || '').trim()) || isReservationFeeRow;
+  };
 
   const venueFromMeta =
     metadata.locale && !LANGUAGE_CODE_RE.test(metadata.locale) ? metadata.locale.trim() : '';
@@ -381,19 +433,14 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
   const items: SinglePassOrderItem[] = [];
   let baseCents = 0;
   let feeCents = 0;
+  let presentmentFeeMinor = 0;
   rawLines.forEach((line, idx) => {
     const name = lineName(line);
-    const rawDesc = (line.description || '').trim();
     const eur = lineEur[idx] || 0;
     const qty = Math.max(1, line.quantity || 1);
-    const unitEur = Math.round(eur / qty);
-    const isReservationFeeRow =
-      !isHolidayMeta &&
-      unitEur <= 10_000 &&
-      RESERVATION_FEE_ROW_RE.test(name) &&
-      !VENUE_SPEND_ROW_RE.test(name);
-    if (FEE_LINE_RE.test(name) || PURE_FEE_DISCLAIMER_RE.test(rawDesc) || isReservationFeeRow) {
+    if (isFeeLine(line, eur)) {
       feeCents += eur;
+      presentmentFeeMinor += linePresentment[idx] || 0;
       return;
     }
     baseCents += eur;
@@ -539,10 +586,17 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
     totalCents: baseCents + feeCents,
     currency: 'eur',
     presentmentCurrency,
-    presentmentSubtotalMinor: presentmentTotal,
-    presentmentFeeMinor: 0,
+    presentmentSubtotalMinor: Math.max(0, presentmentTotal - presentmentFeeMinor),
+    presentmentFeeMinor,
     presentmentTotalMinor: presentmentTotal,
-    fxRate: conversion?.fx_rate ? Number(conversion.fx_rate) || 1 : 1,
+    fxRate:
+      presentmentCurrency === 'EUR'
+        ? 1
+        : convertedFromEur && conversion?.fx_rate && Number(conversion.fx_rate) > 0
+          ? Number(conversion.fx_rate)
+          : eurKnown
+            ? presentmentPerEur(presentmentTotal, presentmentCurrency, eurTotal)
+            : 1,
     fxTimestamp: nowIso,
     stripeSessionId: session?.id || null,
     stripePaymentIntentId: piId,
