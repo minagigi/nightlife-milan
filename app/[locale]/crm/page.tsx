@@ -313,14 +313,21 @@ function rowInVista(row: UnifiedEcommerceRow, vista: VistaTab, sub: SubBucket): 
   return true;
 }
 
-function rowSearchFields(row: UnifiedEcommerceRow): { fields: Array<string | null | undefined>; phones: string[] } {
+function rowSearchFields(
+  row: UnifiedEcommerceRow,
+  linked?: Customer360,
+): { fields: Array<string | null | undefined>; phones: string[] } {
+  const linkedTags = linked?.profile?.tags || [];
   if (row.kind === 'order') {
     const o = row.order;
     return {
       fields: [
         o.id,
         o.customer.fullName,
+        linked?.fullName,
         o.customer.email,
+        ...(linked?.emails || []),
+        ...linkedTags,
         o.fulfillment?.rejectionEmailTo,
         ...o.items.map((i) => `${i.venueName} ${i.title} ${i.skuId} ${i.eventDateLabel || ''}`),
         o.operational?.venueName,
@@ -334,7 +341,7 @@ function rowSearchFields(row: UnifiedEcommerceRow): { fields: Array<string | nul
         o.lastPaymentError?.declineCode,
         o.lastPaymentError?.message,
       ],
-      phones: [o.customer.whatsapp],
+      phones: [o.customer.whatsapp, ...(linked?.phones || [])],
     };
   }
   const c = row.cart;
@@ -343,11 +350,14 @@ function rowSearchFields(row: UnifiedEcommerceRow): { fields: Array<string | nul
       c.cartSessionId,
       `CART-${c.cartSessionId.slice(0, 8)}`,
       c.customer?.fullName,
+      linked?.fullName,
       c.customer?.email,
+      ...(linked?.emails || []),
+      ...linkedTags,
       ...c.items.map((i) => `${i.venueName} ${i.title} ${i.skuId} ${i.eventDateLabel || ''}`),
       c.lastValidationError,
     ],
-    phones: [c.customer?.whatsapp || ''],
+    phones: [c.customer?.whatsapp || '', ...(linked?.phones || [])],
   };
 }
 
@@ -356,7 +366,9 @@ function rowEventDate(row: UnifiedEcommerceRow): string | null {
   return row.cart.items.find((i) => i.eventDate)?.eventDate || null;
 }
 
-function rowName(row: UnifiedEcommerceRow): string {
+function rowName(row: UnifiedEcommerceRow, resolveLinked?: (row: UnifiedEcommerceRow) => Customer360 | undefined): string {
+  const linkedName = (resolveLinked?.(row)?.fullName || '').trim();
+  if (linkedName && linkedName !== 'Cliente senza nome') return linkedName;
   return (row.kind === 'order' ? row.order.customer.fullName : row.cart.customer?.fullName || '').trim();
 }
 
@@ -365,14 +377,19 @@ function rowAmountCents(row: UnifiedEcommerceRow): number {
 }
 
 /** Ordinamento delle righe; per «evento» prima i prossimi (dal più vicino), poi i passati, poi senza data. */
-function sortEcommerceRows(rows: UnifiedEcommerceRow[], ord: CrmSortKey, todayIso: string): UnifiedEcommerceRow[] {
+function sortEcommerceRows(
+  rows: UnifiedEcommerceRow[],
+  ord: CrmSortKey,
+  todayIso: string,
+  resolveLinked?: (row: UnifiedEcommerceRow) => Customer360 | undefined,
+): UnifiedEcommerceRow[] {
   const out = [...rows];
   if (ord === 'importo') {
     out.sort((a, b) => rowAmountCents(b) - rowAmountCents(a) || b.sortIso.localeCompare(a.sortIso));
   } else if (ord === 'nome') {
     out.sort((a, b) => {
-      const na = rowName(a);
-      const nb = rowName(b);
+      const na = rowName(a, resolveLinked);
+      const nb = rowName(b, resolveLinked);
       if (!na !== !nb) return na ? -1 : 1;
       return na.localeCompare(nb, 'it', { sensitivity: 'base' }) || b.sortIso.localeCompare(a.sortIso);
     });
@@ -737,16 +754,20 @@ export default async function CrmPage({
     }
     return true;
   };
+  const linkedCustomerForRow = (row: UnifiedEcommerceRow): Customer360 | undefined =>
+    row.kind === 'order'
+      ? customerById.get(customerIdByOrder.get(row.order.id) || '')
+      : customerById.get(customerIdByCart.get(row.cart.cartSessionId) || '');
   // Righe che soddisfano ricerca + canale + locale: base per la scheda attiva e per i conteggi delle altre.
   const rowsMatchingSearch = unifiedRows.filter((row) => {
     if (!rowPassesChannelVenue(row)) return false;
     if (!hasQuery) return true;
-    const { fields, phones } = rowSearchFields(row);
+    const { fields, phones } = rowSearchFields(row, linkedCustomerForRow(row));
     return matchesSearchIndex(buildSearchIndex(fields, phones), searchQuery);
   });
   const filteredEcommerceRows =
     vista === 'contacts' ? [] : rowsMatchingSearch.filter((row) => rowInVista(row, vista, sub));
-  const sortedEcommerceRows = sortEcommerceRows(filteredEcommerceRows, ord, todayIso);
+  const sortedEcommerceRows = sortEcommerceRows(filteredEcommerceRows, ord, todayIso, linkedCustomerForRow);
   const ecomPage = paginateRows(sortedEcommerceRows, pageParam);
   const searchCountByTab = (tab: VistaTab): number =>
     tab === 'contacts'
@@ -1752,10 +1773,28 @@ export default async function CrmPage({
 
                             {/* Col 2: Customer */}
                             <td className="crm-cell-name p-3 align-top">
-                              <p className="font-semibold text-white">
-                                {o.customer.fullName}
-                                {o.customer.age ? ` · ${o.customer.age} anni` : ''}
-                              </p>
+                              {(() => {
+                                const linked360 = customerById.get(custId);
+                                const linkedName = (linked360?.fullName || '').trim();
+                                const orderName = (o.customer.fullName || '').trim();
+                                const showBothNames =
+                                  Boolean(linkedName) &&
+                                  linkedName !== 'Cliente senza nome' &&
+                                  linkedName.toLowerCase() !== orderName.toLowerCase();
+                                return (
+                                  <>
+                                    <p className="font-semibold text-white">
+                                      {showBothNames ? linkedName : o.customer.fullName}
+                                      {o.customer.age ? ` · ${o.customer.age} anni` : ''}
+                                    </p>
+                                    {showBothNames && orderName && (
+                                      <p className="text-[11px] text-white/60">
+                                        Intestatario pagamento: {orderName}
+                                      </p>
+                                    )}
+                                  </>
+                                );
+                              })()}
                               {custId && (
                                 <a
                                   href={customerHref(custId, `ordine-${o.id}`)}
@@ -2232,10 +2271,28 @@ export default async function CrmPage({
                           <td className="crm-cell-name p-3 align-top">
                             {c.customer?.fullName || c.customer?.email || c.customer?.whatsapp ? (
                               <>
-                                <p className="font-semibold text-white">
-                                  {c.customer.fullName || 'Nome non inserito'}
-                                  {c.customer.age ? ` · ${c.customer.age} anni` : ''}
-                                </p>
+                                {(() => {
+                                  const linked360 = cartCustId ? customerById.get(cartCustId) : undefined;
+                                  const linkedName = (linked360?.fullName || '').trim();
+                                  const cartName = (c.customer?.fullName || '').trim();
+                                  const showLinked =
+                                    Boolean(linkedName) &&
+                                    linkedName !== 'Cliente senza nome' &&
+                                    linkedName.toLowerCase() !== cartName.toLowerCase();
+                                  return (
+                                    <>
+                                      <p className="font-semibold text-white">
+                                        {showLinked ? linkedName : c.customer.fullName || 'Nome non inserito'}
+                                        {c.customer.age ? ` · ${c.customer.age} anni` : ''}
+                                      </p>
+                                      {showLinked && cartName && (
+                                        <p className="text-[11px] text-white/60">
+                                          Nome nel carrello: {cartName}
+                                        </p>
+                                      )}
+                                    </>
+                                  );
+                                })()}
                                 {cartCustId && (
                                   <a
                                     href={customerHref(cartCustId)}

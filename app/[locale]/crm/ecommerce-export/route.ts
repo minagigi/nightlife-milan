@@ -9,6 +9,13 @@ import {
   type UnrecoverableReason,
 } from '@/lib/crmAbandonedRecovery';
 import { verifyActiveNodeCrmSession } from '@/lib/crmAuthVault';
+import { loadContactBlocks } from '@/lib/crmConsent';
+import {
+  buildCustomer360List,
+  listCustomerIndex,
+  loadNoMergeTokens,
+  type Customer360,
+} from '@/lib/crmCustomer360';
 import {
   formatSettlementMinorCurrency,
   isFeeLedgerEligibleOrder,
@@ -141,13 +148,25 @@ export async function GET(request: Request) {
   const searchQuery = parseSearchQuery(url.searchParams.get('q'));
   const q = searchQuery.raw;
 
-  const [orders, carts, crmDb, recoveryState, payoutsSnapshot] = await Promise.all([
-    listAllOrders(1000),
-    listAllCartDrafts(500),
-    readCrmDatabase({ allowCachedFallbackOn5xx: true }).catch(() => null),
-    readAbandonedRecoveryState(),
-    readStripePayoutsSnapshot().catch(() => null),
-  ]);
+  const [orders, carts, crmDb, recoveryState, payoutsSnapshot, customerIndex, noMergeTokens, contactBlocks] =
+    await Promise.all([
+      listAllOrders(1000),
+      listAllCartDrafts(500),
+      readCrmDatabase({ allowCachedFallbackOn5xx: true }).catch(() => null),
+      readAbandonedRecoveryState(),
+      readStripePayoutsSnapshot().catch(() => null),
+      listCustomerIndex(),
+      loadNoMergeTokens(),
+      loadContactBlocks().catch(() => null),
+    ]);
+
+  const customers360 = buildCustomer360List(orders, carts, customerIndex, new Date(), noMergeTokens);
+  const customerByOrder = new Map<string, Customer360>();
+  const customerByCart = new Map<string, Customer360>();
+  for (const cust of customers360) {
+    for (const ord of cust.orders) customerByOrder.set(ord.id, cust);
+    for (const crt of cust.carts) customerByCart.set(crt.cartSessionId, cust);
+  }
 
   const activeCarts = carts.filter(
     (c) => !c.convertedOrderId && !c.clearedAt && c.items.length > 0,
@@ -157,6 +176,8 @@ export async function GET(request: Request) {
     carts: activeCarts,
     crmDatabase: crmDb,
     recoveryState,
+    contactBlocks,
+    noMergeTokens,
   });
 
   const headers = [
@@ -235,21 +256,33 @@ export async function GET(request: Request) {
       )
       .join(' | ');
     const displayEmail = isBlockedEmailRecipient(o.customer.email) ? '' : o.customer.email;
+    const linked = customerByOrder.get(o.id);
     if (q) {
       const index = buildSearchIndex(
         [
           o.id,
           o.customer.fullName,
+          linked?.fullName,
           displayEmail,
+          ...(linked?.emails || []),
+          ...(linked?.profile?.tags || []),
+          o.fulfillment?.rejectionEmailTo,
+          ...o.items.map((i) => `${i.venueName} ${i.title} ${i.skuId} ${i.eventDateLabel || ''}`),
           venues,
           pkgs,
+          o.operational?.venueName,
           o.operational?.eventName,
+          o.operational?.listOrTableName,
+          o.stripe?.payout?.payoutId,
+          o.stripe?.payout?.destinationLabel,
+          o.stripe?.settlement?.balanceTransactionId,
+          o.stripe?.settlement?.currency,
           clsEntry?.unrecoverableReason || '',
           o.lastPaymentError?.code || '',
           o.lastPaymentError?.declineCode || '',
           o.lastPaymentError?.message || '',
         ],
-        [o.customer.whatsapp],
+        [o.customer.whatsapp, ...(linked?.phones || [])],
       );
       if (!matchesSearchIndex(index, searchQuery)) continue;
     }
@@ -289,6 +322,13 @@ export async function GET(request: Request) {
 
     const vp = resolveOrderVenuePayout(o);
     const fe = isFeeLedgerEligibleOrder(o) ? resolveOrderFeeEarnings(o, payoutsSnapshot) : null;
+    const linkedName = (linked?.fullName || '').trim();
+    const orderFullName =
+      linkedName &&
+      linkedName !== 'Cliente senza nome' &&
+      linkedName.toLowerCase() !== (o.customer.fullName || '').trim().toLowerCase()
+        ? `${linkedName} (${o.customer.fullName})`
+        : o.customer.fullName;
     csvRows.push(
       [
         recordTypeLabel,
@@ -297,7 +337,7 @@ export async function GET(request: Request) {
         o.status === 'paid' ? 'PAID' : bucket === 'refunded' ? 'REFUNDED' : describeFlowCsv(clsEntry),
         'order_submitted',
         channels.join('+'),
-        o.customer.fullName,
+        orderFullName,
         o.customer.age,
         o.customer.country || o.attribution?.ipCountry || '',
         o.customer.whatsapp,
@@ -361,18 +401,24 @@ export async function GET(request: Request) {
           `${i.quantity}x ${i.venueName} - ${i.title}${i.dietaryChoice ? ` [${i.dietaryChoice}]` : ''}`,
       )
       .join(' | ');
+    const linkedCartCust = customerByCart.get(c.cartSessionId);
     if (q) {
       const index = buildSearchIndex(
         [
           c.cartSessionId,
+          `CART-${c.cartSessionId.slice(0, 8)}`,
           c.customer?.fullName || '',
+          linkedCartCust?.fullName,
           c.customer?.email || '',
+          ...(linkedCartCust?.emails || []),
+          ...(linkedCartCust?.profile?.tags || []),
+          ...c.items.map((i) => `${i.venueName} ${i.title} ${i.skuId} ${i.eventDateLabel || ''}`),
           venues,
           pkgs,
           clsEntry?.unrecoverableReason || '',
           c.lastValidationError || '',
         ],
-        [c.customer?.whatsapp || ''],
+        [c.customer?.whatsapp || '', ...(linkedCartCust?.phones || [])],
       );
       if (!matchesSearchIndex(index, searchQuery)) continue;
     }
@@ -381,6 +427,16 @@ export async function GET(request: Request) {
     const refLabel = c.attribution?.utmSource
       ? `UTM: ${c.attribution.utmSource}${c.attribution.utmCampaign ? ` / ${c.attribution.utmCampaign}` : ''}`
       : c.attribution?.initialReferrer || 'direct';
+    const linkedCartName = (linkedCartCust?.fullName || '').trim();
+    const rawCartName = (c.customer?.fullName || '').trim();
+    const cartFullName =
+      linkedCartName &&
+      linkedCartName !== 'Cliente senza nome' &&
+      linkedCartName.toLowerCase() !== rawCartName.toLowerCase()
+        ? rawCartName
+          ? `${linkedCartName} (${rawCartName})`
+          : linkedCartName
+        : rawCartName || 'Visitatore pre-checkout';
 
     csvRows.push(
       [
@@ -392,7 +448,7 @@ export async function GET(request: Request) {
         describeFlowCsv(clsEntry),
         c.stage,
         channels.join('+'),
-        c.customer?.fullName || 'Visitatore pre-checkout',
+        cartFullName,
         c.customer?.age || '',
         c.customer?.country || c.attribution?.ipCountry || '',
         c.customer?.whatsapp || '',

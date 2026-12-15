@@ -18,9 +18,11 @@ import {
 } from '@/lib/crmConsent';
 import {
   buildCustomer360List,
+  ensureCustomerIndexSwept,
   findCustomer360,
   createIdentityResolver,
   groupCustomerIdentities,
+  insertMissingCustomerIndexEntries,
   isLeadStage,
   LEAD_STAGE_RANK,
   listCustomerIndex,
@@ -120,6 +122,7 @@ export type CrmWorkspace = {
   carts: AbandonedCartRecord[];
   customers: Customer360[];
   profiles: CrmCustomerIndexEntry[];
+  noMergeTokens?: ReadonlySet<string>;
 };
 
 export async function loadCrmWorkspace(): Promise<CrmWorkspace> {
@@ -129,13 +132,57 @@ export async function loadCrmWorkspace(): Promise<CrmWorkspace> {
     listCustomerIndex(),
     loadNoMergeTokens(),
   ]);
-  return { orders, carts, profiles, customers: buildCustomer360List(orders, carts, profiles, new Date(), noMergeTokens) };
+  return {
+    orders,
+    carts,
+    profiles,
+    noMergeTokens,
+    customers: buildCustomer360List(orders, carts, profiles, new Date(), noMergeTokens),
+  };
 }
 
 export async function loadCustomer360(id: string): Promise<{ workspace: CrmWorkspace; customer: Customer360 | null }> {
-  const workspace = await loadCrmWorkspace();
+  let workspace = await loadCrmWorkspace();
   const found = findCustomer360(workspace.customers, id);
   if (found) return { workspace, customer: found };
+
+  // Fallback O(1) per profili esistenti su Blob ma assenti da customers-index.json (cold-start multi-istanza)
+  if (isCustomerId(id)) {
+    const directProfile = await readCustomerProfile(id);
+    if (directProfile) {
+      const entry = profileIndexEntry(directProfile);
+      await insertMissingCustomerIndexEntries([entry]).catch(() => {});
+      const healedProfiles = [entry, ...workspace.profiles.filter((p) => p.id !== entry.id)];
+      const healedCustomers = buildCustomer360List(
+        workspace.orders,
+        workspace.carts,
+        healedProfiles,
+        new Date(),
+        workspace.noMergeTokens,
+      );
+      workspace = { ...workspace, profiles: healedProfiles, customers: healedCustomers };
+      const healedFound = findCustomer360(healedCustomers, id);
+      if (healedFound) return { workspace, customer: healedFound };
+    }
+
+    // Fallback per aliasId uniti a un altro profilo fuori indice: attende o esegue lo sweep throttled
+    const latestProfiles = await ensureCustomerIndexSwept();
+    const prevIds = new Set(workspace.profiles.map((p) => p.id));
+    const indexChanged =
+      latestProfiles.length !== prevIds.size || latestProfiles.some((p) => !prevIds.has(p.id));
+    if (indexChanged) {
+      const sweptCustomers = buildCustomer360List(
+        workspace.orders,
+        workspace.carts,
+        latestProfiles,
+        new Date(),
+        workspace.noMergeTokens,
+      );
+      workspace = { ...workspace, profiles: latestProfiles, customers: sweptCustomers };
+      const sweptFound = findCustomer360(sweptCustomers, id);
+      if (sweptFound) return { workspace, customer: sweptFound };
+    }
+  }
 
   // Fallback per contatti storici Eventbrite senza ordini o profilo lead ancora salvato
   const db = await readCrmDatabase({ allowCachedFallbackOn5xx: true });
@@ -146,10 +193,12 @@ export async function loadCustomer360(id: string): Promise<{ workspace: CrmWorks
   const resolvedId = customerIdForIdentity(match.email, match.phone, match.id);
   const em = normalizeCustomerEmail(match.email);
   const ph = normalizeWhatsappDigits(match.phone);
+  const allowEmailMerge = Boolean(em && !workspace.noMergeTokens?.has(`e:${em}`));
+  const allowPhoneMerge = Boolean(ph && !workspace.noMergeTokens?.has(`p:${ph}`));
   // Il contatto Eventbrite può essere la stessa persona di un cliente con ordini salvato col telefono:
   // prima si apriva una scheda vuota ("0 acquisti") anche se gli acquisti c'erano.
   const sameperson = workspace.customers.find(
-    (c) => (em && c.emails.includes(em)) || (ph && c.phones.includes(ph)),
+    (c) => (allowEmailMerge && c.emails.includes(em)) || (allowPhoneMerge && c.phones.includes(ph)),
   );
   if (sameperson) return { workspace, customer: sameperson };
   return {

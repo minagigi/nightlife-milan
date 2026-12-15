@@ -88,6 +88,7 @@ export function clearMemoryStoreForTests(): void {
   stripeVaultCache = null;
   stripePayoutsSnapshotCache = null;
   lastOrdersSweepAt = 0;
+  inFlightOrdersSweep = null;
 }
 
 export function normalizeEmail(email: string): string {
@@ -614,41 +615,98 @@ export async function listExistingOrderIds(): Promise<Set<string>> {
 const ORDERS_SWEEP_INTERVAL_MS = 5 * 60_000;
 const ORDERS_SUMMARIES_CACHE_TTL_MS = 5_000;
 let lastOrdersSweepAt = 0;
+let inFlightOrdersSweep: Promise<void> | null = null;
 let ordersSummariesCache: { at: number; summaries: SinglePassOrderSummary[] } | null = null;
 const recoveredOrderSummaries = new Map<string, SinglePassOrderSummary>();
 
+async function insertMissingOrderIndexSummaries(candidates: SinglePassOrderSummary[]): Promise<void> {
+  if (candidates.length === 0) return;
+  const current = (await readPrivateJson<OrdersIndexDoc>(ORDERS_INDEX_PATH)) || {
+    version: 1 as const,
+    updatedAt: '',
+    orders: [],
+  };
+  const existingIds = new Set(current.orders.map((entry) => entry.id.toUpperCase()));
+  const missingCandidates = candidates.filter((s) => !existingIds.has(s.id.toUpperCase()));
+  if (missingCandidates.length === 0) return;
+
+  const verified = (
+    await mapWithConcurrency(missingCandidates, 8, async (s) => {
+      const fresh = await getOrderById(s.id);
+      if (!fresh || isExcludedPreNov1Order(fresh)) return null;
+      rememberOrder(fresh);
+      return toOrderSummary(fresh);
+    })
+  ).filter((s): s is SinglePassOrderSummary => Boolean(s));
+  if (verified.length === 0) return;
+
+  const latest = (await readPrivateJson<OrdersIndexDoc>(ORDERS_INDEX_PATH)) || current;
+  const latestIds = new Set(latest.orders.map((entry) => entry.id.toUpperCase()));
+  const toInsert = verified.filter((s) => !latestIds.has(s.id.toUpperCase()));
+  if (toInsert.length === 0) return;
+
+  const merged = [...toInsert, ...latest.orders].sort((a, b) => b.createdAt.localeCompare(a.createdAt));
+  await writePrivateJson(ORDERS_INDEX_PATH, {
+    version: 1 as const,
+    updatedAt: new Date().toISOString(),
+    orders: merged,
+  });
+  for (const s of toInsert) recoveredOrderSummaries.delete(s.id);
+  if (singlePassBlobConfigured()) {
+    ordersSummariesCache = {
+      at: Date.now(),
+      summaries: merged.filter((s) => !isExcludedPreNov1Order(s)),
+    };
+  }
+}
+
 async function sweepMissingOrderBlobs(knownIds: { has(key: string): boolean }): Promise<void> {
-  const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
-  const missingPaths: string[] = [];
-  let cursor: string | undefined;
-  for (let page = 0; page < 5; page += 1) {
-    const listed = await list({
-      prefix: ORDERS_PREFIX,
-      limit: 500,
-      ...(cursor ? { cursor } : {}),
-      token,
-    });
-    for (const b of listed.blobs) {
-      if (!b.pathname.endsWith('.json')) continue;
-      const id = b.pathname.slice(ORDERS_PREFIX.length, -5);
-      if (!knownIds.has(id)) missingPaths.push(b.pathname);
+  if (inFlightOrdersSweep) return inFlightOrdersSweep;
+  const run = (async () => {
+    const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
+    const missingPaths: string[] = [];
+    let cursor: string | undefined;
+    for (let page = 0; page < 20; page += 1) {
+      const listed = await list({
+        prefix: ORDERS_PREFIX,
+        limit: 500,
+        ...(cursor ? { cursor } : {}),
+        token,
+      });
+      for (const b of listed.blobs) {
+        if (!b.pathname.endsWith('.json')) continue;
+        const id = b.pathname.slice(ORDERS_PREFIX.length, -5);
+        if (!knownIds.has(id)) missingPaths.push(b.pathname);
+      }
+      if (!listed.hasMore || !listed.cursor) break;
+      cursor = listed.cursor;
     }
-    if (!listed.hasMore || !listed.cursor) break;
-    cursor = listed.cursor;
-  }
-  if (missingPaths.length === 0) return;
-  const recovered = await mapWithConcurrency(
-    missingPaths.slice(0, 100),
-    12,
-    (p) => readPrivateJson<SinglePassOrder>(p),
-  );
-  for (const o of recovered) {
-    if (o?.id && !isExcludedPreNov1Order(o)) {
-      rememberOrder(o);
-      recoveredOrderSummaries.set(o.id, toOrderSummary(o));
+    if (missingPaths.length === 0) return;
+    const recovered = await mapWithConcurrency(
+      missingPaths,
+      12,
+      (p) => readPrivateJson<SinglePassOrder>(p),
+    );
+    const summariesToPersist: SinglePassOrderSummary[] = [];
+    for (const o of recovered) {
+      if (o?.id && !isExcludedPreNov1Order(o)) {
+        rememberOrder(o);
+        const summary = toOrderSummary(o);
+        recoveredOrderSummaries.set(o.id, summary);
+        summariesToPersist.push(summary);
+      }
     }
+    ordersSummariesCache = null;
+    if (summariesToPersist.length > 0) {
+      await insertMissingOrderIndexSummaries(summariesToPersist).catch(() => {});
+    }
+  })();
+  inFlightOrdersSweep = run;
+  try {
+    await run;
+  } finally {
+    if (inFlightOrdersSweep === run) inFlightOrdersSweep = null;
   }
-  ordersSummariesCache = null;
 }
 
 export async function listAllOrderSummaries(): Promise<SinglePassOrderSummary[]> {
@@ -735,6 +793,7 @@ export function clearOrderCacheForTests(): void {
   orderCache.clear();
   ordersSummariesCache = null;
   recoveredOrderSummaries.clear();
+  inFlightOrdersSweep = null;
 }
 
 async function readOrderForList(summary: SinglePassOrderSummary): Promise<SinglePassOrder | null> {
@@ -1246,8 +1305,9 @@ export async function listCrmBlobPaths(prefix: string, max = 1000): Promise<stri
   }
   const token = (process.env.BLOB_READ_WRITE_TOKEN || '').trim();
   const out: string[] = [];
+  const maxPages = Math.max(1, Math.ceil(max / 500));
   let cursor: string | undefined;
-  for (let page = 0; page < 10 && out.length < max; page += 1) {
+  for (let page = 0; page < maxPages && out.length < max; page += 1) {
     const listed = await list({ prefix, limit: 500, ...(cursor ? { cursor } : {}), token });
     out.push(...listed.blobs.map((b) => b.pathname));
     if (!listed.hasMore || !listed.cursor) break;

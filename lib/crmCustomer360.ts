@@ -283,29 +283,103 @@ function toIndexEntry(p: CrmCustomerProfile): CrmCustomerIndexEntry {
 }
 
 /**
- * Il recupero dei profili fuori indice elenca fino a 2.000 file del Blob: era la parte più lenta di ogni
- * chiamata del bot (5-6 s). Si fa al massimo ogni 5 minuti per istanza e i profili mancanti si leggono
- * in parallelo; quelli già recuperati restano in memoria finché l'indice non li contiene.
+ * Il recupero dei profili fuori indice elenca fino a 10.000 file del Blob: si fa al massimo ogni 5 minuti
+ * per istanza, legge i profili mancanti in parallelo e li persiste in `customers-index.json` con logica
+ * insert-if-absent, così tutte le istanze serverless vedono lo stesso indice riparato senza lost-update.
  */
 const PROFILE_SWEEP_INTERVAL_MS = 5 * 60_000;
 const CUSTOMER_INDEX_CACHE_TTL_MS = 5_000;
 let lastProfileSweepAt = 0;
+let lastCompletedProfileSweepAt = 0;
+let inFlightProfileSweep: Promise<void> | null = null;
 let customerIndexCache: { at: number; entries: CrmCustomerIndexEntry[] } | null = null;
 const recoveredProfiles = new Map<string, CrmCustomerIndexEntry>();
 
-async function sweepMissingCustomerProfiles(knownIds: { has(key: string): boolean }): Promise<void> {
-  const paths = await listCrmBlobPaths(PROFILES_PREFIX, 2000).catch(() => [] as string[]);
-  const missing = paths
-    .map((p) => p.slice(PROFILES_PREFIX.length, -5))
-    .filter((id) => isCustomerId(id) && !knownIds.has(id))
-    .slice(0, 100);
-  if (missing.length === 0) return;
-  const read = await mapWithConcurrency(missing, 8, (id) => readCustomerProfile(id));
-  for (const p of read) {
-    if (!p) continue;
-    recoveredProfiles.set(p.id, toIndexEntry(p));
+export async function insertMissingCustomerIndexEntries(candidates: CrmCustomerIndexEntry[]): Promise<void> {
+  if (candidates.length === 0) return;
+  const doc = (await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH)) || {
+    version: 1 as const,
+    updatedAt: '',
+    customers: [],
+  };
+  const existingIds = new Set(doc.customers.map((c) => c.id));
+  const missingCandidates = uniqBy(
+    candidates.filter((e) => isCustomerId(e.id) && !existingIds.has(e.id)),
+    (e) => e.id,
+  );
+  if (missingCandidates.length === 0) return;
+
+  const verified = (
+    await mapWithConcurrency(missingCandidates, 8, async (e) => {
+      const fresh = await readCustomerProfile(e.id);
+      return fresh ? toIndexEntry(fresh) : null;
+    })
+  ).filter((e): e is CrmCustomerIndexEntry => Boolean(e));
+  if (verified.length === 0) return;
+
+  const latest = (await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH)) || doc;
+  const latestIds = new Set(latest.customers.map((c) => c.id));
+  const toInsert = verified.filter((e) => !latestIds.has(e.id));
+  if (toInsert.length === 0) return;
+
+  const customers = [...toInsert, ...latest.customers];
+  await writeCrmBlobJson(PROFILES_INDEX_PATH, {
+    version: 1,
+    updatedAt: new Date().toISOString(),
+    customers,
+  } satisfies ProfilesIndexDoc);
+  for (const e of toInsert) recoveredProfiles.delete(e.id);
+  if (singlePassBlobConfigured()) {
+    customerIndexCache = { at: Date.now(), entries: customers };
   }
-  customerIndexCache = null;
+}
+
+async function runProfileSweepOnce(knownIds?: { has(key: string): boolean }): Promise<void> {
+  if (inFlightProfileSweep) return inFlightProfileSweep;
+  const task = (async () => {
+    const baseKnown =
+      knownIds ||
+      new Set(((await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH))?.customers || []).map((c) => c.id));
+    const paths = await listCrmBlobPaths(PROFILES_PREFIX, 10_000).catch(() => [] as string[]);
+    const missing = paths
+      .map((p) => p.slice(PROFILES_PREFIX.length, -5))
+      .filter((id) => isCustomerId(id) && !baseKnown.has(id));
+    if (missing.length > 0) {
+      const read = await mapWithConcurrency(missing, 8, (id) => readCustomerProfile(id));
+      const newEntries: CrmCustomerIndexEntry[] = [];
+      for (const p of read) {
+        if (!p) continue;
+        const entry = toIndexEntry(p);
+        recoveredProfiles.set(p.id, entry);
+        newEntries.push(entry);
+      }
+      customerIndexCache = null;
+      if (newEntries.length > 0) {
+        await insertMissingCustomerIndexEntries(newEntries).catch(() => {});
+      }
+    }
+    lastCompletedProfileSweepAt = Date.now();
+  })();
+  inFlightProfileSweep = task;
+  try {
+    await task;
+  } finally {
+    if (inFlightProfileSweep === task) inFlightProfileSweep = null;
+  }
+}
+
+export async function ensureCustomerIndexSwept(opts?: { force?: boolean }): Promise<CrmCustomerIndexEntry[]> {
+  if (inFlightProfileSweep) {
+    await inFlightProfileSweep.catch(() => {});
+  } else if (
+    opts?.force ||
+    !singlePassBlobConfigured() ||
+    Date.now() - lastCompletedProfileSweepAt > PROFILE_SWEEP_INTERVAL_MS
+  ) {
+    lastProfileSweepAt = Date.now();
+    await runProfileSweepOnce().catch(() => {});
+  }
+  return listCustomerIndex();
 }
 
 export async function listCustomerIndex(): Promise<CrmCustomerIndexEntry[]> {
@@ -324,20 +398,20 @@ export async function listCustomerIndex(): Promise<CrmCustomerIndexEntry[]> {
   }
   // In memoria (test e sviluppo) la scansione costa zero: si fa sempre in modo sincrono.
   if (!singlePassBlobConfigured()) {
-    await sweepMissingCustomerProfiles(byId);
+    await runProfileSweepOnce(byId);
     for (const [id, entry] of recoveredProfiles) {
       if (!byId.has(id)) byId.set(id, entry);
     }
   } else if (Date.now() - lastProfileSweepAt > PROFILE_SWEEP_INTERVAL_MS) {
     lastProfileSweepAt = Date.now();
     if (!doc) {
-      await sweepMissingCustomerProfiles(byId);
+      await runProfileSweepOnce(byId);
       for (const [id, entry] of recoveredProfiles) {
         if (!byId.has(id)) byId.set(id, entry);
       }
     } else {
       // Non blocca la navigazione interattiva del CRM quando l'indice primario è già stato letto.
-      void sweepMissingCustomerProfiles(new Set(byId.keys())).catch(() => {});
+      void runProfileSweepOnce(new Set(byId.keys())).catch(() => {});
     }
   }
   const entries = [...byId.values()];
@@ -349,6 +423,8 @@ export async function listCustomerIndex(): Promise<CrmCustomerIndexEntry[]> {
 
 export function resetCustomerIndexSweepForTests(): void {
   lastProfileSweepAt = 0;
+  lastCompletedProfileSweepAt = 0;
+  inFlightProfileSweep = null;
   recoveredProfiles.clear();
   customerIndexCache = null;
   noMergeCache = null;
@@ -374,15 +450,21 @@ export async function upsertIndexEntries(entries: CrmCustomerIndexEntry[]): Prom
 }
 
 export async function removeCustomerFromIndex(id: string): Promise<void> {
+  if (isCustomerId(id)) {
+    await deleteCrmBlob(profilePath(id));
+  }
   const doc = await readCrmBlobJson<ProfilesIndexDoc>(PROFILES_INDEX_PATH);
-  if (!doc) return;
+  recoveredProfiles.delete(id);
+  if (!doc) {
+    customerIndexCache = null;
+    return;
+  }
   const remaining = doc.customers.filter((c) => c.id !== id);
   await writeCrmBlobJson(PROFILES_INDEX_PATH, {
     ...doc,
     updatedAt: new Date().toISOString(),
     customers: remaining,
   });
-  recoveredProfiles.delete(id);
   if (singlePassBlobConfigured()) {
     customerIndexCache = { at: Date.now(), entries: remaining };
   }
@@ -715,15 +797,21 @@ export function groupCustomerIdentities(
     const profilesIn = members.filter(([, n]) => n.kind === 'profile').sort((a, b) => a[1].createdAt.localeCompare(b[1].createdAt));
     const ordersIn = members.filter(([, n]) => n.kind === 'order').sort((a, b) => a[1].createdAt.localeCompare(b[1].createdAt));
     const id = profilesIn[0]?.[1].derivedId || ordersIn[0]?.[1].derivedId || members[0][1].derivedId;
-    const aliasIds = [...new Set(members.map(([, n]) => n.derivedId))];
+    const emails = [...new Set(members.flatMap(([, n]) => n.emails))];
+    const phones = [...new Set(members.flatMap(([, n]) => n.phones))];
+    const contactAliasIds = [
+      ...emails.filter((em) => !noMerge?.has(`e:${em}`)).map((em) => customerIdForIdentity(em, '', '')),
+      ...phones.filter((ph) => !noMerge?.has(`p:${ph}`)).map((ph) => customerIdForIdentity('', ph, '')),
+    ];
+    const aliasIds = [...new Set([...members.map(([, n]) => n.derivedId), ...contactAliasIds])];
     out.push({
       id,
       aliasIds,
       profileIds: profilesIn.map(([, n]) => n.derivedId),
       orderIds: ordersIn.map(([k]) => k.slice('order:'.length)),
       cartIds: members.filter(([, n]) => n.kind === 'cart').map(([k]) => k.slice('cart:'.length)),
-      emails: [...new Set(members.flatMap(([, n]) => n.emails))],
-      phones: [...new Set(members.flatMap(([, n]) => n.phones))],
+      emails,
+      phones,
     });
   }
   return out;
