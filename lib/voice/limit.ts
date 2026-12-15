@@ -8,6 +8,12 @@ export const VOICE_WINDOW_MS = 4 * 60 * 60 * 1000;
 export const VOICE_BLOCK_MS = 24 * 60 * 60 * 1000;
 /** Sotto un minuto non si apre una chiamata: si aspetta che si liberi tempo. */
 export const VOICE_MIN_CALL_SEC = 60;
+/**
+ * Tetto globale del giorno (16 dic, crediti della voce limitati): 60 minuti al giorno per tutto il sito,
+ * ora di Roma. Si cambia con VOICE_DAILY_MIN su Vercel senza toccare il codice.
+ */
+export const VOICE_DAILY_SEC = Math.max(0, Number(process.env.VOICE_DAILY_MIN ?? 60)) * 60;
+const DAY_PREFIX = 'voice/v1/day/';
 const STRIKE_MEMORY_MS = 30 * 24 * 60 * 60 * 1000;
 const QUOTA_PREFIX = 'voice/v1/quota/';
 const CALL_PREFIX = 'voice/v1/calls/';
@@ -59,24 +65,51 @@ export function nextFreeAt(ledger: VoiceLedger, now: number): number {
   return now;
 }
 
+/** Giorno di Roma (AAAA-MM-GG): il tetto globale riparte a mezzanotte italiana. */
+export function voiceDayKey(now: number): string {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit' }).format(
+    new Date(now),
+  );
+}
+const dayPath = (now: number) => `${DAY_PREFIX}${voiceDayKey(now)}.json`;
+
+/** Secondi ancora disponibili oggi per tutto il sito (prenotati e usati contano allo stesso modo). */
+export function dailyRemainingSeconds(day: VoiceLedger | null, cap = VOICE_DAILY_SEC): number {
+  const spent = (day?.uses || []).reduce((sum, u) => sum + (u.used ?? u.reserved), 0);
+  return Math.max(0, cap - spent);
+}
+
+/** Mezzanotte di Roma successiva: da lì il tetto del giorno riparte. */
+function nextRomeMidnight(now: number): number {
+  const today = voiceDayKey(now);
+  let t = now;
+  while (voiceDayKey(t) === today) t += 15 * 60 * 1000;
+  return t - (t % (15 * 60 * 1000));
+}
+
 async function readLedger(key: string, now: number): Promise<VoiceLedger> {
   return pruneLedger(await readCrmBlobJson<VoiceLedger>(ledgerPath(key)), now);
 }
 
 export type VoiceQuotaVerdict =
   | { ok: true; call: string; seconds: number }
-  | { ok: false; reason: 'quota' | 'blocked'; retryAt: number };
+  | { ok: false; reason: 'quota' | 'blocked' | 'daily'; retryAt: number };
 
 /** Prenota all'avvio tutti i minuti rimasti; alla fine della chiamata si ricontano quelli usati davvero. */
 export async function reserveVoiceMinutes(keys: string[], now = Date.now()): Promise<VoiceQuotaVerdict> {
   const ledgers = await Promise.all(keys.map((key) => readLedger(key, now)));
   const blocked = Math.max(0, ...ledgers.map((l) => l.blockedUntil || 0));
   if (blocked > now) return { ok: false, reason: 'blocked', retryAt: blocked };
-  const seconds = Math.min(...ledgers.map((l) => remainingSeconds(l, now)));
-  if (seconds < VOICE_MIN_CALL_SEC) {
+  const personal = Math.min(...ledgers.map((l) => remainingSeconds(l, now)));
+  if (personal < VOICE_MIN_CALL_SEC) {
     return { ok: false, reason: 'quota', retryAt: Math.max(...ledgers.map((l) => nextFreeAt(l, now))) };
   }
+  const day = (await readCrmBlobJson<VoiceLedger>(dayPath(now))) || { uses: [], strikes: [] };
+  const daily = dailyRemainingSeconds(day);
+  if (daily < VOICE_MIN_CALL_SEC) return { ok: false, reason: 'daily', retryAt: nextRomeMidnight(now) };
+  const seconds = Math.min(personal, daily);
   const call = crypto.randomBytes(12).toString('base64url');
+  await writeCrmBlobJson(dayPath(now), { ...day, uses: [...(day.uses || []), { id: call, at: now, reserved: seconds }] });
   await Promise.all(
     keys.map((key, i) =>
       writeCrmBlobJson(ledgerPath(key), { ...ledgers[i], uses: [...ledgers[i].uses, { id: call, at: now, reserved: seconds }] }),
@@ -109,6 +142,10 @@ export async function finishVoiceCall(call: string, now = Date.now()): Promise<n
       await writeCrmBlobJson(ledgerPath(key), ledger);
     }),
   );
+  const day = await readCrmBlobJson<VoiceLedger>(dayPath(record.at));
+  if (day?.uses) {
+    await writeCrmBlobJson(dayPath(record.at), { ...day, uses: day.uses.map((u) => (u.id === call ? { ...u, used } : u)) });
+  }
   await writeCrmBlobJson(callPath(call), { ...record, ended: true });
   return used;
 }

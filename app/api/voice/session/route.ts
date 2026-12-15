@@ -80,7 +80,8 @@ export async function POST(request: Request) {
       return { ok: true as const, call: '', seconds: VOICE_BUDGET_SEC };
     });
     if (!quota.ok) {
-      return reply({ code: quota.reason === 'blocked' ? 'VOICE_BLOCKED' : 'VOICE_QUOTA', retryAt: quota.retryAt }, 429);
+      const code = { blocked: 'VOICE_BLOCKED', daily: 'VOICE_DAILY', quota: 'VOICE_QUOTA' }[quota.reason];
+      return reply({ code, retryAt: quota.retryAt }, 429);
     }
     const { cards, text } = buildVoiceNyeCatalog(lang);
     const today = new Intl.DateTimeFormat(lang === 'it' ? 'it-IT' : 'en-GB', {

@@ -230,7 +230,7 @@ const nextConfig: NextConfig = {
         ],
       },
       // Chiamata con Alex: microfono solo qui. Deve stare dopo la regola generale, vince l'ultima.
-      ...['/prova-alex-k7m4x', '/:locale([a-z]{2})/prova-alex-k7m4x'].map((source) => ({
+      ...['/prova-alex-k7m4x', '/:locale([a-z]{2})/prova-alex-k7m4x', '/concierge-call', '/:locale([a-z]{2})/concierge-call'].map((source) => ({
         source,
         headers: [
           { key: 'Permissions-Policy', value: 'camera=(), microphone=(self), geolocation=()' },

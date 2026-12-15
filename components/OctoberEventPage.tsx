@@ -39,6 +39,11 @@ import { getOctoberEventSlug } from '@/lib/october-events/copy';
 import { getPublicImageDimensions } from '@/lib/imageDimensions';
 import { applyTerrazza21Copy, isTerrazza21RegularNight } from '@/lib/terrazza21Nights';
 import { datedVenuePhotos } from '@/lib/verifiedVenuePhotos';
+import { VoiceCallButton, VoiceCallMobileBar } from '@/components/voice/VoiceCallCta';
+
+/** Serate di montagna con il pulsante della chiamata (16 dic, Luigi). */
+const VOICE_MOUNTAIN_VENUES = new Set(['v-zangola-campiglio', 'v-the-box-courmayeur', 'v-meraviglioso-cortina']);
+export const isVoiceMountainVenue = (id: string) => id.startsWith('v-super-g-') || VOICE_MOUNTAIN_VENUES.has(id);
 
 export default async function OctoberEventPage({
   event,
@@ -107,6 +112,8 @@ export default async function OctoberEventPage({
   const scriptFont = getScriptFont(locale);
   const confirmedSkus = beforeEnd ? getConfirmedSkusForInventoryEvent(event.id) : [];
 
+  const voiceCall = isVoiceMountainVenue(event.venue.id) && beforeEnd;
+  const voiceTopic = `${event.officialName} · ${date} · ${event.venue.name}`;
   const actions = (
     <div className="space-y-3">
       <div className="mb-1 flex items-center justify-between gap-2">
@@ -140,6 +147,7 @@ export default async function OctoberEventPage({
           afterEnd={<p className="text-sm text-[#C2B9AA]">{temporal.endedNotice}</p>}
         />
       ) : null}
+      {voiceCall ? <VoiceCallButton locale={locale} topic={voiceTopic} backPath={eventPagePath} className="md:w-full" /> : null}
       <a
         href={inquiry}
         target="_blank"
@@ -823,6 +831,7 @@ export default async function OctoberEventPage({
             {children}
           </div>
         </div>
+        {voiceCall ? <VoiceCallMobileBar locale={locale} topic={voiceTopic} backPath={eventPagePath} whatsappHref={inquiry} /> : null}
       </main>
     </>
   );

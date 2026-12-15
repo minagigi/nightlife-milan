@@ -24,6 +24,7 @@ import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { buildSeoEventImagePack } from '@/lib/seoEventImages';
 import { notFound } from 'next/navigation';
+import { VoiceCallButton, VoiceCallMobileBar } from '@/components/voice/VoiceCallCta';
 
 const BASE_URL = process.env.APP_URL || 'https://nightlifemilan.com';
 
@@ -292,6 +293,11 @@ export default function AxelGroupDatedEventDetailView({
       </header>
 
       <BnplPaymentStrip locale={locale} placement="after-hero" />
+      {/zangola/i.test(seed.venueName) ? (
+        <div className="mx-auto flex max-w-6xl justify-center px-4 py-5">
+          <VoiceCallButton locale={locale} topic={`${detail.h1} · ${seed.venueName}`} backPath={detail.canonicalPath} />
+        </div>
+      ) : null}
 
       {/* 2-Step WhatsApp Concierge Strip */}
       <section
@@ -736,6 +742,9 @@ export default function AxelGroupDatedEventDetailView({
         pageKey={`axel-group-${seed.id}`}
         pagePath={detail.canonicalPath}
       />
+      {/zangola/i.test(seed.venueName) ? (
+        <VoiceCallMobileBar locale={locale} topic={`${detail.h1} · ${seed.venueName}`} backPath={detail.canonicalPath} />
+      ) : null}
     </article>
   );
 }

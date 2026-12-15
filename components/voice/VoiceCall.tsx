@@ -19,9 +19,10 @@ import {
   type PhoneProblem,
 } from '@/lib/voice/phone';
 import { phoneCopy, withCode } from '@/lib/voice/phoneCopy';
+import { inAppBrowser, openInBrowserHref } from '@/lib/voice/inApp';
 
 type Phase = 'idle' | 'ringing' | 'live' | 'ended' | 'failed';
-type Problem = 'mic' | 'limit' | 'off' | 'quota' | 'blocked' | 'timeup';
+type Problem = 'mic' | 'limit' | 'off' | 'quota' | 'blocked' | 'timeup' | 'daily' | 'inapp';
 
 const COPY = {
   it: {
@@ -46,11 +47,14 @@ const COPY = {
     from: 'da',
     see: 'Vedi e prenota',
     cards: 'Serate consigliate da Luis',
-    mic: 'Luis non ti sente: il microfono è bloccato. Consentilo nelle impostazioni del browser e richiama. Se hai aperto il sito da Instagram, aprilo in Safari o Chrome.',
+    mic: 'Luis non ti sente: il microfono è bloccato. Consentilo nelle impostazioni del browser e richiama. Se hai aperto il sito da un’app (Instagram, Facebook, TikTok), aprilo in Safari o Chrome.',
     limit: 'Luis ha ricevuto troppe chiamate. Riprova più tardi o scrivi al team su WhatsApp.',
     off: 'Luis non è raggiungibile in questo momento. Il team ti risponde su WhatsApp.',
     quota: 'Hai già parlato con Luis per 15 minuti nelle ultime 4 ore. Puoi richiamarlo dalle {time}, oppure scrivere al team su WhatsApp: ti risponde subito.',
     blocked: 'Per oggi le chiamate con Luis non sono disponibili. Il team ti risponde su WhatsApp.',
+    openBrowser: 'Apri nel browser',
+    daily: 'Oggi Luis ha già risposto a molte chiamate e la linea è piena. Scrivi al team su WhatsApp: ti risponde subito, oppure richiama domani.',
+    inapp: 'Dentro questa app il microfono non funziona. Apri questa pagina nel browser per parlare con Luis, oppure scrivi al team su WhatsApp.',
     timeup: 'Il tempo della chiamata è finito. Per continuare scrivi al team su WhatsApp: riparte da dove vi siete lasciati.',
   },
   en: {
@@ -75,11 +79,14 @@ const COPY = {
     from: 'from',
     see: 'View and book',
     cards: 'Nights picked by Luis',
-    mic: 'Luis can’t hear you: the microphone is blocked. Allow it in your browser settings and call again. If you opened the site from Instagram, open it in Safari or Chrome.',
+    mic: 'Luis can’t hear you: the microphone is blocked. Allow it in your browser settings and call again. If you opened the site from an app (Instagram, Facebook, TikTok), open it in Safari or Chrome.',
     limit: 'Luis has had too many calls. Try again later or message the team on WhatsApp.',
     off: 'Luis can’t be reached right now. The team will answer you on WhatsApp.',
     quota: 'You’ve already talked to Luis for 15 minutes in the last 4 hours. You can call him again from {time}, or message the team on WhatsApp: they’ll answer right away.',
     blocked: 'Calls with Luis aren’t available today. The team will answer you on WhatsApp.',
+    openBrowser: 'Open in browser',
+    daily: 'Luis has already taken a lot of calls today and the line is full. Message the team on WhatsApp for an answer right away, or call again tomorrow.',
+    inapp: 'The microphone doesn’t work inside this app. Open this page in your browser to talk to Luis, or message the team on WhatsApp.',
     timeup: 'The call time is over. To carry on, message the team on WhatsApp: they’ll pick up where you left off.',
   },
 } as const;
@@ -138,8 +145,19 @@ async function askMicrophone(): Promise<boolean> {
   return Promise.race([request, wait(20_000).then(() => false)]);
 }
 
-export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: string }) {
+export default function VoiceCall({
+  lang,
+  locale,
+  topic = '',
+}: {
+  lang: VoiceLang;
+  locale: string;
+  /** Serata da cui arriva il cliente: Luis la conosce già all'inizio della chiamata. */
+  topic?: string;
+}) {
   const t = COPY[lang];
+  const [inApp, setInApp] = useState<'ios' | 'android' | null>(null);
+  useEffect(() => setInApp(inAppBrowser(navigator.userAgent)), []);
   const dialog = useRef<HTMLDialogElement>(null);
   const skyline = useRef<HTMLCanvasElement>(null);
   const call = useRef<VoiceConversation | null>(null);
@@ -243,7 +261,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
 
     const ringing = wait(1800);
     if (!(await askMicrophone())) {
-      if (!stale()) fail('mic');
+      if (!stale()) fail(inAppBrowser(navigator.userAgent) ? 'inapp' : 'mic');
       return;
     }
     if (stale()) return;
@@ -267,9 +285,9 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
       }
       if (!response.ok) {
         const why = response.status === 429 ? ((await response.json().catch(() => ({}))) as { code?: string; retryAt?: number }) : {};
-        if (why.code === 'VOICE_QUOTA' || why.code === 'VOICE_BLOCKED') {
+        if (why.code === 'VOICE_QUOTA' || why.code === 'VOICE_BLOCKED' || why.code === 'VOICE_DAILY') {
           setRetryAt(Number(why.retryAt) || 0);
-          fail(why.code === 'VOICE_QUOTA' ? 'quota' : 'blocked');
+          fail(why.code === 'VOICE_QUOTA' ? 'quota' : why.code === 'VOICE_DAILY' ? 'daily' : 'blocked');
           return;
         }
         fail(response.status === 429 ? 'limit' : 'off');
@@ -408,10 +426,19 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
       stopRing.current();
       call.current = conversation;
       setPhase('live');
+      if (topic) {
+        try {
+          conversation.sendContextualUpdate(
+            `Il cliente ha aperto la chiamata dalla pagina della serata «${topic.slice(0, 160)}»: parti da questa, senza chiedergli quale serata gli interessa.`,
+          );
+        } catch {
+          /* il contesto è un aiuto, la chiamata resta valida anche senza */
+        }
+      }
     } catch (error) {
       if (!stale()) fail(/limit|quota|concurren/i.test(String(error)) ? 'limit' : 'off');
     }
-  }, [fail, hangUp, locale, phone, country, fullName, saveCall]);
+  }, [fail, hangUp, locale, phone, country, fullName, saveCall, topic]);
 
   // Allo scadere dei minuti rimasti la chiamata si chiude da sola; un minuto prima Luis viene avvisato.
   useEffect(() => {
@@ -676,6 +703,15 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
                   </li>
                 ))}
               </ul>
+            ) : null}
+            {problem === 'inapp' && inApp ? (
+              <a
+                href={openInBrowserHref(window.location.href, inApp)}
+                data-voice-open-browser
+                className={`flex min-h-12 shrink-0 items-center justify-center rounded-full bg-[#F6F1E7] px-6 text-center font-semibold text-[#050505] hover:bg-[#FFFFFF] ${RING_FOCUS}`}
+              >
+                {t.openBrowser}
+              </a>
             ) : null}
             {offerWhatsApp || problem ? (
               <a

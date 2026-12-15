@@ -8,6 +8,7 @@ import {
   type LegalSection,
 } from './legalTypes';
 import { getBookingFeeCopy } from './bookingFee35';
+import { getVoiceCallPrivacyCopy } from './voiceCallPrivacy35';
 import { PACK_BALKAN_GLOBAL } from './packs/packBalkanGlobal';
 import { PACK_CENTRAL_EAST_EU } from './packs/packCentralEastEu';
 import { PACK_NORDIC_BALTIC_CELTIC } from './packs/packNordicBalticCeltic';
@@ -42,6 +43,12 @@ export function getMagisterMidaLegalDocument(
     const texts = kind === 'terms' ? [fee.n, fee.r, fee.i] : [fee.n, fee.r];
     const paragraphs = texts.map((text, i) => `${n}.${i + 1} ${text}`);
     doc.sections.push({ id: 'booking-fee', heading: `${n}. ${fee.t}`, paragraphs, body: paragraphs.join('\n\n') });
+  }
+  if (kind === 'privacy') {
+    const voice = getVoiceCallPrivacyCopy(locale);
+    const n = doc.sections.length + 1;
+    const paragraphs = [voice.a, voice.b].map((text, i) => `${n}.${i + 1} ${text}`);
+    doc.sections.push({ id: 'voice-call', heading: `${n}. ${voice.t}`, paragraphs, body: paragraphs.join('\n\n') });
   }
   return doc;
 }

@@ -32,6 +32,7 @@ import Link from '@/components/LocalizedLink';
 import { toCardPoster4x5 } from '@/lib/cardPoster4x5';
 import { HumanEventCarousel } from '@/components/HumanEventCarousel';
 import { SITE_CONTACT } from '@/config/contact';
+import { VoiceCallButton, VoiceCallMobileBar } from '@/components/voice/VoiceCallCta';
 import { getConciergeBookingUrl } from '@/lib/conciergeBooking';
 import SuperGListinoSection from '@/components/SuperGListinoSection';
 import { localePrefix } from '@/lib/i18n/locales';
@@ -514,6 +515,9 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                     </div>
                   </dl>
                 </section>
+                {!isUnavailableForNye && (
+                  <VoiceCallButton locale={locale} topic={`${title} (${event.venueName} - 31/12/2026)`} backPath={canonicalPath} className="mt-4" />
+                )}
 
                 {/* Indice Rapido Compatto */}
                 <nav aria-label={ui.tocTitle} className="mt-4 border-t border-[#F6F1E7]/14 pt-4">
@@ -911,6 +915,9 @@ export default function CapodannoDetailView({ locale, event }: Props) {
                     {ui.bookingSubtitle}
                   </p>
                   <div className="mt-5 flex flex-col gap-3 md:flex-row md:flex-wrap">
+                    {!isUnavailableForNye && (
+                      <VoiceCallButton locale={locale} topic={`${title} (${event.venueName} - 31/12/2026)`} backPath={canonicalPath} />
+                    )}
                     <a
                       href={getConciergeBookingUrl(
                         locale,
@@ -1528,6 +1535,14 @@ export default function CapodannoDetailView({ locale, event }: Props) {
       </article>
 
       <SeoAuthorityHub lang={locale as LocaleCode} />
+      {!isUnavailableForNye && (
+        <VoiceCallMobileBar
+          locale={locale}
+          topic={`${title} (${event.venueName} - 31/12/2026)`}
+          backPath={canonicalPath}
+          whatsappHref={getConciergeBookingUrl(locale, `${title} (${event.venueName} - 31/12/2026)`, `${SITE_URL}${canonicalPath}`)}
+        />
+      )}
     </main>
   );
 }
