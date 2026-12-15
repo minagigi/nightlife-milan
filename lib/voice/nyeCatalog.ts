@@ -75,7 +75,7 @@ export function buildVoiceNyeCatalog(lang: VoiceLang, nowMs = Date.now()): Voice
       from,
       fee,
       image: event.image,
-      href: `${capodannoEventPath(event.slug, lang)}?utm_content=chiamata-alex`,
+      href: `${capodannoEventPath(event.slug, lang)}?utm_content=chiamata-luis`,
     });
   }
   return { cards, text: lines.join('\n') };

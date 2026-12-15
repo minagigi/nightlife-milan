@@ -12,8 +12,11 @@ type Problem = 'mic' | 'limit' | 'off';
 
 const COPY = {
   it: {
-    open: 'Parla con Alex',
-    role: 'Il concierge digitale di Nightlife Milan',
+    open: 'Parla con Luis',
+    role: 'Il Concierge Digitale di Nightlife Milan',
+    phone: 'Il tuo numero WhatsApp',
+    phoneHint: 'Luis ti scrive lì le serate e i link di cui parlate.',
+    badPhone: 'Scrivi il numero completo, con il prefisso: ad esempio +39 333 123 4567.',
     ringing: 'Sta squillando',
     allow: 'Consenti il microfono per parlare',
     listening: 'Ti ascolta',
@@ -23,19 +26,22 @@ const COPY = {
     mute: 'Disattiva il microfono',
     unmute: 'Riattiva il microfono',
     hang: 'Riaggancia',
-    again: 'Richiama Alex',
+    again: 'Richiama Luis',
     close: 'Torna al sito',
     whatsapp: 'Scrivi su WhatsApp',
     from: 'da',
     see: 'Vedi e prenota',
-    cards: 'Serate consigliate da Alex',
-    mic: 'Alex non ti sente: il microfono è bloccato. Consentilo nelle impostazioni del browser e richiama. Se hai aperto il sito da Instagram, aprilo in Safari o Chrome.',
-    limit: 'Alex ha ricevuto troppe chiamate. Riprova più tardi o scrivi al team su WhatsApp.',
-    off: 'Alex non è raggiungibile in questo momento. Il team ti risponde su WhatsApp.',
+    cards: 'Serate consigliate da Luis',
+    mic: 'Luis non ti sente: il microfono è bloccato. Consentilo nelle impostazioni del browser e richiama. Se hai aperto il sito da Instagram, aprilo in Safari o Chrome.',
+    limit: 'Luis ha ricevuto troppe chiamate. Riprova più tardi o scrivi al team su WhatsApp.',
+    off: 'Luis non è raggiungibile in questo momento. Il team ti risponde su WhatsApp.',
   },
   en: {
-    open: 'Talk to Alex',
-    role: 'The Nightlife Milan digital concierge',
+    open: 'Talk to Luis',
+    role: 'The Nightlife Milan Digital Concierge',
+    phone: 'Your WhatsApp number',
+    phoneHint: 'Luis sends the nights and links you talk about there.',
+    badPhone: 'Enter the full number with the country code, for example +44 7700 900123.',
     ringing: 'Ringing',
     allow: 'Allow the microphone to talk',
     listening: 'Listening',
@@ -45,15 +51,15 @@ const COPY = {
     mute: 'Mute microphone',
     unmute: 'Unmute microphone',
     hang: 'Hang up',
-    again: 'Call Alex again',
+    again: 'Call Luis again',
     close: 'Back to the site',
     whatsapp: 'Message us on WhatsApp',
     from: 'from',
     see: 'View and book',
-    cards: 'Nights picked by Alex',
-    mic: 'Alex can’t hear you: the microphone is blocked. Allow it in your browser settings and call again. If you opened the site from Instagram, open it in Safari or Chrome.',
-    limit: 'Alex has had too many calls. Try again later or message the team on WhatsApp.',
-    off: 'Alex can’t be reached right now. The team will answer you on WhatsApp.',
+    cards: 'Nights picked by Luis',
+    mic: 'Luis can’t hear you: the microphone is blocked. Allow it in your browser settings and call again. If you opened the site from Instagram, open it in Safari or Chrome.',
+    limit: 'Luis has had too many calls. Try again later or message the team on WhatsApp.',
+    off: 'Luis can’t be reached right now. The team will answer you on WhatsApp.',
   },
 } as const;
 
@@ -99,7 +105,7 @@ async function askMicrophone(): Promise<boolean> {
   return Promise.race([request, wait(20_000).then(() => false)]);
 }
 
-export default function VoiceCall({ lang }: { lang: VoiceLang }) {
+export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: string }) {
   const t = COPY[lang];
   const dialog = useRef<HTMLDialogElement>(null);
   const skyline = useRef<HTMLCanvasElement>(null);
@@ -117,6 +123,9 @@ export default function VoiceCall({ lang }: { lang: VoiceLang }) {
   const [caption, setCaption] = useState('');
   const [cards, setCards] = useState<VoiceCard[]>([]);
   const [offerWhatsApp, setOfferWhatsApp] = useState(false);
+  const [phone, setPhone] = useState('');
+  const [phoneError, setPhoneError] = useState(false);
+  const waToken = useRef('');
 
   const hangUp = useCallback((next: Phase = 'ended') => {
     attempt.current += 1;
@@ -137,6 +146,12 @@ export default function VoiceCall({ lang }: { lang: VoiceLang }) {
   );
 
   const start = useCallback(async () => {
+    const digits = phone.replace(/\D/g, '').replace(/^00/, '');
+    if (digits.length < 8 || digits.length > 15) {
+      setPhoneError(true);
+      return;
+    }
+    setPhoneError(false);
     attempt.current += 1;
     const mine = attempt.current;
     const stale = () => mine !== attempt.current;
@@ -165,16 +180,30 @@ export default function VoiceCall({ lang }: { lang: VoiceLang }) {
         fetch('/api/voice/session', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ lang }),
+          body: JSON.stringify({ lang: locale, phone }),
         }),
         import('@elevenlabs/client'),
       ]);
       if (stale()) return;
+      if (response.status === 400) {
+        hangUp('idle');
+        dialog.current?.close();
+        setPhoneError(true);
+        return;
+      }
       if (!response.ok) {
         fail(response.status === 429 ? 'limit' : 'off');
         return;
       }
-      const session = (await response.json()) as { url: string; cards: VoiceCard[]; vars: Record<string, string> };
+      const session = (await response.json()) as {
+        url: string;
+        cards: VoiceCard[];
+        vars: Record<string, string>;
+        lang: string;
+        greeting: string;
+        token: string;
+      };
+      waToken.current = session.token;
       catalog.current = session.cards;
       await ringing;
       if (stale()) return;
@@ -187,7 +216,7 @@ export default function VoiceCall({ lang }: { lang: VoiceLang }) {
           audioConcatProcessor: '/voice/audioConcatProcessor.js',
         },
         libsampleratePath: '/voice/libsamplerate.worklet.js',
-        overrides: { agent: { language: lang } },
+        overrides: { agent: { language: session.lang as 'en', firstMessage: session.greeting } },
         dynamicVariables: session.vars,
         clientTools: {
           mostra_serate: ({ slug }: { slug?: string[] | string }) => {
@@ -196,6 +225,26 @@ export default function VoiceCall({ lang }: { lang: VoiceLang }) {
             if (!found.length) return 'Nessuna scheda mostrata: usa gli id tra parentesi quadre del listino.';
             if (!stale()) setCards(found);
             return `Sullo schermo ora c'è: ${found.map((card) => card.name).join(', ')}.`;
+          },
+          invia_whatsapp: async ({ messaggio, slug }: { messaggio?: string; slug?: string[] | string }) => {
+            const sent = await fetch('/api/voice/whatsapp', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ token: waToken.current, text: messaggio, slug }),
+            }).catch(() => null);
+            return sent?.ok
+              ? 'Messaggio WhatsApp in partenza: arriva al cliente entro un paio di minuti.'
+              : 'Messaggio non partito: non dire al cliente che è arrivato.';
+          },
+          avvisa_team: async ({ richiesta }: { richiesta?: string }) => {
+            const sent = await fetch('/api/voice/whatsapp', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ token: waToken.current, to: 'team', text: richiesta }),
+            }).catch(() => null);
+            return sent?.ok
+              ? 'Il team ha ricevuto la richiesta e risponde al cliente su WhatsApp.'
+              : 'Richiesta non arrivata al team: proponi apri_whatsapp.';
           },
           apri_whatsapp: () => {
             if (!stale()) setOfferWhatsApp(true);
@@ -225,7 +274,7 @@ export default function VoiceCall({ lang }: { lang: VoiceLang }) {
     } catch (error) {
       if (!stale()) fail(/limit|quota|concurren/i.test(String(error)) ? 'limit' : 'off');
     }
-  }, [fail, hangUp, lang]);
+  }, [fail, hangUp, locale, phone]);
 
   useEffect(() => {
     if (phase !== 'live') return;
@@ -296,15 +345,44 @@ export default function VoiceCall({ lang }: { lang: VoiceLang }) {
 
   return (
     <>
-      <button
-        type="button"
-        data-voice-open
-        onClick={() => void start()}
-        className={`inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#F6F1E7] px-8 text-base font-semibold text-[#050505] transition-colors hover:bg-[#FFFFFF] ${RING_FOCUS}`}
+      <form
+        className="mx-auto flex max-w-sm flex-col items-stretch gap-3 text-left"
+        onSubmit={(event) => {
+          event.preventDefault();
+          void start();
+        }}
       >
-        <Mic aria-hidden="true" className="size-5" />
-        {t.open}
-      </button>
+        <label htmlFor="voice-phone" className="text-sm font-medium text-[#DED8CC]">
+          {t.phone}
+        </label>
+        <input
+          id="voice-phone"
+          type="tel"
+          inputMode="tel"
+          autoComplete="tel"
+          required
+          value={phone}
+          placeholder={lang === 'it' ? '+39 333 123 4567' : '+44 7700 900123'}
+          aria-invalid={phoneError}
+          aria-describedby="voice-phone-hint"
+          onChange={(event) => {
+            setPhone(event.target.value);
+            setPhoneError(false);
+          }}
+          className={`min-h-14 rounded-full border border-[#F6F1E7]/30 bg-transparent px-6 text-lg text-[#F6F1E7] placeholder:text-[#8A8276] ${RING_FOCUS}`}
+        />
+        <p id="voice-phone-hint" className={`text-sm ${phoneError ? 'text-[#F2B8A0]' : 'text-[#C2B9AA]'}`}>
+          {phoneError ? t.badPhone : t.phoneHint}
+        </p>
+        <button
+          type="submit"
+          data-voice-open
+          className={`mt-2 inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#F6F1E7] px-8 text-base font-semibold text-[#050505] transition-colors hover:bg-[#FFFFFF] ${RING_FOCUS}`}
+        >
+          <Mic aria-hidden="true" className="size-5" />
+          {t.open}
+        </button>
+      </form>
 
       <dialog
         ref={dialog}
@@ -319,7 +397,7 @@ export default function VoiceCall({ lang }: { lang: VoiceLang }) {
         <div className="flex h-full flex-col pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[max(2rem,env(safe-area-inset-top))]">
           <div className="px-6 text-center">
             <p id="voice-call-name" className="font-display text-5xl leading-tight">
-              Alex
+              Luis
             </p>
             <p className="mt-1 text-sm text-[#C2B9AA]">{t.role}</p>
             <p className="mt-4 flex items-center justify-center gap-3 text-sm">
