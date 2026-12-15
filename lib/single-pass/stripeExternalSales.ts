@@ -5,7 +5,7 @@ import crypto from 'node:crypto';
 import { normalizeSpokenLanguageToIso } from '@/lib/crmMessageTemplates';
 import { parseEventDateToIso } from '@/lib/eventDateParse';
 import type { LocaleCode } from '@/lib/i18n/locales';
-import { NLM_CRM_MIN_ORDER_ISO, NLM_CRM_MIN_ORDER_UNIX } from './store';
+import { NLM_CRM_MIN_ORDER_ISO, NLM_CRM_MIN_ORDER_UNIX, isNonNightlifeSaleText } from './store';
 import type {
   OrderSalesSource,
   OrderStripeDetails,
@@ -333,6 +333,19 @@ export function buildExternalOrderFromStripe(input: BuildInput): SinglePassOrder
     : plinkObj?.line_items?.data?.length
       ? plinkObj.line_items.data
       : [];
+  // Servizi venduti a terzi (pubblicità, sponsorizzazioni) o link marcati crm=escludi: fuori dal CRM.
+  if (
+    /^(escludi|exclude|no)$/i.test((metadata.crm || '').trim()) ||
+    isNonNightlifeSaleText(
+      metadata.evento,
+      metadata.prodotto,
+      metadata.servizio,
+      pi?.description,
+      ...rawLines.map((l) => lineName(l)),
+    )
+  ) {
+    return null;
+  }
   const presentmentCurrency = (session?.currency || pi?.currency || charge?.currency || 'eur').toUpperCase();
   const presentmentTotal =
     session?.amount_total ?? pi?.amount_received ?? pi?.amount ??

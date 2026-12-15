@@ -28,12 +28,44 @@ export const NLM_CRM_MIN_ORDER_UNIX = 1_793_487_600;
 export const NLM_CRM_MIN_ORDER_MS = 1_793_487_600_000;
 export const NLM_CRM_MIN_ORDER_ISO = '2026-10-31T23:00:00.000Z';
 
+/**
+ * 15 dic 2026 (NLM-STRP-20261215-9DF795, «Promozione Pubblicitaria Serata Aston»): gli incassi Stripe
+ * per servizi di pubblicità venduti a terzi non sono vendite Nightlife Milan e non stanno nel CRM.
+ */
+const NON_NIGHTLIFE_SALE_RE = /pubblicit|advertis|sponsorizz|sponsorship/i;
+
+export function isNonNightlifeSaleText(...texts: Array<string | null | undefined>): boolean {
+  return texts.some((t) => Boolean(t) && NON_NIGHTLIFE_SALE_RE.test(String(t)));
+}
+
+function isNonNightlifeExternalEntry(entry: {
+  id: string;
+  itemSummary?: string;
+  items?: Array<{ title?: string; venueName?: string }>;
+  stripe?: { metadata?: Record<string, string> } | null;
+}): boolean {
+  if (entry.id.startsWith('NLM-SP-')) return false;
+  const meta = entry.stripe?.metadata || {};
+  if (/^(escludi|exclude|no)$/i.test((meta.crm || '').trim())) return true;
+  return isNonNightlifeSaleText(
+    entry.itemSummary,
+    ...(entry.items || []).flatMap((i) => [i.title, i.venueName]),
+    meta.evento,
+    meta.prodotto,
+    meta.servizio,
+  );
+}
+
 export function isExcludedPreNov1Order(entry: {
   id: string;
   status: string;
   createdAt: string;
   paidAt?: string | null;
+  itemSummary?: string;
+  items?: Array<{ title?: string; venueName?: string }>;
+  stripe?: { metadata?: Record<string, string> } | null;
 }): boolean {
+  if (isNonNightlifeExternalEntry(entry)) return true;
   const paidMs = entry.paidAt ? Date.parse(entry.paidAt) : Number.NaN;
   const createdMs = entry.createdAt ? Date.parse(entry.createdAt) : Number.NaN;
   const effectiveMs = Number.isFinite(paidMs) ? paidMs : createdMs;
