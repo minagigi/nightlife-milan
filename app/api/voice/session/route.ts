@@ -42,12 +42,14 @@ export async function POST(request: Request) {
   }
 
   let callLang = 'it';
+  let pageLang = 'it';
   let digits = '';
   let fullName = '';
   try {
     const body = (await request.json()) as { lang?: string; phone?: string; name?: string };
     fullName = String(body?.name || '').replace(/\s+/g, ' ').trim().slice(0, 80);
-    callLang = voiceCallLang(String(body?.lang || 'it'));
+    pageLang = String(body?.lang || 'it');
+    callLang = voiceCallLang(pageLang);
     digits = normalizeWhatsappDigits(body?.phone);
   } catch {
     return reply({ code: 'BAD_REQUEST' }, 400);
@@ -84,7 +86,7 @@ export async function POST(request: Request) {
       url,
       cards,
       lang: callLang,
-      greeting: voiceGreeting(callLang, fullName.split(' ')[0]),
+      greeting: voiceGreeting(pageLang, fullName.split(' ')[0]),
       token: makeVoiceWaToken(digits, callLang, fullName),
       vars: {
         oggi: today,

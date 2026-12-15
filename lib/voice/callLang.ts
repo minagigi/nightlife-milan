@@ -1,6 +1,6 @@
 /**
  * Lingua in cui parte la chiamata: quella della pagina. Luis poi ascolta il cliente e passa alla sua.
- * Solo le lingue che il riconoscimento vocale capisce davvero; le altre partono in inglese.
+ * Tutte le 35 lingue del sito; un codice sconosciuto parte in inglese.
  */
 const GREETING: Record<string, string> = {
   it: 'Ciao, sono Luis di Nightlife Milan, il servizio di conciergerie privato più esclusivo di Milano. Come posso aiutarti?',
@@ -27,15 +27,29 @@ const GREETING: Record<string, string> = {
   sv: 'Hej, jag är Luis från Nightlife Milan, Milanos mest exklusiva privata conciergeservice. Vad kan jag hjälpa till med?',
   no: 'Hei, jeg er Luis fra Nightlife Milan, Milanos mest eksklusive private concierge-tjeneste. Hva kan jeg hjelpe deg med?',
   uk: 'Вітаю, я Луїс з Nightlife Milan, найексклюзивнішого приватного консьєрж-сервісу Мілана. Чим можу допомогти?',
+  et: 'Tere, mina olen Luis Nightlife Milanist, Milano kõige eksklusiivsemast privaatsest concierge-teenusest. Kuidas saan teid aidata?',
+  ga: 'Dia duit, is mise Luis ó Nightlife Milan, an tseirbhís concierge phríobháideach is eisiaí i Milano. Conas is féidir liom cabhrú leat?',
+  lv: 'Labdien, esmu Luiss no Nightlife Milan, Milānas ekskluzīvākā privātā konsjerža servisa. Kā varu jums palīdzēt?',
+  lt: 'Laba diena, aš Luisas iš Nightlife Milan, išskirtiniausios privačios konsjeržo paslaugos Milane. Kuo galiu padėti?',
+  mt: 'Bonġu, jien Luis minn Nightlife Milan, l-iktar servizz privat ta’ concierge esklużiv f’Milan. Kif nista’ ngħinek?',
+  sl: 'Pozdravljeni, sem Luis iz Nightlife Milan, najbolj ekskluzivne zasebne concierge storitve v Milanu. Kako vam lahko pomagam?',
+  is: 'Halló, ég er Luis frá Nightlife Milan, glæsilegustu einkaþjónustunni í Mílanó. Hvernig get ég aðstoðað þig?',
+  sq: 'Përshëndetje, jam Luis nga Nightlife Milan, shërbimi privat i concierge-it më ekskluziv në Milano. Si mund t’ju ndihmoj?',
+  sr: 'Zdravo, ja sam Luis iz Nightlife Milana, najekskluzivnijeg privatnog konsijerž servisa u Milanu. Kako mogu da vam pomognem?',
+  bs: 'Zdravo, ja sam Luis iz Nightlife Milana, najekskluzivnijeg privatnog concierge servisa u Milanu. Kako vam mogu pomoći?',
+  mk: 'Здраво, јас сум Луис од Nightlife Milan, најексклузивниот приватен консиерж сервис во Милано. Како можам да ви помогнам?',
 };
 
+/** Lingue senza codice nell'agente: si parte col codice inglese, Luis saluta e risponde nella lingua della pagina. */
+const AGENT_CODE: Record<string, string> = { sq: 'en' };
+
 export function voiceCallLang(locale: string): string {
-  return GREETING[locale] ? locale : 'en';
+  return AGENT_CODE[locale] || (GREETING[locale] ? locale : 'en');
 }
 
 /** «Ciao Marco, sono Luis…»: il nome va subito dopo il primo saluto. */
 export function voiceGreeting(lang: string, firstName = ''): string {
-  const text = GREETING[voiceCallLang(lang)];
+  const text = GREETING[lang] || GREETING[voiceCallLang(lang)];
   const name = firstName.replace(/[^\p{L}'-]/gu, '').slice(0, 30);
   return name ? text.replace(/^([^,，،]+)([,，،])/u, `$1 ${name}$2`) : text;
 }
