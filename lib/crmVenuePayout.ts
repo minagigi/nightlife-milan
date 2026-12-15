@@ -2,6 +2,7 @@
 // Modulo puro senza I/O: tutte le decisioni dipendono esclusivamente dall'ordine salvato.
 import { effectiveFulfillmentStatus, isReservationOnlyOrder } from '@/lib/crmFulfillment';
 import type { SinglePassOrder, SinglePassVenueId, VenuePayoutStatus } from '@/lib/single-pass/types';
+import { canonicalVenueForOrderWithoutItems, canonicalVenuesForItems } from '@/lib/crmVenueCanonical';
 
 export type VenuePayoutAmountSource = 'supplier_cost' | 'base_share' | 'zero';
 
@@ -42,6 +43,19 @@ export type VenuePayoutBreakdownRow = {
   paidCents: number;
   totalOrdersCount: number;
   totalCents: number;
+  /** Ordini del locale con la sola quota di questo locale, dal più recente. */
+  orders: VenuePayoutOrderLine[];
+};
+
+export type VenuePayoutOrderLine = {
+  orderId: string;
+  paidAt: string | null;
+  customerName: string;
+  itemTitles: string[];
+  eventDate: string | null;
+  status: VenuePayoutStatus;
+  venueCents: number;
+  orderTotalCents: number;
 };
 
 export type VenuePayoutSummary = {
@@ -62,14 +76,6 @@ export const VENUE_PAYOUT_LABELS: Record<VenuePayoutStatus, string> = {
   paid: 'Già pagato al locale',
   not_applicable: 'Nessun pagamento dovuto al locale',
 };
-
-function normalizeVenueKey(venueId: string, venueName: string, customOverride: boolean): string {
-  const cleanName = venueName.trim().toLowerCase().replace(/\s+/g, ' ');
-  if (customOverride || venueId === 'club-event') {
-    return `name:${cleanName || 'locale'}`;
-  }
-  return `id:${venueId}`;
-}
 
 /** Incassato netto reale dall'ordine, al netto di rimborsi e di eventuali saldi bonifico non ancora versati. */
 export function netCollectedOrderCents(order: SinglePassOrder): number {
@@ -179,15 +185,15 @@ export function allocateOrderVenuePayoutItems(order: SinglePassOrder): Allocated
   const customVenue = (order.operational?.venueName || '').trim();
   if (order.items.length === 0) {
     if (res.amountCents <= 0) return [];
-    const fallbackName = customVenue || 'Locale da definire';
+    const venue = canonicalVenueForOrderWithoutItems(order.operational);
     return [
       {
         itemIndex: 0,
         skuId: 'order-total',
         skuTitle: order.operational?.eventName || 'Ordine',
         venueId: 'club-event',
-        venueName: fallbackName,
-        venueKey: normalizeVenueKey('club-event', fallbackName, Boolean(customVenue)),
+        venueName: venue.name,
+        venueKey: venue.key,
         usesCustomVenueName: Boolean(customVenue),
         status: res.status,
         amountCents: res.amountCents,
@@ -210,16 +216,16 @@ export function allocateOrderVenuePayoutItems(order: SinglePassOrder): Allocated
     rawShares[rawShares.length - 1] += diff;
   }
 
+  const venues = canonicalVenuesForItems(order.items, order.operational);
   return order.items.map((it, idx) => {
-    const venueName = customVenue || (it.venueName || '').trim() || 'Locale da definire';
     const usesCustom = Boolean(customVenue) || it.venueId === 'club-event';
     return {
       itemIndex: idx,
       skuId: it.skuId,
       skuTitle: it.title,
       venueId: it.venueId,
-      venueName,
-      venueKey: normalizeVenueKey(it.venueId, venueName, usesCustom),
+      venueName: venues[idx].name,
+      venueKey: venues[idx].key,
       usesCustomVenueName: usesCustom,
       status: res.status,
       amountCents: rawShares[idx] || 0,
@@ -265,6 +271,7 @@ export function summarizeVenuePayouts(orders: SinglePassOrder[]): VenuePayoutSum
         paidCents: 0,
         totalOrdersCount: 0,
         totalCents: 0,
+        orders: [],
       };
       const firstTimeForOrder = !seenKeysInOrder.has(piece.venueKey);
       if (firstTimeForOrder) {
@@ -273,6 +280,22 @@ export function summarizeVenuePayouts(orders: SinglePassOrder[]): VenuePayoutSum
         if (res.status === 'to_pay') row.toPayOrdersCount += 1;
         else row.paidOrdersCount += 1;
       }
+      const line = row.orders.find((l) => l.orderId === order.id);
+      if (line) {
+        line.venueCents += piece.amountCents;
+        if (!line.itemTitles.includes(piece.skuTitle)) line.itemTitles.push(piece.skuTitle);
+      } else {
+        row.orders.push({
+          orderId: order.id,
+          paidAt: order.paidAt || order.createdAt || null,
+          customerName: order.customer?.fullName || '',
+          itemTitles: [piece.skuTitle],
+          eventDate: order.items[piece.itemIndex]?.eventDate || order.operational?.eventDate || null,
+          status: res.status,
+          venueCents: piece.amountCents,
+          orderTotalCents: order.totalCents,
+        });
+      }
       if (res.status === 'to_pay') row.toPayCents += piece.amountCents;
       else row.paidCents += piece.amountCents;
       row.totalCents += piece.amountCents;
@@ -280,6 +303,9 @@ export function summarizeVenuePayouts(orders: SinglePassOrder[]): VenuePayoutSum
     }
   }
 
+  for (const row of byVenueMap.values()) {
+    row.orders.sort((a, b) => (b.paidAt || '').localeCompare(a.paidAt || ''));
+  }
   const byVenue = Array.from(byVenueMap.values()).sort(
     (a, b) =>
       b.toPayCents - a.toPayCents ||

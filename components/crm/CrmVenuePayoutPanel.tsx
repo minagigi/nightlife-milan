@@ -33,24 +33,26 @@ export default function CrmVenuePayoutPanel({
       ord,
     });
 
-  const hrefForVenueRow = (row: VenuePayoutBreakdownRow, sub: string) => {
-    if (row.usesCustomVenueName || row.venueId === 'club-event') {
-      return buildTabHref(crmPath, {
-        vista: 'paid',
-        sub,
-        channel: channelFilter,
-        q: row.venueName,
-        ord,
-      });
-    }
-    return buildTabHref(crmPath, {
+  // Il locale ha una chiave unica (crmVenueCanonical): il filtro prende tutti i suoi ordini, comunque fosse scritto il nome.
+  const hrefForVenueRow = (row: VenuePayoutBreakdownRow, sub: string) =>
+    buildTabHref(crmPath, {
       vista: 'paid',
       sub,
       channel: channelFilter,
-      venue: row.venueId,
+      venue: row.venueKey,
       q: query,
       ord,
     });
+
+  const hrefForOrder = (orderId: string) =>
+    buildTabHref(crmPath, { vista: 'paid', q: orderId });
+
+  const fmtDate = (iso: string | null) => {
+    if (!iso) return '—';
+    const d = new Date(iso.length === 10 ? `${iso}T12:00:00Z` : iso);
+    return Number.isNaN(d.getTime())
+      ? iso
+      : d.toLocaleDateString('it-IT', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Europe/Rome' });
   };
 
   return (
@@ -223,6 +225,71 @@ export default function CrmVenuePayoutPanel({
               ))}
             </tbody>
           </table>
+        </div>
+      )}
+
+      {summary.byVenue.length > 0 && (
+        <div data-venue-orders="true" className="space-y-2">
+          <h3 className="text-sm font-semibold uppercase tracking-wider text-white/70">Ordini divisi per locale</h3>
+          {summary.byVenue.map((row) => (
+            <details
+              key={`ordini-${row.venueKey}`}
+              data-venue-key={row.venueKey}
+              open={venueFilter === row.venueKey}
+              className="border border-white/12 bg-white/[0.02]"
+            >
+              <summary className="flex min-h-[44px] cursor-pointer flex-wrap items-center justify-between gap-2 px-3 py-2 text-sm">
+                <span className="font-semibold text-white">{row.venueName}</span>
+                <span className="font-mono text-xs text-white/70">
+                  {row.totalOrdersCount} {row.totalOrdersCount === 1 ? 'ordine' : 'ordini'} · quota locale{' '}
+                  {formatEurFromCents(row.totalCents, 'it')}
+                  {row.toPayCents > 0 && (
+                    <span className="text-amber-200"> · da pagare {formatEurFromCents(row.toPayCents, 'it')}</span>
+                  )}
+                </span>
+              </summary>
+              <div className="overflow-x-auto border-t border-white/10">
+                <table className="w-full text-left text-xs">
+                  <thead className="bg-white/[0.04] text-[11px] uppercase tracking-wider text-white/55">
+                    <tr>
+                      <th className="p-2 font-semibold">Ordine</th>
+                      <th className="p-2 font-semibold">Pagato il</th>
+                      <th className="p-2 font-semibold">Cliente</th>
+                      <th className="p-2 font-semibold">Cosa</th>
+                      <th className="p-2 font-semibold">Serata</th>
+                      <th className="p-2 text-right font-semibold">Incassato</th>
+                      <th className="p-2 text-right font-semibold">Quota locale</th>
+                      <th className="p-2 font-semibold">Stato locale</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-white/10">
+                    {row.orders.map((o) => (
+                      <tr key={o.orderId}>
+                        <td className="p-2 font-mono">
+                          <Link href={hrefForOrder(o.orderId)} prefetch={false} className="underline hover:text-[#E8C068]">
+                            {o.orderId}
+                          </Link>
+                        </td>
+                        <td className="p-2 whitespace-nowrap">{fmtDate(o.paidAt)}</td>
+                        <td className="p-2 text-white">{o.customerName || '—'}</td>
+                        <td className="p-2 text-white/80">{o.itemTitles.join(' · ')}</td>
+                        <td className="p-2 whitespace-nowrap">{fmtDate(o.eventDate)}</td>
+                        <td className="p-2 text-right font-mono">{formatEurFromCents(o.orderTotalCents, 'it')}</td>
+                        <td className="p-2 text-right font-mono font-semibold">{formatEurFromCents(o.venueCents, 'it')}</td>
+                        <td className="p-2">
+                          {o.status === 'to_pay' ? (
+                            <span className="text-amber-200">Da pagare</span>
+                          ) : (
+                            <span className="text-emerald-300">Pagato</span>
+                          )}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          ))}
         </div>
       )}
     </section>

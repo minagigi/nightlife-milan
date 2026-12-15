@@ -1,4 +1,5 @@
 import { cookies } from 'next/headers';
+import { canonicalVenuesForItems } from '@/lib/crmVenueCanonical';
 import {
   UNRECOVERABLE_REASON_META,
   classifyEcommerceRecovery,
@@ -245,7 +246,7 @@ export async function GET(request: Request) {
     if (channelFilter !== 'all' && !channels.includes(channelFilter as 'single-pass' | 'venue')) {
       continue;
     }
-    if (venueFilter !== 'all' && !o.items.some((i) => i.venueId === venueFilter)) {
+    if (venueFilter !== 'all' && !canonicalVenuesForItems(o.items, o.operational).some((v) => v.key === venueFilter)) {
       continue;
     }
     const venues = Array.from(new Set(o.items.map((i) => i.venueName))).join('; ');
@@ -391,7 +392,7 @@ export async function GET(request: Request) {
     if (channelFilter !== 'all' && !channels.includes(channelFilter as 'single-pass' | 'venue')) {
       continue;
     }
-    if (venueFilter !== 'all' && !c.items.some((i) => i.venueId === venueFilter)) {
+    if (venueFilter !== 'all' && !canonicalVenuesForItems(c.items).some((v) => v.key === venueFilter)) {
       continue;
     }
     const venues = Array.from(new Set(c.items.map((i) => i.venueName))).join('; ');

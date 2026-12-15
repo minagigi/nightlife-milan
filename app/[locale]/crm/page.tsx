@@ -88,6 +88,7 @@ import {
   CrmFeeEarningsLedgerTable,
 } from '@/components/crm/CrmFeeEarningsPanel';
 import CrmVenuePayoutPanel from '@/components/crm/CrmVenuePayoutPanel';
+import { canonicalVenuesForItems } from '@/lib/crmVenueCanonical';
 import CrmVenuePayoutToggleButton from '@/components/crm/CrmVenuePayoutToggleButton';
 import {
   CrmRecoveryFlow7dPanel,
@@ -100,8 +101,6 @@ import { isBlockedEmailRecipient } from '@/lib/emailTransport';
 import { localePrefix } from '@/lib/i18n/locales';
 import { createCartResumeToken, createOrderResumeToken } from '@/lib/single-pass/auth';
 import {
-  SINGLE_PASS_VENUES,
-  VENUE_BY_ID,
   formatEurFromCents,
   resolveOrderChannels,
 } from '@/lib/single-pass/catalog';
@@ -749,8 +748,11 @@ export default async function CrmPage({
       return false;
     }
     if (ecomVenueFilter !== 'all') {
-      const items = row.kind === 'order' ? row.order.items : row.cart.items;
-      if (!items.some((i) => i.venueId === ecomVenueFilter)) return false;
+      const venues =
+        row.kind === 'order'
+          ? canonicalVenuesForItems(row.order.items, row.order.operational)
+          : canonicalVenuesForItems(row.cart.items);
+      if (!venues.some((v) => v.key === ecomVenueFilter)) return false;
     }
     return true;
   };
@@ -795,24 +797,17 @@ export default async function CrmPage({
   const ordersCapped = allOrders.length >= 1000;
   const cartsCapped = allCartDrafts.length >= 500;
 
-  // Distinct venues present across visible orders/carts + catalog
+  // Un'opzione per locale, col nome unico (crmVenueCanonical): niente più voci doppie o scritte a mano.
   const ecomVenueOptions = Array.from(
     new Map<string, string>([
-      ...SINGLE_PASS_VENUES.map((v): [string, string] => [v.id, v.name]),
       ...visibleOrders.flatMap((o) =>
-        o.items.map((i): [string, string] => [
-          i.venueId,
-          i.venueName || VENUE_BY_ID[i.venueId]?.name || i.venueId,
-        ]),
+        canonicalVenuesForItems(o.items, o.operational).map((v): [string, string] => [v.key, v.name]),
       ),
       ...visibleAbandonedCarts.flatMap((c) =>
-        c.items.map((i): [string, string] => [
-          i.venueId,
-          i.venueName || VENUE_BY_ID[i.venueId]?.name || i.venueId,
-        ]),
+        canonicalVenuesForItems(c.items).map((v): [string, string] => [v.key, v.name]),
       ),
     ]).entries(),
-  ).sort((a, b) => a[1].localeCompare(b[1]));
+  ).sort((a, b) => a[1].localeCompare(b[1], 'it', { sensitivity: 'base' }));
 
   const ecomExportParams = new URLSearchParams();
   if (vista !== 'ecommerce' && vista !== 'contacts') ecomExportParams.set('vista', vista);
