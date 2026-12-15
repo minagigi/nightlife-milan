@@ -1,11 +1,24 @@
 'use client';
 
 import Image from 'next/image';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Mic, MicOff, PhoneOff } from 'lucide-react';
 import type { VoiceConversation } from '@elevenlabs/client';
 import { SITE_CONTACT } from '@/config/contact';
 import type { VoiceCard, VoiceLang } from '@/lib/voice/config';
+import {
+  callingCode,
+  checkPhone,
+  defaultPhoneCountry,
+  flagOf,
+  phoneCountries,
+  phoneExample,
+  splitInternational,
+  type CountryCode,
+  type PhoneCountryOption,
+  type PhoneProblem,
+} from '@/lib/voice/phone';
+import { phoneCopy, withCode } from '@/lib/voice/phoneCopy';
 
 type Phase = 'idle' | 'ringing' | 'live' | 'ended' | 'failed';
 type Problem = 'mic' | 'limit' | 'off' | 'quota' | 'blocked' | 'timeup';
@@ -18,7 +31,6 @@ const COPY = {
     phoneHint: 'Ti inviamo su WhatsApp le informazioni complete che ci richiedi in chiamata.',
     name: 'Il tuo nome',
     badName: 'Scrivi il tuo nome.',
-    badPhone: 'Scrivi il numero completo, con il prefisso: ad esempio +39 333 123 4567.',
     ringing: 'Sta squillando',
     allow: 'Consenti il microfono per parlare',
     listening: 'Ti ascolta',
@@ -48,7 +60,6 @@ const COPY = {
     phoneHint: 'We’ll send you on WhatsApp all the details you ask for during the call.',
     name: 'Your first name',
     badName: 'Enter your first name.',
-    badPhone: 'Enter the full number with the country code, for example +44 7700 900123.',
     ringing: 'Ringing',
     allow: 'Allow the microphone to talk',
     listening: 'Listening',
@@ -146,6 +157,26 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
   const [cards, setCards] = useState<VoiceCard[]>([]);
   const [offerWhatsApp, setOfferWhatsApp] = useState(false);
   const [phone, setPhone] = useState('');
+  const firstCountry = useMemo(() => defaultPhoneCountry(locale), [locale]);
+  const [country, setCountry] = useState<CountryCode>(firstCountry);
+  // Il server mette solo il paese della lingua e l'Italia; l'elenco completo, coi nomi del browser, dopo il montaggio.
+  const [allCountries, setAllCountries] = useState<PhoneCountryOption[]>([]);
+  useEffect(() => setAllCountries(phoneCountries(locale)), [locale]);
+  const pc = phoneCopy(locale);
+  /** In cima il paese della lingua della pagina, poi l'Italia, poi tutti gli altri; null = separatore. */
+  const countryOptions = useMemo(() => {
+    const top = [...new Set<CountryCode>([firstCountry, 'IT'])];
+    const known = new Map(allCountries.map((option) => [option.country, option]));
+    const head = top.map(
+      (code) => known.get(code) ?? { country: code, name: code, code: callingCode(code), flag: flagOf(code) },
+    );
+    // Un paese arrivato da un numero incollato resta sempre tra le voci, anche prima dell'elenco completo.
+    if (!top.includes(country) && !known.has(country)) {
+      head.push({ country, name: country, code: callingCode(country), flag: flagOf(country) });
+    }
+    const rest = allCountries.filter((option) => !top.includes(option.country));
+    return rest.length ? [...head, null, ...rest] : head;
+  }, [allCountries, firstCountry, country]);
   const [fullName, setFullName] = useState('');
   const [nameError, setNameError] = useState(false);
   const lines = useRef<Array<{ who: 'luis' | 'cliente'; text: string }>>([]);
@@ -161,7 +192,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
       body: JSON.stringify({ token: waToken.current, lines: lines.current.slice(-400) }),
     }).catch(() => {});
   }, []);
-  const [phoneError, setPhoneError] = useState(false);
+  const [phoneError, setPhoneError] = useState<PhoneProblem | null>(null);
   const [retryAt, setRetryAt] = useState(0);
   const waToken = useRef('');
   const maxSeconds = useRef(0);
@@ -186,12 +217,12 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
   );
 
   const start = useCallback(async () => {
-    const digits = phone.replace(/\D/g, '').replace(/^00/, '');
     const badName = fullName.trim().length < 2;
-    const badPhone = digits.length < 8 || digits.length > 15;
+    const checked = checkPhone(phone, country);
     setNameError(badName);
-    setPhoneError(badPhone);
-    if (badName || badPhone) return;
+    setPhoneError(checked.ok ? null : checked.reason);
+    if (badName || !checked.ok) return;
+    const e164 = checked.e164;
     saveCall();
     lines.current = [];
     saved.current = false;
@@ -223,7 +254,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
         fetch('/api/voice/session', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ lang: locale, phone, name: fullName.trim(), device: deviceId() }),
+          body: JSON.stringify({ lang: locale, phone: e164, name: fullName.trim(), device: deviceId() }),
         }),
         import('@elevenlabs/client'),
       ]);
@@ -231,7 +262,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
       if (response.status === 400) {
         hangUp('idle');
         dialog.current?.close();
-        setPhoneError(true);
+        setPhoneError('invalid');
         return;
       }
       if (!response.ok) {
@@ -380,7 +411,7 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
     } catch (error) {
       if (!stale()) fail(/limit|quota|concurren/i.test(String(error)) ? 'limit' : 'off');
     }
-  }, [fail, hangUp, locale, phone, fullName, saveCall]);
+  }, [fail, hangUp, locale, phone, country, fullName, saveCall]);
 
   // Allo scadere dei minuti rimasti la chiamata si chiude da sola; un minuto prima Luis viene avvisato.
   useEffect(() => {
@@ -497,24 +528,72 @@ export default function VoiceCall({ lang, locale }: { lang: VoiceLang; locale: s
         <label htmlFor="voice-phone" className="text-sm font-medium text-[#DED8CC]">
           {t.phone}
         </label>
-        <input
-          id="voice-phone"
-          type="tel"
-          inputMode="tel"
-          autoComplete="tel"
-          required
-          value={phone}
-          placeholder={lang === 'it' ? '+39 333 123 4567' : '+44 7700 900123'}
-          aria-invalid={phoneError}
-          aria-describedby="voice-phone-hint"
-          onChange={(event) => {
-            setPhone(event.target.value);
-            setPhoneError(false);
-          }}
-          className={`min-h-14 rounded-full border border-[#F6F1E7]/30 bg-transparent px-6 text-lg text-[#F6F1E7] placeholder:text-[#8A8276] ${RING_FOCUS}`}
-        />
-        <p id="voice-phone-hint" className={`text-sm ${phoneError ? 'text-[#F2B8A0]' : 'text-[#C2B9AA]'}`}>
-          {phoneError ? t.badPhone : t.phoneHint}
+        <div className="flex items-stretch gap-2">
+          <div
+            className={`relative flex min-h-14 shrink-0 items-center gap-2 rounded-full border border-[#F6F1E7]/30 px-4 text-lg text-[#F6F1E7] focus-within:outline-2 focus-within:outline-offset-4 focus-within:outline-[#F6F1E7]`}
+          >
+            <span aria-hidden="true">{flagOf(country)}</span>
+            <span aria-hidden="true" dir="ltr">
+              {callingCode(country)}
+            </span>
+            <span aria-hidden="true" className="text-xs text-[#C2B9AA]">
+              ▾
+            </span>
+            <select
+              id="voice-phone-country"
+              aria-label={pc.country}
+              value={country}
+              data-phone-country={country}
+              onChange={(event) => {
+                const next = event.target.value as CountryCode;
+                setCountry(next);
+                // Scelto il paese a mano, il prefisso scritto nel numero non serve più.
+                const split = splitInternational(phone, next);
+                if (split) setPhone(split.national);
+                setPhoneError(null);
+              }}
+              className="absolute inset-0 cursor-pointer appearance-none rounded-full opacity-0"
+            >
+              {countryOptions.map((option, index) =>
+                option ? (
+                  <option key={option.country} value={option.country}>
+                    {`${option.flag} ${option.name} (${option.code})`}
+                  </option>
+                ) : (
+                  <option key={`sep-${index}`} disabled value="">
+                    ──────────
+                  </option>
+                ),
+              )}
+            </select>
+          </div>
+          <input
+            id="voice-phone"
+            type="tel"
+            inputMode="tel"
+            autoComplete="tel"
+            required
+            value={phone}
+            placeholder={phoneExample(country)}
+            aria-invalid={phoneError !== null}
+            aria-describedby="voice-phone-hint"
+            onChange={(event) => {
+              const value = event.target.value;
+              setPhone(value);
+              // Numero scritto o incollato con + o 00: il menu passa al paese di quel prefisso.
+              const split = splitInternational(value, country);
+              if (split && split.country !== country) setCountry(split.country);
+              setPhoneError(null);
+            }}
+            className={`min-h-14 min-w-0 flex-1 rounded-full border border-[#F6F1E7]/30 bg-transparent px-6 text-lg text-[#F6F1E7] placeholder:text-[#8A8276] ${RING_FOCUS}`}
+          />
+        </div>
+        <p
+          id="voice-phone-hint"
+          lang={phoneError ? locale : undefined}
+          className={`text-sm ${phoneError ? 'text-[#F2B8A0]' : 'text-[#C2B9AA]'}`}
+        >
+          {phoneError ? withCode(pc[phoneError], callingCode(country)) : t.phoneHint}
         </p>
         <button
           type="submit"

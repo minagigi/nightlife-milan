@@ -65,10 +65,15 @@ export type WhatsappOutboxItem = {
 };
 
 export function normalizeWhatsappDigits(raw: string | null | undefined): string {
-  let digits = (raw || '').replace(/\D/g, '');
-  if (digits.startsWith('00')) digits = digits.slice(2);
-  if (digits.length === 10 && digits.startsWith('3')) digits = `39${digits}`;
-  return digits.length >= 8 && digits.length <= 15 ? digits : '';
+  const text = (raw || '').trim();
+  // Con + o 00 davanti il prefisso internazionale è già scritto: si tiene com'è (00 sparisce).
+  const international = /^(\+|00)/.test(text);
+  let digits = text.replace(/\D/g, '');
+  if (text.startsWith('00')) digits = digits.slice(2);
+  else if (!international && digits.startsWith('00')) digits = digits.slice(2);
+  if (!international && digits.length === 10 && digits.startsWith('3')) digits = `39${digits}`;
+  // E.164 va da 7 cifre (Niue, Sant'Elena) a 15; senza prefisso scritto ne servono almeno 8.
+  return digits.length >= (international ? 7 : 8) && digits.length <= 15 ? digits : '';
 }
 
 export function isBlockedWhatsappRecipient(digits: string): boolean {
