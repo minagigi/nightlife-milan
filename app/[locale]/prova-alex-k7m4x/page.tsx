@@ -9,11 +9,11 @@ export const metadata: Metadata = {
 
 const COPY = {
   it: {
-    title: 'Dove festeggi il Capodanno?',
+    title: 'Chiamaci per avere tutte le informazioni dettagliate e completare la tua prenotazione',
     text: 'Parla con Luis, il Digital Concierge di Nightlife Milan.',
   },
   en: {
-    title: 'Where are you spending New Year’s Eve?',
+    title: 'Call us for all the details and to complete your booking',
     text: 'Talk to Luis, the Nightlife Milan Digital Concierge.',
   },
 } as const;
