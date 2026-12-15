@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Mic, MicOff, PhoneOff } from 'lucide-react';
 import type { VoiceConversation } from '@elevenlabs/client';
 import { SITE_CONTACT } from '@/config/contact';
-import { VOICE_MAX_SECONDS, VOICE_WARN_SECONDS, type VoiceCard, type VoiceLang } from '@/lib/voice/config';
+import type { VoiceCard, VoiceLang } from '@/lib/voice/config';
 
 type Phase = 'idle' | 'ringing' | 'live' | 'ended' | 'failed';
 type Problem = 'mic' | 'limit' | 'off';
@@ -230,20 +230,9 @@ export default function VoiceCall({ lang }: { lang: VoiceLang }) {
   useEffect(() => {
     if (phase !== 'live') return;
     const began = Date.now();
-    let warned = false;
-    const timer = setInterval(() => {
-      const passed = Math.floor((Date.now() - began) / 1000);
-      setSeconds(Math.min(passed, VOICE_MAX_SECONDS));
-      if (!warned && passed >= VOICE_WARN_SECONDS) {
-        warned = true;
-        call.current?.sendContextualUpdate(
-          'Restano trenta secondi. Nella prossima risposta chiudi: ricorda che la pagina è sullo schermo, saluta e usa end_call.',
-        );
-      }
-      if (passed >= VOICE_MAX_SECONDS) hangUp();
-    }, 500);
+    const timer = setInterval(() => setSeconds(Math.floor((Date.now() - began) / 1000)), 500);
     return () => clearInterval(timer);
-  }, [phase, hangUp]);
+  }, [phase]);
 
   useEffect(() => {
     const leave = () => hangUp('ended');

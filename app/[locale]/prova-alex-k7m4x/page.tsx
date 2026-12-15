@@ -11,12 +11,12 @@ const COPY = {
   it: {
     title: 'Dove festeggi il Capodanno?',
     text: 'Chiedilo ad Alex a voce. Conosce i locali di Milano, ti dice i prezzi e ti mostra la pagina giusta per prenotare.',
-    note: 'Alex è un assistente digitale. La chiamata dura al massimo tre minuti. La voce passa da ElevenLabs: l’audio non viene registrato, il testo della chiamata si cancella dopo sette giorni.',
+    note: 'Alex è un assistente digitale. L’audio non viene registrato e il testo della chiamata si cancella dopo sette giorni.',
   },
   en: {
     title: 'Where are you spending New Year’s Eve?',
     text: 'Ask Alex out loud. He knows Milan’s venues, tells you the prices and shows you the right page to book.',
-    note: 'Alex is a digital assistant. Calls last up to three minutes. Your voice goes through ElevenLabs: the audio is not recorded and the text of the call is deleted after seven days.',
+    note: 'Alex is a digital assistant. The audio is not recorded and the text of the call is deleted after seven days.',
   },
 } as const;
 

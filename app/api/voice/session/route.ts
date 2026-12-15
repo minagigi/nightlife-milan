@@ -8,11 +8,9 @@ import { buildVoiceNyeCatalog } from '@/lib/voice/nyeCatalog';
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-// Ogni chiamata costa crediti ElevenLabs. Questi limiti valgono per singola istanza; il tetto
-// assoluto (chiamate al giorno, chiamate insieme, durata) è impostato sull'agente.
-const HOUR = 60 * 60 * 1000;
-const perIp = createMemoryRateLimiter({ windowMs: HOUR, maxPerKey: 6 });
-const perInstance = createMemoryRateLimiter({ windowMs: HOUR, maxPerKey: 40, maxKeys: 1 });
+// Nessun tetto di chiamate al giorno (Luigi, 15 dic). Resta solo un freno contro chi chiama a raffica
+// dallo stesso indirizzo, che nessun cliente vero raggiunge.
+const perIp = createMemoryRateLimiter({ windowMs: 60 * 60 * 1000, maxPerKey: 30 });
 
 const reply = (body: unknown, status = 200) =>
   NextResponse.json(body, { status, headers: { 'Cache-Control': 'no-store' } });
@@ -25,7 +23,7 @@ export async function POST(request: Request) {
 
   const key = process.env.ELEVENLABS_API_KEY;
   if (!key) return reply({ code: 'VOICE_OFF' }, 503);
-  if (!perIp.take(clientIpFromRequest(request) || 'unknown') || !perInstance.take('all')) {
+  if (!perIp.take(clientIpFromRequest(request) || 'unknown')) {
     return reply({ code: 'VOICE_LIMIT' }, 429);
   }
 
