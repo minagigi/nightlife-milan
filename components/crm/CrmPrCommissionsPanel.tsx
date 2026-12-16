@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { CheckCircle2, Clock, Handshake, Lock, TrendingUp } from 'lucide-react';
 import {
+  recordExternalSaleAction,
   setPrVenuePartnerAction,
   togglePrCommissionCollectedAction,
   updatePrOrderCommissionAction,
@@ -15,9 +16,11 @@ import {
   type PrCommissionSummary,
 } from '@/lib/crmPrCommissions';
 import type { FeeEarningsSummary } from '@/lib/crmFeeEarnings';
-import { formatEurFromCents } from '@/lib/single-pass/catalog';
+import { SINGLE_PASS_VENUES, formatEurFromCents } from '@/lib/single-pass/catalog';
 
 const eur = (c: number) => formatEurFromCents(c, 'it');
+const INPUT = 'mt-0.5 block min-h-[40px] w-full border border-white/25 bg-black/40 px-2 text-xs text-white';
+const VENUE_OPTIONS = [...SINGLE_PASS_VENUES].sort((a, b) => a.name.localeCompare(b.name, 'it'));
 
 function fmtDate(iso: string | null): string {
   if (!iso) return '—';
@@ -96,6 +99,39 @@ function OrderEditForm({ row, locale, back }: { row: PrCommissionRow; locale: st
             defaultValue={row.baseIsCustom ? centsToInput(row.baseCents) : ''}
             placeholder="es. 1.000"
             className="mt-0.5 block min-h-[40px] w-full border border-white/25 bg-black/40 px-2 text-xs text-white"
+          />
+        </label>
+        <label className="text-[11px] text-white/70">
+          Spesa effettiva € (scontrino finale, prepagato compreso)
+          <input
+            name="spend"
+            inputMode="decimal"
+            defaultValue={row.actualSpendCents !== null ? centsToInput(row.actualSpendCents) : ''}
+            placeholder="es. 2.590"
+            className={INPUT}
+          />
+        </label>
+        <label className="text-[11px] text-white/70">
+          Scontrino (n. documento, tavolo)
+          <input name="spendNote" maxLength={300} defaultValue={row.spendNote} className={INPUT} />
+        </label>
+        <label className="text-[11px] text-white/70">
+          Versato a noi dal locale €
+          <input
+            name="received"
+            inputMode="decimal"
+            defaultValue={row.receivedCents > 0 && !row.collected ? centsToInput(row.receivedCents) : ''}
+            placeholder={row.collected ? 'tutto' : 'es. 100'}
+            className={INPUT}
+          />
+        </label>
+        <label className="text-[11px] text-white/70">
+          Versato il
+          <input
+            name="receivedOn"
+            type="date"
+            defaultValue={row.collectedAt ? row.collectedAt.slice(0, 10) : ''}
+            className={INPUT}
           />
         </label>
         <label className="text-[11px] text-white/70">
@@ -197,9 +233,12 @@ export default function CrmPrCommissionsPanel({
 
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <div className="border border-white/15 bg-black/30 p-3.5">
-          <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">Commissioni PR maturate</p>
+          <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">Commissioni PR reali</p>
           <p className="mt-1 text-lg font-semibold text-white">{eur(summary.totalCommissionCents)}</p>
-          <p className="text-[11px] text-white/60">{summary.rows.length} ordini con referente</p>
+          <p className="text-[11px] text-white/60">
+            provvisorie sul prepagato {eur(summary.provisionalCommissionCents)} + extra da scontrini{' '}
+            {eur(summary.extraCommissionCents)} ({summary.finalBillCount} scontrini)
+          </p>
         </div>
         <div className="border border-white/15 bg-black/30 p-3.5">
           <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">Già incassate</p>
@@ -257,7 +296,8 @@ export default function CrmPrCommissionsPanel({
               <th className="py-2 pr-3 font-semibold">Ordine · cliente</th>
               <th className="py-2 pr-3 font-semibold">Locale</th>
               <th className="py-2 pr-3 font-semibold">Referente</th>
-              <th className="py-2 pr-3 font-semibold">Base</th>
+              <th className="py-2 pr-3 font-semibold">Prepagato</th>
+              <th className="py-2 pr-3 font-semibold">Scontrino finale</th>
               <th className="py-2 pr-3 font-semibold">Commissione</th>
               <th className="py-2 font-semibold">Stato</th>
             </tr>
@@ -296,11 +336,33 @@ export default function CrmPrCommissionsPanel({
                   {row.needsBase ? <span className="font-semibold text-amber-200">da inserire</span> : eur(row.baseCents)}
                   {row.baseIsCustom && <span className="block text-[10px] text-white/55">scritta a mano</span>}
                 </td>
-                <td className="py-2 pr-3 font-mono text-sm font-semibold text-white">{eur(row.commissionCents)}</td>
+                <td className="py-2 pr-3 font-mono text-white/85">
+                  {row.actualSpendCents !== null ? (
+                    <>
+                      {eur(row.actualSpendCents)}
+                      <span className="block text-[10px] text-white/60">extra {eur(row.extraSpendCents)}</span>
+                      {row.spendNote && <span className="block text-[10px] text-white/55">{row.spendNote}</span>}
+                    </>
+                  ) : (
+                    <span className="text-[11px] text-white/50">non ancora</span>
+                  )}
+                </td>
+                <td className="py-2 pr-3 font-mono">
+                  <span className="text-sm font-semibold text-white">{eur(row.commissionCents)}</span>
+                  <span className="block text-[10px] text-white/60">
+                    {row.actualSpendCents !== null
+                      ? `reale · provvisoria era ${eur(row.provisionalCommissionCents)}`
+                      : 'provvisoria (sul prepagato)'}
+                  </span>
+                </td>
                 <td className="py-2">
                   <CollectedToggle row={row} locale={locale} back={back} />
-                  {row.collected && row.collectedAt && (
-                    <span className="mt-0.5 block text-[10px] text-white/55">il {fmtDate(row.collectedAt)}</span>
+                  {(row.collected || row.receivedCents > 0) && (
+                    <span className="mt-0.5 block text-[10px] text-white/60">
+                      versati {eur(row.collected ? row.commissionCents : row.receivedCents)}
+                      {row.collectedAt ? ` il ${fmtDate(row.collectedAt)}` : ''}
+                      {row.toCollectCents > 0 ? ` · mancano ${eur(row.toCollectCents)}` : ''}
+                    </span>
                   )}
                   <OrderEditForm row={row} locale={locale} back={back} />
                 </td>
@@ -308,7 +370,7 @@ export default function CrmPrCommissionsPanel({
             ))}
             {summary.rows.length === 0 && (
               <tr>
-                <td colSpan={7} className="py-3 text-white/65">
+                <td colSpan={8} className="py-3 text-white/65">
                   Nessun ordine pagato per i locali con accordo.
                 </td>
               </tr>
@@ -350,6 +412,81 @@ export default function CrmPrCommissionsPanel({
           </ul>
         </details>
       )}
+
+      <details className="border border-white/15 bg-black/20 p-3" data-external-sale-form="true">
+        <summary className="cursor-pointer text-xs font-semibold text-white">
+          Registra una vendita fuori dal sito (bonifico o Xceed): entra in ordini, scheda cliente e commissioni
+        </summary>
+        <form action={recordExternalSaleAction} className="mt-2 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          <HiddenCommon locale={locale} back={back} />
+          <label className="text-[11px] text-white/70">
+            Pagato con
+            <select name="channel" defaultValue="bonifico" className={INPUT}>
+              <option value="bonifico">Bonifico a noi</option>
+              <option value="xceed">Xceed (incassa il locale)</option>
+            </select>
+          </label>
+          <label className="text-[11px] text-white/70">
+            Nome e cognome
+            <input name="fullName" required maxLength={120} className={INPUT} />
+          </label>
+          <label className="text-[11px] text-white/70">
+            WhatsApp (con prefisso)
+            <input name="whatsapp" inputMode="tel" placeholder="+39…" className={INPUT} />
+          </label>
+          <label className="text-[11px] text-white/70">
+            Email
+            <input name="email" type="email" className={INPUT} />
+          </label>
+          <label className="text-[11px] text-white/70">
+            Locale
+            <select name="venueId" required defaultValue="" className={INPUT}>
+              <option value="" disabled>
+                Scegli…
+              </option>
+              {VENUE_OPTIONS.map((v) => (
+                <option key={v.id} value={v.id}>
+                  {v.name}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="text-[11px] text-white/70">
+            Data evento
+            <input name="eventDate" type="date" required className={INPUT} />
+          </label>
+          <label className="text-[11px] text-white/70">
+            Cosa ha comprato
+            <input name="title" required maxLength={160} placeholder="es. Cena di gala x2" className={INPUT} />
+          </label>
+          <label className="text-[11px] text-white/70">
+            Persone
+            <input name="guests" type="number" min={1} max={500} required defaultValue={2} className={INPUT} />
+          </label>
+          <label className="text-[11px] text-white/70">
+            Importo pagato € (prezzo del locale)
+            <input name="amount" inputMode="decimal" required placeholder="es. 1.320" className={INPUT} />
+          </label>
+          <label className="text-[11px] text-white/70">
+            Fee concierge incassata € (di solito 0)
+            <input name="fee" inputMode="decimal" placeholder="0" className={INPUT} />
+          </label>
+          <label className="text-[11px] text-white/70">
+            Pagato il
+            <input name="paidOn" type="date" required className={INPUT} />
+          </label>
+          <label className="text-[11px] text-white/70">
+            Nota
+            <input name="note" maxLength={300} className={INPUT} />
+          </label>
+          <div className="sm:col-span-2 lg:col-span-4">
+            <CrmSubmitButton className="inline-flex min-h-[40px] items-center bg-[#E8C068] px-3 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-[#f0cf86]">
+              Registra vendita
+            </CrmSubmitButton>
+            <span className="ml-2 text-[11px] text-white/60">Nessun messaggio parte verso il cliente.</span>
+          </div>
+        </form>
+      </details>
 
       <details className="border border-white/15 bg-black/20 p-3">
         <summary className="cursor-pointer text-xs font-semibold text-white">

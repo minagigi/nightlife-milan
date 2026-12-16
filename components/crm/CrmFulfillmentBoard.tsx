@@ -73,6 +73,8 @@ function channelLabel(order: SinglePassOrder): string {
   if (order.salesSource === 'whatsapp_concierge_stripe') return 'Concierge WhatsApp';
   if (order.salesSource === 'stripe_payment_link') return 'Link di pagamento';
   if (order.salesSource === 'stripe_other') return 'Stripe';
+  if (order.salesSource === 'bank_transfer_direct') return 'Bonifico';
+  if (order.salesSource === 'xceed_external') return 'Xceed';
   return 'Sito';
 }
 

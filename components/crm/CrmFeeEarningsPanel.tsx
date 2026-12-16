@@ -498,10 +498,12 @@ export function CrmFeeEarningsLedgerTable({
                       <span className="font-sans text-[11px] font-semibold text-amber-200">
                         Da sincronizzare
                       </span>
-                    ) : r.stripeFeeSource === 'bank_transfer_exempt' ? (
+                    ) : r.stripeFeeSource === 'bank_transfer_exempt' || r.stripeFeeSource === 'external_channel' ? (
                       <>
                         <p className="text-xs font-semibold text-white/70">0,00 €</p>
-                        <p className="font-sans text-[10px] text-white/50">Bonifico diretto</p>
+                        <p className="font-sans text-[10px] text-white/50">
+                          {r.stripeFeeSource === 'external_channel' ? 'Incassato da Xceed' : 'Bonifico diretto'}
+                        </p>
                       </>
                     ) : (
                       <>

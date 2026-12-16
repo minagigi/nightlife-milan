@@ -129,6 +129,10 @@ function channelText(order: SinglePassOrder): string {
       return 'link di pagamento Stripe';
     case 'stripe_other':
       return 'pagamento Stripe diretto';
+    case 'bank_transfer_direct':
+      return 'bonifico a Nightlife Milan, registrato a mano nel CRM';
+    case 'xceed_external':
+      return 'biglietto comprato su Xceed, registrato a mano nel CRM';
     default:
       return 'checkout del sito nightlifemilan.com';
   }
@@ -401,6 +405,8 @@ function OrderCard({
                     ? 'Da sincronizzare con Stripe'
                     : feeEarnings.stripeFeeSource === 'bank_transfer_exempt'
                       ? `${eur(0)} (bonifico diretto)`
+                      : feeEarnings.stripeFeeSource === 'external_channel'
+                        ? `${eur(0)} (incassato da Xceed)`
                       : `-${eur(feeEarnings.stripeFeeEurCents)}${
                           feeEarnings.settlementCurrency &&
                           feeEarnings.settlementCurrency !== 'EUR' &&

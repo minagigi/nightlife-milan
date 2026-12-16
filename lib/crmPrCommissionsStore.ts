@@ -42,9 +42,14 @@ export async function patchPrOrderCommission(
   if (patch.ratePct !== undefined) next.ratePct = patch.ratePct;
   if (patch.baseCents !== undefined) next.baseCents = patch.baseCents;
   if (patch.note !== undefined) next.note = (patch.note || '').slice(0, 200);
+  if (patch.actualSpendCents !== undefined) next.actualSpendCents = patch.actualSpendCents;
+  if (patch.spendNote !== undefined) next.spendNote = (patch.spendNote || '').slice(0, 300);
+  if (patch.receivedCents !== undefined) next.receivedCents = patch.receivedCents;
   if (patch.collected !== undefined) {
     next.collected = patch.collected;
-    next.collectedAt = patch.collected ? patch.collectedAt || new Date().toISOString() : null;
+    next.collectedAt = patch.collected ? patch.collectedAt || next.collectedAt || new Date().toISOString() : null;
+  } else if (patch.collectedAt !== undefined) {
+    next.collectedAt = patch.collectedAt;
   }
   state.orders[orderId] = next;
   await writeState(state);

@@ -295,7 +295,11 @@ export function buildOpsAlertEmail(order: SinglePassOrder, customerUrl: string):
         ? 'Link di pagamento Stripe'
         : order.salesSource === 'stripe_other'
           ? 'Pagamento Stripe'
-          : 'Checkout del sito';
+          : order.salesSource === 'bank_transfer_direct'
+            ? 'Bonifico'
+            : order.salesSource === 'xceed_external'
+              ? 'Xceed'
+              : 'Checkout del sito';
   const lines = order.items.map((i) => `${i.quantity} x ${i.title} (${i.venueName})`);
   const amounts = orderAmountTextsIt(order);
   const text = [

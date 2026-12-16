@@ -41,6 +41,8 @@ const SALES_SOURCE_TEXT: Record<string, string> = {
   whatsapp_concierge_stripe: 'Concierge WhatsApp (link di pagamento)',
   stripe_payment_link: 'Link di pagamento',
   stripe_other: 'Pagamento diretto',
+  bank_transfer_direct: 'Bonifico (registrato nel CRM)',
+  xceed_external: 'Xceed (registrato nel CRM)',
 };
 
 /** Giorni interi trascorsi da una data ISO (0 = oggi). */

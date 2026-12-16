@@ -90,6 +90,8 @@ export const VENUE_PAYOUT_LABELS: Record<VenuePayoutStatus, string> = {
 /** Incassato netto reale dall'ordine, al netto di rimborsi e di eventuali saldi bonifico non ancora versati. */
 export function netCollectedOrderCents(order: SinglePassOrder): number {
   if (order.status !== 'paid') return 0;
+  // Venduto su Xceed (o incassato dal locale): a Nightlife Milan non arriva nulla, non c'è quota da girare.
+  if (order.externalSale?.collectedBy === 'terzi') return 0;
   const fStatus = effectiveFulfillmentStatus(order);
   if (fStatus === 'rifiutata_location' || fStatus === 'annullato') return 0;
   const hasPartialBalance = Boolean(order.bankTransfer && order.bankTransfer.balanceDueCents > 0);

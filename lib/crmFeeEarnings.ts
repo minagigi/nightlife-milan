@@ -29,6 +29,8 @@ export type StripeFeeSource =
   | 'stripe_exact'
   | 'stripe_fx_converted'
   | 'bank_transfer_exempt'
+  /** Incassato da Xceed o dal locale: nessuna commissione Stripe a nostro carico. */
+  | 'external_channel'
   | 'pending_sync'
   | 'missing';
 
@@ -247,6 +249,9 @@ export function computeStripeFeeEurCents(order: SinglePassOrder): {
   feeSource: StripeFeeSource;
   effectiveSettlementFeeMinor: number | null;
 } {
+  if (order.externalSale?.collectedBy === 'terzi') {
+    return { stripeFeeEurCents: 0, feeSource: 'external_channel', effectiveSettlementFeeMinor: 0 };
+  }
   if (isDirectBankTransferWithoutStripe(order)) {
     return {
       stripeFeeEurCents: 0,
@@ -352,6 +357,21 @@ function resolveOrderTransfer(
   snapshot?: StripePayoutsSnapshot | null,
   now: Date = new Date(),
 ): OrderTransferResolution {
+  if (order.externalSale?.collectedBy === 'terzi') {
+    const iso = order.paidAt || order.createdAt;
+    return {
+      lifecycle: 'direct_bank_transfer',
+      transferDateIso: iso,
+      transferDateRome: formatRomeDateFromIso(iso),
+      transferCreatedAtIso: iso,
+      destinationAccountLabel: 'Incassato da Xceed, nessun trasferimento a Nightlife Milan',
+      transferCurrency: 'EUR',
+      whenTransferredLabel: 'Incassato da Xceed: a noi spetta solo la commissione PR',
+      payoutId: null,
+      payoutMethod: 'bank_transfer',
+      isConfirmedPayout: false,
+    };
+  }
   if (isDirectBankTransferWithoutStripe(order)) {
     const recvIso = order.bankTransfer?.receivedAt || order.paidAt || order.createdAt;
     const dateRome = formatRomeDateFromIso(recvIso);

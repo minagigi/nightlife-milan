@@ -265,6 +265,15 @@ const ESITO_MESSAGES: Record<string, { tone: 'ok' | 'warn'; text: string }> = {
   'commissione-da-incassare': { tone: 'ok', text: 'Commissione PR riportata tra quelle da incassare.' },
   'commissione-salvata': { tone: 'ok', text: 'Commissione PR aggiornata.' },
   'commissione-locale-salvata': { tone: 'ok', text: 'Referente del locale salvato: vale per tutti i suoi ordini.' },
+  'vendita-esterna-salvata': {
+    tone: 'ok',
+    text: 'Vendita registrata: è nella scheda cliente, negli ordini e nelle commissioni. Nessun messaggio inviato al cliente.',
+  },
+  'vendita-esterna-gia-presente': { tone: 'ok', text: 'Questa vendita era già registrata: nessun doppione creato.' },
+  'vendita-esterna-non-valida': {
+    tone: 'warn',
+    text: 'Vendita non salvata: servono nome, telefono o email, locale, date, persone e importo (es. 1.320).',
+  },
   'commissione-non-valida': {
     tone: 'warn',
     text: 'Commissione non salvata: controlla importo (es. 1.000 o 150,50) e percentuale (da 0 a 100).',

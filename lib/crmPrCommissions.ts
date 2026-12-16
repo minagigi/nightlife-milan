@@ -41,6 +41,12 @@ export type PrOrderCommissionOverride = {
   baseCents?: number | null;
   collected?: boolean;
   collectedAt?: string | null;
+  /** Spesa effettiva dallo scontrino finale del locale (prepagato compreso), centesimi EUR. */
+  actualSpendCents?: number | null;
+  /** Riferimento dello scontrino (n. documento, tavolo, data). */
+  spendNote?: string;
+  /** Quanto il locale ci ha già versato per questa commissione, centesimi EUR. */
+  receivedCents?: number | null;
   note?: string;
   updatedAt: string;
 };
@@ -90,6 +96,7 @@ const DEFAULT_PARTNER_BY_VENUE_KEY: Record<string, PrPartnerId> = {
   voya: 'voya',
   'voya-christmas': 'voya',
   pineta: 'axel',
+  '55-milano': 'axel',
   justme: 'axel',
   'justme-garda': 'axel',
   'justme-orthodox': 'axel',
@@ -160,11 +167,25 @@ export type PrCommissionRow = {
   baseIsCustom: boolean;
   /** Valore che il locale incassa da noi (quota locale dell'ordine), centesimi EUR. */
   venueShareCents: number;
+  /** Commissione reale: sullo scontrino finale se c'è, altrimenti sul prepagato. */
   commissionCents: number;
+  /** Commissione provvisoria, calcolata solo sul prepagato (starting budget). */
+  provisionalCommissionCents: number;
+  /** Spesa effettiva dallo scontrino finale, null finché non c'è. */
+  actualSpendCents: number | null;
+  /** Spesa oltre il prepagato. */
+  extraSpendCents: number;
+  /** Commissione in più sulla spesa extra. */
+  extraCommissionCents: number;
+  spendNote: string;
   /** Referente noto ma base a 0 (es. solo prenotazione: il conto si paga al locale). */
   needsBase: boolean;
   collected: boolean;
   collectedAt: string | null;
+  /** Già versato da locale/referente. */
+  receivedCents: number;
+  /** Ancora da farci versare. */
+  toCollectCents: number;
   note: string;
 };
 
@@ -188,9 +209,16 @@ export function primaryVenueOfOrder(order: SinglePassOrder): { key: string; name
   return canonicalVenueForOrderWithoutItems(order.operational);
 }
 
+/** Venduto su Xceed: il locale incassa tutto e ci riconosce la commissione sul prezzo pagato. */
+function isSoldThroughThirdParty(order: SinglePassOrder): boolean {
+  if (order.status !== 'paid' || order.externalSale?.collectedBy !== 'terzi') return false;
+  const f = order.fulfillment?.status;
+  return f !== 'annullato' && f !== 'rifiutata_location' && order.subtotalBaseCents > 0;
+}
+
 /** Ordine che può generare una commissione: pagato, non rimborsato del tutto, non annullato né rifiutato. */
 export function isPrCommissionEligibleOrder(order: SinglePassOrder): boolean {
-  return order.status === 'paid' && netCollectedOrderCents(order) > 0;
+  return order.status === 'paid' && (netCollectedOrderCents(order) > 0 || isSoldThroughThirdParty(order));
 }
 
 function clampPct(n: unknown): number | null {
@@ -217,13 +245,28 @@ export function resolveOrderPrCommission(order: SinglePassOrder, state: PrCommis
     partnerSource = partnerId ? 'predefinito' : 'nessuno';
   }
 
-  const venueShareCents = resolveOrderVenuePayout(order).amountCents;
+  const venueShareCents = isSoldThroughThirdParty(order)
+    ? order.subtotalBaseCents
+    : resolveOrderVenuePayout(order).amountCents;
   const customRate = clampPct(ov?.ratePct);
   const ratePct = partnerId ? (customRate ?? PR_PARTNER_BY_ID[partnerId].ratePct) : 0;
   const customBase =
     typeof ov?.baseCents === 'number' && Number.isFinite(ov.baseCents) && ov.baseCents >= 0 ? Math.round(ov.baseCents) : null;
   const baseCents = customBase ?? venueShareCents;
-  const commissionCents = partnerId ? Math.round((baseCents * ratePct) / 100) : 0;
+  const provisionalCommissionCents = partnerId ? Math.round((baseCents * ratePct) / 100) : 0;
+  const actualSpendCents =
+    typeof ov?.actualSpendCents === 'number' && Number.isFinite(ov.actualSpendCents) && ov.actualSpendCents >= 0
+      ? Math.round(ov.actualSpendCents)
+      : null;
+  const extraSpendCents = actualSpendCents === null ? 0 : Math.max(0, actualSpendCents - baseCents);
+  const extraCommissionCents = partnerId ? Math.round((extraSpendCents * ratePct) / 100) : 0;
+  const commissionCents = provisionalCommissionCents + extraCommissionCents;
+  const collected = partnerId !== null && Boolean(ov?.collected);
+  const rawReceived =
+    typeof ov?.receivedCents === 'number' && Number.isFinite(ov.receivedCents) && ov.receivedCents >= 0
+      ? Math.round(ov.receivedCents)
+      : null;
+  const receivedCents = partnerId === null ? 0 : (rawReceived ?? (collected ? commissionCents : 0));
 
   return {
     orderId: order.id,
@@ -241,9 +284,16 @@ export function resolveOrderPrCommission(order: SinglePassOrder, state: PrCommis
     baseIsCustom: customBase !== null,
     venueShareCents,
     commissionCents,
-    needsBase: partnerId !== null && baseCents <= 0,
-    collected: partnerId !== null && Boolean(ov?.collected),
-    collectedAt: ov?.collected ? ov.collectedAt || null : null,
+    provisionalCommissionCents,
+    actualSpendCents,
+    extraSpendCents,
+    extraCommissionCents,
+    spendNote: (ov?.spendNote || '').trim(),
+    needsBase: partnerId !== null && baseCents <= 0 && actualSpendCents === null,
+    collected,
+    collectedAt: collected || receivedCents > 0 ? ov?.collectedAt || null : null,
+    receivedCents,
+    toCollectCents: collected ? 0 : Math.max(0, commissionCents - receivedCents),
     note: (ov?.note || '').trim(),
   };
 }
@@ -280,11 +330,22 @@ export type PrCommissionSummary = {
   collectedCount: number;
   toCollectCount: number;
   needsBaseCount: number;
+  /** Totale sul solo prepagato (guadagno provvisorio). */
+  provisionalCommissionCents: number;
+  /** Commissioni in più dagli scontrini finali. */
+  extraCommissionCents: number;
+  finalBillCount: number;
 };
+
+/** Ordine con scontrino finale registrato: conta anche se la fee è stata rimborsata al cliente. */
+function hasRecordedSpend(order: SinglePassOrder, state: PrCommissionState): boolean {
+  const s = state.orders[order.id]?.actualSpendCents;
+  return typeof s === 'number' && s > 0 && Boolean(order.paidAt) && order.status !== 'awaiting_payment';
+}
 
 export function summarizePrCommissions(orders: SinglePassOrder[], state: PrCommissionState): PrCommissionSummary {
   const all = orders
-    .filter(isPrCommissionEligibleOrder)
+    .filter((o) => isPrCommissionEligibleOrder(o) || hasRecordedSpend(o, state))
     .toSorted((a, b) => (b.paidAt || b.createdAt).localeCompare(a.paidAt || a.createdAt))
     .map((o) => resolveOrderPrCommission(o, state));
 
@@ -308,20 +369,24 @@ export function summarizePrCommissions(orders: SinglePassOrder[], state: PrCommi
   let collectedCount = 0;
   let toCollectCount = 0;
   let needsBaseCount = 0;
+  let provisionalCommissionCents = 0;
+  let extraCommissionCents = 0;
+  let finalBillCount = 0;
   for (const r of rows) {
+    provisionalCommissionCents += r.provisionalCommissionCents;
+    extraCommissionCents += r.extraCommissionCents;
+    if (r.actualSpendCents !== null) finalBillCount += 1;
     const b = byPartnerMap.get(r.partnerId as PrPartnerId)!;
     b.ordersCount += 1;
     b.commissionCents += r.commissionCents;
     totalCommissionCents += r.commissionCents;
     if (r.needsBase) needsBaseCount += 1;
-    if (r.collected) {
-      b.collectedCents += r.commissionCents;
-      collectedCents += r.commissionCents;
-      collectedCount += 1;
-    } else {
-      b.toCollectCents += r.commissionCents;
-      if (r.commissionCents > 0) toCollectCount += 1;
-    }
+    const got = r.collected ? r.commissionCents : Math.min(r.receivedCents, r.commissionCents);
+    b.collectedCents += got;
+    collectedCents += got;
+    b.toCollectCents += r.commissionCents - got;
+    if (r.collected) collectedCount += 1;
+    else if (r.commissionCents - got > 0) toCollectCount += 1;
   }
 
   const venueMap = new Map<string, PrVenueAssignment>();
@@ -352,6 +417,9 @@ export function summarizePrCommissions(orders: SinglePassOrder[], state: PrCommi
     collectedCount,
     toCollectCount,
     needsBaseCount,
+    provisionalCommissionCents,
+    extraCommissionCents,
+    finalBillCount,
   };
 }
 

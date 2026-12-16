@@ -11,6 +11,7 @@ import { requireCrmActionSession } from '@/lib/crmAuthVault';
 import { safeCrmBackHref } from '@/lib/crmListParams';
 import { isPrPartnerId, parsePrEurToCents, parsePrPct, type PrPartnerChoice } from '@/lib/crmPrCommissions';
 import { patchPrOrderCommission, setPrVenuePartner } from '@/lib/crmPrCommissionsStore';
+import { recordExternalSale } from '@/lib/crmExternalSalesStore';
 import type { CrmPermissionStatus } from '@/lib/crmModel';
 import { setCrmEmailMarketingStatus } from '@/lib/crmStore';
 import {
@@ -20,7 +21,7 @@ import {
   saveOrder,
 } from '@/lib/single-pass/store';
 import { reconcileEcommerceWithGateway } from '@/lib/single-pass/stripe';
-import type { WhatsappMiniGroupStatus } from '@/lib/single-pass/types';
+import type { SinglePassVenueId, WhatsappMiniGroupStatus } from '@/lib/single-pass/types';
 
 const PERMISSION_STATUSES = new Set<CrmPermissionStatus>(['opted_in', 'not_opted_in', 'opted_out']);
 
@@ -293,11 +294,28 @@ export async function updatePrOrderCommissionAction(formData: FormData): Promise
   const baseRaw = String(formData.get('base') || '').trim();
   const ratePct = rateRaw ? parsePrPct(rateRaw) : null;
   const baseCents = baseRaw ? parsePrEurToCents(baseRaw) : null;
-  if ((rateRaw && ratePct === null) || (baseRaw && baseCents === null)) prReturn(formData, 'commissione-non-valida');
+  const spendRaw = String(formData.get('spend') || '').trim();
+  const receivedRaw = String(formData.get('received') || '').trim();
+  const receivedOn = String(formData.get('receivedOn') || '').trim();
+  const actualSpendCents = spendRaw ? parsePrEurToCents(spendRaw) : null;
+  const receivedCents = receivedRaw ? parsePrEurToCents(receivedRaw) : null;
+  if (
+    (rateRaw && ratePct === null) ||
+    (baseRaw && baseCents === null) ||
+    (spendRaw && actualSpendCents === null) ||
+    (receivedRaw && receivedCents === null) ||
+    (receivedOn && !/^\d{4}-\d{2}-\d{2}$/.test(receivedOn))
+  ) {
+    prReturn(formData, 'commissione-non-valida');
+  }
   await patchPrOrderCommission(orderId, {
     partnerId,
     ratePct,
     baseCents,
+    actualSpendCents,
+    spendNote: String(formData.get('spendNote') || ''),
+    receivedCents,
+    collectedAt: receivedOn ? `${receivedOn}T12:00:00.000Z` : undefined,
     note: String(formData.get('note') || ''),
   });
   prReturn(formData, 'commissione-salvata');
@@ -312,4 +330,30 @@ export async function setPrVenuePartnerAction(formData: FormData): Promise<void>
   const choice: PrPartnerChoice | null = raw === 'none' ? 'none' : isPrPartnerId(raw) ? raw : null;
   await setPrVenuePartner(venueKey, choice);
   prReturn(formData, 'commissione-locale-salvata');
+}
+
+/** Vendita fuori dal sito (bonifico o Xceed) registrata a mano: entra in ordini, scheda cliente e commissioni. */
+export async function recordExternalSaleAction(formData: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const channel = String(formData.get('channel') || '') === 'xceed' ? 'xceed' : 'bonifico';
+  const baseCents = parsePrEurToCents(String(formData.get('amount') || ''));
+  const feeRaw = String(formData.get('fee') || '').trim();
+  const feeCents = feeRaw ? parsePrEurToCents(feeRaw) : 0;
+  if (baseCents === null || feeCents === null) prReturn(formData, 'vendita-esterna-non-valida');
+  const res = await recordExternalSale({
+    channel,
+    fullName: String(formData.get('fullName') || ''),
+    whatsapp: String(formData.get('whatsapp') || ''),
+    email: String(formData.get('email') || ''),
+    venueId: String(formData.get('venueId') || '') as SinglePassVenueId,
+    eventDate: String(formData.get('eventDate') || ''),
+    title: String(formData.get('title') || ''),
+    guests: Number.parseInt(String(formData.get('guests') || ''), 10),
+    baseCents: baseCents as number,
+    feeCents: feeCents as number,
+    paidOn: String(formData.get('paidOn') || ''),
+    note: String(formData.get('note') || ''),
+  });
+  if (!res.ok) prReturn(formData, 'vendita-esterna-non-valida');
+  prReturn(formData, res.ok && res.duplicate ? 'vendita-esterna-gia-presente' : 'vendita-esterna-salvata');
 }
