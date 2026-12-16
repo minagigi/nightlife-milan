@@ -180,3 +180,28 @@ export function buildExternalSaleOrder(input: ExternalSaleInput, now: Date = new
     operational: { venueName: venue.name, eventDate: input.eventDate, guestCount: input.guests, ...(note ? { notes: note } : {}), updatedAt: nowIso },
   };
 }
+
+/**
+ * Vendita registrata come bonifico a noi che in realtà il cliente ha pagato direttamente al locale
+ * (es. Giacomo Gila, 16 dic 2026): stesso ordine, ma a noi non è arrivato nulla e non c'è nulla da girare.
+ */
+export function switchExternalSaleToVenue(order: SinglePassOrder, now: Date = new Date()): SinglePassOrder | null {
+  if (!order.externalSale || order.status !== 'paid') return null;
+  if (order.externalSale.channel === 'locale') return order;
+  const nowIso = now.toISOString();
+  const { bankTransfer: _dropped, ...rest } = order;
+  return {
+    ...rest,
+    updatedAt: nowIso,
+    salesSource: 'venue_direct',
+    externalSale: { ...order.externalSale, channel: 'locale', collectedBy: 'terzi' },
+    items: order.items.map((i) => ({ ...i, skuId: 'manual-locale' })),
+    fulfillment: {
+      ...(order.fulfillment || { status: 'prenotazione_confermata' as const }),
+      supplier: 'referente_locale',
+      venuePayoutStatus: 'not_applicable',
+      venuePayoutNote: 'Pagato direttamente al locale (bonifico del cliente al locale)',
+      updatedAt: nowIso,
+    },
+  };
+}

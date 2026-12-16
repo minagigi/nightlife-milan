@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { buildExternalSaleOrder, externalSaleOrderId, validateExternalSale, type ExternalSaleInput } from '../lib/crmExternalSales';
+import { buildExternalSaleOrder, externalSaleOrderId, switchExternalSaleToVenue, validateExternalSale, type ExternalSaleInput } from '../lib/crmExternalSales';
 import { computeStripeFeeEurCents } from '../lib/crmFeeEarnings';
 import { netCollectedOrderCents, resolveOrderVenuePayout } from '../lib/crmVenuePayout';
 import { emptyPrCommissionState, resolveOrderPrCommission, summarizePrCommissions } from '../lib/crmPrCommissions';
@@ -112,4 +112,16 @@ test('pagato al locale: niente incasso nostro, commissione Axel 20%, basta il no
   assert.equal(computeStripeFeeEurCents(b).stripeFeeEurCents, 0);
   const s = summarizePrCommissions([a, b], emptyPrCommissionState());
   assert.deepEqual(s.rows.map((r) => [r.partnerId, r.commissionCents]).sort(), [['axel', 19000], ['axel', 20000]]);
+});
+
+test('bonifico registrato per errore: diventa pagato al locale, nulla da girare, commissione intatta', () => {
+  const o = buildExternalSaleOrder(giacomo, NOW);
+  const fixed = switchExternalSaleToVenue(o, NOW)!;
+  assert.equal(fixed.id, o.id);
+  assert.equal(fixed.salesSource, 'venue_direct');
+  assert.equal(fixed.bankTransfer, undefined);
+  assert.equal(netCollectedOrderCents(fixed), 0);
+  assert.equal(resolveOrderVenuePayout(fixed).amountCents, 0);
+  assert.equal(resolveOrderPrCommission(fixed, emptyPrCommissionState()).commissionCents, 26400);
+  assert.equal(switchExternalSaleToVenue(fixed, NOW), fixed);
 });

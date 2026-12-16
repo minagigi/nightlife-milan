@@ -1,7 +1,7 @@
 // Commissioni PR e vendite fuori dal sito, per gli strumenti dello staff (accesso CRM o segreto macchina).
 // Dato riservato: risponde solo con privateJson, mai in cache, mai a una rotta pubblica.
 import { privateJson, requireCrmApiAccess } from '@/lib/crmApiAuth';
-import { recordExternalSale } from '@/lib/crmExternalSalesStore';
+import { markExternalSalePaidToVenue, recordExternalSale } from '@/lib/crmExternalSalesStore';
 import type { ExternalSaleInput } from '@/lib/crmExternalSales';
 import { summarizePrCommissions, type PrOrderCommissionOverride } from '@/lib/crmPrCommissions';
 import { patchPrOrderCommission, readPrCommissionState } from '@/lib/crmPrCommissionsStore';
@@ -57,6 +57,13 @@ export async function POST(request: Request) {
     const res = await recordExternalSale(body.sale as ExternalSaleInput);
     if (!res.ok) return privateJson(res, 400);
     return privateJson({ ok: true, orderId: res.order.id, customerId: res.customerId, duplicate: res.duplicate }, 200);
+  }
+  if (body.action === 'paidToVenue') {
+    const orderId = String(body.orderId || '');
+    if (!/^NLM-EXT-[A-F0-9]{10}$/.test(orderId)) return privateJson({ ok: false, error: 'Dati non validi' }, 400);
+    const res = await markExternalSalePaidToVenue(orderId);
+    if (!res.ok) return privateJson(res, 400);
+    return privateJson({ ok: true, orderId, salesSource: res.order.salesSource }, 200);
   }
   if (body.action === 'patchOrder') {
     const orderId = String(body.orderId || '');

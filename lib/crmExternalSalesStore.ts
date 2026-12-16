@@ -1,5 +1,5 @@
 // Salvataggio delle vendite fuori dal sito (bonifico, Xceed, pagato al locale) registrate a mano nel CRM.
-import { buildExternalSaleOrder, validateExternalSale, type ExternalSaleInput } from '@/lib/crmExternalSales';
+import { buildExternalSaleOrder, switchExternalSaleToVenue, validateExternalSale, type ExternalSaleInput } from '@/lib/crmExternalSales';
 import { updateCustomerProfile } from '@/lib/crmCustomer360';
 import { customerIdForOrder } from '@/lib/crmIdentity';
 import { getOrderById, saveOrder } from '@/lib/single-pass/store';
@@ -27,4 +27,26 @@ export async function recordExternalSale(
     });
   });
   return { ok: true, order: saved, customerId, duplicate: false };
+}
+
+/** Corregge una vendita esterna: pagata dal cliente direttamente al locale, non a noi. */
+export async function markExternalSalePaidToVenue(
+  orderId: string,
+  now: Date = new Date(),
+): Promise<{ ok: true; order: SinglePassOrder } | { ok: false; error: string }> {
+  const existing = await getOrderById(orderId);
+  if (!existing) return { ok: false, error: 'Ordine non trovato' };
+  const next = switchExternalSaleToVenue(existing, now);
+  if (!next) return { ok: false, error: 'Non è una vendita registrata a mano nel CRM' };
+  if (next === existing) return { ok: true, order: existing };
+  const saved = await saveOrder(next);
+  await updateCustomerProfile(customerIdForOrder(saved), (p) => {
+    p.activity.unshift({
+      at: now.toISOString(),
+      kind: 'pagamento',
+      text: `Ordine ${saved.id}: corretto, il cliente ha pagato direttamente al locale (non a Nightlife Milan)`,
+      orderId: saved.id,
+    });
+  });
+  return { ok: true, order: saved };
 }
