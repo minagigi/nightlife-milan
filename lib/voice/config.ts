@@ -1,4 +1,4 @@
-/** Chiamata a voce con Alex dentro il sito. Pagina di prova non collegata da nessuna parte. */
+/** Chiamata a voce con Luis dentro il sito. Pagina di prova non collegata da nessuna parte. */
 export const VOICE_TEST_SLUG = 'prova-alex-k7m4x';
 /** Id pubblico: senza URL firmato dal server l'agente rifiuta la chiamata. */
 export const VOICE_AGENT_ID = 'agent_4501m9v0fvd5e049amesq53wppq8';

@@ -25,8 +25,8 @@ export default async function ConciergeCallPage({
   const lang = locale === 'it' ? 'it' : 'en';
   const t = getVoiceCallButtonCopy(locale);
   return (
-    <main className="grid min-h-[80dvh] place-items-center bg-[#050505] px-6 py-28 text-[#F6F1E7]">
-      <div className="max-w-xl text-center">
+    <main className="grid min-h-[80dvh] grid-cols-[minmax(0,1fr)] place-items-center overflow-x-clip bg-[#050505] px-6 py-28 text-[#F6F1E7]">
+      <div className="w-full min-w-0 max-w-xl text-center">
         <h1 className="font-display text-balance text-4xl leading-tight sm:text-5xl">{t.label}</h1>
         <p className="mx-auto mt-4 max-w-md text-lg leading-relaxed text-[#DED8CC]">{t.sub}</p>
         {topic ? <p className="mx-auto mt-3 max-w-md text-sm text-[#C2B9AA]" data-voice-topic>{topic}</p> : null}

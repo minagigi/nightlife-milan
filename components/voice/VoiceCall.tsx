@@ -529,7 +529,7 @@ export default function VoiceCall({
   return (
     <>
       <form
-        className="mx-auto flex max-w-sm flex-col items-stretch gap-3 text-left"
+        className="mx-auto flex w-full min-w-0 max-w-sm flex-col items-stretch gap-3 text-left"
         onSubmit={(event) => {
           event.preventDefault();
           void start();
@@ -549,7 +549,7 @@ export default function VoiceCall({
             setFullName(event.target.value);
             setNameError(false);
           }}
-          className={`min-h-14 rounded-full border border-[#F6F1E7]/30 bg-transparent px-6 text-lg text-[#F6F1E7] ${RING_FOCUS}`}
+          className={`min-h-14 w-full min-w-0 rounded-full border border-[#F6F1E7]/30 bg-transparent px-6 text-lg text-[#F6F1E7] ${RING_FOCUS}`}
         />
         {nameError ? <p className="text-sm text-[#F2B8A0]">{t.badName}</p> : null}
         <label htmlFor="voice-phone" className="text-sm font-medium text-[#DED8CC]">

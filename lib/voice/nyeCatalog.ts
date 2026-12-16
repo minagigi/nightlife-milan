@@ -11,7 +11,7 @@ import {
 } from '@/lib/single-pass/catalog';
 import type { VoiceCard, VoiceLang } from '@/lib/voice/config';
 
-// Alex è il concierge delle feste: teatri e spettacoli a posto numerato restano fuori.
+// Luis è il concierge delle feste: teatri e spettacoli a posto numerato restano fuori.
 const NOT_FOR_ALEX_RE = /teatr|scala|zelig|ortodosso|orthodox/i;
 const FULL_DETAIL_COUNT = 6;
 
