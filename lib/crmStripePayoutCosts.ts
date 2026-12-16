@@ -81,6 +81,27 @@ export function summarizeStripePayoutCosts(
     const s = o.stripe?.settlement;
     if (pid && s) netByPayout.set(pid, (netByPayout.get(pid) ?? 0) + s.netMinor);
   }
+  // Ordini incassati ma non legati a nessun bonifico: candidati per i bonifici istantanei senza movimenti.
+  const linkedBtx = new Set(snapshot.payouts.flatMap((p) => p.balanceTransactionIds));
+  const unlinked = orders
+    .filter((o) => {
+      const s = o.stripe?.settlement;
+      return s && !o.stripe?.payout?.payoutId && !linkedBtx.has(s.balanceTransactionId) && s.netMinor > 0;
+    })
+    .map((o) => ({ cur: o.stripe!.settlement!.currency.toLowerCase(), net: o.stripe!.settlement!.netMinor, at: o.paidAt || o.createdAt, used: false }));
+  for (const p of snapshot.payouts) {
+    const hasDetail = Array.isArray(p.otherTransactions) && typeof p.chargesNetMinor === 'number';
+    if (hasDetail || netByPayout.has(p.payoutId) || p.balanceTransactionIds.length > 0) continue;
+    if (p.status !== 'paid' && p.status !== 'in_transit') continue;
+    // Un bonifico istantaneo gira un solo incasso, meno il costo (sotto il 3%).
+    const cand = unlinked
+      .filter((u) => !u.used && u.cur === p.currency.toLowerCase() && u.net >= p.payoutAmountMinor && u.net <= Math.ceil(p.payoutAmountMinor * 1.03) && u.at <= p.arrivalDate + 'T23:59:59Z')
+      .sort((a, b) => a.net - p.payoutAmountMinor - (b.net - p.payoutAmountMinor))[0];
+    if (cand) {
+      cand.used = true;
+      netByPayout.set(p.payoutId, cand.net);
+    }
+  }
   const rows: PayoutCostRow[] = [];
   let payoutsWithoutDetail = 0;
   for (const p of snapshot.payouts) {

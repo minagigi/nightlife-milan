@@ -132,3 +132,14 @@ test('bonifico istantaneo senza movimenti: costo letto dagli ordini che lo indic
   assert.equal(s.payoutsWithoutDetail, 0);
   assert.equal(s.byCurrency[0].costMinor, 940);
 });
+
+test('bonifico istantaneo senza ordini collegati: abbinato all incasso USD giusto', () => {
+  const a = { ...stripeOrder('U1', 'txn_u1', 55708, 'usd', 50000), paidAt: '2026-11-28T10:00:00Z' } as SinglePassOrder;
+  const b = { ...stripeOrder('U2', 'txn_u2', 22218, 'usd', 20000), paidAt: '2026-11-29T10:00:00Z' } as SinglePassOrder;
+  const s = summarizeStripePayoutCosts([a, b], snapshot([
+    { ...po('po_a', 54768, []), currency: 'usd', arrivalDate: '2026-11-30', otherTransactions: undefined, chargesNetMinor: undefined },
+    { ...po('po_b', 21890, []), currency: 'usd', arrivalDate: '2026-11-30', otherTransactions: undefined, chargesNetMinor: undefined },
+  ]));
+  assert.equal(s.payoutsWithoutDetail, 0);
+  assert.equal(s.byCurrency[0].costMinor, 940 + 328);
+});
