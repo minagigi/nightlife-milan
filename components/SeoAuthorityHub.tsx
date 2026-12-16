@@ -65,6 +65,7 @@ export default function SeoAuthorityHub({ lang, pageKey, pagePath }: SeoAuthorit
                 <Link
                   key={card.href}
                   href={card.href}
+                  aria-label={card.title}
                   prefetch={false}
                   className="group flex flex-col justify-between border border-[#F6F1E7]/18 bg-[#0B0A09] p-5 transition-colors hover:border-[#25D366]/70 hover:bg-[#141311]"
                 >

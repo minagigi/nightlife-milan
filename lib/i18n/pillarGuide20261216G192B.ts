@@ -4,25 +4,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "ro": {
     "title": "Revelion 2027 Bergamo și Brescia: Cine și Cluburi",
     "disp": "Bergamo & Brescia 2027",
-    "exc": "Revelion 2027 și cine-spectacol în Bergamo, Brescia și Franciacorta: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Card (20%).",
-    "primaryAnc": "VITA Prive Brescia Revelion 2027",
+    "exc": "Revelion 2027 și cine-spectacol în Bergamo, Brescia și Franciacorta: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Card (20%).",
+    "primaryAnc": "VITA Privé Brescia Revelion 2027",
     "h2_s1": "Axa Bergamo, Brescia și Franciacorta pe A4: cine-spectacol și cluburi deschise pentru 2027",
     "h3_s1_intro": "De ce o masă rezervată pe coridorul A4 bate frigul din piață și aglomerația din centru",
     "lead_pre": "Pe axa autostrăzii A4 dintre Bergamo, Franciacorta și Brescia găsești unele dintre cele mai solide cine cântate, cine de gală și arene de clubbing din toată Lombardia, începând cu",
-    "lead_post": "unde pachetul de Revelion propune cină festivă servită la 160 EUR, bufet la 120 EUR și intrare la petrecere la 22 EUR preț de listă, plus seri de vineri și sâmbătă cu dinner show și mese VIP tot anul. În Citta Alta din Bergamo și în Piazza della Loggia din Brescia temperaturile coboară sub zero după ora 22:30, iar restaurantele nu mai primesc grupuri fără rezervare. Fiecare formulă din acest ghid se rezervă exclusiv cu cardul pe nightlifemilan.com sau prin linkul oficial trimis de Concierge pe WhatsApp +39 351 912 7047, cu Serviciu de Concierge și comisioane de tranzacție (20%), acceptând Apple Pay, Google Pay, Klarna și Scalapay.",
+    "lead_post": "unde pachetul de Revelion propune cină festivă servită la 160 EUR, bufet la 120 EUR și intrare la petrecere la 22 EUR preț de listă, plus seri de vineri și sâmbătă cu dinner show și mese VIP tot anul. În Città Alta din Bergamo și în Piazza della Loggia din Brescia temperaturile coboară sub zero după ora 22:30, iar restaurantele nu mai primesc grupuri fără rezervare. Fiecare formulă din acest ghid se rezervă exclusiv cu cardul pe nightlifemilan.com sau prin linkul oficial trimis de Concierge pe WhatsApp +39 351 912 7047, cu Serviciu de Concierge și comisioane de tranzacție (20%), acceptând Apple Pay, Google Pay, Klarna și Scalapay.",
     "deep_p2": "Partea bergamască acoperă toate gusturile, de la cina cântată la arena techno. La Capogiro Curno, lângă Bergamo, accentul cade pe Cene Cantate și Voice Bar la 45 sau 55 EUR și pe mese VIP la 390 EUR preț de listă: în afara nopții de Revelion nu se vând bilete individuale ieftine doar pentru intrare, fiindcă localul este gândit exclusiv pentru cine-spectacol și mese rezervate. În Bassa Bergamasca, Hype Club Cortenuova propune formule de cină la 30, 40 și 50 EUR pentru minimum 5 invitați, pachetul Combo Cină plus Masă VIP la 1.000 EUR și o listă premium de sticle. Pentru eleganță clasică, Bobadilla Feeling Club din Dalmine organizează Gran Cenone la 140 și 120 EUR preț de listă, Zero Club Bergamo are tarif de listă la 150 EUR, iar Bolgia din Osio Sopra ridică ștacheta muzicii electronice cu Arena la 100 EUR și mese VIP la 600 EUR.",
     "deep_p3": "Între Franciacorta și Brescia oferta este la fel de clară și verificată la zi. Number One Disco din Corte Franca este deschis pentru Revelion 2027, cu cină festivă la 140 și 160 EUR și mese VIP la 300 și 450 EUR preț de listă, în timp ce Qi Clubbing din Rovato, în inima cramelor Franciacorta DOCG, propune cine la 40 și 45 EUR și mese VIP la 300, 400 și 1.000 EUR preț de listă. Din respect pentru cititori, precizăm deschis că pachetul hotelier separat de la Villa Fenaroli Palace Hotel este SOLD OUT din 13 decembrie, la fel cum QC Terme San Pellegrino este SOLD OUT. Cei care își doresc totuși apă termală caldă sau vedere spre lac la o jumătate de oră pe A4 găsesc locuri deschise pe Lacul Garda: Terme di Sirmione Thermal SPA la 198 EUR și JustMe Garda Lake la 130, 70 sau 20 EUR preț de listă.",
     "h3_s1_t1": "Lista completă de prețuri verificate: Bergamo, Brescia, Franciacorta și Garda",
     "thT1Formula": "Formulă și specific",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Brescia oraș",
         "formulaNote": "Revelion cu cină servită, bufet sau party după miezul nopții, plus vineri și sâmbătă dinner show și mese VIP",
         "priceSummary": "160 / 120 / 22 EUR listă, card (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -106,11 +106,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Cupluri și grupuri dinner show în Brescia",
-        "col2": "Alege VITA Prive Brescia pentru cina servită sau bufet și rămâi la aceeași masă când începe clubul",
+        "col2": "Alege VITA Privé Brescia pentru cina servită sau bufet și rămâi la aceeași masă când începe clubul",
         "col3": "160 / 120 / 22 EUR + card (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Rezervă VITA Prive"
+        "anchorLabel": "Rezervă VITA Privé"
       },
       {
         "col1": "Iubitori de cină cântată în Bergamo",
@@ -165,14 +165,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone la 140 / 120 EUR preț de listă chiar lângă ieșirea Dalmine A4, ideal pentru cupluri și public peste 30 de ani.",
       "Zero Club Bergamo: tarif oficial de 150 EUR preț de listă, cu rezervare online pe card și confirmare digitală nominală."
     ],
-    "h2_s3": "Arena electronică de pe A4 și dinner show-ul din Brescia: Bolgia și VITA Prive",
+    "h2_s3": "Arena electronică de pe A4 și dinner show-ul din Brescia: Bolgia și VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: sunet de festival la 100 EUR și mese VIP la 600 EUR",
     "s3_p1": "Pentru publicul care caută techno, house și producție vizuală de calibru internațional, Bolgia din Osio Sopra este instituția muzicii electronice din nordul Italiei. Amplasat strategic lângă tronsonul Capriate - Dalmine al autostrăzii A4, la mai puțin de jumătate de oră de Milano Est și Monza, clubul pune în joc o arhitectură industrială cu mai multe săli și sisteme audio calibrate pentru seturi lungi până dimineața. Pentru Revelion 2027 formula Arena Electronică pornește de la 100 EUR preț de listă, în timp ce mesele VIP sunt cotate la 600 EUR preț de listă și oferă acces prioritar, spațiu propriu deasupra ringului și servire la sticlă pentru grupurile care vor confort în mijlocul energiei de festival.",
-    "h3_s3_2": "VITA Prive Brescia: Revelion 160 / 120 / 22 EUR și weekenduri dinner show",
-    "s3_p2": "În inima orașului Brescia, VITA Prive aduce împreună gastronomia de seară, spectacolul live și atmosfera de club VIP. În noaptea dintre ani poți alege între trei praguri clare la preț de listă: Cenone servit la 160 EUR pentru cei care vor meniu complet la masă, Bufet la 120 EUR pentru o formulă mai dinamică și Intrare Party la 22 EUR pentru cine ajunge aproape de miezul nopții. Dincolo de 31 decembrie, VITA Prive rămâne unul dintre motoarele vieții de noapte din Brescia în fiecare vineri și sâmbătă, cu seri dinner show și mese VIP rezervate din timp, astfel încât nu trebuie să schimbi adresa între restaurant și club.",
-    "h3_s3_3": "Ce diferențiază Bolgia și VITA Prive",
+    "h3_s3_2": "VITA Privé Brescia: Revelion 160 / 120 / 22 EUR și weekenduri dinner show",
+    "s3_p2": "În inima orașului Brescia, VITA Privé aduce împreună gastronomia de seară, spectacolul live și atmosfera de club VIP. În noaptea dintre ani poți alege între trei praguri clare la preț de listă: Cenone servit la 160 EUR pentru cei care vor meniu complet la masă, Bufet la 120 EUR pentru o formulă mai dinamică și Intrare Party la 22 EUR pentru cine ajunge aproape de miezul nopții. Dincolo de 31 decembrie, VITA Privé rămâne unul dintre motoarele vieții de noapte din Brescia în fiecare vineri și sâmbătă, cu seri dinner show și mese VIP rezervate din timp, astfel încât nu trebuie să schimbi adresa între restaurant și club.",
+    "h3_s3_3": "Ce diferențiază Bolgia și VITA Privé",
     "s3_bullets": [
-      "VITA Prive Brescia acoperă atât Revelionul (160 EUR cină, 120 EUR bufet, 22 EUR intrare party), cât și serile de vineri și sâmbătă cu dinner show și mese VIP.",
+      "VITA Privé Brescia acoperă atât Revelionul (160 EUR cină, 120 EUR bufet, 22 EUR intrare party), cât și serile de vineri și sâmbătă cu dinner show și mese VIP.",
       "Bolgia Osio Sopra se adresează direct iubitorilor de electronică și techno, cu formula Arena la 100 EUR și mese VIP la 600 EUR preț de listă.",
       "Accesul rutier pe A4 leagă Osio Sopra de Brescia în circa 35 de minute, însă desemnarea unui șofer treaz sau a unui microbuz privat rămâne obligatorie.",
       "Ambele localuri se confirmă doar cu plata prin card pe nightlifemilan.com sau prin linkul oficial WhatsApp +39 351 912 7047 (20%)."
@@ -189,12 +189,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Avertisment onest de disponibilitate: Villa Fenaroli Palace Hotel (din 13 decembrie) și QC Terme San Pellegrino sunt ambele SOLD OUT.",
       "Alternative deschise pe Lacul Garda: JustMe Garda Lake la 130 / 70 / 20 EUR și Terme di Sirmione Thermal SPA la 198 EUR preț de listă."
     ],
-    "s5_p1": "Ținuta cerută în circuitul Bergamo și Brescia urmează registrul serii: la VITA Prive Brescia, Bobadilla Dalmine, Capogiro Curno și Qi Clubbing Rovato domnesc sacoul bine croit, cămașa, rochia de seară și încălțămintea închisă elegantă, cu un palton gros pentru drumul din parcare până la garderobă. În arena electronică de la Bolgia Osio Sopra și pe pistele principale de la Number One Corte Franca este firesc un stil clubwear îngrijit, însă îmbrăcămintea sport de sală este respinsă la intrare. Ia cu tine un act de identitate fizic valabil și sosește înainte de 20:30 pentru cinele servite sau înainte de 23:15 pentru mesele VIP de după cină.",
+    "s5_p1": "Ținuta cerută în circuitul Bergamo și Brescia urmează registrul serii: la VITA Privé Brescia, Bobadilla Dalmine, Capogiro Curno și Qi Clubbing Rovato domnesc sacoul bine croit, cămașa, rochia de seară și încălțămintea închisă elegantă, cu un palton gros pentru drumul din parcare până la garderobă. În arena electronică de la Bolgia Osio Sopra și pe pistele principale de la Number One Corte Franca este firesc un stil clubwear îngrijit, însă îmbrăcămintea sport de sală este respinsă la intrare. Ia cu tine un act de identitate fizic valabil și sosește înainte de 20:30 pentru cinele servite sau înainte de 23:15 pentru mesele VIP de după cină.",
     "s5_p2": "Organizarea grupurilor funcționează fără stres atunci când o singură persoană strânge numele participanților, eventualele alergii alimentare și achită comanda unică pentru toată masa. Ține cont de regulile specifice fiecărui local: la Hype Club Cortenuova formulele de cină de 30, 40 și 50 EUR cer minimum 5 persoane, iar la Capogiro Curno serile din timpul anului mizează pe Cene Cantate (45 / 55 EUR) și mese VIP (390 EUR), fără vânzare de intrări individuale ieftine fără masă. Dacă un pachet precum Villa Fenaroli sau San Pellegrino este deja epuizat, echipa noastră îți indică pe loc alternativa reală disponibilă, fără liste de așteptare iluzorii.",
     "s6_p1": "Toate rezervările pentru Bergamo, Brescia, Franciacorta și Lacul Garda se finalizează exclusiv cu cardul direct pe nightlifemilan.com sau prin linkul oficial de plată cu cardul emis de Concierge pe WhatsApp la +39 351 912 7047. Înainte de confirmare vezi transparent totalul care include Serviciul de Concierge și comisioanele de tranzacție (20%). Platforma acceptă carduri de debit și credit, Apple Pay, Google Pay, precum și plata în rate prin Klarna și Scalapay, foarte practică pentru mesele VIP de 390, 600 sau 1.000 EUR. Imediat după plată primești voucherul digital nominal pentru controlul de la intrare.",
-    "s6_p2": "Logistica de noapte pe autostrada A4 Milano - Venezia cere puțină disciplină, mai ales când apare ceața de decembrie în câmpie. Ieșirile cheie sunt Capriate și Dalmine pentru Bolgia, Bobadilla și Curno, Bergamo pentru Zero Club și aeroportul Orio al Serio, Romano di Lombardia pe A35 BreBeMi sau Calcio pentru Hype Club Cortenuova, Rovato pentru Qi Clubbing și Corte Franca, Brescia Ovest pentru VITA Prive și Desenzano sau Sirmione pentru Garda. Cum trenurile regionale sunt rare între 01:00 și 06:00, stabilește din timp un șofer care nu consumă alcool sau rezervă un van privat cu șofer pentru întregul grup.",
+    "s6_p2": "Logistica de noapte pe autostrada A4 Milano - Venezia cere puțină disciplină, mai ales când apare ceața de decembrie în câmpie. Ieșirile cheie sunt Capriate și Dalmine pentru Bolgia, Bobadilla și Curno, Bergamo pentru Zero Club și aeroportul Orio al Serio, Romano di Lombardia pe A35 BreBeMi sau Calcio pentru Hype Club Cortenuova, Rovato pentru Qi Clubbing și Corte Franca, Brescia Ovest pentru VITA Privé și Desenzano sau Sirmione pentru Garda. Cum trenurile regionale sunt rare între 01:00 și 06:00, stabilește din timp un șofer care nu consumă alcool sau rezervă un van privat cu șofer pentru întregul grup.",
     "faq1_q": "Ce prețuri reale au cinele și mesele VIP de Revelion 2027 în Bergamo și Brescia?",
-    "faq1_a": "Prețurile de listă verificate sunt: VITA Prive Brescia 160 EUR cină, 120 EUR bufet, 22 EUR party; Capogiro Curno 45 / 55 EUR cine cântate și 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 oaspeți) și Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR și VIP 600 EUR; Number One 140 / 160 EUR și VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR și VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, cu rezervare pe card (20%).",
+    "faq1_a": "Prețurile de listă verificate sunt: VITA Privé Brescia 160 EUR cină, 120 EUR bufet, 22 EUR party; Capogiro Curno 45 / 55 EUR cine cântate și 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 oaspeți) și Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR și VIP 600 EUR; Number One 140 / 160 EUR și VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR și VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, cu rezervare pe card (20%).",
     "faq2_q": "Mai sunt locuri la Number One Disco, Villa Fenaroli și QC Terme San Pellegrino?",
     "faq2_a": "Number One Disco din Corte Franca este DESCHIS și disponibil cu Cenone la 140 / 160 EUR și mese VIP la 300 / 450 EUR listă. În schimb, pachetul hotelier separat Villa Fenaroli Palace Hotel este SOLD OUT din 13 decembrie, iar QC Terme San Pellegrino este de asemenea SOLD OUT. Ca alternative deschise pe Lacul Garda poți rezerva Terme di Sirmione Thermal SPA la 198 EUR sau JustMe Garda Lake la 130 / 70 / 20 EUR.",
     "faq3_q": "Cum se rezervă Capogiro Curno și Hype Club Cortenuova pentru grupuri?",
@@ -203,8 +203,8 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "bg": {
     "title": "Нова година 2027 Бергамо и Бреша: Вечери и Клубове",
     "disp": "Бергамо и Бреша 2027",
-    "exc": "Нова година 2027 и вечери с шоу в Бергамо, Бреша и Франчакорта: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. С карта (20%).",
-    "primaryAnc": "Нова година 2027 във VITA Prive Бреша",
+    "exc": "Нова година 2027 и вечери с шоу в Бергамо, Бреша и Франчакорта: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. С карта (20%).",
+    "primaryAnc": "Нова година 2027 във VITA Privé Бреша",
     "h2_s1": "Коридорът А4 между Бергамо, Франчакорта и Бреша: проверени вечери и клубове за 2027",
     "h3_s1_intro": "Защо запазената маса на закрито печели пред ледените площади след 22:30",
     "lead_pre": "По протежението на магистрала А4 между Бергамо, винарските хълмове на Франчакорта и Бреша са събрани най-силните вечери с музика на живо и клубни арени в източна Ломбардия, начело с",
@@ -215,13 +215,13 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "thT1Formula": "Формат и условия",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Бреша град",
         "formulaNote": "Новогодишна сервирана вечеря, бюфет или парти вход + петък и събота dinner show и VIP маси",
         "priceSummary": "160 / 120 / 22 EUR листа, карта (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Бреша"
+        "anchorLabel": "VITA Privé Бреша"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -305,11 +305,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Двойки и ценители на dinner show в Бреша",
-        "col2": "Запазете VITA Prive Brescia за гала вечеря или бюфет и останете в същата зала за нощния клуб",
+        "col2": "Запазете VITA Privé Brescia за гала вечеря или бюфет и останете в същата зала за нощния клуб",
         "col3": "160 / 120 / 22 EUR + карта (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Към VITA Prive"
+        "anchorLabel": "Към VITA Privé"
       },
       {
         "col1": "Почитатели на пеещи вечери край Бергамо",
@@ -364,14 +364,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone на 140 / 120 EUR по ценова листа до самия изход Далмине на А4 за двойки и изискани компании.",
       "Zero Club Bergamo: официална цена 150 EUR по ценова листа с директно онлайн потвърждение с карта."
     ],
-    "h2_s3": "Електронната мощ на А4 и градският шик на Бреша: Bolgia и VITA Prive",
+    "h2_s3": "Електронната мощ на А4 и градският шик на Бреша: Bolgia и VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: техно арена на 100 EUR и VIP маси на 600 EUR",
     "s3_p1": "Когато целта е безкомпромисен електронен и техно звук от международна величина, Bolgia в Озио Сопра остава абсолютният еталон в Северна Италия. Разположен до отсечката Каприате - Далмине на магистрала А4, на по-малко от тридесет минути от източно Милано и Монца, клубът разполага с индустриална архитектура, няколко сцени и акустика от фестивален клас. За посрещането на 2027 година пакетът Електронна Арена е на 100 EUR по ценова листа, а VIP масите на 600 EUR по ценова листа осигуряват бърз вход, повдигната зона с отлична видимост към диджейския пулт и обслужване с бутилки за цялата компания.",
-    "h3_s3_2": "VITA Prive Brescia: Нова година на 160 / 120 / 22 EUR и уикенд dinner show",
-    "s3_p2": "В самия град Бреша VITA Prive обединява авторска кухня, артистична програма по време на вечерята и модерно VIP клуб преживяване под един покрив. За новогодишната вечер са налични три ясни нива по ценова листа: сервиран празничен Cenone на 160 EUR, богат Бюфет на 120 EUR и Парти вход след вечеря на 22 EUR. Освен на 31 декември VITA Prive е сред водещите адреси на Бреша всеки петък и събота с редовни dinner show вечери и запазени VIP маси, така че гостите плавно преминават от десерта и наздравицата към дансинга без нощно местене с кола.",
-    "h3_s3_3": "Сравнение между Bolgia и VITA Prive",
+    "h3_s3_2": "VITA Privé Brescia: Нова година на 160 / 120 / 22 EUR и уикенд dinner show",
+    "s3_p2": "В самия град Бреша VITA Privé обединява авторска кухня, артистична програма по време на вечерята и модерно VIP клуб преживяване под един покрив. За новогодишната вечер са налични три ясни нива по ценова листа: сервиран празничен Cenone на 160 EUR, богат Бюфет на 120 EUR и Парти вход след вечеря на 22 EUR. Освен на 31 декември VITA Privé е сред водещите адреси на Бреша всеки петък и събота с редовни dinner show вечери и запазени VIP маси, така че гостите плавно преминават от десерта и наздравицата към дансинга без нощно местене с кола.",
+    "h3_s3_3": "Сравнение между Bolgia и VITA Privé",
     "s3_bullets": [
-      "VITA Prive Brescia предлага три новогодишни нива (160 EUR вечеря, 120 EUR бюфет, 22 EUR парти) плюс петъчни и съботни dinner show програми.",
+      "VITA Privé Brescia предлага три новогодишни нива (160 EUR вечеря, 120 EUR бюфет, 22 EUR парти) плюс петъчни и съботни dinner show програми.",
       "Bolgia Osio Sopra е посветен на електронната и техно култура с пакет Арена на 100 EUR и VIP маси на 600 EUR по ценова листа.",
       "Магистрала А4 свързва Озио Сопра и Бреша за около 35 минути, но предварителният избор на трезвен шофьор или нает бус е задължителен.",
       "И двете места се резервират онлайн с карта на nightlifemilan.com или чрез линка ни в WhatsApp +39 351 912 7047 (20%)."
@@ -388,12 +388,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Точен статус на изчерпаните пакети: Villa Fenaroli Palace Hotel (от 13 декември) и QC Terme San Pellegrino са SOLD OUT.",
       "Отворени решения на езерото Гарда: Terme di Sirmione Thermal SPA на 198 EUR и JustMe Garda Lake на 130 / 70 / 20 EUR по листа."
     ],
-    "s5_p1": "Дрескодът в клубовете на Бергамо и Бреша следва характера на вечерта: във VITA Prive Brescia, Bobadilla Dalmine, Capogiro Curno и Qi Clubbing Rovato се очакват елегантно сако, риза, вечерна рокля и затворени обувки, допълнени с топло палто за зимната мъгла на паркинга. В техно залите на Bolgia Osio Sopra и на големите дансинги на Number One Corte Franca е прието поддържано клубно облекло, но спортни екипи за тренировка не се допускат. Носете валиден документ за самоличност и планирайте пристигане преди 20:30 за вечеря или преди 23:15 за нощните VIP маси.",
+    "s5_p1": "Дрескодът в клубовете на Бергамо и Бреша следва характера на вечерта: във VITA Privé Brescia, Bobadilla Dalmine, Capogiro Curno и Qi Clubbing Rovato се очакват елегантно сако, риза, вечерна рокля и затворени обувки, допълнени с топло палто за зимната мъгла на паркинга. В техно залите на Bolgia Osio Sopra и на големите дансинги на Number One Corte Franca е прието поддържано клубно облекло, но спортни екипи за тренировка не се допускат. Носете валиден документ за самоличност и планирайте пристигане преди 20:30 за вечеря или преди 23:15 за нощните VIP маси.",
     "s5_p2": "При груповите резервации най-добрият подход е един организатор да събере имената, евентуалните хранителни алергии и да завърши едно общо плащане с карта, за да бъдат всички настанени на една маса. Вземете предвид точните правила: в Hype Club Cortenuova вечерите на 30, 40 и 50 EUR са за минимум 5 гости, а Capogiro Curno залага целогодишно на пеещи вечери (45 / 55 EUR) и VIP маси (390 EUR) без продажба на евтини единични входове без маса. Когато даден пакет като Villa Fenaroli или San Pellegrino е разпродаден, екипът ни веднага посочва реално наличните алтернативи.",
     "s6_p1": "Всички резервации за Бергамо, Бреша, Франчакорта и езерото Гарда се извършват единствено с карта на nightlifemilan.com или чрез официалния линк за картово плащане, изпратен от Консиерж екипа ни в WhatsApp на +39 351 912 7047. Преди потвърждение виждате крайната сума с включена Услуга Консиерж и трансакционни такси (20%). Поддържат се дебитни и кредитни карти, Apple Pay, Google Pay, както и разсрочено плащане чрез Klarna и Scalapay, което улеснява разделянето на VIP маси от 390, 600 или 1.000 EUR. Веднага след трансакцията получавате поименен дигитален ваучер.",
-    "s6_p2": "Нощното придвижване по магистрала А4 Милано - Венеция изисква предварителен план, особено при декемврийска мъгла в долината на По. Основните изходи са Каприате и Далмине за Bolgia, Bobadilla и Курно, Бергамо за Zero Club и летище Орио ал Серио, Романо ди Ломбардия по А35 BreBeMi или Калчо за Hype Club Cortenuova, Ровато за Qi Clubbing и Корте Франка, Бреша Овест за VITA Prive и Дезенцано или Сирмионе за Гарда. Тъй като нощните влакове след полунощ са редки, определете предварително трезвен шофьор или наемете частен миниван с водач.",
+    "s6_p2": "Нощното придвижване по магистрала А4 Милано - Венеция изисква предварителен план, особено при декемврийска мъгла в долината на По. Основните изходи са Каприате и Далмине за Bolgia, Bobadilla и Курно, Бергамо за Zero Club и летище Орио ал Серио, Романо ди Ломбардия по А35 BreBeMi или Калчо за Hype Club Cortenuova, Ровато за Qi Clubbing и Корте Франка, Бреша Овест за VITA Privé и Дезенцано или Сирмионе за Гарда. Тъй като нощните влакове след полунощ са редки, определете предварително трезвен шофьор или наемете частен миниван с водач.",
     "faq1_q": "Какви са проверените цени за Нова година 2027 в Бергамо и Бреша?",
-    "faq1_a": "Цените по листа са: VITA Prive Brescia 160 EUR вечеря, 120 EUR бюфет, 22 EUR парти; Capogiro Curno 45 / 55 EUR пееща вечеря и 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (мин. 5 гости) и Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR и VIP 600 EUR; Number One 140 / 160 EUR и VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR и VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, с карта (20%).",
+    "faq1_a": "Цените по листа са: VITA Privé Brescia 160 EUR вечеря, 120 EUR бюфет, 22 EUR парти; Capogiro Curno 45 / 55 EUR пееща вечеря и 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (мин. 5 гости) и Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR и VIP 600 EUR; Number One 140 / 160 EUR и VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR и VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, с карта (20%).",
     "faq2_q": "Има ли свободни места за Number One Disco, Villa Fenaroli и QC Terme San Pellegrino?",
     "faq2_a": "Number One Disco в Корте Франка е ОТВОРЕН с Cenone на 140 / 160 EUR и VIP маси на 300 / 450 EUR по листа. Отделният хотелски пакет Villa Fenaroli Palace Hotel обаче е SOLD OUT от 13 декември, както и QC Terme San Pellegrino е SOLD OUT. Като отворени алтернативи на езерото Гарда са налични Terme di Sirmione Thermal SPA на 198 EUR и JustMe Garda Lake на 130 / 70 / 20 EUR.",
     "faq3_q": "Как се резервират маси за Capogiro Curno и Hype Club Cortenuova?",
@@ -402,25 +402,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "hr": {
     "title": "Doček 2027 Bergamo i Brescia: Večere i Klubovi",
     "disp": "Bergamo i Brescia 2027",
-    "exc": "Doček Nove godine 2027. i dinner show u Bergamu, Bresciji i Franciacorti: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kartica (20%).",
-    "primaryAnc": "VITA Prive Brescia doček 2027",
+    "exc": "Doček Nove godine 2027. i dinner show u Bergamu, Bresciji i Franciacorti: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kartica (20%).",
+    "primaryAnc": "VITA Privé Brescia doček 2027",
     "h2_s1": "Koridor A4 Bergamo, Franciacorta i Brescia: provjerene večere i klubovi za 2027.",
     "h3_s1_intro": "Zašto rezervirani stol u toplom klubu nadmašuje smrznute trgove nakon 22:30",
     "lead_pre": "Uz autocestu A4 između Bergama, vinorodnih brežuljaka Franciacorte i Brescije nalazi se najjača mreža pjevanih večera, svečanih gala menija i velikih klubova u istočnoj Lombardiji, počevši od",
-    "lead_post": "gdje novogodišnja ponuda donosi posluženu svečanu večeru po 160 EUR, buffet po 120 EUR i party ulaz po 22 EUR prema cjeniku, uz redovite dinner show večeri i VIP stolove petkom i subotom tijekom cijele zime. U gornjem gradu Citta Alta u Bergamu i na trgu Piazza della Loggia u Bresciji temperatura u prosincu pada ispod ništice, a restorani nakon 22:30 više ne primaju društva bez rezervacije. Svaki paket iz ovog vodiča rezervira se isključivo karticom na nightlifemilan.com ili putem službene poveznice Concierge tima na WhatsAppu +39 351 912 7047 uz Concierge uslugu i transakcijske naknade (20%), uključujući Apple Pay, Google Pay, Klarnu i Scalapay.",
+    "lead_post": "gdje novogodišnja ponuda donosi posluženu svečanu večeru po 160 EUR, buffet po 120 EUR i party ulaz po 22 EUR prema cjeniku, uz redovite dinner show večeri i VIP stolove petkom i subotom tijekom cijele zime. U gornjem gradu Città Alta u Bergamu i na trgu Piazza della Loggia u Bresciji temperatura u prosincu pada ispod ništice, a restorani nakon 22:30 više ne primaju društva bez rezervacije. Svaki paket iz ovog vodiča rezervira se isključivo karticom na nightlifemilan.com ili putem službene poveznice Concierge tima na WhatsAppu +39 351 912 7047 uz Concierge uslugu i transakcijske naknade (20%), uključujući Apple Pay, Google Pay, Klarnu i Scalapay.",
     "deep_p2": "Bergamska strana nudi jasan izbor za svaku generaciju i glazbeni ukus. U klubu Capogiro Curno pokraj Bergama okosnica su pjevane večere Cene Cantate i Voice Bar po 45 i 55 EUR te VIP stolovi po 390 EUR prema cjeniku: izvan novogodišnje noći lokal uopće ne prodaje jeftine pojedinačne ulaznice bez stola, jer je cijeli koncept posvećen večeri uz program i rezerviranim stolovima. U južnom dijelu pokrajine Hype Club Cortenuova okuplja društva uz večere po 30, 40 i 50 EUR za najmanje 5 gostiju, paket Combo Večera plus VIP stol po 1.000 EUR i vrhunsku kartu boca. Za klasičnu eleganciju Bobadilla Feeling Club u Dalmineu poslužuje Gran Cenone po 140 i 120 EUR, Zero Club Bergamo ima cijenu od 150 EUR, dok Bolgia u mjestu Osio Sopra predvodi elektroničku scenu s Arenom po 100 EUR i VIP stolovima po 600 EUR.",
     "deep_p3": "Od Franciacorte do Brescije i jezera Garda podaci su jednako precizni i provjereni. Višedvoranski Number One Disco u mjestu Corte Franca OTVOREN je za doček 2027. uz svečanu večeru po 140 i 160 EUR te VIP stolove po 300 i 450 EUR prema cjeniku, dok Qi Clubbing u Rovatu u srcu podruma Franciacorta DOCG nudi večere po 40 i 45 EUR i VIP stolove po 300, 400 i 1.000 EUR. Radi potpune iskrenosti naglašavamo da je zasebni hotelski aranžman Villa Fenaroli Palace Hotel RASPRODAN od 13. prosinca, baš kao što je RASPRODAN i QC Terme San Pellegrino. Gosti koji žele tople termalne bazene ili doček uz obalu na pola sata vožnje autocestom A4 imaju dvije otvorene opcije na jezeru Garda: Terme di Sirmione Thermal SPA po 198 EUR i JustMe Garda Lake po 130, 70 i 20 EUR.",
     "h3_s1_t1": "Službeni cjenik i statusi: Bergamo, Brescia, Franciacorta i Garda",
     "thT1Formula": "Formula i detalji",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Grad Brescia",
         "formulaNote": "Novogodišnja poslužena večera, buffet ili party ulaz + dinner show i VIP stolovi svakog petka i subote",
         "priceSummary": "160 / 120 / 22 EUR cjenik, kartica (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -504,11 +504,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Parovi i ljubitelji dinner showa u Bresciji",
-        "col2": "Rezervirajte VITA Prive Brescia za gala večeru ili buffet i ostanite za stolom kad krene klupski set",
+        "col2": "Rezervirajte VITA Privé Brescia za gala večeru ili buffet i ostanite za stolom kad krene klupski set",
         "col3": "160 / 120 / 22 EUR + kartica (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Odaberi VITA Prive"
+        "anchorLabel": "Odaberi VITA Privé"
       },
       {
         "col1": "Društva za pjevanu večeru u Bergamu",
@@ -563,14 +563,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone po 140 / 120 EUR uz sam izlaz Dalmine A4 za parove i profinjena društva iznad tridesete.",
       "Zero Club Bergamo: službena cijena od 150 EUR prema cjeniku uz izravnu kartičnu potvrdu i digitalni vaučer."
     ],
-    "h2_s3": "Elektronički hram na A4 i gradski luksuz Brescije: Bolgia i VITA Prive",
+    "h2_s3": "Elektronički hram na A4 i gradski luksuz Brescije: Bolgia i VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: elektronička arena po 100 EUR i VIP stolovi po 600 EUR",
     "s3_p1": "Za publiku kojoj su zvuk, rasvjeta i međunarodna techno te house imena na prvom mjestu, Bolgia u mjestu Osio Sopra slovi kao mjerilo klupske produkcije u sjevernoj Italiji. Smješten neposredno uz dionicu Capriate - Dalmine na autocesti A4, na manje od pola sata vožnje od istočnog Milana i Monze, klub nudi industrijsku arhitekturu s više dvorana i ozvučenje festivalske snage. Za ulazak u 2027. godinu paket Elektronička Arena iznosi 100 EUR prema cjeniku, dok VIP stolovi po 600 EUR donose brzi ulaz bez čekanja, izdignuti prostor iznad podija i posluživanje boca za cijelo društvo.",
-    "h3_s3_2": "VITA Prive Brescia: doček po 160 / 120 / 22 EUR i vikend dinner show",
-    "s3_p2": "U samom gradu Bresciji VITA Prive spaja autorsku večeru, scenski nastup i moderni VIP klub na jednoj adresi. Za Staru godinu možete birati između tri jasna razreda prema cjeniku: posluženi svečani Cenone po 160 EUR, bogati Buffet po 120 EUR ili kasniji Party ulaz po 22 EUR za goste koji stižu pred ponoćnu zdravicu. Osim za doček, VITA Prive nosi noćni život Brescije svakog petka i subote uz dinner show program i rezervirane VIP stolove, pa društvo nakon deserta prirodno prelazi u klupski ritam bez sjedenja u automobil.",
-    "h3_s3_3": "Ključne razlike između klubova Bolgia i VITA Prive",
+    "h3_s3_2": "VITA Privé Brescia: doček po 160 / 120 / 22 EUR i vikend dinner show",
+    "s3_p2": "U samom gradu Bresciji VITA Privé spaja autorsku večeru, scenski nastup i moderni VIP klub na jednoj adresi. Za Staru godinu možete birati između tri jasna razreda prema cjeniku: posluženi svečani Cenone po 160 EUR, bogati Buffet po 120 EUR ili kasniji Party ulaz po 22 EUR za goste koji stižu pred ponoćnu zdravicu. Osim za doček, VITA Privé nosi noćni život Brescije svakog petka i subote uz dinner show program i rezervirane VIP stolove, pa društvo nakon deserta prirodno prelazi u klupski ritam bez sjedenja u automobil.",
+    "h3_s3_3": "Ključne razlike između klubova Bolgia i VITA Privé",
     "s3_bullets": [
-      "VITA Prive Brescia pokriva tri novogodišnje razine (160 EUR večera, 120 EUR buffet, 22 EUR party) te redoviti dinner show petkom i subotom.",
+      "VITA Privé Brescia pokriva tri novogodišnje razine (160 EUR večera, 120 EUR buffet, 22 EUR party) te redoviti dinner show petkom i subotom.",
       "Bolgia Osio Sopra posvećen je elektroničkoj i techno sceni s Arenom po 100 EUR i VIP stolovima po 600 EUR prema cjeniku.",
       "Autocesta A4 povezuje Osio Sopra i Bresciju za oko 35 minuta, uz obvezan dogovor oko trijeznog vozača ili privatnog kombija.",
       "Obje adrese potvrđuju se kartičnim plaćanjem na nightlifemilan.com ili putem službene poveznice na WhatsAppu +39 351 912 7047 (20%)."
@@ -587,12 +587,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Iskrena obavijest o popunjenosti: Villa Fenaroli Palace Hotel (od 13. prosinca) i QC Terme San Pellegrino su RASPRODANI.",
       "Otvorene alternative na jezeru Garda: Terme di Sirmione Thermal SPA po 198 EUR i JustMe Garda Lake po 130 / 70 / 20 EUR prema cjeniku."
     ],
-    "s5_p1": "Odijevanje u klubovima Bergama i Brescije prati ton odabrane večeri: u lokalima VITA Prive Brescia, Bobadilla Dalmine, Capogiro Curno i Qi Clubbing Rovato očekuju se krojeni sako, košulja, večernja haljina i zatvorene elegantne cipele, uz topao zimski kaput za izlazak iz automobila. U techno dvoranama kluba Bolgia Osio Sopra i na glavnim podijima kluba Number One Corte Franca dobrodošao je uredan klupski stil, dok se sportska trenirka odbija na ulazu. Ponesite važeći osobni dokument i stignite prije 20:30 za večeru ili prije 23:15 za noćne VIP stolove.",
+    "s5_p1": "Odijevanje u klubovima Bergama i Brescije prati ton odabrane večeri: u lokalima VITA Privé Brescia, Bobadilla Dalmine, Capogiro Curno i Qi Clubbing Rovato očekuju se krojeni sako, košulja, večernja haljina i zatvorene elegantne cipele, uz topao zimski kaput za izlazak iz automobila. U techno dvoranama kluba Bolgia Osio Sopra i na glavnim podijima kluba Number One Corte Franca dobrodošao je uredan klupski stil, dok se sportska trenirka odbija na ulazu. Ponesite važeći osobni dokument i stignite prije 20:30 za večeru ili prije 23:15 za noćne VIP stolove.",
     "s5_p2": "Kod grupnih rezervacija najjednostavnije je da jedna osoba prikupi imena svih sudionika, eventualne prehrambene napomene i provede jedinstvenu kartičnu uplatu kako bi cijelo društvo sjedilo zajedno. Imajte na umu kućna pravila: u Hype Clubu Cortenuova večere po 30, 40 i 50 EUR traže najmanje 5 gostiju, dok je Capogiro Curno cijele godine posvećen pjevanim večerama (45 / 55 EUR) i VIP stolovima (390 EUR) bez prodaje jeftinih pojedinačnih ulaza bez stola. Kad je neki paket poput Ville Fenaroli ili San Pellegrina rasprodan, naš tim odmah predlaže stvarno dostupnu zamjenu.",
     "s6_p1": "Sve rezervacije za Bergamo, Bresciju, Franciacortu i jezero Garda obavljaju se isključivo karticom na stranici nightlifemilan.com ili putem službene poveznice za kartično plaćanje koju šalje naš Concierge na WhatsApp +39 351 912 7047. Prije potvrde jasno je prikazan ukupan iznos s uključenom Concierge uslugom i transakcijskim naknadama (20%). Podržane su debitne i kreditne kartice, Apple Pay, Google Pay te obročno plaćanje putem Klarne i Scalapaya, što je osobito praktično kod VIP stolova od 390, 600 ili 1.000 EUR. Odmah nakon uplate stiže digitalna potvrda na ime.",
-    "s6_p2": "Noćna vožnja autocestom A4 Milano - Venecija zahtijeva dogovor unaprijed, osobito zbog guste prosinačke magle u nizini. Glavni izlazi su Capriate i Dalmine za klubove Bolgia, Bobadilla i Curno, Bergamo za Zero Club i zračnu luku Orio al Serio, Romano di Lombardia na A35 BreBeMi ili Calcio za Hype Club Cortenuova, Rovato za Qi Clubbing i Corte Francu, Brescia Ovest za VITA Prive te Desenzano i Sirmione za Gardu. Budući da su regionalni vlakovi nakon ponoći rijetki, unaprijed odredite vozača koji ne pije alkohol ili naručite privatni kombi s vozačem.",
+    "s6_p2": "Noćna vožnja autocestom A4 Milano - Venecija zahtijeva dogovor unaprijed, osobito zbog guste prosinačke magle u nizini. Glavni izlazi su Capriate i Dalmine za klubove Bolgia, Bobadilla i Curno, Bergamo za Zero Club i zračnu luku Orio al Serio, Romano di Lombardia na A35 BreBeMi ili Calcio za Hype Club Cortenuova, Rovato za Qi Clubbing i Corte Francu, Brescia Ovest za VITA Privé te Desenzano i Sirmione za Gardu. Budući da su regionalni vlakovi nakon ponoći rijetki, unaprijed odredite vozača koji ne pije alkohol ili naručite privatni kombi s vozačem.",
     "faq1_q": "Koje su točne cijene za doček 2027. u klubovima Bergama i Brescije?",
-    "faq1_a": "Provjerene cijene prema cjeniku iznose: VITA Prive Brescia 160 EUR večera, 120 EUR buffet, 22 EUR party; Capogiro Curno 45 / 55 EUR pjevana večera i 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 gostiju) i Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR i VIP 600 EUR; Number One 140 / 160 EUR i VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR i VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, karticom (20%).",
+    "faq1_a": "Provjerene cijene prema cjeniku iznose: VITA Privé Brescia 160 EUR večera, 120 EUR buffet, 22 EUR party; Capogiro Curno 45 / 55 EUR pjevana večera i 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 gostiju) i Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR i VIP 600 EUR; Number One 140 / 160 EUR i VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR i VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, karticom (20%).",
     "faq2_q": "Jesu li Number One Disco, Villa Fenaroli i QC Terme San Pellegrino još dostupni?",
     "faq2_a": "Number One Disco u mjestu Corte Franca je OTVOREN uz Cenone po 140 / 160 EUR i VIP stolove po 300 / 450 EUR. Nasuprot tomu, zasebni hotelski paket Villa Fenaroli Palace Hotel je RASPRODAN od 13. prosinca, a RASPRODAN je i QC Terme San Pellegrino. Kao otvorene alternative na jezeru Garda dostupni su Terme di Sirmione Thermal SPA po 198 EUR i JustMe Garda Lake po 130 / 70 / 20 EUR.",
     "faq3_q": "Kako funkcionira rezervacija za Capogiro Curno i Hype Club Cortenuova?",
@@ -601,25 +601,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "cs": {
     "title": "Silvestr 2027 Bergamo a Brescia: Večeře a Kluby",
     "disp": "Bergamo a Brescia 2027",
-    "exc": "Silvestr 2027 a zpívané večeře v Bergamu, Brescii a Franciacortě: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Platba kartou (20%).",
-    "primaryAnc": "Silvestr 2027 ve VITA Prive Brescia",
+    "exc": "Silvestr 2027 a zpívané večeře v Bergamu, Brescii a Franciacortě: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Platba kartou (20%).",
+    "primaryAnc": "Silvestr 2027 ve VITA Privé Brescia",
     "h2_s1": "Osa A4 Bergamo, Franciacorta a Brescia: ověřené silvestrovské večeře a kluby pro rok 2027",
     "h3_s1_intro": "Proč rezervovaný stůl pod střechou poráží mrazivá náměstí po 22:30",
     "lead_pre": "Podél dálnice A4 mezi Bergamem, vinařskou oblastí Franciacorta a Brescií funguje nejsilnější síť zpívaných večeří, slavnostních galavečeří a velkých klubů ve východní Lombardii, v čele s",
-    "lead_post": "kde silvestrovský program nabízí servírované menu za 160 EUR, raut za 120 EUR a party vstup za 22 EUR ceníkové ceny, doplněný o páteční a sobotní dinner show a VIP stoly po celou zimní sezónu. V historické čtvrti Citta Alta v Bergamu i na Piazza della Loggia v Brescii klesá prosincová teplota k bodu mrazu a restaurace po 22:30 už hosty bez rezervace neusazují. Každý balíček v tomto průvodci se rezervuje výhradně kartou na nightlifemilan.com nebo přes oficiální platební odkaz od Concierge na WhatsAppu +39 351 912 7047 se službou Concierge a transakčními poplatky (20%), včetně Apple Pay, Google Pay, Klarny a Scalapay.",
+    "lead_post": "kde silvestrovský program nabízí servírované menu za 160 EUR, raut za 120 EUR a party vstup za 22 EUR ceníkové ceny, doplněný o páteční a sobotní dinner show a VIP stoly po celou zimní sezónu. V historické čtvrti Città Alta v Bergamu i na Piazza della Loggia v Brescii klesá prosincová teplota k bodu mrazu a restaurace po 22:30 už hosty bez rezervace neusazují. Každý balíček v tomto průvodci se rezervuje výhradně kartou na nightlifemilan.com nebo přes oficiální platební odkaz od Concierge na WhatsAppu +39 351 912 7047 se službou Concierge a transakčními poplatky (20%), včetně Apple Pay, Google Pay, Klarny a Scalapay.",
     "deep_p2": "Bergamská část pokrývá vše od zpívané večeře až po velkou techno halu. V klubu Capogiro Curno u Bergama stojí celý večer na formátu Cene Cantate a Voice Bar za 45 nebo 55 EUR a na VIP stolech za 390 EUR ceníkové ceny: mimo silvestrovskou noc podnik neprodává levné jednotlivé vstupy bez stolu, protože sází výhradně na zážitkové večeře a rezervovaná místa. V nížině jižně od města vítá Hype Club Cortenuova party přátel s menu za 30, 40 a 50 EUR od minimálně 5 hostů, balíčkem Combo Večeře plus VIP stůl za 1.000 EUR a prémiovým lístkem lahví. Tradiční eleganci drží Bobadilla Feeling Club v Dalmine s Gran Cenone za 140 a 120 EUR, Zero Club Bergamo vychází na 150 EUR a Bolgia v Osio Sopra vede elektronickou scénu s Arénou za 100 EUR a VIP stoly za 600 EUR.",
     "deep_p3": "Mezi Franciacortou, Brescií a Gardským jezerem jsou čísla i kapacity stejně přehledné. Vícesálový klub Number One Disco v Corte Franca je na Silvestra 2027 OTEVŘENÝ se slavnostní večeří za 140 a 160 EUR a VIP stoly za 300 a 450 EUR ceníkové ceny, zatímco Qi Clubbing v Rovatu přímo mezi sklepy Franciacorta DOCG nabízí večeře za 40 a 45 EUR a VIP stoly za 300, 400 a 1.000 EUR. Na rovinu uvádíme, že samostatný hotelový balíček Villa Fenaroli Palace Hotel je od 13. prosince VYPRODANÝ, stejně jako je VYPRODANÝ silvestrovský večer v QC Terme San Pellegrino. Kdo touží po teplých termálních lázních nebo oslavě u vody zhruba půl hodiny po A4 východně od Brescie, má otevřené dvě jistoty u Gardského jezera: Terme di Sirmione Thermal SPA za 198 EUR a JustMe Garda Lake za 130, 70 a 20 EUR.",
     "h3_s1_t1": "Ověřený ceník a dostupnost: Bergamo, Brescia, Franciacorta a Garda",
     "thT1Formula": "Program a podmínky",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Město Brescia",
         "formulaNote": "Silvestrovská servírovaná večeře, raut nebo party vstup + páteční a sobotní dinner show a VIP stoly",
         "priceSummary": "160 / 120 / 22 EUR ceník, karta (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -703,11 +703,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Páry a milovníci dinner show v Brescii",
-        "col2": "Zvolte VITA Prive Brescia se servírovanou večeří nebo rautem a zůstaňte u svého stolu i na klubovou noc",
+        "col2": "Zvolte VITA Privé Brescia se servírovanou večeří nebo rautem a zůstaňte u svého stolu i na klubovou noc",
         "col3": "160 / 120 / 22 EUR + karta (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Rezervovat VITA Prive"
+        "anchorLabel": "Rezervovat VITA Privé"
       },
       {
         "col1": "Skupiny pro zpívanou večeři u Bergama",
@@ -762,14 +762,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone za 140 / 120 EUR hned u sjezdu Dalmine A4 pro páry a elegantní společnost nad třicet let.",
       "Zero Club Bergamo: ceníková sazba 150 EUR s okamžitou online rezervací kartou a digitálním potvrzením na jméno."
     ],
-    "h2_s3": "Elektronická aréna u A4 a městský styl Brescie: Bolgia a VITA Prive",
+    "h2_s3": "Elektronická aréna u A4 a městský styl Brescie: Bolgia a VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: techno aréna za 100 EUR a VIP stoly za 600 EUR",
     "s3_p1": "Pro návštěvníky, kteří hledají špičkové techno, house a zvukovou i světelnou produkci mezinárodního formátu, představuje Bolgia v Osio Sopra pevný bod severoitalské klubové scény. Podnik stojí přímo u úseku Capriate - Dalmine na dálnici A4, necelou půlhodinu jízdy z východního Milána a Monzy, a nabízí industriální prostory s několika pódii. Na Silvestra 2027 vychází vstup Elektronická Aréna na 100 EUR ceníkové ceny, zatímco VIP stoly za 600 EUR přinášejí přednostní odbavení u vchodu, vyvýšený box s výhledem na DJ pult a lahvový servis pro celou partu.",
-    "h3_s3_2": "VITA Prive Brescia: Silvestr za 160 / 120 / 22 EUR a víkendové dinner show",
-    "s3_p2": "Přímo ve městě Brescia spojuje VITA Prive slavnostní gastronomii, živou show během večeře a moderní VIP klub pod jednou střechou. Pro silvestrovskou noc si můžete vybrat ze tří srozumitelných úrovní ceníkové ceny: servírované menu Cenone za 160 EUR, pestrý Buffet za 120 EUR nebo pozdější Party vstup za 22 EUR pro hosty, kteří dorazí těsně před půlnočním přípitkem. Kromě 31. prosince táhne VITA Prive noční život v Brescii každý pátek a sobotu pravidelnými večery dinner show a rezervovanými VIP stoly, takže se po dezertu nemusíte nikam přesouvat autem.",
-    "h3_s3_3": "Rozdíl mezi kluby Bolgia a VITA Prive",
+    "h3_s3_2": "VITA Privé Brescia: Silvestr za 160 / 120 / 22 EUR a víkendové dinner show",
+    "s3_p2": "Přímo ve městě Brescia spojuje VITA Privé slavnostní gastronomii, živou show během večeře a moderní VIP klub pod jednou střechou. Pro silvestrovskou noc si můžete vybrat ze tří srozumitelných úrovní ceníkové ceny: servírované menu Cenone za 160 EUR, pestrý Buffet za 120 EUR nebo pozdější Party vstup za 22 EUR pro hosty, kteří dorazí těsně před půlnočním přípitkem. Kromě 31. prosince táhne VITA Privé noční život v Brescii každý pátek a sobotu pravidelnými večery dinner show a rezervovanými VIP stoly, takže se po dezertu nemusíte nikam přesouvat autem.",
+    "h3_s3_3": "Rozdíl mezi kluby Bolgia a VITA Privé",
     "s3_bullets": [
-      "VITA Prive Brescia nabízí tři silvestrovské varianty (160 EUR večeře, 120 EUR raut, 22 EUR party) a celoroční páteční i sobotní dinner show.",
+      "VITA Privé Brescia nabízí tři silvestrovské varianty (160 EUR večeře, 120 EUR raut, 22 EUR party) a celoroční páteční i sobotní dinner show.",
       "Bolgia Osio Sopra cílí na fanoušky elektronické hudby a techna s balíčkem Aréna za 100 EUR a VIP stoly za 600 EUR ceníkové ceny.",
       "Dálnice A4 spojuje Osio Sopra a Brescii za zhruba 35 minut, vždy však předem určete střízlivého řidiče nebo objednejte soukromý minivan.",
       "Oba podniky rezervujete kartou na nightlifemilan.com nebo přes oficiální odkaz na WhatsAppu +39 351 912 7047 (20%)."
@@ -786,12 +786,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Jasná zpráva o vyprodaných místech: Villa Fenaroli Palace Hotel (od 13. prosince) i QC Terme San Pellegrino jsou VYPRODANÉ.",
       "Otevřené alternativy u Gardského jezera: Terme di Sirmione Thermal SPA za 198 EUR a JustMe Garda Lake za 130 / 70 / 20 EUR ceníkové ceny."
     ],
-    "s5_p1": "Oblečení v klubech kolem Bergama a Brescie odpovídá stylu podniku: ve VITA Prive Brescia, Bobadilla Dalmine, Capogiro Curno a Qi Clubbing Rovato vsaďte na padnoucí sako, košili, večerní šaty a uzavřenou společenskou obuv doplněnou teplým kabátem na cestu z parkoviště. V techno sálech klubu Bolgia Osio Sopra a na hlavních parketech Number One Corte Franca projde upravený klubový outfit, sportovní tepláky však ostraha u dveří nevpustí. Nezapomeňte platný fyzický doklad totožnosti a přijeďte před 20:30 na večeři nebo před 23:15 k nočním VIP stolům.",
+    "s5_p1": "Oblečení v klubech kolem Bergama a Brescie odpovídá stylu podniku: ve VITA Privé Brescia, Bobadilla Dalmine, Capogiro Curno a Qi Clubbing Rovato vsaďte na padnoucí sako, košili, večerní šaty a uzavřenou společenskou obuv doplněnou teplým kabátem na cestu z parkoviště. V techno sálech klubu Bolgia Osio Sopra a na hlavních parketech Number One Corte Franca projde upravený klubový outfit, sportovní tepláky však ostraha u dveří nevpustí. Nezapomeňte platný fyzický doklad totožnosti a přijeďte před 20:30 na večeři nebo před 23:15 k nočním VIP stolům.",
     "s5_p2": "Skupinová rezervace proběhne hladce, když jeden člověk vybere jména všech účastníků, případná dietní omezení a uhradí stůl jednou společnou platbou kartou. Počítejte s pravidly jednotlivých podniků: v Hype Clubu Cortenuova platí večeře za 30, 40 a 50 EUR pro minimálně 5 hostů a Capogiro Curno se po celý rok soustředí na zpívané večeře (45 / 55 EUR) a VIP stoly (390 EUR) bez prodeje levných samostatných vstupů bez stolu. Jakmile je některý balíček jako Villa Fenaroli nebo San Pellegrino vyprodaný, okamžitě vám nabídneme reálně volnou variantu.",
     "s6_p1": "Veškeré rezervace pro Bergamo, Brescii, Franciacortu i Gardské jezero se hradí výhradně kartou přímo na nightlifemilan.com nebo přes oficiální odkaz k platbě kartou zaslaný naším Concierge týmem na WhatsApp +39 351 912 7047. Ještě před potvrzením vidíte konečnou částku zahrnující službu Concierge a transakční poplatky (20%). Podporovány jsou platební karty, Apple Pay, Google Pay i rozložení platby přes Klarnu a Scalapay, což oceníte zejména u VIP stolů za 390, 600 nebo 1.000 EUR. Ihned po zaplacení obdržíte digitální voucher na jméno.",
-    "s6_p2": "Noční přesuny po dálnici A4 Milán - Benátky vyžadují rozumné plánování, zvlášť kvůli prosincovým mlhám v Pádské nížině. Hlavní sjezdy jsou Capriate a Dalmine pro kluby Bolgia, Bobadilla a Curno, Bergamo pro Zero Club a letiště Orio al Serio, Romano di Lombardia na A35 BreBeMi nebo Calcio pro Hype Club Cortenuova, Rovato pro Qi Clubbing a Corte Franca, Brescia Ovest pro VITA Prive a Desenzano či Sirmione pro Gardu. Regionální vlaky po půlnoci téměř nejezdí, proto se předem domluvte na střízlivém řidiči nebo objednejte soukromý vůz s řidičem.",
+    "s6_p2": "Noční přesuny po dálnici A4 Milán - Benátky vyžadují rozumné plánování, zvlášť kvůli prosincovým mlhám v Pádské nížině. Hlavní sjezdy jsou Capriate a Dalmine pro kluby Bolgia, Bobadilla a Curno, Bergamo pro Zero Club a letiště Orio al Serio, Romano di Lombardia na A35 BreBeMi nebo Calcio pro Hype Club Cortenuova, Rovato pro Qi Clubbing a Corte Franca, Brescia Ovest pro VITA Privé a Desenzano či Sirmione pro Gardu. Regionální vlaky po půlnoci téměř nejezdí, proto se předem domluvte na střízlivém řidiči nebo objednejte soukromý vůz s řidičem.",
     "faq1_q": "Jaké jsou ověřené ceny na Silvestra 2027 v Bergamu a Brescii?",
-    "faq1_a": "Ceníkové ceny činí: VITA Prive Brescia 160 EUR večeře, 120 EUR raut, 22 EUR party; Capogiro Curno 45 / 55 EUR zpívaná večeře a 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 hostů) a Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR a VIP 600 EUR; Number One 140 / 160 EUR a VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR a VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, platba kartou (20%).",
+    "faq1_a": "Ceníkové ceny činí: VITA Privé Brescia 160 EUR večeře, 120 EUR raut, 22 EUR party; Capogiro Curno 45 / 55 EUR zpívaná večeře a 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 hostů) a Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR a VIP 600 EUR; Number One 140 / 160 EUR a VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR a VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, platba kartou (20%).",
     "faq2_q": "Jsou Number One Disco, Villa Fenaroli a QC Terme San Pellegrino ještě volné?",
     "faq2_a": "Number One Disco v Corte Franca je OTEVŘENÝ se slavnostní večeří za 140 / 160 EUR a VIP stoly za 300 / 450 EUR. Samostatný hotelový balíček Villa Fenaroli Palace Hotel je však od 13. prosince VYPRODANÝ a stejně tak je VYPRODANÉ QC Terme San Pellegrino. Otevřenou náhradou u Gardského jezera jsou Terme di Sirmione Thermal SPA za 198 EUR a JustMe Garda Lake za 130 / 70 / 20 EUR.",
     "faq3_q": "Jak probíhá rezervace pro skupiny v Capogiro Curno a Hype Club Cortenuova?",
@@ -800,25 +800,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "da": {
     "title": "Nytårsaften 2027 Bergamo & Brescia: Middag og Klub",
     "disp": "Bergamo & Brescia 2027",
-    "exc": "Nytårsaften 2027 og dinner show i Bergamo, Brescia og Franciacorta: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kortbetaling (20%).",
-    "primaryAnc": "Nytårsaften 2027 på VITA Prive Brescia",
+    "exc": "Nytårsaften 2027 og dinner show i Bergamo, Brescia og Franciacorta: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kortbetaling (20%).",
+    "primaryAnc": "Nytårsaften 2027 på VITA Privé Brescia",
     "h2_s1": "A4-korridoren mellem Bergamo, Franciacorta og Brescia: bekræftede middage og klubber til 2027",
     "h3_s1_intro": "Derfor slår et reserveret bord indendørs de iskolde pladser efter kl. 22:30",
     "lead_pre": "Langs motorvej A4 mellem Bergamo, vinmarkerne i Franciacorta og Brescia ligger Østlombardiets stærkeste udvalg af syngende middage, gallamiddage og store natklubber, anført af",
-    "lead_post": "hvor nytårsaften byder på serveret gallamiddag til 160 EUR, buffet til 120 EUR og festentré til 22 EUR i listepris, suppleret af faste fredags- og lørdagsaftener med dinner show og VIP-borde hele sæsonen. I Citta Alta i Bergamo og på Piazza della Loggia i Brescia falder temperaturen under frysepunktet sidst på aftenen, og restauranterne tager sjældent gæster ind uden bordbestilling efter kl. 22:30. Alle pakker her bookes udelukkende med kort på nightlifemilan.com eller via det officielle betalingslink fra vores Concierge på WhatsApp +39 351 912 7047 med Concierge-service og transaktionsgebyrer (20%), herunder Apple Pay, Google Pay, Klarna og Scalapay.",
+    "lead_post": "hvor nytårsaften byder på serveret gallamiddag til 160 EUR, buffet til 120 EUR og festentré til 22 EUR i listepris, suppleret af faste fredags- og lørdagsaftener med dinner show og VIP-borde hele sæsonen. I Città Alta i Bergamo og på Piazza della Loggia i Brescia falder temperaturen under frysepunktet sidst på aftenen, og restauranterne tager sjældent gæster ind uden bordbestilling efter kl. 22:30. Alle pakker her bookes udelukkende med kort på nightlifemilan.com eller via det officielle betalingslink fra vores Concierge på WhatsApp +39 351 912 7047 med Concierge-service og transaktionsgebyrer (20%), herunder Apple Pay, Google Pay, Klarna og Scalapay.",
     "deep_p2": "Området omkring Bergamo rummer alt fra middag med livevokal til rendyrket techno. På Capogiro Curno lige uden for Bergamo er hele aftenen bygget op omkring Cene Cantate og Voice Bar til 45 og 55 EUR samt VIP-borde til 390 EUR i listepris: uden for nytårsaften sælges der slet ikke billige enkeltbilletter kun til indgang, fordi stedet prioriterer middagsgæster og reserverede borde. Længere sydpå i Bassa Bergamasca samler Hype Club Cortenuova vennegrupper om middagsformler til 30, 40 og 50 EUR for mindst 5 gæster, en samlet Combo Middag plus VIP-bord til 1.000 EUR og et eksklusivt flaskekort. Til det voksne, velklædte publikum serverer Bobadilla Feeling Club i Dalmine Gran Cenone til 140 og 120 EUR, Zero Club Bergamo ligger på 150 EUR, og Bolgia i Osio Sopra leverer elektronisk topklasse med Arena til 100 EUR og VIP-borde til 600 EUR.",
     "deep_p3": "Fra Franciacorta til Brescia og Gardasøen er priser og ledighed lige så gennemskuelige. Det historiske flerrumsdiskotek Number One Disco i Corte Franca holder ÅBENT nytårsaften 2027 med gallamiddag til 140 og 160 EUR samt VIP-borde til 300 og 450 EUR i listepris, mens Qi Clubbing i Rovato midt mellem Franciacorta DOCG-vinhusene tilbyder middage til 40 og 45 EUR og VIP-borde til 300, 400 og 1.000 EUR. Vi oplyser helt åbent, at den separate hotelpakke på Villa Fenaroli Palace Hotel har været UDSOLGT siden 13. december, ligesom QC Terme San Pellegrino også er UDSOLGT. Vil I opleve varme termiske bade eller fejre nytår ved vandet en halv time mod øst ad A4, er både Terme di Sirmione Thermal SPA til 198 EUR og JustMe Garda Lake til 130, 70 og 20 EUR åbne for kortbooking.",
     "h3_s1_t1": "Verificerede listepriser: Bergamo, Brescia, Franciacorta og Gardasøen",
     "thT1Formula": "Pakke og koncept",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Brescia by",
         "formulaNote": "Nytår med serveret middag, buffet eller festentré samt fredag og lørdag dinner show og VIP-borde",
         "priceSummary": "160 / 120 / 22 EUR listepris, kort (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -902,11 +902,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Par og dinner show-gæster i Brescia",
-        "col2": "Vælg VITA Prive Brescia til serveret middag eller buffet og behold jeres base, når natklubben tager over",
+        "col2": "Vælg VITA Privé Brescia til serveret middag eller buffet og behold jeres base, når natklubben tager over",
         "col3": "160 / 120 / 22 EUR + kort (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Book VITA Prive"
+        "anchorLabel": "Book VITA Privé"
       },
       {
         "col1": "Venner til syngende middag ved Bergamo",
@@ -961,14 +961,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone til 140 / 120 EUR direkte ved Dalmine-afkørslen på A4 til par og voksne selskaber.",
       "Zero Club Bergamo: listepris på 150 EUR med hurtig kortbetaling online og personlig digital bekræftelse."
     ],
-    "h2_s3": "Elektronisk sværvægter ved A4 og Brescias byliv: Bolgia og VITA Prive",
+    "h2_s3": "Elektronisk sværvægter ved A4 og Brescias byliv: Bolgia og VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: elektronisk arena til 100 EUR og VIP-borde til 600 EUR",
     "s3_p1": "For gæster, der sætter international techno, house og lydsystemer i festivalformat højest, er Bolgia i Osio Sopra et af Norditaliens vigtigste pejlemærker. Klubben ligger lige ved Capriate - Dalmine-strækningen på motorvej A4, under en halv times kørsel fra det østlige Milano og Monza, og råder over rå industriel arkitektur med flere rum. Nytårsaften 2027 ligger pakken Elektronisk Arena på 100 EUR i listepris, mens VIP-borde til 600 EUR giver hurtig adgang ved døren, eget hævet område med udsyn over DJ-pulten og flaskeservice til hele gruppen.",
-    "h3_s3_2": "VITA Prive Brescia: nytår til 160 / 120 / 22 EUR og faste weekendshows",
-    "s3_p2": "Inde i selve Brescia forener VITA Prive gennemført middagsservering, underholdning ved bordene og moderne VIP-natklub under samme tag. Til nytårsaften kan I vælge mellem tre tydelige trin i listepris: serveret Cenone ved bordet til 160 EUR, indbydende Buffet til 120 EUR eller ren Party-entré efter middagen til 22 EUR. Ud over den 31. december driver VITA Prive Brescias natteliv hver eneste fredag og lørdag med populære dinner shows og reserverede VIP-borde, så I slipper for at køre videre mellem restaurant og dansegulv midt om natten.",
-    "h3_s3_3": "Sammenligning af Bolgia og VITA Prive",
+    "h3_s3_2": "VITA Privé Brescia: nytår til 160 / 120 / 22 EUR og faste weekendshows",
+    "s3_p2": "Inde i selve Brescia forener VITA Privé gennemført middagsservering, underholdning ved bordene og moderne VIP-natklub under samme tag. Til nytårsaften kan I vælge mellem tre tydelige trin i listepris: serveret Cenone ved bordet til 160 EUR, indbydende Buffet til 120 EUR eller ren Party-entré efter middagen til 22 EUR. Ud over den 31. december driver VITA Privé Brescias natteliv hver eneste fredag og lørdag med populære dinner shows og reserverede VIP-borde, så I slipper for at køre videre mellem restaurant og dansegulv midt om natten.",
+    "h3_s3_3": "Sammenligning af Bolgia og VITA Privé",
     "s3_bullets": [
-      "VITA Prive Brescia dækker både nytårsaften (160 EUR middag, 120 EUR buffet, 22 EUR party) og faste dinner shows fredag og lørdag.",
+      "VITA Privé Brescia dækker både nytårsaften (160 EUR middag, 120 EUR buffet, 22 EUR party) og faste dinner shows fredag og lørdag.",
       "Bolgia Osio Sopra er skabt til elektronisk musik og techno med Arena til 100 EUR og VIP-borde til 600 EUR i listepris.",
       "Motorvej A4 forbinder Osio Sopra og Brescia på cirka 35 minutter, men aftal altid en ædru chauffør eller privat minibus på forhånd.",
       "Begge adresser bookes med kort på nightlifemilan.com eller via vores officielle link på WhatsApp +39 351 912 7047 (20%)."
@@ -985,12 +985,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Gennemsigtig status: Villa Fenaroli Palace Hotel (siden 13. december) og QC Terme San Pellegrino er begge UDSOLGT.",
       "Åbne muligheder ved Gardasøen: Terme di Sirmione Thermal SPA til 198 EUR og JustMe Garda Lake til 130 / 70 / 20 EUR i listepris."
     ],
-    "s5_p1": "Dresscoden i Bergamo og Brescia afspejler stedets profil: hos VITA Prive Brescia, Bobadilla Dalmine, Capogiro Curno og Qi Clubbing Rovato passer velsiddende blazer, skjorte, aftenkjole og pæne lukkede sko bedst, suppleret af en varm frakke til decemberkulden på parkeringspladsen. I technosalene hos Bolgia Osio Sopra og på hovedgulvene hos Number One Corte Franca fungerer velholdt clubwear fint, mens decideret træningstøj afvises i døren. Husk gyldigt fysisk billed-ID og ankom før kl. 20:30 til middag eller før kl. 23:15 til VIP-borde.",
+    "s5_p1": "Dresscoden i Bergamo og Brescia afspejler stedets profil: hos VITA Privé Brescia, Bobadilla Dalmine, Capogiro Curno og Qi Clubbing Rovato passer velsiddende blazer, skjorte, aftenkjole og pæne lukkede sko bedst, suppleret af en varm frakke til decemberkulden på parkeringspladsen. I technosalene hos Bolgia Osio Sopra og på hovedgulvene hos Number One Corte Franca fungerer velholdt clubwear fint, mens decideret træningstøj afvises i døren. Husk gyldigt fysisk billed-ID og ankom før kl. 20:30 til middag eller før kl. 23:15 til VIP-borde.",
     "s5_p2": "Gruppebookinger glider lettest, når én tovholder indsamler fulde navne og eventuelle allergier og gennemfører én samlet kortbetaling, så hele selskabet placeres ved samme bord. Vær opmærksom på husreglerne: Hype Club Cortenuova kræver mindst 5 gæster på middagene til 30, 40 og 50 EUR, og Capogiro Curno fokuserer året rundt på syngende middage (45 / 55 EUR) og VIP-borde (390 EUR) uden salg af billige enkeltbilletter uden bord. Er et sted som Villa Fenaroli eller San Pellegrino udsolgt, peger vores team straks på nærmeste åbne alternativ.",
     "s6_p1": "Alle reservationer i Bergamo, Brescia, Franciacorta og ved Gardasøen betales udelukkende med kort direkte på nightlifemilan.com eller via det officielle kortbetalingslink fra vores Concierge på WhatsApp +39 351 912 7047. Inden du godkender, vises totalprisen tydeligt inklusive Concierge-service og transaktionsgebyrer (20%). Du kan betale med betalingskort, Apple Pay, Google Pay samt ratebetaling gennem Klarna og Scalapay, hvilket gør det overskueligt at dele VIP-borde til 390, 600 eller 1.000 EUR. Din digitale voucher sendes straks efter gennemført betaling.",
-    "s6_p2": "Natlogistikken langs motorvej A4 Milano - Venedig kræver en klar aftale hjemmefra, især når vintertågen lægger sig over Po-sletten. De vigtigste afkørsler er Capriate og Dalmine til Bolgia, Bobadilla og Curno, Bergamo til Zero Club og Orio al Serio-lufthavnen, Romano di Lombardia på A35 BreBeMi eller Calcio til Hype Club Cortenuova, Rovato til Qi Clubbing og Corte Franca, Brescia Ovest til VITA Prive samt Desenzano og Sirmione til Gardasøen. Da regionaltogene kører sjældent efter midnat, bør I udpege en ædru chauffør eller bestille en privat minibus med chauffør.",
+    "s6_p2": "Natlogistikken langs motorvej A4 Milano - Venedig kræver en klar aftale hjemmefra, især når vintertågen lægger sig over Po-sletten. De vigtigste afkørsler er Capriate og Dalmine til Bolgia, Bobadilla og Curno, Bergamo til Zero Club og Orio al Serio-lufthavnen, Romano di Lombardia på A35 BreBeMi eller Calcio til Hype Club Cortenuova, Rovato til Qi Clubbing og Corte Franca, Brescia Ovest til VITA Privé samt Desenzano og Sirmione til Gardasøen. Da regionaltogene kører sjældent efter midnat, bør I udpege en ædru chauffør eller bestille en privat minibus med chauffør.",
     "faq1_q": "Hvad er de bekræftede listepriser for nytårsaften 2027 i Bergamo og Brescia?",
-    "faq1_a": "Listepriserne er: VITA Prive Brescia 160 EUR middag, 120 EUR buffet, 22 EUR party; Capogiro Curno 45 / 55 EUR syngende middag og 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 gæster) og Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR og VIP 600 EUR; Number One 140 / 160 EUR og VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR og VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, betalt med kort (20%).",
+    "faq1_a": "Listepriserne er: VITA Privé Brescia 160 EUR middag, 120 EUR buffet, 22 EUR party; Capogiro Curno 45 / 55 EUR syngende middag og 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 gæster) og Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR og VIP 600 EUR; Number One 140 / 160 EUR og VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR og VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, betalt med kort (20%).",
     "faq2_q": "Er der stadig plads på Number One Disco, Villa Fenaroli og QC Terme San Pellegrino?",
     "faq2_a": "Number One Disco i Corte Franca er ÅBENT med Cenone til 140 / 160 EUR og VIP-borde til 300 / 450 EUR i listepris. Derimod er den separate hotelpakke Villa Fenaroli Palace Hotel UDSOLGT siden 13. december, og QC Terme San Pellegrino er ligeledes UDSOLGT. Som åbne alternativer ved Gardasøen kan I booke Terme di Sirmione Thermal SPA til 198 EUR eller JustMe Garda Lake til 130 / 70 / 20 EUR.",
     "faq3_q": "Hvordan booker en gruppe bord på Capogiro Curno eller Hype Club Cortenuova?",
@@ -999,25 +999,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "et": {
     "title": "Aastavahetus 2027 Bergamo ja Brescia: Õhtusöök ja Klubid",
     "disp": "Bergamo & Brescia 2027",
-    "exc": "Aastavahetus 2027 ja show-õhtusöögid Bergamos, Brescias ja Franciacortas: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kaardiga (20%).",
-    "primaryAnc": "VITA Prive Brescia aastavahetus 2027",
+    "exc": "Aastavahetus 2027 ja show-õhtusöögid Bergamos, Brescias ja Franciacortas: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kaardiga (20%).",
+    "primaryAnc": "VITA Privé Brescia aastavahetus 2027",
     "h2_s1": "Bergamo, Franciacorta ja Brescia A4 telg: kinnitatud õhtusöögid ja ööklubid aastaks 2027",
     "h3_s1_intro": "Miks broneeritud laud soojas saalis on kindlam valik kui jäine linnaväljak pärast kella 22:30",
     "lead_pre": "Mööda A4 kiirteed Bergamo, Franciacorta viinamarjanõlvade ja Brescia vahel koondub Ida-Lombardia tugevaim laulvate õhtusöökide, pidulike galaõhtute ja suurte ööklubide võrgustik, mille eesotsas on",
-    "lead_post": "kus aastavahetuse programm pakub lauda serveeritud pidulikku õhtusööki hinnaga 160 EUR, rikkalikku Rootsi lauda hinnaga 120 EUR ning peopääset hinnaga 22 EUR hinnakirja järgi, millele lisanduvad reedesed ja laupäevased dinner show õhtud ning VIP-lauad kogu talvehooaja vältel. Bergamo vanalinnas Citta Altas ja Brescia Piazza della Loggia väljakul langeb detsembriöine temperatuur alla nulli ning restoranid ei võta pärast kella 22:30 ilma eelneva broneeringuta seltskondi enam vastu. Kõik selle teejuhi paketid broneeritakse ainult pangakaardiga lehel nightlifemilan.com või ametliku makselingi kaudu, mille meie Concierge saadab WhatsAppis +39 351 912 7047 koos Concierge-teenuse ja tehingutasudega (20%), toetades ka Apple Pay, Google Pay, Klarna ja Scalapay lahendusi.",
+    "lead_post": "kus aastavahetuse programm pakub lauda serveeritud pidulikku õhtusööki hinnaga 160 EUR, rikkalikku Rootsi lauda hinnaga 120 EUR ning peopääset hinnaga 22 EUR hinnakirja järgi, millele lisanduvad reedesed ja laupäevased dinner show õhtud ning VIP-lauad kogu talvehooaja vältel. Bergamo vanalinnas Città Altas ja Brescia Piazza della Loggia väljakul langeb detsembriöine temperatuur alla nulli ning restoranid ei võta pärast kella 22:30 ilma eelneva broneeringuta seltskondi enam vastu. Kõik selle teejuhi paketid broneeritakse ainult pangakaardiga lehel nightlifemilan.com või ametliku makselingi kaudu, mille meie Concierge saadab WhatsAppis +39 351 912 7047 koos Concierge-teenuse ja tehingutasudega (20%), toetades ka Apple Pay, Google Pay, Klarna ja Scalapay lahendusi.",
     "deep_p2": "Bergamo piirkond katab kõik eelistused alates elava vokaaliga õhtusöögist kuni võimsa techno-areenini. Bergamo külje all asuv Capogiro Curno ehitab kogu õhtu üles Cene Cantate laulvatele õhtusöökidele ja Voice Bar formaadile hinnaga 45 või 55 EUR ning VIP-laudadele hinnaga 390 EUR hinnakirja alusel: väljaspool aastavahetuse ööd ei müüda seal odavaid üksikpileteid pelgalt sissepääsuks, sest klubi on pühendatud terviklikele show-õhtusöökidele ja reserveeritud laudadele. Lõunapoolsel tasandikul ootab Hype Club Cortenuova sõpruskondi õhtusöögipakettidega 30, 40 ja 50 EUR vähemalt 5 külalisele, ühendpaketiga Combo Õhtusöök pluss VIP-laud hinnaga 1.000 EUR ning esindusliku pudelikaardiga. Ajatut elegantsi hoiab Dalmine A4 mahasõidu juures Bobadilla Feeling Club oma Gran Cenone õhtusöögiga hinnaga 140 ja 120 EUR, Zero Club Bergamo hinnakirjahind on 150 EUR ning Osio Sopras paiknev Bolgia juhib elektroonilist muusikaskeenet Arena pääsmega 100 EUR ja VIP-laudadega 600 EUR.",
     "deep_p3": "Franciacorta, Brescia ja Garda järve suunal on hinnad ning saadavus sama selgelt kontrollitud. Ajalooline mitme saaliga Number One Disco Corte Francas on 2027. aasta vastuvõtuks AVATUD, pakkudes pidulikku õhtusööki hinnaga 140 ja 160 EUR ning VIP-laudu hinnaga 300 ja 450 EUR hinnakirja järgi, samal ajal kui Rovato mahasõidu juures Franciacorta DOCG veinimõisate südames tegutsev Qi Clubbing pakub õhtusööke hinnaga 40 ja 45 EUR ning VIP-laudu kolmes astmes hinnaga 300, 400 ja 1.000 EUR. Täieliku aususe huvides märgime otse, et eraldiseisev majutuspakett Villa Fenaroli Palace Hotel on alates 13. detsembrist VÄLJA MÜÜDUD ning samuti on VÄLJA MÜÜDUD QC Terme San Pellegrino aastavahetus. Külalised, kes otsivad auravaid termaalbasseine või pidu järvekaldal vaid poole tunni kaugusel Bresciast mööda A4 kiirteed, saavad valida kaks avatud paika Garda järve ääres: Terme di Sirmione Thermal SPA hinnaga 198 EUR ja JustMe Garda Lake hinnaga 130, 70 või 20 EUR.",
     "h3_s1_t1": "Kontrollitud hinnakiri ja saadavus: Bergamo, Brescia, Franciacorta ja Garda",
     "thT1Formula": "Pakett ja tingimused",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Brescia linn",
         "formulaNote": "Aastavahetuse serveeritud õhtusöök, Rootsi laud või peopääse + reede ja laupäeva dinner show ning VIP-lauad",
         "priceSummary": "160 / 120 / 22 EUR hinnakiri, kaart (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -1101,11 +1101,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Paarid ja dinner show austajad Brescias",
-        "col2": "Valige VITA Prive Brescia serveeritud õhtusöögiks või Rootsi lauaks ja jääge samasse lauda ka ööklubiks",
+        "col2": "Valige VITA Privé Brescia serveeritud õhtusöögiks või Rootsi lauaks ja jääge samasse lauda ka ööklubiks",
         "col3": "160 / 120 / 22 EUR + kaart (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Vali VITA Prive"
+        "anchorLabel": "Vali VITA Privé"
       },
       {
         "col1": "Laulva õhtusöögi otsijad Bergamo juures",
@@ -1160,14 +1160,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone hinnaga 140 / 120 EUR otse Dalmine A4 mahasõidu juures paaridele ja täiskasvanud seltskondadele.",
       "Zero Club Bergamo: ametlik hinnakirjahind 150 EUR koos kohese kaardimakse ja nimelise digitaalse kinnitusega."
     ],
-    "h2_s3": "A4 elektroonikaareen ja Brescia linnahõng: Bolgia ning VITA Prive",
+    "h2_s3": "A4 elektroonikaareen ja Brescia linnahõng: Bolgia ning VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: elektrooniline areen 100 EUR ja VIP-lauad 600 EUR",
     "s3_p1": "Külalistele, kelle jaoks on esikohal rahvusvahelisel tasemel techno, house ning festivalimõõtu heli- ja valguspark, on Osio Sopras paiknev Bolgia kogu Põhja-Itaalia klubikultuuri lipulaev. Vahetult A4 kiirtee Capriate - Dalmine lõigu ääres, vähem kui poole tunni sõidu kaugusel Ida-Milanost ja Monzast, avab klubi mitu tööstusliku arhitektuuriga saali ja suured lavad. Aastavahetusel 2027 maksab Elektroonilise Areeni pakett 100 EUR hinnakirja järgi, samal ajal kui 600 EUR maksvad VIP-lauad annavad eelisjärjekorras sissepääsu, kõrgema privaatse ala DJ-puldi vaatega ning pudeliteeninduse kogu seltskonnale.",
-    "h3_s3_2": "VITA Prive Brescia: aastavahetus 160 / 120 / 22 EUR ja nädalavahetuse dinner show",
-    "s3_p2": "Brescia linnas ühendab VITA Prive piduliku köögi, elava meelelahutuse õhtusöögi ajal ja kaasaegse VIP-ööklubi ühe katuse all. Vana-aastaõhtuks saab valida kolme selge hinnakirjataseme vahel: lauda serveeritud pidulik Cenone hinnaga 160 EUR, mitmekülgne Buffet hinnaga 120 EUR või hilisem Party-pääse hinnaga 22 EUR neile, kes saabuvad vahetult enne südaöist vahuveini. Lisaks 31. detsembrile hoiab VITA Prive Brescia ööelu käimas igal reedel ja laupäeval oma dinner show õhtute ja ette tellitud VIP-laudadega, mistõttu ei pea seltskond pärast magustoitu linna peal autot otsima.",
-    "h3_s3_3": "Bolgia ja VITA Prive võrdlus",
+    "h3_s3_2": "VITA Privé Brescia: aastavahetus 160 / 120 / 22 EUR ja nädalavahetuse dinner show",
+    "s3_p2": "Brescia linnas ühendab VITA Privé piduliku köögi, elava meelelahutuse õhtusöögi ajal ja kaasaegse VIP-ööklubi ühe katuse all. Vana-aastaõhtuks saab valida kolme selge hinnakirjataseme vahel: lauda serveeritud pidulik Cenone hinnaga 160 EUR, mitmekülgne Buffet hinnaga 120 EUR või hilisem Party-pääse hinnaga 22 EUR neile, kes saabuvad vahetult enne südaöist vahuveini. Lisaks 31. detsembrile hoiab VITA Privé Brescia ööelu käimas igal reedel ja laupäeval oma dinner show õhtute ja ette tellitud VIP-laudadega, mistõttu ei pea seltskond pärast magustoitu linna peal autot otsima.",
+    "h3_s3_3": "Bolgia ja VITA Privé võrdlus",
     "s3_bullets": [
-      "VITA Prive Brescia pakub kolme aastavahetuse taset (160 EUR õhtusöök, 120 EUR Rootsi laud, 22 EUR pidu) ning iganädalasi reede ja laupäeva dinner show õhtuid.",
+      "VITA Privé Brescia pakub kolme aastavahetuse taset (160 EUR õhtusöök, 120 EUR Rootsi laud, 22 EUR pidu) ning iganädalasi reede ja laupäeva dinner show õhtuid.",
       "Bolgia Osio Sopra on pühendatud elektroonilisele muusikale ja technole, pakkudes Areeni paketti hinnaga 100 EUR ja VIP-laudu hinnaga 600 EUR.",
       "A4 kiirtee ühendab Osio Sopra ja Brescia umbes 35 minutiga, kuid leppige alati varakult kokku kaine autojuht või tellige juhiga väikebuss.",
       "Mõlemad klubid broneeritakse kaardimaksega lehel nightlifemilan.com või meie ametliku WhatsAppi lingi kaudu numbril +39 351 912 7047 (20%)."
@@ -1184,12 +1184,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Aus teave lõppenud kohtade kohta: Villa Fenaroli Palace Hotel (alates 13. detsembrist) ja QC Terme San Pellegrino on VÄLJA MÜÜDUD.",
       "Avatud lahendused Garda järve ääres: Terme di Sirmione Thermal SPA hinnaga 198 EUR ning JustMe Garda Lake hinnaga 130 / 70 / 20 EUR."
     ],
-    "s5_p1": "Riietus Bergamo ja Brescia klubides järgib valitud paiga iseloomu: VITA Prive Brescias, Bobadilla Dalmines, Capogiro Curnos ja Qi Clubbing Rovatos sobivad hästi istuv pintsak, triiksärk, õhtukleit ja kinnised pidulikud kingad, mille peale tasub parklast tulles võtta soe talvemantel. Bolgia Osio Sopra techno-saalides ja Number One Corte Franca suurtel tantsupõrandatel on lubatud hoolitsetud klubiriietus, kuid spordidressides sisse ei pääse. Võtke kindlasti kaasa kehtiv füüsiline isikut tõendav dokument ning saabuge õhtusöögile enne kella 20:30 või öisesse VIP-lauda enne kella 23:15.",
+    "s5_p1": "Riietus Bergamo ja Brescia klubides järgib valitud paiga iseloomu: VITA Privé Brescias, Bobadilla Dalmines, Capogiro Curnos ja Qi Clubbing Rovatos sobivad hästi istuv pintsak, triiksärk, õhtukleit ja kinnised pidulikud kingad, mille peale tasub parklast tulles võtta soe talvemantel. Bolgia Osio Sopra techno-saalides ja Number One Corte Franca suurtel tantsupõrandatel on lubatud hoolitsetud klubiriietus, kuid spordidressides sisse ei pääse. Võtke kindlasti kaasa kehtiv füüsiline isikut tõendav dokument ning saabuge õhtusöögile enne kella 20:30 või öisesse VIP-lauda enne kella 23:15.",
     "s5_p2": "Rühmabroneering sujub kõige lihtsamalt siis, kui üks korraldaja kogub kokku kõigi osalejate nimed ja võimalikud toidutalumatuse märkused ning tasub kogu laua eest ühe korraga kaardiga. Arvestage iga klubi täpsete reeglitega: Hype Club Cortenuovas kehtivad 30, 40 ja 50 EUR õhtusöögid vähemalt 5 külalisele ning Capogiro Curno keskendub aastaringselt laulvatele õhtusöökidele (45 / 55 EUR) ja VIP-laudadele (390 EUR) ilma odavate üksikpiletiteta. Kui mõni pakett nagu Villa Fenaroli või San Pellegrino on läbi müüdud, pakub meie tiim kohe päriselt vaba asenduse.",
     "s6_p1": "Kõik Bergamo, Brescia, Franciacorta ja Garda järve broneeringud vormistatakse ainult kaardimaksega otse veebilehel nightlifemilan.com või ametliku kaardimakselingi kaudu, mille meie Concierge saadab WhatsAppis numbril +39 351 912 7047. Enne kinnitamist näete lõppsummat, mis sisaldab Concierge-teenust ja tehingutasusid (20%). Maksta saab deebet- ja krediitkaartidega, Apple Pay ja Google Pay abil ning osamaksetena Klarna ja Scalapay kaudu, mis teeb 390, 600 või 1.000 EUR maksvate VIP-laudade jagamise sõprade vahel väga mugavaks. Kohe pärast makset saate nimelise digitaalse kinnituse.",
-    "s6_p2": "Öine liikumine A4 Milano - Veneetsia kiirteel nõuab eelnevat kokkulepet, eriti detsembrikuise tiheda udu tõttu Po madalikul. Tähtsamad mahasõidud on Capriate ja Dalmine Bolgia, Bobadilla ja Curno jaoks, Bergamo Zero Clubi ja Orio al Serio lennujaama jaoks, Romano di Lombardia A35 BreBeMi peal või Calcio Hype Club Cortenuova jaoks, Rovato Qi Clubbingu ja Corte Franca jaoks, Brescia Ovest VITA Prive jaoks ning Desenzano ja Sirmione Garda järve jaoks. Kuna piirkondlikud rongid liiguvad pärast südaööd harva, määrake aegsasti kaine juht või tellige juhiga väikebuss.",
+    "s6_p2": "Öine liikumine A4 Milano - Veneetsia kiirteel nõuab eelnevat kokkulepet, eriti detsembrikuise tiheda udu tõttu Po madalikul. Tähtsamad mahasõidud on Capriate ja Dalmine Bolgia, Bobadilla ja Curno jaoks, Bergamo Zero Clubi ja Orio al Serio lennujaama jaoks, Romano di Lombardia A35 BreBeMi peal või Calcio Hype Club Cortenuova jaoks, Rovato Qi Clubbingu ja Corte Franca jaoks, Brescia Ovest VITA Privé jaoks ning Desenzano ja Sirmione Garda järve jaoks. Kuna piirkondlikud rongid liiguvad pärast südaööd harva, määrake aegsasti kaine juht või tellige juhiga väikebuss.",
     "faq1_q": "Millised on kontrollitud aastavahetuse 2027 hinnad Bergamos ja Brescias?",
-    "faq1_a": "Hinnakirjahinnad on järgmised: VITA Prive Brescia 160 EUR õhtusöök, 120 EUR Rootsi laud, 22 EUR pidu; Capogiro Curno 45 / 55 EUR laulev õhtusöök ja 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (vähemalt 5 külalist) ja Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR ja VIP 600 EUR; Number One 140 / 160 EUR ja VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR ja VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, makse kaardiga (20%).",
+    "faq1_a": "Hinnakirjahinnad on järgmised: VITA Privé Brescia 160 EUR õhtusöök, 120 EUR Rootsi laud, 22 EUR pidu; Capogiro Curno 45 / 55 EUR laulev õhtusöök ja 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (vähemalt 5 külalist) ja Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR ja VIP 600 EUR; Number One 140 / 160 EUR ja VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR ja VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, makse kaardiga (20%).",
     "faq2_q": "Kas Number One Disco, Villa Fenaroli ja QC Terme San Pellegrino on veel saadaval?",
     "faq2_a": "Number One Disco Corte Francas on AVATUD ning pakub Cenone õhtusööki hinnaga 140 / 160 EUR ja VIP-laudu hinnaga 300 / 450 EUR. Eraldiseisev hotellipakett Villa Fenaroli Palace Hotel on aga alates 13. detsembrist VÄLJA MÜÜDUD ning samuti on VÄLJA MÜÜDUD QC Terme San Pellegrino. Avatud alternatiividena Garda järve ääres saab broneerida Terme di Sirmione Thermal SPA hinnaga 198 EUR või JustMe Garda Lake hinnaga 130 / 70 / 20 EUR.",
     "faq3_q": "Kuidas broneerida lauda Capogiro Curnos ja Hype Club Cortenuovas?",
@@ -1198,25 +1198,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "fi": {
     "title": "Uusivuosi 2027 Bergamo ja Brescia: Illalliset ja Klubit",
     "disp": "Bergamo & Brescia 2027",
-    "exc": "Uusivuosi 2027 ja illallisshowt Bergamossa, Bresciassa ja Franciacortassa: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kortilla (20%).",
-    "primaryAnc": "VITA Prive Brescia uusivuosi 2027",
+    "exc": "Uusivuosi 2027 ja illallisshowt Bergamossa, Bresciassa ja Franciacortassa: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kortilla (20%).",
+    "primaryAnc": "VITA Privé Brescia uusivuosi 2027",
     "h2_s1": "Bergamon, Franciacortan ja Brescian A4-akseli: vahvistetut illalliset ja yökerhot vuodelle 2027",
     "h3_s1_intro": "Miksi varattu pöytä lämpimässä sisätilassa voittaa jäiset kaupunginaukiot kello 22:30 jälkeen",
     "lead_pre": "Moottoritie A4:n varrella Bergamon, Franciacortan viinikukkuloiden ja Brescian välillä toimii Itä-Lombardian vahvin laulavien illallisten, juhlaillallisten ja suurten yökerhojen kokonaisuus, jonka kärjessä on",
-    "lead_post": "jossa uudenvuodenaaton ohjelma tarjoaa pöytiin tarjoillun juhlaillallisen hintaan 160 EUR, runsaan seisovan pöydän hintaan 120 EUR ja yökerhon juhlasisäänpääsyn hintaan 22 EUR listahintaan, minkä lisäksi paikka järjestää joka perjantai ja lauantai dinner show -iltoja ja VIP-pöytiä läpi koko talvikauden. Bergamon vanhassakaupungissa Citta Altassa ja Brescian Piazza della Loggia -aukiolla joulukuun pakkanen ja sumu kiristyvät nopeasti, eivätkä ravintolat ota enää kello 22:30 jälkeen seurueita sisään ilman ennakkovarausta. Jokainen tämän oppaan paketti varataan ainoastaan maksukortilla osoitteessa nightlifemilan.com tai Concierge-tiimimme WhatsAppissa +39 351 912 7047 lähettämän virallisen maksulinkin kautta, jolloin mukana on Concierge-palvelu ja maksutapahtumakulut (20%), ja käytössä ovat myös Apple Pay, Google Pay, Klarna sekä Scalapay.",
+    "lead_post": "jossa uudenvuodenaaton ohjelma tarjoaa pöytiin tarjoillun juhlaillallisen hintaan 160 EUR, runsaan seisovan pöydän hintaan 120 EUR ja yökerhon juhlasisäänpääsyn hintaan 22 EUR listahintaan, minkä lisäksi paikka järjestää joka perjantai ja lauantai dinner show -iltoja ja VIP-pöytiä läpi koko talvikauden. Bergamon vanhassakaupungissa Città Altassa ja Brescian Piazza della Loggia -aukiolla joulukuun pakkanen ja sumu kiristyvät nopeasti, eivätkä ravintolat ota enää kello 22:30 jälkeen seurueita sisään ilman ennakkovarausta. Jokainen tämän oppaan paketti varataan ainoastaan maksukortilla osoitteessa nightlifemilan.com tai Concierge-tiimimme WhatsAppissa +39 351 912 7047 lähettämän virallisen maksulinkin kautta, jolloin mukana on Concierge-palvelu ja maksutapahtumakulut (20%), ja käytössä ovat myös Apple Pay, Google Pay, Klarna sekä Scalapay.",
     "deep_p2": "Bergamon maakunta kattaa jokaisen tyylin elävästä lauluillallisesta aina raskaaseen konemusiikkiin saakka. Heti Bergamon kupeessa sijaitseva Capogiro Curno rakentaa koko illan Cene Cantate -lauluillallisten ja Voice Bar -ohjelman ympärille hintaan 45 tai 55 EUR sekä varattujen VIP-pöytien varaan hintaan 390 EUR listahintaan: uudenvuodenaaton ulkopuolella klubi ei myy lainkaan halpoja pelkkiä sisäänpääsylippuja ilman pöytää, sillä sali pidetään viihtyisänä illallisshow-vieraille ja pöytäseurueille. Eteläisellä tasangolla Hype Club Cortenuova kokoaa ystäväporukat illallispaketteihin hintaan 30, 40 ja 50 EUR vähintään 5 hengen ryhmille, yhdistettyyn Combo Illallinen plus VIP-pöytä -pakettiin hintaan 1.000 EUR sekä laadukkaaseen pullovalikoimaan. Klassista tyyliä edustaa Dalminen A4-liittymän vieressä Bobadilla Feeling Club, jonka Gran Cenone maksaa 140 ja 120 EUR listahintaan, Zero Club Bergamon listahinta on 150 EUR ja Osio Sopran Bolgia hallitsee elektronista kenttää Arena-lipulla 100 EUR ja VIP-pöydillä 600 EUR.",
     "deep_p3": "Franciacortan, Brescian ja Gardajärven suunnalla hinnat ja paikkatilanne ovat yhtä selkeästi tarkistettuja. Monisalinen suurklubi Number One Disco Corte Francassa on uudenvuodenaattona 2027 AVOINNA ja tarjoaa juhlaillallisen hintaan 140 ja 160 EUR sekä VIP-pöydät hintaan 300 ja 450 EUR listahintaan, kun taas Rovaton liittymän tuntumassa keskellä Franciacorta DOCG -viinitiloja toimiva Qi Clubbing tarjoaa illalliset hintaan 40 ja 45 EUR sekä VIP-pöydät kolmessa luokassa hintaan 300, 400 ja 1.000 EUR. Täyden rehellisyyden nimissä kerromme suoraan, että erillinen hotellipaketti Villa Fenaroli Palace Hotel on LOPPUUNMYYTY 13. joulukuuta alkaen ja myös QC Terme San Pellegrino on LOPPUUNMYYTY. Jos seurueenne etsii höyryäviä ulkoaltaita tai juhlaa järven rannalla vajaan puolen tunnin ajomatkan päässä Bresciasta A4-tietä itään, Gardajärvellä on avoinna kaksi varmaa kohdetta: Terme di Sirmione Thermal SPA hintaan 198 EUR ja JustMe Garda Lake hintaan 130, 70 tai 20 EUR.",
     "h3_s1_t1": "Tarkistetut listahinnat ja saatavuus: Bergamo, Brescia, Franciacorta ja Garda",
     "thT1Formula": "Paketti ja ehdot",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Brescian kaupunki",
         "formulaNote": "Uudenvuoden pöytiin tarjoiltu illallinen, buffet tai juhlasisäänpääsy + perjantain ja lauantain dinner show ja VIP-pöydät",
         "priceSummary": "160 / 120 / 22 EUR listahinta, kortti (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -1300,11 +1300,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Pariskunnat ja dinner show -vieraat Bresciassa",
-        "col2": "Varatkaa VITA Prive Brescia pöytäillallista tai buffettia varten ja jatkakaa iltaa samassa pöydässä",
+        "col2": "Varatkaa VITA Privé Brescia pöytäillallista tai buffettia varten ja jatkakaa iltaa samassa pöydässä",
         "col3": "160 / 120 / 22 EUR + kortti (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Varaa VITA Prive"
+        "anchorLabel": "Varaa VITA Privé"
       },
       {
         "col1": "Lauluillallista etsivät Bergamon luona",
@@ -1359,14 +1359,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone hintaan 140 / 120 EUR heti Dalminen A4-liittymän tuntumassa pariskunnille ja aikuisille seurueille.",
       "Zero Club Bergamo: virallinen listahinta 150 EUR suoralla verkkomaksulla ja nimikohtaisella digitaalisella vahvistuksella."
     ],
-    "h2_s3": "A4-tien konemusiikkiareena ja Brescian kaupunkityyli: Bolgia ja VITA Prive",
+    "h2_s3": "A4-tien konemusiikkiareena ja Brescian kaupunkityyli: Bolgia ja VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: elektroninen areena 100 EUR ja VIP-pöydät 600 EUR",
     "s3_p1": "Vieraille, joille kansainvälisen tason tekno, house sekä festivaalimittakaavan äänentoisto ja valotekniikka ovat etusijalla, Osio Sopran Bolgia on koko Pohjois-Italian klubikentän kiintopiste. Aivan A4-moottoritien Capriate - Dalmine -osuuden vieressä, alle puolen tunnin ajomatkan päässä Itä-Milanosta ja Monzasta sijaitseva klubi avaa useita teollisuushenkisiä saleja ja suuria lavoja. Uudenvuodenaattona 2027 Elektronisen Areenan paketti maksaa 100 EUR listahintaan, kun taas 600 EUR arvoiset VIP-pöydät tuovat jonon ohittavan sisäänpääsyn, korotetun oman alueen DJ-korokkeen näkymällä sekä pullotarjoilun koko seurueelle.",
-    "h3_s3_2": "VITA Prive Brescia: uusivuosi 160 / 120 / 22 EUR ja viikonlopun dinner show",
-    "s3_p2": "Brescian kaupungissa VITA Prive tuo saman katon alle tasokkaan keittiön, elävän esiintymisen ruokailun lomassa sekä modernin VIP-yökerhon. Uudenvuodenaatoksi tarjolla on kolme selkeää listahintaporrasta: pöytiin tarjoiltu juhla-Cenone hintaan 160 EUR, monipuolinen Buffet hintaan 120 EUR tai myöhempi Party-sisäänpääsy hintaan 22 EUR vieraille, jotka saapuvat juuri ennen keskiyön maljaa. Uudenvuoden ohella VITA Prive pyörittää Brescian yöelämää joka ikinen perjantai ja lauantai suosituilla dinner show -illoillaan ja etukäteen varatuilla VIP-pöydillään, joten ilta jatkuu saumattomasti ilman yöllistä autosiirtymää.",
+    "h3_s3_2": "VITA Privé Brescia: uusivuosi 160 / 120 / 22 EUR ja viikonlopun dinner show",
+    "s3_p2": "Brescian kaupungissa VITA Privé tuo saman katon alle tasokkaan keittiön, elävän esiintymisen ruokailun lomassa sekä modernin VIP-yökerhon. Uudenvuodenaatoksi tarjolla on kolme selkeää listahintaporrasta: pöytiin tarjoiltu juhla-Cenone hintaan 160 EUR, monipuolinen Buffet hintaan 120 EUR tai myöhempi Party-sisäänpääsy hintaan 22 EUR vieraille, jotka saapuvat juuri ennen keskiyön maljaa. Uudenvuoden ohella VITA Privé pyörittää Brescian yöelämää joka ikinen perjantai ja lauantai suosituilla dinner show -illoillaan ja etukäteen varatuilla VIP-pöydillään, joten ilta jatkuu saumattomasti ilman yöllistä autosiirtymää.",
     "h3_s3_3": "Bolgian ja VITA Priven keskeiset erot",
     "s3_bullets": [
-      "VITA Prive Brescia tarjoaa kolme uudenvuoden tasoa (160 EUR illallinen, 120 EUR buffet, 22 EUR juhla) sekä ympärivuotiset perjantain ja lauantain dinner show -illat.",
+      "VITA Privé Brescia tarjoaa kolme uudenvuoden tasoa (160 EUR illallinen, 120 EUR buffet, 22 EUR juhla) sekä ympärivuotiset perjantain ja lauantain dinner show -illat.",
       "Bolgia Osio Sopra on omistettu elektroniselle musiikille ja teknolle Arena-paketilla 100 EUR ja VIP-pöydillä 600 EUR listahintaan.",
       "Moottoritie A4 yhdistää Osio Sopran ja Brescian noin 35 minuutissa, mutta sopikaa aina etukäteen raitis kuljettaja tai tilatkaa yksityinen pikkubussi.",
       "Molemmat kohteet vahvistetaan korttimaksulla sivustolla nightlifemilan.com tai virallisella WhatsApp-linkillä +39 351 912 7047 (20%)."
@@ -1383,12 +1383,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Selkeä tilannetieto: Villa Fenaroli Palace Hotel (13. joulukuuta alkaen) ja QC Terme San Pellegrino ovat molemmat LOPPUUNMYYTYJÄ.",
       "Avoimet vaihtoehdot Gardajärvellä: Terme di Sirmione Thermal SPA hintaan 198 EUR sekä JustMe Garda Lake hintaan 130 / 70 / 20 EUR."
     ],
-    "s5_p1": "Pukeutumiskoodi Bergamon ja Brescian klubeilla noudattaa illan luonnetta: VITA Prive Bresciassa, Bobadilla Dalminessa, Capogiro Curnossa ja Qi Clubbing Rovatossa toimivat parhaiten istuva pikkutakki, kauluspaita, iltapuku ja siistit umpinaiset kengät, joiden päälle kannattaa pukea lämmin talvitakki pysäköintialueen pakkasta varten. Bolgia Osio Sopran teknosaleissa ja Number One Corte Francan isoilla tanssilattioilla siisti klubipukeutuminen käy hyvin, mutta urheiluhousuissa ovelta käännytetään. Ottakaa mukaan voimassa oleva fyysinen henkilöllisyystodistus ja saapukaa illalliselle ennen kello 20:30 tai yölliseen VIP-pöytään ennen kello 23:15.",
+    "s5_p1": "Pukeutumiskoodi Bergamon ja Brescian klubeilla noudattaa illan luonnetta: VITA Privé Bresciassa, Bobadilla Dalminessa, Capogiro Curnossa ja Qi Clubbing Rovatossa toimivat parhaiten istuva pikkutakki, kauluspaita, iltapuku ja siistit umpinaiset kengät, joiden päälle kannattaa pukea lämmin talvitakki pysäköintialueen pakkasta varten. Bolgia Osio Sopran teknosaleissa ja Number One Corte Francan isoilla tanssilattioilla siisti klubipukeutuminen käy hyvin, mutta urheiluhousuissa ovelta käännytetään. Ottakaa mukaan voimassa oleva fyysinen henkilöllisyystodistus ja saapukaa illalliselle ennen kello 20:30 tai yölliseen VIP-pöytään ennen kello 23:15.",
     "s5_p2": "Ryhmävaraus onnistuu vaivattomimmin, kun yksi yhteyshenkilö kerää kaikkien osallistujien nimet sekä mahdolliset ruoka-ainerajoitteet ja maksaa koko pöydän yhdellä korttimaksulla. Huomioikaa kunkin paikan omat säännöt: Hype Club Cortenuovassa 30, 40 ja 50 EUR illalliset edellyttävät vähintään 5 vierasta, ja Capogiro Curno panostaa ympäri vuoden lauluillallisiin (45 / 55 EUR) sekä VIP-pöytiin (390 EUR) myymättä halpoja irtolippuja ilman pöytää. Jos jokin kohde, kuten Villa Fenaroli tai San Pellegrino, on myyty loppuun, tiimimme ohjaa teidät heti aidosti vapaaseen vaihtoehtoon.",
     "s6_p1": "Kaikki Bergamon, Brescian, Franciacortan ja Gardajärven varaukset maksetaan ainoastaan kortilla suoraan osoitteessa nightlifemilan.com tai Concierge-palvelumme WhatsAppissa +39 351 912 7047 lähettämän virallisen korttimaksulinkin kautta. Ennen maksua näette selkeästi kokonaissumman, joka sisältää Concierge-palvelun ja maksutapahtumakulut (20%). Maksutapoina toimivat pankki- ja luottokortit, Apple Pay, Google Pay sekä osamaksu Klarnan ja Scalapayn kautta, mikä helpottaa 390, 600 tai 1.000 EUR arvoisten VIP-pöytien jakamista seurueen kesken. Heti maksun jälkeen saatte nimellä varustetun digitaalisen varausvahvistuksen.",
     "s6_p2": "Yöllinen liikkuminen A4 Milano - Venetsia -moottoritiellä vaatii selkeän suunnitelman jo ennen lähtöä, varsinkin kun joulukuinen sumu laskeutuu Pojoen laaksoon. Tärkeimmät liittymät ovat Capriate ja Dalmine Bolgiaa, Bobadillaa ja Curnoa varten, Bergamo Zero Clubia ja Orio al Serion lentoasemaa varten, Romano di Lombardia A35 BreBeMi -tiellä tai Calcio Hype Club Cortenuovaa varten, Rovato Qi Clubbingia ja Corte Francaa varten, Brescia Ovest VITA Priveä varten sekä Desenzano ja Sirmione Gardajärveä varten. Koska paikallisjunat kulkevat puolenyön jälkeen harvoin, sopikaa etukäteen raitis kuljettaja tai tilatkaa yksityinen tilataksi kuljettajalla.",
     "faq1_q": "Mitkä ovat vahvistetut uudenvuoden 2027 listahinnat Bergamossa ja Bresciassa?",
-    "faq1_a": "Tarkistetut listahinnat ovat: VITA Prive Brescia 160 EUR illallinen, 120 EUR buffet, 22 EUR juhla; Capogiro Curno 45 / 55 EUR lauluillallinen ja 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (väh. 5 vierasta) ja Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR ja VIP 600 EUR; Number One 140 / 160 EUR ja VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR ja VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, korttimaksulla (20%).",
+    "faq1_a": "Tarkistetut listahinnat ovat: VITA Privé Brescia 160 EUR illallinen, 120 EUR buffet, 22 EUR juhla; Capogiro Curno 45 / 55 EUR lauluillallinen ja 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (väh. 5 vierasta) ja Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR ja VIP 600 EUR; Number One 140 / 160 EUR ja VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR ja VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, korttimaksulla (20%).",
     "faq2_q": "Onko Number One Discossa, Villa Fenarolissa ja QC Terme San Pellegrinossa vielä tilaa?",
     "faq2_a": "Number One Disco Corte Francassa on AVOINNA Cenone-illallisella hintaan 140 / 160 EUR ja VIP-pöydillä hintaan 300 / 450 EUR. Sen sijaan erillinen hotellipaketti Villa Fenaroli Palace Hotel on LOPPUUNMYYTY 13. joulukuuta alkaen, ja myös QC Terme San Pellegrino on LOPPUUNMYYTY. Avoimina vaihtoehtoina Gardajärvellä voitte varata Terme di Sirmione Thermal SPA -illan hintaan 198 EUR tai JustMe Garda Laken hintaan 130 / 70 / 20 EUR.",
     "faq3_q": "Miten ryhmävaraus tehdään Capogiro Curnoon tai Hype Club Cortenuovaan?",
@@ -1397,25 +1397,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "el": {
     "title": "Πρωτοχρονιά 2027 Μπέργκαμο & Μπρέσια: Δείπνο & Κλαμπ",
     "disp": "Μπέργκαμο & Μπρέσια",
-    "exc": "Πρωτοχρονιά 2027 και dinner show σε Μπέργκαμο, Μπρέσια και Φραντσακόρτα: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Κάρτα (20%).",
-    "primaryAnc": "Πρωτοχρονιά 2027 στο VITA Prive Brescia",
+    "exc": "Πρωτοχρονιά 2027 και dinner show σε Μπέργκαμο, Μπρέσια και Φραντσακόρτα: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Κάρτα (20%).",
+    "primaryAnc": "Πρωτοχρονιά 2027 στο VITA Privé Brescia",
     "h2_s1": "Ο άξονας Α4 Μπέργκαμο, Φραντσακόρτα και Μπρέσια: επιβεβαιωμένα δείπνα και κλαμπ για το 2027",
     "h3_s1_intro": "Γιατί το κρατημένο τραπέζι σε κλειστό χώρο κερδίζει τις παγωμένες πλατείες μετά τις 22:30",
     "lead_pre": "Κατά μήκος του αυτοκινητόδρομου Α4 ανάμεσα στο Μπέργκαμο, τους αμπελώνες της Φραντσακόρτα και την Μπρέσια συγκεντρώνεται το πιο δυνατό δίκτυο από μουσικά δείπνα, εορταστικά γκαλά και μεγάλα κλαμπ της ανατολικής Λομβαρδίας, με αφετηρία την",
-    "lead_post": "όπου το ρεβεγιόν προσφέρει σερβιριστό δείπνο στα 160 EUR, μπουφέ στα 120 EUR και είσοδο πάρτι στα 22 EUR τιμή καταλόγου, μαζί με σταθερές βραδιές Παρασκευής και Σαββάτου με dinner show και VIP τραπέζια όλη τη σεζόν. Στην Citta Alta του Μπέργκαμο και στην Piazza della Loggia της Μπρέσια το κρύο του Δεκεμβρίου πέφτει κάτω από το μηδέν και τα εστιατόρια μετά τις 22:30 δεν δέχονται παρέες χωρίς κράτηση. Κάθε πρόταση αυτού του οδηγού κλείνεται αποκλειστικά με κάρτα στο nightlifemilan.com ή μέσω του επίσημου συνδέσμου πληρωμής από το Concierge στο WhatsApp +39 351 912 7047 με Υπηρεσία Concierge και έξοδα συναλλαγής (20%), υποστηρίζοντας Apple Pay, Google Pay, Klarna και Scalapay.",
+    "lead_post": "όπου το ρεβεγιόν προσφέρει σερβιριστό δείπνο στα 160 EUR, μπουφέ στα 120 EUR και είσοδο πάρτι στα 22 EUR τιμή καταλόγου, μαζί με σταθερές βραδιές Παρασκευής και Σαββάτου με dinner show και VIP τραπέζια όλη τη σεζόν. Στην Città Alta του Μπέργκαμο και στην Piazza della Loggia της Μπρέσια το κρύο του Δεκεμβρίου πέφτει κάτω από το μηδέν και τα εστιατόρια μετά τις 22:30 δεν δέχονται παρέες χωρίς κράτηση. Κάθε πρόταση αυτού του οδηγού κλείνεται αποκλειστικά με κάρτα στο nightlifemilan.com ή μέσω του επίσημου συνδέσμου πληρωμής από το Concierge στο WhatsApp +39 351 912 7047 με Υπηρεσία Concierge και έξοδα συναλλαγής (20%), υποστηρίζοντας Apple Pay, Google Pay, Klarna και Scalapay.",
     "deep_p2": "Η πλευρά του Μπέργκαμο καλύπτει κάθε προτίμηση, από τραγουδιστό δείπνο μέχρι μεγάλη techno σκηνή. Στο Capogiro Curno δίπλα στο Μπέργκαμο η βραδιά βασίζεται στις Cene Cantate και το Voice Bar στα 45 ή 55 EUR και στα VIP τραπέζια στα 390 EUR τιμή καταλόγου: εκτός της παραμονής Πρωτοχρονιάς δεν πωλούνται φθηνά μεμονωμένα εισιτήρια απλής εισόδου, επειδή ο χώρος εστιάζει αποκλειστικά σε dinner show και κρατημένα τραπέζια. Στην πεδιάδα νότια της πόλης το Hype Club Cortenuova υποδέχεται παρέες με πακέτα δείπνου στα 30, 40 και 50 EUR για τουλάχιστον 5 άτομα, πακέτο Combo Δείπνο συν VIP τραπέζι στα 1.000 EUR και εκλεκτή λίστα φιαλών. Για κλασική κομψότητα το Bobadilla Feeling Club στο Dalmine σερβίρει Gran Cenone στα 140 και 120 EUR, το Zero Club Bergamo είναι στα 150 EUR και το Bolgia στο Osio Sopra ηγείται της ηλεκτρονικής σκηνής με Αρένα στα 100 EUR και VIP τραπέζια στα 600 EUR.",
     "deep_p3": "Στη Φραντσακόρτα, την Μπρέσια και τη λίμνη Γκάρντα τα στοιχεία και η διαθεσιμότητα είναι εξίσου ξεκάθαρα. Το ιστορικό πολυαίθουσο Number One Disco στην Corte Franca είναι ΑΝΟΙΧΤΟ για την Πρωτοχρονιά 2027 με γκαλά δείπνο στα 140 και 160 EUR και VIP τραπέζια στα 300 και 450 EUR τιμή καταλόγου, ενώ το Qi Clubbing στο Rovato στην καρδιά των οινοποιείων Franciacorta DOCG προσφέρει δείπνα στα 40 και 45 EUR και VIP τραπέζια στα 300, 400 και 1.000 EUR. Με απόλυτη ειλικρίνεια διευκρινίζουμε ότι το ξεχωριστό ξενοδοχειακό πακέτο στο Villa Fenaroli Palace Hotel είναι ΕΞΑΝΤΛΗΜΕΝΟ από τις 13 Δεκεμβρίου, όπως ΕΞΑΝΤΛΗΜΕΝΟ είναι και το QC Terme San Pellegrino. Όσοι αναζητάτε ζεστές ιαματικές πισίνες ή ρεβεγιόν δίπλα στη λίμνη μισή ώρα ανατολικά της Μπρέσια στον Α4, έχετε δύο ανοιχτές επιλογές στη λίμνη Γκάρντα: το Terme di Sirmione Thermal SPA στα 198 EUR και το JustMe Garda Lake στα 130, 70 και 20 EUR.",
     "h3_s1_t1": "Επιβεβαιωμένος τιμοκατάλογος: Μπέργκαμο, Μπρέσια, Φραντσακόρτα και Γκάρντα",
     "thT1Formula": "Φόρμουλα και παροχές",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Πόλη της Μπρέσια",
         "formulaNote": "Πρωτοχρονιάτικο σερβιριστό δείπνο, μπουφές ή είσοδος πάρτι + Παρασκευή και Σάββατο dinner show και VIP τραπέζια",
         "priceSummary": "160 / 120 / 22 EUR κατάλογος, κάρτα (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -1499,11 +1499,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Ζευγάρια και φίλοι του dinner show στην Μπρέσια",
-        "col2": "Κλείστε στο VITA Prive Brescia για σερβιριστό δείπνο ή μπουφέ και κρατήστε το τραπέζι σας στο κλαμπ",
+        "col2": "Κλείστε στο VITA Privé Brescia για σερβιριστό δείπνο ή μπουφέ και κρατήστε το τραπέζι σας στο κλαμπ",
         "col3": "160 / 120 / 22 EUR + κάρτα (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Κράτηση VITA Prive"
+        "anchorLabel": "Κράτηση VITA Privé"
       },
       {
         "col1": "Παρέες για τραγουδιστό δείπνο στο Μπέργκαμο",
@@ -1558,14 +1558,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone στα 140 / 120 EUR ακριβώς δίπλα στην έξοδο Dalmine του Α4 για ζευγάρια και απαιτητικές παρέες.",
       "Zero Club Bergamo: επίσημη τιμή καταλόγου 150 EUR με άμεση ηλεκτρονική πληρωμή με κάρτα και ονομαστική επιβεβαίωση."
     ],
-    "h2_s3": "Η ηλεκτρονική αρένα του Α4 και η νυχτερινή λάμψη της Μπρέσια: Bolgia και VITA Prive",
+    "h2_s3": "Η ηλεκτρονική αρένα του Α4 και η νυχτερινή λάμψη της Μπρέσια: Bolgia και VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: ηλεκτρονική αρένα στα 100 EUR και VIP τραπέζια στα 600 EUR",
     "s3_p1": "Για το κοινό που βάζει σε πρώτη προτεραιότητα τη διεθνή techno, τη house και τον ήχο επιπέδου φεστιβάλ, το Bolgia στο Osio Sopra αποτελεί σημείο αναφοράς σε ολόκληρη τη Βόρεια Ιταλία. Χτισμένο δίπλα στο τμήμα Capriate - Dalmine του αυτοκινητόδρομου Α4, λιγότερο από τριάντα λεπτά από το ανατολικό Μιλάνο και τη Μόντσα, διαθέτει βιομηχανική αρχιτεκτονική με πολλές αίθουσες και μεγάλες σκηνές. Για την Πρωτοχρονιά 2027 το πακέτο Ηλεκτρονική Αρένα κοστίζει 100 EUR τιμή καταλόγου, ενώ τα VIP τραπέζια στα 600 EUR εξασφαλίζουν γρήγορη είσοδο, υπερυψωμένο ιδιωτικό χώρο με θέα στην κονσόλα και εξυπηρέτηση φιαλών για όλη την παρέα.",
-    "h3_s3_2": "VITA Prive Brescia: ρεβεγιόν στα 160 / 120 / 22 EUR και σταθερά dinner show",
-    "s3_p2": "Μέσα στην πόλη της Μπρέσια το VITA Prive ενώνει προσεγμένη γαστρονομία, ζωντανό θέαμα κατά τη διάρκεια του δείπνου και σύγχρονο VIP κλαμπ κάτω από την ίδια στέγη. Για την παραμονή της Πρωτοχρονιάς επιλέγετε ανάμεσα σε τρεις καθαρές βαθμίδες τιμής καταλόγου: σερβιριστό εορταστικό Cenone στα 160 EUR, πλούσιο Μπουφέ στα 120 EUR ή είσοδο Πάρτι μετά το δείπνο στα 22 EUR για όσους φτάνουν λίγο πριν από την πρόποση των μεσάνυχτων. Πέρα από τις 31 Δεκεμβρίου, το VITA Prive πρωταγωνιστεί στη νυχτερινή ζωή της Μπρέσια κάθε Παρασκευή και Σάββατο με dinner show και VIP τραπέζια, χωρίς να χρειάζεται μετακίνηση με αυτοκίνητο μετά το γλυκό.",
-    "h3_s3_3": "Τι ξεχωρίζει το Bolgia από το VITA Prive",
+    "h3_s3_2": "VITA Privé Brescia: ρεβεγιόν στα 160 / 120 / 22 EUR και σταθερά dinner show",
+    "s3_p2": "Μέσα στην πόλη της Μπρέσια το VITA Privé ενώνει προσεγμένη γαστρονομία, ζωντανό θέαμα κατά τη διάρκεια του δείπνου και σύγχρονο VIP κλαμπ κάτω από την ίδια στέγη. Για την παραμονή της Πρωτοχρονιάς επιλέγετε ανάμεσα σε τρεις καθαρές βαθμίδες τιμής καταλόγου: σερβιριστό εορταστικό Cenone στα 160 EUR, πλούσιο Μπουφέ στα 120 EUR ή είσοδο Πάρτι μετά το δείπνο στα 22 EUR για όσους φτάνουν λίγο πριν από την πρόποση των μεσάνυχτων. Πέρα από τις 31 Δεκεμβρίου, το VITA Privé πρωταγωνιστεί στη νυχτερινή ζωή της Μπρέσια κάθε Παρασκευή και Σάββατο με dinner show και VIP τραπέζια, χωρίς να χρειάζεται μετακίνηση με αυτοκίνητο μετά το γλυκό.",
+    "h3_s3_3": "Τι ξεχωρίζει το Bolgia από το VITA Privé",
     "s3_bullets": [
-      "Το VITA Prive Brescia καλύπτει τρεις επιλογές Πρωτοχρονιάς (160 EUR δείπνο, 120 EUR μπουφές, 22 EUR πάρτι) καθώς και dinner show κάθε Παρασκευή και Σάββατο.",
+      "Το VITA Privé Brescia καλύπτει τρεις επιλογές Πρωτοχρονιάς (160 EUR δείπνο, 120 EUR μπουφές, 22 EUR πάρτι) καθώς και dinner show κάθε Παρασκευή και Σάββατο.",
       "Το Bolgia Osio Sopra απευθύνεται στους φίλους της ηλεκτρονικής και techno μουσικής με πακέτο Αρένα στα 100 EUR και VIP τραπέζια στα 600 EUR.",
       "Ο αυτοκινητόδρομος Α4 ενώνει το Osio Sopra με την Μπρέσια σε περίπου 35 λεπτά, αλλά ορίστε από πριν νηφάλιο οδηγό ή ιδιωτικό βαν με οδηγό.",
       "Και οι δύο χώροι επιβεβαιώνονται αποκλειστικά με κάρτα στο nightlifemilan.com ή μέσω του επίσημου συνδέσμου μας στο WhatsApp +39 351 912 7047 (20%)."
@@ -1582,12 +1582,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Ξεκάθαρη εικόνα διαθεσιμότητας: το Villa Fenaroli Palace Hotel (από 13 Δεκεμβρίου) και το QC Terme San Pellegrino είναι ΕΞΑΝΤΛΗΜΕΝΑ.",
       "Ανοιχτές προτάσεις στη λίμνη Γκάρντα: Terme di Sirmione Thermal SPA στα 198 EUR και JustMe Garda Lake στα 130 / 70 / 20 EUR."
     ],
-    "s5_p1": "Το ντύσιμο στα κλαμπ του Μπέργκαμο και της Μπρέσια ακολουθεί το ύφος της βραδιάς: στα VITA Prive Brescia, Bobadilla Dalmine, Capogiro Curno και Qi Clubbing Rovato ταιριάζουν καλοραμμένο σακάκι, πουκάμισο, βραδινό φόρεμα και κλειστά κομψά παπούτσια, μαζί με ζεστό παλτό για την υγρασία του πάρκινγκ. Στις techno αίθουσες του Bolgia Osio Sopra και στις μεγάλες πίστες του Number One Corte Franca γίνεται δεκτό το προσεγμένο clubwear, αλλά οι αθλητικές φόρμες απορρίπτονται στην είσοδο. Έχετε μαζί σας έγκυρη φυσική ταυτότητα ή διαβατήριο και φτάστε πριν από τις 20:30 για το δείπνο ή πριν από τις 23:15 για τα VIP τραπέζια.",
+    "s5_p1": "Το ντύσιμο στα κλαμπ του Μπέργκαμο και της Μπρέσια ακολουθεί το ύφος της βραδιάς: στα VITA Privé Brescia, Bobadilla Dalmine, Capogiro Curno και Qi Clubbing Rovato ταιριάζουν καλοραμμένο σακάκι, πουκάμισο, βραδινό φόρεμα και κλειστά κομψά παπούτσια, μαζί με ζεστό παλτό για την υγρασία του πάρκινγκ. Στις techno αίθουσες του Bolgia Osio Sopra και στις μεγάλες πίστες του Number One Corte Franca γίνεται δεκτό το προσεγμένο clubwear, αλλά οι αθλητικές φόρμες απορρίπτονται στην είσοδο. Έχετε μαζί σας έγκυρη φυσική ταυτότητα ή διαβατήριο και φτάστε πριν από τις 20:30 για το δείπνο ή πριν από τις 23:15 για τα VIP τραπέζια.",
     "s5_p2": "Οι ομαδικές κρατήσεις κυλούν άψογα όταν ένας υπεύθυνος της παρέας συγκεντρώνει τα ονόματα όλων, τυχόν διατροφικές ιδιαιτερότητες και ολοκληρώνει μία ενιαία πληρωμή με κάρτα για όλο το τραπέζι. Λάβετε υπόψη τους κανόνες κάθε χώρου: στο Hype Club Cortenuova τα μενού δείπνου των 30, 40 και 50 EUR απαιτούν τουλάχιστον 5 άτομα, ενώ το Capogiro Curno εστιάζει όλο τον χρόνο σε Cene Cantate (45 / 55 EUR) και VIP τραπέζια (390 EUR) χωρίς πώληση φθηνών απλών εισόδων χωρίς τραπέζι. Αν κάποιο πακέτο όπως το Villa Fenaroli ή το San Pellegrino έχει εξαντληθεί, η ομάδα μας σας κατευθύνει αμέσως σε πραγματικά διαθέσιμη λύση.",
     "s6_p1": "Όλες οι κρατήσεις για Μπέργκαμο, Μπρέσια, Φραντσακόρτα και λίμνη Γκάρντα εξοφλούνται αποκλειστικά με κάρτα απευθείας στο nightlifemilan.com ή μέσω του επίσημου συνδέσμου πληρωμής με κάρτα που στέλνει το Concierge στο WhatsApp +39 351 912 7047. Πριν από την ολοκλήρωση εμφανίζεται καθαρά το τελικό ποσό που περιλαμβάνει την Υπηρεσία Concierge και τα έξοδα συναλλαγής (20%). Υποστηρίζονται χρεωστικές και πιστωτικές κάρτες, Apple Pay, Google Pay καθώς και δόσεις μέσω Klarna και Scalapay, ιδανικές για VIP τραπέζια των 390, 600 ή 1.000 EUR. Αμέσως μετά την πληρωμή λαμβάνετε το ονομαστικό ψηφιακό voucher.",
-    "s6_p2": "Η βραδινή μετακίνηση στον αυτοκινητόδρομο Α4 Μιλάνο - Βενετία απαιτεί σωστή οργάνωση, ειδικά λόγω της χειμωνιάτικης ομίχλης στην κοιλάδα του Πάδου. Οι βασικές έξοδοι είναι Capriate και Dalmine για Bolgia, Bobadilla και Curno, Bergamo για Zero Club και αεροδρόμιο Orio al Serio, Romano di Lombardia στον Α35 BreBeMi ή Calcio για Hype Club Cortenuova, Rovato για Qi Clubbing και Corte Franca, Brescia Ovest για VITA Prive και Desenzano ή Sirmione για τη Γκάρντα. Επειδή τα περιφερειακά τρένα μετά τα μεσάνυχτα είναι αραιά, ορίστε από πριν οδηγό που δεν θα πιει αλκοόλ ή κλείστε ιδιωτικό βαν με οδηγό.",
+    "s6_p2": "Η βραδινή μετακίνηση στον αυτοκινητόδρομο Α4 Μιλάνο - Βενετία απαιτεί σωστή οργάνωση, ειδικά λόγω της χειμωνιάτικης ομίχλης στην κοιλάδα του Πάδου. Οι βασικές έξοδοι είναι Capriate και Dalmine για Bolgia, Bobadilla και Curno, Bergamo για Zero Club και αεροδρόμιο Orio al Serio, Romano di Lombardia στον Α35 BreBeMi ή Calcio για Hype Club Cortenuova, Rovato για Qi Clubbing και Corte Franca, Brescia Ovest για VITA Privé και Desenzano ή Sirmione για τη Γκάρντα. Επειδή τα περιφερειακά τρένα μετά τα μεσάνυχτα είναι αραιά, ορίστε από πριν οδηγό που δεν θα πιει αλκοόλ ή κλείστε ιδιωτικό βαν με οδηγό.",
     "faq1_q": "Ποιες είναι οι επιβεβαιωμένες τιμές καταλόγου για την Πρωτοχρονιά 2027 σε Μπέργκαμο και Μπρέσια;",
-    "faq1_a": "Οι τιμές καταλόγου είναι: VITA Prive Brescia 160 EUR δείπνο, 120 EUR μπουφές, 22 EUR πάρτι· Capogiro Curno 45 / 55 EUR τραγουδιστό δείπνο και 390 EUR VIP· Hype Club Cortenuova 30 / 40 / 50 EUR (ελάχ. 5 άτομα) και Combo 1.000 EUR· Bobadilla Dalmine 140 / 120 EUR· Bolgia 100 EUR και VIP 600 EUR· Number One 140 / 160 EUR και VIP 300 / 450 EUR· Qi Clubbing 40 / 45 EUR και VIP 300 / 400 / 1.000 EUR· Zero Club 150 EUR, με κάρτα (20%).",
+    "faq1_a": "Οι τιμές καταλόγου είναι: VITA Privé Brescia 160 EUR δείπνο, 120 EUR μπουφές, 22 EUR πάρτι· Capogiro Curno 45 / 55 EUR τραγουδιστό δείπνο και 390 EUR VIP· Hype Club Cortenuova 30 / 40 / 50 EUR (ελάχ. 5 άτομα) και Combo 1.000 EUR· Bobadilla Dalmine 140 / 120 EUR· Bolgia 100 EUR και VIP 600 EUR· Number One 140 / 160 EUR και VIP 300 / 450 EUR· Qi Clubbing 40 / 45 EUR και VIP 300 / 400 / 1.000 EUR· Zero Club 150 EUR, με κάρτα (20%).",
     "faq2_q": "Υπάρχει διαθεσιμότητα σε Number One Disco, Villa Fenaroli και QC Terme San Pellegrino;",
     "faq2_a": "Το Number One Disco στην Corte Franca είναι ΑΝΟΙΧΤΟ με Cenone στα 140 / 160 EUR και VIP τραπέζια στα 300 / 450 EUR. Αντίθετα, το ξεχωριστό ξενοδοχειακό πακέτο Villa Fenaroli Palace Hotel είναι ΕΞΑΝΤΛΗΜΕΝΟ από τις 13 Δεκεμβρίου και το QC Terme San Pellegrino είναι επίσης ΕΞΑΝΤΛΗΜΕΝΟ. Ως ανοιχτές επιλογές στη λίμνη Γκάρντα διατίθενται το Terme di Sirmione Thermal SPA στα 198 EUR και το JustMe Garda Lake στα 130 / 70 / 20 EUR.",
     "faq3_q": "Πώς γίνονται οι κρατήσεις παρέας στα Capogiro Curno και Hype Club Cortenuova;",
@@ -1596,25 +1596,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "hu": {
     "title": "Szilveszter 2027 Bergamo és Brescia: Vacsora és Klubok",
     "disp": "Bergamo & Brescia 2027",
-    "exc": "Szilveszter 2027 és vacsorashow Bergamóban, Bresciában és Franciacortában: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kártyával (20%).",
-    "primaryAnc": "VITA Prive Brescia szilveszter 2027",
+    "exc": "Szilveszter 2027 és vacsorashow Bergamóban, Bresciában és Franciacortában: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kártyával (20%).",
+    "primaryAnc": "VITA Privé Brescia szilveszter 2027",
     "h2_s1": "Az A4-es tengely Bergamo, Franciacorta és Brescia között: igazolt vacsorák és klubok 2027-re",
     "h3_s1_intro": "Miért ér többet a foglalt beltéri asztal a fagyos főtereknél 22:30 után",
     "lead_pre": "Az A4-es autópálya mentén Bergamo, a Franciacorta borvidék dombjai és Brescia között sorakozik Kelet-Lombardia legerősebb énekes vacsoráinak, gálamenüinek és nagy klubarénáinak kínálata, élén a",
-    "lead_post": "programjával, ahol a szilveszteri csomag felszolgált ünnepi vacsorát kínál 160 EUR, svédasztalt 120 EUR és partibelépőt 22 EUR listaáron, egész télen kiegészítve a pénteki és szombati dinner show estekkel és VIP-asztalokkal. Bergamo felsővárosában, a Citta Altában és Brescia főterén, a Piazza della Loggián december végén fagypont alá süllyed a hőmérséklet, az éttermek pedig 22:30 után előzetes foglalás nélkül már nem tudnak társaságokat leültetni. Az útmutató minden ajánlata kizárólag bankkártyával foglalható a nightlifemilan.com oldalon vagy a Concierge által a +39 351 912 7047-es WhatsApp-számon küldött hivatalos fizetési linken keresztül, Concierge-szolgáltatással és tranzakciós díjakkal (20%), Apple Pay, Google Pay, Klarna és Scalapay támogatással.",
+    "lead_post": "programjával, ahol a szilveszteri csomag felszolgált ünnepi vacsorát kínál 160 EUR, svédasztalt 120 EUR és partibelépőt 22 EUR listaáron, egész télen kiegészítve a pénteki és szombati dinner show estekkel és VIP-asztalokkal. Bergamo felsővárosában, a Città Altában és Brescia főterén, a Piazza della Loggián december végén fagypont alá süllyed a hőmérséklet, az éttermek pedig 22:30 után előzetes foglalás nélkül már nem tudnak társaságokat leültetni. Az útmutató minden ajánlata kizárólag bankkártyával foglalható a nightlifemilan.com oldalon vagy a Concierge által a +39 351 912 7047-es WhatsApp-számon küldött hivatalos fizetési linken keresztül, Concierge-szolgáltatással és tranzakciós díjakkal (20%), Apple Pay, Google Pay, Klarna és Scalapay támogatással.",
     "deep_p2": "A bergamói oldal az élőzenés vacsorától a keményvonalas technóig minden igényt lefed. A Bergamo melletti Capogiro Curno egész estje a Cene Cantate énekes vacsorákra és a Voice Bar hangulatra épül 45 és 55 EUR, valamint a foglalt VIP-asztalokra 390 EUR listaáron: szilveszter éjszakáján kívül nem árulnak olcsó, asztal nélküli sétálójegyeket, mert a ház kizárólag a vacsorashow-ra és az asztalfoglalásos vendégekre összpontosít. A déli síkságon a Hype Club Cortenuova minimum 5 fős baráti társaságokat vár 30, 40 és 50 EUR listaárú vacsorákkal, 1.000 EUR értékű Combo Vacsora plusz VIP-asztal csomaggal és prémium itallappal. A klasszikus eleganciát a dalminei A4-es lehajtónál a Bobadilla Feeling Club képviseli 140 és 120 EUR listaárú Gran Cenone menüvel, a Zero Club Bergamo 150 EUR listaáron foglalható, az Osio Soprában működő Bolgia pedig 100 EUR Aréna belépővel és 600 EUR VIP-asztalokkal vezeti az elektronikus mezőnyt.",
     "deep_p3": "Franciacorta, Brescia és a Garda-tó irányában ugyanígy ellenőrzött és naprakész minden adat. A Corte Francában található többtermes Number One Disco NYITVA áll 2027 szilveszterén 140 és 160 EUR ünnepi vacsorával, illetve 300 és 450 EUR listaárú VIP-asztalokkal, míg a Rovato A4-es kijáratnál, a Franciacorta DOCG pincészetek szívében működő Qi Clubbing 40 és 45 EUR vacsorákat, valamint 300, 400 és 1.000 EUR listaárú VIP-asztalokat kínál. A teljes őszinteség jegyében nyíltan jelezzük, hogy a különálló Villa Fenaroli Palace Hotel szállodai csomag december 13. óta TELTHÁZAS (SOLD OUT), ahogy a QC Terme San Pellegrino szilvesztere is TELTHÁZAS. Akik gőzölgő termálmedencére vagy tóparti ünneplésre vágynak mindössze félórányira Bresciától az A4-esen, két nyitott helyszínt foglalhatnak a Garda-tónál: a Terme di Sirmione Thermal SPA estjét 198 EUR, illetve a JustMe Garda Lake programját 130, 70 és 20 EUR listaáron.",
     "h3_s1_t1": "Ellenőrzött listaárak és státuszok: Bergamo, Brescia, Franciacorta és Garda",
     "thT1Formula": "Csomag és feltételek",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Brescia város",
         "formulaNote": "Szilveszteri felszolgált vacsora, svédasztal vagy partibelépő + pénteki és szombati dinner show és VIP-asztalok",
         "priceSummary": "160 / 120 / 22 EUR listaár, kártya (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -1698,11 +1698,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Párok és dinner show kedvelők Bresciában",
-        "col2": "Válassza a VITA Prive Brescia gálavacsoráját vagy büféjét, és maradjon ugyanannál az asztalnál a klubestére is",
+        "col2": "Válassza a VITA Privé Brescia gálavacsoráját vagy büféjét, és maradjon ugyanannál az asztalnál a klubestére is",
         "col3": "160 / 120 / 22 EUR + kártya (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive foglalás"
+        "anchorLabel": "VITA Privé foglalás"
       },
       {
         "col1": "Énekes vacsorára vágyók Bergamo mellett",
@@ -1757,14 +1757,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone 140 / 120 EUR listaáron közvetlenül a dalminei A4-es lehajtónál pároknak és harminc feletti társaságoknak.",
       "Zero Club Bergamo: 150 EUR hivatalos listaár azonnali online kártyás fizetéssel és névre szóló digitális visszaigazolással."
     ],
-    "h2_s3": "Az A4-es elektronikus fellegvára és Brescia városi eleganciája: Bolgia és VITA Prive",
+    "h2_s3": "Az A4-es elektronikus fellegvára és Brescia városi eleganciája: Bolgia és VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: elektronikus aréna 100 EUR és VIP-asztalok 600 EUR áron",
     "s3_p1": "Azoknak a vendégeknek, akiknek a nemzetközi élvonalbeli techno, a house és a fesztiválméretű hang- és fénytechnika a legfontosabb, az Osio Soprában működő Bolgia egész Észak-Olaszország egyik legmeghatározóbb klubja. Közvetlenül az A4-es autópálya Capriate - Dalmine szakasza mellett, Kelet-Milánótól és Monzától alig félórányi autóútra több ipari hangulatú teremmel és hatalmas színpadokkal várja a közönséget. A 2027-es szilveszterre az Elektronikus Aréna csomag 100 EUR listaáron érhető el, míg a 600 EUR listaárú VIP-asztalok gyorsított beléptetést, a DJ-pultra rálátó emelt saját szektort és palackszervizt biztosítanak az egész társaságnak.",
-    "h3_s3_2": "VITA Prive Brescia: szilveszter 160 / 120 / 22 EUR áron és hétvégi dinner show",
-    "s3_p2": "Brescia városában a VITA Prive egyetlen fedél alatt hozza össze az igényes esti konyhát, a vacsora közbeni élő műsort és a modern VIP-klubélményt. Szilveszter éjszakájára három átlátható listaáras szint közül dönthetnek: asztalnál felszolgált ünnepi Cenone 160 EUR, gazdag Buffet 120 EUR, vagy vacsora utáni Party-belépő 22 EUR áron azoknak, akik közvetlenül az éjféli koccintás előtt érkeznek. December 31-én túl a VITA Prive minden pénteken és szombaton Brescia éjszakai életének egyik motorja a rendszeres dinner show estekkel és előre foglalt VIP-asztalokkal, így a desszert után autóba ülés nélkül folytatódhat a tánc.",
-    "h3_s3_3": "A Bolgia és a VITA Prive összehasonlítása",
+    "h3_s3_2": "VITA Privé Brescia: szilveszter 160 / 120 / 22 EUR áron és hétvégi dinner show",
+    "s3_p2": "Brescia városában a VITA Privé egyetlen fedél alatt hozza össze az igényes esti konyhát, a vacsora közbeni élő műsort és a modern VIP-klubélményt. Szilveszter éjszakájára három átlátható listaáras szint közül dönthetnek: asztalnál felszolgált ünnepi Cenone 160 EUR, gazdag Buffet 120 EUR, vagy vacsora utáni Party-belépő 22 EUR áron azoknak, akik közvetlenül az éjféli koccintás előtt érkeznek. December 31-én túl a VITA Privé minden pénteken és szombaton Brescia éjszakai életének egyik motorja a rendszeres dinner show estekkel és előre foglalt VIP-asztalokkal, így a desszert után autóba ülés nélkül folytatódhat a tánc.",
+    "h3_s3_3": "A Bolgia és a VITA Privé összehasonlítása",
     "s3_bullets": [
-      "A VITA Prive Brescia három szilveszteri szintet (160 EUR vacsora, 120 EUR büfé, 22 EUR parti) és egész éves péntek-szombati dinner show műsort kínál.",
+      "A VITA Privé Brescia három szilveszteri szintet (160 EUR vacsora, 120 EUR büfé, 22 EUR parti) és egész éves péntek-szombati dinner show műsort kínál.",
       "A Bolgia Osio Sopra az elektronikus zene és a techno közönségét szolgálja ki 100 EUR Aréna belépővel és 600 EUR listaárú VIP-asztalokkal.",
       "Az A4-es autópálya mintegy 35 perc alatt köti össze Osio Soprát és Bresciát, de indulás előtt mindig jelöljenek ki józan sofőrt vagy rendeljenek sofőrös kisbuszt.",
       "Mindkét helyszín kártyás fizetéssel foglalható a nightlifemilan.com oldalon vagy a +39 351 912 7047-es hivatalos WhatsApp-linken (20%)."
@@ -1781,12 +1781,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Pontos teltházjelentés: a Villa Fenaroli Palace Hotel (december 13. óta) és a QC Terme San Pellegrino egyaránt TELTHÁZAS.",
       "Nyitott lehetőségek a Garda-tónál: Terme di Sirmione Thermal SPA 198 EUR és JustMe Garda Lake 130 / 70 / 20 EUR listaáron."
     ],
-    "s5_p1": "Az öltözködési elvárás Bergamo és Brescia klubjaiban az adott helyszín stílusához igazodik: a VITA Prive Brescia, a Bobadilla Dalmine, a Capogiro Curno és a Qi Clubbing Rovato termeiben a jól szabott zakó, ing, estélyi ruha és zárt elegáns cipő a megfelelő választás, meleg télikabáttal a parkolóból való besétáláshoz. A Bolgia Osio Sopra techno termeiben és a Number One Corte Franca nagy táncterein az igényes kluböltözet elfogadott, az edzőtermi szabadidőruhát viszont a biztonsági szolgálat elutasítja. Hozzon magával érvényes fizikai személyi okmányt, és érkezzen 20:30 előtt a vacsorára, vagy 23:15 előtt az éjszakai VIP-asztalokhoz.",
+    "s5_p1": "Az öltözködési elvárás Bergamo és Brescia klubjaiban az adott helyszín stílusához igazodik: a VITA Privé Brescia, a Bobadilla Dalmine, a Capogiro Curno és a Qi Clubbing Rovato termeiben a jól szabott zakó, ing, estélyi ruha és zárt elegáns cipő a megfelelő választás, meleg télikabáttal a parkolóból való besétáláshoz. A Bolgia Osio Sopra techno termeiben és a Number One Corte Franca nagy táncterein az igényes kluböltözet elfogadott, az edzőtermi szabadidőruhát viszont a biztonsági szolgálat elutasítja. Hozzon magával érvényes fizikai személyi okmányt, és érkezzen 20:30 előtt a vacsorára, vagy 23:15 előtt az éjszakai VIP-asztalokhoz.",
     "s5_p2": "A csoportos asztalfoglalás akkor a leggördülékenyebb, ha egyetlen szervező gyűjti össze a résztvevők nevét és esetleges ételérzékenységét, majd egyetlen együttes kártyás fizetéssel véglegesíti az asztalt. Tartsa szem előtt a helyi szabályokat: a Hype Club Cortenuova 30, 40 és 50 EUR vacsoráihoz legalább 5 vendég szükséges, a Capogiro Curno pedig egész évben az énekes vacsorákra (45 / 55 EUR) és a VIP-asztalokra (390 EUR) koncentrál, olcsó asztal nélküli egyéni jegyek árusítása nélkül. Ha egy csomag, például a Villa Fenaroli vagy San Pellegrino már megtelt, csapatunk azonnal valóban szabad alternatívát javasol.",
     "s6_p1": "Bergamo, Brescia, Franciacorta és a Garda-tó valamennyi foglalása kizárólag bankkártyás fizetéssel történik közvetlenül a nightlifemilan.com oldalon vagy a Concierge által a +39 351 912 7047-es WhatsApp-számon küldött hivatalos kártyás fizetési linken. Jóváhagyás előtt pontosan látja a végösszeget, amely tartalmazza a Concierge-szolgáltatást és a tranzakciós díjakat (20%). Használható betéti és hitelkártya, Apple Pay, Google Pay, továbbá részletfizetés Klarna és Scalapay segítségével, ami különösen kényelmes a 390, 600 vagy 1.000 EUR értékű VIP-asztalok elosztásánál. A sikeres fizetés után azonnal megérkezik a névre szóló digitális voucher.",
-    "s6_p2": "Az éjszakai közlekedés az A4-es Milánó - Velence autópályán előzetes egyeztetést kíván, különösen a Pó-síkság sűrű decemberi ködében. A legfontosabb kijáratok: Capriate és Dalmine a Bolgia, a Bobadilla és Curno felé, Bergamo a Zero Club és az Orio al Serio repülőtér felé, Romano di Lombardia az A35 BreBeMi úton vagy Calcio a Hype Club Cortenuova felé, Rovato a Qi Clubbing és Corte Franca felé, Brescia Ovest a VITA Prive felé, valamint Desenzano és Sirmione a Garda-tóhoz. Mivel éjfél után ritkán járnak a regionális vonatok, érdemes előre kijelölni egy józan sofőrt vagy privát kisbuszt rendelni vezetővel.",
+    "s6_p2": "Az éjszakai közlekedés az A4-es Milánó - Velence autópályán előzetes egyeztetést kíván, különösen a Pó-síkság sűrű decemberi ködében. A legfontosabb kijáratok: Capriate és Dalmine a Bolgia, a Bobadilla és Curno felé, Bergamo a Zero Club és az Orio al Serio repülőtér felé, Romano di Lombardia az A35 BreBeMi úton vagy Calcio a Hype Club Cortenuova felé, Rovato a Qi Clubbing és Corte Franca felé, Brescia Ovest a VITA Privé felé, valamint Desenzano és Sirmione a Garda-tóhoz. Mivel éjfél után ritkán járnak a regionális vonatok, érdemes előre kijelölni egy józan sofőrt vagy privát kisbuszt rendelni vezetővel.",
     "faq1_q": "Melyek a 2027-es szilveszter igazolt listaárai Bergamóban és Bresciában?",
-    "faq1_a": "A hivatalos listaárak: VITA Prive Brescia 160 EUR vacsora, 120 EUR büfé, 22 EUR parti; Capogiro Curno 45 / 55 EUR énekes vacsora és 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 fő) és Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR és VIP 600 EUR; Number One 140 / 160 EUR és VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR és VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, kártyás fizetéssel (20%).",
+    "faq1_a": "A hivatalos listaárak: VITA Privé Brescia 160 EUR vacsora, 120 EUR büfé, 22 EUR parti; Capogiro Curno 45 / 55 EUR énekes vacsora és 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 fő) és Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR és VIP 600 EUR; Number One 140 / 160 EUR és VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR és VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, kártyás fizetéssel (20%).",
     "faq2_q": "Van még szabad hely a Number One Discóban, a Villa Fenaroliban és a QC Terme San Pellegrinóban?",
     "faq2_a": "A corte francai Number One Disco NYITVA áll 140 / 160 EUR Cenone vacsorával és 300 / 450 EUR VIP-asztalokkal. Ezzel szemben a különálló Villa Fenaroli Palace Hotel szállodai csomag december 13. óta TELTHÁZAS, és a QC Terme San Pellegrino is TELTHÁZAS. Nyitott Garda-tavi alternatívaként foglalható a Terme di Sirmione Thermal SPA 198 EUR vagy a JustMe Garda Lake 130 / 70 / 20 EUR listaáron.",
     "faq3_q": "Hogyan működik a csoportos foglalás a Capogiro Curno és a Hype Club Cortenuova esetében?",
@@ -1795,25 +1795,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "ga": {
     "title": "Oíche Chinn Bliana 2027 Bergamo & Brescia: Dinnéir",
     "disp": "Bergamo & Brescia 2027",
-    "exc": "Oíche Chinn Bliana 2027 agus dinner show in Bergamo, Brescia, Franciacorta: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Cárta (20%).",
-    "primaryAnc": "Oíche Chinn Bliana 2027 ag VITA Prive Brescia",
+    "exc": "Oíche Chinn Bliana 2027 agus dinner show in Bergamo, Brescia, Franciacorta: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Cárta (20%).",
+    "primaryAnc": "Oíche Chinn Bliana 2027 ag VITA Privé Brescia",
     "h2_s1": "Conair A4 idir Bergamo, Franciacorta agus Brescia: dinnéir agus clubanna deimhnithe do 2027",
     "h3_s1_intro": "Cén fáth a sáraíonn bord in áirithe faoi dhíon na cearnóga reoite tar éis 22:30",
     "lead_pre": "Ar feadh mhótarbhealach an A4 idir Bergamo, cnoic fhíona Franciacorta agus Brescia atá an líonra is láidre in oirthear na Lombairde le haghaidh dinnéar ceoil, féastaí gala agus clubanna móra oíche, ag tosú le",
-    "lead_post": "mar a bhfuil dinnéar mór freastail ar 160 EUR, buifé ar 120 EUR agus cead isteach cóisire ar 22 EUR ar phraghas liosta le haghaidh Oíche Chinn Bliana, in éineacht le hoícheanta Aoine agus Sathairn le dinner show agus boird VIP i rith an gheimhridh ar fad. I Citta Alta in Bergamo agus ar Piazza della Loggia in Brescia titeann an teocht faoi bhun an reophointe go luath sa tráthnóna i mí na Nollag, agus ní ghlacann bialanna le grúpaí gan áirithint tar éis 22:30. Cuirtear gach pacáiste sa treoir seo in áirithe le cárta íocaíochta amháin ar nightlifemilan.com nó tríd an nasc oifigiúil ó fhoireann an Concierge ar WhatsApp +39 351 912 7047 le Seirbhís Concierge agus táillí idirbhirt (20%), lena n-áirítear Apple Pay, Google Pay, Klarna agus Scalapay.",
+    "lead_post": "mar a bhfuil dinnéar mór freastail ar 160 EUR, buifé ar 120 EUR agus cead isteach cóisire ar 22 EUR ar phraghas liosta le haghaidh Oíche Chinn Bliana, in éineacht le hoícheanta Aoine agus Sathairn le dinner show agus boird VIP i rith an gheimhridh ar fad. I Città Alta in Bergamo agus ar Piazza della Loggia in Brescia titeann an teocht faoi bhun an reophointe go luath sa tráthnóna i mí na Nollag, agus ní ghlacann bialanna le grúpaí gan áirithint tar éis 22:30. Cuirtear gach pacáiste sa treoir seo in áirithe le cárta íocaíochta amháin ar nightlifemilan.com nó tríd an nasc oifigiúil ó fhoireann an Concierge ar WhatsApp +39 351 912 7047 le Seirbhís Concierge agus táillí idirbhirt (20%), lena n-áirítear Apple Pay, Google Pay, Klarna agus Scalapay.",
     "deep_p2": "Clúdaíonn taobh Bergamo gach blas ó dhinnéar amhránaíochta go hardán mór techno. Ag Capogiro Curno in aice le Bergamo tá an oíche ar fad bunaithe ar Cene Cantate agus Voice Bar ar 45 nó 55 EUR agus ar bhoird VIP ar 390 EUR ar phraghas liosta: lasmuigh d'Oíche Chinn Bliana ní dhíoltar ticéid shingil shaora gan bhord ar chor ar bith, toisc go bhfuil an t-ionad dírithe go hiomlán ar dhinnéir shiamsaíochta agus ar bhoird in áirithe. Ar an machaire ó dheas cuireann Hype Club Cortenuova fáilte roimh chairde le roghchláir dinnéir ar 30, 40 agus 50 EUR do 5 aoi ar a laghad, pacáiste Combo Dinnéar móide Bord VIP ar 1.000 EUR agus liosta buidéal den scoth. Maidir le galántacht thraidisiúnta, cuireann Bobadilla Feeling Club in Dalmine Gran Cenone ar fáil ar 140 agus 120 EUR, tá Zero Club Bergamo ar 150 EUR, agus tá Bolgia in Osio Sopra ar thús cadhnaíochta sa cheol leictreonach le hAiréine ar 100 EUR agus boird VIP ar 600 EUR.",
     "deep_p3": "Idir Franciacorta, Brescia agus Loch Garda tá na praghsanna agus an infhaighteacht chomh soiléir céanna. Tá an club stairiúil ilseomra Number One Disco in Corte Franca AR OSCAILT d'Oíche Chinn Bliana 2027 le dinnéar féilte ar 140 agus 160 EUR agus boird VIP ar 300 agus 450 EUR ar phraghas liosta, fad a thairgeann Qi Clubbing in Rovato i gcroílár fhíonlanna Franciacorta DOCG dinnéir ar 40 agus 45 EUR agus boird VIP ag 300, 400 agus 1.000 EUR. Ar mhaithe le macántacht iomlán deimhnímid go bhfuil an pacáiste óstáin ar leith ag Villa Fenaroli Palace Hotel DÍOLTA AMACH ó 13 Nollaig, díreach mar atá QC Terme San Pellegrino DÍOLTA AMACH freisin. D'aíonna atá ag lorg uisce teirmeach te nó cóisir cois locha leathuair an chloig soir ó Brescia ar an A4, tá dhá rogha dhearbhaithe ar oscailt ag Loch Garda: Terme di Sirmione Thermal SPA ar 198 EUR agus JustMe Garda Lake ar 130, 70 agus 20 EUR.",
     "h3_s1_t1": "Praghsanna liosta deimhnithe: Bergamo, Brescia, Franciacorta agus Loch Garda",
     "thT1Formula": "Pacáiste agus coinníollacha",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Cathair Brescia",
         "formulaNote": "Dinnéar freastail Oíche Chinn Bliana, buifé nó cóisir + Aoine agus Satharn dinner show agus boird VIP",
         "priceSummary": "160 / 120 / 22 EUR liosta, cárta (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -1897,11 +1897,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Lánúineacha agus lucht dinner show in Brescia",
-        "col2": "Roghnaigh VITA Prive Brescia le haghaidh dinnéir nó buifé agus coinnigh an bord céanna don chlub oíche",
+        "col2": "Roghnaigh VITA Privé Brescia le haghaidh dinnéir nó buifé agus coinnigh an bord céanna don chlub oíche",
         "col3": "160 / 120 / 22 EUR + cárta (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Cuir VITA Prive in áirithe"
+        "anchorLabel": "Cuir VITA Privé in áirithe"
       },
       {
         "col1": "Cairde le haghaidh dinnéar ceoil in Bergamo",
@@ -1956,14 +1956,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone ar 140 / 120 EUR díreach ag acomhal Dalmine A4 do lánúineacha agus do chuideachta fhásta.",
       "Zero Club Bergamo: praghas liosta oifigiúil 150 EUR le híocaíocht dhíreach ar líne le cárta agus deimhniú digiteach in ainm an aoi."
     ],
-    "h2_s3": "Airéine leictreonach an A4 agus galántacht chathair Brescia: Bolgia agus VITA Prive",
+    "h2_s3": "Airéine leictreonach an A4 agus galántacht chathair Brescia: Bolgia agus VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: airéine leictreonach ar 100 EUR agus boird VIP ar 600 EUR",
     "s3_p1": "D'aíonna a chuireann techno idirnáisiúnta, ceol house agus córais fuaime ar chaighdeán féile sa chéad áit, is institiúid iomlán é Bolgia in Osio Sopra i dtuaisceart na hIodáile. Suite díreach le hais stráice Capriate - Dalmine ar mhótarbhealach an A4, níos lú ná tríocha nóiméad ó oirthear Mhilano agus Monza, cuireann an club ailtireacht thionsclaíoch le hallaí iolracha agus ardáin mhóra ar fáil. D'Oíche Chinn Bliana 2027 cosnaíonn pacáiste na hAiréine Leictreonaí 100 EUR ar phraghas liosta, fad a thugann boird VIP ar 600 EUR bealach isteach tosaíochta, limistéar ardaithe os cionn bhosca an DJ agus seirbhís bhuidéal don ghrúpa ar fad.",
-    "h3_s3_2": "VITA Prive Brescia: Oíche Chinn Bliana ar 160 / 120 / 22 EUR agus dinner show deireadh seachtaine",
-    "s3_p2": "I gcathair Brescia féin nascann VITA Prive cócaireacht mhín tráthnóna, taibhiú beo le linn an bhéile agus club oíche VIP nua-aimseartha faoi aon díon amháin. D'Oíche Chinn Bliana is féidir roghnú idir trí leibhéal shoiléire ar phraghas liosta: Cenone mór freastail ag an mbord ar 160 EUR, Buifé flaithiúil ar 120 EUR nó cead isteach Cóisire tar éis an dinnéir ar 22 EUR dóibh siúd a shroicheann díreach roimh shláinte an mheán oíche. Seachas an 31 Nollaig, bíonn VITA Prive i gcroílár shaol oíche Brescia gach Aoine agus Satharn le hoícheanta dinner show agus boird VIP, ionas nach mbíonn gá le haon turas gluaisteáin idir an bialann agus an t-urlár damhsa.",
-    "h3_s3_3": "An difríocht idir Bolgia agus VITA Prive",
+    "h3_s3_2": "VITA Privé Brescia: Oíche Chinn Bliana ar 160 / 120 / 22 EUR agus dinner show deireadh seachtaine",
+    "s3_p2": "I gcathair Brescia féin nascann VITA Privé cócaireacht mhín tráthnóna, taibhiú beo le linn an bhéile agus club oíche VIP nua-aimseartha faoi aon díon amháin. D'Oíche Chinn Bliana is féidir roghnú idir trí leibhéal shoiléire ar phraghas liosta: Cenone mór freastail ag an mbord ar 160 EUR, Buifé flaithiúil ar 120 EUR nó cead isteach Cóisire tar éis an dinnéir ar 22 EUR dóibh siúd a shroicheann díreach roimh shláinte an mheán oíche. Seachas an 31 Nollaig, bíonn VITA Privé i gcroílár shaol oíche Brescia gach Aoine agus Satharn le hoícheanta dinner show agus boird VIP, ionas nach mbíonn gá le haon turas gluaisteáin idir an bialann agus an t-urlár damhsa.",
+    "h3_s3_3": "An difríocht idir Bolgia agus VITA Privé",
     "s3_bullets": [
-      "Tairgeann VITA Prive Brescia trí rogha Oíche Chinn Bliana (160 EUR dinnéar, 120 EUR buifé, 22 EUR cóisir) móide dinner show gach Aoine agus Satharn.",
+      "Tairgeann VITA Privé Brescia trí rogha Oíche Chinn Bliana (160 EUR dinnéar, 120 EUR buifé, 22 EUR cóisir) móide dinner show gach Aoine agus Satharn.",
       "Tá Bolgia Osio Sopra tiomnaithe don cheol leictreonach agus techno le pacáiste Airéine ar 100 EUR agus boird VIP ar 600 EUR ar phraghas liosta.",
       "Ceanglaíonn mótarbhealach an A4 Osio Sopra agus Brescia i dtimpeall 35 nóiméad, ach socraigh tiománaí stuama nó mionbhus príobháideach roimh ré.",
       "Deimhnítear an dá ionad le cárta íocaíochta ar nightlifemilan.com nó tríd an nasc oifigiúil ar WhatsApp +39 351 912 7047 (20%)."
@@ -1980,12 +1980,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Nuashonrú trédhearcach: tá Villa Fenaroli Palace Hotel (ó 13 Nollaig) agus QC Terme San Pellegrino DÍOLTA AMACH araon.",
       "Malairtí oscailte ag Loch Garda: Terme di Sirmione Thermal SPA ar 198 EUR agus JustMe Garda Lake ar 130 / 70 / 20 EUR ar phraghas liosta."
     ],
-    "s5_p1": "Leanann an cód gléasta i gclubanna Bergamo agus Brescia stíl an ionaid: ag VITA Prive Brescia, Bobadilla Dalmine, Capogiro Curno agus Qi Clubbing Rovato oireann seaicéad deas, léine, gúna tráthnóna agus bróga dúnta galánta is fearr, mar aon le cóta trom geimhridh don siúlóid ón gcarrchlós. I seomraí techno Bolgia Osio Sopra agus ar phríomhurláir Number One Corte Franca glactar le feisteas néata clubanna, ach diúltaítear d'éadaí traenála spóirt ag an doras. Tabhair aitheantas fisiciúil bailí leat agus bí ann roimh 20:30 don dinnéar nó roimh 23:15 do bhoird VIP na hoíche.",
+    "s5_p1": "Leanann an cód gléasta i gclubanna Bergamo agus Brescia stíl an ionaid: ag VITA Privé Brescia, Bobadilla Dalmine, Capogiro Curno agus Qi Clubbing Rovato oireann seaicéad deas, léine, gúna tráthnóna agus bróga dúnta galánta is fearr, mar aon le cóta trom geimhridh don siúlóid ón gcarrchlós. I seomraí techno Bolgia Osio Sopra agus ar phríomhurláir Number One Corte Franca glactar le feisteas néata clubanna, ach diúltaítear d'éadaí traenála spóirt ag an doras. Tabhair aitheantas fisiciúil bailí leat agus bí ann roimh 20:30 don dinnéar nó roimh 23:15 do bhoird VIP na hoíche.",
     "s5_p2": "Oibríonn áirithintí grúpa gan stró nuair a bhailíonn duine amháin ainmneacha na rannpháirtithe go léir agus aon nótaí aiste bia, agus nuair a dhéanann sé nó sí aon íocaíocht chárta amháin don bhord iomlán. Cuimhnigh ar rialacha gach ionaid: ag Hype Club Cortenuova teastaíonn 5 aoi ar a laghad le haghaidh na ndinnéar ar 30, 40 agus 50 EUR, agus díríonn Capogiro Curno ar feadh na bliana ar Cene Cantate (45 / 55 EUR) agus boird VIP (390 EUR) gan ticéid shingil shaora a dhíol lasmuigh d'Oíche Chinn Bliana. Nuair a bhíonn áit ar nós Villa Fenaroli nó San Pellegrino lán, molann ár bhfoireann rogha oscailte láithreach.",
     "s6_p1": "Socraítear gach áirithint do Bergamo, Brescia, Franciacorta agus Loch Garda le cárta íocaíochta amháin go díreach ar nightlifemilan.com nó tríd an nasc oifigiúil íocaíochta cárta a sheolann ár Concierge ar WhatsApp +39 351 912 7047. Roimh dheimhniú feiceann tú an t-iomlán soiléir lena n-áirítear Seirbhís Concierge agus táillí idirbhirt (20%). Glactar le cártaí dochair agus creidmheasa, Apple Pay, Google Pay chomh maith le tráthchodanna trí Klarna agus Scalapay, rud atá an-áisiúil chun boird VIP ar 390, 600 nó 1.000 EUR a roinnt idir cairde. Seoltar do dhearbhán digiteach pearsanta láithreach tar éis na híocaíochta.",
-    "s6_p2": "Éilíonn taisteal oíche ar mhótarbhealach an A4 Milano - an Bhéinéis plean soiléir roimh imeacht, go háirithe nuair a thiteann ceo tiubh mhí na Nollag ar Ghleann Po. Is iad na príomhacomhail ná Capriate agus Dalmine do Bolgia, Bobadilla agus Curno, Bergamo do Zero Club agus aerfort Orio al Serio, Romano di Lombardia ar an A35 BreBeMi nó Calcio do Hype Club Cortenuova, Rovato do Qi Clubbing agus Corte Franca, Brescia Ovest do VITA Prive, agus Desenzano nó Sirmione do Loch Garda. Ós rud é go mbíonn traenacha réigiúnacha gann tar éis meán oíche, socraigh tiománaí nach n-ólann alcól nó cuir mionbhus príobháideach in áirithe roimh ré.",
+    "s6_p2": "Éilíonn taisteal oíche ar mhótarbhealach an A4 Milano - an Bhéinéis plean soiléir roimh imeacht, go háirithe nuair a thiteann ceo tiubh mhí na Nollag ar Ghleann Po. Is iad na príomhacomhail ná Capriate agus Dalmine do Bolgia, Bobadilla agus Curno, Bergamo do Zero Club agus aerfort Orio al Serio, Romano di Lombardia ar an A35 BreBeMi nó Calcio do Hype Club Cortenuova, Rovato do Qi Clubbing agus Corte Franca, Brescia Ovest do VITA Privé, agus Desenzano nó Sirmione do Loch Garda. Ós rud é go mbíonn traenacha réigiúnacha gann tar éis meán oíche, socraigh tiománaí nach n-ólann alcól nó cuir mionbhus príobháideach in áirithe roimh ré.",
     "faq1_q": "Cad iad na praghsanna liosta deimhnithe d'Oíche Chinn Bliana 2027 in Bergamo agus Brescia?",
-    "faq1_a": "Is iad na praghsanna liosta ná: VITA Prive Brescia 160 EUR dinnéar, 120 EUR buifé, 22 EUR cóisir; Capogiro Curno 45 / 55 EUR dinnéar amhránaíochta agus 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (5 aoi ar a laghad) agus Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR agus VIP 600 EUR; Number One 140 / 160 EUR agus VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR agus VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, le cárta (20%).",
+    "faq1_a": "Is iad na praghsanna liosta ná: VITA Privé Brescia 160 EUR dinnéar, 120 EUR buifé, 22 EUR cóisir; Capogiro Curno 45 / 55 EUR dinnéar amhránaíochta agus 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (5 aoi ar a laghad) agus Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR agus VIP 600 EUR; Number One 140 / 160 EUR agus VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR agus VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, le cárta (20%).",
     "faq2_q": "An bhfuil spás fós ag Number One Disco, Villa Fenaroli agus QC Terme San Pellegrino?",
     "faq2_a": "Tá Number One Disco in Corte Franca AR OSCAILT le Cenone ar 140 / 160 EUR agus boird VIP ar 300 / 450 EUR. Ar an láimh eile, tá an pacáiste óstáin ar leith Villa Fenaroli Palace Hotel DÍOLTA AMACH ó 13 Nollaig, agus tá QC Terme San Pellegrino DÍOLTA AMACH freisin. Mar roghanna oscailte ag Loch Garda is féidir Terme di Sirmione Thermal SPA ar 198 EUR nó JustMe Garda Lake ar 130 / 70 / 20 EUR a chur in áirithe.",
     "faq3_q": "Conas a chuirtear bord grúpa in áirithe ag Capogiro Curno agus Hype Club Cortenuova?",
@@ -1994,25 +1994,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "lv": {
     "title": "Vecgada vakars 2027 Bergamo un Brešā: Vakariņas un Klubi",
     "disp": "Bergamo un Breša 2027",
-    "exc": "Vecgada vakars 2027 un vakariņu šovi Bergamo, Brešā un Frančakortā: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Ar karti (20%).",
-    "primaryAnc": "Vecgada vakars 2027 klubā VITA Prive Brescia",
+    "exc": "Vecgada vakars 2027 un vakariņu šovi Bergamo, Brešā un Frančakortā: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Ar karti (20%).",
+    "primaryAnc": "Vecgada vakars 2027 klubā VITA Privé Brescia",
     "h2_s1": "A4 koridors starp Bergamo, Frančakortu un Brešu: pārbaudītas vakariņas un klubi 2027. gadam",
     "h3_s1_intro": "Kāpēc rezervēts galdiņš siltās telpās pārspēj sasalušos laukumus pēc plkst. 22:30",
     "lead_pre": "Gar A4 automaģistrāli starp Bergamo, Frančakortas vīna pakalniem un Brešu ir koncentrēts Austrumlombardijas spēcīgākais dziedošo vakariņu, svētku galā maltīšu un lielo naktsklubu tīkls, kura priekšgalā ir",
-    "lead_post": "kur Vecgada programmā pieejamas pie galdiņa pasniegtas svētku vakariņas par 160 EUR, bufete par 120 EUR un ballītes ieeja par 22 EUR pēc cenrāža, kā arī regulāri piektdienu un sestdienu dinner show vakari un VIP galdiņi visas ziemas garumā. Bergamo Augšpilsētā Citta Alta un Brešas Piazza della Loggia laukumā decembra naktīs gaisa temperatūra noslīd zem nulles, bet restorāni pēc plkst. 22:30 kompānijas bez iepriekšējas rezervācijas vairs neuzņem. Ikviens šī ceļveža piedāvājums tiek rezervēts tikai ar maksājumu karti vietnē nightlifemilan.com vai ar oficiālo maksājuma saiti no mūsu Concierge komandas WhatsApp +39 351 912 7047 ar Concierge servisu un darījuma maksu (20%), atbalstot Apple Pay, Google Pay, Klarna un Scalapay.",
+    "lead_post": "kur Vecgada programmā pieejamas pie galdiņa pasniegtas svētku vakariņas par 160 EUR, bufete par 120 EUR un ballītes ieeja par 22 EUR pēc cenrāža, kā arī regulāri piektdienu un sestdienu dinner show vakari un VIP galdiņi visas ziemas garumā. Bergamo Augšpilsētā Città Alta un Brešas Piazza della Loggia laukumā decembra naktīs gaisa temperatūra noslīd zem nulles, bet restorāni pēc plkst. 22:30 kompānijas bez iepriekšējas rezervācijas vairs neuzņem. Ikviens šī ceļveža piedāvājums tiek rezervēts tikai ar maksājumu karti vietnē nightlifemilan.com vai ar oficiālo maksājuma saiti no mūsu Concierge komandas WhatsApp +39 351 912 7047 ar Concierge servisu un darījuma maksu (20%), atbalstot Apple Pay, Google Pay, Klarna un Scalapay.",
     "deep_p2": "Bergamo puse aptver visus formātus no dziedošām vakariņām līdz jaudīgai tehno arēnai. Pie pašas Bergamo esošais Capogiro Curno visu vakaru veido ap Cene Cantate un Voice Bar par 45 vai 55 EUR un VIP galdiņiem par 390 EUR pēc cenrāža: ārpus Vecgada nakts klubs vispār nepārdod lētas atsevišķas ieejas biļetes bez galdiņa, jo vieta ir pilnībā veltīta vakariņu šovam un rezervētiem galdiņiem. Dienvidu līdzenumā Hype Club Cortenuova gaida draugu kompānijas ar vakariņu piedāvājumiem par 30, 40 un 50 EUR vismaz 5 viesiem, apvienoto Combo Vakariņas plus VIP galdiņš par 1.000 EUR un izmeklētu pudeļu karti. Klasisku eleganci pie Dalmines A4 nobrauktuves uztur Bobadilla Feeling Club ar Gran Cenone par 140 un 120 EUR, Zero Club Bergamo cenrāža likme ir 150 EUR, bet Bolgia Ozio Soprā vada elektronisko skatuvi ar Arēnu par 100 EUR un VIP galdiņiem par 600 EUR.",
     "deep_p3": "Frančakortas, Brešas un Gardas ezera virzienā skaitļi un pieejamība ir tikpat skaidri pārbaudīti. Vēsturiskais vairāku zāļu klubs Number One Disco Korte Frankā Vecgada vakarā 2027 ir ATVĒRTS ar svētku vakariņām par 140 un 160 EUR un VIP galdiņiem par 300 un 450 EUR pēc cenrāža, savukārt Qi Clubbing Rovato pašā Franciacorta DOCG vīna darītavu sirdī piedāvā vakariņas par 40 un 45 EUR un VIP galdiņus par 300, 400 un 1.000 EUR. Pilnīgas atklātības labad godīgi norādām, ka atsevišķais viesnīcas piedāvājums Villa Fenaroli Palace Hotel ir IZPĀRDOTS kopš 13. decembra, tāpat kā IZPĀRDOTS ir QC Terme San Pellegrino. Viesiem, kuri vēlas siltus termālos baseinus vai svinības ezera krastā pusstundas braucienā pa A4 uz austrumiem no Brešas, Gardas ezerā ir atvērtas divas pārbaudītas adreses: Terme di Sirmione Thermal SPA par 198 EUR un JustMe Garda Lake par 130, 70 un 20 EUR.",
     "h3_s1_t1": "Pārbaudīts cenrādis un statusi: Bergamo, Breša, Frančakorta un Garda",
     "thT1Formula": "Piedāvājums un noteikumi",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Brešas pilsēta",
         "formulaNote": "Vecgada pasniegtas vakariņas, bufete vai ballītes ieeja + piektdienu un sestdienu dinner show un VIP galdiņi",
         "priceSummary": "160 / 120 / 22 EUR cenrādis, karte (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -2096,11 +2096,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Pāri un dinner show cienītāji Brešā",
-        "col2": "Izvēlieties VITA Prive Brescia pasniegtām vakariņām vai bufetei un saglabājiet savu galdiņu arī kluba daļā",
+        "col2": "Izvēlieties VITA Privé Brescia pasniegtām vakariņām vai bufetei un saglabājiet savu galdiņu arī kluba daļā",
         "col3": "160 / 120 / 22 EUR + karte (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Rezervēt VITA Prive"
+        "anchorLabel": "Rezervēt VITA Privé"
       },
       {
         "col1": "Dziedošo vakariņu meklētāji pie Bergamo",
@@ -2155,14 +2155,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone par 140 / 120 EUR tieši pie Dalmines A4 nobrauktuves pāriem un pieaugušo kompānijām.",
       "Zero Club Bergamo: oficiālā cenrāža cena 150 EUR ar tūlītēju kartes maksājumu tiešsaistē un digitālu apstiprinājumu uz vārda."
     ],
-    "h2_s3": "A4 elektroniskā arēna un Brešas pilsētas šarms: Bolgia un VITA Prive",
+    "h2_s3": "A4 elektroniskā arēna un Brešas pilsētas šarms: Bolgia un VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: elektroniskā arēna par 100 EUR un VIP galdiņi par 600 EUR",
     "s3_p1": "Viesiem, kuriem pirmajā vietā ir starptautiska mēroga tehno, house un festivāla jaudas skaņas un gaismu sistēmas, Bolgia Ozio Soprā ir visas Ziemeļitālijas klubu kultūras atskaites punkts. Atrodoties tieši pie A4 automaģistrāles Kapriates - Dalmines posma, nepilnas pusstundas braucienā no Austrumu Milānas un Moncas, klubs piedāvā industriālu arhitektūru ar vairākām zālēm un plašām skatuvēm. Vecgada vakarā 2027 Elektroniskās Arēnas ieeja maksā 100 EUR pēc cenrāža, savukārt VIP galdiņi par 600 EUR sniedz prioritāru ieeju, paaugstinātu privāto zonu ar skatu uz dīdžeja pulti un pudeļu apkalpošanu visai kompānijai.",
-    "h3_s3_2": "VITA Prive Brescia: Vecgada vakars par 160 / 120 / 22 EUR un nedēļas nogales dinner show",
-    "s3_p2": "Brešas pilsētā VITA Prive zem viena jumta savieno izsmalcinātu vakara virtuvi, dzīvo šovu maltītes laikā un mūsdienīgu VIP naktsklubu. Vecgada vakaram iespējams izvēlēties vienu no trim skaidriem cenrāža līmeņiem: pie galdiņa pasniegtu svētku Cenone par 160 EUR, bagātīgu Bufeti par 120 EUR vai vēlāku Party ieeju par 22 EUR viesiem, kuri ierodas tieši pirms pusnakts tosta. Papildus 31. decembrim VITA Prive virza Brešas naktsdzīvi katru piektdienu un sestdienu ar iecienītiem dinner show vakariem un iepriekš rezervētiem VIP galdiņiem, tāpēc pēc deserta nav jādodas nakts pārbraucienā ar auto.",
-    "h3_s3_3": "Bolgia un VITA Prive salīdzinājums",
+    "h3_s3_2": "VITA Privé Brescia: Vecgada vakars par 160 / 120 / 22 EUR un nedēļas nogales dinner show",
+    "s3_p2": "Brešas pilsētā VITA Privé zem viena jumta savieno izsmalcinātu vakara virtuvi, dzīvo šovu maltītes laikā un mūsdienīgu VIP naktsklubu. Vecgada vakaram iespējams izvēlēties vienu no trim skaidriem cenrāža līmeņiem: pie galdiņa pasniegtu svētku Cenone par 160 EUR, bagātīgu Bufeti par 120 EUR vai vēlāku Party ieeju par 22 EUR viesiem, kuri ierodas tieši pirms pusnakts tosta. Papildus 31. decembrim VITA Privé virza Brešas naktsdzīvi katru piektdienu un sestdienu ar iecienītiem dinner show vakariem un iepriekš rezervētiem VIP galdiņiem, tāpēc pēc deserta nav jādodas nakts pārbraucienā ar auto.",
+    "h3_s3_3": "Bolgia un VITA Privé salīdzinājums",
     "s3_bullets": [
-      "VITA Prive Brescia piedāvā trīs Vecgada līmeņus (160 EUR vakariņas, 120 EUR bufete, 22 EUR ballīte) un iknedēļas piektdienu un sestdienu dinner show.",
+      "VITA Privé Brescia piedāvā trīs Vecgada līmeņus (160 EUR vakariņas, 120 EUR bufete, 22 EUR ballīte) un iknedēļas piektdienu un sestdienu dinner show.",
       "Bolgia Osio Sopra ir veltīts elektroniskajai mūzikai un tehno ar Arēnas ieeju par 100 EUR un VIP galdiņiem par 600 EUR pēc cenrāža.",
       "A4 automaģistrāle savieno Ozio Sopru un Brešu aptuveni 35 minūtēs, taču vienmēr iepriekš vienojieties par skaidru šoferi vai privātu mikroautobusu.",
       "Abi klubi tiek rezervēti ar karti vietnē nightlifemilan.com vai caur mūsu oficiālo WhatsApp saiti +39 351 912 7047 (20%)."
@@ -2179,12 +2179,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Precīzs izpārdoto vietu statuss: Villa Fenaroli Palace Hotel (kopš 13. decembra) un QC Terme San Pellegrino ir IZPĀRDOTI.",
       "Atvērtas iespējas pie Gardas ezera: Terme di Sirmione Thermal SPA par 198 EUR un JustMe Garda Lake par 130 / 70 / 20 EUR."
     ],
-    "s5_p1": "Apģērba etiķete Bergamo un Brešas klubos atbilst vakara formātam: VITA Prive Brescia, Bobadilla Dalmine, Capogiro Curno un Qi Clubbing Rovato telpās vislabāk iederas labi piegriezta žakete, krekls, vakarkleita un slēgti eleganti apavi kopā ar siltu mēteli ceļam no stāvvietas. Bolgia Osio Sopra tehno zālēs un Number One Corte Franca lielajās deju grīdās ir pieņemams kopts klubu apģērbs, taču sporta tērpos apsardze iekšā neielaiž. Paņemiet līdzi derīgu fizisku personu apliecinošu dokumentu un ierodieties uz vakariņām pirms plkst. 20:30 vai pie nakts VIP galdiņiem pirms plkst. 23:15.",
+    "s5_p1": "Apģērba etiķete Bergamo un Brešas klubos atbilst vakara formātam: VITA Privé Brescia, Bobadilla Dalmine, Capogiro Curno un Qi Clubbing Rovato telpās vislabāk iederas labi piegriezta žakete, krekls, vakarkleita un slēgti eleganti apavi kopā ar siltu mēteli ceļam no stāvvietas. Bolgia Osio Sopra tehno zālēs un Number One Corte Franca lielajās deju grīdās ir pieņemams kopts klubu apģērbs, taču sporta tērpos apsardze iekšā neielaiž. Paņemiet līdzi derīgu fizisku personu apliecinošu dokumentu un ierodieties uz vakariņām pirms plkst. 20:30 vai pie nakts VIP galdiņiem pirms plkst. 23:15.",
     "s5_p2": "Grupu rezervācija norit visgludāk, ja viens koordinators apkopo visu dalībnieku vārdus un iespējamās uztura piezīmes un veic vienu kopīgu kartes maksājumu par visu galdiņu. Ņemiet vērā katra kluba noteikumus: Hype Club Cortenuova 30, 40 un 50 EUR vakariņām nepieciešami vismaz 5 viesi, savukārt Capogiro Curno cauru gadu koncentrējas uz dziedošajām vakariņām (45 / 55 EUR) un VIP galdiņiem (390 EUR) bez lētu vienreizēju ieejas biļešu tirdzniecības. Ja kāds piedāvājums kā Villa Fenaroli vai San Pellegrino ir pilns, mūsu komanda uzreiz piedāvā reāli brīvu alternatīvu.",
     "s6_p1": "Visas rezervācijas Bergamo, Brešā, Frančakortā un pie Gardas ezera tiek apmaksātas vienīgi ar maksājumu karti tieši vietnē nightlifemilan.com vai ar oficiālo kartes maksājuma saiti, ko mūsu Concierge nosūta WhatsApp +39 351 912 7047. Pirms apstiprināšanas redzat pilnu summu, kurā iekļauts Concierge serviss un darījuma maksas (20%). Tiek pieņemtas debetkartes un kredītkartes, Apple Pay, Google Pay, kā arī dalītais maksājums ar Klarna un Scalapay, kas ļoti atvieglo 390, 600 vai 1.000 EUR vērtu VIP galdiņu sadalīšanu draugu starpā. Uzreiz pēc apmaksas saņemat digitālu vaučeri uz sava vārda.",
-    "s6_p2": "Nakts braucieni pa A4 Milāna - Venēcija automaģistrāli prasa savlaicīgu plānu, īpaši decembra miglā Po ielejā. Galvenās nobrauktuves ir Capriate un Dalmine uz Bolgia, Bobadilla un Kurno, Bergamo uz Zero Club un Orio al Serio lidostu, Romano di Lombardia uz A35 BreBeMi vai Calcio uz Hype Club Cortenuova, Rovato uz Qi Clubbing un Korte Franku, Brescia Ovest uz VITA Prive, kā arī Desenzano un Sirmione uz Gardas ezeru. Tā kā reģionālie vilcieni pēc pusnakts kursē reti, laikus norunājiet šoferi, kurš nelieto alkoholu, vai pasūtiet privātu mikroautobusu ar vadītāju.",
+    "s6_p2": "Nakts braucieni pa A4 Milāna - Venēcija automaģistrāli prasa savlaicīgu plānu, īpaši decembra miglā Po ielejā. Galvenās nobrauktuves ir Capriate un Dalmine uz Bolgia, Bobadilla un Kurno, Bergamo uz Zero Club un Orio al Serio lidostu, Romano di Lombardia uz A35 BreBeMi vai Calcio uz Hype Club Cortenuova, Rovato uz Qi Clubbing un Korte Franku, Brescia Ovest uz VITA Privé, kā arī Desenzano un Sirmione uz Gardas ezeru. Tā kā reģionālie vilcieni pēc pusnakts kursē reti, laikus norunājiet šoferi, kurš nelieto alkoholu, vai pasūtiet privātu mikroautobusu ar vadītāju.",
     "faq1_q": "Kādas ir pārbaudītās Vecgada 2027 cenrāža cenas Bergamo un Brešā?",
-    "faq1_a": "Oficiālās cenrāža cenas ir: VITA Prive Brescia 160 EUR vakariņas, 120 EUR bufete, 22 EUR ballīte; Capogiro Curno 45 / 55 EUR dziedošās vakariņas un 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 viesi) un Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR un VIP 600 EUR; Number One 140 / 160 EUR un VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR un VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, ar karti (20%).",
+    "faq1_a": "Oficiālās cenrāža cenas ir: VITA Privé Brescia 160 EUR vakariņas, 120 EUR bufete, 22 EUR ballīte; Capogiro Curno 45 / 55 EUR dziedošās vakariņas un 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 viesi) un Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR un VIP 600 EUR; Number One 140 / 160 EUR un VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR un VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, ar karti (20%).",
     "faq2_q": "Vai Number One Disco, Villa Fenaroli un QC Terme San Pellegrino vēl ir pieejami?",
     "faq2_a": "Number One Disco Korte Frankā ir ATVĒRTS ar Cenone vakariņām par 140 / 160 EUR un VIP galdiņiem par 300 / 450 EUR. Turpretī atsevišķā viesnīcas pakete Villa Fenaroli Palace Hotel kopš 13. decembra ir IZPĀRDOTA, un arī QC Terme San Pellegrino ir IZPĀRDOTS. Kā atvērtas alternatīvas pie Gardas ezera var rezervēt Terme di Sirmione Thermal SPA par 198 EUR vai JustMe Garda Lake par 130 / 70 / 20 EUR.",
     "faq3_q": "Kā pieteikt grupas galdiņu klubos Capogiro Curno un Hype Club Cortenuova?",
@@ -2193,25 +2193,25 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
   "lt": {
     "title": "Naujieji metai 2027 Bergame ir Brešoje: Vakarienės",
     "disp": "Bergamas ir Breša 2027",
-    "exc": "Naujieji metai 2027 ir šou vakarienės Bergame, Brešoje ir Frančakortoje: VITA Prive, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kortele (20%).",
-    "primaryAnc": "Naujieji metai 2027 klube VITA Prive Brescia",
+    "exc": "Naujieji metai 2027 ir šou vakarienės Bergame, Brešoje ir Frančakortoje: VITA Privé, Capogiro, Hype, Bobadilla, Bolgia, Number One. Kortele (20%).",
+    "primaryAnc": "Naujieji metai 2027 klube VITA Privé Brescia",
     "h2_s1": "A4 koridorius tarp Bergamo, Frančakortos ir Brešos: patvirtintos vakarienės ir klubai 2027 metams",
     "h3_s1_intro": "Kodėl rezervuotas staliukas šiltoje salėje pranoksta įšalusias aikštes po 22:30",
     "lead_pre": "Palei A4 greitkelį tarp Bergamo, Frančakortos vynuogynų kalvų ir Brešos veikia stipriausias Rytų Lombardijos dainuojančių vakarienių, iškilmingų gala meniu ir didžiųjų naktinių klubų tinklas, kurio priešakyje rikiuojasi",
-    "lead_post": "kur naujametinė programa siūlo prie stalo patiekiamą šventinę vakarienę už 160 EUR, gausų švedišką stalą už 120 EUR ir vakarėlio įėjimą už 22 EUR pagal kainoraštį, o visą žiemos sezoną penktadieniais bei šeštadieniais čia vyksta dinner show vakarai ir VIP staliukų aptarnavimas. Bergamo Aukštutiniame mieste Citta Alta ir Brešos Piazza della Loggia aikštėje gruodžio naktimis temperatūra nukrenta žemiau nulio, o restoranai po 22:30 be išankstinės rezervacijos kompanijų nebeįleidžia. Kiekvienas šio gido pasiūlymas užsakomas tik mokėjimo kortele svetainėje nightlifemilan.com arba per oficialią Concierge komandos nuorodą WhatsApp +39 351 912 7047 su Concierge paslauga ir operacijos mokesčiais (20%), palaikant Apple Pay, Google Pay, Klarna bei Scalapay.",
+    "lead_post": "kur naujametinė programa siūlo prie stalo patiekiamą šventinę vakarienę už 160 EUR, gausų švedišką stalą už 120 EUR ir vakarėlio įėjimą už 22 EUR pagal kainoraštį, o visą žiemos sezoną penktadieniais bei šeštadieniais čia vyksta dinner show vakarai ir VIP staliukų aptarnavimas. Bergamo Aukštutiniame mieste Città Alta ir Brešos Piazza della Loggia aikštėje gruodžio naktimis temperatūra nukrenta žemiau nulio, o restoranai po 22:30 be išankstinės rezervacijos kompanijų nebeįleidžia. Kiekvienas šio gido pasiūlymas užsakomas tik mokėjimo kortele svetainėje nightlifemilan.com arba per oficialią Concierge komandos nuorodą WhatsApp +39 351 912 7047 su Concierge paslauga ir operacijos mokesčiais (20%), palaikant Apple Pay, Google Pay, Klarna bei Scalapay.",
     "deep_p2": "Bergamo pusė apima visus formatus nuo dainuojamos vakarienės iki didelio masto techno arenos. Šalia Bergamo įsikūręs Capogiro Curno visą vakarą stato ant Cene Cantate ir Voice Bar už 45 arba 55 EUR bei VIP staliukų už 390 EUR pagal kainoraštį: ne Naujųjų metų naktį klubas apskritai nepardavinėja pigių pavienių įėjimo bilietų be staliuko, nes erdvė skirta išskirtinai šou vakarienėms ir rezervuotiems staliukams. Pietinėje lygumoje Hype Club Cortenuova laukia bičiulių grupių su vakarienės paketais už 30, 40 ir 50 EUR mažiausiai 5 svečiams, jungtiniu Combo Vakarienė plius VIP staliukas už 1.000 EUR ir aukščiausios klasės butelių meniu. Klasikinę eleganciją prie Dalminės A4 išvažiavimo palaiko Bobadilla Feeling Club su Gran Cenone už 140 ir 120 EUR, Zero Club Bergamo kaina yra 150 EUR, o Bolgia Ozio Soproje pirmauja elektroninėje scenoje su Arena už 100 EUR ir VIP staliukais už 600 EUR.",
     "deep_p3": "Frančakortos, Brešos ir Gardos ežero link skaičiai bei laisvos vietos yra taip pat tiksliai patikrinti. Istorinis kelių salių klubas Number One Disco Korte Frankoje Naujųjų metų 2027 sutikimui yra ATVIRAS su šventine vakariene už 140 ir 160 EUR bei VIP staliukais už 300 ir 450 EUR pagal kainoraštį, o Qi Clubbing Rovate pačioje Franciacorta DOCG vyninių širdyje siūlo vakarienes už 40 ir 45 EUR bei VIP staliukus už 300, 400 ir 1.000 EUR. Siekdami visiško skaidrumo atvirai pažymime, kad atskiras viešbučio paketas Villa Fenaroli Palace Hotel yra IŠPARDUOTAS nuo gruodžio 13 dienos, kaip ir QC Terme San Pellegrino yra IŠPARDUOTAS. Svečiams, ieškantiems garuojančių terminių baseinų arba šventės ežero pakrantėje vos už pusvalandžio kelio A4 magistrale į rytus nuo Brešos, prie Gardos ežero atviros dvi patikrintos vietos: Terme di Sirmione Thermal SPA už 198 EUR ir JustMe Garda Lake už 130, 70 bei 20 EUR.",
     "h3_s1_t1": "Patikrintas kainoraštis ir būsenos: Bergamas, Breša, Frančakorta ir Garda",
     "thT1Formula": "Paketas ir sąlygos",
     "t1Rows": [
       {
-        "venueLabel": "VITA Prive Brescia",
+        "venueLabel": "VITA Privé Brescia",
         "district": "Brešos miestas",
         "formulaNote": "Naujametinė patiekiama vakarienė, bufetas arba vakarėlio įėjimas + penktadienių ir šeštadienių dinner show ir VIP staliukai",
         "priceSummary": "160 / 120 / 22 EUR kainoraštis, kortelė (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "VITA Prive Brescia"
+        "anchorLabel": "VITA Privé Brescia"
       },
       {
         "venueLabel": "Capogiro Curno",
@@ -2295,11 +2295,11 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
     "t2Rows": [
       {
         "col1": "Poros ir dinner show mėgėjai Brešoje",
-        "col2": "Rinkitės VITA Prive Brescia patiekiamai vakarienei ar bufetui ir pasilikite savo staliuką klubo nakčiai",
+        "col2": "Rinkitės VITA Privé Brescia patiekiamai vakarienei ar bufetui ir pasilikite savo staliuką klubo nakčiai",
         "col3": "160 / 120 / 22 EUR + kortelė (20%)",
         "targetKind": "primary",
         "targetSlug": "capodanno-vita-prive-brescia",
-        "anchorLabel": "Užsakyti VITA Prive"
+        "anchorLabel": "Užsakyti VITA Privé"
       },
       {
         "col1": "Dainuojančios vakarienės ieškotojai prie Bergamo",
@@ -2354,14 +2354,14 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Bobadilla Feeling Club Dalmine: Gran Cenone už 140 / 120 EUR prie pat Dalminės A4 išvažiavimo poroms ir brandžioms kompanijoms.",
       "Zero Club Bergamo: oficiali 150 EUR kainoraščio kaina su tiesioginiu atsiskaitymu kortele internetu ir vardiniu skaitmeniniu patvirtinimu."
     ],
-    "h2_s3": "A4 elektroninė arena ir Brešos miesto elegancija: Bolgia bei VITA Prive",
+    "h2_s3": "A4 elektroninė arena ir Brešos miesto elegancija: Bolgia bei VITA Privé",
     "h3_s3_1": "Bolgia Osio Sopra: elektroninė arena už 100 EUR ir VIP staliukai už 600 EUR",
     "s3_p1": "Svečiams, kuriems svarbiausia tarptautinio lygio techno, house ir festivalinio galingumo garso bei apšvietimo sistemos, Bolgia Ozio Soproje yra visos Šiaurės Italijos klubinės kultūros etalonas. Įsikūręs tiesiai prie A4 greitkelio Kapriatės - Dalminės atkarpos, mažiau nei už pusvalandžio kelio nuo Rytų Milano ir Moncos, klubas pasižymi pramonine architektūra su keliomis salėmis ir didelėmis scenomis. Naujųjų metų 2027 nakčiai Elektroninės Arenos paketas kainuoja 100 EUR pagal kainoraštį, o VIP staliukai už 600 EUR suteikia pirmenybinį įėjimą, pakeltą privačią erdvę su vaizdu į didžėjaus pultą ir butelių aptarnavimą visai grupei.",
-    "h3_s3_2": "VITA Prive Brescia: Naujieji metai už 160 / 120 / 22 EUR ir savaitgalio dinner show",
-    "s3_p2": "Pačiame Brešos mieste VITA Prive po vienu stogu sujungia išpuoselėtą vakaro virtuvę, gyvą pasirodymą vakarienės metu ir šiuolaikišką VIP naktinį klubą. Naujųjų metų išvakarėms galite rinktis iš trijų aiškių kainoraščio pakopų: prie staliuko patiekiamą šventinį Cenone už 160 EUR, gausų Bufetą už 120 EUR arba vėlesnį Party įėjimą už 22 EUR svečiams, atvykstantiems prieš pat vidurnakčio tostą. Be gruodžio 31-osios, VITA Prive veda Brešos naktinį gyvenimą kiekvieną penktadienį ir šeštadienį su populiariais dinner show vakarais ir iš anksto rezervuojamais VIP staliukais, todėl po deserto nereikia niekur važiuoti automobiliu.",
-    "h3_s3_3": "Kuo skiriasi Bolgia ir VITA Prive",
+    "h3_s3_2": "VITA Privé Brescia: Naujieji metai už 160 / 120 / 22 EUR ir savaitgalio dinner show",
+    "s3_p2": "Pačiame Brešos mieste VITA Privé po vienu stogu sujungia išpuoselėtą vakaro virtuvę, gyvą pasirodymą vakarienės metu ir šiuolaikišką VIP naktinį klubą. Naujųjų metų išvakarėms galite rinktis iš trijų aiškių kainoraščio pakopų: prie staliuko patiekiamą šventinį Cenone už 160 EUR, gausų Bufetą už 120 EUR arba vėlesnį Party įėjimą už 22 EUR svečiams, atvykstantiems prieš pat vidurnakčio tostą. Be gruodžio 31-osios, VITA Privé veda Brešos naktinį gyvenimą kiekvieną penktadienį ir šeštadienį su populiariais dinner show vakarais ir iš anksto rezervuojamais VIP staliukais, todėl po deserto nereikia niekur važiuoti automobiliu.",
+    "h3_s3_3": "Kuo skiriasi Bolgia ir VITA Privé",
     "s3_bullets": [
-      "VITA Prive Brescia siūlo tris naujametinius lygius (160 EUR vakarienė, 120 EUR bufetas, 22 EUR vakarėlis) ir nuolatinius penktadienio bei šeštadienio dinner show.",
+      "VITA Privé Brescia siūlo tris naujametinius lygius (160 EUR vakarienė, 120 EUR bufetas, 22 EUR vakarėlis) ir nuolatinius penktadienio bei šeštadienio dinner show.",
       "Bolgia Osio Sopra skirtas elektroninei muzikai ir techno su Arenos įėjimu už 100 EUR ir VIP staliukais už 600 EUR pagal kainoraštį.",
       "A4 greitkelis sujungia Ozio Soprą ir Brešą maždaug per 35 minutes, tačiau visada iš anksto paskirkite blaivų vairuotoją arba užsisakykite privatų mikroautobusą.",
       "Abu klubai užsakomi mokėjimo kortele svetainėje nightlifemilan.com arba per oficialią mūsų WhatsApp nuorodą +39 351 912 7047 (20%)."
@@ -2378,12 +2378,12 @@ export const GSC_GUIDE_G192_BERGAMOBRESCIA_LEX_B: Record<OpusLocaleB, OpusWaveGu
       "Tiksli užimtumo informacija: Villa Fenaroli Palace Hotel (nuo gruodžio 13 d.) ir QC Terme San Pellegrino yra IŠPARDUOTI.",
       "Atviros alternatyvos prie Gardos ežero: Terme di Sirmione Thermal SPA už 198 EUR ir JustMe Garda Lake už 130 / 70 / 20 EUR."
     ],
-    "s5_p1": "Aprangos kodas Bergamo ir Brešos klubuose atitinka vakaro pobūdį: VITA Prive Brescia, Bobadilla Dalmine, Capogiro Curno ir Qi Clubbing Rovato erdvėse geriausiai tinka gerai pasiūtas švarkas, marškiniai, vakarinė suknelė ir uždari elegantiški batai bei šiltas paltas keliui iš aikštelės. Bolgia Osio Sopra techno salėse ir Number One Corte Franca didžiosiose aikštelėse tinka tvarkinga klubinė apranga, tačiau sportiniai kostiumai prie durų atmetami. Turėkite galiojantį fizinį asmens dokumentą ir atvykite į vakarienę iki 20:30 arba prie naktinių VIP staliukų iki 23:15.",
+    "s5_p1": "Aprangos kodas Bergamo ir Brešos klubuose atitinka vakaro pobūdį: VITA Privé Brescia, Bobadilla Dalmine, Capogiro Curno ir Qi Clubbing Rovato erdvėse geriausiai tinka gerai pasiūtas švarkas, marškiniai, vakarinė suknelė ir uždari elegantiški batai bei šiltas paltas keliui iš aikštelės. Bolgia Osio Sopra techno salėse ir Number One Corte Franca didžiosiose aikštelėse tinka tvarkinga klubinė apranga, tačiau sportiniai kostiumai prie durų atmetami. Turėkite galiojantį fizinį asmens dokumentą ir atvykite į vakarienę iki 20:30 arba prie naktinių VIP staliukų iki 23:15.",
     "s5_p2": "Grupinė rezervacija vyksta sklandžiausiai, kai vienas organizatorius surenka visų dalyvių vardus ir galimas mitybos pastabas bei atlieka vieną bendrą apmokėjimą kortele už visą stalą. Įvertinkite kiekvieno klubo taisykles: Hype Club Cortenuova 30, 40 ir 50 EUR vakarienėms reikia mažiausiai 5 svečių, o Capogiro Curno visus metus skiria dėmesį dainuojančioms vakarienėms (45 / 55 EUR) ir VIP staliukams (390 EUR) be pigių pavienių bilietų pardavimo. Jei koks nors paketas, pavyzdžiui, Villa Fenaroli ar San Pellegrino, jau išparduotas, mūsų komanda iškart pasiūlo tikrai laisvą variantą.",
     "s6_p1": "Visi Bergamo, Brešos, Frančakortos ir Gardos ežero užsakymai apmokami išimtinai mokėjimo kortele tiesiogiai svetainėje nightlifemilan.com arba per oficialią apmokėjimo kortele nuorodą, kurią mūsų Concierge atsiunčia WhatsApp +39 351 912 7047. Prieš patvirtindami aiškiai matote galutinę sumą, į kurią įskaičiuota Concierge paslauga ir operacijos mokesčiai (20%). Priimamos debeto ir kredito kortelės, Apple Pay, Google Pay bei atsiskaitymas dalimis per Klarna ir Scalapay, todėl patogu pasidalyti 390, 600 ar 1.000 EUR VIP staliukus. Iškart po apmokėjimo gaunate vardinį skaitmeninį patvirtinimą.",
-    "s6_p2": "Naktinės kelionės A4 Milanas - Venecija greitkeliu reikalauja išankstinio susitarimo, ypač dėl tiršto gruodžio rūko Po slėnyje. Svarbiausi išvažiavimai yra Capriate ir Dalmine į Bolgia, Bobadilla ir Kurną, Bergamo į Zero Club ir Orio al Serio oro uostą, Romano di Lombardia A35 BreBeMi kelyje arba Calcio į Hype Club Cortenuova, Rovato į Qi Clubbing ir Korte Franką, Brescia Ovest į VITA Prive bei Desenzano ir Sirmione prie Gardos ežero. Kadangi regioniniai traukiniai po vidurnakčio kursuoja retai, iš anksto paskirkite blaivų vairuotoją arba užsisakykite privatų mikroautobusą su vairuotoju.",
+    "s6_p2": "Naktinės kelionės A4 Milanas - Venecija greitkeliu reikalauja išankstinio susitarimo, ypač dėl tiršto gruodžio rūko Po slėnyje. Svarbiausi išvažiavimai yra Capriate ir Dalmine į Bolgia, Bobadilla ir Kurną, Bergamo į Zero Club ir Orio al Serio oro uostą, Romano di Lombardia A35 BreBeMi kelyje arba Calcio į Hype Club Cortenuova, Rovato į Qi Clubbing ir Korte Franką, Brescia Ovest į VITA Privé bei Desenzano ir Sirmione prie Gardos ežero. Kadangi regioniniai traukiniai po vidurnakčio kursuoja retai, iš anksto paskirkite blaivų vairuotoją arba užsisakykite privatų mikroautobusą su vairuotoju.",
     "faq1_q": "Kokios yra patvirtintos Naujųjų metų 2027 kainoraščio kainos Bergame ir Brešoje?",
-    "faq1_a": "Oficialios kainoraščio kainos: VITA Prive Brescia 160 EUR vakarienė, 120 EUR bufetas, 22 EUR vakarėlis; Capogiro Curno 45 / 55 EUR dainuojanti vakarienė ir 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 svečiai) ir Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR ir VIP 600 EUR; Number One 140 / 160 EUR ir VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR ir VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, kortele (20%).",
+    "faq1_a": "Oficialios kainoraščio kainos: VITA Privé Brescia 160 EUR vakarienė, 120 EUR bufetas, 22 EUR vakarėlis; Capogiro Curno 45 / 55 EUR dainuojanti vakarienė ir 390 EUR VIP; Hype Club Cortenuova 30 / 40 / 50 EUR (min. 5 svečiai) ir Combo 1.000 EUR; Bobadilla Dalmine 140 / 120 EUR; Bolgia 100 EUR ir VIP 600 EUR; Number One 140 / 160 EUR ir VIP 300 / 450 EUR; Qi Clubbing 40 / 45 EUR ir VIP 300 / 400 / 1.000 EUR; Zero Club 150 EUR, kortele (20%).",
     "faq2_q": "Ar Number One Disco, Villa Fenaroli ir QC Terme San Pellegrino dar turi laisvų vietų?",
     "faq2_a": "Number One Disco Korte Frankoje yra ATVIRAS su Cenone vakariene už 140 / 160 EUR ir VIP staliukais už 300 / 450 EUR. Priešingai, atskiras viešbučio paketas Villa Fenaroli Palace Hotel nuo gruodžio 13 dienos yra IŠPARDUOTAS, taip pat IŠPARDUOTAS ir QC Terme San Pellegrino. Kaip atviras alternatyvas prie Gardos ežero galite užsakyti Terme di Sirmione Thermal SPA už 198 EUR arba JustMe Garda Lake už 130 / 70 / 20 EUR.",
     "faq3_q": "Kaip užsakyti grupės staliuką klubuose Capogiro Curno ir Hype Club Cortenuova?",
