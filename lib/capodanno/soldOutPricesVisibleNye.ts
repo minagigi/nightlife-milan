@@ -15,6 +15,9 @@
  * Alberghi sold out dal 13 dicembre 2026. Luigi: «voglio che metti sold out tutti gli alberghi su nightlife milan».
  * Sheraton San Siro, Barchetta Excelsior, Albergo Terminus, la pagina che raccoglie gli hotel di Como e le due
  * schede di Villa Fenaroli Palace Hotel (Gallia e Palace Hotel Como lo erano già).
+ *
+ * Radio Rooftop (10° piano ME Milan Il Duca) sold out dal 16 dicembre 2026. Luigi: «metti sold out il capodanno
+ * a radio rooftop e come non disponibile, sia su sito che su bot che su concierge». Alternativa: Voya Rooftop.
  */
 export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
@@ -27,6 +30,7 @@ export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-como-made-club-villa-erba-palace-hotel',
   'capodanno-in-villa-borromeo-fenaroli-reale',
   'capodanno-franciacorta-number-one-villa-fenaroli',
+  'capodanno-radio-rooftop-milano',
 ]);
 
 /** Locali del catalogo Single Pass che non si vendono più online (stesso sold out qui sopra). */
@@ -36,6 +40,7 @@ export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
   'barchetta-como',
   'terminus-como',
   'villa-fenaroli',
+  'radio-rooftop',
 ]);
 
 /** L'alternativa proposta sulla pagina: è quella che il concierge porta a chiusura. */
