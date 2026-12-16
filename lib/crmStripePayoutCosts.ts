@@ -74,21 +74,32 @@ export function summarizeStripePayoutCosts(
     if (s?.balanceTransactionId) netByBtx.set(s.balanceTransactionId, s.netMinor);
   }
   const fx = eurPerMinorByCurrency(orders);
+  // Bonifici istantanei su carta: Stripe non li collega ai movimenti, si leggono dagli ordini che li indicano.
+  const netByPayout = new Map<string, number>();
+  for (const o of orders) {
+    const pid = o.stripe?.payout?.payoutId;
+    const s = o.stripe?.settlement;
+    if (pid && s) netByPayout.set(pid, (netByPayout.get(pid) ?? 0) + s.netMinor);
+  }
   const rows: PayoutCostRow[] = [];
   let payoutsWithoutDetail = 0;
   for (const p of snapshot.payouts) {
     if (p.status !== 'paid' && p.status !== 'in_transit') continue;
-    if (!Array.isArray(p.otherTransactions) || typeof p.chargesNetMinor !== 'number') {
+    const hasDetail = Array.isArray(p.otherTransactions) && typeof p.chargesNetMinor === 'number';
+    if (!hasDetail && !netByPayout.has(p.payoutId)) {
       payoutsWithoutDetail += 1;
       continue;
     }
-    const ordersNetMinor = p.balanceTransactionIds.reduce((sum, id) => sum + (netByBtx.get(id) ?? 0), 0);
-    const refundsNetMinor = p.otherTransactions.filter((t) => REFUND_TYPES.has(t.type)).reduce((s, t) => s + t.netMinor, 0);
+    const others = p.otherTransactions ?? [];
+    const ordersNetMinor = hasDetail
+      ? p.balanceTransactionIds.reduce((sum, id) => sum + (netByBtx.get(id) ?? 0), 0)
+      : (netByPayout.get(p.payoutId) ?? 0);
+    const refundsNetMinor = others.filter((t) => REFUND_TYPES.has(t.type)).reduce((s, t) => s + t.netMinor, 0);
     const costMinor = ordersNetMinor + refundsNetMinor - p.payoutAmountMinor;
     if (costMinor === 0) continue;
     const items: PayoutCostItem[] = [];
     if (p.payoutFeeMinor) items.push({ label: 'Costo del bonifico istantaneo', minor: p.payoutFeeMinor });
-    for (const t of p.otherTransactions) {
+    for (const t of others) {
       if (REFUND_TYPES.has(t.type) || t.netMinor === 0) continue;
       items.push({ label: t.description ? `${typeLabel(t.type)} · ${t.description}` : typeLabel(t.type), minor: -t.netMinor });
     }
@@ -96,7 +107,11 @@ export function summarizeStripePayoutCosts(
     if (costMinor - explained !== 0) {
       const diff = costMinor - explained;
       items.push({
-        label: diff > 0 ? 'Trattenuto da Stripe senza voce dedicata (cambio valuta, arrotondamenti)' : 'Arrivato in più: incassi Stripe senza ordine nel CRM',
+        label: !hasDetail
+          ? 'Costo del bonifico istantaneo su carta (trattenuto da Stripe)'
+          : diff > 0
+            ? 'Trattenuto da Stripe senza voce dedicata (cambio valuta, arrotondamenti)'
+            : 'Arrivato in più: incassi Stripe senza ordine nel CRM',
         minor: diff,
       });
     }

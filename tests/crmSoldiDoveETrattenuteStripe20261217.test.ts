@@ -122,3 +122,13 @@ test('Xceed: basta il nome del cliente, come sul pannello Xceed PRO', async () =
   assert.equal(validateExternalSale({ ...base, channel: 'xceed', whatsapp: '', email: '', baseCents: 3000 }), null);
   assert.ok(validateExternalSale({ ...base, channel: 'bonifico', whatsapp: '', email: '' }));
 });
+
+test('bonifico istantaneo senza movimenti: costo letto dagli ordini che lo indicano', () => {
+  const o = stripeOrder('I1', 'txn_i', 55708, 'usd', 50000);
+  const withPayout = { ...o, stripe: { ...o.stripe, payout: { payoutId: 'po_inst', status: 'paid', payoutAmountMinor: 54768, currency: 'usd', arrivalDate: '2026-12-02', syncedAt: NOW.toISOString() } } } as SinglePassOrder;
+  const s = summarizeStripePayoutCosts([withPayout], snapshot([
+    { ...po('po_inst', 54768, []), currency: 'usd', otherTransactions: undefined, chargesNetMinor: undefined },
+  ]));
+  assert.equal(s.payoutsWithoutDetail, 0);
+  assert.equal(s.byCurrency[0].costMinor, 940);
+});

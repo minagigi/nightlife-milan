@@ -463,7 +463,8 @@ export async function syncStripeSettlementsAndPayouts(opts: {
         ...basePo,
         balanceTransactionIds: Array.from(new Set(btxIds)),
         chargeIds: Array.from(new Set(chIds)),
-        ...(complete ? { chargesNetMinor, otherTransactions, payoutFeeMinor } : {}),
+        payoutFeeMinor,
+        ...(complete ? { chargesNetMinor, otherTransactions } : {}),
       };
     });
 
