@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { MessageCircle, Mic, X } from 'lucide-react';
+import { MessageCircle, Phone, X } from 'lucide-react';
 import { SITE_CONTACT } from '@/config/contact';
 import { getVoiceCallButtonCopy } from '@/lib/voice/callButtonCopy35';
 import { ALL_EVENT_DIR_TOKENS, resolveLocalizedDirToCanonical } from '@/lib/i18n/dirTokens35';
@@ -400,7 +400,7 @@ export default function WhatsAppFloating({
               data-voice-call-cta="bubble"
               className="mx-3.5 mb-3 hidden min-h-[40px] items-center justify-center gap-2 border-2 border-[#050505] bg-[#F6F1E7] px-3 py-1.5 font-sans text-[13px] font-extrabold text-[#050505] transition-colors hover:bg-[#050505] hover:text-[#F6F1E7] md:flex"
             >
-              <Mic className="h-4 w-4 shrink-0" aria-hidden="true" />
+              <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
               {voiceCopy.label}
             </a>
           )}
@@ -415,7 +415,7 @@ export default function WhatsAppFloating({
             data-voice-call-cta="desktop-pill"
             className="hidden min-h-[56px] items-center gap-3 border-2 border-[#050505] bg-[#F6F1E7] px-4 py-2 text-start text-[#050505] shadow-[4px_4px_0_#050505] transition-colors hover:bg-white md:inline-flex"
           >
-            <Mic className="h-5 w-5 shrink-0" aria-hidden="true" />
+            <Phone className="h-5 w-5 shrink-0" aria-hidden="true" />
             <span className="flex flex-col leading-tight">
               <span className="text-[13px] font-extrabold uppercase tracking-wider">{voiceCopy.label}</span>
               <span className="text-xs font-medium text-[#3A3631]">{voiceCopy.sub}</span>

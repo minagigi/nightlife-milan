@@ -1,16 +1,12 @@
+import { Phone } from 'lucide-react';
 import { SITE_CONTACT } from '@/config/contact';
 import { getVoiceCallButtonCopy } from '@/lib/voice/callButtonCopy35';
 import { voiceCallHref } from '@/lib/voice/callLink';
 
 type CtaProps = { locale: string; topic: string; backPath: string; className?: string };
 
-function MicIcon() {
-  return (
-    <svg aria-hidden="true" viewBox="0 0 24 24" className="h-5 w-5 shrink-0" fill="none" stroke="currentColor" strokeWidth="2">
-      <rect x="9" y="3" width="6" height="11" rx="3" />
-      <path d="M5 11a7 7 0 0 0 14 0M12 18v3" strokeLinecap="round" />
-    </svg>
-  );
+function PhoneIcon() {
+  return <Phone aria-hidden="true" className="h-5 w-5 shrink-0" />;
 }
 
 /** Pulsante «Parla ora con il concierge»: solo pacchetti Capodanno e serate di montagna (16 dic). */
@@ -22,7 +18,7 @@ export function VoiceCallButton({ locale, topic, backPath, className = '' }: Cta
       data-voice-call-cta
       className={`inline-flex min-h-[56px] w-full items-center justify-center gap-3 bg-[#F6F1E7] px-5 py-2.5 text-left text-[#050505] transition hover:bg-white md:w-auto ${className}`}
     >
-      <MicIcon />
+      <PhoneIcon />
       <span className="flex flex-col leading-tight">
         <span className="text-sm font-extrabold uppercase tracking-wider">{t.label}</span>
         <span className="text-xs font-medium text-[#3A3631]">{t.sub}</span>
@@ -46,7 +42,7 @@ export function VoiceCallMobileBar({ locale, topic, backPath, whatsappHref }: Ct
           data-voice-call-cta="bar"
           className="flex min-h-[52px] flex-1 items-center justify-center gap-2 bg-[#F6F1E7] px-3 text-[#050505]"
         >
-          <MicIcon />
+          <PhoneIcon />
           <span className="flex flex-col leading-tight">
             <span className="text-[13px] font-extrabold">{t.label}</span>
             <span className="text-[11px] text-[#3A3631]">{t.sub}</span>

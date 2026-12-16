@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Mic, MicOff, PhoneOff } from 'lucide-react';
+import { Mic, MicOff, Phone, PhoneOff } from 'lucide-react';
 import type { VoiceConversation } from '@elevenlabs/client';
 import { SITE_CONTACT } from '@/config/contact';
 import type { VoiceCard, VoiceLang } from '@/lib/voice/config';
@@ -627,7 +627,7 @@ export default function VoiceCall({
           data-voice-open
           className={`mt-2 inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-[#F6F1E7] px-8 text-base font-semibold text-[#050505] transition-colors hover:bg-[#FFFFFF] ${RING_FOCUS}`}
         >
-          <Mic aria-hidden="true" className="size-5" />
+          <Phone aria-hidden="true" className="size-5" />
           {t.open}
         </button>
       </form>
