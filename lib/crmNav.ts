@@ -1,16 +1,18 @@
 // Barra di navigazione del CRM e indirizzi della lista ordini. Solo funzioni pure: nessuna lettura.
 import { isDiaryHome } from '@/lib/crmDiary';
 
-export type CrmNavKey = 'diario' | 'clienti' | 'ordini' | 'recupero' | 'percorso' | 'analisi';
+export type CrmNavKey = 'diario' | 'clienti' | 'ordini' | 'commissioni' | 'recupero' | 'percorso' | 'analisi';
 
 export type CrmNavItem = { key: CrmNavKey; label: string; href: string };
 
-/** Voci della barra, sempre tutte e sei (la sezione Clienti è `crmPath/clienti`). */
+/** Voci della barra, sempre tutte e sette (la sezione Clienti è `crmPath/clienti`). */
 export function crmNavItems(crmPath: string): CrmNavItem[] {
   return [
     { key: 'diario', label: 'Diario', href: crmPath },
     { key: 'clienti', label: 'Clienti', href: `${crmPath}/clienti` },
     { key: 'ordini', label: 'Ordini', href: `${crmPath}?vista=ecommerce` },
+    // 16 dic 2026: commissioni PR riservate e profitto totale, in cima alla scheda Guadagni.
+    { key: 'commissioni', label: 'Commissioni e profitto', href: `${crmPath}?vista=fees#commissioni-pr` },
     { key: 'recupero', label: 'Recupero carrelli', href: `${crmPath}?vista=abandoned` },
     { key: 'percorso', label: 'Percorso lead', href: `${crmPath}?coda=pipeline` },
     { key: 'analisi', label: 'Analisi', href: `${crmPath}/single-pass` },
@@ -26,6 +28,7 @@ export function crmNavKeyForHome(q: Query): CrmNavKey {
   if (coda === 'pipeline') return 'percorso';
   const vista = typeof q.vista === 'string' ? q.vista : '';
   if (vista === 'abandoned' || vista === 'unrecoverable') return 'recupero';
+  if (vista === 'fees') return 'commissioni';
   return 'ordini';
 }
 

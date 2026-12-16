@@ -1405,21 +1405,6 @@ export default async function CrmPage({
             )}
 
             {vista === 'fees' && (
-              <CrmFeeEarningsHeaderPanel
-                summary={feeSummary}
-                crmPath={crmPath}
-                locale={locale}
-                activeSub={sub}
-                channelFilter={channelFilter}
-                venueFilter={ecomVenueFilter}
-                query={query}
-                ord={ord}
-                exportHref={ecomExportHref}
-                currentListHref={currentListHref}
-              />
-            )}
-
-            {vista === 'fees' && (
               <CrmPrCommissionsPanel
                 summary={prSummary}
                 feeSummary={feeSummary}
@@ -1431,6 +1416,21 @@ export default async function CrmPage({
                     return [r.orderId, customerHref(customerIdByOrder.get(r.orderId) || (o ? customerIdForOrder(o) : ''), 'ordini')];
                   }),
                 )}
+              />
+            )}
+
+            {vista === 'fees' && (
+              <CrmFeeEarningsHeaderPanel
+                summary={feeSummary}
+                crmPath={crmPath}
+                locale={locale}
+                activeSub={sub}
+                channelFilter={channelFilter}
+                venueFilter={ecomVenueFilter}
+                query={query}
+                ord={ord}
+                exportHref={ecomExportHref}
+                currentListHref={currentListHref}
               />
             )}
 

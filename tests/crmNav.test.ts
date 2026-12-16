@@ -74,6 +74,7 @@ test('voci della barra per /crm e /it/crm, Clienti sempre presente', () => {
       ['diario', 'Diario', '/it/crm'],
       ['clienti', 'Clienti', '/it/crm/clienti'],
       ['ordini', 'Ordini', '/it/crm?vista=ecommerce'],
+      ['commissioni', 'Commissioni e profitto', '/it/crm?vista=fees#commissioni-pr'],
       ['recupero', 'Recupero carrelli', '/it/crm?vista=abandoned'],
       ['percorso', 'Percorso lead', '/it/crm?coda=pipeline'],
       ['analisi', 'Analisi', '/it/crm/single-pass'],
@@ -92,6 +93,7 @@ test('crmNavKeyForHome', () => {
   assert.equal(crmNavKeyForHome({ vista: 'abandoned' }), 'recupero');
   assert.equal(crmNavKeyForHome({ vista: 'unrecoverable', sub: 'unrec_cart' }), 'recupero');
   assert.equal(crmNavKeyForHome({ vista: 'ecommerce' }), 'ordini');
+  assert.equal(crmNavKeyForHome({ vista: 'fees' }), 'commissioni');
   assert.equal(crmNavKeyForHome({ coda: 'da_acquistare' }), 'ordini');
   assert.equal(crmNavKeyForHome({ q: 'rossi' }), 'ordini');
 });
