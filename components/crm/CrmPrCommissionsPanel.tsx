@@ -17,6 +17,7 @@ import {
 } from '@/lib/crmPrCommissions';
 import type { FeeEarningsSummary } from '@/lib/crmFeeEarnings';
 import type { MoneyFlowLine, MoneyFlowsSummary } from '@/lib/crmMoneyFlows';
+import type { EarningsBreakdown, EarningsPart } from '@/lib/crmEarningsBreakdown';
 import { SINGLE_PASS_VENUES, formatEurFromCents } from '@/lib/single-pass/catalog';
 
 const eur = (c: number) => formatEurFromCents(c, 'it');
@@ -199,6 +200,76 @@ function FlowLines({ lines }: { lines: MoneyFlowLine[] }) {
   );
 }
 
+function PartCell({ p }: { p: EarningsPart }) {
+  if (!p.earnedCents) return <td className="py-2 pr-3 font-mono text-white/35">—</td>;
+  return (
+    <td className="py-2 pr-3 font-mono">
+      <span className="text-white">{eur(p.earnedCents)}</span>
+      <span className="block text-[10px] text-emerald-300">incassato {eur(p.collectedCents)}</span>
+      {p.toCollectCents !== 0 && <span className="block text-[10px] text-amber-200">da incassare {eur(p.toCollectCents)}</span>}
+    </td>
+  );
+}
+
+function EarningsBox({ data }: { data: EarningsBreakdown }) {
+  const t = data.totals;
+  return (
+    <div id="guadagni" data-earnings-breakdown="true" className="scroll-mt-24 border border-emerald-300/50 bg-emerald-300/[0.04] p-4 space-y-3">
+      <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-200">Quanto abbiamo guadagnato · da dove · già incassato</p>
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {(
+          [
+            ['Fee concierge (Stripe)', t.conciergeFee],
+            ['Commissioni PR sul prepagato', t.prPrepaid],
+            ['Commissioni PR sugli extra in serata', t.prExtra],
+            ['Totale', t.total],
+          ] as const
+        ).map(([label, p]) => (
+          <div key={label} className="border border-white/15 bg-black/30 p-3.5">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">{label}</p>
+            <p className="mt-1 text-lg font-semibold text-white">{eur(p.earnedCents)}</p>
+            <p className="text-[11px] text-emerald-300">incassato {eur(p.collectedCents)}</p>
+            <p className="text-[11px] text-amber-200">da incassare {eur(p.toCollectCents)}</p>
+          </div>
+        ))}
+      </div>
+      <div className="overflow-x-auto">
+        <table className="w-full min-w-[900px] text-left text-xs">
+          <caption className="sr-only">Guadagni per locale e referente</caption>
+          <thead className="border-b border-white/15 text-[11px] uppercase tracking-wider text-white/60">
+            <tr>
+              <th className="py-2 pr-3 font-semibold">Locale</th>
+              <th className="py-2 pr-3 font-semibold">Referente</th>
+              <th className="py-2 pr-3 font-semibold">Ordini</th>
+              <th className="py-2 pr-3 font-semibold">Fee concierge</th>
+              <th className="py-2 pr-3 font-semibold">PR prepagato</th>
+              <th className="py-2 pr-3 font-semibold">PR extra serata</th>
+              <th className="py-2 pr-3 font-semibold">Totale</th>
+            </tr>
+          </thead>
+          <tbody>
+            {data.rows.map((r) => (
+              <tr key={r.key} className="border-b border-white/10 align-top">
+                <td className="py-2 pr-3 font-semibold text-white">{r.venueName}</td>
+                <td className="py-2 pr-3 text-white/80">{r.partnerLabel}</td>
+                <td className="py-2 pr-3 font-mono text-white/80">{r.ordersCount}</td>
+                <PartCell p={r.conciergeFee} />
+                <PartCell p={r.prPrepaid} />
+                <PartCell p={r.prExtra} />
+                <PartCell p={r.total} />
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="text-[11px] text-white/70">
+        Trattenute Stripe sui bonifici (non legate a un locale): −{eur(data.stripePayoutCostsCents)} · Guadagno netto totale:{' '}
+        <strong className="text-white">{eur(data.netTotalEarnedCents)}</strong>
+      </p>
+    </div>
+  );
+}
+
 function MoneyFlowsBox({ flows }: { flows: MoneyFlowsSummary }) {
   const me = flows.paidToMe;
   return (
@@ -266,6 +337,7 @@ export default function CrmPrCommissionsPanel({
   summary,
   feeSummary,
   moneyFlows,
+  earnings,
   locale,
   back,
   customerHrefByOrderId,
@@ -273,6 +345,7 @@ export default function CrmPrCommissionsPanel({
   summary: PrCommissionSummary;
   feeSummary: Pick<FeeEarningsSummary, 'totalGrossAgencyFeeEurCents' | 'totalStripeFeeEurCents' | 'stripePayoutCostsEurCents'>;
   moneyFlows: MoneyFlowsSummary;
+  earnings: EarningsBreakdown;
   locale: string;
   back: string;
   customerHrefByOrderId: Record<string, string>;
@@ -313,6 +386,8 @@ export default function CrmPrCommissionsPanel({
           incassare dai locali: <strong className="text-amber-200">{eur(profit.prToCollectCents)}</strong>
         </p>
       </div>
+
+      <EarningsBox data={earnings} />
 
       <MoneyFlowsBox flows={moneyFlows} />
 

@@ -101,3 +101,18 @@ test('soldi separati: a me, al locale prima, al locale in serata', () => {
   assert.equal(flows.paidToVenueDuring.totalCents, 100000);
   assert.equal(flows.totalSpentAtVenuesCents, 327000);
 });
+
+test('guadagni per locale e referente: prepagato ed extra separati, incassato e da incassare', async () => {
+  const { summarizeEarningsBreakdown } = await import('../lib/crmEarningsBreakdown');
+  const o = buildExternalSaleOrder({ ...base, channel: 'locale', fullName: 'Extra Prova', baseCents: 100000 }, NOW);
+  const state = emptyPrCommissionState();
+  state.orders[o.id] = { actualSpendCents: 150000, receivedCents: 20000 } as never;
+  const pr = summarizePrCommissions([o], state);
+  const e = summarizeEarningsBreakdown({ rows: [] }, pr);
+  assert.equal(e.rows.length, 1);
+  assert.equal(e.rows[0].prPrepaid.earnedCents, 20000);
+  assert.equal(e.rows[0].prPrepaid.collectedCents, 20000);
+  assert.equal(e.rows[0].prExtra.earnedCents, 10000);
+  assert.equal(e.rows[0].prExtra.toCollectCents, 10000);
+  assert.equal(e.totals.total.earnedCents, 30000);
+});
