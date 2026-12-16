@@ -99,7 +99,11 @@ test('referenti predefiniti dei locali', () => {
   assert.equal(defaultPartnerForVenue('zangola-club', 'Zangola Club (Super G)'), 'conti');
   assert.equal(defaultPartnerForVenue('repvblic', 'Repvblic Milano'), 'axel');
   assert.equal(defaultPartnerForVenue('justme', 'Just Me Milano'), 'axel');
-  assert.equal(defaultPartnerForVenue('carlsberg-ol', 'Carlsberg Øl Milano'), null);
+  assert.equal(defaultPartnerForVenue('carlsberg-ol', 'Carlsberg Øl Milano'), 'axel');
+  assert.equal(defaultPartnerForVenue('il-marchese', 'Il Marchese'), 'axel');
+  assert.equal(defaultPartnerForVenue('bobino', 'Bobino Milano'), 'axel');
+  assert.equal(defaultPartnerForVenue('the-dome', 'The Dome Milano'), null);
+  assert.equal(defaultPartnerForVenue('radio-rooftop', 'Radio Rooftop Milano'), null);
   assert.equal(defaultPartnerForVenue('terrazza-gallia', 'Terrazza Gallia'), null);
 });
 
@@ -122,13 +126,13 @@ test('percentuali: Axel 20, Conti 20, Sammy 20, Voya 10', () => {
 });
 
 test('locale senza accordo: nessuna commissione, finché non si sceglie il referente del locale', () => {
-  const order = venueOrder('X1', 'CARLSBERG ØL MILANO', 375);
+  const order = venueOrder('X1', 'THE DOME MILANO', 375);
   const s = emptyPrCommissionState();
   const before = summarizePrCommissions([order], s);
   assert.equal(before.rows.length, 0);
   assert.equal(before.unassignedRows.length, 1);
   assert.equal(before.totalCommissionCents, 0);
-  s.venuePartners['carlsberg-ol'] = 'axel';
+  s.venuePartners['the-dome'] = 'axel';
   const after = summarizePrCommissions([order], s);
   assert.equal(after.rows.length, 1);
   assert.equal(after.rows[0].partnerSource, 'locale');

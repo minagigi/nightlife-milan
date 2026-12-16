@@ -14,7 +14,7 @@ export type PrPartnerSpec = { id: PrPartnerId; label: string; ratePct: number; h
 
 /** Percentuali decise da Luigi il 16 dic 2026. */
 export const PR_PARTNERS: readonly PrPartnerSpec[] = [
-  { id: 'axel', label: 'Locali di Axel', ratePct: 20, hint: 'Pineta, Just Me, Repvblic, 55, Aria, Gate…' },
+  { id: 'axel', label: 'Locali di Axel', ratePct: 20, hint: 'Pineta, Just Me, Repvblic, Carlsberg, Il Marchese, Bobino…' },
   { id: 'conti', label: 'Locali di Conti', ratePct: 20, hint: 'The Club, MIB, The Beach, Nomad, Noir, Movie, Molto, Zangola' },
   { id: 'superg', label: 'Super G (4 località)', ratePct: 15, hint: 'Cortina, Cervinia, Courmayeur, Campiglio' },
   { id: 'sammy', label: 'Locali con Sammy', ratePct: 20, hint: "Philipp's / Plein" },
@@ -100,6 +100,10 @@ const DEFAULT_PARTNER_BY_VENUE_KEY: Record<string, PrPartnerId> = {
   bischeri: 'axel',
   'magazzini-generali': 'axel',
   pelledoca: 'axel',
+  // 16 dic 2026, Luigi: «Carlsberg, marchese, bobino 20% axel».
+  'carlsberg-ol': 'axel',
+  'il-marchese': 'axel',
+  bobino: 'axel',
 };
 
 // Locali scritti a mano negli ordini concierge (la chiave è "nome-…" quando il locale non ha una regola canonica).
@@ -113,7 +117,7 @@ const DEFAULT_PARTNER_RULES: readonly { partner: PrPartnerId; match: RegExp }[] 
   },
   {
     partner: 'axel',
-    match: /\bpineta\b|just\s*-?me|rep[uv]blic|\b55\b|tocqueville|\baria\b|\bgate\b|perreo|bischeri|magazzini|pelledoca|\btom\b|fabbrica|hollywood|11\s*club/,
+    match: /\bpineta\b|just\s*-?me|rep[uv]blic|\b55\b|tocqueville|\baria\b|\bgate\b|perreo|bischeri|magazzini|pelledoca|\btom\b|fabbrica|hollywood|11\s*club|carlsberg|\bmarchese\b|bobino/,
   },
 ];
 
