@@ -52,8 +52,12 @@ export function pruneLedger(ledger: VoiceLedger | null, now: number): VoiceLedge
  * Secondi contati per una chiamata. Se non è ancora stata chiusa, non può aver usato più del tempo passato
  * dalla prenotazione (16 dic, caso Sammy: chiamata non collegata, riprova dopo un minuto e trova 15 minuti consumati).
  */
+/** Prima della correzione del 16 dic le chiamate mai collegate restavano aperte: non si contano (sblocco di Sammy). */
+const UNCLOSED_FORGIVEN_BEFORE = Date.parse('2026-12-16T09:45:00Z');
+
 export function spentSeconds(u: VoiceUse, now: number): number {
   if (typeof u.used === 'number') return u.used;
+  if (u.at < UNCLOSED_FORGIVEN_BEFORE) return 0;
   return Math.min(u.reserved, Math.max(0, Math.ceil((now - u.at) / 1000)));
 }
 
