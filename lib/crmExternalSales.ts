@@ -27,6 +27,8 @@ export type ExternalSaleInput = {
   /** YYYY-MM-DD del pagamento. */
   paidOn: string;
   note?: string | null;
+  /** Solo per channel 'locale': bonifico al locale prima dell'evento o pagato in serata (predefinito). */
+  venuePaidWhen?: 'prima' | 'serata';
 };
 
 export const EXTERNAL_SALE_SOURCE: Record<ExternalSaleChannel, 'bank_transfer_direct' | 'xceed_external' | 'venue_direct'> = {
@@ -151,7 +153,14 @@ export function buildExternalSaleOrder(input: ExternalSaleInput, now: Date = new
     salesSource: EXTERNAL_SALE_SOURCE[input.channel],
     eventDate: input.eventDate,
     feeIncludedInLineItems: feeCents === 0,
-    externalSale: { channel: input.channel, collectedBy, recordedAt: nowIso, note },
+    externalSale: {
+      channel: input.channel,
+      collectedBy,
+      ...(input.channel === 'xceed' ? { venuePaidWhen: 'prima' as const } : {}),
+      ...(input.channel === 'locale' ? { venuePaidWhen: input.venuePaidWhen === 'prima' ? ('prima' as const) : ('serata' as const) } : {}),
+      recordedAt: nowIso,
+      note,
+    },
     ...(input.channel === 'bonifico'
       ? {
           bankTransfer: {
@@ -173,7 +182,11 @@ export function buildExternalSaleOrder(input: ExternalSaleInput, now: Date = new
       ...(input.channel === 'xceed'
         ? { venuePayoutStatus: 'not_applicable' as const, venuePayoutNote: 'Pagato su Xceed: incassa il locale' }
         : input.channel === 'locale'
-          ? { venuePayoutStatus: 'not_applicable' as const, venuePayoutNote: 'Pagato in serata direttamente al locale' }
+          ? {
+              venuePayoutStatus: 'not_applicable' as const,
+              venuePayoutNote:
+                input.venuePaidWhen === 'prima' ? 'Pagato dal cliente al locale prima dell’evento' : 'Pagato in serata direttamente al locale',
+            }
           : {}),
       updatedAt: nowIso,
     },
@@ -185,22 +198,26 @@ export function buildExternalSaleOrder(input: ExternalSaleInput, now: Date = new
  * Vendita registrata come bonifico a noi che in realtà il cliente ha pagato direttamente al locale
  * (es. Giacomo Gila, 16 dic 2026): stesso ordine, ma a noi non è arrivato nulla e non c'è nulla da girare.
  */
-export function switchExternalSaleToVenue(order: SinglePassOrder, now: Date = new Date()): SinglePassOrder | null {
+export function switchExternalSaleToVenue(
+  order: SinglePassOrder,
+  now: Date = new Date(),
+  when: 'prima' | 'serata' = 'prima',
+): SinglePassOrder | null {
   if (!order.externalSale || order.status !== 'paid') return null;
-  if (order.externalSale.channel === 'locale') return order;
+  if (order.externalSale.channel === 'locale' && order.externalSale.venuePaidWhen === when) return order;
   const nowIso = now.toISOString();
   const { bankTransfer: _dropped, ...rest } = order;
   return {
     ...rest,
     updatedAt: nowIso,
     salesSource: 'venue_direct',
-    externalSale: { ...order.externalSale, channel: 'locale', collectedBy: 'terzi' },
+    externalSale: { ...order.externalSale, channel: 'locale', collectedBy: 'terzi', venuePaidWhen: when },
     items: order.items.map((i) => ({ ...i, skuId: 'manual-locale' })),
     fulfillment: {
       ...(order.fulfillment || { status: 'prenotazione_confermata' as const }),
       supplier: 'referente_locale',
       venuePayoutStatus: 'not_applicable',
-      venuePayoutNote: 'Pagato direttamente al locale (bonifico del cliente al locale)',
+      venuePayoutNote: when === 'prima' ? 'Pagato dal cliente al locale prima dell’evento' : 'Pagato in serata direttamente al locale',
       updatedAt: nowIso,
     },
   };

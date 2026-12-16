@@ -16,6 +16,7 @@ import {
   type PrCommissionSummary,
 } from '@/lib/crmPrCommissions';
 import type { FeeEarningsSummary } from '@/lib/crmFeeEarnings';
+import type { MoneyFlowLine, MoneyFlowsSummary } from '@/lib/crmMoneyFlows';
 import { SINGLE_PASS_VENUES, formatEurFromCents } from '@/lib/single-pass/catalog';
 
 const eur = (c: number) => formatEurFromCents(c, 'it');
@@ -181,15 +182,97 @@ function CollectedToggle({ row, locale, back }: { row: PrCommissionRow; locale: 
   );
 }
 
+function FlowLines({ lines }: { lines: MoneyFlowLine[] }) {
+  if (!lines.length) return <p className="mt-2 text-[11px] text-white/55">Nessuno.</p>;
+  return (
+    <ul className="mt-2 space-y-1 text-[11px] text-white/75">
+      {lines.map((l) => (
+        <li key={`${l.orderId}-${l.how}`} className="flex flex-wrap justify-between gap-x-2">
+          <span>
+            {l.customerName} · {l.venueName}
+            {l.eventDate ? ` · ${l.eventDate.slice(8, 10)}/${l.eventDate.slice(5, 7)}` : ''} · <span className="text-white/55">{l.how}</span>
+          </span>
+          <span className="font-mono text-white">{eur(l.amountCents)}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function MoneyFlowsBox({ flows }: { flows: MoneyFlowsSummary }) {
+  const me = flows.paidToMe;
+  return (
+    <div data-money-flows="true" className="border border-sky-300/50 bg-sky-300/[0.05] p-4 space-y-3">
+      <p className="text-[11px] font-bold uppercase tracking-wider text-sky-200">Dove hanno pagato i clienti</p>
+      <div className="grid gap-3 lg:grid-cols-3">
+        <div className="border border-white/15 bg-black/30 p-3.5">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">Pagati a me (Stripe e bonifici a Nightlife)</p>
+          <p className="mt-1 text-lg font-semibold text-white" data-paid-to-me-cents={me.customersPaidCents}>
+            {eur(me.customersPaidCents)}
+          </p>
+          <dl className="mt-2 space-y-1 text-[11px] text-white/75">
+            <div className="flex justify-between gap-2">
+              <dt>Quota dei locali</dt>
+              <dd className="font-mono text-white">{eur(me.venueShareCents)}</dd>
+            </div>
+            <div className="flex justify-between gap-2 pl-3">
+              <dt>già girata</dt>
+              <dd className="font-mono text-emerald-300">{eur(me.venueSharePaidCents)}</dd>
+            </div>
+            <div className="flex justify-between gap-2 pl-3">
+              <dt>da girare</dt>
+              <dd className="font-mono text-amber-200">{eur(me.venueShareToPayCents)}</dd>
+            </div>
+            <div className="flex justify-between gap-2">
+              <dt>Mia fee concierge</dt>
+              <dd className="font-mono text-white">{eur(me.myGrossFeeCents)}</dd>
+            </div>
+            <div className="flex justify-between gap-2 pl-3">
+              <dt>− commissioni Stripe</dt>
+              <dd className="font-mono text-white/80">{eur(me.stripeFeeCents)}</dd>
+            </div>
+            <div className="flex justify-between gap-2 pl-3">
+              <dt>− trattenute Stripe sui bonifici</dt>
+              <dd className="font-mono text-white/80">{eur(me.stripePayoutCostsCents)}</dd>
+            </div>
+            <div className="flex justify-between gap-2 border-t border-white/10 pt-1 font-semibold">
+              <dt>Mia fee netta</dt>
+              <dd className="font-mono text-emerald-300">{eur(me.myNetFeeCents)}</dd>
+            </div>
+          </dl>
+        </div>
+        <div className="border border-white/15 bg-black/30 p-3.5">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">Pagati al locale prima dell’evento</p>
+          <p className="mt-1 text-lg font-semibold text-white">{eur(flows.paidToVenueBefore.totalCents)}</p>
+          <p className="text-[11px] text-white/60">bonifico al locale o Xceed: a me solo la commissione PR</p>
+          <FlowLines lines={flows.paidToVenueBefore.lines} />
+        </div>
+        <div className="border border-white/15 bg-black/30 p-3.5">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">Pagati al locale durante l’evento</p>
+          <p className="mt-1 text-lg font-semibold text-white">{eur(flows.paidToVenueDuring.totalCents)}</p>
+          <p className="text-[11px] text-white/60">tavoli saldati in serata ed extra degli scontrini: a me solo la commissione PR</p>
+          <FlowLines lines={flows.paidToVenueDuring.lines} />
+        </div>
+      </div>
+      <p className="text-[11px] text-white/70">
+        Speso in tutto dai clienti nei locali: <strong className="text-white">{eur(flows.totalSpentAtVenuesCents)}</strong> · Commissioni PR su
+        tutto: <strong className="text-white">{eur(flows.prCommissionCents)}</strong>
+      </p>
+    </div>
+  );
+}
+
 export default function CrmPrCommissionsPanel({
   summary,
   feeSummary,
+  moneyFlows,
   locale,
   back,
   customerHrefByOrderId,
 }: {
   summary: PrCommissionSummary;
-  feeSummary: Pick<FeeEarningsSummary, 'totalGrossAgencyFeeEurCents' | 'totalStripeFeeEurCents'>;
+  feeSummary: Pick<FeeEarningsSummary, 'totalGrossAgencyFeeEurCents' | 'totalStripeFeeEurCents' | 'stripePayoutCostsEurCents'>;
+  moneyFlows: MoneyFlowsSummary;
   locale: string;
   back: string;
   customerHrefByOrderId: Record<string, string>;
@@ -223,13 +306,15 @@ export default function CrmPrCommissionsPanel({
         </p>
         <p className="mt-1 font-mono text-xs text-white/80">
           Fee concierge {eur(profit.conciergeFeeCents)} + Commissioni PR {eur(profit.prCommissionCents)} − Fee Stripe{' '}
-          {eur(profit.stripeFeeCents)}
+          {eur(profit.stripeFeeCents)} − Trattenute Stripe sui bonifici {eur(profit.stripePayoutCostsCents)}
         </p>
         <p className="mt-1 text-xs text-white/70">
           Già in tasca: <strong className="text-white">{eur(profit.profitCollectedCents)}</strong> · Commissioni ancora da
           incassare dai locali: <strong className="text-amber-200">{eur(profit.prToCollectCents)}</strong>
         </p>
       </div>
+
+      <MoneyFlowsBox flows={moneyFlows} />
 
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <div className="border border-white/15 bg-black/30 p-3.5">
@@ -424,7 +509,8 @@ export default function CrmPrCommissionsPanel({
             <select name="channel" defaultValue="bonifico" className={INPUT}>
               <option value="bonifico">Bonifico a noi</option>
               <option value="xceed">Xceed (incassa il locale)</option>
-              <option value="locale">Pagato in serata al locale</option>
+              <option value="locale_prima">Pagato al locale prima dell’evento (bonifico al locale)</option>
+              <option value="locale">Pagato al locale in serata</option>
             </select>
           </label>
           <label className="text-[11px] text-white/70">

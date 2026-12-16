@@ -3,6 +3,7 @@
 // Modulo 100% puro e deterministico senza I/O.
 import { effectiveFulfillmentStatus, isReservationOnlyOrder } from '@/lib/crmFulfillment';
 import { netCollectedOrderCents, resolveOrderVenuePayout } from '@/lib/crmVenuePayout';
+import { summarizeStripePayoutCosts, type StripePayoutCostsSummary } from '@/lib/crmStripePayoutCosts';
 import {
   CURRENCY_META,
   WHOLE_UNIT_X100_CURRENCIES,
@@ -155,6 +156,11 @@ export type FeeEarningsSummary = {
   scheduleDescription: string | null;
   byCurrencySettlement: CurrencySettlementBreakdown[];
   payoutBatches: FeePayoutBatchRow[];
+  /** Trattenute Stripe sui bonifici oltre alle commissioni per ordine (bonifico istantaneo, cambio, rettifiche). */
+  stripePayoutCosts: StripePayoutCostsSummary;
+  stripePayoutCostsEurCents: number;
+  /** Fee nette davvero arrivate sul conto: fee lorde − commissioni Stripe − trattenute sui bonifici. */
+  totalNetAfterPayoutCostsEurCents: number;
 };
 
 export type FeeEarningsSubFilter =
@@ -818,6 +824,7 @@ export function summarizeFeeEarnings(
     (b.transferDateIso || '').localeCompare(a.transferDateIso || ''),
   );
 
+  const stripePayoutCosts = summarizeStripePayoutCosts(orders, snapshot);
   const byCurrencySettlement = Array.from(byCurrencyMap.values()).sort((a, b) =>
     a.currency.localeCompare(b.currency),
   );
@@ -844,5 +851,8 @@ export function summarizeFeeEarnings(
     scheduleDescription: describeScheduleItalian(snapshot?.scheduleInterval, snapshot?.scheduleDelayDays),
     byCurrencySettlement,
     payoutBatches,
+    stripePayoutCosts,
+    stripePayoutCostsEurCents: stripePayoutCosts.totalCostEurCents,
+    totalNetAfterPayoutCostsEurCents: totalNetAgencyFeeEurCents - stripePayoutCosts.totalCostEurCents,
   };
 }

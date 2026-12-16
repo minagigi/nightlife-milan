@@ -353,9 +353,24 @@ export type OrderStripePayout = {
   syncedAt: string;
 };
 
+/** Movimento del saldo Stripe dentro un bonifico che non è un incasso (rimborso, rettifica, costo Stripe…). */
+export type StripePayoutOtherTransaction = {
+  id: string;
+  type: string;
+  netMinor: number;
+  feeMinor: number;
+  description?: string | null;
+};
+
 export type StripeIndexedPayoutRecord = OrderStripePayout & {
   balanceTransactionIds: string[];
   chargeIds: string[];
+  /** Somma dei netti degli incassi (charge/payment) contenuti nel bonifico, valuta del bonifico. */
+  chargesNetMinor?: number;
+  /** Movimenti non di incasso contenuti nel bonifico (17 dic 2026: per far tornare il CRM col conto al centesimo). */
+  otherTransactions?: StripePayoutOtherTransaction[];
+  /** Costo trattenuto da Stripe per il bonifico stesso (es. bonifico istantaneo su carta). */
+  payoutFeeMinor?: number;
 };
 
 export type StripePayoutsSnapshot = {
@@ -517,6 +532,8 @@ export type OrderExternalSale = {
   channel: 'bonifico' | 'xceed' | 'locale';
   /** nightlife = i soldi sono arrivati a noi (poi si paga il locale); terzi = ha incassato Xceed o il locale. */
   collectedBy: 'nightlife' | 'terzi';
+  /** Solo se ha incassato il locale: prima dell'evento (bonifico al locale, Xceed) o in serata. */
+  venuePaidWhen?: 'prima' | 'serata';
   recordedAt: string;
   note?: string | null;
 };

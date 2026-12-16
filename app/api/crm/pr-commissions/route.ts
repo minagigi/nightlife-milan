@@ -61,7 +61,7 @@ export async function POST(request: Request) {
   if (body.action === 'paidToVenue') {
     const orderId = String(body.orderId || '');
     if (!/^NLM-EXT-[A-F0-9]{10}$/.test(orderId)) return privateJson({ ok: false, error: 'Dati non validi' }, 400);
-    const res = await markExternalSalePaidToVenue(orderId);
+    const res = await markExternalSalePaidToVenue(orderId, body.when === 'serata' ? 'serata' : 'prima');
     if (!res.ok) return privateJson(res, 400);
     return privateJson({ ok: true, orderId, salesSource: res.order.salesSource }, 200);
   }

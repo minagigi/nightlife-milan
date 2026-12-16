@@ -107,6 +107,7 @@ type RawStripePayout = {
   method?: string | null;
   automatic?: boolean;
   destination?: string | RawStripeExternalAccount | null;
+  balance_transaction?: string | { id?: string; fee?: number } | null;
 };
 
 function isoFromSec(sec?: number | null): string | null {
@@ -377,7 +378,7 @@ export async function syncStripeSettlementsAndPayouts(opts: {
 
   const payoutsRes = await stripeFetchSafe<{ data?: RawStripePayout[]; has_more?: boolean }>(
     secretKey,
-    `payouts?limit=100&created[gte]=${NLM_CRM_MIN_ORDER_UNIX}&expand[]=${encodeURIComponent('data.destination')}`,
+    `payouts?limit=100&created[gte]=${NLM_CRM_MIN_ORDER_UNIX}&expand[]=${encodeURIComponent('data.destination')}&expand[]=${encodeURIComponent('data.balance_transaction')}`,
   );
 
   if (payoutsRes.ok) {
@@ -395,19 +396,35 @@ export async function syncStripeSettlementsAndPayouts(opts: {
         basePo.status === 'paid' &&
         cached &&
         cached.status === 'paid' &&
-        cached.balanceTransactionIds.length > 0
+        cached.balanceTransactionIds.length > 0 &&
+        Array.isArray(cached.otherTransactions)
       ) {
         return {
           ...basePo,
           balanceTransactionIds: cached.balanceTransactionIds,
           chargeIds: cached.chargeIds,
+          chargesNetMinor: cached.chargesNetMinor,
+          otherTransactions: cached.otherTransactions,
+          payoutFeeMinor: cached.payoutFeeMinor,
         };
       }
+      const payoutBtx = rawPo.balance_transaction;
+      const payoutFeeMinor = payoutBtx && typeof payoutBtx === 'object' && typeof payoutBtx.fee === 'number' ? payoutBtx.fee : 0;
 
-      type PayoutBtxRow = { id?: string; type?: string; source?: string | { id?: string } | null };
+      type PayoutBtxRow = {
+        id?: string;
+        type?: string;
+        net?: number;
+        fee?: number;
+        description?: string | null;
+        source?: string | { id?: string } | null;
+      };
       type PayoutBtxList = { data?: PayoutBtxRow[]; has_more?: boolean };
       const btxIds: string[] = [];
       const chIds: string[] = [];
+      let chargesNetMinor = 0;
+      const otherTransactions: NonNullable<StripeIndexedPayoutRecord['otherTransactions']> = [];
+      let complete = true;
       let cursor: string | null = null;
       for (let page = 0; page < 5; page += 1) {
         const txRes: StripeFetchOutcome<PayoutBtxList> = await stripeFetchSafe<PayoutBtxList>(
@@ -416,12 +433,24 @@ export async function syncStripeSettlementsAndPayouts(opts: {
         );
         if (!txRes.ok) {
           if (txRes.status !== 403) errors += 1;
+          complete = false;
           break;
         }
         const rows: PayoutBtxRow[] = txRes.data.data || [];
         for (const t of rows) {
           if (t.type === 'payout') continue;
           if (t.id) btxIds.push(t.id);
+          if (t.type === 'charge' || t.type === 'payment') {
+            chargesNetMinor += t.net || 0;
+          } else if (t.id) {
+            otherTransactions.push({
+              id: t.id,
+              type: String(t.type || 'altro'),
+              netMinor: t.net || 0,
+              feeMinor: t.fee || 0,
+              description: t.description ? String(t.description).slice(0, 160) : null,
+            });
+          }
           const srcId = typeof t.source === 'string' ? t.source : t.source?.id;
           if (srcId) chIds.push(srcId);
         }
@@ -434,6 +463,7 @@ export async function syncStripeSettlementsAndPayouts(opts: {
         ...basePo,
         balanceTransactionIds: Array.from(new Set(btxIds)),
         chargeIds: Array.from(new Set(chIds)),
+        ...(complete ? { chargesNetMinor, otherTransactions, payoutFeeMinor } : {}),
       };
     });
 

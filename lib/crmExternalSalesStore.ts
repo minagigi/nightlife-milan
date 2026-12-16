@@ -32,11 +32,12 @@ export async function recordExternalSale(
 /** Corregge una vendita esterna: pagata dal cliente direttamente al locale, non a noi. */
 export async function markExternalSalePaidToVenue(
   orderId: string,
+  when: 'prima' | 'serata' = 'prima',
   now: Date = new Date(),
 ): Promise<{ ok: true; order: SinglePassOrder } | { ok: false; error: string }> {
   const existing = await getOrderById(orderId);
   if (!existing) return { ok: false, error: 'Ordine non trovato' };
-  const next = switchExternalSaleToVenue(existing, now);
+  const next = switchExternalSaleToVenue(existing, now, when);
   if (!next) return { ok: false, error: 'Non è una vendita registrata a mano nel CRM' };
   if (next === existing) return { ok: true, order: existing };
   const saved = await saveOrder(next);
@@ -44,7 +45,7 @@ export async function markExternalSalePaidToVenue(
     p.activity.unshift({
       at: now.toISOString(),
       kind: 'pagamento',
-      text: `Ordine ${saved.id}: corretto, il cliente ha pagato direttamente al locale (non a Nightlife Milan)`,
+      text: `Ordine ${saved.id}: il cliente ha pagato direttamente al locale ${when === 'prima' ? 'prima dell’evento' : 'in serata'} (non a Nightlife Milan)`,
       orderId: saved.id,
     });
   });

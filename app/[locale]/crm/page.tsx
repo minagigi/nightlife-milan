@@ -90,6 +90,7 @@ import {
 import CrmVenuePayoutPanel from '@/components/crm/CrmVenuePayoutPanel';
 import CrmPrCommissionsPanel from '@/components/crm/CrmPrCommissionsPanel';
 import { computeTotalProfit, summarizePrCommissions } from '@/lib/crmPrCommissions';
+import { summarizeMoneyFlows } from '@/lib/crmMoneyFlows';
 import { readPrCommissionState } from '@/lib/crmPrCommissionsStore';
 import { canonicalVenuesForItems } from '@/lib/crmVenueCanonical';
 import CrmVenuePayoutToggleButton from '@/components/crm/CrmVenuePayoutToggleButton';
@@ -1417,6 +1418,7 @@ export default async function CrmPage({
               <CrmPrCommissionsPanel
                 summary={prSummary}
                 feeSummary={feeSummary}
+                moneyFlows={summarizeMoneyFlows(visibleOrders, feeSummary, prSummary)}
                 locale={locale}
                 back={currentListHref}
                 customerHrefByOrderId={Object.fromEntries(

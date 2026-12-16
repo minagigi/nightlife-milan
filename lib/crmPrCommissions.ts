@@ -430,22 +430,26 @@ export function summarizePrCommissions(orders: SinglePassOrder[], state: PrCommi
  * `netAgencyFeeEurCents` del quadro fee è già «fee concierge − fee Stripe».
  */
 export function computeTotalProfit(
-  fee: { totalGrossAgencyFeeEurCents: number; totalStripeFeeEurCents: number },
+  fee: { totalGrossAgencyFeeEurCents: number; totalStripeFeeEurCents: number; stripePayoutCostsEurCents?: number },
   pr: Pick<PrCommissionSummary, 'totalCommissionCents' | 'collectedCents' | 'toCollectCents'>,
 ): {
   conciergeFeeCents: number;
   prCommissionCents: number;
   stripeFeeCents: number;
+  /** Trattenute Stripe sui bonifici (istantaneo su carta, cambio, rettifiche). */
+  stripePayoutCostsCents: number;
   totalProfitCents: number;
   /** Stesso totale ma con le sole commissioni già incassate. */
   profitCollectedCents: number;
   prToCollectCents: number;
 } {
-  const totalProfitCents = fee.totalGrossAgencyFeeEurCents + pr.totalCommissionCents - fee.totalStripeFeeEurCents;
+  const payoutCosts = fee.stripePayoutCostsEurCents ?? 0;
+  const totalProfitCents = fee.totalGrossAgencyFeeEurCents + pr.totalCommissionCents - fee.totalStripeFeeEurCents - payoutCosts;
   return {
     conciergeFeeCents: fee.totalGrossAgencyFeeEurCents,
     prCommissionCents: pr.totalCommissionCents,
     stripeFeeCents: fee.totalStripeFeeEurCents,
+    stripePayoutCostsCents: payoutCosts,
     totalProfitCents,
     profitCollectedCents: totalProfitCents - pr.toCollectCents,
     prToCollectCents: pr.toCollectCents,

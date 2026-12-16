@@ -336,7 +336,8 @@ export async function setPrVenuePartnerAction(formData: FormData): Promise<void>
 export async function recordExternalSaleAction(formData: FormData): Promise<void> {
   await requireCrmActionSession();
   const rawChannel = String(formData.get('channel') || '');
-  const channel = rawChannel === 'xceed' || rawChannel === 'locale' ? rawChannel : 'bonifico';
+  const channel = rawChannel === 'xceed' ? 'xceed' : rawChannel === 'locale' || rawChannel === 'locale_prima' ? 'locale' : 'bonifico';
+  const venuePaidWhen = rawChannel === 'locale_prima' ? ('prima' as const) : ('serata' as const);
   const baseCents = parsePrEurToCents(String(formData.get('amount') || ''));
   const feeRaw = String(formData.get('fee') || '').trim();
   const feeCents = feeRaw ? parsePrEurToCents(feeRaw) : 0;
@@ -354,6 +355,7 @@ export async function recordExternalSaleAction(formData: FormData): Promise<void
     feeCents: feeCents as number,
     paidOn: String(formData.get('paidOn') || ''),
     note: String(formData.get('note') || ''),
+    venuePaidWhen,
   });
   if (!res.ok) prReturn(formData, 'vendita-esterna-non-valida');
   prReturn(formData, res.ok && res.duplicate ? 'vendita-esterna-gia-presente' : 'vendita-esterna-salvata');
