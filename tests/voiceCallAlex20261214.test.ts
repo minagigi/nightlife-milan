@@ -38,3 +38,11 @@ test('ElevenLabs e microfono sono ammessi solo sulla pagina della chiamata', () 
   assert.ok(config.includes(`/${VOICE_TEST_SLUG}`));
   assert.ok(config.indexOf('microphone=(self)') > config.indexOf('microphone=()'));
 });
+
+test('la pagina pubblica della chiamata ha la CSP della voce (16 dic, caso Sammy)', async () => {
+  const { VOICE_CALL_SLUG } = await import('@/lib/voice/callLink');
+  for (const path of [`/${VOICE_CALL_SLUG}`, `/it/${VOICE_CALL_SLUG}`, `/en/${VOICE_CALL_SLUG}/`, '/it/prova-alex-k7m4x']) {
+    assert.ok(isVoiceCallPath(path), path);
+  }
+  assert.ok(!isVoiceCallPath('/it/capodanno'));
+});
