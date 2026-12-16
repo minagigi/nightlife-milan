@@ -199,11 +199,12 @@ export default function VoiceCall({
   const [nameError, setNameError] = useState(false);
   const lines = useRef<Array<{ who: 'luis' | 'cliente'; text: string }>>([]);
   const saved = useRef(true);
-  const saveCall = useCallback(() => {
-    // Si manda anche senza frasi: il server riconta i minuti prenotati.
-    if (saved.current || !waToken.current) return;
+  const saveCall = useCallback((): Promise<unknown> => {
+    // Si manda anche senza frasi: il server riconta i minuti prenotati. Va mandato anche quando la chiamata
+    // non si è mai collegata (16 dic, caso Sammy): altrimenti restano contati tutti i 15 minuti prenotati.
+    if (saved.current || !waToken.current) return Promise.resolve();
     saved.current = true;
-    void fetch('/api/voice/save', {
+    return fetch('/api/voice/save', {
       method: 'POST',
       keepalive: true,
       headers: { 'Content-Type': 'application/json' },
@@ -217,6 +218,8 @@ export default function VoiceCall({
   const warned = useRef(false);
 
   const hangUp = useCallback((next: Phase = 'ended') => {
+    // Ogni chiusura (riaggancio, errore, chiamata mai partita) riconta i minuti prenotati.
+    void saveCall();
     attempt.current += 1;
     stopRing.current();
     const current = call.current;
@@ -224,7 +227,7 @@ export default function VoiceCall({
     void current?.endSession().catch(() => {});
     setSpeaking(false);
     setPhase(next);
-  }, []);
+  }, [saveCall]);
 
   const fail = useCallback(
     (why: Problem) => {
@@ -241,7 +244,10 @@ export default function VoiceCall({
     setPhoneError(checked.ok ? null : checked.reason);
     if (badName || !checked.ok) return;
     const e164 = checked.e164;
-    saveCall();
+    // La chiamata precedente va chiusa sul server prima di chiederne una nuova, se no i suoi minuti
+    // risultano ancora tutti prenotati e scatta «hai già parlato 15 minuti».
+    const previous = saveCall();
+    waToken.current = '';
     lines.current = [];
     saved.current = false;
     attempt.current += 1;
@@ -266,6 +272,9 @@ export default function VoiceCall({
     }
     if (stale()) return;
     setMicReady(true);
+
+    await Promise.race([previous, wait(3000)]);
+    if (stale()) return;
 
     try {
       const [response, sdk] = await Promise.all([

@@ -48,18 +48,27 @@ export function pruneLedger(ledger: VoiceLedger | null, now: number): VoiceLedge
   };
 }
 
+/**
+ * Secondi contati per una chiamata. Se non è ancora stata chiusa, non può aver usato più del tempo passato
+ * dalla prenotazione (16 dic, caso Sammy: chiamata non collegata, riprova dopo un minuto e trova 15 minuti consumati).
+ */
+export function spentSeconds(u: VoiceUse, now: number): number {
+  if (typeof u.used === 'number') return u.used;
+  return Math.min(u.reserved, Math.max(0, Math.ceil((now - u.at) / 1000)));
+}
+
 export function remainingSeconds(ledger: VoiceLedger, now: number): number {
-  const spent = pruneLedger(ledger, now).uses.reduce((sum, u) => sum + (u.used ?? u.reserved), 0);
+  const spent = pruneLedger(ledger, now).uses.reduce((sum, u) => sum + spentSeconds(u, now), 0);
   return Math.max(0, VOICE_BUDGET_SEC - spent);
 }
 
 /** Quando torna libero almeno un minuto: le chiamate più vecchie escono dalla finestra di 4 ore. */
 export function nextFreeAt(ledger: VoiceLedger, now: number): number {
   const uses = [...pruneLedger(ledger, now).uses].sort((a, b) => a.at - b.at);
-  let spent = uses.reduce((sum, u) => sum + (u.used ?? u.reserved), 0);
+  let spent = uses.reduce((sum, u) => sum + spentSeconds(u, now), 0);
   for (const u of uses) {
     if (VOICE_BUDGET_SEC - spent >= VOICE_MIN_CALL_SEC) break;
-    spent -= u.used ?? u.reserved;
+    spent -= spentSeconds(u, now);
     if (VOICE_BUDGET_SEC - spent >= VOICE_MIN_CALL_SEC) return u.at + VOICE_WINDOW_MS;
   }
   return now;
@@ -74,8 +83,8 @@ export function voiceDayKey(now: number): string {
 const dayPath = (now: number) => `${DAY_PREFIX}${voiceDayKey(now)}.json`;
 
 /** Secondi ancora disponibili oggi per tutto il sito (prenotati e usati contano allo stesso modo). */
-export function dailyRemainingSeconds(day: VoiceLedger | null, cap = VOICE_DAILY_SEC): number {
-  const spent = (day?.uses || []).reduce((sum, u) => sum + (u.used ?? u.reserved), 0);
+export function dailyRemainingSeconds(day: VoiceLedger | null, cap = VOICE_DAILY_SEC, now = Date.now()): number {
+  const spent = (day?.uses || []).reduce((sum, u) => sum + spentSeconds(u, now), 0);
   return Math.max(0, cap - spent);
 }
 
@@ -105,7 +114,7 @@ export async function reserveVoiceMinutes(keys: string[], now = Date.now()): Pro
     return { ok: false, reason: 'quota', retryAt: Math.max(...ledgers.map((l) => nextFreeAt(l, now))) };
   }
   const day = (await readCrmBlobJson<VoiceLedger>(dayPath(now))) || { uses: [], strikes: [] };
-  const daily = dailyRemainingSeconds(day);
+  const daily = dailyRemainingSeconds(day, VOICE_DAILY_SEC, now);
   if (daily < VOICE_MIN_CALL_SEC) return { ok: false, reason: 'daily', retryAt: nextRomeMidnight(now) };
   const seconds = Math.min(personal, daily);
   const call = crypto.randomBytes(12).toString('base64url');
