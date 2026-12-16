@@ -2,8 +2,9 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { usePathname } from 'next/navigation';
-import { MessageCircle, X } from 'lucide-react';
+import { MessageCircle, Mic, X } from 'lucide-react';
 import { SITE_CONTACT } from '@/config/contact';
+import { getVoiceCallButtonCopy } from '@/lib/voice/callButtonCopy35';
 import { ALL_EVENT_DIR_TOKENS, resolveLocalizedDirToCanonical } from '@/lib/i18n/dirTokens35';
 import {
   getWhatsAppConciergeBubbleCopy,
@@ -106,6 +107,26 @@ function clampContextSubject(raw: string): string {
   return `${base}…`;
 }
 
+/**
+ * Barra fissa «Parla ora con il concierge» (VoiceCallMobileBar) presente nella pagina?
+ * Se c'è, la bolla WhatsApp le cede il posto in basso su mobile (16 dic: popup e bolla
+ * coprivano la barra) e su desktop porta lei il richiamo alla chiamata, che lì manca.
+ */
+type VoiceDock = { height: number; voiceHref: string };
+
+function detectVoiceDock(): VoiceDock | null {
+  if (typeof document === 'undefined') return null;
+  const bar = document.querySelector<HTMLElement>('[data-voice-call-bar]');
+  if (!bar) return null;
+  const voiceLink = bar.querySelector<HTMLAnchorElement>('a[data-voice-call-cta="bar"]');
+  return { height: bar.offsetHeight, voiceHref: voiceLink?.getAttribute('href') || '' };
+}
+
+function sameDock(a: VoiceDock | null, b: VoiceDock | null): boolean {
+  if (!a || !b) return a === b;
+  return a.height === b.height && a.voiceHref === b.voiceHref;
+}
+
 function detectPageContext(
   pathname: string,
   capodannoCategorySlugs?: readonly string[],
@@ -171,7 +192,25 @@ export default function WhatsAppFloating({
     kind: 'general',
     subject: '',
   });
+  const [voiceDock, setVoiceDock] = useState<VoiceDock | null>(null);
   const timerRef = useRef<number | null>(null);
+
+  const syncVoiceDock = useCallback(() => {
+    const next = detectVoiceDock();
+    setVoiceDock((prev) => (sameDock(prev, next) ? prev : next));
+  }, []);
+
+  // La barra della chiamata vive nella pagina: si ricontrolla a ogni cambio di rotta e di misura.
+  useEffect(() => {
+    const first = window.requestAnimationFrame(syncVoiceDock);
+    const late = window.setTimeout(syncVoiceDock, 600);
+    window.addEventListener('resize', syncVoiceDock);
+    return () => {
+      window.cancelAnimationFrame(first);
+      window.clearTimeout(late);
+      window.removeEventListener('resize', syncVoiceDock);
+    };
+  }, [pathname, syncVoiceDock]);
 
   const isInternalOrCheckout =
     /\/(?:crm|analytics|checkout)(?:\/|$)/i.test(pathname);
@@ -249,6 +288,7 @@ export default function WhatsAppFloating({
         timerRef.current = null;
         if (!isDismissedInCurrentSession()) {
           setPageCtx(detectPageContext(window.location.pathname || pathname, capodannoCategorySlugs));
+          syncVoiceDock();
           setBubbleOpen(true);
         }
       }, AUTO_OPEN_DELAY_MS);
@@ -258,7 +298,7 @@ export default function WhatsAppFloating({
       window.cancelAnimationFrame(rafId);
       window.clearTimeout(settleId);
     };
-  }, [pathname, locale, capodannoCategorySlugs, isInternalOrCheckout, bubbleOpen, clearOpenTimer]);
+  }, [pathname, locale, capodannoCategorySlugs, isInternalOrCheckout, bubbleOpen, clearOpenTimer, syncVoiceDock]);
 
   useEffect(() => {
     return () => clearOpenTimer();
@@ -296,12 +336,20 @@ export default function WhatsAppFloating({
     setBubbleOpen(false);
   };
 
+  const hasDock = voiceDock !== null;
+  const voiceHref = voiceDock?.voiceHref || '';
+  const voiceCopy = voiceHref ? getVoiceCallButtonCopy(locale) : null;
+  // Su mobile con la barra: tutto sale sopra la barra (altezza misurata), mai sopra i suoi pulsanti.
+  const dockOffsetPx = voiceDock ? voiceDock.height : 0;
+
   return (
     <div
       data-floating-whatsapp-chat="true"
       data-wa-floating-root="true"
+      data-wa-voice-dock={hasDock ? 'true' : undefined}
       data-no-lightbox="true"
-      className="fixed bottom-4 end-4 z-40 flex flex-col items-end gap-2.5"
+      style={{ ['--wa-dock' as string]: `${dockOffsetPx}px` }}
+      className="fixed bottom-[calc(var(--wa-dock)+1rem)] end-4 z-40 flex flex-col items-end gap-2.5 md:bottom-4"
     >
       {bubbleOpen && !dismissed && (
         <div
@@ -345,18 +393,45 @@ export default function WhatsAppFloating({
               {copy.ctaHint}
             </span>
           </a>
+          {voiceHref && voiceCopy && (
+            // Solo desktop: su mobile la chiamata è già nella barra subito sotto.
+            <a
+              href={voiceHref}
+              data-voice-call-cta="bubble"
+              className="mx-3.5 mb-3 hidden min-h-[40px] items-center justify-center gap-2 border-2 border-[#050505] bg-[#F6F1E7] px-3 py-1.5 font-sans text-[13px] font-extrabold text-[#050505] transition-colors hover:bg-[#050505] hover:text-[#F6F1E7] md:flex"
+            >
+              <Mic className="h-4 w-4 shrink-0" aria-hidden="true" />
+              {voiceCopy.label}
+            </a>
+          )}
         </div>
       )}
 
-      <a
-        href={waHref}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={copy.openAria}
-        className="flex h-14 w-14 items-center justify-center rounded-full border-2 border-[#F6F1E7] bg-[#25D366] text-[#050505] transition-colors hover:bg-[#2EE472]"
-      >
-        <MessageCircle className="h-6 w-6 shrink-0" aria-hidden="true" />
-      </a>
+      <div className="flex items-center gap-2.5">
+        {voiceHref && voiceCopy && (
+          // Desktop: richiamo fisso alla chiamata, sempre visibile accanto alla bolla.
+          <a
+            href={voiceHref}
+            data-voice-call-cta="desktop-pill"
+            className="hidden min-h-[56px] items-center gap-3 border-2 border-[#050505] bg-[#F6F1E7] px-4 py-2 text-start text-[#050505] shadow-[4px_4px_0_#050505] transition-colors hover:bg-white md:inline-flex"
+          >
+            <Mic className="h-5 w-5 shrink-0" aria-hidden="true" />
+            <span className="flex flex-col leading-tight">
+              <span className="text-[13px] font-extrabold uppercase tracking-wider">{voiceCopy.label}</span>
+              <span className="text-xs font-medium text-[#3A3631]">{voiceCopy.sub}</span>
+            </span>
+          </a>
+        )}
+        <a
+          href={waHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={copy.openAria}
+          className={`${hasDock ? 'hidden md:flex' : 'flex'} h-14 w-14 items-center justify-center rounded-full border-2 border-[#F6F1E7] bg-[#25D366] text-[#050505] transition-colors hover:bg-[#2EE472]`}
+        >
+          <MessageCircle className="h-6 w-6 shrink-0" aria-hidden="true" />
+        </a>
+      </div>
     </div>
   );
 }
