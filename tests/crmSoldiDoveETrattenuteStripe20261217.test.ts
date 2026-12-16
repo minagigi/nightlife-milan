@@ -116,3 +116,9 @@ test('guadagni per locale e referente: prepagato ed extra separati, incassato e 
   assert.equal(e.rows[0].prExtra.toCollectCents, 10000);
   assert.equal(e.totals.total.earnedCents, 30000);
 });
+
+test('Xceed: basta il nome del cliente, come sul pannello Xceed PRO', async () => {
+  const { validateExternalSale } = await import('../lib/crmExternalSales');
+  assert.equal(validateExternalSale({ ...base, channel: 'xceed', whatsapp: '', email: '', baseCents: 3000 }), null);
+  assert.ok(validateExternalSale({ ...base, channel: 'bonifico', whatsapp: '', email: '' }));
+});

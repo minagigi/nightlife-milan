@@ -53,8 +53,8 @@ function cleanEmail(raw: string | null | undefined): string {
 export function validateExternalSale(input: ExternalSaleInput): string | null {
   if (!CHANNELS.includes(input.channel)) return 'Canale non valido';
   if (input.fullName.trim().length < 2) return 'Manca il nome del cliente';
-  // Pagato al locale: il cliente può non avere mai scritto a noi (es. tavolo portato a voce), basta il nome.
-  if (input.channel !== 'locale' && !digitsOf(input.whatsapp) && !cleanEmail(input.email)) return 'Serve almeno telefono o email del cliente';
+  // Pagato al locale o su Xceed: il cliente può non avere mai scritto a noi (Xceed mostra solo il nome), basta il nome.
+  if (input.channel === 'bonifico' && !digitsOf(input.whatsapp) && !cleanEmail(input.email)) return 'Serve almeno telefono o email del cliente';
   if (!VENUE_BY_ID[input.venueId]) return 'Locale non valido';
   if (!ISO_DAY.test(input.eventDate)) return 'Data evento non valida';
   if (!ISO_DAY.test(input.paidOn)) return 'Data pagamento non valida';
