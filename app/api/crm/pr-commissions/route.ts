@@ -18,7 +18,7 @@ export async function GET(request: Request) {
   return privateJson({ ok: true, summary, state }, 200);
 }
 
-type PatchBody = Partial<Pick<PrOrderCommissionOverride, 'actualSpendCents' | 'spendNote' | 'receivedCents' | 'collected' | 'collectedAt' | 'baseCents' | 'note'>>;
+type PatchBody = Partial<Pick<PrOrderCommissionOverride, 'actualSpendCents' | 'spendNote' | 'receivedCents' | 'collected' | 'collectedAt' | 'baseCents' | 'ratePct' | 'note'>>;
 
 function cleanPatch(raw: unknown): PatchBody | null {
   if (!raw || typeof raw !== 'object') return null;
@@ -31,6 +31,11 @@ function cleanPatch(raw: unknown): PatchBody | null {
       if (v === undefined) return null;
       out[k] = v;
     }
+  }
+  if ('ratePct' in r) {
+    const v = r.ratePct;
+    if (v !== null && (typeof v !== 'number' || !Number.isFinite(v) || v < 0 || v > 100)) return null;
+    out.ratePct = v as number | null;
   }
   if ('spendNote' in r) out.spendNote = String(r.spendNote || '').slice(0, 300);
   if ('note' in r) out.note = String(r.note || '').slice(0, 200);
