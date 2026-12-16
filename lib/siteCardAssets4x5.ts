@@ -3,6 +3,7 @@ import {
   CAPODANNO_EVENT_BASE_SLUGS,
   CAPODANNO_NAVIGATION,
 } from './capodanno/routes';
+import { resolveExistingGuideId } from './i18n/localizedSlugs35';
 
 /**
  * Deterministic, verified 4:5 (1080x1350 <= 300 KB) asset resolvers for all
@@ -671,7 +672,21 @@ const VENUE_GUIDE_ID_MAP: Readonly<Record<string, string>> = {
   'g-187': 'v-voya',
   'g-188': 'v-voya',
   'g-189': 'v-voya',
+  'g-190': 'v-bischeri',
+  'g-191': 'v-blue-note-milano',
+  'g-192': 'v-vita-prive-brescia',
+  'g-193': 'v-super-club-milano',
   'g-157': 'v-justme',
+};
+
+const GUIDE_CARD_HERO_4X5_BY_ID: Readonly<Record<string, string>> = {
+  'g-187': '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
+  'g-188': '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
+  'g-189': '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+  'g-190': '/images/seo-events/master/bischeri-milano-03.webp',
+  'g-191': '/images/seo-events/master/blue-note-milano.webp',
+  'g-192': '/images/seo-events/master/vitaprive-01.webp',
+  'g-193': '/images/seo-events/master/super-club-milano-01.webp',
 };
 
 const DISJOINT_EDITORIAL_GUIDE_POOL: readonly string[] = [
@@ -743,9 +758,16 @@ const VOYA_G189_CARD_KEYS = new Set(["be-gliuteno-veganiskas-naujieji-metai-mila
 
 export function getGuideCardPhoto4x5(guideIdOrSlug: string | undefined | null, index = 0): string {
   const clean = (guideIdOrSlug || '').trim().toLowerCase();
+  const resolvedId = (clean ? resolveExistingGuideId(clean) : undefined) || clean;
+  if (GUIDE_CARD_HERO_4X5_BY_ID[resolvedId]) {
+    return GUIDE_CARD_HERO_4X5_BY_ID[resolvedId];
+  }
   if (clean === 'g-187' || VOYA_G187_CARD_KEYS.has(clean)) return '/images/seo-events/master/voya-rooftop-nye-2027-01.webp';
   if (clean === 'g-188' || VOYA_G188_CARD_KEYS.has(clean)) return '/images/seo-events/master/voya-rooftop-nye-2027-03.webp';
   if (clean === 'g-189' || VOYA_G189_CARD_KEYS.has(clean)) return '/images/seo-events/master/voya-rooftop-nye-2027-02.webp';
+  if (VENUE_GUIDE_ID_MAP[resolvedId]) {
+    return getVenueCardPhoto4x5(VENUE_GUIDE_ID_MAP[resolvedId]);
+  }
   if (VENUE_GUIDE_ID_MAP[clean]) {
     return getVenueCardPhoto4x5(VENUE_GUIDE_ID_MAP[clean]);
   }

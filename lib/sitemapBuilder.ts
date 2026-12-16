@@ -36,7 +36,7 @@ import {
   isConsolidatedNyeMasterGuideId,
 } from '@/lib/i18n/localizedSlugs35';
 
-const SITE_RELEASE_TIMESTAMP = '2026-12-14T09:30:00.000Z';
+const SITE_RELEASE_TIMESTAMP = '2026-12-16T12:00:00.000Z';
 const LEGAL_STATIC_TIMESTAMP = '2026-11-01T00:00:00.000Z';
 
 export function clampLastModified(

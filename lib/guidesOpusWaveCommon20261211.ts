@@ -169,6 +169,9 @@ function resolveRowHref(
   const raw = (targetSlug || '').trim();
   if (raw.startsWith('/')) return opusHubUrl(raw, locale);
   const clean = raw.toLowerCase().replace(/-2027$/, '');
+  if (clean === 'capodanno-nepentha-club-milano-duomo') {
+    return capodannoEventPath('capodanno-nepentha-milano-duomo', locale);
+  }
   if (targetKind === 'orthodox' || clean.includes('ortodosso') || clean.includes('orthodox')) {
     return orthodoxNyeJustMePath(locale);
   }
@@ -201,18 +204,18 @@ function buildActivePartnerMatrixHtml(locale: LocaleCode): string {
     ["Philipp's Milano · The Plein Hotel", 'Porta Nuova / Brera · Via Daniele Manin 21', `${ui.gala} & Couture ${ui.club}`, `350 -> 420 EUR ${ui.gala} · 70-100 -> 84-120 EUR ${ui.club} · ${ui.vip} 1.000-2.500 EUR`, opusLinkTag(capodannoEventPath('capodanno-philipps-milano', locale), tl.statusConfirmed, locale)],
     ['JustMe Garda Lake (Just Me in Rouge)', 'Lonato del Garda / Desenzano (BS) · Via Lavagnone 13', `${ui.gala}, ${ui.buffet} & ${ui.vip}`, `130 / 70 / 20 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 440-2.000 EUR`, opusLinkTag(capodannoEventPath('capodanno-justme-garda-lake', locale), tl.statusConfirmed, locale)],
     ['Terme di Sirmione · Thermal SPA', 'Lago di Garda · Piazza Don A. Piatti 1, Sirmione', 'SPA New Year 19:00-03:00', `198 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-terme-di-sirmione-aquaria-lago-di-garda', locale), tl.statusConfirmed, locale)],
-    ['Hotel Barchetta Excelsior & Terminus Como', 'Lago di Como · Piazza Cavour 1 & Lungo Lario Trieste 14', `${ui.gala} Vista Lago`, `175 EUR / 240 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-hotel-barchetta-excelsior-como', locale), tl.statusConfirmed, locale)],
+    ['Orsa Maggiore Lecco & Lungolago Lario', 'Lecco & Valsassina · Via Lungo Lario Piave 5', `${ui.gala}, ${ui.club} & ${ui.vip} (19:00-05:00)`, `100-140 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-lecco-orsa-maggiore-villa-lario-valsassina', locale), tl.statusConfirmed, locale)],
     ['World Winter Week Aprica (5 Giorni)', 'Valtellina / Alpi · Aprica (SO)', '4 Notti + Charlie Disco Club & Piste', `399-419 EUR (${ui.listPriceLabel}) · (15%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-world-winter-week-aprica', locale), tl.statusConfirmed, locale)],
     ['Agriturismo Dolce Luna & Cascina Corten', 'Milano Ovest · Via Airaghi 131 & Via Pasolini 3', `${ui.gala} & ${ui.familyWelcome}`, `118 / 90 EUR ${ui.adults} · 40 EUR ${ui.kidsU12} · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-agriturismo-dolce-luna-milano', locale), tl.statusConfirmed, locale)],
-    ['Sheraton San Siro, Meliá 5* & Ripamonti', 'Milano · Pacchetti Cenone + Festa + Camera', `${ui.gala} + Hotel Room + Brunch`, `149-270 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-hotel-all-inclusive-milano-sheraton-melia-ripamonti', locale), tl.statusConfirmed, locale)],
+    ['VITA Prive Brescia, Bobadilla Dalmine & Bolgia Bergamo', 'Piazzale Arnaldo 21 (BS), Dalmine & Osio Sopra (BG)', `${ui.gala}, Dinner Show & ${ui.club}`, `120-160 EUR / 100 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-vita-prive-brescia', locale), tl.statusConfirmed, locale)],
     ['Autodromo Nazionale Monza · Gran Gala', 'Parco di Monza · Via S. Maria delle Selve 17, Biassono', `${ui.gala} & 2-Stage ${ui.club} (19:30-04:30)`, `${autoGala} / ${autoToast} / ${autoParty} EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-autodromo-monza', locale), tl.statusConfirmed, locale)],
     ['Carlsberg ØL & StoPesce Gluten-Free', 'Porta Nuova & Agrate Brianza (MB)', `${ui.gala} & ${ui.familyWelcome}`, `75 / 99 EUR ${ui.adults} · 40 / 45 EUR ${ui.kidsU12} · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-carlsberg-ol-milano', locale), tl.statusConfirmed, locale)],
-    ['TOM. The Ordinary Market & Nepentha Duomo', 'Via Molino delle Armi 16 & Piazza Diaz 1', `${ui.gala}, Piano Bar & ${ui.club}`, `150 / 30 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 600-1.500 EUR`, opusLinkTag(capodannoEventPath('capodanno-tom-the-ordinary-market-milano', locale), tl.statusConfirmed, locale)],
+    ['Nepentha Club Piazza Diaz & Apollo Club Navigli', 'Piazza Armando Diaz 1 & Via Giosuè Borsi 9, Milano', `${ui.gala}, Piano Bar & ${ui.club}`, `90-150 / 30-50 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 600-1.500 EUR`, opusLinkTag(capodannoEventPath('capodanno-nepentha-milano-duomo', locale), tl.statusConfirmed, locale)],
     ['Magazzini Generali, Superclub & Rocket Navigli', 'Via Pietrasanta 16, Via Tortona 27 & Alzaia Naviglio Grande 98', `We Love 2000, House & Urban ${ui.club}`, `30-80 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 300-900 EUR`, opusLinkTag(capodannoEventPath('capodanno-magazzini-generali-milano', locale), tl.statusConfirmed, locale)],
     ['The Club Brera, Hollywood, Tocqueville 13 & Aria', 'Corso Garibaldi 97, Corso Como 15 & San Siro M5', 'Hip-Hop, Reggaeton, House & VIP Bottle Service', `35-120 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-the-club-milano', locale), tl.statusConfirmed, locale)],
-    ['Livigno, Bormio, Valmalenco & Super G Alpi', 'Alta Valtellina, Madonna di Campiglio, Cortina & Courmayeur', 'Après-Ski, Chalet Motoslitta & Mountain Gala', `160-350 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-livigno-valtellina-stalet-kosmo-mottolino', locale), tl.statusConfirmed, locale)],
-    ['Le Rotonde Garlasco, Number One & Franciacorta', 'Pavia, Corte Franca (BS), Erbusco, Cremona & Lodi', `Multi-Room ${ui.club}, ${ui.gala} & Ville`, `35-140 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-pavia-le-rotonde-di-garlasco-oltrepo', locale), tl.statusConfirmed, locale)],
-    ['Made Club Como, Orsa Maggiore Lecco & Shed Varese', 'Como, Lungolago di Lecco, Valsassina & Busto Arsizio', `Lake ${ui.gala}, ${ui.club} & ${ui.vip}`, `40-160 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-como-made-club-villa-erba-palace-hotel', locale), tl.statusConfirmed, locale)],
+    ['Livigno (Stalet, Kosmo, Mottolino), Valmalenco & Super G Alpi', 'Alta Valtellina, Madonna di Campiglio, Cortina & Courmayeur', `Après-Ski, ${ui.gala} & Alpine ${ui.vip}`, `70-350 EUR (${ui.listPriceLabel}) · (20%) ${ui.online} · ${ui.vip} 2.000-3.000 EUR`, opusLinkTag(capodannoEventPath('capodanno-livigno-valtellina-stalet-kosmo-mottolino', locale), tl.statusConfirmed, locale)],
+    ['Le Rotonde Garlasco, Number One Corte Franca & Oltrepò', 'Garlasco (PV), Corte Franca (BS), Cremona & Lodi', `Multi-Room ${ui.club}, ${ui.gala} & ${ui.vip}`, `15-140 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-pavia-le-rotonde-di-garlasco-oltrepo', locale), tl.statusConfirmed, locale)],
+    ['Number One Brescia, Qi Clubbing & Shed Club Busto Arsizio', 'Corte Franca (BS), Erbusco (BS) & Busto Arsizio (VA)', `${ui.gala}, ${ui.club} & ${ui.vip}`, `40-140 EUR (${ui.listPriceLabel}) · (20%) ${ui.online}`, opusLinkTag(capodannoEventPath('capodanno-number-one-brescia', locale), tl.statusConfirmed, locale)],
   ];
   return makeTable([tl.thVenue, tl.thDistrict, tl.thMusic, tl.thNye2027, tl.thStatus], rows, locale, true);
 }
@@ -315,7 +318,28 @@ ${cp.sempioneBreraComo.bullets.map((c) => `<li>${escapeOpusHtml(c, locale)}</li>
 <h3>${escapeOpusHtml(cp.h3[14], locale)}</h3>
 ${buildClosedVenuesHtml(locale)}`;
 
-  const footerCta = `<p>${opusLinkTag(primaryHref, lx.primaryAnc, locale)} · ${opusLinkTag(secondaryHref, secondaryLabel, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeOpusHtml(cp.conciergeAndTransit.whatsappCta, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
+  const clampFooterLabel = (raw: string, maxLen: number): string => {
+    const s = sanitizeOpusText(raw, locale).replace(/\s+/g, ' ').trim();
+    if (s.length <= maxLen) return s;
+    const cut = s.slice(0, maxLen);
+    const sp = cut.lastIndexOf(' ');
+    return (sp >= Math.floor(maxLen * 0.55) ? cut.slice(0, sp) : cut)
+      .replace(/[\s,;:\-–·/&+]+$/, '')
+      .trim();
+  };
+  let fPrimary = sanitizeOpusText(lx.primaryAnc, locale).replace(/\s+/g, ' ').trim();
+  let fSecondary = sanitizeOpusText(secondaryLabel, locale).replace(/\s+/g, ' ').trim();
+  let fWa = sanitizeOpusText(cp.conciergeAndTransit.whatsappCta, locale).replace(/\s+/g, ' ').trim();
+  // Keep footerCta strictly < 320 visible characters across all 35 locales (Gate 16c)
+  // Visible template adds 38 chars: " · " (3) + " · " (3) + " | concierge@nightlifemilan.com." (32)
+  if (fPrimary.length + fSecondary.length + fWa.length + 38 >= 316) {
+    fWa = 'WhatsApp +39 351 912 7047';
+  }
+  if (fPrimary.length + fSecondary.length + fWa.length + 38 >= 316) {
+    fSecondary = clampFooterLabel(fSecondary, 90);
+    fPrimary = clampFooterLabel(fPrimary, 130);
+  }
+  const footerCta = `<p>${opusLinkTag(primaryHref, fPrimary, locale)} · ${opusLinkTag(secondaryHref, fSecondary, locale)} · <a href="https://wa.me/393519127047" class="underline decoration-current/55 underline-offset-4">${escapeOpusHtml(fWa, locale)}</a> | <a href="mailto:concierge@nightlifemilan.com" class="underline decoration-current/55 underline-offset-4">concierge@nightlifemilan.com</a>.</p>`;
 
   const s6 = `<h3>${escapeOpusHtml(cp.h3[15], locale)}</h3>
 <p>${escapeOpusHtml(lx.s6_p1, locale)}</p>

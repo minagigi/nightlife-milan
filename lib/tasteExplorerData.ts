@@ -4,7 +4,9 @@ import { localePrefix, type LocaleCode } from './i18n/localeRegistry';
 import { getLocalizedVenueSlug35 } from './i18n/localizedSlugs35';
 import { CLUBBING_PILLAR_35 } from './i18n/pillarClubbing35';
 import { TERME_PILLAR_35 } from './i18n/pillarTerme35';
+import { getTermeSoldOut20261216Pack } from './i18n/pillarTermeSoldOut20261216';
 import { capodannoEventPath } from './capodanno/routes';
+import { getSoldOutPricesVisibleAlternativeSlug } from './capodanno/soldOutPricesVisibleNye';
 import { EXPLORER_VENUE_PHOTOS } from './guideEditorialMedia';
 import { isTemporarilyHiddenClubSlug } from './temporarilyHiddenVenues';
 
@@ -759,6 +761,7 @@ export function buildTasteExplorerData(
   if (mode === 'terme') {
     const p = TERME_PILLAR_35[locale] || TERME_PILLAR_35.en;
     const l = p.labels;
+    const so16 = getTermeSoldOut20261216Pack(locale);
 
     const specs: Array<{
       id: string;
@@ -786,56 +789,56 @@ export function buildTasteExplorerData(
         id: 'qc-milano',
         name: 'QC Termemilano (Porta Romana)',
         district: "Milano (MI) · Piazzale Medaglie d'Oro 2",
-        rate: clean(l.tbaLabel),
-        status: clean(l.statusTba),
-        incl: clean(l.rowQcMiIncl),
-        slug: 'capodanno-qc-terme-milano-porta-romana',
-        actionLabel: clean(l.waitlistAction),
-        filters: ['all', 'waitlist-tba'],
+        rate: clean(so16.soldOutDec9Label),
+        status: clean(l.statusSoldOut),
+        incl: clean(so16.rowQcSoldOutIncl),
+        slug: getSoldOutPricesVisibleAlternativeSlug('capodanno-qc-terme-milano-porta-romana'),
+        actionLabel: clean(so16.seeOpenAltAction),
+        filters: ['all', 'lombardia'],
       },
       {
         id: 'qc-san-pellegrino',
         name: 'QC Terme San Pellegrino',
         district: 'San Pellegrino Terme (BG) · Viale della Vittoria 53',
-        rate: clean(l.tbaLabel),
-        status: clean(l.statusTba),
-        incl: clean(l.rowQcSpIncl),
-        slug: 'capodanno-qc-terme-san-pellegrino',
-        actionLabel: clean(l.waitlistAction),
-        filters: ['all', 'waitlist-tba'],
+        rate: clean(so16.soldOutDec9Label),
+        status: clean(l.statusSoldOut),
+        incl: clean(so16.rowQcSoldOutIncl),
+        slug: getSoldOutPricesVisibleAlternativeSlug('capodanno-qc-terme-san-pellegrino'),
+        actionLabel: clean(so16.seeOpenAltAction),
+        filters: ['all', 'lombardia'],
       },
       {
         id: 'qc-bormio',
         name: 'QC Terme Bagni Nuovi & Bagni Vecchi Bormio',
         district: 'Valdidentro / Bormio (SO) · Via Bagni Nuovi 7',
-        rate: clean(l.tbaLabel),
-        status: clean(l.statusTba),
-        incl: clean(l.rowQcBoIncl),
-        slug: 'capodanno-qc-terme-bormio-bagni-nuovi-vecchi',
-        actionLabel: clean(l.waitlistAction),
-        filters: ['all', 'waitlist-tba'],
+        rate: clean(so16.soldOutDec9Label),
+        status: clean(l.statusSoldOut),
+        incl: clean(so16.rowQcSoldOutIncl),
+        slug: getSoldOutPricesVisibleAlternativeSlug('capodanno-qc-terme-bormio-bagni-nuovi-vecchi'),
+        actionLabel: clean(so16.seeOpenAltAction),
+        filters: ['all', 'lombardia'],
       },
       {
         id: 'terminus-como',
         name: 'Albergo Terminus Como 4* Superior',
         district: 'Como (CO) · Lungo Lario Trieste 14',
-        rate: '240 EUR',
-        status: clean(l.statusConfirmed),
-        incl: clean(l.rowTerminusIncl),
-        slug: 'capodanno-albergo-terminus-como',
-        actionLabel: clean(l.bookAction),
-        filters: ['all', 'open-2027', 'lombardia'],
+        rate: clean(so16.soldOutDec13Label),
+        status: clean(l.statusSoldOut),
+        incl: clean(so16.rowHotelsSoldOutIncl),
+        slug: getSoldOutPricesVisibleAlternativeSlug('capodanno-albergo-terminus-como'),
+        actionLabel: clean(so16.seeOpenAltAction),
+        filters: ['all', 'lombardia'],
       },
       {
         id: 'barchetta-como',
         name: 'Hotel Barchetta Excelsior Como 4*',
         district: 'Como (CO) · Piazza Cavour 1',
-        rate: '175 EUR',
-        status: clean(l.statusConfirmed),
-        incl: clean(l.rowBarchettaIncl),
-        slug: 'capodanno-hotel-barchetta-excelsior-como',
-        actionLabel: clean(l.bookAction),
-        filters: ['all', 'open-2027', 'lombardia'],
+        rate: clean(so16.soldOutDec13Label),
+        status: clean(l.statusSoldOut),
+        incl: clean(so16.rowHotelsSoldOutIncl),
+        slug: getSoldOutPricesVisibleAlternativeSlug('capodanno-hotel-barchetta-excelsior-como'),
+        actionLabel: clean(so16.seeOpenAltAction),
+        filters: ['all', 'lombardia'],
       },
       {
         id: 'voya-milano',
@@ -1136,9 +1139,9 @@ export function buildTasteExplorerData(
       district: 'Zona Darsena / Ticinese · Via della Chiusa 15',
       music: 'House, Nu-Disco & Soulful Grooves',
       dress: clean(tl.dressEveningElegance),
-      rate: clean(tl.tomRates),
-      status: clean(tl.statusTba),
-      nyeSlug: 'capodanno-tom-the-ordinary-market-milano',
+      rate: clean(getTermeSoldOut20261216Pack(locale).soldOutDec16Label),
+      status: clean((TERME_PILLAR_35[locale] || TERME_PILLAR_35.en).labels.statusSoldOut),
+      nyeSlug: getSoldOutPricesVisibleAlternativeSlug('capodanno-tom-the-ordinary-market-milano'),
       filters: ['all', 'house'],
     },
     {
@@ -1175,7 +1178,10 @@ export function buildTasteExplorerData(
       imageCaption: media.caption,
       filters: sp.filters,
       primaryHref: nyeHref,
-      primaryLabel: clean(ui.viewNye),
+      primaryLabel:
+        sp.id === 'tom'
+          ? clean(getTermeSoldOut20261216Pack(locale).seeOpenAltAction)
+          : clean(ui.viewNye),
       secondaryHref: weeklyHref,
       secondaryLabel: weeklyHref ? clean(ui.viewClub) : undefined,
       waHref: getConciergeBookingUrl(locale, `${sp.name} (${sp.rate})`, pageUrl),

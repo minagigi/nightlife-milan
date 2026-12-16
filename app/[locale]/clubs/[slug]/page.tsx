@@ -1820,37 +1820,67 @@ export default async function ClubPage({ params }: Props) {
       }
     : null;
 
-  const venueEventsLd = allFutureVenueEvents.length > 0
+  const shownFutureEvents = allFutureVenueEvents.slice(0, 50);
+  const venueEventsLd = shownFutureEvents.length > 0
     ? {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
         name: futureGalleryCopy.headingTemplate.replace('{venue}', name),
-        numberOfItems: allFutureVenueEvents.length,
-        itemListElement: allFutureVenueEvents.slice(0, 50).map((ev, idx) => ({
-          '@type': 'ListItem',
-          position: idx + 1,
-          item: {
-            '@type': 'Event',
-            name: ev.title,
-            startDate: ev.startISO,
-            ...(ev.endISO ? { endDate: ev.endISO } : {}),
-            url: `${baseUrl}${ev.href}`,
-            image: `${baseUrl}${ev.imageSrc}`,
-            eventStatus: 'https://schema.org/EventScheduled',
-            eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-            location: {
-              '@type': 'Place',
-              name: canonicalBrandName,
-              address: {
-                '@type': 'PostalAddress',
-                streetAddress: venue.address.streetAddress,
-                addressLocality: localityDisplay,
-                postalCode: venue.address.postalCode,
-                addressCountry: venue.address.addressCountry || 'IT',
+        numberOfItems: shownFutureEvents.length,
+        itemListElement: shownFutureEvents.map((ev, idx) =>
+          typeof ev.priceEur === 'number' && Number.isFinite(ev.priceEur) && ev.priceEur >= 0
+            ? {
+                '@type': 'ListItem',
+                position: idx + 1,
+                item: {
+                  '@type': 'Event',
+                  name: ev.title,
+                  description: `${ev.title} - ${canonicalBrandName} (${ev.dateLabel}, ${ev.timeLabel})`,
+                  startDate: ev.startISO,
+                  endDate: ev.endISO || new Date(ev.endMs).toISOString(),
+                  url: `${baseUrl}${ev.href}`,
+                  image: `${baseUrl}${ev.imageSrc}`,
+                  eventStatus: 'https://schema.org/EventScheduled',
+                  eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+                  organizer: {
+                    '@type': 'Organization',
+                    name: 'Nightlife Milan',
+                    url: baseUrl,
+                  },
+                  performer: {
+                    '@type': 'PerformingGroup',
+                    name: `${canonicalBrandName} Resident DJs`,
+                  },
+                  offers: {
+                    '@type': 'Offer',
+                    price: ev.priceEur,
+                    priceCurrency: 'EUR',
+                    availability: ev.isSoldOut
+                      ? 'https://schema.org/SoldOut'
+                      : 'https://schema.org/InStock',
+                    validFrom: '2026-09-01T00:00:00+02:00',
+                    url: `${baseUrl}${ev.href}`,
+                  },
+                  location: {
+                    '@type': 'Place',
+                    name: canonicalBrandName,
+                    address: {
+                      '@type': 'PostalAddress',
+                      streetAddress: venue.address.streetAddress,
+                      addressLocality: localityDisplay,
+                      postalCode: venue.address.postalCode,
+                      addressCountry: venue.address.addressCountry || 'IT',
+                    },
+                  },
+                },
+              }
+            : {
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: ev.title,
+                url: `${baseUrl}${ev.href}`,
               },
-            },
-          },
-        })),
+        ),
       }
     : null;
 

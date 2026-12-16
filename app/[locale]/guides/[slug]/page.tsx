@@ -116,6 +116,8 @@ const SINGLE_VENUE_GUIDE_RAW_SLUGS: Readonly<Record<string, string>> = {
   'g-187': 'voya-rooftop-milan',
   'g-188': 'voya-rooftop-milan',
   'g-189': 'voya-rooftop-milan',
+  'g-190': 'bischeri-milano',
+  'g-191': 'blue-note-milano',
 };
 
 const NYE_VERTICAL_GUIDE_IDS: ReadonlySet<string> = new Set([
@@ -156,6 +158,10 @@ const NYE_VERTICAL_GUIDE_IDS: ReadonlySet<string> = new Set([
   'g-187',
   'g-188',
   'g-189',
+  'g-190',
+  'g-191',
+  'g-192',
+  'g-193',
 ]);
 
 function resolvePrimaryVenueForGuide(guideId: string): Venue | undefined {

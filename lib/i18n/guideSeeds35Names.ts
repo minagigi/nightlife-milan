@@ -1090,6 +1090,38 @@ const LANG6_NAMES: Record<string, Record<Lang6, { name: string; shortName: strin
     de: { name: 'Gluten-Free & Dietary NYE 2027 · Voya', shortName: 'Gluten-Free & Dietary NYE 20', zone: 'Portello / CityLife · 20. Etage' },
     pt: { name: 'Capodanno Senza Glutine & Diete · Voya', shortName: 'Capodanno Senza Glutine & Di', zone: 'Portello / CityLife · 20º Andar' },
   },
+  'g-190': {
+    en: { name: 'I Bischeri Milan NYE 2027 · Singing Gala Dinner & VIP Tables', shortName: 'Bischeri NYE 2027', zone: 'Darsena / Navigli · Viale Gorizia 8' },
+    it: { name: 'I Bischeri Milano Capodanno 2027 · Cena Cantata & Tavoli VIP', shortName: 'I Bischeri NYE 2027', zone: 'Darsena / Navigli · Viale Gorizia 8' },
+    es: { name: 'I Bischeri Milán Nochevieja 2027 · Cena Cantada y Mesas VIP', shortName: 'I Bischeri Milán 2027', zone: 'Darsena / Navigli · Viale Gorizia 8' },
+    fr: { name: 'I Bischeri Milan Nouvel An 2027 · Dîner Chanté & Tables VIP', shortName: 'I Bischeri Milan 2027', zone: 'Darsena / Navigli · Viale Gorizia 8' },
+    de: { name: 'I Bischeri Mailand Silvester 2027 · Dinner Show & VIP-Tische', shortName: 'I Bischeri Silvester', zone: 'Darsena / Navigli · Viale Gorizia 8' },
+    pt: { name: 'I Bischeri Milão Réveillon 2027 · Jantar Cantado e Mesas VIP', shortName: 'I Bischeri Milão 2027', zone: 'Darsena / Navigli · Viale Gorizia 8' },
+  },
+  'g-191': {
+    en: { name: 'Blue Note Milan NYE 2027 · Harlem Gospel Choir & Live Dinner Shows', shortName: 'Blue Note NYE 2027', zone: 'Isola · Via Pietro Borsieri 37' },
+    it: { name: 'Capodanno Blue Note Milano 2027 · Harlem Gospel Choir & Dinner Show', shortName: 'Blue Note Milano 2027', zone: 'Isola · Via Pietro Borsieri 37' },
+    es: { name: 'Nochevieja Blue Note Milán 2027 · Harlem Gospel Choir y Cena Show', shortName: 'Blue Note Milán 2027', zone: 'Isola · Via Pietro Borsieri 37' },
+    fr: { name: 'Nouvel An Blue Note Milan 2027 · Harlem Gospel Choir & Dîner Live', shortName: 'Blue Note Milan 2027', zone: 'Isola · Via Pietro Borsieri 37' },
+    de: { name: 'Silvester Blue Note Mailand 2027 · Harlem Gospel Choir & Dinner Show', shortName: 'Blue Note Mailand 2027', zone: 'Isola · Via Pietro Borsieri 37' },
+    pt: { name: 'Réveillon Blue Note Milão 2027 · Harlem Gospel Choir e Jantar Show', shortName: 'Blue Note Milão 2027', zone: 'Isola · Via Pietro Borsieri 37' },
+  },
+  'g-192': {
+    en: { name: 'Bergamo & Brescia NYE 2027 · VITA Privé, Capogiro, Bobadilla & Number One', shortName: 'Bergamo & Brescia 2027', zone: 'Brescia · Bergamo · Franciacorta · A4' },
+    it: { name: 'Capodanno Bergamo & Brescia 2027 · VITA Privé, Capogiro, Bobadilla & Number One', shortName: 'Bergamo & Brescia 2027', zone: 'Brescia · Bergamo · Franciacorta · A4' },
+    es: { name: 'Nochevieja Bérgamo y Brescia 2027 · VITA Privé, Capogiro y Number One', shortName: 'Bérgamo y Brescia 2027', zone: 'Brescia · Bérgamo · Franciacorta · A4' },
+    fr: { name: 'Nouvel An Bergame & Brescia 2027 · VITA Privé, Capogiro & Number One', shortName: 'Bergame & Brescia 2027', zone: 'Brescia · Bergame · Franciacorta · A4' },
+    de: { name: 'Silvester Bergamo & Brescia 2027 · VITA Privé, Capogiro & Number One', shortName: 'Bergamo & Brescia 2027', zone: 'Brescia · Bergamo · Franciacorta · A4' },
+    pt: { name: 'Réveillon Bérgamo e Brescia 2027 · VITA Privé, Capogiro e Number One', shortName: 'Bérgamo e Brescia 2027', zone: 'Brescia · Bérgamo · Franciacorta · A4' },
+  },
+  'g-193': {
+    en: { name: 'Milan Underground NYE 2027 · Superclub Tortona, Tunnel & Rocket Navigli', shortName: 'Superclub & Tunnel 2027', zone: 'Tortona · Centrale · Navigli' },
+    it: { name: 'Capodanno Underground Milano 2027 · Superclub Tortona, Tunnel & Rocket', shortName: 'Superclub & Tunnel 2027', zone: 'Tortona · Centrale · Navigli' },
+    es: { name: 'Nochevieja Underground Milán 2027 · Superclub Tortona, Tunnel y Rocket', shortName: 'Superclub y Tunnel 2027', zone: 'Tortona · Centrale · Navigli' },
+    fr: { name: 'Nouvel An Underground Milan 2027 · Superclub Tortona, Tunnel & Rocket', shortName: 'Superclub & Tunnel 2027', zone: 'Tortona · Centrale · Navigli' },
+    de: { name: 'Silvester Underground Mailand 2027 · Superclub Tortona, Tunnel & Rocket', shortName: 'Superclub & Tunnel 2027', zone: 'Tortona · Centrale · Navigli' },
+    pt: { name: 'Réveillon Underground Milão 2027 · Superclub Tortona, Tunnel e Rocket', shortName: 'Superclub e Tunnel 2027', zone: 'Tortona · Centrale · Navigli' },
+  },
 };
 
 const CLEAN_15_40_IT_PARENS: Record<string, { en: string }> = {

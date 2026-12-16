@@ -208,6 +208,10 @@ export const GUIDE_HERO_IMAGES_114: Record<string, string> = {
   'g-187': '/images/seo-events/master/voya-rooftop-nye-2027-01.webp',
   'g-188': '/images/seo-events/master/voya-rooftop-nye-2027-03.webp',
   'g-189': '/images/seo-events/master/voya-rooftop-nye-2027-02.webp',
+  'g-190': '/images/seo-events/master/bischeri-milano-03.webp',
+  'g-191': '/images/seo-events/master/blue-note-milano.webp',
+  'g-192': '/images/seo-events/master/vitaprive-01.webp',
+  'g-193': '/images/seo-events/master/super-club-milano-01.webp',
 };
 
 export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
@@ -569,6 +573,30 @@ export const GUIDE_INLINE_IMAGES_114: Record<string, string[]> = {
     '/images/seo-events/master/voya-rooftop-nye-2027-04.webp',
     '/images/seo-events/master/voya-rooftop-nye-2027-07.webp',
     '/images/seo-events/master/voya-rooftop-nye-2027-08.webp',
+  ],
+  'g-190': [
+    '/images/seo-events/master/bischeri-milano-02.webp',
+    '/images/seo-events/master/bischeri-milano-04.webp',
+    '/images/seo-events/master/bobino-milano-cena-01.webp',
+    '/images/guides-editorial/fiftyfive-loft.webp',
+  ],
+  'g-191': [
+    '/images/seo-events/master/blue-note-milano-02.webp',
+    '/images/seo-events/master/bobino-milano-live-01.webp',
+    '/images/guides-editorial/fiftyfive-loft.webp',
+    '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+  ],
+  'g-192': [
+    '/images/seo-events/master/capogiro-02.webp',
+    '/images/seo-events/master/hypeclub-02.webp',
+    '/images/seo-events/master/bobadilla-dalmine-02.webp',
+    '/images/seo-events/master/bolgia-osio-sopra-02.webp',
+  ],
+  'g-193': [
+    '/images/seo-events/master/super-club-milano-02.webp',
+    '/images/seo-events/master/super-club-milano-03.webp',
+    '/images/seo-events/master/super-club-milano-04.webp',
+    '/images/seo-events/master/tunnel-1.webp',
   ],
 };
 

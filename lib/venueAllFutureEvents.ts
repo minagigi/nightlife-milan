@@ -19,6 +19,7 @@ import {
   isMultiDayProgramSpan,
   parseRomeAwareTimestampMs,
   romeMonthFromMs,
+  romeWallToUtcMs,
   romeYmdFromMs,
 } from '@/lib/futureEventCutoff';
 import { isEnabledLocale, localePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
@@ -62,6 +63,8 @@ export interface VenueFutureGalleryCard {
   sortMs: number;
   endMs: number;
   kind: 'dated' | 'weekly';
+  priceEur?: number | null;
+  isSoldOut?: boolean;
 }
 
 const REMOVED_OCTOBER_EVENT_IDS = new Set(['251019', '249216', '249217']);
@@ -159,6 +162,36 @@ function addDaysYmdUtc(ymd: string, days: number): string {
   return dt.toISOString().slice(0, 10);
 }
 
+function formatRomeOffsetIso(ymd: string, hhmm: string): string {
+  const [y, m, d] = ymd.split('-').map(Number);
+  const [hh, mm] = hhmm.split(':').map(Number);
+  const utcWallMs = Date.UTC(y, (m || 1) - 1, d || 1, hh || 0, mm || 0, 0);
+  const actualUtcMs = romeWallToUtcMs(y, m || 1, d || 1, hh || 0, mm || 0, 0);
+  const offsetMin = Math.round((utcWallMs - actualUtcMs) / 60_000);
+  const sign = offsetMin >= 0 ? '+' : '-';
+  const absMin = Math.abs(offsetMin);
+  const offH = String(Math.floor(absMin / 60)).padStart(2, '0');
+  const offM = String(absMin % 60).padStart(2, '0');
+  return `${ymd}T${hhmm}:00${sign}${offH}:${offM}`;
+}
+
+function ensureRomeOffsetIso(rawIso: string, fallbackHHMM = '23:00'): string {
+  const trimmed = (rawIso || '').trim();
+  if (!trimmed || /(?:[zZ]|[+-]\d{2}:\d{2})$/.test(trimmed)) {
+    return trimmed.replace(/z$/, 'Z');
+  }
+  if (/^[+-]\d{4}$/.test(trimmed.slice(-5))) {
+    return `${trimmed.slice(0, -2)}:${trimmed.slice(-2)}`;
+  }
+  const m = /^(\d{4}-\d{2}-\d{2})(?:[T\s](\d{2}:\d{2})(?::(\d{2}))?)?$/.exec(trimmed);
+  if (m) {
+    const hhmm = m[2] || fallbackHHMM;
+    const sec = m[3] || '00';
+    return formatRomeOffsetIso(m[1], hhmm).replace(/:00([+-]\d{2}:\d{2})$/, `:${sec}$1`);
+  }
+  return trimmed;
+}
+
 /**
  * Resolves ALL future/live available scheduled events for a single venue across all site sources:
  * 1. `OCTOBER_EVENTS` (`inventory.json`) without any `.slice(0, 16)` truncation
@@ -221,10 +254,15 @@ export function getAllFutureAvailableVenueEvents(
     const capHref = capodannoEventPath(openCapEv.slug, locCode);
     const startMs = parseRomeAwareTimestampMs(CAPODANNO_2027_WINDOW.startISO);
     const endMs = computeEventEffectiveEndMs(CAPODANNO_2027_WINDOW);
-    const rawPrice = isSoldOutPricesVisibleNye(openCapEv.slug)
+    const capIsSoldOut = isSoldOutPricesVisibleNye(openCapEv.slug);
+    const capPriceEur =
+      typeof openCapEv.priceFromEur === 'number' && openCapEv.priceFromEur > 0
+        ? openCapEv.priceFromEur
+        : null;
+    const rawPrice = capIsSoldOut
       ? getWords35(locCode).soldOutNye2027Badge
-      : typeof openCapEv.priceFromEur === 'number' && openCapEv.priceFromEur > 0
-        ? `€${openCapEv.priceFromEur}`
+      : capPriceEur !== null
+        ? `€${capPriceEur}`
         : galleryCopy.uponRequest;
     pushDatedCard(
       {
@@ -249,6 +287,8 @@ export function getAllFutureAvailableVenueEvents(
         sortMs: startMs,
         endMs,
         kind: 'dated',
+        priceEur: capPriceEur,
+        isSoldOut: capIsSoldOut,
       },
       `${venue.id}|2026-12-31|nye`,
     );
@@ -289,6 +329,8 @@ export function getAllFutureAvailableVenueEvents(
         sortMs: startMs,
         endMs,
         kind: 'dated',
+        priceEur: 100,
+        isSoldOut: false,
       },
       `${venue.id}|2026-12-25|christmas`,
     );
@@ -323,6 +365,8 @@ export function getAllFutureAvailableVenueEvents(
         sortMs: startMs,
         endMs,
         kind: 'dated',
+        priceEur: 20,
+        isSoldOut: false,
       },
       `${venue.id}|2027-01-13|orthodox`,
     );
@@ -371,6 +415,12 @@ export function getAllFutureAvailableVenueEvents(
       venue.priceRange && /[\d€]/.test(venue.priceRange) && !/^\$+$/.test(venue.priceRange.trim())
         ? venue.priceRange
         : '';
+    const invPriceEur =
+      isSuperG && ev.admissionStatus === 'sold_out'
+        ? 1000
+        : minOffer < 999_999
+          ? minOffer
+          : null;
     const rawPrice =
       isSuperG && ev.admissionStatus === 'sold_out'
         ? '€1.000'
@@ -402,12 +452,14 @@ export function getAllFutureAvailableVenueEvents(
         ),
         badge: multiSpan ? compactRangeBadge : ymd.split('-').reverse().join('.'),
         isRecurring: false,
-        startISO: ev.startISO,
-        endISO: ev.endISO,
+        startISO: ensureRomeOffsetIso(ev.startISO, '23:00'),
+        endISO: ev.endISO ? ensureRomeOffsetIso(ev.endISO, '05:00') : ev.endISO,
         ymd: multiSpan ? romeYmdFromMs(Math.max(startMs, nowMs)) : ymd,
         sortMs: effectiveSortMs,
         endMs,
         kind: 'dated',
+        priceEur: invPriceEur,
+        isSoldOut: false,
       },
       `${venue.id}|${ymd}|${slug}`,
     );
@@ -433,6 +485,7 @@ export function getAllFutureAvailableVenueEvents(
           ? 'Check&Love · Aperitivo, Cena Cantata & Serata Club'
           : 'Check&Love · Interactive Dinner Show & Club Night'
         : `${ax.seriesName} · ${ax.performer}`;
+      const axPriceEur = ax.entryEur >= 10 ? ax.entryEur : ax.vipEur >= 100 ? ax.vipEur : null;
       const axPrice =
         ax.entryEur >= 10
           ? `€${ax.entryEur}`
@@ -458,12 +511,14 @@ export function getAllFutureAvailableVenueEvents(
           ),
           badge: ax.ymd.split('-').reverse().join('.'),
           isRecurring: false,
-          startISO: ax.startISO,
-          endISO: ax.endISO,
+          startISO: ensureRomeOffsetIso(ax.startISO, '23:00'),
+          endISO: ax.endISO ? ensureRomeOffsetIso(ax.endISO, '05:00') : ax.endISO,
           ymd: ax.ymd,
           sortMs: startMs,
           endMs,
           kind: 'dated',
+          priceEur: axPriceEur,
+          isSoldOut: false,
         },
         `${venue.id}|${ax.ymd}|axel-${ax.id}`,
       );
@@ -503,12 +558,14 @@ export function getAllFutureAvailableVenueEvents(
         ),
         badge: s.kind === 'weekly' ? nightUi.weeklyBadge : ymd.split('-').reverse().join('.'),
         isRecurring: s.kind === 'weekly',
-        startISO: win.startISO,
-        endISO: win.endISO,
+        startISO: ensureRomeOffsetIso(win.startISO, '23:00'),
+        endISO: win.endISO ? ensureRomeOffsetIso(win.endISO, '05:00') : win.endISO,
         ymd,
         sortMs: startMs,
         endMs,
         kind: cardKind,
+        priceEur: null,
+        isSoldOut: false,
       });
       if (cardKind === 'dated') {
         bookedRomeDays.add(ymd);
@@ -529,6 +586,12 @@ export function getAllFutureAvailableVenueEvents(
     const evTitle = sanitizeDisplayText(getLocalizedText(mEv.localizedContent.title, locCode));
     const cardHref = toHref(`/events/${evSlug}`);
     const entryEur = mEv.pricing?.entry;
+    const mockPriceEur =
+      typeof entryEur === 'number' && entryEur > 0
+        ? entryEur
+        : typeof mEv.pricing?.tableMinSpend === 'number' && mEv.pricing.tableMinSpend > 0
+          ? mEv.pricing.tableMinSpend
+          : null;
     const rawPrice =
       typeof entryEur === 'number' && entryEur > 0 ? `€${entryEur}` : galleryCopy.uponRequest;
 
@@ -546,12 +609,14 @@ export function getAllFutureAvailableVenueEvents(
         whatsappHref: getConciergeBookingUrl(locCode, `${evTitle} (${vName} ${ymd})`, sourcePageUrl || cardHref),
         badge: ymd.split('-').reverse().join('.'),
         isRecurring: false,
-        startISO: mEv.dateISO,
-        endISO: mEv.endDateISO,
+        startISO: ensureRomeOffsetIso(mEv.dateISO, '23:00'),
+        endISO: mEv.endDateISO ? ensureRomeOffsetIso(mEv.endDateISO, '05:00') : mEv.endDateISO,
         ymd,
         sortMs: startMs,
         endMs,
         kind: 'dated',
+        priceEur: mockPriceEur,
+        isSoldOut: false,
       },
       `${venue.id}|${ymd}|${evSlug}`,
     );
@@ -573,7 +638,7 @@ export function getAllFutureAvailableVenueEvents(
         const dayMatches = venueWeeklies.filter((w) => w.dayOfWeek === dow);
         for (const w of dayMatches) {
           const startHour = w.pricing.aperitif ? '19:30' : '23:00';
-          const startISO = `${ymd}T${startHour}:00`;
+          const startISO = formatRomeOffsetIso(ymd, startHour);
           if (!isFutureOrLiveEvent({ startISO }, nowMs)) continue;
           const startMs = parseRomeAwareTimestampMs(startISO);
           const endMs = computeEventEffectiveEndMs({ startISO });
@@ -582,6 +647,8 @@ export function getAllFutureAvailableVenueEvents(
           const weeklyHref = toHref(`/events/${w.clubSlug}-${w.day}-${w.eventSlug}`);
           const rawPrice = w.pricing.club || w.pricing.aperitif || galleryCopy.uponRequest;
           const numMatch = rawPrice.match(/€\s*\d+|\d+\s*€/);
+          const weeklyPriceNum = numMatch ? Number(numMatch[0].replace(/[^\d]/g, '')) : Number.NaN;
+          const weeklyPriceEur = Number.isFinite(weeklyPriceNum) ? weeklyPriceNum : null;
           const compactPrice = numMatch
             ? `€${numMatch[0].replace(/[^\d]/g, '')}`
             : stripPriceFeePercentages(rawPrice, galleryCopy.uponRequest);
@@ -611,6 +678,8 @@ export function getAllFutureAvailableVenueEvents(
             sortMs: startMs,
             endMs,
             kind: 'weekly',
+            priceEur: weeklyPriceEur,
+            isSoldOut: false,
           });
         }
       }

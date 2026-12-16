@@ -67,6 +67,8 @@ const PRIMARY_VENUE_SLUG_TO_SP_IDS: Readonly<Record<string, readonly SinglePassV
   'magazzini-generali-milan': ['magazzini-generali'],
   'bobino-milan': ['bobino'],
   'alcatraz-milan': ['alcatraz'],
+  'bischeri-milano': ['bischeri'],
+  'blue-note-milano': ['blue-note'],
 };
 
 const PERSONA_GUIDE_SP_OVERRIDES: Readonly<Record<string, readonly SinglePassVenueId[]>> = {
@@ -86,6 +88,10 @@ const PERSONA_GUIDE_SP_OVERRIDES: Readonly<Record<string, readonly SinglePassVen
   'g-183': ['dolce-luna-milano', 'cascina-corten', 'carlsberg-ol', 'voya'],
   'g-184': ['bobino', 'bischeri', 'tom-milano', 'magazzini-generali'],
   'g-185': ['gate', 'pineta', 'repvblic', 'the-club', 'mib-milano'],
+  'g-190': ['bischeri', 'bobino', '55-milano', 'voya'],
+  'g-191': ['blue-note', 'bobino', '55-milano', 'justme'],
+  'g-192': ['vita-prive-brescia', 'number-one-brescia', 'bolgia-bergamo', 'justme-garda'],
+  'g-193': ['gate', 'repvblic', 'magazzini-generali', '55-milano'],
   'g-158': ['super-g-cortina', 'super-g-campiglio', 'zangola-campiglio', 'super-g-cervinia', 'the-box-courmayeur'],
   'g-159': ['justme-orthodox', 'justme'],
   'g-157': ['justme', 'justme-garda', 'justme-orthodox'],
@@ -702,6 +708,10 @@ const TABLE_VENUE_MATCHERS: ReadonlyArray<{ pattern: RegExp; venueId: SinglePass
   { pattern: /\bcoco\s*beach\b|\bsesto\s*senso\b/i, venueId: 'coco-beach' },
   { pattern: /\bdolce\s*luna\b/i, venueId: 'dolce-luna-milano' },
   { pattern: /\bcascina\s*corten\b/i, venueId: 'cascina-corten' },
+  { pattern: /\bblue\s*note\b|\bharlem\s*gospel\b/i, venueId: 'blue-note' },
+  { pattern: /\bvita\s*priv/i, venueId: 'vita-prive-brescia' },
+  { pattern: /\bnumber\s*one\b/i, venueId: 'number-one-brescia' },
+  { pattern: /\bbolgia\b/i, venueId: 'bolgia-bergamo' },
 ];
 
 function stripHtmlTags(raw: string): string {

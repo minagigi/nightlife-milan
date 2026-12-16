@@ -30,6 +30,7 @@ import { getGsc20261211Wave2DestDisplayHeadline } from './guidesGscBatch20261211
 import { getGsc20261211Wave3ProvDisplayHeadline } from './guidesGscBatch20261211Wave3Prov';
 import { getVoyaDietaryDisplayHeadline } from './guidesVoyaCapodannoDietary20261213';
 import { getPrivateConciergeLuisDisplayHeadline } from './guidePrivateConciergeLuis20261213';
+import { getGsc20261216DisplayHeadline } from './guidesGscBatch20261216';
 import { GUIDE_100_SEEDS } from './guides100Catalog';
 import { getLocalizedGuideSeedNames } from './i18n/guideSeeds35Names';
 
@@ -323,6 +324,10 @@ export function getEditorialDisplayHeadline(
   locale: LocaleCode,
   localizedFullTitle: string,
 ): string {
+  const gsc20261216 = getGsc20261216DisplayHeadline(guideId, locale);
+  if (gsc20261216) {
+    return clampConciseHeadline(gsc20261216);
+  }
   const privateConciergeLuis = getPrivateConciergeLuisDisplayHeadline(guideId, locale);
   if (privateConciergeLuis) {
     return clampConciseHeadline(privateConciergeLuis);
@@ -736,10 +741,10 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/capodanno-rooftop-duomo-flow-01.webp": "383ca4d9cf8f8795",
   "/images/seo-events/master/capodanno-tram-storico-flow-01.webp": "383ca4d9cf8f8795",
   "/images/seo-events/master/capodanno-villa-castello-flow-01.webp": "000069d91a9bb313",
-  "/images/seo-events/master/capogiro-01.webp": "6363cf8f87d74f2d",
-  "/images/seo-events/master/capogiro-02.webp": "0800959d17972707",
-  "/images/seo-events/master/capogiro-03.webp": "18f83c7dc787c446",
-  "/images/seo-events/master/capogiro-04.webp": "c29b9c8eb2677777",
+  "/images/seo-events/master/capogiro-01.webp": "22634fce4e652633",
+  "/images/seo-events/master/capogiro-02.webp": "880891991f0c8c83",
+  "/images/seo-events/master/capogiro-03.webp": "c319998cc3633c7f",
+  "/images/seo-events/master/capogiro-04.webp": "10f83c3ce646444e",
   "/images/seo-events/master/carlsberg-ol-01.webp": "434143060e494147",
   "/images/seo-events/master/carlsberg-ol-02.webp": "010306070f0d1919",
   "/images/seo-events/master/carlsberg-ol-03.webp": "12252f2f2ba3e66e",
@@ -765,7 +770,7 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/gate-s07-getting-there-exterior.webp": "1b1e9f9d95a9a9cc",
   "/images/seo-events/master/innocenti-evasioni-terrazza-triennale.webp": "783eba9d5d9792d1",
   "/images/seo-events/master/just-me-milano-lounge-01.webp": "1e94a0b23c1d7753",
-  "/images/seo-events/master/justme-garda-01.webp": "0e9d1961315b1913",
+  "/images/seo-events/master/justme-garda-01.webp": "0d8d1961315b9913",
   "/images/seo-events/master/justme-garda-02.webp": "6bc74d8f0f14ccc0",
   "/images/seo-events/master/justme-garda-03.webp": "d9d8d49e0e7f3515",
   "/images/seo-events/master/justme-garda-04.webp": "674f4747700c0c0e",
@@ -961,7 +966,7 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/venues/armani-prive-milano/armani-prive-milano-interior-05.webp": "c637c7cdc5e17178",
   "/images/venues/armani-prive-milano/armani-prive-milano-interior-06.webp": "33b372132b263464",
   "/images/venues/armani-prive-milano/armani-prive-milano-interior-07.webp": "060707261c1f1771",
-  "/images/venues/bergamo-brescia/capogiro-curno-bergamo.webp": "6363cf8f87d74f2d",
+  "/images/venues/bergamo-brescia/capogiro-curno-bergamo.webp": "22634fce4e652633",
   "/images/venues/ceresio-7/ceresio-7-interior-01.webp": "feffffcafffffffc",
   "/images/venues/ceresio-7/ceresio-7-interior-02.webp": "00000091830f0cc8",
   "/images/venues/ceresio-7/ceresio-7-interior-03.webp": "8ebecfc6148d0f0f",
@@ -1087,6 +1092,16 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/voya-rooftop-nye-2027-09.webp": "e9a9b767eeebf6fe",
   "/images/seo-events/master/voya-rooftop-milan-sala-04.webp": "070b12a8e898bcce",
   "/images/seo-events/master/voya-rooftop-milan-20f-01.webp": "0000b4969e2c5c8a",
+  "/images/seo-events/master/blue-note-milano-02.webp": "0e5e0c333182cf80",
+  "/images/seo-events/master/vitaprive-01.webp": "cd87cee9c6438656",
+  "/images/seo-events/master/hypeclub-02.webp": "3e1e03717192b386",
+  "/images/seo-events/master/bobadilla-dalmine-02.webp": "1f17171f95981818",
+  "/images/seo-events/master/bolgia-osio-sopra-02.webp": "128282808a622323",
+  "/images/seo-events/master/super-club-milano-01.webp": "4f0f0e8eae2c2e0f",
+  "/images/seo-events/master/super-club-milano-02.webp": "89c15151cdc7c3f6",
+  "/images/seo-events/master/super-club-milano-03.webp": "3e3c3534290d0e0f",
+  "/images/seo-events/master/super-club-milano-04.webp": "0f0f0ece4f5774f1",
+  "/images/seo-events/master/tunnel-1.webp": "2000808011557265",
 };
 
 const VENUE_PHOTO_CANDIDATES: Record<string, string[]> = {
@@ -1281,6 +1296,15 @@ const VENUE_PHOTO_CANDIDATES: Record<string, string[]> = {
     "/images/seo-events/master/carlsberg-ol-03.webp",
     "/images/guides-editorial/carlsberg-ol-stage-candles.webp",
     "/images/seo-events/master/carlsberg-ol-04.webp"
+  ],
+  "bischeri-milano": [
+    "/images/seo-events/master/bischeri-milano-03.webp",
+    "/images/seo-events/master/bischeri-milano-02.webp",
+    "/images/seo-events/master/bischeri-milano-04.webp"
+  ],
+  "blue-note-milano": [
+    "/images/seo-events/master/blue-note-milano.webp",
+    "/images/seo-events/master/blue-note-milano-02.webp"
   ]
 };
 
@@ -1546,6 +1570,23 @@ const CAPTION_BY_SRC: Record<string, { caption: string; district: string }> = {
   '/images/seo-events/master/bobino-milano-party-01.webp': { caption: 'Bobino Milano · Dancefloor & After-Dinner Party', district: 'Porta Genova · Navigli' },
   '/images/seo-events/master/chalet-dei-rododendri-bormio-01.webp': { caption: 'Chalet dei Rododendri · Cenone Romantico in Quota', district: 'Bormio · Alta Valtellina' },
   '/images/seo-events/master/mib-milano-interior-01.webp': { caption: 'MIB Milano · Main Hall & Royal Buffet', district: 'Via Gaetano Negri 10 · Piazza Affari' },
+  '/images/seo-events/master/bischeri-milano-02.webp': { caption: 'I Bischeri Milano · Sala Cena Cantata & Tavolate', district: 'Viale Gorizia 8 · Darsena / Navigli' },
+  '/images/seo-events/master/bischeri-milano-03.webp': { caption: 'I Bischeri Milano · Gran Cenone & Music Dinner Show', district: 'Viale Gorizia 8 · Darsena / Navigli' },
+  '/images/seo-events/master/bischeri-milano-04.webp': { caption: 'I Bischeri Milano · Cantina Vini & Party DJ Set', district: 'Darsena · Navigli Milano' },
+  '/images/seo-events/master/blue-note-milano-02.webp': { caption: 'Blue Note Milano · Live Stage & Jazz Club Isola', district: 'Via Pietro Borsieri 37 · Isola' },
+  '/images/seo-events/master/vitaprive-01.webp': { caption: 'VITA Privé Brescia · Dinner Show & VIP Club', district: 'Piazzale Arnaldo · Brescia' },
+  '/images/seo-events/master/capogiro-01.webp': { caption: 'Capogiro Joyclub · Main Room & Privé', district: 'Curno · Bergamo' },
+  '/images/seo-events/master/capogiro-02.webp': { caption: 'Capogiro Joyclub · Cena Spettacolo & Dancefloor', district: 'Curno · Bergamo' },
+  '/images/seo-events/master/capogiro-03.webp': { caption: 'Capogiro Joyclub · Tavoli VIP & Bottle Service', district: 'Curno · Bergamo' },
+  '/images/seo-events/master/capogiro-04.webp': { caption: 'Capogiro Joyclub · Light Show & Console', district: 'Curno · Bergamo' },
+  '/images/seo-events/master/hypeclub-02.webp': { caption: 'Hype Club · Arena & VIP Tables', district: 'Cortenuova · Bergamo' },
+  '/images/seo-events/master/bobadilla-dalmine-02.webp': { caption: 'Bobadilla Feeling Club · Gala Dinner & Club', district: 'Dalmine · Bergamo A4' },
+  '/images/seo-events/master/bolgia-osio-sopra-02.webp': { caption: 'Bolgia · Main Electronic Arena & Sound System', district: 'Osio Sopra · Bergamo A4' },
+  '/images/seo-events/master/super-club-milano-01.webp': { caption: 'Superclub Milano · Void Acoustics & Main Room', district: 'Via Tortona 27 · Tortona Design District' },
+  '/images/seo-events/master/super-club-milano-02.webp': { caption: 'Superclub Milano · Light Architecture & Console', district: 'Via Tortona 27 · Milano' },
+  '/images/seo-events/master/super-club-milano-03.webp': { caption: 'Superclub Milano · Dancefloor & Underground Sound', district: 'Tortona / Porta Genova · M2' },
+  '/images/seo-events/master/super-club-milano-04.webp': { caption: 'Superclub Milano · VIP Booth & Late-Night Set', district: 'Via Tortona 27 · Milano' },
+  '/images/seo-events/master/tunnel-1.webp': { caption: 'Tunnel Club Milano · Historic Stone Vaults & Techno', district: 'Via Giovanni Battista Sammartini 30 · Centrale' },
 };
 
 function describeSrc(src: string, fallbackTitle: string): EditorialPlate {
@@ -1591,10 +1632,10 @@ const ROOFTOP_IDS = new Set([
 ]);
 const TERME_IDS = new Set(['g-117', 'g-120', 'g-122', 'g-90', 'g-128', 'g-150', 'g-153', 'g-158']);
 const DINNER_IDS = new Set([
-  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169', 'g-170', 'g-173', 'g-187', 'g-188', 'g-189',
+  'g-secret-bars', 'g-2', 'g-private-parties', 'g-9', 'g-19', 'g-30', 'g-31', 'g-36', 'g-37', 'g-38', 'g-40', 'g-45', 'g-53', 'g-60', 'g-78', 'g-85', 'g-88', 'g-102', 'g-103', 'g-121', 'g-123', 'g-125', 'g-126', 'g-127', 'g-130', 'g-131', 'g-133', 'g-136', 'g-141', 'g-142', 'g-145', 'g-149', 'g-154', 'g-159', 'g-160', 'g-169', 'g-170', 'g-173', 'g-187', 'g-188', 'g-189', 'g-190', 'g-191', 'g-192',
 ]);
 const ELECTRONIC_IDS = new Set([
-  'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139', 'g-148',
+  'g-techno-2026', 'g-5', 'g-23', 'g-24', 'g-25', 'g-26', 'g-34', 'g-35', 'g-70', 'g-77', 'g-79', 'g-80', 'g-89', 'g-124', 'g-134', 'g-135', 'g-137', 'g-139', 'g-148', 'g-193',
 ]);
 
 interface SingleVenueGuideSpec {
@@ -2480,6 +2521,70 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
     ],
     allowFaqPlate: true,
     strictVenueOnly: true,
+  },
+  'g-190': {
+    candidates: [
+      '/images/seo-events/master/bischeri-milano-02.webp',
+      '/images/seo-events/master/bischeri-milano-04.webp',
+      '/images/seo-events/master/bobino-milano-cena-01.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/seo-events/master/bobino-milano-live-01.webp',
+      '/images/seo-events/master/bobino-milano-party-01.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/guides-editorial/tom-milano-dinner.webp',
+      '/images/seo-events/master/mib-milano-interior-01.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-191': {
+    candidates: [
+      '/images/seo-events/master/blue-note-milano-02.webp',
+      '/images/seo-events/master/bobino-milano-live-01.webp',
+      '/images/guides-editorial/fiftyfive-loft.webp',
+      '/images/guides-editorial/carlsberg-ol-stage-candles.webp',
+      '/images/seo-events/master/bobino-milano-cena-01.webp',
+      '/images/guides-editorial/armani-prive-lounge.webp',
+      '/images/guides-editorial/philipps-plein-chandeliers.webp',
+      '/images/guides-editorial/voya-rooftop-20f.webp',
+      '/images/seo-events/master/mib-milano-interior-01.webp',
+      '/images/guides-editorial/pineta-vip.webp',
+      '/images/guides-editorial/just-me-vip-table.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-192': {
+    candidates: [
+      '/images/seo-events/master/capogiro-02.webp',
+      '/images/seo-events/master/hypeclub-02.webp',
+      '/images/seo-events/master/bobadilla-dalmine-02.webp',
+      '/images/seo-events/master/bolgia-osio-sopra-02.webp',
+      '/images/seo-events/master/capogiro-01.webp',
+      '/images/seo-events/master/capogiro-03.webp',
+      '/images/seo-events/master/capogiro-04.webp',
+      '/images/seo-events/master/justme-garda-01.webp',
+      '/images/seo-events/master/justme-garda-02.webp',
+      '/images/seo-events/master/justme-garda-03.webp',
+      '/images/seo-events/master/justme-garda-04.webp',
+    ],
+    allowFaqPlate: true,
+  },
+  'g-193': {
+    candidates: [
+      '/images/seo-events/master/super-club-milano-02.webp',
+      '/images/seo-events/master/super-club-milano-03.webp',
+      '/images/seo-events/master/super-club-milano-04.webp',
+      '/images/seo-events/master/tunnel-1.webp',
+      '/images/guides-editorial/apollo-navigli.webp',
+      '/images/guides-editorial/gate-neon.webp',
+      '/images/seo-events/master/amnesia-milano.webp',
+      '/images/venues/magazzini-generali/magazzini-generali-interior-01.webp',
+      '/images/venues/magazzini-generali/magazzini-generali-interior-02.webp',
+      '/images/seo-events/master/alcatraz-milano.webp',
+      '/images/guides-editorial/aria-dancefloor.webp',
+    ],
+    allowFaqPlate: true,
   },
 };
 
