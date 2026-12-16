@@ -144,6 +144,9 @@ export async function GET(request: Request) {
         scheduleDescription: feeSummary.scheduleDescription,
         byCurrencySettlement: feeSummary.byCurrencySettlement,
         payoutBatches: feeSummary.payoutBatches,
+        stripePayoutCosts: feeSummary.stripePayoutCosts,
+        stripePayoutCostsEurCents: feeSummary.stripePayoutCostsEurCents,
+        totalNetAfterPayoutCostsEurCents: feeSummary.totalNetAfterPayoutCostsEurCents,
       },
       refundedFeeOrders,
       summary: {
