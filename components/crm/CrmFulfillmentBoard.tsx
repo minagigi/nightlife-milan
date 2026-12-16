@@ -75,6 +75,7 @@ function channelLabel(order: SinglePassOrder): string {
   if (order.salesSource === 'stripe_other') return 'Stripe';
   if (order.salesSource === 'bank_transfer_direct') return 'Bonifico';
   if (order.salesSource === 'xceed_external') return 'Xceed';
+  if (order.salesSource === 'venue_direct') return 'Pagato al locale';
   return 'Sito';
 }
 

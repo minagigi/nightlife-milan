@@ -208,7 +208,9 @@ export type OrderSalesSource =
   /** Vendita registrata a mano nel CRM: bonifico incassato da Nightlife Milan (16 dic 2026). */
   | 'bank_transfer_direct'
   /** Vendita registrata a mano nel CRM: il cliente ha pagato su Xceed, l'incasso non passa da noi (16 dic 2026). */
-  | 'xceed_external';
+  | 'xceed_external'
+  /** Vendita registrata a mano nel CRM: il cliente ha pagato in serata direttamente al locale (16 dic 2026). */
+  | 'venue_direct';
 
 /** Stato operativo post-vendita: acquisto biglietto o sola prenotazione al locale. */
 export type OrderFulfillmentStatus =
@@ -506,13 +508,13 @@ export type SinglePassOrder = {
   termsVersion?: string | null;
   /** Pagamento registrato a mano dallo staff (bonifico): l'ordine è pagato anche senza Stripe. */
   bankTransfer?: OrderBankTransfer | null;
-  /** Vendita fuori dal checkout e da Stripe, registrata a mano nel CRM (bonifico o Xceed). */
+  /** Vendita fuori dal checkout e da Stripe, registrata a mano nel CRM (bonifico, Xceed o pagato al locale). */
   externalSale?: OrderExternalSale | null;
 };
 
 /** Vendita fuori dal sito: chi ha incassato decide quote al locale, fee e commissioni. */
 export type OrderExternalSale = {
-  channel: 'bonifico' | 'xceed';
+  channel: 'bonifico' | 'xceed' | 'locale';
   /** nightlife = i soldi sono arrivati a noi (poi si paga il locale); terzi = ha incassato Xceed o il locale. */
   collectedBy: 'nightlife' | 'terzi';
   recordedAt: string;

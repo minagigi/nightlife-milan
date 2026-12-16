@@ -364,9 +364,13 @@ function resolveOrderTransfer(
       transferDateIso: iso,
       transferDateRome: formatRomeDateFromIso(iso),
       transferCreatedAtIso: iso,
-      destinationAccountLabel: 'Incassato da Xceed, nessun trasferimento a Nightlife Milan',
+      destinationAccountLabel: order.externalSale.channel === 'locale'
+        ? 'Incassato dal locale in serata, nessun trasferimento a Nightlife Milan'
+        : 'Incassato da Xceed, nessun trasferimento a Nightlife Milan',
       transferCurrency: 'EUR',
-      whenTransferredLabel: 'Incassato da Xceed: a noi spetta solo la commissione PR',
+      whenTransferredLabel: order.externalSale.channel === 'locale'
+        ? 'Pagato al locale: a noi spetta solo la commissione PR'
+        : 'Incassato da Xceed: a noi spetta solo la commissione PR',
       payoutId: null,
       payoutMethod: 'bank_transfer',
       isConfirmedPayout: false,

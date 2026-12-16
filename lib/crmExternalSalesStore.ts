@@ -1,4 +1,4 @@
-// Salvataggio delle vendite fuori dal sito (bonifico, Xceed) registrate a mano nel CRM.
+// Salvataggio delle vendite fuori dal sito (bonifico, Xceed, pagato al locale) registrate a mano nel CRM.
 import { buildExternalSaleOrder, validateExternalSale, type ExternalSaleInput } from '@/lib/crmExternalSales';
 import { updateCustomerProfile } from '@/lib/crmCustomer360';
 import { customerIdForOrder } from '@/lib/crmIdentity';
@@ -17,7 +17,7 @@ export async function recordExternalSale(
   const saved = await saveOrder(order);
   const customerId = customerIdForOrder(saved);
   const euro = `${(saved.totalCents / 100).toFixed(2).replace('.', ',')} €`;
-  const how = input.channel === 'xceed' ? 'pagata su Xceed' : 'pagata con bonifico';
+  const how = input.channel === 'xceed' ? 'pagata su Xceed' : input.channel === 'locale' ? 'pagata in serata al locale' : 'pagata con bonifico';
   await updateCustomerProfile(customerId, (p) => {
     p.activity.unshift({
       at: now.toISOString(),

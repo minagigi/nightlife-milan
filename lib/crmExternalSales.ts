@@ -1,12 +1,13 @@
 // Vendite fuori dal checkout e da Stripe, registrate a mano nel CRM (16 dic 2026):
 // - bonifico: i soldi arrivano a Nightlife Milan, poi si paga la quota al locale;
-// - Xceed: il cliente paga su Xceed, a noi non arriva nulla e resta solo la commissione PR.
+// - Xceed: il cliente paga su Xceed, a noi non arriva nulla e resta solo la commissione PR;
+// - locale: il cliente paga in serata direttamente al locale, a noi resta solo la commissione PR.
 // Nessun avviso automatico: niente email o WhatsApp al cliente, niente avviso "da acquistare".
 import crypto from 'node:crypto';
 import { VENUE_BY_ID } from '@/lib/single-pass/catalog';
 import type { SinglePassOrder, SinglePassOrderItem, SinglePassVenueId } from '@/lib/single-pass/types';
 
-export type ExternalSaleChannel = 'bonifico' | 'xceed';
+export type ExternalSaleChannel = 'bonifico' | 'xceed' | 'locale';
 
 export type ExternalSaleInput = {
   channel: ExternalSaleChannel;
@@ -28,10 +29,13 @@ export type ExternalSaleInput = {
   note?: string | null;
 };
 
-export const EXTERNAL_SALE_SOURCE: Record<ExternalSaleChannel, 'bank_transfer_direct' | 'xceed_external'> = {
+export const EXTERNAL_SALE_SOURCE: Record<ExternalSaleChannel, 'bank_transfer_direct' | 'xceed_external' | 'venue_direct'> = {
   bonifico: 'bank_transfer_direct',
   xceed: 'xceed_external',
+  locale: 'venue_direct',
 };
+
+const CHANNELS: readonly ExternalSaleChannel[] = ['bonifico', 'xceed', 'locale'];
 
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -45,9 +49,10 @@ function cleanEmail(raw: string | null | undefined): string {
 }
 
 export function validateExternalSale(input: ExternalSaleInput): string | null {
-  if (input.channel !== 'bonifico' && input.channel !== 'xceed') return 'Canale non valido';
+  if (!CHANNELS.includes(input.channel)) return 'Canale non valido';
   if (input.fullName.trim().length < 2) return 'Manca il nome del cliente';
-  if (!digitsOf(input.whatsapp) && !cleanEmail(input.email)) return 'Serve almeno telefono o email del cliente';
+  // Pagato al locale: il cliente può non avere mai scritto a noi (es. tavolo portato a voce), basta il nome.
+  if (input.channel !== 'locale' && !digitsOf(input.whatsapp) && !cleanEmail(input.email)) return 'Serve almeno telefono o email del cliente';
   if (!VENUE_BY_ID[input.venueId]) return 'Locale non valido';
   if (!ISO_DAY.test(input.eventDate)) return 'Data evento non valida';
   if (!ISO_DAY.test(input.paidOn)) return 'Data pagamento non valida';
@@ -63,7 +68,7 @@ export function validateExternalSale(input: ExternalSaleInput): string | null {
 export function externalSaleOrderId(input: ExternalSaleInput): string {
   const key = [
     input.channel,
-    digitsOf(input.whatsapp) || cleanEmail(input.email),
+    digitsOf(input.whatsapp) || cleanEmail(input.email) || input.fullName.trim().toLowerCase(),
     input.venueId,
     input.eventDate,
     input.baseCents + (input.feeCents ?? 0),
@@ -81,7 +86,7 @@ export function buildExternalSaleOrder(input: ExternalSaleInput, now: Date = new
   const feeCents = input.feeCents ?? 0;
   const totalCents = input.baseCents + feeCents;
   const paidAt = `${input.paidOn}T12:00:00.000Z`;
-  const collectedBy = input.channel === 'xceed' ? 'terzi' : 'nightlife';
+  const collectedBy = input.channel === 'bonifico' ? 'nightlife' : 'terzi';
   const note = (input.note || '').trim().slice(0, 300) || null;
   const item: SinglePassOrderItem = {
     skuId: `manual-${input.channel}`,
@@ -167,7 +172,9 @@ export function buildExternalSaleOrder(input: ExternalSaleInput, now: Date = new
       supplier: input.channel === 'xceed' ? 'xceed' : 'referente_locale',
       ...(input.channel === 'xceed'
         ? { venuePayoutStatus: 'not_applicable' as const, venuePayoutNote: 'Pagato su Xceed: incassa il locale' }
-        : {}),
+        : input.channel === 'locale'
+          ? { venuePayoutStatus: 'not_applicable' as const, venuePayoutNote: 'Pagato in serata direttamente al locale' }
+          : {}),
       updatedAt: nowIso,
     },
     operational: { venueName: venue.name, eventDate: input.eventDate, guestCount: input.guests, ...(note ? { notes: note } : {}), updatedAt: nowIso },

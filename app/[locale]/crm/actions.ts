@@ -332,10 +332,11 @@ export async function setPrVenuePartnerAction(formData: FormData): Promise<void>
   prReturn(formData, 'commissione-locale-salvata');
 }
 
-/** Vendita fuori dal sito (bonifico o Xceed) registrata a mano: entra in ordini, scheda cliente e commissioni. */
+/** Vendita fuori dal sito (bonifico, Xceed o pagato al locale) registrata a mano: entra in ordini, scheda cliente e commissioni. */
 export async function recordExternalSaleAction(formData: FormData): Promise<void> {
   await requireCrmActionSession();
-  const channel = String(formData.get('channel') || '') === 'xceed' ? 'xceed' : 'bonifico';
+  const rawChannel = String(formData.get('channel') || '');
+  const channel = rawChannel === 'xceed' || rawChannel === 'locale' ? rawChannel : 'bonifico';
   const baseCents = parsePrEurToCents(String(formData.get('amount') || ''));
   const feeRaw = String(formData.get('fee') || '').trim();
   const feeCents = feeRaw ? parsePrEurToCents(feeRaw) : 0;

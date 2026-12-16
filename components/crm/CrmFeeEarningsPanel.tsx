@@ -502,7 +502,7 @@ export function CrmFeeEarningsLedgerTable({
                       <>
                         <p className="text-xs font-semibold text-white/70">0,00 €</p>
                         <p className="font-sans text-[10px] text-white/50">
-                          {r.stripeFeeSource === 'external_channel' ? 'Incassato da Xceed' : 'Bonifico diretto'}
+                          {r.stripeFeeSource === 'external_channel' ? 'Incassato da Xceed o dal locale' : 'Bonifico diretto'}
                         </p>
                       </>
                     ) : (

@@ -299,7 +299,9 @@ export function buildOpsAlertEmail(order: SinglePassOrder, customerUrl: string):
             ? 'Bonifico'
             : order.salesSource === 'xceed_external'
               ? 'Xceed'
-              : 'Checkout del sito';
+              : order.salesSource === 'venue_direct'
+                ? 'Pagato al locale'
+                : 'Checkout del sito';
   const lines = order.items.map((i) => `${i.quantity} x ${i.title} (${i.venueName})`);
   const amounts = orderAmountTextsIt(order);
   const text = [

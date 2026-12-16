@@ -43,6 +43,7 @@ const SALES_SOURCE_TEXT: Record<string, string> = {
   stripe_other: 'Pagamento diretto',
   bank_transfer_direct: 'Bonifico (registrato nel CRM)',
   xceed_external: 'Xceed (registrato nel CRM)',
+  venue_direct: 'Pagato al locale (registrato nel CRM)',
 };
 
 /** Giorni interi trascorsi da una data ISO (0 = oggi). */

@@ -133,6 +133,8 @@ function channelText(order: SinglePassOrder): string {
       return 'bonifico a Nightlife Milan, registrato a mano nel CRM';
     case 'xceed_external':
       return 'biglietto comprato su Xceed, registrato a mano nel CRM';
+    case 'venue_direct':
+      return 'pagato in serata direttamente al locale, registrato a mano nel CRM';
     default:
       return 'checkout del sito nightlifemilan.com';
   }

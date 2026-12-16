@@ -111,6 +111,8 @@ const DEFAULT_PARTNER_BY_VENUE_KEY: Record<string, PrPartnerId> = {
   'carlsberg-ol': 'axel',
   'il-marchese': 'axel',
   bobino: 'axel',
+  // Farinami Garden: prenotazioni passate ad Axel e Lele (27 nov 2026), stessa quota dei locali di Axel.
+  'farinami-garden': 'axel',
 };
 
 // Locali scritti a mano negli ordini concierge (la chiave è "nome-…" quando il locale non ha una regola canonica).
@@ -209,7 +211,7 @@ export function primaryVenueOfOrder(order: SinglePassOrder): { key: string; name
   return canonicalVenueForOrderWithoutItems(order.operational);
 }
 
-/** Venduto su Xceed: il locale incassa tutto e ci riconosce la commissione sul prezzo pagato. */
+/** Venduto su Xceed o pagato al locale: il locale incassa tutto e ci riconosce la commissione sul prezzo pagato. */
 function isSoldThroughThirdParty(order: SinglePassOrder): boolean {
   if (order.status !== 'paid' || order.externalSale?.collectedBy !== 'terzi') return false;
   const f = order.fulfillment?.status;

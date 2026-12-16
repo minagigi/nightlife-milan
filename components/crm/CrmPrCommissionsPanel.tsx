@@ -415,7 +415,7 @@ export default function CrmPrCommissionsPanel({
 
       <details className="border border-white/15 bg-black/20 p-3" data-external-sale-form="true">
         <summary className="cursor-pointer text-xs font-semibold text-white">
-          Registra una vendita fuori dal sito (bonifico o Xceed): entra in ordini, scheda cliente e commissioni
+          Registra una vendita fuori dal sito (bonifico, Xceed o pagato al locale): entra in ordini, scheda cliente e commissioni
         </summary>
         <form action={recordExternalSaleAction} className="mt-2 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           <HiddenCommon locale={locale} back={back} />
@@ -424,6 +424,7 @@ export default function CrmPrCommissionsPanel({
             <select name="channel" defaultValue="bonifico" className={INPUT}>
               <option value="bonifico">Bonifico a noi</option>
               <option value="xceed">Xceed (incassa il locale)</option>
+              <option value="locale">Pagato in serata al locale</option>
             </select>
           </label>
           <label className="text-[11px] text-white/70">

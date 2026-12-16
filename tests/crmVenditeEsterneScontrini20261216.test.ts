@@ -91,3 +91,25 @@ test('versamenti parziali del locale', () => {
   assert.equal(s.toCollectCents, 15000);
   assert.equal(s.rows[0].collectedAt, '2026-12-15T12:00:00Z');
 });
+
+test('pagato al locale: niente incasso nostro, commissione Axel 20%, basta il nome', () => {
+  const carlotta: ExternalSaleInput = {
+    channel: 'locale', fullName: 'Carlotta Prova', whatsapp: '+39 351 000 0000', venueId: 'farinami-garden',
+    eventDate: '2026-12-11', title: 'Cena cantata compleanno x19', guests: 19, baseCents: 95000, paidOn: '2026-12-11',
+  };
+  const robin: ExternalSaleInput = {
+    channel: 'locale', fullName: 'Robin', venueId: 'justme',
+    eventDate: '2026-12-12', title: 'Tavolo', guests: 1, baseCents: 100000, paidOn: '2026-12-12',
+  };
+  assert.equal(validateExternalSale(robin), null);
+  assert.ok(validateExternalSale({ ...robin, channel: 'bonifico' }));
+  assert.notEqual(externalSaleOrderId(robin), externalSaleOrderId({ ...robin, fullName: 'Altro' }));
+  const a = buildExternalSaleOrder(carlotta, NOW);
+  const b = buildExternalSaleOrder(robin, NOW);
+  assert.equal(a.salesSource, 'venue_direct');
+  assert.equal(netCollectedOrderCents(a), 0);
+  assert.equal(resolveOrderVenuePayout(a).amountCents, 0);
+  assert.equal(computeStripeFeeEurCents(b).stripeFeeEurCents, 0);
+  const s = summarizePrCommissions([a, b], emptyPrCommissionState());
+  assert.deepEqual(s.rows.map((r) => [r.partnerId, r.commissionCents]).sort(), [['axel', 19000], ['axel', 20000]]);
+});
