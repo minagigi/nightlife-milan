@@ -14,6 +14,17 @@ const SUMMER_MONTHS = new Set([5, 6, 7, 8]);
 const onlySaturday = (event: WeeklyEvent) => /\b55\b/.test(event.clubName) && event.dayOfWeek !== 6;
 
 /**
+ * Locali con il Capodanno sold out che hanno anche una serata settimanale: Luis la propone, ma non per il 31/12.
+ * TOM (giovedì): Luigi, 16 dic 2026, «metti il TOM come sold out», «sold out sito bot concierge telefono».
+ */
+const NYE_SOLD_OUT_CLUB_SLUGS: ReadonlySet<string> = new Set(['tom']);
+const nyeSoldOutNote = (event: WeeklyEvent, it: boolean, now: Date) => {
+  if (!NYE_SOLD_OUT_CLUB_SLUGS.has(event.clubSlug)) return '';
+  if (new Date(now.getFullYear(), 11, 31).getDay() !== event.dayOfWeek) return '';
+  return it ? 'il 31/12 no: Capodanno sold out' : 'not on Dec 31: NYE sold out';
+};
+
+/**
  * Serate settimanali per Luis, generate da lib/eventsConfig.ts: locale, serata e prezzi scritti come sul sito.
  * I prezzi sono quelli del locale; la fee del servizio si aggiunge, e il link lo manda il team dopo l'ok.
  */
@@ -36,6 +47,7 @@ export function buildVoiceWeeklyCatalog(lang: VoiceLang, now = new Date()): stri
         e.pricing.aperitif ? `${it ? 'aperitivo' : 'aperitif'} ${e.pricing.aperitif}` : '',
         `${it ? 'ingresso' : 'entry'} ${e.pricing.club}`,
         `${it ? 'tavoli' : 'tables'} ${e.pricing.tables}`,
+        nyeSoldOutNote(e, it, now),
       ]
         .filter(Boolean)
         .join(' | '),

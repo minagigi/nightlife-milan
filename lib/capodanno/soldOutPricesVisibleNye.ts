@@ -18,6 +18,11 @@
  *
  * Radio Rooftop (10° piano ME Milan Il Duca) sold out dal 16 dicembre 2026. Luigi: «metti sold out il capodanno
  * a radio rooftop e come non disponibile, sia su sito che su bot che su concierge». Alternativa: Voya Rooftop.
+ *
+ * TOM. The Ordinary Market (Via Molino delle Armi 16) sold out per il Capodanno dal 16 dicembre 2026. Luigi:
+ * «metti il TOM come sold out», «sold out sito bot concierge telefono». Il catalogo Single Pass del TOM contiene
+ * solo il 31/12, quindi il venue id si spegne tutto; le serate normali del TOM stanno altrove e restano in vendita.
+ * Alternativa: Bobino, cenone e party sui Navigli a pochi passi.
  */
 export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
@@ -31,6 +36,7 @@ export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-in-villa-borromeo-fenaroli-reale',
   'capodanno-franciacorta-number-one-villa-fenaroli',
   'capodanno-radio-rooftop-milano',
+  'capodanno-tom-the-ordinary-market-milano',
 ]);
 
 /** Locali del catalogo Single Pass che non si vendono più online (stesso sold out qui sopra). */
@@ -41,6 +47,7 @@ export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
   'terminus-como',
   'villa-fenaroli',
   'radio-rooftop',
+  'tom-milano',
 ]);
 
 /** L'alternativa proposta sulla pagina: è quella che il concierge porta a chiusura. */
@@ -56,6 +63,7 @@ const SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_BY_SLUG: Readonly<Record<string, strin
   'capodanno-como-made-club-villa-erba-palace-hotel': 'capodanno-lecco-orsa-maggiore-villa-lario-valsassina',
   'capodanno-in-villa-borromeo-fenaroli-reale': 'capodanno-justme-garda-lake',
   'capodanno-franciacorta-number-one-villa-fenaroli': 'capodanno-justme-garda-lake',
+  'capodanno-tom-the-ordinary-market-milano': 'capodanno-bobino-milano',
 };
 
 export function getSoldOutPricesVisibleAlternativeSlug(slug: string): string {
