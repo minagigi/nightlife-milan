@@ -1,3 +1,4 @@
+import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { Metadata } from 'next';
 import Image from 'next/image';
 import {
@@ -211,7 +212,7 @@ export default async function AlpsApresSkiHubPage({
   const nyeCards: AlpineEventCardViewModel[] = isNyeUpcoming
     ? ALPINE_NYE_SPECS.flatMap((spec) => {
         const ev = getCapodannoEventBySlug(spec.slug);
-        if (!ev || ev.closedForNye || ev.soldOutForNye) return [];
+        if (!ev || ev.closedForNye || ev.soldOutForNye || isSoldOutPricesVisibleNye(ev.slug)) return [];
         const locEv = getCapodannoLocalizedEventContent(ev, locale);
         const href = capodannoEventPath(ev.slug, locale);
         const datePart = locale === 'it' ? '31 Dic 2026' : '31.12.2026';

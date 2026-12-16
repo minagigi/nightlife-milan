@@ -23,6 +23,11 @@
  * «metti il TOM come sold out», «sold out sito bot concierge telefono». Il catalogo Single Pass del TOM contiene
  * solo il 31/12, quindi il venue id si spegne tutto; le serate normali del TOM stanno altrove e restano in vendita.
  * Alternativa: Bobino, cenone e party sui Navigli a pochi passi.
+ *
+ * Bormio sold out dal 16 dicembre 2026. Luigi: «dichiara sold out» tutto ciò che riguarda Bormio, perché le
+ * disponibilità per noi sono terminate. Oltre a QC Terme Bormio (già qui dal 9 dic): Residence Le Orchidee
+ * (5 notti, venue Single Pass spento) e la baita in motoslitta dello Chalet dei Rododendri. La fiaccolata dei
+ * maestri di sci (Livigno, Bormio, Ponte di Legno) è un evento in piazza gratuito e non si vende: resta com'è.
  */
 export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-terrazza-gallia-excelsior-milano',
@@ -37,6 +42,8 @@ export const SOLD_OUT_PRICES_VISIBLE_CAPODANNO: ReadonlySet<string> = new Set([
   'capodanno-franciacorta-number-one-villa-fenaroli',
   'capodanno-radio-rooftop-milano',
   'capodanno-tom-the-ordinary-market-milano',
+  'capodanno-bormio-residence-le-orchidee',
+  'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale',
 ]);
 
 /** Locali del catalogo Single Pass che non si vendono più online (stesso sold out qui sopra). */
@@ -48,6 +55,7 @@ export const SOLD_OUT_SINGLE_PASS_VENUE_IDS: ReadonlySet<string> = new Set([
   'villa-fenaroli',
   'radio-rooftop',
   'tom-milano',
+  'bormio-orchidee',
 ]);
 
 /** L'alternativa proposta sulla pagina: è quella che il concierge porta a chiusura. */
@@ -64,6 +72,8 @@ const SOLD_OUT_PRICES_VISIBLE_ALTERNATIVE_BY_SLUG: Readonly<Record<string, strin
   'capodanno-in-villa-borromeo-fenaroli-reale': 'capodanno-justme-garda-lake',
   'capodanno-franciacorta-number-one-villa-fenaroli': 'capodanno-justme-garda-lake',
   'capodanno-tom-the-ordinary-market-milano': 'capodanno-bobino-milano',
+  'capodanno-bormio-residence-le-orchidee': 'capodanno-world-winter-week-aprica',
+  'capodanno-in-baita-motoslitta-livigno-bormio-madesimo-tonale': 'capodanno-livigno-valtellina-stalet-kosmo-mottolino',
 };
 
 export function getSoldOutPricesVisibleAlternativeSlug(slug: string): string {
