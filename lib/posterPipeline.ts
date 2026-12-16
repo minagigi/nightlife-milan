@@ -43,10 +43,8 @@ interface VisionInspection {
 }
 
 async function downloadImage(url: string): Promise<{ buffer: Buffer; contentType: string } | null> {
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), DOWNLOAD_TIMEOUT_MS);
   try {
-    const res = await fetch(url, { signal: controller.signal });
+    const res = await fetch(url, { signal: AbortSignal.timeout(DOWNLOAD_TIMEOUT_MS) });
     if (!res.ok) return null;
     const contentType = res.headers.get('content-type') || '';
     if (!contentType.startsWith('image/')) return null;
@@ -55,8 +53,6 @@ async function downloadImage(url: string): Promise<{ buffer: Buffer; contentType
     return { buffer: Buffer.from(arrayBuf), contentType };
   } catch {
     return null;
-  } finally {
-    clearTimeout(timeout);
   }
 }
 
@@ -83,8 +79,6 @@ Answer ONLY with a JSON object (no markdown, no prose):
   "textFound": ["list every piece of THIRD-PARTY text/logo/watermark found, including website domains — do not list our own info"]
 }`;
 
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 25000);
   try {
     const res = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
@@ -93,7 +87,7 @@ Answer ONLY with a JSON object (no markdown, no prose):
         'anthropic-version': '2023-06-01',
         'content-type': 'application/json',
       },
-      signal: controller.signal,
+      signal: AbortSignal.timeout(25000),
       body: JSON.stringify({
         model: VISION_MODEL,
         max_tokens: 1000,
@@ -113,8 +107,6 @@ Answer ONLY with a JSON object (no markdown, no prose):
     return JSON.parse(jsonStr) as VisionInspection;
   } catch {
     return null;
-  } finally {
-    clearTimeout(timeout);
   }
 }
 
@@ -183,8 +175,6 @@ export async function editWithNanoBanana(
   const key = process.env.GEMINI_API_KEY;
   if (!key) return null;
 
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 30000);
   try {
     const parts: Array<{ text?: string; inline_data?: { mime_type: string; data: string } }> = [
       { text: retryPrompt || EDIT_PROMPT },
@@ -196,7 +186,7 @@ export async function editWithNanoBanana(
       `https://generativelanguage.googleapis.com/v1beta/models/${IMAGE_EDIT_MODEL}:generateContent?key=${key}`,
       {
         method: 'POST',
-        signal: controller.signal,
+        signal: AbortSignal.timeout(30000),
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ contents: [{ parts }] }),
       }
@@ -212,8 +202,6 @@ export async function editWithNanoBanana(
     };
   } catch {
     return null;
-  } finally {
-    clearTimeout(timeout);
   }
 }
 

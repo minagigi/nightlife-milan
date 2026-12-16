@@ -193,13 +193,10 @@ export async function fetchEurExchangeRates(): Promise<FxCacheEntry> {
   const nextRates: Record<SupportedCurrency, number> = { ...BASELINE_EUR_RATES };
 
   try {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 3500);
     const res = await fetch('https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml', {
-      signal: controller.signal,
+      signal: AbortSignal.timeout(3500),
       next: { revalidate: 3600 },
     });
-    clearTimeout(timer);
     if (res.ok) {
       const xml = await res.text();
       for (const m of xml.matchAll(/currency=['"]([A-Z]{3})['"]\s+rate=['"]([0-9.]+)['"]/g)) {
@@ -223,13 +220,10 @@ export async function fetchEurExchangeRates(): Promise<FxCacheEntry> {
   }
 
   try {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 3500);
     const res = await fetch('https://open.er-api.com/v6/latest/EUR', {
-      signal: controller.signal,
+      signal: AbortSignal.timeout(3500),
       next: { revalidate: 3600 },
     });
-    clearTimeout(timer);
     if (res.ok) {
       const data = (await res.json()) as { rates?: Record<string, number> };
       if (data?.rates) {

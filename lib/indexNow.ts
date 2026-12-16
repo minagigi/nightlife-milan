@@ -57,26 +57,20 @@ export async function pingIndexNowUrls(
     for (let i = 0; i < validUrls.length; i += chunkSize) {
       const urlList = validUrls.slice(i, i + chunkSize);
       batches += 1;
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 8000);
-      try {
-        const res = await fetch('https://api.indexnow.org/indexnow', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json; charset=utf-8' },
-          body: JSON.stringify({
-            host,
-            key,
-            keyLocation,
-            urlList,
-          }),
-          signal: controller.signal,
-        });
-        statuses.push(res.status);
-        if (res.ok || res.status === 202) {
-          submittedCount += urlList.length;
-        }
-      } finally {
-        clearTimeout(timer);
+      const res = await fetch('https://api.indexnow.org/indexnow', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        body: JSON.stringify({
+          host,
+          key,
+          keyLocation,
+          urlList,
+        }),
+        signal: AbortSignal.timeout(8000),
+      });
+      statuses.push(res.status);
+      if (res.ok || res.status === 202) {
+        submittedCount += urlList.length;
       }
     }
     return {

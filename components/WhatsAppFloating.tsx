@@ -204,11 +204,19 @@ export default function WhatsAppFloating({
   useEffect(() => {
     const first = window.requestAnimationFrame(syncVoiceDock);
     const late = window.setTimeout(syncVoiceDock, 600);
-    window.addEventListener('resize', syncVoiceDock);
+    const ro =
+      typeof ResizeObserver !== 'undefined'
+        ? new ResizeObserver(() => {
+            syncVoiceDock();
+          })
+        : null;
+    ro?.observe(document.documentElement);
+    const voiceBar = document.querySelector('[data-voice-call-bar]');
+    if (voiceBar) ro?.observe(voiceBar);
     return () => {
       window.cancelAnimationFrame(first);
       window.clearTimeout(late);
-      window.removeEventListener('resize', syncVoiceDock);
+      ro?.disconnect();
     };
   }, [pathname, syncVoiceDock]);
 

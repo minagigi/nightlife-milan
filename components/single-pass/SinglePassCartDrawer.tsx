@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { AlertTriangle, ArrowRight, Minus, Plus, ShoppingBag, Trash2, UserCheck, X } from 'lucide-react';
 import Link from '@/components/LocalizedLink';
 import { localePrefix } from '@/lib/i18n/locales';
@@ -46,6 +46,28 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
   const mandate = getMandateCopy35(lang);
   const lp = localePrefix(lang);
   const isIt = lang === 'it';
+  const [mounted, setMounted] = useState(false);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  const requestClose = useCallback(() => {
+    if (dialogRef.current?.open) {
+      dialogRef.current.close();
+    } else {
+      setCartOpen(false);
+    }
+  }, [setCartOpen]);
+
+  useLayoutEffect(() => {
+    if (!mounted || !isCartOpen) return;
+    const dialog = dialogRef.current;
+    if (dialog && !dialog.open) {
+      dialog.showModal();
+    }
+  }, [mounted, isCartOpen]);
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
@@ -55,49 +77,49 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
     };
   }, [isCartOpen]);
 
-  return (
-    <AnimatePresence>
-      {isCartOpen && (
-        <>
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            onClick={() => setCartOpen(false)}
-            className="fixed inset-0 z-[10000] bg-black/75"
-            style={{ zIndex: 10000 }}
-          />
+  if (!mounted || !isCartOpen) {
+    return null;
+  }
 
-          <motion.div
-            initial={{ x: '100%' }}
-            animate={{ x: 0 }}
-            exit={{ x: '100%' }}
-            transition={{ type: 'spring', bounce: 0, duration: 0.32 }}
-            role="dialog"
-            aria-modal="true"
-            aria-label={copy.drawerTitle}
-            data-ui="cart-drawer"
-            data-no-lightbox="true"
-            className="fixed right-0 top-0 z-[10001] flex h-full w-full flex-col border-l border-[#F6F1E7]/20 bg-[#050505] text-[#F6F1E7] sm:w-[440px]"
-            style={{ zIndex: 10001 }}
-          >
-            {/* CAPITOLO 1 (#050505): TESTATA & VALUTA */}
-            <div className="flex items-center justify-between border-b border-[#F6F1E7]/16 bg-[#050505] px-5 py-4 text-[#F6F1E7]">
-              <div className="flex items-center gap-2.5">
-                <ShoppingBag className="h-5 w-5 text-[#25D366]" aria-hidden="true" />
-                <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">
-                  {copy.drawerTitle}
-                </h2>
-              </div>
-              <button
-                type="button"
-                onClick={() => setCartOpen(false)}
-                aria-label="Close"
-                className="flex h-11 w-11 items-center justify-center border border-[#F6F1E7]/28 bg-[#141311] text-[#F6F1E7] transition hover:border-[#F6F1E7]"
-              >
-                <X className="h-5 w-5" />
-              </button>
-            </div>
+  return createPortal(
+    <dialog
+      id="single-pass-cart-dialog"
+      ref={dialogRef}
+      {...({ closedby: 'any' } as Record<string, string>)}
+      aria-label={copy.drawerTitle}
+      data-ui="cart-drawer"
+      data-no-lightbox="true"
+      onClose={() => setCartOpen(false)}
+      onClick={(e) => {
+        if (e.target !== e.currentTarget) return;
+        const rect = e.currentTarget.getBoundingClientRect();
+        const isInside =
+          rect.top <= e.clientY &&
+          e.clientY <= rect.bottom &&
+          rect.left <= e.clientX &&
+          e.clientX <= rect.right;
+        if (!isInside) requestClose();
+      }}
+      className="nlm-dialog nlm-cart-drawer fixed inset-y-0 end-0 start-auto z-[10001] m-0 ms-auto h-[100dvh] max-h-none w-full max-w-none border-0 border-s border-[#F6F1E7]/20 bg-[#050505] p-0 text-[#F6F1E7] open:flex open:flex-col backdrop:bg-black/75 sm:w-[440px]"
+    >
+      {/* CAPITOLO 1 (#050505): TESTATA & VALUTA */}
+      <div className="flex items-center justify-between border-b border-[#F6F1E7]/16 bg-[#050505] px-5 py-4 text-[#F6F1E7]">
+        <div className="flex items-center gap-2.5">
+          <ShoppingBag className="h-5 w-5 text-[#25D366]" aria-hidden="true" />
+          <h2 className="font-display text-2xl font-bold text-[#F6F1E7]">
+            {copy.drawerTitle}
+          </h2>
+        </div>
+        <button
+          type="button"
+          autoFocus
+          onClick={requestClose}
+          aria-label="Close"
+          className="flex h-11 w-11 items-center justify-center border border-[#F6F1E7]/28 bg-[#141311] text-[#F6F1E7] transition hover:border-[#F6F1E7]"
+        >
+          <X className="h-5 w-5" />
+        </button>
+      </div>
 
             {/* ELENCO ARTICOLI SCELTI (#050505) */}
             <div className="flex-1 overflow-y-auto bg-[#050505] p-5">
@@ -114,7 +136,7 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
                     <Link
                       href={`${lp}/single-pass`}
                       locale={lang}
-                      onClick={() => setCartOpen(false)}
+                      onClick={requestClose}
                       className="inline-flex min-h-[48px] w-full items-center justify-center bg-[#25D366] px-6 py-3 text-sm font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
                     >
                       {copy.drawerExploreCta}
@@ -291,7 +313,7 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
                     <Link
                       href={`${lp}/checkout`}
                       locale={lang}
-                      onClick={() => setCartOpen(false)}
+                      onClick={requestClose}
                       className="flex min-h-[52px] w-full items-center justify-center gap-2 bg-[#25D366] px-5 py-3 text-base font-extrabold text-[#050505] transition hover:bg-[#2EE472]"
                     >
                       <span>{copy.drawerCheckoutCta}</span>
@@ -300,7 +322,7 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
                     <Link
                       href={`${lp}/cart`}
                       locale={lang}
-                      onClick={() => setCartOpen(false)}
+                      onClick={requestClose}
                       className="flex min-h-[44px] w-full items-center justify-center border border-[#F6F1E7]/30 bg-[#141311] px-4 py-2 text-xs font-bold text-[#F6F1E7] transition hover:border-[#F6F1E7]"
                     >
                       {copy.drawerCartCta}
@@ -310,7 +332,7 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
                 <Link
                   href={`${lp}/account`}
                   locale={lang}
-                  onClick={() => setCartOpen(false)}
+                  onClick={requestClose}
                   className="flex min-h-[44px] w-full items-center justify-center gap-2 border border-[#F6F1E7]/20 bg-[#0B0A09] px-4 py-2 text-xs font-bold text-[#EAE3D5] transition hover:border-[#F6F1E7] hover:text-[#F6F1E7]"
                 >
                   <UserCheck className="h-4 w-4" aria-hidden="true" />
@@ -318,9 +340,7 @@ export default function SinglePassCartDrawer({ lang }: { lang: string }) {
                 </Link>
               </div>
             </div>
-          </motion.div>
-        </>
-      )}
-    </AnimatePresence>
+    </dialog>,
+    document.body,
   );
 }

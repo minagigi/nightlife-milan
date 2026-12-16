@@ -590,7 +590,7 @@ export function resolveGuideSalesContext(params: {
   const primarySkus = serializedVenues.flatMap((v) => v.skus.filter((s) => s.isPrimaryStandalone));
   const cheapestPrimarySku =
     primarySkus.length > 0
-      ? [...primarySkus].sort((a, b) => a.unitTotalCents - b.unitTotalCents)[0]
+      ? primarySkus.toSorted((a, b) => a.unitTotalCents - b.unitTotalCents)[0]
       : null;
 
   const salesMode: GuideSalesMode =

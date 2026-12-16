@@ -19,7 +19,7 @@ export default function SeoAuthorityHub({ lang, pageKey, pagePath }: SeoAuthorit
       id="silo-correlati"
       aria-label={model.heading}
       data-contextual-silo={model.cluster}
-      className="scroll-mt-28 w-full border-t border-[#F6F1E7]/14 bg-[#050505] text-[#F6F1E7]"
+      className="nlm-cv-below-fold scroll-mt-28 w-full border-t border-[#F6F1E7]/14 bg-[#050505] text-[#F6F1E7]"
     >
       <div className="mx-auto max-w-[1440px] border-x border-[#F6F1E7]/14 px-5 py-14 sm:px-14 space-y-12">
         {model.isHomePage ? (

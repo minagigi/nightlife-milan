@@ -68,7 +68,7 @@ export function remainingSeconds(ledger: VoiceLedger, now: number): number {
 
 /** Quando torna libero almeno un minuto: le chiamate più vecchie escono dalla finestra di 4 ore. */
 export function nextFreeAt(ledger: VoiceLedger, now: number): number {
-  const uses = [...pruneLedger(ledger, now).uses].sort((a, b) => a.at - b.at);
+  const uses = pruneLedger(ledger, now).uses.toSorted((a, b) => a.at - b.at);
   let spent = uses.reduce((sum, u) => sum + spentSeconds(u, now), 0);
   for (const u of uses) {
     if (VOICE_BUDGET_SEC - spent >= VOICE_MIN_CALL_SEC) break;

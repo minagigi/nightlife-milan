@@ -229,18 +229,16 @@ export default async function EventsBestPage({ params }: Props) {
 
   const nowMs = Date.now();
   const allItems = getEventDiscoveryItems(await getAllCalendarEvents(), locale);
-  const upcomingByVenue: Record<string, typeof allItems[number]['event'][]> = {};
-  allItems
-    .map(({ event }) => event)
-    .filter(
-      (e) =>
-        venueIds.includes(e.venueId) &&
-        isFutureOrLiveEvent({ startISO: e.dateISO, endISO: e.endDateISO }, nowMs),
-    )
-    .forEach((e) => {
-      if (!upcomingByVenue[e.venueId]) upcomingByVenue[e.venueId] = [];
-      upcomingByVenue[e.venueId].push(e);
-    });
+  const upcomingByVenue = Object.groupBy(
+    allItems
+      .map(({ event }) => event)
+      .filter(
+        (e) =>
+          venueIds.includes(e.venueId) &&
+          isFutureOrLiveEvent({ startISO: e.dateISO, endISO: e.endDateISO }, nowMs),
+      ),
+    (e) => e.venueId,
+  );
 
   const shownItems = BEST_VENUES.flatMap((v) =>
     allItems

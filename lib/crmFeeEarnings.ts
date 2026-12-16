@@ -624,8 +624,7 @@ export function summarizeFeeEarnings(
 ): FeeEarningsSummary {
   const eligible = orders
     .filter(isFeeLedgerEligibleOrder)
-    .slice()
-    .sort((a, b) => (b.paidAt || b.createdAt).localeCompare(a.paidAt || a.createdAt));
+    .toSorted((a, b) => (b.paidAt || b.createdAt).localeCompare(a.paidAt || a.createdAt));
 
   const rows = eligible.map((o) => resolveOrderFeeEarnings(o, snapshot, now));
 

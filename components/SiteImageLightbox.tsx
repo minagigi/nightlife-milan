@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { usePathname } from 'next/navigation';
 import { ChevronLeft, ChevronRight, X, ZoomIn, ZoomOut } from 'lucide-react';
@@ -42,6 +42,7 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
   const [mounted, setMounted] = useState(false);
   const [useFallbackSrc, setUseFallbackSrc] = useState(false);
 
+  const dialogRef = useRef<HTMLDialogElement | null>(null);
   const lastFocusedRef = useRef<HTMLElement | null>(null);
   const closeButtonRef = useRef<HTMLButtonElement | null>(null);
   const touchStartXRef = useRef<number | null>(null);
@@ -60,6 +61,14 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
       window.setTimeout(() => prev.focus(), 0);
     }
   }, []);
+
+  const requestClose = useCallback(() => {
+    if (dialogRef.current?.open) {
+      dialogRef.current.close();
+    } else {
+      closeModal();
+    }
+  }, [closeModal]);
 
   // Close open lightbox automatically on client-side navigation.
   useEffect(() => {
@@ -191,6 +200,7 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
     };
 
     const onRootKeyDown = (event: KeyboardEvent) => {
+      if (event.isComposing || event.keyCode === 229) return;
       if (event.key !== 'Enter' && event.key !== ' ') return;
       const target = event.target;
       if (!(target instanceof HTMLImageElement)) return;
@@ -204,7 +214,9 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
     root.addEventListener('load', onCaptureLoad, true);
     root.addEventListener('click', onRootClick);
     root.addEventListener('keydown', onRootKeyDown);
-    window.addEventListener('resize', scheduleSync, { passive: true });
+    const resizeObserver =
+      typeof ResizeObserver !== 'undefined' ? new ResizeObserver(scheduleSync) : null;
+    resizeObserver?.observe(root);
 
     return () => {
       if (timer !== undefined) window.clearTimeout(timer);
@@ -213,43 +225,21 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
       }
       if (rafId !== null) window.cancelAnimationFrame(rafId);
       observer.disconnect();
+      resizeObserver?.disconnect();
       root.removeEventListener('load', onCaptureLoad, true);
       root.removeEventListener('click', onRootClick);
       root.removeEventListener('keydown', onRootKeyDown);
-      window.removeEventListener('resize', scheduleSync);
     };
   }, [copy.openFullScreen, openFromImageElement, pathname]);
 
-  // Body scroll lock + keyboard modal navigation
-  useEffect(() => {
-    if (activeIndex === null) return;
-    const prevOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    window.setTimeout(() => closeButtonRef.current?.focus(), 0);
-
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') {
-        event.preventDefault();
-        closeModal();
-      } else if (event.key === 'ArrowLeft' && items.length > 1) {
-        event.preventDefault();
-        setUseFallbackSrc(false);
-        setZoomed(false);
-        setActiveIndex((cur) => (cur === null ? null : (cur - 1 + items.length) % items.length));
-      } else if (event.key === 'ArrowRight' && items.length > 1) {
-        event.preventDefault();
-        setUseFallbackSrc(false);
-        setZoomed(false);
-        setActiveIndex((cur) => (cur === null ? null : (cur + 1) % items.length));
-      }
-    };
-
-    window.addEventListener('keydown', onKeyDown);
-    return () => {
-      document.body.style.overflow = prevOverflow;
-      window.removeEventListener('keydown', onKeyDown);
-    };
-  }, [activeIndex, closeModal, items.length]);
+  useLayoutEffect(() => {
+    if (!mounted || activeIndex === null || !items[activeIndex]) return;
+    const dialog = dialogRef.current;
+    if (dialog && !dialog.open) {
+      dialog.showModal();
+      closeButtonRef.current?.focus();
+    }
+  }, [mounted, activeIndex, items]);
 
   if (!mounted || activeIndex === null || !items[activeIndex]) {
     return null;
@@ -272,15 +262,25 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
   };
 
   const modal = (
-    <div
-      role="dialog"
-      aria-modal="true"
+    <dialog
+      ref={dialogRef}
+      {...({ closedby: 'any' } as Record<string, string>)}
       aria-label={activeItem.alt || copy.dialogLabel}
       data-site-lightbox="open"
-      className="fixed inset-0 z-[10010] flex flex-col bg-black/95 backdrop-blur-md text-[#F6F1E7]"
-      onClick={(e) => {
-        if (e.target === e.currentTarget) closeModal();
+      onClose={closeModal}
+      onKeyDown={(event) => {
+        if (event.key === 'ArrowLeft' && items.length > 1) {
+          event.preventDefault();
+          goPrev();
+        } else if (event.key === 'ArrowRight' && items.length > 1) {
+          event.preventDefault();
+          goNext();
+        }
       }}
+      onClick={(e) => {
+        if (e.target === e.currentTarget) requestClose();
+      }}
+      className="nlm-dialog fixed inset-0 z-[10010] m-0 h-[100dvh] max-h-none w-full max-w-none border-0 bg-black/95 p-0 text-[#F6F1E7] backdrop-blur-md open:flex open:flex-col"
     >
       {/* Top Bar */}
       <div className="flex shrink-0 items-center justify-between border-b border-[#F6F1E7]/15 bg-[#050505]/90 px-4 py-3 sm:px-6">
@@ -303,7 +303,8 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
           <button
             ref={closeButtonRef}
             type="button"
-            onClick={closeModal}
+            autoFocus
+            onClick={requestClose}
             aria-label={copy.closeGallery}
             data-lightbox-close="true"
             className="grid min-h-11 min-w-11 place-items-center border border-[#F6F1E7]/30 bg-[#0B0A09] text-[#F6F1E7] transition hover:border-[#F6F1E7] hover:bg-[#F6F1E7] hover:text-[#050505] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#EAE3D5]"
@@ -319,7 +320,7 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
           zoomed ? 'overflow-auto' : 'overflow-hidden'
         }`}
         onClick={(e) => {
-          if (e.target === e.currentTarget) closeModal();
+          if (e.target === e.currentTarget) requestClose();
         }}
         onTouchStart={(e) => {
           touchStartXRef.current = e.touches[0]?.clientX ?? null;
@@ -345,9 +346,9 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
             }}
             aria-label={copy.previousImage}
             data-lightbox-prev="true"
-            className="fixed left-3 top-1/2 z-[10011] grid min-h-11 min-w-11 -translate-y-1/2 place-items-center border border-[#F6F1E7]/35 bg-black/75 text-[#F6F1E7] transition hover:border-[#F6F1E7] hover:bg-[#F6F1E7] hover:text-[#050505] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#EAE3D5] sm:left-6"
+            className="fixed start-3 top-1/2 z-[10011] grid min-h-11 min-w-11 -translate-y-1/2 place-items-center border border-[#F6F1E7]/35 bg-black/75 text-[#F6F1E7] transition hover:border-[#F6F1E7] hover:bg-[#F6F1E7] hover:text-[#050505] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#EAE3D5] sm:start-6"
           >
-            <ChevronLeft size={24} aria-hidden="true" />
+            <ChevronLeft size={24} className="rtl:rotate-180" aria-hidden="true" />
           </button>
         )}
 
@@ -381,9 +382,9 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
             }}
             aria-label={copy.nextImage}
             data-lightbox-next="true"
-            className="fixed right-3 top-1/2 z-[10011] grid min-h-11 min-w-11 -translate-y-1/2 place-items-center border border-[#F6F1E7]/35 bg-black/75 text-[#F6F1E7] transition hover:border-[#F6F1E7] hover:bg-[#F6F1E7] hover:text-[#050505] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#EAE3D5] sm:right-6"
+            className="fixed end-3 top-1/2 z-[10011] grid min-h-11 min-w-11 -translate-y-1/2 place-items-center border border-[#F6F1E7]/35 bg-black/75 text-[#F6F1E7] transition hover:border-[#F6F1E7] hover:bg-[#F6F1E7] hover:text-[#050505] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#EAE3D5] sm:end-6"
           >
-            <ChevronRight size={24} aria-hidden="true" />
+            <ChevronRight size={24} className="rtl:rotate-180" aria-hidden="true" />
           </button>
         )}
       </div>
@@ -396,7 +397,7 @@ export default function SiteImageLightbox({ locale }: { locale: string }) {
           </p>
         </div>
       )}
-    </div>
+    </dialog>
   );
 
   return createPortal(modal, document.body);

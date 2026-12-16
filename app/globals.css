@@ -295,6 +295,64 @@ body.nlm-search-open {
   overflow: hidden;
 }
 
+/* Native <dialog> Baseline Top-Layer & Below-the-Fold Content-Visibility (modern-web-guidance) */
+@layer base {
+  html:has(dialog:modal) {
+    overflow: hidden;
+  }
+  dialog.nlm-dialog {
+    max-width: none;
+    max-height: none;
+    color: inherit;
+  }
+  dialog:modal {
+    overscroll-behavior: contain;
+  }
+  dialog::backdrop {
+    overflow: hidden;
+    overscroll-behavior: contain;
+  }
+}
+dialog.nlm-dialog:not([open]) {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog.nlm-dialog[open] {
+    opacity: 1;
+    transition-property: opacity, transform, display, overlay;
+    transition-duration: 200ms;
+    transition-timing-function: var(--ease-out);
+    transition-behavior: allow-discrete;
+  }
+  @starting-style {
+    dialog.nlm-dialog[open] {
+      opacity: 0;
+    }
+  }
+  dialog.nlm-cart-drawer[open] {
+    transform: translateX(0);
+    transition-duration: 260ms;
+    transition-timing-function: var(--ease-drawer);
+  }
+  @starting-style {
+    dialog.nlm-cart-drawer[open] {
+      transform: translateX(100%);
+    }
+    html[dir='rtl'] dialog.nlm-cart-drawer[open] {
+      transform: translateX(-100%);
+    }
+  }
+}
+
+.nlm-cv-below-fold {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 560px;
+}
+.nlm-cv-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
+
 /* Zero transform:scale on press/hover across UI controls */
 button:not(:disabled),
 a.nlm-pressable,

@@ -141,7 +141,7 @@ export default function Footer({ lang, editorialFields = {} }: FooterProps) {
           }}
         />
       </HideOnCheckout>
-      <footer className="nlm-footer w-full bg-[#050505] border-t border-[#F6F1E7]/14">
+      <footer className="nlm-footer nlm-cv-footer w-full bg-[#050505] border-t border-[#F6F1E7]/14">
         <div className="max-w-[1440px] mx-auto border-x border-[#F6F1E7]/14">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#F6F1E7]/14">
             {/* Col 1: Brand Info */}

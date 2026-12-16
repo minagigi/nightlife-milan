@@ -62,8 +62,8 @@ function matchContacts(db: CrmDatabase, customer: Customer360): CrmContact[] {
 }
 
 function originLines(orders: SinglePassOrder[]): Array<{ id: string; text: string }> {
-  return [...orders]
-    .sort((a, b) => a.createdAt.localeCompare(b.createdAt))
+  return orders
+    .toSorted((a, b) => a.createdAt.localeCompare(b.createdAt))
     .slice(0, 6)
     .map((o) => {
       const a = o.attribution;

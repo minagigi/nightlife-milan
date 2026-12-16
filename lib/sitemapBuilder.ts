@@ -593,7 +593,7 @@ function isPrimaryRollupUrl(url: string): boolean {
 export function capMonolithicSitemapEntries(entries: MetadataRoute.Sitemap): MetadataRoute.Sitemap {
   const deduped = dedupeAndSortSitemap(entries);
   if (deduped.length <= MONOLITHIC_SITEMAP_MAX_URLS) return deduped;
-  const ranked = [...deduped].sort((a, b) => {
+  const ranked = deduped.toSorted((a, b) => {
     const prioDiff = (b.priority ?? 0.5) - (a.priority ?? 0.5);
     if (Math.abs(prioDiff) > 1e-6) return prioDiff;
     const tierDiff = Number(isPrimaryRollupUrl(b.url)) - Number(isPrimaryRollupUrl(a.url));

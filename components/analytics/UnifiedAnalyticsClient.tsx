@@ -76,7 +76,7 @@ export function UnifiedSitesTable({ sites }: { sites: UnifiedSiteRow[] }) {
       return s.domain.toLowerCase().includes(q) || s.label.toLowerCase().includes(q);
     });
 
-    return [...base].sort((a, b) => {
+    return base.toSorted((a, b) => {
       const av = Number(a[sortKey] ?? 0);
       const bv = Number(b[sortKey] ?? 0);
       if (av !== bv) return sortDesc ? bv - av : av - bv;

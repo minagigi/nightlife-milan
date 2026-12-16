@@ -120,8 +120,7 @@ function zeroResolution(note: string, hasPartialCustomerBalance = false): OrderV
 export function validPartialPayments(order: SinglePassOrder): VenuePartialPayment[] {
   return (order.fulfillment?.venuePartialPayments || [])
     .filter((p) => p && Number.isFinite(p.amountCents) && p.amountCents > 0)
-    .slice()
-    .sort((a, b) => (a.paidAt || '').localeCompare(b.paidAt || ''));
+    .toSorted((a, b) => (a.paidAt || '').localeCompare(b.paidAt || ''));
 }
 
 /** Calcola stato e importo dovuto/pagato al locale per un singolo ordine. */

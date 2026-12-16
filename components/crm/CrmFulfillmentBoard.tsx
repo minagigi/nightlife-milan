@@ -101,8 +101,8 @@ export default function CrmFulfillmentBoard({
   const withStatus = orders.map((o) => ({ order: o, status: effectiveFulfillmentStatus(o) }));
   // Stesso contatore della striscia del diario.
   const queues = fulfillmentQueues(orders);
-  const toBuy = [...queues.toBuy].sort((a, b) => sortKey(a) - sortKey(b));
-  const toSend = [...queues.toSend].sort((a, b) => sortKey(a) - sortKey(b));
+  const toBuy = queues.toBuy.toSorted((a, b) => sortKey(a) - sortKey(b));
+  const toSend = queues.toSend.toSorted((a, b) => sortKey(a) - sortKey(b));
   const completed = withStatus
     .filter(
       (x) =>

@@ -1723,7 +1723,7 @@ export const mockEvents: Event[] = RAW_MOCK_EVENTS.filter(
 
 // Helper functions to simulate DB queries
 export const getVenues = (): Venue[] => {
-  return [...mockVenues].sort((a, b) => {
+  return mockVenues.toSorted((a, b) => {
     if (b.priorityScore !== a.priorityScore) {
       return b.priorityScore - a.priorityScore;
     }
@@ -1732,7 +1732,7 @@ export const getVenues = (): Venue[] => {
 };
 
 export const getEvents = (): Event[] => {
-  return [...mockEvents].sort((a, b) => {
+  return mockEvents.toSorted((a, b) => {
     const venueA = getVenueById(a.venueId);
     const venueB = getVenueById(b.venueId);
     const scoreA = venueA?.priorityScore || 0;

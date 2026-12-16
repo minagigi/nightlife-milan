@@ -332,8 +332,11 @@ export default function SinglePassAccountView({
       </label>
       <input
         id="acc-login-email"
+        name="email"
         type="email"
-        autoComplete="email"
+        autoComplete={authTab === 'login' ? 'username' : 'email'}
+        spellCheck={false}
+        enterKeyHint={authTab === 'login' ? 'next' : 'send'}
         dir="ltr"
         value={loginEmail}
         onChange={(e) => {
@@ -444,8 +447,10 @@ export default function SinglePassAccountView({
                 </div>
                 <input
                   id="acc-login-pwd"
+                  name="password"
                   type="password"
                   autoComplete="current-password"
+                  enterKeyHint="done"
                   value={loginPassword}
                   onChange={(e) => {
                     setLoginPassword(e.target.value);
@@ -509,8 +514,10 @@ export default function SinglePassAccountView({
                 </label>
                 <input
                   id="acc-new-pwd"
+                  name="new-password"
                   type="password"
                   autoComplete="new-password"
+                  enterKeyHint="done"
                   value={newPassword}
                   onChange={(e) => {
                     setNewPassword(e.target.value);
@@ -544,7 +551,10 @@ export default function SinglePassAccountView({
                   </label>
                   <input
                     id="acc-reg-name"
+                    name="fullName"
                     type="text"
+                    autoComplete="name"
+                    enterKeyHint="next"
                     value={regName}
                     onChange={(e) => {
                       setRegName(e.target.value);
@@ -567,7 +577,10 @@ export default function SinglePassAccountView({
                   </label>
                   <input
                     id="acc-reg-age"
+                    name="age"
                     type="number"
+                    inputMode="numeric"
+                    enterKeyHint="next"
                     min={18}
                     max={99}
                     value={regAge}
@@ -594,7 +607,11 @@ export default function SinglePassAccountView({
                 </label>
                 <input
                   id="acc-reg-wa"
+                  name="whatsapp"
                   type="tel"
+                  autoComplete="tel"
+                  dir="ltr"
+                  enterKeyHint="next"
                   value={regWhatsapp}
                   onChange={(e) => {
                     setRegWhatsapp(e.target.value);
@@ -620,7 +637,12 @@ export default function SinglePassAccountView({
                 </label>
                 <input
                   id="acc-reg-email"
+                  name="email"
                   type="email"
+                  autoComplete="email"
+                  spellCheck={false}
+                  dir="ltr"
+                  enterKeyHint="done"
                   value={regEmail}
                   onChange={(e) => {
                     setRegEmail(e.target.value);
@@ -655,7 +677,12 @@ export default function SinglePassAccountView({
                 </label>
                 <input
                   id="acc-lookup-email"
+                  name="email"
                   type="email"
+                  autoComplete="email"
+                  spellCheck={false}
+                  dir="ltr"
+                  enterKeyHint="next"
                   value={lookupEmail}
                   onChange={(e) => {
                     setLookupEmail(e.target.value);
@@ -680,7 +707,11 @@ export default function SinglePassAccountView({
                 </label>
                 <input
                   id="acc-lookup-id"
+                  name="orderId"
                   type="text"
+                  autoComplete="off"
+                  spellCheck={false}
+                  enterKeyHint="done"
                   value={lookupOrderId}
                   onChange={(e) => {
                     setLookupOrderId(e.target.value);

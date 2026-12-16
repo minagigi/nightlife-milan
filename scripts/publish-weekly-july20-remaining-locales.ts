@@ -182,7 +182,10 @@ export async function loadPreparedManifest(manifestPath = MANIFEST_PATH): Promis
       if (coverMap[row.eventKey]) row.media.cover = coverMap[row.eventKey];
       return row;
     } catch (error) {
-      throw new Error(`Prepared manifest row ${index + 1} is invalid JSON: ${error instanceof Error ? error.message : String(error)}`);
+      throw new Error(
+        `Prepared manifest row ${index + 1} is invalid JSON: ${error instanceof Error ? error.message : String(error)}`,
+        { cause: error },
+      );
     }
   });
   assert(rows.length === 2_970, `Expected 2,970 prepared rows, found ${rows.length}`);

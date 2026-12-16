@@ -197,7 +197,7 @@ export default function EmbeddedPaymentForm({
           if (!cancelled) setElementReady(true);
         });
 
-        containerRef.current.innerHTML = '';
+        containerRef.current.replaceChildren();
         payEl.mount(containerRef.current);
 
         mountedElement = payEl;

@@ -202,15 +202,12 @@ export default async function EventsThisWeekPage({ params }: Props) {
     .sort((a, b) => romeDayKey(a.event.dateISO).localeCompare(romeDayKey(b.event.dateISO)) || compareEventDiscoveryItems(a, b));
 
   // Group by day of week
-  const byDay: Record<number, { event: Event; venue: Venue }[]> = {};
-  weekItems.forEach((item) => {
-    const dow = dayOfWeekForKey(romeDayKey(item.event.dateISO));
-    if (!byDay[dow]) byDay[dow] = [];
-    byDay[dow].push(item);
-  });
+  const byDay = Object.groupBy(weekItems, (item) =>
+    dayOfWeekForKey(romeDayKey(item.event.dateISO)),
+  );
 
   // Order: Mon(1) Tue(2) Wed(3) Thu(4) Fri(5) Sat(6) Sun(0)
-  const orderedDays = [1, 2, 3, 4, 5, 6, 0].filter((d) => byDay[d]?.length > 0);
+  const orderedDays = [1, 2, 3, 4, 5, 6, 0].filter((d) => (byDay[d]?.length ?? 0) > 0);
 
   const weekLabel = `${startDay.toLocaleDateString(isIt ? 'it-IT' : 'en-US', { day: 'numeric', month: 'short', timeZone: 'Europe/Rome' })} – ${sunday.toLocaleDateString(isIt ? 'it-IT' : 'en-US', { day: 'numeric', month: 'short', timeZone: 'Europe/Rome' })}`;
 
@@ -351,7 +348,7 @@ export default async function EventsThisWeekPage({ params }: Props) {
           ) : (
             <div className="space-y-12">
               {orderedDays.map((dow) => {
-                const dayEvents = byDay[dow];
+                const dayEvents = byDay[dow] ?? [];
                 const dayOffset = dow === 0 ? 6 : dow - 1;
                 const dayDate = new Date(`${romeDayKeyOffset(-daysSinceMonday + dayOffset)}T12:00:00Z`);
                 const dayName = isIt ? DAYS_IT[dow] : DAYS_EN[dow];

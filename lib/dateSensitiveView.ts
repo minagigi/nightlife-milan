@@ -91,8 +91,7 @@ export function getDateSensitiveEvents<T extends DateSensitiveEvent>(
       if (mode === 'tonight') return active || day === today;
       return active || (day >= today && day <= sunday);
     })
-    .slice()
-    .sort((left, right) => {
+    .toSorted((left, right) => {
       if (left.id === '000-just-singing-in-the-rain-2026' && right.id !== '000-just-singing-in-the-rain-2026') {
         return -1;
       }

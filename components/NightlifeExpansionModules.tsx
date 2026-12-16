@@ -1340,7 +1340,7 @@ export function SanSiroMatchAfterpartyFinder({ locale = 'it' }: { locale?: strin
   const whistleObj = MATCH_WHISTLES[whistle];
   const formulaObj = MATCH_FORMULAS[formula];
 
-  const orderedVenues = [...SAN_SIRO_VENUES].sort((a, b) => {
+  const orderedVenues = SAN_SIRO_VENUES.toSorted((a, b) => {
     const idxA = formulaObj.recommendedSlugs.indexOf(a.slug);
     const idxB = formulaObj.recommendedSlugs.indexOf(b.slug);
     return (idxA === -1 ? 99 : idxA) - (idxB === -1 ? 99 : idxB);

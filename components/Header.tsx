@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useLayoutEffect, useRef, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -112,7 +112,15 @@ export default function Header({
   const [scrolled, setScrolled] = useState(false);
   const headerRef = useRef<HTMLElement>(null);
   const mobileMenuTriggerRef = useRef<HTMLButtonElement>(null);
-  const mobileMenuRef = useRef<HTMLDivElement>(null);
+  const mobileMenuRef = useRef<HTMLDialogElement>(null);
+
+  const closeMobileMenu = useCallback(() => {
+    if (mobileMenuRef.current?.open) {
+      mobileMenuRef.current.close();
+    } else {
+      setIsMobileMenuOpen(false);
+    }
+  }, []);
 
   useEffect(() => {
     setMounted(true);
@@ -155,68 +163,33 @@ export default function Header({
     };
   }, [openDropdown]);
 
+  useLayoutEffect(() => {
+    if (!mounted || !isMobileMenuOpen) return;
+    const dialog = mobileMenuRef.current;
+    if (dialog && !dialog.open) {
+      dialog.showModal();
+    }
+    dialog?.querySelector<HTMLElement>(menuFocusableSelector)?.focus();
+  }, [mounted, isMobileMenuOpen]);
+
   useEffect(() => {
     if (!isMobileMenuOpen) return;
-    document.body.classList.add('overflow-hidden', 'nlm-mobile-menu-open');
+    document.body.classList.add('nlm-mobile-menu-open');
     window.dispatchEvent(new CustomEvent('nlm:mobile-menu', { detail: { open: true } }));
-    const background = Array.from(document.body.children).filter(
-      (node): node is HTMLElement =>
-        node instanceof HTMLElement &&
-        !node.contains(mobileMenuRef.current) &&
-        !node.hasAttribute('data-nlm-lang-portal'),
-    );
-    const previouslyInert = background.map((node) => node.hasAttribute('inert'));
-    background.forEach((node) => node.setAttribute('inert', ''));
-    const focusFirstMenuControl = window.setTimeout(() => {
-      mobileMenuRef.current?.querySelector<HTMLElement>(menuFocusableSelector)?.focus();
-    }, 0);
-    const onKeyDown = (event: KeyboardEvent) => {
-      if (document.querySelector('[data-nlm-lang-portal]')) return;
-      if (event.key === 'Escape') {
-        event.preventDefault();
-        setIsMobileMenuOpen(false);
-        window.requestAnimationFrame(() => mobileMenuTriggerRef.current?.focus());
-        return;
-      }
-      if (event.key !== 'Tab') return;
-      const controls = Array.from(
-        mobileMenuRef.current?.querySelectorAll<HTMLElement>(menuFocusableSelector) || [],
-      );
-      if (!controls.length) return;
-      const first = controls[0];
-      const last = controls[controls.length - 1];
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault();
-        last.focus();
-      }
-      if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault();
-        first.focus();
-      }
-    };
-    const onFocusIn = (event: FocusEvent) => {
-      if (mobileMenuRef.current?.contains(event.target as Node)) return;
-      if (event.target instanceof Element && event.target.closest('[data-nlm-lang-portal]')) return;
-      mobileMenuRef.current?.querySelector<HTMLElement>(menuFocusableSelector)?.focus();
-    };
-    const onResize = () => {
-      if (window.innerWidth >= 1280) setIsMobileMenuOpen(false);
-    };
-    window.addEventListener('keydown', onKeyDown);
-    document.addEventListener('focusin', onFocusIn);
-    window.addEventListener('resize', onResize);
+    const ro =
+      typeof ResizeObserver !== 'undefined'
+        ? new ResizeObserver((entries) => {
+            const w = entries[0]?.contentRect.width ?? window.innerWidth;
+            if (w >= 1280) closeMobileMenu();
+          })
+        : null;
+    ro?.observe(document.documentElement);
     return () => {
-      window.clearTimeout(focusFirstMenuControl);
-      document.body.classList.remove('overflow-hidden', 'nlm-mobile-menu-open');
+      document.body.classList.remove('nlm-mobile-menu-open');
       window.dispatchEvent(new CustomEvent('nlm:mobile-menu', { detail: { open: false } }));
-      background.forEach((node, index) => {
-        if (!previouslyInert[index]) node.removeAttribute('inert');
-      });
-      window.removeEventListener('keydown', onKeyDown);
-      document.removeEventListener('focusin', onFocusIn);
-      window.removeEventListener('resize', onResize);
+      ro?.disconnect();
     };
-  }, [isMobileMenuOpen]);
+  }, [isMobileMenuOpen, closeMobileMenu]);
 
   void LOCALES;
   void getLocaleDef;
@@ -642,123 +615,131 @@ export default function Header({
       </div>
 
       {/* Mobile navigation modal */}
-      {isMobileMenuOpen &&
+      {mounted &&
+        isMobileMenuOpen &&
         createPortal(
-          <div
-            className="fixed inset-0 z-[100] bg-black/85 px-3 pb-3 pt-[4.5rem] xl:hidden"
-            onMouseDown={(event) => {
-              if (event.target !== event.currentTarget) return;
-              setIsMobileMenuOpen(false);
-              window.requestAnimationFrame(() => mobileMenuTriggerRef.current?.focus());
+          <dialog
+            id="mobile-menu"
+            ref={mobileMenuRef}
+            {...({ closedby: 'any' } as Record<string, string>)}
+            aria-label={menuCopy.menu}
+            onCancel={(event) => {
+              if (document.querySelector('[data-nlm-lang-portal]')) {
+                event.preventDefault();
+              }
             }}
+            onClose={(event) => {
+              if (event.target === event.currentTarget) {
+                setIsMobileMenuOpen(false);
+              }
+            }}
+            onClick={(event) => {
+              if (event.target !== event.currentTarget) return;
+              const rect = event.currentTarget.getBoundingClientRect();
+              const isInside =
+                rect.top <= event.clientY &&
+                event.clientY <= rect.bottom &&
+                rect.left <= event.clientX &&
+                event.clientX <= rect.right;
+              if (!isInside) closeMobileMenu();
+            }}
+            className="nlm-dialog nlm-mobile-menu mx-auto mt-[4.5rem] mb-3 max-h-[calc(100dvh-5.25rem)] w-[calc(100%-1.5rem)] max-w-xl overflow-y-auto overscroll-contain border border-[#EAE3D5]/32 bg-[#050505] p-0 text-[#F6F1E7] backdrop:bg-black/85 xl:hidden"
           >
-            <div
-              id="mobile-menu"
-              ref={mobileMenuRef}
-              role="dialog"
-              aria-modal="true"
-              aria-label={menuCopy.menu}
-              className="nlm-mobile-menu mx-auto max-h-[calc(100vh-5.25rem)] max-w-xl overflow-y-auto overscroll-contain border border-[#EAE3D5]/32 bg-[#050505]"
-            >
-              <div className="flex items-center justify-between border-b border-[#F6F1E7]/14 px-5 py-3">
-                <span className="font-sans text-sm font-bold text-[#EAE3D5]">
-                  {menuCopy.menu}
-                </span>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setIsMobileMenuOpen(false);
-                    window.requestAnimationFrame(() => mobileMenuTriggerRef.current?.focus());
-                  }}
-                  className="flex h-11 w-11 items-center justify-center text-[#F6F1E7] hover:bg-[#141311]"
-                  aria-label={menuCopy.close}
-                >
-                  <X className="h-5 w-5" aria-hidden="true" />
-                </button>
-              </div>
-              <nav className="flex flex-col px-5 pb-6 pt-3" aria-label={menuCopy.menu}>
-                <div className="mb-3 flex items-center justify-between gap-2 border-b border-[#F6F1E7]/14 pb-3">
-                  <LanguageSwitcher currentLocale={currentLocale} />
-                  <div className="flex items-center gap-2">
-                    <Link
-                      href={accountHref}
-                      prefetch={false}
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className="flex min-h-[44px] items-center justify-center gap-1.5 border border-[#F6F1E7]/24 bg-[#0B0A09] px-3 py-2 text-[13px] font-bold text-[#F6F1E7]"
-                    >
-                      <User className="h-4 w-4" aria-hidden="true" />
-                      <span>{spCopy.navAccountLabel}</span>
-                    </Link>
-                    <Link
-                      href={cartHref}
-                      prefetch={false}
-                      onClick={() => setIsMobileMenuOpen(false)}
-                      className="flex min-h-[44px] items-center justify-center gap-1.5 border border-[#F6F1E7]/24 bg-[#0B0A09] px-3 py-2 text-[13px] font-bold text-[#F6F1E7]"
-                    >
-                      <ShoppingBag className="h-4 w-4" aria-hidden="true" />
-                      <span>
-                        {spCopy.navCartLabel}
-                        {mounted && itemCount > 0 ? ` (${itemCount})` : ''}
-                      </span>
-                    </Link>
-                  </div>
-                </div>
-
-                {[...navLinks, ...mobileExtraLinks].map((link) => {
-                  const isActive = pathname?.startsWith(link.match);
-                  const isGold = link.gold;
-                  return (
-                    <div
-                      key={link.name}
-                      className="flex items-center justify-between border-b border-[#F6F1E7]/12 last:border-0"
-                    >
-                      <Link
-                        href={link.href}
-                        prefetch={false}
-                        onClick={() => setIsMobileMenuOpen(false)}
-                        aria-current={isActive ? 'page' : undefined}
-                        className={`block min-h-[46px] flex-1 py-3 font-sans text-base font-bold transition-colors ${
-                          isGold
-                            ? 'text-[#F6F1E7]'
-                            : isActive
-                              ? 'text-[#F6F1E7]'
-                              : 'text-[#C2B9AA] hover:text-[#F6F1E7]'
-                        }`}
-                      >
-                        {link.name}
-                      </Link>
-                      {link.name === t.clubs && mounted && favorites.length > 0 && (
-                        <button
-                          onClick={() => {
-                            setIsMobileMenuOpen(false);
-                            setDrawerOpen(true);
-                          }}
-                          className="flex h-8 w-8 items-center justify-center bg-[#F6F1E7] text-[13px] font-bold text-[#050505]"
-                          aria-label={favoritesTitle}
-                        >
-                          {favorites.length}
-                        </button>
-                      )}
-                    </div>
-                  );
-                })}
-
-                <a
-                  href={waMenuLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className="mt-4 flex min-h-[48px] items-center justify-center gap-2 bg-[#25D366] py-3.5 text-sm font-bold text-[#050505] hover:bg-[#2EE472]"
-                >
-                  <MessageCircle className="h-4 w-4" />
-                  <span>{bookingLabel}</span>
-                </a>
-                <p className="mt-2.5 text-center text-[13px] text-[#C2B9AA]">
-                  <bdi dir="ltr">{SITE_CONTACT.whatsapp.number}</bdi> · {infoCopy.disclaimer}
-                </p>
-              </nav>
+            <div className="flex items-center justify-between border-b border-[#F6F1E7]/14 px-5 py-3">
+              <span className="font-sans text-sm font-bold text-[#EAE3D5]">
+                {menuCopy.menu}
+              </span>
+              <button
+                type="button"
+                onClick={closeMobileMenu}
+                className="flex h-11 w-11 items-center justify-center text-[#F6F1E7] hover:bg-[#141311]"
+                aria-label={menuCopy.close}
+              >
+                <X className="h-5 w-5" aria-hidden="true" />
+              </button>
             </div>
-          </div>,
+            <nav className="flex flex-col px-5 pb-6 pt-3" aria-label={menuCopy.menu}>
+              <div className="mb-3 flex items-center justify-between gap-2 border-b border-[#F6F1E7]/14 pb-3">
+                <LanguageSwitcher currentLocale={currentLocale} />
+                <div className="flex items-center gap-2">
+                  <Link
+                    href={accountHref}
+                    prefetch={false}
+                    onClick={closeMobileMenu}
+                    className="flex min-h-[44px] items-center justify-center gap-1.5 border border-[#F6F1E7]/24 bg-[#0B0A09] px-3 py-2 text-[13px] font-bold text-[#F6F1E7]"
+                  >
+                    <User className="h-4 w-4" aria-hidden="true" />
+                    <span>{spCopy.navAccountLabel}</span>
+                  </Link>
+                  <Link
+                    href={cartHref}
+                    prefetch={false}
+                    onClick={closeMobileMenu}
+                    className="flex min-h-[44px] items-center justify-center gap-1.5 border border-[#F6F1E7]/24 bg-[#0B0A09] px-3 py-2 text-[13px] font-bold text-[#F6F1E7]"
+                  >
+                    <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+                    <span>
+                      {spCopy.navCartLabel}
+                      {mounted && itemCount > 0 ? ` (${itemCount})` : ''}
+                    </span>
+                  </Link>
+                </div>
+              </div>
+
+              {[...navLinks, ...mobileExtraLinks].map((link) => {
+                const isActive = pathname?.startsWith(link.match);
+                const isGold = link.gold;
+                return (
+                  <div
+                    key={link.name}
+                    className="flex items-center justify-between border-b border-[#F6F1E7]/12 last:border-0"
+                  >
+                    <Link
+                      href={link.href}
+                      prefetch={false}
+                      onClick={closeMobileMenu}
+                      aria-current={isActive ? 'page' : undefined}
+                      className={`block min-h-[46px] flex-1 py-3 font-sans text-base font-bold transition-colors ${
+                        isGold
+                          ? 'text-[#F6F1E7]'
+                          : isActive
+                            ? 'text-[#F6F1E7]'
+                            : 'text-[#C2B9AA] hover:text-[#F6F1E7]'
+                      }`}
+                    >
+                      {link.name}
+                    </Link>
+                    {link.name === t.clubs && mounted && favorites.length > 0 && (
+                      <button
+                        onClick={() => {
+                          closeMobileMenu();
+                          setDrawerOpen(true);
+                        }}
+                        className="flex h-8 w-8 items-center justify-center bg-[#F6F1E7] text-[13px] font-bold text-[#050505]"
+                        aria-label={favoritesTitle}
+                      >
+                        {favorites.length}
+                      </button>
+                    )}
+                  </div>
+                );
+              })}
+
+              <a
+                href={waMenuLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={closeMobileMenu}
+                className="mt-4 flex min-h-[48px] items-center justify-center gap-2 bg-[#25D366] py-3.5 text-sm font-bold text-[#050505] hover:bg-[#2EE472]"
+              >
+                <MessageCircle className="h-4 w-4" />
+                <span>{bookingLabel}</span>
+              </a>
+              <p className="mt-2.5 text-center text-[13px] text-[#C2B9AA]">
+                <bdi dir="ltr">{SITE_CONTACT.whatsapp.number}</bdi> · {infoCopy.disclaimer}
+              </p>
+            </nav>
+          </dialog>,
           document.body,
         )}
     </header>

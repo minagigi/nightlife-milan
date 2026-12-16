@@ -2,7 +2,7 @@
 
 import { isSoldOutPricesVisibleNye } from '@/lib/capodanno/soldOutPricesVisibleNye';
 import { CAPODANNO_END_TIME_UNKNOWN_SLUGS } from '@/lib/capodanno/capodannoUnknownDetailsSlugs';
-import { useState, useEffect, useRef, useMemo, useCallback } from 'react';
+import { useState, useEffect, useLayoutEffect, useRef, useMemo, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import {
   Search,
@@ -1360,7 +1360,7 @@ export default function GlobalSearch({
   const [capodannoCatalog, setCapodannoCatalog] = useState<readonly CapodannoEventItem[] | null>(null);
   const [octoberCatalog, setOctoberCatalog] = useState<readonly OctoberEventRecord[] | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
-  const modalRef = useRef<HTMLDivElement>(null);
+  const modalRef = useRef<HTMLDialogElement>(null);
   const loadingCatalogsRef = useRef(false);
   const pathname = usePathname();
   const router = useRouter();
@@ -1390,20 +1390,19 @@ export default function GlobalSearch({
       .catch(() => {});
   }, []);
 
+  useLayoutEffect(() => {
+    if (!mounted || !isOpen) return;
+    const dialog = modalRef.current;
+    if (dialog && !dialog.open) {
+      dialog.showModal();
+    }
+    inputRef.current?.focus();
+  }, [mounted, isOpen]);
+
   useEffect(() => {
     window.dispatchEvent(new CustomEvent('nlm:global-search', { detail: { open: isOpen } }));
     if (isOpen) {
       ensureExtendedCatalogs();
-      const rafId = window.requestAnimationFrame(() => {
-        document.body.classList.add('overflow-hidden', 'nlm-search-open');
-        inputRef.current?.focus();
-      });
-      return () => {
-        window.cancelAnimationFrame(rafId);
-        document.body.classList.remove('overflow-hidden', 'nlm-search-open');
-      };
-    } else {
-      document.body.classList.remove('overflow-hidden', 'nlm-search-open');
     }
   }, [isOpen, ensureExtendedCatalogs]);
 
@@ -1442,6 +1441,14 @@ export default function GlobalSearch({
     setActiveTab('all');
   }, []);
 
+  const requestClose = useCallback(() => {
+    if (modalRef.current?.open) {
+      modalRef.current.close();
+    } else {
+      handleClose();
+    }
+  }, [handleClose]);
+
   const handleOpen = useCallback(() => {
     ensureExtendedCatalogs();
     setIsOpen(true);
@@ -1451,26 +1458,17 @@ export default function GlobalSearch({
     const handleKeyDown = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
-        setIsOpen((prev) => {
-          const next = !prev;
-          if (next) ensureExtendedCatalogs();
-          return next;
-        });
-        return;
-      }
-      if (e.key === 'Escape' && isOpen) {
-        e.preventDefault();
-        if (query.trim().length > 0) {
-          setQuery('');
-          inputRef.current?.focus();
+        if (isOpen) {
+          requestClose();
         } else {
-          handleClose();
+          ensureExtendedCatalogs();
+          setIsOpen(true);
         }
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOpen, query, handleClose, ensureExtendedCatalogs]);
+  }, [isOpen, requestClose, ensureExtendedCatalogs]);
 
   const priorityRankMap: Record<string, number> = useMemo(
     () => ({
@@ -1969,6 +1967,7 @@ export default function GlobalSearch({
         className="nlm-search-trigger flex items-center justify-center md:justify-between gap-2.5 min-h-11 min-w-11 md:px-3.5 py-2 border border-[#EAE3D5]/28 bg-[#050505] text-[#F6F1E7] hover:border-[#EAE3D5] hover:text-[#F6F1E7] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366]"
         aria-label={ui.triggerAria}
         aria-keyshortcuts="Control+K Meta+K"
+        aria-controls="global-search-dialog"
         aria-expanded={isOpen}
         aria-haspopup="dialog"
       >
@@ -1984,15 +1983,24 @@ export default function GlobalSearch({
       {mounted &&
         isOpen &&
         createPortal(
-          <div
+          <dialog
+            id="global-search-dialog"
             ref={modalRef}
-            role="dialog"
-            aria-modal="true"
+            {...({ closedby: 'any' } as Record<string, string>)}
             aria-label={ui.triggerAria}
-            className="fixed inset-0 z-[120] h-[100dvh] w-screen bg-[#050505] flex flex-col text-[#F6F1E7] overflow-hidden"
-            onMouseDown={(e) => {
-              if (e.target === e.currentTarget) handleClose();
+            onCancel={(e) => {
+              const liveQuery = (inputRef.current?.value ?? query).trim();
+              if (liveQuery.length > 0) {
+                e.preventDefault();
+                setQuery('');
+                inputRef.current?.focus();
+              }
             }}
+            onClose={handleClose}
+            onClick={(e) => {
+              if (e.target === e.currentTarget) requestClose();
+            }}
+            className="nlm-dialog fixed inset-0 z-[120] m-0 h-[100dvh] max-h-none w-full max-w-none border-0 bg-[#050505] p-0 text-[#F6F1E7] overflow-hidden open:flex open:flex-col"
           >
             {/* Sticky Editorial Command Header */}
             <div className="w-full border-b border-[#F6F1E7]/14 bg-[#0B0A09]">
@@ -2003,22 +2011,41 @@ export default function GlobalSearch({
                     <Search className="w-5 h-5 text-[#F6F1E7] shrink-0 mr-3" />
                     <input
                       ref={inputRef}
-                      type="text"
+                      type="search"
                       role="searchbox"
+                      enterKeyHint="search"
+                      autoComplete="off"
+                      spellCheck={false}
                       value={query}
                       onChange={(e) => setQuery(e.target.value)}
                       onKeyDown={(e) => {
-                        if (e.key === 'Enter' && searchResults.topHref) {
+                        if (e.key === 'Escape') {
+                          e.preventDefault();
+                          e.stopPropagation();
+                          if (query.trim().length > 0) {
+                            setQuery('');
+                            inputRef.current?.focus();
+                          } else {
+                            requestClose();
+                          }
+                          return;
+                        }
+                        if (
+                          e.key === 'Enter' &&
+                          searchResults.topHref &&
+                          !e.nativeEvent.isComposing &&
+                          e.nativeEvent.keyCode !== 229
+                        ) {
                           e.preventDefault();
                           const dest = localizeInternalHref(searchResults.topHref, localeCode);
-                          handleClose();
+                          requestClose();
                           router.push(dest);
                         }
                       }}
                       placeholder={ui.placeholder}
                       aria-label={ui.placeholder}
                       style={{ outline: "none", boxShadow: "none" }}
-                      className="w-full bg-transparent border-none text-base sm:text-xl font-display text-[#F6F1E7] placeholder:text-[#C2B9AA]/70 focus:outline-none focus-visible:outline-none focus:ring-0 py-2.5"
+                      className="w-full appearance-none [&::-webkit-search-cancel-button]:hidden [&::-webkit-search-decoration]:hidden bg-transparent border-none text-base sm:text-xl font-display text-[#F6F1E7] placeholder:text-[#C2B9AA]/70 focus:outline-none focus-visible:outline-none focus:ring-0 py-2.5"
                     />
                     {query.length > 0 && (
                       <button
@@ -2037,7 +2064,7 @@ export default function GlobalSearch({
 
                   <button
                     type="button"
-                    onClick={handleClose}
+                    onClick={requestClose}
                     aria-label={ui.closeAria}
                     className="flex items-center justify-center gap-2 min-h-[54px] min-w-[54px] sm:px-4 border border-[#EAE3D5]/24 bg-[#050505] font-sans tabular-nums text-[13px] uppercase tabular-nums tracking-[0.06em] text-[#F6F1E7] hover:border-[#EAE3D5] hover:text-[#F6F1E7] transition-colors shrink-0"
                   >
@@ -2834,7 +2861,7 @@ export default function GlobalSearch({
                 </div>
               </div>
             </div>
-          </div>,
+          </dialog>,
           document.body,
         )}
     </>

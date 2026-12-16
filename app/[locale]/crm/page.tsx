@@ -682,9 +682,9 @@ export default async function CrmPage({
   }).filter((contact) => vipFilterMatches(vipFilter, vipLevelForCustomerId(customerIdOfContact(contact))));
   const contacts =
     ord === 'nome'
-      ? [...contactsFiltered].sort((a, b) => a.name.localeCompare(b.name, 'it', { sensitivity: 'base' }))
+      ? contactsFiltered.toSorted((a, b) => a.name.localeCompare(b.name, 'it', { sensitivity: 'base' }))
       : ord === 'importo'
-        ? [...contactsFiltered].sort((a, b) => b.stats.tickets - a.stats.tickets || a.name.localeCompare(b.name))
+        ? contactsFiltered.toSorted((a, b) => b.stats.tickets - a.stats.tickets || a.name.localeCompare(b.name))
         : contactsFiltered;
   const contactsPage = paginateRows(contacts, pageParam);
   const contactsMatchingQueryCount = hasQuery

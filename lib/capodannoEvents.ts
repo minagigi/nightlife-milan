@@ -1763,7 +1763,7 @@ const UNSORTED_CAPODANNO_EVENTS: CapodannoEventItem[] = SEEDS.map((rawSeed: any[
   };
 });
 
-export const allCapodannoEventsIncludingTemporarilyHidden: readonly CapodannoEventItem[] = [...UNSORTED_CAPODANNO_EVENTS].sort(
+export const allCapodannoEventsIncludingTemporarilyHidden: readonly CapodannoEventItem[] = UNSORTED_CAPODANNO_EVENTS.toSorted(
   (a, b) =>
     getCapodannoPriorityRank(a.slug, 'capodanno-2027', a.province, a.city) -
     getCapodannoPriorityRank(b.slug, 'capodanno-2027', b.province, b.city)
@@ -1860,7 +1860,7 @@ export function getCapodannoEventsForMode(mode: string): readonly CapodannoEvent
   } else {
     list = openEvents.filter((item) => item.subCategories.includes(mode as CapodannoSubCategorySlug));
   }
-  return [...list].sort(
+  return list.toSorted(
     (a, b) =>
       getCapodannoPriorityRank(a.slug, mode, a.province, a.city) -
       getCapodannoPriorityRank(b.slug, mode, b.province, b.city)

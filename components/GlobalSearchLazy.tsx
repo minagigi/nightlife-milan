@@ -124,6 +124,7 @@ export default function GlobalSearchLazy({ currentLocale }: { currentLocale: str
       className="nlm-search-trigger flex items-center justify-center md:justify-between gap-2.5 min-h-11 min-w-11 md:px-3.5 py-2 border border-[#EAE3D5]/28 bg-[#050505] text-[#F6F1E7] hover:border-[#EAE3D5] hover:text-[#F6F1E7] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366]"
       aria-label={copy.aria}
       aria-keyshortcuts="Control+K Meta+K"
+      aria-controls="global-search-dialog"
       aria-expanded={false}
       aria-haspopup="dialog"
     >

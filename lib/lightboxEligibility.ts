@@ -3,7 +3,7 @@ export const LIGHTBOX_EXCLUDED_ANCESTOR_SELECTOR = [
   'button',
   '[role="button"]',
   '[role="link"]',
-  '[role="dialog"]',
+  'dialog',
   '[aria-modal="true"]',
   'summary',
   'nav',

@@ -1,7 +1,7 @@
 'use client';
 
 import { usePathname } from 'next/navigation';
-import { useCallback, useEffect, useId, useRef, useState } from 'react';
+import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { X } from 'lucide-react';
 import { ENABLED_LOCALES, LOCALES, getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
@@ -64,7 +64,16 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
   const [desktopPos, setDesktopPos] = useState<{ top: number; left: number }>({ top: 64, left: 16 });
   const triggerRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
   const listboxId = useId();
+
+  const closeSheet = useCallback(() => {
+    if (dialogRef.current?.open) {
+      dialogRef.current.close();
+    } else {
+      setOpen(false);
+    }
+  }, []);
 
   useEffect(() => {
     setMounted(true);
@@ -77,7 +86,8 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
   const updatePosition = useCallback(() => {
     if (typeof window === 'undefined' || !triggerRef.current) return;
     const vw = window.innerWidth;
-    const mobile = vw < 768;
+    const insideDialog = Boolean(triggerRef.current.closest('dialog'));
+    const mobile = vw < 768 || insideDialog;
     setIsMobileSheet(mobile);
     if (!mobile) {
       const rect = triggerRef.current.getBoundingClientRect();
@@ -92,6 +102,14 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
     }
   }, []);
 
+  useLayoutEffect(() => {
+    if (!mounted || !open || !isMobileSheet) return;
+    const dialog = dialogRef.current;
+    if (dialog && !dialog.open) {
+      dialog.showModal();
+    }
+  }, [mounted, open, isMobileSheet]);
+
   useEffect(() => {
     if (!open) return;
     updatePosition();
@@ -99,6 +117,20 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
       loadSlugsFallback()
         .then(() => setSlugsReady(true))
         .catch(() => {});
+    }
+
+    const ro =
+      typeof ResizeObserver !== 'undefined'
+        ? new ResizeObserver(() => {
+            updatePosition();
+          })
+        : null;
+    ro?.observe(document.documentElement);
+
+    if (isMobileSheet) {
+      return () => {
+        ro?.disconnect();
+      };
     }
 
     const onPointerDown = (e: PointerEvent) => {
@@ -118,17 +150,16 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
       }
     };
 
-    window.addEventListener('resize', updatePosition, { passive: true });
     window.addEventListener('scroll', updatePosition, { passive: true });
     document.addEventListener('pointerdown', onPointerDown);
     window.addEventListener('keydown', onKeyDown, true);
     return () => {
-      window.removeEventListener('resize', updatePosition);
+      ro?.disconnect();
       window.removeEventListener('scroll', updatePosition);
       document.removeEventListener('pointerdown', onPointerDown);
       window.removeEventListener('keydown', onKeyDown, true);
     };
-  }, [open, updatePosition]);
+  }, [open, isMobileSheet, updatePosition]);
 
   const getAlternatePath = (targetLocale: string) => {
     void slugsReady;
@@ -186,7 +217,7 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
         }}
         aria-haspopup="listbox"
         aria-expanded={open}
-        aria-controls={open ? listboxId : undefined}
+        aria-controls={listboxId}
         data-hydrated={mounted ? 'true' : undefined}
         aria-label={`Language: ${current.nativeName}`}
         className="flex h-10 min-w-[44px] items-center justify-center gap-1.5 border border-[#EAE3D5]/32 bg-[#0B0A09] px-2 text-[#F6F1E7] transition-colors hover:border-[#F6F1E7] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] sm:h-11 sm:gap-2 sm:px-2.5"
@@ -221,87 +252,91 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
         open &&
         createPortal(
           isMobileSheet ? (
-            <div
+            <dialog
+              ref={dialogRef}
+              id={listboxId}
               data-nlm-lang-portal="true"
               data-no-lightbox="true"
-              className="fixed inset-0 z-[140] bg-black/75 px-3 pt-[4.5rem] pb-4"
-              onMouseDown={(e) => {
-                if (e.target === e.currentTarget) setOpen(false);
+              {...({ closedby: 'any' } as Record<string, string>)}
+              aria-label={sheetTitle}
+              onClose={(e) => {
+                e.stopPropagation();
+                setOpen(false);
               }}
+              onClick={(e) => {
+                e.stopPropagation();
+                if (e.target !== e.currentTarget) return;
+                const rect = e.currentTarget.getBoundingClientRect();
+                const isInside =
+                  rect.top <= e.clientY &&
+                  e.clientY <= rect.bottom &&
+                  rect.left <= e.clientX &&
+                  e.clientX <= rect.right;
+                if (!isInside) closeSheet();
+              }}
+              className="nlm-dialog mx-auto mt-[4.5rem] mb-4 max-h-[calc(100dvh-5.5rem)] w-[calc(100%-1.5rem)] max-w-md border border-[#EAE3D5]/38 bg-[#0B0A09] p-0 text-[#F6F1E7] open:flex open:flex-col backdrop:bg-black/75"
             >
-              <div
-                ref={panelRef}
-                id={listboxId}
-                role="dialog"
-                aria-modal="true"
-                aria-label={sheetTitle}
-                className="mx-auto flex max-h-[calc(100dvh-5.5rem)] w-full max-w-md flex-col border border-[#EAE3D5]/38 bg-[#0B0A09] text-[#F6F1E7]"
-              >
-                <div className="flex items-center justify-between border-b border-[#F6F1E7]/14 px-4 py-2.5">
-                  <span className="font-sans text-xs font-bold uppercase tracking-[0.1em] text-[#EAE3D5]">
-                    {sheetTitle} ({ENABLED_LOCALES.length})
-                  </span>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setOpen(false);
-                      window.requestAnimationFrame(() => triggerRef.current?.focus());
-                    }}
-                    aria-label="Close"
-                    className="flex h-10 w-10 items-center justify-center text-[#F6F1E7] hover:bg-[#141311]"
-                  >
-                    <X className="h-5 w-5" aria-hidden="true" />
-                  </button>
-                </div>
-                <ul role="listbox" aria-label={sheetTitle} className="overflow-y-auto overscroll-contain py-1.5">
-                  {ENABLED_LOCALES.map((l) => {
-                    const isActive = currentLocale === l.code;
-                    return (
-                      <li key={l.code} role="option" aria-selected={isActive}>
-                        <a
-                          href={getAlternatePath(l.code)}
-                          lang={l.hreflang}
-                          onClick={() => {
-                            rememberChoice(l.code);
-                            setOpen(false);
-                          }}
-                          className={`flex min-h-[44px] items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors ${
-                            isActive
-                              ? 'bg-[#EAE3D5] font-bold text-[#050505]'
-                              : 'text-[#F6F1E7] hover:bg-[#141311]'
+              <div className="flex items-center justify-between border-b border-[#F6F1E7]/14 px-4 py-2.5">
+                <span className="font-sans text-xs font-bold uppercase tracking-[0.1em] text-[#EAE3D5]">
+                  {sheetTitle} ({ENABLED_LOCALES.length})
+                </span>
+                <button
+                  type="button"
+                  onClick={closeSheet}
+                  aria-label="Close"
+                  className="flex h-11 w-11 items-center justify-center text-[#F6F1E7] hover:bg-[#141311]"
+                >
+                  <X className="h-5 w-5" aria-hidden="true" />
+                </button>
+              </div>
+              <ul role="listbox" aria-label={sheetTitle} className="overflow-y-auto overscroll-contain py-1.5">
+                {ENABLED_LOCALES.map((l) => {
+                  const isActive = currentLocale === l.code;
+                  return (
+                    <li key={l.code} role="option" aria-selected={isActive}>
+                      <a
+                        href={getAlternatePath(l.code)}
+                        lang={l.hreflang}
+                        onClick={() => {
+                          rememberChoice(l.code);
+                          closeSheet();
+                        }}
+                        className={`flex min-h-[44px] items-center justify-between gap-3 px-4 py-2.5 text-sm transition-colors ${
+                          isActive
+                            ? 'bg-[#EAE3D5] font-bold text-[#050505]'
+                            : 'text-[#F6F1E7] hover:bg-[#141311]'
+                        }`}
+                      >
+                        <span className="flex min-w-0 items-center gap-3">
+                          <span
+                            className={`fi fi-${l.country} shrink-0 border ${
+                              isActive ? 'border-[#050505]/25' : 'border-[#F6F1E7]/20'
+                            }`}
+                            style={{
+                              display: 'inline-block',
+                              width: '22px',
+                              height: '16px',
+                              lineHeight: '16px',
+                              backgroundSize: 'cover',
+                              backgroundPosition: 'center',
+                            }}
+                            aria-hidden="true"
+                          />
+                          <span className="truncate">{l.nativeName}</span>
+                        </span>
+                        <span
+                          className={`shrink-0 font-mono text-[11px] font-bold uppercase ${
+                            isActive ? 'text-[#050505]' : 'text-[#C2B9AA]'
                           }`}
                         >
-                          <span className="flex min-w-0 items-center gap-3">
-                            <span
-                              className={`fi fi-${l.country} shrink-0 border ${
-                                isActive ? 'border-[#050505]/25' : 'border-[#F6F1E7]/20'
-                              }`}
-                              style={{
-                                display: 'inline-block',
-                                width: '22px',
-                                height: '16px',
-                                lineHeight: '16px',
-                                backgroundSize: 'cover',
-                                backgroundPosition: 'center',
-                              }}
-                              aria-hidden="true"
-                            />
-                            <span className="truncate">{l.nativeName}</span>
-                          </span>
-                          <span
-                            className={`shrink-0 font-mono text-[11px] font-bold uppercase ${
-                              isActive ? 'text-[#050505]' : 'text-[#C2B9AA]'
-                            }`}
-                          >
-                            {l.code}
-                          </span>
-                        </a>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
-            </div>
+                          {l.code}
+                        </span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </dialog>
           ) : (
             <div
               ref={panelRef}
@@ -364,7 +399,7 @@ export default function LanguageSwitcher({ currentLocale }: { currentLocale: str
               </ul>
             </div>
           ),
-          document.body,
+          triggerRef.current?.closest('dialog') ?? document.body,
         )}
     </div>
   );

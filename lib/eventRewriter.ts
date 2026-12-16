@@ -163,16 +163,14 @@ async function callSonnetJSON<T>(system: string, userMsg: string, label: string)
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) return { data: null, error: 'ANTHROPIC_API_KEY not set' };
 
-  const controller = new AbortController();
   // 120s/16000 tok: l'output bilingue (corpo+FAQ raddoppiati) richiede più
   // margine del v3 EN-only — visto un troncamento reale (max_tokens) durante
   // FASE X3 con un budget più basso.
-  const timeout = setTimeout(() => controller.abort(), 120000);
   try {
     const res = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
       headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-      signal: controller.signal,
+      signal: AbortSignal.timeout(120000),
       body: JSON.stringify({ model: MODEL, max_tokens: 16000, system, messages: [{ role: 'user', content: userMsg }] }),
     });
     if (!res.ok) {
@@ -197,8 +195,6 @@ async function callSonnetJSON<T>(system: string, userMsg: string, label: string)
     const errText = `Fetch/abort error (${label}): ${(e as Error).message}`;
     console.error(`[eventRewriter] ${errText}`);
     return { data: null, error: errText };
-  } finally {
-    clearTimeout(timeout);
   }
 }
 

@@ -367,7 +367,10 @@ async function repairExisting(token: string, existing: Record<string, any>, payl
     }
     const rollbackResult = mutationStarted ? await automaticRollback(token, snapshot, rollback) : null;
     const message = error instanceof Error ? error.message : String(error);
-    throw new Error(`${message}. Rollback ${rollbackResult?.ok ? 'succeeded' : `failed: ${rollbackResult?.error || 'not attempted'}`}. Snapshot: ${rollback}`);
+    throw new Error(
+      `${message}. Rollback ${rollbackResult?.ok ? 'succeeded' : `failed: ${rollbackResult?.error || 'not attempted'}`}. Snapshot: ${rollback}`,
+      { cause: error },
+    );
   }
 }
 

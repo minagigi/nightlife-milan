@@ -68,11 +68,9 @@ export function clearHistoricalFxCacheForTests(): void {
 }
 
 async function fetchFrankfurterRate(currency: string, day: string): Promise<number | null> {
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 4000);
   try {
     const res = await fetch(`https://api.frankfurter.dev/v1/${day}?from=${currency}&to=EUR`, {
-      signal: controller.signal,
+      signal: AbortSignal.timeout(4000),
       cache: 'no-store',
     });
     if (!res.ok) return null;
@@ -81,8 +79,6 @@ async function fetchFrankfurterRate(currency: string, day: string): Promise<numb
     return Number.isFinite(rate) && rate > 0 ? rate : null;
   } catch {
     return null;
-  } finally {
-    clearTimeout(timer);
   }
 }
 

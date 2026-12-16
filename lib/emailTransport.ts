@@ -128,9 +128,6 @@ async function sendViaResend(
       : {}),
   };
 
-  const controller = new AbortController();
-  const timeoutId = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
-
   try {
     const response = await fetch(RESEND_ENDPOINT, {
       method: 'POST',
@@ -140,7 +137,7 @@ async function sendViaResend(
         ...(message.idempotencyKey ? { 'Idempotency-Key': message.idempotencyKey } : {}),
       },
       body: JSON.stringify(body),
-      signal: controller.signal,
+      signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
     });
 
     if (!response.ok) {
@@ -157,8 +154,6 @@ async function sendViaResend(
   } catch (error) {
     const errorMessage = error instanceof Error ? error.message : String(error);
     return { outcome: 'failed', effectiveTo, error: errorMessage };
-  } finally {
-    clearTimeout(timeoutId);
   }
 }
 
