@@ -1,0 +1,387 @@
+// Commissioni PR e profitto totale (16 dic 2026). Solo CRM: dato riservato, mai sul sito pubblico.
+import Link from 'next/link';
+import { CheckCircle2, Clock, Handshake, Lock, TrendingUp } from 'lucide-react';
+import {
+  setPrVenuePartnerAction,
+  togglePrCommissionCollectedAction,
+  updatePrOrderCommissionAction,
+} from '@/app/[locale]/crm/actions';
+import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
+import {
+  PR_PARTNERS,
+  PR_PARTNER_BY_ID,
+  computeTotalProfit,
+  type PrCommissionRow,
+  type PrCommissionSummary,
+} from '@/lib/crmPrCommissions';
+import type { FeeEarningsSummary } from '@/lib/crmFeeEarnings';
+import { formatEurFromCents } from '@/lib/single-pass/catalog';
+
+const eur = (c: number) => formatEurFromCents(c, 'it');
+
+function fmtDate(iso: string | null): string {
+  if (!iso) return '—';
+  const ms = Date.parse(iso.length === 10 ? `${iso}T12:00:00Z` : iso);
+  if (!Number.isFinite(ms)) return iso.slice(0, 10);
+  return new Intl.DateTimeFormat('it-IT', { timeZone: 'Europe/Rome', day: '2-digit', month: '2-digit', year: 'numeric' }).format(
+    new Date(ms),
+  );
+}
+
+function pct(n: number): string {
+  return `${String(n).replace('.', ',')}%`;
+}
+
+function centsToInput(c: number): string {
+  return (c / 100).toFixed(2).replace('.', ',').replace(/,00$/, '');
+}
+
+function HiddenCommon({ locale, back }: { locale: string; back: string }) {
+  return (
+    <>
+      <input type="hidden" name="locale" value={locale} />
+      <input type="hidden" name="back" value={back} />
+    </>
+  );
+}
+
+function PartnerOptions({ includeAuto }: { includeAuto: string }) {
+  return (
+    <>
+      <option value="">{includeAuto}</option>
+      {PR_PARTNERS.map((p) => (
+        <option key={p.id} value={p.id}>
+          {p.label} · {pct(p.ratePct)}
+        </option>
+      ))}
+      <option value="none">Nessuna commissione</option>
+    </>
+  );
+}
+
+function OrderEditForm({ row, locale, back }: { row: PrCommissionRow; locale: string; back: string }) {
+  return (
+    <details className="mt-1">
+      <summary className="cursor-pointer text-[11px] font-semibold text-[#E8C068] underline-offset-2 hover:underline">
+        Modifica
+      </summary>
+      <form action={updatePrOrderCommissionAction} className="mt-2 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+        <HiddenCommon locale={locale} back={back} />
+        <input type="hidden" name="orderId" value={row.orderId} />
+        <label className="text-[11px] text-white/70">
+          Referente
+          <select
+            name="partnerId"
+            defaultValue={row.partnerSource === 'ordine' ? row.partnerId || 'none' : ''}
+            className="mt-0.5 block min-h-[40px] w-full border border-white/25 bg-black/40 px-2 text-xs text-white"
+          >
+            <PartnerOptions includeAuto="Come il locale" />
+          </select>
+        </label>
+        <label className="text-[11px] text-white/70">
+          Percentuale (vuoto = del referente)
+          <input
+            name="ratePct"
+            inputMode="decimal"
+            defaultValue={row.rateIsCustom ? String(row.ratePct).replace('.', ',') : ''}
+            placeholder={row.partnerId ? String(PR_PARTNER_BY_ID[row.partnerId].ratePct) : ''}
+            className="mt-0.5 block min-h-[40px] w-full border border-white/25 bg-black/40 px-2 text-xs text-white"
+          />
+        </label>
+        <label className="text-[11px] text-white/70">
+          Base € (vuoto = quota locale {eur(row.venueShareCents)})
+          <input
+            name="base"
+            inputMode="decimal"
+            defaultValue={row.baseIsCustom ? centsToInput(row.baseCents) : ''}
+            placeholder="es. 1.000"
+            className="mt-0.5 block min-h-[40px] w-full border border-white/25 bg-black/40 px-2 text-xs text-white"
+          />
+        </label>
+        <label className="text-[11px] text-white/70">
+          Nota
+          <input
+            name="note"
+            maxLength={200}
+            defaultValue={row.note}
+            className="mt-0.5 block min-h-[40px] w-full border border-white/25 bg-black/40 px-2 text-xs text-white"
+          />
+        </label>
+        <div className="sm:col-span-2 lg:col-span-4">
+          <CrmSubmitButton className="inline-flex min-h-[40px] items-center bg-[#E8C068] px-3 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-[#f0cf86]">
+            Salva commissione
+          </CrmSubmitButton>
+        </div>
+      </form>
+    </details>
+  );
+}
+
+function CollectedToggle({ row, locale, back }: { row: PrCommissionRow; locale: string; back: string }) {
+  return (
+    <form action={togglePrCommissionCollectedAction}>
+      <HiddenCommon locale={locale} back={back} />
+      <input type="hidden" name="orderId" value={row.orderId} />
+      <input type="hidden" name="collected" value={row.collected ? '0' : '1'} />
+      <CrmSubmitButton
+        ariaLabel={row.collected ? `Commissione ${row.orderId} incassata: segna da incassare` : `Segna incassata la commissione ${row.orderId}`}
+        className={
+          row.collected
+            ? 'inline-flex min-h-[40px] items-center gap-1 bg-emerald-400 px-2.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505] hover:bg-emerald-300'
+            : 'inline-flex min-h-[40px] items-center gap-1 border border-amber-300/70 bg-amber-300/10 px-2.5 text-[11px] font-semibold uppercase tracking-wider text-amber-200 hover:bg-amber-300 hover:text-[#050505]'
+        }
+      >
+        {row.collected ? (
+          <>
+            <CheckCircle2 className="h-3.5 w-3.5" aria-hidden="true" /> Incassata
+          </>
+        ) : (
+          <>
+            <Clock className="h-3.5 w-3.5" aria-hidden="true" /> Da incassare
+          </>
+        )}
+      </CrmSubmitButton>
+    </form>
+  );
+}
+
+export default function CrmPrCommissionsPanel({
+  summary,
+  feeSummary,
+  locale,
+  back,
+  customerHrefByOrderId,
+}: {
+  summary: PrCommissionSummary;
+  feeSummary: Pick<FeeEarningsSummary, 'totalGrossAgencyFeeEurCents' | 'totalStripeFeeEurCents'>;
+  locale: string;
+  back: string;
+  customerHrefByOrderId: Record<string, string>;
+}) {
+  const profit = computeTotalProfit(feeSummary, summary);
+  const activePartners = summary.byPartner.filter((p) => p.ordersCount > 0);
+
+  return (
+    <section
+      id="commissioni-pr"
+      data-pr-commissions-panel="true"
+      aria-label="Commissioni PR e profitto totale"
+      className="scroll-mt-24 border border-emerald-400/45 bg-white/[0.025] p-4 sm:p-5 space-y-4"
+    >
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="inline-flex items-center gap-1.5 bg-emerald-400 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#050505]">
+          <Handshake className="h-3.5 w-3.5" aria-hidden="true" />
+          Commissioni PR &amp; Profitto totale
+        </span>
+        <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-white/65">
+          <Lock className="h-3 w-3" aria-hidden="true" /> Riservato: visibile solo nel CRM, mai sul sito né ai clienti
+        </span>
+      </div>
+
+      <div className="border border-emerald-400/60 bg-emerald-400/[0.07] p-4">
+        <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-200">
+          <TrendingUp className="h-3.5 w-3.5" aria-hidden="true" /> Profitto totale mio
+        </p>
+        <p className="mt-1 text-2xl font-semibold text-white sm:text-3xl" data-total-profit-cents={profit.totalProfitCents}>
+          {eur(profit.totalProfitCents)}
+        </p>
+        <p className="mt-1 font-mono text-xs text-white/80">
+          Fee concierge {eur(profit.conciergeFeeCents)} + Commissioni PR {eur(profit.prCommissionCents)} − Fee Stripe{' '}
+          {eur(profit.stripeFeeCents)}
+        </p>
+        <p className="mt-1 text-xs text-white/70">
+          Già in tasca: <strong className="text-white">{eur(profit.profitCollectedCents)}</strong> · Commissioni ancora da
+          incassare dai locali: <strong className="text-amber-200">{eur(profit.prToCollectCents)}</strong>
+        </p>
+      </div>
+
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="border border-white/15 bg-black/30 p-3.5">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">Commissioni PR maturate</p>
+          <p className="mt-1 text-lg font-semibold text-white">{eur(summary.totalCommissionCents)}</p>
+          <p className="text-[11px] text-white/60">{summary.rows.length} ordini con referente</p>
+        </div>
+        <div className="border border-white/15 bg-black/30 p-3.5">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">Già incassate</p>
+          <p className="mt-1 text-lg font-semibold text-emerald-300">{eur(summary.collectedCents)}</p>
+          <p className="text-[11px] text-white/60">{summary.collectedCount} ordini</p>
+        </div>
+        <div className="border border-white/15 bg-black/30 p-3.5">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">Da incassare</p>
+          <p className="mt-1 text-lg font-semibold text-amber-200">{eur(summary.toCollectCents)}</p>
+          <p className="text-[11px] text-white/60">{summary.toCollectCount} ordini</p>
+        </div>
+        <div className="border border-white/15 bg-black/30 p-3.5">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-white/65">Base da inserire</p>
+          <p className="mt-1 text-lg font-semibold text-white">{summary.needsBaseCount}</p>
+          <p className="text-[11px] text-white/60">solo prenotazione: scrivi il conto del locale in «Modifica»</p>
+        </div>
+      </div>
+
+      {activePartners.length > 0 && (
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[640px] text-left text-xs">
+            <caption className="sr-only">Commissioni PR per referente</caption>
+            <thead className="border-b border-white/15 text-[11px] uppercase tracking-wider text-white/60">
+              <tr>
+                <th className="py-2 pr-3 font-semibold">Referente</th>
+                <th className="py-2 pr-3 font-semibold">%</th>
+                <th className="py-2 pr-3 font-semibold">Ordini</th>
+                <th className="py-2 pr-3 font-semibold">Commissione</th>
+                <th className="py-2 pr-3 font-semibold">Incassata</th>
+                <th className="py-2 font-semibold">Da incassare</th>
+              </tr>
+            </thead>
+            <tbody>
+              {activePartners.map((p) => (
+                <tr key={p.partnerId} className="border-b border-white/10">
+                  <td className="py-2 pr-3 font-semibold text-white">{p.label}</td>
+                  <td className="py-2 pr-3 font-mono text-white/80">{pct(p.ratePct)}</td>
+                  <td className="py-2 pr-3 font-mono text-white/80">{p.ordersCount}</td>
+                  <td className="py-2 pr-3 font-mono text-white">{eur(p.commissionCents)}</td>
+                  <td className="py-2 pr-3 font-mono text-emerald-300">{eur(p.collectedCents)}</td>
+                  <td className="py-2 font-mono text-amber-200">{eur(p.toCollectCents)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+
+      <div className="overflow-x-auto">
+        <table className="w-full min-w-[900px] text-left text-xs">
+          <caption className="sr-only">Commissioni PR per ordine</caption>
+          <thead className="border-b border-white/15 text-[11px] uppercase tracking-wider text-white/60">
+            <tr>
+              <th className="py-2 pr-3 font-semibold">Pagato</th>
+              <th className="py-2 pr-3 font-semibold">Ordine · cliente</th>
+              <th className="py-2 pr-3 font-semibold">Locale</th>
+              <th className="py-2 pr-3 font-semibold">Referente</th>
+              <th className="py-2 pr-3 font-semibold">Base</th>
+              <th className="py-2 pr-3 font-semibold">Commissione</th>
+              <th className="py-2 font-semibold">Stato</th>
+            </tr>
+          </thead>
+          <tbody>
+            {summary.rows.map((row) => (
+              <tr key={row.orderId} className="border-b border-white/10 align-top" data-pr-order={row.orderId}>
+                <td className="py-2 pr-3 font-mono text-white/80">
+                  {fmtDate(row.paidAt)}
+                  {row.eventDate && <span className="block text-[10px] text-white/55">evento {fmtDate(row.eventDate)}</span>}
+                </td>
+                <td className="py-2 pr-3">
+                  {customerHrefByOrderId[row.orderId] ? (
+                    <Link
+                      prefetch={false}
+                      href={customerHrefByOrderId[row.orderId]}
+                      className="font-mono text-[11px] text-[#E8C068] hover:underline"
+                    >
+                      {row.orderId}
+                    </Link>
+                  ) : (
+                    <span className="font-mono text-[11px] text-white/80">{row.orderId}</span>
+                  )}
+                  <span className="block font-semibold text-white">{row.customerName || '—'}</span>
+                  {row.note && <span className="block text-[11px] text-white/60">{row.note}</span>}
+                </td>
+                <td className="py-2 pr-3 text-white/85">{row.venueName}</td>
+                <td className="py-2 pr-3 text-white/85">
+                  {row.partnerId ? PR_PARTNER_BY_ID[row.partnerId].label : '—'}
+                  <span className="block font-mono text-[11px] text-white/60">
+                    {pct(row.ratePct)}
+                    {row.rateIsCustom ? ' (a mano)' : ''}
+                  </span>
+                </td>
+                <td className="py-2 pr-3 font-mono text-white/85">
+                  {row.needsBase ? <span className="font-semibold text-amber-200">da inserire</span> : eur(row.baseCents)}
+                  {row.baseIsCustom && <span className="block text-[10px] text-white/55">scritta a mano</span>}
+                </td>
+                <td className="py-2 pr-3 font-mono text-sm font-semibold text-white">{eur(row.commissionCents)}</td>
+                <td className="py-2">
+                  <CollectedToggle row={row} locale={locale} back={back} />
+                  {row.collected && row.collectedAt && (
+                    <span className="mt-0.5 block text-[10px] text-white/55">il {fmtDate(row.collectedAt)}</span>
+                  )}
+                  <OrderEditForm row={row} locale={locale} back={back} />
+                </td>
+              </tr>
+            ))}
+            {summary.rows.length === 0 && (
+              <tr>
+                <td colSpan={7} className="py-3 text-white/65">
+                  Nessun ordine pagato per i locali con accordo.
+                </td>
+              </tr>
+            )}
+          </tbody>
+        </table>
+      </div>
+
+      {summary.unassignedRows.length > 0 && (
+        <details className="border border-white/15 bg-black/20 p-3">
+          <summary className="cursor-pointer text-xs font-semibold text-white">
+            Ordini pagati senza referente ({summary.unassignedRows.length}): nessuna commissione finché non ne scegli uno
+          </summary>
+          <ul className="mt-2 space-y-2">
+            {summary.unassignedRows.map((row) => (
+              <li key={row.orderId} className="flex flex-wrap items-center gap-2 text-xs text-white/85" data-pr-unassigned={row.orderId}>
+                <span className="font-mono text-[11px] text-white/70">{fmtDate(row.paidAt)}</span>
+                <span className="font-mono text-[11px]">{row.orderId}</span>
+                <span className="font-semibold text-white">{row.customerName || '—'}</span>
+                <span>· {row.venueName}</span>
+                <span className="font-mono">· quota locale {eur(row.venueShareCents)}</span>
+                <form action={updatePrOrderCommissionAction} className="flex items-center gap-1.5">
+                  <HiddenCommon locale={locale} back={back} />
+                  <input type="hidden" name="orderId" value={row.orderId} />
+                  <select
+                    name="partnerId"
+                    aria-label={`Referente per l'ordine ${row.orderId}`}
+                    defaultValue={row.partnerSource === 'ordine' ? 'none' : ''}
+                    className="min-h-[36px] border border-white/25 bg-black/40 px-2 text-xs text-white"
+                  >
+                    <PartnerOptions includeAuto="Come il locale" />
+                  </select>
+                  <CrmSubmitButton className="inline-flex min-h-[36px] items-center border border-[#E8C068]/60 px-2.5 text-[11px] font-semibold uppercase text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]">
+                    Salva
+                  </CrmSubmitButton>
+                </form>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+
+      <details className="border border-white/15 bg-black/20 p-3">
+        <summary className="cursor-pointer text-xs font-semibold text-white">
+          Referente per locale ({summary.venues.length} locali): la scelta vale per tutti gli ordini del locale
+        </summary>
+        <ul className="mt-2 grid gap-2 lg:grid-cols-2">
+          {summary.venues.map((v) => (
+            <li key={v.venueKey} className="flex flex-wrap items-center gap-2 text-xs text-white/85">
+              <span className="min-w-[10rem] font-semibold text-white">{v.venueName}</span>
+              <span className="text-[11px] text-white/60">
+                {v.ordersCount} ord. · {v.partnerId ? PR_PARTNER_BY_ID[v.partnerId].label : 'nessuna commissione'}
+                {v.isManual ? ' (scelto)' : ''}
+              </span>
+              <form action={setPrVenuePartnerAction} className="flex items-center gap-1.5">
+                <HiddenCommon locale={locale} back={back} />
+                <input type="hidden" name="venueKey" value={v.venueKey} />
+                <select
+                  name="partnerId"
+                  aria-label={`Referente per ${v.venueName}`}
+                  defaultValue={v.isManual ? v.partnerId || 'none' : ''}
+                  className="min-h-[36px] border border-white/25 bg-black/40 px-2 text-xs text-white"
+                >
+                  <PartnerOptions includeAuto="Automatico" />
+                </select>
+                <CrmSubmitButton className="inline-flex min-h-[36px] items-center border border-[#E8C068]/60 px-2.5 text-[11px] font-semibold uppercase text-[#E8C068] hover:bg-[#E8C068] hover:text-[#050505]">
+                  Salva
+                </CrmSubmitButton>
+              </form>
+            </li>
+          ))}
+        </ul>
+      </details>
+    </section>
+  );
+}

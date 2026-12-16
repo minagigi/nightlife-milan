@@ -9,6 +9,8 @@ import {
 } from '@/lib/crmAbandonedRecovery';
 import { requireCrmActionSession } from '@/lib/crmAuthVault';
 import { safeCrmBackHref } from '@/lib/crmListParams';
+import { isPrPartnerId, parsePrEurToCents, parsePrPct, type PrPartnerChoice } from '@/lib/crmPrCommissions';
+import { patchPrOrderCommission, setPrVenuePartner } from '@/lib/crmPrCommissionsStore';
 import type { CrmPermissionStatus } from '@/lib/crmModel';
 import { setCrmEmailMarketingStatus } from '@/lib/crmStore';
 import {
@@ -254,4 +256,60 @@ export async function markCheckoutUnrecoverableAction(formData: FormData): Promi
       !saved ? 'recupero-non-salvato' : mark ? 'non-recuperabile-segnato' : 'non-recuperabile-tolto',
     ),
   );
+}
+
+// ---------- Commissioni PR (16 dic 2026): dato riservato, solo CRM ----------
+
+function prReturn(formData: FormData, esito: string): never {
+  const locale = String(formData.get('locale') || 'it').trim();
+  revalidateAllCrmViews(locale);
+  redirect(`${crmReturnHref(formData, locale, 'esito', esito)}#commissioni-pr`);
+}
+
+function prOrderId(formData: FormData): string {
+  const id = String(formData.get('orderId') || '').trim();
+  return /^[A-Za-z0-9_-]{4,80}$/.test(id) ? id : '';
+}
+
+/** Segna la commissione PR di un ordine come incassata o da incassare. */
+export async function togglePrCommissionCollectedAction(formData: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const orderId = prOrderId(formData);
+  if (!orderId) prReturn(formData, 'commissione-non-valida');
+  const collected = String(formData.get('collected') || '') === '1';
+  await patchPrOrderCommission(orderId, { collected });
+  prReturn(formData, collected ? 'commissione-incassata' : 'commissione-da-incassare');
+}
+
+/** Referente, percentuale, base e nota della commissione di un ordine. Campo vuoto = valore automatico. */
+export async function updatePrOrderCommissionAction(formData: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const orderId = prOrderId(formData);
+  if (!orderId) prReturn(formData, 'commissione-non-valida');
+  const partnerRaw = String(formData.get('partnerId') || '').trim();
+  const partnerId: PrPartnerChoice | null =
+    partnerRaw === 'none' ? 'none' : isPrPartnerId(partnerRaw) ? partnerRaw : null;
+  const rateRaw = String(formData.get('ratePct') || '').trim();
+  const baseRaw = String(formData.get('base') || '').trim();
+  const ratePct = rateRaw ? parsePrPct(rateRaw) : null;
+  const baseCents = baseRaw ? parsePrEurToCents(baseRaw) : null;
+  if ((rateRaw && ratePct === null) || (baseRaw && baseCents === null)) prReturn(formData, 'commissione-non-valida');
+  await patchPrOrderCommission(orderId, {
+    partnerId,
+    ratePct,
+    baseCents,
+    note: String(formData.get('note') || ''),
+  });
+  prReturn(formData, 'commissione-salvata');
+}
+
+/** Referente di un locale per tutti i suoi ordini ("auto" torna alla regola fissa). */
+export async function setPrVenuePartnerAction(formData: FormData): Promise<void> {
+  await requireCrmActionSession();
+  const venueKey = String(formData.get('venueKey') || '').trim();
+  if (!/^[a-z0-9-]{2,80}$/.test(venueKey)) prReturn(formData, 'commissione-non-valida');
+  const raw = String(formData.get('partnerId') || '').trim();
+  const choice: PrPartnerChoice | null = raw === 'none' ? 'none' : isPrPartnerId(raw) ? raw : null;
+  await setPrVenuePartner(venueKey, choice);
+  prReturn(formData, 'commissione-locale-salvata');
 }

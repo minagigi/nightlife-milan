@@ -1,3 +1,9 @@
+import {
+  computeTotalProfit,
+  emptyPrCommissionState,
+  summarizePrCommissions,
+  type PrCommissionState,
+} from '@/lib/crmPrCommissions';
 import CrmNav from '@/components/crm/CrmNav';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import { reconcileCrmEcommerceAction } from '@/app/[locale]/crm/actions';
@@ -30,6 +36,7 @@ export default function CrmDiaryHome({
   giorni,
   data,
   now = new Date(),
+  prState,
 }: {
   crmPath: string;
   locale: string;
@@ -37,12 +44,16 @@ export default function CrmDiaryHome({
   giorni: DiaryDays;
   data: DiaryHomeData;
   now?: Date;
+  /** Commissioni PR riservate (16 dic 2026). */
+  prState?: PrCommissionState;
 }) {
   const authCopy = getCrmAuthCopy(locale);
   const currentHref = diaryHref(crmPath, { tipo, giorni });
   const { toBuy, toSend } = fulfillmentQueues(data.orders, now);
   const venueSummary = summarizeVenuePayouts(data.orders);
   const feeSummary = summarizeFeeEarnings(data.orders, null, now);
+  const prSummary = summarizePrCommissions(data.orders, prState || emptyPrCommissionState());
+  const totalProfit = computeTotalProfit(feeSummary, prSummary);
   const eur = (cents: number) =>
     new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR' }).format(cents / 100);
   const followUps = countDueFollowUps(data.customers, todayInRome(now));
@@ -116,6 +127,10 @@ export default function CrmDiaryHome({
           <a href={`${crmPath}?vista=fees`} className="crm-diary-queue">
             Guadagno mie fee netto: <strong>{eur(feeSummary.totalNetAgencyFeeEurCents)}</strong> (lordo{' '}
             {eur(feeSummary.totalGrossAgencyFeeEurCents)})
+          </a>
+          <a href={`${crmPath}?vista=fees#commissioni-pr`} className="crm-diary-queue">
+            Profitto totale: <strong>{eur(totalProfit.totalProfitCents)}</strong> (commissioni PR{' '}
+            {eur(prSummary.totalCommissionCents)}, da incassare {eur(prSummary.toCollectCents)})
           </a>
         </div>
 

@@ -29,6 +29,8 @@ import {
   summarizeVenuePayouts,
 } from '@/lib/crmVenuePayout';
 import { summarizeFeeEarnings } from '@/lib/crmFeeEarnings';
+import { computeTotalProfit, summarizePrCommissions } from '@/lib/crmPrCommissions';
+import { readPrCommissionState } from '@/lib/crmPrCommissionsStore';
 import CrmSubmitButton from '@/components/crm/CrmSubmitButton';
 import CrmNav from '@/components/crm/CrmNav';
 import CrmUrlCleaner from '@/components/crm/CrmUrlCleaner';
@@ -115,6 +117,7 @@ export default async function CrmSinglePassPage({
     noMergeTokens,
     contactBlocks,
     payoutsSnapshot,
+    prCommissionState,
   ] = await Promise.all([
     listAllOrders(1000),
     listAllCartDrafts(500),
@@ -124,6 +127,7 @@ export default async function CrmSinglePassPage({
     loadNoMergeTokens(),
     loadContactBlocks().catch(() => null),
     readStripePayoutsSnapshot().catch(() => null),
+    readPrCommissionState(),
   ]);
   const authCopy = getCrmAuthCopy(locale);
 
@@ -214,6 +218,7 @@ export default async function CrmSinglePassPage({
   const grossEurCents = paidOrders.reduce((s, o) => s + o.totalCents, 0);
   const venueSummary = summarizeVenuePayouts(paidOrders);
   const feeSummary = summarizeFeeEarnings(filtered, payoutsSnapshot);
+  const totalProfit = computeTotalProfit(feeSummary, summarizePrCommissions(filtered, prCommissionState));
   const feeEurCents = feeSummary.totalGrossAgencyFeeEurCents;
   const totalConfirmedPeople = paidOrders.reduce(
     (s, o) =>
@@ -451,6 +456,10 @@ export default async function CrmSinglePassPage({
             <p className="mt-0.5 font-mono text-[10px] text-white/75">
               Lordo +{formatEurFromCents(feeEurCents, 'it')} · Stripe -
               {formatEurFromCents(feeSummary.totalStripeFeeEurCents, 'it')}
+            </p>
+            <p className="mt-0.5 font-mono text-[10px] font-semibold text-emerald-200">
+              Profitto totale {formatEurFromCents(totalProfit.totalProfitCents, 'it')} (commissioni PR +
+              {formatEurFromCents(totalProfit.prCommissionCents, 'it')})
             </p>
           </Link>
           <div className="border border-white/10 bg-white/[0.03] p-4">

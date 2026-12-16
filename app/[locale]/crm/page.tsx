@@ -88,6 +88,9 @@ import {
   CrmFeeEarningsLedgerTable,
 } from '@/components/crm/CrmFeeEarningsPanel';
 import CrmVenuePayoutPanel from '@/components/crm/CrmVenuePayoutPanel';
+import CrmPrCommissionsPanel from '@/components/crm/CrmPrCommissionsPanel';
+import { computeTotalProfit, summarizePrCommissions } from '@/lib/crmPrCommissions';
+import { readPrCommissionState } from '@/lib/crmPrCommissionsStore';
 import { canonicalVenuesForItems } from '@/lib/crmVenueCanonical';
 import CrmVenuePayoutToggleButton from '@/components/crm/CrmVenuePayoutToggleButton';
 import {
@@ -258,6 +261,14 @@ const ESITO_MESSAGES: Record<string, { tone: 'ok' | 'warn'; text: string }> = {
     text: 'Stato del gruppo WhatsApp salvato, ma il link non è stato accettato: deve iniziare con https://chat.whatsapp.com/ oppure https://wa.me/.',
   },
   'permesso-email-aggiornato': { tone: 'ok', text: 'Permesso email aggiornato.' },
+  'commissione-incassata': { tone: 'ok', text: 'Commissione PR segnata come incassata.' },
+  'commissione-da-incassare': { tone: 'ok', text: 'Commissione PR riportata tra quelle da incassare.' },
+  'commissione-salvata': { tone: 'ok', text: 'Commissione PR aggiornata.' },
+  'commissione-locale-salvata': { tone: 'ok', text: 'Referente del locale salvato: vale per tutti i suoi ordini.' },
+  'commissione-non-valida': {
+    tone: 'warn',
+    text: 'Commissione non salvata: controlla importo (es. 1.000 o 150,50) e percentuale (da 0 a 100).',
+  },
   'locale-pagato': {
     tone: 'ok',
     text: 'Ordine segnato come già pagato al locale. Nessuna notifica inviata al cliente.',
@@ -467,8 +478,10 @@ export default async function CrmPage({
     const diaryPath = locale === 'en' ? '/crm' : `/${locale}/crm`;
     const { tipo, giorni } = parseDiaryParams(queryParams);
     const now = new Date();
-    const data = await loadDiaryHome({ giorni, tipo, now });
-    return <CrmDiaryHome crmPath={diaryPath} locale={locale} tipo={tipo} giorni={giorni} data={data} now={now} />;
+    const [data, prState] = await Promise.all([loadDiaryHome({ giorni, tipo, now }), readPrCommissionState()]);
+    return (
+      <CrmDiaryHome crmPath={diaryPath} locale={locale} tipo={tipo} giorni={giorni} data={data} now={now} prState={prState} />
+    );
   }
 
   const [
@@ -481,6 +494,7 @@ export default async function CrmPage({
     noMergeTokens,
     contactBlocks,
     payoutsSnapshot,
+    prCommissionState,
   ] = await Promise.all([
     readCrmDatabase({ allowCachedFallbackOn5xx: true }),
     listAllOrders(1000),
@@ -492,6 +506,7 @@ export default async function CrmPage({
     // Registro dei blocchi per la causa «Da non contattare»: se non è leggibile la lista si apre lo stesso.
     loadContactBlocks().catch(() => null),
     readStripePayoutsSnapshot().catch(() => null),
+    readPrCommissionState(),
   ]);
 
   const authCopy = getCrmAuthCopy(locale);
@@ -622,6 +637,9 @@ export default async function CrmPage({
   const visibleAbandonedCarts = abandonedCarts.filter((c) => !isHiddenUnrecoverableCart(c, recovery));
   const venueSummary = summarizeVenuePayouts(paidOrders);
   const feeSummary = summarizeFeeEarnings(visibleOrders, payoutsSnapshot);
+  // Commissioni PR (riservate, solo CRM) e profitto totale = fee concierge + commissioni − fee Stripe.
+  const prSummary = summarizePrCommissions(visibleOrders, prCommissionState);
+  const totalProfit = computeTotalProfit(feeSummary, prSummary);
 
   const paidGrossCents = paidOrders.reduce((s, o) => s + o.totalCents, 0);
   const paidBaseCents = venueSummary.totalVenueCents;
@@ -937,6 +955,10 @@ export default async function CrmPage({
             <p className="mt-1 font-mono text-xs text-white/90">
               Lordo {formatEurFromCents(feeSummary.totalGrossAgencyFeeEurCents, 'it')} · Stripe -
               {formatEurFromCents(feeSummary.totalStripeFeeEurCents, 'it')}
+            </p>
+            <p className="mt-1 font-mono text-xs font-semibold text-emerald-200">
+              Profitto totale {formatEurFromCents(totalProfit.totalProfitCents, 'it')} (con commissioni PR{' '}
+              {formatEurFromCents(totalProfit.prCommissionCents, 'it')})
             </p>
             <p className="mt-0.5 text-[11px] text-[#E8C068]">
               {feeSummary.reservationsOnlyCount}{' '}
@@ -1394,6 +1416,21 @@ export default async function CrmPage({
                 ord={ord}
                 exportHref={ecomExportHref}
                 currentListHref={currentListHref}
+              />
+            )}
+
+            {vista === 'fees' && (
+              <CrmPrCommissionsPanel
+                summary={prSummary}
+                feeSummary={feeSummary}
+                locale={locale}
+                back={currentListHref}
+                customerHrefByOrderId={Object.fromEntries(
+                  [...prSummary.rows, ...prSummary.unassignedRows].map((r) => {
+                    const o = visibleOrders.find((x) => x.id === r.orderId);
+                    return [r.orderId, customerHref(customerIdByOrder.get(r.orderId) || (o ? customerIdForOrder(o) : ''), 'ordini')];
+                  }),
+                )}
               />
             )}
 
