@@ -176,15 +176,24 @@ export function GuideDirectCheckoutSection({
   const showLaneSwitcher = hasTickets && hasSkus;
 
   const stripDuplicateVenuePrefix = (rawTitle: string, venueName: string): string => {
-    const parts = rawTitle.split(/\s*·\s*/);
+    let parts = rawTitle.split(/\s*·\s*/);
     if (parts.length < 2) return rawTitle;
-    const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9\u00c0-\u024f]+/g, '');
+    const norm = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
     const firstNorm = norm(parts[0]);
     const venueCore = norm(venueName.split('·')[0]);
     if (firstNorm && venueCore && (firstNorm.startsWith(venueCore) || venueCore.startsWith(firstNorm))) {
-      return parts.slice(1).join(' · ').trim() || rawTitle;
+      parts = parts.slice(1);
     }
-    return rawTitle;
+    if (parts.length >= 2) {
+      const p0 = norm(parts[0]);
+      const p1 = norm(parts[1]);
+      const w0 = (parts[0].trim().split(/\s+/)[0] || '').toLowerCase();
+      const w1 = (parts[1].trim().split(/\s+/)[0] || '').toLowerCase();
+      if ((p0 && p1 && p1.startsWith(p0)) || (w0.length >= 4 && w0 === w1)) {
+        parts = parts.slice(1);
+      }
+    }
+    return parts.join(' · ').trim() || rawTitle;
   };
 
   return (

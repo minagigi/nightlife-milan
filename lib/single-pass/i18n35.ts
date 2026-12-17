@@ -132,11 +132,11 @@ const IT_PACK: SinglePassCopyPack = {
   filterAllVenues: 'Tutti i locali confermati',
   filterAllCategories: 'Tutti i pacchetti',
   categoryLabels: {
-    'all-night-combo': 'All-Night Cena + Tavolo',
+    'all-night-combo': 'Cena + Tavolo Tutta la Notte',
     'vip-table-share': 'Quota Tavolo VIP Condiviso',
     'vip-table-full': 'Tavolo VIP Intero Riservato',
     'gala-dinner': 'Gran Cenone Servito',
-    'royal-buffet': 'Royal Buffet Social',
+    'royal-buffet': 'Buffet Imperiale',
     'club-entry': 'Ingresso Club Ufficiale',
     'holiday-special': 'Menu Speciale Festivo',
   },
