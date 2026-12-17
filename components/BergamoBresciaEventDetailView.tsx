@@ -28,6 +28,7 @@ import { getLocalizedDir35 } from '@/lib/i18n/dirTokens35';
 import { getLocaleDef, localePrefix, type LocaleCode } from '@/lib/i18n/localeRegistry';
 import { buildSeoEventImagePack } from '@/lib/seoEventImages';
 import { notFound } from 'next/navigation';
+import { getVenueCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
 
 const BASE_URL = process.env.APP_URL || 'https://nightlifemilan.com';
 
@@ -516,7 +517,7 @@ export default function BergamoBresciaEventDetailView({
                   className="group relative block aspect-[4/5] w-full overflow-hidden border border-white/10 bg-[#050505]"
                 >
                   <Image
-                    src={`/images/events/cards-4x5/partner-clubs/${
+                    src={getVenueCardPhoto4x5(
                       seed.clubKey === 'setai'
                         ? 'setai-club-bergamo'
                         : seed.clubKey === 'capogiro'
@@ -528,7 +529,7 @@ export default function BergamoBresciaEventDetailView({
                               : seed.clubKey === 'qiclubbing'
                                 ? 'qi-clubbing-erbusco-brescia'
                                 : 'number-one-corte-franca-brescia'
-                    }.webp`}
+                    )}
                     alt={seed.venueName}
                     fill
                     quality={92}

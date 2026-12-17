@@ -50,6 +50,7 @@ import {
 } from '@/lib/i18n/localizedSlugs35';
 import { getLocalizedText } from '@/lib/seo';
 import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
+import { getVenueCardPhoto4x5 } from '@/lib/siteCardAssets4x5';
 
 export const revalidate = 3600;
 
@@ -226,7 +227,7 @@ export default async function BergamoBresciaHubPage({
       description,
       genres: v.tags?.join(' · ') || 'House · Tech-House · Commercial',
       ageRange: v.ageRange || '18+',
-      image: `/images/events/cards-4x5/partner-clubs/${v.slugs.en}.webp`,
+      image: getVenueCardPhoto4x5(v.slugs.en),
       href,
       nyeHref,
       waHref: getConciergeBookingUrl(locale, `${name} (${v.address.addressLocality}) · Tavolo VIP`, hubPath),
