@@ -15,7 +15,7 @@ import {
   Users,
 } from 'lucide-react';
 import { SITE_CONTACT } from '@/config/contact';
-import { useSinglePassCart } from '@/components/single-pass/SinglePassCartContext';
+import { useSinglePassCart, type BuyNowLine } from '@/components/single-pass/SinglePassCartContext';
 import type {
   GuideSalesContext,
   GuideSerializedSkuDto,
@@ -54,7 +54,7 @@ export function GuideDirectCheckoutSection({
 }) {
   const router = useRouter();
   const sectionRef = useRef<HTMLElement | null>(null);
-  const { addItem, items, currency, formatConvertedEurCents } = useSinglePassCart();
+  const { addItem, buyNow, items, parkedItems, currency, formatConvertedEurCents } = useSinglePassCart();
   const copy = getGuideSalesCroCopy35(locale);
   const lp = localePrefix(locale);
 
@@ -132,18 +132,41 @@ export function GuideDirectCheckoutSection({
   const handlePayNow = (sku: GuideSerializedSkuDto) => {
     const qty = getSkuQty(sku);
     const note = getSkuNote(sku).trim() || undefined;
-    if (sku.companionPrimarySkuId && !hasCompanionInCart(sku)) {
-      addItem(
-        sku.companionPrimarySkuId,
-        companionQty(sku, qty),
-        note,
-        false,
-        salesContext.guidePath,
-        salesContext.guideTitle,
-        'venue',
+    // «Paga ora»: nel checkout va solo questo SKU (con la sua base, se è un supplemento).
+    const lines: BuyNowLine[] = [];
+    if (sku.companionPrimarySkuId) {
+      const baseInCart = [...items, ...parkedItems].find(
+        (it) => it.quantity >= 1 && sku.acceptedBaseSkuIds.includes(it.skuId),
       );
+      if (baseInCart) {
+        lines.push({
+          skuId: baseInCart.skuId,
+          quantity: baseInCart.quantity,
+          dietaryChoice: baseInCart.dietaryChoice,
+          addedFromPath: baseInCart.addedFromPath,
+          addedFromTitle: baseInCart.addedFromTitle,
+          channel: baseInCart.channel,
+        });
+      } else if (!hasCompanionInCart(sku)) {
+        lines.push({
+          skuId: sku.companionPrimarySkuId,
+          quantity: companionQty(sku, qty),
+          dietaryChoice: note,
+          addedFromPath: salesContext.guidePath,
+          addedFromTitle: salesContext.guideTitle,
+          channel: 'venue',
+        });
+      }
     }
-    addItem(sku.id, qty, note, false, salesContext.guidePath, salesContext.guideTitle, 'venue');
+    lines.push({
+      skuId: sku.id,
+      quantity: qty,
+      dietaryChoice: note,
+      addedFromPath: salesContext.guidePath,
+      addedFromTitle: salesContext.guideTitle,
+      channel: 'venue',
+    });
+    buyNow(lines);
     router.push(`${lp}/checkout`);
   };
 

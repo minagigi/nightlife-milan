@@ -21,7 +21,7 @@ export default function ConfirmedEventTicketsBox({
   venueName: string;
 }) {
   const router = useRouter();
-  const { addItem, currency, formatConvertedEurCents } = useSinglePassCart();
+  const { addItem, buyNow, currency, formatConvertedEurCents } = useSinglePassCart();
   const copy = getSinglePassCopy(locale);
   const ui = getCapodannoUiCopy(locale);
   const lp = localePrefix(locale);
@@ -106,7 +106,7 @@ export default function ConfirmedEventTicketsBox({
                   <button
                     type="button"
                     onClick={() => {
-                      addItem(sku.id, 1, sku.dietaryPreset, false, undefined, undefined, 'venue');
+                      buyNow([{ skuId: sku.id, quantity: 1, dietaryChoice: sku.dietaryPreset, channel: 'venue' }]);
                       router.push(`${lp}/checkout`);
                     }}
                     className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 bg-[#25D366] px-3 py-2 text-xs font-extrabold uppercase tracking-wider text-[#050505] transition hover:bg-[#2EE472]"

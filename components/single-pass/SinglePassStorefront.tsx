@@ -88,6 +88,7 @@ export default function SinglePassStorefront({
     setCurrency,
     supportedCurrencies,
     formatConvertedEurCents,
+    buyNow,
   } = useSinglePassCart();
   const [destinationTab, setDestinationTab] = useState<StorefrontDestinationTab>('all');
   const [selectedVenue, setSelectedVenue] = useState<'all' | SinglePassVenueId>('all');
@@ -199,7 +200,7 @@ export default function SinglePassStorefront({
 
   const handleBuyNow = (skuId: string, dietaryDefault?: string) => {
     const choice = menuChoices[skuId] || dietaryDefault;
-    addItem(skuId, orderQty, choice, false, undefined, undefined, 'single-pass');
+    buyNow([{ skuId: skuId, quantity: orderQty, dietaryChoice: choice, channel: 'single-pass' }]);
     router.push(`${lp}/checkout`);
   };
 

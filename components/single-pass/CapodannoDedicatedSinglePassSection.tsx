@@ -16,7 +16,7 @@ type Props = {
 export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Props) {
   const router = useRouter();
   const lp = localePrefix(locale);
-  const { addItem, currency, formatConvertedEurCents } = useSinglePassCart();
+  const { addItem, buyNow, currency, formatConvertedEurCents } = useSinglePassCart();
   const sp = pack.dedicatedSinglePass;
 
   const [quantities, setQuantities] = useState<Record<string, number>>(() => {
@@ -247,15 +247,7 @@ export default function CapodannoDedicatedSinglePassSection({ locale, pack }: Pr
                       <button
                         type="button"
                         onClick={() => {
-                          addItem(
-                            card.skuId,
-                            qty,
-                            selectedDietary,
-                            false,
-                            undefined,
-                            undefined,
-                            'single-pass',
-                          );
+                          buyNow([{ skuId: card.skuId, quantity: qty, dietaryChoice: selectedDietary, channel: 'single-pass' }]);
                           router.push(`${lp}/checkout`);
                         }}
                         className="inline-flex min-h-[44px] items-center justify-center bg-[#25D366] px-3.5 py-2.5 text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"

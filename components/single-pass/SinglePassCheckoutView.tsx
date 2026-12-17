@@ -46,9 +46,12 @@ import type {
 import { readClientAttribution } from './AttributionTracker';
 import {
   readCartFunnelSnapshot,
+  shouldSendBeginCheckout,
+  trackCheckoutStep,
   trackEcommerceEvent,
   writeCartFunnelSnapshot,
 } from '@/lib/analytics';
+import { getBuyNowParkedCopy } from '@/lib/single-pass/buyNowParkedCopy35';
 import EmbeddedPaymentForm from './EmbeddedPaymentForm';
 import InlineCardFields, { type InlineCardHandle } from './InlineCardFields';
 import { cartRowKey, useSinglePassCart } from './SinglePassCartContext';
@@ -140,6 +143,8 @@ export default function SinglePassCheckoutView({
     updateDietary,
     removeItem,
     clearCart,
+    parkedItems,
+    restoreParkedItems,
     cartSessionId,
     subtotalBaseCents,
     totalFeeCents,
@@ -166,12 +171,16 @@ export default function SinglePassCheckoutView({
   const errorSummaryRef = useRef<HTMLDivElement | null>(null);
   const submittingRef = useRef(false);
   const beginCheckoutSigRef = useRef<string>('');
+  const formStartSentRef = useRef(false);
+  const parkedCopy = getBuyNowParkedCopy(locale);
 
   useEffect(() => {
     if (!mounted || items.length === 0 || grandTotalCents <= 0) return;
     const sig = items.map((i) => `${i.skuId}:${i.quantity}:${i.channel || 'venue'}`).join('|');
     if (beginCheckoutSigRef.current === sig) return;
     beginCheckoutSigRef.current = sig;
+    formStartSentRef.current = false;
+    const sendBeginCheckout = shouldSendBeginCheckout(sig);
 
     const gaItems = items.flatMap((i) => {
       const sku = resolveCatalogSku(i.skuId);
@@ -189,12 +198,14 @@ export default function SinglePassCheckoutView({
       ];
     });
 
-    trackEcommerceEvent('begin_checkout', {
-      currency: 'EUR',
-      value: grandTotalCents / 100,
-      item_count: items.reduce((s, x) => s + x.quantity, 0),
-      items: gaItems,
-    });
+    if (sendBeginCheckout) {
+      trackEcommerceEvent('begin_checkout', {
+        currency: 'EUR',
+        value: grandTotalCents / 100,
+        item_count: items.reduce((s, x) => s + x.quantity, 0),
+        items: gaItems,
+      });
+    }
 
     const prevSnap = readCartFunnelSnapshot();
     writeCartFunnelSnapshot({
@@ -586,6 +597,11 @@ export default function SinglePassCheckoutView({
     });
     if (error) {
       const message = error.message || uxCopy.errPaymentSession;
+      trackCheckoutStep('checkout_blocked', {
+        reason: 'card',
+        code: error.decline_code || error.code || error.type,
+        value: session.totalEurCents / 100,
+      });
       if (error.type !== 'validation_error' || error.decline_code) {
         fetch(`/api/single-pass/orders/${encodeURIComponent(orderId)}/payment-failed`, {
           method: 'POST',
@@ -626,9 +642,15 @@ export default function SinglePassCheckoutView({
 
     setSubmittedOnce(true);
     setGeneralError(null);
+    const stepItemCount = items.reduce((s, x) => s + x.quantity, 0);
+    trackCheckoutStep('checkout_pay_click', {
+      value: grandTotalCents / 100,
+      item_count: stepItemCount,
+    });
 
     if (items.length === 0) {
       setGeneralError(uxCopy.errEmptyCart);
+      trackCheckoutStep('checkout_blocked', { reason: 'empty_cart' });
       focusSummaryBanner();
       return;
     }
@@ -639,6 +661,12 @@ export default function SinglePassCheckoutView({
 
 
     if (Object.keys(errors).length > 0) {
+      trackCheckoutStep('checkout_blocked', {
+        reason: 'fields',
+        fields: Object.keys(errors).join(','),
+        value: grandTotalCents / 100,
+        item_count: stepItemCount,
+      });
       focusSummaryBanner();
       return;
     }
@@ -652,6 +680,11 @@ export default function SinglePassCheckoutView({
       const cardError = cardRef.current ? await cardRef.current.validate() : uxCopy.errPaymentSession;
       if (cardError) {
         setPayError(cardError);
+        trackCheckoutStep('checkout_blocked', {
+          reason: 'card',
+          value: grandTotalCents / 100,
+          item_count: stepItemCount,
+        });
         return;
       }
       const signature = JSON.stringify([
@@ -731,6 +764,13 @@ export default function SinglePassCheckoutView({
         if (Array.isArray(data?.details?.suggestedVenueIds)) {
           setSuggestedVenues(data.details.suggestedVenueIds);
         }
+        trackCheckoutStep('checkout_blocked', {
+          reason: 'api',
+          code: data?.code || String(res.status),
+          fields: Object.keys(mappedErrors).join(','),
+          value: grandTotalCents / 100,
+          item_count: stepItemCount,
+        });
         focusSummaryBanner();
         return;
       }
@@ -776,6 +816,7 @@ export default function SinglePassCheckoutView({
       await payOrder(session);
     } catch {
       setGeneralError(uxCopy.errNetwork);
+      trackCheckoutStep('checkout_blocked', { reason: 'network', item_count: stepItemCount });
       focusSummaryBanner();
     } finally {
       submittingRef.current = false;
@@ -1003,7 +1044,21 @@ export default function SinglePassCheckoutView({
           </div>
         </div>
       ) : !resumeOrderId && items.length > 0 ? (
-        <form noValidate onSubmit={handleInitPayment} className="w-full">
+        <form
+          noValidate
+          onSubmit={handleInitPayment}
+          onFocusCapture={(e) => {
+            if (formStartSentRef.current) return;
+            const tag = (e.target as HTMLElement | null)?.tagName;
+            if (tag !== 'INPUT' && tag !== 'SELECT' && tag !== 'TEXTAREA' && tag !== 'IFRAME') return;
+            formStartSentRef.current = true;
+            trackCheckoutStep('checkout_form_start', {
+              value: grandTotalCents / 100,
+              item_count: items.reduce((s, x) => s + x.quantity, 0),
+            });
+          }}
+          className="w-full"
+        >
           {/* CAPITOLO 01B — NOTTE #050505: Articoli & Valuta */}
           <div className="bg-[#050505] pb-10 text-[#F6F1E7]">
             <div className="mx-auto max-w-4xl space-y-4 px-4 sm:px-6 lg:px-8">
@@ -1013,6 +1068,21 @@ export default function SinglePassCheckoutView({
                 tabIndex={-1}
                 className="space-y-3 focus:outline-none"
               >
+                {parkedItems.length > 0 && (
+                  <div
+                    data-buy-now-parked="true"
+                    className="flex flex-col gap-3 border border-[#F6F1E7]/30 bg-[#F6F1E7]/5 p-4 text-sm leading-relaxed text-[#F6F1E7] sm:flex-row sm:items-center sm:justify-between"
+                  >
+                    <p>{parkedCopy.note}</p>
+                    <button
+                      type="button"
+                      onClick={restoreParkedItems}
+                      className="inline-flex min-h-[44px] shrink-0 items-center justify-center border border-[#F6F1E7] bg-[#FFFFFF] px-4 py-2 text-xs font-extrabold text-[#050505] transition hover:bg-[#EDEBE6]"
+                    >
+                      {parkedCopy.addCta.replace('{n}', String(parkedItems.length))}
+                    </button>
+                  </div>
+                )}
                 {items.map((item) => {
                   const sku = resolveCatalogSku(item.skuId);
                   if (!sku) return null;

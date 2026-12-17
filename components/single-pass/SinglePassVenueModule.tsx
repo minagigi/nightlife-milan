@@ -30,7 +30,7 @@ export default function SinglePassVenueModule({
   venueId: SinglePassVenueId;
 }) {
   const router = useRouter();
-  const { addItem, currency, formatConvertedEurCents } = useSinglePassCart();
+  const { addItem, buyNow, currency, formatConvertedEurCents } = useSinglePassCart();
   const venue = VENUE_BY_ID[venueId];
   const skus = getSkusForVenue(venueId);
   const copy = getSinglePassCopy(locale);
@@ -130,7 +130,7 @@ export default function SinglePassVenueModule({
                   <button
                     type="button"
                     onClick={() => {
-                      addItem(sku.id, 1, sku.dietaryPreset, false, undefined, undefined, 'venue');
+                      buyNow([{ skuId: sku.id, quantity: 1, dietaryChoice: sku.dietaryPreset, channel: 'venue' }]);
                       router.push(`${lp}/checkout`);
                     }}
                     className="inline-flex min-h-[44px] items-center bg-[#25D366] px-4 py-2 text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"

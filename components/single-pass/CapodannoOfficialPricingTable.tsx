@@ -27,7 +27,7 @@ export default function CapodannoOfficialPricingTable({
 }: Props) {
   const router = useRouter();
   const lp = localePrefix(locale);
-  const { addItem, currency, formatConvertedEurCents } = useSinglePassCart();
+  const { addItem, buyNow, currency, formatConvertedEurCents } = useSinglePassCart();
 
   const [quantities, setQuantities] = useState<Record<string, number>>(() => {
     const init: Record<string, number> = {};
@@ -359,15 +359,7 @@ export default function CapodannoOfficialPricingTable({
                         <button
                           type="button"
                           onClick={() => {
-                            addItem(
-                              formula.skuId,
-                              qty,
-                              selectedDietary,
-                              false,
-                              undefined,
-                              undefined,
-                              'venue',
-                            );
+                            buyNow([{ skuId: formula.skuId, quantity: qty, dietaryChoice: selectedDietary, channel: 'venue' }]);
                             router.push(`${lp}/checkout`);
                           }}
                           className="inline-flex min-h-[44px] items-center justify-center bg-[#25D366] px-3.5 py-2.5 text-xs font-extrabold text-[#050505] transition hover:bg-[#2EE472]"

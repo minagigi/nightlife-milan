@@ -60,6 +60,30 @@ export function cartRowKey(item: {
 const STORAGE_KEY = 'nlm_single_pass_cart_v1';
 const CURRENCY_STORAGE_KEY = 'nlm_preferred_currency_v1';
 const CART_SESSION_STORAGE_KEY = 'nlm_cart_session_id_v1';
+// «Acquista ora» porta al checkout solo l'articolo scelto: le altre righe del
+// carrello restano qui e il cliente può riaggiungerle con un clic (17 dic 2026).
+const PARKED_STORAGE_KEY = 'nlm_single_pass_cart_parked_v1';
+
+export type BuyNowLine = {
+  skuId: string;
+  quantity?: number;
+  dietaryChoice?: string;
+  addedFromPath?: string;
+  addedFromTitle?: string;
+  channel?: 'single-pass' | 'venue';
+};
+
+function cartLineKey(i: { skuId: string; channel?: 'single-pass' | 'venue' }): string {
+  return `${i.skuId}::${i.channel || 'venue'}`;
+}
+
+function mergeCartLines(
+  base: SinglePassCartItem[],
+  extra: SinglePassCartItem[],
+): SinglePassCartItem[] {
+  const seen = new Set(base.map(cartLineKey));
+  return [...base, ...extra.filter((e) => !seen.has(cartLineKey(e)))];
+}
 
 function generateBrowserCartSessionId(): string {
   const bytes = new Uint8Array(20);
@@ -125,6 +149,10 @@ type SinglePassCartContextValue = {
     addedFromTitle?: string,
     channel?: 'single-pass' | 'venue',
   ) => void;
+  /** Sostituisce il carrello con le sole righe indicate; le altre vanno in `parkedItems`. */
+  buyNow: (lines: BuyNowLine[]) => void;
+  parkedItems: SinglePassCartItem[];
+  restoreParkedItems: () => void;
   updateQuantity: (skuId: string, quantity: number, channel?: 'single-pass' | 'venue') => void;
   updateDietary: (skuId: string, dietaryChoice: string, channel?: 'single-pass' | 'venue') => void;
   removeItem: (skuId: string, channel?: 'single-pass' | 'venue') => void;
@@ -210,6 +238,9 @@ export function SinglePassCartProvider({
   locale?: string;
 }) {
   const [items, setItems] = useState<SinglePassCartItem[]>([]);
+  const [parkedItems, setParkedItemsState] = useState<SinglePassCartItem[]>([]);
+  // Copia sempre aggiornata: buyNow può finire dopo il caricamento asincrono del catalogo.
+  const parkedRef = useRef<SinglePassCartItem[]>([]);
   const [isCartOpen, setCartOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
   const [catalogTick, setCatalogTick] = useState(0);
@@ -245,6 +276,24 @@ export function SinglePassCartProvider({
       }
     } catch {
       // Ignore corrupted storage
+    }
+
+    let parkedRaw: unknown = null;
+    try {
+      const rawParked = localStorage.getItem(PARKED_STORAGE_KEY);
+      if (rawParked && rawParked !== '[]') parkedRaw = JSON.parse(rawParked) as unknown;
+    } catch {
+      parkedRaw = null;
+    }
+    if (Array.isArray(parkedRaw) && parkedRaw.length > 0) {
+      const applyParked = (cat: CatalogModule) => {
+        if (cancelled) return;
+        const loaded = mergeCartLines(parkedRef.current, validateStoredEntries(cat, parkedRaw));
+        parkedRef.current = loaded;
+        setParkedItemsState(loaded);
+      };
+      if (cachedCatalogMod) applyParked(cachedCatalogMod);
+      else loadCatalogModule().then(applyParked).catch(() => {});
     }
 
     const mountGen = mutationGenRef.current;
@@ -453,6 +502,8 @@ export function SinglePassCartProvider({
     addedFromTitle?: string,
     channel?: 'single-pass' | 'venue',
   ) => {
+    // Chi torna a riempire il carrello ritrova anche le righe messe da parte da «Acquista ora».
+    if (parkedRef.current.length > 0) restoreParkedItems();
     mutationGenRef.current += 1;
     const originPath =
       addedFromPath ||
@@ -566,6 +617,109 @@ export function SinglePassCartProvider({
     );
   };
 
+  const writeParkedItems = (next: SinglePassCartItem[]) => {
+    parkedRef.current = next;
+    setParkedItemsState(next);
+    try {
+      if (next.length > 0) localStorage.setItem(PARKED_STORAGE_KEY, JSON.stringify(next));
+      else localStorage.removeItem(PARKED_STORAGE_KEY);
+    } catch {
+      // Ignore storage errors
+    }
+  };
+
+  const restoreParkedItems = () => {
+    const toRestore = parkedRef.current;
+    if (toRestore.length === 0) return;
+    mutationGenRef.current += 1;
+    userMutatedRef.current = true;
+    setItems((prev) => mergeCartLines(prev, toRestore));
+    writeParkedItems([]);
+  };
+
+  const buyNow = (lines: BuyNowLine[]) => {
+    const wanted = lines.filter((l) => l && typeof l.skuId === 'string' && l.skuId);
+    if (wanted.length === 0) return;
+    mutationGenRef.current += 1;
+    const originPath =
+      typeof window !== 'undefined' ? window.location.pathname.slice(0, 200) : undefined;
+    const originTitle =
+      typeof document !== 'undefined' ? document.title.slice(0, 140) : undefined;
+    const snapshotItems = items;
+    const wasHydrated = hydratedRef.current;
+
+    const apply = (cat: CatalogModule) => {
+      // Si svuota il carrello solo se almeno un articolo scelto è davvero acquistabile.
+      const valid = wanted.flatMap((l) => {
+        const sku = cat.resolveCatalogSku(l.skuId);
+        if (!sku) return [];
+        const ch: 'single-pass' | 'venue' =
+          l.channel ||
+          (cat.isSinglePassStorefrontPath(l.addedFromPath || originPath) ? 'single-pass' : 'venue');
+        if (!cat.isCheckoutItemAllowed(sku, ch).ok) return [];
+        return [{ ...l, channel: ch }];
+      });
+      if (valid.length === 0) return;
+      const wantedKeys = new Set(valid.map((l) => cartLineKey(l)));
+      let current = snapshotItems;
+      if (!wasHydrated) {
+        // Clic prima che il carrello salvato sia caricato: le righe salvate vanno messe da parte, non perse.
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          current = raw ? validateStoredEntries(cat, JSON.parse(raw) as unknown) : [];
+        } catch {
+          current = [];
+        }
+      }
+      const toPark = current.filter((i) => !wantedKeys.has(cartLineKey(i)));
+      const prevParked = parkedRef.current;
+      const nextParked = [
+        ...prevParked.filter((p) => !toPark.some((t) => cartLineKey(t) === cartLineKey(p))),
+        ...toPark,
+      ].filter((p) => !wantedKeys.has(cartLineKey(p)));
+      if (
+        nextParked.length !== prevParked.length ||
+        nextParked.some((p, i) => p !== prevParked[i])
+      ) {
+        writeParkedItems(nextParked);
+      }
+      userMutatedRef.current = true;
+      // Stessa quantità scelta sulla pagina: mai sommata a quella di un clic precedente.
+      setItems([]);
+      for (const l of valid) {
+        applyAddItemWithCatalog(
+          cat,
+          l.skuId,
+          l.quantity ?? 1,
+          l.dietaryChoice,
+          false,
+          l.addedFromPath || originPath,
+          l.addedFromTitle || originTitle,
+          l.channel,
+        );
+      }
+    };
+
+    if (cachedCatalogMod) {
+      apply(cachedCatalogMod);
+      return;
+    }
+    pendingOpsRef.current += 1;
+    setMounted(false);
+    loadCatalogModule()
+      .then((cat) => {
+        setCatalogTick((t) => t + 1);
+        apply(cat);
+      })
+      .finally(() => {
+        pendingOpsRef.current = Math.max(0, pendingOpsRef.current - 1);
+        hydratedRef.current = true;
+        if (pendingOpsRef.current === 0) {
+          setMounted(true);
+        }
+      });
+  };
+
   const clearCart = (opts?: { converted?: boolean }) => {
     mutationGenRef.current += 1;
     hydratedRef.current = true;
@@ -583,6 +737,8 @@ export function SinglePassCartProvider({
       } catch {
         // Ignore storage errors
       }
+      // Le righe messe da parte da «Acquista ora» restano salvate: tornano al prossimo
+      // «Aggiungi al carrello» o col pulsante nel checkout.
       setItems([]);
       return;
     }
@@ -801,6 +957,9 @@ export function SinglePassCartProvider({
         isCartOpen,
         setCartOpen,
         addItem,
+        buyNow,
+        parkedItems,
+        restoreParkedItems,
         updateQuantity,
         updateDietary,
         removeItem,

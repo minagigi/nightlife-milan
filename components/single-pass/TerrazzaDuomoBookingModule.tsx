@@ -31,7 +31,7 @@ const F5_FORMULA_IDS = [
 
 export default function TerrazzaDuomoBookingModule({ locale }: { locale: string }) {
   const router = useRouter();
-  const { addItem, currency, formatConvertedEurCents } = useSinglePassCart();
+  const { addItem, buyNow, currency, formatConvertedEurCents } = useSinglePassCart();
   const copy = getSinglePassCopy(locale);
   const terrazzaUi = getTerrazzaCheckoutUi35(locale);
   const lp = localePrefix(locale);
@@ -94,11 +94,16 @@ export default function TerrazzaDuomoBookingModule({ locale }: { locale: string 
 
   const handleAddBundle = (goCheckout: boolean) => {
     if (!tableSku || !pairedFormulaSku) return;
-    addItem(pairedFormulaSku.id, safeBundleGuests, pairedFormulaSku.dietaryPreset, false, undefined, undefined, 'venue');
-    addItem(tableSku.id, 1, undefined, !goCheckout, undefined, undefined, 'venue');
     if (goCheckout) {
+      buyNow([
+        { skuId: pairedFormulaSku.id, quantity: safeBundleGuests, dietaryChoice: pairedFormulaSku.dietaryPreset, channel: 'venue' },
+        { skuId: tableSku.id, quantity: 1, channel: 'venue' },
+      ]);
       router.push(`${lp}/checkout`);
+      return;
     }
+    addItem(pairedFormulaSku.id, safeBundleGuests, pairedFormulaSku.dietaryPreset, false, undefined, undefined, 'venue');
+    addItem(tableSku.id, 1, undefined, true, undefined, undefined, 'venue');
   };
 
   const f1PlaceSku = getSkuById(
@@ -306,7 +311,7 @@ export default function TerrazzaDuomoBookingModule({ locale }: { locale: string 
                     <button
                       type="button"
                       onClick={() => {
-                        addItem(f1PlaceSku.id, qty, f1PlaceSku.dietaryPreset, false, undefined, undefined, 'venue');
+                        buyNow([{ skuId: f1PlaceSku.id, quantity: qty, dietaryChoice: f1PlaceSku.dietaryPreset, channel: 'venue' }]);
                         router.push(`${lp}/checkout`);
                       }}
                       className="inline-flex min-h-[44px] flex-1 items-center justify-center bg-[#050505] px-3 py-2 text-[11px] font-extrabold uppercase tracking-wider text-[#F6F1E7] hover:bg-[#24201B]"
@@ -392,7 +397,7 @@ export default function TerrazzaDuomoBookingModule({ locale }: { locale: string 
                     <button
                       type="button"
                       onClick={() => {
-                        addItem(sku.id, qty, sku.dietaryPreset, false, undefined, undefined, 'venue');
+                        buyNow([{ skuId: sku.id, quantity: qty, dietaryChoice: sku.dietaryPreset, channel: 'venue' }]);
                         router.push(`${lp}/checkout`);
                       }}
                       className="inline-flex min-h-[44px] flex-1 items-center justify-center bg-[#050505] px-3 py-2 text-[11px] font-extrabold uppercase tracking-wider text-[#F6F1E7] hover:bg-[#24201B]"

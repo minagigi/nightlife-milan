@@ -207,3 +207,62 @@ export function trackEcommerceEvent(
     // il tracking non deve mai rompere la UI
   }
 }
+
+/**
+ * Passi intermedi del checkout (17 dic 2026). Prima di questi eventi tra
+ * begin_checkout e add_payment_info non c'era niente: add_payment_info parte solo
+ * quando l'ordine è già creato con carta completa, quindi non si vedeva dove si
+ * fermavano i clienti.
+ * - checkout_form_start: primo campo toccato nel checkout (una volta per carrello e sessione).
+ * - checkout_pay_click: clic su «Completa ordine».
+ * - checkout_blocked: invio fermato; reason = fields | card | api | network | empty_cart,
+ *   fields = campi da correggere separati da virgola, code = codice errore API o carta.
+ */
+export type CheckoutStepEventName = 'checkout_form_start' | 'checkout_pay_click' | 'checkout_blocked';
+
+export function trackCheckoutStep(
+  name: CheckoutStepEventName,
+  params: {
+    value?: number;
+    item_count?: number;
+    reason?: 'fields' | 'card' | 'api' | 'network' | 'empty_cart';
+    fields?: string;
+    code?: string;
+  } = {},
+): void {
+  if (typeof window === 'undefined') return;
+  try {
+    ensureGoogleAnalyticsLoaded();
+    window.gtag?.('event', name, {
+      currency: 'EUR',
+      ...(typeof params.value === 'number' ? { value: Number(params.value.toFixed(2)) } : {}),
+      ...(typeof params.item_count === 'number' ? { item_count: params.item_count } : {}),
+      ...(params.reason ? { reason: params.reason } : {}),
+      ...(params.fields ? { fields: params.fields.slice(0, 100) } : {}),
+      ...(params.code ? { code: String(params.code).slice(0, 60) } : {}),
+      transport_type: 'beacon',
+    });
+  } catch {
+    // il tracking non deve mai rompere la UI
+  }
+}
+
+const BEGIN_CHECKOUT_SENT_KEY = 'nlm_ga4_begin_checkout_sigs_v1';
+
+/**
+ * begin_checkout una volta per sessione e per contenuto del carrello: prima partiva a
+ * ogni apertura della pagina (217 eventi da 87 utenti in 28 giorni).
+ */
+export function shouldSendBeginCheckout(signature: string): boolean {
+  if (typeof window === 'undefined' || !signature) return false;
+  try {
+    const raw = sessionStorage.getItem(BEGIN_CHECKOUT_SENT_KEY);
+    const list = raw ? (JSON.parse(raw) as unknown) : [];
+    const sigs = Array.isArray(list) ? list.filter((x): x is string => typeof x === 'string') : [];
+    if (sigs.includes(signature)) return false;
+    sessionStorage.setItem(BEGIN_CHECKOUT_SENT_KEY, JSON.stringify([...sigs.slice(-19), signature]));
+    return true;
+  } catch {
+    return true;
+  }
+}
