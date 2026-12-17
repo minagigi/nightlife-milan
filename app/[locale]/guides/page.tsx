@@ -1068,7 +1068,7 @@ export default async function GuidesPage({
 
       {/* Breadcrumbs */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6">
-        <nav className="text-sm text-white/40" aria-label="Breadcrumb">
+        <nav className="text-sm text-white/70" aria-label="Breadcrumb">
           <ol className="list-none p-0 inline-flex items-center">
             <li className="flex items-center">
               <Link href={localePrefix || '/'} locale={loc} className="hover:text-champagne transition-colors">

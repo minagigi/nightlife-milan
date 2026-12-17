@@ -31,7 +31,7 @@ export async function generateMetadata({
   const meta35 = getHubSeoMeta35('rooftops', locale);
   const title = seoTitle(meta35.title);
   const description = withWhatsApp(meta35.description, locale);
-  const heroUrl = `${baseUrl}/images/pillars/rooftops-01.webp`;
+  const heroUrl = `${baseUrl}/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp`;
 
   return {
     title,
@@ -84,7 +84,7 @@ const ALL_ROOFTOPS = [
     priceIt: 'Aperitivo €20–€25 · Tavolo VIP Sky Lounge da €200–€350 · Natale 25 Dic 100€ · Capodanno 31 Dic 300€ All-Inclusive',
     seasonEn: 'Year-Round (360° glass sky lounge + open-air summer terrace)',
     seasonIt: 'Tutto l’Anno (sky lounge vetrata 360° + terrazza estiva open-air)',
-    image: '/images/pillars/rooftops-02.webp',
+    image: '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-04.webp',
   },
   {
     rank: 2,
@@ -102,7 +102,7 @@ const ALL_ROOFTOPS = [
     priceIt: 'Signature Cocktail €22–€25 · Prenotazione Tavolo Obbligatoria',
     seasonEn: 'Year-Round (Heated indoor dining rooms + heated outdoor terraces)',
     seasonIt: 'Tutto l’Anno (Sale interne Dsquared2 + terrazze esterne riscaldate)',
-    image: '/images/pillars/rooftops-03.webp',
+    image: '/images/venues/ceresio-7/ceresio-7-interior-01.webp',
   },
   {
     rank: 3,
@@ -138,7 +138,7 @@ const ALL_ROOFTOPS = [
     priceIt: 'Aperitivo €20–€25 · Tavoli VIP da €300–€600',
     seasonEn: 'Year-Round (Glass winter dome + lush summer garden)',
     seasonIt: 'Tutto l’Anno (Cupola vetrata invernale + giardino estivo)',
-    image: '/images/pillars/rooftops-05.webp',
+    image: '/images/venues/just-me-milano/just-me-milano-interior-01.webp',
   },
 ];
 
@@ -239,8 +239,8 @@ export default async function RooftopsPage({
       <div data-rooftops-top-hero="true" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
         <div className="relative mx-auto aspect-[4/5] w-full max-w-[560px] rounded-2xl overflow-hidden border border-champagne/30">
           <Image quality={92}
-            src="/images/pillars/rooftops-01.webp"
-            alt="Milan Panoramic Rooftop Bars & Skyline Lounges"
+            src="/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-05.webp"
+            alt="Voya Rooftop Milano 20th Floor 85m Panoramic Skyline Lounge"
             fill
             priority
             className="object-cover"

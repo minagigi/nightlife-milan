@@ -135,8 +135,16 @@ export function clampOpusSeoExcerpt(raw: string, locale: LocaleCode): string {
   }
   if (e.length <= 158) return e;
   const cut = e.slice(0, 155);
+  const sentenceEnd = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('。'));
+  if (sentenceEnd >= 88) {
+    return cut.slice(0, sentenceEnd + 1).trim();
+  }
   const lastSpace = cut.lastIndexOf(' ');
-  e = (lastSpace >= 95 ? cut.slice(0, lastSpace) : cut).replace(/[\s,;:\-–·]+$/, '').trim();
+  e = (lastSpace >= 95 ? cut.slice(0, lastSpace) : cut)
+    .replace(/[\s,;:\-–·/&+]+$/, '')
+    .replace(/\s+\b(?:a|e|ed|i|o|in|di|da|per|con|su|tra|fra|and|or|for|with|to|of|at|by|on|via|de|del|en|y|para|por|et|ou|au|aux|pour|sur|und|oder|für|mit|am|im|auf|über|em|no|na|op|på|i|w|u|ve|pe|la|на|в|через)$/i, '')
+    .replace(/[\s,;:\-–·/&+]+$/, '')
+    .trim();
   if (!/[.。؟]$/.test(e)) e += '.';
   return e;
 }
