@@ -357,7 +357,7 @@ test('resolveOrderVenuePayout e summarizeVenuePayouts: calcolo esatto quota loca
   assert.equal(justMeRow.paidOrdersCount, 1);
 });
 
-test('toggleOrderVenuePayoutAction: 1-click da pagare <-> pagato senza notifiche al cliente, preserva filtri lista e non duplica eventi nel Diario', async () => {
+test('toggleOrderVenuePayoutAction: 1-click da pagare <-> pagato (pagato = biglietto acquistato dal 17 dic), preserva filtri lista e non duplica eventi nel Diario', async () => {
   resetAllStores();
   const ord = makeOrder('NLM-SP-TOGGLE-1', {
     confirmationEmailSentAt: null,
@@ -390,9 +390,11 @@ test('toggleOrderVenuePayoutAction: 1-click da pagare <-> pagato senza notifiche
   assert.ok(afterPaid);
   assert.equal(afterPaid.fulfillment?.venuePayoutStatus, 'paid');
   assert.ok(afterPaid.fulfillment?.venuePaidAt);
-  // Stato evasione verso il cliente finale intatto e ZERO messaggi WhatsApp/email accodati
-  assert.equal(afterPaid.fulfillment?.status, 'da_acquistare');
+  // 17 dic 2026 (Luigi): pagato al locale = biglietto acquistato. Senza documenti caricati la
+  // conferma automatica non parte: nessun messaggio accodato e motivo visibile all'operatore.
+  assert.equal(afterPaid.fulfillment?.status, 'acquistato_da_inviare');
   assert.equal(afterPaid.fulfillment?.autoDispatchAt, undefined);
+  assert.ok(afterPaid.fulfillment?.autoDispatchError);
   assert.equal((await listWhatsappOutbox()).length, 0);
 
   // 2. Aggiornare altri campi fulfillment senza passare venuePayoutStatus preserva lo stato pagato al locale

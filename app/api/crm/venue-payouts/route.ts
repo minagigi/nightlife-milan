@@ -20,6 +20,7 @@ import {
   summarizeVenuePayouts,
 } from '@/lib/crmFulfillment';
 import { customerIdForOrder } from '@/lib/crmIdentity';
+import { promoteToPurchasedAfterVenuePaid } from '@/lib/crmOperations';
 import {
   getOrderById,
   listAllCartDrafts,
@@ -293,7 +294,8 @@ export async function POST(request: Request) {
     updatedAt: nowIso,
   };
 
-  // Salva l'ordine senza inviare email/WhatsApp al cliente finale (rettifica contabile / amministrativa silenziosa)
+  // Salva l'ordine senza inviare email/WhatsApp al cliente finale (rettifica contabile / amministrativa silenziosa);
+  // unica eccezione più sotto: il locale segnato pagato rende il biglietto acquistato.
   const saved = await saveOrder(nextOrder);
   const custId = customerIdForOrder(saved);
 
@@ -314,6 +316,18 @@ export async function POST(request: Request) {
     });
   }
 
+  // Pagato al locale = biglietto acquistato (Luigi, 17 dic 2026): se l'operatore segna il locale
+  // pagato e non ha scelto lui uno stato biglietto, l'ordine ancora «da acquistare» passa ad
+  // «acquistato, da inviare» e parte la conferma automatica al cliente.
+  let finalOrder = saved;
+  if (
+    body.venuePayoutStatus === 'paid' &&
+    prevF?.venuePayoutStatus !== 'paid' &&
+    !(body.fulfillmentStatus && VALID_FULFILLMENT_STATUSES.has(body.fulfillmentStatus))
+  ) {
+    finalOrder = (await promoteToPurchasedAfterVenuePaid(custId, saved.id)) || saved;
+  }
+
   return privateJson(
     {
       ok: true,
@@ -321,9 +335,9 @@ export async function POST(request: Request) {
       subtotalBaseCents: saved.subtotalBaseCents,
       feeCents: saved.feeCents,
       totalCents: saved.totalCents,
-      fulfillment: saved.fulfillment,
-      isReservationOnly: isReservationOnlyOrder(saved),
-      venuePayout: resolveOrderVenuePayout(saved),
+      fulfillment: finalOrder.fulfillment,
+      isReservationOnly: isReservationOnlyOrder(finalOrder),
+      venuePayout: resolveOrderVenuePayout(finalOrder),
       effectiveAgencyFeeCents: effectiveOrderAgencyFeeCents(saved),
     },
     200,

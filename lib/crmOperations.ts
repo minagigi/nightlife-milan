@@ -310,8 +310,32 @@ export async function updateOrderFulfillment(
 }
 
 /**
- * Aggiorna lo stato del pagamento verso il locale (1-clic o modulo dedicato) senza alterare lo stato
- * biglietto né inviare conferme al cliente.
+ * Pagato al locale = biglietto acquistato. Regola di Luigi, 17 dic 2026: «se io ho schiacciato pagato
+ * al locale, il biglietto deve essere confermato come acquistato». Un ordine ancora «da acquistare»
+ * il cui pagamento al locale risulta saldato passa a «acquistato, da inviare» tramite
+ * `updateOrderFulfillment`, così parte la conferma automatica (email + WhatsApp, confermato ed evaso)
+ * dell'11 dic. Gli altri stati (già inviato, prenotazione confermata, non richiesto, annullato…)
+ * non si toccano.
+ */
+export async function promoteToPurchasedAfterVenuePaid(
+  groupCustomerId: string,
+  orderId: string,
+): Promise<SinglePassOrder | null> {
+  const order = await getOrderById(orderId);
+  if (!order || order.status !== 'paid') return null;
+  if (resolveOrderVenuePayout(order).status !== 'paid') return null;
+  const current = order.fulfillment?.status || effectiveFulfillmentStatus(order) || 'da_acquistare';
+  if (current !== 'da_acquistare') return null;
+  const updated = await updateOrderFulfillment(groupCustomerId, orderId, { status: 'acquistato_da_inviare' });
+  if (!updated) return null;
+  // Rilettura: la conferma automatica può aver scritto invio o motivo del fermo dopo il salvataggio.
+  return (await getOrderById(orderId)) || updated;
+}
+
+/**
+ * Aggiorna lo stato del pagamento verso il locale (1-clic o modulo dedicato). Se il locale risulta
+ * pagato e il biglietto era ancora da acquistare, lo segna acquistato (vedi
+ * `promoteToPurchasedAfterVenuePaid`).
  */
 export async function setOrderVenuePayoutStatus(
   groupCustomerId: string,
@@ -372,6 +396,10 @@ export async function setOrderVenuePayoutStatus(
           : `Ordine ${orderId}: riportato da pagare al locale (${eurText})`;
     await logActivity(effectiveCustomerId, 'pagamento_locale', label, orderId);
   }
+  if (nextStatus === 'paid') {
+    const promoted = await promoteToPurchasedAfterVenuePaid(groupCustomerId, orderId);
+    if (promoted) return promoted;
+  }
   return saved;
 }
 
@@ -420,6 +448,10 @@ export async function addOrderVenuePartialPayment(
     `Ordine ${orderId}: pagamento parziale al locale ${fmt(amountCents)} (pagato ${fmt(after.paidSoFarCents)}, rimanente ${fmt(after.remainingCents)})`,
     orderId,
   );
+  if (after.status === 'paid') {
+    const promoted = await promoteToPurchasedAfterVenuePaid(groupCustomerId, orderId);
+    if (promoted) return { ok: true, order: promoted };
+  }
   return { ok: true, order: saved };
 }
 

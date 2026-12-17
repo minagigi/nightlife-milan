@@ -345,7 +345,11 @@ export async function toggleOrderVenuePayoutAction(form: FormData): Promise<void
   }
   const notice =
     nextStatus === 'paid'
-      ? `Ordine ${orderId} segnato come già pagato al locale.`
+      ? saved?.fulfillment?.status === 'inviato_cliente'
+        ? `Ordine ${orderId} pagato al locale: biglietto acquistato e conferma inviata al cliente.`
+        : saved?.fulfillment?.status === 'acquistato_da_inviare'
+          ? `Ordine ${orderId} pagato al locale: biglietto acquistato.${saved.fulfillment.autoDispatchError ? ` ${saved.fulfillment.autoDispatchError}` : ''}`
+          : `Ordine ${orderId} segnato come già pagato al locale.`
       : nextStatus === 'not_applicable'
         ? `Ordine ${orderId} segnato senza pagamento dovuto al locale.`
         : `Ordine ${orderId} riportato tra quelli ancora da pagare al locale.`;

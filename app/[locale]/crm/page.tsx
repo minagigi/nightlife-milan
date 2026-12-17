@@ -282,7 +282,7 @@ const ESITO_MESSAGES: Record<string, { tone: 'ok' | 'warn'; text: string }> = {
   },
   'locale-pagato': {
     tone: 'ok',
-    text: 'Ordine segnato come già pagato al locale. Nessuna notifica inviata al cliente.',
+    text: 'Ordine segnato come già pagato al locale: se il biglietto era da acquistare ora risulta acquistato e la conferma al cliente parte da sé (servono i documenti caricati).',
   },
   'locale-da-pagare': {
     tone: 'ok',
