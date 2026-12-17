@@ -106,7 +106,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant. Long trousers for men are mandatory.', 'House and Urban'),
     image: '/images/events/october-2026/249146-bbdee1490af9.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/monday-night-287/251336/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/monday-night-288/251350/channel/nightlifemilan-1',
     priority: 100
   },
   {
@@ -130,7 +130,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '18+', 'Smart Casual', 'Commercial and Reggaeton'),
     image: '/images/events/october-2026/249218-university-01dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/university-party-60/251337/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/university-party-61/251352/channel/nightlifemilan-1',
     priority: 100
   },
   {
@@ -154,7 +154,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '23+', 'Elegant and Fashion-forward', 'House, Commercial and Live Show'),
     image: '/images/events/october-2026/249243-gentlemen-show-02dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/wednesday-night-230/250225/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/wednesday-night-233/251356/channel/nightlifemilan-1',
     priority: 100
   },
   {
@@ -178,7 +178,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant', 'Reggaeton, Hip-Hop and Commercial'),
     image: '/images/events/october-2026/249244-christmas-garden-03dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/thursday-night-350/250227/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/thursday-night-355/251339/channel/nightlifemilan-1',
     priority: 100
   },
   {
@@ -195,14 +195,14 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       en: 'Kick off the weekend at Milan\'s most glamorous venue. Friday Night at Just Me regularly features international guest DJs, stunning performances, and the city\'s elite crowd. Booking a table in advance is highly recommended.',
       it: 'Dai il via al weekend nel locale più glamour di Milano. Il venerdì sera al Just Me ospita regolarmente DJ internazionali, performance mozzafiato e l\'élite della città. La prenotazione anticipata del tavolo è vivamente consigliata.'
     },
-    pricing: { aperitif: 'From €15', club: 'From €20', tables: 'From €320 to €5,000' },
+    pricing: { aperitif: 'From €20', club: 'From €20', tables: 'From €320 to €3,200' },
     dressCode: {
       en: 'Strictly Elegant. Dress to impress.',
       it: 'Strettamente Elegante. Vestiti per impressionare.'
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant', 'House and Electronic'),
     image: '/images/events/october-2026/249246-friday-gallucci-04dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/friday-night-729/250228/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/friday-night-731/251340/channel/nightlifemilan-1',
     priority: 100
   },
   {
@@ -226,7 +226,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Strictly Elegant', 'Commercial and House'),
     image: '/images/events/october-2026/249247-saturday-piacente-05dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/saturday-night-788/250229/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/saturday-night-789/251341/channel/nightlifemilan-1',
     priority: 100
   },
   {
@@ -250,7 +250,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Just Me Milano', 'Via Luigi Camoens 2, Parco Sempione, Milan', '21+', 'Urban Chic', 'Hip-Hop and R&B'),
     image: '/images/events/october-2026/249249-sunday-uptown-06dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/mcpao-showcase/256118/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/sunday-night-215/251346/channel/nightlifemilan-1',
     priority: 100
   },
 
@@ -300,7 +300,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Pineta Club', 'Via Messina 38, Milan', '25+', 'Elegant and Chic', 'Live Music and Commercial'),
     image: '/images/events/october-2026/249130-pineta-fri-dec.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/friday-night-714/249132/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/friday-night-715/249135/channel/nightlifemilan-1',
     priority: 95
   },
   {
@@ -324,7 +324,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
     },
     faqs: defaultFaqs('Pineta Club', 'Via Messina 38, Milan', '25+', 'Strictly Elegant', 'Live Music and Commercial'),
     image: '/images/events/october-2026/249139-pineta-sat-05dic.webp',
-    xceedLink: 'https://xceed.me/en/milano/event/saturday-night-782/249144/channel/nightlifemilan-1',
+    xceedLink: 'https://xceed.me/en/milano/event/saturday-night-768/249142/channel/nightlifemilan-1',
     priority: 95
   },
 
