@@ -58,10 +58,10 @@ export interface AlpineWinterHubCopy {
 }
 
 const CHAPTER_IMAGES = {
-  courmayeur: '/images/neutri/zangola-campiglio-01.webp',
-  campiglio: '/images/neutri/zangola-campiglio-02.webp',
-  cortinaCervinia: '/images/neutri/capodanno-aprica-www-flow-01.webp',
-  valtellina: '/images/neutri/terme-alpine-snow-flow-01.webp',
+  courmayeur: '/images/events/cards-4x5/capodanno-categories/capodanno-terme-spa-baita-montagna.webp',
+  campiglio: '/images/events/cards-4x5/partner-clubs/zangola-madonna-di-campiglio.webp',
+  cortinaCervinia: '/images/venues/editorial/super-g-cortina-card.webp',
+  valtellina: '/images/venues/editorial/kosmo-livigno-card.webp',
 } as const;
 
 interface CompactAlpineLocaleStrings {

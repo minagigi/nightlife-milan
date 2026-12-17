@@ -59,7 +59,7 @@ import { seoRobots, seoTitle, withWhatsApp } from '@/lib/seoMetadata';
 export const revalidate = 1800;
 
 const BASE_URL = process.env.APP_URL || 'https://nightlifemilan.com';
-const HUB_POSTER_SRC = '/images/neutri/capodanno-baita-neve-flow-01.webp';
+const HUB_POSTER_SRC = '/images/venues/editorial/super-g-cervinia-card.webp';
 
 const ALPINE_NYE_SPECS: ReadonlyArray<{
   slug: string;

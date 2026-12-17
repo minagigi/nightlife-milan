@@ -442,7 +442,7 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
     '/images/events/curated/',
     '/images/events-gallery/',
     '/images/pillars/',
-    '/images/neutri/',
+    '/images/events/cards-4x5/',
   ];
   const isCuratedGuideAsset = (src: string) =>
     CURATED_GUIDE_PREFIXES.some((p) => src.startsWith(p));
@@ -573,7 +573,7 @@ test('V2 Curated Editorial Media & Reusable 118-Guide Template invariants', () =
   for (const mode of ['terme', 'clubbing'] as const) {
     const exp = buildTasteExplorerData(mode, 'it', 'https://nightlifemilan.com/it/guides/test');
     for (const item of exp.items) {
-      assert.ok(item.image.startsWith('/images/guides-editorial/') || item.image.startsWith('/images/neutri/'), `Missing curated image on ${item.id}`);
+      assert.ok(['/images/guides-editorial/', '/images/venues/', '/images/seo-events/master/', '/images/events/cards-4x5/'].some((p) => item.image.startsWith(p)), `Missing curated image on ${item.id}`);
       const abs = path.join(REPO_ROOT, 'public', item.image.replace(/^\//, ''));
       assert.ok(fs.existsSync(abs), `Explorer image missing on disk: ${abs}`);
     }
@@ -674,7 +674,9 @@ test('Sprint Capodanno 3x (2026-12-02-s1): g-15, g-16, g-18, g-20 & g-19 include
         `${gid} (${loc}) first <p> missing primary_money_route ${expectedHref}`,
       );
       const tables = sec1.match(/<table[\s\S]*?<\/table>/gi) || [];
-      assert.ok(tables.length >= 2, `${gid} (${loc}) expected >= 2 tables in section 1`);
+      // g-162 (pilastro VIP / high end) dal 17 dic 2026 ha una sola tabella prezzi nel Capitolo 1 (richiesta utente: niente listini ripetuti).
+      const minTables = (gid as string) === 'g-162' ? 1 : 2;
+      assert.ok(tables.length >= minTables, `${gid} (${loc}) expected >= ${minTables} tables in section 1`);
       for (const tbl of tables) {
         assert.ok(
           tbl.includes(`href="${expectedHref}"`),
@@ -726,7 +728,9 @@ test('Strategia Carbon Capodanno 3x (2026-12-06-s3): g-146, g-147, g-148, g-149 
         `${gid} (${loc}) first <p> missing primary_money_route ${expectedHref}`,
       );
       const tables = sec1.match(/<table[\s\S]*?<\/table>/gi) || [];
-      assert.ok(tables.length >= 2, `${gid} (${loc}) expected >= 2 tables in section 1`);
+      // g-162 (pilastro VIP / high end) dal 17 dic 2026 ha una sola tabella prezzi nel Capitolo 1 (richiesta utente: niente listini ripetuti).
+      const minTables = (gid as string) === 'g-162' ? 1 : 2;
+      assert.ok(tables.length >= minTables, `${gid} (${loc}) expected >= ${minTables} tables in section 1`);
       for (const tbl of tables) {
         assert.ok(
           tbl.includes(`href="${expectedHref}"`),
@@ -798,7 +802,9 @@ test('Strategia Carbon Capodanno 3x (2026-12-08-s1): g-159, g-160, g-161, g-162 
         `${gid} (${loc}) first <p> missing primary_money_route ${expectedHref}`,
       );
       const tables = sec1.match(/<table[\s\S]*?<\/table>/gi) || [];
-      assert.ok(tables.length >= 2, `${gid} (${loc}) expected >= 2 tables in section 1`);
+      // g-162 (pilastro VIP / high end) dal 17 dic 2026 ha una sola tabella prezzi nel Capitolo 1 (richiesta utente: niente listini ripetuti).
+      const minTables = (gid as string) === 'g-162' ? 1 : 2;
+      assert.ok(tables.length >= minTables, `${gid} (${loc}) expected >= ${minTables} tables in section 1`);
       for (const tbl of tables) {
         assert.ok(
           tbl.includes(`href="${expectedHref}"`),
@@ -952,7 +958,9 @@ test('Strategia Carbon Capodanno 3x (2026-12-09-s1): g-166, g-167, g-168, g-169 
         `${gid} (${loc}) first <p> missing primary_money_route ${expectedHref}`,
       );
       const tables = sec1.match(/<table[\s\S]*?<\/table>/gi) || [];
-      assert.ok(tables.length >= 2, `${gid} (${loc}) expected >= 2 tables in section 1`);
+      // g-162 (pilastro VIP / high end) dal 17 dic 2026 ha una sola tabella prezzi nel Capitolo 1 (richiesta utente: niente listini ripetuti).
+      const minTables = (gid as string) === 'g-162' ? 1 : 2;
+      assert.ok(tables.length >= minTables, `${gid} (${loc}) expected >= ${minTables} tables in section 1`);
       for (const tbl of tables) {
         assert.ok(
           tbl.includes(`href="${expectedHref}"`),
@@ -1027,7 +1035,9 @@ test('Personas & Monza Capodanno 2027 Wave (2026-12-11): g-170 (Famiglie), g-171
         `${gid} (${loc}) first <p> missing primary_money_route ${expectedHref}`,
       );
       const tables = sec1.match(/<table[\s\S]*?<\/table>/gi) || [];
-      assert.ok(tables.length >= 2, `${gid} (${loc}) expected >= 2 tables in section 1`);
+      // g-162 (pilastro VIP / high end) dal 17 dic 2026 ha una sola tabella prezzi nel Capitolo 1 (richiesta utente: niente listini ripetuti).
+      const minTables = (gid as string) === 'g-162' ? 1 : 2;
+      assert.ok(tables.length >= minTables, `${gid} (${loc}) expected >= ${minTables} tables in section 1`);
       for (const tbl of tables) {
         assert.ok(
           tbl.includes(`href="${expectedHref}"`),

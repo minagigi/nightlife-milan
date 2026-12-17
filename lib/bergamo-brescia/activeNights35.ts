@@ -348,7 +348,7 @@ export const BERGAMO_BRESCIA_ACTIVE_NIGHTS: readonly BergamoBresciaActiveNightSe
     minAge: '25+',
     hasDinner: false,
     genres: ['House', 'Commercial', 'Revival', 'Voice Bar'],
-    posterSrc: '/images/neutri/attesa/weekly-posters-capogiro-bergamo-natale-25-dicembre.webp',
+    posterSrc: '/images/events/cards-4x5/weekly-posters/capogiro-bergamo-friday.webp',
     assetKeys: ['capogiro-01', 'capogiro-02', 'capogiro-03', 'capogiro-04'],
     enSlug: 'capogiro-curno-bergamo-christmas-party-december-25-2026',
     itSlug: 'natale-capogiro-curno-bergamo-25-dicembre-2026-christmas-party',

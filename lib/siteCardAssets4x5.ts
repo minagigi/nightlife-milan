@@ -176,12 +176,12 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   'v-gate': '/images/events/cards-4x5/partner-clubs/gate-milano.webp',
   'v-pelledoca': '/images/events/cards-4x5/partner-clubs/pelledoca-milano.webp',
   'v-justme-garda': '/images/events/cards-4x5/partner-clubs/justme-garda-lake.webp',
-  'v-setai-bergamo': '/images/neutri/attesa/partner-clubs-setai-club-bergamo.webp',
+  'v-setai-bergamo': '/images/events/cards-4x5/weekly-posters/setai-bergamo-saturday.webp',
   'v-capogiro-bergamo': '/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp',
-  'v-tiky-klub-bergamo': '/images/neutri/attesa/partner-clubs-tiky-klub-seriate-bergamo.webp',
-  'v-zero-club-bergamo': '/images/neutri/attesa/partner-clubs-zero-club-bergamo.webp',
-  'v-qi-clubbing-brescia': '/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp',
-  'v-number-one-brescia': '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp',
+  'v-tiky-klub-bergamo': '/images/events/cards-4x5/weekly-posters/tiky-klub-bergamo-saturday.webp',
+  'v-zero-club-bergamo': '/images/events/cards-4x5/weekly-posters/zero-club-bergamo-friday.webp',
+  'v-qi-clubbing-brescia': '/images/seo-events/master/qiclubbing-01.webp',
+  'v-number-one-brescia': '/images/events/cards-4x5/weekly-posters/number-one-brescia-saturday.webp',
   'v-vita-prive-brescia': '/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp',
   'v-hype-club-bergamo': '/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp',
 
@@ -314,12 +314,12 @@ const VENUE_CARD_4X5_BY_KEY: Readonly<Record<string, string>> = {
   'pelledoca': '/images/events/cards-4x5/partner-clubs/pelledoca-milano.webp',
   'justme-garda-lake': '/images/events/cards-4x5/partner-clubs/justme-garda-lake.webp',
   'justme-garda': '/images/events/cards-4x5/partner-clubs/justme-garda-lake.webp',
-  'setai-club-bergamo': '/images/neutri/attesa/partner-clubs-setai-club-bergamo.webp',
+  'setai-club-bergamo': '/images/events/cards-4x5/weekly-posters/setai-bergamo-saturday.webp',
   'capogiro-curno-bergamo': '/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp',
-  'tiky-klub-seriate-bergamo': '/images/neutri/attesa/partner-clubs-tiky-klub-seriate-bergamo.webp',
-  'zero-club-bergamo': '/images/neutri/attesa/partner-clubs-zero-club-bergamo.webp',
-  'qi-clubbing-erbusco-brescia': '/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp',
-  'number-one-corte-franca-brescia': '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp',
+  'tiky-klub-seriate-bergamo': '/images/events/cards-4x5/weekly-posters/tiky-klub-bergamo-saturday.webp',
+  'zero-club-bergamo': '/images/events/cards-4x5/weekly-posters/zero-club-bergamo-friday.webp',
+  'qi-clubbing-erbusco-brescia': '/images/seo-events/master/qiclubbing-01.webp',
+  'number-one-corte-franca-brescia': '/images/events/cards-4x5/weekly-posters/number-one-brescia-saturday.webp',
   'vita-prive-brescia': '/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp',
   'hype-club-cortenuova-bergamo': '/images/events/cards-4x5/partner-clubs/hype-club-cortenuova-bergamo.webp',
 };
@@ -454,12 +454,12 @@ const BRAND_STEM_MATCHERS: ReadonlyArray<[string, string]> = [
   ['bischeri', '/images/events/cards-4x5/partner-clubs/bischeri-milano.webp'],
   ['gate-', '/images/events/cards-4x5/partner-clubs/gate-milano.webp'],
   ['pelledoca', '/images/events/cards-4x5/partner-clubs/pelledoca-milano.webp'],
-  ['setai', '/images/neutri/attesa/partner-clubs-setai-club-bergamo.webp'],
+  ['setai', '/images/events/cards-4x5/weekly-posters/setai-bergamo-saturday.webp'],
   ['capogiro', '/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp'],
-  ['tiky', '/images/neutri/attesa/partner-clubs-tiky-klub-seriate-bergamo.webp'],
-  ['zero-club', '/images/neutri/attesa/partner-clubs-zero-club-bergamo.webp'],
-  ['qi-clubbing', '/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp'],
-  ['number-one', '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp'],
+  ['tiky', '/images/events/cards-4x5/weekly-posters/tiky-klub-bergamo-saturday.webp'],
+  ['zero-club', '/images/events/cards-4x5/weekly-posters/zero-club-bergamo-friday.webp'],
+  ['qi-clubbing', '/images/seo-events/master/qiclubbing-01.webp'],
+  ['number-one', '/images/events/cards-4x5/weekly-posters/number-one-brescia-saturday.webp'],
 ];
 
 export type VenueLikeForCard =
@@ -738,7 +738,7 @@ const DISJOINT_EDITORIAL_GUIDE_POOL: readonly string[] = [
   '/images/pillars/door-policy-04.webp',
   '/images/pillars/aperitivo-01.webp',
   '/images/pillars/aperitivo-02.webp',
-  '/images/neutri/pillar-aperitivo-03.webp',
+  '/images/events/cards-4x5/hubs-typology/aperitivo-hub.webp',
   '/images/pillars/aperitivo-04.webp',
   '/images/pillars/rooftops-01.webp',
   '/images/pillars/rooftops-02.webp',
@@ -791,7 +791,7 @@ export function getGuideCardPhoto4x5(guideIdOrSlug: string | undefined | null, i
   if (clean.includes('vip') || clean.includes('bottle')) return '/images/pillars/bottle-prices-01.webp';
   if (clean.includes('rooftop')) return '/images/pillars/rooftops-01.webp';
   if (clean.includes('san-siro') || clean.includes('football')) return '/images/pillars/football-afterparties-01.webp';
-  if (clean.includes('speakeasy') || clean.includes('secret')) return '/images/neutri/pillars-zone-inline-02-a.webp';
+  if (clean.includes('speakeasy') || clean.includes('secret')) return '/images/events/cards-4x5/hubs-typology/speakeasy-hub.webp';
   if (clean.includes('interview') || clean.includes('intervista')) return '/images/pillars/intent-international-02.webp';
   if (clean.includes('techno')) return '/images/pillars/genre-card-02.webp';
   if (clean === 'g-new-years-eve-2027') {
@@ -807,7 +807,7 @@ export function getGuideCardPhoto4x5(guideIdOrSlug: string | undefined | null, i
 export function getHubOrPillarCardPhoto4x5(hrefOrKey: string | undefined | null, fallbackIndex = 0): string {
   const clean = (hrefOrKey || '').trim().toLowerCase();
   if (clean.includes('alps-apres-ski') || clean.includes('montagna-apres-ski') || clean.includes('apres-ski')) {
-    return '/images/neutri/capodanno-baita-neve-flow-01.webp';
+    return '/images/venues/editorial/super-g-cervinia-card.webp';
   }
   if (clean.includes('bergamo-brescia')) {
     return '/images/pillars/capodanno-partner-clubs-01.webp';
@@ -817,7 +817,7 @@ export function getHubOrPillarCardPhoto4x5(hrefOrKey: string | undefined | null,
   if (clean.includes('aperitivo')) return '/images/pillars/aperitivo-01.webp';
   if (clean.includes('rooftops') || clean.includes('terrazze')) return '/images/pillars/rooftops-01.webp';
   if (clean.includes('door-policy') || clean.includes('dress-code')) return '/images/pillars/door-policy-01.webp';
-  if (clean.includes('private-parties') || clean.includes('feste-private')) return '/images/neutri/pillars-vip-tables-02.webp';
+  if (clean.includes('private-parties') || clean.includes('feste-private')) return '/images/events/cards-4x5/hubs-typology/occ-surprise-hub.webp';
   if (clean.includes('guest-lists') || clean.includes('liste')) return '/images/pillars/door-policy-02.webp';
   if (clean.includes('concierge')) return '/images/pillars/concierge-01.webp';
   if (clean.includes('football-afterparties') || clean.includes('dopo-partita')) return '/images/pillars/football-afterparties-01.webp';
@@ -872,7 +872,7 @@ export function resolveCardImageByHref(
     return getGuideCardPhoto4x5(slug, resolvedIndex);
   }
   if (clean.includes('alps-apres-ski') || clean.includes('montagna-apres-ski') || clean.includes('apres-ski')) {
-    return '/images/neutri/capodanno-baita-neve-flow-01.webp';
+    return '/images/venues/editorial/super-g-cervinia-card.webp';
   }
   const lastSlug = clean.split('/').filter(Boolean).pop() || '';
   if (isCapodannoCategorySlugAnyLocale(lastSlug)) {

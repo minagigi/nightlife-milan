@@ -849,7 +849,7 @@ export function applyGscCapodannoBatch20261125(guidesList: Guide[]): void {
       id: 'g-16',
       renderer: renderPinetaGuide,
       genres: [MusicGenre.HOUSE, MusicGenre.COMMERCIAL, MusicGenre.HIP_HOP],
-      hero: '/images/neutri/guides-editorial-pineta-lounge.webp',
+      hero: '/images/guides-editorial/pineta-vip.webp',
     },
     {
       id: 'g-18',

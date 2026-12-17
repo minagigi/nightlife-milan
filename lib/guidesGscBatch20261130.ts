@@ -1076,13 +1076,13 @@ export function applyGscGuidesBatch20261130(guidesList: Guide[]): void {
       id: 'g-141',
       renderer: renderPelledocaMilano2027Guide,
       genres: [MusicGenre.COMMERCIAL, MusicGenre.HOUSE, MusicGenre.LIVE_MUSIC],
-      hero: '/images/neutri/pelledoca-milano.webp',
+      hero: '/images/seo-events/master/pelledoca-milano.webp',
     },
     {
       id: 'g-142',
       renderer: renderCapodannoBergamo2027Guide,
       genres: [MusicGenre.HOUSE, MusicGenre.COMMERCIAL, MusicGenre.TECHNO],
-      hero: '/images/neutri/venues-bergamo-brescia-setai-club-bergamo.webp',
+      hero: '/images/seo-events/master/capogiro-02.webp',
     },
   ];
 

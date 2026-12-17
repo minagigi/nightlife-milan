@@ -174,7 +174,7 @@ export const bergamoBresciaVenueBatch: Venue[] = [
         it: 'Prenota il tavolo Privé Rialzato o Console su WhatsApp entro il venerdì pomeriggio: la vicinanza al casello A4 richiama pubblico sia da Bergamo sia da Milano Est.',
       },
     },
-    image: '/images/neutri/venues-bergamo-brescia-setai-club-bergamo.webp',
+    image: '/images/events/weekly-posters/setai-bergamo-saturday.webp',
     gallery: [
     ],
     isManaged: true,
@@ -266,7 +266,7 @@ export const bergamoBresciaVenueBatch: Venue[] = [
         it: 'La capienza raccolta rende i tavoli Privé vicino alla consolle ambitissimi nelle notti Icon del venerdì: prenota in anticipo su WhatsApp.',
       },
     },
-    image: '/images/neutri/venues-bergamo-brescia-tiky-klub-seriate-bergamo.webp',
+    image: '/images/events/weekly-posters/tiky-klub-bergamo-saturday.webp',
     gallery: [
     ],
     isManaged: true,
@@ -310,7 +310,7 @@ export const bergamoBresciaVenueBatch: Venue[] = [
         it: 'Chiedi al Concierge WhatsApp le indicazioni per la pre-registrazione della tessera associativa prima di arrivare in Via Baschenis 9.',
       },
     },
-    image: '/images/neutri/venues-bergamo-brescia-zero-club-bergamo.webp',
+    image: '/images/events/weekly-posters/zero-club-bergamo-friday.webp',
     gallery: [
     ],
     isManaged: true,
@@ -354,7 +354,7 @@ export const bergamoBresciaVenueBatch: Venue[] = [
         it: 'A soli 2 minuti dal casello A4 Rovato (50 min da Milano), Qi Clubbing è la prima scelta in Franciacorta per unire cena spettacolo gourmet e tavolo Privé senza spostare l’auto.',
       },
     },
-    image: '/images/neutri/venues-bergamo-brescia-qi-clubbing-erbusco-brescia.webp',
+    image: '/images/seo-events/master/qiclubbing-01.webp',
     gallery: [
     ],
     isManaged: true,
@@ -398,7 +398,7 @@ export const bergamoBresciaVenueBatch: Venue[] = [
         it: 'Scegli un tavolo VIP in Balconata panoramica per dominare il palco centrale con ingresso prioritario salta-fila e servizio bottiglie dedicato.',
       },
     },
-    image: '/images/neutri/venues-bergamo-brescia-number-one-corte-franca-brescia.webp',
+    image: '/images/events/weekly-posters/number-one-brescia-saturday.webp',
     gallery: [
     ],
     isManaged: true,

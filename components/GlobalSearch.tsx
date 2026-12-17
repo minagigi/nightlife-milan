@@ -697,7 +697,7 @@ const PRIORITY_CLUBS_QUICK = [
     id: 'v-pineta',
     slug: 'pineta-club-milano',
     name: 'Pineta Club Milano',
-    image: '/images/neutri/venues-pineta-milano-pineta-milano-ingresso-01.webp',
+    image: '/images/venues/pineta-milano/pineta-milano-interior-02.webp',
     zone: {
       en: 'Corso Como / Garibaldi · Via Messina 38',
       it: 'Corso Como / Garibaldi · Via Messina 38',
@@ -760,7 +760,7 @@ const PRIORITY_CLUBS_QUICK = [
     id: 'v-voya',
     slug: 'voya-rooftop-milan',
     name: 'Voya Rooftop',
-    image: '/images/neutri/voya-rooftop-milan.webp',
+    image: '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp',
     zone: {
       en: 'Portello / CityLife · 20th Floor Skyline (Via Achille Papa 30)',
       it: 'Portello / CityLife · 20° Piano Skyline (Via Achille Papa 30)',
@@ -781,7 +781,7 @@ const PRIORITY_CLUBS_QUICK = [
     id: 'v-repvblic',
     slug: 'repvblic-milano',
     name: 'Repvblic Milano',
-    image: '/images/neutri/repvblic-milano.webp',
+    image: '/images/venues/repvblic-milano/repvblic-milano-interior-02.webp',
     zone: {
       en: 'Piazza della Repubblica / Centro · Piazza della Repubblica 12',
       it: 'Piazza della Repubblica / Centro · Piazza della Repubblica 12',

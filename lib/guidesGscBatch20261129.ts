@@ -811,7 +811,7 @@ export function applyGscGuidesBatch20261129(guidesList: Guide[]): void {
       id: 'g-136',
       renderer: renderMilanNye2027Guide,
       genres: [MusicGenre.COMMERCIAL, MusicGenre.HOUSE, MusicGenre.LIVE_MUSIC],
-      hero: '/images/neutri/voya-rooftop-milan-skyline-01.webp',
+      hero: '/images/pillars/nye-04.webp',
     },
     {
       id: 'g-137',

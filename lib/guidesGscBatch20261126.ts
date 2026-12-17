@@ -862,7 +862,7 @@ export function applyGscGuidesBatch20261126(guidesList: Guide[]): void {
       id: 'g-128',
       renderer: renderBaita2027Guide,
       genres: [MusicGenre.COMMERCIAL, MusicGenre.HOUSE],
-      hero: '/images/neutri/guides-editorial-terme-alpine-snow.webp',
+      hero: '/images/venues/editorial/chalet-dei-rododendri-bormio-card.webp',
     },
     {
       id: 'g-129',

@@ -1224,7 +1224,7 @@ export function applyGscGuidesBatch20261122(guidesList: Guide[]): void {
         GUIDE_100_SLUGS_MAP['g-120'] as Record<LocaleCode, string>,
         renderBormioGuide,
         [MusicGenre.COMMERCIAL, MusicGenre.HOUSE],
-        '/images/neutri/guides-editorial-terme-alpine-snow.webp',
+        '/images/venues/editorial/chalet-dei-rododendri-bormio-card.webp',
         '2026-11-22',
       ),
     );

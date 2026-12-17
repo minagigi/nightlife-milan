@@ -877,7 +877,7 @@ export function buildTasteExplorerData(
 
     const items: TasteExplorerItem[] = specs.map((sp) => {
       const media = EXPLORER_VENUE_PHOTOS[sp.id] || {
-        src: '/images/neutri/guides-editorial-terme-thermal-night.webp',
+        src: '/images/venues/editorial/qc-terme-san-pellegrino-card.webp',
         caption: sp.name,
       };
       return {

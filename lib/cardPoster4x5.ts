@@ -897,6 +897,7 @@ const CARD_POSTER_4X5_MAP: Readonly<Record<string, string>> = {
   "/images/events/weekly-posters/zangola-mazay-2027-01-04.webp": "/images/events/cards-4x5/weekly-posters/zangola-mazay-2027-01-04.webp",
   "/images/events/weekly-posters/zangola-bollo-epifania-2027-01-05.webp": "/images/events/cards-4x5/weekly-posters/zangola-bollo-epifania-2027-01-05.webp",
   "/images/seo-events/master/capogiro-01.webp": "/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp",
+  "/images/seo-events/master/justme-garda-02.webp": "/images/seo-events/master/justme-garda-02.webp",
   "/images/seo-events/master/capogiro-02.webp": "/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp",
   "/images/seo-events/master/capogiro-03.webp": "/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp",
   "/images/seo-events/master/capogiro-04.webp": "/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp",

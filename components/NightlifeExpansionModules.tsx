@@ -963,7 +963,7 @@ export function PrioritySixShowcase({ locale }: { locale: string }) {
       name: 'Pineta Club Milano',
       slug: 'pineta-club-milano',
       zone: 'Corso Como / Porta Garibaldi (Via Messina 38)',
-      image: '/images/neutri/venues-pineta-milano-pineta-milano-ingresso-01.webp',
+      image: '/images/venues/pineta-milano/pineta-milano-interior-02.webp',
       badgeIt: '02 · Selezione Ufficiale · Il Re dell’Aperitivo Cantato',
       badgeEn: '02 · Official Selection · King of the Singing Aperitivo',
       descIt:
@@ -1002,7 +1002,7 @@ export function PrioritySixShowcase({ locale }: { locale: string }) {
       name: 'Voya Rooftop Milan',
       slug: 'voya-rooftop-milan',
       zone: 'Isola / Portello · 20° Piano (Via Achille Papa 30)',
-      image: '/images/neutri/voya-rooftop-milan.webp',
+      image: '/images/venues/voya-rooftop-milan/voya-rooftop-milan-interior-06.webp',
       badgeIt: '05 · Selezione Ufficiale · Sky Lounge al 20° Piano Vista Skyline',
       badgeEn: '05 · Official Selection · 20th-Floor Sky Lounge & Skyline View',
       descIt:
@@ -1015,7 +1015,7 @@ export function PrioritySixShowcase({ locale }: { locale: string }) {
       name: 'REPVBLIC Milano',
       slug: 'repvblic-milano',
       zone: 'Piazza della Repubblica, 12 · Porta Nuova',
-      image: '/images/neutri/repvblic-milano.webp',
+      image: '/images/venues/repvblic-milano/repvblic-milano-interior-02.webp',
       badgeIt: 'Piazza della Repubblica 12 · Hit Internazionali, House & Hip-Hop',
       badgeEn: 'Piazza della Repubblica 12 · International Hits, House & Hip-Hop',
       descIt:

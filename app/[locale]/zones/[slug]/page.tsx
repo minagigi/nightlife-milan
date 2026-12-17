@@ -26,19 +26,19 @@ import { isOutOfMilanVenueId } from '@/lib/outOfMilanVenues';
 export const revalidate = 1800;
 
 const ZONE_HERO_MAP: Record<string, string> = {
-  'brera': '/images/neutri/pillars-zone-hero-01.webp',
+  'brera': '/images/pillars/zone-01.webp',
   'navigli': '/images/pillars/zone-hero-02.webp',
   'corso-como': '/images/pillars/zone-hero-03.webp',
   'isola': '/images/pillars/zone-hero-04.webp',
   'porta-venezia': '/images/pillars/zone-hero-05.webp',
-  'arco-della-pace': '/images/neutri/pillars-zone-hero-06.webp',
-  'ripamonti': '/images/neutri/pillars-zone-hero-07.webp',
-  'nolo': '/images/neutri/pillars-zone-hero-08.webp',
-  'porta-romana': '/images/neutri/pillars-zone-hero-09.webp',
+  'arco-della-pace': '/images/pillars/zone-06.webp',
+  'ripamonti': '/images/pillars/zone-07.webp',
+  'nolo': '/images/pillars/events-hub-02.webp',
+  'porta-romana': '/images/pillars/events-hub-03.webp',
   'lambrate': '/images/pillars/zone-hero-10.webp',
-  'parco-sempione': '/images/neutri/pillars-zone-hero-11.webp',
-  'duomo-san-babila': '/images/neutri/pillars-zone-hero-12.webp',
-  'citylife-portello': '/images/neutri/pillars-zone-hero-13.webp',
+  'parco-sempione': '/images/pillars/zone-11.webp',
+  'duomo-san-babila': '/images/pillars/zone-12.webp',
+  'citylife-portello': '/images/pillars/zone-13.webp',
   'san-siro': '/images/pillars/zone-hero-14.webp',
 };
 
@@ -223,7 +223,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     zoneLangAlternates[getLocaleDef(l)!.hreflang] = `${baseUrl}${localePrefix(l)}/${getLocalizedDir35('zones', l)}/${getLocalizedZoneSlug35(zone.slug, l)}`;
   }
 
-  const heroImg = ZONE_HERO_MAP[zone.slug] || zone.image || '/images/neutri/pillars-zone-hero-01.webp';
+  const heroImg = ZONE_HERO_MAP[zone.slug] || zone.image || '/images/pillars/zone-01.webp';
   const ogImage = `${baseUrl}${heroImg}`;
 
   return {
@@ -301,7 +301,7 @@ export default async function ZonePage({ params }: Props) {
       <div data-zone-top-hero="true" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
         <div className="relative mx-auto aspect-[4/5] w-full max-w-[560px] rounded-2xl overflow-hidden border border-champagne/30">
           <Image quality={92}
-            src={ZONE_HERO_MAP[zone.slug] || ZONE_HERO_MAP[slug] || zone.image || '/images/neutri/pillars-zone-hero-01.webp'}
+            src={ZONE_HERO_MAP[zone.slug] || ZONE_HERO_MAP[slug] || zone.image || '/images/pillars/zone-01.webp'}
             alt={`${zLoc.name} - ${zLoc.vibe}`}
             fill
             priority

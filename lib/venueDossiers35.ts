@@ -120,7 +120,7 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
       '/images/events/cards-4x5/october-2026/251849-garda-ritmo.webp',
     ],
     'v-setai-bergamo': [
-      '/images/neutri/attesa/partner-clubs-setai-club-bergamo.webp',
+      '/images/events/cards-4x5/weekly-posters/setai-bergamo-saturday.webp',
     ],
     'v-capogiro-bergamo': [
       '/images/events/cards-4x5/partner-clubs/capogiro-curno-bergamo.webp',
@@ -130,16 +130,16 @@ export function getEnhancedVenueGallery(venue: Venue): string[] {
       '/images/seo-events/master/capogiro-04.webp',
     ],
     'v-tiky-klub-bergamo': [
-      '/images/neutri/attesa/partner-clubs-tiky-klub-seriate-bergamo.webp',
+      '/images/events/cards-4x5/weekly-posters/tiky-klub-bergamo-saturday.webp',
     ],
     'v-zero-club-bergamo': [
-      '/images/neutri/attesa/partner-clubs-zero-club-bergamo.webp',
+      '/images/events/cards-4x5/weekly-posters/zero-club-bergamo-friday.webp',
     ],
     'v-qi-clubbing-brescia': [
-      '/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp',
+      '/images/seo-events/master/qiclubbing-01.webp',
     ],
     'v-number-one-brescia': [
-      '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp',
+      '/images/events/cards-4x5/weekly-posters/number-one-brescia-saturday.webp',
     ],
     'v-vita-prive-brescia': [
       '/images/events/cards-4x5/partner-clubs/vita-prive-brescia.webp',

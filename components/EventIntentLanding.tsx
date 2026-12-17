@@ -128,7 +128,7 @@ const INTENTS: Record<EventIntent, {
     },
     heading: { en: 'International Parties Milan', it: 'Serate Internazionali Milano', es: 'Fiestas Internacionales Milan', fr: 'Soirees Internationales Milan', de: 'Internationale Partys Mailand', pt: 'Festas Internacionais Milao' },
     audience: { en: "International crowd, tourists visiting Italy during the holidays, expats and mixed groups matched across Voya Rooftop (20th floor), Just Me Torre Branca, Philipp's (The Plein Hotel) and Pineta.", it: "Pubblico internazionale, turisti in viaggio in Italia durante le feste, expat e gruppi misti tra Voya Rooftop (20° piano), Just Me Torre Branca, Philipp's (The Plein Hotel) e Pineta.", es: "Publico internacional, turistas que visitan Italia en fiestas, expatriados y grupos mixtos en Voya Rooftop, Just Me, Philipp's y Pineta.", fr: "Public international, touristes en Italie pendant les fetes, expatries et groupes mixtes entre Voya Rooftop, Just Me, Philipp's et Pineta.", de: "Internationales Publikum, Italien-Urlauber wahrend der Feiertage, Expats und gemischte Gruppen im Voya Rooftop, Just Me, Philipp's und Pineta.", pt: "Publico internacional, turistas em Italia nas festas, expatriados e grupos mistos no Voya Rooftop, Just Me, Philipp's e Pineta." },
-    hero: '/images/neutri/pillars-intent-international-hero.webp',
+    hero: '/images/pillars/intent-international-01.webp',
     venueIds: ['v-justme', 'v-voya', 'v-philipps', 'v-pineta'],
   },
   'university-erasmus': {
@@ -150,7 +150,7 @@ const INTENTS: Record<EventIntent, {
     },
     heading: { en: 'University & Erasmus Parties Milan', it: 'Serate Universitarie ed Erasmus Milano', es: 'Fiestas Universitarias y Erasmus Milan', fr: 'Soirees Etudiantes et Erasmus Milan', de: 'Studenten- und Erasmus-Partys Mailand', pt: 'Festas Universitarias e Erasmus Milao' },
     audience: { en: 'Bocconi, Cattolica, Politecnico, Statale, Bicocca, IULM, NABA, Marangoni and Erasmus students: celebrate on the 20th floor at Voya Rooftop (M5 Portello), Pineta Under 30 or Just Me.', it: 'Studenti Bocconi, Cattolica, Politecnico, Statale, Bicocca, IULM, NABA, Marangoni ed Erasmus: festeggia al 20° piano del Voya Rooftop (M5 Portello), al Pineta Under 30 o da Just Me.', es: 'Universitarios Bocconi, Cattolica, Politecnico, IULM, NABA y Erasmus: celebra en la planta 20 de Voya Rooftop (M5 Portello), Pineta o Just Me.', fr: 'Etudiants Bocconi, Cattolica, Politecnico, IULM, NABA et Erasmus : fetez au 20e etage du Voya Rooftop (M5 Portello), au Pineta ou chez Just Me.', de: 'Studierende von Bocconi, Cattolica, Politecnico, IULM, NABA und Erasmus: feiern Sie im 20. Stock des Voya Rooftop (M5 Portello), Pineta oder Just Me.', pt: 'Universitarios Bocconi, Cattolica, Politecnico, IULM, NABA e Erasmus: comemore no 20 andar do Voya Rooftop (M5 Portello), Pineta ou Just Me.' },
-    hero: '/images/neutri/pillars-intent-erasmus-hero.webp',
+    hero: '/images/pillars/intent-erasmus-01.webp',
     venueIds: ['v-voya', 'v-pineta', 'v-justme'],
     terms: ['university', 'universitario', 'universitaria', 'erasmus', 'student', 'college'],
   },
@@ -195,7 +195,7 @@ const INTENTS: Record<EventIntent, {
     },
     heading: { en: '21+ Parties Milan', it: 'Serate 21+ Milano', es: 'Fiestas 21+ Milan', fr: 'Soirees 21+ Milan', de: 'Partys ab 21 in Mailand', pt: 'Festas 21+ Milao' },
     audience: { en: 'A mature international 21+ crowd, with elegant dress code and premium table service.', it: 'Pubblico internazionale adulto 21+, dress code elegante e servizio tavoli premium.', es: 'Publico internacional adulto 21+, codigo elegante y servicio de mesas premium.', fr: 'Public international adulte 21+, tenue elegante et service de tables premium.', de: 'Internationales Publikum ab 21, eleganter Dresscode und Premium-Tischservice.', pt: 'Publico internacional adulto 21+, dress code elegante e servico de mesas premium.' },
-    hero: '/images/neutri/pillars-intent-21plus-hero.webp',
+    hero: '/images/pillars/intent-21plus-01.webp',
     venueIds: ['v-justme'],
   },
 };

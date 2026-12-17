@@ -78,7 +78,7 @@ const bars = [
     name: 'Voya Rooftop',
     slug: 'voya-rooftop',
     zone: 'Isola',
-    image: '/images/neutri/pillar-aperitivo-03.webp',
+    image: '/images/guides-editorial/voya-rooftop-20f.webp',
     hours: '17:30 – 21:00',
     vibe: 'Sky Lounge Aperitivo',
     price: '€20–30 per person',

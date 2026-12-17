@@ -58,7 +58,7 @@ export interface ResolvedGuidePageMedia {
 export const EXPLORER_VENUE_PHOTOS: Record<string, { src: string; caption: string }> = {
   // 9 Thermal, Lake Como & Milan New Year Alternatives (g-117)
   sirmione: {
-    src: '/images/neutri/guides-editorial-terme-thermal-night.webp',
+    src: '/images/venues/editorial/terme-di-sirmione-card.webp',
     caption: 'Aquaria Thermal Garden · Sirmione',
   },
   'qc-milano': {
@@ -70,7 +70,7 @@ export const EXPLORER_VENUE_PHOTOS: Record<string, { src: string; caption: strin
     caption: 'Val Brembana · San Pellegrino',
   },
   'qc-bormio': {
-    src: '/images/neutri/guides-editorial-terme-alpine-snow.webp',
+    src: '/images/venues/editorial/qc-terme-bormio-bagni-vecchi-card.webp',
     caption: 'Bagni Nuovi & Vecchi · Bormio',
   },
   'terminus-como': {
@@ -90,7 +90,7 @@ export const EXPLORER_VENUE_PHOTOS: Record<string, { src: string; caption: strin
     caption: 'JustMe Milano · Parco Sempione',
   },
   'pineta-milano': {
-    src: '/images/neutri/guides-editorial-pineta-lounge.webp',
+    src: '/images/guides-editorial/pineta-vip.webp',
     caption: 'Pineta Milano · Via Messina 38',
   },
 
@@ -100,7 +100,7 @@ export const EXPLORER_VENUE_PHOTOS: Record<string, { src: string; caption: strin
     caption: 'Just Me Milano · Torre Branca',
   },
   pineta: {
-    src: '/images/neutri/guides-editorial-pineta-lounge.webp',
+    src: '/images/guides-editorial/pineta-vip.webp',
     caption: 'Pineta Milano · Porta Garibaldi',
   },
   voya: {
@@ -490,11 +490,11 @@ export function getEditorialDisplayHeadline(
 }
 
 const IMAGE_DHASH_64: Record<string, string> = {
-  "/images/guides-editorial/urban-milano-madison-consolle-dj.webp": "4f8d2b27a62c2b3b",
-  "/images/guides-editorial/urban-milano-madison-tavolo-brindisi.webp": "cf070f973c3c381c",
-  "/images/guides-editorial/urban-milano-madison-prive-fontana.webp": "cbd9f08b4951cec1",
-  "/images/guides-editorial/urban-milano-madison-ballerine-ledwall.webp": "63531f27252d2636",
-  "/images/guides-editorial/urban-milano-madison-photo-booth.webp": "0cb6cd079f98b87c",
+  "/images/guides-editorial/urban-milano-madison-consolle-dj.webp": "4f0d2f27262c2939",
+  "/images/guides-editorial/urban-milano-madison-tavolo-brindisi.webp": "0f0f0f973c3c381c",
+  "/images/guides-editorial/urban-milano-madison-prive-fontana.webp": "83d9f0894951cec1",
+  "/images/guides-editorial/urban-milano-madison-ballerine-ledwall.webp": "43531f2725252736",
+  "/images/guides-editorial/urban-milano-madison-photo-booth.webp": "8eb60d0f9f9cbc7c",
   "/images/seo-events/master/super-g-cortina-03.webp": "00dc0da52cc47508",
   "/images/seo-events/master/super-g-campiglio-01.webp": "63b9381a3f5bfbdc",
   "/images/seo-events/master/super-g-cervinia-01.webp": "8c266772523ccc1c",
@@ -565,7 +565,7 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/philipps-milano.webp": "ecc4c4c8a0129b3e",
   "/images/pillars/aperitivo-01.webp": "87c747564e4b6334",
   "/images/pillars/aperitivo-02.webp": "0f0f4d4f0f0b075f",
-  "/images/neutri/pillar-aperitivo-03.webp": "c6c6c6c6c6c6c6c6",
+  "/images/events/cards-4x5/hubs-typology/aperitivo-hub.webp": "c0e05261b9630713",
   "/images/pillars/aperitivo-04.webp": "cfce4e5a5a5a5a59",
   "/images/pillars/aperitivo-05.webp": "9b0b096c35953d2f",
   "/images/pillars/bottle-prices-01.webp": "995060039b323737",
@@ -834,18 +834,15 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/terme-sirmione-04.webp": "c3438ffaf2f2f77c",
   "/images/venues/editorial/terme-di-sirmione-card.webp": "5f9f87a7270ff59f",
   "/images/venues/editorial/qc-terme-bormio-bagni-vecchi-card.webp": "40813f6b4f4f9363",
-  "/images/neutri/attesa/weekly-posters-justme-garda-resident-weekly.webp": "2c2c2c2d2c2c2c31",
   "/images/seo-events/master/qc-terme-milano-01.webp": "7f1894b121006001",
   "/images/seo-events/master/qc-terme-milano-02.webp": "296d6d4dcd0df030",
   "/images/seo-events/master/repvblic-gallery-01-v1.webp": "8d8b2706660d0d0f",
   "/images/seo-events/master/repvblic-gallery-02-v1.webp": "93925782061556d4",
-  "/images/neutri/repvblic-milano.webp": "d3d3d3d3d3d3d3d3",
   "/images/seo-events/master/pineta-milano-aperitivo-01.webp": "1e1f9dbd89c98606",
   "/images/seo-events/master/pineta-milano-interior-03.webp": "84838f9d97135114",
   "/images/seo-events/master/pineta-s06-door-policy-dress.webp": "cfff6f470a3b3b73",
   "/images/seo-events/master/voya-rooftop-milan-interior-01.webp": "00c0042c9c5c598a",
-  "/images/neutri/voya-rooftop-milan.webp": "7575757575757575",
-  "/images/neutri/voya-rooftop-milan-skyline-01.webp": "cbcbcbcbcbcbcbcb",
+  "/images/pillars/nye-04.webp": "4e27313369cdc303",
   "/images/seo-events/master/coco-beach-lonato-01.webp": "1a241a1a13737726",
   "/images/seo-events/master/coco-beach-lonato-02.webp": "7ffc79797989c200",
   "/images/seo-events/master/coco-beach-lonato-03.webp": "391311116b6f3539",
@@ -870,8 +867,8 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/capodanno-aprica-www-flow-03.webp": "f9f9f9a97e2e0f4f",
   "/images/seo-events/master/capodanno-aprica-www-flow-04.webp": "8c8041c185cdcd93",
   "/images/venues/editorial/le-rotonde-garlasco-card.webp": "01e0e6f657c6d4d4",
-  "/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp": "6a6a6a6e6a6a6a33",
-  "/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp": "5555551515555531",
+  "/images/events/cards-4x5/weekly-posters/number-one-brescia-saturday.webp": "0f0f0f23230f1733",
+  "/images/seo-events/master/qiclubbing-01.webp": "040d0d0b1c8c3a9c",
   "/images/seo-events/master/castello-sforzesco-milano-01.webp": "0f0e0e8e0e372302",
   "/images/seo-events/master/castello-sforzesco-milano-02.webp": "c0c0e0e6e0d8940c",
   "/images/seo-events/master/castello-sforzesco-milano-03.webp": "0020216187012131",
@@ -911,7 +908,6 @@ const IMAGE_DHASH_64: Record<string, string> = {
   "/images/seo-events/master/voya-rooftop-nye-2027-06.webp": "41038383965152d2",
   "/images/events/cards-4x5/partner-clubs/voya-rooftop-milan.webp": "d7e6d29686cbc5ae",
   "/images/events/cards-4x5/capodanno-2027-posters/capodanno-voya-rooftop-milano.webp": "0c4e4dcc8f0f3333",
-  "/images/neutri/venues-voya-rooftop-milan-voya-rooftop-milan-interior-01.webp": "c9c9c9c9c9c9c9c9",
   "/images/events/capodanno-2027-menus/voya-nye-2027-menu-ar.webp": "0f07333333310f33",
   "/images/events/capodanno-2027-menus/voya-nye-2027-menu-bg.webp": "0f0f1f0f1d391f33",
   "/images/events/capodanno-2027-menus/voya-nye-2027-menu-bs.webp": "0f0f1f1f1d390f33",
@@ -2421,9 +2417,8 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/seo-events/master/terme-sirmione-04.webp',
       '/images/venues/editorial/terme-di-sirmione-card.webp',
       '/images/venues/editorial/qc-terme-bormio-bagni-vecchi-card.webp',
-      '/images/neutri/attesa/weekly-posters-justme-garda-resident-weekly.webp',
-      '/images/seo-events/master/justme-garda-01.webp',
       '/images/seo-events/master/justme-garda-02.webp',
+      '/images/seo-events/master/justme-garda-01.webp',
       '/images/seo-events/master/justme-garda-03.webp',
       '/images/seo-events/master/justme-garda-04.webp',
       '/images/seo-events/master/qc-terme-milano-01.webp',
@@ -2437,7 +2432,7 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/venues/repvblic-milano/repvblic-milano-interior-05.webp',
       '/images/venues/repvblic-milano/repvblic-milano-interior-06.webp',
       '/images/venues/repvblic-milano/repvblic-milano-interior-07.webp',
-      '/images/neutri/repvblic-milano.webp',
+      '/images/venues/repvblic-milano/repvblic-milano-interior-02.webp',
       '/images/guides-editorial/repvblic-club.webp',
       '/images/guides-editorial/repvblic-vip-lounge.webp',
       '/images/seo-events/master/pineta-milano-aperitivo-01.webp',
@@ -2467,9 +2462,8 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
       '/images/seo-events/master/terme-sirmione-04.webp',
       '/images/venues/editorial/terme-di-sirmione-card.webp',
       '/images/seo-events/master/terme-sirmione-02.webp',
-      '/images/neutri/attesa/weekly-posters-justme-garda-resident-weekly.webp',
-      '/images/seo-events/master/justme-garda-01.webp',
       '/images/seo-events/master/justme-garda-02.webp',
+      '/images/seo-events/master/justme-garda-01.webp',
       '/images/seo-events/master/justme-garda-03.webp',
       '/images/seo-events/master/justme-garda-04.webp',
       '/images/seo-events/master/coco-beach-lonato-01.webp',
@@ -2544,8 +2538,8 @@ const SINGLE_VENUE_SPECS: Record<string, SingleVenueGuideSpec> = {
   },
   'g-182': {
     candidates: [
-      '/images/neutri/attesa/partner-clubs-number-one-corte-franca-brescia.webp',
-      '/images/neutri/attesa/partner-clubs-qi-clubbing-erbusco-brescia.webp',
+      '/images/events/cards-4x5/weekly-posters/number-one-brescia-saturday.webp',
+      '/images/seo-events/master/qiclubbing-01.webp',
       '/images/seo-events/master/castello-sforzesco-milano-01.webp',
       '/images/seo-events/master/castello-sforzesco-milano-02.webp',
       '/images/seo-events/master/castello-sforzesco-milano-03.webp',
@@ -3189,7 +3183,7 @@ const CARD_COVER_POOL = [
 ];
 
 export function getGuideCardCover(guideId: string): string {
-  if (TERME_IDS.has(guideId)) return '/images/neutri/guides-editorial-terme-thermal-night.webp';
+  if (TERME_IDS.has(guideId)) return '/images/venues/editorial/qc-terme-san-pellegrino-card.webp';
   if (ROOFTOP_IDS.has(guideId)) return '/images/guides-editorial/ceresio-pool-dusk.webp';
   if (DINNER_IDS.has(guideId)) return '/images/guides-editorial/bischeri-gala.webp';
   if (ELECTRONIC_IDS.has(guideId)) return '/images/guides-editorial/gate-neon.webp';

@@ -985,7 +985,7 @@ export default function EditorialPageSections({ locale, path }: Props) {
                   className="group relative block aspect-[4/5] w-full overflow-hidden border-b border-[#F6F1E7]/14 bg-[#050505]"
                 >
                   <Image
-                    src="/images/neutri/capodanno-baita-neve-flow-01.webp"
+                    src="/images/venues/editorial/super-g-cervinia-card.webp"
                     alt={isIt ? 'Montagna, Après-Ski e Capodanno sulle Alpi 2026/2027' : 'Italian Alps Après-Ski & Mountain NYE 2026/2027'}
                     fill
                     quality={92}

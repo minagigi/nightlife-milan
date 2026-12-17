@@ -4189,7 +4189,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       it: "Rigorosamente Elegante Glamour Lago di Garda."
     },
     faqs: defaultFaqs("JustMe Garda Lake", "Via Lavagnone 13, Lonato del Garda (Desenzano / Lake Garda, BS)", "21+", "Strictly Elegant Lake Garda Glamour.", "Dinner Show, House, Commercial"),
-    image: "/images/neutri/attesa/weekly-posters-justme-garda-resident-weekly.webp",
+    image: "/images/seo-events/master/justme-garda-02.webp",
     priority: 84
   },
   {
@@ -4212,7 +4212,7 @@ const RAW_WEEKLY_EVENTS: WeeklyEvent[] = [
       it: "Rigorosamente Elegante Glamour Lago di Garda."
     },
     faqs: defaultFaqs("JustMe Garda Lake", "Via Lavagnone 13, Lonato del Garda (Desenzano / Lake Garda, BS)", "21+", "Strictly Elegant Lake Garda Glamour.", "Dinner Show, House, Commercial"),
-    image: "/images/neutri/attesa/weekly-posters-justme-garda-resident-weekly.webp",
+    image: "/images/seo-events/master/justme-garda-02.webp",
     priority: 84
   }
 ];

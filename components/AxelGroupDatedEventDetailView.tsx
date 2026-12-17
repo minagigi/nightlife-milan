@@ -135,7 +135,7 @@ export default function AxelGroupDatedEventDetailView({
   const venueCardImg =
     seed.venueType === 'pineta'
       ? '/images/events/cards-4x5/partner-clubs/pineta-club-milano.webp'
-      : '/images/neutri/zangola-campiglio-01.webp';
+      : '/images/seo-events/master/zangola-campiglio-05.webp';
   const nyeCardImg =
     seed.venueType === 'pineta'
       ? '/images/events/cards-4x5/capodanno-2027-posters/capodanno-pineta-milano.webp'

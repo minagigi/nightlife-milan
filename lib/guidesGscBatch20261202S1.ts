@@ -811,7 +811,7 @@ export function applyGscGuidesBatch20261202S1(guidesList: Guide[]): void {
       id: 'g-16',
       renderer: renderPinetaCapodannoGuide,
       genres: [MusicGenre.HOUSE, MusicGenre.COMMERCIAL, MusicGenre.HIP_HOP],
-      hero: '/images/neutri/guides-editorial-pineta-lounge.webp',
+      hero: '/images/venues/pineta-milano/pineta-milano-interior-04.webp',
     },
     {
       id: 'g-18',
